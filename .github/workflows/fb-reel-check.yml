@@ -1,0 +1,25 @@
+name: FB reel check (read-only)
+on:
+  push:
+    branches: ['claude/project-thread-6ezr3v']
+    paths: ['.github/workflows/fb-reel-check.yml']
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request, urllib.parse
+          G="https://graph.facebook.com/v23.0"; P="1486940854501435"; t=os.environ["META_TOKEN"]
+          def get(path, **q):
+              q["access_token"]=t
+              try: return json.load(urllib.request.urlopen(f"{G}/{path}?"+urllib.parse.urlencode(q)))
+              except urllib.error.HTTPError as e: return {"error": e.read().decode()[:500]}
+          pt=get(P, fields="access_token").get("access_token") or t; t=pt
+          for v in ["1555053879765149","29740067095680746","40295935486719891","1186721337137889"]:
+              print(v, json.dumps(get(v, fields="status,published,permalink_url,length,created_time,post_id,description"), ensure_ascii=False)[:700])
+          print("video_reels", json.dumps(get(f"{P}/video_reels", fields="id,status,published,permalink_url"))[:1500])
+          print("videos", json.dumps(get(f"{P}/videos", fields="id,status,published,permalink_url"))[:1500])
+          PY
