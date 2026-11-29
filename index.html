@@ -4866,7 +4866,7 @@ function devPanel(){
     <div class="dev-body">${body}</div>
     <button class="btn" data-act="devexit" style="background:var(--bad)">${T("devExit")}</button></section>`;
 }
-const APP_VERSION="2026.11.157";
+const APP_VERSION="2026.11.158";
 const SUPPORT_ON=false;   // 「贊助開發者」card: hidden until the official release (still shown in developer mode for preview)   // 年份.月份.版號 — bump the build number on every release, reset to 1 each new month
 function devFooter(){
   return `<div class="dev-foot"><button class="ver" data-act="devtap">${T("version")} ${APP_VERSION}</button><div class="muted sm-t copy-foot">© 2026 BinBin daily · All rights reserved</div>
@@ -10343,7 +10343,7 @@ async function plazaOpen(zone,at){ if(featLock("plaza")) return toast("🔒 "+lo
 function plzFreeCanvases(R){ try{ const f=c=>{ if(c){ c.width=0; c.height=0; } }; R.box.querySelectorAll("canvas").forEach(f); if(R.lawn){ f(R.lawn.tint); f(R.lawn.stub); } f(R.miniC); R.miniC=null; }catch(e){} }
 function plazaClose(){ const R=ROOM; if(!R) return; plzLawnClose(R); ROOM=null; plzFreeCanvases(R); cancelAnimationFrame(R.raf); clearInterval(R.hb); plzRadioStop(R); plzBackPill(false); if(R.away&&S.battle&&S.battle.plz) S.battle.plz=false; removeEventListener("keydown",R.kd); removeEventListener("keyup",R.ku);
   if(R.wIn) R.wIn.forEach(([t,f])=>removeEventListener(t,f));
-  try{ if(R.unsub) R.unsub.forEach(f=>f()); if(R.myRef) R.dbM.remove(R.myRef); }catch(e){}
+  try{ if(R.unsub) R.unsub.forEach(f=>f()); if(R.unsubT) R.unsubT.forEach(f=>f()); if(R.myRef) R.dbM.remove(R.myRef); }catch(e){}
   // walking into the next area with a finger still on the joystick: iPhone keeps sending that finger's events to the element it first touched,
   // so the old room is kept (hidden, off screen) until the finger lifts; otherwise the lift is lost and the joystick sticks
   if(R.keepBox){ R.box.removeAttribute("id"); R.box.querySelectorAll("[id]").forEach(e=>e.removeAttribute("id")); R.box.className="pz-ghost"; setTimeout(()=>R.box.remove(),60e3); } else R.box.remove();
@@ -10352,6 +10352,7 @@ function plazaClose(){ const R=ROOM; if(!R) return; plzLawnClose(R); ROOM=null; 
 async function plzJoin(){ const R=ROOM; try{
     const dbM=PLZ_DBM||await import(`https://www.gstatic.com/firebasejs/${FB_V}/firebase-database.js`); if(ROOM!==R) return;
     const db=dbM.getDatabase(CLOUD.fb.app, PLZ_DB_URL), me=R.me.id, now=Date.now(); R.dbM=dbM; R.db=db;
+    if(R.zone==="gate") (R.unsubT=R.unsubT||[]).push(dbM.onValue(dbM.ref(db,".info/serverTimeOffset"),sn=>{ R.toff=sn.val()||0; }));   // shared clock for the bus
     // lines: the line you picked (or the line you walked in from) if it has room, otherwise the first line with room
     const cnt=async c=>{ const v=(await dbM.get(dbM.ref(db,`plaza/${R.zone}-${c}`))).val()||{}; return Object.entries(v).filter(([u,x])=>u!==me&&x&&now-(x.ts||0)<PLZ_STALE).length; };
     let ch=0; if(R.want>=1&&R.want<=PLZ_CHS){ if(await cnt(R.want)<PLZ_CAP) ch=R.want; else if(R.pick) toast(T("plzLineFullT",{c:R.want})); }
@@ -10371,7 +10372,7 @@ async function plzJoin(){ const R=ROOM; try{
     if(ROOM!==R) return;
     const room=dbM.ref(db,`plaza/${R.zone}-${R.ch}`), up=sn=>{ const u=sn.key, v=sn.val(); if(!ROOM||u===me||!v) return; if(Date.now()-(v.ts||0)>PLZ_STALE+30e3) return;
         const had=R.live.has(u); R.live.set(u,v); if(!had){ const off=R.ents.get(u); if(off&&off.kind==="off"){ off.el.remove(); R.ents.delete(u); } plzRebuild(); }
-        if(v.pn!=null&&v.pt) plzSongSet(v.pn,v.pt,v.n||"?"); const o=R.ents.get(u); if(o){ o.tx=v.x; o.ty=v.y; o.face=v.d||o.face; o.mv=!!v.mv; o.h=v.h||""; o.hw=v.hw||""; plzHoldSet(o); if(v.b&&v.bt&&v.bt!==o.bt){ o.bt=v.bt; const bt=plzBDec(v.b); if(bt[0]==="@") plzDo(o,bt.slice(1)); else if(bt) plzSay(o,bt); } } };
+        if(v.pn!=null&&v.pt) plzSongSet(v.pn,v.pt,v.n||"?"); const o=R.ents.get(u); if(o){ o.tx=v.x; o.ty=v.y; o.face=v.d||o.face; o.mv=!!v.mv; o.h=v.h||""; o.hw=v.hw||""; o.bw=v.bw||0; plzHoldSet(o); if(v.b&&v.bt&&v.bt!==o.bt){ o.bt=v.bt; const bt=plzBDec(v.b); if(bt[0]==="@") plzDo(o,bt.slice(1)); else if(bt) plzSay(o,bt); } } };
     R.unsub=[dbM.onChildAdded(room,up), dbM.onChildChanged(room,up), dbM.onChildRemoved(room,sn=>{ if(!ROOM) return; R.live.delete(sn.key); const o=R.ents.get(sn.key); if(o&&o.kind==="live"){ o.el.remove(); if(o.edge) o.edge.remove(); R.ents.delete(sn.key); } plzRebuild(); })];
     if(R.zone==="lawn") plzLawnJoin(dbM,db);
     R.hb=setInterval(()=>{ if(ROOM!==R) return clearInterval(R.hb); if(R.away&&Date.now()-R.away.at>15*60e3) return plazaClose();
@@ -10381,7 +10382,7 @@ async function plzJoin(){ const R=ROOM; try{
   }catch(e){ console.warn("plaza live",e&&(e.code||e.message)); if(ROOM===R){ R.ch=0; if(e&&e.code==="plaza-full") toast(T("plzAllFull")); const el=document.getElementById("pzCount"); if(el) el.textContent=T("plzSolo"); } } }
 async function plzSend(force,extra){ const R=ROOM; if(!R||!R.myRef) return; if(extra&&"b" in extra){ const b=plzBEnc(extra.b); if(!b) return; extra={...extra, b}; } const m=R.me, t=Date.now(); if(!force&&!extra&&t-R.sendAt<PLZ_SEND) return;
   const st=`${Math.round(m.x)},${Math.round(m.y)},${m.face},${m.mv?1:0}`; if(!force&&!extra&&st===R.sent) return; R.sendAt=t; R.sent=st;
-  const pos={x:Math.round(m.x), y:Math.round(m.y), d:m.face<0?-1:1, mv:!!m.mv};
+  const pos={x:Math.round(m.x), y:Math.round(m.y), d:m.face<0?-1:1, mv:!!m.mv, ...(R.zone==="gate"?{bw:R.bw||0}:{})};
   const core={n:m.name.slice(0,16), l:m.look.slice(0,100), f:(m.flag||"").slice(0,2), s:m.s|0, h:m.h||"", hw:(m.hw||"").slice(0,18), ...(m.pt?{pn:m.pn|0, pt:m.pt}:{})};
   const cs=JSON.stringify(core);
   // traffic (Realtime Database bills every byte sent to the others in the line): the whole row only when joining, every
@@ -10565,26 +10566,36 @@ const plzSayMean=x=>x[{zh:1,en:2,hi:3,es:4,ja:5,ko:6}[LANG]||1];
 // landmarks: walk up to them and the 互動 button turns into the landmark (h = how high the marker floats above x,y)
 const PLZ_SPOTS={gate:[{k:"bdc",ic:"🌏",x:380,y:700,h:304,r:150},{k:"bdl",ic:"☘️",x:768,y:660,h:304,r:150},{k:"bds",ic:"⚽",x:1156,y:700,h:304,r:150},{k:"bus",ic:"🚌",x:920,y:1395,h:87,r:240}], fountain:[{k:"well",ic:"🌠",x:768,y:560,h:150,r:230}], pond:[{k:"news",ic:"📚",x:658,y:340,h:330,r:180},{k:"cv",ic:"📝",x:880,y:365,h:200,r:95}]};   /* 履歷桌 right of the book hut (CheChe 2026-11-26): AI CV writer, games/cv.js */   /* 閱讀角 north of the duck lake (CheChe 2026-11-25): take a book at the hut, then you sit down in a reading chair */
 const PLZ_SEATS=[{x:450,y:430,f:1},{x:560,y:590,f:1},{x:1086,y:430,f:-1},{x:980,y:560,f:-1},{x:300,y:360,f:1},{x:240,y:520,f:1},{x:1270,y:380,f:-1},{x:1220,y:500,f:-1}];   // the reading chairs: where you sit (feet) and which way you face   /* the bandstand: no news radio any more (CheChe 2026-11-24), notes + 🎹 instead */   // the gate's notice board is a real board now (plzNbBuild)
-// Bus stop (CheChe 2026-11-29): stand at the stop and the bus comes within 10 s (random 3-10 s) and the bus drives in from the left; it leaves when nobody is waiting.
-// Each phone runs this from the players it sees (you + live players), so people waiting together see about the same bus.
-const PLZ_BUS={wait:[3,10],inT:3.5,outT:3.5,leave:4,from:-560,to:1700};
-function plzBusNeed(){ return PLZ_BUS.wait[0]+Math.random()*(PLZ_BUS.wait[1]-PLZ_BUS.wait[0]); }
+// Bus stop (CheChe 2026-11-29): stand at the stop and the bus comes within 10 s; it leaves when nobody is waiting.
+// Synced: each player sends bw = the server time they started waiting (0 = not waiting). Everyone takes the earliest bw of the
+// people at the stop; arrival = that time + 3.5–10 s picked from it, so every phone shows the same bus at the same moment.
+const PLZ_BUS={wait:[3500,10000],inT:3.5,outT:3.5,leave:4,from:-560,to:1700};
 function plzBusAt(e){ return e.x>640&&e.x<1480&&e.y>1250&&e.y<1412; }
+function plzSrv(){ return Date.now()+((ROOM&&ROOM.toff)||0); }
+function plzBusArr(bw){ const h=Math.abs(Math.imul(bw|0,2654435761)>>>0)%1000/1000; return bw+PLZ_BUS.wait[0]+h*(PLZ_BUS.wait[1]-PLZ_BUS.wait[0]); }
 function plzBusBuild(){ const R=ROOM, o=(R.occ||[]).find(x=>x.q.f==="gate-bus"); if(!o) return; o.q={...o.q};
-  const B=R.bus={o,x0:o.q.x,x:PLZ_BUS.from,st:"gone",wt:0,need:plzBusNeed(),et:0,t:0,txt:""}; o.q.x=B.x; o.el.style.visibility="hidden"; o.el.style.transform=`translateX(${B.x-B.x0}px)`;
+  const B=R.bus={o,x0:o.q.x,x:PLZ_BUS.from,st:"gone",et:0,t:0,txt:""}; o.q.x=B.x; o.el.style.visibility="hidden"; o.el.style.transform=`translateX(${B.x-B.x0}px)`;
   B.sp=R.world.querySelector('.pz-spot[data-k="bus"]'); if(B.sp) B.sp.style.display="none";
-  const s=document.createElement("div"); s.className="pz-spot pz-stopl"; s.style.cssText="left:1334px;top:1178px;z-index:1560"; s.innerHTML="<b>🚏</b><span></span>"; R.world.appendChild(s); B.lab=s.querySelector("span"); plzBusLab(B,false); }
-function plzBusLab(B,any){ const t=B.st==="gone"?(any?T("plzBusIn").replace("{n}",Math.max(1,Math.ceil(B.need-B.wt))):T("plzSpot_stop")):B.st==="in"?T("plzBusCome"):B.st==="wait"?T("plzBusHere"):T("plzSpot_stop");
+  const s=document.createElement("div"); s.className="pz-spot pz-stopl"; s.style.cssText="left:1334px;top:1178px;z-index:1560"; s.innerHTML="<b>🚏</b><span></span>"; R.world.appendChild(s); B.lab=s.querySelector("span"); plzBusLab(B,0); }
+function plzBusLab(B,left){ const t=B.st==="gone"&&left>0?T("plzBusIn").replace("{n}",Math.max(1,Math.ceil(left/1000))):B.st==="in"?T("plzBusCome"):B.st==="wait"?T("plzBusHere"):T("plzSpot_stop");
   if(t!==B.txt){ B.txt=t; B.lab.textContent=t; } }
-function plzBusStep(dt){ const R=ROOM, B=R.bus; let any=false; for(const e of R.ents.values()) if((e===R.me||e.kind==="live")&&plzBusAt(e)){ any=true; break; }
-  const st0=B.st;
-  if(B.st==="gone"){ B.wt=any?B.wt+dt:0; if(B.wt>=B.need){ B.st="in"; B.t=0; B.wt=0; B.need=plzBusNeed(); B.o.el.style.visibility=""; } }
-  else if(B.st==="in"){ B.t+=dt; const k=Math.min(1,B.t/PLZ_BUS.inT); B.x=PLZ_BUS.from+(B.x0-PLZ_BUS.from)*(1-Math.pow(1-k,3)); if(k>=1){ B.st="wait"; B.et=0; } }
-  else if(B.st==="wait"){ B.et=any?0:B.et+dt; if(B.et>=PLZ_BUS.leave){ B.st="out"; B.t=0; } }
-  else { B.t+=dt; const k=Math.min(1,B.t/PLZ_BUS.outT); B.x=B.x0+(PLZ_BUS.to-B.x0)*k*k; if(k>=1){ B.st="gone"; B.x=PLZ_BUS.from; B.o.el.style.visibility="hidden"; } }
+function plzBusStep(dt){ const R=ROOM, B=R.bus, now=plzSrv();
+  // my own waiting time, sent with my position
+  const at=plzBusAt(R.me); if(at&&!R.bw){ R.bw=Math.round(now); plzSend(true); } else if(!at&&R.bw){ R.bw=0; plzSend(true); }
+  let first=at?R.bw:0; for(const e of R.ents.values()) if(e.kind==="live"&&e.bw&&plzBusAt(e)&&(!first||e.bw<first)) first=e.bw;
+  const st0=B.st; let left=0;
+  if(first&&B.st!=="out"){ B.et=0;
+    if(B.st!=="wait"){ const A=B.la?B.la+PLZ_BUS.inT*1000:plzBusArr(first); let k=1-(A-now)/(PLZ_BUS.inT*1000); left=A-now;
+      if(B.st==="gone"&&k>=1&&!B.la){ B.la=now; k=0; left=PLZ_BUS.inT*1000; }   // its time already passed (e.g. it was just driving off): drive in now
+      if(k<0){ B.st="gone"; B.x=PLZ_BUS.from; }
+      else if(k<1){ B.st="in"; B.x=PLZ_BUS.from+(B.x0-PLZ_BUS.from)*(1-Math.pow(1-k,3)); }
+      else { B.st="wait"; B.x=B.x0; B.la=0; } } }
+  else if(B.st==="wait"||B.st==="in"){ B.et+=dt; if(B.et>=(B.st==="in"?0:PLZ_BUS.leave)){ B.st="out"; B.t=0; B.xo=B.x; } }
+  else if(B.st==="out"){ B.t+=dt; const k=Math.min(1,B.t/PLZ_BUS.outT); B.x=B.xo+(PLZ_BUS.to-B.xo)*k*k; if(k>=1){ B.st="gone"; B.x=PLZ_BUS.from; B.la=0; } }
+  if(st0!==B.st) B.o.el.style.visibility=B.st==="gone"?"hidden":"";
   if(B.st==="in"||B.st==="out"||st0!==B.st){ B.o.q.x=B.x; B.o.el.style.transform=`translateX(${Math.round(B.x-B.x0)}px)`; }
   if(st0!==B.st&&B.sp) B.sp.style.display=B.st==="wait"?"":"none";
-  plzBusLab(B,any); }
+  plzBusLab(B,left); }
 function plzSpotNear(){ const R=ROOM; if(!R||!R.me) return null; let best=null, bd=1e9;
   if(R.zone==="pond"&&(R.me.h||"")[0]!=="b") for(const st of PLZ_SEATS){ const d=Math.hypot(st.x-R.me.x,(st.y-R.me.y)*1.2); if(d<75&&d<bd&&plzSeatOk(st)){ bd=d; best={k:"seat",ic:"📚",st}; } }   // stand by an empty reading chair: take a book and sit right there
   if(!best) best=pzEggNear(R); if(best) return best; if(R.bus&&R.bus.st==="wait"&&plzBusAt(R.me)) return PLZ_SPOTS.gate.find(x=>x.k==="bus");   // anyone at the stop can hop on
