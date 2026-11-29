@@ -1,0 +1,157 @@
+{
+ "date": "2026-11-29",
+ "items": {
+  "2026-11-29": [
+   {
+    "type": "main",
+    "q": "Which statement best captures the main point of the passage?",
+    "opts": [
+     "Ireland has already met its 2030 renewable electricity target thanks to wind power.",
+     "A significant share of Ireland's renewable electricity is wasted because of grid and storage limits, despite some recent progress.",
+     "Irish households pay high electricity prices mainly because of new battery investments.",
+     "Green hydrogen is the most efficient way for Ireland to store surplus wind energy."
+    ],
+    "a": 1,
+    "exp": "The passage opens by saying Ireland is \"failing to utilise a considerable proportion of the renewable electricity it produces\", explains the two causes (the network \"lacks the capacity\" and \"inadequate storage infrastructure\"), and ends with \"Some progress is evident\". The target is far from met (\"only about 42% last year\") (A); prices are not blamed on batteries (C); and hydrogen \"loses roughly 60 to 70% of its energy in conversion\" (D)."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about Ireland's current battery storage?",
+    "opts": [
+     "It is already sufficient to absorb all surplus wind generation.",
+     "It relies mainly on pumped hydro and green hydrogen.",
+     "No new storage projects have been approved since 2018.",
+     "Most of it cannot cover a long period of low wind on its own."
+    ],
+    "a": 3,
+    "exp": "The passage notes that \"most existing batteries discharge for a maximum of two hours\" and that when wind speeds are low the country \"remains heavily dependent on fossil fuels\", so current batteries cannot bridge long calm spells. Storage is clearly not sufficient (A); pumped hydro and hydrogen are only \"longer-duration alternatives\" (B); and \"a further 2.3 gigawatts has received planning permission\" (C)."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer mention Eurostat's figures on household electricity prices?",
+    "opts": [
+     "To show why wasting renewable power is especially worrying for consumers.",
+     "To prove that renewable energy makes electricity more expensive.",
+     "To compare Ireland's storage capacity with that of other European countries.",
+     "To argue that the Government's 2030 target should be abandoned."
+    ],
+    "a": 0,
+    "exp": "The price data is introduced with \"The situation is particularly concerning given the financial pressure on consumers\", so it underlines why the lost power matters. The writer does not blame renewables for prices (B), compare storage across Europe (C) or reject the target (D)."
+   }
+  ],
+  "2026-11-29-2": [
+   {
+    "type": "main",
+    "q": "What is the passage mainly about?",
+    "opts": [
+     "The history of Leinster House and its use by the State.",
+     "A plan by Dublin City Council to convert Aldborough House into offices.",
+     "A campaign for the State to rescue a historic but run-down Dublin mansion, and the official reluctance to do so.",
+     "The financial collapse of the Earl of Aldborough in the 1790s."
+    ],
+    "a": 2,
+    "exp": "Residents are \"advocating for State intervention to secure the future of Aldborough House\", while \"official enthusiasm appears limited\". Leinster House is mentioned only for comparison (A); the Council says it has no \"operational requirement\" and the OPW found office conversion \"economically unfeasible\" (B); and the Earl's near-bankruptcy is background detail (D)."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred from the responses of Dublin City Council and the OPW?",
+    "opts": [
+     "The State is unlikely to buy the building soon, although its preservation is not ruled out entirely.",
+     "The building will be demolished once it is sold.",
+     "Both bodies have already agreed to share the €5 million cost.",
+     "The OPW plans to turn the building into childcare facilities."
+    ],
+    "a": 0,
+    "exp": "The Council \"lacks both an operational requirement and a viable funding source\" and the OPW found conversion \"economically unfeasible\", yet the OPW \"expressed a willingness to engage in discussions regarding the building's preservation\". Nothing mentions demolition (B) or an agreement to pay (C), and childcare was Marie Sherlock's suggestion (D)."
+   },
+   {
+    "type": "tone",
+    "q": "How would you describe the writer's tone in the passage?",
+    "opts": [
+     "Enthusiastic and celebratory",
+     "Angry and accusatory towards public bodies",
+     "Humorous and light-hearted",
+     "Balanced and informative"
+    ],
+    "a": 3,
+    "exp": "The writer presents both sides: Sherlock \"contends\" the building could be repurposed, while officials explain why they are reluctant (\"lacks both an operational requirement and a viable funding source\"). Reporting verbs such as \"has stated\" and \"has indicated\" keep the tone neutral rather than celebratory (A), accusatory (B) or humorous (C)."
+   }
+  ],
+  "2026-11-29-3": [
+   {
+    "type": "main",
+    "q": "Which statement best summarises the passage?",
+    "opts": [
+     "A Kilkenny charity has been closed down and its tenants evicted.",
+     "The HSE has ended its lease with a Kilkenny mental health charity.",
+     "The housing regulator has, for the first time, cancelled a body's registration after the charity failed to fix serious governance problems.",
+     "AHBRA was set up in 2021 to fund mental health services."
+    ],
+    "a": 2,
+    "exp": "The regulator \"for the first time ... exercised its statutory power to cancel an organisation's registration\" after the charity \"failed to implement\" a compliance plan addressing \"substantial deficiencies\". Cancellation \"neither dissolves the organisation\" and residents' rights are \"unaffected\" (A); lease talks with the HSE \"were ongoing\" (B); and AHBRA regulates housing bodies, not mental health funding (D)."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about the charity's future?",
+    "opts": [
+     "It must sell its property to the HSE within a year.",
+     "It will automatically be re-registered once it reports a surplus.",
+     "It will be merged with another approved housing body.",
+     "It can continue to exist, but it will find it harder to obtain public money for housing."
+    ],
+    "a": 3,
+    "exp": "The passage says the association \"is no longer eligible for public housing funding\", but cancellation \"neither dissolves the organisation nor obliges it to relinquish its property\", and its directors are still negotiating a lease. Nothing supports a forced sale (A), automatic re-registration (B) or a merger (C)."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer state that the group has no direct tenants?",
+    "opts": [
+     "To criticise the charity for not housing enough people.",
+     "To reassure readers that no residents are harmed by the decision.",
+     "To explain why the HSE wants to end the lease.",
+     "To show that the charity's accounts were inaccurate."
+    ],
+    "a": 1,
+    "exp": "The sentence reads \"the group has no direct tenants, so residents' rights are unaffected\", which reassures readers about the impact of the cancellation. It is not a criticism (A), is unrelated to the HSE lease (C) and says nothing about the accuracy of the accounts (D)."
+   }
+  ],
+  "2026-11-29-4": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "Aldi is closing stores in Ireland because of competition from Lidl.",
+     "Aldi has launched a new range of 'Gianni' ice cream products.",
+     "Aldi's Irish workforce shrank as the company cut costs.",
+     "Aldi Ireland has moved back into a small profit on higher sales, though it still faces competition and other risks."
+    ],
+    "a": 3,
+    "exp": "The passage says Aldi's Irish subsidiary \"has returned to profitability\" with revenue \"to more than €2.2 billion\", then notes the landscape \"remains challenging\" and lists \"several significant risks\". It opened \"three additional stores\" (A); the Gianni products are the subject of litigation, not a launch (B); and the workforce \"exceeded 5,000 employees\" with rising staff costs (C)."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about Aldi's profit compared with its sales?",
+    "opts": [
+     "Its profit margin is extremely thin relative to its revenue.",
+     "Its profit has grown faster than at any time since 1999.",
+     "It earns more from own-brand goods than from branded products.",
+     "Its profit was mainly caused by lower staff costs."
+    ],
+    "a": 0,
+    "exp": "A \"marginal pre-tax profit of around €166,000\" on revenue of \"more than €2.2 billion\" is a tiny fraction, so the margin is very thin. No comparison with earlier years since 1999 is given (B), profit by product type is not discussed (C), and \"personnel expenditure rose\" (D)."
+   },
+   {
+    "type": "tone",
+    "q": "Which best describes the tone of the passage?",
+    "opts": [
+     "Promotional, encouraging readers to shop at Aldi",
+     "Alarmed, predicting Aldi's collapse",
+     "Factual and measured, noting both improvements and challenges",
+     "Sarcastic about Aldi's low profit"
+    ],
+    "a": 2,
+    "exp": "The writer reports figures from \"its latest financial statements\" and balances the \"substantial improvement\" with the remark that \"the competitive landscape remains challenging\". There is no sales pitch (A), no prediction of collapse (B) and no mockery (D)."
+   }
+  ]
+ }
+}
