@@ -4866,7 +4866,7 @@ function devPanel(){
     <div class="dev-body">${body}</div>
     <button class="btn" data-act="devexit" style="background:var(--bad)">${T("devExit")}</button></section>`;
 }
-const APP_VERSION="2026.11.156";
+const APP_VERSION="2026.11.157";
 const SUPPORT_ON=false;   // 「贊助開發者」card: hidden until the official release (still shown in developer mode for preview)   // 年份.月份.版號 — bump the build number on every release, reset to 1 each new month
 function devFooter(){
   return `<div class="dev-foot"><button class="ver" data-act="devtap">${T("version")} ${APP_VERSION}</button><div class="muted sm-t copy-foot">© 2026 BinBin daily · All rights reserved</div>
@@ -10325,11 +10325,12 @@ async function plazaOpen(zone,at){ if(featLock("plaza")) return toast("🔒 "+lo
       Promise.race([pre.p,new Promise(ok=>setTimeout(ok,8000))]).then(()=>{ clearInterval(iv); bar.style.width="100%"; setTimeout(()=>{ if(R0.loading===L) R0.loading=null; L.classList.add("out"); setTimeout(()=>L.remove(),300);
         const bn=box.querySelector(".pz-banner"); if(bn){ bn.style.animation="none"; void bn.offsetWidth; bn.style.animation=""; } },120); }); } }
   if(zone==="fountain") pzEggsBuild();   // 🍀 puzzle clovers hidden on the four lawns
-  for(const sp of PLZ_SPOTS[zone]||[]){ const e=document.createElement("div"); e.className="pz-spot"; e.style.cssText=`left:${sp.x}px;top:${sp.y-sp.h}px;z-index:${sp.y+400}`; e.innerHTML=`<b>${sp.ic}</b><span>${T("plzSpot_"+sp.k)}</span>`; world.appendChild(e); }
+  for(const sp of PLZ_SPOTS[zone]||[]){ const e=document.createElement("div"); e.className="pz-spot"; e.dataset.k=sp.k; e.style.cssText=`left:${sp.x}px;top:${sp.y-sp.h}px;z-index:${sp.y+400}`; e.innerHTML=`<b>${sp.ic}</b><span>${T("plzSpot_"+sp.k)}</span>`; world.appendChild(e); }
   if(zone==="gate") plzEvLoad(); if(zone==="band") plzNotesBuild(); if(zone==="lawn") plzLawnBuild();
   if(zone==="fountain"){ for(const pd of PLZ_PODS){ const e=document.createElement("div"); e.className="pz-podl"; e.style.cssText=`left:${pd.x+192}px;top:${pd.y-64}px;z-index:${pd.y+400}`; e.textContent=`${pd.ic} ${T("plzPod_"+pd.k)}`; world.appendChild(e); } setTimeout(plzTopsLoad,0); }
   for(const q of PLZ_OCC[zone]||[]){
     const im=document.createElement("img"); im.className="pz-occ"; im.alt=""; im.src=`assets/art/plaza/${q.f}.webp${q.v?"?v="+q.v:""}`; im.style.cssText=`left:${q.x}px;top:${q.y}px;width:${q.w}px;height:${q.h}px;z-index:${q.z}`; world.appendChild(im); (ROOM.occ=ROOM.occ||[]).push({el:im,q}); }
+  if(zone==="gate") plzBusBuild();
   plzMaskLoad(zone).then(()=>{ const R=ROOM; if(!R||R.zone!==zone) return; for(const o of R.ents.values()) if(o.kind!=="live"&&o.kind!=="pod"&&plzBlocked(o.x,o.y)){ [o.x,o.y]=plzFree(o.x,o.y); o.tx=o.x; o.ty=o.y; } });
   for(const x of PLZ_EXITS[zone]||[]){ const e=document.createElement("div"), m=(x.a0+x.a1)/2, v=x.d==="n"||x.d==="s", sg=x.d==="n"||x.d==="w"?1:-1, ex=x.sg?x.sg[0]:v?m:x.e+sg*150, ey=x.sg?x.sg[1]:v?x.e+sg*(x.d==="n"?60:40):m-40;
     e.className="pz-exit"; e.style.cssText=`left:${ex}px;top:${ey}px;z-index:${Math.round(ey)+2000}`; e.innerHTML=`<b>${{n:"▲",s:"▼",w:"◀",e:"▶"}[x.d]}</b>${PLZ_ZONES.find(z=>z.k===x.to).ic} ${T("plzZ_"+x.to)}`; world.appendChild(e); }
@@ -10492,6 +10493,7 @@ function plzStep(now){ const R=ROOM; if(!R) return; if(R.piano){ R.last=now; R.r
       o.edge.style.transform=`translate(${ex.toFixed(0)}px,${ey.toFixed(0)}px)`; o.edge.firstChild.style.transform=`rotate(${Math.atan2(sy-ey,sx-ex).toFixed(2)}rad)`; o.edge.hidden=false; }
     else if(o.edge) o.edge.hidden=true; }
   if(R.lawn) plzLawnStep(cx,cy,z,vw,vh,now);
+  if(R.bus) plzBusStep(dt);
   // anyone standing behind a tree / lamp / bench makes it see-through, so nobody vanishes (CheChe 2026-11-24, option 2)
   const behind=(q,e)=>e.y<plzOccZ(q,e.x)&&e.x>q.x-20&&e.x<q.x+q.w+20&&e.y-80<q.y+q.h&&e.y>q.y;
   for(const o of R.occ||[]){ const q=o.q; let hid=false; for(const e of R.ents.values()) if(e.kind!=="pod"&&behind(q,e)){ hid=true; break; } if(hid!==o.hid){ o.hid=hid; o.el.classList.toggle("pz-see",hid); } }
@@ -10563,9 +10565,30 @@ const plzSayMean=x=>x[{zh:1,en:2,hi:3,es:4,ja:5,ko:6}[LANG]||1];
 // landmarks: walk up to them and the 互動 button turns into the landmark (h = how high the marker floats above x,y)
 const PLZ_SPOTS={gate:[{k:"bdc",ic:"🌏",x:380,y:700,h:304,r:150},{k:"bdl",ic:"☘️",x:768,y:660,h:304,r:150},{k:"bds",ic:"⚽",x:1156,y:700,h:304,r:150},{k:"bus",ic:"🚌",x:920,y:1395,h:87,r:240}], fountain:[{k:"well",ic:"🌠",x:768,y:560,h:150,r:230}], pond:[{k:"news",ic:"📚",x:658,y:340,h:330,r:180},{k:"cv",ic:"📝",x:880,y:365,h:200,r:95}]};   /* 履歷桌 right of the book hut (CheChe 2026-11-26): AI CV writer, games/cv.js */   /* 閱讀角 north of the duck lake (CheChe 2026-11-25): take a book at the hut, then you sit down in a reading chair */
 const PLZ_SEATS=[{x:450,y:430,f:1},{x:560,y:590,f:1},{x:1086,y:430,f:-1},{x:980,y:560,f:-1},{x:300,y:360,f:1},{x:240,y:520,f:1},{x:1270,y:380,f:-1},{x:1220,y:500,f:-1}];   // the reading chairs: where you sit (feet) and which way you face   /* the bandstand: no news radio any more (CheChe 2026-11-24), notes + 🎹 instead */   // the gate's notice board is a real board now (plzNbBuild)
+// Bus stop (CheChe 2026-11-29): stand at the stop and the bus comes within 10 s (random 3-10 s) and the bus drives in from the left; it leaves when nobody is waiting.
+// Each phone runs this from the players it sees (you + live players), so people waiting together see about the same bus.
+const PLZ_BUS={wait:[3,10],inT:3.5,outT:3.5,leave:4,from:-560,to:1700};
+function plzBusNeed(){ return PLZ_BUS.wait[0]+Math.random()*(PLZ_BUS.wait[1]-PLZ_BUS.wait[0]); }
+function plzBusAt(e){ return e.x>640&&e.x<1480&&e.y>1250&&e.y<1412; }
+function plzBusBuild(){ const R=ROOM, o=(R.occ||[]).find(x=>x.q.f==="gate-bus"); if(!o) return; o.q={...o.q};
+  const B=R.bus={o,x0:o.q.x,x:PLZ_BUS.from,st:"gone",wt:0,need:plzBusNeed(),et:0,t:0,txt:""}; o.q.x=B.x; o.el.style.visibility="hidden"; o.el.style.transform=`translateX(${B.x-B.x0}px)`;
+  B.sp=R.world.querySelector('.pz-spot[data-k="bus"]'); if(B.sp) B.sp.style.display="none";
+  const s=document.createElement("div"); s.className="pz-spot pz-stopl"; s.style.cssText="left:1334px;top:1178px;z-index:1560"; s.innerHTML="<b>🚏</b><span></span>"; R.world.appendChild(s); B.lab=s.querySelector("span"); plzBusLab(B,false); }
+function plzBusLab(B,any){ const t=B.st==="gone"?(any?T("plzBusIn").replace("{n}",Math.max(1,Math.ceil(B.need-B.wt))):T("plzSpot_stop")):B.st==="in"?T("plzBusCome"):B.st==="wait"?T("plzBusHere"):T("plzSpot_stop");
+  if(t!==B.txt){ B.txt=t; B.lab.textContent=t; } }
+function plzBusStep(dt){ const R=ROOM, B=R.bus; let any=false; for(const e of R.ents.values()) if((e===R.me||e.kind==="live")&&plzBusAt(e)){ any=true; break; }
+  const st0=B.st;
+  if(B.st==="gone"){ B.wt=any?B.wt+dt:0; if(B.wt>=B.need){ B.st="in"; B.t=0; B.wt=0; B.need=plzBusNeed(); B.o.el.style.visibility=""; } }
+  else if(B.st==="in"){ B.t+=dt; const k=Math.min(1,B.t/PLZ_BUS.inT); B.x=PLZ_BUS.from+(B.x0-PLZ_BUS.from)*(1-Math.pow(1-k,3)); if(k>=1){ B.st="wait"; B.et=0; } }
+  else if(B.st==="wait"){ B.et=any?0:B.et+dt; if(B.et>=PLZ_BUS.leave){ B.st="out"; B.t=0; } }
+  else { B.t+=dt; const k=Math.min(1,B.t/PLZ_BUS.outT); B.x=B.x0+(PLZ_BUS.to-B.x0)*k*k; if(k>=1){ B.st="gone"; B.x=PLZ_BUS.from; B.o.el.style.visibility="hidden"; } }
+  if(B.st==="in"||B.st==="out"||st0!==B.st){ B.o.q.x=B.x; B.o.el.style.transform=`translateX(${Math.round(B.x-B.x0)}px)`; }
+  if(st0!==B.st&&B.sp) B.sp.style.display=B.st==="wait"?"":"none";
+  plzBusLab(B,any); }
 function plzSpotNear(){ const R=ROOM; if(!R||!R.me) return null; let best=null, bd=1e9;
   if(R.zone==="pond"&&(R.me.h||"")[0]!=="b") for(const st of PLZ_SEATS){ const d=Math.hypot(st.x-R.me.x,(st.y-R.me.y)*1.2); if(d<75&&d<bd&&plzSeatOk(st)){ bd=d; best={k:"seat",ic:"📚",st}; } }   // stand by an empty reading chair: take a book and sit right there
-  if(!best) best=pzEggNear(R); if(best) return best; for(const sp of PLZ_SPOTS[R.zone]||[]){ const d=Math.hypot(sp.x-R.me.x,(sp.y-R.me.y)*1.2); if(d<sp.r&&d<bd){ bd=d; best=sp; } } return best; }
+  if(!best) best=pzEggNear(R); if(best) return best; if(R.bus&&R.bus.st==="wait"&&plzBusAt(R.me)) return PLZ_SPOTS.gate.find(x=>x.k==="bus");   // anyone at the stop can hop on
+  for(const sp of PLZ_SPOTS[R.zone]||[]){ if(sp.k==="bus"&&!(R.bus&&R.bus.st==="wait")) continue; const d=Math.hypot(sp.x-R.me.x,(sp.y-R.me.y)*1.2); if(d<sp.r&&d<bd){ bd=d; best=sp; } } return best; }
 function plzTerr(x,y){ const R=ROOM; if(!R) return ""; if(R.zone==="lawn"){ if(!R.lawn) return ""; const k=plzCellAt(x,y), st=k<0?0:plzCellSt(k,Date.now()); return st===1||st===2?"grass":""; }
   if(R.zone==="pond"){ const M=PLZ_MASK.pond; if(!M||!M.sw) return ""; const i=Math.floor(x/PLZ_MC), j=Math.floor(y/PLZ_MC); return i>=0&&j>=0&&i<M.w&&j<M.h&&M.sw[j*M.w+i]===2?"water":""; } return ""; }
 // tall grass tufts painted onto the lawn (same seed every time, so everyone sees the same patches)
@@ -12334,6 +12357,12 @@ Object.assign(STR.hi,{"bdCity_dublin":"Dublin","bdCity_cork":"Cork","bdCity_galw
 Object.assign(STR.es,{"bdCity_dublin":"Dublin","bdCity_cork":"Cork","bdCity_galway":"Galway","bdCity_limerick":"Limerick"});
 Object.assign(STR.ja,{"bdCity_dublin":"Dublin","bdCity_cork":"Cork","bdCity_galway":"Galway","bdCity_limerick":"Limerick"});
 Object.assign(STR.ko,{"bdCity_dublin":"Dublin","bdCity_cork":"Cork","bdCity_galway":"Galway","bdCity_limerick":"Limerick"});
+Object.assign(STR.zh,{"plzSpot_stop": "站這裡等公車", "plzBusIn": "公車 {n} 秒後到站", "plzBusCome": "公車來了！", "plzBusHere": "公車到站了，快上車"});
+Object.assign(STR.en,{"plzSpot_stop": "Wait here for the bus", "plzBusIn": "Bus in {n}s", "plzBusCome": "Here comes the bus!", "plzBusHere": "The bus is here, hop on"});
+Object.assign(STR.hi,{"plzSpot_stop": "यहाँ बस का इंतज़ार करो", "plzBusIn": "बस {n} सेकंड में", "plzBusCome": "बस आ रही है!", "plzBusHere": "बस आ गई, बैठ जाओ"});
+Object.assign(STR.es,{"plzSpot_stop": "Espera el bus aquí", "plzBusIn": "Bus en {n} s", "plzBusCome": "¡Ya llega el bus!", "plzBusHere": "Llegó el bus, ¡sube!"});
+Object.assign(STR.ja,{"plzSpot_stop": "ここでバスを待とう", "plzBusIn": "バスまであと{n}秒", "plzBusCome": "バスが来た！", "plzBusHere": "バス到着、乗ろう"});
+Object.assign(STR.ko,{"plzSpot_stop": "여기서 버스 기다리기", "plzBusIn": "버스 {n}초 후 도착", "plzBusCome": "버스가 와요!", "plzBusHere": "버스 도착, 타세요"});
 Object.assign(STR.zh,{"legalT": "關於、條款與退款", "legalSub": "營運者資訊、彩虹寶庫商品與價格、付款與退款政策、使用條款和隱私權政策。", "legalOpen": "查看", "vtLegal": "購買即表示你同意道具立即交付，並了解交付後不再適用 14 天撤回權。沒收到道具或重複扣款一定退款。", "vtLegalLink": "付款與退款政策"});
 Object.assign(STR.zh,{"grLooksNote":"你在字典查過單字的次數（同一個字再查也算）。","grWordsNote":"讀過的文章裡出現的單字，加上你查過的字，每個字只算一次。"});
 Object.assign(STR.zh,{"backOvw":"回總覽","tabOvw":"總覽","ovwToDict":"打開字典（{n} 個單字）"});
