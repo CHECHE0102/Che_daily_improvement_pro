@@ -1,26 +1,21 @@
-# BinBin news proofreading pack — 2026-11-28
+# BinBin news proofreading pack — 2026-11-29
 
-6 articles. Two jobs: (1) TEXT job = read every text file below; (2) WORDS job = read every words part below.
+4 articles. Two jobs: (1) TEXT job = read every text file below; (2) WORDS job = read every words part below.
 Paths are files on the main branch of GitHub repo CHECHE0102/Che_daily_improvement_pro (read them with the GitHub connector); the same files are also at https://binbindaily.com/review/<path after review/>.
 
 ## TEXT job: one file per article (all 5 levels, zh lines, summaries, questions)
-- 2026-11-28 (Ireland national, 社會): 'End of an Era' as Last Irish UN Battalion Returns From Lebanon
-  - review/2026-11-28/2026-11-28.md
-- 2026-11-28-2 (Ireland national, 教育): Schools to Get Guidance on Pupils Who Opt Out of Religion Class
-  - review/2026-11-28/2026-11-28-2.md
-- 2026-11-28-3 (Ireland national, 環境): Food-Snatching Gulls Annoy Dubliners, but Experts Say Humans Are to Blame
-  - review/2026-11-28/2026-11-28-3.md
-- 2026-11-28-4 (Ireland national, 科技): Only One in 20 Job Applications Reaches an Interview, Survey Finds
-  - review/2026-11-28/2026-11-28-4.md
-- 2026-11-28-tw-1 (region TW, 政治): Taiwan Votes in Local Elections and a Nuclear Power Referendum
-  - review/2026-11-28/2026-11-28-tw-1.md
-- 2026-11-28-tw-2 (region TW, 經濟): Taiwan Raises 2026 Growth Forecast to 13.28%, Fastest in 48 Years
-  - review/2026-11-28/2026-11-28-tw-2.md
+- 2026-11-29 (Ireland national, 環境): Ireland Is Wasting Wind Power Because It Cannot Store It
+  - review/2026-11-29/2026-11-29.md
+- 2026-11-29-2 (Ireland national, 文化): Calls Grow for the State to Save a Derelict Georgian Mansion in Dublin
+  - review/2026-11-29/2026-11-29-2.md
+- 2026-11-29-3 (Ireland national, 住房): Housing Regulator Strikes Off Kilkenny Mental Health Charity for First Time
+  - review/2026-11-29/2026-11-29-3.md
+- 2026-11-29-4 (Ireland national, 經濟): Aldi Returns to a Small Profit in Ireland as Sales Pass €2.2 Billion
+  - review/2026-11-29/2026-11-29-4.md
 
-## WORDS job: 627 new glossary entries today, in 6 part(s)
-- review/2026-11-28/words-new-1.md
-- review/2026-11-28/words-new-2.md
-- review/2026-11-28/words-new-3.md
-- review/2026-11-28/words-new-4.md
-- review/2026-11-28/words-new-5.md
-- review/2026-11-28/words-new-6.md
+## WORDS job: 495 new glossary entries today, in 5 part(s)
+- review/2026-11-29/words-new-1.md
+- review/2026-11-29/words-new-2.md
+- review/2026-11-29/words-new-3.md
+- review/2026-11-29/words-new-4.md
+- review/2026-11-29/words-new-5.md
