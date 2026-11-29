@@ -1,0 +1,181 @@
+{
+ "date": "2026-11-29",
+ "article": "2026-11-29",
+ "hosts": [
+  "conor",
+  "ting"
+ ],
+ "title": "WHY WASTE WIND?",
+ "titleZh": "愛爾蘭為什麼要浪費風電？",
+ "summaryZh": "電網受限、儲能不足，愛爾蘭逾13%風能與太陽能遭浪費。",
+ "lines": [
+  {
+   "who": "A",
+   "en": "Ireland makes a lot of wind power. But more than thirteen percent of it is simply thrown away.",
+   "zh": "愛爾蘭有很多風力發電，但超過 13% 的電直接被丟掉了。",
+   "key": [
+    "thirteen",
+    "percent",
+    "thrown",
+    "away"
+   ],
+   "scene": 0
+  },
+  {
+   "who": "B",
+   "en": "Thirteen percent? How much is that?",
+   "zh": "13%？那是多少啊？",
+   "key": [
+    "Thirteen",
+    "percent"
+   ],
+   "scene": 1
+  },
+  {
+   "who": "A",
+   "en": "Enough electricity for almost half a million homes.",
+   "zh": "足夠讓將近 50 萬戶家庭使用。",
+   "key": [
+    "half",
+    "a",
+    "million",
+    "homes"
+   ],
+   "scene": 1
+  },
+  {
+   "who": "B",
+   "en": "Wow. So why waste it?",
+   "zh": "哇。那為什麼要浪費掉？",
+   "key": [
+    "waste"
+   ],
+   "scene": 2
+  },
+  {
+   "who": "A",
+   "en": "On windy days, the grid is like a narrow road. It can't carry all the power.",
+   "zh": "颳大風時，電網就像一條窄窄的路，載不了所有的電。",
+   "key": [
+    "grid",
+    "narrow",
+    "road"
+   ],
+   "scene": 2
+  },
+  {
+   "who": "B",
+   "en": "Can't they save it for later?",
+   "zh": "不能先存起來晚點用嗎？",
+   "key": [
+    "save",
+    "later"
+   ],
+   "scene": 3
+  },
+  {
+   "who": "A",
+   "en": "Not yet. There aren't enough big batteries.",
+   "zh": "還不行，大型電池還不夠多。",
+   "key": [
+    "batteries"
+   ],
+   "scene": 3
+  },
+  {
+   "who": "A",
+   "en": "So on calm days, Ireland still burns fossil fuels, and pays the highest electricity prices in Europe.",
+   "zh": "所以沒風的日子，愛爾蘭還是得燒化石燃料，電費更是全歐洲最貴。",
+   "key": [
+    "fossil",
+    "fuels",
+    "highest"
+   ],
+   "scene": 4
+  },
+  {
+   "who": "B",
+   "en": "So the answer is...",
+   "zh": "所以解方就是……",
+   "key": [],
+   "scene": 5
+  },
+  {
+   "who": "A",
+   "en": "Store the wind! Many more big batteries are already planned.",
+   "zh": "把風存起來！更多大型電池已經在規劃中。",
+   "key": [
+    "Store",
+    "the",
+    "wind"
+   ],
+   "scene": 5
+  }
+ ],
+ "scenes": [
+  {
+   "t": "number",
+   "icon": "turbine",
+   "value": "13%",
+   "label": "WIND & SOLAR WASTED",
+   "at": "thirteen"
+  },
+  {
+   "t": "grid",
+   "icon": "house",
+   "label": "≈ 500,000 HOMES",
+   "at": "homes"
+  },
+  {
+   "t": "flow",
+   "from": "turbine",
+   "to": "house",
+   "blocked": true,
+   "label": "THE GRID",
+   "stamp": "JAM!",
+   "at": "narrow"
+  },
+  {
+   "t": "icon",
+   "icon": "battery",
+   "stamp": "?",
+   "at": "save"
+  },
+  {
+   "t": "price",
+   "icon": "factory",
+   "amount": "€0.38",
+   "unit": "/kWh",
+   "note": "全歐最貴 No.1",
+   "at": "highest"
+  },
+  {
+   "t": "icon",
+   "icon": "battery",
+   "fill": true,
+   "stamp": "STORE IT!",
+   "note": "+2.3 GW PLANNED",
+   "at": "Store",
+   "at2": "batteries"
+  }
+ ],
+ "vocab": [
+  [
+   "thrown away",
+   "丟掉、浪費掉"
+  ],
+  [
+   "the grid",
+   "電網"
+  ],
+  [
+   "fossil fuels",
+   "化石燃料"
+  ],
+  [
+   "store",
+   "儲存"
+  ]
+ ],
+ "region": "IE"
+}
