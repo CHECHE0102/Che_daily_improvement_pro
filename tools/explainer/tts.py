@@ -3,10 +3,10 @@ import asyncio, json, os, sys
 import edge_tts
 D = sys.argv[1]; S = json.load(open(os.path.join(D, "script.json")))
 os.makedirs(os.path.join(D, "audio"), exist_ok=True)
-async def one(i, text):
+async def one(i, text, voice):
     for attempt in range(4):
         try:
-            c = edge_tts.Communicate(text, S.get("voice", "en-IE-EmilyNeural"), rate=S.get("rate", "+0%"), boundary="WordBoundary")
+            c = edge_tts.Communicate(text, voice, rate=S.get("rate", "+0%"), boundary="WordBoundary")
             words, audio = [], bytearray()
             async for ch in c.stream():
                 if ch["type"] == "audio": audio += ch["data"]
@@ -19,6 +19,6 @@ async def one(i, text):
     raise SystemExit(f"tts failed line {i}")
 async def main():
     out = []
-    for i, l in enumerate(S["lines"]): out.append(await one(i, l["en"]))
+    for i, l in enumerate(S["lines"]): out.append(await one(i, l["en"], l.get("voice") or S.get("voice", "en-IE-EmilyNeural")))
     json.dump(out, open(os.path.join(D, "audio", "words.json"), "w"), ensure_ascii=False, indent=1)
 asyncio.run(main())
