@@ -10,10 +10,10 @@ Paths are files on the main branch of GitHub repo CHECHE0102/Che_daily_improveme
   - review/2026-11-29/2026-11-29-2.md
 - 2026-11-29-3 (Ireland national, 住房): Housing Regulator Strikes Off Kilkenny Mental Health Charity for First Time
   - review/2026-11-29/2026-11-29-3.md
-- 2026-11-29-4 (Ireland national, 經濟): Aldi Returns to a Small Profit in Ireland as Sales Pass €2.2 Billion
+- 2026-11-29-4 (Ireland national, 經濟): Aldi Returns to a Small Pre-tax Profit in Ireland as Sales Pass €2.2 Billion
   - review/2026-11-29/2026-11-29-4.md
 
-## WORDS job: 495 new glossary entries today, in 5 part(s)
+## WORDS job: 494 new glossary entries today, in 5 part(s)
 - review/2026-11-29/words-new-1.md
 - review/2026-11-29/words-new-2.md
 - review/2026-11-29/words-new-3.md

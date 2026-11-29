@@ -4,7 +4,6 @@ A line lists every article that uses this sense; a confirmed fix applies to all 
 format: article:key (one or more) | base | pos | lvl | en | zh | ja | ko | es | hi | ex | syn | ant | col
 In a report use article = the first article id of the line and where = "gloss:<key>.<field>".
 
-2026-11-29-3:ongoing | ongoing | adj. | B2 | still happening | 進行中的 | 進行中の | 진행 중인 | en curso | जारी | The talks are ongoing. | continuing, in progress, current | finished, completed | ongoing talks, ongoing work
 2026-11-29-3:only | only | adv. | A1 | not before; just | 才；只 | 〜して初めて；だけ | ~에야 비로소; 오직 | solo | केवल | The shop only opens on weekends. | just, solely, merely |  | only after, only one
 2026-11-29-3:or | or | conj. | A1 | used for another choice | 或；也不 | または | 또는 | o | या |  |  |  | 
 2026-11-29-3:out | out | adv. | A1 | to completion (carry out) | carry out：執行 | （carry out：実行する） | (carry out: 실행하다) | (carry out: llevar a cabo) | पूरा (carry out) | They carried the work out quickly. | through, to the end |  | carry out, work out
@@ -41,7 +40,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-11-29-3:taken 2026-11-29-3:took | take | v. | A1 | done (an action) | 採取了 | 取った | 취한 | tomado | उठाया | The council has taken action on litter. | made, carried out, adopted | avoided | taken a step, taken action
 2026-11-29-3:talks | talk | n. | B1 | formal discussions | 會談；溝通 | 話し合い | 회담; 대화 | conversaciones | बातचीत | Talks between the two sides failed. | discussions, negotiations, meetings | silence | hold talks, after talks
 2026-11-29-3:uncovered | uncover | v. | C1 | found something hidden | 揭露了 | 明らかにした | 밝혀냈다 | descubrió | उजागर किया | The audit uncovered serious errors. | discovered, revealed, exposed | concealed, hid | uncovered problems, uncovered evidence
-2026-11-29-3:up | up | adv. | A1 | used in 'set up' (start) | set up：設立 | （set up：設立） | (set up: 설립) | (set up: crear) | (set up) | They set the company up last year. | into being, into existence | down | set up, start up
+2026-11-29-3:up | up | adv. | A1 | used in 'set up' (start) | set up：設立 | （set up：設立） | (set up: 설립) | (set up: crear) | स्थापना करना (set up) | They set the company up last year. | into being, into existence | down | set up, start up
 2026-11-29-3:used | use | v. | A1 | made use of | 動用；使用 | 使った | 사용한 | usado | प्रयोग किया | It is the first time they have used this rule. | exercised, applied, employed | ignored | used a power, used for
 2026-11-29-3:warranted | warranted | adj. | C2 | fair and necessary | 合理的；有正當理由的 | 正当な；妥当な | 정당한 | justificado | उचित | The judge said the punishment was warranted. | justified, necessary, appropriate | unjustified, unwarranted | fully warranted, action was warranted
 2026-11-29-3:watchdog | watchdog | n. | C1 | an organisation that checks others follow rules | 監管機構（俗稱） | 監視機関 | 감시 기관 | organismo regulador | निगरानी संस्था | The consumer watchdog warned about high prices. | regulator, monitor, authority |  | housing watchdog, consumer watchdog
@@ -58,11 +57,11 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-11-29-4:arrived | arrive | v. | A1 | came to a place | 到來；進入 | 進出した | 들어왔다 | llegó | आया | The new shop arrived in town last year. | came, entered, appeared | left, departed | arrive in Ireland, newly arrived
 2026-11-29-4:as | as | conj. | A2 | while; at the same time (as well as = and also) | 隨著；當…時；as well as：以及 | 〜につれて | ~하면서 | mientras; como | जैसे; जब |  |  |  | 
 2026-11-29-4:back | back | adv. | A1 | to an earlier state | 回到 | 元へ | 다시 | de vuelta | वापस | He came back home late. | again, backwards, once more | forward | come back, back into profit
-2026-11-29-4:basket | basket | n. | A2 | container for carrying shopping | 購物籃 | 買い物かご | 장바구니 | cesta | टोकरी | She filled her basket with fruit. | trolley, cart, bag |  | shopping basket, basket of goods
+2026-11-29-4:basket | basket | n. | A2 | container for carrying shopping | 購物籃 | 買い物かご | 장바구니 | cesta | टोकरी | She filled her basket with fruit. | shopping basket, handbasket |  | shopping basket, basket of goods
 2026-11-29-4:before | before | adv. | A1 | at an earlier time | 之前 | 以前 | 이전에 | antes | पहले | I have seen this film before. | previously, earlier, formerly | after, later | before tax, the year before
 2026-11-29-4:bills | bill | n. | A2 | amounts of money that must be paid | 開支；帳單 | 費用 | 비용; 청구액 | facturas; gastos | बिल; खर्च | Our energy bills went up this winter. | costs, expenses, charges | income | wage bills, pay the bills
 2026-11-29-4:black | black | n. | B2 | (in the black) making a profit | in the black：盈利 | 黒字 | 흑자 | en números negros | मुनाफ़े में | The shop is finally back in the black. | profit, surplus, credit | red, loss | in the black, back into the black
-2026-11-29-4:branded | branded | adj. | B2 | made by a well-known company | 品牌的 | ブランドの | 브랜드의 | de marca | ब्रांडेड | Branded goods often cost more. | brand-name, name-brand, labelled | unbranded, own-label | branded goods, branded products
+2026-11-29-4:branded | branded | adj. | B2 | sold under a particular brand name | 品牌的 | ブランドの | 브랜드의 | de marca | ब्रांडेड | Branded goods often cost more. | brand-name, name-brand, labelled | unbranded, own-label | branded goods, branded products
 2026-11-29-4:business | business | n. | A1 | the work of a company | 生意；業務 | 事業 | 사업 | negocio | व्यापार | Her business is growing fast. | company, operation, trade |  | run a business, business is doing well
 2026-11-29-4:by | by | prep. | A1 | showing amount of change; done by | 增加…；由 | 〜だけ；〜によって | ~만큼; ~에 의해 | en; por | द्वारा; से |  |  |  | 
 2026-11-29-4:came | come | v. | A1 | was caused by (came from) | 來自（came from） | 〜から来た | ~에서 왔다 | vino | आया | The noise came from the kitchen. | resulted, arose, stemmed |  | came from, came about
@@ -88,7 +87,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-11-29-4:expanding | expand | v. | B2 | growing larger | 擴張 | 拡大する | 확장하는 | expandiéndose | विस्तार करना | The café is expanding into the next room. | growing, spreading, enlarging | shrinking, contracting | continue expanding, rapidly expanding
 2026-11-29-4:favour | favour | n. | B2 | (in favour of) choosing instead of | in favour of：轉而選擇 | 〜を優先して | ~을 선호하여 | a favor de | के पक्ष में | They dropped the plan in favour of a cheaper one. | preference, support, priority | opposition | in favour of, fall out of favour
 2026-11-29-4:fill | fill | v. | A1 | take up the space in | 填滿；佔 | 占める | 채우다 | llenar | भरना | Books fill every shelf. | occupy, take up, pack | empty | fill a basket, fill a trolley
-2026-11-29-4:first | first | adv. | A1 | before any other time | 首次 | 初めて | 처음으로 | por primera vez | पहली बार | The shop first opened in 1999. | initially, originally, at first | last | first opened, first arrived
+2026-11-29-4:first | first | adv. | A1 | before any other time | 首次 | 初めて | 처음으로 | por primera vez | पहली बार | The shop first opened in 1999. | initially, originally, for the first time | last | first opened, first arrived
 2026-11-29-4:flag | flag | v. | C1 | point out as important | 點出；提醒注意 | 指摘する | 지적하다 | señalar | संकेत देना | The report flags several problems. | highlight, point out, signal | ignore, overlook | flag a risk, flag concerns
 2026-11-29-4:focusing | focus | v. | B1 | giving most attention to | 專注於 | 集中して | 집중하는 | centrándose | ध्यान केंद्रित करना | The shop is focusing on fresh food. | concentrating, centring, targeting | ignoring | focusing on, focusing attention
 2026-11-29-4:gianni | Gianni | n. | PN | an Aldi ice cream brand name | Gianni（Aldi 冰淇淋品牌） | ジャンニ | 지아니 | Gianni | जियानी |  |  |  | 
@@ -114,3 +113,4 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-11-29-4:losing 2026-11-29-4:lost | lose | v. | A2 | having less money than before | 虧損；失去 | 失って | 잃은 | perder | खोना | The shop was losing money. | shedding, forfeiting, dropping | gaining, earning | losing money, losing customers
 2026-11-29-4:made | make | v. | A1 | earned or produced | 賺得 | 得た | 냈다 | obtuvo | कमाया | She made a profit selling cakes. | earned, achieved, produced | lost | made a profit, made a loss
 2026-11-29-4:magnum | Magnum | n. | PN | an ice cream brand | Magnum（冰淇淋品牌） | マグナム | 매그넘 | Magnum | मैग्नम |  |  |  | 
+2026-11-29-4:make | make | v. | A1 | form (make up = form a part) | make up：構成；佔 | 占める（make up） | 차지하다 (make up) | constituir (make up) | बनाना | Women make up half the class. | form, constitute, comprise |  | make up, make a profit

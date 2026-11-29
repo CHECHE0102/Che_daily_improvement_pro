@@ -23,7 +23,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-11-29:carry | carry | v. | A1 | move something from one place to another | 輸送；承載 | 運ぶ | 운반하다 | transportar | ले जाना | These cables carry power to the city. | transport, transfer, move | drop | carry power, carry electricity
 2026-11-29:cent | cent | n. | A2 | one hundredth of a euro | 分（貨幣單位） | セント | 센트 | céntimo | सेंट | The stamp costs ninety cent. | penny, coin, unit | euro | 38 cent, per cent
 2026-11-29:clean | clean | adj. | A1 | not causing pollution | 乾淨的；無汙染的 | クリーンな | 깨끗한 | limpio | स्वच्छ | Solar panels give us clean power. | green, renewable, pure | dirty | clean energy, clean air
-2026-11-29:co | Co | n. | PN | short for County | 郡（County 的縮寫） | 〜州（郡） | 주(카운티) | condado | काउंटी |  |  |  | 
+2026-11-29:co | Co | n. | PN | short for County | 郡（County 的縮寫） | 郡（County の略） | 카운티(County의 약어) | condado | काउंटी |  |  |  | 
 2026-11-29:come | come | v. | A1 | arrive from; start working (come on stream) | 來自；投入運作（come on stream） | 来る；稼働する | 오다; 가동되다 | venir; entrar en funcionamiento | आना | Most of our food comes from farms nearby. | arrive, originate, start | go | come from, come on stream
 2026-11-29:comes | come | v. | A1 | happens or arrives | 出現；來臨 | やってくる | 찾아오다 | llega | आता है | The news comes at a bad time. | arrives, happens, occurs | leaves | comes at a time, comes from
 2026-11-29:constraints | constraint | n. | C1 | things that limit what is possible | 限制；制約 | 制約 | 제약 | limitaciones | बाधाएँ | Money is the biggest of our constraints. | limits, restrictions, obstacles | freedoms | financial constraints, key constraints
@@ -49,7 +49,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-11-29:for | for | prep. | A1 | meant for; during a time | 為了；對於；持續 | 〜のために；〜の間 | ~를 위해; ~동안 | para; por; durante | के लिए |  |  |  | 
 2026-11-29:forfeits | forfeit | v. | C2 | loses something as a cost | 喪失；損失 | 失う | 잃다 | pierde | गँवा देता है | A player forfeits points for being late. | loses, gives up, sacrifices | gains | forfeits energy, forfeits the right
 2026-11-29:former | former | n. | B2 | the first of two things mentioned | 前者 | 前者 | 전자 | el primero | पहला वाला | Of tea and coffee, I prefer the former. | first, earlier one, previous | latter | the former, the former and the latter
-2026-11-29:fossil | fossil | adj. | B2 | very old remains (fossil fuels: coal, oil, gas) | 化石（fossil fuels：化石燃料） | 化石 | 화석 | fósil | जीवाश्म | Fossil fuels cause pollution. | carbon-based, old, non-renewable | renewable | fossil fuels, fossil energy
+2026-11-29:fossil | fossil | adj. | B2 | derived from ancient organic matter (fossil fuels: coal, oil, gas) | 化石（fossil fuels：化石燃料） | 化石 | 화석 | fósil | जीवाश्म | Fossil fuels cause pollution. | carbon-based, old, non-renewable | renewable | fossil fuels, fossil energy
 2026-11-29:four-hour | four-hour | adj. | B1 | lasting four hours | 四小時的 | 4時間の | 4시간짜리 | de cuatro horas | चार घंटे की | We took a four-hour train trip. | four-hour-long, long, extended | short | four-hour battery, four-hour trip
 2026-11-29:galling | galling | adj. | C2 | very annoying | 令人惱火的 | 腹立たしい | 화나는 | exasperante | खीज पैदा करने वाला | It was galling to lose by one point. | annoying, irritating, frustrating | pleasing | all the more galling, deeply galling
 2026-11-29:generated | generate | v. | B2 | produced (of power) | 產生的；發的（電） | 発電された | 생산된 | generada | उत्पन्न की गई | The panels generated enough power for the house. | produced, created, made | consumed | electricity generated, power generated
@@ -73,7 +73,6 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-11-29:keep | keep | v. | A1 | store; continue (keep pace: move as fast) | 保存；跟上（keep pace） | 保つ | 유지하다 | guardar; mantener | रखना | Keep the food in a cool place. | store, save, maintain | lose | keep pace, keep energy
 2026-11-29:keeps | keep | v. | A1 | continues; (keeps pace: moves as fast) | 跟上（keeps pace） | 保つ | 유지하다 | mantiene | बनाए रखता है | Pay rarely keeps pace with prices. | maintains, continues, holds | falls behind | keeps pace, keeps going
 2026-11-29:kilowatt | kilowatt | n. | B2 | one thousand watts | 千瓦 | キロワット | 킬로와트 | kilovatio | किलोवाट | The heater uses two kilowatts. | kW, thousand watts, unit |  | kilowatt hour, per kilowatt
-2026-11-29:last | last | adj. | A1 | the one before this; continue working | 去年的（last year）；持續 | 昨年の；持続する | 지난; 지속되다 | pasado; durar | पिछला; चलना | Last year was very wet. | previous, past, preceding | next | last year, last month
 2026-11-29:later | later | adv. | A1 | at a time after now | 以後 | 後で | 나중에 | más tarde | बाद में | I will call you later. | afterwards, subsequently, in future | earlier | for later, later use
 2026-11-29:little | little | det. | A1 | not much | 很少的 | ほとんどない | 거의 없는 | poco | थोड़ा |  |  |  | 
 2026-11-29:longer | long | adj. | A1 | lasting more time | 較長的 | より長い | 더 긴 | más largo | अधिक लंबा | Days are longer in summer. | extended, lengthier, further | shorter | longer horizons, longer periods
@@ -95,8 +94,8 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-11-29:options | option | n. | B1 | possible choices | 選擇；方案 | 選択肢 | 선택지 | opciones | विकल्प | We have two options. | choices, alternatives, possibilities |  | other options, longer-term options
 2026-11-29:out | out | adv. | A1 | away from others (singled out) | 出來（single out：挑出） | （single out：特に挙げる） | (single out: 지목하다) | fuera (single out: destacar) | बाहर | She was picked out from the group. | apart, aside, separately | in | singled out, picked out
 2026-11-29:output | output | n. | B2 | the amount produced | 產出量；發電量 | 出力 | 출력 | producción | उत्पादन | Factory output rose last month. | production, generation, yield | input | wind output, solar output
-2026-11-29:peaks | peak | n. | B2 | highest points | 高峰 | ピーク | 최고점 | picos | चरम | Traffic peaks at eight in the morning. | highs, spikes, tops | troughs | peaks in demand, peaks in generation
-2026-11-29:power | power | n. | A2 | electricity; give electricity to | 電力；供電 | 電力；電力を供給する | 전력; 전력을 공급하다 | electricidad; abastecer | बिजली; बिजली देना | The power went off during the storm. | electricity, energy, supply |  | wind power, power homes
+2026-11-29:peaks | peak | n. | B2 | highest points | 高峰 | ピーク | 최고점 | picos | चरम | Traffic has two peaks each day. | highs, spikes, tops | troughs | peaks in demand, peaks in generation
+2026-11-29:power | power | n./v. | A2 | electricity; give electricity to | 電力；供電 | 電力；電力を供給する | 전력; 전력을 공급하다 | electricidad; abastecer | बिजली; बिजली देना | The power went off during the storm. | electricity, energy, supply |  | wind power, power homes
 2026-11-29:produce | produce | v. | A2 | make or create | 生產；發（電） | 生み出す | 생산하다 | producir | उत्पादन करना | Solar panels produce power in the day. | make, generate, create | consume | produce electricity, produce power
 2026-11-29:produced | produce | v. | A2 | made or created | 產生的 | 生み出された | 생산된 | producida | उत्पादित | Most power is produced by wind. | made, generated, created | consumed | power produced, energy produced
 2026-11-29:produces | produce | v. | A2 | makes or creates | 生產；產生 | 生み出す | 생산하다 | produce | उत्पादन करता है | Ireland produces a lot of wind power. | makes, generates, creates | consumes | produces energy, produces electricity
@@ -114,3 +113,4 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-11-29:squandered | squander | v. | C2 | wasted foolishly | 被浪費 | 浪費された | 낭비된 | desperdiciado | बर्बाद किया गया | He squandered all his savings. | wasted, thrown away, lost | saved | squandered chance, squandered energy
 2026-11-29:station | station | n. | A1 | a building for producing power | 電站；站 | 発電所 | 발전소 | central | स्टेशन | The power station is near the river. | plant, facility, works |  | power station, water power station
 2026-11-29:statkraft | Statkraft | n. | PN | a Norwegian energy company | Statkraft（挪威能源公司） | スタットクラフト | 스탯크래프트 | Statkraft | स्टैटक्राफ्ट |  |  |  | 
+2026-11-29:steepest | steep | adj. | C1 | highest (of prices) | 最高的；最昂貴的 | 最も高い | 가장 비싼 | más elevado | सबसे ऊँचा | Dublin has the steepest rents. | highest, costliest, sharpest | lowest | steepest prices, steepest rise

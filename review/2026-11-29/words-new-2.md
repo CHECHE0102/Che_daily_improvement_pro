@@ -4,7 +4,6 @@ A line lists every article that uses this sense; a confirmed fix applies to all 
 format: article:key (one or more) | base | pos | lvl | en | zh | ja | ko | es | hi | ex | syn | ant | col
 In a report use article = the first article id of the line and where = "gloss:<key>.<field>".
 
-2026-11-29:steepest | steep | adj. | C1 | highest (of prices) | 最高的；最昂貴的 | 最も高い | 가장 비싼 | más elevado | सबसे ऊँचा | Dublin has the steepest rents. | highest, costliest, sharpest | lowest | steepest prices, steepest rise
 2026-11-29:storage | storage | n. | B1 | keeping something to use later | 儲存；儲能 | 貯蔵；蓄電 | 저장 | almacenamiento | भंडारण | The house has lots of storage. | keeping, stockpiling, reserve | use | battery storage, energy storage
 2026-11-29:stored | store | v. | B1 | kept for later | 被儲存 | 蓄えられた | 저장된 | almacenada | संग्रहीत | The grain is stored in barns. | kept, saved, held | used | stored energy, stored and converted
 2026-11-29:stream | stream | n. | C1 | working (come on stream: start working) | 投入運作（come on stream） | 稼働 (on stream) | 가동 (on stream) | en funcionamiento (on stream) | चालू होना | The new plant will come on stream next year. | flow, operation, service |  | come on stream, on stream
@@ -12,7 +11,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-11-29:surplus | surplus | adj. | C1 | more than is needed | 過剩的；多餘的 | 余剰の | 잉여의 | excedente | अधिशेष | The farm sells its surplus milk. | extra, excess, spare | shortfall | surplus energy, surplus power
 2026-11-29:tariffs | tariff | n. | C1 | prices charged for a service | 電價；費率 | 料金 | 요금 | tarifas | दरें | Phone tariffs have gone up. | rates, charges, prices |  | electricity tariffs, high tariffs
 2026-11-29:that | that | pron. | A1 | the thing mentioned; used to join clauses | 那；那個；（關係詞） | それ；〜ということ | 그것; ~라는 | que; eso | वह; कि |  |  |  | 
-2026-11-29:there | there | pron. | A1 | used with 'be' to say something exists | 有（there is / there are） | 〜がある | ~이 있다 | hay (there is) | वहाँ |  |  |  | 
+2026-11-29:there | there | pron. | A1 | used with 'be' to say something exists | 有（there is / there are） | 〜がある | ~이 있다 | hay (there is) | (कुछ) है/हैं (there is/are) |  |  |  | 
 2026-11-29:though | though | conj. | B1 | although | 雖然 | 〜だが | ~이지만 | aunque | हालाँकि |  |  |  | 
 2026-11-29:to 2026-11-29-3:to | to | prep. | A1 | toward; used before verbs | 到；為了（不定詞） | 〜へ；〜するために | ~에; ~하기 위해 | a; para | को; के लिए |  |  |  | 
 2026-11-29:transmission | transmission | n. | C1 | sending electricity over long distances | 輸電 | 送電 | 송전 | transmisión | पारेषण | The transmission lines run across the hills. | transfer, conveyance, delivery | reception | transmission network, transmission lines
@@ -20,7 +19,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-11-29:turbines | turbine | n. | C1 | machines turned by wind to make power | 渦輪機（風機） | タービン | 터빈 | turbinas | टर्बाइन | New turbines were built on the hill. | wind turbines, windmills, generators |  | wind turbines, new turbines
 2026-11-29:turlough | Turlough | n. | PN | part of a place name in Wicklow | 特勞湖（地名） | ターロー | 털로 | Turlough | टर्लो |  |  |  | 
 2026-11-29:tyndall | Tyndall | n. | PN | part of the name of a research institute | 廷德爾（研究所名） | ティンダル | 틴들 | Tyndall | टिंडल |  |  |  | 
-2026-11-29:under | under | prep. | A1 | happening (under way) | 在進行中（under way） | 進行中 (under way) | 진행 중 (under way) | en marcha (under way) | के तहत |  |  |  | 
+2026-11-29:under | under | prep. | A1 | happening (under way) | 在進行中（under way） | 進行中 (under way) | 진행 중 (under way) | en marcha (under way) | जारी (under way) |  |  |  | 
 2026-11-29:unit | unit | n. | A2 | one measured amount | 單位（度電） | 単位 | 단위 | unidad | इकाई | The price per unit went up. | measure, amount, quantity |  | per unit, unit price
 2026-11-29:until | until | conj. | A2 | up to the time when | 直到 | 〜まで | ~까지 | hasta que | तक |  |  |  | 
 2026-11-29:unveiled | unveil | v. | C1 | showed for the first time | 揭幕；推出 | 公開した | 공개했다 | presentó | अनावरण किया | The city unveiled a new statue. | launched, revealed, opened | hid | unveiled plans, unveiled a battery
@@ -53,17 +52,17 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-11-29-2:brought | bring | v. | A2 | caused to reach a state (bring to) | 帶到；使陷入 | もたらした | 가져왔다 | llevó | ले आया | The storm brought the town to a standstill. | pushed, drove, led |  | brought to the brink, brought to an end
 2026-11-29-2:buy | buy | v. | A1 | get something by paying money | 買 | 買う | 사다 | comprar | ख़रीदना | We want to buy a small house. | purchase, acquire, get | sell | buy a house, buy land
 2026-11-29-2:called | call | v. | A1 | asked formally (call on) | 呼籲（call on） | 求めた | 촉구했다 | pidió | आह्वान किया | The mayor called on people to save water. | urged, asked, appealed to |  | call on, called for action
-2026-11-29-2:came | come | v. | A1 | nearly did (came close to) | 來；接近（came close to） | 〜に近づいた | ~할 뻔했다 | llegó | आया | The team came close to winning the cup. | nearly, almost, got near |  | came close to, came near
+2026-11-29-2:came | come | v. | A1 | nearly did (came close to) | 來；接近（came close to） | 〜に近づいた | ~할 뻔했다 | llegó | आया | The team came close to winning the cup. | approached, got close |  | came close to, came near
 2026-11-29-2:capital's | capital | n. | A2 | of the capital city | 首都的 | 首都の | 수도의 | de la capital | राजधानी का | The capital's parks are busy in summer. | city's, metropolis's |  | the capital's streets, the capital's buildings
 2026-11-29-2:childcare | childcare | n. | B1 | looking after young children | 托育 | 保育 | 보육 | cuidado infantil | बाल देखभाल | Childcare is very expensive in Dublin. | daycare, nursery care, babysitting |  | childcare costs, childcare places
 2026-11-29-2:close | close | adv. | A2 | near (came close to) | 接近 | 近く | 가까이 | cerca | क़रीब | The ball landed close to the line. | near, nearly, almost | far | come close to, close by
 2026-11-29-2:commissioned | commission | v. | C1 | ordered to be made or built | 委託（建造） | 依頼された | 의뢰된 | encargado | बनवाया गया | The city commissioned a statue of the poet. | ordered, requested, contracted |  | commissioned by, commission a report
 2026-11-29-2:condition | condition | n. | B1 | the state something is in | 狀況 | 状態 | 상태 | estado | हालत | The car is still in good condition. | state, shape, repair |  | poor condition, good condition
 2026-11-29-2:conversion | conversion | n. | B2 | changing a building for a new use | 改建；轉換 | 改装；転用 | 개조; 전환 | conversión; reforma | रूपांतरण | The conversion of the barn took two years. | change, adaptation, transformation, refit |  | office conversion, building conversion
-2026-11-29-2:cost | cost | v. | A1 | need money; the price paid | 花費；成本 | 費用がかかる；費用 | 비용이 들다; 비용 | costar; coste | लागत | The repairs will cost over €1,000. | be priced at, require, come to | save | cost millions, cost a lot
+2026-11-29-2:cost | cost | v./n. | A1 | need money; the price paid | 花費；成本 | 費用がかかる；費用 | 비용이 들다; 비용 | costar; coste | लागत | The repairs will cost over €1,000. | be priced at, require, come to | save | cost millions, cost a lot
 2026-11-29-2:council | council | n. | B1 | a group elected to run a city | 議會（市議會） | 議会 | 의회 | ayuntamiento; consejo | परिषद | The council will repair the road next month. | local authority, assembly, corporation |  | city council, council meeting
 2026-11-29-2:covers | cover | v. | A2 | has an area of | 佔地；覆蓋 | 広がる；占める | 차지하다 | abarca; ocupa | फैली है | The park covers ten hectares. | spans, occupies, extends over, takes up |  | covers an area, covers a site
-2026-11-29-2:depot | depot | n. | C1 | a building for storing goods | 倉庫；站 | 倉庫；保管所 | 창고 | depósito | डिपो | The buses park at the depot overnight. | warehouse, store, storehouse |  | post office depot, bus depot
+2026-11-29-2:depot | depot | n. | C1 | a place for storing goods or keeping vehicles | 倉庫；站 | 倉庫；保管所 | 창고 | depósito | डिपो | The buses park at the depot overnight. | warehouse, store, storehouse |  | post office depot, bus depot
 2026-11-29-2:derelict | derelict | adj. | C1 | empty and in bad condition for a long time | 廢棄的；荒廢的 | 荒廃した；放置された | 버려진; 황폐한 | abandonado; en ruinas | जर्जर; वीरान | A derelict factory stands by the river. | abandoned, dilapidated, neglected, rundown | well-kept, occupied | derelict building, derelict site
 2026-11-29-2:deteriorated | deteriorate | v. | C1 | became worse in condition | 惡化；損壞 | 劣化した | 악화되었다 | se deterioró | बिगड़ गया | His health deteriorated during the winter. | declined, decayed, worsened, crumbled | improved | deteriorated badly, deteriorated considerably
 2026-11-29-2:dilapidated | dilapidated | adj. | C2 | old and in very bad repair | 破舊的；年久失修的 | 荒れ果てた | 허물어진 | ruinoso; destartalado | जीर्ण-शीर्ण | They bought a dilapidated cottage to restore. | rundown, decrepit, derelict, crumbling | well-maintained | dilapidated building, dilapidated house
@@ -80,12 +79,12 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-11-29-2:for | for | prep. | A1 | used for purpose, time or price | 為了；（期間）達；以（價格） | 〜のために；〜の間 | ~을 위해; ~동안 | para; por; durante | के लिए |  |  |  | 
 2026-11-29-2:found | find | v. | A1 | discovered; judged after study | 發現；認為 | わかった；判断した | 발견했다; 판단했다 | halló; concluyó | पाया | Tests found the water was safe to drink. | discovered, concluded, judged, determined |  | found that, found it unviable
 2026-11-29-2:functioned | function | v. | B2 | worked or was used (as) | 運作；作為…之用 | 機能した | 기능했다 | funcionó como | कार्य किया | The hall once functioned as a cinema. | served, operated, worked, acted |  | functioned as, functioned well
-2026-11-29-2:garrison | garrison | n. | C2 | soldiers based in a town, or their base | 駐軍；駐地 | 駐屯地 | 주둔지 | guarnición | छावनी | A small garrison guarded the castle. | barracks, base, fort, post |  | army garrison, military garrison
+2026-11-29-2:garrison | garrison | n. | C2 | soldiers based in a town, or their base | 駐軍；駐地 | 守備隊；駐屯地 | 주둔군; 주둔지 | guarnición | छावनी | A small garrison guarded the castle. | troops, stationed soldiers, military post |  | army garrison, military garrison
 2026-11-29-2:georgian | Georgian | adj. | PN | in the style of 1714–1830 Britain | 喬治亞式（1714–1830英國建築風格） | ジョージアン様式の | 조지언 양식의 | georgiano | जॉर्जियन |  |  |  | 
 2026-11-29-2:gone | go | v. | A1 | been put (on the market) | 進入（gone on the market：上市出售） | （市場に）出た | (매물로) 나왔다 | salido (a la venta) | आ गया | The farm has gone on the market at last. | been put, been placed, come |  | gone on the market, gone up
 2026-11-29-2:hands | hand | n. | A1 | ownership (in private hands) | 手（private hands：私人擁有） | 手（私人所有） | 손 (개인 소유) | manos | हाथ | The castle is now in private hands. | ownership, possession, control |  | private hands, change hands
 2026-11-29-2:having | have | v. | A1 | form of 'have' used before a past participle | 已經（完成） | 〜した後 | ~한 후 | habiendo | होने के बाद |  |  |  | 
-2026-11-29-2:house | house | n. | A1 | a building to live in; to give space to | 房子；容納（動詞） | 家；収容する | 집; 수용하다 | casa; albergar | घर; रखना | Their house has a small garden. | home, residence, building, dwelling |  | old house, house childcare
+2026-11-29-2:house | house | n./v. | A1 | a building to live in; to give space to | 房子；容納（動詞） | 家；収容する | 집; 수용하다 | casa; albergar | घर; रखना | Their house has a small garden. | home, residence, building, dwelling |  | old house, house childcare
 2026-11-29-2:how | how | conj. | A1 | the way in which | 如何 | どのように | 어떻게 | cómo | कैसे |  |  |  | 
 2026-11-29-2:imposed | impose | v. | C1 | placed a burden on someone | 帶來；加諸 | 課した；もたらした | 부과했다 | impuso | थोप दी | The new rules imposed extra costs on shops. | placed, inflicted, put, forced | lifted, removed | imposed costs, imposed a burden
 2026-11-29-2:inclined | inclined | adj. | C1 | wanting or likely to do something | 傾向於；有意 | 〜する気がある | ~할 의향이 있는 | dispuesto | इच्छुक | I'm inclined to agree with you. | willing, disposed, keen, minded | reluctant, unwilling | inclined to, not inclined
@@ -105,12 +104,13 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-11-29-2:mansions | mansion | n. | B2 | very large, grand houses | 豪宅（複數） | 邸宅（複数） | 저택들 | mansiones | हवेलियाँ | Rich families built mansions along the coast. | manors, grand houses, villas | cottages | Georgian mansions, grand mansions
 2026-11-29-2:marie | Marie | n. | PN | a woman's first name | 瑪麗（人名） | マリー | 마리 | Marie | मैरी |  |  |  | 
 2026-11-29-2:market | market | n. | A2 | where things are sold (on the market: for sale) | 市場（on the market：出售中） | 市場 | 시장 | mercado | बाज़ार | Their old house is now on the market. | sale, trade, marketplace |  | on the market, property market
-2026-11-29-2:marketed | market | v. | B2 | advertised for sale | 行銷；推銷出售 | 売り出された | 판매되는 | comercializado | बेचा जा रहा | The flats are marketed at young buyers. | advertised, promoted, offered, sold |  | marketed at, marketed for
+2026-11-29-2:marketed | market | v. | B2 | advertised for sale | 行銷；推銷出售 | 売り出された | 판매되는 | comercializado | बिक्री के लिए प्रचारित किया जा रहा | The flats are marketed at young buyers. | advertised, promoted, offered, sold |  | marketed at, marketed for
 2026-11-29-2:means | means | n. | B2 | a way or money to do something | 方法；財力 | 手段 | 수단 | medios | साधन | They have no means of paying the rent. | way, resources, method, funds |  | means of funding, the means to
-2026-11-29-2:millions | million | n. | A2 | very large amounts of money | 數百萬（歐元） | 数百万 | 수백만 | millones | लाखों | The new stadium cost millions. | vast sums, a fortune, large amounts |  | many millions, millions of euro
+2026-11-29-2:millions | million | n. | A2 | very large amounts of money | 數百萬（歐元） | 数百万 | 수백만 | millones | कई मिलियन (दस लाख के गुणक) | The new stadium cost millions. | vast sums, a fortune, large amounts |  | many millions, millions of euro
 2026-11-29-2:near | near | prep. | A1 | close to | 靠近 | 〜の近くに | ~근처에 | cerca de | पास |  |  |  | 
 2026-11-29-2:neither | neither | conj. | B1 | not one and not the other | 兩者都不（neither…nor） | どちらも〜ない | 둘 다 아닌 | ni | न तो |  |  |  | 
 2026-11-29-2:office | office | n. | A1 | a place of work; a government department | 辦公室；（政府）局處 | オフィス；局 | 사무실; 청 | oficina | कार्यालय | She works in an office in town. | workplace, bureau, department |  | office scheme, post office
 2026-11-29-2:old | old | adj. | A1 | having existed for a long time | 老的；古老的 | 古い | 오래된 | viejo; antiguo | पुराना | We visited an old castle in Kerry. | ancient, historic, aged | new, modern | old house, old building
-2026-11-29-2:operational | operational | adj. | C1 | related to how an organisation works day to day | 營運上的；運作的 | 運営上の | 운영상의 | operativo | परिचालन संबंधी | The new airport will be operational next year. | practical, working, functional, organisational | non-operational | operational need, operational requirement
+2026-11-29-2:operational | operational | adj. | C1 | related to an organisation's operations; working and ready for use | 營運上的；運作的 | 運営上の | 운영상의 | operativo | परिचालन संबंधी | The new airport will be operational next year. | practical, working, functional, organisational | non-operational | operational need, operational requirement
 2026-11-29-2:opw | OPW | n. | PN | Office of Public Works, an Irish state body | 公共工程局（OPW） | 公共事業局 | 공공사업청 | OPW (Oficina de Obras Públicas) | ओपीडब्ल्यू |  |  |  | 
+2026-11-29-2:palladian | Palladian | adj. | PN | in a classical, balanced building style | 帕拉第奧式（古典對稱建築風格） | パラディオ様式の | 팔라디오 양식의 | palladiano | पैलेडियन |  |  |  | 

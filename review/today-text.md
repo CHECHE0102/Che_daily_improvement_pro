@@ -128,8 +128,8 @@ C1 P3 S2: Eurostat data indicate that Irish households faced the steepest electr
     zh: 歐盟統計局數據顯示，2026年上半年愛爾蘭家庭面臨歐洲最高的電價，每千瓦時約38分歐元。
 C1 P3 S3: When the wind drops, fossil fuels still furnish as much as 93% of national supply.
     zh: 風勢減弱時，化石燃料仍提供全國多達93%的電力供應。
-C1 P4 S1: Ministers have pledged that renewables will meet 80% of electricity demand by 2030, yet the share stood at only about 42% last year, with wind contributing a third.
-    zh: 部長們承諾到2030年可再生能源將滿足80%的電力需求，但去年比例只有約42%，其中風力占三分之一。
+C1 P4 S1: Ministers have pledged that renewables will meet 80% of electricity demand by 2030, yet the share stood at only about 42% last year, with wind contributing a third of all electricity.
+    zh: 部長們承諾到2030年可再生能源將滿足80%的電力需求，但去年比例只有約42%，而風力占全部發電量的三分之一。
 C1 P4 S2: Energy Storage Ireland cautions that curtailment could escalate to between 35% and 40% unless storage keeps pace with new turbines.
     zh: 愛爾蘭儲能協會提醒，除非儲能跟上新風機的腳步，否則削減發電的比例可能擴大到35%至40%。
 C1 P5 S1: Progress is under way, albeit slowly.
@@ -158,8 +158,8 @@ IELTS P3 S2: According to Eurostat, Irish households paid the highest electricit
     zh: 根據歐盟統計局，2026年上半年愛爾蘭家庭支付的電價是歐洲最高的，每千瓦時約38分歐元。
 IELTS P3 S3: Moreover, when wind speeds are low, the country remains heavily dependent on fossil fuels, which can account for up to 93% of supply.
     zh: 此外，風速低時，國家仍高度依賴化石燃料，其占比可高達電力供應的93%。
-IELTS P4 S1: The Government has set a target of generating 80% of electricity from renewable sources by 2030; however, the figure was only about 42% last year, with wind contributing approximately one third.
-    zh: 政府設定了2030年80%電力來自可再生能源的目標；然而去年這個數字只有約42%，其中風力約占三分之一。
+IELTS P4 S1: The Government has set a target of generating 80% of electricity from renewable sources by 2030; however, the figure was only about 42% last year, with wind contributing approximately one third of all electricity.
+    zh: 政府設定了2030年80%電力來自可再生能源的目標；然而去年這個數字只有約42%，而風力約占全部發電量的三分之一。
 IELTS P4 S2: Energy Storage Ireland has warned that losses could increase to between 35% and 40% if the expansion of storage does not keep pace with new generation.
     zh: 愛爾蘭儲能協會警告，如果儲能擴充跟不上新增發電，損失可能增加到35%至40%。
 IELTS P5 S1: Some progress is evident.
@@ -235,8 +235,8 @@ A2 P3 S2: A local politician says it could be used for childcare, art or homes.
     zh: 一位當地政治人物說，它可以用來做托育、藝術或住宅。
 A2 P4 S1: But Dublin City Council says it will not buy it.
     zh: 但都柏林市議會說不會買下它。
-A2 P4 S2: It has no money and no plan for the house.
-    zh: 市議會沒有錢，也沒有使用這棟房子的計畫。
+A2 P4 S2: It has no money to buy the house and no plan for it.
+    zh: 市議會沒有購買這棟房子的資金，也沒有使用它的計畫。
 A2 P4 S3: Fixing it would cost many millions of euro.
     zh: 修復它將花費好幾百萬歐元。
 
@@ -386,8 +386,8 @@ A2 P3 S2: But it did not follow the plan.
     zh: 但它沒有照計畫做。
 A2 P3 S3: The watchdog worked with it for two years.
     zh: 監管機構和它溝通了兩年。
-A2 P4 S1: Now the charity cannot ask for public money for housing.
-    zh: 現在這家慈善團體不能再申請公共住房資金。
+A2 P4 S1: Now the charity cannot ask for housing money that only registered groups can get.
+    zh: 現在這家慈善團體不能再申請只有登記團體才能拿到的住房資金。
 A2 P4 S2: The watchdog says no tenants will lose their homes.
     zh: 監管機構說，沒有房客會因此失去住處。
 A2 P4 S3: The charity rents one house to the HSE.
@@ -414,8 +414,8 @@ B1 P3 S2: The charity agreed a plan to fix these problems, but it did not follow
     zh: 這家慈善團體同意了一份改善計畫，卻沒有照著執行。
 B1 P3 S3: After two years of talks, the regulator decided to act.
     zh: 經過兩年的溝通後，監管機構決定採取行動。
-B1 P4 S1: Because of the decision, the charity can no longer apply for public money for housing.
-    zh: 由於這項決定，該慈善團體不能再申請公共住房資金。
+B1 P4 S1: Because of the decision, the charity can no longer apply for public housing funds that require approved housing body status.
+    zh: 由於這項決定，該慈善團體不能再申請要求具備核准住房機構資格的公共住房資金。
 B1 P4 S2: However, the regulator said the group has no tenants of its own, so nobody will lose their home.
     zh: 不過，監管機構表示該團體沒有自己的房客，所以不會有人失去住處。
 B1 P4 S3: The charity does not have to close or sell its buildings.
@@ -431,13 +431,13 @@ B2 P1 S1: The State's housing regulator has cancelled the registration of a Kilk
 B2 P2 S1: The Approved Housing Bodies Regulatory Authority (AHBRA) removed Kilkenny Mental Health Association from its register on Thursday.
     zh: 核准住房機構監管局（AHBRA）於週四將基爾肯尼心理健康協會從登記名冊中除名。
 B2 P2 S2: The charity, which was founded in 1980, leases a single property to the HSE for the rehabilitation of people with mental illness.
-    zh: 這家成立於1980年的慈善團體把唯一一處物業租給HSE，用於精神疾病患者的復健。
+    zh: 這家成立於1980年的慈善團體把一處物業租給HSE，用於精神疾病患者的復健。
 B2 P3 S1: According to the regulator, a 2024 assessment found that the group was not meeting required standards on governance, finances and property management.
     zh: 監管機構表示，2024年的一項評估發現該團體在治理、財務和物業管理方面未達要求標準。
 B2 P3 S2: A compliance plan was approved, but the charity failed to implement it as agreed, and the decision followed two years of engagement.
     zh: 雖然一份合規計畫已獲批准，但該慈善團體未能按約定執行，這項決定是在兩年的溝通之後做出的。
-B2 P4 S1: As a result, the association is no longer eligible to apply for public housing funding.
-    zh: 因此，該協會不再有資格申請公共住房資金。
+B2 P4 S1: As a result, the association is no longer eligible to apply for funding under public housing schemes that require approved housing body status.
+    zh: 因此，該協會不再有資格申請要求具備核准住房機構資格的公共住房資金。
 B2 P4 S2: The regulator stressed that the group has no direct tenants and that residents' rights would not be affected.
     zh: 監管機構強調，該團體沒有直接房客，住戶的權利不會受到影響。
 B2 P4 S3: Cancellation does not dissolve the organisation or force it to sell property.
@@ -453,13 +453,13 @@ C1 P1 S1: Ireland's housing watchdog has, for the first time since its inception
 C1 P2 S1: The Approved Housing Bodies Regulatory Authority (AHBRA) revoked the registration of Kilkenny Mental Health Association on Thursday.
     zh: 核准住房機構監管局（AHBRA）於週四撤銷了基爾肯尼心理健康協會的登記。
 C1 P2 S2: Established in 1980, the charity leases a solitary property to the HSE, which uses it to rehabilitate people living with mental illness.
-    zh: 這家成立於1980年的慈善團體將僅有的一處物業租給HSE，供其協助精神疾病患者復健。
+    zh: 這家成立於1980年的慈善團體將一處物業租給HSE，供其協助精神疾病患者復健。
 C1 P3 S1: A 2024 assessment had uncovered shortcomings in the group's governance, financial oversight and property management.
     zh: 2024年的一項評估揭露了該團體在治理、財務監督和物業管理上的缺失。
 C1 P3 S2: Although a compliance plan was subsequently approved, the charity failed to carry it out, and the regulator acted only after two years of protracted engagement.
     zh: 儘管隨後批准了一份合規計畫，該慈善團體卻未能落實，監管機構在經過兩年冗長的溝通後才採取行動。
-C1 P4 S1: The upshot is that the association can no longer seek public housing funding.
-    zh: 結果是，該協會不能再申請公共住房資金。
+C1 P4 S1: The upshot is that the association can no longer seek funding under public housing schemes that require approved housing body status.
+    zh: 結果是，該協會不能再申請要求具備核准住房機構資格的公共住房資金。
 C1 P4 S2: The regulator was at pains to emphasise that, since the group has no direct tenants, residents' rights remain intact, and that delisting neither dissolves the body nor compels it to dispose of its property.
     zh: 監管機構特別強調，由於該團體沒有直接房客，住戶的權利完好無損，而且除名既不會解散該機構，也不會迫使它處分其物業。
 C1 P5 S1: Accounts lodged this month reveal a deficit of €19,848 for 2025, while the directors indicated they were negotiating a lease with the HSE for Altamont House, on the fringes of Kilkenny city.
@@ -471,13 +471,13 @@ IELTS P1 S1: The national regulator of approved housing bodies has, for the firs
 IELTS P2 S1: The Approved Housing Bodies Regulatory Authority (AHBRA) took this action against Kilkenny Mental Health Association on Thursday.
     zh: 核准住房機構監管局（AHBRA）於週四對基爾肯尼心理健康協會採取了這項行動。
 IELTS P2 S2: The charity, founded in 1980, leases a single property to the HSE, which utilises it for the rehabilitation of individuals with mental illness.
-    zh: 這家成立於1980年的慈善團體將唯一一處物業租給HSE，HSE將其用於精神疾病患者的復健。
+    zh: 這家成立於1980年的慈善團體將一處物業租給HSE，HSE將其用於精神疾病患者的復健。
 IELTS P3 S1: A 2024 assessment identified substantial deficiencies in the organisation's governance, financial management and property management.
     zh: 2024年的一項評估發現，該組織在治理、財務管理和物業管理上存在重大缺陷。
 IELTS P3 S2: Although a compliance plan was subsequently approved, the charity failed to implement it; consequently, following two years of engagement, the regulator concluded that cancellation was warranted.
     zh: 儘管隨後批准了一份合規計畫，該慈善團體卻未能執行；因此，在兩年的溝通之後，監管機構認定撤銷登記是合理的。
-IELTS P4 S1: The principal consequence is that the association is no longer eligible for public housing funding.
-    zh: 主要的後果是，該協會不再有資格獲得公共住房資金。
+IELTS P4 S1: The principal consequence is that the association is no longer eligible for funding under public housing schemes that require approved housing body status.
+    zh: 主要的後果是，該協會不再有資格獲得要求具備核准住房機構資格的公共住房資金。
 IELTS P4 S2: Nevertheless, the regulator emphasised that the group has no direct tenants, so residents' rights are unaffected.
     zh: 儘管如此，監管機構強調該團體沒有直接房客，因此住戶的權利不受影響。
 IELTS P4 S3: Moreover, cancellation neither dissolves the organisation nor obliges it to relinquish its property.
@@ -499,7 +499,7 @@ Q2 [infer]: What can be inferred about the charity's future?
    B. It will automatically be re-registered once it reports a surplus.
    C. It will be merged with another approved housing body.
    D. It can continue to exist, but it will find it harder to obtain public money for housing.  <- answer
-   explanation: The passage says the association "is no longer eligible for public housing funding", but cancellation "neither dissolves the organisation nor obliges it to relinquish its property", and its directors are still negotiating a lease. Nothing supports a forced sale (A), automatic re-registration (B) or a merger (C).
+   explanation: The passage says the association "is no longer eligible for funding under public housing schemes that require approved housing body status", but cancellation "neither dissolves the organisation nor obliges it to relinquish its property", and its directors are still negotiating a lease. Nothing supports a forced sale (A), automatic re-registration (B) or a merger (C).
 Q3 [purpose]: Why does the writer state that the group has no direct tenants?
    A. To criticise the charity for not housing enough people.
    B. To reassure readers that no residents are harmed by the decision.  <- answer
@@ -513,15 +513,15 @@ date: 2026-11-29 | rank: 4 | topic: 經濟 | main level: B2
 file: articles/2026-11-29-4.json
 
 ## title
-Aldi Returns to a Small Profit in Ireland as Sales Pass €2.2 Billion
+Aldi Returns to a Small Pre-tax Profit in Ireland as Sales Pass €2.2 Billion
 
 ## summaries
-- summaryEn: Aldi's sales in Ireland grew, and it made a small profit again.
-- summaryZh: Aldi愛爾蘭銷售額增5%至逾22億歐元，轉虧為小盈。
-- summaryJa: アルディのアイルランド事業は売上が5%増の22億ユーロ超となり、小幅な黒字に戻った。
-- summaryKo: 알디 아일랜드 법인의 매출이 5% 늘어 22억 유로를 넘었고, 소폭 흑자로 돌아섰다.
-- summaryEs: Las ventas de Aldi en Irlanda subieron un 5% hasta más de 2.200 millones de euros y la empresa volvió a un pequeño beneficio.
-- summaryHi: Aldi आयरलैंड की बिक्री 5% बढ़कर 2.2 अरब यूरो से ज़्यादा हो गई और कंपनी फिर से छोटे मुनाफ़े में आ गई।
+- summaryEn: Aldi's sales in Ireland grew, and it made a small pre-tax profit again.
+- summaryZh: Aldi愛爾蘭銷售額增5%至逾22億歐元，稅前小幅轉盈。
+- summaryJa: アルディのアイルランド事業は売上が5%増の22億ユーロ超となり、税引前で小幅な黒字に戻った。
+- summaryKo: 알디 아일랜드 법인의 매출이 5% 늘어 22억 유로를 넘었고, 세전 기준으로 소폭 흑자로 돌아섰다.
+- summaryEs: Las ventas de Aldi en Irlanda subieron un 5% hasta más de 2.200 millones de euros y la empresa volvió a un pequeño beneficio antes de impuestos.
+- summaryHi: Aldi आयरलैंड की बिक्री 5% बढ़कर 2.2 अरब यूरो से ज़्यादा हो गई और कंपनी फिर से कर-पूर्व छोटे मुनाफ़े में आ गई।
 
 ## sources
 - The Irish Times: https://www.irishtimes.com/business/2026/11/28/aldi-narrows-losses-on-back-of-growth-and-investment/
@@ -539,7 +539,7 @@ A2 P1 S4: Sales rose by €110 million to more than €2.2 billion.
     zh: 銷售額增加了 1.1 億歐元，達到超過 22 億歐元。
 A2 P2 S1: Before, the company lost more than €20 million.
     zh: 之前，這家公司虧損超過 2,000 萬歐元。
-A2 P2 S2: Now it made a small profit of about €166,000 before tax.
+A2 P2 S2: Now it has made a small profit of about €166,000 before tax.
     zh: 現在它賺到了約 16.6 萬歐元的稅前小額利潤。
 A2 P2 S3: This is good news for Aldi.
     zh: 這對 Aldi 來說是好消息。
@@ -551,8 +551,8 @@ A2 P3 S3: Another big chain, Lidl, is also growing fast.
     zh: 另一家大型連鎖超市 Lidl 也成長得很快。
 A2 P3 S4: Aldi wants to sell fewer kinds of products.
     zh: Aldi 想減少販賣的商品種類。
-A2 P4 S1: Today, Aldi's own brands fill more than 45% of a normal shopping trolley.
-    zh: 如今，Aldi 的自有品牌佔一般購物車裡超過 45% 的商品。
+A2 P4 S1: Today, own-brand goods make up more than 45% of a typical Irish shopping trolley.
+    zh: 如今，自有品牌商品佔愛爾蘭一般購物車裡超過 45% 的商品。
 A2 P4 S2: Many shoppers like these cheaper products.
     zh: 許多購物者喜歡這些比較便宜的商品。
 A2 P4 S3: Aldi also says online attacks on shops are a risk.
@@ -577,8 +577,8 @@ B1 P4 S1: However, competition is getting tougher, especially from its German ri
     zh: 不過，競爭越來越激烈，特別是來自德國對手 Lidl。
 B1 P4 S2: Reports say Aldi is simplifying its business by selling fewer brands and focusing on its own cheaper products.
     zh: 報導指出，Aldi 正在簡化業務，減少販賣的品牌，專注於自家較便宜的商品。
-B1 P4 S3: These now make up more than 45% of a typical Irish shopping trolley.
-    zh: 這些商品現在佔典型愛爾蘭購物車的 45% 以上。
+B1 P4 S3: Own-brand goods across Irish supermarkets now make up more than 45% of a typical Irish shopping trolley.
+    zh: 愛爾蘭各超市的自有品牌商品現在佔典型愛爾蘭購物車的 45% 以上。
 B1 P5 S1: The accounts also mention some problems.
     zh: 帳目中也提到一些問題。
 B1 P5 S2: The company that makes Magnum ice cream has taken Aldi to court over its 'Gianni' ice creams.
@@ -587,8 +587,8 @@ B1 P5 S3: Aldi also warned that cyber attacks are a growing danger for shops.
     zh: Aldi 也警告，網路攻擊對商店的威脅越來越大。
 
 ## level B2
-B2 P1 S1: Aldi's Irish operation has narrowed its losses and returned to a modest profit, its latest accounts show.
-    zh: 最新帳目顯示，Aldi 愛爾蘭業務縮小了虧損，並恢復小幅獲利。
+B2 P1 S1: Aldi's Irish operation has narrowed its losses and returned to a modest pre-tax profit, its latest accounts show.
+    zh: 最新帳目顯示，Aldi 愛爾蘭業務縮小了虧損，並恢復小幅稅前獲利。
 B2 P1 S2: Sales climbed by €110 million, an increase of about 5%, to more than €2.2 billion.
     zh: 銷售額攀升 1.1 億歐元，增幅約 5%，達到超過 22 億歐元。
 B2 P2 S1: The discount retailer recorded a pre-tax profit of roughly €166,000, compared with a loss of more than €20 million previously.
@@ -611,8 +611,8 @@ B2 P5 S2: Magnum Ice Cream Company is suing Aldi for trademark infringement over
     zh: Magnum 冰淇淋公司正就 Aldi 的「Gianni」產品控告其侵犯商標，而這家零售商表示，在歐洲超市近期遭受攻擊後，它已投資加強網路安全。
 
 ## level C1
-C1 P1 S1: Aldi's Irish arm has clawed its way back into the black, according to its most recent accounts, as turnover rose by €110 million, or roughly 5%, to in excess of €2.2 billion.
-    zh: 根據最新帳目，Aldi 愛爾蘭分部已努力轉虧為盈，營業額增加 1.1 億歐元，約 5%，超過 22 億歐元。
+C1 P1 S1: Aldi's Irish arm has clawed its way back into the black on a pre-tax basis, according to its most recent accounts, as turnover rose by €110 million, or roughly 5%, to in excess of €2.2 billion.
+    zh: 根據最新帳目，Aldi 愛爾蘭分部終於在稅前轉虧為盈，營業額增加 1.1 億歐元，約 5%，超過 22 億歐元。
 C1 P2 S1: The discounter posted a slender pre-tax profit of about €166,000, a marked turnaround from a deficit of more than €20 million.
     zh: 這家折扣商公布約 16.6 萬歐元的微薄稅前獲利，與先前超過 2,000 萬歐元的虧損相比明顯好轉。
 C1 P2 S2: It had attributed that shortfall to sustained investment in keeping prices keen, compounded by mounting staffing and wage bills.
@@ -631,8 +631,8 @@ C1 P5 S1: The accounts also flag a trademark infringement action brought by the 
     zh: 帳目也點出 Magnum 冰淇淋公司就 Aldi 的「Gianni」系列提起的商標侵權訴訟，以及升高的網路攻擊威脅，促使這家零售商加強數位防禦。
 
 ## level IELTS
-IELTS P1 S1: Aldi's Irish subsidiary has returned to profitability, its latest financial statements indicate, with revenue increasing by €110 million, or approximately 5%, to more than €2.2 billion.
-    zh: 最新財務報表顯示，Aldi 的愛爾蘭子公司已恢復獲利，營收增加 1.1 億歐元，約 5%，達到超過 22 億歐元。
+IELTS P1 S1: Aldi's Irish subsidiary has returned to pre-tax profitability, its latest financial statements indicate, with revenue increasing by €110 million, or approximately 5%, to more than €2.2 billion.
+    zh: 最新財務報表顯示，Aldi 的愛爾蘭子公司已恢復稅前獲利，營收增加 1.1 億歐元，約 5%，達到超過 22 億歐元。
 IELTS P2 S1: The retailer reported a marginal pre-tax profit of around €166,000, a substantial improvement on its previous loss of over €20 million.
     zh: 這家零售商報告約 16.6 萬歐元的微幅稅前獲利，較先前超過 2,000 萬歐元的虧損大幅改善。
 IELTS P2 S2: That deficit had been attributed to considerable investment in maintaining low prices, coupled with escalating staffing and remuneration costs.
@@ -655,8 +655,8 @@ Q1 [main]: What is the main idea of the passage?
    A. Aldi is closing stores in Ireland because of competition from Lidl.
    B. Aldi has launched a new range of 'Gianni' ice cream products.
    C. Aldi's Irish workforce shrank as the company cut costs.
-   D. Aldi Ireland has moved back into a small profit on higher sales, though it still faces competition and other risks.  <- answer
-   explanation: The passage says Aldi's Irish subsidiary "has returned to profitability" with revenue "to more than €2.2 billion", then notes the landscape "remains challenging" and lists "several significant risks". It opened "three additional stores" (A); the Gianni products are the subject of litigation, not a launch (B); and the workforce "exceeded 5,000 employees" with rising staff costs (C).
+   D. Aldi Ireland has moved back into a small pre-tax profit on higher sales, though it still faces competition and other risks.  <- answer
+   explanation: The passage says Aldi's Irish subsidiary "has returned to pre-tax profitability" with revenue "to more than €2.2 billion", then notes the landscape "remains challenging" and lists "several significant risks". It opened "three additional stores" (A); the Gianni products are the subject of litigation, not a launch (B); and the workforce "exceeded 5,000 employees" with rising staff costs (C).
 Q2 [infer]: What can be inferred about Aldi's profit compared with its sales?
    A. Its profit margin is extremely thin relative to its revenue.  <- answer
    B. Its profit has grown faster than at any time since 1999.
