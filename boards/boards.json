@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "heat": {
   "dublin": 5,
   "east": 2,
   "southeast": 3,
-  "cork": 3,
+  "cork": 4,
   "kerry": 1,
   "shannon": 3,
   "galway": 4,
@@ -51,44 +51,13 @@
  ],
  "local": [
   {
-   "t": "TwinkleTown Christmas Festival",
-   "d": "2026-11-20",
-   "d2": "2026-12-31",
-   "w": "Smithfield Square",
-   "c": "dublin",
-   "n": "Free festival with an ice rink, big wheel and craft stalls.",
-   "u": "https://www.theirishroadtrip.com/the-smithfield-christmas-market/"
-  },
-  {
-   "t": "South Dublin Christmas Markets",
-   "d": "2026-11-27",
-   "d2": "2026-12-12",
-   "w": "Various locations, South Dublin",
-   "c": "dublin",
-   "n": "Free entry.",
-   "u": "https://dublin.ie/?p=91679"
-  },
-  {
-   "t": "SoCircular Christmas Market",
-   "d": "2026-12-06",
-   "c": "dublin",
-   "n": "Free, family-friendly market.",
-   "u": "https://www.visitdublin.com/socircular-christmas-market-2026"
-  },
-  {
-   "t": "Ireland's Christmas Traditions Walking Tour",
-   "d": "2026-12-08",
-   "d2": "2026-12-09",
-   "tm": "14:30",
-   "c": "dublin",
-   "n": "Two-hour walking tour, €27.",
-   "u": "https://www.visitdublin.com/ireland-s-christmas-traditions-walking-tour-dec-2026"
-  },
-  {
-   "t": "The Fumbally Christmas Market",
-   "c": "dublin",
-   "w": "The Fumbally, Dublin 8",
-   "u": "https://www.visitdublin.com/the-fumbally-christmas-market-2026"
+   "t": "Galway Skates",
+   "d": "2026-11-06",
+   "d2": "2027-01-03",
+   "w": "Leisureland, Salthill",
+   "c": "galway",
+   "n": "Ice skating by the sea.",
+   "u": "https://www.theirishroadtrip.com/galway-christmas-markets/"
   },
   {
    "t": "Corkmas Christmas Markets",
@@ -109,13 +78,49 @@
    "u": "https://www.galwaytourism.ie/event/galway-christmas-market/"
   },
   {
-   "t": "Galway Skates",
-   "d": "2026-11-06",
-   "d2": "2027-01-03",
-   "w": "Leisureland, Salthill",
+   "t": "TwinkleTown Christmas Festival",
+   "d": "2026-11-20",
+   "d2": "2026-12-31",
+   "w": "Smithfield Square",
+   "c": "dublin",
+   "n": "Free festival with an ice rink, big wheel and craft stalls.",
+   "u": "https://www.theirishroadtrip.com/the-smithfield-christmas-market/"
+  },
+  {
+   "t": "Elf Town Galway",
+   "d": "2026-11-20",
+   "d2": "2026-12-23",
+   "w": "Galway Racecourse, Ballybrit",
    "c": "galway",
-   "n": "Ice skating by the sea.",
-   "u": "https://www.theirishroadtrip.com/galway-christmas-markets/"
+   "n": "Immersive Christmas experience for families.",
+   "u": "https://www.discoverireland.ie/galway/elf-town-galway-2026"
+  },
+  {
+   "t": "South Dublin Christmas Markets",
+   "d": "2026-11-27",
+   "d2": "2026-12-12",
+   "w": "Various locations, South Dublin",
+   "c": "dublin",
+   "n": "Free entry.",
+   "u": "https://dublin.ie/?p=91679"
+  },
+  {
+   "t": "Ferris Wheel and Vintage Carousel",
+   "d": "2026-11-27",
+   "d2": "2026-12-31",
+   "w": "Grand Parade, Cork",
+   "c": "cork",
+   "n": "32m wheel back for Corkmas.",
+   "u": "https://www.theirishroadtrip.com/glow-cork-christmas-market/"
+  },
+  {
+   "t": "Nollaig: A Journey to Believe",
+   "d": "2026-11-27",
+   "d2": "2026-12-22",
+   "w": "Elizabeth Fort, Cork",
+   "c": "cork",
+   "n": "Festive family experience in the old fort.",
+   "u": "https://www.theirishroadtrip.com/glow-cork-christmas-market/"
   },
   {
    "t": "Christmas at Limerick Milk Market",
@@ -125,6 +130,62 @@
    "c": "limerick",
    "n": "Markets, Santa, live music on select dates.",
    "u": "https://www.limerick.ie/node/112283"
+  },
+  {
+   "t": "Lord Mayor's Gala Christmas Concert",
+   "d": "2026-12-05",
+   "w": "Cork City Hall",
+   "c": "cork",
+   "u": "https://www.theirishroadtrip.com/glow-cork-christmas-market/"
+  },
+  {
+   "t": "SoCircular Christmas Market",
+   "d": "2026-12-06",
+   "c": "dublin",
+   "n": "Free, family-friendly market.",
+   "u": "https://www.visitdublin.com/socircular-christmas-market-2026"
+  },
+  {
+   "t": "The Moving Crib: 70th anniversary (free)",
+   "d": "2026-12-06",
+   "w": "Parnell Square, Dublin 1",
+   "c": "dublin",
+   "n": "Free entry; festive choir event on 6 December.",
+   "u": "https://dublin.ie/whats-on/christmas-in-dublin"
+  },
+  {
+   "t": "Ireland's Christmas Traditions Walking Tour",
+   "d": "2026-12-08",
+   "d2": "2026-12-09",
+   "tm": "14:30",
+   "c": "dublin",
+   "n": "Two-hour walking tour, €27.",
+   "u": "https://www.visitdublin.com/ireland-s-christmas-traditions-walking-tour-dec-2026"
+  },
+  {
+   "t": "Christmas concerts at Christ Church Cathedral",
+   "d": "2026-12-08",
+   "d2": "2026-12-10",
+   "w": "Christ Church Cathedral",
+   "c": "dublin",
+   "n": "Choir Christmas concerts.",
+   "u": "https://christchurchcathedral.ie/christmas-at-christ-church-cathedral-2/"
+  },
+  {
+   "t": "Santa's Christmas Magic at Brigit's Garden",
+   "d": "2026-12-12",
+   "d2": "2026-12-20",
+   "tm": "11:30",
+   "w": "Brigit's Garden, Roscahill",
+   "c": "galway",
+   "n": "Weekend dates, €25.",
+   "u": "https://www.discoverireland.ie/galway/santa-s-christmas-magic-at-brigit-s-garden-2026"
+  },
+  {
+   "t": "The Fumbally Christmas Market",
+   "c": "dublin",
+   "w": "The Fumbally, Dublin 8",
+   "u": "https://www.visitdublin.com/the-fumbally-christmas-market-2026"
   }
  ],
  "sports": [
@@ -173,6 +234,23 @@
    "w": "Thomond Park",
    "c": "limerick",
    "u": "https://www.ticketmaster.ie/munster-rugby-tickets/artist/33318"
+  },
+  {
+   "t": "Connacht v Edinburgh (URC)",
+   "d": "2026-12-19",
+   "tm": "19:45",
+   "w": "Dexcom Stadium",
+   "c": "galway",
+   "u": "https://www.connachtrugby.ie/news/2026-27-fixtures-announced/bp3735/"
+  },
+  {
+   "t": "Leopardstown Christmas Festival (horse racing)",
+   "d": "2026-12-26",
+   "d2": "2026-12-29",
+   "w": "Leopardstown Racecourse",
+   "c": "dublin",
+   "n": "Four-day festive race meeting.",
+   "u": "https://dublin.ie/whats-on/listings/leopardstown-christmas-festival/"
   },
   {
    "t": "Munster v Leinster (URC)",
