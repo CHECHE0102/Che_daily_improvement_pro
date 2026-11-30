@@ -1,0 +1,157 @@
+{
+ "date": "2026-11-30",
+ "items": {
+  "2026-11-30": [
+   {
+    "type": "main",
+    "q": "Which statement best captures the main point of the passage?",
+    "opts": [
+     "The Minister for Health has admitted that she was responsible for Ms O'Connor's dismissal.",
+     "The HSE board has already explained its decision fully to the Oireachtas Committee on Health.",
+     "Mediation between the HSE and its dismissed chief executive is expected to begin, while the political controversy and calls for transparency continue.",
+     "Ms O'Connor has been reappointed after a successful mediation process."
+    ],
+    "a": 2,
+    "exp": "The passage says mediation \"is anticipated to commence today\" and that the issue \"remains highly significant politically\", followed by critics demanding \"transparency\". The minister \"asserted that she bore no responsibility\" (A); the board is only \"scheduled to appear\" on Wednesday (B); and mediation has not yet started, let alone succeeded (D)."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about how opposition politicians view the mediation?",
+    "opts": [
+     "They suspect it could prevent the full facts of the dismissal from becoming public.",
+     "They believe it will quickly return Ms O'Connor to her job.",
+     "They want the Minister for Health to lead it personally.",
+     "They expect it to replace Wednesday's committee hearing."
+    ],
+    "a": 0,
+    "exp": "Critics argue that mediation \"may inadvertently protect senior management rather than establish the facts\", and Marie Sherlock says the Government is using it \"as a means of evading scrutiny\". Nobody predicts a reinstatement (B), asks the minister to lead it (C), or says the hearing is cancelled (D)."
+   },
+   {
+    "type": "tone",
+    "q": "Which best describes the tone of the passage?",
+    "opts": [
+     "Strongly supportive of the HSE board's decision.",
+     "Openly hostile towards Ms O'Connor.",
+     "Light-hearted and humorous.",
+     "Neutral and factual, reporting the positions of different sides."
+    ],
+    "a": 3,
+    "exp": "The writer reports claims with neutral verbs such as \"has asserted\", \"has characterised\", \"maintained\" and \"contended\", giving the minister's view and her critics' views without taking sides. There is no praise of the board (A), attack on Ms O'Connor (B) or humour (C)."
+   }
+  ],
+  "2026-11-30-2": [
+   {
+    "type": "main",
+    "q": "Which statement best captures the main point of the passage?",
+    "opts": [
+     "Most Irish consumers plan to borrow heavily for Christmas using credit cards.",
+     "Many Irish consumers, especially families, are worried about Christmas costs, mainly because of rising prices, although more are planning ahead.",
+     "Christmas spending in Ireland has fallen sharply compared with last year.",
+     "The CCPC has banned Buy Now Pay Later schemes over the Christmas period."
+    ],
+    "a": 1,
+    "exp": "The research shows \"approximately 23% of Irish consumers are concerned\", rising to \"almost one in three\" for households with children, with higher spending blamed on \"rising prices\", while \"a growing inclination towards financial planning\" is noted. Only \"one in five anticipate borrowing\" (A); spending rose by €20 (C); and the CCPC only \"discourag[es]\" such debt (D)."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred from the finding that 77% of those spending more blame rising prices?",
+    "opts": [
+     "Most households will buy far more gifts than last year.",
+     "Prices in Ireland fell during the year.",
+     "Households without children will spend the most.",
+     "Many people will pay more this Christmas without actually buying more."
+    ],
+    "a": 3,
+    "exp": "The 77% \"attribute this primarily to rising prices rather than increased consumption\", so the extra money buys roughly the same goods. This contradicts A and B, and the passage says households with children \"project spending over €300 more than those without\" (C)."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer mention Secret Santa arrangements?",
+    "opts": [
+     "To show that most consumers have stopped buying gifts.",
+     "To explain why average spending rose by €20.",
+     "To give an example of a practice that can reduce both spending and waste.",
+     "To criticise the CCPC for encouraging debt."
+    ],
+    "a": 2,
+    "exp": "Secret Santa is described as something \"the CCPC endorses as a means of reducing both expenditure and waste\". Only 39% take part, not most people (A); it is not linked to the €20 rise (B); and the CCPC discourages debt (D)."
+   }
+  ],
+  "2026-11-30-3": [
+   {
+    "type": "main",
+    "q": "Which statement best captures the main point of the passage?",
+    "opts": [
+     "Data centres are a large and growing source of emissions that could undermine Ireland's climate targets, although the industry disputes this.",
+     "Data centres in Ireland now run entirely on renewable energy.",
+     "Amazon has agreed to close its Irish data centres to cut emissions.",
+     "Ireland has already achieved its emissions reductions for 2025 to 2030."
+    ],
+    "a": 0,
+    "exp": "The passage reports \"in excess of 1.7 million tonnes of carbon dioxide\", warns that emissions \"could more than double\", and ends with industry representatives who \"contend that data centres constitute part of the solution\". Most emissions came \"from the national grid\" and two sites are \"predominantly gas-powered\" (B); nothing is said about closures (C); and the targets are still to be met (D)."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about the rule that new data centres must obtain 80% of their demand from additional renewables?",
+    "opts": [
+     "It has been withdrawn after a High Court ruling.",
+     "It applies only to Amazon's facilities.",
+     "It still allows new centres to depend heavily on fossil fuels for several years.",
+     "It has already reduced data centre emissions."
+    ],
+    "a": 2,
+    "exp": "Centres have \"six years of connection\" to comply, and academics warn \"this transitional period may perpetuate dependence on fossil fuels well into the 2030s\". The policy is only \"subject to a legal challenge\", not withdrawn (A); it covers all \"new facilities\" (B); and emissions are rising, not falling (D)."
+   },
+   {
+    "type": "tone",
+    "q": "Which best describes the writer's approach to the topic?",
+    "opts": [
+     "Celebratory about Ireland's progress towards its climate targets.",
+     "Mainly concerned about the climate impact, while also including the industry's opposing view.",
+     "Dismissive of the warnings given by academics.",
+     "Entirely promotional of the data centre industry."
+    ],
+    "a": 1,
+    "exp": "Most of the passage stresses risks (emissions that \"threaten\" targets and \"could more than double\"), and the final paragraph adds the industry view \"by contrast\". There is no celebration (A), academics are reported respectfully (C), and the industry gets only one paragraph (D)."
+   }
+  ],
+  "2026-11-30-4": [
+   {
+    "type": "main",
+    "q": "Which statement best captures the main point of the passage?",
+    "opts": [
+     "The Leaving Certificate reform has been cancelled because of a shortage of laptops.",
+     "Terminal examinations will be abolished entirely under the new programme.",
+     "Every Irish household can now afford the technology the new courses require.",
+     "Leaving Certificate reforms depend on resources that many schools and families lack, which could widen inequality."
+    ],
+    "a": 3,
+    "exp": "McCoy identifies \"a substantial 'disconnect' between policy ambition and practical provision\" and warns the reforms \"may entrench pre-existing inequalities\". The reform is \"advancing\", not cancelled (A); coursework makes up \"a minimum of 40%\", so exams remain (B); and the technology is something \"not every household can afford\" (C)."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about students from poorer households under the new courses?",
+    "opts": [
+     "They may be at a disadvantage in coursework that requires their own devices.",
+     "They will be exempt from the new assessment components.",
+     "They receive full State funding for laptops.",
+     "They prefer terminal examinations to coursework."
+    ],
+    "a": 0,
+    "exp": "Coursework \"is contingent upon technology that not every household can afford\", schools \"require students to provide their own devices\", and this widens \"disparities between students from different socioeconomic backgrounds\". No exemption is mentioned (B); \"State support remains inadequate\" (C); and their preferences are not discussed (D)."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer mention the mathematics specialist who resigned?",
+    "opts": [
+     "To prove that the new mathematics course has been abandoned.",
+     "To show that the reform also faces criticism on grounds other than resources.",
+     "To explain why laptops are essential for mathematics.",
+     "To show that the ESRI supports the draft proposals."
+    ],
+    "a": 1,
+    "exp": "The example is introduced with \"The initiative has also attracted criticism on other grounds\", and the specialist called the proposals \"incoherent and mathematically inaccurate\". The course is still a draft, not abandoned (A); laptops are not linked to maths (C); and the ESRI is not involved in this resignation (D)."
+   }
+  ]
+ }
+}
