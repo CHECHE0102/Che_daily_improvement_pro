@@ -128,7 +128,17 @@ jobs:
         run: |
           K=V${{ steps.day.outputs.key }}:yt
           if grep -q "\"$K\"" social/posted.json; then echo "already on YouTube"; exit 0; fi
-          python tools/youtube_upload.py out/story.mp4 out/youtube.json
+          # Same sped-up cut as IG/FB (CheChe: YouTube uses the fast version too), kept under 60 s for Shorts.
+          V=out/story.mp4
+          d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 $V)
+          f=$(python -c "print(f'{max(1.0, $d/58.0):.4f}')")
+          if [ "$f" != "1.0000" ]; then
+            ffmpeg -y -v error -i $V -filter_complex "[0:v]setpts=PTS/$f[v];[0:a]atempo=$f,aresample=48000[a]" \
+              -map "[v]" -map "[a]" -c:v libx264 -preset medium -crf 23 -pix_fmt yuv420p -r 30 -c:a aac -b:a 128k -ar 48000 -movflags +faststart out/yt.mp4 \
+              && V=out/yt.mp4 && echo "YouTube video $d s -> speed x$f"
+          fi
+          python tools/youtube_upload.py $V out/youtube.json
+          cp $V.youtube.json out/story.mp4.youtube.json 2>/dev/null || true
           python - <<PY
           import json, datetime, zoneinfo
           p = "social/posted.json"; posted = json.load(open(p, encoding="utf-8"))
