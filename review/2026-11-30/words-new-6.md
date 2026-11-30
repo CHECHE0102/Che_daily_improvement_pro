@@ -4,7 +4,6 @@ A line lists every article that uses this sense; a confirmed fix applies to all 
 format: article:key (one or more) | base | pos | lvl | en | zh | ja | ko | es | hi | ex | syn | ant | col
 In a report use article = the first article id of the line and where = "gloss:<key>.<field>".
 
-2026-11-30-wx:urged | urge | v. | B2 | strongly asked | 被敦促 | 強く求められる | 촉구받은 | instados | आग्रह किया गया | Drivers are urged to take care. | pressed, encouraged, advised | discouraged | urged to, strongly urged
 2026-11-30-wx:west | west | n. | A1 | the direction where the sun sets | 西（方） | 西 | 서쪽 | oeste | पश्चिम | Rain will spread from the west. | western part, western region, the west | east | the west, west coast
 2026-11-30-wx:wheel | wheel | n. | A2 | the steering wheel of a car | 方向盤（behind the wheel：開車） | ハンドル | 운전대 | volante | स्टीयरिंग | She fell asleep at the wheel. | steering wheel, controls, helm |  | behind the wheel, at the wheel
 2026-11-30-wx:whether | whether | conj. | B1 | used to show two choices | 無論（whether…or…） | ～であれ | ~이든 | ya sea | चाहे |  |  |  | 

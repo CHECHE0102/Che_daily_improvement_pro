@@ -4,7 +4,6 @@ A line lists every article that uses this sense; a confirmed fix applies to all 
 format: article:key (one or more) | base | pos | lvl | en | zh | ja | ko | es | hi | ex | syn | ant | col
 In a report use article = the first article id of the line and where = "gloss:<key>.<field>".
 
-2026-11-30-3:sum | sum | n. | B1 | an amount | 數額；總量 | 量 | 양 | cantidad | राशि | A large sum was spent on roads. | amount, total, quantity |  | a large sum, a sum equivalent to
 2026-11-30-3:take | take | v. | A1 | get or use from somewhere | 取用 | 取る | 가져가다 | toman | लेना | Data centres take a lot of power. | draw, use, obtain | give | take from, take power
 2026-11-30-3:tethered | tether | v. | C2 | tied to and unable to move away from | 受束縛的（tethered to：被綁在…上） | 縛られた | 묶인 | atadas | बँधा हुआ | Many workers feel tethered to their phones. | tied, bound, chained | freed | tethered to, remain tethered
 2026-11-30-3:that 2026-11-30-wx:that | that | pron. | A1 | used to point to a thing or join a clause | 那；（關係代名詞） | それ；〜という | 그것; ~라는 | que/ese | वह |  |  |  | 
@@ -63,20 +62,20 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-11-30-4:exacerbating | exacerbate | v. | C2 | making a bad situation worse | 使惡化 | 悪化させる | 악화시키는 | agravar | बढ़ाना | Stress is exacerbating his illness. | worsening, aggravating, deepening | easing | exacerbate a problem, exacerbate inequality
 2026-11-30-4:expect | expect | v. | A2 | think someone should do something | 期望；要求 | 求める；期待する | 기대하다 | esperar | अपेक्षा करना | Teachers expect homework on time. | require, want, anticipate |  | expect someone to, expect a lot
 2026-11-30-4:expense | expense | n. | B2 | money spent on something | 費用 | 費用 | 비용 | gasto | ख़र्च | The trip was a big expense. | cost, spending, outlay | income | shoulder the expense, at great expense
-2026-11-30-4:falls | fall | v. | A2 | in "fall short": is not enough | 不足（fall short：不足） | （基準に）届かない | 미치지 못하다 | se queda corta | कम पड़ना | The budget falls short of what we need. | drops, comes, proves |  | fall short, fall behind
+2026-11-30-4:falls | fall | v. | A2 | in "fall short": is not enough | 不足（fall short：不足） | （基準に）届かない | 미치지 못하다 | se queda corta | कम पड़ना | The budget falls short of what we need. | is insufficient, fails to reach |  | fall short, fall behind
 2026-11-30-4:faster | fast | adv. | A1 | more quickly | 更快 | より速く | 더 빠르게 | más rápido | तेज़ | Prices are rising faster than wages. | quicker, more rapidly, sooner | slower | much faster, grow faster
 2026-11-30-4:fire | fire | n. | B2 | in "draw fire": strong criticism | 批評（draw fire：遭到批評） | 批判 | 비판 | críticas | आलोचना | The minister came under fire for the plan. | criticism, attack, flak | praise | draw fire, come under fire
 2026-11-30-4:flawed | flawed | adj. | C1 | having mistakes or weaknesses | 有缺陷的 | 欠陥のある | 결함이 있는 | defectuoso | त्रुटिपूर्ण | The study was deeply flawed. | faulty, defective, wrong | perfect | deeply flawed, fundamentally flawed
 2026-11-30-4:followed 2026-11-30-4:following | follow | v. | A1 | studied or kept to (a course) | 修讀；遵循 | （課程を）履修した | 따랐다 | seguido | अपनाया | They have followed the course for a year. | taken, pursued, studied | abandoned | follow a course, follow rules
 2026-11-30-4:fronts | front | n. | C1 | areas or aspects of a situation | 方面 | 方面 | 측면 | frentes | मोर्चे | The team made progress on several fronts. | areas, aspects, sides |  | on several fronts, on other fronts
 2026-11-30-4:grade | grade | n. | A2 | a mark for school work | 成績 | 成績 | 성적 | nota | ग्रेड | She got a top grade in maths. | mark, score, result |  | final grade, good grade
-2026-11-30-4:grounds | ground | n. | B2 | reasons for doing or saying something | 理由；方面（on other grounds：基於其他理由） | 理由；根拠 | 근거 | motivos | आधार | He objected on safety grounds. | reasons, bases, causes |  | on the grounds that, on other grounds
+2026-11-30-4:grounds | ground | n. | B2 | reasons for doing or saying something | 理由；依據（on other grounds：基於其他理由） | 理由；根拠 | 근거 | motivos | आधार | He objected on safety grounds. | reasons, bases, causes |  | on the grounds that, on other grounds
 2026-11-30-4:have | have | v. | A1 | own; helping verb | （助動詞）已經；擁有 | 持つ；（現在完了） | 가지다; ~해 왔다 | han; tener | है; होना |  |  |  | 
 2026-11-30-4:inaccurate | inaccurate | adj. | B2 | not correct | 不正確的 | 不正確な | 부정확한 | inexacto | ग़लत | The map was inaccurate. | wrong, incorrect, faulty | accurate | wildly inaccurate, inaccurate information
 2026-11-30-4:incoherent | incoherent | adj. | C2 | not clear or logical | 不連貫的；混亂的 | 支離滅裂な | 일관성 없는 | incoherente | असंगत | His plan was incoherent and vague. | confused, illogical, muddled | coherent | incoherent policy, largely incoherent
 2026-11-30-4:inequities | inequity | n. | C2 | unfair situations | 不公平 | 不公正 | 불공평 | inequidades | अन्याय | The tax system has many inequities. | injustices, unfairness, disparities | fairness | social inequities, address inequities
 2026-11-30-4:initiative | initiative | n. | B2 | a new plan to deal with a problem | 計畫；新措施 | 取り組み | 계획 | iniciativa | पहल | The government launched a new health initiative. | scheme, plan, programme |  | new initiative, government initiative
-2026-11-30-4:intended | intended | adj. | B2 | planned for a purpose | 意在 | 意図された | 의도된 | destinado | इरादा | The money is intended to help families. | meant, designed, planned | accidental | intended to, intended for
+2026-11-30-4:intended | intended | adj. | B2 | planned for a purpose | 意在 | 意図された | 의도된 | destinado | अभिप्रेत; किसी उद्देश्य के लिए बनाया गया | The money is intended to help families. | meant, designed, planned | accidental | intended to, intended for
 2026-11-30-4:intervention | intervention | n. | C1 | action taken to improve a situation | 介入；干預措施 | 介入 | 개입 | intervención | हस्तक्षेप | Early intervention can help pupils. | action, involvement, interference | inaction | State intervention, early intervention
 2026-11-30-4:latin | Latin | n. | PN | the old language of Rome | 拉丁文 | ラテン語 | 라틴어 | latín | लैटिन |  |  |  | 
 2026-11-30-4:leading | leading | adj. | B2 | most important or best known | 頂尖的；首要的 | 一流の | 선도적인 | destacado | प्रमुख | She is a leading expert on schools. | top, major, foremost | minor | leading expert, leading role
@@ -87,7 +86,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-11-30-4:matched | match | v. | B1 | equal to or suitable for | 與…相配 | 見合った | 부합된 | igualado | मेल खाना | Her skills are matched by her hard work. | equalled, paired, met | mismatched | matched by, well matched
 2026-11-30-4:mathematically | mathematically | adv. | C1 | in a way related to maths | 數學上 | 数学的に | 수학적으로 | matemáticamente | गणितीय रूप से | The answer is mathematically correct. | numerically, arithmetically, logically |  | mathematically accurate, mathematically possible
 2026-11-30-4:mccoy | McCoy | n. | PN | surname of the researcher Selina McCoy | 麥科伊（人名） | マッコイ | 매코이 | McCoy | मैकॉय |  |  |  | 
-2026-11-30-4:meant | mean | v. | B1 | planned for a purpose | 意在（be meant to：目的是） | 〜するためのもの | ~하기 위한 | pensado | मक़सद | The rule is meant to keep us safe. | intended, designed, supposed |  | meant to, meant for
+2026-11-30-4:meant | mean | v. | B1 | planned for a purpose | 意在（be meant to：目的是） | 〜するためのもの | ~하기 위한 | pensado | उद्देश्य होना; के लिए बनाया गया | The rule is meant to keep us safe. | intended, designed, supposed |  | meant to, meant for
 2026-11-30-4:minimum | minimum | n. | B2 | the smallest amount allowed | 最低限度 | 最低限 | 최소 | mínimo | न्यूनतम | You need a minimum of five points. | least, lowest amount, floor | maximum | a minimum of, bare minimum
 2026-11-30-4:much | much | det. | A1 | a large amount or part | 很多（much of：大部分） | 多くの | 많은 부분 | gran parte | बहुत |  |  |  | 
 2026-11-30-4:no | no | det. | A1 | not; not any | 不（no less than：不少於） | 〜ない | ~않은 | no | नहीं |  |  |  | 
@@ -114,3 +113,4 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-11-30-4:selina | Selina | n. | PN | first name of the researcher | 瑟琳娜（人名） | セリーナ | 셀리나 | Selina | सेलिना |  |  |  | 
 2026-11-30-4:senior | senior | adj. | B1 | for older students | 高年級的（senior cycle：高中階段） | 上級の | 상급의 | superior | वरिष्ठ | Senior students have more exams. | upper, higher, final | junior | senior cycle, senior pupils
 2026-11-30-4:short | short | adv. | A2 | in "fall short": not enough | 不足（fall short：不足） | 足りない | 부족한 | corto | कम | The money fell short of what was needed. | below, under, lacking |  | fall short, run short
+2026-11-30-4:socioeconomic | socioeconomic | adj. | C2 | about money and social class together | 社會經濟的 | 社会経済的な | 사회경제적 | socioeconómico | सामाजिक-आर्थिक | Pupils come from all socioeconomic groups. | social and economic, class-based, financial |  | socioeconomic background, socioeconomic status

@@ -42,8 +42,8 @@ A2 P3 S4: One leader says mediation may protect the people at the top.
     zh: 一位黨魁說，調解可能會保護高層人士。
 A2 P4 S1: The Health Minister, Jennifer Carroll MacNeill, says she did not take part in this decision.
     zh: 衛生部長珍妮佛・卡羅爾・麥克尼爾說，她沒有參與這次解職。
-A2 P4 S2: Another politician asks why a meeting between the minister and Ms O'Connor was kept secret.
-    zh: 另一位政治人物質問，為什麼部長和歐康納女士的一次會面被保密。
+A2 P4 S2: Another politician asks why a meeting between the minister and Ms O'Connor was not made public.
+    zh: 另一位政治人物質問，為什麼部長和歐康納女士的一次會面沒有公開。
 A2 P5 S1: On Wednesday, the board chairman, Ciarán Devane, will answer questions from TDs.
     zh: 週三，董事會主席基蘭・德瓦恩將回答國會議員的提問。
 
@@ -111,7 +111,7 @@ B2 P6 S3: Labour's Marie Sherlock has also accused the Government of hiding behi
 
 ## level C1
 C1 P1 S1: Mediation between the Health Service Executive and its ousted chief executive, Anne O'Connor, looks set to formally commence today, according to senior Government figures, who say the groundwork has been laid over several days.
-    zh: 據政府高層人士表示，衛生服務署與遭罷黜的執行長安妮・歐康納之間的調解看來將於今天正式啟動，他們說前置工作已花了數天時間打好基礎。
+    zh: 據政府高層人士表示，衛生服務署與遭罷黜的執行長安妮・歐康納之間的調解看來將於今天正式啟動，他們說前置準備工作已進行數天。
 C1 P2 S1: Ms O'Connor's removal by the HSE board more than a week ago has proved deeply contentious, and the affair, now in its second week, shows little sign of fading from the political agenda.
     zh: 一個多星期前，HSE 董事會撤除歐康納女士的職務，此舉引發極大爭議；這起事件如今已進入第二週，絲毫沒有從政治議程中淡出的跡象。
 C1 P2 S2: Mediation is intended to resolve the dispute without recourse to the courts.
@@ -142,8 +142,8 @@ IELTS P2 S1: Ms O'Connor's dismissal by the HSE board more than a week ago has g
     zh: 一個多星期前，歐康納女士遭 HSE 董事會解職，引發相當大的爭議，因此這個已進入第二週的議題在政治上依然極為重要。
 IELTS P3 S1: A delegation from the board, including its chairman Ciarán Devane, is scheduled to appear before the Oireachtas Committee on Health on Wednesday, where it will be required to justify the rationale underpinning the decision.
     zh: 包括主席基蘭・德瓦恩在內的董事會代表團，預定週三出席國會衛生委員會，屆時必須為這項決定背後的理由提出說明。
-IELTS P4 S1: Minister for Health Jennifer Carroll MacNeill has asserted that she bore no responsibility for the dismissal.
-    zh: 衛生部長珍妮佛・卡羅爾・麥克尼爾堅稱她對這次解職不負任何責任。
+IELTS P4 S1: Minister for Health Jennifer Carroll MacNeill has asserted that she played no part in the dismissal.
+    zh: 衛生部長珍妮佛・卡羅爾・麥克尼爾堅稱她沒有參與這次解職決定。
 IELTS P4 S2: Nevertheless, Aontú leader Peadar Tóibín has characterised her position as untenable.
     zh: 儘管如此，Aontú 黨魁帕達・托賓形容她的處境站不住腳。
 IELTS P5 S1: Critics argue that mediation may inadvertently protect senior management rather than establish the facts.
@@ -161,7 +161,7 @@ Q1 [main]: Which statement best captures the main point of the passage?
    B. The HSE board has already explained its decision fully to the Oireachtas Committee on Health.
    C. Mediation between the HSE and its dismissed chief executive is expected to begin, while the political controversy and calls for transparency continue.  <- answer
    D. Ms O'Connor has been reappointed after a successful mediation process.
-   explanation: The passage says mediation "is anticipated to commence today" and that the issue "remains highly significant politically", followed by critics demanding "transparency". The minister "asserted that she bore no responsibility" (A); the board is only "scheduled to appear" on Wednesday (B); and mediation has not yet started, let alone succeeded (D).
+   explanation: The passage says mediation "is anticipated to commence today" and that the issue "remains highly significant politically", followed by critics demanding "transparency". The minister "asserted that she played no part in the dismissal" (A); the board is only "scheduled to appear" on Wednesday (B); and mediation has not yet started, let alone succeeded (D).
 Q2 [infer]: What can be inferred about how opposition politicians view the mediation?
    A. They suspect it could prevent the full facts of the dismissal from becoming public.  <- answer
    B. They believe it will quickly return Ms O'Connor to her job.
@@ -184,12 +184,12 @@ file: articles/2026-11-30-2.json
 One in Four Consumers Worried About Paying for Christmas, CCPC Finds
 
 ## summaries
-- summaryEn: Almost one in four people worry about paying for Christmas, mostly because prices are higher.
-- summaryZh: CCPC調查：近四分之一民眾擔心付不起聖誕開銷，主因物價上漲。
-- summaryJa: CCPCの調査で、消費者の約4人に1人がクリスマスの出費を払えるか不安を感じており、主な理由は物価高だった。
-- summaryKo: CCPC 조사에 따르면 소비자 4명 중 1명꼴로 크리스마스 비용 부담을 걱정하며, 주된 이유는 물가 상승이다.
-- summaryEs: Según la CCPC, casi uno de cada cuatro consumidores teme no poder pagar la Navidad, sobre todo por la subida de precios.
-- summaryHi: CCPC के सर्वे के अनुसार लगभग हर चौथा उपभोक्ता क्रिसमस का ख़र्च उठाने को लेकर चिंतित है, मुख्य कारण बढ़ती क़ीमतें हैं।
+- summaryEn: Almost one in four people worry about paying for Christmas, and most of those spending more blame higher prices.
+- summaryZh: CCPC調查：近四分之一民眾擔心付不起聖誕開銷，預計多花錢者多歸因於物價上漲。
+- summaryJa: CCPCの調査で、消費者の約4人に1人がクリスマスの出費を払えるか不安を感じており、支出増を見込む人の主な理由は物価高だった。
+- summaryKo: CCPC 조사에 따르면 소비자 4명 중 1명꼴로 크리스마스 비용 부담을 걱정하며, 지출 증가를 예상하는 사람들의 주된 이유는 물가 상승이다.
+- summaryEs: Según la CCPC, casi uno de cada cuatro consumidores teme no poder pagar la Navidad, y quienes prevén gastar más señalan sobre todo la subida de precios.
+- summaryHi: CCPC के सर्वे के अनुसार लगभग हर चौथा उपभोक्ता क्रिसमस का ख़र्च उठाने को लेकर चिंतित है, और ज़्यादा ख़र्च की उम्मीद करने वालों का मुख्य कारण बढ़ती क़ीमतें हैं।
 
 ## sources
 - RTÉ News: https://www.rte.ie/news/business/2026/1130/1601087-christmas-consumers/
@@ -222,7 +222,7 @@ A2 P4 S2: She says they should not use credit cards or Buy Now Pay Later without
 
 ## level B1
 B1 P1 S1: Almost a quarter of consumers in Ireland are worried about how they will pay for Christmas, according to new research from the Competition and Consumer Protection Commission (CCPC).
-    zh: 根據消費者保護委員會（CCPC）的新研究，愛爾蘭將近四分之一的消費者擔心該如何支付聖誕節開銷。
+    zh: 根據競爭與消費者保護委員會（CCPC）的新研究，愛爾蘭將近四分之一的消費者擔心該如何支付聖誕節開銷。
 B1 P1 S2: For households with children, the figure is close to one in three.
     zh: 在有孩子的家庭中，這個比例接近三分之一。
 B1 P2 S1: The average person plans to spend €1,183 this Christmas, which is €20 more than last year.
@@ -250,7 +250,7 @@ B1 P5 S2: She warned them to avoid unplanned debt, such as credit cards or Buy N
 
 ## level B2
 B2 P1 S1: Nearly one in four consumers in Ireland are concerned about covering the cost of Christmas, according to research published by the Competition and Consumer Protection Commission (CCPC).
-    zh: 根據消費者保護委員會（CCPC）發表的研究，愛爾蘭將近四分之一的消費者擔心負擔不起聖誕節的花費。
+    zh: 根據競爭與消費者保護委員會（CCPC）發表的研究，愛爾蘭將近四分之一的消費者擔心負擔不起聖誕節的花費。
 B2 P1 S2: Among households with children, the proportion rises to almost one in three.
     zh: 在有孩子的家庭中，這個比例升至將近三分之一。
 B2 P2 S1: The average planned spend this year is €1,183, an increase of €20 on last year.
@@ -261,8 +261,8 @@ B2 P2 S3: Households with children anticipate spending over €300 more than tho
     zh: 有孩子的家庭預計比沒有孩子的家庭多花300歐元以上。
 B2 P3 S1: Most people intend to dip into their savings, with 64% planning to do so, while one in five expect to borrow.
     zh: 大多數人打算動用存款，64%的人計畫這麼做，而五分之一的人預計要借錢。
-B2 P3 S2: The average expected debt among borrowers is €691, and a significant number believe they will still be repaying it next summer.
-    zh: 借款人平均預計負債691歐元，相當多人認為到明年夏天仍在還款。
+B2 P3 S2: The average expected debt among borrowers is €691, and some believe they will still be repaying it next summer.
+    zh: 借款人平均預計負債691歐元，部分人認為到明年夏天仍在還款。
 B2 P4 S1: There are signs that people are planning ahead.
     zh: 有跡象顯示人們正在提早規劃。
 B2 P4 S2: Four in ten savers now keep a dedicated Christmas fund, compared with 35% last year.
@@ -278,7 +278,7 @@ B2 P5 S3: The survey of 1,012 people was carried out by Ipsos B&A in October.
 
 ## level C1
 C1 P1 S1: Close to a quarter of Irish consumers are apprehensive about financing Christmas this year, research by the Competition and Consumer Protection Commission (CCPC) suggests.
-    zh: 消費者保護委員會（CCPC）的研究顯示，將近四分之一的愛爾蘭消費者對今年如何支應聖誕開銷感到憂心。
+    zh: 競爭與消費者保護委員會（CCPC）的研究顯示，將近四分之一的愛爾蘭消費者對今年如何支應聖誕開銷感到憂心。
 C1 P1 S2: The anxiety is more acute among households with children, where almost one in three share that concern.
     zh: 這種焦慮在有孩子的家庭中更為強烈，將近三分之一的家庭有同樣的擔憂。
 C1 P2 S1: Planned festive outlay averages €1,183, a modest €20 above last year's figure.
@@ -289,8 +289,8 @@ C1 P2 S3: Families with children expect to part with over €300 more than those
     zh: 有孩子的家庭預計比沒有孩子的家庭多掏出300歐元以上。
 C1 P3 S1: Savings will bear much of the burden, with 64% intending to draw on them, while one in five plan to borrow.
     zh: 存款將承擔大部分負擔，64%的人打算動用存款，而五分之一的人計畫借錢。
-C1 P3 S2: Borrowers anticipate average debts of €691, and a sizeable minority concede they may still be clearing them by next summer.
-    zh: 借款人預計平均負債691歐元，相當一部分人承認到明年夏天可能仍在還債。
+C1 P3 S2: Borrowers anticipate average debts of €691, and some concede they may still be clearing them by next summer.
+    zh: 借款人預計平均負債691歐元，部分人承認到明年夏天可能仍在還債。
 C1 P4 S1: Encouragingly, prudent habits appear to be taking hold: 40% of savers now maintain a dedicated Christmas fund, up from 35%.
     zh: 令人欣慰的是，謹慎的理財習慣似乎正在紮根：現在40%的存錢者設有專用的聖誕基金，高於35%。
 C1 P4 S2: The CCPC also found that 39% already participate in Secret Santa, a practice it commends for curbing both expenditure and waste.
@@ -302,7 +302,7 @@ C1 P5 S2: Ipsos B&A conducted the nationally representative survey of 1,012 peop
 
 ## level IELTS
 IELTS P1 S1: Research conducted on behalf of the Competition and Consumer Protection Commission (CCPC) indicates that approximately 23% of Irish consumers are concerned about their capacity to finance Christmas.
-    zh: 受消費者保護委員會（CCPC）委託進行的研究顯示，約23%的愛爾蘭消費者擔心自己支付聖誕開銷的能力。
+    zh: 受競爭與消費者保護委員會（CCPC）委託進行的研究顯示，約23%的愛爾蘭消費者擔心自己支付聖誕開銷的能力。
 IELTS P1 S2: This proportion is substantially higher among households with children, reaching almost one in three.
     zh: 在有孩子的家庭中，這一比例明顯更高，接近三分之一。
 IELTS P2 S1: Average anticipated expenditure stands at €1,183, representing a marginal increase of €20 on the previous year.
@@ -313,8 +313,8 @@ IELTS P2 S3: Furthermore, households with children project spending over €300 
     zh: 此外，有孩子的家庭預計比沒有孩子的家庭多花300歐元以上。
 IELTS P3 S1: Consequently, many consumers will rely on accumulated savings, with 64% intending to use them, whereas one in five anticipate borrowing.
     zh: 因此，許多消費者將依賴累積的存款，64%的人打算動用存款，而五分之一的人預計要借錢。
-IELTS P3 S2: The average projected debt among borrowers is €691, and a considerable proportion acknowledge that repayment may extend into the following summer.
-    zh: 借款人平均預計負債691歐元，相當比例的人承認還款可能延續到明年夏天。
+IELTS P3 S2: The average projected debt among borrowers is €691, and some acknowledge that repayment may extend into the following summer.
+    zh: 借款人平均預計負債691歐元，部分人承認還款可能延續到明年夏天。
 IELTS P4 S1: Nevertheless, the findings suggest a growing inclination towards financial planning: 40% of savers now maintain a dedicated Christmas fund, compared with 35% previously.
     zh: 然而，調查結果顯示人們越來越傾向理財規劃：現在40%的存錢者設有專用聖誕基金，先前則為35%。
 IELTS P4 S2: Moreover, 39% of respondents already participate in Secret Santa arrangements, which the CCPC endorses as a means of reducing both expenditure and waste.
@@ -327,7 +327,7 @@ IELTS P5 S2: The findings are based on a nationally representative sample of 1,0
 ## reading questions (file reason/2026-11-30.json)
 Q1 [main]: Which statement best captures the main point of the passage?
    A. Most Irish consumers plan to borrow heavily for Christmas using credit cards.
-   B. Many Irish consumers, especially families, are worried about Christmas costs, mainly because of rising prices, although more are planning ahead.  <- answer
+   B. Many Irish consumers, especially families, are worried about Christmas costs, and those spending more mostly blame rising prices, although more are planning ahead.  <- answer
    C. Christmas spending in Ireland has fallen sharply compared with last year.
    D. The CCPC has banned Buy Now Pay Later schemes over the Christmas period.
    explanation: The research shows "approximately 23% of Irish consumers are concerned", rising to "almost one in three" for households with children, with higher spending blamed on "rising prices", while "a growing inclination towards financial planning" is noted. Only "one in five anticipate borrowing" (A); spending rose by €20 (C); and the CCPC only "discourag[es]" such debt (D).
@@ -353,8 +353,8 @@ file: articles/2026-11-30-3.json
 Data Centres' Carbon Emissions Threaten Ireland's Climate Targets
 
 ## summaries
-- summaryEn: Ireland's data centres made over 1.7 million tonnes of carbon in 2025, which could hurt climate goals.
-- summaryZh: 資料中心去年排碳逾170萬噸，近每年減排目標四成。
+- summaryEn: Ireland's data centres were responsible for over 1.7 million tonnes of carbon dioxide emissions in 2025, which could hurt climate goals.
+- summaryZh: 資料中心去年造成逾170萬噸二氧化碳排放，近每年減排目標四成。
 - summaryJa: アイルランドのデータセンターは2025年に170万トン超のCO2を排出し、必要な年間削減量の約4割に相当した。
 - summaryKo: 아일랜드 데이터센터가 2025년 170만 톤 넘는 CO2를 배출해, 매년 필요한 감축량의 약 40%에 달했다.
 - summaryEs: Los centros de datos de Irlanda emitieron más de 1,7 millones de toneladas de CO2 en 2025, casi el 40% del recorte anual necesario.
@@ -470,8 +470,8 @@ IELTS P1 S1: According to an analysis by RTÉ Investigates, data centres in Irel
     zh: 根據 RTÉ 調查節目的分析，愛爾蘭的資料中心在 2025 年造成超過 170 萬噸的二氧化碳，此數量相當於國家在 2025 至 2030 年間每年平均須達成減排量的近 40%。
 IELTS P2 S1: The overwhelming majority of these emissions were attributable to electricity drawn from the national grid, with Amazon accounting for marginally more than half of the total.
     zh: 這些排放絕大多數可歸因於從國家電網取用的電力，其中亞馬遜佔總量略多於一半。
-IELTS P2 S2: Furthermore, two predominantly gas-powered facilities are projected to contribute an additional 400,000 tonnes annually.
-    zh: 此外，兩座以燃氣為主的設施預計每年將再增加 40 萬噸。
+IELTS P2 S2: Furthermore, two predominantly gas-powered facilities are projected to contribute at least an additional 400,000 tonnes annually.
+    zh: 此外，兩座以燃氣為主的設施預計每年將再增加至少 40 萬噸。
 IELTS P3 S1: Consumption is rising substantially; hyperscale sites used 14% more electricity in 2025 than in the preceding year.
     zh: 用電量正大幅上升；超大規模場址 2025 年的用電量比前一年多 14%。
 IELTS P3 S2: Consequently, should eight further developments proceed, annual emissions could more than double, reaching between 4.5 and 6 million tonnes.
@@ -557,8 +557,8 @@ B1 P2 S2: She said there was a 'disconnect' between the reform and the support g
     zh: 她說，改革與學校得到的支援之間存在「脫節」。
 B1 P3 S1: The whole senior cycle is being changed over five years.
     zh: 整個高中階段將在五年內改革。
-B1 P3 S2: In every new subject, coursework will be worth at least 40% of the final mark.
-    zh: 每個新科目中，課業作業將至少佔最終分數的40%。
+B1 P3 S2: In every updated subject, coursework will be worth at least 40% of the final mark.
+    zh: 每個修訂後的科目中，課業作業將至少佔最終分數的40%。
 B1 P3 S3: This is meant to reduce the pressure of the final exams.
     zh: 這是為了減輕期末考試的壓力。
 B1 P3 S4: Students taking biology, chemistry, physics, business and some languages have already studied new courses since 2025.
@@ -787,5 +787,5 @@ IELTS P4 S2: Furthermore, a small craft warning remains in effect until 8am on T
     zh: 此外，小型船隻警報持續生效到週二早上8點。
 IELTS P5 S1: Motorists are advised to reduce their speed, maintain an adequate braking distance and refrain from entering floodwater, whether driving or on foot.
     zh: 當局建議駕駛人降低車速、保持足夠的煞車距離，並且無論開車或步行都不要進入積水。
-IELTS P5 S2: Members of the public should avoid exposed coastal areas and piers, and the safety of small vessels is contingent upon their remaining in harbour.
-    zh: 民眾應避開空曠的沿海地區和碼頭，而小型船隻的安全取決於它們是否留在港內。
+IELTS P5 S2: Members of the public should avoid exposed coastal areas and piers, and operators of small vessels are advised to remain in harbour.
+    zh: 民眾應避開空曠的沿海地區和碼頭，而小型船隻的操作人員也應讓船隻留在港內。

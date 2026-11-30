@@ -4,7 +4,6 @@ A line lists every article that uses this sense; a confirmed fix applies to all 
 format: article:key (one or more) | base | pos | lvl | en | zh | ja | ko | es | hi | ex | syn | ant | col
 In a report use article = the first article id of the line and where = "gloss:<key>.<field>".
 
-2026-11-30-2:schemes | scheme | n. | B2 | organised plans or systems | 方案；計劃 | 仕組み | 제도 | planes | योजनाएँ | Some shops offer payment schemes. | plans, programmes, systems |  | payment schemes, pension schemes
 2026-11-30-2:secret | secret | adj. | A2 | not known by others | 秘密的（Secret Santa） | 秘密の | 비밀의 | secreto | गुप्त | It is a secret gift. | hidden, private, confidential | public | Secret Santa, secret plan
 2026-11-30-2:set | set | v. | A2 | decide or fix | 訂定（set a budget） | 設定する | 정하다 | fijar | तय करना | Set a limit for spending. | fix, establish, decide |  | set a budget, set a limit
 2026-11-30-2:share | share | v. | A2 | have the same feeling | 有同樣的（share that concern） | 共有する | 공유하다 | compartir | साझा करना | Many students share this worry. | have in common, feel, hold |  | share a concern, share a view
@@ -23,7 +22,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-11-30-2:unplanned | unplanned | adj. | B2 | not decided in advance | 計畫外的 | 計画外の | 계획에 없던 | imprevisto | अनियोजित | Avoid unplanned spending. | unexpected, unforeseen, impulsive | planned | unplanned debt, unplanned spending
 2026-11-30-2:up | up | adv. | A1 | higher than before | 增加（up from：比…增加） | 〜から増えて | ~에서 늘어 | más | बढ़कर | Sales are up from last year. | higher, more, increased | down | up from, go up
 2026-11-30-2:vast | vast | adj. | B2 | very large | 絕大的（vast majority） | 大多数の | 대다수의 | gran | विशाल | The vast majority agreed. | huge, enormous, great | tiny | vast majority, vast amount
-2026-11-30-2:waste | waste | n. | B1 | things thrown away or used badly | 浪費；廢棄物 | 無駄 | 낭비 | derroche | बर्बादी | Christmas creates a lot of waste. | rubbish, excess, squandering | saving | reduce waste, food waste
+2026-11-30-2:waste | waste | n. | B1 | things thrown away or used badly | 浪費；廢棄物 | 無駄 | 낭비; 폐기물 | derroche; residuos | बर्बादी; कचरा | Christmas creates a lot of waste. | rubbish, excess, squandering | saving | reduce waste, food waste
 2026-11-30-2:where | where | adv. | A1 | in which (group or place) | 在那裡（關係詞） | そこでは | 그곳에서 | donde | जहाँ | The town where I live is small. | in which, wherein |  | where most, the place where
 2026-11-30-2:which | which | pron. | A1 | used to add information | 那（關係詞） | それは | 그것은 | que | जो |  |  |  | 
 2026-11-30-2:who | who | pron. | A1 | used for people | ……的人（關係詞） | 〜する人 | ~하는 사람 | que | जो |  |  |  | 
@@ -55,14 +54,14 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-11-30-3:deliver | deliver | v. | B2 | achieve or provide what was promised | 實現；交付 | 実現する | 달성하다 | lograr | पूरा करना | The government must deliver on its promises. | achieve, provide, produce | fail | deliver a cut, deliver results
 2026-11-30-3:demand | demand | n. | B1 | the amount of something people need or use | 需求（電力需求） | 需要 | 수요 | demanda | माँग | Demand for electricity rises at night. | need, requirement, usage | supply | energy demand, rising demand
 2026-11-30-3:developments | development | n. | B1 | new buildings or projects being built | 開發項目；建設案 | 開発計画 | 개발 사업 | proyectos | परियोजनाएँ | Two housing developments were approved. | projects, schemes, sites |  | new developments, planned developments
-2026-11-30-3:dioxide | dioxide | n. | B2 | part of "carbon dioxide", a gas | 二氧化物（carbon dioxide：二氧化碳） | 二酸化物 | 이산화물 | dióxido | डाइऑक्साइड | Trees take in carbon dioxide. | CO2, gas |  | carbon dioxide, sulphur dioxide
+2026-11-30-3:dioxide | dioxide | n. | B2 | a chemical with two oxygen atoms joined to another element (e.g. carbon dioxide) | 二氧化物（carbon dioxide：二氧化碳） | 二酸化物 | 이산화물 | dióxido | डाइऑक्साइड | Trees take in carbon dioxide. |  |  | carbon dioxide, sulphur dioxide
 2026-11-30-3:documentary | documentary | n. | B1 | a film or TV programme about real facts | 紀錄片 | ドキュメンタリー | 다큐멘터리 | documental | वृत्तचित्र | We watched a documentary about whales. | film, programme, report |  | TV documentary, documentary series
-2026-11-30-3:double | double | v. | A2 | become twice as big | 翻倍 | 倍増する | 두 배가 되다 | duplicar | दोगुना होना | House prices doubled in ten years. | twofold, multiply, increase | halve | more than double, double in size
+2026-11-30-3:double | double | v. | A2 | become twice as big | 翻倍 | 倍増する | 두 배가 되다 | duplicar | दोगुना होना | House prices doubled in ten years. | become twice as large | halve | more than double, double in size
 2026-11-30-3:drawn | draw | v. | B1 | taken from a source | 取用（draw from：從…取得） | 引き込まれた | 끌어온 | tomada | ली गई | Water is drawn from the river. | taken, pulled, obtained | returned | drawn from the grid, power drawn
 2026-11-30-3:edgeconnex | EdgeConnex | n. | PN | a data centre company | EdgeConnex（公司名） | エッジコネックス | 엣지커넥스 | EdgeConnex | एजकनेक्स |  |  |  | 
 2026-11-30-3:eirgrid | EirGrid | n. | PN | the company that runs Ireland's power grid | EirGrid（愛爾蘭電網公司） | アイルグリッド | 에어그리드 | EirGrid | आयरग्रिड |  |  |  | 
 2026-11-30-3:entrants | entrant | n. | C1 | newcomers who join a market or system | 新進者；新加入者 | 新規参入者 | 신규 진입자 | nuevos participantes | नए प्रवेशकर्ता | New entrants to the market face high costs. | newcomers, arrivals, joiners | incumbents | new entrants, market entrants
-2026-11-30-3:environmental | environmental | adj. | B1 | about protecting nature | 環保的；環境的 | 環境の | 환경의 | ambientales | पर्यावरण संबंधी | Environmental groups want more trees planted. | green, ecological, conservation |  | environmental groups, environmental damage
+2026-11-30-3:environmental | environmental | adj. | B1 | relating to the environment or its protection | 環保的；環境的 | 環境の | 환경의 | ambientales | पर्यावरण संबंधी | Environmental groups want more trees planted. | green, ecological, conservation |  | environmental groups, environmental damage
 2026-11-30-3:equivalent | equivalent | adj. | C1 | equal in amount or value | 相當於…的 | 〜に相当する | ~에 상당하는 | equivalente | के बराबर | One euro was roughly equivalent to one dollar. | equal, comparable, corresponding | different | equivalent to, roughly equivalent
 2026-11-30-3:escalating | escalate | v. | C1 | growing quickly and getting more serious | 急劇上升 | 急増している | 급증하는 | aumentando | तेज़ी से बढ़ रहा | Costs are escalating every month. | rising, soaring, increasing | falling, easing | escalating costs, escalating demand
 2026-11-30-3:farms | farm | n. | A1 | groups of machines making power from wind or sun | 場（solar/wind farms：太陽能／風力發電場） | 発電所 | 발전 단지 | parques | फ़ार्म | Wind farms are common on the west coast. | plants, parks, stations |  | wind farms, solar farms
@@ -76,7 +75,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-11-30-3:grow | grow | v. | A1 | become bigger | 增加；擴大 | 大きくなる | 커지다 | crecer | बढ़ना | The town is growing quickly. | increase, rise, expand | shrink | grow fast, continue to grow
 2026-11-30-3:hannah | Hannah | n. | PN | a first name | 漢娜（名） | ハンナ | 해나 | Hannah | हैना |  |  |  | 
 2026-11-30-3:honour | honour | v. | C1 | keep a promise or agreement | 履行（承諾） | 果たす | 이행하다 | cumplir | निभाना | We must honour our agreement. | keep, fulfil, respect | break | honour a commitment, honour a promise
-2026-11-30-3:hyperscale | hyperscale | adj. | C2 | very large data centres run by big tech firms | 超大規模的 | ハイパースケールの | 하이퍼스케일의 | de hiperescala | हाइपरस्केल | Hyperscale sites use huge amounts of power. | huge, giant, massive | small-scale | hyperscale data centres, hyperscale sites
+2026-11-30-3:hyperscale | hyperscale | adj. | C2 | extremely large in scale, especially of data centres | 超大規模的 | ハイパースケールの | 하이퍼스케일의 | de hiperescala | हाइपरस्केल | Hyperscale sites use huge amounts of power. | huge, giant, massive | small-scale | hyperscale data centres, hyperscale sites
 2026-11-30-3:industry | industry | n. | A2 | all the companies doing one type of business | 產業；業界 | 業界 | 업계 | industria | उद्योग | The tech industry employs many people. | sector, business, trade |  | industry body, tech industry
 2026-11-30-3:into | into | prep. | A1 | continuing until (well into) | 進入；到（well into：直到…很久） | 〜まで | ~까지 | hasta bien entrados | में |  |  |  | 
 2026-11-30-3:investigates | Investigates | v. | PN | part of the name of an RTÉ news programme | 調查（RTÉ Investigates：節目名） | 調査報道番組 | 탐사 보도 프로그램 | investiga | जाँच |  |  |  | 
@@ -84,7 +83,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-11-30-3:large | large | adj. | A1 | big | 大的；大型 | 大型の | 대형 | grande | बड़ा | A large crowd gathered outside. | big, huge, major | small | large data centres, large energy user
 2026-11-30-3:most | most | det. | A1 | the largest part or amount | 大部分；最多 | 大半 | 대부분 | la mayor parte | अधिकांश |  |  |  | 
 2026-11-30-3:mounted | mount | v. | C1 | started or organised (a challenge or campaign) | 發起（mount a challenge：提出挑戰） | 起こした | 제기했다 | presentado | शुरू किया | Residents mounted a campaign against the road. | launched, started, organised | abandoned | mount a challenge, mount a campaign
-2026-11-30-3:much | much | det. | A1 | a large amount | 很多（too much：太多） | 多くの | 많은 | demasiado | बहुत |  |  |  | 
+2026-11-30-3:much | much | det. | A1 | a large amount | 很多（too much：太多） | 多くの | 많은 | mucho (too much: demasiado) | बहुत |  |  |  | 
 2026-11-30-3:on | on | prep. | A1 | about; using as fuel (run on) | 關於；以…運作（run on） | 〜で | ~으로 | sobre/con | पर |  |  |  | 
 2026-11-30-3:one | One | num. | PN | part of the name of the TV channel RTÉ One | 一（RTÉ One：頻道名） | ワン | 원 | One | वन |  |  |  | 
 2026-11-30-3:open | open | v. | A1 | start working or doing business | 開始營運 | 開業する | 문을 열다 | abrir | खुलना | The new shop opens next week. | start, launch, begin operating | close | open next year, open to the public
@@ -105,7 +104,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-11-30-3:required | require | v. | B2 | having to do something by rule | 被要求的 | 求められる | 요구되는 | obligado | आवश्यक | Drivers are required to wear seat belts. | obliged, needed, expected | optional | required to, legally required
 2026-11-30-3:responsible | responsible | adj. | B1 | being the cause of (responsible for) | 造成…的（responsible for） | 原因となる | 원인이 되는 | responsables | ज़िम्मेदार | Cars are responsible for much pollution. | accountable, to blame, liable | innocent | responsible for, largely responsible
 2026-11-30-3:rté | RTÉ | n. | PN | Ireland's national broadcaster | RTÉ（愛爾蘭國家廣播電視台） | RTÉ（アイルランド国営放送） | RTÉ(아일랜드 공영방송) | RTÉ | आरटीई |  |  |  | 
-2026-11-30-3:s | s | n. | A1 | the plural ending in a decade like 2030s | （2030s 的 s：2030 年代） | 年代 | 년대 | años | दशक | The 1990s were a time of growth. | decade, years |  | the 2030s, the 1990s
+2026-11-30-3:s | s | suffix | A1 | the plural ending in a decade like 2030s | （2030s 的 s：2030 年代） | 年代 | 년대 | años | दशक | The 1990s were a time of growth. | decade, years |  | the 2030s, the 1990s
 2026-11-30-3:sector | sector | n. | B2 | one area of business or the economy | 行業；部門 | 業界 | 부문 | sector | क्षेत्र | The tech sector is growing. | industry, field, area |  | the sector, public sector
 2026-11-30-3:should | should | v. | A2 | if (used at the start of a formal condition) | 若（倒裝條件句：如果） | もし〜なら | 만약 ~한다면 | si | यदि |  |  |  | 
 2026-11-30-3:shown | show | v. | A1 | broadcast on TV | 播出 | 放送される | 방송되는 | emitido | दिखाया | The match will be shown live. | broadcast, aired, screened | hidden | shown on TV, shown tonight
@@ -114,3 +113,4 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-11-30-3:stemmed | stem | v. | C1 | came from; was caused by | 源於（stem from） | 〜から生じた | ~에서 비롯되었다 | provenía | उत्पन्न हुआ | The problem stemmed from bad planning. | came, arose, originated | led to | stem from, stemmed largely from
 2026-11-30-3:stimulate | stimulate | v. | C1 | encourage something to grow | 刺激；促進 | 促す | 촉진하다 | estimular | प्रोत्साहित करना | Lower taxes can stimulate growth. | encourage, boost, spur | discourage, hinder | stimulate investment, stimulate growth
 2026-11-30-3:subject | subject | adj. | C1 | affected by; facing (subject to) | 受制於（subject to：受…影響） | 〜の対象となる | ~의 대상인 | sujeta | अधीन | The plan is subject to approval. | liable, open, exposed | exempt | subject to, subject to a challenge
+2026-11-30-3:sum | sum | n. | B1 | an amount | 數額；總量 | 量 | 양 | cantidad | राशि | A large sum was spent on roads. | amount, total, quantity |  | a large sum, a sum equivalent to

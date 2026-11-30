@@ -10,7 +10,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-11-30:agenda | agenda | n. | B2 | list of issues people discuss | 議程；議題 | 議題 | 의제 | agenda | एजेंडा | Housing is top of the political agenda. | programme, schedule, priorities |  | on the agenda, political agenda
 2026-11-30:aim | aim | n. | B1 | what you want to achieve | 目的 | 目的 | 목적 | objetivo | उद्देश्य | Our main aim is to help children. | goal, purpose, target, objective |  | the main aim, achieve an aim
 2026-11-30:aontú | Aontú | n. | PN | an Irish political party | Aontú（愛爾蘭政黨） | アオントゥー（政党） | 아온투(정당) | Aontú (partido) | आओंतू (राजनीतिक दल) |  |  |  | 
-2026-11-30:ask 2026-11-30:asked 2026-11-30:asks | ask | v. | A1 | say a question | 問 | 尋ねる | 묻다 | preguntar | पूछना | You can ask the teacher for help. | question, inquire, query | answer, reply | ask questions, ask for help
+2026-11-30:ask 2026-11-30:asked 2026-11-30:asks | ask | v. | A1 | put a question to someone; request something | 問 | 尋ねる | 묻다 | preguntar | पूछना | You can ask the teacher for help. | question, inquire, query | answer, reply | ask questions, ask for help
 2026-11-30:asserted | assert | v. | C1 | stated firmly | 堅稱 | 断言した | 단언했다 | afirmó | ज़ोर देकर कहा | She asserted that she was innocent. | declared, claimed, stated, insisted | denied | asserted that, firmly asserted
 2026-11-30:bears | bear | v. | B2 | carries or has (responsibility) | 承擔（bears responsibility：負有責任） | 負う | 지다 | tiene (responsabilidad) | वहन करता है | The driver bears the blame for the crash. | carries, holds, shoulders, has | avoids | bear responsibility, bear the cost
 2026-11-30:before | before | prep. | A1 | in front of (a group) | 在…面前 | 〜の前に | ~앞에 | ante | के सामने |  |  |  | 
@@ -36,7 +36,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-11-30:earlier | early | adv. | A2 | before; at a previous time | 較早；之前 | 以前に | 이전에 | antes | पहले | I saw him earlier today. | before, previously, beforehand | later | two weeks earlier, earlier this year
 2026-11-30:end | end | v. | A1 | finish; result in (end up) | 結束（end up：最後落得） | 終わらせる | 끝내다 | terminar | अंत करना | The talks may end without a deal. | finish, stop, conclude | begin, start | end up, end a dispute
 2026-11-30:entitled | entitled | adj. | C1 | having the right to | 有權的 | 権利がある | 권리가 있는 | tener derecho | हक़दार | Workers are entitled to paid leave. | allowed, eligible, authorised | ineligible | be entitled to, entitled to know
-2026-11-30:establish | establish | v. | B2 | find out for certain | 確立；查明 | 明らかにする | 규명하다 | establecer | स्थापित करना | Police are trying to establish the cause. | determine, prove, confirm, discover | disprove | establish the facts, establish the truth
+2026-11-30:establish | establish | v. | B2 | find out for certain | 確立；查明 | 明らかにする | 규명하다 | establecer | पता लगाना; निश्चित करना | Police are trying to establish the cause. | determine, prove, confirm, discover | disprove | establish the facts, establish the truth
 2026-11-30:evading | evade | v. | C2 | avoiding (something you should face) | 逃避 | 逃れる | 회피하는 | eludir | बचना | He was accused of evading tax. | avoiding, dodging, escaping, sidestepping | facing, confronting | evade scrutiny, evade questions
 2026-11-30:executive | executive | n. | B2 | senior manager; organisation that runs things | 主管；執行機構 | 経営者；執行機関 | 임원; 행정기관 | ejecutivo | कार्यकारी | She became chief executive in 2020. | director, manager, administrator |  | chief executive, Health Service Executive
 2026-11-30:fading | fade | v. | B2 | slowly disappearing | 消退 | 薄れる | 사라지는 | desvanecerse | फीका पड़ना | Hopes of a deal are fading. | disappearing, vanishing, dying down | growing | fade away, fading memory
@@ -48,7 +48,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-11-30:féin's | Féin | n. | PN | belonging to Sinn Féin | 新芬黨的 | シン・フェイン党の | 신페인의 | del Sinn Féin | सिन फ़ेन का |  |  |  | 
 2026-11-30:get | get | v. | A1 | begin (get under way) | 開始（get under way：開始進行） | 始まる | 시작되다 | ponerse (en marcha) | शुरू होना | The festival will get under way on Friday. | start, begin, commence | stop | get under way, get started
 2026-11-30:had | have | v. | A1 | past of "have" | 有；曾（助動詞） | 持っていた | 가졌다 | tenía; había | था |  |  |  | 
-2026-11-30:hand | hand | n. | A1 | a part in doing something (have a hand in) | 參與（have a hand in：插手） | 関与 | 관여 | participación | हाथ | She had a hand in planning the event. | part, role, involvement, share |  | have a hand in, lend a hand
+2026-11-30:hand | hand | n. | A1 | a part in doing something (have a hand in) | 參與（have a hand in：插手） | 関与 | 관여 | participación | भागीदारी (have a hand in) | She had a hand in planning the event. | part, role, involvement, share |  | have a hand in, lend a hand
 2026-11-30:happy | happy | adj. | A1 | pleased | 滿意的 | 満足した | 만족한 | contento | ख़ुश | I'm happy with the result. | pleased, satisfied, content | unhappy, upset | happy with, not happy
 2026-11-30:having | have | v. | A1 | form of "have" | 已經（having been：已被…） | 〜して | ~하고서 | habiendo | होने के बाद |  |  |  | 
 2026-11-30:helper | helper | n. | A2 | a person who helps | 協助者 | 手助けする人 | 도우미 | ayudante | सहायक | A helper showed us the way. | assistant, aide, supporter |  | a helper, volunteer helper
@@ -79,7 +79,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-11-30:o'connor's | O'Connor | n. | PN | belonging to O'Connor | 奧康納的 | オコナーの | 오코너의 | de O'Connor | ओ'कॉनर का |  |  |  | 
 2026-11-30:opposition | opposition | n. | B2 | parties not in government | 反對黨 | 野党 | 야당 | oposición | विपक्ष | The opposition voted against the bill. | opponents, rivals, critics | government | opposition parties, opposition figures
 2026-11-30:ousted | ousted | adj. | C2 | forced out of a position | 被罷黜的 | 追放された | 축출된 | destituida | हटाया गया | The ousted leader left the country. | removed, sacked, deposed, dismissed | appointed, installed | ousted chief, ousted leader
-2026-11-30:out | out | adv. | A1 | used in "carry out" | 完成（carry out：執行） | 〜し遂げて | 수행하여 | a cabo | बाहर | They carried the plan out quickly. | through, completely | in | carry out, find out
+2026-11-30:out | out | adv. | A1 | used in "carry out" | 完成（carry out：執行） | 〜し遂げて | 수행하여 | a cabo | पूरा करना (carry out) | They carried the plan out quickly. | through, completely | in | carry out, find out
 2026-11-30:outside | outside | adj. | A2 | from another place or group | 外部的 | 外部の | 외부의 | externa | बाहरी | They hired an outside expert. | external, independent, neutral | inside, internal | outside person, outside help
 2026-11-30:part | part | n. | A1 | a role in something | 角色（take/play a part：參與） | 役割 | 역할 | parte | हिस्सा | She took part in the race. | role, share, hand |  | take part in, play a part
 2026-11-30:party | party | n. | B2 | a person or group in an agreement | 方（third party：第三方） | 当事者 | 당사자 | parte | पक्ष | Both parties signed the contract. | side, person, participant |  | third party, both parties
@@ -112,5 +112,5 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-11-30:surprised | surprise | v. | A2 | caused people to feel shock | 使驚訝 | 驚かせた | 놀라게 했다 | sorprendió | हैरान किया | The news surprised everyone. | shocked, astonished, amazed |  | surprised many, be surprised by
 2026-11-30:take | take | v. | A1 | have a role (take part) | 參與（take part：參與） | 参加する | 참여하다 | tomar (parte) | लेना | Will you take part in the race? | play, have |  | take part, take a step
 2026-11-30:than | than | conj. | A1 | used in comparisons | 比（rather than：而非） | 〜より | ~보다 | que | से |  |  |  | 
-2026-11-30:there | there | pron. | A1 | used to say something exists | 有（there was：曾有） | 〜がある | ~가 있다 | había | वहाँ |  |  |  | 
-2026-11-30:third | third | adj. | A1 | number three in order | 第三的（third party：第三方） | 第三の | 제3의 | tercera | तीसरा | A third person checked the work. | neutral, outside |  | third party, third time
+2026-11-30:there | there | pron. | A1 | used to say something exists | 有（there was：曾有） | 〜がある | ~가 있다 | había | होना (there is/was) |  |  |  | 
+2026-11-30:third | third | adj. | A1 | number three in order | 第三的（third party：第三方） | 第三の | 제3의 | tercera | तीसरा | A third person checked the work. |  |  | third party, third time

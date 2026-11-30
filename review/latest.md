@@ -15,7 +15,7 @@ Paths are files on the main branch of GitHub repo CHECHE0102/Che_daily_improveme
 - 2026-11-30-wx (Ireland national, 環境): Yellow Rain Warning for Cork, Galway, Kerry and Mayo as Gales Hit the Coasts
   - review/2026-11-30/2026-11-30-wx.md
 
-## WORDS job: 557 new glossary entries today, in 6 part(s)
+## WORDS job: 556 new glossary entries today, in 6 part(s)
 - review/2026-11-30/words-new-1.md
 - review/2026-11-30/words-new-2.md
 - review/2026-11-30/words-new-3.md
