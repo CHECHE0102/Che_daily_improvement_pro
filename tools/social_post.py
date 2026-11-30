@@ -31,6 +31,7 @@ IG_ID = os.environ.get("IG_USER_ID", "")
 DRY = os.environ.get("DRY_RUN") == "1"
 ONLY = os.environ.get("ONLY", "").strip()
 MAX_LATE_H = float(os.environ.get("MAX_LATE_HOURS", "20"))  # skip items this late (e.g. Action was off for days)
+MAX_TRIES = int(os.environ.get("MAX_TRIES", "3"))  # give up on an item/destination after this many failed runs
 
 
 class GraphError(Exception):
@@ -96,8 +97,18 @@ def fb_upload_video(tok, edge, p, finish):
 
 
 def fb_reel(tok, item):
-    return fb_upload_video(tok, "video_reels", item["media"][0],
-                           {"video_state": "PUBLISHED", "description": item.get("caption", "")})
+    try:
+        return fb_upload_video(tok, "video_reels", item["media"][0],
+                               {"video_state": "PUBLISHED", "description": item.get("caption", "")})
+    except GraphError as e:
+        if "blocked" not in str(e).lower():
+            raise
+        # Meta sometimes blocks the Reels endpoint for a Page ("API access blocked", 2026-11-29):
+        # post the same video as a normal Page video instead, so the day's video still goes out.
+        print("::warning::reels endpoint blocked, posting as a normal Page video:", str(e)[:160])
+        r = call("POST", None, {"file_url": media_url(item["media"][0]), "description": item.get("caption", ""),
+                                "access_token": tok}, url=f"https://graph-video.facebook.com/v23.0/{PAGE_ID}/videos")
+        return r["id"]
 
 
 def fb_story(tok, item):
@@ -178,7 +189,8 @@ def main():
         elif when > now or (now - when).total_seconds() > MAX_LATE_H * 3600:
             continue
         for dest in it.get("to", ["fb", "ig"]):
-            if f"{it['id']}:{dest}" not in posted:
+            key = f"{it['id']}:{dest}"
+            if key not in posted and (ONLY or posted.get("_fails", {}).get(key, 0) < MAX_TRIES):
                 due.append((it, dest))
     if not due:
         print("Nothing due at", now.strftime("%Y-%m-%d %H:%M"), "Dublin")
@@ -192,23 +204,28 @@ def main():
         print("::warning::media not uploaded yet:", ", ".join(sorted(missing)))
     due = [(it, d) for it, d in due if not any(p in missing for p in it["media"])]
     if not due:
-        return 1 if missing else 0
+        return 0
     token = os.environ["META_TOKEN"]
     ptok = page_token(token)
-    failed = 0
+    failed = 0  # items that just used up their last try (only these fail the run, so one e-mail, not one per run)
+    fails = posted.setdefault("_fails", {})
     for it, dest in due:
         key = f"{it['id']}:{dest}"
         try:
             pid = DO[(dest, it["type"])](ptok if dest == "fb" else token, it)
             posted[key] = {"at": datetime.now(DUBLIN).isoformat(timespec="minutes"), "id": str(pid)}
             print("posted", key, pid)
-        except Exception as e:  # keep going with the rest; the item is retried next run
-            failed += 1
-            print(f"::error::{key} failed: {e}")
+        except Exception as e:  # keep going with the rest; the item is retried next run (up to MAX_TRIES)
+            fails[key] = fails.get(key, 0) + 1
+            if fails[key] >= MAX_TRIES:
+                failed += 1
+                print(f"::error::{key} failed {fails[key]} times, giving up: {e}")
+            else:
+                print(f"::warning::{key} failed (try {fails[key]}/{MAX_TRIES}), will retry next run: {e}")
         with open(posted_path, "w", encoding="utf-8") as f:
             json.dump(posted, f, ensure_ascii=False, indent=1, sort_keys=True)
     prune(sched, posted)
-    return 1 if failed or missing else 0
+    return 1 if failed else 0
 
 
 def prune(sched, posted):
