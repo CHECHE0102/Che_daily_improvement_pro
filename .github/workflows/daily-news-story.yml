@@ -1,8 +1,10 @@
-name: Daily news story (IG + FB)
+name: Daily news story (IG + FB + YouTube)
 # Every morning: builds today's news Story picture + voiced Story video from articles/<date>*.json
 # (the video is the BinBin 圖解新聞 explainer when today's spec exists, see tools/explainer/SPEC.md)
 # (tools/daily_story/build.py) and posts both to the Instagram and Facebook Stories through
 # tools/social_post.py. Media goes onto the `social` branch only until it is posted.
+# The voiced video is also uploaded to YouTube as a PRIVATE Short (CheChe flips it to public by hand);
+# it is recorded as "V<yyyymmdd>:yt" in social/posted.json so it is uploaded only once.
 on:
   # Started at 09:07 and 12:07 UTC by the Cloudflare Worker "binbin-timer" (GitHub's own schedule ran hours late).
   workflow_dispatch:
@@ -42,7 +44,7 @@ jobs:
           D="${{ github.event.inputs.date }}"; [ -n "$D" ] || D=$(TZ=Europe/Dublin date +%F)
           K=$(echo $D | tr -d -)
           echo "date=$D" >> $GITHUB_OUTPUT; echo "key=$K" >> $GITHUB_OUTPUT
-          if [ "${{ github.event.inputs.build_only }}" != "true" ] && grep -q "\"S$K:ig\"" social/posted.json && grep -q "\"V$K:ig\"" social/posted.json; then echo "done=1" >> $GITHUB_OUTPUT; echo "already posted"; fi
+          if [ "${{ github.event.inputs.build_only }}" != "true" ] && grep -q "\"S$K:ig\"" social/posted.json && grep -q "\"V$K:ig\"" social/posted.json && grep -q "\"V$K:yt\"" social/posted.json; then echo "done=1" >> $GITHUB_OUTPUT; echo "already posted"; fi
       - if: steps.day.outputs.done != '1'
         uses: actions/setup-python@v5
         with:
@@ -122,6 +124,35 @@ jobs:
           git add -A && git commit -qm "Queue news story ${{ steps.day.outputs.date }}" && git push -q origin HEAD:social
           cd .. && sleep 20
           bad=0; for id in S${{ steps.day.outputs.key }} V${{ steps.day.outputs.key }}; do ONLY=$id python tools/social_post.py || bad=1; done; exit $bad
+      - name: YouTube (private Short)
+        id: yt
+        if: always() && steps.day.outputs.done != '1' && github.event.inputs.build_only != 'true' && hashFiles('out/story.mp4') != ''
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          K=V${{ steps.day.outputs.key }}:yt
+          if grep -q "\"$K\"" social/posted.json; then echo "already on YouTube"; exit 0; fi
+          # Same sped-up cut as IG/FB (CheChe: YouTube uses the fast version too), kept under 60 s for Shorts.
+          V=out/story.mp4
+          d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 $V)
+          f=$(python -c "print(f'{max(1.0, $d/58.0):.4f}')")
+          if [ "$f" != "1.0000" ]; then
+            ffmpeg -y -v error -i $V -filter_complex "[0:v]setpts=PTS/$f[v];[0:a]atempo=$f,aresample=48000[a]" \
+              -map "[v]" -map "[a]" -c:v libx264 -preset medium -crf 23 -pix_fmt yuv420p -r 30 -c:a aac -b:a 128k -ar 48000 -movflags +faststart out/yt.mp4 \
+              && V=out/yt.mp4 && echo "YouTube video $d s -> speed x$f"
+          fi
+          python tools/youtube_upload.py $V out/youtube.json
+          cp $V.youtube.json out/story.mp4.youtube.json 2>/dev/null || true
+          python - <<PY
+          import json, datetime, zoneinfo
+          p = "social/posted.json"; posted = json.load(open(p, encoding="utf-8"))
+          r = json.load(open("out/story.mp4.youtube.json"))
+          posted["$K"] = {"at": datetime.datetime.now(zoneinfo.ZoneInfo("Europe/Dublin")).isoformat(timespec="minutes"), "id": r["id"]}
+          json.dump(posted, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1, sort_keys=True)
+          print("YouTube", r["url"], r["privacy"])
+          PY
       - name: Save posted.json and drop posted media
         if: always() && steps.day.outputs.done != '1' && github.event.inputs.build_only != 'true'
         working-directory: social
