@@ -1182,7 +1182,7 @@ body.onb-open{overflow:hidden}
 @keyframes pzMowRun{to{transform:translateY(-1.5px)}}
 .pz-lwl{position:absolute;left:35px;top:-30px;transform:translateX(-50%);font:800 15px/1.4 system-ui,sans-serif;color:#1B2421;background:rgba(255,255,255,.88);border-radius:999px;padding:1px 10px;white-space:nowrap;box-shadow:0 2px 5px rgba(0,0,0,.15)}
 .pz-mower.run .pz-lwl{display:none}
-.pz-led{position:absolute;box-sizing:border-box;padding:4px 8px 0;display:flex;flex-direction:column;pointer-events:none;overflow:hidden;color:#FFA51F;font:700 21px/30px "Courier New",Courier,monospace;letter-spacing:.5px;text-shadow:0 0 5px rgba(255,150,20,.75);transition:opacity .25s}.pz-led::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(0,0,0,.35) 0 1px,transparent 1px 3px),repeating-linear-gradient(0deg,rgba(0,0,0,.35) 0 1px,transparent 1px 3px)}.pz-led.pz-see{opacity:.5}.pz-ledr{display:flex;gap:10px;white-space:nowrap}.pz-ledr b{width:30px;flex:none}.pz-ledr span{flex:1;overflow:hidden}.pz-ledr i{font-style:normal;flex:none}.pz-ledr i.blink{animation:pzLedB 1s steps(1) infinite}@keyframes pzLedB{50%{opacity:.15}}.pz-ledt{white-space:nowrap;overflow:hidden;font-size:19px;font-family:system-ui,sans-serif;font-weight:800}.pz-ledt span{display:inline-block;padding-left:100%;animation:pzLedT 8s linear infinite}@keyframes pzLedT{to{transform:translateX(-100%)}}@media (prefers-reduced-motion:reduce){.pz-ledt span{animation:none;padding-left:0}}
+.pz-led{position:absolute;box-sizing:border-box;padding:2px 6px 0;display:flex;flex-direction:column;pointer-events:none;overflow:hidden;color:#FFA51F;font:700 19px/27px "Courier New",Courier,monospace;letter-spacing:0;text-shadow:0 0 5px rgba(255,150,20,.75);transition:opacity .25s}.pz-led::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(0,0,0,.35) 0 1px,transparent 1px 3px),repeating-linear-gradient(0deg,rgba(0,0,0,.35) 0 1px,transparent 1px 3px)}.pz-led.pz-see{opacity:.5}.pz-ledr{display:flex;gap:8px;white-space:nowrap}.pz-ledr b{width:28px;flex:none}.pz-ledr span{flex:1;overflow:hidden}.pz-ledr i{font-style:normal;flex:none}.pz-ledr i.blink{animation:pzLedB 1s steps(1) infinite}@keyframes pzLedB{50%{opacity:.15}}.pz-ledt{white-space:nowrap;overflow:hidden;font-size:17px;font-family:system-ui,sans-serif;font-weight:800}.pz-ledt span{display:inline-block;padding-left:100%;animation:pzLedT 8s linear infinite}@keyframes pzLedT{to{transform:translateX(-100%)}}@media (prefers-reduced-motion:reduce){.pz-ledt span{animation:none;padding-left:0}}
 .pz-seedbox{position:absolute;left:0;top:0;width:110px;height:80px;margin:-78px 0 0 -55px;pointer-events:none}.pz-seedbox img{display:block;width:110px;height:80px}
 .pz-seedbox .pz-lwl{left:55px;top:-34px}.pz-seedbox img{transition:opacity .3s}.pz-seedbox.cd img{opacity:.45}.pz-scd{position:absolute;left:55px;top:30px;transform:translate(-50%,-50%);display:none;min-width:40px;height:40px;border-radius:50%;background:rgba(27,36,33,.78);color:#fff;font:900 22px/40px system-ui,sans-serif;text-align:center;box-shadow:0 2px 6px rgba(0,0,0,.25)}.pz-seedbox.cd .pz-scd{display:block}
 /* "!" over your head when something here can be used (CheChe 2026-11-26, Monster Hunter style) */
@@ -4867,7 +4867,7 @@ function devPanel(){
     <div class="dev-body">${body}</div>
     <button class="btn" data-act="devexit" style="background:var(--bad)">${T("devExit")}</button></section>`;
 }
-const APP_VERSION="2026.11.165";
+const APP_VERSION="2026.11.166";
 const SUPPORT_ON=false;   // 「贊助開發者」card: hidden until the official release (still shown in developer mode for preview)   // 年份.月份.版號 — bump the build number on every release, reset to 1 each new month
 function devFooter(){
   return `<div class="dev-foot"><button class="ver" data-act="devtap">${T("version")} ${APP_VERSION}</button><div class="muted sm-t copy-foot">© 2026 BinBin daily · All rights reserved</div>
@@ -10582,7 +10582,7 @@ function plzBusBuild(){ const R=ROOM, o=(R.occ||[]).find(x=>x.q.f==="gate-bus");
   L.style.cssText=`left:${sq.x+PLZ_LED.x}px;top:${sq.y+PLZ_LED.y}px;width:${PLZ_LED.w}px;height:${PLZ_LED.h}px;z-index:${sq.z+1}`;
   L.innerHTML=`<div class="pz-ledr"><b>B1</b><span>Ireland Tour</span><i></i></div><div class="pz-ledr"><span>BinBin Plaza</span><i></i></div><div class="pz-ledt"><span></span></div>`;
   R.world.appendChild(L); B.led=L; B.ledT=L.querySelector(".pz-ledr i"); B.ledC=L.querySelectorAll(".pz-ledr i")[1]; B.ledK=L.querySelector(".pz-ledt span"); B.ck=""; B.tk=""; plzBusLab(B,0); }
-const PLZ_LED={x:16,y:28,w:282,h:100};   // the screen inside gate-sign.webp (sign drawn 360x300)
+const PLZ_LED={x:33,y:43,w:260,h:86};   // the screen inside gate-sign.webp (sign drawn 360x300)
 let PLZ_DUB=null; function plzDubTime(){ try{ PLZ_DUB=PLZ_DUB||new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Dublin",hour:"2-digit",minute:"2-digit",hour12:false}); return PLZ_DUB.format(new Date()); }catch(e){ const d=new Date(); return String(d.getHours()).padStart(2,"0")+":"+String(d.getMinutes()).padStart(2,"0"); } }
 function plzBusLab(B,left){ const cnt=B.st==="gone"&&left>0, t=cnt?Math.max(1,Math.ceil(left/1000))+" sec":B.st==="in"||B.st==="wait"?"Due":"--";
   if(t!==B.txt){ B.txt=t; B.ledT.textContent=t; B.ledT.classList.toggle("blink",B.st==="wait"); }
