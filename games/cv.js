@@ -39,7 +39,7 @@
     e_proOut: ["這個月的 20 份精修版已經被大家用完了，下個月 1 號再來（一般版還可以用）", "This month's 20 premium writes are all taken; try again next month (normal writes still work)"],
     proAll: ["全站本月精修版剩 {n} 份", "{n} premium writes left this month for everyone"],
     e_pro: ["這個月的精修版用過了，下個月再來（一般版還可以用）", "You've used this month's premium write; normal writes still work"],
-    resume: ["繼續上次的履歷", "Continue my CV"], fresh: ["重新開始", "Start over"], clearAsk: ["確定清除所有回答和履歷？", "Clear all answers and the CV?"],
+    resume: ["繼續上次的履歷", "Continue my CV"], stash: ["暫存", "Save"], stashed: ["已暫存在這支手機，下次打開會從這一步繼續", "Saved on this phone. Next time you open it, you continue from this step"], resumed: ["接著上次暫存的地方繼續寫", "Picking up where you saved last time"], fresh: ["重新開始", "Start over"], clearAsk: ["確定清除所有回答和履歷？", "Clear all answers and the CV?"],
     s_target: ["想做什麼工作", "Target job"], s_visa: ["簽證與工作", "Visa & availability"], s_work: ["工作經驗", "Work experience"], s_edu: ["學歷", "Education"], s_skills: ["技能與語言", "Skills & languages"], s_contact: ["聯絡方式", "Contact details"], s_result: ["你的履歷", "Your CV"],
     jobs: ["想應徵的工作", "Jobs you want"], jobsPh: ["例：咖啡師、餐廳外場", "e.g. barista, waiter"], jobsPick: ["常見工作（點一下加入）", "Common jobs (tap to add)"],
     industry: ["產業或公司類型（可不填）", "Industry or type of company (optional)"], industryPh: ["例：咖啡店、飯店、科技公司", "e.g. cafés, hotels, tech"],
@@ -110,6 +110,7 @@
 .cvb-in{width:min(460px,100%);height:min(760px,100%);background:var(--card,#fff);color:var(--ink,#18221F);border-radius:22px;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.35)}
 .cvb-h{display:flex;align-items:center;gap:8px;padding:12px 14px 8px}
 .cvb-h b{font-size:18px;flex:1}
+.cvb-sv{border:0;background:var(--accent-soft,#DCEDE7);color:var(--accent,#1D6A5A);border-radius:999px;height:34px;padding:0 12px;font-size:14px;font-weight:700;white-space:nowrap}
 .cvb-x{border:0;background:var(--accent-soft,#DCEDE7);color:var(--accent,#1D6A5A);border-radius:999px;width:34px;height:34px;font-size:16px}
 .cvb-dots{display:flex;gap:4px;padding:0 14px 8px}.cvb-dots i{flex:1;height:4px;border-radius:2px;background:var(--line,#D3DCD8)}.cvb-dots i.on{background:var(--accent,#1D6A5A)}
 .cvb-b{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:4px 14px 14px;display:flex;flex-direction:column;gap:10px;user-select:text;-webkit-user-select:text}
@@ -345,6 +346,7 @@
     if (sample) { b.innerHTML = sampleHtml(); f.innerHTML = `<button class="btn" data-go="unsample">‹ ${t("back")}</button>`; b.scrollTop = 0; return requestAnimationFrame(fitPaper); }
     b.innerHTML = stepHtml(s);
     const last = s === "result", first = s === "intro";
+    const sv = box.querySelector(".cvb-sv"); if (sv) sv.hidden = first;
     const started = D.step > 0 || D.cv || D.a.work.some(w => w.title || w.did);
     f.innerHTML = first ? (started && D.cv ? `<button class="btn ghost" data-go="clear">${t("fresh")}</button><button class="btn" data-step="7">${t("resume")}</button>` : `${started ? `<button class="btn ghost" data-go="clear">${t("fresh")}</button>` : ""}<button class="btn" data-step="1">${t("start")}</button>`)
       : last ? `<button class="btn ghost" data-step="${D.step - 1}" ${busy ? "disabled" : ""}>‹ ${t("back")}</button>`
@@ -359,6 +361,7 @@
   async function onClick(e) {
     const b = e.target.closest("button"); if (!b || !box.contains(b)) return;
     if (b.classList.contains("cvb-x")) return close();
+    if (b.classList.contains("cvb-sv")) { save(); sfx("tap"); close(); return (O.toast || toast)(t("stashed")); }   // 暫存: answers are already kept on every keystroke; this makes it visible and closes
     if (b.dataset.step != null) { D.step = Math.max(0, Math.min(STEPS.length - 1, +b.dataset.step)); edit = false; save(); sfx("tap"); return draw(); }
     if (b.dataset.job) { const cur = (D.a.target.jobs || "").split(/\s*[,，、]\s*/).filter(Boolean), j = b.dataset.job, i = cur.indexOf(j); if (i < 0) cur.push(j); else cur.splice(i, 1); D.a.target.jobs = cur.join(", "); save(); return draw(true); }
     if (b.dataset.add) { D.a[b.dataset.add].push({}); save(); draw(true); const c = box.querySelectorAll(".cvb-card"); if (c.length) c[c.length - 1].scrollIntoView({ behavior: "smooth", block: "start" }); return; }
@@ -386,11 +389,12 @@
       if (!document.getElementById("cvbCss")) { const st = document.createElement("style"); st.id = "cvbCss"; st.textContent = CSS; document.head.appendChild(st); }
       if (box) box.remove();
       box = document.createElement("div"); box.className = "cvb";
-      box.innerHTML = `<div class="cvb-in" role="dialog" aria-label="${esc(t("title"))}"><div class="cvb-h"><b>📝 ${t("title")}</b><button class="cvb-x" aria-label="${esc(t("close"))}">✕</button></div><div class="cvb-dots"></div><div class="cvb-b"></div><div class="cvb-f"></div></div>`;
+      box.innerHTML = `<div class="cvb-in" role="dialog" aria-label="${esc(t("title"))}"><div class="cvb-h"><b>📝 ${t("title")}</b><button class="cvb-sv" hidden>💾 ${t("stash")}</button><button class="cvb-x" aria-label="${esc(t("close"))}">✕</button></div><div class="cvb-dots"></div><div class="cvb-b"></div><div class="cvb-f"></div></div>`;
       box.addEventListener("input", onInput); box.addEventListener("change", onInput); box.addEventListener("click", onClick);
       box.addEventListener("click", e => { if (e.target === box) close(); });
       document.addEventListener("keydown", onKey);
       (O.root || document.body).appendChild(box); draw(); checkLeft();
+      if (D.step > 0 && STEPS[D.step] !== "result") toast(t("resumed"));
       addEventListener("resize", () => { if (box && !edit) fitPaper(); });
     },
     close, clear() { try { localStorage.removeItem(KEY); } catch (e) { } },
