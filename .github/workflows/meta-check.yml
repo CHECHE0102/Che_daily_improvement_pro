@@ -1,0 +1,19 @@
+name: Meta check (read-only)
+# Prints what Meta says about the token, app, Page and Instagram account. Posts nothing.
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: tools
+      - run: python3 tools/meta_check.py
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+          FB_PAGE_ID: '1486940854501435'
+          IG_USER_ID: '17841413170219566'
