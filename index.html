@@ -8114,16 +8114,18 @@ const RIG_RANK={
    y:[[0,0],[250,-.03,"outQ"],[540,-.045],[620,0,"inQ"],[820,-.03,"outQ"],[880,0,"inQ"]],
    sq:[[0,0],[250,-.05],[540,-.06],[620,.05,"inQ"],[720,0],[820,-.04],[880,.05,"inQ"],[980,0]],
    legN:[[0,0],[540,-6],[620,18,"inQ"],[880,20],[1150,14],[1500,0,"io"]],legF:[[0,0],[540,6],[620,-18,"inQ"],[880,-20],[1150,-14],[1500,0,"io"]]},
-  { // 二轉 · 法陣三連彈: a magic circle opens under the hero, three orbs in a row
-   impact:780,hits:[780,900,1020],shout:[150,1200],main:"F",dur:1600,trail:[[560,840]],glow:[[0,0],[300,.7],[1100,.7],[1350,0]],
-   fx:[{k:"circle",t:[60,1250],at:"hero",r:300},{k:"orb",t:[600,780],arc:80},{k:"burst",t:780,n:6},{k:"orb",t:[720,900],arc:20},{k:"burst",t:900,n:6},{k:"orb",t:[840,1020],arc:-40},{k:"burst",t:1020,n:10,r:200}],
-   hand:[[0,[730,720,-80]],[250,[690,470,-92],"outQ"],[520,[688,462,-95]],[600,[800,560,-25],"inQ"],[660,[740,520,-60]],[720,[810,590,-15],"inQ"],[780,[740,520,-60]],[840,[805,575,-20],"inQ"],[1200,[795,580,-18]],[1600,[730,720,-80],"io"]],
-   far:[[0,[470,690]],[250,[430,640],"outQ"],[520,[430,640]],[600,[560,610],"inQ"],[1200,[555,615]],[1600,[470,690],"io"]],
-   lean:[[0,0],[250,-12,"outQ"],[520,-14],[600,16,"inQ"],[660,6],[720,18,"inQ"],[780,6],[840,20,"inQ"],[1200,12],[1600,0,"io"]],
-   x:[[0,0],[520,-.03],[600,.06,"inQ"],[840,.08],[1600,0,"io"]],
-   y:[[0,0],[250,-.03,"outQ"],[520,-.045],[600,0,"inQ"]],
-   sq:[[0,0],[250,-.05],[520,-.06],[600,.05,"inQ"],[700,0],[720,.04],[780,0],[840,.05],[940,0]],
-   legN:[[0,0],[520,-6],[600,18,"inQ"],[1200,16],[1600,0,"io"]],legF:[[0,0],[520,6],[600,-18,"inQ"],[1200,-16],[1600,0,"io"]]},
+  { // 二轉 · 星環三連彈: a circle opens under the hero, the staff twirls overhead with three orbs circling it, then they fly out on curving paths
+   impact:830,hits:[830,900,970],shout:[200,1200],main:"F",dur:1650,trail:[[250,640],[640,720]],trailLife:200,glow:[[0,0],[250,1,"outQ"],[1000,1],[1300,0]],shake:[[830,.6],[900,.7],[970,1.4]],
+   fx:[{k:"circle",t:[0,1400],at:"hero",r:320},{k:"charge",t:[0,260],at:"hero"},{k:"orbit",t:[220,650],n:3},
+       {k:"orb",t:[650,830],arc:150,r:58},{k:"burst",t:830,n:7},{k:"orb",t:[720,900],arc:10,r:58},{k:"burst",t:900,n:7},{k:"orb",t:[790,970],arc:-130,r:58},
+       {k:"circle",t:[900,1450],r:240},{k:"burst",t:970,n:14,r:240},{k:"ring",t:970,dur:450,r:520}],
+   hand:[[0,[730,720,-80]],[220,[700,430,-92],"outQ"],[600,[700,425,268],"io"],[650,[805,575,345],"inQ"],[720,[780,560,330]],[790,[810,585,345],"inQ"],[1200,[795,580,342]],[1650,[730,720,280],"io"]],
+   far:[[0,[470,690]],[220,[600,450],"outQ"],[600,[600,450]],[650,[560,610],"inQ"],[1200,[555,615]],[1650,[470,690],"io"]],
+   lean:[[0,0],[220,-10,"outQ"],[600,-12],[650,20,"inQ"],[720,10],[790,22,"inQ"],[1200,12],[1650,0,"io"]],
+   x:[[0,0],[600,-.03],[650,.07,"inQ"],[790,.09],[1650,0,"io"]],
+   y:[[0,0],[220,-.05,"outQ"],[420,-.07,"io"],[600,-.06,"io"],[650,0,"inQ"]],
+   sq:[[0,0],[220,-.06],[600,-.06],[650,.06,"inQ"],[740,0],[790,.05],[900,0]],
+   legN:[[0,0],[220,-8],[600,-8],[650,20,"inQ"],[1200,16],[1650,0,"io"]],legF:[[0,0],[220,8],[600,8],[650,-20,"inQ"],[1200,-16],[1650,0,"io"]]},
   { // 三轉 · 天光審判: charge with the staff held high, a huge circle opens under the monster, two pillars of light
    impact:1000,hits:[1000,1280],shout:[300,1400],main:"F",dur:2000,trail:[[920,1020]],glow:[[0,0],[400,1,"outQ"],[1300,1],[1600,0]],shake:[[1000,1.4],[1280,2.4]],
    fx:[{k:"charge",t:[0,420],at:"hero"},{k:"circle",t:[100,1500],at:"hero",r:260},{k:"circle",t:[420,1550],r:360},{k:"burst",t:700,n:8,r:120},
@@ -8146,15 +8148,20 @@ const RIG_RANK={
    x:[[0,0],[700,0],[740,-.04,"outQ"],[880,-.02],[1100,-.02],[1140,-.06,"outQ"],[1600,0,"io"]],
    sq:[[0,0],[620,-.03,"io"],[700,-.03],[740,.03],[880,0],[1040,-.03],[1140,.03],[1300,0]],
    legN:[[0,0],[220,12],[1350,12],[1600,0,"io"]],legF:[[0,0],[220,-14],[1350,-14],[1600,0,"io"]]},
-  { // 二轉 · 扇形三連箭: one long glowing draw, three arrows fanned out
-   impact:790,hits:[790,820,850],shout:[250,900],main:"F",grip:[.43,.47],draw:[330,700],dur:1400,glow:[[0,0],[400,.6],[700,.8],[900,0]],shake:[[850,.8]],
-   fx:[{k:"arrow",t:[700,790],dy:-110},{k:"arrow",t:[700,820]},{k:"arrow",t:[700,850],dy:110},{k:"burst",t:790,n:5},{k:"burst",t:850,n:9,r:180},{k:"ring",t:700,at:"hero",dur:400,r:300}],
-   hand:[[0,[760,720,70]],[220,[620,615,90],"outQ"],[330,[622,614,90]],[620,[800,580,90],"io"],[700,[800,580,90]],[740,[805,578,90],"outQ"],[1150,[800,580,90]],[1400,[760,720,70],"io"]],
-   far:[[0,[470,680]],[220,[530,645],"outQ"],[320,[556,633],"outQ"],[340,[555,633]],[620,[480,546],"io"],[700,[476,544]],[740,[420,515],"outQ"],[1150,[450,560]],[1400,[470,680],"io"]],
-   lean:[[0,0],[220,-3],[620,-12,"io"],[700,-12],[740,-18,"outQ"],[1400,0,"io"]],
-   x:[[0,0],[700,0],[740,-.06,"outQ"],[1400,0,"io"]],
-   sq:[[0,0],[620,-.04,"io"],[700,-.04],[740,.04],[900,0]],
-   legN:[[0,0],[220,14],[1150,14],[1400,0,"io"]],legF:[[0,0],[220,-16],[1150,-16],[1400,0,"io"]]},
+  { // 二轉 · 疾風五連矢: hop back, charge a glowing draw, a fan of five arrows, then a quick piercing shot
+   impact:760,hits:[760,790,820,850,880,1190],shout:[250,1300],main:"F",grip:[.43,.47],draws:[[380,660],[940,1120]],dur:1750,ghost:[0,300],
+   glow:[[0,0],[300,1,"outQ"],[700,1],[800,.3],[1000,.8],[1150,0]],shake:[[880,1],[1190,1.8]],
+   fx:[{k:"dust",t:260,at:"hero",dur:400},{k:"charge",t:[300,660],at:"hero"},{k:"circle",t:[300,900],at:"hero",r:260},
+       {k:"arrow",t:[660,760],dy:-200},{k:"arrow",t:[660,790],dy:-100},{k:"arrow",t:[660,820]},{k:"arrow",t:[660,850],dy:100},{k:"arrow",t:[660,880],dy:200},
+       {k:"burst",t:760,n:5},{k:"burst",t:820,n:5},{k:"burst",t:880,n:10,r:200},
+       {k:"arrow",t:[1120,1190],big:1},{k:"burst",t:1190,n:14,r:240},{k:"ring",t:1190,dur:450,r:520}],
+   hand:[[0,[760,720,70]],[260,[700,650,85],"outQ"],[380,[640,612,90],"outQ"],[600,[800,580,90],"io"],[660,[800,580,90]],[700,[808,578,90],"outQ"],[930,[650,610,90],"io"],[1080,[800,580,90],"io"],[1120,[800,580,90]],[1160,[812,578,90],"outQ"],[1450,[800,580,90]],[1750,[760,720,70],"io"]],
+   far:[[0,[470,680]],[260,[520,660],"outQ"],[370,[556,633],"outQ"],[390,[556,633]],[600,[476,544],"io"],[660,[472,542]],[700,[410,512],"outQ"],[920,[570,630],"io"],[940,[570,630]],[1080,[480,546],"io"],[1120,[476,544]],[1160,[410,512],"outQ"],[1450,[450,560]],[1750,[470,680],"io"]],
+   lean:[[0,0],[150,-10,"outQ"],[300,-4],[600,-12,"io"],[660,-12],[700,-20,"outQ"],[930,-4],[1080,-12],[1120,-12],[1160,-22,"outQ"],[1750,0,"io"]],
+   x:[[0,0],[260,-.04,"outQ"],[660,-.04],[700,-.07,"outQ"],[930,-.05],[1120,-.05],[1160,-.09,"outQ"],[1750,0,"io"]],
+   y:[[0,0],[130,-.06,"outQ"],[260,0,"inQ"]],
+   sq:[[0,0],[260,.08],[340,0],[600,-.04,"io"],[660,-.04],[700,.05],[850,0],[1080,-.03],[1160,.05],[1300,0]],
+   legN:[[0,0],[130,-20],[260,14],[1450,14],[1750,0,"io"]],legF:[[0,0],[130,20],[260,-16],[1450,-16],[1750,0,"io"]]},
   { // 三轉 · 流星箭雨: shoot into the sky, arrows rain down, then one huge glowing arrow
    impact:960,hits:[960,1100,1240,1780],shout:[250,1900],main:"F",grip:[.43,.47],draws:[[330,640],[1300,1680]],dur:2300,
    glow:[[0,0],[300,.6],[640,.6],[800,0],[1300,0],[1500,1],[1700,1],[2000,0]],shake:[[1240,1],[1780,2.4]],
@@ -8287,6 +8294,7 @@ function rigPaint(c,o,R,f,G,rec){
 /* ----- rank moves (轉職): the attack motion follows the job rank, the weapon tier keeps setting how bright the effects are ----- */
 function jobRank(){ const g=game(); return Math.max(0,Math.min(3,(g&&g.job)|0)); }
 function heroRank(){ return RIG.rankOvr!=null?RIG.rankOvr:jobRank(); }
+const JOB_KS={sword:"Sw",hammer:"Hm",trident:"Tr",staff:"St",bow:"Bw"}; const jobTitle=(kind,r)=>T("jb"+(JOB_KS[kind]||"Sw")+(r|0));   // job title follows the held weapon kind and the rank
 const JOB_MOVE={sword:["mvSw0","mvSw1","mvSw2","mvSw3"],hammer:["mvHm0","mvHm1","mvHm2","mvHm3"],trident:["mvTr0","mvTr1","mvTr2","mvTr3"],staff:["mvSt0","mvSt1","mvSt2","mvSt3"],bow:["mvBw0","mvBw1","mvBw2","mvBw3"]};
 function rigMove(o){ const s=o&&RIG_RANK[o.kind]; return (s&&o.rank&&s[o.rank])||RIG_RW[o&&o.kind]||RIG_RW.sword; }
 function rigTarget(host,G){ const ar=host.closest(".arena2")||host.closest(".rk-stage"), fo=ar&&ar.querySelector(".foe .f-stage,.rk-foe"), hr=host.getBoundingClientRect();
@@ -8340,11 +8348,15 @@ function rigFx(c,o,R,f,G){
       const ty=y+(e.dy||0)*k, q=e.k==="arrow"?p:RIG_E.inQ(p), cx=st[0]+(x-st[0])*q, cy=st[1]+(ty-st[1])*q-(e.k==="orb"?Math.sin(Math.PI*p)*(e.arc||60)*k:0);
       if(e.k==="orb"){ const r=(e.r||46)*k*(1+.15*V); for(let j=5;j>=1;j--){ const bx=st[0]+(x-st[0])*Math.max(0,q-j*.05), by=st[1]+(ty-st[1])*Math.max(0,q-j*.05); c.globalAlpha=.12*(6-j); c.fillStyle=c2; c.beginPath(); c.arc(bx,by,r*(1-j*.12),0,7); c.fill(); }
         c.globalAlpha=1; c.fillStyle=c2; c.beginPath(); c.arc(cx,cy,r,0,7); c.fill(); c.fillStyle="#fff"; c.beginPath(); c.arc(cx,cy,r*.55,0,7); c.fill(); }
-      else { const an=Math.atan2(ty-st[1],x-st[0]), L=(e.big?260:150)*k; c.save(); c.translate(cx,cy); c.rotate(an);
+      else { const an=Math.atan2(ty-st[1],x-st[0]), L=(e.big?260:190)*k; c.save(); c.translate(cx,cy); c.rotate(an);
         if(e.big){ c.globalAlpha=.5; c.fillStyle=c2; c.beginPath(); c.ellipse(-L*.6,0,L*1.1,34*k,0,0,7); c.fill(); }
-        c.globalAlpha=.6; c.strokeStyle=c1; c.lineWidth=(e.big?26:12)*k; c.beginPath(); c.moveTo(-L*1.6,0); c.lineTo(-L*.2,0); c.stroke();
+        c.globalAlpha=.6; c.strokeStyle=c1; c.lineWidth=(e.big?26:16)*k; c.beginPath(); c.moveTo(-L*1.8,0); c.lineTo(-L*.2,0); c.stroke();
         c.globalAlpha=1; c.strokeStyle="#6b4527"; c.lineWidth=(e.big?14:9)*k; c.beginPath(); c.moveTo(-L,0); c.lineTo(0,0); c.stroke();
         c.fillStyle=e.big?"#fff":"#d9d4c7"; c.beginPath(); c.moveTo((e.big?60:40)*k,0); c.lineTo(0,-(e.big?30:20)*k); c.lineTo(0,(e.big?30:20)*k); c.fill(); c.restore(); } }
+    else if(e.k==="orbit"){ const tp=RIG.tipP; if(!tp) continue; const n=e.n||3, gr=RIG_E.outC(rigClamp(p*4)), rr=(e.r||110)*k*gr;
+      for(let j=0;j<n;j++){ const a=dt/150+j*Math.PI*2/n, ox=tp[0]+Math.cos(a)*rr, oy=tp[1]+Math.sin(a)*rr*.55, r=(30+8*V)*k*gr;
+        c.globalAlpha=.35; c.fillStyle=c2; c.beginPath(); c.arc(ox-Math.cos(a+.6)*14*k,oy-Math.sin(a+.6)*8*k,r*.8,0,7); c.fill();
+        c.globalAlpha=1; c.fillStyle=c2; c.beginPath(); c.arc(ox,oy,r,0,7); c.fill(); c.fillStyle="#fff"; c.beginPath(); c.arc(ox,oy,r*.5,0,7); c.fill(); } }
     else if(e.k==="rain"){   // arrows falling on the monster one after another
       const n=e.n||9; for(let j=0;j<n;j++){ const s0=j/n*.7, q=rigClamp((p-s0)/.3); if(q<=0||q>=1) continue; const ax=x+(rigRnd(j+3)-.5)*300*k, ay=gy-40*k-(1-RIG_E.inQ(q))*900*k;
         c.save(); c.translate(ax,ay); c.rotate(Math.PI/2+.25); c.globalAlpha=.55; c.strokeStyle=c1; c.lineWidth=10*k; c.beginPath(); c.moveTo(-260*k,0); c.lineTo(0,0); c.stroke();
@@ -12673,12 +12685,18 @@ Object.assign(STR.hi,{"worldTag":"विश्व की बड़ी ख़ब�
 Object.assign(STR.es,{"worldTag":"Noticia mundial"});
 Object.assign(STR.ja,{"worldTag":"世界のトップニュース"});
 Object.assign(STR.ko,{"worldTag":"세계 헤드라인"});
-Object.assign(STR.zh,{mvHm0:"重擊",mvHm1:"雙重錘",mvHm2:"裂地擊",mvHm3:"天崩隕擊",mvTr0:"突刺",mvTr1:"雙突刺",mvTr2:"連環突刺",mvTr3:"龍翔穿刺",mvSt0:"光球",mvSt1:"雙光彈",mvSt2:"法陣三連彈",mvSt3:"天光審判",mvBw0:"射擊",mvBw1:"雙連射",mvBw2:"扇形三連箭",mvBw3:"流星箭雨"});
-Object.assign(STR.en,{mvHm0:"Smash",mvHm1:"Double Smash",mvHm2:"Earthsplitter",mvHm3:"Meteor Crash",mvTr0:"Thrust",mvTr1:"Double Thrust",mvTr2:"Rapid Thrusts",mvTr3:"Dragon Dive",mvSt0:"Orb",mvSt1:"Twin Orbs",mvSt2:"Circle Triple Shot",mvSt3:"Judgement of Light",mvBw0:"Shot",mvBw1:"Double Shot",mvBw2:"Fan of Three",mvBw3:"Meteor Arrow Rain"});
-Object.assign(STR.hi,{mvHm0:"प्रहार",mvHm1:"दोहरा प्रहार",mvHm2:"धरती-भेदी",mvHm3:"उल्का प्रहार",mvTr0:"भाला वार",mvTr1:"दोहरा भाला वार",mvTr2:"लगातार भाला वार",mvTr3:"ड्रैगन गोता",mvSt0:"प्रकाश गोला",mvSt1:"दो प्रकाश गोले",mvSt2:"चक्र तिहरा वार",mvSt3:"प्रकाश का न्याय",mvBw0:"तीर",mvBw1:"दोहरा तीर",mvBw2:"तीन तीरों का पंखा",mvBw3:"उल्का तीर वर्षा"});
-Object.assign(STR.es,{mvHm0:"Golpe",mvHm1:"Doble golpe",mvHm2:"Rompetierra",mvHm3:"Impacto meteoro",mvTr0:"Estocada",mvTr1:"Doble estocada",mvTr2:"Estocadas rápidas",mvTr3:"Picado del dragón",mvSt0:"Orbe",mvSt1:"Orbes gemelos",mvSt2:"Triple disparo arcano",mvSt3:"Juicio de luz",mvBw0:"Disparo",mvBw1:"Doble disparo",mvBw2:"Abanico de tres",mvBw3:"Lluvia de flechas"});
-Object.assign(STR.ja,{mvHm0:"強打",mvHm1:"二連撃",mvHm2:"地裂撃",mvHm3:"天崩隕撃",mvTr0:"突き",mvTr1:"二段突き",mvTr2:"連続突き",mvTr3:"龍翔穿",mvSt0:"光球",mvSt1:"双光弾",mvSt2:"魔法陣三連弾",mvSt3:"天光の裁き",mvBw0:"射撃",mvBw1:"二連射",mvBw2:"扇状三連矢",mvBw3:"流星の矢雨"});
-Object.assign(STR.ko,{mvHm0:"강타",mvHm1:"이연타",mvHm2:"대지 가르기",mvHm3:"유성 낙하",mvTr0:"찌르기",mvTr1:"이단 찌르기",mvTr2:"연속 찌르기",mvTr3:"용상 관통",mvSt0:"빛의 구슬",mvSt1:"쌍광탄",mvSt2:"마법진 삼연탄",mvSt3:"빛의 심판",mvBw0:"사격",mvBw1:"이연사",mvBw2:"부채꼴 삼연시",mvBw3:"유성 화살비"});
+Object.assign(STR.zh,{mvHm0:"重擊",mvHm1:"雙重錘",mvHm2:"裂地擊",mvHm3:"天崩隕擊",mvTr0:"突刺",mvTr1:"雙突刺",mvTr2:"連環突刺",mvTr3:"龍翔穿刺",mvSt0:"光球",mvSt1:"雙光彈",mvSt2:"星環三連彈",mvSt3:"天光審判",mvBw0:"射擊",mvBw1:"雙連射",mvBw2:"疾風五連矢",mvBw3:"流星箭雨"});
+Object.assign(STR.en,{mvHm0:"Smash",mvHm1:"Double Smash",mvHm2:"Earthsplitter",mvHm3:"Meteor Crash",mvTr0:"Thrust",mvTr1:"Double Thrust",mvTr2:"Rapid Thrusts",mvTr3:"Dragon Dive",mvSt0:"Orb",mvSt1:"Twin Orbs",mvSt2:"Star Ring Triple Shot",mvSt3:"Judgement of Light",mvBw0:"Shot",mvBw1:"Double Shot",mvBw2:"Gale Five Arrows",mvBw3:"Meteor Arrow Rain"});
+Object.assign(STR.hi,{mvHm0:"प्रहार",mvHm1:"दोहरा प्रहार",mvHm2:"धरती-भेदी",mvHm3:"उल्का प्रहार",mvTr0:"भाला वार",mvTr1:"दोहरा भाला वार",mvTr2:"लगातार भाला वार",mvTr3:"ड्रैगन गोता",mvSt0:"प्रकाश गोला",mvSt1:"दो प्रकाश गोले",mvSt2:"तारा-चक्र तिहरा वार",mvSt3:"प्रकाश का न्याय",mvBw0:"तीर",mvBw1:"दोहरा तीर",mvBw2:"तूफ़ानी पाँच तीर",mvBw3:"उल्का तीर वर्षा"});
+Object.assign(STR.es,{mvHm0:"Golpe",mvHm1:"Doble golpe",mvHm2:"Rompetierra",mvHm3:"Impacto meteoro",mvTr0:"Estocada",mvTr1:"Doble estocada",mvTr2:"Estocadas rápidas",mvTr3:"Picado del dragón",mvSt0:"Orbe",mvSt1:"Orbes gemelos",mvSt2:"Triple disparo estelar",mvSt3:"Juicio de luz",mvBw0:"Disparo",mvBw1:"Doble disparo",mvBw2:"Cinco flechas vendaval",mvBw3:"Lluvia de flechas"});
+Object.assign(STR.ja,{mvHm0:"強打",mvHm1:"二連撃",mvHm2:"地裂撃",mvHm3:"天崩隕撃",mvTr0:"突き",mvTr1:"二段突き",mvTr2:"連続突き",mvTr3:"龍翔穿",mvSt0:"光球",mvSt1:"双光弾",mvSt2:"星環三連弾",mvSt3:"天光の裁き",mvBw0:"射撃",mvBw1:"二連射",mvBw2:"疾風五連矢",mvBw3:"流星の矢雨"});
+Object.assign(STR.ko,{mvHm0:"강타",mvHm1:"이연타",mvHm2:"대지 가르기",mvHm3:"유성 낙하",mvTr0:"찌르기",mvTr1:"이단 찌르기",mvTr2:"연속 찌르기",mvTr3:"용상 관통",mvSt0:"빛의 구슬",mvSt1:"쌍광탄",mvSt2:"성환 삼연탄",mvSt3:"빛의 심판",mvBw0:"사격",mvBw1:"이연사",mvBw2:"질풍 오연시",mvBw3:"유성 화살비"});
+Object.assign(STR.zh,{jbSw0:"見習劍士",jbSw1:"劍士",jbSw2:"騎士",jbSw3:"劍聖",jbHm0:"見習戰士",jbHm1:"戰士",jbHm2:"狂戰士",jbHm3:"戰神",jbTr0:"見習槍兵",jbTr1:"槍兵",jbTr2:"龍騎士",jbTr3:"槍聖",jbSt0:"見習法師",jbSt1:"法師",jbSt2:"魔導士",jbSt3:"大賢者",jbBw0:"見習弓手",jbBw1:"弓箭手",jbBw2:"遊俠",jbBw3:"神射手"});
+Object.assign(STR.en,{jbSw0:"Squire",jbSw1:"Swordsman",jbSw2:"Knight",jbSw3:"Sword Saint",jbHm0:"Recruit",jbHm1:"Warrior",jbHm2:"Berserker",jbHm3:"War God",jbTr0:"Pike Cadet",jbTr1:"Lancer",jbTr2:"Dragoon",jbTr3:"Spear Saint",jbSt0:"Apprentice",jbSt1:"Mage",jbSt2:"Archmage",jbSt3:"Grand Sage",jbBw0:"Novice Archer",jbBw1:"Archer",jbBw2:"Ranger",jbBw3:"Sharpshooter"});
+Object.assign(STR.ja,{jbSw0:"見習い剣士",jbSw1:"剣士",jbSw2:"騎士",jbSw3:"剣聖",jbHm0:"見習い戦士",jbHm1:"戦士",jbHm2:"狂戦士",jbHm3:"戦神",jbTr0:"見習い槍兵",jbTr1:"槍兵",jbTr2:"竜騎士",jbTr3:"槍聖",jbSt0:"見習い魔法使い",jbSt1:"魔法使い",jbSt2:"魔導士",jbSt3:"大賢者",jbBw0:"見習い弓使い",jbBw1:"弓使い",jbBw2:"レンジャー",jbBw3:"神射手"});
+Object.assign(STR.ko,{jbSw0:"견습 검사",jbSw1:"검사",jbSw2:"기사",jbSw3:"검성",jbHm0:"견습 전사",jbHm1:"전사",jbHm2:"광전사",jbHm3:"전신",jbTr0:"견습 창병",jbTr1:"창병",jbTr2:"용기사",jbTr3:"창성",jbSt0:"견습 마법사",jbSt1:"마법사",jbSt2:"마도사",jbSt3:"대현자",jbBw0:"견습 궁수",jbBw1:"궁수",jbBw2:"레인저",jbBw3:"신궁"});
+Object.assign(STR.es,{jbSw0:"Escudero",jbSw1:"Espadachín",jbSw2:"Caballero",jbSw3:"Santo de la espada",jbHm0:"Recluta",jbHm1:"Guerrero",jbHm2:"Berserker",jbHm3:"Dios de la guerra",jbTr0:"Cadete",jbTr1:"Lancero",jbTr2:"Dragontino",jbTr3:"Santo de la lanza",jbSt0:"Aprendiz",jbSt1:"Mago",jbSt2:"Archimago",jbSt3:"Gran sabio",jbBw0:"Arquero novato",jbBw1:"Arquero",jbBw2:"Explorador",jbBw3:"Tirador de élite"});
+Object.assign(STR.hi,{jbSw0:"नौसिखिया तलवारबाज़",jbSw1:"तलवारबाज़",jbSw2:"योद्धा-नाइट",jbSw3:"तलवार संत",jbHm0:"नौसिखिया योद्धा",jbHm1:"योद्धा",jbHm2:"उन्मत्त योद्धा",jbHm3:"युद्ध देवता",jbTr0:"नौसिखिया भालाधारी",jbTr1:"भालाधारी",jbTr2:"ड्रैगन नाइट",jbTr3:"भाला संत",jbSt0:"नौसिखिया जादूगर",jbSt1:"जादूगर",jbSt2:"महाजादूगर",jbSt3:"महाऋषि",jbBw0:"नौसिखिया धनुर्धर",jbBw1:"धनुर्धर",jbBw2:"रेंजर",jbBw3:"अचूक निशानेबाज़"});
 Object.assign(STR.zh,{trRank:"職等（試打）",job0:"見習",job1:"一轉",job2:"二轉",job3:"三轉",mvSw0:"斬擊",mvSw1:"二連斬",mvSw2:"疾風三連斬",mvSw3:"天翔斬"});
 Object.assign(STR.en,{trRank:"Job rank (try it)",job0:"Novice",job1:"1st Job",job2:"2nd Job",job3:"3rd Job",mvSw0:"Slash",mvSw1:"Double Slash",mvSw2:"Gale Triple Slash",mvSw3:"Skyward Strike"});
 Object.assign(STR.hi,{trRank:"जॉब रैंक (आज़माएँ)",job0:"नौसिखिया",job1:"पहला जॉब",job2:"दूसरा जॉब",job3:"तीसरा जॉब",mvSw0:"वार",mvSw1:"दोहरा वार",mvSw2:"तूफ़ानी तिहरा वार",mvSw3:"आकाश प्रहार"});
