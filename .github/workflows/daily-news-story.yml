@@ -1,5 +1,6 @@
 name: Daily news story (IG + FB + YouTube)
 # Every morning: builds today's news Story picture + voiced Story video from articles/<date>*.json
+# (the video is the BinBin 圖解新聞 explainer when today's spec exists, see tools/explainer/SPEC.md)
 # (tools/daily_story/build.py) and posts both to the Instagram and Facebook Stories through
 # tools/social_post.py. Media goes onto the `social` branch only until it is posted.
 # The voiced video is also uploaded to YouTube as a PRIVATE Short (CheChe flips it to public by hand);
@@ -51,7 +52,7 @@ jobs:
       - name: Tools
         if: steps.day.outputs.done != '1'
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-cjk >/dev/null
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-cjk fonts-noto-color-emoji >/dev/null
           pip install -q "edge-tts>=7,<8"
           cd tools/daily_story && npm init -y >/dev/null && npm i -s playwright@1.49.1 && npx playwright install --with-deps chromium >/dev/null
       - name: Build
@@ -59,6 +60,20 @@ jobs:
         env:
           CAST_DIR: ${{ github.workspace }}/social/cast
         run: python tools/daily_story/build.py ${{ steps.day.outputs.date }} out
+      - name: Explainer video (BinBin 圖解新聞, replaces the old video when today's spec exists)
+        if: steps.day.outputs.done != '1'
+        env:
+          CAST_DIR: ${{ github.workspace }}/social/cast
+          NODE_PATH: ${{ github.workspace }}/tools/daily_story/node_modules
+        run: |
+          # The scheduled task "BinBin 每日圖解新聞腳本" pushes explainer/specs/<date>.json to branch claude/explainer-specs.
+          D=${{ steps.day.outputs.date }}
+          if ! { git fetch -q --depth 1 origin claude/explainer-specs && git show FETCH_HEAD:explainer/specs/$D.json > /tmp/spec.json; }; then
+            echo "::warning::no explainer spec for $D, keeping the old video"; exit 0; fi
+          if python tools/explainer/build.py /tmp/spec.json out/explainer; then
+            cp out/explainer/story.mp4 out/story.mp4; cp out/explainer/youtube.json out/youtube.json; cp /tmp/spec.json out/script.json
+            echo "using the explainer video"
+          else echo "::warning::explainer build failed, keeping the old video"; fi
       - name: Keep the build
         if: steps.day.outputs.done != '1'
         uses: actions/upload-artifact@v4
