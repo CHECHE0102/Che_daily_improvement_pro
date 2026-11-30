@@ -8219,7 +8219,7 @@ function rigFrame(R,t,peek){
   else if(RIG.act==="win"){ const k=RIG_E.outC(rigClamp(dt/350)), up=R.main==="F"?[720,470,-80]:[430,470,-80], fu=R.main==="F"?[440,480]:[680,470];
     H=H.map((v,i)=>v+(up[i]-v)*k); FH=FH.map((v,i)=>v+(fu[i]-v)*k); f.y=-Math.abs(Math.sin(dt/200))*(dt<1300?.03:0); f.head="head-happy"; }
   const ID=rigIdle(); if(ID&&RIG.act!=="hurt"){ const end=Math.max(R.hand[R.hand.length-1][0],R.dur||0), k=RIG.act==="atk"?Math.max(1-rigClamp(dt/160),rigClamp((dt-(end-260))/260)):RIG.act==="win"?0:1;
-    if(k>0){ const e=RIG_E.io(k); H=H.map((v,i)=>v+(ID.h[i]-v)*e); if(ID.f) FH=FH.map((v,i)=>v+(ID.f[i]-v)*e); f.lean+=(ID.lean||0)*e; if(ID.glow&&RIG.act!=="atk") f.glow=Math.max(f.glow,ID.glow*(.8+.2*Math.sin(t/300))); } }
+    if(k>0){ const e=RIG_E.io(k); H=H.map((v,i)=>v+(ID.h[i]-v)*e); if(ID.f) FH=FH.map((v,i)=>v+(ID.f[i]-v)*e); f.lean+=(ID.lean||0)*e; if(ID.two) f.two=e; if(ID.glow&&RIG.act!=="atk") f.glow=Math.max(f.glow,ID.glow*(.8+.2*Math.sin(t/300))); } }
   H[1]+=3*br; f.sq+=.012*br; f.H=H; f.FH=FH; return f;
 }
 /* the arena shakes on the big hits of rank moves (Web Animations: no restyle of the effects inside) */
@@ -8258,7 +8258,7 @@ function rigPaint(c,o,R,f,G,rec){
   const hipsL=L({r:f.lean},RIG_HP.hips), shp=p=>{ const q=hipsL.transformPoint(new DOMPoint(p[0],p[1])); return [q.x,q.y]; };
   const mainK=R.main, otherK=mainK==="N"?"F":"N", A1=RIG_ARM[mainK], A2=RIG_ARM[otherK];
   const s1=rigIk(shp(A1.sh),f.H,A1.a,A1.b), u=[Math.cos(f.H[2]*RIG_D2R),Math.sin(f.H[2]*RIG_D2R)];
-  let T2=f.FH; const tk=R.twoAt?(RIG.act==="atk"?rigNum(R.twoAt,f.dt):0):1;
+  let T2=f.FH; const tk=R.twoAt?Math.max(RIG.act==="atk"?rigNum(R.twoAt,f.dt):0,f.two||0):1;
   if(R.two&&RIG.act!=="hurt"&&tk>0){ const h1=[s1.E[0]+A1.b*s1.st*Math.cos(s1.fa*RIG_D2R),s1.E[1]+A1.b*s1.st*Math.sin(s1.fa*RIG_D2R)], hh=[h1[0]+u[0]*R.two,h1[1]+u[1]*R.two]; T2=[f.FH[0]+(hh[0]-f.FH[0])*tk,f.FH[1]+(hh[1]-f.FH[1])*tk]; }
   const s2=rigIk(shp(A2.sh),T2,A2.a,A2.b);
   const dS=(a,s)=>new DOMMatrix().rotate(a).scale(s,1).rotate(-a);
@@ -8298,8 +8298,10 @@ function rigPaint(c,o,R,f,G,rec){
   const two=!!R.two&&tk>.5, farFront=two||mainK==="F";
   if(!farFront) part(M.armFl,"armFl");
   part(M.armFu,"armFu"); part(M.legF,"legF"); part(M.legN,"legN"); part(M.hips,"torso"); part(M.head,f.head in man?f.head:"head");
-  if(mainK==="F"){ part(M.armFl,"armFl"); weapon(); bowString(); } else { weapon(); if(two) part(M.armFl,"armFl"); }
-  part(M.armNu,"armNu"); part(M.armNl,"armNl");
+  // arms sit behind the shaft, only the fist wraps over it (CheChe 2026-11-30)
+  const fistOver=K=>{ const q=fist(K); c.save(); c.setTransform(rootM); c.beginPath(); c.arc(q[0],q[1],46,0,Math.PI*2); c.clip(); part(M["arm"+K+"l"],"arm"+K+"l"); c.restore(); };
+  if(mainK==="F"){ part(M.armFl,"armFl"); weapon(); bowString(); part(M.armNu,"armNu"); part(M.armNl,"armNl"); }
+  else { if(two) part(M.armFl,"armFl"); part(M.armNu,"armNu"); part(M.armNl,"armNl"); weapon(); if(o.wimg){ fistOver("N"); if(two) fistOver("F"); } }
   if(f.flash>0){ c.setTransform(1,0,0,1,0,0); c.globalCompositeOperation="source-atop"; c.fillStyle=`rgba(255,255,255,${f.flash*.75})`; c.fillRect(0,0,W,Hh); c.globalCompositeOperation="source-over"; }
   if(rec) RIG.hp={x:sx*DPR,y:sy*DPR,gy:(oy+SW*.963)*DPR,k:k*DPR};   // feet point (canvas px) for the ground effects
 }
@@ -8352,7 +8354,7 @@ const JOB_MOVE={sword:["mvSw0","mvSw1","mvSw2","mvSw3"],hammer:["mvHm0","mvHm1",
 const RIG_IDLE={
  sword:[null,{h:[650,670,-52],lean:-3},{h:[420,705,160],f:[650,690],lean:8,glow:.25},{h:[430,470,-125],f:[700,640],lean:-4,glow:.5}],
  hammer:[null,{h:[600,760,55]},{h:[470,560,200],lean:4,glow:.25},{h:[500,580,212],lean:-4,glow:.5}],
- trident:[null,{h:[300,725,-86]},{h:[380,680,-35],lean:6,glow:.25},{h:[420,640,-12],lean:8,glow:.5}],
+ trident:[null,{h:[300,725,-86]},{h:[400,690,-30],f:[560,640],two:1,lean:4,glow:.25},{h:[420,650,-14],f:[580,630],two:1,lean:8,glow:.5}],
  staff:[null,{h:[790,700,-70]},{h:[720,600,-75],f:[520,640],glow:.25},{h:[700,470,-90],f:[600,470],lean:-4,glow:.5}],
  bow:[null,{h:[790,660,86]},{h:[760,640,88],f:[560,660],glow:.25},{h:[830,580,72],f:[660,610],lean:-3,glow:.5}]};
 function rigIdle(){ const o=RIG.cur, s=o&&RIG_IDLE[o.kind]; return s&&o.rank?s[o.rank]:null; }
