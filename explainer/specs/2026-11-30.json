@@ -1,0 +1,33 @@
+{
+ "date": "2026-11-30",
+ "article": "2026-11-30",
+ "region": "IE",
+ "hosts": ["niamh", "jay"],
+ "title": "WHY SACK THE HSE BOSS?",
+ "titleZh": "HSE執行長為何被開除？",
+ "summaryZh": "HSE與遭解職的執行長歐康納今將展開調解，政壇風波延燒。",
+ "lines": [
+  {"who": "A", "scene": 0, "en": "The HSE runs Ireland's health service. Now there's a big row at the top.", "zh": "HSE 負責管理愛爾蘭的醫療體系，現在高層吵得很兇。", "key": ["health", "service", "row"]},
+  {"who": "B", "scene": 1, "en": "A row? What happened?", "zh": "吵架？發生什麼事？", "key": ["happened"]},
+  {"who": "A", "scene": 1, "en": "More than a week ago, the HSE board sacked its boss, Anne O'Connor.", "zh": "一個多星期前，HSE 董事會開除了執行長安．歐康納。", "key": ["board", "sacked", "boss"]},
+  {"who": "B", "scene": 2, "en": "Why did they sack her?", "zh": "他們為什麼開除她？", "key": ["Why", "sack"]},
+  {"who": "A", "scene": 2, "en": "That's the big question. People want to know what happened, and who was responsible.", "zh": "這就是大問題。大家想知道到底發生了什麼、誰該負責。", "key": ["question", "responsible"]},
+  {"who": "A", "scene": 2, "en": "And was there any political interference?", "zh": "還有，政治人物有沒有插手？", "key": ["political", "interference"]},
+  {"who": "A", "scene": 3, "en": "The Health Minister says she played no part. But critics ask why her meeting with O'Connor was kept quiet.", "zh": "衛生部長說她沒有參與。但批評者質疑，她和歐康納見面的事為什麼沒公開。", "key": ["Minister", "meeting", "quiet"]},
+  {"who": "B", "scene": 4, "en": "So what happens now?", "zh": "那現在怎麼辦？", "key": ["now"]},
+  {"who": "A", "scene": 4, "en": "Today, mediation will probably start. An independent person helps both sides reach an agreement.", "zh": "今天可能會開始調解，由中立的第三方協助雙方達成協議。", "key": ["mediation", "independent", "agreement"]},
+  {"who": "B", "scene": 5, "en": "Is that a good thing?", "zh": "這是好事嗎？", "key": ["good"]},
+  {"who": "A", "scene": 5, "en": "Some politicians worry it could protect the people at the top, instead of revealing the truth.", "zh": "有些政治人物擔心，調解反而會保護高層，而不是揭露真相。", "key": ["protect", "truth"]},
+  {"who": "A", "scene": 6, "en": "On Wednesday, the board faces questions from TDs. This story isn't over yet.", "zh": "週三董事會將接受國會議員質詢，這件事還沒結束。", "key": ["Wednesday", "questions"]}
+ ],
+ "scenes": [
+  {"t": "icon", "icon": "hospital", "stamp": "ROW!", "note": "HSE", "anim": "shake", "at": "row"},
+  {"t": "versus", "left": {"icon": "people", "label": "HSE BOARD"}, "right": {"icon": "briefcase", "label": "THE BOSS"}, "at": "sacked"},
+  {"t": "list", "items": [{"icon": "question", "text": "WHAT HAPPENED?", "at": "happened"}, {"icon": "person", "text": "WHO WAS RESPONSIBLE?", "at": "responsible"}, {"icon": "government", "text": "POLITICS INVOLVED?", "at": "political"}], "at": "question"},
+  {"t": "icon", "icon": "government", "stamp": "SECRET?", "note": "HEALTH MINISTER", "at": "meeting", "at2": "Minister"},
+  {"t": "flow", "from": "people", "to": "briefcase", "item": "heart", "label": "MEDIATION", "stamp": "TALKS", "at": "mediation"},
+  {"t": "quote", "text": "Mediation could end up protecting senior figures in the health service.", "who": "MICHAEL COLLINS, INDEPENDENT IRELAND", "icon": "person", "at": "protect"},
+  {"t": "icon", "icon": "calendar", "stamp": "WED", "note": "BOARD FACES TDs", "at": "Wednesday"}
+ ],
+ "vocab": [["sack", "開除"], ["row", "爭吵、爭議"], ["mediation", "調解"], ["interference", "干預、插手"]]
+}
