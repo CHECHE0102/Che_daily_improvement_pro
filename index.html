@@ -1984,7 +1984,7 @@ zh:{
  sumWrong:"答錯的字排在最前面，之後也會更常出現在複習測驗。", sumAll:"全對！這些字之後被抽中的機率會降低。", explainAll:"每個字的講解",
  qMeaning:"這個字的意思是？", qWord:"哪個英文字是這個意思？", qCloze:"選出填入空格的字",
  right:"答對了！", wrong:"答錯了，看看講解", next:"下一題", seeAll:"看結果與全部講解", artLoadFail:"文章載入失敗，請檢查網路", removed:"已移除",
- loot:"戰利品", lootRight:"答對 {n} 題", lootAcc:"正確率 {p}% 獎勵", lootAccNo:"正確率 {p}%（80% 以上有獎勵）", lootDay:"完成今日三步驟", tickets:"出征令", lootT:"+{n} 片", gold:"金幣", goldAmt:"+{n} 金", goAdv:"去冒險 →",
+ loot:"戰利品", lootRight:"答對 {n} 題", lootAcc:"正確率 {p}% 獎勵", lootAccNo:"正確率 {p}%（80% 以上有獎勵）", lootDay:"完成今日三步驟", tickets:"出征令", lootT:"+{n}", gold:"金幣", goldAmt:"+{n} 金", goAdv:"去冒險 →",
  owned:"已經擁有", needLv:"需要 Lv {n}", noGold:"金幣不足，還差 {n}", bought:"買下 {i}，已裝備",
  advWin:"武器剋制 ×1.5", advWlose:"武器被剋 ×0.67", advAwin:"防具剋制 受傷 ×0.67", advAlose:"防具被剋 受傷 ×1.5", advNone:"屬性無加成",
  noTicket:"出征令不足，完成測驗就能獲得", spell:"戰前咒語", spellSub:"答對這題，第一擊造成 2 倍傷害。", spellOk:"咒語成功！第一擊 2 倍傷害", spellFail:"咒語失敗。正確答案：{w} — {m}",
@@ -2395,7 +2395,8 @@ function renderInner(){
   else if(S.view==="think") app.innerHTML=viewThinkRun();
   renderSheet();
 }
-function advBanner(){ return featLock("adv")?`<div class="adv-banner ul-ban"><span><b>${T("ulBanT")}</b><span class="muted">${T("ulBanS")}</span></span><span class="go">🔒</span></div>`:`<button class="adv-banner" data-tab="adv"><span><b>${T("banner",{t:game().tickets,g:game().gold})}</b><span class="muted">${T("bannerSub")}</span></span><span class="go">${T("bannerGo")}</span></button>`; }
+function advBanner(){ if(ffReady()&&dayRec().postDone) return ffCard();   // first fight not fought (or lost to a reload): keep its way in on Today
+  return featLock("adv")?`<div class="adv-banner ul-ban"><span><b>${T("ulBanT")}</b><span class="muted">${T("ulBanS")}</span></span><span class="go">🔒</span></div>`:`<button class="adv-banner" data-tab="adv"><span><b>${T("banner",{t:game().tickets,g:game().gold})}</b><span class="muted">${T("bannerSub")}</span></span><span class="go">${T("bannerGo")}</span></button>`; }
 function artCard(a, d){
   const lu=lookedUpFor(d,a).length, post=postFor(d,a);
   const status = post ? `<span class="chip done">${T("chipDone",{r:post.total?post.score+"/"+post.total:T("chipDoneNone")})}</span>` : (lu?`<span class="chip new">${T("chipRead",{n:lu})}</span>`:"");
@@ -3979,9 +3980,10 @@ function castSpell(i){
 function fight(){
   const B=S.battle, g=game(); if(!B||B.stage==="fight"||B.stage==="end"||B.started) return;   // never settle the same battle twice
   if(B.m.wild&&B.free&&plzFreeLeft()>0){ B.started=true; plzFreeUse(); }   // 廣場 grass / pond: the first fights of the day cost no stamina
-  else if(B.m.wild){ const st=stamina(); if(st.v<1){ toast(T("noStam",{m:stamNextMin()})); return; } B.started=true; B.free=false; if(st.v>=STAM_MAX) st.t=Date.now(); st.v-=1; }
+  else if(B.m.wild){ const st=stamina(); if(st.v<1){ toast(T("noStam",{m:stamNextMin()})); return; } B.started=true; B.free=false; if(!B.first){ if(st.v>=STAM_MAX) st.t=Date.now(); st.v-=1; } }
   else { if(g.tickets<1){ toast(T("noTicket")); return; } B.started=true; g.tickets-=1; }
-  g.battles=(g.battles||0)+1;
+  // the very first fight is only paid for (stamina, battle count) when it is settled: a reload or walking away half-way leaves it untouched, so the first-fight card is still there
+  if(!B.first) g.battles=(g.battles||0)+1;
   if(quizOn()){ quizStart(B); return; }
   const res=simulate(B.m, !!B.spellOk);
   B.res=res; B.stage="fight"; B.idx=0; evSfx(res.ev[0]);
@@ -3992,6 +3994,7 @@ function fight(){
 }
 /* rewards, scars and level-ups for a finished battle (auto or quiz) */
 function battleSettle(B,res){ const g=game();
+  if(B.first&&!B.ffPaid){ B.ffPaid=true; g.battles=(g.battles||0)+1; const st=stamina(); if(st.v>0){ if(st.v>=STAM_MAX) st.t=Date.now(); st.v-=1; } }
   if(res.win){
     let gold=B.m.gold;
     if(B.m.wild){ gold=Math.round(gold*wildGoldFactor(B.m.id)); if(!g.wildDay||g.wildDay.date!==today()) g.wildDay={date:today(),n:{}}; g.wildDay.n[B.m.id]=(g.wildDay.n[B.m.id]||0)+1; }
@@ -5801,7 +5804,8 @@ function lookCard(r){ if(!r) return; const me=r.id===(CLOUD.user&&CLOUD.user.uid
   let el=document.getElementById("rkLook"); if(!el){ el=document.createElement("div"); el.id="rkLook"; document.body.appendChild(el); }
   el.innerHTML=`<div class="scrim pd-scrim" data-act="rklookclose"></div><div class="pd-card rk-look" role="dialog" aria-modal="true">
     <div class="rk-look-fig">${lookArt(me?myLook():r.look,"rk-big")}</div>
-    <h2>${/^[A-Z]{2}$/.test(r.flag||"")?flagOf(r.flag)+" ":""}${esc(r.name||"?")}</h2>
+    <h2>${/^[A-Z]{2}$/.test(r.flag||"")?flagOf(r.flag)+" ":""}${esc(r.name||"?")} ${r.id?supB(r.id,20,true):""}</h2>
+    ${r.id&&betaNo(r.id)?`<div class="sm-t"><b>🎖 ${esc(T("betaN",{n:betaNo(r.id)}))}</b></div>`:""}
     <div class="muted sm-t">Lv ${r.lv||1} · ${T("rkPower")} ${r.power||0} · ${T("rkConq",{n:r.conq||0})}</div>
     ${L?`<div class="rk-gear"><div><small class="muted">${T("weapon")}</small>${gear(L.w,L.ws)}</div><div><small class="muted">${T("armor")}</small>${gear(L.a,L.as)}</div></div>`:`<p class="muted sm-t">${T("rkNoLook")}</p>`}
     ${!me&&r.id&&CLOUD.user?`<button class="btn sm ghost rk-report" data-report="${esc(r.id)}" data-rn="${esc(String(r.name||"").slice(0,16))}">🚩 ${T("rptNick")}</button>`:""}
@@ -8941,12 +8945,12 @@ Object.assign(STR.hi,{"lvtSee": "अपने जवाब देखें", "lv
 Object.assign(STR.es,{"lvtSee": "Ver tus respuestas", "lvtSeeN": "conocías {n} de {t} palabras"});
 Object.assign(STR.ja,{"lvtSee": "さっきの答えを見る", "lvtSeeN": "{t}語中{n}語わかった"});
 Object.assign(STR.ko,{"lvtSee": "방금 답한 결과 보기", "lvtSeeN": "{t}개 중 {n}개 알았어요"});
-Object.assign(STR.zh,{"huName": "合作找錯字", "huSub": "2–6 人一起讀一篇愛爾蘭小故事（傳說、景點、歷史），把藏在裡面的錯字找出來！人越多，錯字越多，團隊生命也越長。", "huErrs": "錯字", "huLives": "團隊生命", "huLivesN": "{n} 人 · 生命 {l}", "huRead": "點你覺得寫錯的字。點錯會扣團隊生命。", "huWin": "成功！全部錯字都找到了 🎉", "huLose": "團隊生命用完了", "huList": "錯字解答", "huMissed": "沒人找到", "huExpSpell": "拼字錯誤，正確拼法是 {r}", "huExpForm": "文法錯誤：{w} 要改成 {r}", "huExpConf": "{w} 和 {r} 容易搞混，這裡要用 {r}", "huCat_legend": "傳說", "huCat_place": "景點", "huCat_history": "歷史"});
-Object.assign(STR.en,{"huName": "Team error hunt", "huSub": "2–6 players read a short Irish story (legends, places, history) together and find the hidden mistakes! More players means more mistakes and a longer team life bar.", "huErrs": "Mistakes", "huLives": "Team life", "huLivesN": "{n} players · {l} lives", "huRead": "Tap the words you think are wrong. Wrong taps cost team life.", "huWin": "Success! Every mistake found 🎉", "huLose": "The team ran out of lives", "huList": "Answers", "huMissed": "nobody found it", "huExpSpell": "Spelling: the correct word is {r}", "huExpForm": "Grammar: {w} should be {r}", "huExpConf": "{w} and {r} are easy to mix up; here it should be {r}", "huCat_legend": "Legend", "huCat_place": "Place", "huCat_history": "History"});
-Object.assign(STR.hi,{"huName": "साथ में ग़लती खोजें", "huSub": "2–6 खिलाड़ी साथ में एक छोटी आयरिश कहानी (लोककथा, जगह, इतिहास) पढ़ें और छिपी ग़लतियाँ ढूँढें! जितने ज़्यादा खिलाड़ी, उतनी ज़्यादा ग़लतियाँ और लंबी टीम-जान।", "huErrs": "ग़लतियाँ", "huLives": "टीम की जान", "huLivesN": "{n} खिलाड़ी · {l} जान", "huRead": "जो शब्द ग़लत लगे उस पर टैप करें। ग़लत टैप से टीम की जान घटती है।", "huWin": "शाबाश! सारी ग़लतियाँ मिल गईं 🎉", "huLose": "टीम की जान ख़त्म", "huList": "उत्तर", "huMissed": "किसी को नहीं मिली", "huExpSpell": "वर्तनी: सही शब्द {r} है", "huExpForm": "व्याकरण: {w} की जगह {r}", "huExpConf": "{w} और {r} में भ्रम होता है; यहाँ {r} होना चाहिए", "huCat_legend": "लोककथा", "huCat_place": "जगह", "huCat_history": "इतिहास"});
-Object.assign(STR.es,{"huName": "Caza de errores en equipo", "huSub": "De 2 a 6 jugadores leen juntos una breve historia irlandesa (leyendas, lugares, historia) y buscan los errores escondidos. Más jugadores: más errores y más vidas para el equipo.", "huErrs": "Errores", "huLives": "Vida del equipo", "huLivesN": "{n} jugadores · {l} vidas", "huRead": "Toca las palabras que creas que están mal. Fallar quita vida al equipo.", "huWin": "¡Lo lograsteis! Todos los errores encontrados 🎉", "huLose": "El equipo se quedó sin vidas", "huList": "Soluciones", "huMissed": "nadie lo encontró", "huExpSpell": "Ortografía: lo correcto es {r}", "huExpForm": "Gramática: {w} debe ser {r}", "huExpConf": "{w} y {r} se confunden fácilmente; aquí va {r}", "huCat_legend": "Leyenda", "huCat_place": "Lugar", "huCat_history": "Historia"});
-Object.assign(STR.ja,{"huName": "みんなで間違い探し", "huSub": "2〜6人でアイルランドの短いお話（伝説・名所・歴史）を読んで、隠れた間違いを見つけよう！人数が多いほど間違いもチームのライフも増えます。", "huErrs": "間違い", "huLives": "チームのライフ", "huLivesN": "{n}人 · ライフ {l}", "huRead": "間違っていると思う単語をタップ。外すとチームのライフが減ります。", "huWin": "成功！間違いを全部見つけた 🎉", "huLose": "チームのライフが尽きた", "huList": "答え", "huMissed": "誰も見つけられなかった", "huExpSpell": "スペル：正しくは {r}", "huExpForm": "文法：{w} は {r} が正しい", "huExpConf": "{w} と {r} は紛らわしい。ここは {r}", "huCat_legend": "伝説", "huCat_place": "名所", "huCat_history": "歴史"});
-Object.assign(STR.ko,{"huName": "함께 틀린 글자 찾기", "huSub": "2~6명이 아일랜드의 짧은 이야기(전설·명소·역사)를 함께 읽고 숨은 오류를 찾아요! 인원이 많을수록 오류도, 팀 생명도 늘어나요.", "huErrs": "오류", "huLives": "팀 생명", "huLivesN": "{n}명 · 생명 {l}", "huRead": "틀렸다고 생각하는 단어를 누르세요. 잘못 누르면 팀 생명이 줄어요.", "huWin": "성공! 오류를 모두 찾았어요 🎉", "huLose": "팀 생명이 다 떨어졌어요", "huList": "정답", "huMissed": "아무도 못 찾음", "huExpSpell": "철자: 올바른 단어는 {r}", "huExpForm": "문법: {w} → {r}", "huExpConf": "{w}와 {r}은 헷갈리기 쉬워요. 여기서는 {r}", "huCat_legend": "전설", "huCat_place": "명소", "huCat_history": "역사"});
+Object.assign(STR.zh,{"huName": "合作找錯字", "huSub": "1–6 人一起讀一篇愛爾蘭小故事（傳說、景點、歷史），把藏在裡面的錯字找出來！人越多，錯字越多，團隊生命也越長。", "huErrs": "錯字", "huLives": "團隊生命", "huLivesN": "{n} 人 · 生命 {l}", "huRead": "點你覺得寫錯的字。點錯會扣團隊生命。", "huWin": "成功！全部錯字都找到了 🎉", "huLose": "團隊生命用完了", "huList": "錯字解答", "huMissed": "沒人找到", "huExpSpell": "拼字錯誤，正確拼法是 {r}", "huExpForm": "文法錯誤：{w} 要改成 {r}", "huExpConf": "{w} 和 {r} 容易搞混，這裡要用 {r}", "huCat_legend": "傳說", "huCat_place": "景點", "huCat_history": "歷史"});
+Object.assign(STR.en,{"huName": "Team error hunt", "huSub": "1–6 players read a short Irish story (legends, places, history) together and find the hidden mistakes! More players means more mistakes and a longer team life bar.", "huErrs": "Mistakes", "huLives": "Team life", "huLivesN": "{n} players · {l} lives", "huRead": "Tap the words you think are wrong. Wrong taps cost team life.", "huWin": "Success! Every mistake found 🎉", "huLose": "The team ran out of lives", "huList": "Answers", "huMissed": "nobody found it", "huExpSpell": "Spelling: the correct word is {r}", "huExpForm": "Grammar: {w} should be {r}", "huExpConf": "{w} and {r} are easy to mix up; here it should be {r}", "huCat_legend": "Legend", "huCat_place": "Place", "huCat_history": "History"});
+Object.assign(STR.hi,{"huName": "साथ में ग़लती खोजें", "huSub": "1–6 खिलाड़ी साथ में एक छोटी आयरिश कहानी (लोककथा, जगह, इतिहास) पढ़ें और छिपी ग़लतियाँ ढूँढें! जितने ज़्यादा खिलाड़ी, उतनी ज़्यादा ग़लतियाँ और लंबी टीम-जान।", "huErrs": "ग़लतियाँ", "huLives": "टीम की जान", "huLivesN": "{n} खिलाड़ी · {l} जान", "huRead": "जो शब्द ग़लत लगे उस पर टैप करें। ग़लत टैप से टीम की जान घटती है।", "huWin": "शाबाश! सारी ग़लतियाँ मिल गईं 🎉", "huLose": "टीम की जान ख़त्म", "huList": "उत्तर", "huMissed": "किसी को नहीं मिली", "huExpSpell": "वर्तनी: सही शब्द {r} है", "huExpForm": "व्याकरण: {w} की जगह {r}", "huExpConf": "{w} और {r} में भ्रम होता है; यहाँ {r} होना चाहिए", "huCat_legend": "लोककथा", "huCat_place": "जगह", "huCat_history": "इतिहास"});
+Object.assign(STR.es,{"huName": "Caza de errores en equipo", "huSub": "De 1 a 6 jugadores leen juntos una breve historia irlandesa (leyendas, lugares, historia) y buscan los errores escondidos. Más jugadores: más errores y más vidas para el equipo.", "huErrs": "Errores", "huLives": "Vida del equipo", "huLivesN": "{n} jugadores · {l} vidas", "huRead": "Toca las palabras que creas que están mal. Fallar quita vida al equipo.", "huWin": "¡Lo lograsteis! Todos los errores encontrados 🎉", "huLose": "El equipo se quedó sin vidas", "huList": "Soluciones", "huMissed": "nadie lo encontró", "huExpSpell": "Ortografía: lo correcto es {r}", "huExpForm": "Gramática: {w} debe ser {r}", "huExpConf": "{w} y {r} se confunden fácilmente; aquí va {r}", "huCat_legend": "Leyenda", "huCat_place": "Lugar", "huCat_history": "Historia"});
+Object.assign(STR.ja,{"huName": "みんなで間違い探し", "huSub": "1〜6人でアイルランドの短いお話（伝説・名所・歴史）を読んで、隠れた間違いを見つけよう！人数が多いほど間違いもチームのライフも増えます。", "huErrs": "間違い", "huLives": "チームのライフ", "huLivesN": "{n}人 · ライフ {l}", "huRead": "間違っていると思う単語をタップ。外すとチームのライフが減ります。", "huWin": "成功！間違いを全部見つけた 🎉", "huLose": "チームのライフが尽きた", "huList": "答え", "huMissed": "誰も見つけられなかった", "huExpSpell": "スペル：正しくは {r}", "huExpForm": "文法：{w} は {r} が正しい", "huExpConf": "{w} と {r} は紛らわしい。ここは {r}", "huCat_legend": "伝説", "huCat_place": "名所", "huCat_history": "歴史"});
+Object.assign(STR.ko,{"huName": "함께 틀린 글자 찾기", "huSub": "1~6명이 아일랜드의 짧은 이야기(전설·명소·역사)를 함께 읽고 숨은 오류를 찾아요! 인원이 많을수록 오류도, 팀 생명도 늘어나요.", "huErrs": "오류", "huLives": "팀 생명", "huLivesN": "{n}명 · 생명 {l}", "huRead": "틀렸다고 생각하는 단어를 누르세요. 잘못 누르면 팀 생명이 줄어요.", "huWin": "성공! 오류를 모두 찾았어요 🎉", "huLose": "팀 생명이 다 떨어졌어요", "huList": "정답", "huMissed": "아무도 못 찾음", "huExpSpell": "철자: 올바른 단어는 {r}", "huExpForm": "문법: {w} → {r}", "huExpConf": "{w}와 {r}은 헷갈리기 쉬워요. 여기서는 {r}", "huCat_legend": "전설", "huCat_place": "명소", "huCat_history": "역사"});
 Object.assign(STR.zh,{"pgJoinTitle": "朋友開好房間了？輸入房號加入", "pgJoinFail": "加入房間失敗，請確認房號後再試一次"});
 Object.assign(STR.en,{"pgJoinTitle": "Friend already made a room? Enter the code to join", "pgJoinFail": "Couldn't join the room. Check the code and try again."});
 Object.assign(STR.hi,{"pgJoinTitle": "दोस्त ने कमरा बना लिया? कोड डालकर जुड़ें", "pgJoinFail": "कमरे में नहीं जुड़ पाए। कोड जाँचकर फिर कोशिश करें।"});
@@ -10602,11 +10606,11 @@ function plzBusStep(dt){ const R=ROOM, B=R.bus, now=plzSrv();
   const st0=B.st; let left=0;
   if(first&&B.st!=="out"){ B.et=0;
     if(B.st!=="wait"){ const A=B.la?B.la+PLZ_BUS.inT*1000:plzBusArr(first); let k=1-(A-now)/(PLZ_BUS.inT*1000); left=A-now;
-      if(B.st==="gone"&&k>=1&&!B.la){ B.la=now; k=0; left=PLZ_BUS.inT*1000; }   // its time already passed (e.g. it was just driving off): drive in now
+      if(B.st==="gone"&&k>=1&&!B.la&&B.lf){ B.la=now; k=0; left=PLZ_BUS.inT*1000; }   // its time already passed because it was just driving off: drive in now (someone who walks in late sees it already parked, like everyone else)
       if(k<0){ B.st="gone"; B.x=PLZ_BUS.from; }
       else if(k<1){ B.st="in"; B.x=PLZ_BUS.from+(B.x0-PLZ_BUS.from)*(1-Math.pow(1-k,3)); }
-      else { B.st="wait"; B.x=B.x0; B.la=0; } } }
-  else if(B.st==="wait"||B.st==="in"){ B.et+=dt; if(B.et>=(B.st==="in"?0:PLZ_BUS.leave)){ B.st="out"; B.t=0; B.xo=B.x; } }
+      else { B.st="wait"; B.x=B.x0; B.la=0; B.lf=0; } } }
+  else if(B.st==="wait"||B.st==="in"){ B.et+=dt; if(B.et>=(B.st==="in"?0:PLZ_BUS.leave)){ B.st="out"; B.t=0; B.xo=B.x; B.lf=1; } }
   else if(B.st==="out"){ B.t+=dt; const k=Math.min(1,B.t/PLZ_BUS.outT); B.x=B.xo+(PLZ_BUS.to-B.xo)*k*k; if(k>=1){ B.st="gone"; B.x=PLZ_BUS.from; B.la=0; } }
   if(st0!==B.st) B.o.el.style.visibility=B.st==="gone"?"hidden":"";
   if(B.st==="in"||B.st==="out"||st0!==B.st){ B.o.q.x=B.x; B.o.el.style.transform=`translateX(${Math.round(B.x-B.x0)}px)`; }
@@ -11470,7 +11474,8 @@ function loginPop(force){
     let onb=null; try{ onb=localStorage.getItem(ONB_KEY); }catch(e){} if(!onb) return; }
   S.lgShown=t; const note=loginSettle()||(L.note&&L.note.d===t?L.note:null);
   let el=document.getElementById("lgPop"); if(el) el.remove(); el=document.createElement("div"); el.id="lgPop";
-  const draw=res=>{ const claimed=!!L.last&&L.last>=t, cur=claimed?(L.cyc+6)%7:(L.cyc||0)%7, b=streakBest(), tier=streakTier(), nx=nextTitle();
+  const draw=res=>{ const L=loginSt();   /* read it again: a cloud sync while the pop-up is open replaces the game object, and the old one would keep showing the claim button */
+    const claimed=!!L.last&&L.last>=t, cur=claimed?(L.cyc+6)%7:(L.cyc||0)%7, b=streakBest(), tier=streakTier(), nx=nextTitle();
     const slots=LOGIN_CYCLE.map((r,i)=>`<div class="lg-slot${i===cur?" cur":""}${i<cur||(claimed&&i===cur)?" got":""}${i===6?" big":""}"><small>${T("lgDay",{n:i+1})}</small><span>${STYLE_IC}${r.s}</span>${r.g?`<span>🪙${r.g.toLocaleString()}</span>`:""}${r.tr?`<span>⏸️</span>`:""}${i<cur||(claimed&&i===cur)?`<i>✓</i>`:""}</div>`).join("");
     const ladder=[[0,0],...STREAK_STEPS].map(([d,tt])=>`<div class="lg-rung${b>=d?" got":""}${tier===tt?" now":""}">${tt?sbArt(tt,28,false):`<span class="lg-sprout">🌱</span>`}<b>${esc(titleName(tt))}</b><small class="muted">${d?T("lgRung",{d}):"—"}</small></div>`).join("");
     const gotLine=res?`<div class="lg-got"><b>${T("lgGot")}</b> ${STYLE_IC}+${res.r.s}${res.r.g?` · 🪙+${res.r.g.toLocaleString()}`:""}${res.tr?` · ⏸️+1`:""}${res.full?`<small class="muted"> ${T("lgTruceFull",{n:TRUCE_CAP})}</small>`:""}</div>${res.mile?`<div class="lg-mile">🎉 ${T("lgMile",{d:res.mile.d,t:titleName(res.mile.t),n:res.mile.n})}</div>`:""}`:"";

@@ -67,7 +67,7 @@
     edit: ["✏️ 修改文字", "✏️ Edit text"], editDone: ["✓ 完成修改", "✓ Done"], lines: ["一行一項", "one per line"],
     pages: ["目前約 {n} 頁", "About {n} page(s)"], tooLong: ["超過 2 頁了，刪掉比較舊或不相關的內容", "Over 2 pages: cut older or less relevant parts"],
     nonLatin: ["PDF 只能放英文字，中文字已拿掉：請把姓名、地點改成英文", "The PDF only takes English letters: Chinese characters were left out, write names and places in English"],
-    e_login: ["要先登入 Google 才能用 AI 寫履歷", "Sign in with Google to use the AI writer"], e_setup: ["AI 還沒開通，請稍後再試", "The AI writer is not switched on yet"],
+    e_login: ["要先登入 Google 才能用 AI 寫履歷", "Sign in with Google to use the AI writer"], e_setup: ["AI 還沒開通，請稍後再試", "The AI writer is not switched on yet"], e_long: ["內容太長了，請把工作內容或自我介紹寫短一點再試", "That is too long. Please shorten your job details or summary and try again"],
     e_day: ["今天的 3 次用完了，明天再來", "You've used today's 3 writes, come back tomorrow"], e_month: ["這個月的 10 次用完了", "You've used this month's 10 writes"],
     e_full: ["今天大家寫的份數已經滿了，明天再來", "Today's writes for everyone are used up, come back tomorrow"], e_busy: ["現在太多人在用，等一下再試", "Too busy right now, try again soon"], e_refused: ["AI 沒辦法處理這些內容，請修改後再試", "The AI couldn't write this, change your answers and try again"],
     e_net: ["連線失敗或 AI 出錯，請再試一次（AI 出錯不扣次數）", "Connection or AI error, try again (AI errors are not counted)"], e_banned: ["這個帳號不能使用", "This account can't use it"],
@@ -83,7 +83,9 @@
   const zh = () => (O.lang || "zh") === "zh";
   const t = (k, v) => { const w = W[k]; let s = L && L.W && L.W[k] != null ? L.W[k] : w ? (zh() ? w[0] : w[1]) : k; if (v && typeof s === "string") for (const [a, b] of Object.entries(v)) s = s.split("{" + a + "}").join(b); return s; };
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-  const toast = m => (O.toast || (x => alert(x)))(m), sfx = n => { try { O.sfx && O.sfx(n); } catch (e) { } };
+  // messages show inside the CV window while it is open (the page's own toast sits behind it)
+  let msgT = 0;
+  const toast = m => { if (!box) return (O.toast || (x => alert(x)))(m); let n = box.querySelector(".cvb-msg"); if (!n) { n = document.createElement("div"); n.className = "cvb-msg"; n.setAttribute("role", "status"); box.appendChild(n); } n.textContent = m; clearTimeout(msgT); msgT = setTimeout(() => n.remove(), 4500); }, sfx = n => { try { O.sfx && O.sfx(n); } catch (e) { } };
 
   const JOBS = [["Barista", "咖啡師"], ["Waiter / Waitress", "餐廳外場"], ["Kitchen porter", "廚房助手"], ["Chef / Commis chef", "廚師"], ["Retail assistant", "零售店員"], ["Warehouse operative", "倉庫作業員"], ["Cleaner / Housekeeping", "清潔／房務"], ["Hotel receptionist", "飯店櫃檯"], ["Customer service", "客服"], ["Childcare / Au pair", "托育／保母"], ["Office administrator", "行政助理"], ["Software / IT", "軟體／IT"]];
   const VISAS = [["", "—", "—"], ["Working Holiday Authorisation", "打工度假 (WHA)", "Working Holiday (WHA)"], ["Stamp 2 student (20 h/week in term, 40 h in holidays)", "學生 Stamp 2", "Student, Stamp 2"], ["Stamp 1G graduate", "畢業生 Stamp 1G", "Graduate, Stamp 1G"],
@@ -101,6 +103,7 @@
 
   // ---------- style ----------
   const CSS = `
+.cvb-msg{position:fixed;left:50%;transform:translateX(-50%);top:calc(14px + env(safe-area-inset-top,0px));max-width:min(92vw,420px);background:#1d2b25;color:#fff;padding:9px 16px;border-radius:14px;font-size:14px;line-height:1.4;text-align:center;z-index:2;box-shadow:0 4px 14px rgba(0,0,0,.3)}
 .cvb{position:fixed;inset:0;z-index:38;background:rgba(10,20,16,.55);display:grid;place-items:center;padding:max(10px,env(safe-area-inset-top)) 10px max(10px,env(safe-area-inset-bottom));font-family:var(--f-ui,system-ui,sans-serif);animation:cvIn .18s ease-out both}
 @keyframes cvIn{from{opacity:0}to{opacity:1}}
 .cvb *{box-sizing:border-box}
@@ -327,10 +330,10 @@
     if (!a.work.length && !a.education.length) return toast(t("needSome"));
     busy = true; edit = false; D.step = STEPS.indexOf("result"); draw();
     const r = await call(pro ? { answers: a, pro: true } : { answers: a });   // contact details (D.c) are never sent
-    busy = false;
+    busy = false; if (!box) { if (r && r.cv) { D.cv = r.cv; D.pro = !!r.pro; if (r.left) left = r.left; save(); } return; }   // window closed while the AI was writing: keep the result, nothing to redraw
     if (r && r.cv) { D.cv = r.cv; D.pro = !!r.pro; if (r.left) left = r.left; save(); sfx("prize"); }
     else if (r.error === "empty") toast(t("needSome"));
-    else toast(t("e_" + (["login", "setup", "day", "month", "busy", "full", "refused", "banned", "pro", "proOut"].includes(r.error) ? r.error : "net")));
+    else toast(t("e_" + (["login", "setup", "long", "day", "month", "busy", "full", "refused", "banned", "pro", "proOut"].includes(r.error) ? r.error : "net")));
     draw();
   }
 
