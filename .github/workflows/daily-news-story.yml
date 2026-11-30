@@ -94,6 +94,12 @@ jobs:
           K=${{ steps.day.outputs.key }}
           mkdir -p social/stories
           cp out/story.jpg social/stories/S$K.jpg; cp out/story.mp4 social/stories/V$K.mp4
+          # IG Stories refuse videos over 60 s ("建立影音素材失敗"); the explainer can run ~70 s, so speed the story copy up.
+          d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 social/stories/V$K.mp4)
+          f=$(python -c "print(f'{max(1.0, $d/58.0):.4f}')")
+          ffmpeg -y -v error -i social/stories/V$K.mp4 -filter_complex "[0:v]setpts=PTS/$f[v];[0:a]atempo=$f,aresample=48000[a]" \
+            -map "[v]" -map "[a]" -c:v libx264 -preset medium -crf 23 -pix_fmt yuv420p -r 30 -c:a aac -b:a 128k -ar 48000 -movflags +faststart /tmp/v.mp4 \
+            && mv /tmp/v.mp4 social/stories/V$K.mp4 && echo "story video $d s -> speed x$f"
           python - <<PY
           import json, datetime, zoneinfo
           p = "social/schedule.json"; s = json.load(open(p, encoding="utf-8"))
