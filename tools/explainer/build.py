@@ -26,7 +26,7 @@ DATE = S.get("date", "")
 lines, scenes = S.get("lines") or [], S.get("scenes") or []
 if not (5 <= len(lines) <= 14): bad(f"{len(lines)} lines")
 if not (2 <= len(scenes) <= 8): bad(f"{len(scenes)} scenes")
-if sum(len(l.get("en", "").split()) for l in lines) > 150: bad("script too long")
+if sum(len(l.get("en", "").split()) for l in lines) > 140: bad("script too long")
 for i, l in enumerate(lines):
     if l.get("who") not in ("A", "B") or not l.get("en") or not l.get("zh"): bad(f"line {i}")
     if not isinstance(l.get("scene"), int) or not 0 <= l["scene"] < len(scenes): bad(f"line {i} scene")
@@ -105,6 +105,17 @@ def norm(w): return re.sub(r"[^\w%€$£']", "", w).lower()
 
 
 LEAD, GAP, END = 0.6, 0.3, 4.2
+# Instagram Stories take at most 60 s of video: if the voices run long, speed every line up (atempo keeps the pitch).
+MAX_LEN = float(os.environ.get("MAX_LEN", "58.5"))
+speech = sum(dur(os.path.join(AUD, f"{i}.mp3")) for i in range(len(lines)))
+fixed = LEAD + GAP * len(lines) + END
+SPEED = min(1.4, max(1.0, speech / max(1.0, MAX_LEN - fixed)))
+if SPEED > 1.0:
+    print(f"script is {speech + fixed:.1f} s; speeding voices up x{SPEED:.2f}")
+    for i in range(len(lines)):
+        src = os.path.join(AUD, f"{i}.mp3"); os.replace(src, src + ".orig.mp3")
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", src + ".orig.mp3", "-af", f"atempo={SPEED:.4f}", src], check=True)
+        WB[i] = [dict(w, t=w["t"] / SPEED) for w in WB[i]]
 TMP = os.path.join(OUT, "tmp"); os.makedirs(TMP, exist_ok=True)
 def sil(n, s):
     p = os.path.join(TMP, n + ".wav")
@@ -184,3 +195,4 @@ json.dump(dict(title=title, description="\n".join(x for x in desc if x is not No
                tags=["英文學習", "每日英文", "英文新聞", "BinBin", "Shorts"]),
           open(os.path.join(OUT, "youtube.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print("explainer built", DATE, round(total, 1), "s, hosts", A["key"], B["key"])
+if total > 60: sys.exit(f"video is {total:.1f} s, over the 60 s Story limit")

@@ -32,7 +32,7 @@ Check a spec without building: `CHECK_ONLY=1 python3 tools/explainer/build.py sp
 ```
 
 ### Script rules
-- 8–12 lines, 90–130 English words in total (≈ 45–55 s). A = explains (most lines), B = asks the questions a learner would ask
+- 8–11 lines, 90–115 English words in total (≈ 45–55 s). The video MUST stay under 60 s (Instagram Story limit); build.py speeds the voices up if the script runs long, so keep it short and it sounds natural. A = explains (most lines), B = asks the questions a learner would ask
   ("Wait, why?", "How much is that?", "So what happens next?"). Natural spoken B1 English, short sentences.
 - Write numbers the way they are said (`thirteen percent`, `half a million`, `two point three billion euro`), never digits, so the voice reads them right.
 - `zh`: natural Traditional Chinese (Taiwan) translation of that line. `key`: 1–4 words of THAT line to highlight (exact words as written, no punctuation).
