@@ -2163,7 +2163,7 @@ STR.es.goal="Objetivo: avanzar desde el pueblo más pequeño hasta Dublín y con
 
 function T(k, v){ let s=(STR[LANG]&&STR[LANG][k]) ?? (LANG!=="zh"?STR.en[k]:null) ?? STR.zh[k] ?? k; if(v) for(const [a,b] of Object.entries(v)) s=s.split("{"+a+"}").join(b); return s; }
 const LOCALE={zh:"zh-TW", en:"en-IE", hi:"hi-IN", es:"es-ES", ja:"ja-JP", ko:"ko-KR"};
-const TOPICS={"勞資":{en:"Labour",hi:"श्रम",es:"Trabajo",ja:"労働",ko:"노동"},"環境":{en:"Environment",hi:"पर्यावरण",es:"Medio ambiente",ja:"環境",ko:"환경"},"住房":{en:"Housing",hi:"आवास",es:"Vivienda",ja:"住宅",ko:"주거"},"觀光":{en:"Tourism",hi:"पर्यटन",es:"Turismo",ja:"観光",ko:"관광"},"健康":{en:"Health",hi:"स्वास्थ्य",es:"Salud",ja:"健康",ko:"건강"},"經濟":{en:"Economy",hi:"अर्थव्यवस्था",es:"Economía",ja:"経済",ko:"경제"},"教育":{en:"Education",hi:"शिक्षा",es:"Educación",ja:"教育",ko:"교육"},"科技":{en:"Tech",hi:"तकनीक",es:"Tecnología",ja:"テクノロジー",ko:"기술"},"文化":{en:"Culture",hi:"संस्कृति",es:"Cultura",ja:"文化",ko:"문화"},"社會":{en:"Society",hi:"समाज",es:"Sociedad",ja:"社会",ko:"사회"},"政治":{en:"Politics",hi:"राजनीति",es:"Política",ja:"政治",ko:"정치"}};
+const TOPICS={"勞資":{en:"Labour",hi:"श्रम",es:"Trabajo",ja:"労働",ko:"노동"},"環境":{en:"Environment",hi:"पर्यावरण",es:"Medio ambiente",ja:"環境",ko:"환경"},"住房":{en:"Housing",hi:"आवास",es:"Vivienda",ja:"住宅",ko:"주거"},"觀光":{en:"Tourism",hi:"पर्यटन",es:"Turismo",ja:"観光",ko:"관광"},"健康":{en:"Health",hi:"स्वास्थ्य",es:"Salud",ja:"健康",ko:"건강"},"經濟":{en:"Economy",hi:"अर्थव्यवस्था",es:"Economía",ja:"経済",ko:"경제"},"教育":{en:"Education",hi:"शिक्षा",es:"Educación",ja:"教育",ko:"교육"},"科技":{en:"Tech",hi:"तकनीक",es:"Tecnología",ja:"テクノロジー",ko:"기술"},"文化":{en:"Culture",hi:"संस्कृति",es:"Cultura",ja:"文化",ko:"문화"},"社會":{en:"Society",hi:"समाज",es:"Sociedad",ja:"社会",ko:"사회"},"政治":{en:"Politics",hi:"राजनीति",es:"Política",ja:"政治",ko:"정치"},"國際":{en:"World",hi:"विश्व",es:"Internacional",ja:"国際",ko:"국제"}};
 const topicOf=a=>!a.topic?"":LANG==="zh"?a.topic:((TOPICS[a.topic]||{})[LANG]||a.topic);
 const sumOf=a=>LANG==="ja"?(a.summaryJa||a.summaryEn||a.summaryZh):LANG==="ko"?(a.summaryKo||a.summaryEn||a.summaryZh):LANG==="es"?(a.summaryEs||a.summaryEn||a.summaryZh):LANG==="hi"?(a.summaryHi||a.summaryEn||a.summaryZh):LANG==="en"?(a.summaryEn||a.summaryZh):a.summaryZh;
 // meaning of a gloss entry or a saved word in the current language
@@ -2399,7 +2399,7 @@ function advBanner(){ return featLock("adv")?`<div class="adv-banner ul-ban"><sp
 function artCard(a, d){
   const lu=lookedUpFor(d,a).length, post=postFor(d,a);
   const status = post ? `<span class="chip done">${T("chipDone",{r:post.total?post.score+"/"+post.total:T("chipDoneNone")})}</span>` : (lu?`<span class="chip new">${T("chipRead",{n:lu})}</span>`:"");
-  return `<button data-artid="${esc(a.id)}"><span class="row" style="gap:8px">${a.region?`<span class="chip reg">📍 ${esc(regionLabel(a.region))}</span>`:""}${a.topic?`<span class="chip topic">${esc(topicOf(a))}</span>`:""}<span class="eyebrow">${esc(fmtDate(a.date))}</span>${status}</span><b>${esc(a.title)}</b>${sumOf(a)?`<span class="muted" style="font-size:13px">${esc(sumOf(a))}</span>`:""}</button>`;
+  return `<button data-artid="${esc(a.id)}"><span class="row" style="gap:8px">${a.region?`<span class="chip reg">📍 ${esc(regionLabel(a.region))}</span>`:""}${a.world?`<span class="chip reg">🌍 ${T("worldTag")}</span>`:""}${a.topic&&!a.world?`<span class="chip topic">${esc(topicOf(a))}</span>`:""}<span class="eyebrow">${esc(fmtDate(a.date))}</span>${status}</span><b>${esc(a.title)}</b>${sumOf(a)?`<span class="muted" style="font-size:13px">${esc(sumOf(a))}</span>`:""}</button>`;
 }
 
 function viewToday(){
@@ -2414,7 +2414,7 @@ function viewToday(){
   const step=(n,cls,title,sub,act)=>`<button class="step ${cls}" ${act?`data-act="${act}"`:"disabled"}><span class="n">${cls.includes("done")?"✓":n}</span><span><b>${title}</b><span class="s">${sub}</span></span><span class="go">${act&&!cls.includes("done")?T("start"):(act?T("again"):"")}</span></button>`;
   const total=[...S.words.values()];
   const tested=total.reduce((a,w)=>a+(w.correct||0)+(w.wrong||0),0), right=total.reduce((a,w)=>a+(w.correct||0),0);
-  const extras=S.index.filter(a=>a.date===art.date && a.id!==art.id && !(regionKey().startsWith("IE-")&&!a.region&&(a.rank||1)>2));
+  const extras=S.index.filter(a=>a.date===art.date && a.id!==art.id && !(regionKey().startsWith("IE-")&&!a.region&&!a.world&&(a.rank||1)>2));
   return `<div class="view">
     ${regionNotice()}
     <section class="hero"><div class="eyebrow">${art.region?`📍 ${esc(regionLabel(art.region))} · `:""}${isToday?T("todayHead"):T("latestHead",{d:esc(fmtDate(art.date))})}</div><h1>${esc(art.title)}</h1></section>
@@ -2865,7 +2865,7 @@ function viewArch(){
     <div id="archList" style="display:flex;flex-direction:column;gap:18px">${archList()}</div>
     <p class="muted" style="font-size:13px">${T("archNote")}</p></div>`;
 }
-function archHay(a){ return [a.title,a.summaryZh,a.summaryEn,sumOf(a),a.topic,topicOf(a),a.region?regionLabel(a.region):""].filter(Boolean).join("\n").toLowerCase(); }
+function archHay(a){ return [a.title,a.summaryZh,a.summaryEn,sumOf(a),a.topic,topicOf(a),a.region?regionLabel(a.region):"",a.world?T("worldTag"):""].filter(Boolean).join("\n").toLowerCase(); }
 function archList(){
   const d=dayRec(), terms=S.archQ.trim().toLowerCase().split(/\s+/).filter(Boolean);
   let list=terms.length?S.index.filter(a=>{ const h=archHay(a); return terms.every(t=>h.includes(t)); }):S.index;
@@ -4867,7 +4867,7 @@ function devPanel(){
     <div class="dev-body">${body}</div>
     <button class="btn" data-act="devexit" style="background:var(--bad)">${T("devExit")}</button></section>`;
 }
-const APP_VERSION="2026.11.167";
+const APP_VERSION="2026.11.168";
 const SUPPORT_ON=false;   // 「贊助開發者」card: hidden until the official release (still shown in developer mode for preview)   // 年份.月份.版號 — bump the build number on every release, reset to 1 each new month
 function devFooter(){
   return `<div class="dev-foot"><button class="ver" data-act="devtap">${T("version")} ${APP_VERSION}</button><div class="muted sm-t copy-foot">© 2026 BinBin daily · All rights reserved</div>
@@ -4960,6 +4960,7 @@ function countryName(c){ try{ return new Intl.DisplayNames([LOCALE[LANG]||"en"],
 function regionLabel(key){ key=key||regionKey(); if(key.startsWith("IE-")){ const c=COUNTIES.find(x=>x.toLowerCase()===key.slice(3))||key.slice(3); return T("countyOf",{c}); } return countryName(key); }
 function artPrio(a){ // lower = shown first on the same day
   const key=regionKey();
+  if(a.world) return key==="IE"?1.5:key.startsWith("IE-")?1:5.15; // 🌍 world headline: right after the main story (never the main story itself)
   if(a.region) return a.region===key?1+(a.rank||1)*0.1:99;
   if(key==="IE") return a.rank||1;
   if(key.startsWith("IE-")) return a.rank===1?0:a.rank===2?2:3;
@@ -12391,6 +12392,12 @@ Object.assign(STR.hi,{"plzSpot_stop": "यहाँ बस का इंतज�
 Object.assign(STR.es,{"plzSpot_stop": "Espera el bus aquí", "plzBusIn": "Bus en {n} s", "plzBusCome": "¡Ya llega el bus!", "plzBusHere": "Llegó el bus, ¡sube!"});
 Object.assign(STR.ja,{"plzSpot_stop": "ここでバスを待とう", "plzBusIn": "バスまであと{n}秒", "plzBusCome": "バスが来た！", "plzBusHere": "バス到着、乗ろう"});
 Object.assign(STR.ko,{"plzSpot_stop": "여기서 버스 기다리기", "plzBusIn": "버스 {n}초 후 도착", "plzBusCome": "버스가 와요!", "plzBusHere": "버스 도착, 타세요"});
+Object.assign(STR.zh,{"worldTag":"世界頭條"});
+Object.assign(STR.en,{"worldTag":"World headline"});
+Object.assign(STR.hi,{"worldTag":"विश्व की बड़ी ख़बर"});
+Object.assign(STR.es,{"worldTag":"Noticia mundial"});
+Object.assign(STR.ja,{"worldTag":"世界のトップニュース"});
+Object.assign(STR.ko,{"worldTag":"세계 헤드라인"});
 Object.assign(STR.zh,{"legalT": "關於、條款與退款", "legalSub": "營運者資訊、彩虹寶庫商品與價格、付款與退款政策、使用條款和隱私權政策。", "legalOpen": "查看", "vtLegal": "購買即表示你同意道具立即交付，並了解交付後不再適用 14 天撤回權。沒收到道具或重複扣款一定退款。", "vtLegalLink": "付款與退款政策"});
 Object.assign(STR.zh,{"grLooksNote":"你在字典查過單字的次數（同一個字再查也算）。","grWordsNote":"讀過的文章裡出現的單字，加上你查過的字，每個字只算一次。"});
 Object.assign(STR.zh,{"backOvw":"回總覽","tabOvw":"總覽","ovwToDict":"打開字典（{n} 個單字）"});

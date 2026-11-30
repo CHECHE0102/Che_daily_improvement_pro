@@ -107,6 +107,27 @@ lines += [["s5", "en", f"Today, the game has {said}. Can't see your area? Pick i
           ["s6", "en", "One news story a day, to learn English. Come and play at BinBin daily dot com!"]]
 json.dump(dict(date=DATE, lines=lines), open(os.path.join(OUT, "script.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
+# ---------- YouTube title + description (uploaded private by the workflow) ----------
+def clip(t, n=13):
+    t = re.split(r"[，,；;：:]", t)[0].rstrip("。")
+    return t if len(t) <= n else t[:n - 1] + "…"
+heads = [clip(n["zh"]) for n in news if n["zh"]]
+title = f"今天的英文新聞 {m}/{d}"
+for i in range(len(heads), 0, -1):
+    t = f"{title}｜{'／'.join(heads[:i])} #Shorts"
+    if len(t) <= 100: title = t; break
+else:
+    title += " #Shorts"
+desc = [f"每天 1 分鐘，聽今天 BinBin 遊戲裡的英文新聞 🍀（{m}月{d}日）", ""]
+for i, n in enumerate(news, 1):
+    desc += [f"{i}. {n['en']}", f"   {n['zh']}。" if n["zh"] else ""]
+    if n.get("word"): desc.append(f"   今日單字：{n['word']}（{n['wordZh']}）")
+desc += ["", "👉 每天一則新聞練英文，來玩：https://binbindaily.com", "",
+         "#英文學習 #每日英文 #英文新聞 #BinBin #Shorts"]
+json.dump(dict(title=title, description="\n".join(desc), privacy="private",
+               tags=["英文學習", "每日英文", "英文新聞", "BinBin", "Shorts"]),
+          open(os.path.join(OUT, "youtube.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
 # ---------- voice ----------
 import edge_tts
 # Each host gets their own voice: the English accent of their country (he reads English),
