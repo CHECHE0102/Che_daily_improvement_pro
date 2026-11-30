@@ -4867,7 +4867,7 @@ function devPanel(){
     <div class="dev-body">${body}</div>
     <button class="btn" data-act="devexit" style="background:var(--bad)">${T("devExit")}</button></section>`;
 }
-const APP_VERSION="2026.11.166";
+const APP_VERSION="2026.11.167";
 const SUPPORT_ON=false;   // 「贊助開發者」card: hidden until the official release (still shown in developer mode for preview)   // 年份.月份.版號 — bump the build number on every release, reset to 1 each new month
 function devFooter(){
   return `<div class="dev-foot"><button class="ver" data-act="devtap">${T("version")} ${APP_VERSION}</button><div class="muted sm-t copy-foot">© 2026 BinBin daily · All rights reserved</div>
@@ -8638,6 +8638,10 @@ Object.assign(STR.hi,{pvCard:"गोपनीयता और खाता", pvO
 Object.assign(STR.es,{pvCard:"Privacidad y cuenta", pvOpen:"Política de privacidad", delBtn:"Eliminar mi cuenta y mis datos", delYes:"Eliminar para siempre", pvEnOnly:"Por ahora esta política está disponible en inglés."});
 Object.assign(STR.ja,{pvCard:"プライバシーとアカウント", pvOpen:"プライバシーポリシー", delBtn:"アカウントとデータを削除", delYes:"完全に削除する", pvEnOnly:"このポリシーは現在英語のみです。"});
 Object.assign(STR.ko,{pvCard:"개인정보와 계정", pvOpen:"개인정보 처리방침", delBtn:"내 계정과 데이터 삭제", delYes:"영구 삭제", pvEnOnly:"현재 이 방침은 영어로만 제공돼요."});
+Object.assign(STR.hi,{delBtnLocal:"इस फ़ोन का डेटा मिटाएँ"});
+Object.assign(STR.es,{delBtnLocal:"Borrar los datos de este teléfono"});
+Object.assign(STR.ja,{delBtnLocal:"このスマホのデータを消去"});
+Object.assign(STR.ko,{delBtnLocal:"이 휴대폰의 데이터 지우기"});
 Object.assign(STR.zh,{preDue:"{d} 個今天該複習的字優先，共 {k} 題（間隔複習）"}); Object.assign(STR.en,{preDue:"{d} words due today come first · {k} questions (spaced review)"}); Object.assign(STR.hi,{preDue:"आज के {d} शब्द पहले · कुल {k} प्रश्न"}); Object.assign(STR.es,{preDue:"Primero {d} palabras que tocan hoy · {k} preguntas"}); Object.assign(STR.ja,{preDue:"今日の復習 {d} 語を優先 · 全 {k} 問"}); Object.assign(STR.ko,{preDue:"오늘 복습할 {d}개 먼저 · 총 {k}문제"});
 Object.assign(STR.zh,{readRec:"錄音版"}); Object.assign(STR.en,{readRec:"Recorded"}); Object.assign(STR.hi,{readRec:"रिकॉर्डेड"}); Object.assign(STR.es,{readRec:"Grabado"}); Object.assign(STR.ja,{readRec:"録音版"}); Object.assign(STR.ko,{readRec:"녹음본"});
 /* ----- one-time character choice (boy / girl); cannot be changed afterwards ----- */
@@ -10115,7 +10119,7 @@ Object.assign(STR.hi,{"noEnVoice": "इस डिवाइस में अं�
 Object.assign(STR.es,{"noEnVoice": "Este dispositivo no tiene voz en inglés y la pronunciación puede sonar rara. Añade una voz inglesa en los ajustes del sistema o prueba Chrome, Edge o Safari."});
 Object.assign(STR.ja,{"noEnVoice": "この端末には英語の音声がないため、発音が不自然になることがあります。システム設定で英語の音声を追加するか、Chrome・Edge・Safari をお試しください。"});
 Object.assign(STR.ko,{"noEnVoice": "이 기기에는 영어 음성이 없어 발음이 어색할 수 있어요. 시스템 설정에서 영어 음성을 추가하거나 Chrome, Edge, Safari를 사용해 보세요."});
-Object.assign(STR.zh,{"in5": "這 5 張出征令和一套新手裝備（鐵劍、水紋布甲）先送給你！先到野外打幾隻小野獸練練手，再去打下第一座城鎮丁格爾吧！從 1 級一路變強到 50 級，最後打敗都柏林的巴洛爾，拯救整個愛爾蘭！", "stGot": "收到 5 張出征令和一套新手裝備！"});
+Object.assign(STR.zh,{"in5": "這 5 張出征令和一套新手裝備（青銅劍、海豹皮衣）先送給你！先到野外打幾隻小野獸練練手，再去打下第一座城鎮丁格爾吧！從 1 級一路變強到 50 級，最後打敗都柏林的巴洛爾，拯救整個愛爾蘭！", "stGot": "收到 5 張出征令和一套新手裝備！"});
 Object.assign(STR.en,{"in5": "Take these 5 quest passes and a starter set of gear! Warm up on a few little beasts in the Wilds, then free Dingle, the first town. Grow from Lv 1 all the way to Lv 50, defeat Balor in Dublin and save all of Ireland!", "stGot": "You received 5 quest passes and a starter set of gear!"});
 Object.assign(STR.hi,{"in5": "ये 5 अभियान पास और शुरुआती हथियार-कवच लो! पहले जंगल में छोटे जानवरों से अभ्यास करो, फिर पहला शहर डिंगल आज़ाद करो। Lv 1 से Lv 50 तक बढ़ो, डबलिन में बलोर को हराओ और पूरे आयरलैंड को बचाओ!", "stGot": "तुम्हें 5 अभियान पास और शुरुआती उपकरण मिले!"});
 Object.assign(STR.es,{"in5": "¡Toma estos 5 pases y un equipo de principiante! Calienta con algunas bestias pequeñas en las Tierras salvajes y luego libera Dingle, la primera ciudad. ¡Crece del Lv 1 al Lv 50, derrota a Balor en Dublín y salva toda Irlanda!", "stGot": "¡Has recibido 5 pases y un equipo de principiante!"});
@@ -11021,6 +11025,8 @@ function plzNotesBuild(){ const R=ROOM; if(!R||R.zone!=="band") return; R.notes=
   const d=document.createElement("div"); d.className="pz-drop"; d.style.cssText=`left:${PLZ_STAGE.x}px;top:${PLZ_STAGE.y}px;z-index:${PLZ_STAGE.y-60}`; d.innerHTML=`<span>🎵 ${T("plzNoteHere")}</span>`; R.world.appendChild(d); R.drop=d;
   const s=document.createElement("div"); s.className="pz-snote"; s.style.cssText=`left:${PLZ_STAGE.nx}px;top:${PLZ_STAGE.ny}px;z-index:900`; s.hidden=true; R.world.appendChild(s); R.snote=s;
   plzNotesSync(true); plzPianoTopLoad(); }
+/* which spots (band notes "n3", …) other players in the line already hold: o.h is the held thing, e.g. "n3" */
+function plzTakenSet(kind){ const R=ROOM, s=new Set(); if(!R||!R.ents) return s; for(const o of R.ents.values()) if(o.kind==="me"||o.kind==="live"){ const h=o.h||""; if(h[0]===kind) s.add(+h.slice(1)); } return s; }
 function plzNoteNear(){ const R=ROOM, m=R&&R.me; if(!m||R.zone!=="band"||!R.notes) return -1; const tk=plzTakenSet("n"); let best=-1, bd=95;
   PLZ_NOTES.forEach((n,i)=>{ if(tk.has(i)||i===R.song) return; const d=Math.hypot(n.x-m.x,(n.y-m.y)*1.2); if(d<bd){ bd=d; best=i; } }); return best; }
 function plzNoteGet(i){ const R=ROOM; if(!R||i<0) return; R.me.h="n"+i; R.me.hw=""; plzHoldSet(R.me); plzSend(true); sfx("coin"); plzNotesSync(true);
