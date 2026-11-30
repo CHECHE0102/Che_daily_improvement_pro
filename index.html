@@ -5442,7 +5442,7 @@ document.addEventListener("click", e=>{
   if(a==="signout") return cloudSignOut();
   if(a==="fight") return fight();
   if(a==="trhit") return trainHit();
-  if(a==="trel"||a==="trtier"||a==="trmon"){ const R=trainState(); if(a==="trel") R.el=t.dataset.k; else if(a==="trtier") R.t=+t.dataset.k; else R.mi=(R.mi+1)%trainMons().length; R.hit=null; R.sum=0; R.n=0; return render(); }
+  if(a==="trel"||a==="trtier"||a==="trmon"||a==="trrank"){ const R=trainState(); if(a==="trel") R.el=t.dataset.k; else if(a==="trtier") R.t=+t.dataset.k; else if(a==="trrank") R.rank=+t.dataset.k; else R.mi=(R.mi+1)%trainMons().length; R.hit=null; R.sum=0; R.n=0; return render(); }
   if(a==="tax") return collectTax();
   if(a==="bspeed"){ const f=!battleFast(); try{ localStorage.setItem("che-pro-fast", f?"1":"0"); }catch(e){} S.fastMem=f; if(S.battle&&S.battle.stage==="fight") battleTimer(); renderBattleOnly(); return; }
   if(a==="skip"){ if(S.battle&&S.battle.stage==="fight") battleEndSfx(); if(S.battle){ S.battle.stage="end"; clearInterval(S.btimer); renderBattleOnly(); } return; }
@@ -7962,7 +7962,7 @@ const RIG_BOW=[[[.776,.268],[.348,.788]],[[.76,.277],[.355,.776]],[[.771,.292],[
 const RIG_TIP={sword:[.95,.05],hammer:[.8,.2],trident:[.95,.05],staff:[.82,.18],bow:[.5,.5]};
 // keyframes: hand = [x, y, weapon angle] of the main hand in skeleton space; far = the other hand
 const RIG_RW={
- sword:{impact:300,shout:[150,620],main:"N",
+ sword:{impact:300,shout:[150,620],main:"N",trail:[[220,360]],
   hand:[[0,[480,690,-25]],[180,[420,335,-122],"outQ"],[235,[414,322,-130]],[300,[700,610,-8],"inQ"],[360,[650,770,80],"outQ"],[620,[630,750,70]],[950,[480,690,-25],"io"]],
   far:[[0,[720,700]],[180,[800,560],"outQ"],[300,[600,720],"inQ"],[620,[620,720]],[950,[720,700],"io"]],
   lean:[[0,0],[180,-18,"outQ"],[235,-20],[300,22,"inQ"],[360,28,"outQ"],[620,14],[950,0,"io"]],
@@ -7970,21 +7970,21 @@ const RIG_RW={
   y:[[0,0],[180,-.025,"outQ"],[300,0,"inQ"]],
   sq:[[0,0],[180,-.05],[300,.04],[360,-.07],[600,0]],
   legN:[[0,0],[180,-10],[300,30,"inQ"],[620,24],[950,0,"io"]],legF:[[0,0],[180,12],[300,-32,"inQ"],[620,-26],[950,0,"io"]]},
- hammer:{impact:600,shout:[200,950],main:"N",two:75,
+ hammer:{impact:600,shout:[200,950],main:"N",two:75,trail:[[500,650]],
   hand:[[0,[520,720,75]],[200,[490,700,130],"io"],[480,[440,300,222],"outQ"],[540,[436,290,228]],[600,[690,735,415],"inQ"],[640,[695,745,420]],[900,[690,740,418]],[1300,[520,720,435],"io"]],
   lean:[[0,0],[200,-6],[480,-22,"outQ"],[540,-24],[600,32,"inQ"],[640,34],[900,24],[1300,0,"io"]],
   x:[[0,0],[200,.04,"io"],[480,.1],[540,.11],[600,.22,"inQ"],[900,.22],[1300,0,"io"]],
   y:[[0,0],[200,.01],[420,-.03,"outQ"],[540,-.075,"outQ"],[600,0,"inQ"]],
   sq:[[0,0],[200,.04],[480,-.06],[540,-.07],[600,-.16,"inQ"],[650,-.18],[760,.03],[900,-.02],[1300,0]],
   legN:[[0,0],[200,6],[480,-14],[600,32,"inQ"],[900,26],[1300,0,"io"]],legF:[[0,0],[200,-6],[480,16],[600,-34,"inQ"],[900,-28],[1300,0,"io"]]},
- trident:{impact:300,shout:[150,700],main:"N",two:150,grip:[.3,.7],
+ trident:{impact:300,shout:[150,700],main:"N",two:150,grip:[.3,.7],trail:[[220,380]],
   twoAt:[[0,0],[160,1,"io"],[780,1],[1000,0,"io"]], // idle: one hand, trident upright at the side; attack: both hands on the shaft
   hand:[[0,[318,722,-104]],[200,[380,660,-8],"outQ"],[300,[560,632,-3],"inQ"],[380,[555,634,-3]],[760,[540,642,-5]],[1000,[318,722,-104],"io"]],
   lean:[[0,0],[200,-14,"outQ"],[300,22,"inQ"],[760,8],[1000,0,"io"]],
   x:[[0,0],[200,-.05,"outQ"],[300,.24,"inQ"],[760,.22],[1000,0,"outC"]],
   sq:[[0,0],[200,-.04],[300,.05,"inQ"],[380,-.03],[600,0]],
   legN:[[0,0],[200,-10],[300,32,"inQ"],[760,24],[1000,0,"io"]],legF:[[0,0],[200,10],[300,-34,"inQ"],[760,-26],[1000,0,"io"]]},
- staff:{impact:680,shout:[150,900],main:"F",
+ staff:{impact:680,shout:[150,900],main:"F",trail:[[570,700]],
   hand:[[0,[730,720,-80]],[250,[690,470,-92],"outQ"],[560,[688,462,-95]],[620,[800,575,-15],"inQ"],[900,[795,580,-18]],[1150,[730,720,-80],"io"]],
   far:[[0,[470,690]],[250,[430,640],"outQ"],[560,[430,640]],[620,[560,610],"inQ"],[900,[555,615]],[1150,[470,690],"io"]],
   lean:[[0,0],[250,-12,"outQ"],[560,-14],[620,18,"inQ"],[900,12],[1150,0,"io"]],
@@ -8000,6 +8000,176 @@ const RIG_RW={
   sq:[[0,0],[620,-.03,"io"],[700,-.03],[740,.03],[900,0]],
   legN:[[0,0],[220,12],[1150,12],[1300,0,"io"]],legF:[[0,0],[220,-14],[1150,-14],[1300,0,"io"]]}
 };
+/* rank moves per weapon kind: [rank1, rank2, rank3] (rank 0 = RIG_RW). hits = moments the monster is struck (damage is split over them),
+   trail = windows where the blade leaves a ribbon, ghost = after-image window, shake = [ms, strength], fx = effects drawn on the hero canvas */
+const RIG_RANK={
+ sword:[null,
+  { // 一轉 · 二連斬: the usual downward cut, then a rising backhand
+   impact:290,hits:[290,560],shout:[150,700],main:"N",dur:1150,trail:[[220,360],[470,620]],shake:[[560,.8]],
+   fx:[{k:"burst",t:290,n:6},{k:"burst",t:560,n:8}],
+   hand:[[0,[480,690,-25]],[170,[420,335,-122],"outQ"],[220,[414,322,-130]],[290,[700,610,-8],"inQ"],[340,[650,770,80],"outQ"],[420,[610,780,110]],[470,[570,790,140],"io"],[560,[760,430,-60],"inQ"],[620,[720,340,-105],"outQ"],[800,[700,350,-100]],[1150,[480,690,-25],"io"]],
+   far:[[0,[720,700]],[170,[800,560],"outQ"],[290,[600,720],"inQ"],[470,[640,700]],[560,[620,600],"inQ"],[800,[620,620]],[1150,[720,700],"io"]],
+   lean:[[0,0],[170,-18,"outQ"],[290,22,"inQ"],[340,26],[470,12,"io"],[560,-12,"inQ"],[800,-6],[1150,0,"io"]],
+   x:[[0,0],[170,-.05,"outQ"],[290,.2,"inQ"],[470,.21],[560,.24,"inQ"],[800,.23],[1150,0,"outC"]],
+   y:[[0,0],[170,-.025,"outQ"],[290,0,"inQ"],[560,-.035,"outQ"],[720,0,"inQ"]],
+   sq:[[0,0],[170,-.05],[290,.04],[340,-.07],[470,.05],[560,-.06],[720,0]],
+   legN:[[0,0],[170,-10],[290,30,"inQ"],[560,34],[800,24],[1150,0,"io"]],legF:[[0,0],[170,12],[290,-32,"inQ"],[560,-34],[800,-26],[1150,0,"io"]]},
+  { // 二轉 · 疾風三連斬: dash in with after-images, low sweep, down cut, then a jumping overhead smash that cracks the ground
+   impact:330,hits:[330,490,690],shout:[140,760],main:"N",dur:1500,trail:[[290,350],[430,510],[630,720]],ghost:[150,740],trailLife:180,
+   shake:[[330,.6],[490,.8],[690,1.8]],
+   fx:[{k:"dust",t:170,at:"hero",dur:400},{k:"burst",t:330,n:6},{k:"burst",t:490,n:6},{k:"crack",t:690,at:"front",dur:800},{k:"ring",t:690,at:"front",dur:450},{k:"burst",t:690,n:12,r:200}],
+   hand:[[0,[480,690,-25]],[160,[390,720,170],"outQ"],[300,[400,710,172]],[330,[740,600,10],"inQ"],[430,[460,330,-125],"outQ"],[490,[720,640,30],"inQ"],[620,[420,300,-140],"outQ"],[690,[700,760,85],"inQ"],[960,[680,750,80]],[1500,[480,690,-25],"io"]],
+   far:[[0,[720,700]],[160,[640,760],"outQ"],[330,[620,640],"inQ"],[430,[780,560]],[490,[620,700],"inQ"],[620,[760,540]],[690,[620,740],"inQ"],[960,[640,740]],[1500,[720,700],"io"]],
+   lean:[[0,0],[160,14,"outQ"],[300,18],[330,24,"inQ"],[430,-10,"outQ"],[490,20,"inQ"],[620,-16,"outQ"],[690,30,"inQ"],[960,22],[1500,0,"io"]],
+   x:[[0,0],[160,-.05,"outQ"],[300,.2,"outQ"],[490,.21],[690,.24],[960,.24],[1500,0,"io"]],
+   y:[[0,0],[160,.015],[300,0],[490,0],[620,-.07,"outQ"],[690,0,"inQ"]],
+   sq:[[0,0],[160,.08],[300,-.04],[330,.04],[490,.03],[620,-.06],[690,-.14,"inQ"],[760,.03],[900,0]],
+   legN:[[0,0],[160,-16],[300,34,"outQ"],[490,30],[620,10],[690,36,"inQ"],[960,26],[1500,0,"io"]],legF:[[0,0],[160,16],[300,-36,"outQ"],[490,-30],[620,-10],[690,-38,"inQ"],[960,-28],[1500,0,"io"]]},
+  { // 三轉 · 天翔斬: charge up, leap with a full spin, dive cut into the ground, hop back, then a blade wave that ends in a pillar of light
+   impact:780,hits:[780,1220],shout:[300,1300],main:"N",dur:1900,trail:[[400,640],[700,800],[960,1060]],ghost:[350,1060],trailLife:220,
+   shake:[[780,1.6],[1220,2.4]],
+   glow:[[0,0],[340,1,"outQ"],[1100,1],[1400,0]],
+   fx:[{k:"charge",t:[0,340],at:"hero"},{k:"dust",t:360,at:"hero",dur:450},{k:"crack",t:780,at:"front",dur:900},{k:"ring",t:780,at:"front",dur:500,r:520},{k:"burst",t:780,n:10,r:180},
+       {k:"wave",t:[1040,1220],r:1.3},{k:"pillar",t:1220,dur:650},{k:"burst",t:1220,n:14,r:260},{k:"ring",t:1220,dur:500,r:520},{k:"flash",t:1220,dur:200}],
+   hand:[[0,[480,690,-25]],[120,[420,720,160],"outQ"],[340,[410,715,165]],[420,[760,560,0],"outQ"],[640,[760,560,0]],[700,[420,300,-135],"outQ"],[780,[730,730,70],"inQ"],[860,[720,720,60]],[960,[420,310,-130],"outQ"],[1040,[750,620,15],"inQ"],[1300,[740,640,10]],[1900,[480,690,-25],"io"]],
+   far:[[0,[720,700]],[120,[640,760],"outQ"],[420,[560,600],"outQ"],[640,[560,600]],[700,[760,540],"outQ"],[780,[620,740],"inQ"],[960,[760,540],"outQ"],[1040,[620,700],"inQ"],[1300,[640,720]],[1900,[720,700],"io"]],
+   lean:[[0,0],[120,16,"outQ"],[340,18],[420,0],[700,-14,"outQ"],[780,30,"inQ"],[860,20],[960,-14,"outQ"],[1040,24,"inQ"],[1300,14],[1900,0,"io"]],
+   rot:[[0,0],[400,0],[640,360,"io"],[1900,360]],
+   x:[[0,0],[120,-.04],[340,-.05],[520,.1,"outQ"],[700,.16],[780,.22,"inQ"],[840,.22],[960,.02,"outQ"],[1900,0,"io"]],
+   y:[[0,0],[120,.02,"outQ"],[340,.025],[520,-.15,"outQ"],[700,-.16],[780,0,"inQ"],[840,0],[900,-.05,"outQ"],[960,0,"inQ"]],
+   sq:[[0,0],[120,.1],[340,.12],[420,-.08],[520,0],[780,-.16,"inQ"],[850,.04],[960,.06],[1040,-.06],[1150,0]],
+   legN:[[0,0],[120,-18],[340,-20],[440,-50,"outQ"],[700,-40],[780,36,"inQ"],[860,26],[960,-10],[1040,30,"inQ"],[1300,22],[1900,0,"io"]],legF:[[0,0],[120,18],[340,20],[440,40,"outQ"],[700,30],[780,-38,"inQ"],[860,-28],[960,10],[1040,-32,"inQ"],[1300,-24],[1900,0,"io"]]}
+ ],
+ hammer:[null,
+  { // 一轉 · 雙重錘: smash, swing the hammer round underneath, smash again
+   impact:600,hits:[600,900],shout:[200,1100],main:"N",two:75,dur:1500,trail:[[500,650],[780,920]],shake:[[600,.8],[900,1.2]],
+   fx:[{k:"ring",t:600,at:"front",dur:420},{k:"burst",t:600,n:6},{k:"ring",t:900,at:"front",dur:450,r:480},{k:"dust",t:900,at:"front",dur:450},{k:"burst",t:900,n:9}],
+   hand:[[0,[520,720,75]],[200,[490,700,130],"io"],[480,[440,300,222],"outQ"],[540,[436,290,228]],[600,[690,735,415],"inQ"],[650,[695,745,420]],[800,[440,300,582],"outQ"],[840,[436,292,586]],[900,[690,735,775],"inQ"],[1100,[690,740,778]],[1500,[520,720,795],"io"]],
+   lean:[[0,0],[200,-6],[480,-22,"outQ"],[540,-24],[600,32,"inQ"],[650,30],[800,-20,"outQ"],[840,-22],[900,34,"inQ"],[1100,24],[1500,0,"io"]],
+   x:[[0,0],[200,.04,"io"],[480,.1],[600,.2,"inQ"],[800,.17],[900,.23,"inQ"],[1100,.23],[1500,0,"io"]],
+   y:[[0,0],[200,.01],[420,-.03,"outQ"],[540,-.075,"outQ"],[600,0,"inQ"],[760,-.05,"outQ"],[840,-.08],[900,0,"inQ"]],
+   sq:[[0,0],[200,.04],[480,-.06],[540,-.07],[600,-.16,"inQ"],[650,-.18],[760,.03],[840,-.07],[900,-.18,"inQ"],[960,.03],[1100,0]],
+   legN:[[0,0],[200,6],[480,-14],[600,32,"inQ"],[800,10],[900,34,"inQ"],[1100,26],[1500,0,"io"]],legF:[[0,0],[200,-6],[480,16],[600,-34,"inQ"],[800,-10],[900,-36,"inQ"],[1100,-28],[1500,0,"io"]]},
+  { // 二轉 · 裂地擊: crouch, jump with the hammer overhead, slam: the ground cracks and a shock wave runs to the monster
+   impact:560,hits:[560,860],shout:[200,1100],main:"N",two:75,dur:1600,trail:[[460,600]],ghost:[250,600],shake:[[560,1.6],[860,1.4]],
+   fx:[{k:"dust",t:250,at:"hero",dur:400},{k:"crack",t:560,at:"front",dur:900},{k:"ring",t:560,at:"front",dur:450,r:480},{k:"rocks",t:560,at:"front",dur:650},{k:"quake",t:[600,860]},{k:"rocks",t:860,dur:650},{k:"burst",t:860,n:12,r:200}],
+   hand:[[0,[520,720,75]],[200,[500,730,130],"io"],[450,[440,290,224],"outQ"],[500,[436,285,228]],[560,[690,735,415],"inQ"],[620,[695,745,420]],[1100,[690,740,418]],[1600,[520,720,435],"io"]],
+   lean:[[0,0],[200,14],[450,-24,"outQ"],[500,-26],[560,34,"inQ"],[620,34],[1100,24],[1600,0,"io"]],
+   x:[[0,0],[200,-.03],[450,.12,"outQ"],[560,.21,"inQ"],[1100,.21],[1600,0,"io"]],
+   y:[[0,0],[200,.03,"outQ"],[450,-.13,"outQ"],[500,-.135],[560,0,"inQ"]],
+   sq:[[0,0],[200,.12],[260,-.08],[450,0],[560,-.2,"inQ"],[620,-.2],[720,.04],[900,0]],
+   legN:[[0,0],[200,-14],[300,-40,"outQ"],[500,-30],[560,34,"inQ"],[1100,26],[1600,0,"io"]],legF:[[0,0],[200,14],[300,40,"outQ"],[500,30],[560,-36,"inQ"],[1100,-28],[1600,0,"io"]]},
+  { // 三轉 · 天崩隕擊: charge, flip high into the air, crash down like a meteor; the quake ends in a pillar of light under the monster
+   impact:820,hits:[820,1120],shout:[300,1300],main:"N",two:75,dur:2000,trail:[[420,700],[720,860]],ghost:[400,880],trailLife:220,shake:[[820,2.2],[1120,2.4]],
+   glow:[[0,0],[380,1,"outQ"],[1150,1],[1450,0]],
+   fx:[{k:"charge",t:[0,380],at:"hero"},{k:"dust",t:400,at:"hero",dur:450},{k:"crack",t:820,at:"front",dur:1000},{k:"ring",t:820,at:"front",dur:500,r:560},{k:"ring",t:900,at:"front",dur:500,r:700},{k:"rocks",t:820,at:"front",dur:700},
+       {k:"quake",t:[860,1120]},{k:"circle",t:[860,1500],r:280},{k:"pillar",t:1120,dur:650,w:240},{k:"rocks",t:1120,dur:700},{k:"burst",t:1120,n:14,r:260},{k:"flash",t:1120,dur:200}],
+   hand:[[0,[520,720,75]],[200,[480,740,150],"io"],[380,[470,740,155]],[460,[600,500,300],"outQ"],[700,[440,290,588],"io"],[740,[436,285,590]],[820,[690,735,775],"inQ"],[880,[695,745,780]],[1300,[690,740,778]],[2000,[520,720,795],"io"]],
+   lean:[[0,0],[200,16],[380,18],[460,0],[700,-24],[740,-26],[820,36,"inQ"],[880,34],[1300,24],[2000,0,"io"]],
+   rot:[[0,0],[430,0],[700,360,"io"],[2000,360]],
+   x:[[0,0],[200,-.04],[380,-.05],[600,.12,"outQ"],[740,.17],[820,.22,"inQ"],[1300,.22],[2000,0,"io"]],
+   y:[[0,0],[200,.03,"outQ"],[380,.035],[600,-.17,"outQ"],[740,-.18],[820,0,"inQ"]],
+   sq:[[0,0],[200,.12],[380,.14],[460,-.1],[600,0],[820,-.22,"inQ"],[880,-.2],[980,.05],[1150,0]],
+   legN:[[0,0],[200,-18],[380,-20],[480,-50,"outQ"],[740,-36],[820,36,"inQ"],[1300,26],[2000,0,"io"]],legF:[[0,0],[200,18],[380,20],[480,44,"outQ"],[740,30],[820,-38,"inQ"],[1300,-28],[2000,0,"io"]]}
+ ],
+ trident:[null,
+  { // 一轉 · 雙突刺
+   impact:300,hits:[300,540],shout:[150,800],main:"N",two:150,grip:[.3,.7],dur:1200,trail:[[220,330],[450,560]],shake:[[540,.7]],
+   twoAt:[[0,0],[160,1,"io"],[960,1],[1200,0,"io"]],
+   fx:[{k:"burst",t:300,n:6},{k:"burst",t:540,n:8}],
+   hand:[[0,[318,722,-104]],[200,[380,660,-8],"outQ"],[300,[560,632,-3],"inQ"],[360,[555,634,-3]],[450,[400,652,-6],"outQ"],[540,[585,628,-2],"inQ"],[900,[560,640,-4]],[1200,[318,722,-104],"io"]],
+   lean:[[0,0],[200,-14,"outQ"],[300,22,"inQ"],[450,6,"outQ"],[540,26,"inQ"],[900,10],[1200,0,"io"]],
+   x:[[0,0],[200,-.05,"outQ"],[300,.2,"inQ"],[450,.18],[540,.24,"inQ"],[900,.22],[1200,0,"outC"]],
+   sq:[[0,0],[200,-.04],[300,.05,"inQ"],[380,-.03],[450,0],[540,.05,"inQ"],[640,0]],
+   legN:[[0,0],[200,-10],[300,32,"inQ"],[540,36],[900,24],[1200,0,"io"]],legF:[[0,0],[200,10],[300,-34,"inQ"],[540,-36],[900,-26],[1200,0,"io"]]},
+  { // 二轉 · 連環突刺: four quick jabs with after-images, then one big thrust
+   impact:300,hits:[300,410,520,630,840],shout:[150,1000],main:"N",two:150,grip:[.3,.7],dur:1500,trail:[[240,700],[770,880]],ghost:[200,900],trailLife:120,shake:[[840,1.4]],
+   twoAt:[[0,0],[160,1,"io"],[1250,1],[1500,0,"io"]],
+   fx:[{k:"dust",t:180,at:"hero",dur:400},{k:"burst",t:300,n:5},{k:"burst",t:410,n:5},{k:"burst",t:520,n:5},{k:"burst",t:630,n:5},{k:"burst",t:840,n:12,r:220},{k:"ring",t:840,dur:420}],
+   hand:[[0,[318,722,-104]],[200,[380,660,-8],"outQ"],[300,[570,610,-12],"inQ"],[355,[450,640,-4]],[410,[580,650,6],"inQ"],[465,[450,640,-4]],[520,[575,600,-16],"inQ"],[575,[450,645,-2]],[630,[585,640,2],"inQ"],[760,[360,660,-6],"outQ"],[840,[600,630,-3],"inQ"],[1150,[570,640,-4]],[1500,[318,722,-104],"io"]],
+   lean:[[0,0],[200,-14,"outQ"],[300,20,"inQ"],[630,22],[760,-8,"outQ"],[840,30,"inQ"],[1150,12],[1500,0,"io"]],
+   x:[[0,0],[200,-.05,"outQ"],[300,.2,"inQ"],[630,.22],[760,.17,"outQ"],[840,.26,"inQ"],[1150,.24],[1500,0,"outC"]],
+   sq:[[0,0],[200,-.04],[300,.05],[410,0],[520,.04],[630,0],[760,-.05],[840,.07,"inQ"],[950,0]],
+   legN:[[0,0],[200,-10],[300,32,"inQ"],[760,24],[840,38,"inQ"],[1150,26],[1500,0,"io"]],legF:[[0,0],[200,10],[300,-34,"inQ"],[760,-24],[840,-38,"inQ"],[1150,-28],[1500,0,"io"]]},
+  { // 三轉 · 龍翔穿刺: charge, leap, dive-thrust into the ground, then a spear of light flies through the monster
+   impact:700,hits:[700,1160],shout:[300,1300],main:"N",two:150,grip:[.3,.7],dur:1900,trail:[[560,720],[900,1000]],ghost:[350,1000],trailLife:200,shake:[[700,1.6],[1160,2.4]],
+   twoAt:[[0,0],[160,1,"io"],[1650,1],[1900,0,"io"]],glow:[[0,0],[340,1,"outQ"],[1100,1],[1400,0]],
+   fx:[{k:"charge",t:[0,340],at:"hero"},{k:"dust",t:360,at:"hero",dur:450},{k:"crack",t:700,at:"front",dur:900},{k:"ring",t:700,at:"front",dur:450,r:480},{k:"burst",t:700,at:"front",n:10},
+       {k:"arrow",t:[990,1160],big:1},{k:"pillar",t:1160,dur:650},{k:"burst",t:1160,n:14,r:260},{k:"ring",t:1160,dur:500,r:520},{k:"flash",t:1160,dur:200}],
+   hand:[[0,[318,722,-104]],[160,[340,690,-10],"outQ"],[340,[330,695,-12]],[560,[420,560,40],"outQ"],[700,[600,720,38],"inQ"],[780,[590,715,36]],[900,[360,660,-6],"outQ"],[990,[620,630,-3],"inQ"],[1400,[580,640,-4]],[1900,[318,722,-104],"io"]],
+   lean:[[0,0],[160,-10],[340,-12],[560,10,"outQ"],[700,34,"inQ"],[780,30],[900,-10,"outQ"],[990,28,"inQ"],[1400,12],[1900,0,"io"]],
+   x:[[0,0],[160,-.05],[340,-.06],[560,.1,"outQ"],[700,.21,"inQ"],[780,.21],[900,.06,"outQ"],[990,.12,"inQ"],[1400,.1],[1900,0,"io"]],
+   y:[[0,0],[160,.025,"outQ"],[340,.03],[560,-.16,"outQ"],[700,0,"inQ"]],
+   sq:[[0,0],[160,.1],[340,.12],[420,-.08],[560,0],[700,-.14,"inQ"],[780,.03],[900,0],[990,.06],[1100,0]],
+   legN:[[0,0],[160,-16],[340,-18],[440,-46,"outQ"],[600,-36],[700,34,"inQ"],[900,-6],[990,34,"inQ"],[1400,24],[1900,0,"io"]],legF:[[0,0],[160,16],[340,18],[440,40,"outQ"],[600,30],[700,-36,"inQ"],[900,6],[990,-36,"inQ"],[1400,-26],[1900,0,"io"]]}
+ ],
+ staff:[null,
+  { // 一轉 · 雙光彈
+   impact:820,hits:[820,1080],shout:[150,1150],main:"F",dur:1500,trail:[[570,680],[830,920]],
+   fx:[{k:"orb",t:[620,820]},{k:"burst",t:820,n:6},{k:"orb",t:[880,1080]},{k:"burst",t:1080,n:8}],
+   hand:[[0,[730,720,-80]],[250,[690,470,-92],"outQ"],[540,[688,462,-95]],[620,[800,575,-15],"inQ"],[720,[795,580,-18]],[820,[690,470,-92],"outQ"],[880,[800,575,-15],"inQ"],[1150,[795,580,-18]],[1500,[730,720,-80],"io"]],
+   far:[[0,[470,690]],[250,[430,640],"outQ"],[540,[430,640]],[620,[560,610],"inQ"],[720,[555,615]],[820,[430,640],"outQ"],[880,[560,610],"inQ"],[1150,[555,615]],[1500,[470,690],"io"]],
+   lean:[[0,0],[250,-12,"outQ"],[540,-14],[620,18,"inQ"],[720,12],[820,-10,"outQ"],[880,20,"inQ"],[1150,12],[1500,0,"io"]],
+   x:[[0,0],[540,-.03],[620,.07,"inQ"],[820,.03],[880,.09,"inQ"],[1500,0,"io"]],
+   y:[[0,0],[250,-.03,"outQ"],[540,-.045],[620,0,"inQ"],[820,-.03,"outQ"],[880,0,"inQ"]],
+   sq:[[0,0],[250,-.05],[540,-.06],[620,.05,"inQ"],[720,0],[820,-.04],[880,.05,"inQ"],[980,0]],
+   legN:[[0,0],[540,-6],[620,18,"inQ"],[880,20],[1150,14],[1500,0,"io"]],legF:[[0,0],[540,6],[620,-18,"inQ"],[880,-20],[1150,-14],[1500,0,"io"]]},
+  { // 二轉 · 法陣三連彈: a magic circle opens under the hero, three orbs in a row
+   impact:780,hits:[780,900,1020],shout:[150,1200],main:"F",dur:1600,trail:[[560,840]],glow:[[0,0],[300,.7],[1100,.7],[1350,0]],
+   fx:[{k:"circle",t:[60,1250],at:"hero",r:300},{k:"orb",t:[600,780],arc:80},{k:"burst",t:780,n:6},{k:"orb",t:[720,900],arc:20},{k:"burst",t:900,n:6},{k:"orb",t:[840,1020],arc:-40},{k:"burst",t:1020,n:10,r:200}],
+   hand:[[0,[730,720,-80]],[250,[690,470,-92],"outQ"],[520,[688,462,-95]],[600,[800,560,-25],"inQ"],[660,[740,520,-60]],[720,[810,590,-15],"inQ"],[780,[740,520,-60]],[840,[805,575,-20],"inQ"],[1200,[795,580,-18]],[1600,[730,720,-80],"io"]],
+   far:[[0,[470,690]],[250,[430,640],"outQ"],[520,[430,640]],[600,[560,610],"inQ"],[1200,[555,615]],[1600,[470,690],"io"]],
+   lean:[[0,0],[250,-12,"outQ"],[520,-14],[600,16,"inQ"],[660,6],[720,18,"inQ"],[780,6],[840,20,"inQ"],[1200,12],[1600,0,"io"]],
+   x:[[0,0],[520,-.03],[600,.06,"inQ"],[840,.08],[1600,0,"io"]],
+   y:[[0,0],[250,-.03,"outQ"],[520,-.045],[600,0,"inQ"]],
+   sq:[[0,0],[250,-.05],[520,-.06],[600,.05,"inQ"],[700,0],[720,.04],[780,0],[840,.05],[940,0]],
+   legN:[[0,0],[520,-6],[600,18,"inQ"],[1200,16],[1600,0,"io"]],legF:[[0,0],[520,6],[600,-18,"inQ"],[1200,-16],[1600,0,"io"]]},
+  { // 三轉 · 天光審判: charge with the staff held high, a huge circle opens under the monster, two pillars of light
+   impact:1000,hits:[1000,1280],shout:[300,1400],main:"F",dur:2000,trail:[[920,1020]],glow:[[0,0],[400,1,"outQ"],[1300,1],[1600,0]],shake:[[1000,1.4],[1280,2.4]],
+   fx:[{k:"charge",t:[0,420],at:"hero"},{k:"circle",t:[100,1500],at:"hero",r:260},{k:"circle",t:[420,1550],r:360},{k:"burst",t:700,n:8,r:120},
+       {k:"pillar",t:1000,dur:500,w:150},{k:"burst",t:1000,n:10,r:200},{k:"pillar",t:1280,dur:700,w:280},{k:"burst",t:1280,n:16,r:280},{k:"ring",t:1280,dur:500,r:600},{k:"flash",t:1280,dur:220}],
+   hand:[[0,[730,720,-80]],[300,[700,380,-88],"outQ"],[900,[702,372,-90]],[1000,[810,580,-12],"inQ"],[1120,[700,400,-88],"outQ"],[1280,[815,585,-10],"inQ"],[1500,[795,580,-18]],[2000,[730,720,-80],"io"]],
+   far:[[0,[470,690]],[300,[600,420],"outQ"],[900,[600,420]],[1000,[560,610],"inQ"],[1120,[600,430],"outQ"],[1280,[560,610],"inQ"],[1500,[555,615]],[2000,[470,690],"io"]],
+   lean:[[0,0],[300,-14,"outQ"],[900,-16],[1000,18,"inQ"],[1120,-10,"outQ"],[1280,22,"inQ"],[1500,12],[2000,0,"io"]],
+   x:[[0,0],[300,-.03],[900,-.03],[1000,.06,"inQ"],[1280,.08],[2000,0,"io"]],
+   y:[[0,0],[300,-.05,"outQ"],[600,-.07,"io"],[900,-.05,"io"],[1000,0,"inQ"],[1120,-.04,"outQ"],[1280,0,"inQ"]],
+   sq:[[0,0],[300,-.06],[900,-.06],[1000,.06,"inQ"],[1100,0],[1280,.07,"inQ"],[1400,0]],
+   legN:[[0,0],[300,-8],[900,-8],[1000,20,"inQ"],[1280,22],[1500,16],[2000,0,"io"]],legF:[[0,0],[300,8],[900,8],[1000,-20,"inQ"],[1280,-22],[1500,-16],[2000,0,"io"]]}
+ ],
+ bow:[null,
+  { // 一轉 · 雙連射: the usual shot, then a quick second draw
+   impact:780,hits:[780,1180],shout:[250,1200],main:"F",grip:[.43,.47],draws:[[330,700],[880,1100]],dur:1600,
+   fx:[{k:"arrow",t:[700,780]},{k:"burst",t:780,n:6},{k:"arrow",t:[1100,1180]},{k:"burst",t:1180,n:8}],
+   hand:[[0,[760,720,70]],[220,[620,615,90],"outQ"],[330,[622,614,90]],[620,[800,580,90],"io"],[700,[800,580,90]],[740,[805,578,90],"outQ"],[880,[640,610,90],"io"],[1040,[800,580,90],"io"],[1100,[800,580,90]],[1140,[805,578,90],"outQ"],[1350,[800,580,90]],[1600,[760,720,70],"io"]],
+   far:[[0,[470,680]],[220,[530,645],"outQ"],[320,[556,633],"outQ"],[340,[555,633]],[620,[488,550],"io"],[700,[484,548]],[740,[430,520],"outQ"],[870,[570,630],"io"],[890,[570,630]],[1040,[488,550],"io"],[1100,[484,548]],[1140,[430,520],"outQ"],[1350,[450,560]],[1600,[470,680],"io"]],
+   lean:[[0,0],[220,-3],[620,-10,"io"],[700,-10],[740,-14,"outQ"],[880,-4],[1040,-10],[1100,-10],[1140,-14,"outQ"],[1600,0,"io"]],
+   x:[[0,0],[700,0],[740,-.04,"outQ"],[880,-.02],[1100,-.02],[1140,-.06,"outQ"],[1600,0,"io"]],
+   sq:[[0,0],[620,-.03,"io"],[700,-.03],[740,.03],[880,0],[1040,-.03],[1140,.03],[1300,0]],
+   legN:[[0,0],[220,12],[1350,12],[1600,0,"io"]],legF:[[0,0],[220,-14],[1350,-14],[1600,0,"io"]]},
+  { // 二轉 · 扇形三連箭: one long glowing draw, three arrows fanned out
+   impact:790,hits:[790,820,850],shout:[250,900],main:"F",grip:[.43,.47],draw:[330,700],dur:1400,glow:[[0,0],[400,.6],[700,.8],[900,0]],shake:[[850,.8]],
+   fx:[{k:"arrow",t:[700,790],dy:-110},{k:"arrow",t:[700,820]},{k:"arrow",t:[700,850],dy:110},{k:"burst",t:790,n:5},{k:"burst",t:850,n:9,r:180},{k:"ring",t:700,at:"hero",dur:400,r:300}],
+   hand:[[0,[760,720,70]],[220,[620,615,90],"outQ"],[330,[622,614,90]],[620,[800,580,90],"io"],[700,[800,580,90]],[740,[805,578,90],"outQ"],[1150,[800,580,90]],[1400,[760,720,70],"io"]],
+   far:[[0,[470,680]],[220,[530,645],"outQ"],[320,[556,633],"outQ"],[340,[555,633]],[620,[480,546],"io"],[700,[476,544]],[740,[420,515],"outQ"],[1150,[450,560]],[1400,[470,680],"io"]],
+   lean:[[0,0],[220,-3],[620,-12,"io"],[700,-12],[740,-18,"outQ"],[1400,0,"io"]],
+   x:[[0,0],[700,0],[740,-.06,"outQ"],[1400,0,"io"]],
+   sq:[[0,0],[620,-.04,"io"],[700,-.04],[740,.04],[900,0]],
+   legN:[[0,0],[220,14],[1150,14],[1400,0,"io"]],legF:[[0,0],[220,-16],[1150,-16],[1400,0,"io"]]},
+  { // 三轉 · 流星箭雨: shoot into the sky, arrows rain down, then one huge glowing arrow
+   impact:960,hits:[960,1100,1240,1780],shout:[250,1900],main:"F",grip:[.43,.47],draws:[[330,640],[1300,1680]],dur:2300,
+   glow:[[0,0],[300,.6],[640,.6],[800,0],[1300,0],[1500,1],[1700,1],[2000,0]],shake:[[1240,1],[1780,2.4]],
+   fx:[{k:"arrow",t:[640,800],dy:-900},{k:"rain",t:[820,1300],n:12},{k:"burst",t:960,n:6},{k:"burst",t:1100,n:6},{k:"burst",t:1240,n:8},
+       {k:"charge",t:[1300,1680],at:"hero"},{k:"arrow",t:[1680,1780],big:1},{k:"pillar",t:1780,dur:600,w:200},{k:"burst",t:1780,n:16,r:280},{k:"ring",t:1780,dur:500,r:560},{k:"flash",t:1780,dur:200}],
+   hand:[[0,[760,720,70]],[220,[640,560,60],"outQ"],[330,[642,558,55]],[560,[780,520,45],"io"],[640,[780,520,45]],[680,[784,516,45],"outQ"],[1300,[640,610,90],"io"],[1600,[800,580,90],"io"],[1680,[800,580,90]],[1720,[810,578,90],"outQ"],[2000,[800,580,90]],[2300,[760,720,70],"io"]],
+   far:[[0,[470,680]],[220,[560,700],"outQ"],[320,[590,690],"outQ"],[340,[590,690]],[560,[534,721],"io"],[640,[530,724]],[680,[480,740],"outQ"],[1290,[570,630],"io"],[1310,[570,630]],[1600,[476,544],"io"],[1680,[472,542]],[1720,[410,512],"outQ"],[2000,[450,560]],[2300,[470,680],"io"]],
+   lean:[[0,0],[220,-8],[560,-16,"io"],[640,-16],[680,-20,"outQ"],[1300,-4],[1600,-12],[1680,-12],[1720,-20,"outQ"],[2300,0,"io"]],
+   x:[[0,0],[640,0],[680,-.04,"outQ"],[1300,-.02],[1680,-.02],[1720,-.08,"outQ"],[2300,0,"io"]],
+   y:[[0,0],[1300,0],[1500,.02],[1680,.02],[1720,0]],
+   sq:[[0,0],[560,-.03,"io"],[640,-.03],[680,.03],[800,0],[1600,.05],[1680,.06],[1720,-.05],[1900,0]],
+   legN:[[0,0],[220,14],[2000,14],[2300,0,"io"]],legF:[[0,0],[220,-16],[2000,-16],[2300,0,"io"]]}
+ ]
+
+};
 const RIG_D2R=Math.PI/180, rigDist=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1]), rigAng=(a,b)=>Math.atan2(b[1]-a[1],b[0]-a[0])/RIG_D2R;
 const RIG_ARM={N:{sh:RIG_HP.shN,el:RIG_HP.elN,a:rigDist(RIG_HP.shN,RIG_HP.elN),b:rigDist(RIG_HP.elN,RIG_HP.gripN),ru:rigAng(RIG_HP.shN,RIG_HP.elN),rf:rigAng(RIG_HP.elN,RIG_HP.gripN)},
                F:{sh:RIG_HP.shF,el:RIG_HP.elF,a:rigDist(RIG_HP.shF,RIG_HP.elF),b:rigDist(RIG_HP.elF,RIG_HP.gripF),ru:rigAng(RIG_HP.shF,RIG_HP.elF),rf:rigAng(RIG_HP.elF,RIG_HP.gripF)}};
@@ -8014,34 +8184,55 @@ function rigIk(S,T,a0,b0){ let dx=T[0]-S[0],dy=T[1]-S[1],d=Math.hypot(dx,dy); co
   for(const s of [1,-1]){ const u=th+s*A, E=[S[0]+a*Math.cos(u),S[1]+a*Math.sin(u)], H=[S[0]+d*Math.cos(th),S[1]+d*Math.sin(th)];
     const c={ua:u/RIG_D2R,fa:Math.atan2(H[1]-E[1],H[0]-E[0])/RIG_D2R,st,E}; if(!best||E[1]>best.E[1]) best=c; }
   return best; }
-function rigFrame(R,t){
-  const dt=RIG.act?t-RIG.t0:1e9, f={x:0,y:0,sq:0,lean:0,legN:0,legF:0,head:"head",flash:0,dt};
+function rigFrame(R,t,peek){
+  const dt=RIG.act?t-RIG.t0:1e9, f={x:0,y:0,sq:0,lean:0,rot:0,legN:0,legF:0,glow:0,head:"head",flash:0,dt};
   let H=R.hand[0][1].slice(), FH=(R.far?R.far[0][1]:[720,700]).slice();
   const br=Math.sin(t*2*Math.PI/1700);
   if(RIG.act==="atk"){ H=rigVec(R.hand,dt); if(R.far) FH=rigVec(R.far,dt);
-    for(const k of ["x","y","sq","lean","legN","legF"]) if(R[k]) f[k]=rigNum(R[k],dt);
+    for(const k of ["x","y","sq","lean","rot","legN","legF","glow"]) if(R[k]) f[k]=rigNum(R[k],dt);
     if(R.shout&&dt>R.shout[0]&&dt<R.shout[1]) f.head="head-shout";
-    if(!RIG.impactDone&&dt>=R.impact){ RIG.impactDone=true; const cb=RIG.impactCb; RIG.impactCb=null; if(cb) setTimeout(cb,0); }
-    if(dt>R.hand[R.hand.length-1][0]+80) RIG.act=null; }
+    if(!peek){
+      if(!RIG.impactDone&&dt>=R.impact){ RIG.impactDone=true; const cb=RIG.impactCb; RIG.impactCb=null; if(cb) setTimeout(cb,0); }
+      const hits=R.hits||[R.impact]; while(RIG.hitI<hits.length&&dt>=hits[RIG.hitI]){ const i=RIG.hitI++, cb=RIG.hitCb; if(cb) setTimeout(()=>cb(i,hits.length),0); }
+      while(R.shake&&RIG.shI<R.shake.length&&dt>=R.shake[RIG.shI][0]){ rigShake(R.shake[RIG.shI][1]); RIG.shI++; }
+      if(dt>Math.max(R.hand[R.hand.length-1][0],R.dur||0)+80){ RIG.act=null; RIG.trail=[]; } } }
   else if(RIG.act==="hurt"){ f.x=rigNum([[0,0],[70,-.07,"outQ"],[600,0,"outBack"]],dt); f.lean=rigNum([[0,0],[70,-14,"outQ"],[600,0,"outBack"]],dt);
     const k=rigNum([[0,0],[80,1,"outQ"],[600,0,"io"]],dt); H=[H[0]-60*k,H[1]-40*k,H[2]-40*k]; FH=[FH[0]+30*k,FH[1]-60*k];
-    f.legN=12*k; f.legF=8*k; f.flash=rigNum([[0,1],[200,0]],dt); if(dt<520) f.head="head-hurt"; if(dt>650) RIG.act=null; }
+    f.legN=12*k; f.legF=8*k; f.flash=rigNum([[0,1],[200,0]],dt); if(dt<520) f.head="head-hurt"; if(dt>650&&!peek) RIG.act=null; }
   else if(RIG.act==="win"){ const k=RIG_E.outC(rigClamp(dt/350)), up=R.main==="F"?[720,470,-80]:[430,470,-80], fu=R.main==="F"?[440,480]:[680,470];
     H=H.map((v,i)=>v+(up[i]-v)*k); FH=FH.map((v,i)=>v+(fu[i]-v)*k); f.y=-Math.abs(Math.sin(dt/200))*(dt<1300?.03:0); f.head="head-happy"; }
   H[1]+=3*br; f.sq+=.012*br; f.H=H; f.FH=FH; return f;
 }
+/* the arena shakes on the big hits of rank moves (Web Animations: no restyle of the effects inside) */
+function rigShake(a){ const cv=document.getElementById("rigHero"), ar=cv&&(cv.closest(".arena2")||cv.closest(".rk-stage")); if(!ar||!ar.animate||rigReduced()) return;
+  const p=a*6; ar.animate([{transform:"translate(0,0)"},{transform:`translate(${-p}px,${p*.6}px)`},{transform:`translate(${p*.8}px,${-p*.5}px)`},{transform:`translate(${-p*.5}px,${p*.3}px)`},{transform:`translate(${p*.25}px,0)`},{transform:"translate(0,0)"}],{duration:120+a*60,easing:"ease-out"}); }
 /* draw one hero onto canvas cv: the host box is SW wide, the canvas reaches past it so the lunge can cross the arena */
 function rigDraw(cv,o,t){
   const host=cv.parentElement; if(!host) return; const SW=host.clientWidth; if(!SW) return;
   const DPR=Math.min(2,window.devicePixelRatio||1), W=Math.round(SW*3*DPR), Hh=Math.round(SW*1.4*DPR);
   if(cv.width!==W||cv.height!==Hh){ cv.width=W; cv.height=Hh; }
   const c=cv.getContext("2d"); c.setTransform(1,0,0,1,0,0); c.clearRect(0,0,W,Hh);
-  const R=RIG_RW[o.kind]||RIG_RW.sword, f=rigFrame(R,t), Wd=SW*.871/.30, k=SW*.871/841;
-  const ox=SW*.2, oy=SW*.3; // canvas origin offset inside the host box
-  const sx=ox+SW*.45+f.x*Wd, sy=oy+SW*.963+f.y*Wd;
-  const cosT=`translate(${(f.x*Wd).toFixed(1)}px,${(f.y*Wd).toFixed(1)}px) rotate(${(f.lean||0).toFixed(1)}deg)`;   // move the cosmetic layers directly: a CSS variable on the host restyled every effect inside them each frame (lag on iPhone)
+  const R=rigMove(o), f=rigFrame(R,t), G={SW,DPR,W,Hh,k:SW*.871/841,Wd:SW*.871/.30,ox:SW*.2,oy:SW*.3};
+  const cosT=`translate(${(f.x*G.Wd).toFixed(1)}px,${(f.y*G.Wd).toFixed(1)}px) rotate(${((f.lean||0)+(f.rot||0)).toFixed(1)}deg)`;   // move the cosmetic layers directly: a CSS variable on the host restyled every effect inside them each frame (lag on iPhone)
   if(host._cosT!==cosT){ host._cosT=cosT; for(const e of host.children) if(e.classList.contains("rig-cos")) e.style.transform=cosT; }
-  const base=new DOMMatrix().scale(DPR,DPR).translate(sx,sy).scale(k,k).translate(-RIG_HP.feet[0],-RIG_HP.feet[1]);
+  const atk=RIG.act==="atk";
+  if(atk&&RIG.tgtT!==RIG.t0){ RIG.tgtT=RIG.t0; RIG.tgt=rigTarget(host,G); }
+  if(atk&&R.ghost&&f.dt>=R.ghost[0]&&f.dt<=R.ghost[1]){   // after-images: the same pose a moment earlier, tinted with the weapon colour
+    let g=RIG.gcv; if(!g){ g=RIG.gcv=document.createElement("canvas"); }
+    if(g.width!==W||g.height!==Hh){ g.width=W; g.height=Hh; }
+    const gc=g.getContext("2d"), col=(FX_COL[o.el]||FX_COL.metal)[1];
+    for(const [d,al] of [[110,.22],[55,.38]]){ gc.setTransform(1,0,0,1,0,0); gc.globalCompositeOperation="source-over"; gc.clearRect(0,0,W,Hh);
+      rigPaint(gc,o,R,rigFrame(R,t-d,true),G,false); gc.setTransform(1,0,0,1,0,0); gc.globalCompositeOperation="source-atop"; gc.fillStyle=col; gc.globalAlpha=.7; gc.fillRect(0,0,W,Hh); gc.globalAlpha=1;
+      c.setTransform(1,0,0,1,0,0); c.globalAlpha=al; c.drawImage(g,0,0); c.globalAlpha=1; } }
+  if(atk&&f.glow>0) rigAura(c,o,f,G);
+  rigPaint(c,o,R,f,G,atk);
+  if(atk) rigFx(c,o,R,f,G);
+}
+function rigPaint(c,o,R,f,G,rec){
+  const {SW,DPR,W,Hh,k,Wd,ox,oy}=G;
+  const sx=ox+SW*.45+f.x*Wd, sy=oy+SW*.963+f.y*Wd;
+  let base=new DOMMatrix().scale(DPR,DPR).translate(sx,sy).scale(k,k).translate(-RIG_HP.feet[0],-RIG_HP.feet[1]);
+  if(f.rot) base=base.translate(RIG_HP.hips[0],RIG_HP.hips[1]-170).rotate(f.rot).translate(-RIG_HP.hips[0],-(RIG_HP.hips[1]-170));   // whole-body spin (jumps) around the belly
   const L=(p,b)=>new DOMMatrix().translate(b[0]+(p.x||0),b[1]+(p.y||0)).rotate(p.r||0).scale(1+(p.sx||0),1+(p.sy||0)).translate(-b[0],-b[1]);
   const pose={root:{sx:-f.sq*.5,sy:f.sq},hips:{r:f.lean},head:{r:-f.lean*.4},legN:{r:f.legN},legF:{r:f.legF}}, M={};
   for(const b of RIG_BONES){ const l=L(pose[b.n]||{},b.p); M[b.n]=b.par?M[b.par].multiply(l):l; }
@@ -8062,6 +8253,9 @@ function rigDraw(cv,o,t){
   let wb=null, gpx=null;
   const weapon=()=>{ if(!o.wimg) return; const im=rigImg(o.wimg); if(!im.naturalWidth) return; const g1=fist(mainK), S_=o.grip[2]*1010, gx=(R.grip||o.grip)[0], gy=(R.grip||o.grip)[1];
     c.setTransform(rootM); c.translate(g1[0],g1[1]); c.rotate((f.H[2]+45)*RIG_D2R);
+    if(rec){ const m=c.getTransform(), tp=RIG_TIP[o.kind]||RIG_TIP.sword, q=m.transformPoint(new DOMPoint((tp[0]-gx)*S_,(tp[1]-gy)*S_)); RIG.tipP=[q.x,q.y]; }
+    if(rec&&R.trail&&(o.rank||o.vr)&&R.trail.some(w=>f.dt>=w[0]&&f.dt<=w[1])){ const m=c.getTransform(), tp=RIG_TIP[o.kind]||RIG_TIP.sword, P=(u,v)=>{ const q=m.transformPoint(new DOMPoint((u-gx)*S_,(v-gy)*S_)); return [q.x,q.y]; };
+      const mu=gx+(tp[0]-gx)*.45, mv=gy+(tp[1]-gy)*.45; (RIG.trail=RIG.trail||[]).push({t:f.dt,a:P(mu,mv),b:P(tp[0],tp[1])}); }
     const st=o.kind==="bow"&&(RIG_BOW[o.tier]||RIG_BOW[0]);
     if(!st){ c.drawImage(im,-gx*S_,-gy*S_,S_,S_); return; }
     // bow: hide the painted string and draw our own, so it can be pulled back
@@ -8073,8 +8267,8 @@ function rigDraw(cv,o,t){
     const m=c.getTransform(), P=(u,v)=>{ const q=m.transformPoint(new DOMPoint(X(u),Y(v))); return [q.x,q.y]; };
     wb=[P(A[0],A[1]),P(B[0],B[1])]; gpx=P(gx,gy); };
   const bowString=()=>{ if(!wb) return; const nh=rootM.transformPoint(new DOMPoint(...fist("N"))), hx=nh.x, hy=nh.y, dt=f.dt, atk=RIG.act==="atk";
-    const [a,b]=wb, px1=k*DPR; let mx=(a[0]+b[0])/2, my=(a[1]+b[1])/2; const hooked=atk&&dt>=R.draw[0]&&dt<R.draw[1];
-    if(atk&&dt>=R.draw[1]&&dt<R.draw[1]+280){ const q=(dt-R.draw[1])/280, ex=b[0]-a[0], ey=b[1]-a[1], L=Math.hypot(ex,ey), w=40*px1*(1-q)*Math.sin((dt-R.draw[1])*.11); mx+=-ey/L*w; my+=ex/L*w; }
+    const [a,b]=wb, px1=k*DPR; let mx=(a[0]+b[0])/2, my=(a[1]+b[1])/2; const dws=R.draws||[R.draw||[1e9,1e9]], draw=dws.find(d=>dt<d[1]+280)||dws[dws.length-1], hooked=atk&&dt>=draw[0]&&dt<draw[1];
+    if(atk&&dt>=draw[1]&&dt<draw[1]+280){ const q=(dt-draw[1])/280, ex=b[0]-a[0], ey=b[1]-a[1], L=Math.hypot(ex,ey), w=40*px1*(1-q)*Math.sin((dt-draw[1])*.11); mx+=-ey/L*w; my+=ex/L*w; }
     const sx2=hooked?hx:mx, sy2=hooked?hy:my;
     c.setTransform(1,0,0,1,0,0); c.lineCap="round"; c.strokeStyle="#f3e6c4"; c.lineWidth=Math.max(1.2,7*px1); c.beginPath(); c.moveTo(a[0],a[1]); c.lineTo(sx2,sy2); c.lineTo(b[0],b[1]); c.stroke();
     if(hooked&&gpx){ const an=Math.atan2(gpx[1]-hy,gpx[0]-hx), Lr=Math.hypot(gpx[0]-hx,gpx[1]-hy)+90*px1;
@@ -8088,6 +8282,88 @@ function rigDraw(cv,o,t){
   if(mainK==="F"){ part(M.armFl,"armFl"); weapon(); bowString(); } else { weapon(); if(two) part(M.armFl,"armFl"); }
   part(M.armNu,"armNu"); part(M.armNl,"armNl");
   if(f.flash>0){ c.setTransform(1,0,0,1,0,0); c.globalCompositeOperation="source-atop"; c.fillStyle=`rgba(255,255,255,${f.flash*.75})`; c.fillRect(0,0,W,Hh); c.globalCompositeOperation="source-over"; }
+  if(rec) RIG.hp={x:sx*DPR,y:sy*DPR,gy:(oy+SW*.963)*DPR,k:k*DPR};   // feet point (canvas px) for the ground effects
+}
+/* ----- rank moves (轉職): the attack motion follows the job rank, the weapon tier keeps setting how bright the effects are ----- */
+function jobRank(){ const g=game(); return Math.max(0,Math.min(3,(g&&g.job)|0)); }
+function heroRank(){ return RIG.rankOvr!=null?RIG.rankOvr:jobRank(); }
+const JOB_MOVE={sword:["mvSw0","mvSw1","mvSw2","mvSw3"],hammer:["mvHm0","mvHm1","mvHm2","mvHm3"],trident:["mvTr0","mvTr1","mvTr2","mvTr3"],staff:["mvSt0","mvSt1","mvSt2","mvSt3"],bow:["mvBw0","mvBw1","mvBw2","mvBw3"]};
+function rigMove(o){ const s=o&&RIG_RANK[o.kind]; return (s&&o.rank&&s[o.rank])||RIG_RW[o&&o.kind]||RIG_RW.sword; }
+function rigTarget(host,G){ const ar=host.closest(".arena2")||host.closest(".rk-stage"), fo=ar&&ar.querySelector(".foe .f-stage,.rk-foe"), hr=host.getBoundingClientRect();
+  if(!fo) return {x:(G.ox+G.SW*1.5)*G.DPR, y:(G.oy+G.SW*.55)*G.DPR, gy:(G.oy+G.SW*.963)*G.DPR};
+  const r=fo.getBoundingClientRect(); return {x:(r.left+r.width/2-hr.left+G.ox)*G.DPR, y:(r.top+r.height*.5-hr.top+G.oy)*G.DPR, gy:(r.bottom-hr.top+G.oy)*G.DPR-r.height*.04*G.DPR}; }
+function rigStar(c,x,y,r){ if(r<=0) return; c.beginPath(); for(let i=0;i<8;i++){ const a=i*Math.PI/4-Math.PI/2, q=i%2?r*.32:r; c.lineTo(x+Math.cos(a)*q,y+Math.sin(a)*q); } c.closePath(); c.fill(); }
+const rigRnd=i=>{ const x=Math.sin(i*127.1+311.7)*43758.5453; return x-Math.floor(x); };
+function rigAura(c,o,f,G){ const h=RIG.hp; if(!h) return; const [c1,c2]=FX_COL[o.el]||FX_COL.metal, a=f.glow, k=h.k, t=f.dt;
+  c.setTransform(1,0,0,1,0,0); c.save(); c.globalAlpha=.55*a; c.fillStyle=c2; c.beginPath(); c.ellipse(h.x,h.gy,260*k*(1+.08*Math.sin(t/60)),60*k,0,0,7); c.fill();
+  c.globalAlpha=.8*a; c.strokeStyle=c1; c.lineWidth=10*k; c.beginPath(); c.ellipse(h.x,h.gy,300*k,72*k,0,0,7); c.stroke();
+  for(let i=0;i<10;i++){ const p=((t/700)+rigRnd(i))%1, x=h.x+(rigRnd(i+9)-.5)*480*k, y=h.gy-p*650*k; c.globalAlpha=a*(1-p); c.fillStyle=i%2?c1:"#fff"; c.beginPath(); c.arc(x,y,(7+rigRnd(i+3)*7)*k,0,7); c.fill(); }
+  c.restore(); }
+function rigFx(c,o,R,f,G){
+  const [c1,c2]=FX_COL[o.el]||FX_COL.metal, dt=f.dt, h=RIG.hp, T=RIG.tgt, k=h?h.k:G.k*G.DPR, tier=o.tier||0, V=o.vr|0;
+  c.setTransform(1,0,0,1,0,0); c.save(); c.lineCap="round"; c.lineJoin="round";
+  // weapon trail: a ribbon between the middle of the blade and its tip, fading after ~150 ms
+  const life=(R.trailLife||150)*(1+.25*V), tr=RIG.trail=(RIG.trail||[]).filter(p=>dt-p.t<life&&p.t<=dt);
+  for(let i=1;i<tr.length;i++){ const p=tr[i-1], q=tr[i]; if(q.t-p.t>40) continue; const al=1-(dt-q.t)/life;
+    c.globalAlpha=.45*al; c.fillStyle=c2; c.beginPath(); c.moveTo(...p.a); c.lineTo(...p.b); c.lineTo(...q.b); c.lineTo(...q.a); c.fill();
+    const m=(u,v)=>[u[0]+(v[0]-u[0])*.6,u[1]+(v[1]-u[1])*.6]; c.globalAlpha=.9*al; c.fillStyle=tier>=2||V>=2?"#fff":c1; c.beginPath(); c.moveTo(...m(p.a,p.b)); c.lineTo(...p.b); c.lineTo(...q.b); c.lineTo(...m(q.a,q.b)); c.fill();
+    if(V&&i%2){ for(let j=0;j<V;j++){ const r=rigRnd(q.t+j), x=q.b[0]+(rigRnd(q.t+j+7)-.5)*60*k, y=q.b[1]+(r-.5)*60*k-(dt-q.t)*.3*k; c.globalAlpha=al; c.fillStyle=j%2?c1:"#fff"; rigStar(c,x,y,(8+V*4)*k*al); } } }
+  // upgraded weapons: a sparkle star + extra ring at every hit, bigger for pricier versions
+  if(V&&T) for(const ht of (R.hits||[R.impact])){ const p=(dt-ht)/420; if(p<0||p>1) continue;
+    c.globalAlpha=1-p; c.fillStyle="#fff"; rigStar(c,T.x,T.y,(40+V*28)*k*(1-p*.5)*RIG_E.outC(Math.min(1,p*4)));
+    for(let j=0;j<3*V;j++){ const a=rigRnd(ht+j)*Math.PI*2, r=(60+V*40)*k*RIG_E.outC(p); c.fillStyle=j%2?c1:c2; rigStar(c,T.x+Math.cos(a)*r,T.y+Math.sin(a)*r,(10+V*3)*k*(1-p)); }
+    if(V>=2){ c.strokeStyle=c1; c.lineWidth=8*k*(1-p); c.beginPath(); c.arc(T.x,T.y,(70+V*50)*k*RIG_E.outC(p),0,7); c.stroke(); } }
+  const at=(w)=>w==="tgt"&&T?[T.x,T.y,T.gy]:h?[h.x+(w==="front"?330*k:0),h.y-330*k,h.gy]:[0,0,0];
+  for(const e of R.fx||[]){ const t0=Array.isArray(e.t)?e.t[0]:e.t, t1=Array.isArray(e.t)?e.t[1]:e.t+(e.dur||500); if(dt<t0||dt>t1+(e.tail||0)) continue;
+    const p=rigClamp((dt-t0)/(t1-t0)), [x,y,gy]=at(e.at||"tgt");
+    if(e.k==="burst"){ const n=(e.n||8)+2*V, R0=(e.r||150)*k*(1+.15*V); c.globalAlpha=1-p; c.strokeStyle=c1; c.lineWidth=(14-p*8)*k;
+      for(let i=0;i<n;i++){ const a=i/n*Math.PI*2+rigRnd(i+t0)*.5, r1=R0*(.25+p*.7), r2=R0*(.6+p*.9)*(i%2?.75:1); c.beginPath(); c.moveTo(x+Math.cos(a)*r1,y+Math.sin(a)*r1); c.lineTo(x+Math.cos(a)*r2,y+Math.sin(a)*r2); c.stroke(); }
+      c.globalAlpha=(1-p)*.8; c.fillStyle="#fff"; c.beginPath(); c.arc(x,y,R0*.35*(1-p*.6),0,7); c.fill(); }
+    else if(e.k==="ring"){ c.globalAlpha=1-p; c.strokeStyle=c1; c.lineWidth=(22-16*p)*k; c.beginPath(); c.ellipse(x,gy,(80+(e.r||420)*RIG_E.outC(p))*k,(20+(e.r||420)*.22*RIG_E.outC(p))*k,0,0,7); c.stroke(); }
+    else if(e.k==="crack"){ c.globalAlpha=p<.7?1:(1-p)/.3; c.strokeStyle="#3b2a1c"; c.lineWidth=9*k; const g=RIG_E.outC(rigClamp(p*4));
+      for(let i=0;i<7;i++){ const s=i%2?1:-1, L=(140+rigRnd(i+5)*200)*k*g; let px=x, py=gy; c.beginPath(); c.moveTo(px,py);
+        for(let j=1;j<=4;j++){ px=x+s*L*j/4*(.6+rigRnd(i*7+j)*.6); py=gy+((rigRnd(i*3+j)-.5)*70+(i-3)*9*j)*k; c.lineTo(px,py); } c.stroke(); }
+      c.globalAlpha=.7*(1-p); c.fillStyle="#d8c7a8"; for(let i=0;i<8;i++){ const a=rigRnd(i+40)*Math.PI, r=(60+p*260)*k*(.6+rigRnd(i)*.5); c.beginPath(); c.arc(x+Math.cos(a)*r*(i%2?1:-1),gy-Math.sin(a)*r*.5,(30+p*30)*k,0,7); c.fill(); } }
+    else if(e.k==="dust"){ c.globalAlpha=.6*(1-p); c.fillStyle="#d8c7a8"; for(let i=0;i<6;i++){ const r=(40+p*200)*k*(.5+rigRnd(i+2)*.6); c.beginPath(); c.arc(x-(40+p*240)*k*(.4+rigRnd(i)),gy-r*.3,(26+p*26)*k,0,7); c.fill(); } }
+    else if(e.k==="charge"){ for(let i=0;i<14;i++){ const a=rigRnd(i+1)*Math.PI*2, q=((p*1.6)+rigRnd(i+20))%1, r=(520-480*q)*k; c.globalAlpha=q; c.fillStyle=i%3?c1:"#fff";
+        c.beginPath(); c.arc(x+Math.cos(a)*r, y+Math.sin(a)*r*.8,(6+q*8)*k,0,7); c.fill(); } }
+    else if(e.k==="wave"&&h){ const q=RIG_E.inQ(p), sx=h.x+260*k, sy=h.y-300*k, ex=x, ey=y, cx=sx+(ex-sx)*q, cy=sy+(ey-sy)*q, s=(1+.6*q)*(e.r||1), r=200*k*s;
+      if(p>=1) continue;
+      for(let j=4;j>=1;j--){ const bx=cx-j*60*k*s; c.globalAlpha=.12*(5-j); c.fillStyle=c2; c.beginPath(); c.ellipse(bx,cy,r*.35,r,0,-Math.PI/2,Math.PI/2); c.fill(); }
+      c.globalAlpha=.95; c.fillStyle=c2; c.beginPath(); c.ellipse(cx,cy,r*.42,r,0,-Math.PI/2,Math.PI/2); c.ellipse(cx-r*.18,cy,r*.22,r*.86,0,Math.PI/2,-Math.PI/2,true); c.fill();
+      c.fillStyle="#fff"; c.beginPath(); c.ellipse(cx,cy,r*.26,r*.8,0,-Math.PI/2,Math.PI/2); c.ellipse(cx-r*.06,cy,r*.14,r*.66,0,Math.PI/2,-Math.PI/2,true); c.fill(); }
+    else if(e.k==="pillar"){ const w=(e.w||210)*k*Math.sin(Math.PI*rigClamp(p*1.15)), top=0; if(w<=0) continue;
+      const gr=c.createLinearGradient(x-w,0,x+w,0); gr.addColorStop(0,"rgba(255,255,255,0)"); gr.addColorStop(.3,c2); gr.addColorStop(.5,"#fff"); gr.addColorStop(.7,c2); gr.addColorStop(1,"rgba(255,255,255,0)");
+      c.globalAlpha=.85*(1-p*.5); c.fillStyle=gr; c.fillRect(x-w,top,w*2,gy-top); c.globalAlpha=.7*(1-p); c.fillStyle="#fff"; c.beginPath(); c.ellipse(x,gy,w*1.6,w*.4,0,0,7); c.fill(); }
+    else if(e.k==="orb"||e.k==="arrow"){   // projectile from the weapon tip (captured at launch) to the monster
+      const key=e.k+t0+(e.dy||0), st=RIG.fxs&&(RIG.fxs[key]||(RIG.fxs[key]=(RIG.tipP||[x-600*k,y]).slice())); if(!st||p>=1) continue;
+      const ty=y+(e.dy||0)*k, q=e.k==="arrow"?p:RIG_E.inQ(p), cx=st[0]+(x-st[0])*q, cy=st[1]+(ty-st[1])*q-(e.k==="orb"?Math.sin(Math.PI*p)*(e.arc||60)*k:0);
+      if(e.k==="orb"){ const r=(e.r||46)*k*(1+.15*V); for(let j=5;j>=1;j--){ const bx=st[0]+(x-st[0])*Math.max(0,q-j*.05), by=st[1]+(ty-st[1])*Math.max(0,q-j*.05); c.globalAlpha=.12*(6-j); c.fillStyle=c2; c.beginPath(); c.arc(bx,by,r*(1-j*.12),0,7); c.fill(); }
+        c.globalAlpha=1; c.fillStyle=c2; c.beginPath(); c.arc(cx,cy,r,0,7); c.fill(); c.fillStyle="#fff"; c.beginPath(); c.arc(cx,cy,r*.55,0,7); c.fill(); }
+      else { const an=Math.atan2(ty-st[1],x-st[0]), L=(e.big?260:150)*k; c.save(); c.translate(cx,cy); c.rotate(an);
+        if(e.big){ c.globalAlpha=.5; c.fillStyle=c2; c.beginPath(); c.ellipse(-L*.6,0,L*1.1,34*k,0,0,7); c.fill(); }
+        c.globalAlpha=.6; c.strokeStyle=c1; c.lineWidth=(e.big?26:12)*k; c.beginPath(); c.moveTo(-L*1.6,0); c.lineTo(-L*.2,0); c.stroke();
+        c.globalAlpha=1; c.strokeStyle="#6b4527"; c.lineWidth=(e.big?14:9)*k; c.beginPath(); c.moveTo(-L,0); c.lineTo(0,0); c.stroke();
+        c.fillStyle=e.big?"#fff":"#d9d4c7"; c.beginPath(); c.moveTo((e.big?60:40)*k,0); c.lineTo(0,-(e.big?30:20)*k); c.lineTo(0,(e.big?30:20)*k); c.fill(); c.restore(); } }
+    else if(e.k==="rain"){   // arrows falling on the monster one after another
+      const n=e.n||9; for(let j=0;j<n;j++){ const s0=j/n*.7, q=rigClamp((p-s0)/.3); if(q<=0||q>=1) continue; const ax=x+(rigRnd(j+3)-.5)*300*k, ay=gy-40*k-(1-RIG_E.inQ(q))*900*k;
+        c.save(); c.translate(ax,ay); c.rotate(Math.PI/2+.25); c.globalAlpha=.55; c.strokeStyle=c1; c.lineWidth=10*k; c.beginPath(); c.moveTo(-260*k,0); c.lineTo(0,0); c.stroke();
+        c.globalAlpha=1; c.strokeStyle="#6b4527"; c.lineWidth=8*k; c.beginPath(); c.moveTo(-120*k,0); c.lineTo(0,0); c.stroke(); c.fillStyle="#d9d4c7"; c.beginPath(); c.moveTo(34*k,0); c.lineTo(0,-16*k); c.lineTo(0,16*k); c.fill(); c.restore(); } }
+    else if(e.k==="circle"){   // magic circle on the ground: grows, spins, fades
+      const gp=RIG_E.outC(rigClamp(p*3)), rr=(e.r||300)*k*gp, al=p>.8?(1-p)/.2:1, rot=dt/400; c.save(); c.translate(x,gy); c.scale(1,.3); c.globalAlpha=.9*al; c.strokeStyle=c1; c.lineWidth=12*k;
+      c.beginPath(); c.arc(0,0,rr,0,7); c.stroke(); c.lineWidth=7*k; c.beginPath(); c.arc(0,0,rr*.78,0,7); c.stroke();
+      c.beginPath(); for(let j=0;j<6;j++){ const a=rot+j*Math.PI*2/6, b=rot+(j+2)*Math.PI*2/6; c.moveTo(Math.cos(a)*rr*.78,Math.sin(a)*rr*.78); c.lineTo(Math.cos(b)*rr*.78,Math.sin(b)*rr*.78); } c.stroke();
+      c.fillStyle="#fff"; for(let j=0;j<12;j++){ const a=-rot*1.5+j*Math.PI/6; c.beginPath(); c.arc(Math.cos(a)*rr*.89,Math.sin(a)*rr*.89,9*k,0,7); c.fill(); }
+      c.globalAlpha=.25*al; c.fillStyle=c2; c.beginPath(); c.arc(0,0,rr,0,7); c.fill(); c.restore(); }
+    else if(e.k==="quake"){   // shock wave running along the ground from the hero to the monster
+      if(!h||p>=1) continue; const sx0=h.x+300*k, cx=sx0+(x-sx0)*p; c.globalAlpha=1-p*.3; c.fillStyle="#8a6a48";
+      for(let j=0;j<5;j++){ const bx=cx-j*55*k, hh=(90-j*15)*k*(1+.2*V); c.beginPath(); c.moveTo(bx-30*k,gy); c.lineTo(bx-8*k,gy-hh); c.lineTo(bx+12*k,gy-hh*.6); c.lineTo(bx+30*k,gy); c.fill(); }
+      c.strokeStyle=c1; c.lineWidth=10*k; c.beginPath(); c.ellipse(cx,gy,90*k,22*k,0,0,7); c.stroke(); }
+    else if(e.k==="rocks"){ for(let j=0;j<9;j++){ const a=-Math.PI*(.15+.7*rigRnd(j+11)), v=(300+rigRnd(j+5)*400)*k, rx=x+Math.cos(a)*v*p, ry=gy+Math.sin(a)*v*p+700*k*p*p; c.globalAlpha=1-p*.5; c.fillStyle=j%3?"#8a6a48":"#5e4630";
+        c.beginPath(); c.arc(rx,ry,(16+rigRnd(j)*16)*k,0,7); c.fill(); } }
+    else if(e.k==="flash"){ c.globalAlpha=.3*(1-p); c.fillStyle="#fff"; c.fillRect(0,0,G.W,G.Hh); }
+  }
+  c.restore();
 }
 function rigLoop(){ RIG.raf=0; const cv=document.getElementById("rigHero"); if(!cv||!RIG.cur) return;
   try{ rigDraw(cv,RIG.cur,performance.now()); }catch(e){ console.warn(e); }
@@ -8099,12 +8375,12 @@ function rigHeroHtml(gen,w,armor,fallback,cos){
   if(!RIG.man){ rigLoad().then(j=>{ if(j){ const b=document.getElementById("trStage"); if(b){ if(!(S.train&&S.train.busy)) b.innerHTML=trainScene(); } else if(document.querySelector(".sty-stage")) render(); else if(S.view==="battle"&&S.battle&&S.battle.stage==="fight") renderBattleOnly(); } }); return fallback(); }
   const key=rigOutfit(gen,armor); if(!key) return fallback();
   const kind=w?WKIND[w.el][w.tier]:"sword", pk=w&&picOfItem(w);
-  RIG.cur={key, tier:w?w.tier:0, kind:RIG_KIND[kind]||"sword", wimg:pk?`assets/art/${pk}.webp`:null, grip:KIND_GRIP[kind]||[.24,.76,.42]};
+  RIG.cur={key, tier:w?w.tier:0, el:w?w.el:"metal", rank:heroRank(), vr:w&&w.var|0, kind:RIG_KIND[kind]||"sword", wimg:pk?`assets/art/${pk}.webp`:null, grip:KIND_GRIP[kind]||[.24,.76,.42]};
   if(!rigReady(key)){ Object.keys(RIG.man.h[key]).forEach(n=>rigImg(`assets/art/rig/h/${key}/${n}.webp`)); if(RIG.cur.wimg) rigImg(RIG.cur.wimg); }
   setTimeout(rigStart,0);
   return `<div class="hero-svg rig-host hero-art">${cos&&cos.under?`<div class="rig-cos">${cos.under}</div>`:""}<canvas id="rigHero" class="rig-cv" aria-hidden="true"></canvas>${cos&&cos.over?`<div class="rig-cos">${cos.over}</div>`:""}</div>`;
 }
-function rigAttack(onImpact){ const R=RIG_RW[RIG.cur&&RIG.cur.kind]||RIG_RW.sword; RIG.act="atk"; RIG.t0=performance.now(); RIG.impactDone=false; RIG.impactCb=onImpact; rigStart(); return R; }
+function rigAttack(onImpact,onHit){ const R=rigMove(RIG.cur); RIG.act="atk"; RIG.t0=performance.now(); RIG.impactDone=false; RIG.impactCb=onImpact; RIG.hitCb=onHit||null; RIG.hitI=0; RIG.shI=0; RIG.trail=[]; RIG.fxs={}; rigStart(); return R; }
 /* town or wild monster with an optional hurt / angry face laid over the same drawing */
 function rigMonHtml(m,face){
   const pk=picOfMon(m), t=pk&&RIG.man&&RIG.man.t[pk], p=t&&face&&t[face];
@@ -8228,14 +8504,14 @@ function meshTick(){ MESH.raf=0; const bc=document.getElementById("bMonCv"), cv=
   MESH.raf=requestAnimationFrame(meshTick); }
 function meshStart(){ if(!MESH.raf) MESH.raf=requestAnimationFrame(meshTick); }
 /* ----- practice arena (練習場): try any weapon on a town monster — no tickets, no stamina, no rewards, nothing saved ----- */
-function trainState(){ if(!S.train){ const w=game().weapon&&ITEMS[game().weapon]; S.train={el:w?w.el:"metal", t:0, mi:0, hit:null, n:0, sum:0}; } S.train.t=0; return S.train; } /* practice uses tier I weapons only (CheChe 2026-11-17) */
+function trainState(){ if(!S.train){ const w=game().weapon&&ITEMS[game().weapon]; S.train={el:w?w.el:"metal", t:0, mi:0, hit:null, n:0, sum:0, rank:jobRank()}; } S.train.t=0; return S.train; } /* practice uses tier I weapons only (CheChe 2026-11-17) */
 /* town monsters, then each wild picture the player has already reached (one per picture) */
 const trainMons=()=>{ const seen=new Set(), wl=WILD.filter(m=>{ const pk=wildOpen(m)&&picOfMon(m); if(!pk||seen.has(pk)) return false; seen.add(pk); return true; });
   return TOWNS.filter(m=>!m.boss).concat(wl); };
 function trainScene(){
   const R=trainState(), g=game(), w=ITEMS[`w-${R.el}-${R.t}`], ms=trainMons(), m=ms[R.mi%ms.length], h=R.busy&&R.hit;
   const old=()=>charArt(g.gender, h?"attack":"idle", w, g.armor&&ITEMS[g.armor], null, null, cosLayers(cosWorn()));
-  const hero=g.gender?rigHeroHtml(g.gender, w, g.armor&&ITEMS[g.armor], old, cosLayers(cosWorn())):heroSvg(), rig=hero.includes("rig-host");
+  RIG.rankOvr=R.rank|0; const hero=g.gender?rigHeroHtml(g.gender, w, g.armor&&ITEMS[g.armor], old, cosLayers(cosWorn())):heroSvg(), rig=hero.includes("rig-host"); RIG.rankOvr=null;
   const hl=h?(h.crit?3:2):0, mult=elMult(R.el,m.el);
   const mesh=rig&&!!(RIG.man&&RIG.man.t[picOfMon(m)]); if(mesh) meshStart();
   return `<div class="arena2 train-arena${rig?" rig-on":""}${mesh?" mesh-pend":""}">${mesh?`<canvas id="trMonCv" class="mon-cv" aria-hidden="true"></canvas>`:""}<div class="fighter hero${h&&!rig?" atk":""}"><div class="f-name">${esc(g.nick||T("hero"))} · Lv ${g.lv}</div><div class="f-stage">${hero}</div></div>
@@ -8252,9 +8528,12 @@ function trainHit(){
   const box=()=>document.getElementById("trStage");
   if(document.getElementById("rigHero")&&RIG.cur){ // parts rig: swing first, the monster reacts at the moment of impact
     R.busy=true; trainPatch(); if(MESH.ready) monPlay("brace");
-    const A=rigAttack(()=>{ R.hit={dmg,crit}; R.n++; R.sum+=dmg; sfx(crit?"crit":"hit"); trainPatch(); if(MESH.ready) monPlay("hit");
-      clearTimeout(R.tm); R.tm=setTimeout(()=>{ R.hit=null; R.busy=false; trainPatch(); }, 700); });
-    clearTimeout(R.tm2); R.tm2=setTimeout(()=>{ if(R.busy&&!R.hit){ R.busy=false; trainPatch(); } }, A.impact+1500);
+    const parts=[];   // rank moves hit several times: the same damage is split over the hits (the last one a bit bigger)
+    const A=rigAttack(null,(i,n)=>{ if(!parts.length){ const wt=Array.from({length:n},(_,j)=>j===n-1&&n>1?1.6:1), ws=wt.reduce((a,b)=>a+b,0); let left=dmg;
+        wt.forEach((x,j)=>{ const v=j===n-1?Math.max(1,left):Math.max(1,Math.round(dmg*x/ws)); parts.push(v); left-=v; }); }
+      const last=i===n-1; R.hit={dmg:parts[i],crit:crit&&last}; if(!i){ R.n++; R.sum+=dmg; } sfx(crit&&last?"crit":"hit"); trainPatch(); if(MESH.ready) monPlay("hit");
+      clearTimeout(R.tm); R.tm=setTimeout(()=>{ R.hit=null; if(last){ R.busy=false; } trainPatch(); }, last?Math.max(700,(A.dur||0)-(A.hits||[A.impact])[n-1]):380); });
+    clearTimeout(R.tm2); R.tm2=setTimeout(()=>{ if(R.busy&&!R.hit){ R.busy=false; trainPatch(); } }, Math.max(A.impact,A.dur||0)+1500);
     return; }
   R.hit={dmg,crit}; R.n++; R.sum+=dmg; R.busy=true; sfx(crit?"crit":"hit");
   if(box()) box().innerHTML=trainScene(); else render();
@@ -8267,6 +8546,8 @@ function viewTrain(){
     <div class="card train-card"><div id="trStage">${trainScene()}</div>
       <div class="row tr-act"><button class="btn" data-act="trhit">⚔️ ${T("trHit")}</button><button class="btn ghost" data-act="trmon">🔄 ${T("trNext")}</button></div></div>
     <div class="eyebrow">${T("trPick")}</div><div class="tr-seg tr-el">${elBtns}</div>
+    <div class="eyebrow">${T("trRank")}</div><div class="tr-seg tr-rank">${[0,1,2,3].map(k=>`<button class="${(R.rank|0)===k?"on":""}" data-act="trrank" data-k="${k}" aria-pressed="${(R.rank|0)===k}">${T("job"+k)}${k===jobRank()?" ✓":""}</button>`).join("")}</div>
+    ${(()=>{ const kd=RIG_KIND[WKIND[R.el][0]]||"sword", mv=JOB_MOVE[kd]; return mv?`<p class="muted sm-t" style="margin:4px 0 0">⚔️ ${T(mv[R.rank|0])}</p>`:""; })()}
     <p class="muted sm-t">${esc(itemName(w)||"")} · ${T("atk")} +${w.atk}</p>`;
 }
 /* shop · lucky house · bag: small icon buttons under the hero */
@@ -12392,6 +12673,18 @@ Object.assign(STR.hi,{"worldTag":"विश्व की बड़ी ख़ब�
 Object.assign(STR.es,{"worldTag":"Noticia mundial"});
 Object.assign(STR.ja,{"worldTag":"世界のトップニュース"});
 Object.assign(STR.ko,{"worldTag":"세계 헤드라인"});
+Object.assign(STR.zh,{mvHm0:"重擊",mvHm1:"雙重錘",mvHm2:"裂地擊",mvHm3:"天崩隕擊",mvTr0:"突刺",mvTr1:"雙突刺",mvTr2:"連環突刺",mvTr3:"龍翔穿刺",mvSt0:"光球",mvSt1:"雙光彈",mvSt2:"法陣三連彈",mvSt3:"天光審判",mvBw0:"射擊",mvBw1:"雙連射",mvBw2:"扇形三連箭",mvBw3:"流星箭雨"});
+Object.assign(STR.en,{mvHm0:"Smash",mvHm1:"Double Smash",mvHm2:"Earthsplitter",mvHm3:"Meteor Crash",mvTr0:"Thrust",mvTr1:"Double Thrust",mvTr2:"Rapid Thrusts",mvTr3:"Dragon Dive",mvSt0:"Orb",mvSt1:"Twin Orbs",mvSt2:"Circle Triple Shot",mvSt3:"Judgement of Light",mvBw0:"Shot",mvBw1:"Double Shot",mvBw2:"Fan of Three",mvBw3:"Meteor Arrow Rain"});
+Object.assign(STR.hi,{mvHm0:"प्रहार",mvHm1:"दोहरा प्रहार",mvHm2:"धरती-भेदी",mvHm3:"उल्का प्रहार",mvTr0:"भाला वार",mvTr1:"दोहरा भाला वार",mvTr2:"लगातार भाला वार",mvTr3:"ड्रैगन गोता",mvSt0:"प्रकाश गोला",mvSt1:"दो प्रकाश गोले",mvSt2:"चक्र तिहरा वार",mvSt3:"प्रकाश का न्याय",mvBw0:"तीर",mvBw1:"दोहरा तीर",mvBw2:"तीन तीरों का पंखा",mvBw3:"उल्का तीर वर्षा"});
+Object.assign(STR.es,{mvHm0:"Golpe",mvHm1:"Doble golpe",mvHm2:"Rompetierra",mvHm3:"Impacto meteoro",mvTr0:"Estocada",mvTr1:"Doble estocada",mvTr2:"Estocadas rápidas",mvTr3:"Picado del dragón",mvSt0:"Orbe",mvSt1:"Orbes gemelos",mvSt2:"Triple disparo arcano",mvSt3:"Juicio de luz",mvBw0:"Disparo",mvBw1:"Doble disparo",mvBw2:"Abanico de tres",mvBw3:"Lluvia de flechas"});
+Object.assign(STR.ja,{mvHm0:"強打",mvHm1:"二連撃",mvHm2:"地裂撃",mvHm3:"天崩隕撃",mvTr0:"突き",mvTr1:"二段突き",mvTr2:"連続突き",mvTr3:"龍翔穿",mvSt0:"光球",mvSt1:"双光弾",mvSt2:"魔法陣三連弾",mvSt3:"天光の裁き",mvBw0:"射撃",mvBw1:"二連射",mvBw2:"扇状三連矢",mvBw3:"流星の矢雨"});
+Object.assign(STR.ko,{mvHm0:"강타",mvHm1:"이연타",mvHm2:"대지 가르기",mvHm3:"유성 낙하",mvTr0:"찌르기",mvTr1:"이단 찌르기",mvTr2:"연속 찌르기",mvTr3:"용상 관통",mvSt0:"빛의 구슬",mvSt1:"쌍광탄",mvSt2:"마법진 삼연탄",mvSt3:"빛의 심판",mvBw0:"사격",mvBw1:"이연사",mvBw2:"부채꼴 삼연시",mvBw3:"유성 화살비"});
+Object.assign(STR.zh,{trRank:"職等（試打）",job0:"見習",job1:"一轉",job2:"二轉",job3:"三轉",mvSw0:"斬擊",mvSw1:"二連斬",mvSw2:"疾風三連斬",mvSw3:"天翔斬"});
+Object.assign(STR.en,{trRank:"Job rank (try it)",job0:"Novice",job1:"1st Job",job2:"2nd Job",job3:"3rd Job",mvSw0:"Slash",mvSw1:"Double Slash",mvSw2:"Gale Triple Slash",mvSw3:"Skyward Strike"});
+Object.assign(STR.hi,{trRank:"जॉब रैंक (आज़माएँ)",job0:"नौसिखिया",job1:"पहला जॉब",job2:"दूसरा जॉब",job3:"तीसरा जॉब",mvSw0:"वार",mvSw1:"दोहरा वार",mvSw2:"तूफ़ानी तिहरा वार",mvSw3:"आकाश प्रहार"});
+Object.assign(STR.es,{trRank:"Rango (pruébalo)",job0:"Novato",job1:"1.er oficio",job2:"2.º oficio",job3:"3.er oficio",mvSw0:"Tajo",mvSw1:"Doble tajo",mvSw2:"Triple tajo vendaval",mvSw3:"Golpe celestial"});
+Object.assign(STR.ja,{trRank:"職業ランク（お試し）",job0:"見習い",job1:"一次職",job2:"二次職",job3:"三次職",mvSw0:"斬撃",mvSw1:"二連斬",mvSw2:"疾風三連斬",mvSw3:"天翔斬"});
+Object.assign(STR.ko,{trRank:"전직 등급 (체험)",job0:"견습",job1:"1차 전직",job2:"2차 전직",job3:"3차 전직",mvSw0:"베기",mvSw1:"이연참",mvSw2:"질풍 삼연참",mvSw3:"천상참"});
 Object.assign(STR.zh,{"legalT": "關於、條款與退款", "legalSub": "營運者資訊、彩虹寶庫商品與價格、付款與退款政策、使用條款和隱私權政策。", "legalOpen": "查看", "vtLegal": "購買即表示你同意道具立即交付，並了解交付後不再適用 14 天撤回權。沒收到道具或重複扣款一定退款。", "vtLegalLink": "付款與退款政策"});
 Object.assign(STR.zh,{"grLooksNote":"你在字典查過單字的次數（同一個字再查也算）。","grWordsNote":"讀過的文章裡出現的單字，加上你查過的字，每個字只算一次。"});
 Object.assign(STR.zh,{"backOvw":"回總覽","tabOvw":"總覽","ovwToDict":"打開字典（{n} 個單字）"});
