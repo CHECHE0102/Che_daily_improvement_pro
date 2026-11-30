@@ -206,6 +206,12 @@ def main():
     if not due:
         return 0
     token = os.environ["META_TOKEN"]
+    try:  # preflight: if Meta has blocked the whole app, wait quietly instead of failing every run
+        call("GET", PAGE_ID, {"fields": "name", "access_token": token})
+    except GraphError as e:
+        if "API access blocked" in str(e):
+            print("::warning::Meta says 'API access blocked' for the whole app; nothing posted, will try again next run.")
+            return 0
     ptok = page_token(token)
     failed = 0  # items that just used up their last try (only these fail the run, so one e-mail, not one per run)
     fails = posted.setdefault("_fails", {})
