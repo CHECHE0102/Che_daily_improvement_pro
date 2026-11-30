@@ -1,4 +1,4 @@
-# BinBin WORDS proofreading (557 new entries) — 2026-11-30
+# BinBin WORDS proofreading (556 new entries) — 2026-11-30
 date: 2026-11-30 | 5 articles | read this WHOLE file, it is the complete job for today
 
 Only word senses that are new today (same base + part of speech + zh meaning on an earlier day = already checked).
@@ -12,7 +12,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-11-30:agenda | agenda | n. | B2 | list of issues people discuss | 議程；議題 | 議題 | 의제 | agenda | एजेंडा | Housing is top of the political agenda. | programme, schedule, priorities |  | on the agenda, political agenda
 2026-11-30:aim | aim | n. | B1 | what you want to achieve | 目的 | 目的 | 목적 | objetivo | उद्देश्य | Our main aim is to help children. | goal, purpose, target, objective |  | the main aim, achieve an aim
 2026-11-30:aontú | Aontú | n. | PN | an Irish political party | Aontú（愛爾蘭政黨） | アオントゥー（政党） | 아온투(정당) | Aontú (partido) | आओंतू (राजनीतिक दल) |  |  |  | 
-2026-11-30:ask 2026-11-30:asked 2026-11-30:asks | ask | v. | A1 | say a question | 問 | 尋ねる | 묻다 | preguntar | पूछना | You can ask the teacher for help. | question, inquire, query | answer, reply | ask questions, ask for help
+2026-11-30:ask 2026-11-30:asked 2026-11-30:asks | ask | v. | A1 | put a question to someone; request something | 問 | 尋ねる | 묻다 | preguntar | पूछना | You can ask the teacher for help. | question, inquire, query | answer, reply | ask questions, ask for help
 2026-11-30:asserted | assert | v. | C1 | stated firmly | 堅稱 | 断言した | 단언했다 | afirmó | ज़ोर देकर कहा | She asserted that she was innocent. | declared, claimed, stated, insisted | denied | asserted that, firmly asserted
 2026-11-30:bears | bear | v. | B2 | carries or has (responsibility) | 承擔（bears responsibility：負有責任） | 負う | 지다 | tiene (responsabilidad) | वहन करता है | The driver bears the blame for the crash. | carries, holds, shoulders, has | avoids | bear responsibility, bear the cost
 2026-11-30:before | before | prep. | A1 | in front of (a group) | 在…面前 | 〜の前に | ~앞에 | ante | के सामने |  |  |  | 
@@ -38,7 +38,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-11-30:earlier | early | adv. | A2 | before; at a previous time | 較早；之前 | 以前に | 이전에 | antes | पहले | I saw him earlier today. | before, previously, beforehand | later | two weeks earlier, earlier this year
 2026-11-30:end | end | v. | A1 | finish; result in (end up) | 結束（end up：最後落得） | 終わらせる | 끝내다 | terminar | अंत करना | The talks may end without a deal. | finish, stop, conclude | begin, start | end up, end a dispute
 2026-11-30:entitled | entitled | adj. | C1 | having the right to | 有權的 | 権利がある | 권리가 있는 | tener derecho | हक़दार | Workers are entitled to paid leave. | allowed, eligible, authorised | ineligible | be entitled to, entitled to know
-2026-11-30:establish | establish | v. | B2 | find out for certain | 確立；查明 | 明らかにする | 규명하다 | establecer | स्थापित करना | Police are trying to establish the cause. | determine, prove, confirm, discover | disprove | establish the facts, establish the truth
+2026-11-30:establish | establish | v. | B2 | find out for certain | 確立；查明 | 明らかにする | 규명하다 | establecer | पता लगाना; निश्चित करना | Police are trying to establish the cause. | determine, prove, confirm, discover | disprove | establish the facts, establish the truth
 2026-11-30:evading | evade | v. | C2 | avoiding (something you should face) | 逃避 | 逃れる | 회피하는 | eludir | बचना | He was accused of evading tax. | avoiding, dodging, escaping, sidestepping | facing, confronting | evade scrutiny, evade questions
 2026-11-30:executive | executive | n. | B2 | senior manager; organisation that runs things | 主管；執行機構 | 経営者；執行機関 | 임원; 행정기관 | ejecutivo | कार्यकारी | She became chief executive in 2020. | director, manager, administrator |  | chief executive, Health Service Executive
 2026-11-30:fading | fade | v. | B2 | slowly disappearing | 消退 | 薄れる | 사라지는 | desvanecerse | फीका पड़ना | Hopes of a deal are fading. | disappearing, vanishing, dying down | growing | fade away, fading memory
@@ -50,7 +50,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-11-30:féin's | Féin | n. | PN | belonging to Sinn Féin | 新芬黨的 | シン・フェイン党の | 신페인의 | del Sinn Féin | सिन फ़ेन का |  |  |  | 
 2026-11-30:get | get | v. | A1 | begin (get under way) | 開始（get under way：開始進行） | 始まる | 시작되다 | ponerse (en marcha) | शुरू होना | The festival will get under way on Friday. | start, begin, commence | stop | get under way, get started
 2026-11-30:had | have | v. | A1 | past of "have" | 有；曾（助動詞） | 持っていた | 가졌다 | tenía; había | था |  |  |  | 
-2026-11-30:hand | hand | n. | A1 | a part in doing something (have a hand in) | 參與（have a hand in：插手） | 関与 | 관여 | participación | हाथ | She had a hand in planning the event. | part, role, involvement, share |  | have a hand in, lend a hand
+2026-11-30:hand | hand | n. | A1 | a part in doing something (have a hand in) | 參與（have a hand in：插手） | 関与 | 관여 | participación | भागीदारी (have a hand in) | She had a hand in planning the event. | part, role, involvement, share |  | have a hand in, lend a hand
 2026-11-30:happy | happy | adj. | A1 | pleased | 滿意的 | 満足した | 만족한 | contento | ख़ुश | I'm happy with the result. | pleased, satisfied, content | unhappy, upset | happy with, not happy
 2026-11-30:having | have | v. | A1 | form of "have" | 已經（having been：已被…） | 〜して | ~하고서 | habiendo | होने के बाद |  |  |  | 
 2026-11-30:helper | helper | n. | A2 | a person who helps | 協助者 | 手助けする人 | 도우미 | ayudante | सहायक | A helper showed us the way. | assistant, aide, supporter |  | a helper, volunteer helper
@@ -81,7 +81,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-11-30:o'connor's | O'Connor | n. | PN | belonging to O'Connor | 奧康納的 | オコナーの | 오코너의 | de O'Connor | ओ'कॉनर का |  |  |  | 
 2026-11-30:opposition | opposition | n. | B2 | parties not in government | 反對黨 | 野党 | 야당 | oposición | विपक्ष | The opposition voted against the bill. | opponents, rivals, critics | government | opposition parties, opposition figures
 2026-11-30:ousted | ousted | adj. | C2 | forced out of a position | 被罷黜的 | 追放された | 축출된 | destituida | हटाया गया | The ousted leader left the country. | removed, sacked, deposed, dismissed | appointed, installed | ousted chief, ousted leader
-2026-11-30:out | out | adv. | A1 | used in "carry out" | 完成（carry out：執行） | 〜し遂げて | 수행하여 | a cabo | बाहर | They carried the plan out quickly. | through, completely | in | carry out, find out
+2026-11-30:out | out | adv. | A1 | used in "carry out" | 完成（carry out：執行） | 〜し遂げて | 수행하여 | a cabo | पूरा करना (carry out) | They carried the plan out quickly. | through, completely | in | carry out, find out
 2026-11-30:outside | outside | adj. | A2 | from another place or group | 外部的 | 外部の | 외부의 | externa | बाहरी | They hired an outside expert. | external, independent, neutral | inside, internal | outside person, outside help
 2026-11-30:part | part | n. | A1 | a role in something | 角色（take/play a part：參與） | 役割 | 역할 | parte | हिस्सा | She took part in the race. | role, share, hand |  | take part in, play a part
 2026-11-30:party | party | n. | B2 | a person or group in an agreement | 方（third party：第三方） | 当事者 | 당사자 | parte | पक्ष | Both parties signed the contract. | side, person, participant |  | third party, both parties
@@ -114,8 +114,8 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-11-30:surprised | surprise | v. | A2 | caused people to feel shock | 使驚訝 | 驚かせた | 놀라게 했다 | sorprendió | हैरान किया | The news surprised everyone. | shocked, astonished, amazed |  | surprised many, be surprised by
 2026-11-30:take | take | v. | A1 | have a role (take part) | 參與（take part：參與） | 参加する | 참여하다 | tomar (parte) | लेना | Will you take part in the race? | play, have |  | take part, take a step
 2026-11-30:than | than | conj. | A1 | used in comparisons | 比（rather than：而非） | 〜より | ~보다 | que | से |  |  |  | 
-2026-11-30:there | there | pron. | A1 | used to say something exists | 有（there was：曾有） | 〜がある | ~가 있다 | había | वहाँ |  |  |  | 
-2026-11-30:third | third | adj. | A1 | number three in order | 第三的（third party：第三方） | 第三の | 제3의 | tercera | तीसरा | A third person checked the work. | neutral, outside |  | third party, third time
+2026-11-30:there | there | pron. | A1 | used to say something exists | 有（there was：曾有） | 〜がある | ~가 있다 | había | होना (there is/was) |  |  |  | 
+2026-11-30:third | third | adj. | A1 | number three in order | 第三的（third party：第三方） | 第三の | 제3의 | tercera | तीसरा | A third person checked the work. |  |  | third party, third time
 2026-11-30:to 2026-11-30-2:to | to | prep. | A1 | toward; before a verb | 到；去（不定詞） | 〜へ | ~에게 | a, para | को |  |  |  | 
 2026-11-30:today 2026-11-30-wx:today | today | adv. | A1 | on this day | 今天 | 今日 | 오늘 | hoy | आज | The talks start today. | now, this day | yesterday, tomorrow | begin today, today's meeting
 2026-11-30:took | take | v. | A1 | did (an action) | 採取（take a step：採取行動） | 取った | 취했다 | tomaron | उठाया | They took a big risk. | made, carried out |  | took this step, took part
@@ -123,10 +123,10 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-11-30:transpired | transpire | v. | C2 | happened (formal) | 發生 | 起きた | 일어났다 | ocurrió | घटित हुआ | Nobody knows what transpired at the meeting. | happened, occurred, took place |  | what transpired, it transpired that
 2026-11-30:truth | truth | n. | A2 | the real facts | 真相 | 真実 | 진실 | verdad | सच्चाई | Tell me the truth. | facts, reality, honesty | lie | the truth, bring the truth to light
 2026-11-30:tóibín | Tóibín | n. | PN | a surname | 托賓（姓） | トービーン | 토빈 | Tóibín | तोबीन |  |  |  | 
-2026-11-30:under | under | prep. | A1 | in progress (under way) | 在…之下（under way：進行中） | 〜中で | ~중인 | en (marcha) | अंतर्गत |  |  |  | 
+2026-11-30:under | under | prep. | A1 | in progress (under way) | 在…之下（under way：進行中） | 〜中で | ~중인 | en (marcha) | जारी (under way) |  |  |  | 
 2026-11-30:underpinning | underpin | v. | C2 | forming the basis of | 作為…基礎的 | 根底にある | 뒷받침하는 | subyacente | आधार बना | What ideas are underpinning the plan? | supporting, behind, underlying, justifying | undermining | underpin a decision, underpinning the policy
 2026-11-30:untenable | untenable | adj. | C2 | impossible to defend or keep | 站不住腳的 | 維持できない | 유지할 수 없는 | insostenible | अस्थिर, असमर्थनीय | His position became untenable. | indefensible, unsustainable, impossible | tenable, secure | untenable position, become untenable
-2026-11-30:up | up | adv. | A1 | used in "end up" | 最終（end up：最終落得） | 結局 | 결국 | terminar (end up) | ऊपर | We ended up staying home. | finally, eventually | down | end up, turn up
+2026-11-30:up | up | adv. | A1 | used in "end up" | 最終（end up：最終落得） | 結局 | 결국 | terminar (end up) | आख़िरकार (end up) | We ended up staying home. | finally, eventually | down | end up, turn up
 2026-11-30:using | use | v. | A1 | making use of | 利用 | 使って | 사용하는 | usando | उपयोग करते हुए | He is using his phone. | employing, exploiting, applying |  | using as, using mediation
 2026-11-30:view | view | n. | B1 | opinion | 看法（in his view：他認為） | 見解 | 견해 | opinión | विचार | In my view, it's too late. | opinion, belief, position |  | in his view, point of view
 2026-11-30:way | way | n. | A1 | a method; (under way = started) | 方式（get under way：開始） | 方法 | 방법 | manera; marcha | तरीका | Mediation is one way to solve it. | method, means, manner |  | a way to, under way
@@ -139,14 +139,14 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-11-30-2:ahead | ahead | adv. | A2 | before the time something happens | 提前（plan ahead） | 前もって | 미리 | con antelación | पहले से | We booked our tickets well ahead. | in advance, beforehand, early | late | plan ahead, think ahead
 2026-11-30-2:an 2026-11-30-wx:an | an | art. | A1 | one (before a vowel sound) | 一（個） | 一つの | 하나의 | un/una | एक |  |  |  | 
 2026-11-30-2:anticipated | anticipate | adj. | B2 | expected | 預期的 | 予想される | 예상되는 | previsto | अनुमानित | The anticipated rise did not happen. | expected, predicted, projected | unexpected | anticipated cost, eagerly anticipated
-2026-11-30-2:appear | appear | v. | B1 | seem | 似乎 | 〜のようだ | ~인 것 같다 | parecer | प्रतीत होना | The shop appears to be closed. | seem, look, emerge | disappear | appear to be, appear likely
+2026-11-30-2:appear | appear | v. | B1 | seem | 似乎 | 〜のようだ | ~인 것 같다 | parecer | प्रतीत होना | The shop appears to be closed. | seem, look |  | appear to be, appear likely
 2026-11-30-2:apprehensive | apprehensive | adj. | C1 | worried something bad may happen | 憂心的 | 不安な | 걱정하는 | aprensivo | आशंकित | She felt apprehensive about the interview. | worried, uneasy, nervous | confident, calm | apprehensive about, deeply apprehensive
-2026-11-30-2:arrangements | arrangement | n. | B1 | plans for how things are done | 安排；活動 | 取り決め | 방식; 계획 | acuerdos | व्यवस्थाएँ | We made arrangements for the party. | plans, schemes, agreements |  | make arrangements, special arrangements
+2026-11-30-2:arrangements | arrangement | n. | B1 | plans for how things are done | 安排；約定 | 取り決め | 방식; 계획 | acuerdos | व्यवस्थाएँ | We made arrangements for the party. | plans, schemes, agreements |  | make arrangements, special arrangements
 2026-11-30-2:as | as | prep. | A1 | in the role of; like | 作為（as a means of）；如（such as） | 〜として | ~로서 | como | के रूप में |  |  |  | 
 2026-11-30-2:at | at | prep. | A1 | used for a point or level | 在（stand at：為） | 〜で | ~에 | en | पर |  |  |  | 
-2026-11-30-2:attribute | attribute | v. | C1 | say something is caused by | 歸因於（attribute to） | 〜のせいにする | ~탓으로 돌리다 | atribuir | का कारण मानना | He attributes his success to hard work. | ascribe, credit, put down to |  | attribute to, attribute blame
+2026-11-30-2:attribute | attribute | v. | C1 | say something is caused by | 歸因於（attribute to） | 〜に起因すると考える；〜のおかげとする | ~의 결과로 보다; ~덕분으로 여기다 | atribuir | का कारण मानना | He attributes his success to hard work. | ascribe, credit, put down to |  | attribute to, attribute blame
 2026-11-30-2:average | average | adj. | A2 | usual or middle amount | 平均（的） | 平均の | 평균의 | promedio | औसत | The average price rose this year. | mean, typical, normal | unusual | on average, average cost
-2026-11-30-2:averages | average | v. | B2 | has as its middle amount | 平均為 | 平均〜になる | 평균 ~이다 | promedia | औसतन होना | Rainfall averages ten centimetres a month. | comes to, amounts to, equals |  | averages about, averages out
+2026-11-30-2:averages | average | v. | B2 | has an average of | 平均為 | 平均〜になる | 평균 ~이다 | promedia | औसतन होना | Rainfall averages ten centimetres a month. | comes to, amounts to, equals |  | averages about, averages out
 2026-11-30-2:b | B&A | n. | PN | part of the company name Ipsos B&A | B（公司名 Ipsos B&A） | B | B | B | बी |  |  |  | 
 2026-11-30-2:back | back | adv. | A1 | returning money owed | 還（pay back） | 返して | 돌려 | de vuelta | वापस | He paid the money back quickly. | in return, again, home | forward | pay back, give back
 2026-11-30-2:based | based | adj. | B1 | using something as the source | 基於（based on） | 基づいた | 기반한 | basado | आधारित | The film is based on a true story. | founded, grounded, built |  | based on, largely based
@@ -162,7 +162,6 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-11-30-2:cards | card | n. | A1 | small plastic payment cards | 卡（credit cards：信用卡） | カード | 카드 | tarjetas | कार्ड | She paid with two cards. | plastic, payment cards, credit | cash | credit cards, bank cards
 2026-11-30-2:carefully | carefully | adv. | A2 | with great attention | 謹慎地 | 慎重に | 신중하게 | con cuidado | ध्यान से | Read the contract carefully. | cautiously, thoughtfully, closely | carelessly | plan carefully, listen carefully
 2026-11-30-2:cautioning | caution | v. | C1 | warning someone to be careful | 告誡 | 警告して | 경고하며 | advirtiendo | चेतावनी देते हुए | He cautioned against moving too fast. | warning, advising, alerting | encouraging | caution against, caution that
-2026-11-30-2:ccpc | CCPC | n. | PN | Ireland's consumer protection body | 消費者保護委員會（CCPC） | 競争・消費者保護委員会 | 경쟁소비자보호위원회 | CCPC | सीसीपीसी |  |  |  | 
 2026-11-30-2:ccpc's | CCPC | n. | PN | belonging to the CCPC | CCPC 的 | CCPCの | CCPC의 | de la CCPC | सीसीपीसी का |  |  |  | 
 2026-11-30-2:christmas | Christmas | n. | PN | the festival on 25 December | 聖誕節 | クリスマス | 크리스마스 | Navidad | क्रिसमस |  |  |  | 
 2026-11-30-2:clearing | clear | v. | B2 | paying off completely | 還清 | 完済する | 갚는 | saldando | चुकाना | He is still clearing his student loan. | paying off, settling, repaying | building up | clear a debt, clear the backlog
@@ -189,7 +188,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-11-30-2:financing | finance | v. | B2 | paying for something | 為…出錢 | 資金をまかなう | 자금 조달 | financiar | वित्तपोषण करना | Financing a house is difficult. | funding, paying for, covering |  | financing costs, financing a purchase
 2026-11-30-2:first | first | adj. | A1 | coming before all others | 第一（for the first time：首次） | 初めて | 처음 | primera | पहली | It was her first visit. | initial, earliest, opening | last | first time, first step
 2026-11-30-2:fund | fund | n. | B1 | money saved for a purpose | 基金；專款 | 積立金 | 기금 | fondo | कोष | We keep a fund for holidays. | savings, pot, reserve |  | Christmas fund, emergency fund
-2026-11-30-2:gift-giving | gift-giving | n. | B2 | giving presents | 送禮 | 贈り物をすること | 선물하기 | regalos | उपहार देना | Gift-giving is part of the festival. | present-giving, gifting, giving | receiving | lavish gift-giving, Christmas gift-giving
+2026-11-30-2:gift-giving | gift-giving | n. | B2 | giving presents | 送禮 | 贈り物をすること | 선물하기 | hacer regalos | उपहार देना | Gift-giving is part of the festival. | present-giving, gifting, giving | receiving | lavish gift-giving, Christmas gift-giving
 2026-11-30-2:griffin | Griffin | n. | PN | a family name | 葛瑞芬（姓） | グリフィン | 그리핀 | Griffin | ग्रिफ़िन |  |  |  | 
 2026-11-30-2:growing | growing | adj. | B1 | becoming larger | 增長的 | 高まる | 늘어나는 | creciente | बढ़ता हुआ | There is growing interest in saving. | increasing, rising, expanding | shrinking | growing number, growing concern
 2026-11-30-2:gráinne | Gráinne | n. | PN | an Irish first name | 格蘭妮（名） | グローニャ | 그라냐 | Gráinne | ग्रान्या |  |  |  | 
@@ -211,8 +210,8 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-11-30-2:next | next | adj. | A1 | coming after this one | 下一個（next summer：明年夏天） | 次の | 다음 | próximo | अगला | We will travel next summer. | following, coming, subsequent | last, previous | next year, next summer
 2026-11-30-2:now | now | adv. | A1 | at this time | 現在（Buy Now：現在就買） | 今 | 지금 | ahora | अभी | Prices are higher now. | currently, today, at present | then | right now, buy now
 2026-11-30-2:on | on | prep. | A1 | about; compared with | 關於；比（an increase on last year） | 〜について；〜より | ~에 대해; ~대비 | sobre | पर |  |  |  | 
-2026-11-30-2:out | out | adv. | A1 | completing an action (carried out) | 進行（carry out） | 実施 | 수행 | a cabo | बाहर | They carried out a study. | through, fully, completely | in | carry out, find out
-2026-11-30-2:part | part | v. | B1 | share in (take part); give up (part with) | 參與（take part）；花掉（part with） | 参加；手放す | 참여; 내주다 | parte | भाग | She had to part with her savings. | share, give up, hand over | keep | take part, part with
+2026-11-30-2:out | out | adv. | A1 | completing an action (carried out) | 進行（carry out） | 実施 | 수행 | a cabo | पूरा करना (carry out) | They carried out a study. | through, fully, completely | in | carry out, find out
+2026-11-30-2:part | part | n./v. | B1 | share in (take part); give up (part with) | 參與（take part）；花掉（part with） | 参加；手放す | 참여; 내주다 | parte; desprenderse de (part with) | भाग लेना (take part); छोड़ देना (part with) | She had to part with her savings. | share, give up, hand over | keep | take part, part with
 2026-11-30-2:planned | planned | adj. | B1 | decided in advance | 計畫的 | 予定の | 계획된 | previsto | नियोजित | The planned spend is lower. | intended, expected, scheduled | unplanned | planned spend, planned trip
 2026-11-30-2:planning | planning | n. | B1 | deciding in advance | 規劃；打算 | 計画 | 계획 | planificación | योजना बनाना | Good planning saves money. | organising, preparation, arranging |  | financial planning, planning ahead
 2026-11-30-2:plans | plan | v. | A1 | intends to do | 打算 | 計画する | 계획하다 | planea | योजना बनाता है | She plans to spend less. | intends, aims, means |  | plans to, plans ahead
@@ -245,7 +244,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-11-30-2:unplanned | unplanned | adj. | B2 | not decided in advance | 計畫外的 | 計画外の | 계획에 없던 | imprevisto | अनियोजित | Avoid unplanned spending. | unexpected, unforeseen, impulsive | planned | unplanned debt, unplanned spending
 2026-11-30-2:up | up | adv. | A1 | higher than before | 增加（up from：比…增加） | 〜から増えて | ~에서 늘어 | más | बढ़कर | Sales are up from last year. | higher, more, increased | down | up from, go up
 2026-11-30-2:vast | vast | adj. | B2 | very large | 絕大的（vast majority） | 大多数の | 대다수의 | gran | विशाल | The vast majority agreed. | huge, enormous, great | tiny | vast majority, vast amount
-2026-11-30-2:waste | waste | n. | B1 | things thrown away or used badly | 浪費；廢棄物 | 無駄 | 낭비 | derroche | बर्बादी | Christmas creates a lot of waste. | rubbish, excess, squandering | saving | reduce waste, food waste
+2026-11-30-2:waste | waste | n. | B1 | things thrown away or used badly | 浪費；廢棄物 | 無駄 | 낭비; 폐기물 | derroche; residuos | बर्बादी; कचरा | Christmas creates a lot of waste. | rubbish, excess, squandering | saving | reduce waste, food waste
 2026-11-30-2:where | where | adv. | A1 | in which (group or place) | 在那裡（關係詞） | そこでは | 그곳에서 | donde | जहाँ | The town where I live is small. | in which, wherein |  | where most, the place where
 2026-11-30-2:which | which | pron. | A1 | used to add information | 那（關係詞） | それは | 그것은 | que | जो |  |  |  | 
 2026-11-30-2:who | who | pron. | A1 | used for people | ……的人（關係詞） | 〜する人 | ~하는 사람 | que | जो |  |  |  | 
@@ -277,14 +276,14 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-11-30-3:deliver | deliver | v. | B2 | achieve or provide what was promised | 實現；交付 | 実現する | 달성하다 | lograr | पूरा करना | The government must deliver on its promises. | achieve, provide, produce | fail | deliver a cut, deliver results
 2026-11-30-3:demand | demand | n. | B1 | the amount of something people need or use | 需求（電力需求） | 需要 | 수요 | demanda | माँग | Demand for electricity rises at night. | need, requirement, usage | supply | energy demand, rising demand
 2026-11-30-3:developments | development | n. | B1 | new buildings or projects being built | 開發項目；建設案 | 開発計画 | 개발 사업 | proyectos | परियोजनाएँ | Two housing developments were approved. | projects, schemes, sites |  | new developments, planned developments
-2026-11-30-3:dioxide | dioxide | n. | B2 | part of "carbon dioxide", a gas | 二氧化物（carbon dioxide：二氧化碳） | 二酸化物 | 이산화물 | dióxido | डाइऑक्साइड | Trees take in carbon dioxide. | CO2, gas |  | carbon dioxide, sulphur dioxide
+2026-11-30-3:dioxide | dioxide | n. | B2 | a chemical with two oxygen atoms joined to another element (e.g. carbon dioxide) | 二氧化物（carbon dioxide：二氧化碳） | 二酸化物 | 이산화물 | dióxido | डाइऑक्साइड | Trees take in carbon dioxide. |  |  | carbon dioxide, sulphur dioxide
 2026-11-30-3:documentary | documentary | n. | B1 | a film or TV programme about real facts | 紀錄片 | ドキュメンタリー | 다큐멘터리 | documental | वृत्तचित्र | We watched a documentary about whales. | film, programme, report |  | TV documentary, documentary series
-2026-11-30-3:double | double | v. | A2 | become twice as big | 翻倍 | 倍増する | 두 배가 되다 | duplicar | दोगुना होना | House prices doubled in ten years. | twofold, multiply, increase | halve | more than double, double in size
+2026-11-30-3:double | double | v. | A2 | become twice as big | 翻倍 | 倍増する | 두 배가 되다 | duplicar | दोगुना होना | House prices doubled in ten years. | become twice as large | halve | more than double, double in size
 2026-11-30-3:drawn | draw | v. | B1 | taken from a source | 取用（draw from：從…取得） | 引き込まれた | 끌어온 | tomada | ली गई | Water is drawn from the river. | taken, pulled, obtained | returned | drawn from the grid, power drawn
 2026-11-30-3:edgeconnex | EdgeConnex | n. | PN | a data centre company | EdgeConnex（公司名） | エッジコネックス | 엣지커넥스 | EdgeConnex | एजकनेक्स |  |  |  | 
 2026-11-30-3:eirgrid | EirGrid | n. | PN | the company that runs Ireland's power grid | EirGrid（愛爾蘭電網公司） | アイルグリッド | 에어그리드 | EirGrid | आयरग्रिड |  |  |  | 
 2026-11-30-3:entrants | entrant | n. | C1 | newcomers who join a market or system | 新進者；新加入者 | 新規参入者 | 신규 진입자 | nuevos participantes | नए प्रवेशकर्ता | New entrants to the market face high costs. | newcomers, arrivals, joiners | incumbents | new entrants, market entrants
-2026-11-30-3:environmental | environmental | adj. | B1 | about protecting nature | 環保的；環境的 | 環境の | 환경의 | ambientales | पर्यावरण संबंधी | Environmental groups want more trees planted. | green, ecological, conservation |  | environmental groups, environmental damage
+2026-11-30-3:environmental | environmental | adj. | B1 | relating to the environment or its protection | 環保的；環境的 | 環境の | 환경의 | ambientales | पर्यावरण संबंधी | Environmental groups want more trees planted. | green, ecological, conservation |  | environmental groups, environmental damage
 2026-11-30-3:equivalent | equivalent | adj. | C1 | equal in amount or value | 相當於…的 | 〜に相当する | ~에 상당하는 | equivalente | के बराबर | One euro was roughly equivalent to one dollar. | equal, comparable, corresponding | different | equivalent to, roughly equivalent
 2026-11-30-3:escalating | escalate | v. | C1 | growing quickly and getting more serious | 急劇上升 | 急増している | 급증하는 | aumentando | तेज़ी से बढ़ रहा | Costs are escalating every month. | rising, soaring, increasing | falling, easing | escalating costs, escalating demand
 2026-11-30-3:farms | farm | n. | A1 | groups of machines making power from wind or sun | 場（solar/wind farms：太陽能／風力發電場） | 発電所 | 발전 단지 | parques | फ़ार्म | Wind farms are common on the west coast. | plants, parks, stations |  | wind farms, solar farms
@@ -298,7 +297,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-11-30-3:grow | grow | v. | A1 | become bigger | 增加；擴大 | 大きくなる | 커지다 | crecer | बढ़ना | The town is growing quickly. | increase, rise, expand | shrink | grow fast, continue to grow
 2026-11-30-3:hannah | Hannah | n. | PN | a first name | 漢娜（名） | ハンナ | 해나 | Hannah | हैना |  |  |  | 
 2026-11-30-3:honour | honour | v. | C1 | keep a promise or agreement | 履行（承諾） | 果たす | 이행하다 | cumplir | निभाना | We must honour our agreement. | keep, fulfil, respect | break | honour a commitment, honour a promise
-2026-11-30-3:hyperscale | hyperscale | adj. | C2 | very large data centres run by big tech firms | 超大規模的 | ハイパースケールの | 하이퍼스케일의 | de hiperescala | हाइपरस्केल | Hyperscale sites use huge amounts of power. | huge, giant, massive | small-scale | hyperscale data centres, hyperscale sites
+2026-11-30-3:hyperscale | hyperscale | adj. | C2 | extremely large in scale, especially of data centres | 超大規模的 | ハイパースケールの | 하이퍼스케일의 | de hiperescala | हाइपरस्केल | Hyperscale sites use huge amounts of power. | huge, giant, massive | small-scale | hyperscale data centres, hyperscale sites
 2026-11-30-3:industry | industry | n. | A2 | all the companies doing one type of business | 產業；業界 | 業界 | 업계 | industria | उद्योग | The tech industry employs many people. | sector, business, trade |  | industry body, tech industry
 2026-11-30-3:into | into | prep. | A1 | continuing until (well into) | 進入；到（well into：直到…很久） | 〜まで | ~까지 | hasta bien entrados | में |  |  |  | 
 2026-11-30-3:investigates | Investigates | v. | PN | part of the name of an RTÉ news programme | 調查（RTÉ Investigates：節目名） | 調査報道番組 | 탐사 보도 프로그램 | investiga | जाँच |  |  |  | 
@@ -306,7 +305,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-11-30-3:large | large | adj. | A1 | big | 大的；大型 | 大型の | 대형 | grande | बड़ा | A large crowd gathered outside. | big, huge, major | small | large data centres, large energy user
 2026-11-30-3:most | most | det. | A1 | the largest part or amount | 大部分；最多 | 大半 | 대부분 | la mayor parte | अधिकांश |  |  |  | 
 2026-11-30-3:mounted | mount | v. | C1 | started or organised (a challenge or campaign) | 發起（mount a challenge：提出挑戰） | 起こした | 제기했다 | presentado | शुरू किया | Residents mounted a campaign against the road. | launched, started, organised | abandoned | mount a challenge, mount a campaign
-2026-11-30-3:much | much | det. | A1 | a large amount | 很多（too much：太多） | 多くの | 많은 | demasiado | बहुत |  |  |  | 
+2026-11-30-3:much | much | det. | A1 | a large amount | 很多（too much：太多） | 多くの | 많은 | mucho (too much: demasiado) | बहुत |  |  |  | 
 2026-11-30-3:on | on | prep. | A1 | about; using as fuel (run on) | 關於；以…運作（run on） | 〜で | ~으로 | sobre/con | पर |  |  |  | 
 2026-11-30-3:one | One | num. | PN | part of the name of the TV channel RTÉ One | 一（RTÉ One：頻道名） | ワン | 원 | One | वन |  |  |  | 
 2026-11-30-3:open | open | v. | A1 | start working or doing business | 開始營運 | 開業する | 문을 열다 | abrir | खुलना | The new shop opens next week. | start, launch, begin operating | close | open next year, open to the public
@@ -327,7 +326,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-11-30-3:required | require | v. | B2 | having to do something by rule | 被要求的 | 求められる | 요구되는 | obligado | आवश्यक | Drivers are required to wear seat belts. | obliged, needed, expected | optional | required to, legally required
 2026-11-30-3:responsible | responsible | adj. | B1 | being the cause of (responsible for) | 造成…的（responsible for） | 原因となる | 원인이 되는 | responsables | ज़िम्मेदार | Cars are responsible for much pollution. | accountable, to blame, liable | innocent | responsible for, largely responsible
 2026-11-30-3:rté | RTÉ | n. | PN | Ireland's national broadcaster | RTÉ（愛爾蘭國家廣播電視台） | RTÉ（アイルランド国営放送） | RTÉ(아일랜드 공영방송) | RTÉ | आरटीई |  |  |  | 
-2026-11-30-3:s | s | n. | A1 | the plural ending in a decade like 2030s | （2030s 的 s：2030 年代） | 年代 | 년대 | años | दशक | The 1990s were a time of growth. | decade, years |  | the 2030s, the 1990s
+2026-11-30-3:s | s | suffix | A1 | the plural ending in a decade like 2030s | （2030s 的 s：2030 年代） | 年代 | 년대 | años | दशक | The 1990s were a time of growth. | decade, years |  | the 2030s, the 1990s
 2026-11-30-3:sector | sector | n. | B2 | one area of business or the economy | 行業；部門 | 業界 | 부문 | sector | क्षेत्र | The tech sector is growing. | industry, field, area |  | the sector, public sector
 2026-11-30-3:should | should | v. | A2 | if (used at the start of a formal condition) | 若（倒裝條件句：如果） | もし〜なら | 만약 ~한다면 | si | यदि |  |  |  | 
 2026-11-30-3:shown | show | v. | A1 | broadcast on TV | 播出 | 放送される | 방송되는 | emitido | दिखाया | The match will be shown live. | broadcast, aired, screened | hidden | shown on TV, shown tonight
@@ -395,20 +394,20 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-11-30-4:exacerbating | exacerbate | v. | C2 | making a bad situation worse | 使惡化 | 悪化させる | 악화시키는 | agravar | बढ़ाना | Stress is exacerbating his illness. | worsening, aggravating, deepening | easing | exacerbate a problem, exacerbate inequality
 2026-11-30-4:expect | expect | v. | A2 | think someone should do something | 期望；要求 | 求める；期待する | 기대하다 | esperar | अपेक्षा करना | Teachers expect homework on time. | require, want, anticipate |  | expect someone to, expect a lot
 2026-11-30-4:expense | expense | n. | B2 | money spent on something | 費用 | 費用 | 비용 | gasto | ख़र्च | The trip was a big expense. | cost, spending, outlay | income | shoulder the expense, at great expense
-2026-11-30-4:falls | fall | v. | A2 | in "fall short": is not enough | 不足（fall short：不足） | （基準に）届かない | 미치지 못하다 | se queda corta | कम पड़ना | The budget falls short of what we need. | drops, comes, proves |  | fall short, fall behind
+2026-11-30-4:falls | fall | v. | A2 | in "fall short": is not enough | 不足（fall short：不足） | （基準に）届かない | 미치지 못하다 | se queda corta | कम पड़ना | The budget falls short of what we need. | is insufficient, fails to reach |  | fall short, fall behind
 2026-11-30-4:faster | fast | adv. | A1 | more quickly | 更快 | より速く | 더 빠르게 | más rápido | तेज़ | Prices are rising faster than wages. | quicker, more rapidly, sooner | slower | much faster, grow faster
 2026-11-30-4:fire | fire | n. | B2 | in "draw fire": strong criticism | 批評（draw fire：遭到批評） | 批判 | 비판 | críticas | आलोचना | The minister came under fire for the plan. | criticism, attack, flak | praise | draw fire, come under fire
 2026-11-30-4:flawed | flawed | adj. | C1 | having mistakes or weaknesses | 有缺陷的 | 欠陥のある | 결함이 있는 | defectuoso | त्रुटिपूर्ण | The study was deeply flawed. | faulty, defective, wrong | perfect | deeply flawed, fundamentally flawed
 2026-11-30-4:followed 2026-11-30-4:following | follow | v. | A1 | studied or kept to (a course) | 修讀；遵循 | （課程を）履修した | 따랐다 | seguido | अपनाया | They have followed the course for a year. | taken, pursued, studied | abandoned | follow a course, follow rules
 2026-11-30-4:fronts | front | n. | C1 | areas or aspects of a situation | 方面 | 方面 | 측면 | frentes | मोर्चे | The team made progress on several fronts. | areas, aspects, sides |  | on several fronts, on other fronts
 2026-11-30-4:grade | grade | n. | A2 | a mark for school work | 成績 | 成績 | 성적 | nota | ग्रेड | She got a top grade in maths. | mark, score, result |  | final grade, good grade
-2026-11-30-4:grounds | ground | n. | B2 | reasons for doing or saying something | 理由；方面（on other grounds：基於其他理由） | 理由；根拠 | 근거 | motivos | आधार | He objected on safety grounds. | reasons, bases, causes |  | on the grounds that, on other grounds
+2026-11-30-4:grounds | ground | n. | B2 | reasons for doing or saying something | 理由；依據（on other grounds：基於其他理由） | 理由；根拠 | 근거 | motivos | आधार | He objected on safety grounds. | reasons, bases, causes |  | on the grounds that, on other grounds
 2026-11-30-4:have | have | v. | A1 | own; helping verb | （助動詞）已經；擁有 | 持つ；（現在完了） | 가지다; ~해 왔다 | han; tener | है; होना |  |  |  | 
 2026-11-30-4:inaccurate | inaccurate | adj. | B2 | not correct | 不正確的 | 不正確な | 부정확한 | inexacto | ग़लत | The map was inaccurate. | wrong, incorrect, faulty | accurate | wildly inaccurate, inaccurate information
 2026-11-30-4:incoherent | incoherent | adj. | C2 | not clear or logical | 不連貫的；混亂的 | 支離滅裂な | 일관성 없는 | incoherente | असंगत | His plan was incoherent and vague. | confused, illogical, muddled | coherent | incoherent policy, largely incoherent
 2026-11-30-4:inequities | inequity | n. | C2 | unfair situations | 不公平 | 不公正 | 불공평 | inequidades | अन्याय | The tax system has many inequities. | injustices, unfairness, disparities | fairness | social inequities, address inequities
 2026-11-30-4:initiative | initiative | n. | B2 | a new plan to deal with a problem | 計畫；新措施 | 取り組み | 계획 | iniciativa | पहल | The government launched a new health initiative. | scheme, plan, programme |  | new initiative, government initiative
-2026-11-30-4:intended | intended | adj. | B2 | planned for a purpose | 意在 | 意図された | 의도된 | destinado | इरादा | The money is intended to help families. | meant, designed, planned | accidental | intended to, intended for
+2026-11-30-4:intended | intended | adj. | B2 | planned for a purpose | 意在 | 意図された | 의도된 | destinado | अभिप्रेत; किसी उद्देश्य के लिए बनाया गया | The money is intended to help families. | meant, designed, planned | accidental | intended to, intended for
 2026-11-30-4:intervention | intervention | n. | C1 | action taken to improve a situation | 介入；干預措施 | 介入 | 개입 | intervención | हस्तक्षेप | Early intervention can help pupils. | action, involvement, interference | inaction | State intervention, early intervention
 2026-11-30-4:latin | Latin | n. | PN | the old language of Rome | 拉丁文 | ラテン語 | 라틴어 | latín | लैटिन |  |  |  | 
 2026-11-30-4:leading | leading | adj. | B2 | most important or best known | 頂尖的；首要的 | 一流の | 선도적인 | destacado | प्रमुख | She is a leading expert on schools. | top, major, foremost | minor | leading expert, leading role
@@ -419,7 +418,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-11-30-4:matched | match | v. | B1 | equal to or suitable for | 與…相配 | 見合った | 부합된 | igualado | मेल खाना | Her skills are matched by her hard work. | equalled, paired, met | mismatched | matched by, well matched
 2026-11-30-4:mathematically | mathematically | adv. | C1 | in a way related to maths | 數學上 | 数学的に | 수학적으로 | matemáticamente | गणितीय रूप से | The answer is mathematically correct. | numerically, arithmetically, logically |  | mathematically accurate, mathematically possible
 2026-11-30-4:mccoy | McCoy | n. | PN | surname of the researcher Selina McCoy | 麥科伊（人名） | マッコイ | 매코이 | McCoy | मैकॉय |  |  |  | 
-2026-11-30-4:meant | mean | v. | B1 | planned for a purpose | 意在（be meant to：目的是） | 〜するためのもの | ~하기 위한 | pensado | मक़सद | The rule is meant to keep us safe. | intended, designed, supposed |  | meant to, meant for
+2026-11-30-4:meant | mean | v. | B1 | planned for a purpose | 意在（be meant to：目的是） | 〜するためのもの | ~하기 위한 | pensado | उद्देश्य होना; के लिए बनाया गया | The rule is meant to keep us safe. | intended, designed, supposed |  | meant to, meant for
 2026-11-30-4:minimum | minimum | n. | B2 | the smallest amount allowed | 最低限度 | 最低限 | 최소 | mínimo | न्यूनतम | You need a minimum of five points. | least, lowest amount, floor | maximum | a minimum of, bare minimum
 2026-11-30-4:much | much | det. | A1 | a large amount or part | 很多（much of：大部分） | 多くの | 많은 부분 | gran parte | बहुत |  |  |  | 
 2026-11-30-4:no | no | det. | A1 | not; not any | 不（no less than：不少於） | 〜ない | ~않은 | no | नहीं |  |  |  | 
@@ -459,7 +458,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-11-30-4:technology | technology | n. | B1 | computers and digital equipment | 科技；科技設備 | 技術；機器 | 기술 | tecnología | प्रौद्योगिकी | Schools use more technology now. | equipment, devices, tech |  | digital technology, new technology
 2026-11-30-4:terminal | terminal | adj. | C1 | coming at the very end | 最終的（terminal examinations：期末總考） | 最終の | 최종의 | final | अंतिम | The course ends with a terminal exam. | final, end, concluding | initial | terminal examination, terminal stage
 2026-11-30-4:that | that | conj. | A1 | introducing a clause; that thing | 那；（連接詞） | 〜ということ；それ | ~라는 것 | que; ese | कि; वह |  |  |  | 
-2026-11-30-4:there | there | pron. | A1 | used to say something exists | 有（there is/was） | 〜がある | ~이 있다 | hay | वहाँ |  |  |  | 
+2026-11-30-4:there | there | pron. | A1 | used to say something exists | 有（there is/was） | 〜がある | ~이 있다 | hay | होना (there is/was) |  |  |  | 
 2026-11-30-4:thereby | thereby | adv. | C2 | as a result of this | 藉此；因而 | それによって | 그로써 | de ese modo | इस प्रकार | He saved money, thereby avoiding debt. | thus, so, consequently |  | thereby reducing, thereby increasing
 2026-11-30-4:to | to | prep. | A1 | towards; used before a verb | 向；給；（不定詞） | 〜へ；〜するために | ~에게; ~하기 | a; para | को |  |  |  | 
 2026-11-30-4:under | under | prep. | A1 | according to; controlled by | 在…之下（依據） | 〜の下で | ~하에 | bajo | के तहत |  |  |  | 
@@ -549,9 +548,9 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-11-30-wx:status | status | n. | B2 | official level of a warning | 等級（Status Yellow：黃色警報） | レベル | 등급 | nivel | स्तर | The alert was raised to Status Orange. | level, grade, rank |  | Status Yellow, status update
 2026-11-30-wx:steer | steer | v. | C1 | guide yourself away from | 避開（steer clear of：避開） | 避ける | 피하다 | mantenerse (alejado) | बचना (दूर रहना) | Steer clear of the busy roads today. | keep, guide, direct | approach | steer clear, steer away
 2026-11-30-wx:stretch | stretch | n. | B2 | a long area of land or water | 一段（海岸） | 区間 | 구간 | tramo | हिस्सा | This stretch of road is very dangerous. | section, length, expanse |  | stretch of coastline, long stretch
-2026-11-30-wx:there | there | pron. | A1 | used to say something exists | 有（there is：有） | ～がある | ~이 있다 | hay | वहाँ |  |  |  | 
+2026-11-30-wx:there | there | pron. | A1 | used to say something exists | 有（there is：有） | ～がある | ~이 있다 | hay | होना (there is) |  |  |  | 
 2026-11-30-wx:times | time | n. | A1 | occasions | 時候（at times：有時） | 時（時々） | 때 | veces | समय | At times the wind was very strong. | occasions, moments, periods |  | at times, many times
-2026-11-30-wx:took | take | v. | A1 | happened; began (took effect) | 發生（took effect：生效） | （発効）した | 발효되었다 | entró (en vigor) | लिया | The ban took effect last week. | came, started, began |  | took effect, took place
+2026-11-30-wx:took | take | v. | A1 | happened; began (took effect) | 發生（took effect：生效） | （発効）した | 발효되었다 | entró (en vigor) | लागू हुआ (took effect) | The ban took effect last week. | came, started, began |  | took effect, took place
 2026-11-30-wx:travel | travel | n. | A2 | going from place to place | 交通；旅行 | 移動 | 이동 | viajes | यात्रा | Travel will be slow on wet roads. | journeys, transport, movement |  | travel conditions, air travel
 2026-11-30-wx:travelling | travelling | n. | A2 | going from place to place | 行車；出行 | 移動 | 이동 | desplazarse | यात्रा करना | Travelling at night can be tiring. | travel, journeying, driving |  | travelling conditions, travelling public
 2026-11-30-wx:treacherous | treacherous | adj. | C2 | very dangerous, often hiding risk | 險惡的 | 危険な | 위험천만한 | traicionero | ख़तरनाक | Black ice makes roads treacherous. | dangerous, hazardous, perilous | safe | treacherous conditions, treacherous roads

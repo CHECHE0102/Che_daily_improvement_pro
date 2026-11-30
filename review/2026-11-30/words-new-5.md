@@ -4,7 +4,6 @@ A line lists every article that uses this sense; a confirmed fix applies to all 
 format: article:key (one or more) | base | pos | lvl | en | zh | ja | ko | es | hi | ex | syn | ant | col
 In a report use article = the first article id of the line and where = "gloss:<key>.<field>".
 
-2026-11-30-4:socioeconomic | socioeconomic | adj. | C2 | about money and social class together | 社會經濟的 | 社会経済的な | 사회경제적 | socioeconómico | सामाजिक-आर्थिक | Pupils come from all socioeconomic groups. | social and economic, class-based, financial |  | socioeconomic background, socioeconomic status
 2026-11-30-4:stepped | step | v. | B1 | in "stepped down": left a job | 辭職（step down：辭職） | （step down：辞任した） | 물러났다 | dimitió (step down) | पद छोड़ा | The chairman stepped down in May. | resigned, quit, left | joined | stepped down, step aside
 2026-11-30-4:stressful | stressful | adj. | B1 | making you worried | 壓力大的 | ストレスの多い | 스트레스가 많은 | estresante | तनावपूर्ण | Exams are very stressful. | tense, worrying, demanding | relaxing | less stressful, stressful time
 2026-11-30-4:studied | study | v. | A1 | learned about a subject | 學習 | 学んだ | 공부했다 | estudiado | पढ़ा | They studied the new course. | learned, taken, followed |  | studied since, studied hard
@@ -17,7 +16,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-11-30-4:technology | technology | n. | B1 | computers and digital equipment | 科技；科技設備 | 技術；機器 | 기술 | tecnología | प्रौद्योगिकी | Schools use more technology now. | equipment, devices, tech |  | digital technology, new technology
 2026-11-30-4:terminal | terminal | adj. | C1 | coming at the very end | 最終的（terminal examinations：期末總考） | 最終の | 최종의 | final | अंतिम | The course ends with a terminal exam. | final, end, concluding | initial | terminal examination, terminal stage
 2026-11-30-4:that | that | conj. | A1 | introducing a clause; that thing | 那；（連接詞） | 〜ということ；それ | ~라는 것 | que; ese | कि; वह |  |  |  | 
-2026-11-30-4:there | there | pron. | A1 | used to say something exists | 有（there is/was） | 〜がある | ~이 있다 | hay | वहाँ |  |  |  | 
+2026-11-30-4:there | there | pron. | A1 | used to say something exists | 有（there is/was） | 〜がある | ~이 있다 | hay | होना (there is/was) |  |  |  | 
 2026-11-30-4:thereby | thereby | adv. | C2 | as a result of this | 藉此；因而 | それによって | 그로써 | de ese modo | इस प्रकार | He saved money, thereby avoiding debt. | thus, so, consequently |  | thereby reducing, thereby increasing
 2026-11-30-4:to | to | prep. | A1 | towards; used before a verb | 向；給；（不定詞） | 〜へ；〜するために | ~에게; ~하기 | a; para | को |  |  |  | 
 2026-11-30-4:under | under | prep. | A1 | according to; controlled by | 在…之下（依據） | 〜の下で | ~하에 | bajo | के तहत |  |  |  | 
@@ -107,10 +106,11 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-11-30-wx:status | status | n. | B2 | official level of a warning | 等級（Status Yellow：黃色警報） | レベル | 등급 | nivel | स्तर | The alert was raised to Status Orange. | level, grade, rank |  | Status Yellow, status update
 2026-11-30-wx:steer | steer | v. | C1 | guide yourself away from | 避開（steer clear of：避開） | 避ける | 피하다 | mantenerse (alejado) | बचना (दूर रहना) | Steer clear of the busy roads today. | keep, guide, direct | approach | steer clear, steer away
 2026-11-30-wx:stretch | stretch | n. | B2 | a long area of land or water | 一段（海岸） | 区間 | 구간 | tramo | हिस्सा | This stretch of road is very dangerous. | section, length, expanse |  | stretch of coastline, long stretch
-2026-11-30-wx:there | there | pron. | A1 | used to say something exists | 有（there is：有） | ～がある | ~이 있다 | hay | वहाँ |  |  |  | 
+2026-11-30-wx:there | there | pron. | A1 | used to say something exists | 有（there is：有） | ～がある | ~이 있다 | hay | होना (there is) |  |  |  | 
 2026-11-30-wx:times | time | n. | A1 | occasions | 時候（at times：有時） | 時（時々） | 때 | veces | समय | At times the wind was very strong. | occasions, moments, periods |  | at times, many times
-2026-11-30-wx:took | take | v. | A1 | happened; began (took effect) | 發生（took effect：生效） | （発効）した | 발효되었다 | entró (en vigor) | लिया | The ban took effect last week. | came, started, began |  | took effect, took place
+2026-11-30-wx:took | take | v. | A1 | happened; began (took effect) | 發生（took effect：生效） | （発効）した | 발효되었다 | entró (en vigor) | लागू हुआ (took effect) | The ban took effect last week. | came, started, began |  | took effect, took place
 2026-11-30-wx:travel | travel | n. | A2 | going from place to place | 交通；旅行 | 移動 | 이동 | viajes | यात्रा | Travel will be slow on wet roads. | journeys, transport, movement |  | travel conditions, air travel
 2026-11-30-wx:travelling | travelling | n. | A2 | going from place to place | 行車；出行 | 移動 | 이동 | desplazarse | यात्रा करना | Travelling at night can be tiring. | travel, journeying, driving |  | travelling conditions, travelling public
 2026-11-30-wx:treacherous | treacherous | adj. | C2 | very dangerous, often hiding risk | 險惡的 | 危険な | 위험천만한 | traicionero | ख़तरनाक | Black ice makes roads treacherous. | dangerous, hazardous, perilous | safe | treacherous conditions, treacherous roads
 2026-11-30-wx:upon | upon | prep. | B2 | on (formal) | 在…之上（contingent upon：取決於） | ～に | ~에 | de | पर |  |  |  | 
+2026-11-30-wx:urged | urge | v. | B2 | strongly asked | 被敦促 | 強く求められる | 촉구받은 | instados | आग्रह किया गया | Drivers are urged to take care. | pressed, encouraged, advised | discouraged | urged to, strongly urged

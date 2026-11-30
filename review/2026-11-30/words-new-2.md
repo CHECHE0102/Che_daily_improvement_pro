@@ -11,10 +11,10 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-11-30:transpired | transpire | v. | C2 | happened (formal) | 發生 | 起きた | 일어났다 | ocurrió | घटित हुआ | Nobody knows what transpired at the meeting. | happened, occurred, took place |  | what transpired, it transpired that
 2026-11-30:truth | truth | n. | A2 | the real facts | 真相 | 真実 | 진실 | verdad | सच्चाई | Tell me the truth. | facts, reality, honesty | lie | the truth, bring the truth to light
 2026-11-30:tóibín | Tóibín | n. | PN | a surname | 托賓（姓） | トービーン | 토빈 | Tóibín | तोबीन |  |  |  | 
-2026-11-30:under | under | prep. | A1 | in progress (under way) | 在…之下（under way：進行中） | 〜中で | ~중인 | en (marcha) | अंतर्गत |  |  |  | 
+2026-11-30:under | under | prep. | A1 | in progress (under way) | 在…之下（under way：進行中） | 〜中で | ~중인 | en (marcha) | जारी (under way) |  |  |  | 
 2026-11-30:underpinning | underpin | v. | C2 | forming the basis of | 作為…基礎的 | 根底にある | 뒷받침하는 | subyacente | आधार बना | What ideas are underpinning the plan? | supporting, behind, underlying, justifying | undermining | underpin a decision, underpinning the policy
 2026-11-30:untenable | untenable | adj. | C2 | impossible to defend or keep | 站不住腳的 | 維持できない | 유지할 수 없는 | insostenible | अस्थिर, असमर्थनीय | His position became untenable. | indefensible, unsustainable, impossible | tenable, secure | untenable position, become untenable
-2026-11-30:up | up | adv. | A1 | used in "end up" | 最終（end up：最終落得） | 結局 | 결국 | terminar (end up) | ऊपर | We ended up staying home. | finally, eventually | down | end up, turn up
+2026-11-30:up | up | adv. | A1 | used in "end up" | 最終（end up：最終落得） | 結局 | 결국 | terminar (end up) | आख़िरकार (end up) | We ended up staying home. | finally, eventually | down | end up, turn up
 2026-11-30:using | use | v. | A1 | making use of | 利用 | 使って | 사용하는 | usando | उपयोग करते हुए | He is using his phone. | employing, exploiting, applying |  | using as, using mediation
 2026-11-30:view | view | n. | B1 | opinion | 看法（in his view：他認為） | 見解 | 견해 | opinión | विचार | In my view, it's too late. | opinion, belief, position |  | in his view, point of view
 2026-11-30:way | way | n. | A1 | a method; (under way = started) | 方式（get under way：開始） | 方法 | 방법 | manera; marcha | तरीका | Mediation is one way to solve it. | method, means, manner |  | a way to, under way
@@ -27,14 +27,14 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-11-30-2:ahead | ahead | adv. | A2 | before the time something happens | 提前（plan ahead） | 前もって | 미리 | con antelación | पहले से | We booked our tickets well ahead. | in advance, beforehand, early | late | plan ahead, think ahead
 2026-11-30-2:an 2026-11-30-wx:an | an | art. | A1 | one (before a vowel sound) | 一（個） | 一つの | 하나의 | un/una | एक |  |  |  | 
 2026-11-30-2:anticipated | anticipate | adj. | B2 | expected | 預期的 | 予想される | 예상되는 | previsto | अनुमानित | The anticipated rise did not happen. | expected, predicted, projected | unexpected | anticipated cost, eagerly anticipated
-2026-11-30-2:appear | appear | v. | B1 | seem | 似乎 | 〜のようだ | ~인 것 같다 | parecer | प्रतीत होना | The shop appears to be closed. | seem, look, emerge | disappear | appear to be, appear likely
+2026-11-30-2:appear | appear | v. | B1 | seem | 似乎 | 〜のようだ | ~인 것 같다 | parecer | प्रतीत होना | The shop appears to be closed. | seem, look |  | appear to be, appear likely
 2026-11-30-2:apprehensive | apprehensive | adj. | C1 | worried something bad may happen | 憂心的 | 不安な | 걱정하는 | aprensivo | आशंकित | She felt apprehensive about the interview. | worried, uneasy, nervous | confident, calm | apprehensive about, deeply apprehensive
-2026-11-30-2:arrangements | arrangement | n. | B1 | plans for how things are done | 安排；活動 | 取り決め | 방식; 계획 | acuerdos | व्यवस्थाएँ | We made arrangements for the party. | plans, schemes, agreements |  | make arrangements, special arrangements
+2026-11-30-2:arrangements | arrangement | n. | B1 | plans for how things are done | 安排；約定 | 取り決め | 방식; 계획 | acuerdos | व्यवस्थाएँ | We made arrangements for the party. | plans, schemes, agreements |  | make arrangements, special arrangements
 2026-11-30-2:as | as | prep. | A1 | in the role of; like | 作為（as a means of）；如（such as） | 〜として | ~로서 | como | के रूप में |  |  |  | 
 2026-11-30-2:at | at | prep. | A1 | used for a point or level | 在（stand at：為） | 〜で | ~에 | en | पर |  |  |  | 
-2026-11-30-2:attribute | attribute | v. | C1 | say something is caused by | 歸因於（attribute to） | 〜のせいにする | ~탓으로 돌리다 | atribuir | का कारण मानना | He attributes his success to hard work. | ascribe, credit, put down to |  | attribute to, attribute blame
+2026-11-30-2:attribute | attribute | v. | C1 | say something is caused by | 歸因於（attribute to） | 〜に起因すると考える；〜のおかげとする | ~의 결과로 보다; ~덕분으로 여기다 | atribuir | का कारण मानना | He attributes his success to hard work. | ascribe, credit, put down to |  | attribute to, attribute blame
 2026-11-30-2:average | average | adj. | A2 | usual or middle amount | 平均（的） | 平均の | 평균의 | promedio | औसत | The average price rose this year. | mean, typical, normal | unusual | on average, average cost
-2026-11-30-2:averages | average | v. | B2 | has as its middle amount | 平均為 | 平均〜になる | 평균 ~이다 | promedia | औसतन होना | Rainfall averages ten centimetres a month. | comes to, amounts to, equals |  | averages about, averages out
+2026-11-30-2:averages | average | v. | B2 | has an average of | 平均為 | 平均〜になる | 평균 ~이다 | promedia | औसतन होना | Rainfall averages ten centimetres a month. | comes to, amounts to, equals |  | averages about, averages out
 2026-11-30-2:b | B&A | n. | PN | part of the company name Ipsos B&A | B（公司名 Ipsos B&A） | B | B | B | बी |  |  |  | 
 2026-11-30-2:back | back | adv. | A1 | returning money owed | 還（pay back） | 返して | 돌려 | de vuelta | वापस | He paid the money back quickly. | in return, again, home | forward | pay back, give back
 2026-11-30-2:based | based | adj. | B1 | using something as the source | 基於（based on） | 基づいた | 기반한 | basado | आधारित | The film is based on a true story. | founded, grounded, built |  | based on, largely based
@@ -50,7 +50,6 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-11-30-2:cards | card | n. | A1 | small plastic payment cards | 卡（credit cards：信用卡） | カード | 카드 | tarjetas | कार्ड | She paid with two cards. | plastic, payment cards, credit | cash | credit cards, bank cards
 2026-11-30-2:carefully | carefully | adv. | A2 | with great attention | 謹慎地 | 慎重に | 신중하게 | con cuidado | ध्यान से | Read the contract carefully. | cautiously, thoughtfully, closely | carelessly | plan carefully, listen carefully
 2026-11-30-2:cautioning | caution | v. | C1 | warning someone to be careful | 告誡 | 警告して | 경고하며 | advirtiendo | चेतावनी देते हुए | He cautioned against moving too fast. | warning, advising, alerting | encouraging | caution against, caution that
-2026-11-30-2:ccpc | CCPC | n. | PN | Ireland's consumer protection body | 消費者保護委員會（CCPC） | 競争・消費者保護委員会 | 경쟁소비자보호위원회 | CCPC | सीसीपीसी |  |  |  | 
 2026-11-30-2:ccpc's | CCPC | n. | PN | belonging to the CCPC | CCPC 的 | CCPCの | CCPC의 | de la CCPC | सीसीपीसी का |  |  |  | 
 2026-11-30-2:christmas | Christmas | n. | PN | the festival on 25 December | 聖誕節 | クリスマス | 크리스마스 | Navidad | क्रिसमस |  |  |  | 
 2026-11-30-2:clearing | clear | v. | B2 | paying off completely | 還清 | 完済する | 갚는 | saldando | चुकाना | He is still clearing his student loan. | paying off, settling, repaying | building up | clear a debt, clear the backlog
@@ -77,7 +76,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-11-30-2:financing | finance | v. | B2 | paying for something | 為…出錢 | 資金をまかなう | 자금 조달 | financiar | वित्तपोषण करना | Financing a house is difficult. | funding, paying for, covering |  | financing costs, financing a purchase
 2026-11-30-2:first | first | adj. | A1 | coming before all others | 第一（for the first time：首次） | 初めて | 처음 | primera | पहली | It was her first visit. | initial, earliest, opening | last | first time, first step
 2026-11-30-2:fund | fund | n. | B1 | money saved for a purpose | 基金；專款 | 積立金 | 기금 | fondo | कोष | We keep a fund for holidays. | savings, pot, reserve |  | Christmas fund, emergency fund
-2026-11-30-2:gift-giving | gift-giving | n. | B2 | giving presents | 送禮 | 贈り物をすること | 선물하기 | regalos | उपहार देना | Gift-giving is part of the festival. | present-giving, gifting, giving | receiving | lavish gift-giving, Christmas gift-giving
+2026-11-30-2:gift-giving | gift-giving | n. | B2 | giving presents | 送禮 | 贈り物をすること | 선물하기 | hacer regalos | उपहार देना | Gift-giving is part of the festival. | present-giving, gifting, giving | receiving | lavish gift-giving, Christmas gift-giving
 2026-11-30-2:griffin | Griffin | n. | PN | a family name | 葛瑞芬（姓） | グリフィン | 그리핀 | Griffin | ग्रिफ़िन |  |  |  | 
 2026-11-30-2:growing | growing | adj. | B1 | becoming larger | 增長的 | 高まる | 늘어나는 | creciente | बढ़ता हुआ | There is growing interest in saving. | increasing, rising, expanding | shrinking | growing number, growing concern
 2026-11-30-2:gráinne | Gráinne | n. | PN | an Irish first name | 格蘭妮（名） | グローニャ | 그라냐 | Gráinne | ग्रान्या |  |  |  | 
@@ -99,8 +98,8 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-11-30-2:next | next | adj. | A1 | coming after this one | 下一個（next summer：明年夏天） | 次の | 다음 | próximo | अगला | We will travel next summer. | following, coming, subsequent | last, previous | next year, next summer
 2026-11-30-2:now | now | adv. | A1 | at this time | 現在（Buy Now：現在就買） | 今 | 지금 | ahora | अभी | Prices are higher now. | currently, today, at present | then | right now, buy now
 2026-11-30-2:on | on | prep. | A1 | about; compared with | 關於；比（an increase on last year） | 〜について；〜より | ~에 대해; ~대비 | sobre | पर |  |  |  | 
-2026-11-30-2:out | out | adv. | A1 | completing an action (carried out) | 進行（carry out） | 実施 | 수행 | a cabo | बाहर | They carried out a study. | through, fully, completely | in | carry out, find out
-2026-11-30-2:part | part | v. | B1 | share in (take part); give up (part with) | 參與（take part）；花掉（part with） | 参加；手放す | 참여; 내주다 | parte | भाग | She had to part with her savings. | share, give up, hand over | keep | take part, part with
+2026-11-30-2:out | out | adv. | A1 | completing an action (carried out) | 進行（carry out） | 実施 | 수행 | a cabo | पूरा करना (carry out) | They carried out a study. | through, fully, completely | in | carry out, find out
+2026-11-30-2:part | part | n./v. | B1 | share in (take part); give up (part with) | 參與（take part）；花掉（part with） | 参加；手放す | 참여; 내주다 | parte; desprenderse de (part with) | भाग लेना (take part); छोड़ देना (part with) | She had to part with her savings. | share, give up, hand over | keep | take part, part with
 2026-11-30-2:planned | planned | adj. | B1 | decided in advance | 計畫的 | 予定の | 계획된 | previsto | नियोजित | The planned spend is lower. | intended, expected, scheduled | unplanned | planned spend, planned trip
 2026-11-30-2:planning | planning | n. | B1 | deciding in advance | 規劃；打算 | 計画 | 계획 | planificación | योजना बनाना | Good planning saves money. | organising, preparation, arranging |  | financial planning, planning ahead
 2026-11-30-2:plans | plan | v. | A1 | intends to do | 打算 | 計画する | 계획하다 | planea | योजना बनाता है | She plans to spend less. | intends, aims, means |  | plans to, plans ahead
@@ -114,3 +113,4 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-11-30-2:santa | Santa | n. | PN | Santa Claus (in Secret Santa) | 聖誕老人（Secret Santa：神秘聖誕老人交換禮物） | サンタ | 산타 | Santa | सांता |  |  |  | 
 2026-11-30-2:savers | saver | n. | B2 | people who save money | 存錢的人 | 貯蓄者 | 저축자 | ahorradores | बचत करने वाले | Savers get low interest now. | depositors, savers, investors | spenders, borrowers | small savers, savers and borrowers
 2026-11-30-2:savings | savings | n. | B1 | money kept for later | 存款 | 貯金 | 저축 | ahorros | बचत | She used her savings for the trip. | reserves, funds, nest egg | debts | use savings, dip into savings
+2026-11-30-2:schemes | scheme | n. | B2 | organised plans or systems | 方案；計劃 | 仕組み | 제도 | planes | योजनाएँ | Some shops offer payment schemes. | plans, programmes, systems |  | payment schemes, pension schemes
