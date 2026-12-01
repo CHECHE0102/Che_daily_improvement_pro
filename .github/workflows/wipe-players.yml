@@ -11,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     env:
-      MODE: backup
+      MODE: wipe
       KEEP: config,adminPush
     steps:
       - uses: actions/checkout@v4
@@ -24,6 +24,3 @@ jobs:
         run: |
           printf '%s' "$FIREBASE_SA" > "$RUNNER_TEMP/sa.json"
           GOOGLE_APPLICATION_CREDENTIALS="$RUNNER_TEMP/sa.json" node functions/test/wipe-players.mjs
-      - if: env.MODE == 'backup'
-        uses: actions/upload-artifact@v4
-        with: { name: backup-encrypted, path: backup.enc, retention-days: 1 }
