@@ -74,7 +74,7 @@ const FITS=[];function fit(e,max){FITS.push([e,max])}
 function runFits(){for(const [e,max] of FITS){const sc=e.closest('.sc'),d=sc&&sc.style.display;if(sc)sc.style.display='block';
  let fs=parseFloat(getComputedStyle(e).fontSize);while(e.scrollWidth>max&&fs>20){fs-=2;e.style.fontSize=fs+'px'}if(sc)sc.style.display=d}}
 function stampIn(e,t,at,origin){const v=t>=at;e.style.opacity=v?1:0;e.style.transform=`scale(${v?slam(t-at):1})`;e.style.transformOrigin=origin||'50% 50%'}
-let TL,SC=[],poses={},curLine=-1;
+let TL,SC=[],poses={},curLine=-1,HS=1;
 
 /* ---------- scene templates ---------- */
 const T={
@@ -153,8 +153,14 @@ async function init(){
  for(const k of ['A','B']){const h=TL.hosts[k];$('tag-'+k).innerHTML=`${h.flag} ${esc(h.name)}<small>${esc(h.zh)}</small>`;poses[k]={};
   for(const p of ['talk','think','happy']){const im=document.createElement('img');im.src=h.poses[p];$('h-'+k).appendChild(im);poses[k][p]=im}}
  await document.fonts.ready;await Promise.all([...document.images].map(i=>i.decode().catch(()=>0)));
- runFits();render(0);document.body.dataset.ready=1;
+ runFits();fitHosts();render(0);document.body.dataset.ready=1;
 }
+// shrink both hosts (one size for the whole video) so their heads never cover the longest subtitle
+function fitHosts(){let low=0;for(const L of TL.lines){$('en').innerHTML=L.en.map(w=>`<span>${esc(w.w)}</span>`).join(' ');$('zh').textContent=L.zh;
+  low=Math.max(low,$('cap').getBoundingClientRect().bottom)}
+ $('en').innerHTML='';$('zh').textContent='';curLine=-1;
+ const hb=$('hosts').getBoundingClientRect(),headTop=hb.top+30-12,room=hb.bottom-(low+24),sc=Math.max(0.55,Math.min(1,room/(hb.bottom-headTop)));
+ HS=sc;$('h-A').style.transformOrigin='30% 100%';$('h-B').style.transformOrigin='70% 100%';document.body.dataset.hostScale=sc.toFixed(3)}
 function render(t){
  const li=TL.lines.findIndex(l=>t>=l.start-0.1&&t<l.end-0.1), inEnd=t>=TL.endStart-0.1, last=SC.length-1;
  if(li!==curLine){curLine=li;if(li>=0){const L=TL.lines[li];$('en').innerHTML=L.en.map(w=>`<span class="${w.k?'k':''}">${esc(w.w)}</span>`).join(' ');$('zh').textContent=L.zh;$('who').textContent=TL.hosts[L.who].name}else{$('en').innerHTML='';$('zh').textContent=''}}
@@ -171,7 +177,7 @@ function render(t){
  const spk=li>=0?TL.lines[li].who:null,lastScene=li>=0&&TL.lines[li].scene===last;
  for(const k of ['A','B']){const me=spk===k,pose=inEnd?'happy':me?'talk':(lastScene?'happy':'think');
   for(const p in poses[k])poses[k][p].classList.toggle('on',p===pose);
-  const box=$('h-'+k);box.style.transform=`translateY(${me?-10*bob:0}px) scale(${me||inEnd?1:0.97})`;
+  const box=$('h-'+k);box.style.transform=`translateY(${me?-10*bob:0}px) scale(${HS*(me||inEnd?1:0.97)})`;
   box.style.filter=me||inEnd||li<0?'none':'saturate(.55) brightness(1.04)';$('tag-'+k).classList.toggle('on',me)}
 }
 window.render=render;init();
