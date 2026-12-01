@@ -4570,7 +4570,15 @@ Object.assign(STR.en,{devTitle:"Developer mode", devOn:"Developer mode is on", d
  dGold:"+1000 gold", dTickets:"+10 quest passes", dLotto:"+10 lucky tickets", dShards:"+5 of every shard", dLvUp:"Level +1", dLv20:"Jump to Lv 50", dItems:"Get all gear", dConq:"Conquer every town", dUnconq:"Clear conquests", dToday:"Reset today", dDone:"Done", version:"Version"});
 async function sha256(t){ const b=await crypto.subtle.digest("SHA-256", new TextEncoder().encode(t)); return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join(""); }
 function devSave(){ try{ if(DEV) localStorage.setItem(DEV_KEY, JSON.stringify(DEV)); else localStorage.removeItem(DEV_KEY); }catch(e){} }
+// Developer mode belongs to the admin Google account only. The code alone is not enough, and a "che-pro-dev"
+// flag someone writes into their own browser storage is dropped as soon as sign-in shows they are not the admin.
+function devGuard(){
+  if(!DEV||isAdminUser()) return;
+  if(DEV.game||DEV.fresh) return devExit();   // put back the save that was there before (reloads in the sandbox case)
+  DEV=null; devSave(); applyMast(); render();
+}
 async function devUnlock(){
+  if(!isAdminUser()){ S.devAsk=false; S.devTaps=0; toast(T("devBad")); return render(); }
   const v=(($("#devCode")||{}).value||"").trim().toLowerCase(); if(!v) return;
   let h=""; try{ h=await sha256(v); }catch(e){}
   if(h!==DEV_HASH){ toast(T("devBad")); return; }
@@ -4842,7 +4850,7 @@ async function supGive(){
 const ADMIN_EMAIL="a0932717669@gmail.com";
 const isAdminUser=()=>!!(CLOUD.user&&CLOUD.user.email===ADMIN_EMAIL);
 function maintApply(){
-  const M=S.maint, on=!!(M&&M.on), bypass=isAdminUser()||!!DEV;
+  const M=S.maint, on=!!(M&&M.on), bypass=isAdminUser();
   let ov=document.getElementById("maintOv"), bn=document.getElementById("maintBn");
   if(on&&!bypass){
     if(!ov){ ov=document.createElement("div"); ov.id="maintOv"; ov.className="maint-ov"; document.body.append(ov); }
@@ -4919,7 +4927,7 @@ function devPanel(){
     <div class="dev-body">${body}</div>
     <button class="btn" data-act="devexit" style="background:var(--bad)">${T("devExit")}</button></section>`;
 }
-const APP_VERSION="2026.12.12";
+const APP_VERSION="2026.12.13";
 const SUPPORT_ON=false;   // 「贊助開發者」card: hidden until the official release (still shown in developer mode for preview)   // 年份.月份.版號 — bump the build number on every release, reset to 1 each new month
 function devFooter(){
   return `<div class="dev-foot"><button class="ver" data-act="devtap">${T("version")} ${APP_VERSION}</button><div class="muted sm-t copy-foot">© 2026 BinBin daily · All rights reserved</div>
@@ -5439,7 +5447,7 @@ document.addEventListener("click", e=>{
   if(a==="help"){ S.sheet=null; S.helpSheet=true; return renderSheet(); }
   if(a==="closemi"){ S.monInfo=null; return renderSheet(); }
   if(a==="closehelp"){ S.helpSheet=false; return renderSheet(); }
-  if(a==="devtap"){ S.devTaps=(S.devTaps||0)+1; if(S.devTaps>=5&&!DEV){ S.devAsk=true; render(); setTimeout(()=>{ const i=$("#devCode"); if(i) i.focus(); },50); } return; }
+  if(a==="devtap"){ S.devTaps=(S.devTaps||0)+1; if(S.devTaps>=5&&!DEV&&isAdminUser()){ S.devAsk=true; render(); setTimeout(()=>{ const i=$("#devCode"); if(i) i.focus(); },50); } return; }
   if(a==="devunlock") return devUnlock();
   if(a==="devexit") return devExit();
   if(a==="maint") return maintSet(t.dataset.k==="1");
@@ -5598,11 +5606,11 @@ async function cloudInit(){
     try{ fsM.onSnapshot(fsM.doc(db,"config","features"), sn=>{ S.feat=sn.exists()?sn.data():null; render(); }, ()=>{}); }catch(e){}
     authM.getRedirectResult(auth).catch(()=>{});
     authM.onAuthStateChanged(auth, async u=>{
-      CLOUD.user=u; CLOUD.ready=true; maintApply();
+      CLOUD.user=u; CLOUD.ready=true; devGuard(); maintApply();
       if(u){ try{ await cloudPull(); }finally{ BOOT.step("cloud"); } regionPing(false); nickVerify(); payTesterCheck(u); setTimeout(invLoad,1500); setTimeout(()=>{ if(typeof lbPush==="function") lbPush(); },4000); setTimeout(memLoad,900); setTimeout(wellWinCheck,3500); setTimeout(inboxCheck,5000); setTimeout(betaClaim,6000); setTimeout(pgInvGo,1800); setTimeout(()=>payLoad(PAY_RET&&PAY_RET.sid),800); if(PAY_RET&&PAY_RET.pay==="portal") setTimeout(subSyncNow,1200); } else { CLOUD.status="idle"; render(); BOOT.step("cloud"); }
       if(!u) setTimeout(pgInvGo,800);
     });
-  }catch(e){ CLOUD.ready=true; CLOUD.status="off"; render(); BOOT.step("cloud"); }
+  }catch(e){ CLOUD.ready=true; CLOUD.status="off"; devGuard(); render(); BOOT.step("cloud"); }
 }
 async function cloudSignIn(){
   if(!CLOUD.fb){ toast(T("cloudOff")); return; }
