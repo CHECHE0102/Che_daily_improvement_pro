@@ -439,6 +439,7 @@ header.mast.dev{box-shadow:inset 0 -3px 0 var(--bad)}header.mast.dev .brand::aft
 .co-box{display:flex;flex-direction:column;gap:14px}
 .co-hero{display:flex;gap:14px;align-items:center}.co-art{width:72px;height:72px;flex:none}.co-art svg{width:100%;height:100%}
 .co-wait{display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center}
+.pg-invbtn{display:block;margin:2px auto 8px}
 .co-code{font-family:var(--f-display);font-size:52px;font-weight:700;letter-spacing:.15em;font-variant-numeric:tabular-nums;color:var(--accent)}
 .co-top{position:sticky;top:calc(env(safe-area-inset-top,0px) + 50px);z-index:3;background:var(--paper);padding-block:6px;display:flex;flex-direction:column;gap:6px}
 .co-bar{display:grid;grid-template-columns:72px 1fr;gap:8px;align-items:center;font-size:12px;font-weight:700}
@@ -1984,7 +1985,7 @@ zh:{
  sumWrong:"答錯的字排在最前面，之後也會更常出現在複習測驗。", sumAll:"全對！這些字之後被抽中的機率會降低。", explainAll:"每個字的講解",
  qMeaning:"這個字的意思是？", qWord:"哪個英文字是這個意思？", qCloze:"選出填入空格的字",
  right:"答對了！", wrong:"答錯了，看看講解", next:"下一題", seeAll:"看結果與全部講解", artLoadFail:"文章載入失敗，請檢查網路", removed:"已移除",
- loot:"戰利品", lootRight:"答對 {n} 題", lootAcc:"正確率 {p}% 獎勵", lootAccNo:"正確率 {p}%（80% 以上有獎勵）", lootDay:"完成今日三步驟", tickets:"出征令", lootT:"+{n} 片", gold:"金幣", goldAmt:"+{n} 金", goAdv:"去冒險 →",
+ loot:"戰利品", lootRight:"答對 {n} 題", lootAcc:"正確率 {p}% 獎勵", lootAccNo:"正確率 {p}%（80% 以上有獎勵）", lootDay:"完成今日三步驟", tickets:"出征令", lootT:"+{n}", gold:"金幣", goldAmt:"+{n} 金", goAdv:"去冒險 →",
  owned:"已經擁有", needLv:"需要 Lv {n}", noGold:"金幣不足，還差 {n}", bought:"買下 {i}，已裝備",
  advWin:"武器剋制 ×1.5", advWlose:"武器被剋 ×0.67", advAwin:"防具剋制 受傷 ×0.67", advAlose:"防具被剋 受傷 ×1.5", advNone:"屬性無加成",
  noTicket:"出征令不足，完成測驗就能獲得", spell:"戰前咒語", spellSub:"答對這題，第一擊造成 2 倍傷害。", spellOk:"咒語成功！第一擊 2 倍傷害", spellFail:"咒語失敗。正確答案：{w} — {m}",
@@ -2405,7 +2406,8 @@ function renderInner(){
   else if(S.view==="think") app.innerHTML=viewThinkRun();
   renderSheet();
 }
-function advBanner(){ return featLock("adv")?`<div class="adv-banner ul-ban"><span><b>${T("ulBanT")}</b><span class="muted">${T("ulBanS")}</span></span><span class="go">🔒</span></div>`:`<button class="adv-banner" data-tab="adv"><span><b>${T("banner",{t:game().tickets,g:game().gold})}</b><span class="muted">${T("bannerSub")}</span></span><span class="go">${T("bannerGo")}</span></button>`; }
+function advBanner(){ if(ffReady()&&dayRec().postDone) return ffCard();   // first fight not fought (or lost to a reload): keep its way in on Today
+  return featLock("adv")?`<div class="adv-banner ul-ban"><span><b>${T("ulBanT")}</b><span class="muted">${T("ulBanS")}</span></span><span class="go">🔒</span></div>`:`<button class="adv-banner" data-tab="adv"><span><b>${T("banner",{t:game().tickets,g:game().gold})}</b><span class="muted">${T("bannerSub")}</span></span><span class="go">${T("bannerGo")}</span></button>`; }
 function artCard(a, d){
   const lu=lookedUpFor(d,a).length, post=postFor(d,a);
   const status = post ? `<span class="chip done">${T("chipDone",{r:post.total?post.score+"/"+post.total:T("chipDoneNone")})}</span>` : (lu?`<span class="chip new">${T("chipRead",{n:lu})}</span>`:"");
@@ -4002,10 +4004,11 @@ function castSpell(i){
 function fight(){
   const B=S.battle, g=game(); if(!B||B.stage==="fight"||B.stage==="end"||B.started) return;   // never settle the same battle twice
   if(B.m.wild&&B.free&&plzFreeLeft()>0){ B.started=true; plzFreeUse(); }   // 廣場 grass / pond: the first fights of the day cost no stamina
-  else if(B.m.wild){ const st=stamina(); if(st.v<1){ toast(T("noStam",{m:stamNextMin()})); return; } B.started=true; B.free=false; if(st.v>=STAM_MAX) st.t=Date.now(); st.v-=1; }
+  else if(B.m.wild){ const st=stamina(); if(st.v<1){ toast(T("noStam",{m:stamNextMin()})); return; } B.started=true; B.free=false; if(!B.first){ if(st.v>=STAM_MAX) st.t=Date.now(); st.v-=1; } }
   else if(B.trial){ B.started=true; }   // 轉職試煉: already paid for with the quest, retries are free
   else { if(g.tickets<1){ toast(T("noTicket")); return; } B.started=true; g.tickets-=1; }
-  g.battles=(g.battles||0)+1;
+  // the very first fight is only paid for (stamina, battle count) when it is settled: a reload or walking away half-way leaves it untouched, so the first-fight card is still there
+  if(!B.first) g.battles=(g.battles||0)+1;
   if(quizOn()){ quizStart(B); return; }
   const res=simulate(B.m, !!B.spellOk);
   B.res=res; B.stage="fight"; B.idx=0; evSfx(res.ev[0]);
@@ -4016,6 +4019,7 @@ function fight(){
 }
 /* rewards, scars and level-ups for a finished battle (auto or quiz) */
 function battleSettle(B,res){ const g=game();
+  if(B.first&&!B.ffPaid){ B.ffPaid=true; g.battles=(g.battles||0)+1; const st=stamina(); if(st.v>0){ if(st.v>=STAM_MAX) st.t=Date.now(); st.v-=1; } }
   if(B.trial){ B.exp=0; B.gold=0; if(res.win&&jobRank()===B.trial-1){ g.job=B.trial; g.jobGift=B.trial; delete g.jq; B.jobUp=B.trial; } return; }   // trial: no exp/gold, the prize is the rank
   if(res.win&&!B.m.wild) jobEvent("siege");
   if(res.win){
@@ -5578,7 +5582,8 @@ async function cloudInit(){
     authM.getRedirectResult(auth).catch(()=>{});
     authM.onAuthStateChanged(auth, async u=>{
       CLOUD.user=u; CLOUD.ready=true; maintApply();
-      if(u){ try{ await cloudPull(); }finally{ BOOT.step("cloud"); } regionPing(false); nickVerify(); payTesterCheck(u); setTimeout(invLoad,1500); setTimeout(()=>{ if(typeof lbPush==="function") lbPush(); },4000); setTimeout(memLoad,900); setTimeout(wellWinCheck,3500); setTimeout(inboxCheck,5000); setTimeout(betaClaim,6000); setTimeout(()=>payLoad(PAY_RET&&PAY_RET.sid),800); if(PAY_RET&&PAY_RET.pay==="portal") setTimeout(subSyncNow,1200); } else { CLOUD.status="idle"; render(); BOOT.step("cloud"); }
+      if(u){ try{ await cloudPull(); }finally{ BOOT.step("cloud"); } regionPing(false); nickVerify(); payTesterCheck(u); setTimeout(invLoad,1500); setTimeout(()=>{ if(typeof lbPush==="function") lbPush(); },4000); setTimeout(memLoad,900); setTimeout(wellWinCheck,3500); setTimeout(inboxCheck,5000); setTimeout(betaClaim,6000); setTimeout(pgInvGo,1800); setTimeout(()=>payLoad(PAY_RET&&PAY_RET.sid),800); if(PAY_RET&&PAY_RET.pay==="portal") setTimeout(subSyncNow,1200); } else { CLOUD.status="idle"; render(); BOOT.step("cloud"); }
+      if(!u) setTimeout(pgInvGo,800);
     });
   }catch(e){ CLOUD.ready=true; CLOUD.status="off"; render(); BOOT.step("cloud"); }
 }
@@ -5834,7 +5839,8 @@ function lookCard(r){ if(!r) return; const me=r.id===(CLOUD.user&&CLOUD.user.uid
   let el=document.getElementById("rkLook"); if(!el){ el=document.createElement("div"); el.id="rkLook"; document.body.appendChild(el); }
   el.innerHTML=`<div class="scrim pd-scrim" data-act="rklookclose"></div><div class="pd-card rk-look" role="dialog" aria-modal="true">
     <div class="rk-look-fig">${lookArt(me?myLook():r.look,"rk-big")}</div>
-    <h2>${/^[A-Z]{2}$/.test(r.flag||"")?flagOf(r.flag)+" ":""}${esc(r.name||"?")}</h2>
+    <h2>${/^[A-Z]{2}$/.test(r.flag||"")?flagOf(r.flag)+" ":""}${esc(r.name||"?")} ${r.id?supB(r.id,20,true):""}</h2>
+    ${r.id&&betaNo(r.id)?`<div class="sm-t"><b>🎖 ${esc(T("betaN",{n:betaNo(r.id)}))}</b></div>`:""}
     ${L?`<div class="job-line">${jobBadge(lookKind(L),L.job,"jb-m")}<b>${esc(jobTitle(lookKind(L),L.job))}</b></div>`:""}
     <div class="muted sm-t">Lv ${r.lv||1} · ${T("rkPower")} ${r.power||0} · ${T("rkConq",{n:r.conq||0})}</div>
     ${L?`<div class="rk-gear"><div><small class="muted">${T("weapon")}</small>${gear(L.w,L.ws)}</div><div><small class="muted">${T("armor")}</small>${gear(L.a,L.as)}</div></div>`:`<p class="muted sm-t">${T("rkNoLook")}</p>`}
@@ -6834,6 +6840,22 @@ function pgRows(){
 }
 function pgLastRoom(){ try{ const o=JSON.parse(localStorage.getItem("che-pro-pgroom")||"null"); return o&&/^\d{4}$/.test(o.code)&&Date.now()-o.at<3600e3?o.code:null; }catch(e){ return null; } }
 function pgLastClear(){ try{ localStorage.removeItem("che-pro-pgroom"); }catch(e){} }
+/* invite link: binbindaily.com/?room=1234 opens the game and joins that room once the friend is signed in
+   (the code waits in localStorage for up to an hour, so it survives the first-visit intro and the Google sign-in redirect) */
+const PG_INV_KEY="che-pro-pginv";
+(function(){ try{ const q=new URLSearchParams(location.search), c=(q.get("room")||"").trim(); if(!q.has("room")) return; q.delete("room");
+  history.replaceState(null,"",location.pathname+(q.toString()?"?"+q:"")+location.hash); if(/^\d{4}$/.test(c)) localStorage.setItem(PG_INV_KEY,JSON.stringify({code:c,at:Date.now()})); }catch(e){} })();
+function pgInvPending(){ try{ const o=JSON.parse(localStorage.getItem(PG_INV_KEY)||"null"); if(o&&/^\d{4}$/.test(o.code)&&Date.now()-o.at<3600e3) return o.code; localStorage.removeItem(PG_INV_KEY); }catch(e){} return null; }
+let PG_INV_TOLD=false;
+function pgInvGo(){ const c=pgInvPending(); if(!c||S.onb) return;
+  if(!CLOUD.user||!CLOUD.fb){ if(CLOUD.ready&&!PG_INV_TOLD){ PG_INV_TOLD=true; toast(T("pgInvLogin")); } return; }
+  try{ localStorage.removeItem(PG_INV_KEY); }catch(e){}
+  if(S.pg&&S.pg.code===c) return;
+  S.story=null; if(typeof storyRender==="function") storyRender(); S.quiz=null; S.battle=null;
+  S.pgCat=null; S.playMode="party"; S.tab="play"; S.view="play"; S.open=null; render(); window.scrollTo(0,0); pgJoin(c); }
+async function pgInvShare(){ const pg=S.pg; if(!pg||!pg.code) return; const url=location.origin+location.pathname+"?room="+pg.code, text=T("pgInvText",{c:pg.code});
+  if(navigator.share){ try{ await navigator.share({title:"BinBin",text,url}); return; }catch(e){ if(e&&e.name==="AbortError") return; } }
+  try{ await navigator.clipboard.writeText(text+" "+url); toast(T("pgInvCopied")); }catch(e){ prompt(T("pgInvCopy"),url); } }
 function pgFinish(){
   const pg=S.pg; if(!pg||pg.rewarded) return; const P=pg.party; pg.rewarded=1; if(!pg.local) pgLastClear();
   if(pg.local){ pg.reward={none:true, bot:true}; return; }
@@ -7671,7 +7693,7 @@ function pgSections(){
   const kind=T({spell:"pgSpell",drop:"pgDrop",bomb:"bmName",quiz:"qzName",hunt:"huName",duel:"duName",draw:"drName",root:"rtName",spy:"syName",five:"feName"}[P.game]||"pgDrop");
   if(P.state==="wait"){
     const ids=Object.keys(P.players||{}), host=P.host===pgMe();
-    return [["pgMain",`<div class="card co-wait"><div class="eyebrow">${kind}</div><div class="muted">${T("coShare")}</div><div class="co-code">${esc(pg.code)}</div>
+    return [["pgMain",`<div class="card co-wait"><div class="eyebrow">${kind}</div><div class="muted">${T("coShare")}</div><div class="co-code">${esc(pg.code)}</div>${pg.local?"":`<button class="btn sm ghost pg-invbtn" data-act="pginv">🔗 ${T("pgInvBtn")}</button>`}
       ${(setTimeout(()=>lookFetch(ids.filter(u=>u!==pgMe())),0),"")}<div class="pg-lobby">${ids.map(u=>`<div class="pg-pl${u===pgMe()?" me":""}">${lookArt(u===pgMe()?myLook():(LOOKS[u]||(pg.ps[u]||{}).look),"pg-fig")}<div class="pg-chip${u===pgMe()?" me":""}"><b>${esc(pgNm(u))}</b>${supB(u,16)}${u===P.host?"<span>👑</span>":""}</div></div>`).join("")}</div>
       <div class="muted">${P.game==="duel"?T("duWaiting",{n:ids.length}):P.game==="five"?T("pgWaiting",{n:ids.length}).replace("/6","/"+FV.max):T("pgWaiting",{n:ids.length})}</div>
       ${P.game==="draw"?`<div class="dr-rr"><span class="sm-t">${T("drRounds")}</span>${host?`<div class="seg">${[1,3,5].map(n=>`<button data-act="drrr" data-k="${n}" aria-pressed="${(P.rr||1)===n}">${T("drRoundsN",{n})}</button>`).join("")}</div>`:`<b>${T("drRoundsN",{n:P.rr||1})}</b>`}<span class="muted sm-t">${T("drRoundsSub",{n:P.rr||1, t:(P.rr||1)*ids.length})}</span></div><div class="dr-rr"><span class="sm-t">${T("drMode")}</span>${host?`<div class="seg">${["n","c"].map(m=>`<button data-act="drdm" data-k="${m}" aria-pressed="${(P.dm==="c"?"c":"n")===m}">${T(m==="c"?"drModeC":"drModeN")}</button>`).join("")}</div>`:`<b>${T(P.dm==="c"?"drModeC":"drModeN")}</b>`}<span class="muted sm-t">${T(P.dm==="c"?"drModeCSub":"drModeNSub")}</span></div>`:""}
@@ -7716,6 +7738,7 @@ function pgAct(a,t){
   if(a==="pgcat"){ S.pgCat=t.dataset.k||null; pgRender(); const b=document.getElementById("pgBox"); if(b&&b.getBoundingClientRect().top<0) b.scrollIntoView({block:"start"}); return; }
   if(a==="pgcreate") return pgCreate(t.dataset.k);
   if(a==="pgbot") return pgBotRoom(t.dataset.k);
+  if(a==="pginv") return pgInvShare();
   if(a==="pgrejoin") return pgJoin(t.dataset.k);
   if(a==="pgjoin") return pgJoin(($("#pgCode")||{}).value);
   if(a==="pgstart") return pgStartGame();
@@ -8717,6 +8740,7 @@ function onbClose(start){
   if(SANDBOX()){ DEV.onbDone=true; devSave(); } else try{ localStorage.setItem(ONB_KEY,"1"); }catch(e){}
   actPing({o:S.onb?onbO(S.onb.step):0});
   S.onb=null; onbRender();
+  if(pgInvPending()){ S.tab="today"; S.view="today"; render(); return setTimeout(pgInvGo,200); }   // came from a friend's invite link: go to their room first
   if(start&&mainArticle()){ S.tab="today"; S.backTo="today"; S.articleId=mainArticle().id; S.view="read"; S.quiz=null; render(); window.scrollTo(0,0); } else { S.tab="today"; S.view="today"; render(); }
 }
 function onbRender(){
@@ -9023,6 +9047,10 @@ Object.assign(STR.hi,{pvCard:"गोपनीयता और खाता", pvO
 Object.assign(STR.es,{pvCard:"Privacidad y cuenta", pvOpen:"Política de privacidad", delBtn:"Eliminar mi cuenta y mis datos", delYes:"Eliminar para siempre", pvEnOnly:"Por ahora esta política está disponible en inglés."});
 Object.assign(STR.ja,{pvCard:"プライバシーとアカウント", pvOpen:"プライバシーポリシー", delBtn:"アカウントとデータを削除", delYes:"完全に削除する", pvEnOnly:"このポリシーは現在英語のみです。"});
 Object.assign(STR.ko,{pvCard:"개인정보와 계정", pvOpen:"개인정보 처리방침", delBtn:"내 계정과 데이터 삭제", delYes:"영구 삭제", pvEnOnly:"현재 이 방침은 영어로만 제공돼요."});
+Object.assign(STR.hi,{delBtnLocal:"इस फ़ोन का डेटा मिटाएँ"});
+Object.assign(STR.es,{delBtnLocal:"Borrar los datos de este teléfono"});
+Object.assign(STR.ja,{delBtnLocal:"このスマホのデータを消去"});
+Object.assign(STR.ko,{delBtnLocal:"이 휴대폰의 데이터 지우기"});
 Object.assign(STR.zh,{preDue:"{d} 個今天該複習的字優先，共 {k} 題（間隔複習）"}); Object.assign(STR.en,{preDue:"{d} words due today come first · {k} questions (spaced review)"}); Object.assign(STR.hi,{preDue:"आज के {d} शब्द पहले · कुल {k} प्रश्न"}); Object.assign(STR.es,{preDue:"Primero {d} palabras que tocan hoy · {k} preguntas"}); Object.assign(STR.ja,{preDue:"今日の復習 {d} 語を優先 · 全 {k} 問"}); Object.assign(STR.ko,{preDue:"오늘 복습할 {d}개 먼저 · 총 {k}문제"});
 Object.assign(STR.zh,{readRec:"錄音版"}); Object.assign(STR.en,{readRec:"Recorded"}); Object.assign(STR.hi,{readRec:"रिकॉर्डेड"}); Object.assign(STR.es,{readRec:"Grabado"}); Object.assign(STR.ja,{readRec:"録音版"}); Object.assign(STR.ko,{readRec:"녹음본"});
 /* ----- one-time character choice (boy / girl); cannot be changed afterwards ----- */
@@ -9321,12 +9349,12 @@ Object.assign(STR.hi,{"lvtSee": "अपने जवाब देखें", "lv
 Object.assign(STR.es,{"lvtSee": "Ver tus respuestas", "lvtSeeN": "conocías {n} de {t} palabras"});
 Object.assign(STR.ja,{"lvtSee": "さっきの答えを見る", "lvtSeeN": "{t}語中{n}語わかった"});
 Object.assign(STR.ko,{"lvtSee": "방금 답한 결과 보기", "lvtSeeN": "{t}개 중 {n}개 알았어요"});
-Object.assign(STR.zh,{"huName": "合作找錯字", "huSub": "2–6 人一起讀一篇愛爾蘭小故事（傳說、景點、歷史），把藏在裡面的錯字找出來！人越多，錯字越多，團隊生命也越長。", "huErrs": "錯字", "huLives": "團隊生命", "huLivesN": "{n} 人 · 生命 {l}", "huRead": "點你覺得寫錯的字。點錯會扣團隊生命。", "huWin": "成功！全部錯字都找到了 🎉", "huLose": "團隊生命用完了", "huList": "錯字解答", "huMissed": "沒人找到", "huExpSpell": "拼字錯誤，正確拼法是 {r}", "huExpForm": "文法錯誤：{w} 要改成 {r}", "huExpConf": "{w} 和 {r} 容易搞混，這裡要用 {r}", "huCat_legend": "傳說", "huCat_place": "景點", "huCat_history": "歷史"});
-Object.assign(STR.en,{"huName": "Team error hunt", "huSub": "2–6 players read a short Irish story (legends, places, history) together and find the hidden mistakes! More players means more mistakes and a longer team life bar.", "huErrs": "Mistakes", "huLives": "Team life", "huLivesN": "{n} players · {l} lives", "huRead": "Tap the words you think are wrong. Wrong taps cost team life.", "huWin": "Success! Every mistake found 🎉", "huLose": "The team ran out of lives", "huList": "Answers", "huMissed": "nobody found it", "huExpSpell": "Spelling: the correct word is {r}", "huExpForm": "Grammar: {w} should be {r}", "huExpConf": "{w} and {r} are easy to mix up; here it should be {r}", "huCat_legend": "Legend", "huCat_place": "Place", "huCat_history": "History"});
-Object.assign(STR.hi,{"huName": "साथ में ग़लती खोजें", "huSub": "2–6 खिलाड़ी साथ में एक छोटी आयरिश कहानी (लोककथा, जगह, इतिहास) पढ़ें और छिपी ग़लतियाँ ढूँढें! जितने ज़्यादा खिलाड़ी, उतनी ज़्यादा ग़लतियाँ और लंबी टीम-जान।", "huErrs": "ग़लतियाँ", "huLives": "टीम की जान", "huLivesN": "{n} खिलाड़ी · {l} जान", "huRead": "जो शब्द ग़लत लगे उस पर टैप करें। ग़लत टैप से टीम की जान घटती है।", "huWin": "शाबाश! सारी ग़लतियाँ मिल गईं 🎉", "huLose": "टीम की जान ख़त्म", "huList": "उत्तर", "huMissed": "किसी को नहीं मिली", "huExpSpell": "वर्तनी: सही शब्द {r} है", "huExpForm": "व्याकरण: {w} की जगह {r}", "huExpConf": "{w} और {r} में भ्रम होता है; यहाँ {r} होना चाहिए", "huCat_legend": "लोककथा", "huCat_place": "जगह", "huCat_history": "इतिहास"});
-Object.assign(STR.es,{"huName": "Caza de errores en equipo", "huSub": "De 2 a 6 jugadores leen juntos una breve historia irlandesa (leyendas, lugares, historia) y buscan los errores escondidos. Más jugadores: más errores y más vidas para el equipo.", "huErrs": "Errores", "huLives": "Vida del equipo", "huLivesN": "{n} jugadores · {l} vidas", "huRead": "Toca las palabras que creas que están mal. Fallar quita vida al equipo.", "huWin": "¡Lo lograsteis! Todos los errores encontrados 🎉", "huLose": "El equipo se quedó sin vidas", "huList": "Soluciones", "huMissed": "nadie lo encontró", "huExpSpell": "Ortografía: lo correcto es {r}", "huExpForm": "Gramática: {w} debe ser {r}", "huExpConf": "{w} y {r} se confunden fácilmente; aquí va {r}", "huCat_legend": "Leyenda", "huCat_place": "Lugar", "huCat_history": "Historia"});
-Object.assign(STR.ja,{"huName": "みんなで間違い探し", "huSub": "2〜6人でアイルランドの短いお話（伝説・名所・歴史）を読んで、隠れた間違いを見つけよう！人数が多いほど間違いもチームのライフも増えます。", "huErrs": "間違い", "huLives": "チームのライフ", "huLivesN": "{n}人 · ライフ {l}", "huRead": "間違っていると思う単語をタップ。外すとチームのライフが減ります。", "huWin": "成功！間違いを全部見つけた 🎉", "huLose": "チームのライフが尽きた", "huList": "答え", "huMissed": "誰も見つけられなかった", "huExpSpell": "スペル：正しくは {r}", "huExpForm": "文法：{w} は {r} が正しい", "huExpConf": "{w} と {r} は紛らわしい。ここは {r}", "huCat_legend": "伝説", "huCat_place": "名所", "huCat_history": "歴史"});
-Object.assign(STR.ko,{"huName": "함께 틀린 글자 찾기", "huSub": "2~6명이 아일랜드의 짧은 이야기(전설·명소·역사)를 함께 읽고 숨은 오류를 찾아요! 인원이 많을수록 오류도, 팀 생명도 늘어나요.", "huErrs": "오류", "huLives": "팀 생명", "huLivesN": "{n}명 · 생명 {l}", "huRead": "틀렸다고 생각하는 단어를 누르세요. 잘못 누르면 팀 생명이 줄어요.", "huWin": "성공! 오류를 모두 찾았어요 🎉", "huLose": "팀 생명이 다 떨어졌어요", "huList": "정답", "huMissed": "아무도 못 찾음", "huExpSpell": "철자: 올바른 단어는 {r}", "huExpForm": "문법: {w} → {r}", "huExpConf": "{w}와 {r}은 헷갈리기 쉬워요. 여기서는 {r}", "huCat_legend": "전설", "huCat_place": "명소", "huCat_history": "역사"});
+Object.assign(STR.zh,{"huName": "合作找錯字", "huSub": "1–6 人一起讀一篇愛爾蘭小故事（傳說、景點、歷史），把藏在裡面的錯字找出來！人越多，錯字越多，團隊生命也越長。", "huErrs": "錯字", "huLives": "團隊生命", "huLivesN": "{n} 人 · 生命 {l}", "huRead": "點你覺得寫錯的字。點錯會扣團隊生命。", "huWin": "成功！全部錯字都找到了 🎉", "huLose": "團隊生命用完了", "huList": "錯字解答", "huMissed": "沒人找到", "huExpSpell": "拼字錯誤，正確拼法是 {r}", "huExpForm": "文法錯誤：{w} 要改成 {r}", "huExpConf": "{w} 和 {r} 容易搞混，這裡要用 {r}", "huCat_legend": "傳說", "huCat_place": "景點", "huCat_history": "歷史"});
+Object.assign(STR.en,{"huName": "Team error hunt", "huSub": "1–6 players read a short Irish story (legends, places, history) together and find the hidden mistakes! More players means more mistakes and a longer team life bar.", "huErrs": "Mistakes", "huLives": "Team life", "huLivesN": "{n} players · {l} lives", "huRead": "Tap the words you think are wrong. Wrong taps cost team life.", "huWin": "Success! Every mistake found 🎉", "huLose": "The team ran out of lives", "huList": "Answers", "huMissed": "nobody found it", "huExpSpell": "Spelling: the correct word is {r}", "huExpForm": "Grammar: {w} should be {r}", "huExpConf": "{w} and {r} are easy to mix up; here it should be {r}", "huCat_legend": "Legend", "huCat_place": "Place", "huCat_history": "History"});
+Object.assign(STR.hi,{"huName": "साथ में ग़लती खोजें", "huSub": "1–6 खिलाड़ी साथ में एक छोटी आयरिश कहानी (लोककथा, जगह, इतिहास) पढ़ें और छिपी ग़लतियाँ ढूँढें! जितने ज़्यादा खिलाड़ी, उतनी ज़्यादा ग़लतियाँ और लंबी टीम-जान।", "huErrs": "ग़लतियाँ", "huLives": "टीम की जान", "huLivesN": "{n} खिलाड़ी · {l} जान", "huRead": "जो शब्द ग़लत लगे उस पर टैप करें। ग़लत टैप से टीम की जान घटती है।", "huWin": "शाबाश! सारी ग़लतियाँ मिल गईं 🎉", "huLose": "टीम की जान ख़त्म", "huList": "उत्तर", "huMissed": "किसी को नहीं मिली", "huExpSpell": "वर्तनी: सही शब्द {r} है", "huExpForm": "व्याकरण: {w} की जगह {r}", "huExpConf": "{w} और {r} में भ्रम होता है; यहाँ {r} होना चाहिए", "huCat_legend": "लोककथा", "huCat_place": "जगह", "huCat_history": "इतिहास"});
+Object.assign(STR.es,{"huName": "Caza de errores en equipo", "huSub": "De 1 a 6 jugadores leen juntos una breve historia irlandesa (leyendas, lugares, historia) y buscan los errores escondidos. Más jugadores: más errores y más vidas para el equipo.", "huErrs": "Errores", "huLives": "Vida del equipo", "huLivesN": "{n} jugadores · {l} vidas", "huRead": "Toca las palabras que creas que están mal. Fallar quita vida al equipo.", "huWin": "¡Lo lograsteis! Todos los errores encontrados 🎉", "huLose": "El equipo se quedó sin vidas", "huList": "Soluciones", "huMissed": "nadie lo encontró", "huExpSpell": "Ortografía: lo correcto es {r}", "huExpForm": "Gramática: {w} debe ser {r}", "huExpConf": "{w} y {r} se confunden fácilmente; aquí va {r}", "huCat_legend": "Leyenda", "huCat_place": "Lugar", "huCat_history": "Historia"});
+Object.assign(STR.ja,{"huName": "みんなで間違い探し", "huSub": "1〜6人でアイルランドの短いお話（伝説・名所・歴史）を読んで、隠れた間違いを見つけよう！人数が多いほど間違いもチームのライフも増えます。", "huErrs": "間違い", "huLives": "チームのライフ", "huLivesN": "{n}人 · ライフ {l}", "huRead": "間違っていると思う単語をタップ。外すとチームのライフが減ります。", "huWin": "成功！間違いを全部見つけた 🎉", "huLose": "チームのライフが尽きた", "huList": "答え", "huMissed": "誰も見つけられなかった", "huExpSpell": "スペル：正しくは {r}", "huExpForm": "文法：{w} は {r} が正しい", "huExpConf": "{w} と {r} は紛らわしい。ここは {r}", "huCat_legend": "伝説", "huCat_place": "名所", "huCat_history": "歴史"});
+Object.assign(STR.ko,{"huName": "함께 틀린 글자 찾기", "huSub": "1~6명이 아일랜드의 짧은 이야기(전설·명소·역사)를 함께 읽고 숨은 오류를 찾아요! 인원이 많을수록 오류도, 팀 생명도 늘어나요.", "huErrs": "오류", "huLives": "팀 생명", "huLivesN": "{n}명 · 생명 {l}", "huRead": "틀렸다고 생각하는 단어를 누르세요. 잘못 누르면 팀 생명이 줄어요.", "huWin": "성공! 오류를 모두 찾았어요 🎉", "huLose": "팀 생명이 다 떨어졌어요", "huList": "정답", "huMissed": "아무도 못 찾음", "huExpSpell": "철자: 올바른 단어는 {r}", "huExpForm": "문법: {w} → {r}", "huExpConf": "{w}와 {r}은 헷갈리기 쉬워요. 여기서는 {r}", "huCat_legend": "전설", "huCat_place": "명소", "huCat_history": "역사"});
 Object.assign(STR.zh,{"pgJoinTitle": "朋友開好房間了？輸入房號加入", "pgJoinFail": "加入房間失敗，請確認房號後再試一次"});
 Object.assign(STR.en,{"pgJoinTitle": "Friend already made a room? Enter the code to join", "pgJoinFail": "Couldn't join the room. Check the code and try again."});
 Object.assign(STR.hi,{"pgJoinTitle": "दोस्त ने कमरा बना लिया? कोड डालकर जुड़ें", "pgJoinFail": "कमरे में नहीं जुड़ पाए। कोड जाँचकर फिर कोशिश करें।"});
@@ -10500,7 +10528,7 @@ Object.assign(STR.hi,{"noEnVoice": "इस डिवाइस में अं�
 Object.assign(STR.es,{"noEnVoice": "Este dispositivo no tiene voz en inglés y la pronunciación puede sonar rara. Añade una voz inglesa en los ajustes del sistema o prueba Chrome, Edge o Safari."});
 Object.assign(STR.ja,{"noEnVoice": "この端末には英語の音声がないため、発音が不自然になることがあります。システム設定で英語の音声を追加するか、Chrome・Edge・Safari をお試しください。"});
 Object.assign(STR.ko,{"noEnVoice": "이 기기에는 영어 음성이 없어 발음이 어색할 수 있어요. 시스템 설정에서 영어 음성을 추가하거나 Chrome, Edge, Safari를 사용해 보세요."});
-Object.assign(STR.zh,{"in5": "這 5 張出征令和一套新手裝備（鐵劍、水紋布甲）先送給你！先到野外打幾隻小野獸練練手，再去打下第一座城鎮丁格爾吧！從 1 級一路變強到 50 級，最後打敗都柏林的巴洛爾，拯救整個愛爾蘭！", "stGot": "收到 5 張出征令和一套新手裝備！"});
+Object.assign(STR.zh,{"in5": "這 5 張出征令和一套新手裝備（青銅劍、海豹皮衣）先送給你！先到野外打幾隻小野獸練練手，再去打下第一座城鎮丁格爾吧！從 1 級一路變強到 50 級，最後打敗都柏林的巴洛爾，拯救整個愛爾蘭！", "stGot": "收到 5 張出征令和一套新手裝備！"});
 Object.assign(STR.en,{"in5": "Take these 5 quest passes and a starter set of gear! Warm up on a few little beasts in the Wilds, then free Dingle, the first town. Grow from Lv 1 all the way to Lv 50, defeat Balor in Dublin and save all of Ireland!", "stGot": "You received 5 quest passes and a starter set of gear!"});
 Object.assign(STR.hi,{"in5": "ये 5 अभियान पास और शुरुआती हथियार-कवच लो! पहले जंगल में छोटे जानवरों से अभ्यास करो, फिर पहला शहर डिंगल आज़ाद करो। Lv 1 से Lv 50 तक बढ़ो, डबलिन में बलोर को हराओ और पूरे आयरलैंड को बचाओ!", "stGot": "तुम्हें 5 अभियान पास और शुरुआती उपकरण मिले!"});
 Object.assign(STR.es,{"in5": "¡Toma estos 5 pases y un equipo de principiante! Calienta con algunas bestias pequeñas en las Tierras salvajes y luego libera Dingle, la primera ciudad. ¡Crece del Lv 1 al Lv 50, derrota a Balor en Dublín y salva toda Irlanda!", "stGot": "¡Has recibido 5 pases y un equipo de principiante!"});
@@ -10996,11 +11024,11 @@ function plzBusStep(dt){ const R=ROOM, B=R.bus, now=plzSrv();
   const st0=B.st; let left=0;
   if(first&&B.st!=="out"){ B.et=0;
     if(B.st!=="wait"){ const A=B.la?B.la+PLZ_BUS.inT*1000:plzBusArr(first); let k=1-(A-now)/(PLZ_BUS.inT*1000); left=A-now;
-      if(B.st==="gone"&&k>=1&&!B.la){ B.la=now; k=0; left=PLZ_BUS.inT*1000; }   // its time already passed (e.g. it was just driving off): drive in now
+      if(B.st==="gone"&&k>=1&&!B.la&&B.lf){ B.la=now; k=0; left=PLZ_BUS.inT*1000; }   // its time already passed because it was just driving off: drive in now (someone who walks in late sees it already parked, like everyone else)
       if(k<0){ B.st="gone"; B.x=PLZ_BUS.from; }
       else if(k<1){ B.st="in"; B.x=PLZ_BUS.from+(B.x0-PLZ_BUS.from)*(1-Math.pow(1-k,3)); }
-      else { B.st="wait"; B.x=B.x0; B.la=0; } } }
-  else if(B.st==="wait"||B.st==="in"){ B.et+=dt; if(B.et>=(B.st==="in"?0:PLZ_BUS.leave)){ B.st="out"; B.t=0; B.xo=B.x; } }
+      else { B.st="wait"; B.x=B.x0; B.la=0; B.lf=0; } } }
+  else if(B.st==="wait"||B.st==="in"){ B.et+=dt; if(B.et>=(B.st==="in"?0:PLZ_BUS.leave)){ B.st="out"; B.t=0; B.xo=B.x; B.lf=1; } }
   else if(B.st==="out"){ B.t+=dt; const k=Math.min(1,B.t/PLZ_BUS.outT); B.x=B.xo+(PLZ_BUS.to-B.xo)*k*k; if(k>=1){ B.st="gone"; B.x=PLZ_BUS.from; B.la=0; } }
   if(st0!==B.st) B.o.el.style.visibility=B.st==="gone"?"hidden":"";
   if(B.st==="in"||B.st==="out"||st0!==B.st){ B.o.q.x=B.x; B.o.el.style.transform=`translateX(${Math.round(B.x-B.x0)}px)`; }
@@ -11420,6 +11448,8 @@ function plzNotesBuild(){ const R=ROOM; if(!R||R.zone!=="band") return; R.notes=
   const d=document.createElement("div"); d.className="pz-drop"; d.style.cssText=`left:${PLZ_STAGE.x}px;top:${PLZ_STAGE.y}px;z-index:${PLZ_STAGE.y-60}`; d.innerHTML=`<span>🎵 ${T("plzNoteHere")}</span>`; R.world.appendChild(d); R.drop=d;
   const s=document.createElement("div"); s.className="pz-snote"; s.style.cssText=`left:${PLZ_STAGE.nx}px;top:${PLZ_STAGE.ny}px;z-index:900`; s.hidden=true; R.world.appendChild(s); R.snote=s;
   plzNotesSync(true); plzPianoTopLoad(); }
+/* which spots (band notes "n3", …) other players in the line already hold: o.h is the held thing, e.g. "n3" */
+function plzTakenSet(kind){ const R=ROOM, s=new Set(); if(!R||!R.ents) return s; for(const o of R.ents.values()) if(o.kind==="me"||o.kind==="live"){ const h=o.h||""; if(h[0]===kind) s.add(+h.slice(1)); } return s; }
 function plzNoteNear(){ const R=ROOM, m=R&&R.me; if(!m||R.zone!=="band"||!R.notes) return -1; const tk=plzTakenSet("n"); let best=-1, bd=95;
   PLZ_NOTES.forEach((n,i)=>{ if(tk.has(i)||i===R.song) return; const d=Math.hypot(n.x-m.x,(n.y-m.y)*1.2); if(d<bd){ bd=d; best=i; } }); return best; }
 function plzNoteGet(i){ const R=ROOM; if(!R||i<0) return; R.me.h="n"+i; R.me.hw=""; plzHoldSet(R.me); plzSend(true); sfx("coin"); plzNotesSync(true);
@@ -11862,7 +11892,8 @@ function loginPop(force){
     let onb=null; try{ onb=localStorage.getItem(ONB_KEY); }catch(e){} if(!onb) return; }
   S.lgShown=t; const note=loginSettle()||(L.note&&L.note.d===t?L.note:null);
   let el=document.getElementById("lgPop"); if(el) el.remove(); el=document.createElement("div"); el.id="lgPop";
-  const draw=res=>{ const claimed=!!L.last&&L.last>=t, cur=claimed?(L.cyc+6)%7:(L.cyc||0)%7, b=streakBest(), tier=streakTier(), nx=nextTitle();
+  const draw=res=>{ const L=loginSt();   /* read it again: a cloud sync while the pop-up is open replaces the game object, and the old one would keep showing the claim button */
+    const claimed=!!L.last&&L.last>=t, cur=claimed?(L.cyc+6)%7:(L.cyc||0)%7, b=streakBest(), tier=streakTier(), nx=nextTitle();
     const slots=LOGIN_CYCLE.map((r,i)=>`<div class="lg-slot${i===cur?" cur":""}${i<cur||(claimed&&i===cur)?" got":""}${i===6?" big":""}"><small>${T("lgDay",{n:i+1})}</small><span>${STYLE_IC}${r.s}</span>${r.g?`<span>🪙${r.g.toLocaleString()}</span>`:""}${r.tr?`<span>⏸️</span>`:""}${i<cur||(claimed&&i===cur)?`<i>✓</i>`:""}</div>`).join("");
     const ladder=[[0,0],...STREAK_STEPS].map(([d,tt])=>`<div class="lg-rung${b>=d?" got":""}${tier===tt?" now":""}">${tt?sbArt(tt,28,false):`<span class="lg-sprout">🌱</span>`}<b>${esc(titleName(tt))}</b><small class="muted">${d?T("lgRung",{d}):"—"}</small></div>`).join("");
     const gotLine=res?`<div class="lg-got"><b>${T("lgGot")}</b> ${STYLE_IC}+${res.r.s}${res.r.g?` · 🪙+${res.r.g.toLocaleString()}`:""}${res.tr?` · ⏸️+1`:""}${res.full?`<small class="muted"> ${T("lgTruceFull",{n:TRUCE_CAP})}</small>`:""}</div>${res.mile?`<div class="lg-mile">🎉 ${T("lgMile",{d:res.mile.d,t:titleName(res.mile.t),n:res.mile.n})}</div>`:""}`:"";
@@ -12790,6 +12821,12 @@ Object.assign(STR.hi,{"worldTag":"विश्व की बड़ी ख़ब�
 Object.assign(STR.es,{"worldTag":"Noticia mundial"});
 Object.assign(STR.ja,{"worldTag":"世界のトップニュース"});
 Object.assign(STR.ko,{"worldTag":"세계 헤드라인"});
+Object.assign(STR.zh,{"pgInvBtn": "分享邀請連結", "pgInvText": "來 BinBin 跟我一起玩英文遊戲！房號 {c}", "pgInvCopied": "已複製邀請連結，貼給朋友就好", "pgInvCopy": "複製這個連結給朋友", "pgInvLogin": "先登入，就會自動進到朋友的房間"});
+Object.assign(STR.en,{"pgInvBtn": "Share invite link", "pgInvText": "Come play an English game with me on BinBin! Room {c}", "pgInvCopied": "Invite link copied. Just paste it to your friend", "pgInvCopy": "Copy this link for your friend", "pgInvLogin": "Sign in and you will join your friend's room automatically"});
+Object.assign(STR.hi,{"pgInvBtn": "आमंत्रण लिंक भेजें", "pgInvText": "BinBin पर मेरे साथ अंग्रेज़ी गेम खेलो! कमरा {c}", "pgInvCopied": "आमंत्रण लिंक कॉपी हो गया, बस दोस्त को भेज दें", "pgInvCopy": "यह लिंक दोस्त के लिए कॉपी करें", "pgInvLogin": "साइन इन करें, आप अपने आप दोस्त के कमरे में पहुँच जाएँगे"});
+Object.assign(STR.es,{"pgInvBtn": "Compartir enlace", "pgInvText": "¡Juega conmigo a un juego de inglés en BinBin! Sala {c}", "pgInvCopied": "Enlace copiado. Pégalo a tu amigo", "pgInvCopy": "Copia este enlace para tu amigo", "pgInvLogin": "Inicia sesión y entrarás solo a la sala de tu amigo"});
+Object.assign(STR.ja,{"pgInvBtn": "招待リンクを送る", "pgInvText": "BinBin で一緒に英語ゲームをしよう！ルーム {c}", "pgInvCopied": "招待リンクをコピーしました。友だちに貼り付けてね", "pgInvCopy": "このリンクを友だちに送ってね", "pgInvLogin": "ログインすると友だちのルームに自動で入ります"});
+Object.assign(STR.ko,{"pgInvBtn": "초대 링크 보내기", "pgInvText": "BinBin에서 같이 영어 게임 하자! 방 {c}", "pgInvCopied": "초대 링크를 복사했어요. 친구에게 붙여 넣으세요", "pgInvCopy": "이 링크를 친구에게 보내세요", "pgInvLogin": "로그인하면 친구 방으로 자동으로 들어가요"});
 Object.assign(STR.zh,{"wvTag":"升級款 {n}","wvGemMove":"原本武器上的寶石會一起移到新武器上。"});
 Object.assign(STR.en,{"wvTag":"Upgrade {n}","wvGemMove":"The gems in your current weapon move to the new one."});
 Object.assign(STR.ja,{"wvTag":"強化版 {n}","wvGemMove":"今の武器の宝石は新しい武器に移ります。"});
