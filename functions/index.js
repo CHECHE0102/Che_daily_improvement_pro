@@ -330,6 +330,7 @@ export const cvWrite = onRequest({ region: REGION, secrets: [AI_KEY], cors: ORIG
     const banned = await db.doc("banned/" + user.uid).get();
     if (banned.exists) return res.status(403).json({ error: "banned" });
     const admin = !!(user.email_verified && sha(user.email) === ADMIN_SHA);
+    if (!admin && !(await db.doc("members/" + user.uid).get()).data()?.ig) return res.status(403).json({ error: "member" });   // AI CV desk = member feature (CheChe 2026-12-01)
     const r = await runCv(db, user.uid, req.body?.answers, key, admin, req.body?.pro === true);
     if (r.status === 200) logger.info("cvWrite", { tokens: r.json.usage });   // counts only, never the text
     return res.status(r.status).json(r.json);

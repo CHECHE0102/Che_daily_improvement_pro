@@ -71,6 +71,9 @@
     e_day: ["今天的 3 次用完了，明天再來", "You've used today's 3 writes, come back tomorrow"], e_month: ["這個月的 10 次用完了", "You've used this month's 10 writes"],
     e_full: ["今天大家寫的份數已經滿了，明天再來", "Today's writes for everyone are used up, come back tomorrow"], e_busy: ["現在太多人在用，等一下再試", "Too busy right now, try again soon"], e_refused: ["AI 沒辦法處理這些內容，請修改後再試", "The AI couldn't write this, change your answers and try again"],
     e_net: ["連線失敗或 AI 出錯，請再試一次（AI 出錯不扣次數）", "Connection or AI error, try again (AI errors are not counted)"], e_banned: ["這個帳號不能使用", "This account can't use it"],
+    e_member: ["AI 履歷桌是 BinBin 會員功能，追蹤 IG 就能免費開通", "The AI CV desk is for BinBin members. Follow us on IG to unlock it free"],
+    memOnly: ["🌟 AI 寫履歷是會員功能（免費）：追蹤 IG、私訊會員序號就能開通。現在也可以先看範例、先填好資料。", "🌟 AI CV writing is a member feature (free): follow us on IG and DM your member code to unlock it. You can look at the examples and fill in your answers now."],
+    unlock: ["開通會員", "Unlock membership"],
     nextT: ["📌 接下來", "📌 Next steps"], nextL: [["每種工作各存一版，標題寫你要應徵的職位", "咖啡店、餐廳、零售店：印幾份 PDF 直接走進店裡問", "線上投：Indeed.ie、IrishJobs.ie、Jobs.ie、LinkedIn", "附一段短短的 Cover letter／Email 說明你為什麼想做這份工作"],
       ["Keep one version per kind of job, with that job in the headline", "Cafés, restaurants, shops: print a few copies and walk in", "Online: Indeed.ie, IrishJobs.ie, Jobs.ie, LinkedIn", "Add a short cover letter or e-mail saying why you want this job"]],
     tip_target: ["愛爾蘭的雇主一份履歷只看幾秒。想做不同工作（咖啡店、零售、辦公室）的話，每種各做一版，效果最好。", "Employers in Ireland look at a CV for seconds. If you want different kinds of jobs, make one version for each."],
@@ -173,7 +176,7 @@
     if (s === "intro") return `<div class="cvb-hero"><div class="ic">📝</div><h3>${t("title")}</h3><p>${t("sub")}</p></div>
       <div class="cvb-card"><b>🇮🇪 ${t("introH")}</b><ul class="cvb-l">${t("intro").map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>
       <div class="cvb-card"><b>${t("sampleH")}</b><small class="mut">${t("sampleP")}</small><div class="cvb-bar"><button class="btn ghost" data-sample="std">${t("sample_std")}</button><button class="btn ghost" data-sample="pro">${t("sample_pro")}</button></div></div>
-      <div class="cvb-gift">${t("gift")}</div><div class="cvb-tip">${t("how")}</div><small class="mut">${t("privacy")}</small>
+      ${O.member === false ? `<div class="cvb-card"><small>${t("memOnly")}</small><div class="cvb-bar"><button class="btn" data-go="unlock">${t("unlock")}</button></div></div>` : ""}<div class="cvb-gift">${t("gift")}</div><div class="cvb-tip">${t("how")}</div><small class="mut">${t("privacy")}</small>
       ${leftHtml()}`;
     if (s === "target") return `<h3>🎯 ${t("s_target")}</h3>${tip("target")}${inp("a.target.jobs", t("jobs"), t("jobsPh"))}
       <small class="mut">${t("jobsPick")}</small><div class="cvb-chips">${JOBS.map((j, i) => `<button data-job="${esc(j[0])}" class="${(a.target.jobs || "").includes(j[0]) ? "on" : ""}">${esc(L && L.JOBS && L.JOBS[i] ? L.JOBS[i] : zh() ? j[1] : j[0])}</button>`).join("")}</div>
@@ -326,6 +329,7 @@
   async function checkLeft() { const r = await call({ check: true }); if (r && r.left) { left = r.left; if (box) draw(true); } }
   async function write(pro) {
     if (busy) return;
+    if (O.member === false) { toast(t("e_member")); if (O.unlock) { close(); O.unlock(); } return; }
     const a = JSON.parse(JSON.stringify(D.a)), has = o => Object.values(o || {}).some(v => String(v || "").trim());
     a.work = a.work.filter(has); a.education = a.education.filter(has); a.tipsLang = tipsLang();
     if (!a.work.length && !a.education.length) return toast(t("needSome"));
@@ -334,7 +338,7 @@
     busy = false; if (!box) { if (r && r.cv) { D.cv = r.cv; D.pro = !!r.pro; if (r.left) left = r.left; save(); } return; }   // window closed while the AI was writing: keep the result, nothing to redraw
     if (r && r.cv) { D.cv = r.cv; D.pro = !!r.pro; if (r.left) left = r.left; save(); sfx("prize"); }
     else if (r.error === "empty") toast(t("needSome"));
-    else toast(t("e_" + (["login", "setup", "long", "day", "month", "busy", "full", "refused", "banned", "pro", "proOut"].includes(r.error) ? r.error : "net")));
+    else toast(t("e_" + (["login", "setup", "long", "day", "month", "busy", "full", "refused", "banned", "member", "pro", "proOut"].includes(r.error) ? r.error : "net")));
     draw();
   }
 
@@ -369,6 +373,7 @@
     if (b.dataset.sample) { sample = b.dataset.sample; sfx("tap"); return draw(); }
     if (b.dataset.tpl) { D.tpl = b.dataset.tpl; save(); return draw(true); }
     const g = b.dataset.go;
+    if (g === "unlock") { close(); return O.unlock && O.unlock(); }
     if (g === "unsample") { sample = null; return draw(); }
     if (g === "write") return write(false);
     if (g === "writePro") return write(true);
