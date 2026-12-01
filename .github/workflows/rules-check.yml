@@ -1,0 +1,32 @@
+name: Read live RTDB rules (read-only check)
+on:
+  push:
+    branches: [claude/project-thread-y1291z]
+permissions:
+  contents: read
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: pip install -q google-auth requests
+      - name: Fetch rules (GET only, no writes)
+        env:
+          FIREBASE_SA: ${{ secrets.FIREBASE_SA }}
+        run: |
+          python3 - <<'PY'
+          import json, os, requests
+          from google.oauth2 import service_account
+          from google.auth.transport.requests import Request
+          c = service_account.Credentials.from_service_account_info(json.loads(os.environ["FIREBASE_SA"]),
+              scopes=["https://www.googleapis.com/auth/firebase.database","https://www.googleapis.com/auth/userinfo.email"])
+          c.refresh(Request())
+          r = requests.get("https://che-daily-improvement-pro-default-rtdb.europe-west1.firebasedatabase.app/.settings/rules.json",
+                           headers={"Authorization": "Bearer " + c.token}, timeout=30)
+          print("status", r.status_code, "bytes", len(r.text))
+          open("live-rules.json","w").write(r.text)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: live-rules
+          path: live-rules.json
