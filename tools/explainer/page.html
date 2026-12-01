@@ -34,7 +34,7 @@ body:before{content:"";position:absolute;inset:0;background:radial-gradient(elli
 .tag{font-family:'Noto Sans TC';font-weight:900;font-size:34px;color:#fff;padding:10px 24px;border-radius:14px;background:rgba(255,255,255,.12);min-width:300px;text-align:center;white-space:nowrap}
 .tag small{display:block;font-size:24px;font-weight:700;opacity:.85}
 .tag.on{background:var(--gorse);color:var(--ink)}
-#head{position:absolute;left:50%;margin-left:-75px;top:-80px;width:150px;height:150px;border-radius:50%;background:#fff url(binbin-head.webp) center 60%/150px auto no-repeat;border:7px solid var(--g);box-shadow:0 6px 0 var(--gorse);transform-origin:50% 90%}
+#head{position:absolute;left:50%;margin-left:-75px;top:-80px;width:150px;height:150px;border-radius:50%;background:#E9B47A url(binbin-head.webp) -17px -5px/206px auto no-repeat;border:7px solid var(--g);transform-origin:50% 90%}
 #dogs{position:absolute;bottom:0;z-index:4;width:221px;height:200px;background:url(run.webp) 0 0/1326px 200px no-repeat;left:-400px}
 #catch{position:absolute;left:390px;bottom:150px;width:300px;opacity:0;z-index:2;transform-origin:50% 100%}
 #endcard{position:absolute;top:380px;left:90px;right:90px;opacity:0}
@@ -69,7 +69,10 @@ const slam=x=>{if(x<0)return 0;x=clamp(x/0.28);return x<1?1.7-0.7*ease(x)+Math.s
 function el(html){const d=document.createElement('div');d.innerHTML=html.trim();return d.firstChild}
 function icon(name,size,x,y,color){const p=ICONS[name]||ICONS.star;return `<svg class="ic" viewBox="0 0 100 100" style="left:${x}px;top:${y}px;width:${size}px;height:${size}px;color:${color||'var(--g)'};fill:${color||'var(--g)'}">${p}</svg>`}
 function esc(s){return String(s??'').replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]))}
-function fit(e,max){let fs=parseFloat(getComputedStyle(e).fontSize);while(e.scrollWidth>max&&fs>20){fs-=2;e.style.fontSize=fs+'px'}}
+// fit() is queued: scenes are built detached (and hidden) before fonts load, so measuring then gave 0 and big text overflowed
+const FITS=[];function fit(e,max){FITS.push([e,max])}
+function runFits(){for(const [e,max] of FITS){const sc=e.closest('.sc'),d=sc&&sc.style.display;if(sc)sc.style.display='block';
+ let fs=parseFloat(getComputedStyle(e).fontSize);while(e.scrollWidth>max&&fs>20){fs-=2;e.style.fontSize=fs+'px'}if(sc)sc.style.display=d}}
 function stampIn(e,t,at,origin){const v=t>=at;e.style.opacity=v?1:0;e.style.transform=`scale(${v?slam(t-at):1})`;e.style.transformOrigin=origin||'50% 50%'}
 let TL,SC=[],poses={},curLine=-1;
 
@@ -150,7 +153,7 @@ async function init(){
  for(const k of ['A','B']){const h=TL.hosts[k];$('tag-'+k).innerHTML=`${h.flag} ${esc(h.name)}<small>${esc(h.zh)}</small>`;poses[k]={};
   for(const p of ['talk','think','happy']){const im=document.createElement('img');im.src=h.poses[p];$('h-'+k).appendChild(im);poses[k][p]=im}}
  await document.fonts.ready;await Promise.all([...document.images].map(i=>i.decode().catch(()=>0)));
- render(0);document.body.dataset.ready=1;
+ runFits();render(0);document.body.dataset.ready=1;
 }
 function render(t){
  const li=TL.lines.findIndex(l=>t>=l.start-0.1&&t<l.end-0.1), inEnd=t>=TL.endStart-0.1, last=SC.length-1;
