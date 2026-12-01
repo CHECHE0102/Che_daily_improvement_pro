@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-01",
+ "article": "2026-12-01-world",
+ "region": "IE",
+ "hosts": ["javier", "giulia"],
+ "title": "WHO RUNS SPAIN NOW?",
+ "titleZh": "西班牙大選誰贏了？",
+ "summaryZh": "西班牙大選人民黨勝出，可能與Vox組閣；桑切斯辭社會黨黨魁。",
+ "lines": [
+  {"who": "A", "scene": 0, "en": "Spain held a snap election on Sunday. The conservative People's Party won.", "zh": "西班牙週日舉行提前大選，保守派人民黨獲勝。", "key": ["snap", "election", "won"]},
+  {"who": "B", "scene": 1, "en": "Did they win a majority?", "zh": "他們拿到過半席次了嗎？", "key": ["majority"]},
+  {"who": "A", "scene": 1, "en": "Not alone. They got one hundred thirty-two seats. Vox got fifty-two.", "zh": "單獨沒有。他們拿下132席，Vox拿下52席。", "key": ["seats", "Vox"]},
+  {"who": "A", "scene": 2, "en": "Together, that's a majority of the three hundred fifty seats.", "zh": "兩黨加起來，在350席國會中過半。", "key": ["Together", "majority"]},
+  {"who": "B", "scene": 3, "en": "Why does that matter?", "zh": "這為什麼重要？", "key": ["matter"]},
+  {"who": "A", "scene": 3, "en": "Many reports call Vox far-right. It would be the first party like this in government since Spain became a democracy.", "zh": "許多報導稱Vox為極右派。這將是西班牙民主化以來，第一次有這類政黨入閣。", "key": ["far-right", "first", "democracy"]},
+  {"who": "B", "scene": 4, "en": "And Prime Minister Sánchez?", "zh": "那總理桑切斯呢？", "key": ["Sánchez"]},
+  {"who": "A", "scene": 4, "en": "His Socialists lost. He will step down as party leader.", "zh": "他的社會黨輸了，他將辭去黨魁。", "key": ["lost", "step", "down"]},
+  {"who": "A", "scene": 5, "en": "Next, the two parties must agree on a government. Vox wants Spanish people first for public services, but the EU says that breaks EU law.", "zh": "接下來兩黨要談組閣。Vox希望公共服務以西班牙人優先，但歐盟說這違反歐盟法律。", "key": ["government", "public", "services", "law"]}
+ ],
+ "scenes": [
+  {"t": "place", "flag": "🇪🇸", "name": "SPAIN", "nameZh": "西班牙", "at": "Spain"},
+  {"t": "compare", "items": [{"label": "PP", "value": 132, "text": "132"}, {"label": "VOX", "value": 52, "text": "52"}], "highlight": 0, "at": "seats"},
+  {"t": "number", "icon": "ballot", "value": "184/350", "label": "SEATS TOGETHER", "at": "Together"},
+  {"t": "icon", "icon": "government", "stamp": "FIRST", "note": "FAR-RIGHT IN GOVERNMENT?", "at": "first"},
+  {"t": "icon", "icon": "person", "stamp": "BYE", "note": "SÁNCHEZ STEPS DOWN", "at": "step"},
+  {"t": "versus", "left": {"icon": "people", "label": "SPANISH FIRST"}, "right": {"icon": "law", "label": "EU LAW"}, "at": "services"}
+ ],
+ "vocab": [["snap election", "提前大選"], ["majority", "過半數"], ["step down", "下台、辭職"], ["public services", "公共服務"]]
+}
