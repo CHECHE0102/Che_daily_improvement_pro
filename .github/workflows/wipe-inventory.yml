@@ -1,0 +1,22 @@
+# One-off READ-ONLY inventory before the closed-beta player-data wipe. Remove before merging.
+name: wipe-inventory
+on:
+  push:
+    branches: [claude/project-thread-fuswh4]
+    paths: [functions/test/wipe-inventory.mjs, .github/workflows/wipe-inventory.yml]
+permissions:
+  contents: read
+jobs:
+  inv:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: cd functions && npm ci --omit=dev --no-audit --no-fund
+      - name: Inventory
+        env:
+          FIREBASE_SA: ${{ secrets.FIREBASE_SA }}
+        run: |
+          printf '%s' "$FIREBASE_SA" > "$RUNNER_TEMP/sa.json"
+          GOOGLE_APPLICATION_CREDENTIALS="$RUNNER_TEMP/sa.json" node functions/test/wipe-inventory.mjs
