@@ -1,0 +1,29 @@
+# One-off closed-beta fresh start: backup (MODE=backup) then, after CheChe's OK, wipe (MODE=wipe). Remove before merging.
+name: wipe-players
+on:
+  push:
+    branches: [claude/project-thread-fuswh4]
+    paths: [.github/workflows/wipe-players.yml]
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      MODE: backup
+      KEEP: config,adminPush
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: cd functions && npm ci --omit=dev --no-audit --no-fund
+      - name: Run
+        env:
+          FIREBASE_SA: ${{ secrets.FIREBASE_SA }}
+        run: |
+          printf '%s' "$FIREBASE_SA" > "$RUNNER_TEMP/sa.json"
+          GOOGLE_APPLICATION_CREDENTIALS="$RUNNER_TEMP/sa.json" node functions/test/wipe-players.mjs
+      - if: env.MODE == 'backup'
+        uses: actions/upload-artifact@v4
+        with: { name: backup-encrypted, path: backup.enc, retention-days: 1 }
