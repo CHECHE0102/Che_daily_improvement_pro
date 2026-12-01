@@ -1,0 +1,195 @@
+{
+ "date": "2026-12-01",
+ "items": {
+  "2026-12-01": [
+   {
+    "type": "main",
+    "q": "Which statement best captures the main point of the passage?",
+    "opts": [
+     "Amazon has moved its data centres from Ireland to Luxembourg to reduce its tax bill.",
+     "AWS paid relatively little Irish tax compared with its large Irish revenue and heavy energy use, raising questions about where tech firms are taxed.",
+     "Microsoft and Amazon paid similar amounts of corporation tax in Ireland in 2025.",
+     "EirGrid has decided to stop data centres from using more electricity."
+    ],
+    "a": 1,
+    "exp": "The passage says AWS paid \"less than €100 million in Irish tax\" against \"€10.6 billion in revenue\", notes its facilities used \"13% of national electricity\", and quotes an expert on where tax liability arises. Amazon has no data centres in Luxembourg but did not move any there (A); Microsoft paid \"€4.9 billion\", far more (C); EirGrid only projects future demand (D)."
+   },
+   {
+    "type": "infer",
+    "q": "What does Simon McGarr's comment suggest about the industry's argument?",
+    "opts": [
+     "He agrees that more data centres will automatically raise Ireland's tax revenue.",
+     "He believes AWS should build its new sites in Luxembourg instead.",
+     "He thinks data centres consume too little electricity to matter.",
+     "He implies that hosting servers in Ireland does not by itself mean profits are taxed in Ireland."
+    ],
+    "a": 3,
+    "exp": "Industry says data centres \"help to retain intellectual property within Ireland\", but McGarr \"contended that tax liability is contingent upon where intellectual property is registered, rather than the physical location of servers\" — so having servers in Ireland does not guarantee Irish tax."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer mention Microsoft's €4.9 billion tax payment?",
+    "opts": [
+     "To provide a contrast that makes AWS's tax contribution look small.",
+     "To show that Microsoft operates more data centres than AWS.",
+     "To argue that Microsoft is avoiding tax in Luxembourg.",
+     "To explain why EirGrid expects demand to rise by 2035."
+    ],
+    "a": 0,
+    "exp": "The writer calls it \"an instructive comparison\": Microsoft, \"the second-largest operator\", paid \"€4.9 billion in corporation tax\", which highlights how \"modest\" AWS's sub-€100 million payment appears."
+   }
+  ],
+  "2026-12-01-2": [
+   {
+    "type": "main",
+    "q": "Which statement best captures the main point of the passage?",
+    "opts": [
+     "The Dáil has already voted to abolish the Triple Lock.",
+     "The UN Security Council has asked Ireland to change how it deploys troops.",
+     "Opposition parties accuse the Government of rushing a bill to scrap the Triple Lock, while the minister insists there has been enough debate.",
+     "The Defence Committee has rejected all 224 amendments to the bill."
+    ],
+    "a": 2,
+    "exp": "Opposition parties \"have accused the Government of unduly accelerating legislation designed to abolish the Triple Lock\", while Helen McEntee \"rejected these criticisms\", citing \"approximately 30 hours of debate\". The final vote is still \"expected on Wednesday, 9 December\" (A); the UN is not asking for change (B); the committee is \"currently considering\" the amendments (D)."
+   },
+   {
+    "type": "infer",
+    "q": "What would change for a peacekeeping deployment of 12 or more troops if the bill passes?",
+    "opts": [
+     "It would no longer require UN Security Council approval.",
+     "It would need approval from the Seanad as well as the Dáil.",
+     "It would require only the approval of the Defence Committee.",
+     "It would no longer need any vote in the Dáil."
+    ],
+    "a": 0,
+    "exp": "Currently deployment is \"contingent upon approval from the Government, the Dáil and the UN Security Council\"; the Coalition wants it to \"depend exclusively on Government and Dáil approval\" — so the UN step would be removed, while the Dáil vote stays (D is wrong)."
+   },
+   {
+    "type": "tone",
+    "q": "How would you describe Donnchadh Ó Laoghaire's attitude towards the Government's plan?",
+    "opts": [
+     "Cautiously supportive",
+     "Indifferent",
+     "Mildly amused",
+     "Strongly condemnatory"
+    ],
+    "a": 3,
+    "exp": "He \"characterised this as shameful, arrogant and fundamentally anti-democratic\" — very strong, critical language, showing strong condemnation."
+   }
+  ],
+  "2026-12-01-3": [
+   {
+    "type": "main",
+    "q": "Which statement best captures the main point of the passage?",
+    "opts": [
+     "Eurofound has found that AI has already destroyed large numbers of jobs across Europe.",
+     "Climate change is the only force affecting European labour markets.",
+     "Ireland has decided to restrict the use of AI to protect 200,000 jobs.",
+     "A Dublin EU conference is examining how AI, climate change and demographic change will reshape work, amid estimates that AI could displace about 200,000 Irish jobs."
+    ],
+    "a": 3,
+    "exp": "The conference has AI as \"a central theme\", Eurofound names \"climate change, digital transformation and demographic change\" as the main forces, and an ESRI analysis estimated \"roughly 200,000 positions\" could be displaced. Aggregate data \"do not yet indicate large-scale job destruction\" (A); climate is one of three forces (B); no restriction is mentioned (C)."
+   },
+   {
+    "type": "infer",
+    "q": "What does the passage suggest about AI's effect on younger workers?",
+    "opts": [
+     "They are the group least affected by AI.",
+     "They may find it harder to get hired in jobs that are highly exposed to AI.",
+     "They are being retrained in construction to replace older workers.",
+     "They have already lost most of their jobs to AI."
+    ],
+    "a": 1,
+    "exp": "Although overall data show no mass job losses, \"several studies have identified a decline in the recruitment of junior workers in occupations with substantial exposure to the technology\" — i.e. fewer entry-level hires, not mass job losses (D)."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer mention construction in the final paragraph?",
+    "opts": [
+     "To show that construction jobs will be replaced by AI first.",
+     "To explain why the conference is being held in Dublin.",
+     "To give an example of a sector where decarbonisation may add jobs but skills are lacking.",
+     "To argue that climate change has improved worker productivity."
+    ],
+    "a": 2,
+    "exp": "Decarbonisation is expected \"to generate a modestly positive employment effect, particularly in construction, a sector constrained by skills shortages\" — an example linking job growth to the need for skills, which supports Burke's call for \"greater investment in skills\"."
+   }
+  ],
+  "2026-12-01-4": [
+   {
+    "type": "main",
+    "q": "Which statement best captures the main point of the passage?",
+    "opts": [
+     "Irish patients with advanced liver disease die much younger than those with other serious illnesses, and the care system needs reform.",
+     "Deaths from liver disease in Irish hospitals fell sharply between 2017 and 2024.",
+     "Heart attacks are now a bigger risk than liver disease in Ireland.",
+     "The HSE has already provided dedicated funding for liver care."
+    ],
+    "a": 0,
+    "exp": "Patients \"die at a substantially younger age\", with a median age at death of 60, \"18 to 24 years lower\" than other conditions, and the report makes \"six recommendations, including a national model of care\". There was \"no improvement\" over the period (B); liver mortality is \"almost double\" that of heart attacks (C); funding is still being urged (D)."
+   },
+   {
+    "type": "infer",
+    "q": "What do the admission figures suggest about how liver disease is managed in Ireland?",
+    "opts": [
+     "Most patients are diagnosed early through routine check-ups.",
+     "Alcohol plays only a minor role in liver disease.",
+     "Many patients reach hospital only when they are seriously ill, and many liver cancer patients go untreated.",
+     "Liver cancer admissions have decreased because treatment has improved."
+    ],
+    "a": 2,
+    "exp": "\"81%, were admitted via an emergency department\", and \"more than 40% of these patients did not receive any cancer treatment in hospital\", suggesting late presentation and gaps in care. Alcohol was the main risk factor \"in 65% of cases\" (B), and admissions \"increased by nearly 40%\" (D)."
+   },
+   {
+    "type": "tone",
+    "q": "How would you describe the Irish Liver Foundation's attitude as reported in the passage?",
+    "opts": [
+     "Satisfied and reassured",
+     "Critical and urgent",
+     "Neutral and uninterested",
+     "Confused and uncertain"
+    ],
+    "a": 1,
+    "exp": "The Foundation \"argued that the findings reflect years of neglect and urged the Minister for Health and the HSE to allocate dedicated funding\" — criticism of past neglect plus a pressing demand for action."
+   }
+  ],
+  "2026-12-01-world": [
+   {
+    "type": "main",
+    "q": "Which statement best captures the main point of the passage?",
+    "opts": [
+     "Pedro Sánchez's Socialists won Spain's election and will stay in power.",
+     "Spain's People's Party won the snap election and is expected to govern with far-right Vox, while Sánchez is stepping down as Socialist leader.",
+     "Vox won the most seats and will lead Spain's next government.",
+     "The EU has blocked Spain from forming a new government."
+    ],
+    "a": 1,
+    "exp": "The PP \"has won the snap general election\", \"is expected to form a coalition with Vox\", and Sánchez \"announced on Monday that he would resign as leader of the Socialist party\". The PP, not Vox, won most seats (132 vs 52) (C); the EU only commented on one policy (D)."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about a PP–Vox government's relationship with the EU?",
+    "opts": [
+     "It is certain to leave the EU.",
+     "The EU has already approved all of Vox's policies.",
+     "It will have no disagreements with Brussels because the PP is conservative.",
+     "It could face conflict with the EU if it extends Vox's policy favouring Spanish nationals."
+    ],
+    "a": 3,
+    "exp": "Vox wants \"a nationwide extension of its policy prioritising Spanish nationals for public services, which EU Commissioner Magnus Brunner has stated is incompatible with EU law\" — so implementing it could lead to tension with the EU, though nothing suggests leaving (A)."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer mention the rental crisis in the last sentence?",
+    "opts": [
+     "To show that the PP promised to solve housing problems.",
+     "To argue that Vox caused the rental crisis.",
+     "To explain what triggered the early election.",
+     "To prove that turnout was high because of housing."
+    ],
+    "a": 2,
+    "exp": "\"Sánchez had called the early election after parliament rejected his emergency proposals to address the rental crisis\" — the detail explains why the snap election was held."
+   }
+  ]
+ }
+}
