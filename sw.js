@@ -12,13 +12,18 @@ self.addEventListener("activate", e => e.waitUntil((async () => {
   await self.clients.claim();
 })()));
 
+let trimAt = 0;
 async function trim(name) {
   const c = await caches.open(name), keys = await c.keys(), max = MAX[name] || 200;
   for (let i = 0; i < keys.length - max; i++) await c.delete(keys[i]);
 }
 async function put(name, req, res) {
   if (!res || !res.ok || res.type === "opaque") return;
-  try { const c = await caches.open(name); await c.put(req, res); trim(name); } catch (_) {}
+  try {
+    const c = await caches.open(name); await c.put(req, res);
+    // listing every cached key after each picture was heavy on iPhone; tidy up at most once a minute
+    if (Date.now() - trimAt > 60000) { trimAt = Date.now(); trim(name); }
+  } catch (_) {}
 }
 
 async function netFirst(req) {
@@ -26,10 +31,28 @@ async function netFirst(req) {
   try { const r = await fetch(req); put(DATA, key, r.clone()); return r; }
   catch (e) { const hit = await caches.match(key, { cacheName: DATA }); if (hit) return hit; throw e; }
 }
+// Pictures (2026-12-01): pictures sometimes stayed blank on iPhone. Every picture used to be downloaded again in the
+// background each time a page drew it, and a single failed download gave the page an error with no second try.
+// Now: a cached picture is used as is (checked again at most every 12 hours), a failed download is retried once,
+// and the page's own retry marker (?rt=) shares the same cached copy.
+const ART_FRESH = 12 * 3600 * 1000;
+function artKey(req) {
+  const u = new URL(req.url); u.searchParams.delete("rt"); return u.href;
+}
+async function netRetry(req) {
+  try { return await fetch(req); }
+  catch (e) { await new Promise(r => setTimeout(r, 600)); return fetch(req); }
+}
 async function cacheFirst(req) {
-  const hit = await caches.match(req, { cacheName: ART });
-  const net = fetch(req).then(r => { put(ART, req, r.clone()); return r; }).catch(() => null);
-  return hit || (await net) || Response.error();
+  const key = artKey(req);
+  const hit = await caches.match(key, { cacheName: ART }).catch(() => null);
+  if (hit) {
+    const age = Date.now() - (Date.parse(hit.headers.get("date") || "") || 0);
+    if (age > ART_FRESH) fetch(key).then(r => put(ART, key, r)).catch(() => {});
+    return hit;
+  }
+  try { const r = await netRetry(key === req.url ? req : key); put(ART, key, r.clone()); return r; }
+  catch (e) { return Response.error(); }
 }
 
 self.addEventListener("fetch", e => {

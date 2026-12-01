@@ -2365,6 +2365,16 @@ function errReport(e,where){ try{
   fsM.setDoc(fsM.doc(db,"errors",Date.now()+"-"+Math.random().toString(36).slice(2,8)),{msg, stack:String(e&&e.stack||"").slice(0,1500), where:String(where||"").slice(0,80), v:APP_VERSION, ua:navigator.userAgent.slice(0,160), uid:(CLOUD.user&&CLOUD.user.uid)||"", at:Date.now()}).catch(()=>{});
 }catch(_){} }
 window.addEventListener("error",e=>{ try{ errReport(e.error||e.message,"global:"+(e.lineno||"")); if(DEV) toast("⚠️ "+(e.message||"error")+" @"+String(e.lineno||"")); }catch(_){} });
+/* pictures that fail to load stay blank forever on iPhone (the character, item icons, the shamrock...). Try them again a few times,
+   and when the app comes back from the background, reload any picture that ended up empty. (2026-12-01) */
+function imgRetry(el){ try{
+  const tag=el.tagName, attr=tag==="IMG"?"src":"href", src=el.getAttribute(attr)||""; if(!/(^|\/)assets\//.test(src)) return;
+  const n=+(el.dataset.rt||0); if(n>=4){ errReport("img failed: "+src.split("?")[0],"img"); return; }
+  el.dataset.rt=n+1; const base=src.replace(/([?&])rt=\d+(&|$)/,"$1").replace(/[?&]$/,"");
+  setTimeout(()=>{ if(el.isConnected) el.setAttribute(attr, base+(base.includes("?")?"&":"?")+"rt="+(n+1)); }, 300+500*n*n);
+}catch(_){} }
+window.addEventListener("error",e=>{ const el=e.target; if(el&&(el.tagName==="IMG"||el.tagName==="image")) imgRetry(el); },true);
+document.addEventListener("visibilitychange",()=>{ if(document.hidden) return; setTimeout(()=>{ document.querySelectorAll("img").forEach(im=>{ if(im.complete&&im.getAttribute("src")&&!im.naturalWidth&&im.getAttribute("loading")!=="lazy"){ im.dataset.rt=0; imgRetry(im); } }); },400); });
 window.addEventListener("unhandledrejection",e=>{ try{ const r=e.reason; if(r&&/permission|network|offline|unavailable|quota/i.test(String(r.code||r.message||""))) return; errReport(r,"promise"); if(DEV) toast("⚠️ "+String(r&&r.message||r).slice(0,140)); }catch(_){} });
 /* pinch-zoom is allowed everywhere (easier reading) except in the multiplayer games, where quick taps must not zoom the page,
    and in the 小教室 lesson player (zooming its 1080x1920 scaled iframe again and again made iOS run out of memory and reload the page) */
