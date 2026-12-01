@@ -39,7 +39,7 @@
     e_proOut: ["這個月的 20 份精修版已經被大家用完了，下個月 1 號再來（一般版還可以用）", "This month's 20 premium writes are all taken; try again next month (normal writes still work)"],
     proAll: ["全站本月精修版剩 {n} 份", "{n} premium writes left this month for everyone"],
     e_pro: ["這個月的精修版用過了，下個月再來（一般版還可以用）", "You've used this month's premium write; normal writes still work"],
-    resume: ["繼續上次的履歷", "Continue my CV"], fresh: ["重新開始", "Start over"], clearAsk: ["確定清除所有回答和履歷？", "Clear all answers and the CV?"],
+    resume: ["繼續上次的履歷", "Continue my CV"], stash: ["暫存", "Save"], stashed: ["已暫存在這支手機，下次打開會從這一步繼續", "Saved on this phone. Next time you open it, you continue from this step"], resumed: ["接著上次暫存的地方繼續寫", "Picking up where you saved last time"], fresh: ["重新開始", "Start over"], clearAsk: ["確定清除所有回答和履歷？", "Clear all answers and the CV?"],
     s_target: ["想做什麼工作", "Target job"], s_visa: ["簽證與工作", "Visa & availability"], s_work: ["工作經驗", "Work experience"], s_edu: ["學歷", "Education"], s_skills: ["技能與語言", "Skills & languages"], s_contact: ["聯絡方式", "Contact details"], s_result: ["你的履歷", "Your CV"],
     jobs: ["想應徵的工作", "Jobs you want"], jobsPh: ["例：咖啡師、餐廳外場", "e.g. barista, waiter"], jobsPick: ["常見工作（點一下加入）", "Common jobs (tap to add)"],
     industry: ["產業或公司類型（可不填）", "Industry or type of company (optional)"], industryPh: ["例：咖啡店、飯店、科技公司", "e.g. cafés, hotels, tech"],
@@ -67,7 +67,7 @@
     edit: ["✏️ 修改文字", "✏️ Edit text"], editDone: ["✓ 完成修改", "✓ Done"], lines: ["一行一項", "one per line"],
     pages: ["目前約 {n} 頁", "About {n} page(s)"], tooLong: ["超過 2 頁了，刪掉比較舊或不相關的內容", "Over 2 pages: cut older or less relevant parts"],
     nonLatin: ["PDF 只能放英文字，中文字已拿掉：請把姓名、地點改成英文", "The PDF only takes English letters: Chinese characters were left out, write names and places in English"],
-    e_login: ["要先登入 Google 才能用 AI 寫履歷", "Sign in with Google to use the AI writer"], e_setup: ["AI 還沒開通，請稍後再試", "The AI writer is not switched on yet"],
+    e_login: ["要先登入 Google 才能用 AI 寫履歷", "Sign in with Google to use the AI writer"], e_setup: ["AI 還沒開通，請稍後再試", "The AI writer is not switched on yet"], e_long: ["內容太長了，請把工作內容或自我介紹寫短一點再試", "That is too long. Please shorten your job details or summary and try again"],
     e_day: ["今天的 3 次用完了，明天再來", "You've used today's 3 writes, come back tomorrow"], e_month: ["這個月的 10 次用完了", "You've used this month's 10 writes"],
     e_full: ["今天大家寫的份數已經滿了，明天再來", "Today's writes for everyone are used up, come back tomorrow"], e_busy: ["現在太多人在用，等一下再試", "Too busy right now, try again soon"], e_refused: ["AI 沒辦法處理這些內容，請修改後再試", "The AI couldn't write this, change your answers and try again"],
     e_net: ["連線失敗或 AI 出錯，請再試一次（AI 出錯不扣次數）", "Connection or AI error, try again (AI errors are not counted)"], e_banned: ["這個帳號不能使用", "This account can't use it"],
@@ -83,7 +83,9 @@
   const zh = () => (O.lang || "zh") === "zh";
   const t = (k, v) => { const w = W[k]; let s = L && L.W && L.W[k] != null ? L.W[k] : w ? (zh() ? w[0] : w[1]) : k; if (v && typeof s === "string") for (const [a, b] of Object.entries(v)) s = s.split("{" + a + "}").join(b); return s; };
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-  const toast = m => (O.toast || (x => alert(x)))(m), sfx = n => { try { O.sfx && O.sfx(n); } catch (e) { } };
+  // messages show inside the CV window while it is open (the page's own toast sits behind it)
+  let msgT = 0;
+  const toast = m => { if (!box) return (O.toast || (x => alert(x)))(m); let n = box.querySelector(".cvb-msg"); if (!n) { n = document.createElement("div"); n.className = "cvb-msg"; n.setAttribute("role", "status"); box.appendChild(n); } n.textContent = m; clearTimeout(msgT); msgT = setTimeout(() => n.remove(), 4500); }, sfx = n => { try { O.sfx && O.sfx(n); } catch (e) { } };
 
   const JOBS = [["Barista", "咖啡師"], ["Waiter / Waitress", "餐廳外場"], ["Kitchen porter", "廚房助手"], ["Chef / Commis chef", "廚師"], ["Retail assistant", "零售店員"], ["Warehouse operative", "倉庫作業員"], ["Cleaner / Housekeeping", "清潔／房務"], ["Hotel receptionist", "飯店櫃檯"], ["Customer service", "客服"], ["Childcare / Au pair", "托育／保母"], ["Office administrator", "行政助理"], ["Software / IT", "軟體／IT"]];
   const VISAS = [["", "—", "—"], ["Working Holiday Authorisation", "打工度假 (WHA)", "Working Holiday (WHA)"], ["Stamp 2 student (20 h/week in term, 40 h in holidays)", "學生 Stamp 2", "Student, Stamp 2"], ["Stamp 1G graduate", "畢業生 Stamp 1G", "Graduate, Stamp 1G"],
@@ -101,12 +103,14 @@
 
   // ---------- style ----------
   const CSS = `
+.cvb-msg{position:fixed;left:50%;transform:translateX(-50%);top:calc(14px + env(safe-area-inset-top,0px));max-width:min(92vw,420px);background:#1d2b25;color:#fff;padding:9px 16px;border-radius:14px;font-size:14px;line-height:1.4;text-align:center;z-index:2;box-shadow:0 4px 14px rgba(0,0,0,.3)}
 .cvb{position:fixed;inset:0;z-index:38;background:rgba(10,20,16,.55);display:grid;place-items:center;padding:max(10px,env(safe-area-inset-top)) 10px max(10px,env(safe-area-inset-bottom));font-family:var(--f-ui,system-ui,sans-serif);animation:cvIn .18s ease-out both}
 @keyframes cvIn{from{opacity:0}to{opacity:1}}
 .cvb *{box-sizing:border-box}
 .cvb-in{width:min(460px,100%);height:min(760px,100%);background:var(--card,#fff);color:var(--ink,#18221F);border-radius:22px;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.35)}
 .cvb-h{display:flex;align-items:center;gap:8px;padding:12px 14px 8px}
 .cvb-h b{font-size:18px;flex:1}
+.cvb-sv{border:0;background:var(--accent-soft,#DCEDE7);color:var(--accent,#1D6A5A);border-radius:999px;height:34px;padding:0 12px;font-size:14px;font-weight:700;white-space:nowrap}
 .cvb-x{border:0;background:var(--accent-soft,#DCEDE7);color:var(--accent,#1D6A5A);border-radius:999px;width:34px;height:34px;font-size:16px}
 .cvb-dots{display:flex;gap:4px;padding:0 14px 8px}.cvb-dots i{flex:1;height:4px;border-radius:2px;background:var(--line,#D3DCD8)}.cvb-dots i.on{background:var(--accent,#1D6A5A)}
 .cvb-b{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:4px 14px 14px;display:flex;flex-direction:column;gap:10px;user-select:text;-webkit-user-select:text}
@@ -327,10 +331,10 @@
     if (!a.work.length && !a.education.length) return toast(t("needSome"));
     busy = true; edit = false; D.step = STEPS.indexOf("result"); draw();
     const r = await call(pro ? { answers: a, pro: true } : { answers: a });   // contact details (D.c) are never sent
-    busy = false;
+    busy = false; if (!box) { if (r && r.cv) { D.cv = r.cv; D.pro = !!r.pro; if (r.left) left = r.left; save(); } return; }   // window closed while the AI was writing: keep the result, nothing to redraw
     if (r && r.cv) { D.cv = r.cv; D.pro = !!r.pro; if (r.left) left = r.left; save(); sfx("prize"); }
     else if (r.error === "empty") toast(t("needSome"));
-    else toast(t("e_" + (["login", "setup", "day", "month", "busy", "full", "refused", "banned", "pro", "proOut"].includes(r.error) ? r.error : "net")));
+    else toast(t("e_" + (["login", "setup", "long", "day", "month", "busy", "full", "refused", "banned", "pro", "proOut"].includes(r.error) ? r.error : "net")));
     draw();
   }
 
@@ -342,6 +346,7 @@
     if (sample) { b.innerHTML = sampleHtml(); f.innerHTML = `<button class="btn" data-go="unsample">‹ ${t("back")}</button>`; b.scrollTop = 0; return requestAnimationFrame(fitPaper); }
     b.innerHTML = stepHtml(s);
     const last = s === "result", first = s === "intro";
+    const sv = box.querySelector(".cvb-sv"); if (sv) sv.hidden = first;
     const started = D.step > 0 || D.cv || D.a.work.some(w => w.title || w.did);
     f.innerHTML = first ? (started && D.cv ? `<button class="btn ghost" data-go="clear">${t("fresh")}</button><button class="btn" data-step="7">${t("resume")}</button>` : `${started ? `<button class="btn ghost" data-go="clear">${t("fresh")}</button>` : ""}<button class="btn" data-step="1">${t("start")}</button>`)
       : last ? `<button class="btn ghost" data-step="${D.step - 1}" ${busy ? "disabled" : ""}>‹ ${t("back")}</button>`
@@ -356,6 +361,7 @@
   async function onClick(e) {
     const b = e.target.closest("button"); if (!b || !box.contains(b)) return;
     if (b.classList.contains("cvb-x")) return close();
+    if (b.classList.contains("cvb-sv")) { save(); sfx("tap"); close(); return (O.toast || toast)(t("stashed")); }   // 暫存: answers are already kept on every keystroke; this makes it visible and closes
     if (b.dataset.step != null) { D.step = Math.max(0, Math.min(STEPS.length - 1, +b.dataset.step)); edit = false; save(); sfx("tap"); return draw(); }
     if (b.dataset.job) { const cur = (D.a.target.jobs || "").split(/\s*[,，、]\s*/).filter(Boolean), j = b.dataset.job, i = cur.indexOf(j); if (i < 0) cur.push(j); else cur.splice(i, 1); D.a.target.jobs = cur.join(", "); save(); return draw(true); }
     if (b.dataset.add) { D.a[b.dataset.add].push({}); save(); draw(true); const c = box.querySelectorAll(".cvb-card"); if (c.length) c[c.length - 1].scrollIntoView({ behavior: "smooth", block: "start" }); return; }
@@ -383,11 +389,12 @@
       if (!document.getElementById("cvbCss")) { const st = document.createElement("style"); st.id = "cvbCss"; st.textContent = CSS; document.head.appendChild(st); }
       if (box) box.remove();
       box = document.createElement("div"); box.className = "cvb";
-      box.innerHTML = `<div class="cvb-in" role="dialog" aria-label="${esc(t("title"))}"><div class="cvb-h"><b>📝 ${t("title")}</b><button class="cvb-x" aria-label="${esc(t("close"))}">✕</button></div><div class="cvb-dots"></div><div class="cvb-b"></div><div class="cvb-f"></div></div>`;
+      box.innerHTML = `<div class="cvb-in" role="dialog" aria-label="${esc(t("title"))}"><div class="cvb-h"><b>📝 ${t("title")}</b><button class="cvb-sv" hidden>💾 ${t("stash")}</button><button class="cvb-x" aria-label="${esc(t("close"))}">✕</button></div><div class="cvb-dots"></div><div class="cvb-b"></div><div class="cvb-f"></div></div>`;
       box.addEventListener("input", onInput); box.addEventListener("change", onInput); box.addEventListener("click", onClick);
       box.addEventListener("click", e => { if (e.target === box) close(); });
       document.addEventListener("keydown", onKey);
       (O.root || document.body).appendChild(box); draw(); checkLeft();
+      if (D.step > 0 && STEPS[D.step] !== "result") toast(t("resumed"));
       addEventListener("resize", () => { if (box && !edit) fitPaper(); });
     },
     close, clear() { try { localStorage.removeItem(KEY); } catch (e) { } },
