@@ -4284,7 +4284,7 @@ function viewAdv(){ restCheck();
     const f=S.shopEl||"all";
     const fseg=elFilterSeg();
     const list=Object.values(ITEMS).filter(it=>f==="all"||it.el===f).sort((a,b)=>a.slot.localeCompare(b.slot)||elRank(a.el)-elRank(b.el));
-    body=fseg+`<p class="muted sm-t" style="margin:0">${T("shopHint2")}</p>`+TIER_LV.map((L,t)=>`<div class="eyebrow">${TIER[t].n} · Lv ${L}${L>g.lv?" 🔒":""} · ${T("sockN",{n:t+1})}</div><div class="items">${list.filter(it=>it.tier===t).map(it=>itemRow(it,"shop")).join("")}</div>`).join("");
+    body=jobCard()+fseg+`<p class="muted sm-t" style="margin:0">${T("shopHint2")}</p>`+TIER_LV.map((L,t)=>`<div class="eyebrow">${TIER[t].n} · Lv ${L}${L>g.lv?" 🔒":""} · ${T("sockN",{n:t+1})}</div><div class="items">${list.filter(it=>it.tier===t).map(it=>itemRow(it,"shop")).join("")}</div>`).join("");
   } else if(sub==="rank"){
     body=viewRank();
   } else if(sub==="coop"){
@@ -4313,7 +4313,7 @@ function viewAdv(){ restCheck();
       <div class="slots"><div class="slot">${g.weapon?itemTile(ITEMS[g.weapon],true):elBadge(null)}<span><small>${T("weapon")}</small>${g.weapon?esc(itemName(ITEMS[g.weapon])):T("bare")}</span></div><div class="slot">${g.armor?itemTile(ITEMS[g.armor],true):elBadge(null)}<span><small>${T("armor")}</small>${g.armor?esc(itemName(ITEMS[g.armor])):T("cloth")}</span></div></div>
       ${futureSlots()}
     </section>
-    ${game().gender?heroStage()+(sub==="go"?jobCard():""):genderPick()+`<section class="card aq-card">${advQuick()}</section>`}
+    ${game().gender?heroStage():genderPick()+`<section class="card aq-card">${advQuick()}</section>`}
     <details class="card rules"><summary>${T("rulesQ")}</summary>${cycleSvg()}
       <p>${T("rules1")}</p>
       <p>${T("rules2")}</p>
@@ -4888,7 +4888,7 @@ function devPanel(){
     <div class="dev-body">${body}</div>
     <button class="btn" data-act="devexit" style="background:var(--bad)">${T("devExit")}</button></section>`;
 }
-const APP_VERSION="2026.12.2";
+const APP_VERSION="2026.12.3";
 const SUPPORT_ON=false;   // 「贊助開發者」card: hidden until the official release (still shown in developer mode for preview)   // 年份.月份.版號 — bump the build number on every release, reset to 1 each new month
 function devFooter(){
   return `<div class="dev-foot"><button class="ver" data-act="devtap">${T("version")} ${APP_VERSION}</button><div class="muted sm-t copy-foot">© 2026 BinBin daily · All rights reserved</div>
@@ -5470,7 +5470,7 @@ document.addEventListener("click", e=>{
   if(a==="skip"){ if(S.battle&&S.battle.stage==="fight") battleEndSfx(); if(S.battle){ S.battle.stage="end"; clearInterval(S.btimer); renderBattleOnly(); } return; }
   if(a==="plzback") return plzReturn();
   if(a==="advback"&&S.battle&&S.battle.plz) return plzReturn();
-  if(a==="advback"){ clearInterval(S.btimer); S.battle=null; S.tab="adv"; S.view="adv"; render(); window.scrollTo(0,0); return; }
+  if(a==="advback"){ clearInterval(S.btimer); if(S.battle&&S.battle.trial) S.advTab="shop"; S.battle=null; S.tab="adv"; S.view="adv"; render(); window.scrollTo(0,0); return; }
   if(a==="nodel"){ S.confirmDel=null; return render(); }
   if(a==="regok"){ const r=S.regAsk; S.regAsk=null; if(r&&!regLockLeft()){ setRegion(r.c,r.county); toast(T("regSaved",{n:REG_LOCK_D})); } else render(); return; }
   if(a==="regno"){ S.regAsk=null; return render(); }
