@@ -2257,7 +2257,7 @@ function waUrl(text){ const t=String(text||"").trim().toLowerCase().replace(/’
 function speak(text){ try{
   // news being read aloud: pause it for the word, then carry on from the same place
   const held=typeof READ!=="undefined"&&READ.on&&!READ.paused; if(held){ readPause(); READ.heldBySay=true; }
-  const back=()=>{ if(READ.heldBySay){ READ.heldBySay=false; if(READ.on&&READ.paused) readResume(); } };
+  const back=()=>{ setTimeout(()=>sndWake(true),250); if(READ.heldBySay){ READ.heldBySay=false; if(READ.on&&READ.paused) readResume(); } };
   if(SAY_AUDIO){ try{ SAY_AUDIO.pause(); }catch(e){} SAY_AUDIO=null; }
   const tts=()=>{ if(!window.speechSynthesis) return back();
     const u=new SpeechSynthesisUtterance(text), v=ieVoices().F; if(v){ u.voice=v; u.lang=v.lang; } else u.lang="en-IE"; u.rate=.92;
@@ -4919,7 +4919,7 @@ function devPanel(){
     <div class="dev-body">${body}</div>
     <button class="btn" data-act="devexit" style="background:var(--bad)">${T("devExit")}</button></section>`;
 }
-const APP_VERSION="2026.12.10";
+const APP_VERSION="2026.12.11";
 const SUPPORT_ON=false;   // 「贊助開發者」card: hidden until the official release (still shown in developer mode for preview)   // 年份.月份.版號 — bump the build number on every release, reset to 1 each new month
 function devFooter(){
   return `<div class="dev-foot"><button class="ver" data-act="devtap">${T("version")} ${APP_VERSION}</button><div class="muted sm-t copy-foot">© 2026 BinBin daily · All rights reserved</div>
@@ -8998,7 +8998,7 @@ function readNext(){
 }
 function readPause(){ READ.paused=true; if(READ.audio){ try{ READ.audio.pause(); }catch(e){} return readUi(); } READ.tok++; try{ speechSynthesis.cancel(); }catch(e){} readUi(); }
 function readResume(){ READ.paused=false; if(READ.audio){ READ.audio.play().catch(()=>{}); return readUi(); } readNext(); readUi(); }
-function readStop(){ READ.on=false; READ.paused=false; READ.tok++; if(READ.audio){ newsElStop("read"); READ.audio=null; } try{ speechSynthesis.cancel(); }catch(e){} READ.cur=-1; document.querySelectorAll("#article p.reading").forEach(p=>p.classList.remove("reading")); readUi(); }
+function readStop(){ setTimeout(()=>sndWake(true),300); READ.on=false; READ.paused=false; READ.tok++; if(READ.audio){ newsElStop("read"); READ.audio=null; } try{ speechSynthesis.cancel(); }catch(e){} READ.cur=-1; document.querySelectorAll("#article p.reading").forEach(p=>p.classList.remove("reading")); readUi(); }
 function readStopIfLeft(){ const k=readKey(); if(READ.on&&(S.view!=="read"||READ.art!==k)) readStop(); if(READ.art!==k) READ.chunks=[];
   if(window.LS&&(LS.playing||LS.wait||LS.listening)&&(S.view!=="read"||LS.art!==k)) lsHalt(); if(window.LS&&LS.art!==k){ LS.art=k; LS.i=0; LS.a=LS.b=null; LS.res=null; if(LS.on) setTimeout(lsUi,0); } }   // redraw once the new text is on the page
 Object.assign(STR.zh,{srsTicketMin:"複習 {n} 個字以上才能拿彩券", srsTicket:"完成一次拿 1 張彩券 · 今天還能拿 {n} 張", srsTitle:"間隔複習", srsDueN:"今天有 {n} 個字該複習了", srsClear:"今天的字都複習完了 ✅ 明天有 {n} 個", srsStart:"複習 {n} 個字", srsNone:"今天沒有要複習的字 🎉", srsHow:"答對的字會隔越來越久才再出現（1→2→4→7→15→30 天），答錯就從明天重新開始。", srsBoxes:"每個格子代表多久複習一次", srsAfter:"還有 {n} 個字今天到期 · 明天預計 {t} 個", readAloud:"朗讀全文", readPause:"暫停", readResume:"繼續", readStop:"停止", readSpeed:"{r}x", readNoTts:"這個瀏覽器不支援朗讀"});
@@ -10316,12 +10316,22 @@ Object.assign(STR.zh,{"advBack": "← 回冒險"});Object.assign(STR.en,{"advBac
 const SND={ctx:null, master:null, mus:null, fx:null, track:null, timer:null, next:0, step:0, opt:{music:true, sfx:true}};
 try{ Object.assign(SND.opt, JSON.parse(localStorage.getItem("che-pro-snd")||"{}")); }catch(e){}
 function sndSave(){ try{ localStorage.setItem("che-pro-snd", JSON.stringify(SND.opt)); }catch(e){} }
-function sndInit(){ if(SND.ctx) { if(SND.ctx.state==="suspended") SND.ctx.resume().catch(()=>{}); return SND.ctx; }
+function sndInit(){ if(SND.ctx) { sndWake(true); return SND.ctx; }
   const AC=window.AudioContext||window.webkitAudioContext; if(!AC) return null;
   const c=SND.ctx=new AC(); SND.master=c.createGain(); SND.master.gain.value=0.9; SND.master.connect(c.destination);
   SND.mus=c.createGain(); SND.mus.gain.value=0.16; SND.mus.connect(SND.master);
   SND.fx=c.createGain(); SND.fx.gain.value=0.5; SND.fx.connect(SND.master);
+  c.onstatechange=()=>{ if(c.state!=="running") setTimeout(()=>sndWake(),400); };
   return c; }
+/* iPhone: playing a word's pronunciation, the news recording or the phone voice puts the music's AudioContext into
+   "interrupted" (or "suspended") and Safari never restarts it by itself, so the music went silent for good.
+   Bring it back as soon as that other sound has finished (checked every second), and on any tap. */
+function sndBusy(){ try{ if(SAY_AUDIO&&!SAY_AUDIO.paused&&!SAY_AUDIO.ended) return true; if(NEWS_EL.a&&!NEWS_EL.a.paused&&!NEWS_EL.a.ended) return true;
+  if(window.speechSynthesis&&speechSynthesis.speaking) return true; }catch(e){} return false; }
+function sndWake(force){ const c=SND.ctx; if(!c||c.state==="running"||c.state==="closed"||document.hidden) return;
+  if(!force&&sndBusy()) return; const n=Date.now(); if(!force&&n-(SND.wakeAt||0)<900) return; SND.wakeAt=n;
+  try{ c.resume().catch(()=>{}); }catch(e){} }
+setInterval(()=>sndWake(),1000);
 const hz=m=>440*Math.pow(2,(m-69)/12);
 function tone(dest, t, f, d, o){ const c=SND.ctx; o=o||{}; const osc=c.createOscillator(), g=c.createGain();
   osc.type=o.type||"triangle"; osc.frequency.setValueAtTime(f,t); if(o.to) osc.frequency.exponentialRampToValueAtTime(o.to,t+d);
@@ -10473,8 +10483,8 @@ function sndToggle(k){ SND.opt[k]=!SND.opt[k]; sndSave(); if(k==="music"){ if(SN
 function soundCard(){ return `<section class="card set-sec"><b>🔊 ${T("sndTitle")}</b><span class="muted sm-t">${T("sndSub")}</span>
   <div class="row"><button class="btn sm ${SND.opt.music?"":"ghost"}" data-act="sndmusic">🎵 ${T("sndMusic")}：${SND.opt.music?T("sndOn"):T("sndOff")}</button><button class="btn sm ${SND.opt.sfx?"":"ghost"}" data-act="sndsfx">💥 ${T("sndSfx")}：${SND.opt.sfx?T("sndOn"):T("sndOff")}</button></div></section>`; }
 // the browser only allows sound after a tap: unlock on the first one, then start the right music
-document.addEventListener("pointerdown",()=>{ if(!SND.ctx&&(SND.opt.music||SND.opt.sfx)){ sndInit(); musicForView(); } else if(SND.ctx&&SND.ctx.state==="suspended") SND.ctx.resume().catch(()=>{}); },{capture:true});
-document.addEventListener("visibilitychange",()=>{ if(!SND.ctx) return; if(document.hidden) SND.ctx.suspend().catch(()=>{}); else SND.ctx.resume().catch(()=>{}); });
+document.addEventListener("pointerdown",()=>{ if(!SND.ctx&&(SND.opt.music||SND.opt.sfx)){ sndInit(); musicForView(); } else sndWake(true); },{capture:true});
+document.addEventListener("visibilitychange",()=>{ if(!SND.ctx) return; if(document.hidden) SND.ctx.suspend().catch(()=>{}); else sndWake(true); });
 document.addEventListener("click",e=>{ const t=e.target.closest("[data-act]"); if(!t) return; const a=t.dataset.act;
   if(a==="sndmusic"||a==="sndsfx"){ e.stopPropagation(); sndToggle(a==="sndmusic"?"music":"sfx"); render(); } }, true);
 
