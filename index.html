@@ -1222,7 +1222,8 @@ body.onb-open{overflow:hidden}
 .pz-hold.w::after{content:"";position:absolute;left:50%;top:100%;margin-left:-1.5px;width:3px;height:9px;background:#1B2421}
 .pz-hold.n{width:38px;height:38px;border-radius:50%;background:var(--c);border:2px solid #1B2421;display:grid;place-items:center;color:#fff;font:900 22px/1 system-ui,sans-serif;box-shadow:0 0 12px var(--c)}
 .pz-holding .pz-bub{bottom:136px}
-.pz-load{position:absolute;inset:0;z-index:40;background:#1B2421;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;transition:opacity .28s}.pz-load.out{opacity:0;pointer-events:none}.pz-load b{font:800 22px/1.3 system-ui,sans-serif}.pz-load small{font:600 13px/1.3 system-ui,sans-serif;opacity:.7}.pz-lbar{width:min(220px,60vw);height:8px;border-radius:99px;background:rgba(255,255,255,.18);overflow:hidden}.pz-lbar i{display:block;height:100%;width:0;border-radius:99px;background:#2ECC71;transition:width .15s}#plazaRoom{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;touch-action:manipulation}#plazaRoom *{-webkit-touch-callout:none}.pz-big>*{pointer-events:none}.pz-piano,.pz-piano *{touch-action:none;-webkit-user-select:none;user-select:none}#plazaRoom.pz-pi .pz-stage,#plazaRoom.pz-pi .pz-fx,#plazaRoom.pz-pi .pz-tint{visibility:hidden}.pz-ghost{position:fixed!important;left:-9999px!important;top:0;width:1px!important;height:1px!important;overflow:hidden;opacity:0;pointer-events:none}
+.pz-load{position:absolute;inset:0;z-index:40;background:#1B2421;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;transition:opacity .28s}.pz-load.out{opacity:0;pointer-events:none}.pz-load b{font:800 22px/1.3 system-ui,sans-serif}.pz-load small{font:600 13px/1.3 system-ui,sans-serif;opacity:.7}.pz-lbar{width:min(220px,60vw);height:8px;border-radius:99px;background:rgba(255,255,255,.18);overflow:hidden}.pz-lbar i{display:block;height:100%;width:0;border-radius:99px;background:#2ECC71;transition:width .15s}#plazaRoom{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;touch-action:manipulation}#plazaRoom *{-webkit-touch-callout:none}.pz-big>*{pointer-events:none}.pz-piano,.pz-piano *{touch-action:none;-webkit-user-select:none;user-select:none}#plazaRoom.pz-pi .pz-stage,#plazaRoom.pz-pi .pz-fx,#plazaRoom.pz-pi .pz-tint,#plazaRoom.pz-pi .pz-wx,#plazaRoom.pz-pi .pz-wchip{visibility:hidden}
+.pz-wx{position:absolute;inset:0;overflow:hidden;pointer-events:none}.pz-wx>*{position:absolute;pointer-events:none}.pz-wdim{inset:0;background:#5d6a74;opacity:var(--o,0)}.pz-whaze{inset:0;background:linear-gradient(180deg,rgba(225,232,236,.55),rgba(210,220,226,.25) 60%,rgba(225,232,236,.45))}.pz-wsun{inset:0;background:radial-gradient(ellipse at 88% -6%,rgba(255,236,170,.42),rgba(255,236,170,0) 55%)}.pz-wcl{left:-100%;top:0;width:200%;height:100%;background-size:50% 100%!important;background-repeat:repeat-x!important;background:radial-gradient(ellipse 22% 16% at 12% 30%,rgba(20,30,40,.22),transparent 70%),radial-gradient(ellipse 18% 13% at 40% 72%,rgba(20,30,40,.2),transparent 70%),radial-gradient(ellipse 25% 17% at 66% 22%,rgba(20,30,40,.2),transparent 70%),radial-gradient(ellipse 20% 15% at 90% 64%,rgba(20,30,40,.22),transparent 70%);will-change:transform;animation:pzWCl var(--d,90s) linear infinite}@keyframes pzWCl{from{transform:translate3d(0,0,0)}to{transform:translate3d(50%,0,0)}}.pz-wfog{left:-50%;top:0;width:200%;height:100%;background:radial-gradient(ellipse 30% 22% at 20% 30%,rgba(235,240,243,.75),transparent 70%),radial-gradient(ellipse 28% 20% at 55% 70%,rgba(235,240,243,.7),transparent 70%),radial-gradient(ellipse 30% 22% at 85% 35%,rgba(235,240,243,.75),transparent 70%);will-change:transform;animation:pzWFog 60s ease-in-out infinite alternate}.pz-wfog.b{animation-duration:85s;animation-direction:alternate-reverse;opacity:.8;top:20%}@keyframes pzWFog{from{transform:translateX(-12%)}to{transform:translateX(12%)}}.pz-wtilt{inset:0;overflow:hidden}.pz-wtilt>i{position:absolute;left:0;right:0;top:0;height:calc(100% + var(--h));background-image:var(--img);background-size:var(--w) var(--h);opacity:var(--op,1);will-change:transform;animation:pzWFall var(--d,.6s) linear infinite}@keyframes pzWFall{from{transform:translate3d(0,calc(var(--h) * -1),0)}to{transform:translate3d(0,0,0)}}.pz-wtilt.snow>i{animation-name:pzWSnow}@keyframes pzWSnow{0%{transform:translate3d(0,calc(var(--h) * -1),0)}50%{transform:translate3d(8px,calc(var(--h) * -.5),0)}100%{transform:translate3d(0,0,0)}}.pz-wbolt{inset:0;background:#eef4ff;opacity:0;animation:pzWBolt 13s linear infinite}@keyframes pzWBolt{0%,61%,64.5%,100%{opacity:0}62%{opacity:.55}63%{opacity:.05}63.6%{opacity:.4}}.pz-wchip{position:absolute;left:max(12px,env(safe-area-inset-left,0px));top:calc(64px + env(safe-area-inset-top,0px));z-index:3;border:0;border-radius:999px;padding:4px 10px;font:800 12px/1.2 system-ui,sans-serif;background:rgba(27,36,33,.55);color:#fff;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);pointer-events:auto}@media (prefers-reduced-motion:reduce){.pz-wtilt>i,.pz-wcl,.pz-wfog,.pz-wbolt{animation:none}}.pz-ghost{position:fixed!important;left:-9999px!important;top:0;width:1px!important;height:1px!important;overflow:hidden;opacity:0;pointer-events:none}
 .pz-note{position:absolute;transform:translate(-50%,-100%);display:flex;flex-direction:column;align-items:center;pointer-events:none;transition:opacity .3s,transform .3s}
 .pz-note>b{width:46px;height:46px;border-radius:50%;background:var(--c);border:3px solid #1B2421;color:#fff;font:900 28px/1 system-ui,sans-serif;display:grid;place-items:center;box-shadow:0 0 14px var(--c);animation:pzNote 2.2s ease-in-out infinite}
 .pz-note small{margin-top:4px;font:800 12px/1.4 system-ui,sans-serif;background:rgba(255,255,255,.92);color:#1B2421;border-radius:999px;padding:0 8px;white-space:nowrap}
@@ -4918,7 +4919,7 @@ function devPanel(){
     <div class="dev-body">${body}</div>
     <button class="btn" data-act="devexit" style="background:var(--bad)">${T("devExit")}</button></section>`;
 }
-const APP_VERSION="2026.12.9";
+const APP_VERSION="2026.12.10";
 const SUPPORT_ON=false;   // 「贊助開發者」card: hidden until the official release (still shown in developer mode for preview)   // 年份.月份.版號 — bump the build number on every release, reset to 1 each new month
 function devFooter(){
   return `<div class="dev-foot"><button class="ver" data-act="devtap">${T("version")} ${APP_VERSION}</button><div class="muted sm-t copy-foot">© 2026 BinBin daily · All rights reserved</div>
@@ -10740,7 +10741,7 @@ function plzRebuild(){ const R=ROOM; if(!R) return; const keep=new Set([R.me.id]
 async function plazaOpen(zone,at){ if(featLock("plaza")) return toast("🔒 "+lockMsg(featLock("plaza"))); if(ROOM) plazaClose(); if(!CLOUD.user||!CLOUD.fb) return; zone=PLZ_ZONES.some(z=>z.k===zone)?zone:"fountain"; PLZ_H=plzZoneH(zone); if(!game().nick||!myLook()) return toast(T("plzNoNick"));
   const box=document.createElement("div"); box.id="plazaRoom";
   box.innerHTML=`<div class="pz-stage"><div class="pz-world"><img class="pz-ground" alt="" draggable="false"></div></div>
-    <div class="pz-tint"></div><div class="pz-fx"></div>
+    <div class="pz-tint"></div><div class="pz-wx"></div><div class="pz-fx"></div><button class="pz-wchip" data-pz="wx" hidden></button>
     <div class="pz-hud"><button class="pz-ib" data-pz="close" aria-label="${T("plzBack")}">←</button><button class="pz-room" data-pz="zones"><b>${PLZ_ZONES.find(z=>z.k===zone).ic} ${T("plzZ_"+zone)}</b><small id="pzCount">${T("loading")}</small><i>▾</i></button></div>
     <div class="pz-minibox" data-pz="zones"><canvas class="pz-mini"></canvas><span>${T("plzMap")}</span></div>${zone==="lawn"||zone==="pond"?`<button class="pz-rchip" data-pz="rbook">✨ ${Object.keys(plzRareGot()).length}/${plzRareAll().length}</button>`:""}<div class="pz-zones" hidden></div>
     <div class="pz-acts" hidden>${PLZ_EMO.map(x=>`<button data-pz="emo" data-k="${x}">${x}</button>`).join("")}${PLZ_ACTS.map(a=>`<button data-pz="act" data-k="${a.k}" class="pz-actb"><b>${a.ic}</b><small>${T("plzA_"+a.k)}</small></button>`).join("")}<div class="pz-says"><small>${T("plzSayT")}</small>${PLZ_SAY.map((x,i)=>`<button data-pz="say" data-k="${i}"><b>${esc(x[0])}</b><small>${esc(plzSayMean(x))}</small></button>`).join("")}</div></div>
@@ -10840,6 +10841,7 @@ function plzInput(){ const R=ROOM, st=R.stage, joy=R.box.querySelector(".pz-joy"
   R.box.addEventListener("pointerdown",()=>{ R.act=Date.now(); },true);
   R.box.addEventListener("pointerdown",e=>{ const b=e.target.closest("[data-pz]"); if(!b||b.closest(".pz-stage")) return; e.preventDefault(); e.stopPropagation(); const a=b.dataset.pz;
     if(a==="close") return plazaClose();
+    if(a==="wx") return toast(plzWxSay(true));
     if(a==="zones") return plzZones();
     if(a==="zone"){ const z=b.dataset.k; if(z!==R.zone) plazaOpen(z); else R.box.querySelector(".pz-zones").hidden=true; return; }
     if(a==="line"){ const c=+b.dataset.k; if(c===R.ch){ R.box.querySelector(".pz-zones").hidden=true; return; } if(b.classList.contains("full")) return toast(T("plzLineFullT",{c})); return plzLineGo(c); }
@@ -10967,14 +10969,60 @@ function plzMini(V){ const R=ROOM, cv=R.box.querySelector(".pz-mini"); if(!cv) r
   for(const o of R.ents.values()){ if(o===R.me||o.kind==="pod") continue; c.fillStyle=o.kind==="live"?"#2ECC71":"rgba(70,80,85,.75)"; c.beginPath(); c.arc(o.x*k,o.y*k,o.kind==="live"?2.6:2,0,7); c.fill(); }
   const m=R.me, a=Math.atan2(m.vy||0,m.vx||m.face||1); c.save(); c.translate(m.x*k,m.y*k); c.rotate(m.mv?a:(m.face<0?Math.PI:0)); c.fillStyle="#1F6F5C"; c.strokeStyle="#fff"; c.lineWidth=1.2;
   c.beginPath(); c.moveTo(5,0); c.lineTo(-4,-3.6); c.lineTo(-2,0); c.lineTo(-4,3.6); c.closePath(); c.fill(); c.stroke(); c.restore(); }
-// light of the day (evening glow, night blue) and floating petals / fireflies
-function plzFx(){ const R=ROOM; if(!R||R.fx) return; const el=R.box.querySelector(".pz-fx"); if(!el) return;
+// 🌦️ real Dublin weather + daylight (CheChe 2026-12-01): Open-Meteo (free, no key), cached 15 min per device, so every player sees the same Dublin sky
+const PLZ_WX_URL="https://api.open-meteo.com/v1/forecast?latitude=53.3498&longitude=-6.2603&current=temperature_2m,weather_code,cloud_cover,wind_speed_10m,is_day&daily=sunrise,sunset&timezone=Europe%2FDublin&forecast_days=1";
+let PLZ_WX=null, PLZ_WXP=null;
+function plzWxLoad(){ if(PLZ_WX) return PLZ_WX; try{ const c=JSON.parse(localStorage.getItem("plzWx")||"null"); if(c&&c.d&&Date.now()-c.t<3*3600e3) PLZ_WX=c; }catch(e){} return PLZ_WX; }
+function plzWxGet(){ const c=plzWxLoad(); if(c&&Date.now()-c.t<15*60e3) return Promise.resolve(c); if(PLZ_WXP) return PLZ_WXP;
+  const ac=typeof AbortController!=="undefined"?new AbortController():null, tm=setTimeout(()=>ac&&ac.abort(),8000);
+  PLZ_WXP=fetch(PLZ_WX_URL,ac?{signal:ac.signal}:{}).then(r=>r.ok?r.json():null).then(j=>{ if(j&&j.current){ PLZ_WX={t:Date.now(),d:{c:j.current,rise:(j.daily&&j.daily.sunrise||[])[0],set:(j.daily&&j.daily.sunset||[])[0]}}; try{ localStorage.setItem("plzWx",JSON.stringify(PLZ_WX)); }catch(e){} } return PLZ_WX; })
+    .catch(()=>PLZ_WX).finally(()=>{ clearTimeout(tm); PLZ_WXP=null; }); return PLZ_WXP; }
+// WMO weather code → plaza weather
+function plzWxKind(code){ code=+code;
+  if(code<=1) return "clear"; if(code===2) return "partly"; if(code===3) return "cloudy"; if(code===45||code===48) return "fog";
+  if(code>=51&&code<=57) return "drizzle"; if(code===65||code===67||code===82) return "heavy"; if((code>=61&&code<=67)||(code>=80&&code<=82)) return "rain";
+  if((code>=71&&code<=77)||code===85||code===86) return "snow"; if(code>=95) return "storm"; return "cloudy"; }
+const PLZ_WX_IC={clear:"☀️",partly:"⛅",cloudy:"☁️",fog:"🌫️",drizzle:"🌦️",rain:"🌧️",heavy:"🌧️",snow:"🌨️",storm:"⛈️"}, PLZ_WX_ICN={clear:"🌙",partly:"☁️"};
+// Dublin wall clock in minutes, and the light of the day from today's sunrise / sunset there
+function plzDubMin(){ try{ const p=new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Dublin",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).formatToParts(new Date()); return (+p.find(x=>x.type==="hour").value)*60+(+p.find(x=>x.type==="minute").value); }catch(e){ const d=new Date(); return d.getUTCHours()*60+d.getUTCMinutes(); } }
+function plzPhase(wx){ const t=plzDubMin(), hm=v=>{ const m=/T(\d\d):(\d\d)/.exec(v||""); return m?(+m[1])*60+(+m[2]):null; }; let rise=hm(wx&&wx.d.rise), set=hm(wx&&wx.d.set);
+  if(rise==null||set==null){ rise=7*60; set=18*60; }
+  if(t<rise-25||t>=set+35) return "night"; if(t>=set-75||t<rise+35) return "eve"; return "day"; }
+function plzWxNow(){ const wx=plzWxLoad(), c=wx&&wx.d.c; return { kind:c?plzWxKind(c.weather_code):"clear", temp:c&&c.temperature_2m!=null?Math.round(c.temperature_2m):null, wind:c?+c.wind_speed_10m||0:0, cc:c?+c.cloud_cover||0:0, phase:plzPhase(wx), ok:!!c }; }
+function plzWxSay(full){ const w=plzWxNow(); if(!w.ok) return T("plzWxNo"); const ic=(w.phase==="night"&&PLZ_WX_ICN[w.kind])||PLZ_WX_IC[w.kind];
+  return full?T("plzWxNow",{w:ic+" "+T("plzWx_"+w.kind),t:w.temp==null?"":w.temp+"°C"}):ic+(w.temp==null?"":" "+w.temp+"°"); }
+// one small tile of rain streaks / snow dots, repeated by the browser; the whole layer slides with one transform (cheap on iPhone)
+function plzWxTile(kind,n,seed,sl){ let r=seed, rnd=()=>((r=(r*9301+49297)%233280)/233280); const W=kind==="snow"?140:110, H=kind==="snow"?180:150; let g="";
+  for(let i=0;i<n;i++){ const x=(rnd()*W).toFixed(1), y=(rnd()*H).toFixed(1);
+    g+=kind==="snow"?`<circle cx='${x}' cy='${y}' r='${(1.8+rnd()*1.8).toFixed(1)}' fill='white' fill-opacity='${(.7+rnd()*.3).toFixed(2)}'/>`
+      :`<line x1='${x}' y1='${y}' x2='${(+x+sl*(kind==="drizzle"?9:kind==="heavy"?18:15)).toFixed(1)}' y2='${(+y+(kind==="drizzle"?9:kind==="heavy"?18:15)).toFixed(1)}' stroke='rgb(236,243,250)' stroke-opacity='${(.6+rnd()*.35).toFixed(2)}' stroke-width='${kind==="heavy"?1.7:kind==="drizzle"?1.1:1.4}' stroke-linecap='round'/>`; }
+  return {w:W,h:H,img:`url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns='http://www.w3.org/2000/svg' width='${W}' height='${H}'>${g}</svg>`)}")`}; }
+function plzWxHtml(w,still){ const k=w.kind, wet=k==="drizzle"||k==="rain"||k==="heavy"||k==="storm", night=w.phase==="night";
+  const dim={clear:0,partly:.05,cloudy:.17,fog:.1,drizzle:.16,rain:.22,heavy:.3,snow:.12,storm:.36}[k]||0; let h="";
+  if(dim) h+=`<i class="pz-wdim" style="--o:${(night?dim*.6:dim).toFixed(2)}"></i>`;
+  if(k==="clear"&&w.phase==="day") h+=`<i class="pz-wsun"></i>`;
+  if(!night&&(k==="partly"||k==="cloudy"||k==="drizzle")) h+=`<i class="pz-wcl" style="--d:${Math.round(Math.max(35,110-w.wind*2))}s"></i>`;
+  if(k==="fog") h+=`<i class="pz-whaze"></i><i class="pz-wfog"></i><i class="pz-wfog b"></i>`;
+  if(wet||k==="snow"){ const snow=k==="snow", sl=Math.tan(Math.min(24,.45*w.wind+3)*Math.PI/180);
+    const lay=(n,seed,d,op)=>{ const t=plzWxTile(snow?"snow":(k==="storm"?"heavy":k==="drizzle"?"drizzle":k),n,seed,sl); return `<i style="--img:${t.img.replace(/"/g,"&quot;")};--w:${t.w}px;--h:${t.h}px;--d:${d}s;--op:${op}"></i>`; };
+    const n=snow?[7,10]:k==="drizzle"?[7,9]:k==="rain"?[7,9]:[11,13];
+    h+=`<div class="pz-wtilt${snow?" snow":""}">`+(snow?lay(n[0],7,7,.95)+lay(n[1],31,11,.7):lay(n[0],7,k==="drizzle"?.75:.42,.9)+lay(n[1],31,k==="drizzle"?1.1:.6,.6))+`</div>`; }
+  if(k==="storm"&&!still) h+=`<i class="pz-wbolt"></i>`;
+  return h; }
+// light of the day (evening glow, night blue) from Dublin's real sun, Dublin weather on top, and floating petals / fireflies when it's dry
+function plzFx(){ const R=ROOM; if(!R) return; const now=Date.now();
+  if(R.fx){ if(now-R.fx.at<60e3) return; R.fx.at=now; plzWxGet().then(()=>{ if(ROOM===R&&R.fx&&R.fx.sig!==plzWxSig()) R.fx=null; }); return; }
+  const el=R.box.querySelector(".pz-fx"), wl=R.box.querySelector(".pz-wx"); if(!el) return;
+  if(!R.fx0){ R.fx0=1; plzWxGet().then(()=>{ if(ROOM===R&&R.fx&&R.fx.sig!==plzWxSig()) R.fx=null; }); }
   // built once: each firefly / petal is a small sprite moved by CSS animation alone (the old full-screen canvas was redrawn every frame and made walking stutter on iPhone)
-  const h=new Date().getHours(), night=h>=19||h<6, eve=h>=16&&h<19; R.box.classList.toggle("pz-night",night); R.box.classList.toggle("pz-eve",eve);
-  const n=(rigReduced&&rigReduced())?0:(night?14:12); R.fx={night};
+  const w=plzWxNow(), night=w.phase==="night", eve=w.phase==="eve"; R.box.classList.toggle("pz-night",night); R.box.classList.toggle("pz-eve",eve);
+  const still=rigReduced&&rigReduced(); if(wl) wl.innerHTML=plzWxHtml(w,still);
+  const chip=R.box.querySelector(".pz-wchip"); if(chip){ chip.hidden=!w.ok; chip.textContent=plzWxSay(false); }
+  const dry=w.kind==="clear"||w.kind==="partly"||(w.kind==="cloudy"&&night), n=still||!dry?0:(night?14:12); R.fx={night,at:now,sig:plzWxSig()};
   el.innerHTML=Array.from({length:n},()=>{ const x=Math.random()*100, y=Math.random()*100, s=plzRnd(.6,1.2).toFixed(2), d=plzRnd(5,9).toFixed(1), dl=(-Math.random()*9).toFixed(1);
     return night?`<i class="pz-ff" style="left:${x.toFixed(1)}%;top:${y.toFixed(1)}%;--s:${s};animation-duration:${d}s,${(d/3).toFixed(1)}s;animation-delay:${dl}s,${dl}s"></i>`
       :`<i class="pz-pt" style="left:${x.toFixed(1)}%;--s:${s};animation-duration:${(plzRnd(22,40)).toFixed(1)}s;animation-delay:${(-Math.random()*40).toFixed(1)}s"><b style="animation-duration:${plzRnd(1.6,3).toFixed(1)}s"></b></i>`; }).join(""); }
+function plzWxSig(){ const w=plzWxNow(); return w.kind+"|"+w.phase+"|"+w.temp+"|"+Math.round(w.wind/8); }
 // zone picker: how many people are in the first channel of each area
 async function plzZones(){ const R=ROOM; if(!R) return; const el=R.box.querySelector(".pz-zones"); if(!el.hidden){ el.hidden=true; return; }
   const draw=n=>{ el.innerHTML=`<b>${T("plzZones")}</b><div class="pz-map">`+PLZ_ZONES.map(z=>`<button data-pz="zone" data-k="${z.k}" class="${z.k===R.zone?"on":""}" style="left:${z.mx}%;top:${z.my}%" title="${esc(T("plzZd2_"+z.k))}"><b>${z.ic} ${T("plzZ_"+z.k)}</b>${n&&n[z.k]!=null?`<em>${T("plzZn",{n:n[z.k]})}</em>`:""}</button>`).join("")+`</div><small class="pz-mapd">${T("plzZd2_"+R.zone)}</small>`+plzLinesHtml(L); };
@@ -12874,6 +12922,12 @@ Object.assign(STR.ko,{trRank:"전직 등급 (체험)",job0:"견습",job1:"1차 �
 Object.assign(STR.zh,{"jqTitle2":"轉職任務：{r}","jqLock2":"Lv {n} 開放{r}","jqOpen2":"完成下面的任務並通過轉職試煉，每種武器都會換成新招式，還會送你一把{tier}階武器（五種屬性任選一把，選哪種武器就是哪種職業）。","jqLockSub2":"轉職後每種武器都會學到新招，也能買下一階的武器。","jqKinds":"職稱跟著你拿的武器："});
 Object.assign(STR.en,{"jqTitle2":"Job quest: {r}","jqLock2":"Lv {n}: {r} opens","jqOpen2":"Finish the steps below and pass the trial: every weapon learns a new move, and you get a free tier {tier} weapon (pick any element; the weapon you hold decides your job).","jqLockSub2":"After advancing, every weapon learns a new move and the next weapon tier unlocks.","jqKinds":"Your job title follows the weapon you hold:"});
 for(const k of ["hi","es","ja","ko"]) Object.assign(STR[k],{"jqTitle2":"Job quest: {r}","jqLock2":"Lv {n}: {r} opens","jqOpen2":"Finish the steps below and pass the trial: every weapon learns a new move, and you get a free tier {tier} weapon (pick any element; the weapon you hold decides your job).","jqLockSub2":"After advancing, every weapon learns a new move and the next weapon tier unlocks.","jqKinds":"Your job title follows the weapon you hold:"});
+Object.assign(STR.zh,{"plzWxNow": "都柏林現在：{w} {t}", "plzWxNo": "暫時拿不到都柏林天氣", "plzWx_clear": "晴朗", "plzWx_partly": "晴時多雲", "plzWx_cloudy": "陰天", "plzWx_fog": "起霧", "plzWx_drizzle": "毛毛雨", "plzWx_rain": "下雨", "plzWx_heavy": "大雨", "plzWx_snow": "下雪", "plzWx_storm": "雷雨"});
+Object.assign(STR.en,{"plzWxNow": "Dublin right now: {w} {t}", "plzWxNo": "Dublin weather isn't available right now", "plzWx_clear": "Clear", "plzWx_partly": "Partly cloudy", "plzWx_cloudy": "Cloudy", "plzWx_fog": "Foggy", "plzWx_drizzle": "Drizzle", "plzWx_rain": "Rain", "plzWx_heavy": "Heavy rain", "plzWx_snow": "Snow", "plzWx_storm": "Thunderstorm"});
+Object.assign(STR.hi,{"plzWxNow": "डबलिन अभी: {w} {t}", "plzWxNo": "अभी डबलिन का मौसम नहीं मिल रहा", "plzWx_clear": "साफ़", "plzWx_partly": "आंशिक बादल", "plzWx_cloudy": "बादल", "plzWx_fog": "कोहरा", "plzWx_drizzle": "बूंदाबांदी", "plzWx_rain": "बारिश", "plzWx_heavy": "तेज़ बारिश", "plzWx_snow": "बर्फ़", "plzWx_storm": "आंधी-तूफ़ान"});
+Object.assign(STR.es,{"plzWxNow": "Dublín ahora: {w} {t}", "plzWxNo": "El tiempo de Dublín no está disponible ahora", "plzWx_clear": "Despejado", "plzWx_partly": "Parcialmente nublado", "plzWx_cloudy": "Nublado", "plzWx_fog": "Niebla", "plzWx_drizzle": "Llovizna", "plzWx_rain": "Lluvia", "plzWx_heavy": "Lluvia fuerte", "plzWx_snow": "Nieve", "plzWx_storm": "Tormenta"});
+Object.assign(STR.ja,{"plzWxNow": "いまのダブリン：{w} {t}", "plzWxNo": "ダブリンの天気を取得できません", "plzWx_clear": "晴れ", "plzWx_partly": "晴れ時々くもり", "plzWx_cloudy": "くもり", "plzWx_fog": "霧", "plzWx_drizzle": "霧雨", "plzWx_rain": "雨", "plzWx_heavy": "大雨", "plzWx_snow": "雪", "plzWx_storm": "雷雨"});
+Object.assign(STR.ko,{"plzWxNow": "지금 더블린: {w} {t}", "plzWxNo": "지금은 더블린 날씨를 가져올 수 없어요", "plzWx_clear": "맑음", "plzWx_partly": "구름 조금", "plzWx_cloudy": "흐림", "plzWx_fog": "안개", "plzWx_drizzle": "이슬비", "plzWx_rain": "비", "plzWx_heavy": "폭우", "plzWx_snow": "눈", "plzWx_storm": "뇌우"});
 Object.assign(STR.zh,{"legalT": "關於、條款與退款", "legalSub": "營運者資訊、彩虹寶庫商品與價格、付款與退款政策、使用條款和隱私權政策。", "legalOpen": "查看", "vtLegal": "購買即表示你同意道具立即交付，並了解交付後不再適用 14 天撤回權。沒收到道具或重複扣款一定退款。", "vtLegalLink": "付款與退款政策"});
 Object.assign(STR.zh,{"grLooksNote":"你在字典查過單字的次數（同一個字再查也算）。","grWordsNote":"讀過的文章裡出現的單字，加上你查過的字，每個字只算一次。"});
 Object.assign(STR.zh,{"backOvw":"回總覽","tabOvw":"總覽","ovwToDict":"打開字典（{n} 個單字）"});
