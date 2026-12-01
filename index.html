@@ -75,6 +75,22 @@
   }).catch(function(){});
 })();
 </script>
+<script>
+/* Closed-beta fresh start (2026-12-01): all player data on the server was wiped, so each device drops its old save once
+   (and its old sign-in), otherwise the old local save would sync straight back up. Only language / voice / sound stay. */
+(function(){
+  var EPOCH="2026-12-01-beta", MARK="che-pro-wipe";
+  try{
+    if(localStorage.getItem(MARK)===EPOCH) return;
+    var keepK=/^che-pro-(lang|voice|snd)$/, drop=[];
+    for(var i=0;i<localStorage.length;i++){ var k=localStorage.key(i); if(!keepK.test(k)&&/^(che-|bb_|plz)/.test(k)) drop.push(k); }
+    drop.forEach(function(k){ localStorage.removeItem(k); });
+    try{ sessionStorage.clear(); }catch(e){}
+    try{ if(window.indexedDB) indexedDB.deleteDatabase("firebaseLocalStorageDb"); }catch(e){}   // old sign-in (the account no longer exists)
+    localStorage.setItem(MARK,EPOCH);
+  }catch(e){}
+})();
+</script>
 <meta name="description" content="Learn English from daily Irish news — 繁體中文 · English · हिन्दी · Español · 日本語 · 한국어. Earn gold from quizzes, buy elemental gear, fight Celtic monsters.">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -4902,7 +4918,7 @@ function devPanel(){
     <div class="dev-body">${body}</div>
     <button class="btn" data-act="devexit" style="background:var(--bad)">${T("devExit")}</button></section>`;
 }
-const APP_VERSION="2026.12.7";
+const APP_VERSION="2026.12.8";
 const SUPPORT_ON=false;   // 「贊助開發者」card: hidden until the official release (still shown in developer mode for preview)   // 年份.月份.版號 — bump the build number on every release, reset to 1 each new month
 function devFooter(){
   return `<div class="dev-foot"><button class="ver" data-act="devtap">${T("version")} ${APP_VERSION}</button><div class="muted sm-t copy-foot">© 2026 BinBin daily · All rights reserved</div>
