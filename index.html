@@ -2375,13 +2375,21 @@ function setTab(t){ const lk=featLock(t); if(lk) return toast("🔒 "+lockMsg(lk
 function render(){ try{ renderInner(); loginHint(); if(!PLANS_ON) setTimeout(loginPop,0); quizKeep(); if(S.view==="read"&&window.LS&&LS.on) setTimeout(lsHighlight,0); if(S.story&&S.story.u!==!!CLOUD.user) storyRender(); if(typeof SND!=="undefined"&&SND.ctx) musicForView(); setTimeout(()=>{ if(typeof storyCheck==="function") storyCheck(); },0); }catch(e){ console.error(e); errReport(e,"render:"+S.view+"/"+(S.view==="adv"?S.advTab||"":"")); const app=$("#app"); if(app) app.innerHTML=`<div class="view"><section class="card err-card"><b>⚠️ ${T("errTitle")}</b><button class="btn sm" data-tab="today" style="align-self:flex-start">${T("errBack")}</button>${DEV?`<pre class="err-pre">${esc(String(e&&e.message||e))}\n${esc(String(e&&e.stack||"").split("\n").slice(1,6).join("\n"))}\nview=${esc(S.view)} tab=${esc(S.tab)} sub=${esc(S.advTab||"")} v${APP_VERSION}</pre>`:""}</section></div>`; } }
 /* errors are saved to the cloud (errors/{id}) so the developer can see them in developer mode; players only see a short notice */
 const ERR_SENT=new Set();
-function errReport(e,where){ try{
+function errReport(e,where,view){ try{
   const msg=String(e&&e.message||e||"error").slice(0,300), key=msg+"|"+where; if(ERR_SENT.has(key)) return; ERR_SENT.add(key);
   let n=0; try{ const r=JSON.parse(localStorage.getItem("che-pro-errn")||"{}"); n=r.d===today()?r.n:0; if(n>=10) return; localStorage.setItem("che-pro-errn",JSON.stringify({d:today(),n:n+1})); }catch(_){}
   if(!CLOUD.fb||DEV) return; const {fsM,db}=CLOUD.fb;
-  fsM.setDoc(fsM.doc(db,"errors",Date.now()+"-"+Math.random().toString(36).slice(2,8)),{msg, stack:String(e&&e.stack||"").slice(0,1500), where:String(where||"").slice(0,80), v:APP_VERSION, ua:navigator.userAgent.slice(0,160), uid:(CLOUD.user&&CLOUD.user.uid)||"", at:Date.now()}).catch(()=>{});
+  fsM.setDoc(fsM.doc(db,"errors",Date.now()+"-"+Math.random().toString(36).slice(2,8)),{msg, stack:(String(e&&e.stack||"")+(view?"\npage: "+view:"")).slice(0,1500), where:String(where||"").slice(0,80), v:APP_VERSION, ua:navigator.userAgent.slice(0,160), uid:(CLOUD.user&&CLOUD.user.uid)||"", at:Date.now()}).catch(()=>{});
 }catch(_){} }
-window.addEventListener("error",e=>{ try{ errReport(e.error||e.message,"global:"+(e.lineno||"")); if(DEV) toast("⚠️ "+(e.message||"error")+" @"+String(e.lineno||"")); }catch(_){} });
+/* "Script error." with no line = an error inside a script from another site (Google reCAPTCHA for App Check, or code the
+   Instagram/Facebook/LINE in-app browser or a browser extension puts into the page). The browser hides its details on purpose,
+   and it never comes from BinBin's own code. Still recorded (where "external"), with which page and which file, so it can be told apart. */
+window.addEventListener("error",e=>{ try{ const el=e.target; if(el&&el!==window&&el.tagName) return;   // a picture/file that failed to load (handled below)
+  let view=""; try{ view=S.view+(S.view==="adv"?"/"+(S.advTab||""):""); }catch(_){}
+  const opaque=/^script error\.?$/i.test(String(e.message||"").trim())&&!e.lineno;
+  if(opaque) errReport({message:"Script error.", stack:"cross-origin script (details hidden by the browser)\nfile: "+(String(e.filename||"").split("?")[0]||"(unknown)")+"\npage: "+view},"external");
+  else errReport(e.error||e.message,"global:"+(e.lineno||""), view);
+  if(DEV) toast("⚠️ "+(e.message||"error")+" @"+String(e.lineno||"")); }catch(_){} });
 /* pictures that fail to load stay blank forever on iPhone (the character, item icons, the shamrock...). Try them again a few times,
    and when the app comes back from the background, reload any picture that ended up empty. (2026-12-01) */
 function imgRetry(el){ try{
@@ -4631,7 +4639,7 @@ async function devLoadStats(fresh){
   try{
     // the numbers are worked out on the server (daily, or now when asked) so the panel never downloads every player
     let sum=null;
-    if(fresh){ try{ const tok=await CLOUD.user.getIdToken(); const r=await fetch(PAY_FN+"/adminStats",{method:"POST",headers:{Authorization:"Bearer "+tok}}); if(r.ok) sum=await r.json(); }catch(e){} }
+    if(fresh){ try{ const tok=await CLOUD.user.getIdToken(); const r=await fetch(PAY_FN+"/adminStats",{method:"POST",headers:{Authorization:"Bearer "+tok}}); if(r.ok) sum=await r.json(); else toast("⚠️ "+T("dsFreshFail")+" ("+r.status+")"); }catch(e){ toast("⚠️ "+T("dsFreshFail")); } }
     if(!sum){ const sn=await fsM.getDoc(fsM.doc(db,"stats","summary")); sum=sn.exists()?safeDoc(sn.data()):null; }
     let regions={}; try{ const r=await fsM.getDoc(fsM.doc(db,"stats","regions")); if(r.exists()) regions=r.data(); }catch(e){}
     let push=null; try{ const r=await fsM.getDoc(fsM.doc(db,"config","pushStats")); if(r.exists()) push=r.data(); }catch(e){}
@@ -4681,7 +4689,7 @@ function devFunnelHtml(R){ const F=R&&Array.isArray(R.funnel)?R.funnel:null; con
   return head+`<div class="fn">${bars}</div><p class="muted sm-t">${T("fnIntroStop")} ${stop}</p><p class="muted sm-t">${T("fnNote")}</p>`; }
 // error watch: last 24 h count + turn on error push notifications on this phone
 function devErrWatchHtml(X){ const on=(()=>{ try{ return localStorage.getItem("che-pro-errpush")==="1"; }catch(e){ return false; } })();
-  return `<div class="eyebrow">🚨 ${T("ewTitle")}</div><p class="sm-t">${T("ew24",{n:X&&X.errors24!=null?num(X.errors24):"–"})}</p>
+  return `<div class="eyebrow">🚨 ${T("ewTitle")}</div><p class="sm-t">${T("ew24",{n:(()=>{ const E=S.devErr; if(E&&E.rows) return E.n24+(E.full&&E.n24>=E.total?"+":""); return X&&X.errors24!=null?num(X.errors24):"–"; })()})}</p>
     <button class="btn ghost sm" data-act="errpush">${on?"✓ "+T("ewOn"):"🔔 "+T("ewTurnOn")}</button><p class="muted sm-t">${T("ewNote")}</p>`; }
 async function devErrPush(){ if(!CLOUD.fb||!isAdminUser()) return toast(T("mtNeedAdmin"));
   const st=pushState(); if(st==="ios"||st==="no"){ S.pushHelp=true; render(); return; }
@@ -4927,7 +4935,7 @@ function devPanel(){
     <div class="dev-body">${body}</div>
     <button class="btn" data-act="devexit" style="background:var(--bad)">${T("devExit")}</button></section>`;
 }
-const APP_VERSION="2026.12.14";
+const APP_VERSION="2026.12.15";
 const SUPPORT_ON=false;   // 「贊助開發者」card: hidden until the official release (still shown in developer mode for preview)   // 年份.月份.版號 — bump the build number on every release, reset to 1 each new month
 function devFooter(){
   return `<div class="dev-foot"><button class="ver" data-act="devtap">${T("version")} ${APP_VERSION}</button><div class="muted sm-t copy-foot">© 2026 BinBin daily · All rights reserved</div>
@@ -9218,13 +9226,18 @@ Object.assign(STR.hi,{errTitle:"यह पेज अभी नहीं खु�
 Object.assign(STR.es,{errTitle:"No se pudo abrir esta página",errSub:"Puedes seguir usando las demás pestañas. Si vuelve a pasar, envía al desarrollador una captura de los detalles del error.",errBack:"Volver a Hoy",errMore:"Detalles del error"});
 Object.assign(STR.ja,{errTitle:"このページを開けませんでした",errSub:"ほかのタブはそのまま使えます。何度も起きる場合は、下のエラー詳細のスクリーンショットを開発者に送ってください。",errBack:"今日に戻る",errMore:"エラーの詳細"});
 Object.assign(STR.ko,{errTitle:"이 페이지를 열 수 없어요",errSub:"다른 탭은 계속 사용할 수 있어요. 계속 그러면 아래 오류 정보를 캡처해서 개발자에게 보내 주세요.",errBack:"오늘로 돌아가기",errMore:"오류 정보"});
+/* which phone / browser sent an error report, in a few words (iOS 18.1 · Instagram app) */
+function uaShort(ua){ ua=String(ua||""); if(!ua) return "?";
+  const os=/iPhone|iPad/.test(ua)?"iOS "+((ua.match(/OS (\d+(?:_\d+)?)/)||[])[1]||"").replace("_","."):/Android/.test(ua)?"Android":/Windows/.test(ua)?"Windows":/Mac OS X/.test(ua)?"Mac":"?";
+  const br=/Instagram/.test(ua)?"Instagram app":/FBAN|FBAV|FB_IAB/.test(ua)?"Facebook app":/ Line\//.test(ua)?"LINE app":/CriOS/.test(ua)?"Chrome":/FxiOS|Firefox/.test(ua)?"Firefox":/EdgiOS|Edg\//.test(ua)?"Edge":/Chrome/.test(ua)?"Chrome":/Version\/.*Safari/.test(ua)?"Safari":"app browser";
+  return os+" · "+br; }
 async function devLoadErrors(){
   S.devErr={loading:true}; render();
   if(!CLOUD.fb||!isAdminUser()){ S.devErr={err:T("mtNeedAdmin")}; return render(); }
   const {fsM,db}=CLOUD.fb;
   try{ const snap=await fsM.getDocs(fsM.query(fsM.collection(db,"errors"), fsM.orderBy("at","desc"), fsM.limit(200))); const rows=[]; snap.forEach(d=>rows.push(d.data()));
-    const g={}; for(const r of rows){ const k=r.msg+"|"+r.where; const x=g[k]||(g[k]={msg:r.msg,where:r.where,stack:r.stack,n:0,users:new Set(),last:0,v:r.v}); x.n++; if(r.uid) x.users.add(r.uid); if(r.at>x.last){ x.last=r.at; x.v=r.v; x.stack=r.stack; } }
-    S.devErr={rows:Object.values(g).sort((a,b)=>b.last-a.last), total:rows.length}; }
+    const g={}; for(const r of rows){ const k=r.msg+"|"+r.where; const x=g[k]||(g[k]={msg:r.msg,where:r.where,stack:r.stack,n:0,users:new Set(),uas:new Set(),last:0,v:r.v}); x.n++; x.users.add(r.uid||r.ua||"?"); x.uas.add(uaShort(r.ua)); if(r.at>x.last){ x.last=r.at; x.v=r.v; x.stack=r.stack; } }
+    const day=Date.now()-864e5; S.devErr={rows:Object.values(g).sort((a,b)=>b.last-a.last), total:rows.length, n24:rows.filter(r=>+r.at>day).length, full:rows.length>=200}; }
   catch(e){ S.devErr={err:String(e&&e.code||e)}; }
   render();
 }
@@ -9234,11 +9247,11 @@ function devErrHtml(){
   if(E.loading) return `<p class="muted">${T("loading")}</p>`;
   if(E.err) return `<p class="muted sm-t">🐞 ${esc(E.err)}</p><button class="btn ghost sm" data-act="deverr">${T("deLoad")}</button>`;
   const ago=t=>{ const m=Math.round((Date.now()-t)/60000); return m<60?m+"m":m<1440?Math.round(m/60)+"h":Math.round(m/1440)+"d"; };
-  return `<div class="dev-errs"><b>🐞 ${T("deTitle",{n:E.total})}</b>${E.rows.length?E.rows.map(r=>`<details class="dev-err"><summary><b>×${r.n}</b> ${esc(r.msg)} <span class="muted">· ${esc(r.where)} · ${T("deUsers",{n:r.users.size})} · ${ago(r.last)} · v${esc(r.v||"")}</span></summary><pre class="err-pre">${esc((r.stack||"").split("\n").slice(0,6).join("\n"))}</pre></details>`).join(""):`<p class="muted sm-t">${T("deNone")}</p>`}
+  return `<div class="dev-errs"><b>🐞 ${T("deTitle",{n:E.total})}</b>${E.rows.length?E.rows.map(r=>`<details class="dev-err"><summary><b>×${r.n}</b> ${esc(r.msg)} <span class="muted">· ${esc(r.where)} · ${T("deUsers",{n:r.users.size})} · ${ago(r.last)} · v${esc(r.v||"")}</span></summary>${/^script error/i.test(r.msg||"")?`<p class="muted sm-t">${T("deExt")}</p>`:""}<pre class="err-pre">${esc([(r.stack||"").split("\n").slice(0,6).join("\n"),"📱 "+[...r.uas].join("\n📱 ")].filter(Boolean).join("\n"))}</pre></details>`).join(""):`<p class="muted sm-t">${T("deNone")}</p>`}
     <button class="btn ghost sm" data-act="deverr">${T("dsReload")}</button></div>`;
 }
-Object.assign(STR.zh,{errTitle:"開啟這個頁面時出現問題",deLoad:"查看錯誤紀錄",deTitle:"最近 {n} 筆錯誤",deUsers:"{n} 位玩家",deNone:"目前沒有錯誤紀錄 🎉"});
-Object.assign(STR.en,{errTitle:"There was a problem opening this page",deLoad:"View error log",deTitle:"Latest {n} errors",deUsers:"{n} players",deNone:"No errors logged 🎉"});
+Object.assign(STR.zh,{errTitle:"開啟這個頁面時出現問題",deLoad:"查看錯誤紀錄",deTitle:"最近 {n} 筆錯誤",deUsers:"{n} 位玩家",deExt:"這是別的網站的程式（Google 的 reCAPTCHA，或 IG／FB／LINE 內建瀏覽器、瀏覽器外掛塞進網頁的程式）出錯，瀏覽器故意把細節藏起來。不是 BinBin 自己的程式，遊戲照常可以玩。",deNone:"目前沒有錯誤紀錄 🎉"});
+Object.assign(STR.en,{errTitle:"There was a problem opening this page",deLoad:"View error log",deTitle:"Latest {n} errors",deExt:"An error inside a script from another site (Google reCAPTCHA, or code an Instagram/Facebook/LINE in-app browser or an extension adds to the page). The browser hides the details on purpose. Not BinBin's own code; the game keeps working.",deUsers:"{n} players",deNone:"No errors logged 🎉"});
 Object.assign(STR.hi,{errTitle:"यह पेज खोलते समय समस्या हुई",deLoad:"त्रुटि लॉग देखें",deTitle:"हाल की {n} त्रुटियाँ",deUsers:"{n} खिलाड़ी",deNone:"कोई त्रुटि नहीं 🎉"});
 Object.assign(STR.es,{errTitle:"Hubo un problema al abrir esta página",deLoad:"Ver registro de errores",deTitle:"Últimos {n} errores",deUsers:"{n} jugadores",deNone:"No hay errores 🎉"});
 Object.assign(STR.ja,{errTitle:"このページを開くときに問題が起きました",deLoad:"エラー記録を見る",deTitle:"最新 {n} 件のエラー",deUsers:"{n} 人",deNone:"エラーはありません 🎉"});
@@ -12801,8 +12814,8 @@ Object.assign(STR.hi,{"fbDone": "हो गया", "fbUndo": "फिर से 
 Object.assign(STR.es,{"fbDone": "Hecho", "fbUndo": "Marcar pendiente", "fbReply": "Responder", "fbReplyPh": "Tu respuesta", "fbReplySend": "Enviar respuesta", "fbReplied": "Respondido", "fbOpen": "Pendientes {n}", "fbAllN": "Todos {n}", "fbNoneOpen": "Nada pendiente 🎉", "ibTitle": "BinBin te respondió", "ibYou": "Dijiste: "});
 Object.assign(STR.ja,{"fbDone": "対応済み", "fbUndo": "未対応に戻す", "fbReply": "返信", "fbReplyPh": "返信内容", "fbReplySend": "返信を送る", "fbReplied": "返信しました", "fbOpen": "未対応 {n}", "fbAllN": "すべて {n}", "fbNoneOpen": "未対応はありません 🎉", "ibTitle": "BinBin から返信が届きました", "ibYou": "あなた："});
 Object.assign(STR.ko,{"fbDone": "처리 완료", "fbUndo": "미처리로 되돌리기", "fbReply": "답장", "fbReplyPh": "답장 내용", "fbReplySend": "답장 보내기", "fbReplied": "답장했어요", "fbOpen": "미처리 {n}", "fbAllN": "전체 {n}", "fbNoneOpen": "미처리 의견이 없어요 🎉", "ibTitle": "BinBin이 답장했어요", "ibYou": "내가 쓴 말: "});
-Object.assign(STR.zh,{"dsFresh": "現在重算", "dsNoSum": "還沒有統計（每天凌晨伺服器會算一次，或按「現在重算」）", "dsAsOf": "統計時間：{t}", "dsRecent100": "最近活躍的 100 位", "fnTitle": "新玩家漏斗（最近 30 天第一次打開的裝置）", "fn_open": "第一次打開", "fn_intro": "完成新手引導", "fn_read": "讀完第一篇", "fn_quiz": "做完第一個測驗", "fn_signin": "登入 Google", "fn_back": "隔天以後有回來", "fn_d7": "第 7 天以後還在", "fnIntroStop": "新手引導停在：", "fnStep": "第 {n} 頁", "fnNote": "只算同意統計的裝置，不含個人資料。每一步的 −% 是比上一步少掉多少。", "ewTitle": "錯誤監控", "ew24": "過去 24 小時有 {n} 個錯誤回報", "ewTurnOn": "錯誤警報推播到這台手機", "ewOn": "這台手機會收到錯誤警報", "ewNote": "有新種類的錯誤，或 15 分鐘內很多錯誤時，會推播到你開啟的手機（最多一小時一次）。"});
-Object.assign(STR.en,{"dsFresh": "Recalculate now", "dsNoSum": "No numbers yet (the server works them out every night, or press Recalculate now)", "dsAsOf": "As of {t}", "dsRecent100": "100 most recently active", "fnTitle": "New-player funnel (devices first opened in the last 30 days)", "fn_open": "First open", "fn_intro": "Finished intro", "fn_read": "Read first story", "fn_quiz": "Finished first quiz", "fn_signin": "Signed in", "fn_back": "Came back another day", "fn_d7": "Still here after 7 days", "fnIntroStop": "Intro stopped at:", "fnStep": "page {n}", "fnNote": "Only devices that agreed to stats; no personal data. The −% is how many dropped since the step before.", "ewTitle": "Error watch", "ew24": "{n} error reports in the last 24 hours", "ewTurnOn": "Send error alerts to this phone", "ewOn": "This phone gets error alerts", "ewNote": "A new kind of error, or many errors in 15 minutes, sends a push to the phones you turned this on (at most once an hour)."});
+Object.assign(STR.zh,{"dsFresh": "現在重算", "dsFreshFail": "伺服器重算失敗，先顯示上次的統計", "dsNoSum": "還沒有統計（每天凌晨伺服器會算一次，或按「現在重算」）", "dsAsOf": "統計時間：{t}", "dsRecent100": "最近活躍的 100 位", "fnTitle": "新玩家漏斗（最近 30 天第一次打開的裝置）", "fn_open": "第一次打開", "fn_intro": "完成新手引導", "fn_read": "讀完第一篇", "fn_quiz": "做完第一個測驗", "fn_signin": "登入 Google", "fn_back": "隔天以後有回來", "fn_d7": "第 7 天以後還在", "fnIntroStop": "新手引導停在：", "fnStep": "第 {n} 頁", "fnNote": "只算同意統計的裝置，不含個人資料。每一步的 −% 是比上一步少掉多少。", "ewTitle": "錯誤監控", "ew24": "過去 24 小時有 {n} 個錯誤回報", "ewTurnOn": "錯誤警報推播到這台手機", "ewOn": "這台手機會收到錯誤警報", "ewNote": "有新種類的錯誤，或 15 分鐘內很多錯誤時，會推播到你開啟的手機（最多一小時一次）。"});
+Object.assign(STR.en,{"dsFresh": "Recalculate now", "dsFreshFail": "Server recalculation failed, showing the last numbers", "dsNoSum": "No numbers yet (the server works them out every night, or press Recalculate now)", "dsAsOf": "As of {t}", "dsRecent100": "100 most recently active", "fnTitle": "New-player funnel (devices first opened in the last 30 days)", "fn_open": "First open", "fn_intro": "Finished intro", "fn_read": "Read first story", "fn_quiz": "Finished first quiz", "fn_signin": "Signed in", "fn_back": "Came back another day", "fn_d7": "Still here after 7 days", "fnIntroStop": "Intro stopped at:", "fnStep": "page {n}", "fnNote": "Only devices that agreed to stats; no personal data. The −% is how many dropped since the step before.", "ewTitle": "Error watch", "ew24": "{n} error reports in the last 24 hours", "ewTurnOn": "Send error alerts to this phone", "ewOn": "This phone gets error alerts", "ewNote": "A new kind of error, or many errors in 15 minutes, sends a push to the phones you turned this on (at most once an hour)."});
 Object.assign(STR.hi,{"dsFresh": "अभी गिनें", "dsNoSum": "अभी कोई आँकड़े नहीं", "dsAsOf": "{t} तक", "dsRecent100": "हाल के 100 सक्रिय", "fnTitle": "नए खिलाड़ी फ़नल", "fn_open": "पहली बार खोला", "fn_intro": "परिचय पूरा", "fn_read": "पहली ख़बर पढ़ी", "fn_quiz": "पहला क्विज़", "fn_signin": "साइन इन", "fn_back": "किसी और दिन लौटे", "fn_d7": "7 दिन बाद भी", "fnIntroStop": "परिचय यहाँ रुका:", "fnStep": "पेज {n}", "fnNote": "सिर्फ़ सहमति वाले डिवाइस।", "ewTitle": "त्रुटि निगरानी", "ew24": "पिछले 24 घंटों में {n} त्रुटियाँ", "ewTurnOn": "त्रुटि अलर्ट इस फ़ोन पर", "ewOn": "इस फ़ोन पर अलर्ट आएँगे", "ewNote": "नई त्रुटि होने पर पुश सूचना (घंटे में एक बार तक)।"});
 Object.assign(STR.es,{"dsFresh": "Recalcular ahora", "dsNoSum": "Aún no hay datos", "dsAsOf": "A las {t}", "dsRecent100": "Los 100 más recientes", "fnTitle": "Embudo de nuevos jugadores", "fn_open": "Primera visita", "fn_intro": "Terminó la intro", "fn_read": "Leyó la primera noticia", "fn_quiz": "Primer test", "fn_signin": "Inició sesión", "fn_back": "Volvió otro día", "fn_d7": "Sigue tras 7 días", "fnIntroStop": "La intro se detuvo en:", "fnStep": "página {n}", "fnNote": "Solo dispositivos que aceptaron estadísticas.", "ewTitle": "Vigilancia de errores", "ew24": "{n} errores en las últimas 24 horas", "ewTurnOn": "Alertas de errores a este móvil", "ewOn": "Este móvil recibe alertas", "ewNote": "Un error nuevo envía una notificación (como mucho una por hora)."});
 Object.assign(STR.ja,{"dsFresh": "今すぐ再計算", "dsNoSum": "まだ集計がありません", "dsAsOf": "{t} 時点", "dsRecent100": "最近の 100 人", "fnTitle": "新規プレイヤーの流れ", "fn_open": "初回起動", "fn_intro": "チュートリアル完了", "fn_read": "初めての記事", "fn_quiz": "初めてのテスト", "fn_signin": "ログイン", "fn_back": "別の日に戻った", "fn_d7": "7日後も継続", "fnIntroStop": "チュートリアルの離脱：", "fnStep": "{n} ページ目", "fnNote": "統計に同意した端末のみ。", "ewTitle": "エラー監視", "ew24": "過去24時間のエラー {n} 件", "ewTurnOn": "エラー通知をこの端末に", "ewOn": "この端末に通知されます", "ewNote": "新しい種類のエラーで通知します（1時間に1回まで）。"});
