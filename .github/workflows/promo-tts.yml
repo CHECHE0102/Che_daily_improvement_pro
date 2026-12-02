@@ -1,0 +1,23 @@
+name: Promo video voice
+# voices promo/tts/lines.json (feature-intro video narration) and commits the mp3s back to the same claude/* branch
+on:
+  push:
+    branches: ['claude/**']
+    paths: ['promo/tts/lines.json', 'promo/tts/make.py', '.github/workflows/promo-tts.yml']
+permissions:
+  contents: write
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install "edge-tts>=7,<8"
+      - run: python promo/tts/make.py
+      - run: |
+          git config user.name "CHECHE0102"
+          git config user.email "CHECHE0102@users.noreply.github.com"
+          git add promo/tts/out
+          git commit -qm "Promo video narration audio" && git push -q origin "HEAD:$GITHUB_REF_NAME" || echo "nothing to commit"
