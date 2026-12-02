@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-02",
+ "article": "2026-12-02-3",
+ "region": "IE",
+ "hosts": ["niamh", "arjun"],
+ "title": "WHY REGISTER AIRBNBS?",
+ "titleZh": "為什麼民宿要登記？",
+ "summaryZh": "全國短期出租登記今日開放，都柏林已關閉逾2,500間非法民宿，目標是讓房子回到長租市場。",
+ "lines": [
+  {"who": "A", "scene": 0, "en": "From today, anyone renting a home to tourists must join a new register.",
+   "zh": "從今天起，任何把房子租給遊客的人，都必須加入一個新的登記系統。", "key": ["tourists", "register"]},
+  {"who": "B", "scene": 1, "en": "Even one bedroom?", "zh": "連只租一間臥室也要？", "key": ["bedroom"]},
+  {"who": "A", "scene": 1, "en": "Yes, for stays up to twenty-one nights. It costs twenty-five euro. The deadline is January thirty-first.",
+   "zh": "對，只要住宿最多二十一晚就算。費用是二十五歐元，截止日是一月三十一日。", "key": ["euro", "deadline"]},
+  {"who": "B", "scene": 2, "en": "Why now?", "zh": "為什麼是現在？", "key": ["Why"]},
+  {"who": "A", "scene": 2, "en": "Dublin has closed over two thousand five hundred illegal holiday lets. About three thousand five hundred more may break the rules.",
+   "zh": "都柏林已經關閉了超過兩千五百間非法民宿，大約還有三千五百間可能違規。", "key": ["illegal", "holiday", "lets"]},
+  {"who": "B", "scene": 3, "en": "How does the register help?", "zh": "那登記制度有什麼幫助？", "key": ["help"]},
+  {"who": "A", "scene": 3, "en": "Every advert needs a number. No number, no Airbnb.",
+   "zh": "每則廣告都要有登記號碼。沒有號碼，就不能上 Airbnb。", "key": ["advert", "number"]},
+  {"who": "A", "scene": 4, "en": "And in big towns, renting a whole home over ninety days a year usually won't get permission.",
+   "zh": "而且在大城鎮，一年出租整間房子超過九十天，通常拿不到許可。", "key": ["ninety", "permission"]},
+  {"who": "B", "scene": 5, "en": "So what happens next?", "zh": "那接下來呢？", "key": ["next"]},
+  {"who": "A", "scene": 5, "en": "Owners who need permission get two years to sort it out. The goal is more homes for long-term renters.",
+   "zh": "需要許可的屋主有兩年時間處理。目標是讓更多房子留給長期租屋的人。", "key": ["goal", "long-term", "renters"]}
+ ],
+ "scenes": [
+  {"t": "icon", "icon": "key", "stamp": "REGISTER!", "note": "短期出租登記 今天開放", "anim": "pulse", "at": "register"},
+  {"t": "price", "icon": "bed", "amount": "€25", "unit": "/HOME", "note": "1月31日前登記", "at": "euro"},
+  {"t": "compare", "items": [{"label": "CLOSED", "value": 2500, "text": "2,500+"}, {"label": "STILL ILLEGAL?", "value": 3500, "text": "~3,500"}], "highlight": 1, "at": "illegal"},
+  {"t": "flow", "from": "house", "to": "phone", "item": "key", "blocked": true, "label": "NO NUMBER, NO AD", "stamp": "BLOCKED!", "at": "number"},
+  {"t": "number", "icon": "calendar", "value": "90 DAYS", "label": "A YEAR, THEN PERMISSION", "at": "ninety"},
+  {"t": "versus", "left": {"icon": "bed", "label": "HOLIDAY LETS"}, "right": {"icon": "house", "label": "LONG-TERM HOMES"}, "at": "homes"}
+ ],
+ "vocab": [["register", "登記（名冊）"], ["deadline", "截止日期"], ["illegal", "非法的"], ["permission", "許可"]]
+}
