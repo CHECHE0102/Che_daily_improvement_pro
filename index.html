@@ -447,7 +447,7 @@ header.mast.dev{box-shadow:inset 0 -3px 0 var(--bad)}header.mast.dev .brand::aft
 .acct-btns{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.acct-btns .btn{align-self:auto}.em-btn{display:inline-flex;align-items:center;gap:8px}
 .em-note{margin:6px 0 0;color:var(--muted)}.em-verify{margin-top:10px;padding:10px 12px;border-radius:12px;background:color-mix(in srgb,var(--accent) 10%,var(--card));display:flex;flex-direction:column;gap:8px;font-size:14px}
 .onb-card.em-card{text-align:left;align-items:stretch}.em-card h2,.em-card .onb-ic,.em-card>p{text-align:center}.em-pw{position:relative}.em-pw .search{padding-right:48px}.em-eye{position:absolute;right:6px;top:50%;transform:translateY(-50%);background:none;border:0;font-size:18px;padding:6px}
-.em-err{color:var(--bad)!important;font-size:14px}.em-ok{color:var(--good,#2e7d32)!important;font-size:14px}.em-go{width:100%}.em-links{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}.em-links button{background:none;border:0;color:var(--accent);font-size:14px;padding:6px 2px;text-decoration:underline}
+.em-safe{font-size:12.5px!important;line-height:1.5!important;margin:-2px 2px 0!important}.em-err{color:var(--bad)!important;font-size:14px}.em-ok{color:var(--good,#2e7d32)!important;font-size:14px}.em-go{width:100%}.em-links{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}.em-links button{background:none;border:0;color:var(--accent);font-size:14px;padding:6px 2px;text-decoration:underline}
 .gbtn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:#fff;color:#1f1f1f;border:1px solid #747775;align-self:flex-start}
 .avatar{width:36px;height:36px;border-radius:50%;flex:none}
 .bad-t{color:var(--bad)}
@@ -4959,7 +4959,7 @@ function devPanel(){
     <div class="dev-body">${body}</div>
     <button class="btn" data-act="devexit" style="background:var(--bad)">${T("devExit")}</button></section>`;
 }
-const APP_VERSION="2026.12.22";
+const APP_VERSION="2026.12.23";
 const SUPPORT_ON=false;   // 「贊助開發者」card: hidden until the official release (still shown in developer mode for preview)   // 年份.月份.版號 — bump the build number on every release, reset to 1 each new month
 function devFooter(){
   return `<div class="dev-foot"><button class="ver" data-act="devtap">${T("version")} ${APP_VERSION}</button><div class="muted sm-t copy-foot">© 2026 BinBin daily · All rights reserved</div>
@@ -5686,9 +5686,9 @@ function emDraw(){
     <p class="sm-t">${T(up?"emUpSub":rs?"emResetSub":"emInSub")}</p>
     <input id="emMail" class="search" type="email" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false" maxlength="120" placeholder="${esc(T("emMail"))}" value="${esc(EM.email)}">
     ${rs?"":`<div class="em-pw"><input id="emPw" class="search" type="password" autocomplete="${up?"new-password":"current-password"}" maxlength="128" placeholder="${esc(T(up?"emPwNew":"emPw"))}"><button type="button" class="em-eye" data-em="eye" aria-label="show">👁️</button></div>`}
-    ${EM.err?`<p class="em-err" role="alert">${esc(EM.err)}</p>`:""}${EM.msg?`<p class="em-ok" role="status">${esc(EM.msg)}</p>`:""}
+    ${rs?"":`<p class="em-safe">🔒 ${T("emSafe")}</p>`}${EM.err?`<p class="em-err" role="alert">${esc(EM.err)}</p>`:""}${EM.msg?`<p class="em-ok" role="status">${esc(EM.msg)}</p>`:""}
     <button type="button" class="btn em-go" data-em="go" ${EM.busy?"disabled":""}>${EM.busy?T("emBusy"):T(up?"emUpGo":rs?"emResetGo":"emInGo")}</button>
-    <div class="em-links">${m==="in"?`<button type="button" data-em="up">${T("emToUp")}</button><button type="button" data-em="reset">${T("emToReset")}</button>`:`<button type="button" data-em="in">${T("emToIn")}</button>`}</div>
+    <div class="em-links">${m==="in"?`<button type="button" data-em="up">${T("emToUp")}</button><button type="button" data-em="reset">${T("emToReset")}</button>`:m==="up"?`<button type="button" data-em="in">${T("emToIn")}</button><button type="button" data-em="reset">${T("emToReset")}</button>`:`<button type="button" data-em="in">${T("emToIn")}</button>`}</div>
   </form>`;
   setTimeout(()=>{ const f=el.querySelector(EM.email&&!rs?"#emPw":"#emMail"); if(f&&!("ontouchstart" in window)) f.focus(); },30);
 }
@@ -13132,6 +13132,12 @@ Object.assign(STR.hi,{"psBetaT": "बीटा मिशन पूरा! आख
 Object.assign(STR.es,{"psBetaT": "¡Misión beta completada! Último paso: inicia sesión para recibir tu insignia beta (quedan {n})", "psSaveT": "Inicia sesión para guardar tu progreso", "psSub": "Con Google o con email. Al entrar, la insignia es tuya; tu progreso de hoy también se guarda en la nube y no se pierde si cambias de móvil o borras el navegador."});
 Object.assign(STR.ja,{"psBetaT": "ベータミッション達成！最後にログインしてベータバッジをもらおう（残り {n} 個）", "psSaveT": "ログインして進み具合を保存", "psSub": "Google でもメールでも OK。ログインするとすぐバッジがもらえ、今日の記録もクラウドに保存されるので、機種変更やブラウザのデータ削除でも消えません。"});
 Object.assign(STR.ko,{"psBetaT": "베타 미션 완료! 마지막 단계: 로그인하고 베타 배지를 받으세요 ({n}개 남음)", "psSaveT": "로그인해서 진행 상황 저장하기", "psSub": "Google이나 이메일 모두 가능해요. 로그인하면 바로 배지를 받고, 오늘 진행 상황도 클라우드에 저장돼서 폰을 바꾸거나 브라우저를 지워도 사라지지 않아요."});
+Object.assign(STR.zh,{"emSafe": "密碼由 Google 的 Firebase 加密保存，BinBin 看不到也不會碰到你的密碼。"});
+Object.assign(STR.en,{"emSafe": "Your password is encrypted and kept by Google Firebase. BinBin never sees or touches it."});
+Object.assign(STR.hi,{"emSafe": "आपका पासवर्ड Google Firebase एन्क्रिप्ट करके रखता है। BinBin इसे कभी नहीं देखता।"});
+Object.assign(STR.es,{"emSafe": "Tu contraseña la guarda cifrada Google Firebase. BinBin nunca la ve ni la toca."});
+Object.assign(STR.ja,{"emSafe": "パスワードは Google の Firebase が暗号化して保管します。BinBin が見ることはありません。"});
+Object.assign(STR.ko,{"emSafe": "비밀번호는 Google Firebase가 암호화해서 보관해요. BinBin은 비밀번호를 볼 수 없어요."});
 Object.assign(STR.zh,{"legalT": "關於、條款與退款", "legalSub": "營運者資訊、彩虹寶庫商品與價格、付款與退款政策、使用條款和隱私權政策。", "legalOpen": "查看", "vtLegal": "購買即表示你同意道具立即交付，並了解交付後不再適用 14 天撤回權。沒收到道具或重複扣款一定退款。", "vtLegalLink": "付款與退款政策"});
 Object.assign(STR.zh,{"grLooksNote":"你在字典查過單字的次數（同一個字再查也算）。","grWordsNote":"讀過的文章裡出現的單字，加上你查過的字，每個字只算一次。"});
 Object.assign(STR.zh,{"backOvw":"回總覽","tabOvw":"總覽","ovwToDict":"打開字典（{n} 個單字）"});
