@@ -5658,6 +5658,8 @@ const emWeChat=()=>/MicroMessenger/i.test(navigator.userAgent||"");
 function emInAppNote(){ const w=emWeChat()?"WeChat":(typeof a2InApp==="function"?a2InApp():""); return w?`<p class="sm-t em-note">💡 ${T("emInApp",{a:esc(w)})}</p>`:""; }
 const EM={mode:"in", busy:false, err:"", msg:"", email:""};
 const EM_LC={zh:"zh-TW",cn:"zh-CN",en:"en",hi:"hi",es:"es",ja:"ja",ko:"ko"};
+// the link in the email returns to this site; if this host isn't on Firebase's allowed list (test copies), send it without the return link
+async function emMail(fn,...a){ try{ return await fn(...a,{url:location.origin+"/"}); }catch(e){ if(/continue-uri|unauthorized-domain/.test((e&&e.code)||"")) return fn(...a); throw e; } }
 function emLang(){ try{ CLOUD.fb.auth.languageCode=EM_LC[langKey()]||"en"; }catch(e){} }
 function emOpen(mode){ if(!CLOUD.fb){ toast(T("cloudOff")); return; } EM.mode=mode||"in"; EM.err=""; EM.msg=""; EM.busy=false; emDraw(); }
 function emClose(){ const el=document.getElementById("emSheet"); if(el) el.remove(); }
@@ -5694,15 +5696,14 @@ async function emSubmit(){
   if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mail)){ EM.err=T("emErrMail"); EM.msg=""; return emDraw(); }
   if(EM.mode!=="reset"&&(EM.mode==="up"?pw.length<8:!pw)){ EM.err=T(EM.mode==="up"?"emErrWeak":"emErrCred"); EM.msg=""; return emDraw(); }
   const {authM,auth}=CLOUD.fb; EM.busy=true; EM.err=""; EM.msg=""; emDraw(); emLang();
-  const back={url:location.origin+"/"};
   try{
-    if(EM.mode==="reset"){ await authM.sendPasswordResetEmail(auth,mail,back); EM.busy=false; EM.mode="in"; EM.msg=T("emResetSent",{e:mail}); return emDraw(); }
-    if(EM.mode==="up"){ const r=await authM.createUserWithEmailAndPassword(auth,mail,pw); try{ await authM.sendEmailVerification(r.user,back); }catch(e){} emClose(); toast(T("emSent",{e:mail})); render(); return; }
+    if(EM.mode==="reset"){ await emMail(authM.sendPasswordResetEmail,auth,mail); EM.busy=false; EM.mode="in"; EM.msg=T("emResetSent",{e:mail}); return emDraw(); }
+    if(EM.mode==="up"){ const r=await authM.createUserWithEmailAndPassword(auth,mail,pw); try{ await emMail(authM.sendEmailVerification,r.user); }catch(e){} emClose(); toast(T("emSent",{e:mail})); render(); return; }
     await authM.signInWithEmailAndPassword(auth,mail,pw); emClose(); render();
   }catch(e){ EM.busy=false; EM.err=emErr(e); emDraw(); }
 }
 async function emResend(){ if(!CLOUD.user||!CLOUD.fb) return; emLang();
-  try{ await CLOUD.fb.authM.sendEmailVerification(CLOUD.user,{url:location.origin+"/"}); toast(T("emSent",{e:CLOUD.user.email})); }catch(e){ toast(emErr(e)); } }
+  try{ await emMail(CLOUD.fb.authM.sendEmailVerification,CLOUD.user); toast(T("emSent",{e:CLOUD.user.email})); }catch(e){ toast(emErr(e)); } }
 async function emCheck(){ if(!CLOUD.user) return;
   try{ await CLOUD.user.reload(); if(CLOUD.user.emailVerified){ await CLOUD.user.getIdToken(true); toast(T("emVerifiedOk")); setTimeout(betaClaim,800); } else toast(T("emNotYet")); }catch(e){ toast(emErr(e)); } render(); }
 // nicknames: letters (any language), numbers, space, _ . - only; no emoji or symbols
