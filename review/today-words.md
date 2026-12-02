@@ -1,4 +1,4 @@
-# BinBin WORDS proofreading (415 new entries) — 2026-12-02
+# BinBin WORDS proofreading (414 new entries) — 2026-12-02
 date: 2026-12-02 | 4 articles | read this WHOLE file, it is the complete job for today
 
 Only word senses that are new today (same base + part of speech + zh meaning on an earlier day = already checked).
@@ -34,7 +34,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-12-02:considerable | considerable | adj. | B2 | large in amount | 相當多的 | かなりの | 상당한 | considerable | काफ़ी | The plan received considerable support. | substantial, significant, great | slight, small | considerable criticism, considerable amount
 2026-12-02:consistently | consistently | adv. | C1 | always in the same way | 始終 | 一貫して | 일관되게 | sistemáticamente | लगातार | She has consistently denied the claims. | always, constantly, repeatedly | occasionally | consistently denied, consistently high
 2026-12-02:correspondence | correspondence | n. | C1 | letters sent between people | 通信 | 書簡；やり取り | 서신 | correspondencia | पत्राचार | The correspondence was made public. | letters, communication, messages |  | in correspondence with, private correspondence
-2026-12-02:cost 2026-12-02-4:cost | cost | n. | A2 | amount of money needed | 花費；成本 | 費用；かかる | 비용 | costar; coste | लागत | The cost of the project rose. | price, expense, charge | saving | cost to the taxpayer, total cost
+2026-12-02:cost 2026-12-02-4:cost | cost | n. | A2 | amount of money needed | 花費；成本 | 費用 | 비용 | coste | लागत | The cost of the project rose. | price, expense, charge | saving | cost to the taxpayer, total cost
 2026-12-02:declared | declare | v. | B2 | said officially | 宣布 | 宣言した | 선언했다 | declararon | घोषित किया | The judge declared the case closed. | announced, stated, proclaimed |  | declare a winner, declare war
 2026-12-02:department | department | n. | A2 | a government ministry | 部門；部 | 省；部門 | 부처 | departamento; ministerio | विभाग | The department issued a statement. | ministry, office, division |  | Department of Health, government department
 2026-12-02:departure | departure | n. | B2 | leaving a job | 離職 | 退任；離職 | 퇴임 | salida | प्रस्थान | His departure was unexpected. | exit, resignation, leaving | arrival | sudden departure, departure from
@@ -72,7 +72,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-12-02:matter | matter | n. | B1 | a subject or situation | 事情 | 問題；件 | 문제 | asunto | मामला | The matter is now closed. | issue, affair, question |  | the matter is resolved, a serious matter
 2026-12-02:much | much | adv. | A1 | large amount (how much) | 很多（how much：多少） | どれだけ | 얼마나 | cuánto | कितना | How much does the ticket cost? | a lot, greatly | little | how much, too much
 2026-12-02:name | name | n. | A1 | what someone is called; reputation | 名字（good name：名譽） | 名前；評判 | 이름 | nombre | नाम | He wants to clear his name. | reputation, standing, character |  | good name, clear your name
-2026-12-02:non-disclosure | non-disclosure | adj. | C1 | keeping information secret | 保密（non-disclosure agreement：保密協議） | 秘密保持 | 비공개 | confidencialidad | गैर-प्रकटीकरण | Staff signed a non-disclosure agreement. | confidentiality, secrecy, gagging | disclosure | non-disclosure agreement, non-disclosure clause
+2026-12-02:non-disclosure | non-disclosure | n. | C1 | keeping information secret | 保密（non-disclosure agreement：保密協議） | 秘密保持 | 비공개 | confidencialidad | गैर-प्रकटीकरण | Staff signed a non-disclosure agreement. | confidentiality, secrecy, gagging | disclosure | non-disclosure agreement, non-disclosure clause
 2026-12-02:o'connor | O'Connor | n. | PN | surname of the former HSE chief | 歐康納（姓） | オコナー（姓） | 오코너 (성) | O'Connor (apellido) | ओ'कॉनर (नाम) |  |  |  | 
 2026-12-02:o'connor's | O'Connor | n. | PN | belonging to O'Connor | 歐康納的 | オコナーの | 오코너의 | de O'Connor | ओ'कॉनर का |  |  |  | 
 2026-12-02:oireachtas | Oireachtas | n. | PN | the Irish parliament | 國會（愛爾蘭議會） | アイルランド議会 | 아일랜드 의회 | Oireachtas (Parlamento irlandés) | ओइरेक्टस (आयरिश संसद) |  |  |  | 
@@ -91,7 +91,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-12-02:reacted | react | v. | B1 | responded to something | 回應 | 反応した | 반응했다 | reaccionaron | प्रतिक्रिया दी | Fans reacted angrily to the news. | responded, replied, answered | ignored | react angrily, react to
 2026-12-02:relating | relate | v. | B2 | connected (relating to) | 有關（relating to） | 〜に関する | 관련된 | relacionado | संबंधित | Problems relating to cost were raised. | connected, linked, pertaining | unrelated | relating to, issues relating to
 2026-12-02:remain | remain | v. | B1 | continue to exist | 仍然存在 | 残っている | 남아 있다 | siguen | बने रहना | Questions remain about the plan. | persist, linger, stay | disappear | questions remain, remain open
-2026-12-02:result | result | v. | B1 | come from (result from) | 源自（result from） | 生じる | 비롯되다 | resultar | परिणाम होना | The delay resulted from bad weather. | arise, stem, follow | cause | result from, result in
+2026-12-02:result | result | v. | B1 | come from (result from) | 源自（result from） | 生じる | 비롯되다 | resultar | के कारण होना | The delay resulted from bad weather. | arise, stem, follow | cause | result from, result in
 2026-12-02:runs | run | v. | A2 | manages; controls | 管理 | 運営する | 운영하다 | gestiona | चलाता है | She runs a small shop. | manages, operates, controls |  | run a service, run a company
 2026-12-02:sack 2026-12-02:sacked | sack | v. | B2 | remove from a job | 開除 | 解雇する | 해고하다 | despedir | बर्ख़ास्त करना | They decided to sack the coach. | fire, dismiss, remove | hire, appoint | sack someone, get the sack
 2026-12-02:sacking | sacking | n. | B2 | removing someone from a job | 開除 | 解雇 | 해고 | despido | बर्ख़ास्तगी | The sacking caused anger. | dismissal, firing, removal | hiring | the sacking of, unfair sacking
@@ -105,7 +105,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-12-02:so | so | adv. | A1 | in that way (even so) | 如此（even so：即便如此） | そう | 그렇게 | así (aun así) | तो | It was cold; even so, we swam. | still, anyway |  | even so, so far
 2026-12-02:sorry | sorry | adj. | A1 | feeling regret (say sorry) | 抱歉 | すまない | 미안한 | lo siento | माफ़ | I am sorry for the mistake. | apologetic, regretful | unapologetic | say sorry, feel sorry
 2026-12-02:stated | state | v. | B1 | said formally | 表示 | 述べた | 밝혔다 | afirmaron | कहा | The report stated that costs had risen. | said, declared, announced |  | stated that, clearly stated
-2026-12-02:stepping | step | v. | B1 | (stepping down) leaving a job | 辭去（step down） | 辞任する | 물러나는 | dejando (el cargo) | पद छोड़ रहा है | He is stepping down as leader. | standing, moving, going |  | stepping down, step aside
+2026-12-02:stepping | step | v. | B1 | (stepping down) leaving a job | 辭去（step down） | 辞任する | 물러나는 | dejando (el cargo) | पद छोड़ रहा है | He is stepping down as leader. | resigning, leaving office, quitting |  | stepping down, step aside
 2026-12-02:subsequent | subsequent | adj. | C1 | coming after (subsequent to = after) | 隨後的（subsequent to：在…之後） | 後の | 이후의 | posterior | बाद में | Subsequent to the meeting, he left. | following, later, later on | previous, prior | subsequent to, subsequent events
 2026-12-02:substantive | substantive | adj. | C2 | real and important | 實質的 | 実質的な | 실질적인 | sustancial | ठोस | They held substantive talks. | real, significant, important | minor, trivial | substantive concerns, substantive issues
 2026-12-02:taken | take | v. | A1 | made (a decision) | 做出 | 下された | 내려진 | tomada | लिया गया | The decision was taken on Friday. | made, reached, adopted |  | decision taken, taken in good faith
@@ -120,7 +120,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-12-02:upon | upon | prep. | B2 | after; on | 在…之後 | 〜の後で | ~후에 | tras | पर |  |  |  | 
 2026-12-02:whereas | whereas | conj. | B2 | but in contrast | 然而 | 一方 | 반면에 | mientras que | जबकि |  |  |  | 
 2026-12-02:while | while | conj. | A2 | but at the same time | 而 | 一方で | 반면 | mientras que | जबकि |  |  |  | 
-2026-12-02:whose | whose | pron. | B1 | belonging to whom | 其；誰的 | その〜が | 그의 | cuyo | जिसका |  |  |  | 
+2026-12-02:whose | whose | pron. | B1 | belonging to whom | 其；誰的 | 誰の；（関係詞）その人の〜が | 그의 | cuyo | जिसका |  |  |  | 
 2026-12-02:worries | worry | n. | A2 | things that make you anxious | 疑慮 | 心配 | 걱정 | preocupaciones | चिंताएँ | He has worries about money. | concerns, fears, doubts |  | worries about, main worries
 2026-12-02:wraps | wrap | n. | C2 | (under wraps) kept secret | 包裝（under wraps：保密） | 覆い（under wraps：秘密） | 덮개(비밀) | (bajo) secreto | पर्दा | The plans are still under wraps. | secrecy, cover, concealment | openness | under wraps, kept under wraps
 2026-12-02-2:advisory | advisory | adj. | C1 | giving advice | 諮詢的 | 諮問の | 자문의 | consultivo | सलाहकार | An advisory group studied the plan. | consultative, guiding | executive | advisory council, advisory body
@@ -131,13 +131,13 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-12-02-2:aside | aside | adv. | B2 | to one side (set aside: save for later) | 在一旁（set aside：撥出） | 別にして（set aside：取っておく） | 따로 (set aside: 떼어 두다) | aparte (set aside: reservar) | अलग (set aside: अलग रखना) | Put some money aside every month. | apart, away, in reserve |  | set aside, put aside
 2026-12-02-2:balanced | balanced | adj. | B1 | steady; not falling either way | 平衡的 | 均衡が取れた | 균형 잡힌 | equilibrado | संतुलित | The box was balanced on the edge. | steady, stable, poised | unbalanced, unstable | precariously balanced, finely balanced
 2026-12-02-2:balloon | balloon | v. | C1 | grow very quickly | 激增；膨脹 | 急増する | 급증하다 | dispararse | तेज़ी से बढ़ना | Costs may balloon next year. | soar, swell, surge | shrink, fall | balloon to, costs balloon
-2026-12-02-2:base | base | n. | B1 | the bottom part that supports something | 基礎；底部 | 土台；基盤 | 기반 | base | आधार | The tax base is too small. | foundation, bottom, footing | top | tax base, narrow base
+2026-12-02-2:base | base | n. | B1 | the people, property or activity on which a tax is calculated (tax base) | 基礎；底部 | 土台；基盤 | 기반 | base | आधार | The tax base is too small. | foundation, bottom, footing | top | tax base, narrow base
 2026-12-02-2:being | be | v. | A1 | form of "be" (passive) | 正在被（被動進行） | 〜されている | ~되고 있는 | siendo | किया जा रहा |  |  |  | 
 2026-12-02-2:binding | binding | adj. | C1 | must legally be followed | 有約束力的 | 拘束力のある | 구속력 있는 | vinculante | बाध्यकारी | The contract is legally binding. | compulsory, enforceable, obligatory | optional, voluntary | legally binding, binding rule
 2026-12-02-2:blocks | block | n. | A2 | solid pieces of wood | 木塊；積木 | ブロック | 블록 | bloques | ब्लॉक | The child built a house with blocks. | pieces, bricks, chunks |  | wooden blocks, building blocks
 2026-12-02-2:bonus | bonus | n. | B1 | extra money paid | 獎金；津貼 | ボーナス；手当 | 보너스 | bono; paga extra | बोनस | Pensioners get a Christmas bonus. | extra payment, reward, benefit | penalty | Christmas bonus, pay a bonus
 2026-12-02-2:broader | broad | adj. | B2 | wider; covering more | 更廣的 | より広い | 더 넓은 | más amplio | व्यापक | We need a broader range of ideas. | wider, more extensive, larger | narrower | broader tax base, broader view
-2026-12-02-2:building | build | v. | A1 | making something taller or bigger | 建造；堆高 | 築く | 쌓는 | construyendo | बनाना | They are building a new bridge. | constructing, stacking, raising | demolishing | building higher, building on
+2026-12-02-2:building | build | v. | A1 | making or constructing something | 建造；堆高 | 築く | 쌓는 | construyendo | बनाना | They are building a new bridge. | constructing, stacking, raising | demolishing | building higher, building on
 2026-12-02-2:by | by | prep. | A1 | done by; not later than | 由；到（某時） | 〜によって；〜までに | ~에 의해; ~까지 | por; para | द्वारा; तक |  |  |  | 
 2026-12-02-2:called | call | v. | A1 | having the name | 叫做 | 〜と呼ばれる | ~라고 불리는 | llamado | कहलाता है | The café is called Bean House. | named, known as, titled |  | called the, so-called
 2026-12-02-2:calling | call | v. | B1 | asking strongly (call for) | 呼籲（call for） | 求めている（call for） | 요구하는 (call for) | pidiendo (call for) | माँग करना (call for) | Groups are calling for lower fares. | asking, urging, demanding | opposing | call for, calling on
@@ -178,7 +178,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-12-02-2:net | net | adj. | B2 | after taking away certain amounts | 淨的 | 純〜 | 순 | neto | शुद्ध | Net income is lower than gross income. | overall, final, actual | gross | net spending, net expenditure
 2026-12-02-2:onto | onto | prep. | B1 | moving to a position on | 到…上 | 〜の上へ | ~ 위로 | sobre; hacia | पर |  |  |  | 
 2026-12-02-2:out | out | adv. | A1 | away from inside (strip out: remove) | 出去（strip out：剔除；pull out：抽出） | 外へ（strip out：除く） | 밖으로 (strip out: 제외하다) | fuera (strip out: excluir) | बाहर | Take the old parts out. | away, off | in | strip out, pull out
-2026-12-02-2:outstripped | outstrip | v. | C2 | gone beyond in amount | 被超過 | 上回られた | 초과된 | superado | पीछे छोड़ दिया गया | Demand has outstripped supply. | exceeded, surpassed, overtaken | fallen behind | outstrip supply, be outstripped by
+2026-12-02-2:outstripped | outstrip | v. | C2 | gone beyond in amount | 超過 | 上回った | 초과했다; 앞질렀다 | superado | पीछे छोड़ दिया है | Demand has outstripped supply. | exceeded, surpassed, overtaken | fallen behind | outstrip supply, be outstripped by
 2026-12-02-2:paid | pay | v. | A1 | gave money for | 付；繳納 | 払った | 냈다 | pagado; pagaron | चुकाया | Three firms paid most of the tax. | handed over, contributed, settled | received | paid tax, paid by
 2026-12-02-2:path | path | n. | B1 | a direction or route | 路徑；道路 | 道；進路 | 경로 | camino; trayectoria | रास्ता | The country is on a safe path. | course, route, direction |  | unsustainable path, dangerous path
 2026-12-02-2:piled | pile | v. | B2 | put one on top of another | 堆放 | 積み上げられた | 쌓인 | apilado | ढेर लगाया | Books were piled on the desk. | stacked, heaped, loaded | removed | piled onto, piled high
@@ -215,7 +215,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-12-02-2:sustainability | sustainability | n. | C1 | ability to continue over time | 可持續性 | 持続可能性 | 지속 가능성 | sostenibilidad | स्थिरता | Experts doubt the sustainability of the plan. | viability, durability, stability | unsustainability | fiscal sustainability, long-term sustainability
 2026-12-02-2:swallowed | swallow | v. | C1 | used up completely | 吞噬；耗盡 | 使い果たされる | 소진되는 | absorbido | निगल लिया गया | The fund was swallowed by new costs. | used up, absorbed, consumed | saved | swallowed up, be swallowed by
 2026-12-02-2:take | take | v. | A1 | remove; pick up | 拿取 | 取る | 빼다 | quitar; sacar | लेना | Take a block from the bottom. | remove, pull, lift | put, add | take from, take out
-2026-12-02-2:that | that | conj. | A1 | used to introduce a clause or point to something | 那個；…的（連接詞） | あの；〜ということ | 그; ~라는 것 | que; ese | वह; कि |  |  |  | 
+2026-12-02-2:that | that | conj. | A1 | used to introduce a clause | （連接詞，引出子句） | あの；〜ということ | 그; ~라는 것 | que | वह; कि |  |  |  | 
 2026-12-02-2:together | together | adv. | A2 | as well as (together with) | 連同（together with） | 〜とともに（together with） | ~와 함께 (together with) | junto (together with: junto con) | के साथ (together with) | Bring your passport together with a photo. | along, jointly, as well | separately | together with, work together
 2026-12-02-2:top | top | n. | A1 | the highest part | 頂部 | 上；頂上 | 맨 위 | parte de arriba | ऊपर | Put the box on top. | peak, summit, upper part | bottom | on top of, the top
 2026-12-02-2:tower | tower | n. | A2 | a tall narrow structure | 塔 | 塔 | 탑 | torre | मीनार | The children built a tower of blocks. | stack, column, pile |  | tall tower, tower falls
@@ -224,10 +224,9 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-12-02-2:trouble | trouble | n. | A2 | problems or difficulty | 麻煩 | 困難；トラブル | 곤란 | problemas | परेशानी | The company is in trouble. | problems, difficulty, danger | ease | big trouble, in trouble
 2026-12-02-2:unallocated | unallocated | adj. | C2 | not yet given for a purpose | 未分配的 | 未配分の | 미배정된 | sin asignar | अनावंटित | There is some unallocated money left. | unassigned, spare, unused | allocated | unallocated fund, unallocated money
 2026-12-02-2:unbudgeted | unbudgeted | adj. | C2 | not planned in the budget | 預算外的 | 予算外の | 예산에 없는 | no presupuestado | बजट से बाहर | The repairs were an unbudgeted cost. | unplanned, unexpected, unforeseen | budgeted, planned | unbudgeted measures, unbudgeted spending
-2026-12-02-2:underneath | underneath | adv. | B2 | below; under | 在下面 | 下から | 아래에서 | debajo | नीचे से | The cat hid underneath. | below, beneath, under | above | from underneath, right underneath
+2026-12-02-2:underneath | underneath | adv. | B2 | below; under | 在下面 | 下に | 아래에서 | debajo | नीचे | The cat hid underneath. | below, beneath, under | above | from underneath, right underneath
 2026-12-02-2:unpredictable | unpredictable | adj. | B2 | likely to change without warning | 難以預測的 | 予測できない | 예측할 수 없는 | impredecible | अप्रत्याशित | Irish weather is unpredictable. | uncertain, volatile, erratic | predictable, reliable | unpredictable source, highly unpredictable
-2026-12-02-2:unsustainable | unsustainable | adj. | C1 | not able to continue for long | 不可持續的 | 持続不可能な | 지속 불가능한 | insostenible | अस्थिर; अस्थायी | The current rate of spending is unsustainable. | untenable, unviable, excessive | sustainable | unsustainable path, unsustainable level
-2026-12-02-2:weakened | weaken | v. | B2 | made less strong | 被削弱 | 弱められる | 약화되는 | debilitado | कमज़ोर किया गया | The storm weakened the bridge. | undermined, eroded, damaged | strengthened | weakened foundations, badly weakened
+2026-12-02-2:unsustainable | unsustainable | adj. | C1 | not able to continue for long | 不可持續的 | 持続不可能な | 지속 불가능한 | insostenible | जिसे लंबे समय तक जारी नहीं रखा जा सकता | The current rate of spending is unsustainable. | untenable, unviable, excessive | sustainable | unsustainable path, unsustainable level
 2026-12-02-2:whereby | whereby | conj. | C2 | by which | 藉此；據此 | それによって | 그것에 의해 | por el cual | जिसके द्वारा |  |  |  | 
 2026-12-02-2:windfall | windfall | n. | C2 | money received unexpectedly | 意外之財；暴增收入 | 棚ぼた収入 | 뜻밖의 수입 | ganancia inesperada | अप्रत्याशित लाभ | The tax windfall helped the budget. | bonanza, unexpected gain, bonus | loss | tax windfall, windfall revenue
 2026-12-02-2:with | with | prep. | A1 | together with; having | 和；伴隨 | 〜とともに | ~와 함께 | con | के साथ |  |  |  | 
@@ -249,13 +248,13 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-12-02-3:barred | bar | v. | C1 | officially not allowed | 被禁止 | 禁止される | 금지되는 | prohibido | रोक दिया जाना | He was barred from the club. | banned, prohibited, blocked | allowed | barred from, barred entry
 2026-12-02-3:believes | believe | v. | A1 | thinks something is true | 認為 | 考えている | 생각한다 | cree | मानती है | She believes the plan will work. | thinks, reckons, suspects | doubts | believes that, firmly believes
 2026-12-02-3:break | break | v. | A2 | to not obey a rule | 違反 | 破る | 어기다 | incumplir | तोड़ना | Do not break the school rules. | violate, breach, disobey | obey, follow | break the rules, break the law
-2026-12-02-3:bring | bring | v. | A1 | to cause to come (bring back) | 帶回（bring back：使恢復） | 戻す（bring back） | 되돌리다(bring back) | traer (bring back: devolver) | वापस लाना | The new park will bring visitors to town. | return, restore | remove | bring back, bring change
+2026-12-02-3:bring | bring | v. | A1 | to cause to come (bring back) | 帶來；使前來（bring back：帶回；使恢復） | 戻す（bring back） | 되돌리다(bring back) | traer (bring back: devolver) | लाना (bring back: वापस लाना) | The new park will bring visitors to town. | return, restore | remove | bring back, bring change
 2026-12-02-3:called | call | v. | A1 | named; described as | 稱為；形容為 | 〜と呼ばれる；〜と評した | ~라는; ~라고 했다 | llamado; calificó | कहा गया; बताया | Our dog is called Max. | named, described, termed |  | called a register, called it difficult
 2026-12-02-3:carries | carry | v. | B2 | has as a part | 附帶；需要（費用） | 伴う | 수반한다 | conlleva | के साथ आता है | The job carries a lot of responsibility. | involves, includes, comes with |  | carries a fee, carries a risk
 2026-12-02-3:city | city | n. | A1 | a large town | 市；城市 | 市 | 시 | ciudad | शहर | The city has a new bridge. | town, metropolis | countryside | city council, city centre
 2026-12-02-3:contingent | contingent | adj. | C2 | depending on something else | 取決於（contingent upon：以…為條件） | 〜次第の | ~을 조건으로 하는 | supeditado a | पर निर्भर | The trip is contingent upon good weather. | dependent, conditional, subject | independent | contingent upon, contingent on
 2026-12-02-3:costs | cost | v. | A1 | has a price of | 花費（價格為） | 費用がかかる | 비용이 든다 | cuesta | खर्च होता है | The ticket costs ten euro. | is priced at, amounts to |  | costs €25, costs money
-2026-12-02-3:declare | declare | v. | B2 | to state officially | 聲明 | 申告する；表明する | 신고하다; 밝히다 | declarar | घोषित करना | You must declare all your income. | state, confirm, announce | deny | declare that, declare income
+2026-12-02-3:declare | declare | v. | B2 | to state officially | 申報；正式宣布 | 申告する；表明する | 신고하다; 밝히다 | declarar | घोषित करना | You must declare all your income. | state, confirm, announce | deny | declare that, declare income
 2026-12-02-3:designed | design | v. | B1 | planned for a purpose | 旨在（be designed to） | 〜を目的とした | ~하도록 고안된 | diseñado | बनाया गया | The app is designed to save time. | intended, meant, planned |  | designed to, designed for
 2026-12-02-3:displayed | display | v. | B1 | shown so people can see | 展示 | 表示される | 표시되는 | mostrado | प्रदर्शित | The prices are displayed in the window. | shown, presented, featured | hidden | clearly displayed, displayed on
 2026-12-02-3:does | do | v. | A1 | helper verb; stands for another verb | （助動詞；代替前面動詞） | （助動詞） | (조동사) | (auxiliar) | (सहायक क्रिया) |  |  |  | 
@@ -278,18 +277,18 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-12-02-3:give | give | v. | A1 | to provide | 提供 | 伝える；提供する | 제공하다 | dar | देना | Please give your name at the desk. | provide, supply | withhold | give details, give an address
 2026-12-02-3:had | have | v. | A1 | helper verb for past tenses | （過去完成助動詞） | （過去完了の助動詞） | (과거완료 조동사) | había | (सहायक क्रिया) |  |  |  | 
 2026-12-02-3:have | have | v. | A1 | to possess; helper verb | 有（期限）；（完成式助動詞） | ある；持つ | 가지다; 있다 | tener | पास होना |  |  |  | 
-2026-12-02-3:holiday | holiday | n. | A1 | time away for rest; for tourists | 度假（holiday home/let：度假屋） | 休暇用の | 휴가용 | vacacional | छुट्टी | We had a holiday in Spain. | vacation, tourist, short-stay |  | holiday home, holiday lets
+2026-12-02-3:holiday | holiday | n. | A1 | time away for rest; for tourists | 度假（holiday home/let：度假屋） | 休暇用の | 휴가용 | vacaciones; (holiday home/let) vacacional | छुट्टी | We had a holiday in Spain. | vacation, tourist, short-stay |  | holiday home, holiday lets
 2026-12-02-3:homes | home | n. | A1 | places where people live | 住家（複數） | 住宅 | 주택들 | viviendas | घर | New homes are being built. | houses, residences, dwellings |  | holiday homes, bring homes back
 2026-12-02-3:individual | individual | adj. | B2 | single, separate | 單一的 | 個別の | 개별의 | individual | अलग; एकल | Each pupil has an individual desk. | single, separate, particular | shared | individual room, individual needs
 2026-12-02-3:ireland's | Ireland | n. | PN | belonging to Fáilte Ireland | Fáilte Ireland的 | Fáilte Irelandの | Fáilte Ireland의 | de Fáilte Ireland | Fáilte Ireland का |  |  |  | 
-2026-12-02-3:issued | issue | v. | B2 | officially given | 獲發（be issued with：被發給） | 交付される | 발급받는 | emitido; recibirán | जारी किया जाना | Every visitor is issued with a pass. | given, provided, allocated | withheld | issued with, issue a licence
+2026-12-02-3:issued | issue | v. | B2 | officially given | 獲發（be issued with：被發給） | 交付される | 발급받는 | expedido; (be issued with) se le entrega | जारी किया जाना | Every visitor is issued with a pass. | given, provided, allocated | withheld | issued with, issue a licence
 2026-12-02-3:lets | let | n. | C1 | homes rented to others | 出租房（short-term/holiday lets） | 貸し物件 | 임대 숙소 | alquileres | किराये के मकान | Holiday lets are popular by the sea. | rentals, rented homes, properties |  | short-term lets, holiday lets
 2026-12-02-3:listing | listing | n. | B2 | an advert on a website | （網站上的）刊登資訊 | 掲載情報 | 게시물 | anuncio | सूचीकरण; विज्ञापन | The listing shows photos of the flat. | advert, entry, post |  | online listing, property listing
 2026-12-02-3:longer | long | adv. | A2 | for more time | 更久（no longer：不再） | より長く（no longer：もはや〜ない） | 더 오래 (no longer: 더 이상 ~않다) | más tiempo (no longer: ya no) | अधिक समय (no longer: अब नहीं) | Stay longer if you like. | more, beyond that | shorter | no longer, any longer
 2026-12-02-3:mandatory | mandatory | adj. | C1 | required by a rule | 強制的 | 義務の | 의무적인 | obligatorio | अनिवार्य | Seat belts are mandatory in cars. | compulsory, obligatory, required | optional | mandatory for all, mandatory training
 2026-12-02-3:modest | modest | adj. | B2 | not large | 不多的；適度的 | わずかな | 적당한; 적은 | módico | मामूली | They paid a modest fee to enter. | small, low, moderate | large, high | modest fee, modest rise
 2026-12-02-3:needed | need | v. | A1 | necessary | 需要的 | 必要とされる | 필요한 | necesario | आवश्यक | More help is needed. | required, necessary | unnecessary | is needed, badly needed
-2026-12-02-3:no | no | det. | A1 | not any (no longer = not now) | （no longer：不再） | （no longer：もはや〜ない） | (no longer: 더 이상 ~않다) | (no longer: ya no) | (no longer: अब नहीं) |  |  |  | 
+2026-12-02-3:no | no | adv. | A1 | not any (no longer = not now) | （no longer：不再） | （no longer：もはや〜ない） | (no longer: 더 이상 ~않다) | (no longer: ya no) | (no longer: अब नहीं) |  |  |  | 
 2026-12-02-3:obliged | oblige | v. | C1 | required by a rule or law | 有義務的（be obliged to） | 〜する義務がある | ~할 의무가 있는 | obligado | बाध्य | Drivers are obliged to carry a licence. | required, bound, forced | free | obliged to, legally obliged
 2026-12-02-3:offered 2026-12-02-3:offering | offer | v. | A2 | made available | 提供（出租） | 提供される | 제공되는 | ofrecido | पेश किया गया | The room is offered at a low price. | provided, made available, advertised | withdrawn | offered for rent, offered to
 2026-12-02-3:one's | one's | det. | B2 | belonging to a person in general | 自己的 | 自分の | 자신의 | propio; de uno | अपना |  |  |  | 
@@ -308,7 +307,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-12-02-3:registration | registration | n. | B2 | the act of signing up officially | 登記 | 登録 | 등록 | registro; inscripción | पंजीकरण | Registration closes on Friday. | signing up, enrolment |  | registration number, online registration
 2026-12-02-3:regularise | regularise | v. | C2 | to make legal or official | 使合法化 | 正規化する | 합법화하다 | regularizar | नियमित करना | Workers can regularise their status. | legalise, formalise, sort out |  | regularise their position, regularise status
 2026-12-02-3:regulations | regulation | n. | B2 | official rules | 法規 | 規則；規制 | 규정 | normativa | नियम | New safety regulations start next month. | rules, laws |  | planning regulations, comply with regulations
-2026-12-02-3:rent | rent | v. | A2 | to pay or be paid to use a home | 出租；租 | 貸す；借りる | 임대하다; 빌리다 | alquilar | किराये पर देना | They rent a flat near work. | let, lease, hire | buy | rent out, rent a home
+2026-12-02-3:rent | rent | v. | A2 | to pay or be paid to use a home | 出租；租 | 貸す；借りる | 임대하다; 빌리다 | alquilar | किराये पर लेना; किराये पर देना | They rent a flat near work. | let, lease, hire | buy | rent out, rent a home
 2026-12-02-3:rental | rental | adj. | B2 | about renting | 租賃的 | 賃貸の | 임대의 | de alquiler | किराये का | Rental prices are high in Dublin. | letting, leasing |  | rental market, rental property
 2026-12-02-3:required | require | v. | B1 | needed | 必需的 | 必要とされる | 필요한 | obligatorio | आवश्यक | A passport is required. | needed, necessary, mandatory | optional | is required, required by law
 2026-12-02-3:return | return | v. | A2 | to bring back | 使回到 | 戻す | 되돌리다 | devolver | लौटाना | Please return the book by Friday. | bring back, restore | remove | return homes, return to
@@ -330,7 +329,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-12-02-3:up | up | adv. | A1 | used in 'up to' and 'sign up' | （up to：最多；sign up：登記） | （up to：最大） | (up to: 최대) | (up to: hasta) | (up to: तक) | Up to ten people can join. | at most, as many as | down | up to, sign up
 2026-12-02-3:upon | upon | prep. | B2 | on; when | 一經；取決於（contingent upon） | 〜時に；〜次第 | ~시; ~에 따라 | al; de | पर |  |  |  | 
 2026-12-02-3:were | be | v. | A1 | past form of 'be' | （被動/進行助動詞） | 〜されていた | ~되고 있었다 | estaban | थे |  |  |  | 
-2026-12-02-3:which | which | pron. | A1 | what one(s); that | 哪些；那（關係代名詞） | どの；それは | 어떤; 그것은 | que; cuáles | जो; कौन से |  |  |  | 
+2026-12-02-3:which | which | pron. | A1 | what one(s); that | 哪一個；哪些；（引導關係子句） | どの；それは | 어떤; 그것은 | que; cuáles | जो; कौन से |  |  |  | 
 2026-12-02-3:your | your | det. | A1 | belonging to you | 你的；自己的 | あなたの；自分の | 당신의; 자신의 | tu; su | आपका; अपना |  |  |  | 
 2026-12-02-4:academic | academic | adj. | B1 | related to school or university study | 學術的（academic year：學年） | 学業の（学年） | 학업의 (학년) | académico | शैक्षणिक | The academic year starts in September. | scholastic, educational | non-academic | academic year, academic performance
 2026-12-02-4:alongside | alongside | prep. | B2 | together with | 連同；與…一起 | 〜と並んで | ~와 함께 | junto con | के साथ-साथ |  |  |  | 
@@ -347,7 +346,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-12-02-4:department | department | n. | A2 | a part of the government | 部門；部會 | 省；部門 | 부처 | departamento; ministerio | विभाग | The Department of Health replied. | ministry, office, division |  | government department, Department of Education
 2026-12-02-4:detriment | detriment | n. | C2 | harm or damage | 損害（to the detriment of：有損於） | 損害 | 손해 | perjuicio | हानि | He worked late to the detriment of his health. | harm, damage, disadvantage | benefit, advantage | to the detriment of, without detriment
 2026-12-02-4:disbursed | disburse | v. | C2 | paid out from a fund | 發放 | 支給された | 지급된 | desembolsado | वितरित किया गया | The money was disbursed in March. | paid out, distributed, handed out | withheld | disburse funds, disburse grants
-2026-12-02-4:do | do | v. | A1 | helping verb for questions or negatives | 助動詞 | 助動詞 | 조동사 | auxiliar | करना |  |  |  | 
+2026-12-02-4:do | do | v. | A1 | helping verb for questions or negatives | 助動詞 | 助動詞 | 조동사 | auxiliar | (प्रश्न और नकार बनाने वाली सहायक क्रिया) |  |  |  | 
 2026-12-02-4:due | due | adj. | B1 | expected or planned | 預定的（due to：預定要） | 予定の | 예정된 | previsto | निर्धारित | The train is due at six. | expected, scheduled, set |  | due to, due soon
 2026-12-02-4:either | either | conj. | B1 | used before the first of two choices | （either…or：要麼…要麼） | 〜か（either…or） | ~거나 (either…or) | o (either…or) | या तो |  |  |  | 
 2026-12-02-4:endure | endure | v. | C1 | to suffer something hard for a long time | 忍受 | 耐える | 견디다 | soportar | सहना | They endure long journeys every day. | bear, tolerate, put up with | avoid, escape | endure hardship, endure delays
@@ -357,7 +356,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-12-02-4:fee | fee | n. | B1 | money paid for a service or course | 費用；學費 | 料金；学費 | 수수료; 학비 | tasa; matrícula | शुल्क | The fee is paid each term. | charge, payment, cost |  | fee grant, pay a fee
 2026-12-02-4:fees | fee | n. | B1 | money paid for courses | 學費 | 学費 | 등록금 | tasas; matrículas | शुल्क | College fees are high. | charges, payments, costs |  | college fees, free fees
 2026-12-02-4:funded | fund | v. | B2 | paid for (by someone) | 受資助的 | 資金提供された | 자금 지원을 받는 | financiado | वित्तपोषित | The project is funded by the EU. | financed, paid for, supported |  | publicly funded, well funded
-2026-12-02-4:further | further | adj. | B1 | more; (Further Education) study after school | 繼續的（Further Education：繼續教育） | 継続の（継続教育） | 추가의 (계속교육) | superior; adicional | आगे की | He went on to further study. | additional, more, extra |  | further education, further details
+2026-12-02-4:further | further | adj. | B1 | more; (Further Education) study after school | 繼續的（Further Education：繼續教育） | 継続の（継続教育） | 추가의 (계속교육) | adicional; de nivel más avanzado (further education: formación posobligatoria no universitaria) | आगे की | He went on to further study. | additional, more, extra |  | further education, further details
 2026-12-02-4:go | go | v. | A1 | to move; (go up) increase | （go up：上升） | 上がる（go up） | 오르다 (go up) | subir (go up) | बढ़ना (go up) | Prices go up every year. | rise, increase, climb | fall, drop | go up, go down
 2026-12-02-4:grant | grant | n. | B2 | money given for study that is not paid back | 助學金；補助金 | 助成金；奨学金 | 보조금; 장학금 | beca; subvención | अनुदान | She received a grant for college. | award, bursary, subsidy | loan | student grant, apply for a grant
 2026-12-02-4:grants | grant | n. | B2 | money given for study, not paid back | 助學金 | 助成金 | 보조금들 | becas | अनुदान | Many students depend on grants. | awards, bursaries, subsidies | loans | State grants, maintenance grants
@@ -383,7 +382,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-12-02-4:performance | performance | n. | B1 | how well someone does something | 表現；成績 | 成績 | 성적 | rendimiento | प्रदर्शन | Her academic performance improved. | results, achievement, progress |  | academic performance, poor performance
 2026-12-02-4:persistent | persistent | adj. | C1 | continuing for a long time | 持續的 | 根強い；持続的な | 지속적인 | persistente | लगातार | There is a persistent shortage of homes. | continuing, ongoing, constant | temporary, occasional | persistent shortage, persistent problem
 2026-12-02-4:president | president | n. | A2 | the leader of an organisation | 主席；會長 | 会長；代表 | 회장 | presidente | अध्यक्ष | The union president spoke today. | head, leader, chair |  | union president, president of
-2026-12-02-4:publicly | publicly | adv. | B2 | by the government or public | 由公家（publicly funded：公費資助） | 公的に | 공적으로 | públicamente | सार्वजनिक रूप से | The service is publicly funded. | by the State, officially | privately | publicly funded, publicly owned
+2026-12-02-4:publicly | publicly | adv. | B2 | by the government or public | 由公家（publicly funded：公費資助） | 公的に | 공적으로 | públicamente | सार्वजनिक धन से (publicly funded) | The service is publicly funded. | by the State, officially | privately | publicly funded, publicly owned
 2026-12-02-4:qualify | qualify | v. | B1 | to meet the rules to get something | 符合資格 | 資格を得る | 자격을 갖추다 | cumplir los requisitos | पात्र होना | You may qualify for help. | be eligible, be entitled, meet the rules | be excluded | qualify for, qualify as
 2026-12-02-4:ranging | range | v. | B2 | going from one amount to another | 範圍從…到… | 〜にわたる | ~에 이르는 | que van de | से लेकर | Prices ranging from €5 to €20. | varying, extending, spanning |  | ranging from, ranging between
 2026-12-02-4:rates | rate | n. | B1 | fixed amounts of money | 費率；金額 | 支給額；率 | 요율; 금액 | cuantías; tasas | दरें | Grant rates will rise. | amounts, levels, charges |  | maintenance rates, interest rates
@@ -408,7 +407,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-12-02-4:support | support | n. | B1 | help, often money | 支持；支援 | 支援 | 지원 | apoyo | सहायता | Students need more support. | help, aid, assistance | opposition | financial support, State support
 2026-12-02-4:take | take | v. | A1 | to accept; (take on) agree to do | 承擔（take on：承擔） | 引き受ける（take on） | 떠맡다 (take on) | asumir (take on) | लेना | She will take on more work. | accept, undertake, assume | refuse | take on, take time
 2026-12-02-4:than | than | prep. | A1 | used in comparisons | 比 | 〜より | ~보다 | que | से |  |  |  | 
-2026-12-02-4:there | there | pron. | A1 | used with "be" to say something exists | （there are：有） | （there are：〜がある） | (there are: 있다) | hay (there are) | वहाँ |  |  |  | 
+2026-12-02-4:there | there | pron. | A1 | used with "be" to say something exists | （there are：有） | （there are：〜がある） | (there are: 있다) | hay (there are) | (there is/are: है / हैं) |  |  |  | 
 2026-12-02-4:total | total | n. | A2 | the whole amount | 總計的；總數 | 合計（の） | 총 | total | कुल | The total was 85,000. | sum, whole, overall amount | part | total cost, highest total
 2026-12-02-4:towards | towards | prep. | B1 | for the purpose of paying for | 用於；朝向 | 〜に充てて | ~을 위해 | para | की ओर |  |  |  | 
 2026-12-02-4:tu | TU | n. | PN | Technological University | TU（科技大學） | TU（工科大学） | TU (기술대학) | TU (universidad tecnológica) | टीयू |  |  |  | 

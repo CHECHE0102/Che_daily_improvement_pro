@@ -8,7 +8,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-12-02:upon | upon | prep. | B2 | after; on | 在…之後 | 〜の後で | ~후에 | tras | पर |  |  |  | 
 2026-12-02:whereas | whereas | conj. | B2 | but in contrast | 然而 | 一方 | 반면에 | mientras que | जबकि |  |  |  | 
 2026-12-02:while | while | conj. | A2 | but at the same time | 而 | 一方で | 반면 | mientras que | जबकि |  |  |  | 
-2026-12-02:whose | whose | pron. | B1 | belonging to whom | 其；誰的 | その〜が | 그의 | cuyo | जिसका |  |  |  | 
+2026-12-02:whose | whose | pron. | B1 | belonging to whom | 其；誰的 | 誰の；（関係詞）その人の〜が | 그의 | cuyo | जिसका |  |  |  | 
 2026-12-02:worries | worry | n. | A2 | things that make you anxious | 疑慮 | 心配 | 걱정 | preocupaciones | चिंताएँ | He has worries about money. | concerns, fears, doubts |  | worries about, main worries
 2026-12-02:wraps | wrap | n. | C2 | (under wraps) kept secret | 包裝（under wraps：保密） | 覆い（under wraps：秘密） | 덮개(비밀) | (bajo) secreto | पर्दा | The plans are still under wraps. | secrecy, cover, concealment | openness | under wraps, kept under wraps
 2026-12-02-2:advisory | advisory | adj. | C1 | giving advice | 諮詢的 | 諮問の | 자문의 | consultivo | सलाहकार | An advisory group studied the plan. | consultative, guiding | executive | advisory council, advisory body
@@ -19,13 +19,13 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-12-02-2:aside | aside | adv. | B2 | to one side (set aside: save for later) | 在一旁（set aside：撥出） | 別にして（set aside：取っておく） | 따로 (set aside: 떼어 두다) | aparte (set aside: reservar) | अलग (set aside: अलग रखना) | Put some money aside every month. | apart, away, in reserve |  | set aside, put aside
 2026-12-02-2:balanced | balanced | adj. | B1 | steady; not falling either way | 平衡的 | 均衡が取れた | 균형 잡힌 | equilibrado | संतुलित | The box was balanced on the edge. | steady, stable, poised | unbalanced, unstable | precariously balanced, finely balanced
 2026-12-02-2:balloon | balloon | v. | C1 | grow very quickly | 激增；膨脹 | 急増する | 급증하다 | dispararse | तेज़ी से बढ़ना | Costs may balloon next year. | soar, swell, surge | shrink, fall | balloon to, costs balloon
-2026-12-02-2:base | base | n. | B1 | the bottom part that supports something | 基礎；底部 | 土台；基盤 | 기반 | base | आधार | The tax base is too small. | foundation, bottom, footing | top | tax base, narrow base
+2026-12-02-2:base | base | n. | B1 | the people, property or activity on which a tax is calculated (tax base) | 基礎；底部 | 土台；基盤 | 기반 | base | आधार | The tax base is too small. | foundation, bottom, footing | top | tax base, narrow base
 2026-12-02-2:being | be | v. | A1 | form of "be" (passive) | 正在被（被動進行） | 〜されている | ~되고 있는 | siendo | किया जा रहा |  |  |  | 
 2026-12-02-2:binding | binding | adj. | C1 | must legally be followed | 有約束力的 | 拘束力のある | 구속력 있는 | vinculante | बाध्यकारी | The contract is legally binding. | compulsory, enforceable, obligatory | optional, voluntary | legally binding, binding rule
 2026-12-02-2:blocks | block | n. | A2 | solid pieces of wood | 木塊；積木 | ブロック | 블록 | bloques | ब्लॉक | The child built a house with blocks. | pieces, bricks, chunks |  | wooden blocks, building blocks
 2026-12-02-2:bonus | bonus | n. | B1 | extra money paid | 獎金；津貼 | ボーナス；手当 | 보너스 | bono; paga extra | बोनस | Pensioners get a Christmas bonus. | extra payment, reward, benefit | penalty | Christmas bonus, pay a bonus
 2026-12-02-2:broader | broad | adj. | B2 | wider; covering more | 更廣的 | より広い | 더 넓은 | más amplio | व्यापक | We need a broader range of ideas. | wider, more extensive, larger | narrower | broader tax base, broader view
-2026-12-02-2:building | build | v. | A1 | making something taller or bigger | 建造；堆高 | 築く | 쌓는 | construyendo | बनाना | They are building a new bridge. | constructing, stacking, raising | demolishing | building higher, building on
+2026-12-02-2:building | build | v. | A1 | making or constructing something | 建造；堆高 | 築く | 쌓는 | construyendo | बनाना | They are building a new bridge. | constructing, stacking, raising | demolishing | building higher, building on
 2026-12-02-2:by | by | prep. | A1 | done by; not later than | 由；到（某時） | 〜によって；〜までに | ~에 의해; ~까지 | por; para | द्वारा; तक |  |  |  | 
 2026-12-02-2:called | call | v. | A1 | having the name | 叫做 | 〜と呼ばれる | ~라고 불리는 | llamado | कहलाता है | The café is called Bean House. | named, known as, titled |  | called the, so-called
 2026-12-02-2:calling | call | v. | B1 | asking strongly (call for) | 呼籲（call for） | 求めている（call for） | 요구하는 (call for) | pidiendo (call for) | माँग करना (call for) | Groups are calling for lower fares. | asking, urging, demanding | opposing | call for, calling on
@@ -66,7 +66,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-12-02-2:net | net | adj. | B2 | after taking away certain amounts | 淨的 | 純〜 | 순 | neto | शुद्ध | Net income is lower than gross income. | overall, final, actual | gross | net spending, net expenditure
 2026-12-02-2:onto | onto | prep. | B1 | moving to a position on | 到…上 | 〜の上へ | ~ 위로 | sobre; hacia | पर |  |  |  | 
 2026-12-02-2:out | out | adv. | A1 | away from inside (strip out: remove) | 出去（strip out：剔除；pull out：抽出） | 外へ（strip out：除く） | 밖으로 (strip out: 제외하다) | fuera (strip out: excluir) | बाहर | Take the old parts out. | away, off | in | strip out, pull out
-2026-12-02-2:outstripped | outstrip | v. | C2 | gone beyond in amount | 被超過 | 上回られた | 초과된 | superado | पीछे छोड़ दिया गया | Demand has outstripped supply. | exceeded, surpassed, overtaken | fallen behind | outstrip supply, be outstripped by
+2026-12-02-2:outstripped | outstrip | v. | C2 | gone beyond in amount | 超過 | 上回った | 초과했다; 앞질렀다 | superado | पीछे छोड़ दिया है | Demand has outstripped supply. | exceeded, surpassed, overtaken | fallen behind | outstrip supply, be outstripped by
 2026-12-02-2:paid | pay | v. | A1 | gave money for | 付；繳納 | 払った | 냈다 | pagado; pagaron | चुकाया | Three firms paid most of the tax. | handed over, contributed, settled | received | paid tax, paid by
 2026-12-02-2:path | path | n. | B1 | a direction or route | 路徑；道路 | 道；進路 | 경로 | camino; trayectoria | रास्ता | The country is on a safe path. | course, route, direction |  | unsustainable path, dangerous path
 2026-12-02-2:piled | pile | v. | B2 | put one on top of another | 堆放 | 積み上げられた | 쌓인 | apilado | ढेर लगाया | Books were piled on the desk. | stacked, heaped, loaded | removed | piled onto, piled high
@@ -103,7 +103,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-12-02-2:sustainability | sustainability | n. | C1 | ability to continue over time | 可持續性 | 持続可能性 | 지속 가능성 | sostenibilidad | स्थिरता | Experts doubt the sustainability of the plan. | viability, durability, stability | unsustainability | fiscal sustainability, long-term sustainability
 2026-12-02-2:swallowed | swallow | v. | C1 | used up completely | 吞噬；耗盡 | 使い果たされる | 소진되는 | absorbido | निगल लिया गया | The fund was swallowed by new costs. | used up, absorbed, consumed | saved | swallowed up, be swallowed by
 2026-12-02-2:take | take | v. | A1 | remove; pick up | 拿取 | 取る | 빼다 | quitar; sacar | लेना | Take a block from the bottom. | remove, pull, lift | put, add | take from, take out
-2026-12-02-2:that | that | conj. | A1 | used to introduce a clause or point to something | 那個；…的（連接詞） | あの；〜ということ | 그; ~라는 것 | que; ese | वह; कि |  |  |  | 
+2026-12-02-2:that | that | conj. | A1 | used to introduce a clause | （連接詞，引出子句） | あの；〜ということ | 그; ~라는 것 | que | वह; कि |  |  |  | 
 2026-12-02-2:together | together | adv. | A2 | as well as (together with) | 連同（together with） | 〜とともに（together with） | ~와 함께 (together with) | junto (together with: junto con) | के साथ (together with) | Bring your passport together with a photo. | along, jointly, as well | separately | together with, work together
 2026-12-02-2:top | top | n. | A1 | the highest part | 頂部 | 上；頂上 | 맨 위 | parte de arriba | ऊपर | Put the box on top. | peak, summit, upper part | bottom | on top of, the top
 2026-12-02-2:tower | tower | n. | A2 | a tall narrow structure | 塔 | 塔 | 탑 | torre | मीनार | The children built a tower of blocks. | stack, column, pile |  | tall tower, tower falls
@@ -112,5 +112,5 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-12-02-2:trouble | trouble | n. | A2 | problems or difficulty | 麻煩 | 困難；トラブル | 곤란 | problemas | परेशानी | The company is in trouble. | problems, difficulty, danger | ease | big trouble, in trouble
 2026-12-02-2:unallocated | unallocated | adj. | C2 | not yet given for a purpose | 未分配的 | 未配分の | 미배정된 | sin asignar | अनावंटित | There is some unallocated money left. | unassigned, spare, unused | allocated | unallocated fund, unallocated money
 2026-12-02-2:unbudgeted | unbudgeted | adj. | C2 | not planned in the budget | 預算外的 | 予算外の | 예산에 없는 | no presupuestado | बजट से बाहर | The repairs were an unbudgeted cost. | unplanned, unexpected, unforeseen | budgeted, planned | unbudgeted measures, unbudgeted spending
-2026-12-02-2:underneath | underneath | adv. | B2 | below; under | 在下面 | 下から | 아래에서 | debajo | नीचे से | The cat hid underneath. | below, beneath, under | above | from underneath, right underneath
+2026-12-02-2:underneath | underneath | adv. | B2 | below; under | 在下面 | 下に | 아래에서 | debajo | नीचे | The cat hid underneath. | below, beneath, under | above | from underneath, right underneath
 2026-12-02-2:unpredictable | unpredictable | adj. | B2 | likely to change without warning | 難以預測的 | 予測できない | 예측할 수 없는 | impredecible | अप्रत्याशित | Irish weather is unpredictable. | uncertain, volatile, erratic | predictable, reliable | unpredictable source, highly unpredictable

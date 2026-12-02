@@ -4,7 +4,6 @@ A line lists every article that uses this sense; a confirmed fix applies to all 
 format: article:key (one or more) | base | pos | lvl | en | zh | ja | ko | es | hi | ex | syn | ant | col
 In a report use article = the first article id of the line and where = "gloss:<key>.<field>".
 
-2026-12-02-4:bill | bill | n. | A2 | the total cost to pay | 總費用；帳單 | 費用；請求額 | 비용; 청구액 | factura; coste | बिल; खर्च | The electricity bill went up again. | cost, charge, tab |  | total bill, pay the bill
 2026-12-02-4:by | by | prep. | A1 | showing amount of change, or who does something | 以…幅度；被 | 〜だけ；〜によって | ~만큼; ~에 의해 | en; por | से |  |  |  | 
 2026-12-02-4:called | call | v. | A1 | named; (called on) asked strongly | 叫做；呼籲（called on：呼籲） | 〜と呼ばれる；求めた | 불리는; 촉구했다 | llamado; pidió | कहलाता; आग्रह किया | The cat is called Max. | named, urged, asked |  | be called, call on
 2026-12-02-4:commute 2026-12-02-4:commuting | commute | v. | B2 | to travel regularly to study or work | 通勤 | 通勤する | 통근하다 | desplazarse a diario | आना-जाना | I commute an hour each day. | travel, journey |  | commute to work, commute daily
@@ -15,7 +14,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-12-02-4:department | department | n. | A2 | a part of the government | 部門；部會 | 省；部門 | 부처 | departamento; ministerio | विभाग | The Department of Health replied. | ministry, office, division |  | government department, Department of Education
 2026-12-02-4:detriment | detriment | n. | C2 | harm or damage | 損害（to the detriment of：有損於） | 損害 | 손해 | perjuicio | हानि | He worked late to the detriment of his health. | harm, damage, disadvantage | benefit, advantage | to the detriment of, without detriment
 2026-12-02-4:disbursed | disburse | v. | C2 | paid out from a fund | 發放 | 支給された | 지급된 | desembolsado | वितरित किया गया | The money was disbursed in March. | paid out, distributed, handed out | withheld | disburse funds, disburse grants
-2026-12-02-4:do | do | v. | A1 | helping verb for questions or negatives | 助動詞 | 助動詞 | 조동사 | auxiliar | करना |  |  |  | 
+2026-12-02-4:do | do | v. | A1 | helping verb for questions or negatives | 助動詞 | 助動詞 | 조동사 | auxiliar | (प्रश्न और नकार बनाने वाली सहायक क्रिया) |  |  |  | 
 2026-12-02-4:due | due | adj. | B1 | expected or planned | 預定的（due to：預定要） | 予定の | 예정된 | previsto | निर्धारित | The train is due at six. | expected, scheduled, set |  | due to, due soon
 2026-12-02-4:either | either | conj. | B1 | used before the first of two choices | （either…or：要麼…要麼） | 〜か（either…or） | ~거나 (either…or) | o (either…or) | या तो |  |  |  | 
 2026-12-02-4:endure | endure | v. | C1 | to suffer something hard for a long time | 忍受 | 耐える | 견디다 | soportar | सहना | They endure long journeys every day. | bear, tolerate, put up with | avoid, escape | endure hardship, endure delays
@@ -25,7 +24,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-12-02-4:fee | fee | n. | B1 | money paid for a service or course | 費用；學費 | 料金；学費 | 수수료; 학비 | tasa; matrícula | शुल्क | The fee is paid each term. | charge, payment, cost |  | fee grant, pay a fee
 2026-12-02-4:fees | fee | n. | B1 | money paid for courses | 學費 | 学費 | 등록금 | tasas; matrículas | शुल्क | College fees are high. | charges, payments, costs |  | college fees, free fees
 2026-12-02-4:funded | fund | v. | B2 | paid for (by someone) | 受資助的 | 資金提供された | 자금 지원을 받는 | financiado | वित्तपोषित | The project is funded by the EU. | financed, paid for, supported |  | publicly funded, well funded
-2026-12-02-4:further | further | adj. | B1 | more; (Further Education) study after school | 繼續的（Further Education：繼續教育） | 継続の（継続教育） | 추가의 (계속교육) | superior; adicional | आगे की | He went on to further study. | additional, more, extra |  | further education, further details
+2026-12-02-4:further | further | adj. | B1 | more; (Further Education) study after school | 繼續的（Further Education：繼續教育） | 継続の（継続教育） | 추가의 (계속교육) | adicional; de nivel más avanzado (further education: formación posobligatoria no universitaria) | आगे की | He went on to further study. | additional, more, extra |  | further education, further details
 2026-12-02-4:go | go | v. | A1 | to move; (go up) increase | （go up：上升） | 上がる（go up） | 오르다 (go up) | subir (go up) | बढ़ना (go up) | Prices go up every year. | rise, increase, climb | fall, drop | go up, go down
 2026-12-02-4:grant | grant | n. | B2 | money given for study that is not paid back | 助學金；補助金 | 助成金；奨学金 | 보조금; 장학금 | beca; subvención | अनुदान | She received a grant for college. | award, bursary, subsidy | loan | student grant, apply for a grant
 2026-12-02-4:grants | grant | n. | B2 | money given for study, not paid back | 助學金 | 助成金 | 보조금들 | becas | अनुदान | Many students depend on grants. | awards, bursaries, subsidies | loans | State grants, maintenance grants
@@ -51,7 +50,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-12-02-4:performance | performance | n. | B1 | how well someone does something | 表現；成績 | 成績 | 성적 | rendimiento | प्रदर्शन | Her academic performance improved. | results, achievement, progress |  | academic performance, poor performance
 2026-12-02-4:persistent | persistent | adj. | C1 | continuing for a long time | 持續的 | 根強い；持続的な | 지속적인 | persistente | लगातार | There is a persistent shortage of homes. | continuing, ongoing, constant | temporary, occasional | persistent shortage, persistent problem
 2026-12-02-4:president | president | n. | A2 | the leader of an organisation | 主席；會長 | 会長；代表 | 회장 | presidente | अध्यक्ष | The union president spoke today. | head, leader, chair |  | union president, president of
-2026-12-02-4:publicly | publicly | adv. | B2 | by the government or public | 由公家（publicly funded：公費資助） | 公的に | 공적으로 | públicamente | सार्वजनिक रूप से | The service is publicly funded. | by the State, officially | privately | publicly funded, publicly owned
+2026-12-02-4:publicly | publicly | adv. | B2 | by the government or public | 由公家（publicly funded：公費資助） | 公的に | 공적으로 | públicamente | सार्वजनिक धन से (publicly funded) | The service is publicly funded. | by the State, officially | privately | publicly funded, publicly owned
 2026-12-02-4:qualify | qualify | v. | B1 | to meet the rules to get something | 符合資格 | 資格を得る | 자격을 갖추다 | cumplir los requisitos | पात्र होना | You may qualify for help. | be eligible, be entitled, meet the rules | be excluded | qualify for, qualify as
 2026-12-02-4:ranging | range | v. | B2 | going from one amount to another | 範圍從…到… | 〜にわたる | ~에 이르는 | que van de | से लेकर | Prices ranging from €5 to €20. | varying, extending, spanning |  | ranging from, ranging between
 2026-12-02-4:rates | rate | n. | B1 | fixed amounts of money | 費率；金額 | 支給額；率 | 요율; 금액 | cuantías; tasas | दरें | Grant rates will rise. | amounts, levels, charges |  | maintenance rates, interest rates
@@ -76,7 +75,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-12-02-4:support | support | n. | B1 | help, often money | 支持；支援 | 支援 | 지원 | apoyo | सहायता | Students need more support. | help, aid, assistance | opposition | financial support, State support
 2026-12-02-4:take | take | v. | A1 | to accept; (take on) agree to do | 承擔（take on：承擔） | 引き受ける（take on） | 떠맡다 (take on) | asumir (take on) | लेना | She will take on more work. | accept, undertake, assume | refuse | take on, take time
 2026-12-02-4:than | than | prep. | A1 | used in comparisons | 比 | 〜より | ~보다 | que | से |  |  |  | 
-2026-12-02-4:there | there | pron. | A1 | used with "be" to say something exists | （there are：有） | （there are：〜がある） | (there are: 있다) | hay (there are) | वहाँ |  |  |  | 
+2026-12-02-4:there | there | pron. | A1 | used with "be" to say something exists | （there are：有） | （there are：〜がある） | (there are: 있다) | hay (there are) | (there is/are: है / हैं) |  |  |  | 
 2026-12-02-4:total | total | n. | A2 | the whole amount | 總計的；總數 | 合計（の） | 총 | total | कुल | The total was 85,000. | sum, whole, overall amount | part | total cost, highest total
 2026-12-02-4:towards | towards | prep. | B1 | for the purpose of paying for | 用於；朝向 | 〜に充てて | ~을 위해 | para | की ओर |  |  |  | 
 2026-12-02-4:tu | TU | n. | PN | Technological University | TU（科技大學） | TU（工科大学） | TU (기술대학) | TU (universidad tecnológica) | टीयू |  |  |  | 

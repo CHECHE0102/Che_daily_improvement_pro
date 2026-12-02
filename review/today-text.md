@@ -92,7 +92,7 @@ B2 P2 S1: Following confidential mediation, both sides say the dispute has been 
 B2 P2 S2: The board said its decision was unanimous and taken in good faith, and stressed that it did not result from a disciplinary process.
     zh: 董事會說其決定是一致通過且出於善意，並強調這並非源自紀律處分程序。
 B2 P2 S3: Nevertheless, it accepted that the manner in which her employment was terminated was unfair.
-    zh: 儘管如此，董事會承認終止她僱用的方式並不公平。
+    zh: 儘管如此，董事會承認終止她的僱用關係的方式並不公平。
 B2 P3 S1: The board's chair, Ciarán Devane, has resigned as chair and as a board member.
     zh: 董事會主席基蘭・德萬已辭去主席及董事職務。
 B2 P3 S2: His departure takes effect at the close of business on Wednesday, after he appears before the Oireachtas Health Committee alongside other board members.
@@ -209,7 +209,7 @@ A2 P2 S1: In the game Jenga, you take blocks from the bottom and put them on top
 A2 P2 S2: The tower gets higher, but it can fall.
     zh: 塔變得更高，但可能會倒。
 A2 P3 S1: The Government spends more every year, but much of its money comes from tax paid by a few big companies.
-    zh: 政府每年花更多錢，但它很多錢來自少數大公司繳的稅。
+    zh: 政府每年花更多錢，但它的許多收入來自少數大公司繳的稅。
 A2 P3 S2: Three large companies paid about 43% of this tax last year.
     zh: 去年三家大公司繳了這種稅的約43%。
 A2 P4 S1: Without this extra tax, the State would spend about €11 billion more than it gets this year.
@@ -321,7 +321,7 @@ IELTS P3 S3: Consequently, the council argues that a mild economic downturn, or 
 IELTS P4 S1: The report further identifies significant shortfalls.
     zh: 報告進一步指出重大的資金缺口。
 IELTS P4 S2: A €1.6 billion unallocated fund is expected to be exceeded by €1.8 billion of unbudgeted measures, health spending appears to be approximately €0.9 billion short, and the public sector pay agreement may cost €1.7 billion compared with an allocation of €1.2 billion.
-    zh: 16億歐元的未分配基金預計將被18億歐元的預算外措施超過，衛生支出似乎短缺約9億歐元，而公部門薪資協議可能花費17億歐元，撥款卻只有12億歐元。
+    zh: 預計預算外措施將耗資18億歐元，超過16億歐元的未分配基金，衛生支出似乎短缺約9億歐元，而公部門薪資協議可能花費17億歐元，撥款卻只有12億歐元。
 IELTS P5 S1: The chair, Seamus Coffey, contended that the State is building higher on an increasingly narrow base.
     zh: 主席西莫斯．柯菲主張，國家正在日益狹窄的基礎上越蓋越高。
 IELTS P5 S2: The council therefore recommends a statutory spending rule, realistic multi-year budgets and a broader tax base, together with greater saving of windfall revenue.
@@ -341,7 +341,7 @@ Q2 [infer]: What can be inferred about why the concentration of corporation tax 
    B. It shows that the deficit will fall to zero by 2030.
    C. It proves that most Irish companies pay no tax at all.
    D. If even one of the few large companies paid less tax, revenue could fall sharply.  <- answer
-   explanation: The passage notes that "three large companies contributing approximately 43% of corporation tax last year" and warns that "the loss of half of the excess receipts could place national debt on an unsustainable path" — implying dependence on a few firms makes revenue fragile. The deficit is projected to reach "approximately €20 billion by 2030" (B); A and C are not stated.
+   explanation: The passage notes that three large companies contributed approximately 43% of corporation tax last year and warns that "the loss of half of the excess receipts could place national debt on an unsustainable path" — implying dependence on a few firms makes revenue fragile. The deficit is projected to reach "approximately €20 billion by 2030" (B); A and C are not stated.
 Q3 [purpose]: Why does the writer explain the 'Jenga budgeting' metaphor in the first paragraph?
    A. To make clear the council's warning that spending is being stacked higher while the base supporting it becomes weaker.  <- answer
    B. To suggest that the council's report is not meant to be taken seriously.
@@ -385,8 +385,8 @@ A2 P3 S2: It costs €25.
     zh: 費用是25歐元。
 A2 P3 S3: Owners have until 31 January to sign up.
     zh: 屋主可在1月31日前完成登記。
-A2 P3 S4: The rule is for stays of up to 21 days, even for one room.
-    zh: 這項規定適用於最長21天的住宿，即使只出租一個房間也一樣。
+A2 P3 S4: The rule is for stays of up to 21 nights in a row, even for one room.
+    zh: 這項規定適用於最長連續21晚的住宿，即使只出租一個房間也一樣。
 A2 P4 S1: Each owner gets a number.
     zh: 每位屋主都會拿到一個號碼。
 A2 P4 S2: The number must be on every advert.
@@ -399,8 +399,8 @@ A2 P5 S1: The aim is to bring homes back for people who want to rent for a long 
 ## level B1
 B1 P1 S1: A new national register for short-term lets opens today.
     zh: 全國性的短期出租登記系統今天開放。
-B1 P1 S2: Owners who rent out a house, an apartment or even one bedroom for stays of up to 21 days must sign up with Fáilte Ireland, the tourism agency.
-    zh: 凡是出租房子、公寓甚至一間臥室、每次住宿最長21天的屋主，都必須向旅遊機構愛爾蘭旅遊局（Fáilte Ireland）登記。
+B1 P1 S2: Owners who rent out a house, an apartment or even one bedroom for stays of up to 21 nights in a row must sign up with Fáilte Ireland, the tourism agency.
+    zh: 凡是出租房子、公寓甚至一間臥室、每次住宿最長連續21晚的屋主，都必須向旅遊機構愛爾蘭旅遊局（Fáilte Ireland）登記。
 B1 P1 S3: They have until 31 January to apply, and it costs €25.
     zh: 他們可在1月31日前申請，費用為25歐元。
 B1 P2 S1: Each owner will get a registration number, and it must appear on every advert.
@@ -433,8 +433,8 @@ B1 P5 S1: The main aim of the register is to bring homes back to the long-term r
 ## level B2
 B2 P1 S1: Fáilte Ireland's new register for short-term lets opens today, and property owners have until 31 January to apply.
     zh: 愛爾蘭旅遊局新的短期出租登記系統今天開放，屋主可在1月31日前申請。
-B2 P1 S2: Anyone offering a house, apartment or even a single bedroom for stays of up to 21 days must register, at a cost of €25.
-    zh: 任何以最長21天為期出租房子、公寓甚至單一臥室的人都必須登記，費用為25歐元。
+B2 P1 S2: Anyone offering a house, apartment or even a single bedroom for stays of up to 21 consecutive nights must register, at a cost of €25.
+    zh: 任何以最長連續21晚為期出租房子、公寓甚至單一臥室的人都必須登記，費用為25歐元。
 B2 P2 S1: Once registered, owners receive a number that must be displayed on every advertisement.
     zh: 登記後，屋主會收到一個號碼，必須展示在每則廣告上。
 B2 P2 S2: They must also provide the exact address of the property, which will be shared with the local council, and declare that they comply with planning regulations.
@@ -457,12 +457,12 @@ B2 P5 S1: The register's main purpose is to return homes to the long-term rental
 ## level C1
 C1 P1 S1: A long-awaited national register of short-term lets, operated by Fáilte Ireland, opens today, giving property owners until 31 January to sign up.
     zh: 由愛爾蘭旅遊局營運、期待已久的全國短期出租登記系統今天開放，屋主可在1月31日前登記。
-C1 P1 S2: The obligation extends to anyone advertising a house, apartment or even a spare bedroom for stays of up to 21 days, and carries a modest fee of €25.
-    zh: 這項義務涵蓋任何為最長21天住宿刊登房子、公寓甚至空房間廣告的人，並需繳交25歐元的小額費用。
+C1 P1 S2: The obligation extends to anyone advertising a house, apartment or even a spare bedroom for stays of up to 21 consecutive nights, and carries a modest fee of €25.
+    zh: 這項義務涵蓋任何為最長連續21晚住宿刊登房子、公寓甚至空房間廣告的人，並需繳交25歐元的小額費用。
 C1 P2 S1: Registered owners will be issued with a number that must feature on every listing.
     zh: 已登記的屋主將獲發一個號碼，必須出現在每則刊登資訊上。
 C1 P2 S2: They will also have to disclose the precise address of the property, which councils will be able to access, and confirm that they are compliant with planning rules.
-    zh: 他們還必須公開房產的精確地址（議會可以查閱），並確認自己符合規劃規定。
+    zh: 他們還必須提供房產的精確地址（議會可以查閱），並確認自己符合規劃規定。
 C1 P2 S3: Those who fail to register will be barred from advertising on platforms such as Airbnb.
     zh: 未登記者將被禁止在Airbnb等平台刊登廣告。
 C1 P3 S1: Renting out a room in one's own home, or an entire property for fewer than 90 days a year, is exempt from planning permission.
@@ -481,8 +481,8 @@ C1 P5 S1: Ultimately, the scheme is designed to return homes to the long-term re
 ## level IELTS
 IELTS P1 S1: A national register of short-term lets, administered by Fáilte Ireland, opens today, and property owners have until 31 January to comply.
     zh: 由愛爾蘭旅遊局管理的全國短期出租登記系統今天開放，屋主須在1月31日前完成。
-IELTS P1 S2: The requirement applies to any house, apartment or individual bedroom offered for stays of up to 21 days, and registration is contingent upon a fee of €25.
-    zh: 這項要求適用於任何出租作最長21天住宿的房子、公寓或單一臥室，且登記須以繳交25歐元費用為條件。
+IELTS P1 S2: The requirement applies to any house, apartment or individual bedroom offered for stays of up to 21 consecutive nights, and registration is contingent upon a fee of €25.
+    zh: 這項要求適用於任何出租作最長連續21晚住宿的房子、公寓或單一臥室，且登記須以繳交25歐元費用為條件。
 IELTS P2 S1: Upon registration, owners are allocated a number that must appear on all advertisements.
     zh: 登記後，屋主會獲分配一個號碼，必須出現在所有廣告上。
 IELTS P2 S2: They are also obliged to disclose the exact address of the property, which will be accessible to local authorities, and to declare that they comply with planning regulations.
@@ -569,7 +569,7 @@ A2 P4 S2: Rents are very high, and there are not enough rooms for students.
 A2 P4 S3: Life is also more expensive.
     zh: 生活也變得更貴了。
 A2 P5 S1: Experts say many students now live at home and travel a long way to college.
-    zh: 專家說，現在許多學生住在家裡，要走很遠的路去上學。
+    zh: 專家說，現在許多學生住在家裡，需要長途通勤去上學。
 A2 P5 S2: Others work many hours and have less time to study.
     zh: 其他人則工作很長時間，讀書的時間變少了。
 
@@ -654,8 +654,8 @@ IELTS P1 S3: Consequently, expenditure on these supports exceeded €357 million
     zh: 因此，這些補助的支出超過了3.57億歐元。
 IELTS P2 S1: The scheme comprises maintenance grants of between €600 and €8,000, intended to offset living costs, together with fee grants for students who are not eligible for free tuition.
     zh: 該計畫包括600至8,000歐元的生活補助金，用以抵銷生活成本，以及為不符合免學費資格的學生提供的學費補助。
-IELTS P2 S2: Maintenance rates are scheduled to increase by 4.5% from January 2027, and in excess of 81,000 grants have already been allocated for the current year.
-    zh: 生活補助金額預定自2027年1月起提高4.5%，本年度已撥出超過8萬1千筆助學金。
+IELTS P2 S2: Maintenance rates are scheduled to increase by 4.5% from January 2027, and in excess of 81,000 grants have already been paid for the current academic year.
+    zh: 生活補助金額預定自2027年1月起提高4.5%，本學年已發放超過8萬1千筆助學金。
 IELTS P3 S1: This growth is largely attributed to a persistent shortage of accommodation, escalating rents and a rising cost of living.
     zh: 這一增長主要歸因於持續的住宿短缺、不斷攀升的房租以及上升的生活成本。
 IELTS P3 S2: Daniel Walsh, president of the national students' union, maintained that the data demonstrate a greater degree of financial need, noting that annual costs in certain cities may reach €19,990.

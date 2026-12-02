@@ -13,7 +13,7 @@ Paths are files on the main branch of GitHub repo CHECHE0102/Che_daily_improveme
 - 2026-12-02-4 (Ireland national, 教育): Record 85,000 Students Get State Grants as Rents and Living Costs Climb
   - review/2026-12-02/2026-12-02-4.md
 
-## WORDS job: 415 new glossary entries today, in 4 part(s)
+## WORDS job: 414 new glossary entries today, in 4 part(s)
 - review/2026-12-02/words-new-1.md
 - review/2026-12-02/words-new-2.md
 - review/2026-12-02/words-new-3.md
