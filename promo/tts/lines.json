@@ -1,26 +1,120 @@
-{"voice":"zh-TW-HsiaoChenNeural","rate":"+12%","lines":{
- "l0":"嗨，我是小婷！帶你看看 BinBin 裡面可以玩什麼。",
- "l1":"每天一則真的新聞，看不懂的字點一下，就有中文解釋。",
- "l2":"查過的單字會變成打怪的題目，答對就出手，打贏還能拿金幣、換裝備。",
- "l3":"還有小教室，一兩分鐘學一個生活或上班常用的說法。",
- "l4":"線上廣場可以散步、解謎，路上還會遇到其他玩家。",
- "l5":"累了就坐下來彈個琴。",
- "l6":"十款派對遊戲，兩到六個人一起玩，野餐或等上菜的時候剛好。",
- "l7":"跟人聊天聽到不懂的字，直接查。BinBin 會幫你存起來，之後出題考你。",
- "l8":"會員還可以用 AI，照愛爾蘭的格式幫你寫履歷。現在限時開放，免費加入會員！",
- "l9":"手機打開 binbindaily.com 就能玩，我們廣場見！",
- "lg":"大門廣場有公告欄，看看愛爾蘭各地最近有什麼活動，還能搭公車逛地圖。",
- "l2s":"查過的單字變成打怪題目，答對就出手，打贏拿金幣、換裝備。",
- "l6s":"十款派對遊戲，兩到六人一起玩，野餐、等上菜剛好。",
- "l7s":"聽到不懂的字，直接查。BinBin 幫你存起來，之後出題考你。",
- "e0":{"v":"es-ES-ElviraNeural","r":"+8%","t":"¡Hola, soy Carmen! Te enseño todo lo que puedes hacer en BinBin."},
- "e1":{"v":"es-ES-ElviraNeural","r":"+8%","t":"Cada día, una noticia real. Si no entiendes una palabra, la tocas y ves qué significa."},
- "e2":{"v":"es-ES-ElviraNeural","r":"+8%","t":"Con esas palabras luchas contra monstruos. ¡Aciertas, atacas, y ganas oro y equipo!"},
- "e3":{"v":"es-ES-ElviraNeural","r":"+8%","t":"En la plaza online puedes pasear, resolver acertijos y encontrarte con otros jugadores."},
- "e4":{"v":"es-ES-ElviraNeural","r":"+8%","t":"Y si te apetece, te sientas a tocar el piano."},
- "e5":{"v":"es-ES-ElviraNeural","r":"+8%","t":"En la plaza de la puerta hay tablones con planes por toda Irlanda, y un autobús para recorrer el mapa."},
- "e6":{"v":"es-ES-ElviraNeural","r":"+8%","t":"Diez juegos de fiesta, de dos a seis personas. Perfectos para un pícnic."},
- "e7":{"v":"es-ES-ElviraNeural","r":"+8%","t":"¿Oyes una palabra que no conoces? Búscala. BinBin la guarda y luego te la pregunta."},
- "e8":{"v":"es-ES-ElviraNeural","r":"+8%","t":"Los miembros pueden hacer su CV al estilo irlandés con IA. ¡Y ahora, por tiempo limitado, hacerte miembro es gratis!"},
- "e9":{"v":"es-ES-ElviraNeural","r":"+8%","t":"Abre binbindaily.com en el móvil y a jugar. ¡Nos vemos en la plaza!"}
-}}
+{
+ "voice": "zh-TW-HsiaoChenNeural",
+ "rate": "+12%",
+ "lines": {
+  "l0": "嗨，我是小婷！帶你看看 BinBin 裡面可以玩什麼。",
+  "l1": "每天一則真的新聞，看不懂的字點一下，就有中文解釋。",
+  "l2": "查過的單字會變成打怪的題目，答對就出手，打贏還能拿金幣、換裝備。",
+  "l3": "還有小教室，一兩分鐘學一個生活或上班常用的說法。",
+  "l4": "線上廣場可以散步、解謎，路上還會遇到其他玩家。",
+  "l5": "累了就坐下來彈個琴。",
+  "l6": "十款派對遊戲，兩到六個人一起玩，野餐或等上菜的時候剛好。",
+  "l7": "跟人聊天聽到不懂的字，直接查。BinBin 會幫你存起來，之後出題考你。",
+  "l8": "會員還可以用 AI，照愛爾蘭的格式幫你寫履歷。現在限時開放，免費加入會員！",
+  "l9": "手機打開 binbindaily.com 就能玩，我們廣場見！",
+  "lg": "大門廣場有公告欄，看看愛爾蘭各地最近有什麼活動，還能搭公車逛地圖。",
+  "l2s": "查過的單字變成打怪題目，答對就出手，打贏拿金幣、換裝備。",
+  "l6s": "十款派對遊戲，兩到六人一起玩，野餐、等上菜剛好。",
+  "l7s": "聽到不懂的字，直接查。BinBin 幫你存起來，之後出題考你。",
+  "e0": {
+   "v": "es-ES-ElviraNeural",
+   "r": "+8%",
+   "t": "¡Hola, soy Carmen! Te enseño todo lo que puedes hacer en BinBin."
+  },
+  "e1": {
+   "v": "es-ES-ElviraNeural",
+   "r": "+8%",
+   "t": "Cada día, una noticia real. Si no entiendes una palabra, la tocas y ves qué significa."
+  },
+  "e2": {
+   "v": "es-ES-ElviraNeural",
+   "r": "+8%",
+   "t": "Con esas palabras luchas contra monstruos. ¡Aciertas, atacas, y ganas oro y equipo!"
+  },
+  "e3": {
+   "v": "es-ES-ElviraNeural",
+   "r": "+8%",
+   "t": "En la plaza online puedes pasear, resolver acertijos y encontrarte con otros jugadores."
+  },
+  "e4": {
+   "v": "es-ES-ElviraNeural",
+   "r": "+8%",
+   "t": "Y si te apetece, te sientas a tocar el piano."
+  },
+  "e5": {
+   "v": "es-ES-ElviraNeural",
+   "r": "+8%",
+   "t": "En la plaza de la puerta hay tablones con planes por toda Irlanda, y un autobús para recorrer el mapa."
+  },
+  "e6": {
+   "v": "es-ES-ElviraNeural",
+   "r": "+8%",
+   "t": "Diez juegos de fiesta, de dos a seis personas. Perfectos para un pícnic."
+  },
+  "e7": {
+   "v": "es-ES-ElviraNeural",
+   "r": "+8%",
+   "t": "¿Oyes una palabra que no conoces? Búscala. BinBin la guarda y luego te la pregunta."
+  },
+  "e8": {
+   "v": "es-ES-ElviraNeural",
+   "r": "+8%",
+   "t": "Los miembros pueden hacer su CV al estilo irlandés con IA. ¡Y ahora, por tiempo limitado, hacerte miembro es gratis!"
+  },
+  "e9": {
+   "v": "es-ES-ElviraNeural",
+   "r": "+8%",
+   "t": "Abre binbindaily.com en el móvil y a jugar. ¡Nos vemos en la plaza!"
+  },
+  "n0": {
+   "v": "en-IE-EmilyNeural",
+   "r": "+5%",
+   "t": "Hi, I'm Niamh! Let me show you what you can do in BinBin."
+  },
+  "n1": {
+   "v": "en-IE-EmilyNeural",
+   "r": "+5%",
+   "t": "Every day there's a real news story. Tap any word you don't know to see what it means."
+  },
+  "n2": {
+   "v": "en-IE-EmilyNeural",
+   "r": "+5%",
+   "t": "The words you look up become questions in monster battles. Get them right to win gold and gear!"
+  },
+  "n3": {
+   "v": "en-IE-EmilyNeural",
+   "r": "+5%",
+   "t": "In the online plaza you can walk around, solve puzzles and meet other players."
+  },
+  "n4": {
+   "v": "en-IE-EmilyNeural",
+   "r": "+5%",
+   "t": "Or just sit down and play the piano."
+  },
+  "n5": {
+   "v": "en-IE-EmilyNeural",
+   "r": "+5%",
+   "t": "At the gate plaza, notice boards show what's on around Ireland, and a bus takes you round the map."
+  },
+  "n6": {
+   "v": "en-IE-EmilyNeural",
+   "r": "+5%",
+   "t": "Ten party games for two to six people. Perfect for a picnic."
+  },
+  "n7": {
+   "v": "en-IE-EmilyNeural",
+   "r": "+5%",
+   "t": "Hear a word you don't know? Look it up. BinBin saves it and quizzes you later."
+  },
+  "n8": {
+   "v": "en-IE-EmilyNeural",
+   "r": "+5%",
+   "t": "Members can write an Irish-style CV with AI. And right now, for a limited time, membership is free!"
+  },
+  "n9": {
+   "v": "en-IE-EmilyNeural",
+   "r": "+5%",
+   "t": "Open binbindaily.com on your phone and play. See you in the plaza!"
+  }
+ }
+}
