@@ -1,711 +1,688 @@
-# BinBin TEXT proofreading — 2026-12-01
-date: 2026-12-01 | 5 articles | read this WHOLE file, it is the complete job for today
+# BinBin TEXT proofreading — 2026-12-02
+date: 2026-12-02 | 4 articles | read this WHOLE file, it is the complete job for today
 
-# 2026-12-01  (Ireland national)
-date: 2026-12-01 | rank: 1 | topic: 經濟 | main level: B2
-file: articles/2026-12-01.json
+# 2026-12-02  (Ireland national)
+date: 2026-12-02 | rank: 1 | topic: 政治 | main level: B2
+file: articles/2026-12-02.json
 
 ## title
-Amazon's Cloud Business Paid Under €100m in Irish Tax on €10.6bn of Revenue
+HSE Board Apologises to Anne O'Connor as Its Chair Resigns
 
 ## summaries
-- summaryEn: Amazon's cloud company AWS generated €10.6 billion in revenue in Ireland in 2025 but paid less than €100 million in Irish tax.
-- summaryZh: AWS 2025年在愛爾蘭營收106億歐元，繳稅卻不到1億歐元。
-- summaryJa: RTÉによると、アイルランド最大のデータセンター事業者AWSは2025年、106億ユーロの売上に対し納税額が1億ユーロ未満だった。
-- summaryKo: RTÉ에 따르면 아일랜드 최대 데이터센터 운영사 AWS는 2025년 106억 유로 매출에도 세금은 1억 유로 미만을 냈다.
-- summaryEs: Según RTÉ, AWS, el mayor operador de centros de datos de Irlanda, pagó menos de 100 millones de euros en impuestos en 2025 con ingresos de 10.600 millones.
-- summaryHi: RTÉ के अनुसार आयरलैंड की सबसे बड़ी डेटा सेंटर कंपनी AWS ने 2025 में €10.6 अरब की कमाई पर €10 करोड़ से भी कम आयरिश टैक्स दिया।
+- summaryEn: The HSE board said sorry to Anne O'Connor for the unfair way it sacked her, and its chair is resigning.
+- summaryZh: HSE董事會承認開除執行長歐康納的方式不公平並道歉，主席辭職。
+- summaryJa: HSE理事会は元最高経営責任者オコナー氏の解任方法が不公平だったと認めて謝罪し、理事長は辞任する。
+- summaryKo: HSE 이사회가 오코너 전 최고경영자 해임 방식이 불공정했다며 사과했고, 이사회 의장은 사임한다.
+- summaryEs: La junta del HSE pidió perdón a su exdirectora Anne O'Connor por la forma injusta de su despido, y su presidente dimite.
+- summaryHi: HSE बोर्ड ने पूर्व प्रमुख ऐन ओ'कॉनर से माफ़ी माँगी और माना कि उन्हें हटाने का तरीका अनुचित था; बोर्ड के अध्यक्ष इस्तीफ़ा दे रहे हैं।
 
 ## sources
-- RTÉ News: https://www.rte.ie/news/investigations-unit/2026/1130/1601198-amazon-paid-less-than-100m-in-irish-tax-in-2025/
+- TheJournal.ie: https://www.thejournal.ie/anne-oconnor-hse-apology-7243497-Dec2026/
+- RTÉ News: https://www.rte.ie/news/ireland/2026/1201/1601252-hse-board-reaction/
 
 ## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
 
 ## level A2
-A2 P1 S1: Amazon Web Services, or AWS, runs more data centres in Ireland than any other company.
-    zh: Amazon網路服務（AWS）在愛爾蘭經營的資料中心比其他任何公司都多。
-A2 P1 S2: A report by RTÉ says it paid less than €100 million in Irish tax in 2025.
-    zh: RTÉ的一份報導說，它在2025年繳的愛爾蘭稅不到1億歐元。
-A2 P2 S1: That year, AWS had €10.6 billion in sales from its business in Ireland.
-    zh: 那一年，AWS在愛爾蘭的業務營收達106億歐元。
-A2 P2 S2: Amazon pays most of its tax in Europe in Luxembourg.
-    zh: Amazon在歐洲的稅大多繳在盧森堡。
-A2 P2 S3: It has no data centres there.
-    zh: 它在那裡沒有任何資料中心。
-A2 P3 S1: AWS data centres use a lot of power.
-    zh: AWS的資料中心用電量很大。
-A2 P3 S2: They used 13% of Ireland's electricity in 2025.
-    zh: 2025年，它們用掉了愛爾蘭13%的電力。
-A2 P4 S1: Microsoft is the second biggest data centre company in Ireland.
-    zh: 微軟是愛爾蘭第二大的資料中心公司。
-A2 P4 S2: It paid €4.9 billion in tax in 2025.
-    zh: 它在2025年繳了49億歐元的稅。
-A2 P5 S1: Amazon says it pays all the tax it should.
-    zh: Amazon說它繳了所有應繳的稅。
-A2 P5 S2: It says its profits are low because it spends a lot on people and buildings.
-    zh: 它說利潤低是因為在人員和建築上花了很多錢。
-A2 P5 S3: Some experts say tax depends on where a company keeps its ideas, not its computers.
-    zh: 有些專家說，稅要看公司把智慧成果放在哪裡，而不是電腦放在哪裡。
+A2 P1 S1: The HSE runs the health service in Ireland.
+    zh: HSE負責管理愛爾蘭的醫療服務。
+A2 P1 S2: On 21 November, its board sacked the boss, Anne O'Connor.
+    zh: 11月21日，其董事會開除了執行長安妮・歐康納。
+A2 P1 S3: She was in the job for only eight months.
+    zh: 她只做了八個月。
+A2 P2 S1: After talks, the board and Ms O'Connor say the problem is now over.
+    zh: 經過談判後，董事會和歐康納女士表示問題現在已經解決。
+A2 P2 S2: The board said sorry to her.
+    zh: 董事會向她道歉。
+A2 P2 S3: It said the way it ended her job was not fair.
+    zh: 董事會說，它結束她工作的方式並不公平。
+A2 P3 S1: The head of the board, Ciarán Devane, is leaving.
+    zh: 董事會主席基蘭・德萬即將離職。
+A2 P3 S2: He will go on Wednesday evening, after a meeting with TDs.
+    zh: 他將在週三晚上與國會議員開完會後離開。
+A2 P4 S1: Ms O'Connor said she wanted to protect her good name.
+    zh: 歐康納女士說她想保護自己的名譽。
+A2 P4 S2: The Health Minister, Jennifer Carroll MacNeill, says she had no part in the decision.
+    zh: 衛生部長珍妮佛・卡羅爾・麥克尼爾表示，她沒有參與這項決定。
+A2 P5 S1: Opposition politicians are angry.
+    zh: 反對黨政治人物很生氣。
+A2 P5 S2: People want to know how much the deal will cost.
+    zh: 人們想知道這項協議要花多少錢。
 
 ## level B1
-B1 P1 S1: Amazon Web Services (AWS), the biggest data centre company in Ireland, paid less than €100 million in Irish tax in 2025, according to company documents seen by RTÉ Investigates.
-    zh: 根據RTÉ Investigates看到的公司文件，愛爾蘭最大的資料中心公司Amazon網路服務（AWS）在2025年繳的愛爾蘭稅不到1億歐元。
-B1 P2 S1: In the same year, AWS earned €10.6 billion in revenue from its business in Ireland.
-    zh: 同一年，AWS在愛爾蘭的業務營收達106億歐元。
-B1 P2 S2: However, Amazon's main tax base in Europe is in Luxembourg, where it does not have any data centres.
-    zh: 不過，Amazon在歐洲的主要稅務據點在盧森堡，而它在那裡沒有任何資料中心。
-B1 P3 S1: AWS controls more than half of the data centre space in Ireland and also rents more from other companies.
-    zh: AWS掌控愛爾蘭一半以上的資料中心空間，還向其他公司租用更多。
-B1 P3 S2: An earlier RTÉ report found that its data centres used 13% of the country's electricity last year.
-    zh: RTÉ先前的報導發現，去年它的資料中心用掉了全國13%的電力。
-B1 P4 S1: The figures are very different for Microsoft, the second biggest operator.
-    zh: 第二大營運商微軟的數字則大不相同。
-B1 P4 S2: It paid €4.9 billion in corporation tax in Ireland in 2025.
-    zh: 它在2025年於愛爾蘭繳了49億歐元的公司稅。
-B1 P5 S1: Amazon said it follows all tax rules.
-    zh: Amazon表示它遵守所有稅務規定。
-B1 P5 S2: It said its profits have stayed low because it has invested a lot of money in staff and buildings.
-    zh: 它說利潤一直偏低，是因為在員工和建築上投入了大量資金。
-B1 P6 S1: Industry groups say data centres help keep valuable ideas and technology, known as intellectual property, in Ireland.
-    zh: 業界團體說，資料中心有助於把有價值的構想和技術（即智慧財產）留在愛爾蘭。
-B1 P6 S2: But Simon McGarr of Data Compliance Europe said tax depends on where this property is registered, not on where the computers are.
-    zh: 但Data Compliance Europe的賽門·麥加爾說，稅取決於這些財產在哪裡註冊，而不是電腦放在哪裡。
-B1 P7 S1: EirGrid says data centres now use about 1,000 megawatts of the 2,400 megawatts of power they are allowed to use under their contracts.
-    zh: EirGrid表示，資料中心目前用了約1,000百萬瓦，而合約允許它們使用的電力為2,400百萬瓦。
-B1 P7 S2: The grid operator expects them to use 35% of Ireland's electricity by 2035.
-    zh: 這家電網營運商預計到2035年資料中心將用掉愛爾蘭35%的電力。
-B1 P7 S3: AWS is building new sites in Leixlip and Drogheda.
-    zh: AWS正在萊克斯利普和德羅赫達興建新據點。
+B1 P1 S1: The board of the Health Service Executive (HSE) has apologised to its former chief executive, Anne O'Connor.
+    zh: 愛爾蘭衛生服務署（HSE）董事會已向前執行長安妮・歐康納道歉。
+B1 P1 S2: The board sacked her on 21 November, only eight months after she started the job.
+    zh: 董事會在11月21日開除了她，當時她上任才八個月。
+B1 P2 S1: After private talks with a mediator, both sides now say the matter is resolved.
+    zh: 在與調解人私下會談後，雙方現在都表示此事已經解決。
+B1 P2 S2: In a statement, the board said all its members agreed with the decision and that they acted in good faith.
+    zh: 董事會在聲明中說，所有成員都同意這項決定，而且他們是出於善意行事。
+B1 P2 S3: It said the decision was not part of a disciplinary process.
+    zh: 董事會說這項決定並非紀律處分程序的一部分。
+B1 P2 S4: However, the board admitted that the way it ended her job was unfair.
+    zh: 不過，董事會承認它結束她工作的方式並不公平。
+B1 P3 S1: The chair of the board, Ciarán Devane, is also resigning.
+    zh: 董事會主席基蘭・德萬也將辭職。
+B1 P3 S2: He will leave the board at the end of the day on Wednesday, after he answers questions at the Oireachtas Health Committee.
+    zh: 他將在週三下班時離開董事會，在那之前他要先在國會衛生委員會回答問題。
+B1 P3 S3: Other board members will also face TDs at the committee.
+    zh: 其他董事會成員也將在委員會面對國會議員的質詢。
+B1 P4 S1: In a letter to the Minister for Health, Jennifer Carroll MacNeill, Mr Devane listed three worries about Ms O'Connor's work.
+    zh: 德萬先生在寫給衛生部長珍妮佛・卡羅爾・麥克尼爾的信中，列出了對歐康納女士工作的三項疑慮。
+B1 P4 S2: These were how she communicated with important groups, how well the HSE, the Department of Health and the board understood each other, and problems with the budget.
+    zh: 分別是她與重要團體的溝通方式、HSE、衛生部和董事會彼此理解的程度，以及預算問題。
+B1 P5 S1: Ms O'Connor said her main aim was to protect her good name.
+    zh: 歐康納女士說她的主要目標是保護自己的名譽。
+B1 P5 S2: The Minister says she had no role in the decision to sack her.
+    zh: 部長表示，她在開除歐康納的決定中沒有扮演任何角色。
+B1 P6 S1: Opposition politicians strongly criticised the process.
+    zh: 反對黨政治人物強烈批評整個過程。
+B1 P6 S2: Sinn Féin's David Cullinane called it a "shambles", and the committee chair, Pádraig Rice, said the deal was a "complete capitulation" by the board.
+    zh: 新芬黨的大衛・卡利南稱之為「一團亂」，委員會主席帕德里格・萊斯則說這項協議是董事會的「徹底投降」。
+B1 P6 S3: The details of the settlement have not been made public, and many people want to know how much it will cost taxpayers and whether it includes a secrecy agreement.
+    zh: 和解的細節尚未公開，許多人想知道這會讓納稅人付出多少代價，以及其中是否包含保密協議。
 
 ## level B2
-B2 P1 S1: Amazon Web Services (AWS), Ireland's largest data centre operator, paid less than €100 million in Irish tax in 2025, according to corporate filings obtained by RTÉ Investigates.
-    zh: 根據RTÉ Investigates取得的公司申報文件，愛爾蘭最大的資料中心營運商Amazon網路服務（AWS）2025年繳納的愛爾蘭稅不到1億歐元。
-B2 P2 S1: The figure stands in sharp contrast to the €10.6 billion in revenue that AWS generated from its Irish operations during the same year.
-    zh: 這個數字與AWS同年在愛爾蘭業務中創造的106億歐元營收形成強烈對比。
-B2 P2 S2: Amazon's main European tax base is in Luxembourg, where the company operates no data centres at all.
-    zh: Amazon在歐洲的主要稅務據點在盧森堡，而該公司在那裡完全沒有經營資料中心。
-B2 P3 S1: AWS controls more than half of Ireland's data centre capacity and leases additional space from third parties.
-    zh: AWS掌控愛爾蘭一半以上的資料中心容量，並向第三方租用額外空間。
-B2 P3 S2: A previous RTÉ investigation, based on filings to the Environmental Protection Agency, found that its facilities consumed 13% of the country's electricity in 2025.
-    zh: RTÉ先前根據向環境保護署提交的文件所做的調查發現，2025年其設施消耗了全國13%的電力。
-B2 P4 S1: By comparison, Microsoft, the second-largest operator, paid €4.9 billion in corporation tax in Ireland last year.
-    zh: 相比之下，第二大營運商微軟去年在愛爾蘭繳納了49億歐元的公司稅。
-B2 P5 S1: In a statement, Amazon said it complies with all of its tax obligations and that its profits have remained low because of heavy investment in people and infrastructure.
-    zh: Amazon在聲明中表示，它履行了所有納稅義務，而利潤之所以偏低，是因為在人員和基礎設施上大量投資。
-B2 P6 S1: Industry groups argue that data centres help to anchor intellectual property in Ireland.
-    zh: 業界團體認為資料中心有助於把智慧財產留在愛爾蘭。
-B2 P6 S2: However, Simon McGarr of Data Compliance Europe disputed this, saying tax is determined by where intellectual property is registered rather than where servers are located.
-    zh: 然而，Data Compliance Europe的賽門·麥加爾對此提出異議，指出稅負取決於智慧財產在哪裡註冊，而非伺服器位於何處。
-B2 P7 S1: According to EirGrid, data centres currently use about 1,000 megawatts of their 2,400 megawatts of contracted capacity.
-    zh: 根據EirGrid，資料中心目前使用其2,400百萬瓦合約容量中的約1,000百萬瓦。
-B2 P7 S2: The grid operator expects them to account for 35% of electricity demand by 2035, and AWS currently has sites under construction in Leixlip and Drogheda.
-    zh: 這家電網營運商預計到2035年資料中心將占電力需求的35%，而AWS目前在萊克斯利普和德羅赫達都有興建中的據點。
+B2 P1 S1: The board of the Health Service Executive has apologised to its former chief executive, Anne O'Connor, over the way it dismissed her.
+    zh: 衛生服務署董事會已就解僱方式向前執行長安妮・歐康納道歉。
+B2 P1 S2: Ms O'Connor was removed on 21 November, just eight months into the role.
+    zh: 歐康納女士於11月21日被撤職，當時她上任僅八個月。
+B2 P2 S1: Following confidential mediation, both sides say the dispute has been resolved.
+    zh: 經過保密調解後，雙方表示爭議已經解決。
+B2 P2 S2: The board said its decision was unanimous and taken in good faith, and stressed that it did not result from a disciplinary process.
+    zh: 董事會說其決定是一致通過且出於善意，並強調這並非源自紀律處分程序。
+B2 P2 S3: Nevertheless, it accepted that the manner in which her employment was terminated was unfair.
+    zh: 儘管如此，董事會承認終止她的僱用關係的方式並不公平。
+B2 P3 S1: The board's chair, Ciarán Devane, has resigned as chair and as a board member.
+    zh: 董事會主席基蘭・德萬已辭去主席及董事職務。
+B2 P3 S2: His departure takes effect at the close of business on Wednesday, after he appears before the Oireachtas Health Committee alongside other board members.
+    zh: 他的離職將於週三下班時生效，在此之前他將與其他董事一同出席國會衛生委員會。
+B2 P4 S1: In a letter to the Minister for Health, Jennifer Carroll MacNeill, Mr Devane set out three areas of concern: communication with stakeholders, a shared understanding between the HSE, the Department of Health and the board, and budget problems.
+    zh: 德萬先生在致衛生部長珍妮佛・卡羅爾・麥克尼爾的信中提出三個關切領域：與利害關係人的溝通、HSE、衛生部與董事會之間的共同理解，以及預算問題。
+B2 P5 S1: Ms O'Connor said her priority had been to protect her good name.
+    zh: 歐康納女士說她的首要之務是保護自己的名譽。
+B2 P5 S2: The Minister has repeatedly said she played no role in the dismissal.
+    zh: 部長一再表示她在這次解僱中沒有扮演任何角色。
+B2 P6 S1: Opposition TDs reacted angrily.
+    zh: 反對黨議員反應憤怒。
+B2 P6 S2: Sinn Féin TD David Cullinane described the process as a "shambles", while committee chair Pádraig Rice called the settlement a "complete capitulation".
+    zh: 新芬黨議員大衛・卡利南形容整個過程「一團亂」，委員會主席帕德里格・萊斯則稱這項和解是「徹底投降」。
+B2 P6 S3: The terms of the deal have not been published, and questions remain about its cost to the taxpayer and whether it contains a non-disclosure agreement.
+    zh: 協議條款尚未公布，外界仍質疑其對納稅人造成的成本，以及是否包含保密協議。
 
 ## level C1
-C1 P1 S1: Amazon Web Services (AWS), the dominant force in Ireland's data centre sector, paid less than €100 million in Irish tax in 2025, corporate filings unearthed by RTÉ Investigates have revealed.
-    zh: RTÉ Investigates挖掘出的公司申報文件顯示，主導愛爾蘭資料中心產業的Amazon網路服務（AWS）2025年繳納的愛爾蘭稅不到1億歐元。
-C1 P2 S1: That sum pales beside the €10.6 billion in revenue the company derived from its Irish operations over the same period.
-    zh: 與該公司同期從愛爾蘭業務取得的106億歐元營收相比，這筆金額相形見絀。
-C1 P2 S2: Amazon's principal European tax base lies in Luxembourg, a jurisdiction in which it runs no data centres whatsoever.
-    zh: Amazon在歐洲的主要稅務據點位於盧森堡，而它在該司法管轄地完全沒有經營資料中心。
-C1 P3 S1: AWS commands more than half of the State's data centre capacity and leases further space from third parties.
-    zh: AWS掌握愛爾蘭一半以上的資料中心容量，並向第三方租用更多空間。
-C1 P3 S2: An earlier RTÉ investigation, drawing on Environmental Protection Agency filings, established that its facilities devoured 13% of the nation's electricity last year.
-    zh: RTÉ先前依據環境保護署申報資料所做的調查證實，去年其設施吞噬了全國13%的電力。
-C1 P4 S1: Microsoft, the second-largest operator, presents a stark contrast, having paid €4.9 billion in corporation tax in 2025.
-    zh: 第二大營運商微軟則形成鮮明對比，它在2025年繳納了49億歐元的公司稅。
-C1 P5 S1: Amazon maintained that it complies with all its tax obligations, attributing its modest profits to sustained investment in personnel and infrastructure.
-    zh: Amazon堅稱它遵守所有納稅義務，並把利潤不高歸因於對人員和基礎設施的持續投資。
-C1 P6 S1: Industry bodies contend that data centres help to anchor valuable intellectual property in Ireland.
-    zh: 業界團體主張，資料中心有助於讓有價值的智慧財產扎根愛爾蘭。
-C1 P6 S2: Simon McGarr of Data Compliance Europe, however, dismissed that notion, arguing that tax liability hinges on where intellectual property is registered, not where the servers happen to sit.
-    zh: 然而，Data Compliance Europe的賽門·麥加爾駁斥此說，認為納稅義務取決於智慧財產在哪裡註冊，而不是伺服器恰好放在哪裡。
-C1 P7 S1: EirGrid reports that data centres currently draw roughly 1,000 megawatts of their 2,400 megawatts of contracted capacity.
-    zh: EirGrid表示，資料中心目前使用其2,400百萬瓦合約容量中的約1,000百萬瓦。
-C1 P7 S2: With the grid operator forecasting that they will absorb 35% of electricity demand by 2035, AWS is pressing ahead with new sites in Leixlip and Drogheda.
-    zh: 由於這家電網營運商預測到2035年資料中心將吸納35%的電力需求，AWS正在萊克斯利普和德羅赫達推進新據點。
+C1 P1 S1: The board of the Health Service Executive has issued an apology to its former chief executive, Anne O'Connor, over her abrupt dismissal on 21 November, a mere eight months after she took up the post.
+    zh: 衛生服務署董事會已就11月21日突然解僱前執行長安妮・歐康納一事向她道歉，當時她上任僅短短八個月。
+C1 P2 S1: The climbdown came after confidential mediation, following which both parties declared the matter resolved.
+    zh: 董事會是在保密調解後讓步的，調解結束後雙方宣布此事已解決。
+C1 P2 S2: The board maintained that its decision had been unanimous and made in good faith, and insisted it had not stemmed from any disciplinary proceedings.
+    zh: 董事會堅稱其決定是一致通過且出於善意，並強調這並非源於任何紀律處分程序。
+C1 P2 S3: Even so, it acknowledged that the manner of her departure was unfair.
+    zh: 即便如此，董事會承認她離職的方式並不公平。
+C1 P3 S1: In a further twist, the board's chair, Ciarán Devane, is stepping down both as chair and as a member, with effect from the close of business on Wednesday, once he has testified before the Oireachtas Health Committee.
+    zh: 事情再生波折，董事會主席基蘭・德萬將同時辭去主席與董事職務，在國會衛生委員會作證後，自週三下班時起生效。
+C1 P4 S1: In correspondence with the Minister for Health, Jennifer Carroll MacNeill, Mr Devane outlined three grounds for concern: engagement with stakeholders, the lack of a common understanding between the HSE, the Department of Health and the board, and budgetary difficulties.
+    zh: 德萬先生在與衛生部長珍妮佛・卡羅爾・麥克尼爾的通信中，概述了三項關切理由：與利害關係人的互動、HSE、衛生部與董事會之間缺乏共識，以及預算上的困難。
+C1 P5 S1: Ms O'Connor said her overriding priority had been to safeguard her reputation, while the Minister has consistently denied playing any part in the sacking.
+    zh: 歐康納女士說她最優先的是維護自己的名聲，而部長則始終否認參與了這次開除。
+C1 P6 S1: The episode has drawn scathing criticism from the Opposition.
+    zh: 這起事件招致反對黨的嚴厲批評。
+C1 P6 S2: Sinn Féin TD David Cullinane branded the process a "shambles", and committee chair Pádraig Rice described the settlement as a "complete capitulation".
+    zh: 新芬黨議員大衛・卡利南痛批整個過程「一團亂」，委員會主席帕德里格・萊斯則形容這項和解是「徹底投降」。
+C1 P6 S3: With its terms still under wraps, questions linger over the cost to the public purse and whether a non-disclosure agreement forms part of the deal.
+    zh: 由於條款仍未公開，外界對公帑成本以及協議是否包含保密條款的疑問揮之不去。
 
 ## level IELTS
-IELTS P1 S1: Amazon Web Services (AWS), which operates the largest share of Ireland's data centre infrastructure, paid less than €100 million in Irish tax in 2025, according to corporate filings obtained by RTÉ Investigates.
-    zh: 根據RTÉ Investigates取得的公司申報文件，在愛爾蘭經營的資料中心基礎設施占比最高的Amazon網路服務（AWS），2025年繳納的愛爾蘭稅不到1億歐元。
-IELTS P2 S1: This contribution appears modest when set against the €10.6 billion in revenue generated by its Irish operations in the same year.
-    zh: 與其愛爾蘭業務同年創造的106億歐元營收相比，這筆貢獻顯得微薄。
-IELTS P2 S2: Notably, Amazon's principal European tax base is located in Luxembourg, where the company does not operate a single data centre.
-    zh: 值得注意的是，Amazon在歐洲的主要稅務據點位於盧森堡，而該公司在那裡連一座資料中心都沒有。
-IELTS P3 S1: AWS accounts for more than half of Ireland's data centre capacity and leases substantial additional space from third parties.
-    zh: AWS占愛爾蘭資料中心容量的一半以上，並向第三方租用大量額外空間。
-IELTS P3 S2: Consequently, its energy footprint is considerable: a previous RTÉ analysis of Environmental Protection Agency filings indicated that its facilities consumed 13% of national electricity in 2025.
-    zh: 因此其能源足跡相當可觀：RTÉ先前對環境保護署申報資料的分析顯示，2025年其設施消耗了全國13%的電力。
-IELTS P4 S1: Microsoft, the second-largest operator, offers an instructive comparison, having paid €4.9 billion in corporation tax over the same period.
-    zh: 第二大營運商微軟提供了一個具啟發性的比較：它同期繳納了49億歐元的公司稅。
-IELTS P5 S1: Amazon asserted that it fulfils all of its tax obligations, attributing its comparatively low profits to substantial investment in human resources and infrastructure.
-    zh: Amazon表示它履行了所有納稅義務，並將相對較低的利潤歸因於在人力資源和基礎設施上的大量投資。
-IELTS P6 S1: Industry representatives maintain that data centres help to retain intellectual property within Ireland.
-    zh: 業界代表堅稱資料中心有助於把智慧財產留在愛爾蘭境內。
-IELTS P6 S2: Nevertheless, Simon McGarr of Data Compliance Europe contended that tax liability is contingent upon where intellectual property is registered, rather than the physical location of servers.
-    zh: 儘管如此，Data Compliance Europe的賽門·麥加爾主張，納稅義務取決於智慧財產在哪裡註冊，而非伺服器的實際位置。
-IELTS P7 S1: According to EirGrid, data centres currently utilise approximately 1,000 megawatts of their 2,400 megawatts of contracted capacity.
-    zh: 根據EirGrid，資料中心目前使用其2,400百萬瓦合約容量中的約1,000百萬瓦。
-IELTS P7 S2: Meanwhile, the grid operator projects that they will represent 35% of electricity demand by 2035, and AWS is currently constructing further sites in Leixlip and Drogheda.
-    zh: 與此同時，這家電網營運商預計到2035年資料中心將占電力需求的35%，而AWS目前正在萊克斯利普和德羅赫達興建更多據點。
+IELTS P1 S1: The board of the Health Service Executive (HSE) has formally apologised to its former chief executive, Anne O'Connor, whose employment it terminated on 21 November, merely eight months after her appointment.
+    zh: 衛生服務署（HSE）董事會已正式向前執行長安妮・歐康納道歉；董事會於11月21日終止了她的僱用，距她獲任命僅八個月。
+IELTS P2 S1: This development followed a period of confidential mediation, upon which both parties stated that the matter had been resolved.
+    zh: 此一發展是在一段保密調解之後出現的，雙方隨後表示此事已經解決。
+IELTS P2 S2: The board asserted that its decision had been unanimous and taken in good faith, and emphasised that it did not arise from a disciplinary procedure.
+    zh: 董事會聲稱其決定是一致通過且出於善意，並強調這並非源自紀律處分程序。
+IELTS P2 S3: Nevertheless, it conceded that the manner in which the termination was carried out had been unfair.
+    zh: 儘管如此，董事會承認執行解僱的方式並不公平。
+IELTS P3 S1: Furthermore, the board's chair, Ciarán Devane, is resigning both from his position and from the board itself, with effect from the close of business on Wednesday, subsequent to his appearance before the Oireachtas Health Committee.
+    zh: 此外，董事會主席基蘭・德萬將同時辭去職位並退出董事會，在出席國會衛生委員會之後，自週三下班時起生效。
+IELTS P4 S1: In a letter to the Minister for Health, Jennifer Carroll MacNeill, Mr Devane identified three substantive concerns: the quality of communication with stakeholders, the absence of a shared understanding among the HSE, the Department of Health and the board, and difficulties relating to the budget.
+    zh: 德萬先生在致衛生部長珍妮佛・卡羅爾・麥克尼爾的信中指出三項實質關切：與利害關係人溝通的品質、HSE、衛生部與董事會之間缺乏共同理解，以及與預算相關的困難。
+IELTS P5 S1: Ms O'Connor indicated that her principal objective had been to protect her professional reputation.
+    zh: 歐康納女士表示，她的主要目標是保護自己的專業名聲。
+IELTS P5 S2: The Minister, for her part, has maintained that she had no involvement in the decision.
+    zh: 部長則堅稱她並未參與這項決定。
+IELTS P6 S1: The affair has attracted considerable criticism from opposition parties.
+    zh: 此事引來反對黨相當多的批評。
+IELTS P6 S2: Sinn Féin TD David Cullinane characterised the process as a "shambles", whereas the committee chair, Pádraig Rice, described the settlement as a "complete capitulation".
+    zh: 新芬黨議員大衛・卡利南將整個過程形容為「一團亂」，而委員會主席帕德里格・萊斯則形容這項和解是「徹底投降」。
+IELTS P6 S3: Since the terms have not been disclosed, significant questions remain regarding the cost to the taxpayer and whether a non-disclosure agreement is included.
+    zh: 由於條款尚未披露，關於納稅人負擔的成本以及是否包含保密協議，仍存在重大疑問。
 
-## reading questions (file reason/2026-12-01.json)
+## reading questions (file reason/2026-12-02.json)
 Q1 [main]: Which statement best captures the main point of the passage?
-   A. Amazon has moved its data centres from Ireland to Luxembourg to reduce its tax bill.
-   B. AWS paid relatively little Irish tax compared with its large Irish revenue and heavy energy use, raising questions about where tech firms are taxed.  <- answer
-   C. Microsoft and Amazon paid similar amounts of corporation tax in Ireland in 2025.
-   D. EirGrid has decided to stop data centres from using more electricity.
-   explanation: The passage says AWS paid "less than €100 million in Irish tax" against "€10.6 billion in revenue", notes its facilities used "13% of national electricity", and quotes an expert on where tax liability arises. Amazon has no data centres in Luxembourg but did not move any there (A); Microsoft paid "€4.9 billion", far more (C); EirGrid only projects future demand (D).
-Q2 [infer]: What does Simon McGarr's comment suggest about the industry's argument?
-   A. He agrees that more data centres will automatically raise Ireland's tax revenue.
-   B. He believes AWS should build its new sites in Luxembourg instead.
-   C. He thinks data centres consume too little electricity to matter.
-   D. He implies that hosting servers in Ireland does not by itself mean profits are taxed in Ireland.  <- answer
-   explanation: Industry says data centres "help to retain intellectual property within Ireland", but McGarr "contended that tax liability is contingent upon where intellectual property is registered, rather than the physical location of servers" — so having servers in Ireland does not guarantee Irish tax.
-Q3 [purpose]: Why does the writer mention Microsoft's €4.9 billion tax payment?
-   A. To provide a contrast that makes AWS's tax contribution look small.  <- answer
-   B. To show that Microsoft operates more data centres than AWS.
-   C. To argue that Microsoft is avoiding tax in Luxembourg.
-   D. To explain why EirGrid expects demand to rise by 2035.
-   explanation: The writer calls it "an instructive comparison": Microsoft, "the second-largest operator", paid "€4.9 billion in corporation tax", which highlights how "modest" AWS's sub-€100 million payment appears.
+   A. The Minister for Health dismissed Anne O'Connor after a disciplinary procedure found against her.
+   B. Anne O'Connor has been reappointed as HSE chief executive following confidential mediation.
+   C. The HSE board has apologised for the unfair way it ended Anne O'Connor's employment, its chair is resigning, and the undisclosed settlement has drawn criticism.  <- answer
+   D. Opposition parties have praised the HSE board for resolving the dispute quickly and openly.
+   explanation: The passage reports that the board "formally apologised" and "conceded that the manner in which the termination was carried out had been unfair", that the chair "is resigning", and that the affair "has attracted considerable criticism". The board says it "did not arise from a disciplinary procedure" and the Minister "had no involvement" (A); nothing says she was reappointed (B); the opposition called it a "shambles" (D).
+Q2 [infer]: Why do significant questions remain about the cost to the taxpayer?
+   A. Because the settlement's terms have been kept confidential, so the public cannot see what was agreed.  <- answer
+   B. Because Ciarán Devane refused to appear before the Oireachtas Health Committee.
+   C. Because the board's decision was not unanimous.
+   D. Because Anne O'Connor has said she will take further legal action.
+   explanation: The passage states: "Since the terms have not been disclosed, significant questions remain regarding the cost to the taxpayer and whether a non-disclosure agreement is included." Devane resigns "subsequent to his appearance before the Oireachtas Health Committee" (B); the board said its decision "had been unanimous" (C); both parties said "the matter had been resolved" (D).
+Q3 [tone]: How would you describe the attitude of David Cullinane and Pádraig Rice towards the process and settlement?
+   A. Grateful and approving
+   B. Neutral and uninterested
+   C. Amused and light-hearted
+   D. Strongly critical and scornful  <- answer
+   explanation: Cullinane "characterised the process as a 'shambles'" and Rice "described the settlement as a 'complete capitulation'" — both are harsh, contemptuous terms, showing strong criticism rather than approval, indifference or amusement.
 
 
-# 2026-12-01-2  (Ireland national)
-date: 2026-12-01 | rank: 2 | topic: 政治 | main level: B2
-file: articles/2026-12-01-2.json
+# 2026-12-02-2  (Ireland national)
+date: 2026-12-02 | rank: 2 | topic: 經濟 | main level: B2
+file: articles/2026-12-02-2.json
 
 ## title
-Opposition Accuses Government of Rushing Law to End the Triple Lock
+Fiscal Watchdog Warns of 'Jenga Budgeting' as Spending Outpaces a Safe Tax Base
 
 ## summaries
-- summaryEn: Opposition parties say the Government is rushing a law to end the Triple Lock; the final vote is expected on 9 December.
-- summaryZh: 反對黨指政府倉促修法廢除派兵「三重鎖」，最終表決預計於12月9日舉行。
-- summaryJa: 野党は、政府が海外派遣の「トリプルロック」を廃止する法案を急いでいると批判。最終採決は12月9日の予定。
-- summaryKo: 야당은 정부가 해외 파병 '트리플 록' 폐지 법안을 서두른다고 비판했으며, 최종 표결은 12월 9일로 예상된다.
-- summaryEs: La oposición acusa al Gobierno de acelerar la ley que elimina el 'Triple Lock' para enviar tropas; se espera que la votación final tenga lugar el 9 de diciembre.
-- summaryHi: विपक्ष का आरोप है कि सरकार 'ट्रिपल लॉक' हटाने वाला क़ानून जल्दबाज़ी में पास करा रही है; अंतिम मतदान 9 दिसंबर को होने की उम्मीद है।
+- summaryEn: Ireland's budget watchdog warns that rising spending depends too much on tax from a few big companies.
+- summaryZh: 財政監督機構警告政府「疊疊樂式」編預算，過度依賴少數企業稅收。
+- summaryJa: アイルランドの財政監視機関は、政府が「ジェンガ式予算」を組み、少数の大企業の税収に頼りすぎていると警告した。
+- summaryKo: 아일랜드 재정 감시 기구는 정부가 '젠가식 예산'을 짜며 소수 대기업 세수에 지나치게 의존한다고 경고했다.
+- summaryEs: El organismo fiscal de Irlanda advierte de un 'presupuesto Jenga': el gasto sube mientras depende demasiado de los impuestos de unas pocas multinacionales.
+- summaryHi: आयरलैंड की राजकोषीय निगरानी संस्था ने चेतावनी दी कि सरकार 'जेंगा बजटिंग' कर रही है और खर्च कुछ बड़ी कंपनियों के कर पर बहुत निर्भर है।
 
 ## sources
-- RTÉ News: https://www.rte.ie/news/politics/2026/1130/1601227-triple-lock/
+- TheJournal.ie: https://www.thejournal.ie/ifac-j-7243673-Dec2026/
 
 ## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
 
 ## level A2
-A2 P1 S1: The Government wants to change a rule for Ireland's Defence Forces.
-    zh: 政府想修改愛爾蘭國防軍的一項規定。
-A2 P1 S2: The rule is called the Triple Lock.
-    zh: 這項規定叫做「三重鎖」。
-A2 P2 S1: Now, Irish soldiers can only go on peace missions abroad after three yeses.
-    zh: 現在，愛爾蘭士兵要得到三方同意，才能去國外執行和平任務。
-A2 P2 S2: The Government, the Dáil and the United Nations must all agree.
-    zh: 政府、眾議院和聯合國都必須同意。
-A2 P2 S3: This is for groups of 12 or more soldiers.
-    zh: 這適用於12名或以上士兵的團體。
-A2 P3 S1: The Government wants to remove the United Nations part.
-    zh: 政府想拿掉聯合國這一項。
-A2 P3 S2: It wants the new law ready before the end of the year.
-    zh: 它希望在年底前準備好新法律。
-A2 P4 S1: Opposition parties are angry.
-    zh: 反對黨很生氣。
-A2 P4 S2: They say the Government wants to stop the debate too early.
-    zh: 他們說政府想太早結束辯論。
-A2 P4 S3: Sinn Féin called this anti-democratic.
-    zh: 新芬黨說這是反民主的。
-A2 P5 S1: The minister, Helen McEntee, says there has already been a lot of debate.
-    zh: 部長海倫·麥肯蒂說，已經有很多辯論了。
-A2 P5 S2: A final vote is expected on 9 December.
-    zh: 最後表決預計在12月9日舉行。
+A2 P1 S1: Ireland's spending watchdog has a warning for the Government.
+    zh: 愛爾蘭的支出監督機構對政府提出警告。
+A2 P1 S2: The group is called the Irish Fiscal Advisory Council.
+    zh: 這個團體叫做愛爾蘭財政諮詢委員會。
+A2 P1 S3: It says the Government is doing "Jenga budgeting".
+    zh: 它說政府在進行「疊疊樂式編列預算」。
+A2 P2 S1: In the game Jenga, you take blocks from the bottom and put them on top.
+    zh: 在疊疊樂遊戲中，你從底部抽出積木放到頂端。
+A2 P2 S2: The tower gets higher, but it can fall.
+    zh: 塔變得更高，但可能會倒。
+A2 P3 S1: The Government spends more every year, but much of its money comes from tax paid by a few big companies.
+    zh: 政府每年花更多錢，但它的許多收入來自少數大公司繳的稅。
+A2 P3 S2: Three large companies paid about 43% of this tax last year.
+    zh: 去年三家大公司繳了這種稅的約43%。
+A2 P4 S1: Without this extra tax, the State would spend about €11 billion more than it gets this year.
+    zh: 如果沒有這筆額外稅收，國家今年支出會比收入多出約110億歐元。
+A2 P4 S2: The council says a small problem could cause big trouble.
+    zh: 委員會說，一個小問題就可能造成大麻煩。
+A2 P5 S1: This is important for everyone in Ireland.
+    zh: 這對愛爾蘭每個人都很重要。
+A2 P5 S2: Hospitals, schools and buses need money from the State.
+    zh: 醫院、學校和公車都需要國家的錢。
+A2 P5 S3: The council wants the Government to save more and plan better.
+    zh: 委員會希望政府多存錢、做更好的規劃。
 
 ## level B1
-B1 P1 S1: Opposition parties have accused the Government of rushing a law that would remove the Triple Lock, a rule that controls when Irish soldiers can serve abroad.
-    zh: 反對黨指控政府倉促推動一項法律，要取消「三重鎖」——這是一項控制愛爾蘭士兵何時能到海外服役的規定。
-B1 P2 S1: At the moment, a group of 12 or more members of the Defence Forces can only go on an overseas peacekeeping mission if three groups agree: the Government, the Dáil and the United Nations Security Council.
-    zh: 目前，12名或以上的國防軍成員必須獲得三方同意，才能參加海外維和任務：政府、眾議院和聯合國安理會。
-B1 P2 S2: The Government wants to drop the need for UN approval.
-    zh: 政府想取消需經聯合國批准的規定。
-B1 P3 S1: A Dáil committee is looking at 224 changes to the Defence (Amendment) Bill 2026.
-    zh: 眾議院的一個委員會正在審查《2026年國防（修正）法案》的224項修改。
-B1 P3 S2: The Government wants the bill to become law by the end of the year, and the opposition says it plans to put a time limit on the committee's debate.
-    zh: 政府希望這項法案在年底前成為法律，而反對黨說政府打算限制委員會的辯論時間。
-B1 P4 S1: Sinn Féin's Donnchadh Ó Laoghaire said the time limit was shameful and anti-democratic.
-    zh: 新芬黨的多納哈·奧利里說，這個時間限制可恥又反民主。
-B1 P4 S2: People Before Profit TD Richard Boyd Barrett also criticised the plan.
-    zh: 人民先於利潤黨國會議員理查·博伊德·巴雷特也批評這項計畫。
-B1 P5 S1: Minister Helen McEntee said Sinn Féin was telling lies.
-    zh: 部長海倫·麥肯蒂說新芬黨在說謊。
-B1 P5 S2: She said the committee had already debated the bill for more than 16 hours, and there had been around 30 hours of debate since May.
-    zh: 她說委員會已經辯論這項法案超過16小時，自五月以來總共約有30小時的辯論。
-B1 P5 S3: A final vote is expected on Wednesday, 9 December.
-    zh: 最後表決預計在12月9日星期三舉行。
+B1 P1 S1: Ireland's spending watchdog, the Irish Fiscal Advisory Council, has warned that the Government is doing "Jenga budgeting".
+    zh: 愛爾蘭的支出監督機構——愛爾蘭財政諮詢委員會——警告政府正在進行「疊疊樂式編列預算」。
+B1 P1 S2: In the game Jenga, players take blocks from the bottom of a tower and put them on top, so the tower grows taller but becomes less stable.
+    zh: 在疊疊樂遊戲中，玩家從塔底抽出積木放到頂端，所以塔變得更高，卻也更不穩。
+B1 P2 S1: The council says the Government keeps adding new spending while depending heavily on tax from a few big companies.
+    zh: 委員會說，政府不斷增加新支出，同時嚴重依賴少數大公司繳的稅。
+B1 P2 S2: This extra corporation tax could reach €18.8 billion this year, according to the Department of Finance.
+    zh: 根據財政部的說法，這筆額外的公司稅今年可能達到188億歐元。
+B1 P2 S3: Three large companies paid about 43% of all corporation tax last year.
+    zh: 去年三家大公司繳了全部公司稅的約43%。
+B1 P3 S1: Without this extra tax, the State would have a deficit of almost €11 billion this year, rising to about €20 billion by 2030.
+    zh: 若沒有這筆額外稅收，國家今年的赤字將近110億歐元，到2030年會升至約200億歐元。
+B1 P3 S2: The council says a small slowdown, or losing half of the extra tax, could put the national debt on a dangerous path.
+    zh: 委員會說，小幅的經濟放緩，或失去一半的額外稅收，都可能讓國債走上危險的道路。
+B1 P4 S1: It also found gaps in this year's plans.
+    zh: 它也發現今年計畫中的缺口。
+B1 P4 S2: Health may be about €0.9 billion short, the Christmas bonus was not in the budget, and the new public sector pay deal may cost €1.7 billion, while only €1.2 billion was set aside.
+    zh: 衛生部門可能短缺約9億歐元，聖誕津貼沒有列入預算，而新的公部門薪資協議可能花費17億歐元，卻只撥出12億歐元。
+B1 P5 S1: The council's chair, Seamus Coffey, said the State is building higher on a smaller base.
+    zh: 委員會主席西莫斯．柯菲說，國家正在越來越小的基礎上越蓋越高。
+B1 P5 S2: The council wants a spending rule in law, realistic budgets for several years, wider taxes and more savings.
+    zh: 委員會希望把支出規定寫進法律、編列多年期的務實預算、擴大稅基並增加儲蓄。
+B1 P5 S3: This matters because hospitals and schools need stable State money.
+    zh: 這很重要，因為醫院和學校需要穩定的國家資金。
+B1 P5 S4: The Department of Finance has not yet responded.
+    zh: 財政部尚未回應。
 
 ## level B2
-B2 P1 S1: Opposition parties have accused the Government of rushing through legislation to scrap the Triple Lock, the mechanism that governs the deployment of Irish troops overseas.
-    zh: 反對黨指控政府倉促推動立法，以廢除「三重鎖」——規範愛爾蘭部隊海外部署的機制。
-B2 P2 S1: Under the current system, sending 12 or more Defence Forces members on a peacekeeping mission requires approval from the Government, the Dáil and a resolution of the UN Security Council.
-    zh: 在現行制度下，派遣12名或以上國防軍成員參加維和任務，需獲得政府、眾議院批准以及聯合國安理會的決議。
-B2 P2 S2: The Coalition wants future deployments to depend only on Government and Dáil approval.
-    zh: 聯合政府希望未來的部署只需政府和眾議院批准。
-B2 P3 S1: The Oireachtas Defence Committee is examining 224 amendments to the Defence (Amendment) Bill 2026.
-    zh: 國會國防委員會正在審查《2026年國防（修正）法案》的224項修正案。
-B2 P3 S2: The Government aims to have the bill enacted by the end of the year, and opposition TDs say it is moving to impose a time limit, known as a guillotine, on the committee stage.
-    zh: 政府的目標是在年底前讓法案成為法律，反對黨議員則說政府正打算對委員會審議階段施加時間限制，也就是所謂的「斷頭台」程序。
-B2 P4 S1: Sinn Féin's Donnchadh Ó Laoghaire described the move as shameful, arrogant and anti-democratic, while People Before Profit TD Richard Boyd Barrett also condemned it.
-    zh: 新芬黨的多納哈·奧利里形容此舉可恥、傲慢且反民主，人民先於利潤黨國會議員理查·博伊德·巴雷特也加以譴責。
-B2 P5 S1: Foreign Affairs and Defence Minister Helen McEntee accused Sinn Féin of telling more lies, pointing out that the committee stage had already lasted more than 16 hours and that about 30 hours of debate had taken place since May.
-    zh: 外交暨國防部長海倫·麥肯蒂指控新芬黨又在說謊，並指出委員會審議階段已持續超過16小時，自五月以來約有30小時的辯論。
-B2 P5 S2: The final vote is expected on Wednesday, 9 December.
-    zh: 最後表決預計在12月9日星期三舉行。
+B2 P1 S1: The Irish Fiscal Advisory Council, the State's budget watchdog, has accused the Government of "Jenga budgeting": stacking new commitments on top of the public finances while pulling supports out from underneath.
+    zh: 國家預算監督機構愛爾蘭財政諮詢委員會指責政府「疊疊樂式編列預算」：在公共財政上不斷堆疊新承諾，同時從底下抽走支撐。
+B2 P1 S2: Its latest Fiscal Assessment Report warns that this approach leaves the country exposed if conditions change.
+    zh: 它最新的《財政評估報告》警告，這種做法使國家在情勢變化時暴露於風險之中。
+B2 P2 S1: The core concern is that rising spending is being funded by a narrow and unpredictable source: excess corporation tax paid by a handful of multinationals.
+    zh: 核心擔憂在於，不斷增加的支出是靠一個狹窄又難以預測的來源支撐：少數跨國企業繳納的超額公司稅。
+B2 P2 S2: The Department of Finance estimates this windfall at €18.8 billion this year, and three large companies paid about 43% of all corporation tax last year.
+    zh: 財政部估計今年這筆意外收入為188億歐元，而去年三家大公司繳了全部公司稅的約43%。
+B2 P3 S1: Stripping out that windfall, the deficit stands at almost €11 billion this year and is set to climb to about €20 billion by 2030.
+    zh: 剔除這筆意外收入，今年赤字將近110億歐元，到2030年預計攀升至約200億歐元。
+B2 P3 S2: Net spending has grown by roughly 10% a year since 2022.
+    zh: 自2022年以來，淨支出每年增加約10%。
+B2 P3 S3: According to the council, a mild downturn or the loss of half the excess tax could push debt onto an unsustainable path.
+    zh: 委員會表示，輕微的經濟下滑或失去一半的超額稅收，都可能把債務推上不可持續的道路。
+B2 P4 S1: The report also points to gaps in current plans.
+    zh: 報告也指出目前計畫中的缺口。
+B2 P4 S2: A €1.6 billion reserve fund is likely to be swallowed by €1.8 billion of unbudgeted measures, health appears to be about €0.9 billion short, and the public sector pay deal could cost €1.7 billion against €1.2 billion allocated.
+    zh: 16億歐元的儲備基金很可能被18億歐元的預算外措施耗盡，衛生部門似乎短缺約9億歐元，而公部門薪資協議可能花費17億歐元，撥款卻只有12億歐元。
+B2 P5 S1: Chair Seamus Coffey said the State is building higher on an ever narrower base.
+    zh: 主席西莫斯．柯菲說，國家正在越來越窄的基礎上越蓋越高。
+B2 P5 S2: The council is calling for a spending rule set in law, realistic multi-year budgets, a broader tax base and greater saving of windfall revenue.
+    zh: 委員會呼籲立法訂定支出規定、編列務實的多年期預算、擴大稅基，並多儲蓄意外的稅收。
+B2 P5 S3: Hospitals, schools and transport all rely on stable public finances.
+    zh: 醫院、學校和交通都仰賴穩定的公共財政。
+B2 P5 S4: The Department of Finance had not responded at the time of publication.
+    zh: 截至發稿時，財政部尚未回應。
 
 ## level C1
-C1 P1 S1: The Government stands accused of steamrolling legislation to dismantle the Triple Lock, the safeguard that has long governed the dispatch of Irish troops abroad.
-    zh: 政府被指控強行推動立法，以拆除「三重鎖」——長期以來規範愛爾蘭部隊海外派遣的保障機制。
-C1 P2 S1: As things stand, any deployment of 12 or more Defence Forces personnel on peacekeeping duties requires the assent of the Government, the Dáil and the UN Security Council.
-    zh: 按照現狀，任何12名或以上國防軍人員的維和部署，都需要政府、眾議院和聯合國安理會的同意。
-C1 P2 S2: The Coalition intends to sever the UN link, leaving the decision solely in domestic hands.
-    zh: 聯合政府打算切斷與聯合國的連結，讓決定完全由國內掌握。
-C1 P3 S1: The Oireachtas Defence Committee is wading through 224 amendments to the Defence (Amendment) Bill 2026.
-    zh: 國會國防委員會正費力審查《2026年國防（修正）法案》的224項修正案。
-C1 P3 S2: With the Government determined to enact the bill before year-end, opposition TDs claim it is poised to guillotine the committee stage.
-    zh: 由於政府決心在年底前完成立法，反對黨議員聲稱政府準備對委員會審議階段實施限時終結。
-C1 P4 S1: Sinn Féin's Donnchadh Ó Laoghaire branded the time limit shameful, arrogant and anti-democratic, and People Before Profit TD Richard Boyd Barrett was equally scathing.
-    zh: 新芬黨的多納哈·奧利里痛批這個時間限制可恥、傲慢且反民主，人民先於利潤黨國會議員理查·博伊德·巴雷特也同樣嚴厲批評。
-C1 P5 S1: Helen McEntee, the Minister for Foreign Affairs and Defence, retorted that Sinn Féin was peddling more lies, noting that committee deliberations had already exceeded 16 hours and that roughly 30 hours of debate had elapsed since May.
-    zh: 外交暨國防部長海倫·麥肯蒂反駁說新芬黨又在散布謊言，並指出委員會的審議已超過16小時，自五月以來約已辯論30小時。
-C1 P5 S2: A final vote is anticipated on Wednesday, 9 December.
-    zh: 最後表決預計在12月9日星期三舉行。
+C1 P1 S1: Ireland's fiscal watchdog has delivered a stark rebuke to the Government, likening its approach to a game of Jenga in which fresh commitments are piled onto the top of the tower even as blocks are prised from its base.
+    zh: 愛爾蘭財政監督機構嚴厲斥責政府，把它的做法比喻成疊疊樂遊戲：一邊從塔基撬走積木，一邊在塔頂堆上新的承諾。
+C1 P1 S2: The Irish Fiscal Advisory Council's latest Fiscal Assessment Report contends that the public finances are now precariously balanced.
+    zh: 愛爾蘭財政諮詢委員會最新的《財政評估報告》主張，公共財政如今處於岌岌可危的平衡狀態。
+C1 P2 S1: At the heart of its unease is the State's dependence on excess corporation tax, a windfall the Department of Finance puts at €18.8 billion this year.
+    zh: 其憂慮的核心是國家對超額公司稅的依賴，財政部估計這筆意外收入今年達188億歐元。
+C1 P2 S2: This revenue is concentrated to a striking degree: three large companies accounted for roughly 43% of corporation tax receipts last year.
+    zh: 這項收入高度集中：去年三家大公司佔了公司稅收入的大約43%。
+C1 P3 S1: Excluding that windfall, the deficit is close to €11 billion this year and is projected to balloon to around €20 billion by 2030, with net spending having risen by about 10% annually since 2022.
+    zh: 若不計這筆意外收入，今年赤字接近110億歐元，預計到2030年將膨脹至約200億歐元，而淨支出自2022年以來每年增加約10%。
+C1 P3 S2: The council cautions that even a mild downturn, or the evaporation of half the excess receipts, could set the national debt on an unsustainable trajectory.
+    zh: 委員會警告，即使是輕微的經濟下滑，或超額稅收蒸發一半，都可能讓國債走上不可持續的軌跡。
+C1 P4 S1: The report also flags budgetary shortfalls: a €1.6 billion unallocated fund is set to be outstripped by €1.8 billion of unbudgeted measures and health spending looks around €0.9 billion short.
+    zh: 報告也點出預算缺口：16億歐元的未分配基金將被18億歐元的預算外措施超過，衛生支出看來短缺約9億歐元。
+C1 P4 S2: The public sector pay deal may cost €1.7 billion, against €1.2 billion earmarked.
+    zh: 公部門薪資協議可能花費17億歐元，而指定的撥款只有12億歐元。
+C1 P5 S1: Chair Seamus Coffey warned that the Government is building ever higher on a narrowing foundation.
+    zh: 主席西莫斯．柯菲警告，政府正在日益縮小的地基上越蓋越高。
+C1 P5 S2: The council urges a legally binding spending rule, credible multi-year budgeting, a broader tax base and more prudent saving of windfall revenue, arguing that the quality of public services hinges on sound finances.
+    zh: 委員會敦促制定具法律約束力的支出規定、可信的多年期預算、更廣的稅基，並更審慎地儲蓄意外稅收，主張公共服務的品質取決於健全的財政。
+C1 P5 S3: The Department of Finance had yet to respond.
+    zh: 財政部尚未回應。
 
 ## level IELTS
-IELTS P1 S1: Opposition parties have accused the Government of unduly accelerating legislation designed to abolish the Triple Lock, the framework that regulates the overseas deployment of Irish troops.
-    zh: 反對黨指控政府過度加速推動旨在廢除「三重鎖」的立法——該框架規範愛爾蘭部隊的海外部署。
-IELTS P2 S1: At present, the deployment of 12 or more Defence Forces members on peacekeeping operations is contingent upon approval from the Government, the Dáil and the UN Security Council.
-    zh: 目前，12名或以上國防軍成員參與維和行動的部署，須以政府、眾議院和聯合國安理會的批准為前提。
-IELTS P2 S2: The Coalition proposes that such decisions should instead depend exclusively on Government and Dáil approval.
-    zh: 聯合政府提議，這類決定今後應僅取決於政府和眾議院的批准。
-IELTS P3 S1: The Oireachtas Defence Committee is currently considering 224 amendments to the Defence (Amendment) Bill 2026.
-    zh: 國會國防委員會目前正在審議《2026年國防（修正）法案》的224項修正案。
-IELTS P3 S2: Since the Government intends to enact the bill by the end of the year, opposition TDs maintain that it is preparing to impose a strict time limit on committee scrutiny.
-    zh: 由於政府打算在年底前完成立法，反對黨議員堅稱政府正準備對委員會的審查施加嚴格的時間限制。
-IELTS P4 S1: Sinn Féin's Donnchadh Ó Laoghaire characterised this as shameful, arrogant and fundamentally anti-democratic, and People Before Profit TD Richard Boyd Barrett expressed similar objections.
-    zh: 新芬黨的多納哈·奧利里形容此舉可恥、傲慢且根本上反民主，人民先於利潤黨國會議員理查·博伊德·巴雷特也表達了類似的反對意見。
-IELTS P5 S1: Nevertheless, Minister for Foreign Affairs and Defence Helen McEntee rejected these criticisms, asserting that Sinn Féin was spreading falsehoods and emphasising that the committee had already devoted more than 16 hours to the bill, with approximately 30 hours of debate since May.
-    zh: 儘管如此，外交暨國防部長海倫·麥肯蒂駁斥這些批評，堅稱新芬黨在散布不實言論，並強調委員會已為該法案投入超過16小時，自五月以來約有30小時的辯論。
-IELTS P5 S2: A final vote is expected on Wednesday, 9 December.
-    zh: 最後表決預計在12月9日星期三舉行。
+IELTS P1 S1: The Irish Fiscal Advisory Council has issued a substantial warning about the sustainability of the public finances, characterising current policy as "Jenga budgeting".
+    zh: 愛爾蘭財政諮詢委員會針對公共財政的可持續性發出重大警告，將當前政策形容為「疊疊樂式編列預算」。
+IELTS P1 S2: The metaphor refers to a process whereby additional expenditure is placed on top of the fiscal structure while its foundations are simultaneously weakened.
+    zh: 這個比喻指的是一種過程：額外支出被放在財政結構的頂端，同時其根基卻遭到削弱。
+IELTS P2 S1: The council's principal concern is that rising expenditure is contingent upon excess corporation tax, which the Department of Finance estimates at €18.8 billion this year.
+    zh: 委員會的主要擔憂在於，不斷增加的支出取決於超額公司稅，財政部估計今年這筆稅收為188億歐元。
+IELTS P2 S2: Moreover, this revenue is highly concentrated, with three large companies contributing approximately 43% of corporation tax last year.
+    zh: 此外，這項收入高度集中，去年三家大公司貢獻了約43%的公司稅。
+IELTS P3 S1: When this windfall is excluded, the deficit amounts to almost €11 billion this year and is projected to reach approximately €20 billion by 2030.
+    zh: 若排除這筆意外收入，今年赤字將近110億歐元，預計到2030年將達到約200億歐元。
+IELTS P3 S2: Net expenditure has increased by around 10% annually since 2022.
+    zh: 自2022年以來，淨支出每年增加約10%。
+IELTS P3 S3: Consequently, the council argues that a mild economic downturn, or the loss of half of the excess receipts, could place national debt on an unsustainable path.
+    zh: 因此，委員會認為，輕微的經濟下滑或失去一半超額稅收，都可能使國債走上不可持續的道路。
+IELTS P4 S1: The report further identifies significant shortfalls.
+    zh: 報告進一步指出重大的資金缺口。
+IELTS P4 S2: A €1.6 billion unallocated fund is expected to be exceeded by €1.8 billion of unbudgeted measures, health spending appears to be approximately €0.9 billion short, and the public sector pay agreement may cost €1.7 billion compared with an allocation of €1.2 billion.
+    zh: 預計預算外措施將耗資18億歐元，超過16億歐元的未分配基金，衛生支出似乎短缺約9億歐元，而公部門薪資協議可能花費17億歐元，撥款卻只有12億歐元。
+IELTS P5 S1: The chair, Seamus Coffey, contended that the State is building higher on an increasingly narrow base.
+    zh: 主席西莫斯．柯菲主張，國家正在日益狹窄的基礎上越蓋越高。
+IELTS P5 S2: The council therefore recommends a statutory spending rule, realistic multi-year budgets and a broader tax base, together with greater saving of windfall revenue.
+    zh: 因此，委員會建議制定法定支出規定、務實的多年期預算與更廣的稅基，並更多地儲蓄意外稅收。
+IELTS P5 S3: Nevertheless, the Department of Finance had not responded at the time of reporting.
+    zh: 然而，截至報導時，財政部尚未回應。
 
-## reading questions (file reason/2026-12-01.json)
-Q1 [main]: Which statement best captures the main point of the passage?
-   A. The Dáil has already voted to abolish the Triple Lock.
-   B. The UN Security Council has asked Ireland to change how it deploys troops.
-   C. Opposition parties accuse the Government of rushing a bill to scrap the Triple Lock, while the minister insists there has been enough debate.  <- answer
-   D. The Defence Committee has rejected all 224 amendments to the bill.
-   explanation: Opposition parties "have accused the Government of unduly accelerating legislation designed to abolish the Triple Lock", while Helen McEntee "rejected these criticisms", citing "approximately 30 hours of debate". The final vote is still "expected on Wednesday, 9 December" (A); the UN is not asking for change (B); the committee is "currently considering" the amendments (D).
-Q2 [infer]: What would change for a peacekeeping deployment of 12 or more troops if the bill passes?
-   A. It would no longer require UN Security Council approval.  <- answer
-   B. It would need approval from the Seanad as well as the Dáil.
-   C. It would require only the approval of the Defence Committee.
-   D. It would no longer need any vote in the Dáil.
-   explanation: Currently deployment is "contingent upon approval from the Government, the Dáil and the UN Security Council"; the Coalition wants it to "depend exclusively on Government and Dáil approval" — so the UN step would be removed, while the Dáil vote stays (D is wrong).
-Q3 [tone]: How would you describe Donnchadh Ó Laoghaire's attitude towards the Government's plan?
-   A. Cautiously supportive
-   B. Indifferent
-   C. Mildly amused
-   D. Strongly condemnatory  <- answer
-   explanation: He "characterised this as shameful, arrogant and fundamentally anti-democratic" — very strong, critical language, showing strong condemnation.
+## reading questions (file reason/2026-12-02.json)
+Q1 [main]: What is the main message of the Fiscal Advisory Council's report as described in the passage?
+   A. Ireland's public finances are healthy because corporation tax receipts are spread across many companies.
+   B. Government spending is growing on top of an unreliable revenue base of windfall corporation tax, putting the public finances at risk.  <- answer
+   C. The Department of Finance has agreed to introduce a statutory spending rule.
+   D. Public sector pay should be cut to €1.2 billion to balance the budget.
+   explanation: The council warns of "Jenga budgeting" — "additional expenditure is placed on top of the fiscal structure while its foundations are simultaneously weakened" — and says rising spending "is contingent upon excess corporation tax". The revenue is "highly concentrated" (A); the Department "had not responded" (C); €1.2 billion is the existing allocation, not a proposed cut (D).
+Q2 [infer]: What can be inferred about why the concentration of corporation tax is a concern?
+   A. It means corporation tax is the smallest source of government revenue.
+   B. It shows that the deficit will fall to zero by 2030.
+   C. It proves that most Irish companies pay no tax at all.
+   D. If even one of the few large companies paid less tax, revenue could fall sharply.  <- answer
+   explanation: The passage notes that three large companies contributed approximately 43% of corporation tax last year and warns that "the loss of half of the excess receipts could place national debt on an unsustainable path" — implying dependence on a few firms makes revenue fragile. The deficit is projected to reach "approximately €20 billion by 2030" (B); A and C are not stated.
+Q3 [purpose]: Why does the writer explain the 'Jenga budgeting' metaphor in the first paragraph?
+   A. To make clear the council's warning that spending is being stacked higher while the base supporting it becomes weaker.  <- answer
+   B. To suggest that the council's report is not meant to be taken seriously.
+   C. To describe a popular game played by members of the Department of Finance.
+   D. To show that the government's budgets are carefully balanced.
+   explanation: The writer explains that the metaphor "refers to a process whereby additional expenditure is placed on top of the fiscal structure while its foundations are simultaneously weakened", echoed later when Coffey says the State "is building higher on an increasingly narrow base". It clarifies a serious warning, not a joke (B), a literal game (C) or praise (D).
 
 
-# 2026-12-01-3  (Ireland national)
-date: 2026-12-01 | rank: 3 | topic: 勞資 | main level: B2
-file: articles/2026-12-01-3.json
+# 2026-12-02-3  (Ireland national)
+date: 2026-12-02 | rank: 3 | topic: 住房 | main level: B2
+file: articles/2026-12-02-3.json
 
 ## title
-AI Could Replace 200,000 Irish Jobs, Study Says, as Dublin Hosts EU Work Conference
+Short-Term Letting Register Opens as Dublin Says 2,500 Illegal Holiday Lets Closed
 
 ## summaries
-- summaryEn: An EU conference in Dublin is discussing AI and work, and an Irish study says AI could replace about 200,000 jobs.
-- summaryZh: 歐盟工作未來會議在都柏林舉行；研究稱AI或取代愛爾蘭約20萬個工作。
-- summaryJa: ダブリンでEUの「仕事の未来」会議が開かれ、AIがアイルランドの約20万人分の仕事を置き換える可能性があるとの研究が紹介された。
-- summaryKo: 더블린에서 EU '일의 미래' 회의가 열렸으며, 한 연구는 AI가 아일랜드 일자리 약 20만 개를 대체할 수 있다고 본다.
-- summaryEs: Dublín acoge una conferencia de la UE sobre el futuro del trabajo; un estudio estima que la IA podría sustituir unos 200.000 empleos en Irlanda.
-- summaryHi: डबलिन में EU के 'काम का भविष्य' सम्मेलन में AI पर चर्चा; एक अध्ययन के अनुसार AI आयरलैंड की लगभग 2 लाख नौकरियाँ ले सकता है।
+- summaryEn: A new register for short-term holiday lets opens today in Ireland, and Dublin has already closed over 2,500 illegal ones.
+- summaryZh: 全國短期出租登記今日開放，都柏林已關閉逾2,500間非法民宿。
+- summaryJa: アイルランドで短期賃貸の全国登録制度が本日開始。ダブリンではすでに違法な民泊2,500件以上が閉鎖された。
+- summaryKo: 아일랜드 단기 임대 전국 등록제가 오늘 시작됐으며, 더블린은 이미 불법 숙소 2,500곳 이상을 폐쇄했다.
+- summaryEs: Abre hoy en Irlanda el registro nacional de alquileres de corta duración; Dublín ya ha cerrado más de 2.500 pisos turísticos ilegales.
+- summaryHi: आयरलैंड में शॉर्ट-टर्म किराये के लिए नया राष्ट्रीय रजिस्टर आज खुला; डबलिन अब तक 2,500 से अधिक अवैध हॉलिडे होम बंद कर चुका है।
 
 ## sources
-- RTÉ News: https://www.rte.ie/news/2026/1201/1601211-ai-employment/
+- The Irish Times: https://www.irishtimes.com/ireland/dublin/2026/12/01/more-than-2500-illegal-holiday-lets-closed-down-in-dublin/
 
 ## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
 
 ## level A2
-A2 P1 S1: Ireland is holding a big meeting in Dublin about the future of work.
-    zh: 愛爾蘭正在都柏林舉行一場關於未來工作的大型會議。
-A2 P1 S2: It is part of Ireland's EU Presidency, when Ireland leads EU meetings for six months.
-    zh: 這是愛爾蘭擔任歐盟輪值主席國的一部分，期間愛爾蘭主持歐盟會議六個月。
-A2 P2 S1: A European study says AI is not destroying lots of jobs yet.
-    zh: 一項歐洲研究說，AI目前還沒有消滅大量工作。
-A2 P2 S2: But some companies are hiring fewer junior workers in jobs where AI is used.
-    zh: 但有些公司在使用AI的職位上，雇用的初階員工變少了。
-A2 P3 S1: An Irish study from April says AI could replace about 200,000 jobs in Ireland.
-    zh: 四月的一項愛爾蘭研究說，AI可能取代愛爾蘭大約20萬個工作。
-A2 P3 S2: That is about 7% of all jobs.
-    zh: 這大約是所有工作的7%。
-A2 P4 S1: Climate change and older populations are also changing work.
-    zh: 氣候變遷和人口老化也正在改變工作。
-A2 P4 S2: Climate change already affects the safety of workers.
-    zh: 氣候變遷已經影響到工人的安全。
-A2 P5 S1: Minister Peter Burke says Europe must be ready.
-    zh: 部長彼得·伯克說，歐洲必須做好準備。
-A2 P5 S2: He wants more money for skills and training.
-    zh: 他希望在技能和培訓上投入更多資金。
+A2 P1 S1: Many people in Dublin rent out homes to tourists for short stays.
+    zh: 許多都柏林人把房子短期出租給遊客。
+A2 P1 S2: Some of these holiday homes break the planning rules.
+    zh: 其中一些度假屋違反了規劃規定。
+A2 P2 S1: Dublin City Council says it has closed more than 2,500 illegal holiday homes.
+    zh: 都柏林市議會表示，已關閉超過2,500間非法度假屋。
+A2 P2 S2: It thinks about 3,500 more may still break the rules.
+    zh: 議會認為還有約3,500間可能仍在違規。
+A2 P3 S1: From today, owners must join a new list, called a register.
+    zh: 從今天起，屋主必須加入一份新的名單，叫做登記冊。
+A2 P3 S2: It costs €25.
+    zh: 費用是25歐元。
+A2 P3 S3: Owners have until 31 January to sign up.
+    zh: 屋主可在1月31日前完成登記。
+A2 P3 S4: The rule is for stays of up to 21 nights in a row, even for one room.
+    zh: 這項規定適用於最長連續21晚的住宿，即使只出租一個房間也一樣。
+A2 P4 S1: Each owner gets a number.
+    zh: 每位屋主都會拿到一個號碼。
+A2 P4 S2: The number must be on every advert.
+    zh: 這個號碼必須出現在每則廣告上。
+A2 P4 S3: Without a number, owners cannot advertise on websites like Airbnb.
+    zh: 沒有號碼的屋主，就不能在Airbnb等網站上刊登廣告。
+A2 P5 S1: The aim is to bring homes back for people who want to rent for a long time.
+    zh: 目的是把房子還給想長期租屋的人。
 
 ## level B1
-B1 P1 S1: The effect of artificial intelligence (AI) on jobs is being discussed at a conference in Dublin today.
-    zh: 人工智慧（AI）對工作的影響，今天在都柏林的一場會議上討論。
-B1 P1 S2: The Department of Enterprise is hosting the event as part of Ireland's EU Presidency, and Minister Peter Burke is opening it.
-    zh: 企業部作為愛爾蘭歐盟輪值主席國活動的一部分主辦這場會議，由部長彼得·伯克揭幕。
-B1 P2 S1: The conference is based on a study by Eurofound, an EU agency.
-    zh: 會議以歐盟機構Eurofound的一項研究為基礎。
-B1 P2 S2: It says three big changes are shaping work in Europe: climate change, new digital technology and an ageing population.
-    zh: 研究指出，有三大變化正在塑造歐洲的工作：氣候變遷、新的數位科技和人口老化。
-B1 P3 S1: On AI, Eurofound says there is no clear sign yet that large numbers of jobs are disappearing.
-    zh: 關於AI，Eurofound說目前還沒有明確跡象顯示大量工作正在消失。
-B1 P3 S2: However, some studies show that companies are hiring fewer junior workers in jobs where AI is widely used.
-    zh: 不過，一些研究顯示，在廣泛使用AI的職位上，公司雇用的初級員工變少了。
-B1 P4 S1: In Ireland, a study by the ESRI and the Department of Finance in April said about 7% of jobs, or around 200,000, could be replaced by AI in the short to medium term.
-    zh: 在愛爾蘭，ESRI和財政部四月的一項研究說，在短中期內，約7%的工作，也就是大約20萬個，可能被AI取代。
-B1 P5 S1: Eurofound also says climate change already affects workers' safety, and that cutting carbon will probably create slightly more jobs, especially in construction.
-    zh: Eurofound也說，氣候變遷已經影響工人的安全，而減少碳排放可能會稍微增加工作機會，特別是在營建業。
-B1 P5 S2: Mr Burke said Europe must be ready to respond and called for more investment in skills.
-    zh: 伯克先生說歐洲必須準備好應對，並呼籲在技能上投入更多資金。
+B1 P1 S1: A new national register for short-term lets opens today.
+    zh: 全國性的短期出租登記系統今天開放。
+B1 P1 S2: Owners who rent out a house, an apartment or even one bedroom for stays of up to 21 nights in a row must sign up with Fáilte Ireland, the tourism agency.
+    zh: 凡是出租房子、公寓甚至一間臥室、每次住宿最長連續21晚的屋主，都必須向旅遊機構愛爾蘭旅遊局（Fáilte Ireland）登記。
+B1 P1 S3: They have until 31 January to apply, and it costs €25.
+    zh: 他們可在1月31日前申請，費用為25歐元。
+B1 P2 S1: Each owner will get a registration number, and it must appear on every advert.
+    zh: 每位屋主會得到一個登記號碼，而且必須出現在每則廣告上。
+B1 P2 S2: Owners must also give the exact address of the property, which the local council can see.
+    zh: 屋主還必須提供房產的確切地址，地方議會可以看到。
+B1 P2 S3: They must say that they follow the planning rules.
+    zh: 他們必須聲明自己遵守規劃規定。
+B1 P2 S4: Owners who do not register will not be able to advertise on websites such as Airbnb.
+    zh: 未登記的屋主將無法在Airbnb等網站刊登廣告。
+B1 P3 S1: Renting a room in your own home, or a whole home for fewer than 90 days a year, does not need planning permission.
+    zh: 出租自家的一個房間，或一年出租整間房子少於90天，不需要規劃許可。
+B1 P3 S2: Renting a whole home for longer does.
+    zh: 出租整間房子超過這個天數就需要。
+B1 P3 S3: In towns and cities with more than 20,000 people, this permission will usually be refused.
+    zh: 在人口超過兩萬的城鎮，這種許可通常會被拒絕。
+B1 P3 S4: Owners who need permission can register first and then have two years to get it.
+    zh: 需要許可的屋主可以先登記，之後有兩年時間取得許可。
+B1 P4 S1: Dublin City Council says it has already closed more than 2,500 illegal holiday lets.
+    zh: 都柏林市議會表示，已關閉超過2,500間非法度假出租房。
+B1 P4 S2: It believes about 3,500 more may still break the rules.
+    zh: 議會認為還有約3,500間可能仍在違規。
+B1 P4 S3: John Downey, who leads planning enforcement at the council, said the work had been very slow and difficult.
+    zh: 負責議會規劃執法的約翰．唐尼說，這項工作一直非常緩慢且困難。
+B1 P4 S4: Now, he said, the council will know exactly which properties are advertised.
+    zh: 他說，現在議會將能確切知道哪些房產在刊登廣告。
+B1 P5 S1: The main aim of the register is to bring homes back to the long-term rental market.
+    zh: 登記制度的主要目的是讓房屋回到長期租賃市場。
 
 ## level B2
-B2 P1 S1: The impact of artificial intelligence on employment is on the agenda at an EU Presidency conference on the future of work, which is being hosted in Dublin by the Department of Enterprise and opened by Minister Peter Burke.
-    zh: 人工智慧對就業的影響，是一場歐盟輪值主席國「工作的未來」會議的議題之一；會議由企業部在都柏林主辦，並由部長彼得·伯克揭幕。
-B2 P2 S1: The event draws on research by Eurofound, the EU agency that studies living and working conditions, which says Europe's world of work is being reshaped by climate change, digital transformation and demographic change.
-    zh: 這場活動借鑒了Eurofound的研究——該歐盟機構研究生活與工作條件——研究指出，歐洲的工作世界正被氣候變遷、數位轉型和人口結構變化重塑。
-B2 P3 S1: According to Eurofound, overall evidence does not point to large-scale job losses from AI so far.
-    zh: 根據Eurofound，整體證據目前並未顯示AI造成大規模失業。
-B2 P3 S2: Nevertheless, some studies have found weaker hiring of junior staff in occupations that are highly exposed to the technology.
-    zh: 儘管如此，一些研究發現，在高度接觸這項技術的職業中，招募的初階員工人數有所減少。
-B2 P4 S1: Closer to home, a study published in April by the ESRI and the Department of Finance estimated that around 7% of current Irish jobs, roughly 200,000 positions, could be displaced by AI in the short to medium term.
-    zh: 在國內，ESRI和財政部四月發表的一項研究估計，在短中期內，愛爾蘭目前約7%的工作，大約20萬個職位，可能被AI取代。
-B2 P5 S1: Eurofound also found that climate change is already affecting worker safety and productivity, while the shift away from carbon is likely to have a modestly positive effect on employment, particularly in construction, which faces skills shortages.
-    zh: Eurofound也發現，氣候變遷已在影響工人的安全和生產力，而擺脫碳排放的轉變可能對就業產生小幅的正面效果，特別是在面臨技能短缺的營建業。
-B2 P5 S2: Mr Burke said Europe must be ready to respond and called for investment in skills and workforce participation.
-    zh: 伯克先生說歐洲必須準備好應對，並呼籲投資技能、提高勞動參與。
+B2 P1 S1: Fáilte Ireland's new register for short-term lets opens today, and property owners have until 31 January to apply.
+    zh: 愛爾蘭旅遊局新的短期出租登記系統今天開放，屋主可在1月31日前申請。
+B2 P1 S2: Anyone offering a house, apartment or even a single bedroom for stays of up to 21 consecutive nights must register, at a cost of €25.
+    zh: 任何以最長連續21晚為期出租房子、公寓甚至單一臥室的人都必須登記，費用為25歐元。
+B2 P2 S1: Once registered, owners receive a number that must be displayed on every advertisement.
+    zh: 登記後，屋主會收到一個號碼，必須展示在每則廣告上。
+B2 P2 S2: They must also provide the exact address of the property, which will be shared with the local council, and declare that they comply with planning regulations.
+    zh: 他們還必須提供房產的確切地址（該地址將與地方議會共享），並聲明遵守規劃法規。
+B2 P2 S3: Owners who fail to register will no longer be able to advertise on platforms such as Airbnb.
+    zh: 未登記的屋主將不能再於Airbnb等平台刊登廣告。
+B2 P3 S1: Letting a room in your home, or a whole property for fewer than 90 days a year, does not require planning permission.
+    zh: 出租自家一個房間，或一年出租整個房產少於90天，不需要規劃許可。
+B2 P3 S2: Beyond that limit, permission is needed, and it will generally be refused in towns and cities with populations above 20,000.
+    zh: 超過這個上限就需要許可，而在人口超過兩萬的城鎮，許可通常會被拒絕。
+B2 P3 S3: Owners who need permission can still register and will then have two years to obtain it.
+    zh: 需要許可的屋主仍可登記，之後將有兩年時間取得許可。
+B2 P4 S1: Dublin City Council says it has already shut down more than 2,500 illegal holiday lets, and it estimates that around 3,500 more may not comply with planning law.
+    zh: 都柏林市議會表示，已關閉超過2,500間非法度假出租房，並估計約有3,500間可能不符合規劃法。
+B2 P4 S2: John Downey, its planning enforcement manager, described the work as extremely time-consuming, but said the council would now know exactly which properties were being advertised.
+    zh: 議會規劃執法經理約翰．唐尼形容這項工作極其耗時，但表示議會現在將確切掌握哪些房產正在刊登廣告。
+B2 P5 S1: The register's main purpose is to return homes to the long-term rental market.
+    zh: 登記制度的主要目的是讓房屋重回長期租賃市場。
 
 ## level C1
-C1 P1 S1: Artificial intelligence and its ramifications for employment take centre stage today at an EU Presidency conference on the future of work, convened in Dublin by the Department of Enterprise and opened by Minister Peter Burke.
-    zh: 人工智慧及其對就業的連帶影響，今天成為歐盟輪值主席國「工作的未來」會議的焦點；會議由企業部在都柏林召開，部長彼得·伯克揭幕。
-C1 P2 S1: Proceedings are underpinned by Eurofound research contending that three forces are transforming European working life: climate change, digitalisation and demographic shifts.
-    zh: 會議以Eurofound的研究為基礎，該研究主張有三股力量正在改變歐洲的職場生活：氣候變遷、數位化和人口結構轉變。
-C1 P3 S1: Eurofound finds that aggregate evidence has yet to reveal wholesale job destruction attributable to AI, though certain studies detect a softening in the recruitment of junior staff in roles most exposed to the technology.
-    zh: Eurofound發現，整體證據尚未顯示可歸因於AI的大規模工作消失，不過某些研究察覺到，在最受這項技術影響的職位上，初級員工的招聘有所放緩。
-C1 P4 S1: Domestically, an ESRI and Department of Finance analysis published in April reckoned that some 7% of existing Irish jobs, or approximately 200,000 roles, could be displaced by AI in the short to medium term.
-    zh: 在國內，ESRI和財政部四月發表的分析估計，在短中期內，愛爾蘭現有約7%的工作，約20萬個職位，可能被AI取代。
-C1 P5 S1: The agency also observed that climate change is already eroding worker safety and productivity, whereas decarbonisation should yield a modest net gain in employment, notably in a construction sector grappling with skills shortages.
-    zh: 該機構也指出，氣候變遷已在侵蝕工人的安全和生產力，而去碳化應會為就業帶來小幅淨增長，尤其是在苦於技能短缺的營建業。
-C1 P5 S2: Mr Burke insisted that Europe must be ready to respond, urging investment in skills and greater workforce participation.
-    zh: 伯克先生堅稱歐洲必須準備好應對，並力促投資技能、提高勞動參與。
+C1 P1 S1: A long-awaited national register of short-term lets, operated by Fáilte Ireland, opens today, giving property owners until 31 January to sign up.
+    zh: 由愛爾蘭旅遊局營運、期待已久的全國短期出租登記系統今天開放，屋主可在1月31日前登記。
+C1 P1 S2: The obligation extends to anyone advertising a house, apartment or even a spare bedroom for stays of up to 21 consecutive nights, and carries a modest fee of €25.
+    zh: 這項義務涵蓋任何為最長連續21晚住宿刊登房子、公寓甚至空房間廣告的人，並需繳交25歐元的小額費用。
+C1 P2 S1: Registered owners will be issued with a number that must feature on every listing.
+    zh: 已登記的屋主將獲發一個號碼，必須出現在每則刊登資訊上。
+C1 P2 S2: They will also have to disclose the precise address of the property, which councils will be able to access, and confirm that they are compliant with planning rules.
+    zh: 他們還必須提供房產的精確地址（議會可以查閱），並確認自己符合規劃規定。
+C1 P2 S3: Those who fail to register will be barred from advertising on platforms such as Airbnb.
+    zh: 未登記者將被禁止在Airbnb等平台刊登廣告。
+C1 P3 S1: Renting out a room in one's own home, or an entire property for fewer than 90 days a year, is exempt from planning permission.
+    zh: 出租自家的一個房間，或一年出租整個房產少於90天，可豁免規劃許可。
+C1 P3 S2: Beyond that threshold, permission is required, and it will generally be refused in urban areas with populations exceeding 20,000.
+    zh: 超過這個門檻就需要許可，而在人口超過兩萬的都市地區通常會被拒絕。
+C1 P3 S3: Owners lacking permission may still register and will then have two years to regularise their position.
+    zh: 沒有許可的屋主仍可登記，之後有兩年時間讓自己的狀況合法化。
+C1 P4 S1: Dublin City Council says it has already closed down more than 2,500 illegal holiday lets and suspects that roughly 3,500 more are flouting planning law.
+    zh: 都柏林市議會表示，已關閉超過2,500間非法度假出租房，並懷疑另有約3,500間正公然違反規劃法。
+C1 P4 S2: Its planning enforcement manager, John Downey, called the work painstaking, but predicted that the register would reveal exactly which properties were being advertised.
+    zh: 議會規劃執法經理約翰．唐尼形容這項工作艱辛繁瑣，但預測登記系統將清楚揭示哪些房產正在刊登廣告。
+C1 P5 S1: Ultimately, the scheme is designed to return homes to the long-term rental market.
+    zh: 歸根究柢，這項制度旨在讓房屋重回長期租賃市場。
 
 ## level IELTS
-IELTS P1 S1: The implications of artificial intelligence for employment are a central theme of an EU Presidency conference on the future of work, which the Department of Enterprise is hosting in Dublin and which Minister Peter Burke is opening.
-    zh: 人工智慧對就業的影響是歐盟輪值主席國「工作的未來」會議的核心主題，該會議由企業部在都柏林主辦，部長彼得·伯克揭幕。
-IELTS P2 S1: The conference is informed by Eurofound research, which identifies climate change, digital transformation and demographic change as the principal forces reshaping European labour markets.
-    zh: 會議以Eurofound的研究為依據，該研究認為氣候變遷、數位轉型和人口結構變化是重塑歐洲勞動市場的主要力量。
-IELTS P3 S1: According to Eurofound, aggregate data do not yet indicate large-scale job destruction as a consequence of AI.
-    zh: 根據Eurofound，整體數據尚未顯示AI導致大規模的工作消失。
-IELTS P3 S2: Nevertheless, several studies have identified a decline in the recruitment of junior workers in occupations with substantial exposure to the technology.
-    zh: 儘管如此，有數項研究發現，在大量接觸這項技術的職業中，初級員工的招聘有所下降。
-IELTS P4 S1: In the Irish context, an analysis by the ESRI and the Department of Finance published in April estimated that approximately 7% of current jobs, equivalent to roughly 200,000 positions, could be displaced by AI in the short to medium term.
-    zh: 就愛爾蘭而言，ESRI和財政部四月發表的分析估計，在短中期內，目前約7%的工作，相當於大約20萬個職位，可能被AI取代。
-IELTS P5 S1: Eurofound further reported that climate change is already compromising worker safety and productivity, whereas decarbonisation is expected to generate a modestly positive employment effect, particularly in construction, a sector constrained by skills shortages.
-    zh: Eurofound進一步指出，氣候變遷已在損害工人的安全和生產力，而去碳化預計會帶來小幅正面的就業效果，特別是在受技能短缺限制的營建業。
-IELTS P5 S2: Consequently, Mr Burke argued that Europe must be prepared to respond, advocating greater investment in skills and workforce participation.
-    zh: 因此，伯克先生主張歐洲必須準備好應對，並倡議加強對技能和勞動參與的投資。
+IELTS P1 S1: A national register of short-term lets, administered by Fáilte Ireland, opens today, and property owners have until 31 January to comply.
+    zh: 由愛爾蘭旅遊局管理的全國短期出租登記系統今天開放，屋主須在1月31日前完成。
+IELTS P1 S2: The requirement applies to any house, apartment or individual bedroom offered for stays of up to 21 consecutive nights, and registration is contingent upon a fee of €25.
+    zh: 這項要求適用於任何出租作最長連續21晚住宿的房子、公寓或單一臥室，且登記須以繳交25歐元費用為條件。
+IELTS P2 S1: Upon registration, owners are allocated a number that must appear on all advertisements.
+    zh: 登記後，屋主會獲分配一個號碼，必須出現在所有廣告上。
+IELTS P2 S2: They are also obliged to disclose the exact address of the property, which will be accessible to local authorities, and to declare that they comply with planning regulations.
+    zh: 他們也有義務公開房產的確切地址（地方當局可查閱），並聲明遵守規劃法規。
+IELTS P2 S3: Consequently, owners who do not register will be unable to advertise on platforms such as Airbnb.
+    zh: 因此，未登記的屋主將無法在Airbnb等平台刊登廣告。
+IELTS P3 S1: Letting a room within one's own home, or an entire dwelling for fewer than 90 days annually, does not necessitate planning permission.
+    zh: 出租自家內的一個房間，或每年出租整間住宅少於90天，不需要規劃許可。
+IELTS P3 S2: Beyond this threshold, however, permission is mandatory and will generally be refused in urban areas with populations exceeding 20,000.
+    zh: 然而，超過這個門檻，許可便是強制性的，而且在人口超過兩萬的都市地區通常會被拒絕。
+IELTS P3 S3: Nevertheless, owners lacking permission may register and subsequently have two years to obtain it.
+    zh: 儘管如此，沒有許可的屋主仍可登記，隨後有兩年時間取得許可。
+IELTS P4 S1: Dublin City Council reports that it has already closed more than 2,500 illegal holiday lets, and it estimates that approximately 3,500 more may not comply with planning law.
+    zh: 都柏林市議會報告，已關閉超過2,500間非法度假出租房，並估計約有3,500間可能不符合規劃法。
+IELTS P4 S2: John Downey, its planning enforcement manager, characterised the enforcement process as painstaking, but anticipated that the register would reveal precisely which properties were being advertised.
+    zh: 議會規劃執法經理約翰．唐尼形容執法過程艱辛繁瑣，但預期登記系統將精確揭示哪些房產正在刊登廣告。
+IELTS P5 S1: The fundamental objective of the register is to return homes to the long-term rental market.
+    zh: 登記制度的根本目標是讓房屋重回長期租賃市場。
 
-## reading questions (file reason/2026-12-01.json)
-Q1 [main]: Which statement best captures the main point of the passage?
-   A. Eurofound has found that AI has already destroyed large numbers of jobs across Europe.
-   B. Climate change is the only force affecting European labour markets.
-   C. Ireland has decided to restrict the use of AI to protect 200,000 jobs.
-   D. A Dublin EU conference is examining how AI, climate change and demographic change will reshape work, amid estimates that AI could displace about 200,000 Irish jobs.  <- answer
-   explanation: The conference has AI as "a central theme", Eurofound names "climate change, digital transformation and demographic change" as the main forces, and an ESRI analysis estimated "roughly 200,000 positions" could be displaced. Aggregate data "do not yet indicate large-scale job destruction" (A); climate is one of three forces (B); no restriction is mentioned (C).
-Q2 [infer]: What does the passage suggest about AI's effect on junior workers?
-   A. They are the group least affected by AI.
-   B. They may find it harder to get hired in jobs that are highly exposed to AI.  <- answer
-   C. They are being retrained in construction to replace older workers.
-   D. They have already lost most of their jobs to AI.
-   explanation: Although overall data show no mass job losses, "several studies have identified a decline in the recruitment of junior workers in occupations with substantial exposure to the technology" — i.e. fewer entry-level hires, not mass job losses (D).
-Q3 [purpose]: Why does the writer mention construction in the final paragraph?
-   A. To show that construction jobs will be replaced by AI first.
-   B. To explain why the conference is being held in Dublin.
-   C. To give an example of a sector where decarbonisation may add jobs but skills are lacking.  <- answer
-   D. To argue that climate change has improved worker productivity.
-   explanation: Decarbonisation is expected "to generate a modestly positive employment effect, particularly in construction, a sector constrained by skills shortages" — an example linking job growth to the need for skills, which supports Burke's call for "greater investment in skills".
+## reading questions (file reason/2026-12-02.json)
+Q1 [main]: Which statement best summarises the passage?
+   A. Airbnb has been banned in Dublin following the closure of 2,500 holiday lets.
+   B. Planning permission is no longer needed for short-term lets in urban areas.
+   C. Fáilte Ireland will charge owners €25 per night for each short-term let.
+   D. A new national register for short-term lets opens, requiring owners to register in order to advertise, with the aim of returning homes to long-term renting.  <- answer
+   explanation: The passage says the register "opens today", owners "who do not register will be unable to advertise on platforms such as Airbnb", and "the fundamental objective of the register is to return homes to the long-term rental market". Airbnb is not banned (A); permission is "mandatory" beyond 90 days (B); the €25 is a one-off registration fee (C).
+Q2 [infer]: What does John Downey's comment suggest about how the register will help the council?
+   A. The register will replace the need for any planning enforcement.
+   B. It will show exactly which properties are being advertised, making it easier to find those breaking planning law.  <- answer
+   C. It will allow the council to collect higher fees from owners.
+   D. It proves that all 3,500 suspected lets are legal.
+   explanation: Downey "characterised the enforcement process as painstaking, but anticipated that the register would reveal precisely which properties were being advertised" — implying it will make enforcement easier, not unnecessary (A). Fees (C) are not linked to his comment, and the 3,500 "may not comply with planning law" (D).
+Q3 [purpose]: Why does the writer mention that owners without permission 'may register and subsequently have two years to obtain it'?
+   A. To show that the register will immediately shut down all unauthorised lets.
+   B. To criticise Fáilte Ireland for charging a fee.
+   C. To point out that lacking planning permission does not stop an owner from registering at first.  <- answer
+   D. To explain why rooms in one's own home need planning permission.
+   explanation: The sentence begins "Nevertheless", contrasting with the strict rule that permission "is mandatory" beyond 90 days, to show that "owners lacking permission may register and subsequently have two years to obtain it". It does not claim immediate closures (A), criticise the fee (B), or concern rooms in one's home, which "does not necessitate planning permission" (D).
 
 
-# 2026-12-01-4  (Ireland national)
-date: 2026-12-01 | rank: 4 | topic: 健康 | main level: B2
-file: articles/2026-12-01-4.json
+# 2026-12-02-4  (Ireland national)
+date: 2026-12-02 | rank: 4 | topic: 教育 | main level: B2
+file: articles/2026-12-02-4.json
 
 ## title
-People With Serious Liver Disease Die Up to 24 Years Younger, Report Finds
+Record 85,000 Students Get State Grants as Rents and Living Costs Climb
 
 ## summaries
-- summaryEn: A report finds people with serious liver disease in Ireland die at about 60, much younger than with other serious illnesses.
-- summaryZh: 報告：愛爾蘭晚期肝病患者死亡年齡中位數僅60歲，酒精為主要風險因素。
-- summaryJa: 全国調査報告によると、アイルランドの進行した肝疾患の患者は死亡年齢の中央値が60歳で、他の重い病気より18〜24歳若い。
-- summaryKo: 국가 보고서에 따르면 아일랜드 진행성 간 질환 환자의 사망 연령 중앙값은 60세로, 다른 중증 질환보다 18~24년 이르다.
-- summaryEs: Un informe nacional halla que los pacientes irlandeses con enfermedad hepática avanzada mueren a una edad mediana de 60 años, hasta 24 años antes que con otras enfermedades graves.
-- summaryHi: एक राष्ट्रीय रिपोर्ट के अनुसार आयरलैंड में गंभीर लिवर रोग के मरीज़ों की मृत्यु के समय आयु का मध्यक 60 वर्ष है, जो दूसरी गंभीर बीमारियों से 18–24 साल पहले है।
+- summaryEn: A record 85,000 students got State Susi grants last year as rents and living costs rose.
+- summaryZh: 2025-26學年逾8.5萬名學生獲SUSI助學金，創歷史新高。
+- summaryJa: 家賃や生活費の高騰を背景に、2025-26年度に過去最多の8万5千人超の学生がSUSI助成金を受給した。
+- summaryKo: 집세와 생활비 상승 속에 2025-26학년도에 역대 최다인 8만 5천 명 이상의 학생이 SUSI 보조금을 받았다.
+- summaryEs: Más de 85.000 estudiantes recibieron becas Susi del Estado en 2025-26, un récord, por la subida de los alquileres y del coste de vida.
+- summaryHi: 2025-26 में रिकॉर्ड 85,000 से अधिक छात्रों को सरकारी Susi अनुदान मिला, क्योंकि किराया और जीवन-यापन का खर्च बढ़ रहा है।
 
 ## sources
-- The Irish Times: https://www.irishtimes.com/health/2026/11/30/patients-dying-far-younger-from-liver-disease-than-other-serious-illnesses-study-finds/
+- The Irish Times: https://www.irishtimes.com/ireland/education/2026/12/01/record-numbers-of-students-receive-state-grants-as-housing-and-cost-of-living-pressures-increase/
 
 ## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
 
 ## level A2
-A2 P1 S1: A new report looks at people in Irish hospitals with serious liver disease.
-    zh: 一份新報告研究了愛爾蘭醫院裡患有嚴重肝病的人。
-A2 P1 S2: It studied more than 22,000 patients from 2017 to 2024.
-    zh: 它研究了2017年到2024年間超過22,000名病人。
-A2 P2 S1: People with serious liver disease die young.
-    zh: 患有嚴重肝病的人很早就過世。
-A2 P2 S2: Half of them die by the age of 60.
-    zh: 其中一半的人在60歲以前就過世。
-A2 P2 S3: That is 18 to 24 years younger than people who die of heart disease, lung disease or a stroke.
-    zh: 這比死於心臟病、肺病或中風的人年輕18到24歲。
-A2 P3 S1: About one in ten of these patients die after they go into hospital.
-    zh: 這些病人大約每十人中就有一人在住院後過世。
-A2 P3 S2: Most patients came in through the emergency department.
-    zh: 大多數患者是從急診部進來的。
-A2 P3 S3: Alcohol was the main risk factor in 65% of cases.
-    zh: 在65%的病例中，酒精是主要風險因素。
-A2 P4 S1: The report asks for a national plan for liver disease.
-    zh: 報告要求制定全國性的肝病計畫。
-A2 P4 S2: The Irish Liver Foundation says the problem has been ignored for years.
-    zh: 愛爾蘭肝臟基金會說，這個問題多年來一直被忽視。
-A2 P4 S3: It wants more money from the Government.
-    zh: 它希望政府投入更多資金。
+A2 P1 S1: More students in Ireland are getting help from the State to pay for college.
+    zh: 愛爾蘭越來越多學生從國家獲得補助來支付大學費用。
+A2 P1 S2: The help is called a Susi grant.
+    zh: 這種補助叫做SUSI助學金。
+A2 P2 S1: Last year, more than 85,000 students got a grant.
+    zh: 去年有超過8萬5千名學生獲得助學金。
+A2 P2 S2: This is the highest number ever.
+    zh: 這是有史以來最高的人數。
+A2 P2 S3: In 2022-23, the number was 60,888.
+    zh: 在2022-23年，人數是60,888人。
+A2 P2 S4: The grants cost the State over €357 million.
+    zh: 這些助學金讓國家花了超過3.57億歐元。
+A2 P3 S1: Some grants help students pay for rent, food and travel.
+    zh: 有些助學金幫助學生支付房租、食物和交通費。
+A2 P3 S2: They are worth between €600 and €8,000 a year.
+    zh: 每年金額在600到8,000歐元之間。
+A2 P3 S3: From January 2027, they will go up by 4.5%.
+    zh: 從2027年1月起，金額將提高4.5%。
+A2 P4 S1: Why do more students need help?
+    zh: 為什麼更多學生需要幫助？
+A2 P4 S2: Rents are very high, and there are not enough rooms for students.
+    zh: 房租非常高，而且學生房間不夠。
+A2 P4 S3: Life is also more expensive.
+    zh: 生活也變得更貴了。
+A2 P5 S1: Experts say many students now live at home and travel a long way to college.
+    zh: 專家說，現在許多學生住在家裡，需要長途通勤去上學。
+A2 P5 S2: Others work many hours and have less time to study.
+    zh: 其他人則工作很長時間，讀書的時間變少了。
 
 ## level B1
-B1 P1 S1: People with advanced liver disease in Ireland die much younger than patients with other serious illnesses, a new report has found.
-    zh: 一份新報告發現，愛爾蘭晚期肝病患者比其他重病患者過世得早得多。
-B1 P2 S1: The National Office of Clinical Audit looked at hospital admissions from 2017 to 2024 for more than 22,000 people with cirrhosis or liver cancer.
-    zh: 國家臨床稽核辦公室檢視了2017年至2024年間超過22,000名肝硬化或肝癌患者的住院紀錄。
-B1 P2 S2: The HSE asked for the report.
-    zh: 這份報告是衛生服務署要求的。
-B1 P3 S1: Patients with advanced liver disease died at a median age of 60.
-    zh: 晚期肝病患者過世的年齡中位數是60歲。
-B1 P3 S2: That is 18 to 24 years younger than patients who died of heart attack, heart failure, stroke or the lung disease COPD.
-    zh: 這比死於心臟病發作、心臟衰竭、中風或肺病COPD的患者年輕18到24歲。
-B1 P3 S3: About one in ten admitted patients died, almost twice the rate for heart attacks.
-    zh: 住院患者中約每十人就有一人過世，幾乎是心臟病發作死亡率的兩倍。
-B1 P4 S1: Most patients, 81%, came to hospital through an emergency department.
-    zh: 大多數患者（81%）是經急診部入院的。
-B1 P4 S2: Alcohol was the main risk factor in 65% of cases.
-    zh: 在65%的病例中，酒精是主要風險因素。
-B1 P4 S3: Liver cancer admissions rose by almost 40% over the period, but more than 40% of these patients got no cancer treatment in hospital.
-    zh: 這段期間肝癌住院人次增加了將近40%，但其中超過40%的患者在醫院沒有接受任何癌症治療。
-B1 P5 S1: The report makes six recommendations, including a national plan for care.
-    zh: 報告提出六項建議，包括一套全國照護計畫。
-B1 P5 S2: The Irish Liver Foundation said the figures show years of neglect and asked the Government and the HSE for special funding.
-    zh: 愛爾蘭肝臟基金會說，這些數字顯示了多年的忽視，並要求政府和衛生服務署提供專門經費。
+B1 P1 S1: A record number of students in Ireland received State grants last year, new figures show.
+    zh: 新數據顯示，去年愛爾蘭獲得國家助學金的學生人數創下紀錄。
+B1 P1 S2: More than 85,000 students got a Susi grant in 2025-26, the highest number since the scheme started.
+    zh: 2025-26年有超過8萬5千名學生獲得SUSI助學金，是這項計畫開始以來最多的一年。
+B1 P1 S3: In 2022-23, the figure was 60,888.
+    zh: 2022-23年的數字是60,888人。
+B1 P1 S4: The total cost to the State was more than €357 million.
+    zh: 國家的總花費超過3.57億歐元。
+B1 P2 S1: Susi pays maintenance grants of between €600 and €8,000 to help with living costs.
+    zh: SUSI提供600到8,000歐元的生活補助金，幫助支付生活費。
+B1 P2 S2: It also pays college fees for some students.
+    zh: 它也為部分學生支付大學學費。
+B1 P2 S3: The maintenance grants will rise by 4.5% from January 2027.
+    zh: 生活補助金將從2027年1月起提高4.5%。
+B1 P2 S4: More than 81,000 grants have already been paid for this year.
+    zh: 今年已經發放了超過8萬1千筆助學金。
+B1 P3 S1: Experts say the rise is caused by a shortage of student housing, high rents and the rising cost of living.
+    zh: 專家說，增加的原因是學生住房短缺、房租高漲以及生活成本上升。
+B1 P3 S2: Daniel Walsh, president of the national students' union, said college can cost up to €19,990 a year in some cities.
+    zh: 全國學生會主席丹尼爾・沃爾什說，在某些城市讀大學一年可能要花多達19,990歐元。
+B1 P3 S3: He wants the Government to build public student housing and make transport cheaper.
+    zh: 他希望政府興建公共學生住房，並讓交通更便宜。
+B1 P4 S1: Lorcan Sirr, a housing expert at TU Dublin, said student accommodation in Ireland can cost twice as much as in other countries.
+    zh: 都柏林科技大學的住房專家洛肯・瑟爾說，愛爾蘭的學生宿舍價格可能是其他國家的兩倍。
+B1 P4 S2: Rents in college towns are rising by 7 to 11% a year.
+    zh: 大學城的房租每年上漲7%到11%。
+B1 P4 S3: As a result, more students live at home and travel long distances, or work so many hours that their studies suffer.
+    zh: 因此，更多學生住在家裡、長途通勤，或打工時數多到影響學業。
 
 ## level B2
-B2 P1 S1: Patients with advanced liver disease in Ireland are dying far younger than those with other serious illnesses, according to a new national report.
-    zh: 根據一份新的全國報告，愛爾蘭晚期肝病患者的死亡年齡遠低於其他重病患者。
-B2 P2 S1: The study by the National Office of Clinical Audit, commissioned by the HSE, examined acute hospital admissions between 2017 and 2024 for more than 22,000 people with cirrhosis or liver cancer.
-    zh: 這項由衛生服務署委託、國家臨床稽核辦公室進行的研究，檢視了2017年至2024年間超過22,000名肝硬化或肝癌患者在急症醫院的住院紀錄。
-B2 P3 S1: It found that patients with advanced liver disease die at a median age of 60, between 18 and 24 years earlier than those who die of heart attack, heart failure, stroke or COPD.
-    zh: 研究發現，晚期肝病患者的死亡年齡中位數為60歲，比死於心臟病發作、心臟衰竭、中風或COPD的人早18到24年。
-B2 P3 S2: Around one in ten admitted patients die, nearly double the mortality rate for heart attacks, and there was no improvement over the period.
-    zh: 住院患者約每十人就有一人過世，幾乎是心臟病發作死亡率的兩倍，而且這段期間沒有任何改善。
-B2 P4 S1: Some 81% of patients were admitted through an emergency department, and alcohol was the main risk factor in 65% of cases.
-    zh: 約81%的患者經急診部入院，而在65%的病例中，酒精是主要風險因素。
-B2 P4 S2: Liver cancer admissions rose by close to 40%, yet more than 40% of these patients received no cancer treatment in hospital.
-    zh: 肝癌住院人次增加了近40%，但其中超過40%的患者在醫院未接受任何癌症治療。
-B2 P5 S1: The report makes six recommendations, including a national model of care.
-    zh: 報告提出六項建議，包括一套全國照護模式。
-B2 P5 S2: The Irish Liver Foundation said the figures reflect years of neglect and called on the Minister for Health and the HSE to commit dedicated funding.
-    zh: 愛爾蘭肝臟基金會說，這些數字反映了多年的忽視，並呼籲衛生部長和衛生服務署承諾提供專門經費。
+B2 P1 S1: The number of students receiving State grants reached a record high last year, according to new figures from the Department of Further and Higher Education.
+    zh: 根據繼續及高等教育部的新數據，去年領取國家助學金的學生人數創下新高。
+B2 P1 S2: More than 85,000 students were awarded Susi grants in the 2025-26 academic year, the highest total since the scheme was set up, compared with 60,888 in 2022-23.
+    zh: 2025-26學年有超過8萬5千名學生獲得SUSI助學金，是該計畫設立以來的最高總數，2022-23年則為60,888人。
+B2 P1 S3: The supports cost the State over €357 million.
+    zh: 這些補助讓國家花費超過3.57億歐元。
+B2 P2 S1: Susi offers maintenance grants worth between €600 and €8,000 to cover living expenses, as well as fee grants for students who do not qualify for free fees.
+    zh: SUSI提供價值600至8,000歐元的生活補助金以支付生活開銷，也為不符合免學費資格的學生提供學費補助。
+B2 P2 S2: Maintenance rates are due to increase by 4.5% from January 2027, and more than 81,000 grants have already been paid for the current year.
+    zh: 生活補助金額預定自2027年1月起提高4.5%，本年度已發放超過8萬1千筆。
+B2 P3 S1: The increase has been linked to a shortage of accommodation, high rents and the rising cost of living.
+    zh: 這波增加被認為與住宿短缺、高房租及生活成本上升有關。
+B2 P3 S2: Daniel Walsh, president of the national students' union, said the figures show that more students now need support.
+    zh: 全國學生會主席丹尼爾・沃爾什說，這些數據顯示現在有更多學生需要支援。
+B2 P3 S3: He noted that a year in college can cost up to €19,990 in some cities and called on the Government to invest in public student housing and cheaper public transport.
+    zh: 他指出，在某些城市讀一年大學可能花費高達19,990歐元，並呼籲政府投資公共學生住房和更便宜的大眾運輸。
+B2 P4 S1: Lorcan Sirr, a housing lecturer at TU Dublin, said purpose-built student accommodation in Ireland costs up to twice as much as in other countries, while rents in university towns are climbing by 7 to 11% annually.
+    zh: 都柏林科技大學的住房講師洛肯・瑟爾說，愛爾蘭專門興建的學生宿舍費用最高可達其他國家的兩倍，而大學城的房租每年攀升7%到11%。
+B2 P4 S2: Consequently, more students are living at home and commuting long distances, or working long hours that damage their studies.
+    zh: 因此，越來越多學生住在家裡並長途通勤，或長時間打工而影響學業。
 
 ## level C1
-C1 P1 S1: Irish patients with advanced liver disease are succumbing at a strikingly younger age than those with other grave illnesses, a national report has found.
-    zh: 一份全國報告發現，愛爾蘭晚期肝病患者不敵病魔的年齡，明顯比其他重症患者年輕。
-C1 P2 S1: Commissioned by the HSE, the National Office of Clinical Audit scrutinised acute hospital admissions from 2017 to 2024 involving more than 22,000 people with cirrhosis or liver cancer.
-    zh: 受衛生服務署委託，國家臨床稽核辦公室仔細審視了2017年至2024年間涉及超過22,000名肝硬化或肝癌患者的急症住院紀錄。
-C1 P3 S1: The median age at death was just 60, between 18 and 24 years younger than for heart attack, heart failure, stroke or COPD.
-    zh: 死亡年齡中位數僅60歲，比心臟病發作、心臟衰竭、中風或COPD年輕18到24歲。
-C1 P3 S2: Roughly one in ten admitted patients died, almost twice the heart attack mortality rate, and the mortality rate showed no improvement over the period.
-    zh: 住院患者約每十人就有一人過世，幾乎是心臟病發作死亡率的兩倍，而且這段期間死亡率沒有改善。
-C1 P4 S1: Fully 81% arrived via an emergency department, and alcohol was the predominant risk factor in 65% of cases.
-    zh: 足足81%的患者是經急診部入院，而在65%的病例中，酒精是最主要的風險因素。
-C1 P4 S2: Liver cancer admissions climbed by nearly 40%, yet upwards of 40% of those patients received no cancer treatment in hospital.
-    zh: 肝癌住院人次攀升近40%，然而其中逾40%的患者在醫院沒有接受任何癌症治療。
-C1 P5 S1: Among its six recommendations is a national model of care.
-    zh: 其六項建議之一是一套全國照護模式。
-C1 P5 S2: The Irish Liver Foundation said the findings bear witness to years of neglect and pressed the Minister for Health and the HSE to earmark dedicated funding.
-    zh: 愛爾蘭肝臟基金會說，這些結果見證了多年的忽視，並敦促衛生部長和衛生服務署指定撥出專門經費。
+C1 P1 S1: Record numbers of students are now relying on State grants, with new figures from the Department of Further and Higher Education revealing that more than 85,000 learners received Susi funding in the 2025-26 academic year.
+    zh: 創紀錄的學生人數正依賴國家助學金；繼續及高等教育部的新數據顯示，2025-26學年有超過8萬5千名學習者獲得SUSI資助。
+C1 P1 S2: That is the highest tally since the scheme's inception and a marked jump from 60,888 in 2022-23, with the overall bill exceeding €357 million.
+    zh: 這是該計畫創立以來的最高總數，較2022-23年的60,888人明顯躍升，總支出超過3.57億歐元。
+C1 P2 S1: The scheme provides maintenance grants ranging from €600 to €8,000 towards day-to-day expenses, alongside fee grants for those ineligible for free tuition.
+    zh: 該計畫提供600至8,000歐元不等的生活補助金以支應日常開銷，並為不符合免學費資格者提供學費補助。
+C1 P2 S2: Maintenance rates are set to rise by 4.5% from January 2027, and upwards of 81,000 grants have already been disbursed this year.
+    zh: 生活補助金額將自2027年1月起提高4.5%，今年已發放逾8萬1千筆。
+C1 P3 S1: The surge has been attributed to an acute accommodation shortage, soaring rents and a spiralling cost of living.
+    zh: 這波激增被歸因於嚴重的住宿短缺、飆升的房租及不斷攀升的生活成本。
+C1 P3 S2: Daniel Walsh, president of the national students' union, argued that the figures lay bare how many students are struggling, citing estimates that a year of study in some cities can cost as much as €19,990.
+    zh: 全國學生會主席丹尼爾・沃爾什認為，這些數字揭露了有多少學生正陷入困境，並引用估計指出，在某些城市讀一年書的費用可高達19,990歐元。
+C1 P3 S3: He urged the Government to fund public student housing and slash transport costs.
+    zh: 他敦促政府資助公共學生住房，並大幅降低交通費用。
+C1 P4 S1: Lorcan Sirr, a housing specialist at TU Dublin, contended that purpose-built student accommodation in Ireland is up to twice as expensive as elsewhere, while rents in university towns are escalating by 7 to 11% a year.
+    zh: 都柏林科技大學的住房專家洛肯・瑟爾主張，愛爾蘭專門興建的學生宿舍價格最高是其他地方的兩倍，而大學城的房租每年上漲7%到11%。
+C1 P4 S2: As a result, growing numbers of students either live at home and endure lengthy commutes or take on so many working hours that their studies suffer.
+    zh: 因此，越來越多學生要麼住在家裡、忍受漫長的通勤，要麼打工時數多到影響學業。
 
 ## level IELTS
-IELTS P1 S1: Patients with advanced liver disease in Ireland die at a substantially younger age than those with other serious illnesses, according to a recently published national report.
-    zh: 根據一份近期發表的全國報告，愛爾蘭晚期肝病患者的死亡年齡大幅低於其他重病患者。
-IELTS P2 S1: The study, conducted by the National Office of Clinical Audit at the request of the HSE, analysed acute hospital admissions between 2017 and 2024 for more than 22,000 individuals with cirrhosis or liver cancer.
-    zh: 這項由國家臨床稽核辦公室應衛生服務署要求所進行的研究，分析了2017年至2024年間超過22,000名肝硬化或肝癌患者的急症住院紀錄。
-IELTS P3 S1: The median age at death was 60, which is 18 to 24 years lower than the corresponding figure for heart attack, heart failure, stroke or COPD.
-    zh: 死亡年齡中位數為60歲，比心臟病發作、心臟衰竭、中風或COPD的相應數字低18到24歲。
-IELTS P3 S2: Furthermore, approximately one in ten admitted patients died, a mortality rate almost double that associated with heart attacks, and no improvement was recorded over the period.
-    zh: 此外，約每十名住院患者中就有一人過世，死亡率幾乎是心臟病發作的兩倍，且這段期間沒有任何改善。
-IELTS P4 S1: The overwhelming majority of patients, 81%, were admitted via an emergency department, and alcohol constituted the primary risk factor in 65% of cases.
-    zh: 絕大多數患者（81%）經由急診部入院，而在65%的病例中，酒精構成主要風險因素。
-IELTS P4 S2: Although liver cancer admissions increased by nearly 40%, more than 40% of these patients did not receive any cancer treatment in hospital.
-    zh: 雖然肝癌住院人次增加了近40%，但其中超過40%的患者在醫院未接受任何癌症治療。
-IELTS P5 S1: Consequently, the report sets out six recommendations, including a national model of care.
-    zh: 因此，報告提出了六項建議，包括一套全國照護模式。
-IELTS P5 S2: The Irish Liver Foundation argued that the findings reflect years of neglect and urged the Minister for Health and the HSE to allocate dedicated funding.
-    zh: 愛爾蘭肝臟基金會認為這些結果反映了多年的忽視，並敦促衛生部長和衛生服務署撥出專門經費。
+IELTS P1 S1: The number of students in receipt of State financial support has reached an unprecedented level.
+    zh: 領取國家財政補助的學生人數已達到前所未有的水準。
+IELTS P1 S2: According to figures released by the Department of Further and Higher Education, more than 85,000 students were awarded Susi grants in the 2025-26 academic year, a substantial increase on the 60,888 recorded in 2022-23.
+    zh: 根據繼續及高等教育部公布的數據，2025-26學年有超過8萬5千名學生獲得SUSI助學金，較2022-23年記錄的60,888人大幅增加。
+IELTS P1 S3: Consequently, expenditure on these supports exceeded €357 million.
+    zh: 因此，這些補助的支出超過了3.57億歐元。
+IELTS P2 S1: The scheme comprises maintenance grants of between €600 and €8,000, intended to offset living costs, together with fee grants for students who are not eligible for free tuition.
+    zh: 該計畫包括600至8,000歐元的生活補助金，用以抵銷生活成本，以及為不符合免學費資格的學生提供的學費補助。
+IELTS P2 S2: Maintenance rates are scheduled to increase by 4.5% from January 2027, and in excess of 81,000 grants have already been paid for the current academic year.
+    zh: 生活補助金額預定自2027年1月起提高4.5%，本學年已發放超過8萬1千筆助學金。
+IELTS P3 S1: This growth is largely attributed to a persistent shortage of accommodation, escalating rents and a rising cost of living.
+    zh: 這一增長主要歸因於持續的住宿短缺、不斷攀升的房租以及上升的生活成本。
+IELTS P3 S2: Daniel Walsh, president of the national students' union, maintained that the data demonstrate a greater degree of financial need, noting that annual costs in certain cities may reach €19,990.
+    zh: 全國學生會主席丹尼爾・沃爾什堅稱，這些數據顯示經濟需求程度更高，並指出某些城市的年度費用可能達到19,990歐元。
+IELTS P3 S3: He advocated substantial State investment in publicly funded student housing and more affordable public transport.
+    zh: 他主張國家大幅投資於公費資助的學生住房及更實惠的大眾運輸。
+IELTS P4 S1: Lorcan Sirr, a housing lecturer at TU Dublin, observed that purpose-built student accommodation in Ireland is up to twice as costly as in comparable jurisdictions, whereas rents in university towns are rising by 7 to 11% per year.
+    zh: 都柏林科技大學的住房講師洛肯・瑟爾指出，愛爾蘭專門興建的學生宿舍費用最高是條件相近國家的兩倍，而大學城的房租每年上漲7%到11%。
+IELTS P4 S2: As a consequence, students increasingly remain in the family home and commute considerable distances, or undertake extensive paid work to the detriment of their academic performance.
+    zh: 因此，學生越來越常留在家中並長距離通勤，或從事大量有薪工作而損害學業表現。
 
-## reading questions (file reason/2026-12-01.json)
-Q1 [main]: Which statement best captures the main point of the passage?
-   A. Irish patients with advanced liver disease die much younger than those with other serious illnesses, and the care system needs reform.  <- answer
-   B. Deaths from liver disease in Irish hospitals fell sharply between 2017 and 2024.
-   C. Heart attacks are now a bigger risk than liver disease in Ireland.
-   D. The HSE has already provided dedicated funding for liver care.
-   explanation: Patients "die at a substantially younger age", with a median age at death of 60, "18 to 24 years lower" than other conditions, and the report makes "six recommendations, including a national model of care". There was "no improvement" over the period (B); liver mortality is "almost double" that of heart attacks (C); funding is still being urged (D).
-Q2 [infer]: What do the admission figures suggest about how liver disease is managed in Ireland?
-   A. Most patients are diagnosed early through routine check-ups.
-   B. Alcohol plays only a minor role in liver disease.
-   C. Many patients reach hospital only when they are seriously ill, and many liver cancer patients receive no cancer treatment in hospital.  <- answer
-   D. Liver cancer admissions have decreased because treatment has improved.
-   explanation: "81%, were admitted via an emergency department", and "more than 40% of these patients did not receive any cancer treatment in hospital", suggesting late presentation and gaps in care. Alcohol was the main risk factor "in 65% of cases" (B), and admissions "increased by nearly 40%" (D).
-Q3 [tone]: How would you describe the Irish Liver Foundation's attitude as reported in the passage?
-   A. Satisfied and reassured
-   B. Critical and urgent  <- answer
-   C. Neutral and uninterested
-   D. Confused and uncertain
-   explanation: The Foundation "argued that the findings reflect years of neglect and urged the Minister for Health and the HSE to allocate dedicated funding" — criticism of past neglect plus a pressing demand for action.
-
-
-# 2026-12-01-wx  (Ireland national)
-date: 2026-12-01 | rank: 5 | topic: 環境 | main level: B2
-file: articles/2026-12-01-wx.json
-
-## title
-Weather Bulletin: Yellow Rain Warning for Cork, Galway and Kerry Until 2pm
-
-## summaries
-- summaryEn: ⚠️ A yellow rain warning is in place for Cork, Galway and Kerry until 2pm today, with possible flooding.
-- summaryZh: ⚠️ 科克、高威、凱瑞黃色雨量警報至今天下午2點，慎防局部淹水。
-- summaryJa: ⚠️ コーク、ゴールウェイ、ケリーに本日午後2時まで黄色の大雨警報。局地的な浸水や交通の乱れに注意。
-- summaryKo: ⚠️ 코크·골웨이·케리에 오늘 오후 2시까지 황색 호우 경보; 국지적 침수와 교통 불편에 주의.
-- summaryEs: ⚠️ Aviso amarillo por lluvia en Cork, Galway y Kerry hasta las 14:00 de hoy; posibles inundaciones locales y problemas de tráfico.
-- summaryHi: ⚠️ कॉर्क, गॉलवे और केरी के लिए आज दोपहर 2 बजे तक येलो बारिश चेतावनी; स्थानीय बाढ़ और यात्रा में दिक्कत संभव।
-
-## sources
-- RTÉ News: https://www.rte.ie/news/2026/1130/1601229-warning-rain-ireland/
-- Met Éireann: https://www.met.ie/warnings
-
-## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
-
-## level A2
-A2 P1 S1: Met Éireann has a Status Yellow rain warning for Cork, Galway and Kerry today, Tuesday 1 December.
-    zh: 愛爾蘭氣象局今天（12月1日星期二）對科克、高威和凱瑞發布黃色雨量警報。
-A2 P1 S2: The warning started at midnight.
-    zh: 警報從午夜開始。
-A2 P1 S3: It ends at 2pm today.
-    zh: 今天下午2點結束。
-A2 P2 S1: There will be a lot of rain, and it may be heavy at times.
-    zh: 雨量會很大，有時可能是大雨。
-A2 P2 S2: Some roads may flood.
-    zh: 有些道路可能淹水。
-A2 P2 S3: Travel may be difficult.
-    zh: 交通可能會不方便。
-A2 P3 S1: Rain will move east to all parts of the country this afternoon.
-    zh: 今天下午雨會往東移到全國各地。
-A2 P3 S2: It should stop by tonight.
-    zh: 今晚雨應該會停。
-A2 P3 S3: Then the west and northwest will be cooler and drier.
-    zh: 之後西部和西北部的天氣會比較涼、比較乾。
-A2 P3 S4: High temperatures will be 9 to 13 degrees.
-    zh: 最高氣溫在9到13度之間。
-A2 P4 S1: There is also a warning at sea for small boats on the east and south coasts.
-    zh: 東部和南部海岸也有針對小船的海上警報。
-A2 P4 S2: Strong southwest winds are expected until 8pm.
-    zh: 強勁的西南風預計持續到晚上8點。
-A2 P5 S1: Drive slowly and keep away from flood water.
-    zh: 請放慢車速並遠離積水。
-A2 P5 S2: Check the news and Met Éireann for updates.
-    zh: 請留意新聞和氣象局的最新消息。
-
-## level B1
-B1 P1 S1: Met Éireann has issued a Status Yellow rain warning for Cork, Galway and Kerry.
-    zh: 愛爾蘭氣象局對科克、高威和凱瑞發布了黃色雨量警報。
-B1 P1 S2: The warning began at midnight and lasts until 2pm today, Tuesday 1 December.
-    zh: 警報從午夜開始，持續到今天（12月1日星期二）下午2點。
-B1 P2 S1: Rain will be persistent and heavy at times, especially in the west and southwest.
-    zh: 雨會持續不斷，有時很大，特別是在西部和西南部。
-B1 P2 S2: This could cause difficult driving conditions and some local flooding, and outdoor events could be affected.
-    zh: 這可能造成開車困難和局部淹水，戶外活動也可能受影響。
-B1 P3 S1: During the afternoon, the rain will spread east across the whole country.
-    zh: 下午雨會往東擴散到全國。
-B1 P3 S2: It should clear by nightfall, and cooler, drier weather will move into the west and northwest.
-    zh: 入夜前雨應會停，較涼爽乾燥的天氣將移入西部和西北部。
-B1 P3 S3: Top temperatures will be 9 to 13 degrees.
-    zh: 最高氣溫在9到13度之間。
-B1 P4 S1: At sea, there is a small craft warning from Belfast Lough to Carnsore Point to Valentia from 8am to 8pm.
-    zh: 海上方面，從貝爾法斯特灣經卡恩索角到瓦倫西亞，上午8點到晚上8點有小型船隻警報。
-B1 P4 S2: Southwest winds will reach force 6 or higher.
-    zh: 西南風將達到6級或以上。
-B1 P5 S1: Drivers should slow down, leave more space between vehicles and never drive through flood water.
-    zh: 駕駛人應減速、與前車保持更多距離，絕不要開車涉水。
-B1 P5 S2: People in the warning areas should check Met Éireann and local news for updates.
-    zh: 警報地區的民眾應留意氣象局和地方新聞的最新消息。
-
-## level B2
-B2 P1 S1: Met Éireann has a Status Yellow rain warning in place for Cork, Galway and Kerry, valid from midnight until 2pm today, Tuesday 1 December.
-    zh: 愛爾蘭氣象局對科克、高威和凱瑞發布黃色雨量警報，有效時間從午夜到今天（12月1日星期二）下午2點。
-B2 P2 S1: The forecaster says persistent rain will turn heavy at times, with the highest totals in the west and southwest.
-    zh: 預報單位說，持續的雨有時會轉為大雨，雨量最大的地區在西部和西南部。
-B2 P2 S2: Possible impacts include difficult travelling conditions, localised flooding and disruption to outdoor events.
-    zh: 可能的影響包括行車困難、局部淹水和戶外活動受到干擾。
-B2 P3 S1: The rain will spread eastwards across all areas during the afternoon before clearing by nightfall, when cooler and drier conditions will move into the west and northwest.
-    zh: 下午雨會向東擴散到所有地區，入夜前停止，屆時較涼爽乾燥的天氣將移入西部和西北部。
-B2 P3 S2: Afternoon highs will range from 9 to 13 degrees.
-    zh: 下午最高氣溫介於9到13度。
-B2 P4 S1: A small craft warning is also in force from Belfast Lough to Carnsore Point to Valentia between 8am and 8pm, with southwest winds reaching force 6 or higher.
-    zh: 從貝爾法斯特灣經卡恩索角到瓦倫西亞，上午8點到晚上8點也有小型船隻警報，西南風將達6級或以上。
-B2 P5 S1: Motorists are advised to reduce their speed, allow extra stopping distance and avoid driving through flooded roads.
-    zh: 建議駕駛人降低車速、預留更長的煞車距離，並避免駛過淹水道路。
-B2 P5 S2: People in the affected counties should monitor updates from Met Éireann and local authorities.
-    zh: 受影響各郡的民眾應留意氣象局和地方政府的最新消息。
-
-## level C1
-C1 P1 S1: A Status Yellow rain warning remains in force for Cork, Galway and Kerry until 2pm today, Tuesday 1 December, having come into effect at midnight.
-    zh: 科克、高威和凱瑞的黃色雨量警報自午夜生效，將持續到今天（12月1日星期二）下午2點。
-C1 P2 S1: Met Éireann anticipates persistent rain that will intensify at times, with the heaviest falls concentrated in the west and southwest.
-    zh: 愛爾蘭氣象局預期會有持續性降雨，時而增強，最大雨量集中在西部和西南部。
-C1 P2 S2: Treacherous travelling conditions, localised flooding and disruption to outdoor events are all possible.
-    zh: 行車條件險惡、局部淹水和戶外活動受干擾都有可能發生。
-C1 P3 S1: The rain will sweep eastwards across the country during the afternoon before clearing by nightfall, ushering cooler, drier conditions into the west and northwest.
-    zh: 下午雨帶將向東掃過全國，入夜前停止，並為西部和西北部帶來較涼爽乾燥的天氣。
-C1 P3 S2: Afternoon maxima will range from 9 to 13 degrees.
-    zh: 下午最高氣溫介於9到13度。
-C1 P4 S1: Mariners should note a small craft warning from Belfast Lough to Carnsore Point to Valentia between 8am and 8pm, with southwesterly winds reaching force 6 or above.
-    zh: 航海人士請注意，從貝爾法斯特灣經卡恩索角到瓦倫西亞，上午8點到晚上8點有小型船隻警報，西南風將達6級或以上。
-C1 P5 S1: Motorists are urged to moderate their speed, leave ample stopping distance and steer clear of flooded roads, while residents of the affected counties should keep abreast of updates from Met Éireann and local authorities.
-    zh: 呼籲駕駛人控制車速、預留充足的煞車距離並避開淹水道路，受影響各郡的居民則應隨時掌握氣象局和地方政府的最新消息。
-
-## level IELTS
-IELTS P1 S1: Met Éireann has issued a Status Yellow rain warning for Cork, Galway and Kerry, which is valid from midnight until 2pm today, Tuesday 1 December.
-    zh: 愛爾蘭氣象局對科克、高威和凱瑞發布黃色雨量警報，有效時間從午夜到今天（12月1日星期二）下午2點。
-IELTS P2 S1: The forecaster expects persistent rain that will become heavy at times, with the most substantial accumulations in the west and southwest.
-    zh: 預報單位預期會有持續性降雨，時而轉大，累積雨量最多的是西部和西南部。
-IELTS P2 S2: Consequently, there is a risk of hazardous travelling conditions, localised flooding and disruption to outdoor events.
-    zh: 因此，可能出現危險的行車條件、局部淹水和戶外活動受干擾。
-IELTS P3 S1: The rain is forecast to extend eastwards across all regions during the afternoon before clearing by nightfall, whereupon cooler and drier conditions will develop in the west and northwest.
-    zh: 預計下午雨帶將向東延伸到所有地區，入夜前停止，隨後西部和西北部將轉為較涼爽乾燥的天氣。
-IELTS P3 S2: Maximum temperatures will range from 9 to 13 degrees.
-    zh: 最高氣溫介於9到13度。
-IELTS P4 S1: In addition, a small craft warning applies from Belfast Lough to Carnsore Point to Valentia between 8am and 8pm, as southwesterly winds are expected to reach force 6 or higher.
-    zh: 此外，從貝爾法斯特灣經卡恩索角到瓦倫西亞，上午8點到晚上8點實施小型船隻警報，因為西南風預計將達6級或以上。
-IELTS P5 S1: Motorists are advised to reduce their speed, maintain a greater stopping distance and avoid flooded roads, and residents of the affected counties are encouraged to monitor updates from Met Éireann and local authorities.
-    zh: 建議駕駛人降低車速、保持更長的煞車距離並避開淹水道路，也鼓勵受影響各郡的居民留意氣象局和地方政府的最新消息。
+## reading questions (file reason/2026-12-02.json)
+Q1 [main]: What is the main point of the passage?
+   A. A record number of students now receive Susi grants, a rise linked to housing shortages and the rising cost of living.  <- answer
+   B. Susi grants are being cut because too many students applied.
+   C. Most Irish students now live in purpose-built student accommodation.
+   D. Rents in university towns have started to fall.
+   explanation: The passage reports "more than 85,000 students were awarded Susi grants", up from "60,888 recorded in 2022-23", and that "this growth is largely attributed to a persistent shortage of accommodation, escalating rents and a rising cost of living". Maintenance rates "are scheduled to increase" (B); students "increasingly remain in the family home" (C); rents "are rising by 7 to 11% per year" (D).
+Q2 [infer]: What does Lorcan Sirr's observation imply about the effect of high accommodation costs on students?
+   A. Students are choosing to study abroad in comparable jurisdictions.
+   B. High costs have no real effect on how students study.
+   C. Their studies may suffer because they spend more time commuting or working.  <- answer
+   D. Universities have started building cheaper housing for all students.
+   explanation: Sirr notes students "increasingly remain in the family home and commute considerable distances, or undertake extensive paid work to the detriment of their academic performance" — so their studies can suffer. Studying abroad (A) and university building plans (D) are not mentioned; B contradicts "to the detriment of".
+Q3 [purpose]: Why does the writer include Daniel Walsh's comments?
+   A. To argue that the grant figures are exaggerated.
+   B. To present the students' union view that the figures reflect growing financial need, and its calls for State action.  <- answer
+   C. To explain how Susi grants are calculated.
+   D. To show that students are satisfied with current public transport.
+   explanation: Walsh "maintained that the data demonstrate a greater degree of financial need" and "advocated substantial State investment in publicly funded student housing and more affordable public transport". He does not dispute the figures (A), explain calculations (C), or praise transport — he wants it "more affordable" (D).

@@ -1,0 +1,195 @@
+{
+ "date": "2026-12-02",
+ "items": {
+  "2026-12-02": [
+   {
+    "type": "main",
+    "q": "Which statement best captures the main point of the passage?",
+    "opts": [
+     "The Minister for Health dismissed Anne O'Connor after a disciplinary procedure found against her.",
+     "Anne O'Connor has been reappointed as HSE chief executive following confidential mediation.",
+     "The HSE board has apologised for the unfair way it ended Anne O'Connor's employment, its chair is resigning, and the undisclosed settlement has drawn criticism.",
+     "Opposition parties have praised the HSE board for resolving the dispute quickly and openly."
+    ],
+    "a": 2,
+    "exp": "The passage reports that the board \"formally apologised\" and \"conceded that the manner in which the termination was carried out had been unfair\", that the chair \"is resigning\", and that the affair \"has attracted considerable criticism\". The board says it \"did not arise from a disciplinary procedure\" and the Minister \"had no involvement\" (A); nothing says she was reappointed (B); the opposition called it a \"shambles\" (D)."
+   },
+   {
+    "type": "infer",
+    "q": "Why do significant questions remain about the cost to the taxpayer?",
+    "opts": [
+     "Because the settlement's terms have been kept confidential, so the public cannot see what was agreed.",
+     "Because Ciarán Devane refused to appear before the Oireachtas Health Committee.",
+     "Because the board's decision was not unanimous.",
+     "Because Anne O'Connor has said she will take further legal action."
+    ],
+    "a": 0,
+    "exp": "The passage states: \"Since the terms have not been disclosed, significant questions remain regarding the cost to the taxpayer and whether a non-disclosure agreement is included.\" Devane resigns \"subsequent to his appearance before the Oireachtas Health Committee\" (B); the board said its decision \"had been unanimous\" (C); both parties said \"the matter had been resolved\" (D)."
+   },
+   {
+    "type": "tone",
+    "q": "How would you describe the attitude of David Cullinane and Pádraig Rice towards the process and settlement?",
+    "opts": [
+     "Grateful and approving",
+     "Neutral and uninterested",
+     "Amused and light-hearted",
+     "Strongly critical and scornful"
+    ],
+    "a": 3,
+    "exp": "Cullinane \"characterised the process as a 'shambles'\" and Rice \"described the settlement as a 'complete capitulation'\" — both are harsh, contemptuous terms, showing strong criticism rather than approval, indifference or amusement."
+   }
+  ],
+  "2026-12-02-2": [
+   {
+    "type": "main",
+    "q": "What is the main message of the Fiscal Advisory Council's report as described in the passage?",
+    "opts": [
+     "Ireland's public finances are healthy because corporation tax receipts are spread across many companies.",
+     "Government spending is growing on top of an unreliable revenue base of windfall corporation tax, putting the public finances at risk.",
+     "The Department of Finance has agreed to introduce a statutory spending rule.",
+     "Public sector pay should be cut to €1.2 billion to balance the budget."
+    ],
+    "a": 1,
+    "exp": "The council warns of \"Jenga budgeting\" — \"additional expenditure is placed on top of the fiscal structure while its foundations are simultaneously weakened\" — and says rising spending \"is contingent upon excess corporation tax\". The revenue is \"highly concentrated\" (A); the Department \"had not responded\" (C); €1.2 billion is the existing allocation, not a proposed cut (D)."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about why the concentration of corporation tax is a concern?",
+    "opts": [
+     "It means corporation tax is the smallest source of government revenue.",
+     "It shows that the deficit will fall to zero by 2030.",
+     "It proves that most Irish companies pay no tax at all.",
+     "If even one of the few large companies paid less tax, revenue could fall sharply."
+    ],
+    "a": 3,
+    "exp": "The passage notes that three large companies contributed approximately 43% of corporation tax last year and warns that \"the loss of half of the excess receipts could place national debt on an unsustainable path\" — implying dependence on a few firms makes revenue fragile. The deficit is projected to reach \"approximately €20 billion by 2030\" (B); A and C are not stated."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer explain the 'Jenga budgeting' metaphor in the first paragraph?",
+    "opts": [
+     "To make clear the council's warning that spending is being stacked higher while the base supporting it becomes weaker.",
+     "To suggest that the council's report is not meant to be taken seriously.",
+     "To describe a popular game played by members of the Department of Finance.",
+     "To show that the government's budgets are carefully balanced."
+    ],
+    "a": 0,
+    "exp": "The writer explains that the metaphor \"refers to a process whereby additional expenditure is placed on top of the fiscal structure while its foundations are simultaneously weakened\", echoed later when Coffey says the State \"is building higher on an increasingly narrow base\". It clarifies a serious warning, not a joke (B), a literal game (C) or praise (D)."
+   }
+  ],
+  "2026-12-02-3": [
+   {
+    "type": "main",
+    "q": "Which statement best summarises the passage?",
+    "opts": [
+     "Airbnb has been banned in Dublin following the closure of 2,500 holiday lets.",
+     "Planning permission is no longer needed for short-term lets in urban areas.",
+     "Fáilte Ireland will charge owners €25 per night for each short-term let.",
+     "A new national register for short-term lets opens, requiring owners to register in order to advertise, with the aim of returning homes to long-term renting."
+    ],
+    "a": 3,
+    "exp": "The passage says the register \"opens today\", owners \"who do not register will be unable to advertise on platforms such as Airbnb\", and \"the fundamental objective of the register is to return homes to the long-term rental market\". Airbnb is not banned (A); permission is \"mandatory\" beyond 90 days (B); the €25 is a one-off registration fee (C)."
+   },
+   {
+    "type": "infer",
+    "q": "What does John Downey's comment suggest about how the register will help the council?",
+    "opts": [
+     "The register will replace the need for any planning enforcement.",
+     "It will show exactly which properties are being advertised, making it easier to find those breaking planning law.",
+     "It will allow the council to collect higher fees from owners.",
+     "It proves that all 3,500 suspected lets are legal."
+    ],
+    "a": 1,
+    "exp": "Downey \"characterised the enforcement process as painstaking, but anticipated that the register would reveal precisely which properties were being advertised\" — implying it will make enforcement easier, not unnecessary (A). Fees (C) are not linked to his comment, and the 3,500 \"may not comply with planning law\" (D)."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer mention that owners without permission 'may register and subsequently have two years to obtain it'?",
+    "opts": [
+     "To show that the register will immediately shut down all unauthorised lets.",
+     "To criticise Fáilte Ireland for charging a fee.",
+     "To point out that lacking planning permission does not stop an owner from registering at first.",
+     "To explain why rooms in one's own home need planning permission."
+    ],
+    "a": 2,
+    "exp": "The sentence begins \"Nevertheless\", contrasting with the strict rule that permission \"is mandatory\" beyond 90 days, to show that \"owners lacking permission may register and subsequently have two years to obtain it\". It does not claim immediate closures (A), criticise the fee (B), or concern rooms in one's home, which \"does not necessitate planning permission\" (D)."
+   }
+  ],
+  "2026-12-02-4": [
+   {
+    "type": "main",
+    "q": "What is the main point of the passage?",
+    "opts": [
+     "A record number of students now receive Susi grants, a rise linked to housing shortages and the rising cost of living.",
+     "Susi grants are being cut because too many students applied.",
+     "Most Irish students now live in purpose-built student accommodation.",
+     "Rents in university towns have started to fall."
+    ],
+    "a": 0,
+    "exp": "The passage reports \"more than 85,000 students were awarded Susi grants\", up from \"60,888 recorded in 2022-23\", and that \"this growth is largely attributed to a persistent shortage of accommodation, escalating rents and a rising cost of living\". Maintenance rates \"are scheduled to increase\" (B); students \"increasingly remain in the family home\" (C); rents \"are rising by 7 to 11% per year\" (D)."
+   },
+   {
+    "type": "infer",
+    "q": "What does Lorcan Sirr's observation imply about the effect of high accommodation costs on students?",
+    "opts": [
+     "Students are choosing to study abroad in comparable jurisdictions.",
+     "High costs have no real effect on how students study.",
+     "Their studies may suffer because they spend more time commuting or working.",
+     "Universities have started building cheaper housing for all students."
+    ],
+    "a": 2,
+    "exp": "Sirr notes students \"increasingly remain in the family home and commute considerable distances, or undertake extensive paid work to the detriment of their academic performance\" — so their studies can suffer. Studying abroad (A) and university building plans (D) are not mentioned; B contradicts \"to the detriment of\"."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer include Daniel Walsh's comments?",
+    "opts": [
+     "To argue that the grant figures are exaggerated.",
+     "To present the students' union view that the figures reflect growing financial need, and its calls for State action.",
+     "To explain how Susi grants are calculated.",
+     "To show that students are satisfied with current public transport."
+    ],
+    "a": 1,
+    "exp": "Walsh \"maintained that the data demonstrate a greater degree of financial need\" and \"advocated substantial State investment in publicly funded student housing and more affordable public transport\". He does not dispute the figures (A), explain calculations (C), or praise transport — he wants it \"more affordable\" (D)."
+   }
+  ],
+  "2026-12-02-world": [
+   {
+    "type": "main",
+    "q": "Which statement best captures the main point of the passage?",
+    "opts": [
+     "Berkshire Hathaway has announced the cause of Warren Buffett's death.",
+     "Warren Buffett spent most of his fortune on luxury homes.",
+     "Warren Buffett, a hugely influential investor known for his careful approach, modest life and generous giving, has died at 96.",
+     "Warren Buffett always refused to invest in any technology company."
+    ],
+    "a": 2,
+    "exp": "The passage reports that Buffett, \"widely regarded as one of the most influential figures in modern finance, has died at the age of 96\", and describes his \"consistently prudent investment philosophy\", \"modest lifestyle\" and donations of \"at least $66 billion\". The company \"did not specify the location or cause of death\" (A); he lived in the house bought in 1958 (B); he later held \"a substantial holding in Apple\" (D)."
+   },
+   {
+    "type": "infer",
+    "q": "What does the fact that Buffett lived in the property he bought in 1958 suggest?",
+    "opts": [
+     "He could not afford a more expensive home.",
+     "He disliked living in Omaha.",
+     "He planned to leave the house to Berkshire Hathaway.",
+     "He did not use his great wealth for a lavish personal lifestyle."
+    ],
+    "a": 3,
+    "exp": "The passage says \"Despite his considerable affluence, Buffett adhered to a modest lifestyle, residing in the property he had acquired in 1958\" — the word \"Despite\" shows he could afford more (A is wrong) but chose not to spend lavishly. B and C are not supported."
+   },
+   {
+    "type": "tone",
+    "q": "What is the overall tone of the passage towards Warren Buffett?",
+    "opts": [
+     "Respectful and admiring",
+     "Critical and mocking",
+     "Angry and accusing",
+     "Doubtful and suspicious"
+    ],
+    "a": 0,
+    "exp": "The writer calls him \"one of the most influential figures in modern finance\", praises his \"consistently prudent investment philosophy\" and generosity, and ends with Greg Abel calling him \"the greatest investor of all time\" — a respectful, admiring tone with no criticism, anger or suspicion."
+   }
+  ]
+ }
+}
