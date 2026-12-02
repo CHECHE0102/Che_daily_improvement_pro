@@ -4935,7 +4935,7 @@ function devPanel(){
     <div class="dev-body">${body}</div>
     <button class="btn" data-act="devexit" style="background:var(--bad)">${T("devExit")}</button></section>`;
 }
-const APP_VERSION="2026.12.18";
+const APP_VERSION="2026.12.19";
 const SUPPORT_ON=false;   // 「贊助開發者」card: hidden until the official release (still shown in developer mode for preview)   // 年份.月份.版號 — bump the build number on every release, reset to 1 each new month
 function devFooter(){
   return `<div class="dev-foot"><button class="ver" data-act="devtap">${T("version")} ${APP_VERSION}</button><div class="muted sm-t copy-foot">© 2026 BinBin daily · All rights reserved</div>
@@ -5471,7 +5471,7 @@ document.addEventListener("click", e=>{
   if(a==="memapply") return memApply();
   if(a==="memgrant") return memGrant();
   if(a==="memlist") return memPending();   if(a==="chload") return chLoad();   if(a==="chact") return chAct(t.dataset.k,t.dataset.v);   if(a==="chmanual") return chManual(($("#chIn")||{}).value||"");
-  if(a==="memgo"){ S.view="set"; S.tab="set"; render(); setTimeout(()=>{ const c=document.getElementById("memCard"); if(c) c.scrollIntoView({behavior:"smooth",block:"center"}); },60); return; }
+  if(a==="memgo") return memGo();
   if(a==="invuse") return invUse(($("#invIn")||{}).value||"");
   if(a==="invuse2") return invUse(($("#invIn2")||{}).value||"");
   if(a==="invhide"){ game().invHide=1; saveGame(); return render(); }
@@ -11455,7 +11455,7 @@ function pzCheck(el){ const inp=el.querySelector(".pz-in"); if(!inp) return; con
    Answers stay in localStorage che-cv (cleared on sign-out); name and contact details are never sent. */
 let CV_LP=null;
 function cvOpen(){ sfx("tap"); if(!CV_LP) CV_LP=new Promise((ok,no)=>{ const sc=document.createElement("script"); sc.src="games/cv.js?v="+APP_VERSION; sc.onload=ok; sc.onerror=()=>{ CV_LP=null; no(); }; document.head.appendChild(sc); });
-  CV_LP.then(()=>window.CVB.open({lang:LANG, sc:SC, fn:PAY_FN, toast, sfx, token:async()=>{ try{ return CLOUD.user?await CLOUD.user.getIdToken():null; }catch(e){ return null; } }})).catch(()=>toast(T("cvLoadErr"))); }
+  CV_LP.then(()=>window.CVB.open({lang:LANG, sc:SC, fn:PAY_FN, toast, sfx, member:PLANS_ON||!IG_MEMBER_ON||isMember()||MEM.on===undefined, unlock:memGo, token:async()=>{ try{ return CLOUD.user?await CLOUD.user.getIdToken():null; }catch(e){ return null; } }})).catch(()=>toast(T("cvLoadErr"))); }
 /* ===== 閱讀角 (CheChe 2026-11-25) =====
    North of the duck lake: a book hut and eight reading chairs. Walk up to the hut, pick one of the short Irish stories made for
    合作找錯字 (games/hunt.json: legends, places, history; the clean versions without mistakes) and you take the book: you walk to a
@@ -11767,12 +11767,13 @@ async function memApply(){ if(!CLOUD.fb||!CLOUD.user) return toast(T("invLogin")
   catch(e){ console.warn("member apply",e&&(e.code||e.message)); toast(T("syncFail")); } }
 function memCard(){ if(PLANS_ON||!IG_MEMBER_ON) return ""; const on=isMember(), R=MEM.req;
   if(CLOUD.user&&MEM.on===undefined&&!MEM.busy) setTimeout(memLoad,0);
-  const perks=["memPerk1","memPerk2","memPerk3"].map(k=>`<li>${T(k)}</li>`).join("");
+  const perks=["memPerk1","memPerk2","memPerk3","memPerk4"].map(k=>`<li>${T(k)}</li>`).join("");
   const body=on?`<p class="mem-on">✓ ${T("memYes")}</p>`
     :!CLOUD.user?`<p class="muted sm-t">${T("invLogin")}</p>`
     :R?`<p class="sm-t">${T("memWait")}</p><div class="mem-code">${esc(R.code)}</div><a class="btn sm comm-ig" href="${IG_DM}" target="_blank" rel="noopener">${T("memDmAgain")}</a>`
     :`<ol class="mem-steps"><li>${T("memStep1")}</li><li>${T("memStep2")}</li><li>${T("memStep3")}</li></ol><button class="btn comm-ig" data-act="memapply">${T("memApply")}</button>`;
   return `<section class="card set-sec comm-card mem-card" id="memCard"><b>🌟 ${T("memTitle")}</b><ul class="sub-perks">${perks}</ul>${body}</section>`; }
+function memGo(){ try{ if(ROOM) plazaClose(); }catch(e){} S.view="set"; S.tab="set"; render(); setTimeout(()=>{ const c=document.getElementById("memCard"); if(c) c.scrollIntoView({behavior:"smooth",block:"center"}); },60); }
 const memLockBtn=()=>PLANS_ON?"":`<button class="btn sm comm-ig" data-act="memgo">${T("memUnlock")}</button>`;
 // admin: paste the DMs (or just the codes) → every BB-XXXX found becomes a member
 async function memGrant(){ if(!CLOUD.fb||!isAdminUser()) return toast(T("mtNeedAdmin"));
@@ -12971,6 +12972,12 @@ Object.assign(STR.hi,{"plzWxNow": "डबलिन अभी: {w} {t}", "plzWxNo
 Object.assign(STR.es,{"plzWxNow": "Dublín ahora: {w} {t}", "plzWxNo": "El tiempo de Dublín no está disponible ahora", "plzWx_clear": "Despejado", "plzWx_partly": "Parcialmente nublado", "plzWx_cloudy": "Nublado", "plzWx_fog": "Niebla", "plzWx_drizzle": "Llovizna", "plzWx_rain": "Lluvia", "plzWx_heavy": "Lluvia fuerte", "plzWx_snow": "Nieve", "plzWx_storm": "Tormenta"});
 Object.assign(STR.ja,{"plzWxNow": "いまのダブリン：{w} {t}", "plzWxNo": "ダブリンの天気を取得できません", "plzWx_clear": "晴れ", "plzWx_partly": "晴れ時々くもり", "plzWx_cloudy": "くもり", "plzWx_fog": "霧", "plzWx_drizzle": "霧雨", "plzWx_rain": "雨", "plzWx_heavy": "大雨", "plzWx_snow": "雪", "plzWx_storm": "雷雨"});
 Object.assign(STR.ko,{"plzWxNow": "지금 더블린: {w} {t}", "plzWxNo": "지금은 더블린 날씨를 가져올 수 없어요", "plzWx_clear": "맑음", "plzWx_partly": "구름 조금", "plzWx_cloudy": "흐림", "plzWx_fog": "안개", "plzWx_drizzle": "이슬비", "plzWx_rain": "비", "plzWx_heavy": "폭우", "plzWx_snow": "눈", "plzWx_storm": "뇌우"});
+Object.assign(STR.zh,{"memPerk4":"📝 AI 履歷桌：幫你寫愛爾蘭格式的英文履歷"});
+Object.assign(STR.en,{"memPerk4":"📝 AI CV desk: an Irish-style CV in English"});
+Object.assign(STR.hi,{"memPerk4":"📝 AI CV डेस्क: आयरिश स्टाइल का अंग्रेज़ी CV"});
+Object.assign(STR.es,{"memPerk4":"📝 Mesa de CV con IA: un CV en inglés al estilo irlandés"});
+Object.assign(STR.ja,{"memPerk4":"📝 AI 履歴書デスク：アイルランド式の英文CV"});
+Object.assign(STR.ko,{"memPerk4":"📝 AI 이력서 데스크: 아일랜드식 영문 CV"});
 Object.assign(STR.zh,{"legalT": "關於、條款與退款", "legalSub": "營運者資訊、彩虹寶庫商品與價格、付款與退款政策、使用條款和隱私權政策。", "legalOpen": "查看", "vtLegal": "購買即表示你同意道具立即交付，並了解交付後不再適用 14 天撤回權。沒收到道具或重複扣款一定退款。", "vtLegalLink": "付款與退款政策"});
 Object.assign(STR.zh,{"grLooksNote":"你在字典查過單字的次數（同一個字再查也算）。","grWordsNote":"讀過的文章裡出現的單字，加上你查過的字，每個字只算一次。"});
 Object.assign(STR.zh,{"backOvw":"回總覽","tabOvw":"總覽","ovwToDict":"打開字典（{n} 個單字）"});
