@@ -5,7 +5,8 @@ Data lives on the `social` branch (checked out to SOCIAL_DIR):
   schedule.json  list of items, each:
       {"id": "P11", "when": "2026-11-26 08:00",          # Europe/Dublin local time
        "type": "post" | "reel" | "story",
-       "to": ["fb", "ig"],                                  # where to publish
+       "to": ["fb", "ig", "yt"],                            # where to publish ("yt" only for reels)
+       "yt": {"title": "...", "description": "...", "privacy": "public"},  # optional, for "yt"
        "media": ["posts/P11/1.jpg", "posts/P11/2.jpg"],     # paths on the social branch
        "caption": "..."}
   posted.json    {"P11:fb": {"at": "...", "id": "..."}, ...}  written back by the workflow
@@ -171,7 +172,30 @@ def ig_story(tok, item):
     return ig_publish(tok, ig_container(tok, item["media"][0], {"media_type": "STORIES"}))
 
 
-DO = {("fb", "post"): fb_post, ("fb", "reel"): fb_reel, ("fb", "story"): fb_story,
+# ---------- YouTube ----------
+def yt_upload(_tok, item):
+    """Upload the item's video to YouTube with tools/youtube_upload.py.
+    item["yt"] = {"title", "description", "privacy" (default public), "tags"}; falls back to the caption."""
+    import subprocess, tempfile
+    y = dict(item.get("yt") or {})
+    cap = item.get("caption", "")
+    y.setdefault("title", cap.split("\n")[0][:100] or item["id"])
+    y.setdefault("description", cap)
+    y.setdefault("privacy", "public")
+    y.setdefault("tags", ["英文學習", "每日英文", "BinBin"])
+    with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False, encoding="utf-8") as f:
+        json.dump(y, f, ensure_ascii=False)
+    video = os.path.join(SOCIAL_DIR, item["media"][0])
+    r = subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "youtube_upload.py"), video, f.name],
+                       capture_output=True, text=True)
+    if r.returncode:
+        raise RuntimeError((r.stderr or r.stdout)[-600:])
+    out = json.load(open(video + ".youtube.json"))
+    os.remove(video + ".youtube.json")
+    return out["id"]
+
+
+DO = {("yt", "reel"): yt_upload, ("fb", "post"): fb_post, ("fb", "reel"): fb_reel, ("fb", "story"): fb_story,
       ("ig", "post"): ig_post, ("ig", "reel"): ig_reel, ("ig", "story"): ig_story}
 
 
