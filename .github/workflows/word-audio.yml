@@ -2,7 +2,7 @@ name: Word pronunciation audio
 on:
   push:
     branches: [main]
-    paths: ['tools/make_word_audio.py', 'tools/make_dict_index.py', '.github/workflows/word-audio.yml']
+    paths: ['tools/make_word_audio.py', 'tools/make_dict_index.py', 'tools/make_ipa_index.py', '.github/workflows/word-audio.yml']
   schedule:
     - cron: '55 7 * * *'   # after the daily articles and their news audio
   workflow_dispatch:
@@ -58,6 +58,7 @@ jobs:
       - name: Update word-audio.json and the look-up dictionary (assets/dict) on main
         run: |
           python tools/make_dict_index.py
+          python tools/make_ipa_index.py
           python - <<'PY'
           import json
           m = json.load(open("wa/manifest.json"))

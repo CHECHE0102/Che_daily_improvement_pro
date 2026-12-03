@@ -229,6 +229,13 @@ input,textarea,select,[contenteditable]{-webkit-user-select:text;user-select:tex
 .qcard{display:flex;flex-direction:column;gap:14px}
 .qprompt{font-family:var(--f-read);font-size:32px;font-weight:600;line-height:1.2}
 .qprompt.zh{font-family:var(--f-ui);font-size:26px}
+/* 音標 IPA (player idea 2026-12-03): fonts that carry ʌ ɚ ˈ, quiet colour, hidden while empty */
+.ipa{font-family:"Charis SIL","Doulos SIL","Gentium Plus","Segoe UI","Lucida Grande","Helvetica Neue","Noto Sans",system-ui,sans-serif;font-weight:400;font-style:normal;color:var(--muted);letter-spacing:.01em;white-space:nowrap}
+.ipa:empty{display:none}
+.ipa-l{display:block;font-size:17px;margin-top:-4px}
+.ent .en .ipa{font-size:13px;margin-left:2px}
+.exp-head .ipa{font-size:14px}
+.qcard .ipa-q{font-size:18px;margin-top:-8px}
 .qprompt.cloze{font-size:20px;font-weight:400;line-height:1.5}
 .qprompt.cloze u{text-decoration:none;border-bottom:2px solid var(--accent);padding:0 1.5em}
 .opts{display:flex;flex-direction:column;gap:10px}
@@ -354,6 +361,26 @@ input,textarea,select,[contenteditable]{-webkit-user-select:text;user-select:tex
 .rw-row.lvup b{color:var(--accent);font-size:20px}
 .hero-card{background:var(--night);color:var(--night-ink);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:10px}
 .hero-card .eyebrow{color:color-mix(in srgb,var(--night-ink) 65%,transparent)}.hero-nick{opacity:1;font-size:13px;letter-spacing:0;text-transform:none}
+/* 今日頁角色狀態 (player idea 2026-12-03): one small night card, tap → 冒險 */
+.th-card{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:10px 14px 10px 8px;border-radius:16px;border:1px solid rgba(255,255,255,.1);background:var(--night);color:var(--night-ink);font:inherit;cursor:pointer}
+div.th-card{cursor:default}
+.th-fig{flex:none;width:64px;height:72px;position:relative;overflow:hidden;border-radius:12px;background:rgba(255,255,255,.06)}
+.th-fig .th-art{position:absolute;inset:-6px -10px -10px;width:auto;height:auto}
+.th-fig .look-ph{position:absolute;inset:0;font-size:30px}
+.th-main{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
+.th-name{display:flex;align-items:center;gap:5px;font-size:14px;min-width:0}
+.th-name b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+.th-name .sb-wrap{flex:none;display:inline-flex}
+.th-lv{display:flex;align-items:center;gap:6px;font-size:17px;font-weight:700;white-space:nowrap}
+.th-lv .job-bdg{width:22px;height:22px}
+.th-lv small{font-size:12px;font-weight:500;opacity:.8;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.th-lv{min-width:0}
+.th-card .xp{height:6px}
+.th-st{font-size:12px;opacity:.75;font-variant-numeric:tabular-nums;line-height:1.35}
+.th-st b{font-weight:700;opacity:1}
+.th-bd{flex:none;display:inline-flex;align-items:center;gap:3px;margin-left:2px}
+.th-bd .sb-wrap{display:inline-flex}
+.th-go{flex:none;opacity:.6;font-size:20px;margin-left:-4px}
 .nk{font-weight:800}.nk0{color:#9AA3A0}.nk1{color:#F2F5F3}.nk2{color:#5CD685;text-shadow:0 0 4px rgba(92,214,133,.35)}.nk3{color:#5AA9FF;text-shadow:0 0 5px rgba(90,169,255,.45)}
 .nk4{color:#C08BFF;text-shadow:0 0 6px rgba(192,139,255,.55)}.nk5{color:#FFA24A;text-shadow:0 0 7px rgba(255,162,74,.6)}.nk6{color:#FF5E5E;text-shadow:0 0 8px rgba(255,94,94,.7),0 0 2px #fff}
 .nk7{background:linear-gradient(90deg,#FF5E5E,#FFD25A,#5CD685,#5AA9FF,#C08BFF,#FF5E5E);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 6px rgba(255,210,90,.6));animation:nkflow 3s linear infinite}
@@ -919,6 +946,8 @@ body.pg-lock .toast{bottom:auto;top:calc(10px + env(safe-area-inset-top,0px));z-
 body.maint-lock{overflow:hidden}
 .ann-bn{display:flex;gap:10px;align-items:flex-start;margin:10px 0 0;padding:10px 12px;border-radius:12px;background:var(--accent-soft);border:1px solid var(--accent);font-size:14px;line-height:1.5}.ann-bn.warn{background:var(--gorse-soft);border-color:var(--gorse)}.ann-bn>b{font-size:18px;line-height:1.2}.ann-bn>div{flex:1;min-width:0;white-space:pre-line;overflow-wrap:anywhere}.ann-bn .ann-x{flex:none;border:0;background:none;color:inherit;font-size:18px;line-height:1;padding:2px 4px;cursor:pointer;opacity:.7}
 .fb-done{opacity:.55}.fb-rep{border-left:3px solid var(--bad);padding-left:8px}.fb-reply{margin-top:4px;padding:6px 8px;border-radius:8px;background:var(--accent-soft);font-size:13px}.fb-tools{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}.fb-item textarea{margin-top:6px}
+.fb-gift{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:6px 0}.fb-gift label{display:flex;align-items:center;gap:4px}.fb-gift input{width:84px;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:inherit;font:inherit}
+.ib-gift{margin-top:6px;font-weight:700;color:var(--accent)}
 #inboxPop .pd-scrim{z-index:74}#inboxPop .pd-card{z-index:75}.ib-ic{font-size:44px}.ib-item{text-align:left;padding:8px 10px;border-radius:10px;background:var(--paper);display:flex;flex-direction:column;gap:4px}
 .fn{display:flex;flex-direction:column;gap:4px}.fn-row{display:grid;grid-template-columns:7.5em 1fr 3em 6.5em;gap:6px;align-items:center;font-size:13px}.fn-bar{height:10px;border-radius:5px;background:var(--line);overflow:hidden}.fn-bar i{display:block;height:100%;background:var(--accent)}.fn-row b{text-align:right}
 .dev-tabs{margin:8px 0 4px;flex-wrap:wrap}.dev-tabs button{flex:1 1 40%;white-space:nowrap}.dev-body{display:flex;flex-direction:column;gap:10px;margin-bottom:10px}
@@ -2457,14 +2486,28 @@ function artCard(a, d){
   return `<button data-artid="${esc(a.id)}"><span class="row" style="gap:8px">${a.region?`<span class="chip reg">📍 ${esc(regionLabel(a.region))}</span>`:""}${a.world?`<span class="chip reg">🌍 ${T("worldTag")}</span>`:""}${a.topic&&!a.world?`<span class="chip topic">${esc(topicOf(a))}</span>`:""}<span class="eyebrow">${esc(fmtDate(a.date))}</span>${status}</span><b>${esc(a.title)}</b>${sumOf(a)?`<span class="muted" style="font-size:13px">${esc(sumOf(a))}</span>`:""}</button>`;
 }
 
+/* 今日頁角色狀態 (player idea 2026-12-03, Jeanne): the hero at a glance on the home page: figure, name + badges (封測先鋒,
+   streak title, supporter, IELTS band when shown), level + job, EXP bar, HP/ATK/DEF (gold and passes are already in the top bar). Tap opens 冒險 when it is unlocked.
+   The figure is drawn without cosmetics and without gem glow (both animate; keep the home page light on iPhone).
+   Badges sit on the name line (a right-hand column overlapped the stats on 360 px phones, Codex 2026-12-03). */
+function todayHero(){ const g=game(); if(!g) return "";
+  const need=expNeed(g.lv), L=g.gender?parseLook(myLook()):null, lock=!!featLock("adv"), tag=lock?"div":"button";
+  const fig=L?charArt(L.g,"idle",L.w&&ITEMS[L.w],L.a&&ITEMS[L.a],"th-art",{ws:[],as:[],lazy:true},null):`<div class="look-ph">🙂</div>`;
+  const fl=flagOf(myFlag()), kd=heroKind(), r=jobRank(), s=stats(), bd=supB("me",22);   // badges: 封測先鋒, streak title / supporter, IELTS band
+  return `<${tag} class="th-card"${lock?"":` data-tab="adv" aria-label="${esc(T("thOpen"))}"`}><span class="th-fig">${fig}</span>
+    <span class="th-main"><span class="th-name">${fl?`<span>${fl}</span>`:""}<b class="${g.nick?nickTier(g.lv):"nk0"}">${esc(g.nick||T("thNoNick"))}</b>${bd?`<span class="th-bd">${bd}</span>`:""}</span>
+      <span class="th-lv">Lv ${g.lv} ${jobBadge(kd,r)}<small>${esc(jobTitle(kd,r))}</small></span>
+      <span class="xp" title="${esc(T("expLine",{e:g.exp,n:need}))}"><i style="width:${Math.min(100,g.exp/need*100)}%"></i></span>
+      <span class="th-st">HP <b>${s.hp}</b> · ${T("atk")} <b>${s.atk}</b> · ${T("def")} <b>${s.def}</b></span></span>
+${lock?"":`<span class="th-go" aria-hidden="true">›</span>`}</${tag}>`; }
 function viewToday(){
   const d=dayRec(), art=mainArticle(), el=eligible();
   const preNeeded = el.length>0;
   const preDone = d.preDone || !preNeeded;
   const readDone = !!d.read;
   const postDone = d.postDone;
-  if(!S.ready.articles) return `<div class="view"><p class="muted">${T("loadingToday")}</p></div>`;
-  if(!art) return `<div class="view"><div class="card empty"><img src="assets/art/scene-rest.webp" alt="" class="empty-art"><h3>${S.artFail?T("artLoadFail"):T("noArticles")}</h3><p>${S.artFail?"":T("noArticlesSub")}</p>${S.artFail?`<button class="btn" data-act="artRetry">${T("artRetry")}</button>`:""}</div></div>`;
+  if(!S.ready.articles) return `<div class="view">${todayHero()}<p class="muted">${T("loadingToday")}</p></div>`;
+  if(!art) return `<div class="view">${todayHero()}<div class="card empty"><img src="assets/art/scene-rest.webp" alt="" class="empty-art"><h3>${S.artFail?T("artLoadFail"):T("noArticles")}</h3><p>${S.artFail?"":T("noArticlesSub")}</p>${S.artFail?`<button class="btn" data-act="artRetry">${T("artRetry")}</button>`:""}</div></div>`;
   const isToday = art.date===today();
   const step=(n,cls,title,sub,act)=>`<button class="step ${cls}" ${act?`data-act="${act}"`:"disabled"}><span class="n">${cls.includes("done")?"✓":n}</span><span><b>${title}</b><span class="s">${sub}</span></span><span class="go">${act&&!cls.includes("done")?T("start"):(act?T("again"):"")}</span></button>`;
   const total=[...S.words.values()];
@@ -2474,6 +2517,7 @@ function viewToday(){
     ${regionNotice()}
     <section class="hero"><div class="eyebrow">${art.region?`📍 ${esc(regionLabel(art.region))} · `:""}${isToday?T("todayHead"):T("latestHead",{d:esc(fmtDate(art.date))})}</div><h1>${esc(art.title)}</h1></section>
     ${onbCoach()}${statsAskToday()}${betaCard()}
+    ${todayHero()}
     ${PLANS_ON?"":loginStrip()}
     ${preNeeded&&!d.preDone&&!readDone?preAsk(el):""}
     <div class="steps">
@@ -2703,7 +2747,7 @@ function dictList(){
     const col=a<0?"var(--line)":(a>=.8?"var(--good)":a>=.5?"var(--gorse)":"var(--bad)");
     const open=S.open===w.key;
     return `<div class="ent"><button data-open="${esc(w.key)}" aria-expanded="${open}">
-      <span class="en">${esc(w.word)} <span class="pos">${esc(w.pos||"")}</span></span>
+      <span class="en">${esc(w.word)} ${ipaHtml(w.word)} <span class="pos">${esc(w.pos||"")}</span></span>
       <span class="acc">${t?Math.round(a*100)+"% · "+T("qCount",{n:t}):`<span class="chip new">${T("newWord")}</span>`}<span class="meter"><i style="width:${a<0?0:a*100}%;background:${col}"></i></span></span>
       <span class="z">${esc(mean(w))}</span></button>
       ${open?`<div class="more">
@@ -2806,6 +2850,40 @@ function dxLoad(){
   return DX.p;
 }
 const dxNorm=t=>String(t||"").trim().toLowerCase().replace(/[’‘]/g,"'");
+/* ---------- 音標 (player idea 2026-12-03: "can't always play sound in public"). assets/dict/ipa.json is built daily by
+   tools/make_ipa_index.py (General American IPA, textbook style). Spans are drawn empty until it loads, then filled in place
+   (no re-render). A word the file lacks is asked from dictionaryapi.dev once, only when its word sheet opens. ---------- */
+const IPA={w:null,p:null,fail:0,api:new Map(),ask:new Map()};
+// the index loads once; a failed load (offline, 5xx) is not kept, so a later call tries again (at most every 20 s)
+function ipaLoad(){ if(IPA.w) return Promise.resolve(IPA.w); if(IPA.p) return IPA.p; if(IPA.fail&&Date.now()-IPA.fail<20000) return Promise.resolve(null);
+  IPA.p=fetch("assets/dict/ipa.json").then(r=>{ if(!r.ok) throw new Error(r.status); return r.json(); }).then(d=>{ const w=d&&d.w;
+      if(!w||typeof w!=="object") throw new Error("bad"); IPA.w=new Map(Object.entries(w).filter(([,v])=>typeof v==="string")); IPA.p=null; IPA.fail=0; ipaPaint(); return IPA.w; })
+    .catch(()=>{ IPA.p=null; IPA.fail=Date.now(); return null; });
+  return IPA.p; }
+// keys keep accents (Cú, Oisín, café); an accent-free spelling is the second try
+const ipaKey=w=>dxNorm(w).normalize("NFC").replace(/[^\p{L}' -]/gu,"");
+const ipaPlain=k=>k.normalize("NFD").replace(/[̀-ͯ]/g,"");
+function ipaGet(k){ const W=IPA.w; return W.get(k)||IPA.api.get(k)||W.get(ipaPlain(k))||IPA.api.get(ipaPlain(k))||""; }
+function ipaOf(word){ const k=ipaKey(word); if(!k) return ""; if(!IPA.w){ ipaLoad(); return ""; }
+  const hit=ipaGet(k); if(hit) return hit;
+  if(/'s$/.test(k)){ const s=ipaOf(k.slice(0,-2)); return s?s+(/[szʃʒ]$|tʃ$|dʒ$/.test(s)?"ɪz":/[ptkfθ]$/.test(s)?"s":"z"):""; }
+  const b=DX.data?dxBase(ipaPlain(k)):null; if(b&&b!==k&&IPA.w.get(b)&&!/(s|ed|ing)$/.test(k)) return IPA.w.get(b);
+  const ps=k.split(/[ -]+/).filter(Boolean); return ps.length>1&&ps.every(x=>ipaGet(x))?ps.map(x=>ipaGet(x)).join(" "):""; }
+const ipaHtml=(word,cls)=>{ const s=ipaOf(word); return `<span class="ipa${cls?" "+cls:""}" data-ipa="${esc(ipaKey(word))}">${s?"/"+esc(s)+"/":""}</span>`; };
+function ipaPaint(){ document.querySelectorAll(".ipa[data-ipa]").forEach(el=>{ if(el.textContent) return; const s=ipaOf(el.dataset.ipa); if(s) el.textContent="/"+s+"/"; }); }
+// British-style answers from the free dictionary → the same US/KK-style letters as the index (ɒ→ɑ, əʊ→oʊ, no length marks or syllable dots)
+const ipaUs=ph=>ph.replace(/əʊ/g,"oʊ").replace(/ɒ/g,"ɑ").replace(/ɜː?/g,"ɝ").replace(/[ː.]/g,"").replace(/ɹ/g,"r").replace(/ɡ/g,"g");
+/* a word the index lacks: ask dictionaryapi.dev once per word sheet. One request per word at a time (re-renders share it);
+   "not found" is final, a network error or 5xx may be tried again after a minute. */
+function ipaAsk(word){ const k=ipaPlain(ipaKey(word).replace(/'s$/,"")); if(!k||!/^[a-z][a-z'-]{1,30}$/.test(k)) return;
+  const st=IPA.ask.get(k); if(st&&(st.p||st.done||Date.now()-st.at<60000)) return;
+  const job={at:Date.now(), p:null, done:false}; IPA.ask.set(k,job);
+  job.p=(async()=>{ await ipaLoad(); if(!IPA.w||ipaOf(k)){ job.done=true; return; }
+    try{ const r=await fetch("https://api.dictionaryapi.dev/api/v2/entries/en/"+encodeURIComponent(k));
+      if(r.status===404){ job.done=true; return; } if(!r.ok) return; const j=await r.json();
+      let ph=""; for(const e of j||[]){ const us=(e.phonetics||[]).find(x=>x.text&&/-us\.mp3$/.test(x.audio||"")); ph=ph||(us&&us.text)||e.phonetic||((e.phonetics||[]).find(x=>x.text)||{}).text||""; }
+      ph=ipaUs(String(ph).replace(/^[\/\[]+|[\/\]]+$/g,"").trim()); job.done=true; if(ph){ IPA.api.set(k,ph); ipaPaint(); } }catch(e){}
+  })().finally(()=>{ job.p=null; job.at=Date.now(); }); }
 function dxBase(w){
   const W=DX.data&&DX.data.w, F=DX.data&&DX.data.f; if(!W) return null;
   if(W[w]) return w; if(F[w]) return F[w];
@@ -3007,11 +3085,12 @@ function renderSheet(){
   if(S.levelSheet){ o.innerHTML=levelSheet(); return; }
   if(!S.sheet){ o.innerHTML=""; return; }
   const {surface,g,ex,loading,err,rec,isNew,skip}=S.sheet;
+  if(!S.sheet.api) ipaAsk(surface);
   if(S.sheet.api){ o.innerHTML=`<div class="scrim" data-act="close"></div><div class="sheet" role="dialog" aria-label="${T("wordTr")}"><div class="grab"></div>
     <div class="wd">${esc(surface)}<span style="flex:1"></span><button class="say" data-say="${esc(surface)}" aria-label="${T("pron")}">${SPEAK_SVG}</button></div>
     ${loading?`<div class="zh muted">…</div>`:dxApiBody(surface,S.sheet.api)}</div>`; return; }
   o.innerHTML=`<div class="scrim" data-act="close"></div><div class="sheet" role="dialog" aria-label="${T("wordTr")}"><div class="grab"></div>
-    <div class="wd">${esc(surface)} ${g&&g.pos?`<span class="pos">${esc(g.pos)}</span>`:""}<span style="flex:1"></span><button class="say" data-say="${esc(surface)}" aria-label="${T("pron")}">${SPEAK_SVG}</button></div>
+    <div class="wd">${esc(surface)} ${g&&g.pos?`<span class="pos">${esc(g.pos)}</span>`:""}<span style="flex:1"></span><button class="say" data-say="${esc(surface)}" aria-label="${T("pron")}">${SPEAK_SVG}</button></div>${ipaHtml(surface,"ipa-l")}
     ${loading?`<div class="zh muted">…</div>`:err?`<div class="zh" style="color:var(--bad);font-size:16px">${esc(err)}</div>`:`<div class="zh">${esc(mean(g))}</div>
     ${g.base&&g.base.toLowerCase()!==surface.toLowerCase()?`<div class="muted" style="font-size:13px">${T("base")}<b>${esc(g.base)}</b></div>`:""}
     ${wordExtras(g)}
@@ -3047,7 +3126,7 @@ function explainAnswer(ans){ if(ans.gq) return;
 function answerBlock(ans, full){
   if(ans.gq) return gistBlock(ans);
   const w=S.words.get(ans.w.key)||ans.w;
-  const head=`<div class="exp-head"><span class="mark ${ans.ok?"ok":"no"}">${ans.ok?"✓":"✗"}</span><span class="en">${esc(w.word)}</span><span class="pos">${esc(w.pos||"")}</span><span class="z">${esc(mean(w))}</span><button class="say" data-say="${esc(w.word)}" aria-label="${T("pron")}">${SPEAK_SVG}</button></div>`;
+  const head=`<div class="exp-head"><span class="mark ${ans.ok?"ok":"no"}">${ans.ok?"✓":"✗"}</span><span class="en">${esc(w.word)}</span>${ipaHtml(w.word)}<span class="pos">${esc(w.pos||"")}</span><span class="z">${esc(mean(w))}</span><button class="say" data-say="${esc(w.word)}" aria-label="${T("pron")}">${SPEAK_SVG}</button></div>`;
   const wrong = !ans.ok ? `<p class="mist"><span class="lab">${T("youPicked")}</span>${ans.picked.meaning?T("pickedMeans",{a:esc(ans.picked.label),b:esc(ans.picked.meaning)}):T("pickedPlain",{a:esc(ans.picked.label)})} ${T("correctIs",{w:esc(w.word),m:esc(mean(w))})}</p>` : "";
   const others=(w.forms||[]).filter(f=>f!==w.word.toLowerCase());
   const n=ans.exp?notePack(ans.exp):null, g=glossOf(w)||{};
@@ -3221,7 +3300,7 @@ function viewQuiz(){
   }
   const q=Q.qs[Q.i], pickedI=Q.picked, ans=Q.answers[Q.i];
   const prompt = q.type==="cloze" ? `<div class="qprompt cloze">${esc(q.prompt).replace(new RegExp("\\b"+reEsc(esc(q.blank))+"\\b"), "<u></u>")}</div>`
-    : `<div class="qprompt ${q.type==="zh2en"||q.type==="gist"?"zh":""}${q.type==="gist"?" gist-q":""}">${esc(q.prompt)}</div>`;
+    : `<div class="qprompt ${q.type==="zh2en"||q.type==="gist"?"zh":""}${q.type==="gist"?" gist-q":""}">${esc(q.prompt)}</div>${q.type==="en2zh"?ipaHtml(q.prompt,"ipa-l ipa-q"):""}`;
   const lead={en2zh:T("qMeaning"),zh2en:T("qWord"),cloze:T("qCloze"),gist:"📰 "+T("gistLead")}[q.type];
   return `<div class="view"><div class="row" style="justify-content:space-between"><span class="eyebrow">${title}</span><span class="muted" style="font-size:13px;font-variant-numeric:tabular-nums">${Q.i+1} / ${Q.qs.length}</span></div>
     <div class="qbar"><i style="width:${(Q.i+(pickedI!=null?1:0))/Q.qs.length*100}%"></i></div>
@@ -4730,33 +4809,43 @@ function devFbHtml(L){
   if(!L||!L.length) return `<p class="muted sm-t">${L===null?T("dsDenied"):"–"}</p>`;
   const all=!!S.fbAll, open=L.filter(f=>!f.done), shown=all?L:open;
   const item=f=>`<div class="fb-item${f.done?" fb-done":""}${f.type==="report"?" fb-rep":""}" data-fbid="${esc(f._id||"")}"><div class="muted sm-t">${esc(String(f.at||"").slice(0,16).replace("T"," "))} · ${f.type==="report"?"🚩 ":""}${esc(f.type||"")} · ${esc(f.nick||f.name||"–")} · Lv ${num(f.lv)} · ${esc(f.lang||"")}/${esc(f.region||"")}</div><div>${esc(f.msg||"")}</div>${f.contact?`<div class="muted sm-t">✉ ${esc(f.contact)}</div>`:""}
-    ${f.reply?`<div class="fb-reply">↩ ${esc(f.reply)}</div>`:""}
+    ${f.reply?`<div class="fb-reply">↩ ${esc(f.reply)}${ibGiftTxt(f.gift)?` · 🎁 ${ibGiftTxt(f.gift)}`:""}</div>`:""}
     <div class="fb-tools"><button class="btn ghost sm" data-act="fbdone" data-k="${esc(f._id||"")}">${f.done?T("fbUndo"):"✓ "+T("fbDone")}</button>${f.uid&&!f.reply?`<button class="btn ghost sm" data-act="fbreply" data-k="${esc(f._id||"")}">💬 ${T("fbReply")}</button>`:""}</div>
-    ${S.fbReplyId===f._id?`<textarea id="fbReplyTx" class="search" maxlength="500" rows="3" placeholder="${T("fbReplyPh")}"></textarea><button class="btn sm" data-act="fbreplysend" data-k="${esc(f._id||"")}">${T("fbReplySend")}</button>`:""}</div>`;
+    ${S.fbReplyId===f._id?`<textarea id="fbReplyTx" class="search" maxlength="500" rows="3" placeholder="${T("fbReplyPh")}"></textarea><div class="fb-gift"><span class="sm-t">🎁 ${T("fbGiftLab")}</span><label>☘️ <input id="fbGiftL" type="number" inputmode="numeric" min="0" max="${IB_MAX.l}" step="1" placeholder="0"></label><label>🎫 <input id="fbGiftT" type="number" inputmode="numeric" min="0" max="${IB_MAX.t}" step="1" placeholder="0"></label></div><button class="btn sm" data-act="fbreplysend" data-k="${esc(f._id||"")}">${T("fbReplySend")}</button>`:""}</div>`;
   return `<div class="seg" role="group"><button data-act="fball" data-k="0" aria-pressed="${!all}">${T("fbOpen",{n:open.length})}</button><button data-act="fball" data-k="1" aria-pressed="${all}">${T("fbAllN",{n:L.length})}</button></div>
     ${shown.length?`<div class="fb-list">${shown.map(item).join("")}</div>`:`<p class="muted sm-t">${T("fbNoneOpen")}</p>`}`; }
 async function devFbDone(id){ const L=Array.isArray(S.devFbL)?S.devFbL:[], f=L.find(x=>x._id===id); if(!f||!CLOUD.fb||!isAdminUser()) return toast(T("mtNeedAdmin"));
   const {fsM,db}=CLOUD.fb; try{ await fsM.updateDoc(fsM.doc(db,"feedback",id),{done:!f.done}); f.done=!f.done; render(); }catch(e){ toast(e&&e.code==="permission-denied"?T("dsDenied"):T("syncFail")); } }
 async function devFbReply(id){ const L=Array.isArray(S.devFbL)?S.devFbL:[], f=L.find(x=>x._id===id); if(!f||!f.uid||!CLOUD.fb||!isAdminUser()) return toast(T("mtNeedAdmin"));
   const msg=(($("#fbReplyTx")||{}).value||"").trim().slice(0,500); if(!msg) return toast(T("annEmpty"));
+  const n=(sel,max)=>Math.max(0,Math.min(max,Math.floor(+(($(sel)||{}).value)||0))), gift={l:n("#fbGiftL",IB_MAX.l), t:n("#fbGiftT",IB_MAX.t)}, hasGift=gift.l>0||gift.t>0;
   const {fsM,db}=CLOUD.fb;
   try{ const B=fsM.writeBatch(db);
-    B.set(fsM.doc(fsM.collection(db,"inbox",f.uid,"m")),{msg, q:String(f.msg||"").slice(0,200), at:Date.now(), seen:false});
-    B.update(fsM.doc(db,"feedback",id),{done:true, reply:msg});
-    await B.commit(); f.done=true; f.reply=msg; S.fbReplyId=null; toast(T("fbReplied")); render(); }
+    B.set(fsM.doc(fsM.collection(db,"inbox",f.uid,"m")),{msg, q:String(f.msg||"").slice(0,200), at:Date.now(), seen:false, ...(hasGift?{gift}:{})});
+    B.update(fsM.doc(db,"feedback",id),{done:true, reply:msg, ...(hasGift?{gift}:{})});
+    await B.commit(); f.done=true; f.reply=msg; if(hasGift) f.gift=gift; S.fbReplyId=null; toast(T("fbReplied")); render(); }
   catch(e){ toast(e&&e.code==="permission-denied"?T("dsDenied"):T("syncFail")); } }
+/* thank-you gift with a reply (CheChe 2026-12-03): the admin may add 幸運草 (lotto) and 出征令 (quest passes) to a reply, never gold. The player gets them by
+   tapping 收下 on the reply pop-up: the message is marked seen first (the rules let the player change only "seen"), and only
+   when that worked is the gift added, so one reply pays once. */
+const IB_MAX={l:20,t:10};
+const ibGiftTxt=x=>{ if(!x) return ""; const l=Math.min(IB_MAX.l,+x.l||0)|0, t=Math.min(IB_MAX.t,+x.t||0)|0; return [l>0?`☘️ ${T("pLotto",{n:l})}`:"", t>0?`🎫 ${t} ${T("tickets")}`:""].filter(Boolean).join(" · "); };
+let IB_L=[];
 // the player's side: replies from BinBin to feedback they sent, shown once after sign-in
 async function inboxCheck(){ if(!CLOUD.user||!CLOUD.fb||DEV) return; const {fsM,db}=CLOUD.fb, me=CLOUD.user.uid;
   try{ const sn=await fsM.getDocs(fsM.query(fsM.collection(db,"inbox",me,"m"), fsM.where("seen","==",false), fsM.limit(3))); if(sn.empty) return;
     const L=[]; sn.forEach(d=>L.push({id:d.id, ...safeDoc(d.data())})); L.sort((a,b)=>(a.at||0)-(b.at||0)); inboxShow(L); }
   catch(e){ console.warn("inbox",e&&e.code); } }
-function inboxShow(L){ let el=document.getElementById("inboxPop"); if(!el){ el=document.createElement("div"); el.id="inboxPop"; document.body.appendChild(el); }
+function inboxShow(L){ IB_L=L; const anyGift=L.some(x=>ibGiftTxt(x.gift)); let el=document.getElementById("inboxPop"); if(!el){ el=document.createElement("div"); el.id="inboxPop"; document.body.appendChild(el); }
   el.innerHTML=`<div class="scrim pd-scrim"></div><div class="pd-card ib-card" role="dialog" aria-modal="true"><div class="ib-ic">💌</div><h2>${T("ibTitle")}</h2>
-    ${L.map(x=>`<div class="ib-item">${x.q?`<div class="muted sm-t">${T("ibYou")}「${esc(String(x.q))}」</div>`:""}<div>${esc(String(x.msg||""))}</div></div>`).join("")}
-    <button class="btn" data-ibok="${esc(L.map(x=>x.id).join(","))}">${T("genYes")}</button></div>`; }
+    ${L.map(x=>`<div class="ib-item">${x.q?`<div class="muted sm-t">${T("ibYou")}「${esc(String(x.q))}」</div>`:""}<div>${esc(String(x.msg||""))}</div>${ibGiftTxt(x.gift)?`<div class="ib-gift">🎁 ${T("ibGift")} ${ibGiftTxt(x.gift)}</div>`:""}</div>`).join("")}
+    <button class="btn" data-ibok="${esc(L.map(x=>x.id).join(","))}">${anyGift?"🎁 "+T("ibClaim"):T("genYes")}</button></div>`; }
 document.addEventListener("click",async e=>{ const b=e.target.closest("[data-ibok]"); if(!b) return; const el=document.getElementById("inboxPop"); if(el) el.remove();
   if(!CLOUD.fb||!CLOUD.user) return; const {fsM,db}=CLOUD.fb, me=CLOUD.user.uid;
-  for(const id of b.dataset.ibok.split(",").filter(Boolean)){ try{ await fsM.updateDoc(fsM.doc(db,"inbox",me,"m",id),{seen:true}); }catch(_){} } });
+  let gl=0, gt=0;
+  for(const id of b.dataset.ibok.split(",").filter(Boolean)){ try{ await fsM.updateDoc(fsM.doc(db,"inbox",me,"m",id),{seen:true});
+      const x=IB_L.find(m=>m.id===id), gf=x&&x.gift; if(gf){ gl+=Math.max(0,Math.min(IB_MAX.l,+gf.l||0))|0; gt+=Math.max(0,Math.min(IB_MAX.t,+gf.t||0))|0; } }catch(_){} }
+  if(gl||gt){ const g=game(); g.lotto=(g.lotto||0)+gl; g.tickets=(g.tickets||0)+gt; saveGame(); sfx("right"); toast(T("ibGot",{g:ibGiftTxt({l:gl,t:gt})})); render(); } });
 function devBadgeHtml(){
   const P=S.devBadge||(S.devBadge={k:"9.0",n:0});
   return `<div class="dev-badge"><div class="eyebrow">🎖 ${T("dBadge")}</div>
@@ -4959,7 +5048,7 @@ function devPanel(){
     <div class="dev-body">${body}</div>
     <button class="btn" data-act="devexit" style="background:var(--bad)">${T("devExit")}</button></section>`;
 }
-const APP_VERSION="2026.12.27";
+const APP_VERSION="2026.12.28";
 const SUPPORT_ON=false;   // 「贊助開發者」card: hidden until the official release (still shown in developer mode for preview)   // 年份.月份.版號 — bump the build number on every release, reset to 1 each new month
 function devFooter(){
   return `<div class="dev-foot"><button class="ver" data-act="devtap">${T("version")} ${APP_VERSION}</button><div class="muted sm-t copy-foot">© 2026 BinBin daily · All rights reserved</div>
@@ -13138,6 +13227,18 @@ Object.assign(STR.hi,{"emSafe": "आपका पासवर्ड Google Fireb
 Object.assign(STR.es,{"emSafe": "Tu contraseña la guarda cifrada Google Firebase. BinBin nunca la ve ni la toca."});
 Object.assign(STR.ja,{"emSafe": "パスワードは Google の Firebase が暗号化して保管します。BinBin が見ることはありません。"});
 Object.assign(STR.ko,{"emSafe": "비밀번호는 Google Firebase가 암호화해서 보관해요. BinBin은 비밀번호를 볼 수 없어요."});
+Object.assign(STR.zh,{"thNoNick":"還沒取名字","thOpen":"打開我的角色"});
+Object.assign(STR.en,{"thNoNick":"No name yet","thOpen":"Open my character"});
+Object.assign(STR.hi,{"thNoNick":"अभी नाम नहीं","thOpen":"मेरा किरदार खोलें"});
+Object.assign(STR.es,{"thNoNick":"Sin nombre aún","thOpen":"Abrir mi personaje"});
+Object.assign(STR.ja,{"thNoNick":"まだ名前がありません","thOpen":"キャラクターを開く"});
+Object.assign(STR.ko,{"thNoNick":"아직 이름 없음","thOpen":"내 캐릭터 열기"});
+Object.assign(STR.zh,{"fbGiftLab":"附送獎勵（可不填）","ibGift":"附送","ibClaim":"收下","ibGot":"收到 {g}！"});
+Object.assign(STR.en,{"fbGiftLab":"Add a gift (optional)","ibGift":"Gift:","ibClaim":"Accept","ibGot":"You got {g}!"});
+Object.assign(STR.hi,{"fbGiftLab":"उपहार जोड़ें (वैकल्पिक)","ibGift":"उपहार:","ibClaim":"स्वीकार करें","ibGot":"आपको {g} मिला!"});
+Object.assign(STR.es,{"fbGiftLab":"Añadir regalo (opcional)","ibGift":"Regalo:","ibClaim":"Aceptar","ibGot":"¡Has recibido {g}!"});
+Object.assign(STR.ja,{"fbGiftLab":"プレゼントを付ける（任意）","ibGift":"プレゼント：","ibClaim":"受け取る","ibGot":"{g} を受け取りました！"});
+Object.assign(STR.ko,{"fbGiftLab":"선물 추가 (선택)","ibGift":"선물:","ibClaim":"받기","ibGot":"{g} 받았어요!"});
 Object.assign(STR.zh,{"legalT": "關於、條款與退款", "legalSub": "營運者資訊、彩虹寶庫商品與價格、付款與退款政策、使用條款和隱私權政策。", "legalOpen": "查看", "vtLegal": "購買即表示你同意道具立即交付，並了解交付後不再適用 14 天撤回權。沒收到道具或重複扣款一定退款。", "vtLegalLink": "付款與退款政策"});
 Object.assign(STR.zh,{"grLooksNote":"你在字典查過單字的次數（同一個字再查也算）。","grWordsNote":"讀過的文章裡出現的單字，加上你查過的字，每個字只算一次。"});
 Object.assign(STR.zh,{"backOvw":"回總覽","tabOvw":"總覽","ovwToDict":"打開字典（{n} 個單字）"});
