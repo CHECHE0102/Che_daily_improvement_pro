@@ -1,688 +1,631 @@
-# BinBin TEXT proofreading — 2026-12-02
-date: 2026-12-02 | 4 articles | read this WHOLE file, it is the complete job for today
+# BinBin TEXT proofreading — 2026-12-03
+date: 2026-12-03 | 4 articles | read this WHOLE file, it is the complete job for today
 
-# 2026-12-02  (Ireland national)
-date: 2026-12-02 | rank: 1 | topic: 政治 | main level: B2
-file: articles/2026-12-02.json
+# 2026-12-03  (Ireland national)
+date: 2026-12-03 | rank: 1 | topic: 勞資 | main level: B2
+file: articles/2026-12-03.json
 
 ## title
-HSE Board Apologises to Anne O'Connor as Its Chair Resigns
+Irish Unemployment Steady at 4.7%, but Youth Rate Edges Up
 
 ## summaries
-- summaryEn: The HSE board said sorry to Anne O'Connor for the unfair way it sacked her, and its chair is resigning.
-- summaryZh: HSE董事會承認開除執行長歐康納的方式不公平並道歉，主席辭職。
-- summaryJa: HSE理事会は元最高経営責任者オコナー氏の解任方法が不公平だったと認めて謝罪し、理事長は辞任する。
-- summaryKo: HSE 이사회가 오코너 전 최고경영자 해임 방식이 불공정했다며 사과했고, 이사회 의장은 사임한다.
-- summaryEs: La junta del HSE pidió perdón a su exdirectora Anne O'Connor por la forma injusta de su despido, y su presidente dimite.
-- summaryHi: HSE बोर्ड ने पूर्व प्रमुख ऐन ओ'कॉनर से माफ़ी माँगी और माना कि उन्हें हटाने का तरीका अनुचित था; बोर्ड के अध्यक्ष इस्तीफ़ा दे रहे हैं।
+- summaryEn: Ireland's unemployment rate stayed at 4.7% in November, but more young people are out of work.
+- summaryZh: 愛爾蘭11月失業率持平4.7%，青年失業率升至11.7%。
+- summaryJa: アイルランドの11月の失業率は4.7%で横ばいだったが、若者の失業率は11.7%に上昇した。
+- summaryKo: 아일랜드의 11월 실업률은 4.7%로 변동이 없었지만 청년 실업률은 11.7%로 올랐다.
+- summaryEs: El desempleo en Irlanda se mantuvo en el 4,7% en noviembre, pero el juvenil subió al 11,7%.
+- summaryHi: आयरलैंड में नवंबर की बेरोज़गारी दर 4.7% पर स्थिर रही, लेकिन युवाओं की दर बढ़कर 11.7% हो गई।
 
 ## sources
-- TheJournal.ie: https://www.thejournal.ie/anne-oconnor-hse-apology-7243497-Dec2026/
-- RTÉ News: https://www.rte.ie/news/ireland/2026/1201/1601252-hse-board-reaction/
+- The Irish Times: https://www.irishtimes.com/business/2026/12/02/unemployment-unchanged-at-47/
 
 ## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
 
 ## level A2
-A2 P1 S1: The HSE runs the health service in Ireland.
-    zh: HSE負責管理愛爾蘭的醫療服務。
-A2 P1 S2: On 21 November, its board sacked the boss, Anne O'Connor.
-    zh: 11月21日，其董事會開除了執行長安妮・歐康納。
-A2 P1 S3: She was in the job for only eight months.
-    zh: 她只做了八個月。
-A2 P2 S1: After talks, the board and Ms O'Connor say the problem is now over.
-    zh: 經過談判後，董事會和歐康納女士表示問題現在已經解決。
-A2 P2 S2: The board said sorry to her.
-    zh: 董事會向她道歉。
-A2 P2 S3: It said the way it ended her job was not fair.
-    zh: 董事會說，它結束她工作的方式並不公平。
-A2 P3 S1: The head of the board, Ciarán Devane, is leaving.
-    zh: 董事會主席基蘭・德萬即將離職。
-A2 P3 S2: He will go on Wednesday evening, after a meeting with TDs.
-    zh: 他將在週三晚上與國會議員開完會後離開。
-A2 P4 S1: Ms O'Connor said she wanted to protect her good name.
-    zh: 歐康納女士說她想保護自己的名譽。
-A2 P4 S2: The Health Minister, Jennifer Carroll MacNeill, says she had no part in the decision.
-    zh: 衛生部長珍妮佛・卡羅爾・麥克尼爾表示，她沒有參與這項決定。
-A2 P5 S1: Opposition politicians are angry.
-    zh: 反對黨政治人物很生氣。
-A2 P5 S2: People want to know how much the deal will cost.
-    zh: 人們想知道這項協議要花多少錢。
+A2 P1 S1: New numbers show that jobs in Ireland are still strong.
+    zh: 新數據顯示，愛爾蘭的就業狀況依然強勁。
+A2 P1 S2: The Central Statistics Office (CSO) says 4.7% of people who want a job do not have one.
+    zh: 中央統計局（CSO）表示，想找工作的人當中有4.7%沒有工作。
+A2 P1 S3: This was the same in November as in October.
+    zh: 11月的數字和10月一樣。
+A2 P2 S1: About 140,000 people had no job in November.
+    zh: 11月約有14萬人沒有工作。
+A2 P2 S2: In October, the number was 142,600.
+    zh: 10月時這個數字是14萬2600人。
+A2 P2 S3: So the number went down a little.
+    zh: 所以人數稍微下降了。
+A2 P2 S4: But it is 4,100 higher than one year ago.
+    zh: 但比一年前多了4100人。
+A2 P3 S1: The number fell for both men and women.
+    zh: 男性和女性的失業人數都下降了。
+A2 P3 S2: There were 75,200 men and 64,800 women without a job.
+    zh: 共有7萬5200名男性和6萬4800名女性沒有工作。
+A2 P4 S1: Young people have a harder time.
+    zh: 年輕人的處境比較艱難。
+A2 P4 S2: For people aged 15 to 24, the rate went up to 11.7%.
+    zh: 15到24歲族群的失業率上升到11.7%。
+A2 P4 S3: Still, the total rate is close to a record low.
+    zh: 儘管如此，整體失業率仍接近歷史低點。
 
 ## level B1
-B1 P1 S1: The board of the Health Service Executive (HSE) has apologised to its former chief executive, Anne O'Connor.
-    zh: 愛爾蘭衛生服務署（HSE）董事會已向前執行長安妮・歐康納道歉。
-B1 P1 S2: The board sacked her on 21 November, only eight months after she started the job.
-    zh: 董事會在11月21日開除了她，當時她上任才八個月。
-B1 P2 S1: After private talks with a mediator, both sides now say the matter is resolved.
-    zh: 在與調解人私下會談後，雙方現在都表示此事已經解決。
-B1 P2 S2: In a statement, the board said all its members agreed with the decision and that they acted in good faith.
-    zh: 董事會在聲明中說，所有成員都同意這項決定，而且他們是出於善意行事。
-B1 P2 S3: It said the decision was not part of a disciplinary process.
-    zh: 董事會說這項決定並非紀律處分程序的一部分。
-B1 P2 S4: However, the board admitted that the way it ended her job was unfair.
-    zh: 不過，董事會承認它結束她工作的方式並不公平。
-B1 P3 S1: The chair of the board, Ciarán Devane, is also resigning.
-    zh: 董事會主席基蘭・德萬也將辭職。
-B1 P3 S2: He will leave the board at the end of the day on Wednesday, after he answers questions at the Oireachtas Health Committee.
-    zh: 他將在週三下班時離開董事會，在那之前他要先在國會衛生委員會回答問題。
-B1 P3 S3: Other board members will also face TDs at the committee.
-    zh: 其他董事會成員也將在委員會面對國會議員的質詢。
-B1 P4 S1: In a letter to the Minister for Health, Jennifer Carroll MacNeill, Mr Devane listed three worries about Ms O'Connor's work.
-    zh: 德萬先生在寫給衛生部長珍妮佛・卡羅爾・麥克尼爾的信中，列出了對歐康納女士工作的三項疑慮。
-B1 P4 S2: These were how she communicated with important groups, how well the HSE, the Department of Health and the board understood each other, and problems with the budget.
-    zh: 分別是她與重要團體的溝通方式、HSE、衛生部和董事會彼此理解的程度，以及預算問題。
-B1 P5 S1: Ms O'Connor said her main aim was to protect her good name.
-    zh: 歐康納女士說她的主要目標是保護自己的名譽。
-B1 P5 S2: The Minister says she had no role in the decision to sack her.
-    zh: 部長表示，她在開除歐康納的決定中沒有扮演任何角色。
-B1 P6 S1: Opposition politicians strongly criticised the process.
-    zh: 反對黨政治人物強烈批評整個過程。
-B1 P6 S2: Sinn Féin's David Cullinane called it a "shambles", and the committee chair, Pádraig Rice, said the deal was a "complete capitulation" by the board.
-    zh: 新芬黨的大衛・卡利南稱之為「一團亂」，委員會主席帕德里格・萊斯則說這項協議是董事會的「徹底投降」。
-B1 P6 S3: The details of the settlement have not been made public, and many people want to know how much it will cost taxpayers and whether it includes a secrecy agreement.
-    zh: 和解的細節尚未公開，許多人想知道這會讓納稅人付出多少代價，以及其中是否包含保密協議。
+B1 P1 S1: Unemployment in Ireland stayed the same in November, according to new figures from the Central Statistics Office (CSO).
+    zh: 根據中央統計局（CSO）的最新數據，愛爾蘭11月的失業率維持不變。
+B1 P1 S2: The CSO is the State agency that collects official figures.
+    zh: 中央統計局是負責蒐集官方數據的國家機構。
+B1 P1 S3: The rate was 4.7%, the same as in October.
+    zh: 失業率為4.7%，與10月相同。
+B1 P1 S4: A year earlier, in November 2025, it was slightly lower at 4.6%.
+    zh: 一年前的2025年11月，失業率略低，為4.6%。
+B1 P2 S1: The CSO says about 140,000 people were unemployed last month.
+    zh: 中央統計局表示，上個月約有14萬人失業。
+B1 P2 S2: That is down from 142,600 in October.
+    zh: 這比10月的14萬2600人少。
+B1 P2 S3: However, it is 4,100 more than at the same time last year.
+    zh: 不過，比去年同期多了4100人。
+B1 P3 S1: The decline happened for both men and women.
+    zh: 男性和女性的失業人數都有下降。
+B1 P3 S2: The number of unemployed men dropped a little to 75,200, while the number of unemployed women fell from 67,000 to 64,800.
+    zh: 失業男性小幅減少至7萬5200人，失業女性則從6萬7000人降至6萬4800人。
+B1 P4 S1: The news was less good for young people.
+    zh: 對年輕人來說，消息就沒那麼好了。
+B1 P4 S2: Among people aged 15 to 24, the unemployment rate rose to 11.7%, up from 11.6% in October.
+    zh: 15到24歲族群的失業率從10月的11.6%升至11.7%。
+B1 P4 S3: This means more than one in nine young people who want a job cannot find one.
+    zh: 這表示每九個想工作的年輕人中，就有超過一人找不到工作。
+B1 P5 S1: The CSO changes its figures to remove the effect of the seasons, because some jobs, like seasonal work in shops at Christmas, only last a few months.
+    zh: 中央統計局會調整數據以排除季節影響，因為有些工作，例如聖誕節期間的商店工作，只持續幾個月。
+B1 P5 S2: Even so, the overall rate is still close to the lowest level in Ireland's history.
+    zh: 即便如此，整體失業率仍接近愛爾蘭史上最低水準。
+B1 P6 S1: Many experts say that a rate below 5% means that almost everyone who wants a job can find one.
+    zh: 許多專家說，失業率低於5%代表幾乎每個想工作的人都能找到工作。
+B1 P6 S2: The figures suggest that the job market is still busy.
+    zh: 這些數據顯示就業市場依然活絡。
+B1 P6 S3: However, young people looking for their first job face more competition.
+    zh: 不過，找第一份工作的年輕人面臨更激烈的競爭。
 
 ## level B2
-B2 P1 S1: The board of the Health Service Executive has apologised to its former chief executive, Anne O'Connor, over the way it dismissed her.
-    zh: 衛生服務署董事會已就解僱方式向前執行長安妮・歐康納道歉。
-B2 P1 S2: Ms O'Connor was removed on 21 November, just eight months into the role.
-    zh: 歐康納女士於11月21日被撤職，當時她上任僅八個月。
-B2 P2 S1: Following confidential mediation, both sides say the dispute has been resolved.
-    zh: 經過保密調解後，雙方表示爭議已經解決。
-B2 P2 S2: The board said its decision was unanimous and taken in good faith, and stressed that it did not result from a disciplinary process.
-    zh: 董事會說其決定是一致通過且出於善意，並強調這並非源自紀律處分程序。
-B2 P2 S3: Nevertheless, it accepted that the manner in which her employment was terminated was unfair.
-    zh: 儘管如此，董事會承認終止她的僱用關係的方式並不公平。
-B2 P3 S1: The board's chair, Ciarán Devane, has resigned as chair and as a board member.
-    zh: 董事會主席基蘭・德萬已辭去主席及董事職務。
-B2 P3 S2: His departure takes effect at the close of business on Wednesday, after he appears before the Oireachtas Health Committee alongside other board members.
-    zh: 他的離職將於週三下班時生效，在此之前他將與其他董事一同出席國會衛生委員會。
-B2 P4 S1: In a letter to the Minister for Health, Jennifer Carroll MacNeill, Mr Devane set out three areas of concern: communication with stakeholders, a shared understanding between the HSE, the Department of Health and the board, and budget problems.
-    zh: 德萬先生在致衛生部長珍妮佛・卡羅爾・麥克尼爾的信中提出三個關切領域：與利害關係人的溝通、HSE、衛生部與董事會之間的共同理解，以及預算問題。
-B2 P5 S1: Ms O'Connor said her priority had been to protect her good name.
-    zh: 歐康納女士說她的首要之務是保護自己的名譽。
-B2 P5 S2: The Minister has repeatedly said she played no role in the dismissal.
-    zh: 部長一再表示她在這次解僱中沒有扮演任何角色。
-B2 P6 S1: Opposition TDs reacted angrily.
-    zh: 反對黨議員反應憤怒。
-B2 P6 S2: Sinn Féin TD David Cullinane described the process as a "shambles", while committee chair Pádraig Rice called the settlement a "complete capitulation".
-    zh: 新芬黨議員大衛・卡利南形容整個過程「一團亂」，委員會主席帕德里格・萊斯則稱這項和解是「徹底投降」。
-B2 P6 S3: The terms of the deal have not been published, and questions remain about its cost to the taxpayer and whether it contains a non-disclosure agreement.
-    zh: 協議條款尚未公布，外界仍質疑其對納稅人造成的成本，以及是否包含保密協議。
+B2 P1 S1: Ireland's unemployment rate held steady at 4.7% in November, according to the latest figures from the Central Statistics Office (CSO).
+    zh: 根據中央統計局（CSO）最新數據，愛爾蘭11月失業率持平於4.7%。
+B2 P1 S2: The seasonally adjusted rate was unchanged from October, but slightly higher than the 4.6% recorded in November 2025.
+    zh: 經季節調整後的失業率與10月相同，但略高於2025年11月的4.6%。
+B2 P2 S1: The number of people out of work fell to 140,000 last month, down from 142,600 in October.
+    zh: 上個月失業人數降至14萬人，低於10月的14萬2600人。
+B2 P2 S2: Over the year as a whole, however, the total has risen by 4,100.
+    zh: 不過，以全年來看，總數增加了4100人。
+B2 P3 S1: Both men and women saw their unemployment numbers decline.
+    zh: 男性和女性的失業人數都有減少。
+B2 P3 S2: The figure for men edged down to 75,200 from 75,600, while the number of unemployed women dropped more sharply, from 67,000 to 64,800.
+    zh: 男性失業人數從7萬5600人小幅降至7萬5200人，女性失業人數則降幅較大，從6萬7000人降至6萬4800人。
+B2 P4 S1: Young people continue to face a much tougher job market.
+    zh: 年輕人持續面對嚴峻得多的就業市場。
+B2 P4 S2: The unemployment rate for those aged 15 to 24 rose to 11.7%, compared with a revised 11.6% in October.
+    zh: 15至24歲族群的失業率升至11.7%，10月的修正值為11.6%。
+B2 P4 S3: That is roughly two and a half times the rate for the workforce overall.
+    zh: 這大約是整體勞動力失業率的兩倍半。
+B2 P5 S1: Seasonal adjustment is used to remove regular patterns, such as temporary hiring before Christmas, so that one month can be fairly compared with another.
+    zh: 季節調整用來消除規律性的變化，例如聖誕節前的臨時招聘，讓各月份之間可以公平比較。
+B2 P5 S2: Even after this adjustment, the headline rate remains close to a historic low.
+    zh: 即使經過調整，整體失業率仍接近歷史低點。
+B2 P6 S1: Economists often regard a rate below 5% as close to full employment, when most people who want a job can find one.
+    zh: 經濟學家通常認為失業率低於5%就接近充分就業，也就是大多數想工作的人都能找到工作。
+B2 P6 S2: For the many students and working holiday visitors in Ireland, the figures point to a labour market that is still busy, though competition for entry-level roles appears stiffer.
+    zh: 對在愛爾蘭的眾多學生和打工度假者來說，這些數據顯示勞動市場依然活絡，但入門職位的競爭似乎更激烈。
 
 ## level C1
-C1 P1 S1: The board of the Health Service Executive has issued an apology to its former chief executive, Anne O'Connor, over her abrupt dismissal on 21 November, a mere eight months after she took up the post.
-    zh: 衛生服務署董事會已就11月21日突然解僱前執行長安妮・歐康納一事向她道歉，當時她上任僅短短八個月。
-C1 P2 S1: The climbdown came after confidential mediation, following which both parties declared the matter resolved.
-    zh: 董事會是在保密調解後讓步的，調解結束後雙方宣布此事已解決。
-C1 P2 S2: The board maintained that its decision had been unanimous and made in good faith, and insisted it had not stemmed from any disciplinary proceedings.
-    zh: 董事會堅稱其決定是一致通過且出於善意，並強調這並非源於任何紀律處分程序。
-C1 P2 S3: Even so, it acknowledged that the manner of her departure was unfair.
-    zh: 即便如此，董事會承認她離職的方式並不公平。
-C1 P3 S1: In a further twist, the board's chair, Ciarán Devane, is stepping down both as chair and as a member, with effect from the close of business on Wednesday, once he has testified before the Oireachtas Health Committee.
-    zh: 事情再生波折，董事會主席基蘭・德萬將同時辭去主席與董事職務，在國會衛生委員會作證後，自週三下班時起生效。
-C1 P4 S1: In correspondence with the Minister for Health, Jennifer Carroll MacNeill, Mr Devane outlined three grounds for concern: engagement with stakeholders, the lack of a common understanding between the HSE, the Department of Health and the board, and budgetary difficulties.
-    zh: 德萬先生在與衛生部長珍妮佛・卡羅爾・麥克尼爾的通信中，概述了三項關切理由：與利害關係人的互動、HSE、衛生部與董事會之間缺乏共識，以及預算上的困難。
-C1 P5 S1: Ms O'Connor said her overriding priority had been to safeguard her reputation, while the Minister has consistently denied playing any part in the sacking.
-    zh: 歐康納女士說她最優先的是維護自己的名聲，而部長則始終否認參與了這次開除。
-C1 P6 S1: The episode has drawn scathing criticism from the Opposition.
-    zh: 這起事件招致反對黨的嚴厲批評。
-C1 P6 S2: Sinn Féin TD David Cullinane branded the process a "shambles", and committee chair Pádraig Rice described the settlement as a "complete capitulation".
-    zh: 新芬黨議員大衛・卡利南痛批整個過程「一團亂」，委員會主席帕德里格・萊斯則形容這項和解是「徹底投降」。
-C1 P6 S3: With its terms still under wraps, questions linger over the cost to the public purse and whether a non-disclosure agreement forms part of the deal.
-    zh: 由於條款仍未公開，外界對公帑成本以及協議是否包含保密條款的疑問揮之不去。
+C1 P1 S1: Ireland's jobless rate remained static at 4.7% in November, the Central Statistics Office (CSO) has reported.
+    zh: 中央統計局（CSO）公布，愛爾蘭11月失業率停留在4.7%。
+C1 P1 S2: The seasonally adjusted figure was unchanged on October's reading, though fractionally above the 4.6% registered a year earlier.
+    zh: 經季節調整的數字與10月持平，但比一年前的4.6%略高一點。
+C1 P2 S1: The number of people out of work dipped to 140,000, from 142,600 the previous month.
+    zh: 失業人數從上個月的14萬2600人小降至14萬人。
+C1 P2 S2: On an annual basis, however, the jobless total has crept up by 4,100.
+    zh: 不過以年度計算，失業總數悄悄增加了4100人。
+C1 P3 S1: The monthly decline was shared across the sexes.
+    zh: 這次的月度下降在男女之間都有出現。
+C1 P3 S2: Male unemployment edged down to 75,200 from 75,600, whereas the female figure fell more markedly, from 67,000 to 64,800.
+    zh: 男性失業人數從7萬5600人微降至7萬5200人，女性則降得更明顯，從6萬7000人降至6萬4800人。
+C1 P4 S1: Younger workers, by contrast, continue to bear the brunt of a more competitive market.
+    zh: 相較之下，年輕勞工仍首當其衝，承受競爭更激烈的市場。
+C1 P4 S2: The rate among 15- to 24-year-olds climbed to 11.7%, up from a revised 11.6% in October, roughly two and a half times the national average.
+    zh: 15至24歲族群的失業率從10月修正後的11.6%攀升至11.7%，約為全國平均的兩倍半。
+C1 P4 S3: That disparity underlines how difficult it can be to gain a first foothold in the workforce.
+    zh: 這個落差凸顯出要在職場站穩第一步有多困難。
+C1 P5 S1: Seasonal adjustment strips out recurring fluctuations, such as the surge in temporary retail hiring before Christmas, allowing month-on-month comparisons to be made on a like-for-like basis.
+    zh: 季節調整會剔除反覆出現的波動，例如聖誕節前零售業臨時招聘的激增，讓逐月比較能在相同基礎上進行。
+C1 P5 S2: Even so adjusted, the headline rate hovers near a historic low.
+    zh: 即使經過這樣的調整，整體失業率仍徘徊在歷史低點附近。
+C1 P6 S1: Economists generally regard a rate below 5% as tantamount to full employment.
+    zh: 經濟學家普遍認為，失業率低於5%幾乎等同於充分就業。
+C1 P6 S2: For the sizeable cohort of international students and working holidaymakers in Ireland, the data suggest a labour market that is still robust, albeit one in which entry-level positions are more keenly contested.
+    zh: 對在愛爾蘭為數不少的國際學生和打工度假族群而言，這些數據顯示勞動市場依然穩健，只是入門職位的競爭更加激烈。
 
 ## level IELTS
-IELTS P1 S1: The board of the Health Service Executive (HSE) has formally apologised to its former chief executive, Anne O'Connor, whose employment it terminated on 21 November, merely eight months after her appointment.
-    zh: 衛生服務署（HSE）董事會已正式向前執行長安妮・歐康納道歉；董事會於11月21日終止了她的僱用，距她獲任命僅八個月。
-IELTS P2 S1: This development followed a period of confidential mediation, upon which both parties stated that the matter had been resolved.
-    zh: 此一發展是在一段保密調解之後出現的，雙方隨後表示此事已經解決。
-IELTS P2 S2: The board asserted that its decision had been unanimous and taken in good faith, and emphasised that it did not arise from a disciplinary procedure.
-    zh: 董事會聲稱其決定是一致通過且出於善意，並強調這並非源自紀律處分程序。
-IELTS P2 S3: Nevertheless, it conceded that the manner in which the termination was carried out had been unfair.
-    zh: 儘管如此，董事會承認執行解僱的方式並不公平。
-IELTS P3 S1: Furthermore, the board's chair, Ciarán Devane, is resigning both from his position and from the board itself, with effect from the close of business on Wednesday, subsequent to his appearance before the Oireachtas Health Committee.
-    zh: 此外，董事會主席基蘭・德萬將同時辭去職位並退出董事會，在出席國會衛生委員會之後，自週三下班時起生效。
-IELTS P4 S1: In a letter to the Minister for Health, Jennifer Carroll MacNeill, Mr Devane identified three substantive concerns: the quality of communication with stakeholders, the absence of a shared understanding among the HSE, the Department of Health and the board, and difficulties relating to the budget.
-    zh: 德萬先生在致衛生部長珍妮佛・卡羅爾・麥克尼爾的信中指出三項實質關切：與利害關係人溝通的品質、HSE、衛生部與董事會之間缺乏共同理解，以及與預算相關的困難。
-IELTS P5 S1: Ms O'Connor indicated that her principal objective had been to protect her professional reputation.
-    zh: 歐康納女士表示，她的主要目標是保護自己的專業名聲。
-IELTS P5 S2: The Minister, for her part, has maintained that she had no involvement in the decision.
-    zh: 部長則堅稱她並未參與這項決定。
-IELTS P6 S1: The affair has attracted considerable criticism from opposition parties.
-    zh: 此事引來反對黨相當多的批評。
-IELTS P6 S2: Sinn Féin TD David Cullinane characterised the process as a "shambles", whereas the committee chair, Pádraig Rice, described the settlement as a "complete capitulation".
-    zh: 新芬黨議員大衛・卡利南將整個過程形容為「一團亂」，而委員會主席帕德里格・萊斯則形容這項和解是「徹底投降」。
-IELTS P6 S3: Since the terms have not been disclosed, significant questions remain regarding the cost to the taxpayer and whether a non-disclosure agreement is included.
-    zh: 由於條款尚未披露，關於納稅人負擔的成本以及是否包含保密協議，仍存在重大疑問。
+IELTS P1 S1: According to the most recent data published by the Central Statistics Office (CSO), Ireland's unemployment rate remained stable at 4.7% in November.
+    zh: 根據中央統計局（CSO）公布的最新數據，愛爾蘭11月失業率穩定維持在4.7%。
+IELTS P1 S2: This seasonally adjusted figure was identical to that of October, although it represented a marginal increase on the 4.6% recorded in November 2025.
+    zh: 這個經季節調整的數字與10月完全相同，但比2025年11月的4.6%略有上升。
+IELTS P2 S1: In absolute terms, the number of unemployed individuals declined to 140,000, compared with 142,600 in the preceding month.
+    zh: 以絕對數字而言，失業人數從前一個月的14萬2600人降至14萬人。
+IELTS P2 S2: Nevertheless, the total was 4,100 higher than it had been twelve months earlier.
+    zh: 儘管如此，總數仍比十二個月前多出4100人。
+IELTS P3 S1: This monthly reduction was evident among both men and women.
+    zh: 這次的月度減少在男性和女性中都很明顯。
+IELTS P3 S2: Male unemployment decreased slightly to 75,200 from 75,600, whereas female unemployment fell more substantially, from 67,000 to 64,800.
+    zh: 男性失業人數從7萬5600人略降至7萬5200人，而女性失業人數降幅較大，從6萬7000人降至6萬4800人。
+IELTS P4 S1: In contrast, the position of young people deteriorated marginally.
+    zh: 相比之下，年輕人的處境略為惡化。
+IELTS P4 S2: The unemployment rate among those aged 15 to 24 rose to 11.7%, up from a revised 11.6% in October, which is approximately two and a half times the rate for the labour force as a whole.
+    zh: 15至24歲族群的失業率從10月修正後的11.6%升至11.7%，約為整體勞動力失業率的兩倍半。
+IELTS P5 S1: It should be noted that seasonal adjustment is designed to eliminate predictable fluctuations, such as temporary recruitment in the retail sector prior to Christmas, thereby enabling meaningful comparisons between months.
+    zh: 值得注意的是，季節調整旨在消除可預期的波動，例如聖誕節前零售業的臨時招聘，從而讓各月份之間能進行有意義的比較。
+IELTS P5 S2: Consequently, the headline rate can reasonably be described as remaining close to a historic low.
+    zh: 因此，整體失業率可以合理地被描述為仍接近歷史低點。
+IELTS P6 S1: Economists commonly consider a rate below 5% to be broadly consistent with full employment.
+    zh: 經濟學家通常認為，低於5%的失業率大致符合充分就業。
+IELTS P6 S2: For the substantial population of international students and working holidaymakers in Ireland, the figures therefore indicate a resilient labour market, although securing an entry-level position may be contingent upon greater persistence.
+    zh: 因此，對在愛爾蘭人數眾多的國際學生和打工度假者而言，這些數據顯示勞動市場具有韌性，不過要找到入門職位，可能需要更多的堅持。
 
-## reading questions (file reason/2026-12-02.json)
+## reading questions (file reason/2026-12-03.json)
 Q1 [main]: Which statement best captures the main point of the passage?
-   A. The Minister for Health dismissed Anne O'Connor after a disciplinary procedure found against her.
-   B. Anne O'Connor has been reappointed as HSE chief executive following confidential mediation.
-   C. The HSE board has apologised for the unfair way it ended Anne O'Connor's employment, its chair is resigning, and the undisclosed settlement has drawn criticism.  <- answer
-   D. Opposition parties have praised the HSE board for resolving the dispute quickly and openly.
-   explanation: The passage reports that the board "formally apologised" and "conceded that the manner in which the termination was carried out had been unfair", that the chair "is resigning", and that the affair "has attracted considerable criticism". The board says it "did not arise from a disciplinary procedure" and the Minister "had no involvement" (A); nothing says she was reappointed (B); the opposition called it a "shambles" (D).
-Q2 [infer]: Why do significant questions remain about the cost to the taxpayer?
-   A. Because the settlement's terms have been kept confidential, so the public cannot see what was agreed.  <- answer
-   B. Because Ciarán Devane refused to appear before the Oireachtas Health Committee.
-   C. Because the board's decision was not unanimous.
-   D. Because Anne O'Connor has said she will take further legal action.
-   explanation: The passage states: "Since the terms have not been disclosed, significant questions remain regarding the cost to the taxpayer and whether a non-disclosure agreement is included." Devane resigns "subsequent to his appearance before the Oireachtas Health Committee" (B); the board said its decision "had been unanimous" (C); both parties said "the matter had been resolved" (D).
-Q3 [tone]: How would you describe the attitude of David Cullinane and Pádraig Rice towards the process and settlement?
-   A. Grateful and approving
-   B. Neutral and uninterested
-   C. Amused and light-hearted
-   D. Strongly critical and scornful  <- answer
-   explanation: Cullinane "characterised the process as a 'shambles'" and Rice "described the settlement as a 'complete capitulation'" — both are harsh, contemptuous terms, showing strong criticism rather than approval, indifference or amusement.
+   A. Irish unemployment rose sharply in November because of job losses in the retail sector.
+   B. Ireland's overall unemployment rate was unchanged at 4.7% in November and remains near a historic low, although youth unemployment rose slightly.  <- answer
+   C. The CSO has changed the way it calculates unemployment, making monthly comparisons impossible.
+   D. Unemployment among women increased while unemployment among men fell substantially.
+   explanation: The passage says the rate "remained stable at 4.7% in November" and "can reasonably be described as remaining close to a historic low", while the youth rate "rose to 11.7%". Nothing suggests a sharp rise (A) or a change of method (C); female unemployment actually "fell more substantially, from 67,000 to 64,800" (D).
+Q2 [infer]: What can be inferred about the situation facing international students and working holidaymakers looking for work?
+   A. They are likely to find that entry-level jobs are almost impossible to obtain.
+   B. They will be unaffected by the labour market because they are not counted in the figures.
+   C. Jobs are generally available, but newcomers seeking junior roles may need to keep trying for longer.  <- answer
+   D. They will mostly find temporary retail work that disappears after Christmas.
+   explanation: The passage states the figures "indicate a resilient labour market, although securing an entry-level position may be contingent upon greater persistence" — work exists, but persistence may be needed. It does not say jobs are nearly impossible to find (A), that these groups are excluded from the figures (B), or that they will mostly get seasonal retail work (D); retail hiring is mentioned only as an example of what seasonal adjustment removes.
+Q3 [purpose]: Why does the writer explain what seasonal adjustment is designed to do?
+   A. To criticise the CSO for hiding the real level of unemployment.
+   B. To justify treating the month-to-month figures as a meaningful comparison and the headline rate as close to a historic low.  <- answer
+   C. To suggest that Christmas recruitment is the main cause of falling unemployment.
+   D. To introduce a new statistic about the retail sector.
+   explanation: The writer says seasonal adjustment eliminates "predictable fluctuations, such as temporary recruitment in the retail sector prior to Christmas, thereby enabling meaningful comparisons between months. Consequently, the headline rate can reasonably be described as remaining close to a historic low." The explanation supports the conclusion; it is not a criticism (A), retail hiring is only an example (C), and no retail statistic follows (D).
 
 
-# 2026-12-02-2  (Ireland national)
-date: 2026-12-02 | rank: 2 | topic: 經濟 | main level: B2
-file: articles/2026-12-02-2.json
+# 2026-12-03-2  (Ireland national)
+date: 2026-12-03 | rank: 2 | topic: 科技 | main level: B2
+file: articles/2026-12-03-2.json
 
 ## title
-Fiscal Watchdog Warns of 'Jenga Budgeting' as Spending Outpaces a Safe Tax Base
+New Law to Give Ireland's Cyber Security Centre Stronger Powers
 
 ## summaries
-- summaryEn: Ireland's budget watchdog warns that rising spending depends too much on tax from a few big companies.
-- summaryZh: 財政監督機構警告政府「疊疊樂式」編預算，過度依賴少數企業稅收。
-- summaryJa: アイルランドの財政監視機関は、政府が「ジェンガ式予算」を組み、少数の大企業の税収に頼りすぎていると警告した。
-- summaryKo: 아일랜드 재정 감시 기구는 정부가 '젠가식 예산'을 짜며 소수 대기업 세수에 지나치게 의존한다고 경고했다.
-- summaryEs: El organismo fiscal de Irlanda advierte de un 'presupuesto Jenga': el gasto sube mientras depende demasiado de los impuestos de unas pocas multinacionales.
-- summaryHi: आयरलैंड की राजकोषीय निगरानी संस्था ने चेतावनी दी कि सरकार 'जेंगा बजटिंग' कर रही है और खर्च कुछ बड़ी कंपनियों के कर पर बहुत निर्भर है।
+- summaryEn: A new Irish law will make key services protect themselves better from cyber attacks.
+- summaryZh: 內閣批准網路安全法案，強化關鍵服務防護與NCSC權力。
+- summaryJa: アイルランド政府がサイバーセキュリティ法案を承認し、重要サービスの防御と国家サイバーセキュリティセンターの権限を強化する。
+- summaryKo: 아일랜드 내각이 사이버보안 법안을 승인해 핵심 서비스 보호와 국가사이버보안센터의 권한을 강화한다.
+- summaryEs: El Gobierno aprobó una ley de ciberseguridad que refuerza la protección de servicios clave y los poderes del NCSC.
+- summaryHi: कैबिनेट ने साइबर सुरक्षा विधेयक को मंज़ूरी दी, जिससे ज़रूरी सेवाओं की सुरक्षा और NCSC की शक्तियाँ बढ़ेंगी।
 
 ## sources
-- TheJournal.ie: https://www.thejournal.ie/ifac-j-7243673-Dec2026/
+- Irish Legal News: https://www.irishlegal.com/articles/national-cyber-security-bill-2026-published
+- gov.ie: https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/press-releases/minister-jim-ocallaghan-to-publish-the-national-cyber-security-bill-2026/
 
 ## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
 
 ## level A2
-A2 P1 S1: Ireland's spending watchdog has a warning for the Government.
-    zh: 愛爾蘭的支出監督機構對政府提出警告。
-A2 P1 S2: The group is called the Irish Fiscal Advisory Council.
-    zh: 這個團體叫做愛爾蘭財政諮詢委員會。
-A2 P1 S3: It says the Government is doing "Jenga budgeting".
-    zh: 它說政府在進行「疊疊樂式編列預算」。
-A2 P2 S1: In the game Jenga, you take blocks from the bottom and put them on top.
-    zh: 在疊疊樂遊戲中，你從底部抽出積木放到頂端。
-A2 P2 S2: The tower gets higher, but it can fall.
-    zh: 塔變得更高，但可能會倒。
-A2 P3 S1: The Government spends more every year, but much of its money comes from tax paid by a few big companies.
-    zh: 政府每年花更多錢，但它的許多收入來自少數大公司繳的稅。
-A2 P3 S2: Three large companies paid about 43% of this tax last year.
-    zh: 去年三家大公司繳了這種稅的約43%。
-A2 P4 S1: Without this extra tax, the State would spend about €11 billion more than it gets this year.
-    zh: 如果沒有這筆額外稅收，國家今年支出會比收入多出約110億歐元。
-A2 P4 S2: The council says a small problem could cause big trouble.
-    zh: 委員會說，一個小問題就可能造成大麻煩。
-A2 P5 S1: This is important for everyone in Ireland.
-    zh: 這對愛爾蘭每個人都很重要。
-A2 P5 S2: Hospitals, schools and buses need money from the State.
-    zh: 醫院、學校和公車都需要國家的錢。
-A2 P5 S3: The council wants the Government to save more and plan better.
-    zh: 委員會希望政府多存錢、做更好的規劃。
+A2 P1 S1: The Government has a new plan to protect Ireland from online attacks.
+    zh: 政府提出新計畫，保護愛爾蘭免受網路攻擊。
+A2 P1 S2: Justice Minister Jim O'Callaghan will publish the National Cyber Security Bill.
+    zh: 司法部長吉姆·歐卡拉漢將公布《國家網路安全法案》。
+A2 P1 S3: A bill is a plan for a new law.
+    zh: 法案就是新法律的草案。
+A2 P2 S1: The law follows EU rules.
+    zh: 這項法律依照歐盟的規定。
+A2 P2 S2: Important services must protect their computer systems better.
+    zh: 重要的服務必須更好地保護他們的電腦系統。
+A2 P2 S3: These include energy, transport, health and government offices.
+    zh: 這些服務包括能源、交通、醫療和政府機關。
+A2 P2 S4: They must also report attacks.
+    zh: 他們也必須通報攻擊事件。
+A2 P3 S1: The law will also give more power to the National Cyber Security Centre (NCSC).
+    zh: 這項法律也會給國家網路安全中心（NCSC）更多權力。
+A2 P3 S2: It can check for dangers if a company agrees.
+    zh: 如果公司同意，它可以檢查是否有危險。
+A2 P3 S3: It can put sensors on computer networks to find attacks.
+    zh: 它可以在電腦網路上裝設感測器來發現攻擊。
+A2 P4 S1: In 2021, a big online attack hit Ireland's health service.
+    zh: 2021年，愛爾蘭的醫療服務遭到一次大規模網路攻擊。
+A2 P4 S2: The minister wants the new law to pass soon.
+    zh: 部長希望新法律能盡快通過。
 
 ## level B1
-B1 P1 S1: Ireland's spending watchdog, the Irish Fiscal Advisory Council, has warned that the Government is doing "Jenga budgeting".
-    zh: 愛爾蘭的支出監督機構——愛爾蘭財政諮詢委員會——警告政府正在進行「疊疊樂式編列預算」。
-B1 P1 S2: In the game Jenga, players take blocks from the bottom of a tower and put them on top, so the tower grows taller but becomes less stable.
-    zh: 在疊疊樂遊戲中，玩家從塔底抽出積木放到頂端，所以塔變得更高，卻也更不穩。
-B1 P2 S1: The council says the Government keeps adding new spending while depending heavily on tax from a few big companies.
-    zh: 委員會說，政府不斷增加新支出，同時嚴重依賴少數大公司繳的稅。
-B1 P2 S2: This extra corporation tax could reach €18.8 billion this year, according to the Department of Finance.
-    zh: 根據財政部的說法，這筆額外的公司稅今年可能達到188億歐元。
-B1 P2 S3: Three large companies paid about 43% of all corporation tax last year.
-    zh: 去年三家大公司繳了全部公司稅的約43%。
-B1 P3 S1: Without this extra tax, the State would have a deficit of almost €11 billion this year, rising to about €20 billion by 2030.
-    zh: 若沒有這筆額外稅收，國家今年的赤字將近110億歐元，到2030年會升至約200億歐元。
-B1 P3 S2: The council says a small slowdown, or losing half of the extra tax, could put the national debt on a dangerous path.
-    zh: 委員會說，小幅的經濟放緩，或失去一半的額外稅收，都可能讓國債走上危險的道路。
-B1 P4 S1: It also found gaps in this year's plans.
-    zh: 它也發現今年計畫中的缺口。
-B1 P4 S2: Health may be about €0.9 billion short, the Christmas bonus was not in the budget, and the new public sector pay deal may cost €1.7 billion, while only €1.2 billion was set aside.
-    zh: 衛生部門可能短缺約9億歐元，聖誕津貼沒有列入預算，而新的公部門薪資協議可能花費17億歐元，卻只撥出12億歐元。
-B1 P5 S1: The council's chair, Seamus Coffey, said the State is building higher on a smaller base.
-    zh: 委員會主席西莫斯．柯菲說，國家正在越來越小的基礎上越蓋越高。
-B1 P5 S2: The council wants a spending rule in law, realistic budgets for several years, wider taxes and more savings.
-    zh: 委員會希望把支出規定寫進法律、編列多年期的務實預算、擴大稅基並增加儲蓄。
-B1 P5 S3: This matters because hospitals and schools need stable State money.
-    zh: 這很重要，因為醫院和學校需要穩定的國家資金。
-B1 P5 S4: The Department of Finance has not yet responded.
-    zh: 財政部尚未回應。
+B1 P1 S1: The Government has agreed to publish a new law to protect Ireland from cyber attacks.
+    zh: 政府已同意公布一項保護愛爾蘭免受網路攻擊的新法律。
+B1 P1 S2: Justice Minister Jim O'Callaghan received Cabinet approval for the National Cyber Security Bill this week.
+    zh: 司法部長吉姆·歐卡拉漢本週獲得內閣批准《國家網路安全法案》。
+B1 P2 S1: The bill brings an EU law, called the NIS2 Directive, into Irish law.
+    zh: 這項法案把一項名為NIS2指令的歐盟法律納入愛爾蘭法律。
+B1 P2 S2: It covers important areas such as energy, transport, health, public services and digital infrastructure.
+    zh: 它涵蓋能源、交通、醫療、公共服務和數位基礎設施等重要領域。
+B1 P2 S3: Organisations in these areas will have stronger duties to manage cyber risks, report attacks and check that their suppliers are safe.
+    zh: 這些領域的機構將負有更大的責任，必須管理網路風險、通報攻擊，並確認供應商是安全的。
+B1 P3 S1: The bill also gives the National Cyber Security Centre (NCSC) a proper legal basis for the first time.
+    zh: 這項法案也首次讓國家網路安全中心（NCSC）有正式的法律依據。
+B1 P3 S2: The centre will be able to check for threats when organisations agree, place sensors on networks to spot attacks and share warnings with others.
+    zh: 在機構同意的情況下，該中心將能檢查威脅、在網路上裝設感測器來發現攻擊，並與他人分享警告。
+B1 P3 S3: Twelve different authorities will watch over different sectors, with the NCSC leading them.
+    zh: 十二個不同的主管機關將監督不同的產業，由NCSC帶領。
+B1 P4 S1: Mr O'Callaghan said the bill is the biggest change to Ireland's cyber security laws since 2018.
+    zh: 歐卡拉漢說，這項法案是愛爾蘭自2018年以來網路安全法律最大的改變。
+B1 P4 S2: He wants the Oireachtas to pass it as a priority.
+    zh: 他希望國會優先通過它。
+B1 P4 S3: Many people remember the serious attack on the HSE's computer systems in 2021.
+    zh: 許多人還記得2021年HSE電腦系統遭受的嚴重攻擊。
 
 ## level B2
-B2 P1 S1: The Irish Fiscal Advisory Council, the State's budget watchdog, has accused the Government of "Jenga budgeting": stacking new commitments on top of the public finances while pulling supports out from underneath.
-    zh: 國家預算監督機構愛爾蘭財政諮詢委員會指責政府「疊疊樂式編列預算」：在公共財政上不斷堆疊新承諾，同時從底下抽走支撐。
-B2 P1 S2: Its latest Fiscal Assessment Report warns that this approach leaves the country exposed if conditions change.
-    zh: 它最新的《財政評估報告》警告，這種做法使國家在情勢變化時暴露於風險之中。
-B2 P2 S1: The core concern is that rising spending is being funded by a narrow and unpredictable source: excess corporation tax paid by a handful of multinationals.
-    zh: 核心擔憂在於，不斷增加的支出是靠一個狹窄又難以預測的來源支撐：少數跨國企業繳納的超額公司稅。
-B2 P2 S2: The Department of Finance estimates this windfall at €18.8 billion this year, and three large companies paid about 43% of all corporation tax last year.
-    zh: 財政部估計今年這筆意外收入為188億歐元，而去年三家大公司繳了全部公司稅的約43%。
-B2 P3 S1: Stripping out that windfall, the deficit stands at almost €11 billion this year and is set to climb to about €20 billion by 2030.
-    zh: 剔除這筆意外收入，今年赤字將近110億歐元，到2030年預計攀升至約200億歐元。
-B2 P3 S2: Net spending has grown by roughly 10% a year since 2022.
-    zh: 自2022年以來，淨支出每年增加約10%。
-B2 P3 S3: According to the council, a mild downturn or the loss of half the excess tax could push debt onto an unsustainable path.
-    zh: 委員會表示，輕微的經濟下滑或失去一半的超額稅收，都可能把債務推上不可持續的道路。
-B2 P4 S1: The report also points to gaps in current plans.
-    zh: 報告也指出目前計畫中的缺口。
-B2 P4 S2: A €1.6 billion reserve fund is likely to be swallowed by €1.8 billion of unbudgeted measures, health appears to be about €0.9 billion short, and the public sector pay deal could cost €1.7 billion against €1.2 billion allocated.
-    zh: 16億歐元的儲備基金很可能被18億歐元的預算外措施耗盡，衛生部門似乎短缺約9億歐元，而公部門薪資協議可能花費17億歐元，撥款卻只有12億歐元。
-B2 P5 S1: Chair Seamus Coffey said the State is building higher on an ever narrower base.
-    zh: 主席西莫斯．柯菲說，國家正在越來越窄的基礎上越蓋越高。
-B2 P5 S2: The council is calling for a spending rule set in law, realistic multi-year budgets, a broader tax base and greater saving of windfall revenue.
-    zh: 委員會呼籲立法訂定支出規定、編列務實的多年期預算、擴大稅基，並多儲蓄意外的稅收。
-B2 P5 S3: Hospitals, schools and transport all rely on stable public finances.
-    zh: 醫院、學校和交通都仰賴穩定的公共財政。
-B2 P5 S4: The Department of Finance had not responded at the time of publication.
-    zh: 截至發稿時，財政部尚未回應。
+B2 P1 S1: The Government has approved the publication of the National Cyber Security Bill, a major piece of legislation aimed at protecting Ireland's essential services from online attacks.
+    zh: 政府已批准公布《國家網路安全法案》，這是一項旨在保護愛爾蘭重要服務免受網路攻擊的重大立法。
+B2 P1 S2: Justice Minister Jim O'Callaghan secured Cabinet approval for the bill this week.
+    zh: 司法部長吉姆·歐卡拉漢本週為這項法案取得了內閣批准。
+B2 P2 S1: The bill transposes the EU's NIS2 Directive into Irish law.
+    zh: 這項法案將歐盟的NIS2指令轉化為愛爾蘭法律。
+B2 P2 S2: It will apply to a broad range of critical sectors, including energy, transport, health, public administration and digital infrastructure.
+    zh: 它將適用於廣泛的關鍵產業，包括能源、交通、醫療、公共行政和數位基礎設施。
+B2 P2 S3: Organisations in these sectors will face tougher obligations on cyber risk management, governance, incident reporting and the security of their supply chains.
+    zh: 這些產業的機構在網路風險管理、治理、事件通報和供應鏈安全方面，將面臨更嚴格的義務。
+B2 P3 S1: The legislation will also place the National Cyber Security Centre (NCSC) on a statutory footing.
+    zh: 這項立法也將賦予國家網路安全中心（NCSC）法定地位。
+B2 P3 S2: The centre will be allowed to carry out threat assessments with the consent of the organisations involved, deploy sensors to detect threats and share information to protect critical infrastructure.
+    zh: 在相關機構同意下，該中心將獲准進行威脅評估、部署感測器偵測威脅，並分享資訊以保護關鍵基礎設施。
+B2 P3 S3: Twelve sectoral authorities will supervise compliance, with the NCSC acting as the lead authority.
+    zh: 十二個產業主管機關將監督法規遵循情況，由NCSC擔任主導機關。
+B2 P4 S1: Mr O'Callaghan described the bill as a significant expansion of the legal framework since the first NIS Directive was introduced in 2018.
+    zh: 歐卡拉漢形容，這項法案是自2018年首部NIS指令實施以來，法律框架的一次重大擴展。
+B2 P4 S2: He said he would push it through the Oireachtas as a priority.
+    zh: 他說會把它列為優先事項，推動國會通過。
+B2 P4 S3: The issue remains sensitive in Ireland after a ransomware attack severely disrupted the HSE in 2021.
+    zh: 自從2021年勒索軟體攻擊嚴重癱瘓HSE後，這個議題在愛爾蘭仍很敏感。
 
 ## level C1
-C1 P1 S1: Ireland's fiscal watchdog has delivered a stark rebuke to the Government, likening its approach to a game of Jenga in which fresh commitments are piled onto the top of the tower even as blocks are prised from its base.
-    zh: 愛爾蘭財政監督機構嚴厲斥責政府，把它的做法比喻成疊疊樂遊戲：一邊從塔基撬走積木，一邊在塔頂堆上新的承諾。
-C1 P1 S2: The Irish Fiscal Advisory Council's latest Fiscal Assessment Report contends that the public finances are now precariously balanced.
-    zh: 愛爾蘭財政諮詢委員會最新的《財政評估報告》主張，公共財政如今處於岌岌可危的平衡狀態。
-C1 P2 S1: At the heart of its unease is the State's dependence on excess corporation tax, a windfall the Department of Finance puts at €18.8 billion this year.
-    zh: 其憂慮的核心是國家對超額公司稅的依賴，財政部估計這筆意外收入今年達188億歐元。
-C1 P2 S2: This revenue is concentrated to a striking degree: three large companies accounted for roughly 43% of corporation tax receipts last year.
-    zh: 這項收入高度集中：去年三家大公司佔了公司稅收入的大約43%。
-C1 P3 S1: Excluding that windfall, the deficit is close to €11 billion this year and is projected to balloon to around €20 billion by 2030, with net spending having risen by about 10% annually since 2022.
-    zh: 若不計這筆意外收入，今年赤字接近110億歐元，預計到2030年將膨脹至約200億歐元，而淨支出自2022年以來每年增加約10%。
-C1 P3 S2: The council cautions that even a mild downturn, or the evaporation of half the excess receipts, could set the national debt on an unsustainable trajectory.
-    zh: 委員會警告，即使是輕微的經濟下滑，或超額稅收蒸發一半，都可能讓國債走上不可持續的軌跡。
-C1 P4 S1: The report also flags budgetary shortfalls: a €1.6 billion unallocated fund is set to be outstripped by €1.8 billion of unbudgeted measures and health spending looks around €0.9 billion short.
-    zh: 報告也點出預算缺口：16億歐元的未分配基金將被18億歐元的預算外措施超過，衛生支出看來短缺約9億歐元。
-C1 P4 S2: The public sector pay deal may cost €1.7 billion, against €1.2 billion earmarked.
-    zh: 公部門薪資協議可能花費17億歐元，而指定的撥款只有12億歐元。
-C1 P5 S1: Chair Seamus Coffey warned that the Government is building ever higher on a narrowing foundation.
-    zh: 主席西莫斯．柯菲警告，政府正在日益縮小的地基上越蓋越高。
-C1 P5 S2: The council urges a legally binding spending rule, credible multi-year budgeting, a broader tax base and more prudent saving of windfall revenue, arguing that the quality of public services hinges on sound finances.
-    zh: 委員會敦促制定具法律約束力的支出規定、可信的多年期預算、更廣的稅基，並更審慎地儲蓄意外稅收，主張公共服務的品質取決於健全的財政。
-C1 P5 S3: The Department of Finance had yet to respond.
-    zh: 財政部尚未回應。
+C1 P1 S1: Cabinet has signed off on the publication of the National Cyber Security Bill, a far-reaching measure designed to shore up the defences of Ireland's essential services against digital attacks.
+    zh: 內閣已批准公布《國家網路安全法案》，這項影響深遠的措施旨在加強愛爾蘭重要服務對數位攻擊的防禦。
+C1 P1 S2: The bill is being steered by Justice Minister Jim O'Callaghan.
+    zh: 這項法案由司法部長吉姆·歐卡拉漢主導推動。
+C1 P2 S1: At its core, the legislation transposes the EU's NIS2 Directive, extending stringent cyber security requirements across critical sectors such as energy, transport, health, public administration and digital infrastructure.
+    zh: 這項立法的核心是轉化歐盟的NIS2指令，把嚴格的網路安全要求擴及能源、交通、醫療、公共行政和數位基礎設施等關鍵產業。
+C1 P2 S2: Organisations in these fields will be subject to more rigorous obligations covering risk management, governance, incident reporting and supply-chain security.
+    zh: 這些領域的機構將受到更嚴格的義務約束，涵蓋風險管理、治理、事件通報和供應鏈安全。
+C1 P3 S1: The bill would also enshrine the National Cyber Security Centre (NCSC) in statute, conferring on it powers to conduct threat assessments with the consent of the bodies concerned, deploy sensors to detect intrusions and disseminate threat intelligence.
+    zh: 該法案也將以成文法確立國家網路安全中心（NCSC）的地位，賦予它在相關機構同意下進行威脅評估、部署感測器偵測入侵，以及傳播威脅情報的權力。
+C1 P3 S2: Oversight will be federated across twelve sectoral regulators, with the NCSC as the lead competent authority.
+    zh: 監督工作將分散由十二個產業監管機關負責，NCSC則為主導的主管機關。
+C1 P4 S1: Mr O'Callaghan characterised the bill as the most significant expansion of the State's cyber security framework since the original NIS Directive was transposed in 2018, and pledged to fast-track it through the Oireachtas.
+    zh: 歐卡拉漢形容，這項法案是自2018年轉化首部NIS指令以來，國家網路安全框架最重大的擴展，並承諾會加速推動國會通過。
+C1 P4 S2: The memory of the crippling 2021 ransomware attack on the HSE lends the measure added urgency.
+    zh: 2021年HSE遭受癱瘓性勒索軟體攻擊的記憶，讓這項措施更顯迫切。
 
 ## level IELTS
-IELTS P1 S1: The Irish Fiscal Advisory Council has issued a substantial warning about the sustainability of the public finances, characterising current policy as "Jenga budgeting".
-    zh: 愛爾蘭財政諮詢委員會針對公共財政的可持續性發出重大警告，將當前政策形容為「疊疊樂式編列預算」。
-IELTS P1 S2: The metaphor refers to a process whereby additional expenditure is placed on top of the fiscal structure while its foundations are simultaneously weakened.
-    zh: 這個比喻指的是一種過程：額外支出被放在財政結構的頂端，同時其根基卻遭到削弱。
-IELTS P2 S1: The council's principal concern is that rising expenditure is contingent upon excess corporation tax, which the Department of Finance estimates at €18.8 billion this year.
-    zh: 委員會的主要擔憂在於，不斷增加的支出取決於超額公司稅，財政部估計今年這筆稅收為188億歐元。
-IELTS P2 S2: Moreover, this revenue is highly concentrated, with three large companies contributing approximately 43% of corporation tax last year.
-    zh: 此外，這項收入高度集中，去年三家大公司貢獻了約43%的公司稅。
-IELTS P3 S1: When this windfall is excluded, the deficit amounts to almost €11 billion this year and is projected to reach approximately €20 billion by 2030.
-    zh: 若排除這筆意外收入，今年赤字將近110億歐元，預計到2030年將達到約200億歐元。
-IELTS P3 S2: Net expenditure has increased by around 10% annually since 2022.
-    zh: 自2022年以來，淨支出每年增加約10%。
-IELTS P3 S3: Consequently, the council argues that a mild economic downturn, or the loss of half of the excess receipts, could place national debt on an unsustainable path.
-    zh: 因此，委員會認為，輕微的經濟下滑或失去一半超額稅收，都可能使國債走上不可持續的道路。
-IELTS P4 S1: The report further identifies significant shortfalls.
-    zh: 報告進一步指出重大的資金缺口。
-IELTS P4 S2: A €1.6 billion unallocated fund is expected to be exceeded by €1.8 billion of unbudgeted measures, health spending appears to be approximately €0.9 billion short, and the public sector pay agreement may cost €1.7 billion compared with an allocation of €1.2 billion.
-    zh: 預計預算外措施將耗資18億歐元，超過16億歐元的未分配基金，衛生支出似乎短缺約9億歐元，而公部門薪資協議可能花費17億歐元，撥款卻只有12億歐元。
-IELTS P5 S1: The chair, Seamus Coffey, contended that the State is building higher on an increasingly narrow base.
-    zh: 主席西莫斯．柯菲主張，國家正在日益狹窄的基礎上越蓋越高。
-IELTS P5 S2: The council therefore recommends a statutory spending rule, realistic multi-year budgets and a broader tax base, together with greater saving of windfall revenue.
-    zh: 因此，委員會建議制定法定支出規定、務實的多年期預算與更廣的稅基，並更多地儲蓄意外稅收。
-IELTS P5 S3: Nevertheless, the Department of Finance had not responded at the time of reporting.
-    zh: 然而，截至報導時，財政部尚未回應。
+IELTS P1 S1: The Government has granted approval for the publication of the National Cyber Security Bill, a substantial legislative measure intended to strengthen the resilience of Ireland's essential services against cyber attacks.
+    zh: 政府已批准公布《國家網路安全法案》，這是一項重大的立法措施，旨在加強愛爾蘭重要服務抵禦網路攻擊的韌性。
+IELTS P1 S2: The bill is being introduced by the Minister for Justice, Jim O'Callaghan.
+    zh: 這項法案由司法部長吉姆·歐卡拉漢提出。
+IELTS P2 S1: Fundamentally, the legislation transposes the EU's NIS2 Directive into domestic law.
+    zh: 基本上，這項立法是把歐盟的NIS2指令轉化為國內法。
+IELTS P2 S2: Consequently, organisations operating in critical sectors, including energy, transport, health, public administration and digital infrastructure, will be required to comply with more demanding obligations regarding risk management, governance, incident reporting and supply-chain security.
+    zh: 因此，在能源、交通、醫療、公共行政和數位基礎設施等關鍵產業營運的機構，必須遵守在風險管理、治理、事件通報和供應鏈安全方面更嚴格的義務。
+IELTS P3 S1: In addition, the bill establishes the National Cyber Security Centre (NCSC) on a statutory basis.
+    zh: 此外，這項法案以法定形式確立了國家網路安全中心（NCSC）。
+IELTS P3 S2: The centre will be empowered to undertake threat assessments, contingent upon the consent of the organisations concerned, to deploy sensors for the purpose of detecting threats, and to share relevant information.
+    zh: 在相關機構同意的前提下，該中心將有權進行威脅評估、部署感測器以偵測威脅，並分享相關資訊。
+IELTS P3 S3: Compliance will be monitored by twelve sectoral authorities, with the NCSC serving as the lead authority.
+    zh: 法規遵循情況將由十二個產業主管機關監督，NCSC則擔任主導機關。
+IELTS P4 S1: According to Mr O'Callaghan, the bill constitutes the most significant expansion of the national framework since the first NIS Directive was transposed in 2018, and he intends to prioritise its passage through the Oireachtas.
+    zh: 歐卡拉漢表示，這項法案是自2018年轉化首部NIS指令以來國家框架最重大的擴展，他打算優先推動其在國會通過。
+IELTS P4 S2: This is particularly pertinent given that a ransomware attack caused considerable disruption to the HSE in 2021.
+    zh: 考量到2021年一次勒索軟體攻擊曾對HSE造成相當大的混亂，這一點尤其切合時宜。
 
-## reading questions (file reason/2026-12-02.json)
-Q1 [main]: What is the main message of the Fiscal Advisory Council's report as described in the passage?
-   A. Ireland's public finances are healthy because corporation tax receipts are spread across many companies.
-   B. Government spending is growing on top of an unreliable revenue base of windfall corporation tax, putting the public finances at risk.  <- answer
-   C. The Department of Finance has agreed to introduce a statutory spending rule.
-   D. Public sector pay should be cut to €1.2 billion to balance the budget.
-   explanation: The council warns of "Jenga budgeting" — "additional expenditure is placed on top of the fiscal structure while its foundations are simultaneously weakened" — and says rising spending "is contingent upon excess corporation tax". The revenue is "highly concentrated" (A); the Department "had not responded" (C); €1.2 billion is the existing allocation, not a proposed cut (D).
-Q2 [infer]: What can be inferred about why the concentration of corporation tax is a concern?
-   A. It means corporation tax is the smallest source of government revenue.
-   B. It shows that the deficit will fall to zero by 2030.
-   C. It proves that most Irish companies pay no tax at all.
-   D. If even one of the few large companies paid less tax, revenue could fall sharply.  <- answer
-   explanation: The passage notes that three large companies contributed approximately 43% of corporation tax last year and warns that "the loss of half of the excess receipts could place national debt on an unsustainable path" — implying dependence on a few firms makes revenue fragile. The deficit is projected to reach "approximately €20 billion by 2030" (B); A and C are not stated.
-Q3 [purpose]: Why does the writer explain the 'Jenga budgeting' metaphor in the first paragraph?
-   A. To make clear the council's warning that spending is being stacked higher while the base supporting it becomes weaker.  <- answer
-   B. To suggest that the council's report is not meant to be taken seriously.
-   C. To describe a popular game played by members of the Department of Finance.
-   D. To show that the government's budgets are carefully balanced.
-   explanation: The writer explains that the metaphor "refers to a process whereby additional expenditure is placed on top of the fiscal structure while its foundations are simultaneously weakened", echoed later when Coffey says the State "is building higher on an increasingly narrow base". It clarifies a serious warning, not a joke (B), a literal game (C) or praise (D).
+## reading questions (file reason/2026-12-03.json)
+Q1 [main]: What is the passage mainly about?
+   A. A bill that would bring an EU cyber security directive into Irish law, put the National Cyber Security Centre on a legal footing and impose stricter duties on organisations in key sectors.  <- answer
+   B. A ransomware attack on the HSE that happened earlier this year.
+   C. A decision by the EU to fine Ireland for failing to protect its essential services.
+   D. Plans to close the National Cyber Security Centre and replace it with twelve sectoral authorities.
+   explanation: The passage describes the National Cyber Security Bill, which "transposes the EU's NIS2 Directive into domestic law", "establishes the National Cyber Security Centre (NCSC) on a statutory basis" and requires organisations in critical sectors to meet "more demanding obligations". The HSE attack was "in 2021" (B); no fine is mentioned (C); the NCSC will serve "as the lead authority" alongside the twelve authorities, not be replaced (D).
+Q2 [infer]: What does the passage suggest about the NCSC's threat assessments?
+   A. The NCSC can carry them out on any organisation without warning.
+   B. They will be carried out only by the twelve sectoral authorities.
+   C. They are already required by the 2018 NIS Directive.
+   D. The NCSC will need an organisation's agreement before assessing it.  <- answer
+   explanation: The centre will be empowered "to undertake threat assessments, contingent upon the consent of the organisations concerned" — so it needs their agreement, which rules out A. The twelve authorities monitor "compliance", not threat assessments (B), and these powers are presented as new under this bill, not as part of the 2018 law (C).
+Q3 [purpose]: Why does the writer mention the 2021 ransomware attack on the HSE?
+   A. To show that the HSE will be exempt from the new rules.
+   B. To argue that the bill is unnecessary because the HSE recovered.
+   C. To illustrate why the minister considers passing the bill a priority.  <- answer
+   D. To explain how the NCSC's sensors work.
+   explanation: Right after saying the minister "intends to prioritise its passage through the Oireachtas", the writer adds: "This is particularly pertinent given that a ransomware attack caused considerable disruption to the HSE in 2021." The attack is evidence of why the law matters; it does not suggest an exemption (A), say the bill is unnecessary (B) or describe the sensors (D).
 
 
-# 2026-12-02-3  (Ireland national)
-date: 2026-12-02 | rank: 3 | topic: 住房 | main level: B2
-file: articles/2026-12-02-3.json
+# 2026-12-03-3  (Ireland national)
+date: 2026-12-03 | rank: 3 | topic: 環境 | main level: B2
+file: articles/2026-12-03-3.json
 
 ## title
-Short-Term Letting Register Opens as Dublin Says 2,500 Illegal Holiday Lets Closed
+Met Éireann Launches Daily Flood Forecast to Help the Public Prepare
 
 ## summaries
-- summaryEn: A new register for short-term holiday lets opens today in Ireland, and Dublin has already closed over 2,500 illegal ones.
-- summaryZh: 全國短期出租登記今日開放，都柏林已關閉逾2,500間非法民宿。
-- summaryJa: アイルランドで短期賃貸の全国登録制度が本日開始。ダブリンではすでに違法な民泊2,500件以上が閉鎖された。
-- summaryKo: 아일랜드 단기 임대 전국 등록제가 오늘 시작됐으며, 더블린은 이미 불법 숙소 2,500곳 이상을 폐쇄했다.
-- summaryEs: Abre hoy en Irlanda el registro nacional de alquileres de corta duración; Dublín ya ha cerrado más de 2.500 pisos turísticos ilegales.
-- summaryHi: आयरलैंड में शॉर्ट-टर्म किराये के लिए नया राष्ट्रीय रजिस्टर आज खुला; डबलिन अब तक 2,500 से अधिक अवैध हॉलिडे होम बंद कर चुका है।
+- summaryEn: Ireland's weather service now shows the flood risk for the next three days on its website.
+- summaryZh: 氣象局推出每日洪水預報，提供未來三天各郡淹水風險。
+- summaryJa: アイルランド気象局が、今後3日間の郡ごとの洪水リスクを示す毎日の洪水予報を開始した。
+- summaryKo: 아일랜드 기상청이 앞으로 3일간 각 카운티의 홍수 위험을 알려 주는 일일 홍수 예보를 시작했다.
+- summaryEs: Met Éireann lanza un pronóstico diario de inundaciones con el riesgo por condado para los próximos tres días.
+- summaryHi: मेट एरन ने रोज़ाना बाढ़ पूर्वानुमान शुरू किया, जो अगले तीन दिनों में हर काउंटी का बाढ़ जोखिम बताता है।
 
 ## sources
-- The Irish Times: https://www.irishtimes.com/ireland/dublin/2026/12/01/more-than-2500-illegal-holiday-lets-closed-down-in-dublin/
+- RTÉ News: https://www.rte.ie/news/ireland/2026/1202/1601385-flood-forecast-service/
+- The Irish Times: https://www.irishtimes.com/ireland/2026/12/02/new-flood-forecast-service-launched-by-met-eireann/
 
 ## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
 
 ## level A2
-A2 P1 S1: Many people in Dublin rent out homes to tourists for short stays.
-    zh: 許多都柏林人把房子短期出租給遊客。
-A2 P1 S2: Some of these holiday homes break the planning rules.
-    zh: 其中一些度假屋違反了規劃規定。
-A2 P2 S1: Dublin City Council says it has closed more than 2,500 illegal holiday homes.
-    zh: 都柏林市議會表示，已關閉超過2,500間非法度假屋。
-A2 P2 S2: It thinks about 3,500 more may still break the rules.
-    zh: 議會認為還有約3,500間可能仍在違規。
-A2 P3 S1: From today, owners must join a new list, called a register.
-    zh: 從今天起，屋主必須加入一份新的名單，叫做登記冊。
-A2 P3 S2: It costs €25.
-    zh: 費用是25歐元。
-A2 P3 S3: Owners have until 31 January to sign up.
-    zh: 屋主可在1月31日前完成登記。
-A2 P3 S4: The rule is for stays of up to 21 nights in a row, even for one room.
-    zh: 這項規定適用於最長連續21晚的住宿，即使只出租一個房間也一樣。
-A2 P4 S1: Each owner gets a number.
-    zh: 每位屋主都會拿到一個號碼。
-A2 P4 S2: The number must be on every advert.
-    zh: 這個號碼必須出現在每則廣告上。
-A2 P4 S3: Without a number, owners cannot advertise on websites like Airbnb.
-    zh: 沒有號碼的屋主，就不能在Airbnb等網站上刊登廣告。
-A2 P5 S1: The aim is to bring homes back for people who want to rent for a long time.
-    zh: 目的是把房子還給想長期租屋的人。
+A2 P1 S1: Met Éireann is Ireland's weather service.
+    zh: Met Éireann是愛爾蘭的氣象局。
+A2 P1 S2: It has started a new flood forecast on its website.
+    zh: 它在網站上推出了新的洪水預報。
+A2 P1 S3: It shows the flood risk for the next three days.
+    zh: 預報會顯示未來三天的淹水風險。
+A2 P2 S1: The forecast looks at rain, rivers, water on roads and the sea.
+    zh: 預報會考量降雨、河流、道路積水和海洋狀況。
+A2 P2 S2: Maps use colours to show the risk.
+    zh: 地圖用顏色表示風險高低。
+A2 P2 S3: The levels go from "Normal" to "Extremely High".
+    zh: 等級從「正常」到「極高」。
+A2 P2 S4: The forecast also gives advice to the public.
+    zh: 預報也會給民眾建議。
+A2 P3 S1: Met Éireann will update it two times a day.
+    zh: Met Éireann每天會更新兩次。
+A2 P3 S2: In very bad weather, it will update it more often.
+    zh: 天氣非常惡劣時，會更常更新。
+A2 P3 S3: It shows the risk for each county and the coast.
+    zh: 它會顯示每個郡和沿海地區的風險。
+A2 P4 S1: Minister James Browne said good information helps people make the right choices.
+    zh: 部長詹姆斯·布朗說，好的資訊能幫助人們做出正確的選擇。
+A2 P4 S2: Earlier this year, Storm Chandra caused bad floods in towns like Enniscorthy.
+    zh: 今年稍早，風暴Chandra在恩尼斯科西等城鎮造成嚴重水災。
 
 ## level B1
-B1 P1 S1: A new national register for short-term lets opens today.
-    zh: 全國性的短期出租登記系統今天開放。
-B1 P1 S2: Owners who rent out a house, an apartment or even one bedroom for stays of up to 21 nights in a row must sign up with Fáilte Ireland, the tourism agency.
-    zh: 凡是出租房子、公寓甚至一間臥室、每次住宿最長連續21晚的屋主，都必須向旅遊機構愛爾蘭旅遊局（Fáilte Ireland）登記。
-B1 P1 S3: They have until 31 January to apply, and it costs €25.
-    zh: 他們可在1月31日前申請，費用為25歐元。
-B1 P2 S1: Each owner will get a registration number, and it must appear on every advert.
-    zh: 每位屋主會得到一個登記號碼，而且必須出現在每則廣告上。
-B1 P2 S2: Owners must also give the exact address of the property, which the local council can see.
-    zh: 屋主還必須提供房產的確切地址，地方議會可以看到。
-B1 P2 S3: They must say that they follow the planning rules.
-    zh: 他們必須聲明自己遵守規劃規定。
-B1 P2 S4: Owners who do not register will not be able to advertise on websites such as Airbnb.
-    zh: 未登記的屋主將無法在Airbnb等網站刊登廣告。
-B1 P3 S1: Renting a room in your own home, or a whole home for fewer than 90 days a year, does not need planning permission.
-    zh: 出租自家的一個房間，或一年出租整間房子少於90天，不需要規劃許可。
-B1 P3 S2: Renting a whole home for longer does.
-    zh: 出租整間房子超過這個天數就需要。
-B1 P3 S3: In towns and cities with more than 20,000 people, this permission will usually be refused.
-    zh: 在人口超過兩萬的城鎮，這種許可通常會被拒絕。
-B1 P3 S4: Owners who need permission can register first and then have two years to get it.
-    zh: 需要許可的屋主可以先登記，之後有兩年時間取得許可。
-B1 P4 S1: Dublin City Council says it has already closed more than 2,500 illegal holiday lets.
-    zh: 都柏林市議會表示，已關閉超過2,500間非法度假出租房。
-B1 P4 S2: It believes about 3,500 more may still break the rules.
-    zh: 議會認為還有約3,500間可能仍在違規。
-B1 P4 S3: John Downey, who leads planning enforcement at the council, said the work had been very slow and difficult.
-    zh: 負責議會規劃執法的約翰．唐尼說，這項工作一直非常緩慢且困難。
-B1 P4 S4: Now, he said, the council will know exactly which properties are advertised.
-    zh: 他說，現在議會將能確切知道哪些房產在刊登廣告。
-B1 P5 S1: The main aim of the register is to bring homes back to the long-term rental market.
-    zh: 登記制度的主要目的是讓房屋回到長期租賃市場。
+B1 P1 S1: Met Éireann, Ireland's national weather service, has launched a new daily flood forecast on its website.
+    zh: 愛爾蘭國家氣象局Met Éireann在其網站上推出了新的每日洪水預報。
+B1 P1 S2: The service shows the possible risk of flooding over the next three days.
+    zh: 這項服務顯示未來三天可能的淹水風險。
+B1 P2 S1: The forecast brings together information about the weather, rivers, surface water and coastal conditions.
+    zh: 預報整合了天氣、河流、地表水和沿海狀況的資訊。
+B1 P2 S2: Colour-coded maps show the level of risk, from "Normal" up to "Extremely High".
+    zh: 以顏色區分的地圖顯示風險等級，從「正常」一直到「極高」。
+B1 P2 S3: It also explains what might happen and gives advice to the public.
+    zh: 它也會說明可能發生的狀況，並提供民眾建議。
+B1 P3 S1: The forecast will be updated twice a day, and more often during extreme weather.
+    zh: 預報每天更新兩次，遇到極端天氣時會更頻繁更新。
+B1 P3 S2: It covers every county and coastal areas, and it works alongside Met Éireann's existing weather warnings.
+    zh: 它涵蓋每個郡和沿海地區，並與Met Éireann現有的天氣警報搭配使用。
+B1 P4 S1: Minister for Local Government James Browne welcomed the service.
+    zh: 地方政府部長詹姆斯·布朗對這項服務表示歡迎。
+B1 P4 S2: He said timely information is essential to help people make good decisions.
+    zh: 他說，及時的資訊對幫助人們做出好的決定至關重要。
+B1 P4 S3: Rosemarie Lawlor, who leads Met Éireann's flood forecasting team, called it an important step in giving guidance directly to the public.
+    zh: 帶領Met Éireann洪水預報團隊的羅絲瑪麗·勞勒表示，這是直接向民眾提供指引的重要一步。
+B1 P5 S1: Flooding is a growing worry in Ireland.
+    zh: 淹水在愛爾蘭是日益令人擔心的問題。
+B1 P5 S2: Earlier this year, the River Slaney burst its banks in Enniscorthy, Co Wexford, during Storm Chandra.
+    zh: 今年稍早風暴Chandra期間，斯萊尼河在韋克斯福德郡的恩尼斯科西潰堤。
 
 ## level B2
-B2 P1 S1: Fáilte Ireland's new register for short-term lets opens today, and property owners have until 31 January to apply.
-    zh: 愛爾蘭旅遊局新的短期出租登記系統今天開放，屋主可在1月31日前申請。
-B2 P1 S2: Anyone offering a house, apartment or even a single bedroom for stays of up to 21 consecutive nights must register, at a cost of €25.
-    zh: 任何以最長連續21晚為期出租房子、公寓甚至單一臥室的人都必須登記，費用為25歐元。
-B2 P2 S1: Once registered, owners receive a number that must be displayed on every advertisement.
-    zh: 登記後，屋主會收到一個號碼，必須展示在每則廣告上。
-B2 P2 S2: They must also provide the exact address of the property, which will be shared with the local council, and declare that they comply with planning regulations.
-    zh: 他們還必須提供房產的確切地址（該地址將與地方議會共享），並聲明遵守規劃法規。
-B2 P2 S3: Owners who fail to register will no longer be able to advertise on platforms such as Airbnb.
-    zh: 未登記的屋主將不能再於Airbnb等平台刊登廣告。
-B2 P3 S1: Letting a room in your home, or a whole property for fewer than 90 days a year, does not require planning permission.
-    zh: 出租自家一個房間，或一年出租整個房產少於90天，不需要規劃許可。
-B2 P3 S2: Beyond that limit, permission is needed, and it will generally be refused in towns and cities with populations above 20,000.
-    zh: 超過這個上限就需要許可，而在人口超過兩萬的城鎮，許可通常會被拒絕。
-B2 P3 S3: Owners who need permission can still register and will then have two years to obtain it.
-    zh: 需要許可的屋主仍可登記，之後將有兩年時間取得許可。
-B2 P4 S1: Dublin City Council says it has already shut down more than 2,500 illegal holiday lets, and it estimates that around 3,500 more may not comply with planning law.
-    zh: 都柏林市議會表示，已關閉超過2,500間非法度假出租房，並估計約有3,500間可能不符合規劃法。
-B2 P4 S2: John Downey, its planning enforcement manager, described the work as extremely time-consuming, but said the council would now know exactly which properties were being advertised.
-    zh: 議會規劃執法經理約翰．唐尼形容這項工作極其耗時，但表示議會現在將確切掌握哪些房產正在刊登廣告。
-B2 P5 S1: The register's main purpose is to return homes to the long-term rental market.
-    zh: 登記制度的主要目的是讓房屋重回長期租賃市場。
+B2 P1 S1: Met Éireann has launched a new daily flood forecast service, giving the public a three-day outlook on the risk of flooding across the country.
+    zh: Met Éireann推出新的每日洪水預報服務，讓民眾掌握全國未來三天的淹水風險展望。
+B2 P2 S1: Published on the forecaster's website, the service summarises weather, river, surface water and coastal conditions.
+    zh: 這項服務發布在氣象局網站上，彙整天氣、河流、地表水和沿海狀況。
+B2 P2 S2: Colour-coded maps rate the risk on a scale from "Normal" to "Extremely High", with details of the expected impacts and advice on how to stay safe.
+    zh: 以顏色區分的地圖把風險分級，從「正常」到「極高」，並附上預期影響的細節和如何保持安全的建議。
+B2 P3 S1: The forecast will be updated twice daily, and more frequently during extreme weather.
+    zh: 預報每天更新兩次，遇到極端天氣時會更頻繁更新。
+B2 P3 S2: Developed with partners in the Flood Forecasting and Warning Service, it highlights potential flood risk for individual counties and coastal areas, complementing Met Éireann's existing warnings.
+    zh: 這項服務是與洪水預報及警報服務的合作夥伴共同開發，標示各郡和沿海地區可能的淹水風險，補充Met Éireann現有的警報。
+B2 P4 S1: Minister for Local Government James Browne said timely information is essential in helping people make informed decisions.
+    zh: 地方政府部長詹姆斯·布朗說，及時的資訊對幫助人們做出明智決定至關重要。
+B2 P4 S2: Rosemarie Lawlor, head of Met Éireann's Flood Forecasting Division, described the service as an important development in providing guidance directly to the public.
+    zh: Met Éireann洪水預報部門主管羅絲瑪麗·勞勒形容，這項服務是直接向民眾提供指引的重要進展。
+B2 P5 S1: The launch follows serious flooding earlier this year, when the River Slaney burst its banks in Enniscorthy, Co Wexford, during Storm Chandra.
+    zh: 這項服務推出之前，今年稍早曾發生嚴重水災，當時風暴Chandra期間斯萊尼河在韋克斯福德郡的恩尼斯科西潰堤。
 
 ## level C1
-C1 P1 S1: A long-awaited national register of short-term lets, operated by Fáilte Ireland, opens today, giving property owners until 31 January to sign up.
-    zh: 由愛爾蘭旅遊局營運、期待已久的全國短期出租登記系統今天開放，屋主可在1月31日前登記。
-C1 P1 S2: The obligation extends to anyone advertising a house, apartment or even a spare bedroom for stays of up to 21 consecutive nights, and carries a modest fee of €25.
-    zh: 這項義務涵蓋任何為最長連續21晚住宿刊登房子、公寓甚至空房間廣告的人，並需繳交25歐元的小額費用。
-C1 P2 S1: Registered owners will be issued with a number that must feature on every listing.
-    zh: 已登記的屋主將獲發一個號碼，必須出現在每則刊登資訊上。
-C1 P2 S2: They will also have to disclose the precise address of the property, which councils will be able to access, and confirm that they are compliant with planning rules.
-    zh: 他們還必須提供房產的精確地址（議會可以查閱），並確認自己符合規劃規定。
-C1 P2 S3: Those who fail to register will be barred from advertising on platforms such as Airbnb.
-    zh: 未登記者將被禁止在Airbnb等平台刊登廣告。
-C1 P3 S1: Renting out a room in one's own home, or an entire property for fewer than 90 days a year, is exempt from planning permission.
-    zh: 出租自家的一個房間，或一年出租整個房產少於90天，可豁免規劃許可。
-C1 P3 S2: Beyond that threshold, permission is required, and it will generally be refused in urban areas with populations exceeding 20,000.
-    zh: 超過這個門檻就需要許可，而在人口超過兩萬的都市地區通常會被拒絕。
-C1 P3 S3: Owners lacking permission may still register and will then have two years to regularise their position.
-    zh: 沒有許可的屋主仍可登記，之後有兩年時間讓自己的狀況合法化。
-C1 P4 S1: Dublin City Council says it has already closed down more than 2,500 illegal holiday lets and suspects that roughly 3,500 more are flouting planning law.
-    zh: 都柏林市議會表示，已關閉超過2,500間非法度假出租房，並懷疑另有約3,500間正公然違反規劃法。
-C1 P4 S2: Its planning enforcement manager, John Downey, called the work painstaking, but predicted that the register would reveal exactly which properties were being advertised.
-    zh: 議會規劃執法經理約翰．唐尼形容這項工作艱辛繁瑣，但預測登記系統將清楚揭示哪些房產正在刊登廣告。
-C1 P5 S1: Ultimately, the scheme is designed to return homes to the long-term rental market.
-    zh: 歸根究柢，這項制度旨在讓房屋重回長期租賃市場。
+C1 P1 S1: Met Éireann has unveiled a daily flood forecast service, offering the public a three-day outlook on flood risk nationwide.
+    zh: Met Éireann推出了每日洪水預報服務，為民眾提供全國未來三天的淹水風險展望。
+C1 P2 S1: Hosted on the forecaster's website, the service distils weather, river, surface water and coastal conditions into colour-coded maps, which grade the threat on a scale running from "Normal" to "Extremely High" and spell out the likely impacts alongside practical advice.
+    zh: 這項服務放在氣象局網站上，把天氣、河流、地表水和沿海狀況濃縮成以顏色區分的地圖，將威脅從「正常」到「極高」分級，並清楚說明可能的影響和實用建議。
+C1 P3 S1: It will be refreshed twice a day, and more frequently when extreme weather looms.
+    zh: 它每天更新兩次，極端天氣逼近時更新得更頻繁。
+C1 P3 S2: Devised in tandem with partners in the Flood Forecasting and Warning Service, it pinpoints potential risk at county level and along the coast, supplementing rather than replacing existing warnings.
+    zh: 這項服務與洪水預報及警報服務的合作夥伴攜手設計，精確指出郡級和沿海的潛在風險，是補充而非取代現有的警報。
+C1 P4 S1: Minister for Local Government James Browne hailed the initiative, arguing that timely information is indispensable if people are to make informed decisions.
+    zh: 地方政府部長詹姆斯·布朗對此舉表示讚揚，認為若要讓人們做出明智決定，及時的資訊不可或缺。
+C1 P4 S2: Rosemarie Lawlor, who heads the Flood Forecasting Division, called it a significant step towards furnishing guidance directly to the public.
+    zh: 洪水預報部門主管羅絲瑪麗·勞勒稱，這是朝直接向民眾提供指引邁出的重要一步。
+C1 P5 S1: The launch comes in the wake of severe flooding earlier this year, when the River Slaney burst its banks in Enniscorthy, Co Wexford, during Storm Chandra.
+    zh: 這項服務是在今年稍早的嚴重水災之後推出的，當時風暴Chandra期間斯萊尼河在韋克斯福德郡的恩尼斯科西潰堤。
 
 ## level IELTS
-IELTS P1 S1: A national register of short-term lets, administered by Fáilte Ireland, opens today, and property owners have until 31 January to comply.
-    zh: 由愛爾蘭旅遊局管理的全國短期出租登記系統今天開放，屋主須在1月31日前完成。
-IELTS P1 S2: The requirement applies to any house, apartment or individual bedroom offered for stays of up to 21 consecutive nights, and registration is contingent upon a fee of €25.
-    zh: 這項要求適用於任何出租作最長連續21晚住宿的房子、公寓或單一臥室，且登記須以繳交25歐元費用為條件。
-IELTS P2 S1: Upon registration, owners are allocated a number that must appear on all advertisements.
-    zh: 登記後，屋主會獲分配一個號碼，必須出現在所有廣告上。
-IELTS P2 S2: They are also obliged to disclose the exact address of the property, which will be accessible to local authorities, and to declare that they comply with planning regulations.
-    zh: 他們也有義務公開房產的確切地址（地方當局可查閱），並聲明遵守規劃法規。
-IELTS P2 S3: Consequently, owners who do not register will be unable to advertise on platforms such as Airbnb.
-    zh: 因此，未登記的屋主將無法在Airbnb等平台刊登廣告。
-IELTS P3 S1: Letting a room within one's own home, or an entire dwelling for fewer than 90 days annually, does not necessitate planning permission.
-    zh: 出租自家內的一個房間，或每年出租整間住宅少於90天，不需要規劃許可。
-IELTS P3 S2: Beyond this threshold, however, permission is mandatory and will generally be refused in urban areas with populations exceeding 20,000.
-    zh: 然而，超過這個門檻，許可便是強制性的，而且在人口超過兩萬的都市地區通常會被拒絕。
-IELTS P3 S3: Nevertheless, owners lacking permission may register and subsequently have two years to obtain it.
-    zh: 儘管如此，沒有許可的屋主仍可登記，隨後有兩年時間取得許可。
-IELTS P4 S1: Dublin City Council reports that it has already closed more than 2,500 illegal holiday lets, and it estimates that approximately 3,500 more may not comply with planning law.
-    zh: 都柏林市議會報告，已關閉超過2,500間非法度假出租房，並估計約有3,500間可能不符合規劃法。
-IELTS P4 S2: John Downey, its planning enforcement manager, characterised the enforcement process as painstaking, but anticipated that the register would reveal precisely which properties were being advertised.
-    zh: 議會規劃執法經理約翰．唐尼形容執法過程艱辛繁瑣，但預期登記系統將精確揭示哪些房產正在刊登廣告。
-IELTS P5 S1: The fundamental objective of the register is to return homes to the long-term rental market.
-    zh: 登記制度的根本目標是讓房屋重回長期租賃市場。
+IELTS P1 S1: Met Éireann has introduced a daily flood forecast service that provides the public with a three-day assessment of flood risk throughout the country.
+    zh: Met Éireann推出了每日洪水預報服務，為民眾提供全國未來三天的淹水風險評估。
+IELTS P2 S1: Available on the organisation's website, the service consolidates information on weather, river, surface water and coastal conditions.
+    zh: 這項服務可在該機構網站上取得，整合了天氣、河流、地表水和沿海狀況的資訊。
+IELTS P2 S2: Risk levels are presented on colour-coded maps, ranging from "Normal" to "Extremely High", accompanied by an indication of probable impacts and appropriate public advice.
+    zh: 風險等級以顏色區分的地圖呈現，範圍從「正常」到「極高」，並附有可能影響的說明和適當的民眾建議。
+IELTS P3 S1: The forecast will be updated twice daily, and with greater frequency during periods of extreme weather.
+    zh: 預報每天更新兩次，在極端天氣期間會更頻繁地更新。
+IELTS P3 S2: Having been developed in collaboration with partners in the Flood Forecasting and Warning Service, it identifies potential risk for individual counties and coastal areas, thereby complementing existing warnings.
+    zh: 它是與洪水預報及警報服務的合作夥伴共同開發，標示各郡和沿海地區的潛在風險，從而補充現有的警報。
+IELTS P4 S1: Minister for Local Government James Browne stated that timely information is essential in enabling people to make informed decisions.
+    zh: 地方政府部長詹姆斯·布朗表示，及時的資訊對讓人們做出明智決定至關重要。
+IELTS P4 S2: Similarly, Rosemarie Lawlor, Head of the Flood Forecasting Division, characterised the service as a substantial development in the provision of guidance directly to the public.
+    zh: 同樣地，洪水預報部門主管羅絲瑪麗·勞勒將這項服務描述為直接向民眾提供指引的重大進展。
+IELTS P5 S1: The initiative follows considerable flooding earlier this year, when the River Slaney burst its banks in Enniscorthy, Co Wexford, during Storm Chandra.
+    zh: 這項措施是在今年稍早相當嚴重的水災之後推出的，當時風暴Chandra期間斯萊尼河在韋克斯福德郡的恩尼斯科西潰堤。
 
-## reading questions (file reason/2026-12-02.json)
+## reading questions (file reason/2026-12-03.json)
 Q1 [main]: Which statement best summarises the passage?
-   A. Airbnb has been banned in Dublin following the closure of 2,500 holiday lets.
-   B. Planning permission is no longer needed for short-term lets in urban areas.
-   C. Fáilte Ireland will charge owners €25 per night for each short-term let.
-   D. A new national register for short-term lets opens, requiring owners to register in order to advertise, with the aim of returning homes to long-term renting.  <- answer
-   explanation: The passage says the register "opens today", owners "who do not register will be unable to advertise on platforms such as Airbnb", and "the fundamental objective of the register is to return homes to the long-term rental market". Airbnb is not banned (A); permission is "mandatory" beyond 90 days (B); the €25 is a one-off registration fee (C).
-Q2 [infer]: What does John Downey's comment suggest about how the register will help the council?
-   A. The register will replace the need for any planning enforcement.
-   B. It will show exactly which properties are being advertised, making it easier to find those breaking planning law.  <- answer
-   C. It will allow the council to collect higher fees from owners.
-   D. It proves that all 3,500 suspected lets are legal.
-   explanation: Downey "characterised the enforcement process as painstaking, but anticipated that the register would reveal precisely which properties were being advertised" — implying it will make enforcement easier, not unnecessary (A). Fees (C) are not linked to his comment, and the 3,500 "may not comply with planning law" (D).
-Q3 [purpose]: Why does the writer mention that owners without permission 'may register and subsequently have two years to obtain it'?
-   A. To show that the register will immediately shut down all unauthorised lets.
-   B. To criticise Fáilte Ireland for charging a fee.
-   C. To point out that lacking planning permission does not stop an owner from registering at first.  <- answer
-   D. To explain why rooms in one's own home need planning permission.
-   explanation: The sentence begins "Nevertheless", contrasting with the strict rule that permission "is mandatory" beyond 90 days, to show that "owners lacking permission may register and subsequently have two years to obtain it". It does not claim immediate closures (A), criticise the fee (B), or concern rooms in one's home, which "does not necessitate planning permission" (D).
+   A. Met Éireann has stopped issuing weather warnings and replaced them with flood maps.
+   B. Met Éireann has launched a daily three-day flood risk forecast for the public, combining several types of information on colour-coded maps.  <- answer
+   C. The River Slaney burst its banks this week, causing widespread damage in Wexford.
+   D. The Minister for Local Government has criticised Met Éireann for slow flood warnings.
+   explanation: The passage says Met Éireann "has introduced a daily flood forecast service that provides the public with a three-day assessment of flood risk", consolidating weather, river, surface water and coastal information on "colour-coded maps". It "complement[s] existing warnings" rather than replacing them (A); the Slaney flood was "earlier this year" (C); the minister supports the service (D).
+Q2 [infer]: What can be inferred about how often the forecast is updated during a storm?
+   A. It is updated more than twice a day.  <- answer
+   B. It is updated only once a day.
+   C. It is not updated at all until the storm has passed.
+   D. It is updated once every three days.
+   explanation: The passage says the forecast "will be updated twice daily, and with greater frequency during periods of extreme weather" — so during a storm it is updated more than twice a day. This rules out once a day (B), no updates (C) and every three days (D); "three-day" refers to how far ahead the forecast looks.
+Q3 [tone]: What is the attitude of James Browne and Rosemarie Lawlor towards the new service?
+   A. Sceptical and doubtful
+   B. Indifferent
+   C. Positive and supportive  <- answer
+   D. Anxious and alarmed
+   explanation: Browne "stated that timely information is essential in enabling people to make informed decisions", and Lawlor "characterised the service as a substantial development in the provision of guidance directly to the public". Both speak favourably, so they are not sceptical (A), indifferent (B) or alarmed (D).
 
 
-# 2026-12-02-4  (Ireland national)
-date: 2026-12-02 | rank: 4 | topic: 教育 | main level: B2
-file: articles/2026-12-02-4.json
+# 2026-12-03-4  (Ireland national)
+date: 2026-12-03 | rank: 4 | topic: 社會 | main level: B2
+file: articles/2026-12-03-4.json
 
 ## title
-Record 85,000 Students Get State Grants as Rents and Living Costs Climb
+Late-Night Christmas Trains Return to Dublin From Tonight
 
 ## summaries
-- summaryEn: A record 85,000 students got State Susi grants last year as rents and living costs rose.
-- summaryZh: 2025-26學年逾8.5萬名學生獲SUSI助學金，創歷史新高。
-- summaryJa: 家賃や生活費の高騰を背景に、2025-26年度に過去最多の8万5千人超の学生がSUSI助成金を受給した。
-- summaryKo: 집세와 생활비 상승 속에 2025-26학년도에 역대 최다인 8만 5천 명 이상의 학생이 SUSI 보조금을 받았다.
-- summaryEs: Más de 85.000 estudiantes recibieron becas Susi del Estado en 2025-26, un récord, por la subida de los alquileres y del coste de vida.
-- summaryHi: 2025-26 में रिकॉर्ड 85,000 से अधिक छात्रों को सरकारी Susi अनुदान मिला, क्योंकि किराया और जीवन-यापन का खर्च बढ़ रहा है।
+- summaryEn: Irish Rail is running extra late-night trains in Dublin for Christmas, at normal fares.
+- summaryZh: 愛爾蘭鐵路今晚起加開聖誕深夜列車，至12月19日。
+- summaryJa: アイルランド鉄道が今夜から12月19日まで、ダブリンでクリスマスの深夜列車を運行する。
+- summaryKo: 아일랜드 철도가 오늘 밤부터 12월 19일까지 더블린에서 크리스마스 심야 열차를 운행한다.
+- summaryEs: Irish Rail ofrece trenes nocturnos de Navidad en Dublín desde esta noche hasta el 19 de diciembre.
+- summaryHi: आयरिश रेल आज रात से 19 दिसंबर तक डबलिन में क्रिसमस की देर रात वाली ट्रेनें चलाएगी।
 
 ## sources
-- The Irish Times: https://www.irishtimes.com/ireland/education/2026/12/01/record-numbers-of-students-receive-state-grants-as-housing-and-cost-of-living-pressures-increase/
+- TheJournal.ie: https://www.thejournal.ie/irish-rail-late-night-trains-7245504-Dec2026/
 
 ## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
 
 ## level A2
-A2 P1 S1: More students in Ireland are getting help from the State to pay for college.
-    zh: 愛爾蘭越來越多學生從國家獲得補助來支付大學費用。
-A2 P1 S2: The help is called a Susi grant.
-    zh: 這種補助叫做SUSI助學金。
-A2 P2 S1: Last year, more than 85,000 students got a grant.
-    zh: 去年有超過8萬5千名學生獲得助學金。
-A2 P2 S2: This is the highest number ever.
-    zh: 這是有史以來最高的人數。
-A2 P2 S3: In 2022-23, the number was 60,888.
-    zh: 在2022-23年，人數是60,888人。
-A2 P2 S4: The grants cost the State over €357 million.
-    zh: 這些助學金讓國家花了超過3.57億歐元。
-A2 P3 S1: Some grants help students pay for rent, food and travel.
-    zh: 有些助學金幫助學生支付房租、食物和交通費。
-A2 P3 S2: They are worth between €600 and €8,000 a year.
-    zh: 每年金額在600到8,000歐元之間。
-A2 P3 S3: From January 2027, they will go up by 4.5%.
-    zh: 從2027年1月起，金額將提高4.5%。
-A2 P4 S1: Why do more students need help?
-    zh: 為什麼更多學生需要幫助？
-A2 P4 S2: Rents are very high, and there are not enough rooms for students.
-    zh: 房租非常高，而且學生房間不夠。
-A2 P4 S3: Life is also more expensive.
-    zh: 生活也變得更貴了。
-A2 P5 S1: Experts say many students now live at home and travel a long way to college.
-    zh: 專家說，現在許多學生住在家裡，需要長途通勤去上學。
-A2 P5 S2: Others work many hours and have less time to study.
-    zh: 其他人則工作很長時間，讀書的時間變少了。
+A2 P1 S1: Irish Rail is starting late-night trains for Christmas.
+    zh: 愛爾蘭鐵路公司將為聖誕節推出深夜列車。
+A2 P1 S2: They begin tonight, Thursday 3 December.
+    zh: 列車從今晚，也就是12月3日星期四開始行駛。
+A2 P1 S3: They will run until 19 December.
+    zh: 它們會一直行駛到12月19日。
+A2 P2 S1: The trains run on Thursdays, Fridays and Saturdays.
+    zh: 列車在每週四、週五和週六行駛。
+A2 P2 S2: They leave Dublin city centre late at night.
+    zh: 列車深夜從都柏林市中心出發。
+A2 P2 S3: The last train leaves Pearse station at 2.10am.
+    zh: 末班車凌晨2點10分從皮爾斯站開出。
+A2 P3 S1: There are DART trains to Howth and Greystones.
+    zh: 有開往霍斯和格雷斯通斯的DART列車。
+A2 P3 S2: There are also trains to Maynooth, Dundalk and Kildare.
+    zh: 也有開往梅努斯、鄧多克和基爾代爾的列車。
+A2 P3 S3: Many people go out in the city in December, and these trains help them get home.
+    zh: 12月很多人會到市區玩，這些列車能幫助他們回家。
+A2 P4 S1: Tickets cost the normal price.
+    zh: 車票是一般價格。
+A2 P4 S2: Weekly, monthly and yearly tickets are also fine to use.
+    zh: 週票、月票和年票也可以使用。
+A2 P4 S3: Security staff will be on the trains.
+    zh: 列車上會有保全人員。
+A2 P4 S4: Some train times at Drumcondra station are changing too.
+    zh: 德拉姆康德拉站的部分列車時間也會改變。
 
 ## level B1
-B1 P1 S1: A record number of students in Ireland received State grants last year, new figures show.
-    zh: 新數據顯示，去年愛爾蘭獲得國家助學金的學生人數創下紀錄。
-B1 P1 S2: More than 85,000 students got a Susi grant in 2025-26, the highest number since the scheme started.
-    zh: 2025-26年有超過8萬5千名學生獲得SUSI助學金，是這項計畫開始以來最多的一年。
-B1 P1 S3: In 2022-23, the figure was 60,888.
-    zh: 2022-23年的數字是60,888人。
-B1 P1 S4: The total cost to the State was more than €357 million.
-    zh: 國家的總花費超過3.57億歐元。
-B1 P2 S1: Susi pays maintenance grants of between €600 and €8,000 to help with living costs.
-    zh: SUSI提供600到8,000歐元的生活補助金，幫助支付生活費。
-B1 P2 S2: It also pays college fees for some students.
-    zh: 它也為部分學生支付大學學費。
-B1 P2 S3: The maintenance grants will rise by 4.5% from January 2027.
-    zh: 生活補助金將從2027年1月起提高4.5%。
-B1 P2 S4: More than 81,000 grants have already been paid for this year.
-    zh: 今年已經發放了超過8萬1千筆助學金。
-B1 P3 S1: Experts say the rise is caused by a shortage of student housing, high rents and the rising cost of living.
-    zh: 專家說，增加的原因是學生住房短缺、房租高漲以及生活成本上升。
-B1 P3 S2: Daniel Walsh, president of the national students' union, said college can cost up to €19,990 a year in some cities.
-    zh: 全國學生會主席丹尼爾・沃爾什說，在某些城市讀大學一年可能要花多達19,990歐元。
-B1 P3 S3: He wants the Government to build public student housing and make transport cheaper.
-    zh: 他希望政府興建公共學生住房，並讓交通更便宜。
-B1 P4 S1: Lorcan Sirr, a housing expert at TU Dublin, said student accommodation in Ireland can cost twice as much as in other countries.
-    zh: 都柏林科技大學的住房專家洛肯・瑟爾說，愛爾蘭的學生宿舍價格可能是其他國家的兩倍。
-B1 P4 S2: Rents in college towns are rising by 7 to 11% a year.
-    zh: 大學城的房租每年上漲7%到11%。
-B1 P4 S3: As a result, more students live at home and travel long distances, or work so many hours that their studies suffer.
-    zh: 因此，更多學生住在家裡、長途通勤，或打工時數多到影響學業。
+B1 P1 S1: Irish Rail is operating extra late-night trains in Dublin for the Christmas season.
+    zh: 愛爾蘭鐵路公司在聖誕節期間於都柏林加開深夜列車。
+B1 P1 S2: The services start tonight, Thursday 3 December, and will run on Thursdays, Fridays and Saturdays until 19 December.
+    zh: 這項服務從今晚，也就是12月3日星期四開始，每週四、週五和週六行駛，直到12月19日。
+B1 P2 S1: The trains leave Dublin city centre late at night.
+    zh: 列車在深夜從都柏林市中心出發。
+B1 P2 S2: DART services leave Pearse station at 12.30am and 1.30am for Howth, and Connolly station at 12.35am and 1.35am for Greystones.
+    zh: DART列車在凌晨12點30分和1點30分從皮爾斯站開往霍斯，並在凌晨12點35分和1點35分從康諾利站開往格雷斯通斯。
+B1 P2 S3: Other trains go north to Dundalk, west to Maynooth and south-west to Kildare.
+    zh: 其他列車往北開到鄧多克、往西開到梅努斯、往西南開到基爾代爾。
+B1 P2 S4: The latest train leaves Pearse at 2.10am for Maynooth.
+    zh: 最晚的一班車凌晨2點10分從皮爾斯站開往梅努斯。
+B1 P3 S1: Passengers will pay normal fares, and weekly, monthly and annual season tickets can be used.
+    zh: 乘客支付一般票價，週票、月票和年票的定期票都可以使用。
+B1 P3 S2: Irish Rail says security staff will travel on the trains.
+    zh: 愛爾蘭鐵路公司表示，保全人員會隨車同行。
+B1 P4 S1: The late trains are useful for commuters and people going to Christmas parties and nights out in the city.
+    zh: 深夜列車對通勤族以及參加聖誕派對和到市區過夜生活的人很有用。
+B1 P4 S2: Irish Rail has also revised some train times at Drumcondra station, and these changes are expected to last until February or March 2027.
+    zh: 愛爾蘭鐵路公司也調整了德拉姆康德拉站的部分列車時間，這些改變預計會持續到2027年2月或3月。
 
 ## level B2
-B2 P1 S1: The number of students receiving State grants reached a record high last year, according to new figures from the Department of Further and Higher Education.
-    zh: 根據繼續及高等教育部的新數據，去年領取國家助學金的學生人數創下新高。
-B2 P1 S2: More than 85,000 students were awarded Susi grants in the 2025-26 academic year, the highest total since the scheme was set up, compared with 60,888 in 2022-23.
-    zh: 2025-26學年有超過8萬5千名學生獲得SUSI助學金，是該計畫設立以來的最高總數，2022-23年則為60,888人。
-B2 P1 S3: The supports cost the State over €357 million.
-    zh: 這些補助讓國家花費超過3.57億歐元。
-B2 P2 S1: Susi offers maintenance grants worth between €600 and €8,000 to cover living expenses, as well as fee grants for students who do not qualify for free fees.
-    zh: SUSI提供價值600至8,000歐元的生活補助金以支付生活開銷，也為不符合免學費資格的學生提供學費補助。
-B2 P2 S2: Maintenance rates are due to increase by 4.5% from January 2027, and more than 81,000 grants have already been paid for the current year.
-    zh: 生活補助金額預定自2027年1月起提高4.5%，本年度已發放超過8萬1千筆。
-B2 P3 S1: The increase has been linked to a shortage of accommodation, high rents and the rising cost of living.
-    zh: 這波增加被認為與住宿短缺、高房租及生活成本上升有關。
-B2 P3 S2: Daniel Walsh, president of the national students' union, said the figures show that more students now need support.
-    zh: 全國學生會主席丹尼爾・沃爾什說，這些數據顯示現在有更多學生需要支援。
-B2 P3 S3: He noted that a year in college can cost up to €19,990 in some cities and called on the Government to invest in public student housing and cheaper public transport.
-    zh: 他指出，在某些城市讀一年大學可能花費高達19,990歐元，並呼籲政府投資公共學生住房和更便宜的大眾運輸。
-B2 P4 S1: Lorcan Sirr, a housing lecturer at TU Dublin, said purpose-built student accommodation in Ireland costs up to twice as much as in other countries, while rents in university towns are climbing by 7 to 11% annually.
-    zh: 都柏林科技大學的住房講師洛肯・瑟爾說，愛爾蘭專門興建的學生宿舍費用最高可達其他國家的兩倍，而大學城的房租每年攀升7%到11%。
-B2 P4 S2: Consequently, more students are living at home and commuting long distances, or working long hours that damage their studies.
-    zh: 因此，越來越多學生住在家裡並長途通勤，或長時間打工而影響學業。
+B2 P1 S1: Irish Rail's late-night Christmas trains return to Dublin from tonight, giving revellers a way home after festive nights out.
+    zh: 愛爾蘭鐵路公司的聖誕深夜列車今晚起重返都柏林，讓狂歡的人在節慶夜晚後有車可以回家。
+B2 P1 S2: The services will run on Thursdays, Fridays and Saturdays from 3 December until 19 December.
+    zh: 這些班次將從12月3日到12月19日的每週四、週五和週六行駛。
+B2 P2 S1: Late DART services will leave Pearse at 12.30am and 1.30am, calling at all stations to Howth, while trains from Connolly at 12.35am and 1.35am will serve all stations to Greystones.
+    zh: 深夜DART列車將在凌晨12點30分和1點30分從皮爾斯站出發，停靠開往霍斯的所有車站；凌晨12點35分和1點35分從康諾利站出發的列車，則停靠開往格雷斯通斯的所有車站。
+B2 P2 S2: Northbound trains from Pearse at 12.40am and 1.40am will run as far as Dundalk.
+    zh: 凌晨12點40分和1點40分從皮爾斯站出發的北行列車，將一路開到鄧多克。
+B2 P3 S1: There are also late services to Maynooth, departing Pearse at 12.27am and 2.10am, and to Kildare, departing at 11.55pm and 1.58am and serving Drumcondra and all stations from Park West.
+    zh: 另外也有開往梅努斯的深夜班次，於凌晨12點27分和2點10分從皮爾斯站出發；開往基爾代爾的班次則於晚上11點55分和凌晨1點58分出發，停靠德拉姆康德拉以及帕克西站起的所有車站。
+B2 P4 S1: Standard fares apply, and weekly, monthly and annual season tickets will be valid.
+    zh: 採用標準票價，週票、月票和年票的定期票都有效。
+B2 P4 S2: Irish Rail says security personnel will be on board.
+    zh: 愛爾蘭鐵路公司表示，車上會有保全人員。
+B2 P5 S1: Separately, the company has altered its timetable at Drumcondra station, with the changes expected to remain in place until February or March 2027.
+    zh: 另外，該公司已調整德拉姆康德拉站的時刻表，這些變更預計將維持到2027年2月或3月。
 
 ## level C1
-C1 P1 S1: Record numbers of students are now relying on State grants, with new figures from the Department of Further and Higher Education revealing that more than 85,000 learners received Susi funding in the 2025-26 academic year.
-    zh: 創紀錄的學生人數正依賴國家助學金；繼續及高等教育部的新數據顯示，2025-26學年有超過8萬5千名學習者獲得SUSI資助。
-C1 P1 S2: That is the highest tally since the scheme's inception and a marked jump from 60,888 in 2022-23, with the overall bill exceeding €357 million.
-    zh: 這是該計畫創立以來的最高總數，較2022-23年的60,888人明顯躍升，總支出超過3.57億歐元。
-C1 P2 S1: The scheme provides maintenance grants ranging from €600 to €8,000 towards day-to-day expenses, alongside fee grants for those ineligible for free tuition.
-    zh: 該計畫提供600至8,000歐元不等的生活補助金以支應日常開銷，並為不符合免學費資格者提供學費補助。
-C1 P2 S2: Maintenance rates are set to rise by 4.5% from January 2027, and upwards of 81,000 grants have already been disbursed this year.
-    zh: 生活補助金額將自2027年1月起提高4.5%，今年已發放逾8萬1千筆。
-C1 P3 S1: The surge has been attributed to an acute accommodation shortage, soaring rents and a spiralling cost of living.
-    zh: 這波激增被歸因於嚴重的住宿短缺、飆升的房租及不斷攀升的生活成本。
-C1 P3 S2: Daniel Walsh, president of the national students' union, argued that the figures lay bare how many students are struggling, citing estimates that a year of study in some cities can cost as much as €19,990.
-    zh: 全國學生會主席丹尼爾・沃爾什認為，這些數字揭露了有多少學生正陷入困境，並引用估計指出，在某些城市讀一年書的費用可高達19,990歐元。
-C1 P3 S3: He urged the Government to fund public student housing and slash transport costs.
-    zh: 他敦促政府資助公共學生住房，並大幅降低交通費用。
-C1 P4 S1: Lorcan Sirr, a housing specialist at TU Dublin, contended that purpose-built student accommodation in Ireland is up to twice as expensive as elsewhere, while rents in university towns are escalating by 7 to 11% a year.
-    zh: 都柏林科技大學的住房專家洛肯・瑟爾主張，愛爾蘭專門興建的學生宿舍價格最高是其他地方的兩倍，而大學城的房租每年上漲7%到11%。
-C1 P4 S2: As a result, growing numbers of students either live at home and endure lengthy commutes or take on so many working hours that their studies suffer.
-    zh: 因此，越來越多學生要麼住在家裡、忍受漫長的通勤，要麼打工時數多到影響學業。
+C1 P1 S1: Irish Rail's late-night Christmas services return to the capital from tonight, offering revellers a means of getting home after festive outings.
+    zh: 愛爾蘭鐵路公司的聖誕深夜班次今晚起重返首都，讓狂歡的人在節慶外出後有辦法回家。
+C1 P1 S2: The trains will operate every Thursday, Friday and Saturday from 3 December through to 19 December.
+    zh: 列車將從12月3日一直到12月19日，每週四、週五和週六營運。
+C1 P2 S1: Late DART services will depart Pearse at 12.30am and 1.30am, stopping at all stations to Howth, while those leaving Connolly at 12.35am and 1.35am will serve every station to Greystones.
+    zh: 深夜DART列車將在凌晨12點30分和1點30分從皮爾斯站發車，停靠開往霍斯的所有車站；凌晨12點35分和1點35分從康諾利站出發的列車則停靠開往格雷斯通斯的每一站。
+C1 P2 S2: Northbound departures from Pearse at 12.40am and 1.40am will extend as far as Dundalk.
+    zh: 凌晨12點40分和1點40分從皮爾斯站發出的北行班次將延伸到鄧多克。
+C1 P3 S1: Commuter routes are also catered for, with Maynooth trains leaving Pearse at 12.27am and 2.10am, and Kildare services departing at 11.55pm and 1.58am, calling at Drumcondra and all stations from Park West.
+    zh: 通勤路線也在照顧範圍內：梅努斯列車於凌晨12點27分和2點10分從皮爾斯站開出，基爾代爾班次則於晚上11點55分和凌晨1點58分發車，停靠德拉姆康德拉以及帕克西站起的所有車站。
+C1 P4 S1: Standard fares will apply and weekly, monthly and annual season tickets will be honoured.
+    zh: 將採用標準票價，週票、月票和年票的定期票都會被接受。
+C1 P4 S2: Irish Rail says security personnel will be deployed on board.
+    zh: 愛爾蘭鐵路公司表示，車上將部署保全人員。
+C1 P5 S1: In a separate development, the operator has revised its timetable at Drumcondra station, an arrangement expected to remain in force until February or March 2027.
+    zh: 另一方面，這家營運商已修改德拉姆康德拉站的時刻表，這項安排預計將持續到2027年2月或3月。
 
 ## level IELTS
-IELTS P1 S1: The number of students in receipt of State financial support has reached an unprecedented level.
-    zh: 領取國家財政補助的學生人數已達到前所未有的水準。
-IELTS P1 S2: According to figures released by the Department of Further and Higher Education, more than 85,000 students were awarded Susi grants in the 2025-26 academic year, a substantial increase on the 60,888 recorded in 2022-23.
-    zh: 根據繼續及高等教育部公布的數據，2025-26學年有超過8萬5千名學生獲得SUSI助學金，較2022-23年記錄的60,888人大幅增加。
-IELTS P1 S3: Consequently, expenditure on these supports exceeded €357 million.
-    zh: 因此，這些補助的支出超過了3.57億歐元。
-IELTS P2 S1: The scheme comprises maintenance grants of between €600 and €8,000, intended to offset living costs, together with fee grants for students who are not eligible for free tuition.
-    zh: 該計畫包括600至8,000歐元的生活補助金，用以抵銷生活成本，以及為不符合免學費資格的學生提供的學費補助。
-IELTS P2 S2: Maintenance rates are scheduled to increase by 4.5% from January 2027, and in excess of 81,000 grants have already been paid for the current academic year.
-    zh: 生活補助金額預定自2027年1月起提高4.5%，本學年已發放超過8萬1千筆助學金。
-IELTS P3 S1: This growth is largely attributed to a persistent shortage of accommodation, escalating rents and a rising cost of living.
-    zh: 這一增長主要歸因於持續的住宿短缺、不斷攀升的房租以及上升的生活成本。
-IELTS P3 S2: Daniel Walsh, president of the national students' union, maintained that the data demonstrate a greater degree of financial need, noting that annual costs in certain cities may reach €19,990.
-    zh: 全國學生會主席丹尼爾・沃爾什堅稱，這些數據顯示經濟需求程度更高，並指出某些城市的年度費用可能達到19,990歐元。
-IELTS P3 S3: He advocated substantial State investment in publicly funded student housing and more affordable public transport.
-    zh: 他主張國家大幅投資於公費資助的學生住房及更實惠的大眾運輸。
-IELTS P4 S1: Lorcan Sirr, a housing lecturer at TU Dublin, observed that purpose-built student accommodation in Ireland is up to twice as costly as in comparable jurisdictions, whereas rents in university towns are rising by 7 to 11% per year.
-    zh: 都柏林科技大學的住房講師洛肯・瑟爾指出，愛爾蘭專門興建的學生宿舍費用最高是條件相近國家的兩倍，而大學城的房租每年上漲7%到11%。
-IELTS P4 S2: As a consequence, students increasingly remain in the family home and commute considerable distances, or undertake extensive paid work to the detriment of their academic performance.
-    zh: 因此，學生越來越常留在家中並長距離通勤，或從事大量有薪工作而損害學業表現。
+IELTS P1 S1: Irish Rail is reintroducing its late-night Christmas services in Dublin from this evening, thereby providing a means of transport for those returning home after seasonal social events.
+    zh: 愛爾蘭鐵路公司從今晚起在都柏林恢復聖誕深夜班次，為季節性社交活動後返家的人提供交通工具。
+IELTS P1 S2: The services will operate on Thursdays, Fridays and Saturdays between 3 December and 19 December.
+    zh: 這些班次將在12月3日至12月19日之間的每週四、週五和週六營運。
+IELTS P2 S1: Specifically, late DART services will depart from Pearse at 12.30am and 1.30am, serving all stations to Howth, whereas services leaving Connolly at 12.35am and 1.35am will serve all stations to Greystones.
+    zh: 具體而言，深夜DART列車將於凌晨12點30分和1點30分從皮爾斯站出發，停靠開往霍斯的所有車站；而凌晨12點35分和1點35分從康諾利站出發的班次，則停靠開往格雷斯通斯的所有車站。
+IELTS P2 S2: In addition, departures from Pearse at 12.40am and 1.40am will travel northwards as far as Dundalk.
+    zh: 此外，凌晨12點40分和1點40分從皮爾斯站出發的班次將向北行駛至鄧多克。
+IELTS P3 S1: Commuter routes are also included: Maynooth services will leave Pearse at 12.27am and 2.10am, while Kildare services will depart at 11.55pm and 1.58am, serving Drumcondra and all stations from Park West.
+    zh: 通勤路線也包括在內：梅努斯班次將於凌晨12點27分和2點10分從皮爾斯站開出，基爾代爾班次則於晚上11點55分和凌晨1點58分出發，停靠德拉姆康德拉以及帕克西站起的所有車站。
+IELTS P4 S1: Standard fares will be charged, and weekly, monthly and annual season tickets will remain valid.
+    zh: 將收取標準票價，週票、月票和年票的定期票仍然有效。
+IELTS P4 S2: Furthermore, Irish Rail has confirmed that security personnel will be present on board.
+    zh: 此外，愛爾蘭鐵路公司已確認車上會有保全人員。
+IELTS P5 S1: Separately, the company has implemented timetable alterations at Drumcondra station, which are expected to remain in effect until February or March 2027.
+    zh: 另外，該公司已在德拉姆康德拉站實施時刻表調整，預計將持續到2027年2月或3月。
 
-## reading questions (file reason/2026-12-02.json)
-Q1 [main]: What is the main point of the passage?
-   A. A record number of students now receive Susi grants, a rise linked to housing shortages and the rising cost of living.  <- answer
-   B. Susi grants are being cut because too many students applied.
-   C. Most Irish students now live in purpose-built student accommodation.
-   D. Rents in university towns have started to fall.
-   explanation: The passage reports "more than 85,000 students were awarded Susi grants", up from "60,888 recorded in 2022-23", and that "this growth is largely attributed to a persistent shortage of accommodation, escalating rents and a rising cost of living". Maintenance rates "are scheduled to increase" (B); students "increasingly remain in the family home" (C); rents "are rising by 7 to 11% per year" (D).
-Q2 [infer]: What does Lorcan Sirr's observation imply about the effect of high accommodation costs on students?
-   A. Students are choosing to study abroad in comparable jurisdictions.
-   B. High costs have no real effect on how students study.
-   C. Their studies may suffer because they spend more time commuting or working.  <- answer
-   D. Universities have started building cheaper housing for all students.
-   explanation: Sirr notes students "increasingly remain in the family home and commute considerable distances, or undertake extensive paid work to the detriment of their academic performance" — so their studies can suffer. Studying abroad (A) and university building plans (D) are not mentioned; B contradicts "to the detriment of".
-Q3 [purpose]: Why does the writer include Daniel Walsh's comments?
-   A. To argue that the grant figures are exaggerated.
-   B. To present the students' union view that the figures reflect growing financial need, and its calls for State action.  <- answer
-   C. To explain how Susi grants are calculated.
-   D. To show that students are satisfied with current public transport.
-   explanation: Walsh "maintained that the data demonstrate a greater degree of financial need" and "advocated substantial State investment in publicly funded student housing and more affordable public transport". He does not dispute the figures (A), explain calculations (C), or praise transport — he wants it "more affordable" (D).
+## reading questions (file reason/2026-12-03.json)
+Q1 [main]: What is the passage mainly about?
+   A. Irish Rail is permanently extending its night-time timetable across the country.
+   B. Irish Rail is raising fares for late-night journeys over the Christmas period.
+   C. Drumcondra station is closing until spring 2027.
+   D. Irish Rail is bringing back late-night Christmas trains in the Dublin area on certain nights in December, at standard fares.  <- answer
+   explanation: The passage says Irish Rail "is reintroducing its late-night Christmas services in Dublin" on "Thursdays, Fridays and Saturdays between 3 December and 19 December" and that "standard fares will be charged". The services are seasonal, not permanent (A), fares are not raised (B), and Drumcondra has "timetable alterations", not a closure (C).
+Q2 [infer]: Which passenger is most likely to be able to use a late-night service under the arrangements described?
+   A. Someone travelling home on a Sunday night in mid-December.
+   B. Someone with a monthly season ticket travelling from Pearse to Howth after a Friday night party.  <- answer
+   C. Someone travelling home on 24 December.
+   D. Someone who wants a late train from Pearse to Cork.
+   explanation: Services run on "Thursdays, Fridays and Saturdays between 3 December and 19 December", late DARTs from Pearse serve "all stations to Howth", and "monthly and annual season tickets will remain valid" — so B fits. Sundays (A) and 24 December (C) fall outside the schedule, and no service to Cork is listed (D).
+Q3 [purpose]: Why does the writer mention that security personnel will be on board?
+   A. To reassure readers that the late-night services will be safe to use.  <- answer
+   B. To warn readers that the trains will be crowded.
+   C. To explain why fares will be higher.
+   D. To suggest that previous Christmas services were cancelled.
+   explanation: The writer adds that Irish Rail "has confirmed that security personnel will be present on board" — information intended to reassure late-night passengers. Nothing is said about crowding (B), fares are "standard" (C), and earlier services are not described as cancelled (D).
