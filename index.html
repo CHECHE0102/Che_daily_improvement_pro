@@ -2853,14 +2853,15 @@ const IPA={w:null,p:null,api:{},ask:{}};
 function ipaLoad(){ if(IPA.w) return Promise.resolve(IPA.w); if(IPA.p) return IPA.p;
   IPA.p=fetch("assets/dict/ipa.json").then(r=>r.ok?r.json():{w:{}}).then(d=>{ IPA.w=(d&&d.w)||{}; IPA.p=null; ipaPaint(); return IPA.w; }).catch(()=>{ IPA.p=null; return null; });
   return IPA.p; }
-const ipaKey=w=>dxNorm(w).replace(/'s$/,"").replace(/[^a-z' -]/g,"");
+const ipaKey=w=>dxNorm(w).replace(/[^a-z' -]/g,"");
 function ipaOf(word){ const k=ipaKey(word); if(!k) return ""; if(!IPA.w){ ipaLoad(); return ""; }
   if(IPA.w[k]) return IPA.w[k]; if(IPA.api[k]) return IPA.api[k];
+  if(/'s$/.test(k)){ const s=ipaOf(k.slice(0,-2)); return s?s+(/[szʃʒ]$|tʃ$|dʒ$/.test(s)?"ɪz":/[ptkfθ]$/.test(s)?"s":"z"):""; }
   const b=DX.data?dxBase(k):null; if(b&&b!==k&&IPA.w[b]&&!/(s|ed|ing)$/.test(k)) return IPA.w[b];
   const ps=k.split(/[ -]+/).filter(Boolean); return ps.length>1&&ps.every(x=>IPA.w[x])?ps.map(x=>IPA.w[x]).join(" "):""; }
 const ipaHtml=(word,cls)=>{ const s=ipaOf(word); return `<span class="ipa${cls?" "+cls:""}" data-ipa="${esc(ipaKey(word))}">${s?"/"+esc(s)+"/":""}</span>`; };
 function ipaPaint(){ document.querySelectorAll(".ipa[data-ipa]").forEach(el=>{ if(el.textContent) return; const s=ipaOf(el.dataset.ipa); if(s) el.textContent="/"+s+"/"; }); }
-async function ipaAsk(word){ const k=ipaKey(word); if(!k||!/^[a-z][a-z'-]{1,30}$/.test(k)||IPA.ask[k]) return; await ipaLoad(); if(!IPA.w||ipaOf(k)) return;
+async function ipaAsk(word){ const k=ipaKey(word).replace(/'s$/,""); if(!k||!/^[a-z][a-z'-]{1,30}$/.test(k)||IPA.ask[k]) return; await ipaLoad(); if(!IPA.w||ipaOf(k)) return;
   IPA.ask[k]=1; try{ const r=await fetch("https://api.dictionaryapi.dev/api/v2/entries/en/"+encodeURIComponent(k)); if(!r.ok) return; const j=await r.json();
     let ph=""; for(const e of j||[]){ ph=ph||e.phonetic||((e.phonetics||[]).find(x=>x.text)||{}).text||""; }
     ph=String(ph).replace(/^[\/\[]+|[\/\]]+$/g,"").trim(); if(ph){ IPA.api[k]=ph; ipaPaint(); } }catch(e){} }
