@@ -9,7 +9,7 @@ file: articles/2026-12-03.json
 Irish Unemployment Steady at 4.7%, but Youth Rate Edges Up
 
 ## summaries
-- summaryEn: Ireland's unemployment rate stayed at 4.7% in November, but more young people are out of work.
+- summaryEn: Ireland's unemployment rate stayed at 4.7% in November, but the youth unemployment rate rose.
 - summaryZh: 愛爾蘭11月失業率持平4.7%，青年失業率升至11.7%。
 - summaryJa: アイルランドの11月の失業率は4.7%で横ばいだったが、若者の失業率は11.7%に上昇した。
 - summaryKo: 아일랜드의 11월 실업률은 4.7%로 변동이 없었지만 청년 실업률은 11.7%로 올랐다.
@@ -24,8 +24,8 @@ Irish Unemployment Steady at 4.7%, but Youth Rate Edges Up
 ## level A2
 A2 P1 S1: New numbers show that jobs in Ireland are still strong.
     zh: 新數據顯示，愛爾蘭的就業狀況依然強勁。
-A2 P1 S2: The Central Statistics Office (CSO) says 4.7% of people who want a job do not have one.
-    zh: 中央統計局（CSO）表示，想找工作的人當中有4.7%沒有工作。
+A2 P1 S2: The Central Statistics Office (CSO) says the unemployment rate is 4.7%.
+    zh: 中央統計局（CSO）表示，失業率為4.7%。
 A2 P1 S3: This was the same in November as in October.
     zh: 11月的數字和10月一樣。
 A2 P2 S1: About 140,000 people had no job in November.
@@ -70,8 +70,8 @@ B1 P4 S1: The news was less good for young people.
     zh: 對年輕人來說，消息就沒那麼好了。
 B1 P4 S2: Among people aged 15 to 24, the unemployment rate rose to 11.7%, up from 11.6% in October.
     zh: 15到24歲族群的失業率從10月的11.6%升至11.7%。
-B1 P4 S3: This means more than one in nine young people who want a job cannot find one.
-    zh: 這表示每九個想工作的年輕人中，就有超過一人找不到工作。
+B1 P4 S3: This means more than one in nine young people who are working or looking for work do not have a job.
+    zh: 這表示在有工作或正在找工作的年輕人中，每九人就有超過一人沒有工作。
 B1 P5 S1: The CSO changes its figures to remove the effect of the seasons, because some jobs, like seasonal work in shops at Christmas, only last a few months.
     zh: 中央統計局會調整數據以排除季節影響，因為有些工作，例如聖誕節期間的商店工作，只持續幾個月。
 B1 P5 S2: Even so, the overall rate is still close to the lowest level in Ireland's history.
@@ -90,8 +90,8 @@ B2 P1 S2: The seasonally adjusted rate was unchanged from October, but slightly 
     zh: 經季節調整後的失業率與10月相同，但略高於2025年11月的4.6%。
 B2 P2 S1: The number of people out of work fell to 140,000 last month, down from 142,600 in October.
     zh: 上個月失業人數降至14萬人，低於10月的14萬2600人。
-B2 P2 S2: Over the year as a whole, however, the total has risen by 4,100.
-    zh: 不過，以全年來看，總數增加了4100人。
+B2 P2 S2: Compared with November 2025, however, the total has risen by 4,100.
+    zh: 不過，與2025年11月相比，失業人數增加了4100人。
 B2 P3 S1: Both men and women saw their unemployment numbers decline.
     zh: 男性和女性的失業人數都有減少。
 B2 P3 S2: The figure for men edged down to 75,200 from 75,600, while the number of unemployed women dropped more sharply, from 67,000 to 64,800.
@@ -154,12 +154,14 @@ IELTS P3 S2: Male unemployment decreased slightly to 75,200 from 75,600, whereas
     zh: 男性失業人數從7萬5600人略降至7萬5200人，而女性失業人數降幅較大，從6萬7000人降至6萬4800人。
 IELTS P4 S1: In contrast, the position of young people deteriorated marginally.
     zh: 相比之下，年輕人的處境略為惡化。
-IELTS P4 S2: The unemployment rate among those aged 15 to 24 rose to 11.7%, up from a revised 11.6% in October, which is approximately two and a half times the rate for the labour force as a whole.
-    zh: 15至24歲族群的失業率從10月修正後的11.6%升至11.7%，約為整體勞動力失業率的兩倍半。
+IELTS P4 S2: The unemployment rate among those aged 15 to 24 rose to 11.7%, up from a revised 11.6% in October.
+    zh: 15至24歲族群的失業率從10月修正後的11.6%升至11.7%。
+IELTS P4 S3: The November youth rate was approximately two and a half times the rate for the labour force as a whole.
+    zh: 11月的青年失業率約為整體勞動力失業率的兩倍半。
 IELTS P5 S1: It should be noted that seasonal adjustment is designed to eliminate predictable fluctuations, such as temporary recruitment in the retail sector prior to Christmas, thereby enabling meaningful comparisons between months.
     zh: 值得注意的是，季節調整旨在消除可預期的波動，例如聖誕節前零售業的臨時招聘，從而讓各月份之間能進行有意義的比較。
-IELTS P5 S2: Consequently, the headline rate can reasonably be described as remaining close to a historic low.
-    zh: 因此，整體失業率可以合理地被描述為仍接近歷史低點。
+IELTS P5 S2: On this adjusted basis, the headline rate remains close to a historic low.
+    zh: 在這樣調整後的基礎上，整體失業率仍接近歷史低點。
 IELTS P6 S1: Economists commonly consider a rate below 5% to be broadly consistent with full employment.
     zh: 經濟學家通常認為，低於5%的失業率大致符合充分就業。
 IELTS P6 S2: For the substantial population of international students and working holidaymakers in Ireland, the figures therefore indicate a resilient labour market, although securing an entry-level position may be contingent upon greater persistence.
@@ -171,7 +173,7 @@ Q1 [main]: Which statement best captures the main point of the passage?
    B. Ireland's overall unemployment rate was unchanged at 4.7% in November and remains near a historic low, although youth unemployment rose slightly.  <- answer
    C. The CSO has changed the way it calculates unemployment, making monthly comparisons impossible.
    D. Unemployment among women increased while unemployment among men fell substantially.
-   explanation: The passage says the rate "remained stable at 4.7% in November" and "can reasonably be described as remaining close to a historic low", while the youth rate "rose to 11.7%". Nothing suggests a sharp rise (A) or a change of method (C); female unemployment actually "fell more substantially, from 67,000 to 64,800" (D).
+   explanation: The passage says the rate "remained stable at 4.7% in November" and "remains close to a historic low", while the youth rate "rose to 11.7%". Nothing suggests a sharp rise (A) or a change of method (C); female unemployment actually "fell more substantially, from 67,000 to 64,800" (D).
 Q2 [infer]: What can be inferred about the situation facing international students and working holidaymakers looking for work?
    A. They are likely to find that entry-level jobs are almost impossible to obtain.
    B. They will be unaffected by the labour market because they are not counted in the figures.
@@ -180,10 +182,10 @@ Q2 [infer]: What can be inferred about the situation facing international studen
    explanation: The passage states the figures "indicate a resilient labour market, although securing an entry-level position may be contingent upon greater persistence" — work exists, but persistence may be needed. It does not say jobs are nearly impossible to find (A), that these groups are excluded from the figures (B), or that they will mostly get seasonal retail work (D); retail hiring is mentioned only as an example of what seasonal adjustment removes.
 Q3 [purpose]: Why does the writer explain what seasonal adjustment is designed to do?
    A. To criticise the CSO for hiding the real level of unemployment.
-   B. To justify treating the month-to-month figures as a meaningful comparison and the headline rate as close to a historic low.  <- answer
+   B. To show that the monthly figures can be compared fairly by removing recurring seasonal changes.  <- answer
    C. To suggest that Christmas recruitment is the main cause of falling unemployment.
    D. To introduce a new statistic about the retail sector.
-   explanation: The writer says seasonal adjustment eliminates "predictable fluctuations, such as temporary recruitment in the retail sector prior to Christmas, thereby enabling meaningful comparisons between months. Consequently, the headline rate can reasonably be described as remaining close to a historic low." The explanation supports the conclusion; it is not a criticism (A), retail hiring is only an example (C), and no retail statistic follows (D).
+   explanation: The writer says seasonal adjustment eliminates "predictable fluctuations, such as temporary recruitment in the retail sector prior to Christmas, thereby enabling meaningful comparisons between months." Removing those recurring effects makes the monthly figures comparable (B); it is not a criticism (A), retail hiring is only an example (C), and no retail statistic follows (D).
 
 
 # 2026-12-03-2  (Ireland national)
@@ -191,14 +193,14 @@ date: 2026-12-03 | rank: 2 | topic: 科技 | main level: B2
 file: articles/2026-12-03-2.json
 
 ## title
-New Law to Give Ireland's Cyber Security Centre Stronger Powers
+New Bill to Give Ireland's Cyber Security Centre Stronger Powers
 
 ## summaries
-- summaryEn: A new Irish law will make key services protect themselves better from cyber attacks.
+- summaryEn: A new Irish bill would make key services protect themselves better from cyber attacks.
 - summaryZh: 內閣批准網路安全法案，強化關鍵服務防護與NCSC權力。
 - summaryJa: アイルランド政府がサイバーセキュリティ法案を承認し、重要サービスの防御と国家サイバーセキュリティセンターの権限を強化する。
 - summaryKo: 아일랜드 내각이 사이버보안 법안을 승인해 핵심 서비스 보호와 국가사이버보안센터의 권한을 강화한다.
-- summaryEs: El Gobierno aprobó una ley de ciberseguridad que refuerza la protección de servicios clave y los poderes del NCSC.
+- summaryEs: El Gobierno aprobó un proyecto de ley de ciberseguridad que reforzaría la protección de servicios clave y los poderes del NCSC.
 - summaryHi: कैबिनेट ने साइबर सुरक्षा विधेयक को मंज़ूरी दी, जिससे ज़रूरी सेवाओं की सुरक्षा और NCSC की शक्तियाँ बढ़ेंगी।
 
 ## sources
@@ -214,16 +216,16 @@ A2 P1 S2: Justice Minister Jim O'Callaghan will publish the National Cyber Secur
     zh: 司法部長吉姆·歐卡拉漢將公布《國家網路安全法案》。
 A2 P1 S3: A bill is a plan for a new law.
     zh: 法案就是新法律的草案。
-A2 P2 S1: The law follows EU rules.
-    zh: 這項法律依照歐盟的規定。
+A2 P2 S1: The bill follows EU rules.
+    zh: 這項法案依照歐盟的規定。
 A2 P2 S2: Important services must protect their computer systems better.
     zh: 重要的服務必須更好地保護他們的電腦系統。
 A2 P2 S3: These include energy, transport, health and government offices.
     zh: 這些服務包括能源、交通、醫療和政府機關。
 A2 P2 S4: They must also report attacks.
     zh: 他們也必須通報攻擊事件。
-A2 P3 S1: The law will also give more power to the National Cyber Security Centre (NCSC).
-    zh: 這項法律也會給國家網路安全中心（NCSC）更多權力。
+A2 P3 S1: The bill will also give more power to the National Cyber Security Centre (NCSC).
+    zh: 這項法案也會給國家網路安全中心（NCSC）更多權力。
 A2 P3 S2: It can check for dangers if a company agrees.
     zh: 如果公司同意，它可以檢查是否有危險。
 A2 P3 S3: It can put sensors on computer networks to find attacks.
@@ -234,10 +236,10 @@ A2 P4 S2: The minister wants the new law to pass soon.
     zh: 部長希望新法律能盡快通過。
 
 ## level B1
-B1 P1 S1: The Government has agreed to publish a new law to protect Ireland from cyber attacks.
-    zh: 政府已同意公布一項保護愛爾蘭免受網路攻擊的新法律。
+B1 P1 S1: The Government has agreed to publish a new bill to protect Ireland from cyber attacks.
+    zh: 政府已同意公布一項保護愛爾蘭免受網路攻擊的新法案。
 B1 P1 S2: Justice Minister Jim O'Callaghan received Cabinet approval for the National Cyber Security Bill this week.
-    zh: 司法部長吉姆·歐卡拉漢本週獲得內閣批准《國家網路安全法案》。
+    zh: 司法部長吉姆·歐卡拉漢本週就《國家網路安全法案》獲得內閣批准。
 B1 P2 S1: The bill brings an EU law, called the NIS2 Directive, into Irish law.
     zh: 這項法案把一項名為NIS2指令的歐盟法律納入愛爾蘭法律。
 B1 P2 S2: It covers important areas such as energy, transport, health, public services and digital infrastructure.
@@ -271,7 +273,7 @@ B2 P2 S3: Organisations in these sectors will face tougher obligations on cyber 
 B2 P3 S1: The legislation will also place the National Cyber Security Centre (NCSC) on a statutory footing.
     zh: 這項立法也將賦予國家網路安全中心（NCSC）法定地位。
 B2 P3 S2: The centre will be allowed to carry out threat assessments with the consent of the organisations involved, deploy sensors to detect threats and share information to protect critical infrastructure.
-    zh: 在相關機構同意下，該中心將獲准進行威脅評估、部署感測器偵測威脅，並分享資訊以保護關鍵基礎設施。
+    zh: 該中心將可在相關機構同意下進行威脅評估，也可部署感測器偵測威脅，並分享資訊以保護關鍵基礎設施。
 B2 P3 S3: Twelve sectoral authorities will supervise compliance, with the NCSC acting as the lead authority.
     zh: 十二個產業主管機關將監督法規遵循情況，由NCSC擔任主導機關。
 B2 P4 S1: Mr O'Callaghan described the bill as a significant expansion of the legal framework since the first NIS Directive was introduced in 2018.
@@ -309,9 +311,9 @@ IELTS P2 S1: Fundamentally, the legislation transposes the EU's NIS2 Directive i
 IELTS P2 S2: Consequently, organisations operating in critical sectors, including energy, transport, health, public administration and digital infrastructure, will be required to comply with more demanding obligations regarding risk management, governance, incident reporting and supply-chain security.
     zh: 因此，在能源、交通、醫療、公共行政和數位基礎設施等關鍵產業營運的機構，必須遵守在風險管理、治理、事件通報和供應鏈安全方面更嚴格的義務。
 IELTS P3 S1: In addition, the bill establishes the National Cyber Security Centre (NCSC) on a statutory basis.
-    zh: 此外，這項法案以法定形式確立了國家網路安全中心（NCSC）。
+    zh: 此外，這項法案將賦予國家網路安全中心（NCSC）法定地位。
 IELTS P3 S2: The centre will be empowered to undertake threat assessments, contingent upon the consent of the organisations concerned, to deploy sensors for the purpose of detecting threats, and to share relevant information.
-    zh: 在相關機構同意的前提下，該中心將有權進行威脅評估、部署感測器以偵測威脅，並分享相關資訊。
+    zh: 該中心將有權在相關機構同意的前提下進行威脅評估，也可部署感測器以偵測威脅，並分享相關資訊。
 IELTS P3 S3: Compliance will be monitored by twelve sectoral authorities, with the NCSC serving as the lead authority.
     zh: 法規遵循情況將由十二個產業主管機關監督，NCSC則擔任主導機關。
 IELTS P4 S1: According to Mr O'Callaghan, the bill constitutes the most significant expansion of the national framework since the first NIS Directive was transposed in 2018, and he intends to prioritise its passage through the Oireachtas.
@@ -329,7 +331,7 @@ Q1 [main]: What is the passage mainly about?
 Q2 [infer]: What does the passage suggest about the NCSC's threat assessments?
    A. The NCSC can carry them out on any organisation without warning.
    B. They will be carried out only by the twelve sectoral authorities.
-   C. They are already required by the 2018 NIS Directive.
+   C. They are already required under the first NIS Directive, transposed in 2018.
    D. The NCSC will need an organisation's agreement before assessing it.  <- answer
    explanation: The centre will be empowered "to undertake threat assessments, contingent upon the consent of the organisations concerned" — so it needs their agreement, which rules out A. The twelve authorities monitor "compliance", not threat assessments (B), and these powers are presented as new under this bill, not as part of the 2018 law (C).
 Q3 [purpose]: Why does the writer mention the 2021 ransomware attack on the HSE?
@@ -411,7 +413,7 @@ B1 P4 S3: Rosemarie Lawlor, who leads Met Éireann's flood forecasting team, cal
 B1 P5 S1: Flooding is a growing worry in Ireland.
     zh: 淹水在愛爾蘭是日益令人擔心的問題。
 B1 P5 S2: Earlier this year, the River Slaney burst its banks in Enniscorthy, Co Wexford, during Storm Chandra.
-    zh: 今年稍早風暴Chandra期間，斯萊尼河在韋克斯福德郡的恩尼斯科西潰堤。
+    zh: 今年稍早風暴Chandra期間，斯萊尼河在韋克斯福德郡的恩尼斯科西河水暴漲溢出河岸。
 
 ## level B2
 B2 P1 S1: Met Éireann has launched a new daily flood forecast service, giving the public a three-day outlook on the risk of flooding across the country.
@@ -429,7 +431,7 @@ B2 P4 S1: Minister for Local Government James Browne said timely information is 
 B2 P4 S2: Rosemarie Lawlor, head of Met Éireann's Flood Forecasting Division, described the service as an important development in providing guidance directly to the public.
     zh: Met Éireann洪水預報部門主管羅絲瑪麗·勞勒形容，這項服務是直接向民眾提供指引的重要進展。
 B2 P5 S1: The launch follows serious flooding earlier this year, when the River Slaney burst its banks in Enniscorthy, Co Wexford, during Storm Chandra.
-    zh: 這項服務推出之前，今年稍早曾發生嚴重水災，當時風暴Chandra期間斯萊尼河在韋克斯福德郡的恩尼斯科西潰堤。
+    zh: 這項服務推出之前，今年稍早曾發生嚴重水災，當時風暴Chandra期間斯萊尼河在韋克斯福德郡的恩尼斯科西河水暴漲溢出河岸。
 
 ## level C1
 C1 P1 S1: Met Éireann has unveiled a daily flood forecast service, offering the public a three-day outlook on flood risk nationwide.
@@ -445,7 +447,7 @@ C1 P4 S1: Minister for Local Government James Browne hailed the initiative, argu
 C1 P4 S2: Rosemarie Lawlor, who heads the Flood Forecasting Division, called it a significant step towards furnishing guidance directly to the public.
     zh: 洪水預報部門主管羅絲瑪麗·勞勒稱，這是朝直接向民眾提供指引邁出的重要一步。
 C1 P5 S1: The launch comes in the wake of severe flooding earlier this year, when the River Slaney burst its banks in Enniscorthy, Co Wexford, during Storm Chandra.
-    zh: 這項服務是在今年稍早的嚴重水災之後推出的，當時風暴Chandra期間斯萊尼河在韋克斯福德郡的恩尼斯科西潰堤。
+    zh: 這項服務是在今年稍早的嚴重水災之後推出的，當時風暴Chandra期間斯萊尼河在韋克斯福德郡的恩尼斯科西河水暴漲溢出河岸。
 
 ## level IELTS
 IELTS P1 S1: Met Éireann has introduced a daily flood forecast service that provides the public with a three-day assessment of flood risk throughout the country.
@@ -463,7 +465,7 @@ IELTS P4 S1: Minister for Local Government James Browne stated that timely infor
 IELTS P4 S2: Similarly, Rosemarie Lawlor, Head of the Flood Forecasting Division, characterised the service as a substantial development in the provision of guidance directly to the public.
     zh: 同樣地，洪水預報部門主管羅絲瑪麗·勞勒將這項服務描述為直接向民眾提供指引的重大進展。
 IELTS P5 S1: The initiative follows considerable flooding earlier this year, when the River Slaney burst its banks in Enniscorthy, Co Wexford, during Storm Chandra.
-    zh: 這項措施是在今年稍早相當嚴重的水災之後推出的，當時風暴Chandra期間斯萊尼河在韋克斯福德郡的恩尼斯科西潰堤。
+    zh: 這項措施是在今年稍早相當嚴重的水災之後推出的，當時風暴Chandra期間斯萊尼河在韋克斯福德郡的恩尼斯科西河水暴漲溢出河岸。
 
 ## reading questions (file reason/2026-12-03.json)
 Q1 [main]: Which statement best summarises the passage?
@@ -472,12 +474,12 @@ Q1 [main]: Which statement best summarises the passage?
    C. The River Slaney burst its banks this week, causing widespread damage in Wexford.
    D. The Minister for Local Government has criticised Met Éireann for slow flood warnings.
    explanation: The passage says Met Éireann "has introduced a daily flood forecast service that provides the public with a three-day assessment of flood risk", consolidating weather, river, surface water and coastal information on "colour-coded maps". It "complement[s] existing warnings" rather than replacing them (A); the Slaney flood was "earlier this year" (C); the minister supports the service (D).
-Q2 [infer]: What can be inferred about how often the forecast is updated during a storm?
+Q2 [infer]: What can be inferred about how often the forecast is updated during periods of extreme weather?
    A. It is updated more than twice a day.  <- answer
    B. It is updated only once a day.
    C. It is not updated at all until the storm has passed.
    D. It is updated once every three days.
-   explanation: The passage says the forecast "will be updated twice daily, and with greater frequency during periods of extreme weather" — so during a storm it is updated more than twice a day. This rules out once a day (B), no updates (C) and every three days (D); "three-day" refers to how far ahead the forecast looks.
+   explanation: The passage says the forecast "will be updated twice daily, and with greater frequency during periods of extreme weather" — so during extreme weather it is updated more than twice a day. This rules out once a day (B), no updates (C) and every three days (D); "three-day" refers to how far ahead the forecast looks.
 Q3 [tone]: What is the attitude of James Browne and Rosemarie Lawlor towards the new service?
    A. Sceptical and doubtful
    B. Indifferent
@@ -513,8 +515,8 @@ A2 P1 S2: They begin tonight, Thursday 3 December.
     zh: 列車從今晚，也就是12月3日星期四開始行駛。
 A2 P1 S3: They will run until 19 December.
     zh: 它們會一直行駛到12月19日。
-A2 P2 S1: The trains run on Thursdays, Fridays and Saturdays.
-    zh: 列車在每週四、週五和週六行駛。
+A2 P2 S1: The trains run on Thursday, Friday and Saturday nights.
+    zh: 列車在每週四、週五和週六晚上行駛。
 A2 P2 S2: They leave Dublin city centre late at night.
     zh: 列車深夜從都柏林市中心出發。
 A2 P2 S3: The last train leaves Pearse station at 2.10am.
@@ -537,8 +539,8 @@ A2 P4 S4: Some train times at Drumcondra station are changing too.
 ## level B1
 B1 P1 S1: Irish Rail is operating extra late-night trains in Dublin for the Christmas season.
     zh: 愛爾蘭鐵路公司在聖誕節期間於都柏林加開深夜列車。
-B1 P1 S2: The services start tonight, Thursday 3 December, and will run on Thursdays, Fridays and Saturdays until 19 December.
-    zh: 這項服務從今晚，也就是12月3日星期四開始，每週四、週五和週六行駛，直到12月19日。
+B1 P1 S2: The services start tonight, Thursday 3 December, and will run on Thursday, Friday and Saturday nights until 19 December.
+    zh: 這項服務從今晚，也就是12月3日星期四開始，每週四、週五和週六晚上行駛，直到12月19日。
 B1 P2 S1: The trains leave Dublin city centre late at night.
     zh: 列車在深夜從都柏林市中心出發。
 B1 P2 S2: DART services leave Pearse station at 12.30am and 1.30am for Howth, and Connolly station at 12.35am and 1.35am for Greystones.
@@ -559,8 +561,8 @@ B1 P4 S2: Irish Rail has also revised some train times at Drumcondra station, an
 ## level B2
 B2 P1 S1: Irish Rail's late-night Christmas trains return to Dublin from tonight, giving revellers a way home after festive nights out.
     zh: 愛爾蘭鐵路公司的聖誕深夜列車今晚起重返都柏林，讓狂歡的人在節慶夜晚後有車可以回家。
-B2 P1 S2: The services will run on Thursdays, Fridays and Saturdays from 3 December until 19 December.
-    zh: 這些班次將從12月3日到12月19日的每週四、週五和週六行駛。
+B2 P1 S2: The services will run on Thursday, Friday and Saturday nights from 3 December until 19 December.
+    zh: 這些班次將從12月3日到12月19日的每週四、週五和週六晚上行駛。
 B2 P2 S1: Late DART services will leave Pearse at 12.30am and 1.30am, calling at all stations to Howth, while trains from Connolly at 12.35am and 1.35am will serve all stations to Greystones.
     zh: 深夜DART列車將在凌晨12點30分和1點30分從皮爾斯站出發，停靠開往霍斯的所有車站；凌晨12點35分和1點35分從康諾利站出發的列車，則停靠開往格雷斯通斯的所有車站。
 B2 P2 S2: Northbound trains from Pearse at 12.40am and 1.40am will run as far as Dundalk.
@@ -577,8 +579,8 @@ B2 P5 S1: Separately, the company has altered its timetable at Drumcondra statio
 ## level C1
 C1 P1 S1: Irish Rail's late-night Christmas services return to the capital from tonight, offering revellers a means of getting home after festive outings.
     zh: 愛爾蘭鐵路公司的聖誕深夜班次今晚起重返首都，讓狂歡的人在節慶外出後有辦法回家。
-C1 P1 S2: The trains will operate every Thursday, Friday and Saturday from 3 December through to 19 December.
-    zh: 列車將從12月3日一直到12月19日，每週四、週五和週六營運。
+C1 P1 S2: The trains will operate on Thursday, Friday and Saturday nights from 3 December through to 19 December.
+    zh: 列車將從12月3日一直到12月19日，每週四、週五和週六晚上營運。
 C1 P2 S1: Late DART services will depart Pearse at 12.30am and 1.30am, stopping at all stations to Howth, while those leaving Connolly at 12.35am and 1.35am will serve every station to Greystones.
     zh: 深夜DART列車將在凌晨12點30分和1點30分從皮爾斯站發車，停靠開往霍斯的所有車站；凌晨12點35分和1點35分從康諾利站出發的列車則停靠開往格雷斯通斯的每一站。
 C1 P2 S2: Northbound departures from Pearse at 12.40am and 1.40am will extend as far as Dundalk.
@@ -595,8 +597,8 @@ C1 P5 S1: In a separate development, the operator has revised its timetable at D
 ## level IELTS
 IELTS P1 S1: Irish Rail is reintroducing its late-night Christmas services in Dublin from this evening, thereby providing a means of transport for those returning home after seasonal social events.
     zh: 愛爾蘭鐵路公司從今晚起在都柏林恢復聖誕深夜班次，為季節性社交活動後返家的人提供交通工具。
-IELTS P1 S2: The services will operate on Thursdays, Fridays and Saturdays between 3 December and 19 December.
-    zh: 這些班次將在12月3日至12月19日之間的每週四、週五和週六營運。
+IELTS P1 S2: The services will operate on Thursday, Friday and Saturday nights between 3 December and 19 December.
+    zh: 這些班次將在12月3日至12月19日之間的每週四、週五和週六晚上營運。
 IELTS P2 S1: Specifically, late DART services will depart from Pearse at 12.30am and 1.30am, serving all stations to Howth, whereas services leaving Connolly at 12.35am and 1.35am will serve all stations to Greystones.
     zh: 具體而言，深夜DART列車將於凌晨12點30分和1點30分從皮爾斯站出發，停靠開往霍斯的所有車站；而凌晨12點35分和1點35分從康諾利站出發的班次，則停靠開往格雷斯通斯的所有車站。
 IELTS P2 S2: In addition, departures from Pearse at 12.40am and 1.40am will travel northwards as far as Dundalk.
@@ -616,13 +618,13 @@ Q1 [main]: What is the passage mainly about?
    B. Irish Rail is raising fares for late-night journeys over the Christmas period.
    C. Drumcondra station is closing until spring 2027.
    D. Irish Rail is bringing back late-night Christmas trains in the Dublin area on certain nights in December, at standard fares.  <- answer
-   explanation: The passage says Irish Rail "is reintroducing its late-night Christmas services in Dublin" on "Thursdays, Fridays and Saturdays between 3 December and 19 December" and that "standard fares will be charged". The services are seasonal, not permanent (A), fares are not raised (B), and Drumcondra has "timetable alterations", not a closure (C).
+   explanation: The passage says Irish Rail "is reintroducing its late-night Christmas services in Dublin" on "Thursday, Friday and Saturday nights between 3 December and 19 December" and that "standard fares will be charged". The services are seasonal, not permanent (A), fares are not raised (B), and Drumcondra has "timetable alterations", not a closure (C).
 Q2 [infer]: Which passenger is most likely to be able to use a late-night service under the arrangements described?
    A. Someone travelling home on a Sunday night in mid-December.
    B. Someone with a monthly season ticket travelling from Pearse to Howth after a Friday night party.  <- answer
    C. Someone travelling home on 24 December.
    D. Someone who wants a late train from Pearse to Cork.
-   explanation: Services run on "Thursdays, Fridays and Saturdays between 3 December and 19 December", late DARTs from Pearse serve "all stations to Howth", and "monthly and annual season tickets will remain valid" — so B fits. Sundays (A) and 24 December (C) fall outside the schedule, and no service to Cork is listed (D).
+   explanation: Services run on "Thursday, Friday and Saturday nights between 3 December and 19 December", late DARTs from Pearse serve "all stations to Howth", and "monthly and annual season tickets will remain valid" — so B fits. Sunday nights (A) and 24 December (C) fall outside the schedule, and no service to Cork is listed (D).
 Q3 [purpose]: Why does the writer mention that security personnel will be on board?
    A. To reassure readers that the late-night services will be safe to use.  <- answer
    B. To warn readers that the trains will be crowded.
