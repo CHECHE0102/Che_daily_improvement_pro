@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-03",
+ "article": "2026-12-03",
+ "region": "IE",
+ "hosts": ["conor", "amara"],
+ "title": "WHY ARE YOUNG JOBLESS?",
+ "titleZh": "為什麼年輕人更難找工作？",
+ "summaryZh": "愛爾蘭11月失業率持平4.7%，接近歷史低點，但15到24歲青年失業率升至11.7%，第一份工作競爭更激烈。",
+ "lines": [
+  {"who": "A", "scene": 0, "en": "Ireland's unemployment rate stayed at four point seven percent in November.",
+   "zh": "愛爾蘭十一月的失業率維持在百分之四點七。", "key": ["unemployment", "four", "point", "seven"]},
+  {"who": "B", "scene": 1, "en": "Is that good or bad?", "zh": "這樣算好還是不好？", "key": ["good", "bad"]},
+  {"who": "A", "scene": 1, "en": "Pretty good. Below five percent means almost everyone who wants a job can find one.",
+   "zh": "算很好。失業率低於百分之五，代表幾乎每個想工作的人都找得到工作。", "key": ["Below", "five", "percent"]},
+  {"who": "A", "scene": 2, "en": "About one hundred and forty thousand people are out of work. That's down from October, but up on last year.",
+   "zh": "大約有十四萬人沒有工作。比十月少，但比去年同期多。", "key": ["thousand", "out", "of", "work"]},
+  {"who": "B", "scene": 3, "en": "So what's the bad news?", "zh": "那壞消息是什麼？", "key": ["bad", "news"]},
+  {"who": "A", "scene": 3, "en": "Young people. For ages fifteen to twenty-four, the rate rose to eleven point seven percent.",
+   "zh": "年輕人。十五到二十四歲的失業率升到了百分之十一點七。", "key": ["Young", "rose", "eleven"]},
+  {"who": "A", "scene": 4, "en": "That's more than one in nine young people, about two and a half times the national average.",
+   "zh": "也就是超過九分之一的年輕人沒工作，大約是全國平均的二點五倍。", "key": ["nine", "national", "average"]},
+  {"who": "B", "scene": 5, "en": "What does that mean for us?", "zh": "那對我們來說代表什麼？", "key": ["mean"]},
+  {"who": "A", "scene": 5, "en": "The job market is still busy. But for students and working holidaymakers, first jobs face more competition.",
+   "zh": "就業市場還是很熱絡。但對學生和打工度假的人來說，第一份工作的競爭更激烈。", "key": ["busy", "first", "competition"]}
+ ],
+ "scenes": [
+  {"t": "number", "icon": "briefcase", "value": "4.7%", "label": "UNEMPLOYMENT IN NOVEMBER", "at": "four"},
+  {"t": "icon", "icon": "check", "stamp": "UNDER 5%", "note": "幾乎人人找得到工作", "anim": "pulse", "at": "five"},
+  {"t": "compare", "items": [{"label": "OCTOBER", "value": 142600, "text": "142,600"}, {"label": "NOVEMBER", "value": 140000, "text": "140,000"}], "highlight": 1, "at": "thousand"},
+  {"t": "trend", "from": "11.6%", "to": "11.7%", "fromLabel": "OCTOBER", "toLabel": "AGED 15–24", "dir": "up", "at": "eleven"},
+  {"t": "compare", "items": [{"label": "EVERYONE", "value": 4.7, "text": "4.7%"}, {"label": "AGED 15–24", "value": 11.7, "text": "11.7%"}], "highlight": 1, "at": "average"},
+  {"t": "versus", "left": {"icon": "chart", "label": "JOB MARKET: BUSY"}, "right": {"icon": "people", "label": "FIRST JOBS: TOUGH"}, "at": "busy"}
+ ],
+ "vocab": [["unemployment rate", "失業率"], ["out of work", "失業、沒有工作"], ["national average", "全國平均"], ["competition", "競爭"]]
+}
