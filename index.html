@@ -373,11 +373,12 @@ div.th-card{cursor:default}
 .th-name .sb-wrap{flex:none;display:inline-flex}
 .th-lv{display:flex;align-items:center;gap:6px;font-size:17px;font-weight:700;white-space:nowrap}
 .th-lv .job-bdg{width:22px;height:22px}
-.th-lv small{font-size:12px;font-weight:500;opacity:.8;overflow:hidden;text-overflow:ellipsis}
+.th-lv small{font-size:12px;font-weight:500;opacity:.8;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.th-lv{min-width:0}
 .th-card .xp{height:6px}
-.th-st{font-size:12px;opacity:.75;white-space:nowrap;font-variant-numeric:tabular-nums}
+.th-st{font-size:12px;opacity:.75;font-variant-numeric:tabular-nums;line-height:1.35}
 .th-st b{font-weight:700;opacity:1}
-.th-bd{flex:none;display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:center;gap:4px;max-width:72px}
+.th-bd{flex:none;display:inline-flex;align-items:center;gap:3px;margin-left:2px}
 .th-bd .sb-wrap{display:inline-flex}
 .th-go{flex:none;opacity:.6;font-size:20px;margin-left:-4px}
 .nk{font-weight:800}.nk0{color:#9AA3A0}.nk1{color:#F2F5F3}.nk2{color:#5CD685;text-shadow:0 0 4px rgba(92,214,133,.35)}.nk3{color:#5AA9FF;text-shadow:0 0 5px rgba(90,169,255,.45)}
@@ -2487,25 +2488,26 @@ function artCard(a, d){
 
 /* 今日頁角色狀態 (player idea 2026-12-03, Jeanne): the hero at a glance on the home page: figure, name + badges (封測先鋒,
    streak title, supporter, IELTS band when shown), level + job, EXP bar, HP/ATK/DEF (gold and passes are already in the top bar). Tap opens 冒險 when it is unlocked.
-   The figure is drawn without cosmetics (they are animated; keep the home page light on iPhone). */
+   The figure is drawn without cosmetics and without gem glow (both animate; keep the home page light on iPhone).
+   Badges sit on the name line (a right-hand column overlapped the stats on 360 px phones, Codex 2026-12-03). */
 function todayHero(){ const g=game(); if(!g) return "";
   const need=expNeed(g.lv), L=g.gender?parseLook(myLook()):null, lock=!!featLock("adv"), tag=lock?"div":"button";
-  const fig=L?charArt(L.g,"idle",L.w&&ITEMS[L.w],L.a&&ITEMS[L.a],"th-art",{ws:L.ws,as:L.as,lazy:true},null):`<div class="look-ph">🙂</div>`;
-  const fl=flagOf(myFlag()), kd=heroKind(), r=jobRank(), s=stats(), bd=supB("me",30);   // badges: 封測先鋒, streak title / supporter, IELTS band
+  const fig=L?charArt(L.g,"idle",L.w&&ITEMS[L.w],L.a&&ITEMS[L.a],"th-art",{ws:[],as:[],lazy:true},null):`<div class="look-ph">🙂</div>`;
+  const fl=flagOf(myFlag()), kd=heroKind(), r=jobRank(), s=stats(), bd=supB("me",22);   // badges: 封測先鋒, streak title / supporter, IELTS band
   return `<${tag} class="th-card"${lock?"":` data-tab="adv" aria-label="${esc(T("thOpen"))}"`}><span class="th-fig">${fig}</span>
-    <span class="th-main"><span class="th-name">${fl?`<span>${fl}</span>`:""}<b class="${g.nick?nickTier(g.lv):"nk0"}">${esc(g.nick||T("thNoNick"))}</b></span>
+    <span class="th-main"><span class="th-name">${fl?`<span>${fl}</span>`:""}<b class="${g.nick?nickTier(g.lv):"nk0"}">${esc(g.nick||T("thNoNick"))}</b>${bd?`<span class="th-bd">${bd}</span>`:""}</span>
       <span class="th-lv">Lv ${g.lv} ${jobBadge(kd,r)}<small>${esc(jobTitle(kd,r))}</small></span>
       <span class="xp" title="${esc(T("expLine",{e:g.exp,n:need}))}"><i style="width:${Math.min(100,g.exp/need*100)}%"></i></span>
       <span class="th-st">HP <b>${s.hp}</b> · ${T("atk")} <b>${s.atk}</b> · ${T("def")} <b>${s.def}</b></span></span>
-    ${bd?`<span class="th-bd">${bd}</span>`:""}${lock?"":`<span class="th-go" aria-hidden="true">›</span>`}</${tag}>`; }
+${lock?"":`<span class="th-go" aria-hidden="true">›</span>`}</${tag}>`; }
 function viewToday(){
   const d=dayRec(), art=mainArticle(), el=eligible();
   const preNeeded = el.length>0;
   const preDone = d.preDone || !preNeeded;
   const readDone = !!d.read;
   const postDone = d.postDone;
-  if(!S.ready.articles) return `<div class="view"><p class="muted">${T("loadingToday")}</p></div>`;
-  if(!art) return `<div class="view"><div class="card empty"><img src="assets/art/scene-rest.webp" alt="" class="empty-art"><h3>${S.artFail?T("artLoadFail"):T("noArticles")}</h3><p>${S.artFail?"":T("noArticlesSub")}</p>${S.artFail?`<button class="btn" data-act="artRetry">${T("artRetry")}</button>`:""}</div></div>`;
+  if(!S.ready.articles) return `<div class="view">${todayHero()}<p class="muted">${T("loadingToday")}</p></div>`;
+  if(!art) return `<div class="view">${todayHero()}<div class="card empty"><img src="assets/art/scene-rest.webp" alt="" class="empty-art"><h3>${S.artFail?T("artLoadFail"):T("noArticles")}</h3><p>${S.artFail?"":T("noArticlesSub")}</p>${S.artFail?`<button class="btn" data-act="artRetry">${T("artRetry")}</button>`:""}</div></div>`;
   const isToday = art.date===today();
   const step=(n,cls,title,sub,act)=>`<button class="step ${cls}" ${act?`data-act="${act}"`:"disabled"}><span class="n">${cls.includes("done")?"✓":n}</span><span><b>${title}</b><span class="s">${sub}</span></span><span class="go">${act&&!cls.includes("done")?T("start"):(act?T("again"):"")}</span></button>`;
   const total=[...S.words.values()];
@@ -2851,22 +2853,37 @@ const dxNorm=t=>String(t||"").trim().toLowerCase().replace(/[’‘]/g,"'");
 /* ---------- 音標 (player idea 2026-12-03: "can't always play sound in public"). assets/dict/ipa.json is built daily by
    tools/make_ipa_index.py (General American IPA, textbook style). Spans are drawn empty until it loads, then filled in place
    (no re-render). A word the file lacks is asked from dictionaryapi.dev once, only when its word sheet opens. ---------- */
-const IPA={w:null,p:null,api:{},ask:{}};
-function ipaLoad(){ if(IPA.w) return Promise.resolve(IPA.w); if(IPA.p) return IPA.p;
-  IPA.p=fetch("assets/dict/ipa.json").then(r=>r.ok?r.json():{w:{}}).then(d=>{ IPA.w=(d&&d.w)||{}; IPA.p=null; ipaPaint(); return IPA.w; }).catch(()=>{ IPA.p=null; return null; });
+const IPA={w:null,p:null,fail:0,api:new Map(),ask:new Map()};
+// the index loads once; a failed load (offline, 5xx) is not kept, so a later call tries again (at most every 20 s)
+function ipaLoad(){ if(IPA.w) return Promise.resolve(IPA.w); if(IPA.p) return IPA.p; if(IPA.fail&&Date.now()-IPA.fail<20000) return Promise.resolve(null);
+  IPA.p=fetch("assets/dict/ipa.json").then(r=>{ if(!r.ok) throw new Error(r.status); return r.json(); }).then(d=>{ const w=d&&d.w;
+      if(!w||typeof w!=="object") throw new Error("bad"); IPA.w=new Map(Object.entries(w).filter(([,v])=>typeof v==="string")); IPA.p=null; IPA.fail=0; ipaPaint(); return IPA.w; })
+    .catch(()=>{ IPA.p=null; IPA.fail=Date.now(); return null; });
   return IPA.p; }
-const ipaKey=w=>dxNorm(w).replace(/[^a-z' -]/g,"");
+// keys keep accents (Cú, Oisín, café); an accent-free spelling is the second try
+const ipaKey=w=>dxNorm(w).normalize("NFC").replace(/[^\p{L}' -]/gu,"");
+const ipaPlain=k=>k.normalize("NFD").replace(/[̀-ͯ]/g,"");
+function ipaGet(k){ const W=IPA.w; return W.get(k)||IPA.api.get(k)||W.get(ipaPlain(k))||IPA.api.get(ipaPlain(k))||""; }
 function ipaOf(word){ const k=ipaKey(word); if(!k) return ""; if(!IPA.w){ ipaLoad(); return ""; }
-  if(IPA.w[k]) return IPA.w[k]; if(IPA.api[k]) return IPA.api[k];
+  const hit=ipaGet(k); if(hit) return hit;
   if(/'s$/.test(k)){ const s=ipaOf(k.slice(0,-2)); return s?s+(/[szʃʒ]$|tʃ$|dʒ$/.test(s)?"ɪz":/[ptkfθ]$/.test(s)?"s":"z"):""; }
-  const b=DX.data?dxBase(k):null; if(b&&b!==k&&IPA.w[b]&&!/(s|ed|ing)$/.test(k)) return IPA.w[b];
-  const ps=k.split(/[ -]+/).filter(Boolean); return ps.length>1&&ps.every(x=>IPA.w[x])?ps.map(x=>IPA.w[x]).join(" "):""; }
+  const b=DX.data?dxBase(ipaPlain(k)):null; if(b&&b!==k&&IPA.w.get(b)&&!/(s|ed|ing)$/.test(k)) return IPA.w.get(b);
+  const ps=k.split(/[ -]+/).filter(Boolean); return ps.length>1&&ps.every(x=>ipaGet(x))?ps.map(x=>ipaGet(x)).join(" "):""; }
 const ipaHtml=(word,cls)=>{ const s=ipaOf(word); return `<span class="ipa${cls?" "+cls:""}" data-ipa="${esc(ipaKey(word))}">${s?"/"+esc(s)+"/":""}</span>`; };
 function ipaPaint(){ document.querySelectorAll(".ipa[data-ipa]").forEach(el=>{ if(el.textContent) return; const s=ipaOf(el.dataset.ipa); if(s) el.textContent="/"+s+"/"; }); }
-async function ipaAsk(word){ const k=ipaKey(word).replace(/'s$/,""); if(!k||!/^[a-z][a-z'-]{1,30}$/.test(k)||IPA.ask[k]) return; await ipaLoad(); if(!IPA.w||ipaOf(k)) return;
-  IPA.ask[k]=1; try{ const r=await fetch("https://api.dictionaryapi.dev/api/v2/entries/en/"+encodeURIComponent(k)); if(!r.ok) return; const j=await r.json();
-    let ph=""; for(const e of j||[]){ ph=ph||e.phonetic||((e.phonetics||[]).find(x=>x.text)||{}).text||""; }
-    ph=String(ph).replace(/^[\/\[]+|[\/\]]+$/g,"").trim(); if(ph){ IPA.api[k]=ph; ipaPaint(); } }catch(e){} }
+// British-style answers from the free dictionary → the same US/KK-style letters as the index (ɒ→ɑ, əʊ→oʊ, no length marks or syllable dots)
+const ipaUs=ph=>ph.replace(/əʊ/g,"oʊ").replace(/ɒ/g,"ɑ").replace(/ɜː?/g,"ɝ").replace(/[ː.]/g,"").replace(/ɹ/g,"r").replace(/ɡ/g,"g");
+/* a word the index lacks: ask dictionaryapi.dev once per word sheet. One request per word at a time (re-renders share it);
+   "not found" is final, a network error or 5xx may be tried again after a minute. */
+function ipaAsk(word){ const k=ipaPlain(ipaKey(word).replace(/'s$/,"")); if(!k||!/^[a-z][a-z'-]{1,30}$/.test(k)) return;
+  const st=IPA.ask.get(k); if(st&&(st.p||st.done||Date.now()-st.at<60000)) return;
+  const job={at:Date.now(), p:null, done:false}; IPA.ask.set(k,job);
+  job.p=(async()=>{ await ipaLoad(); if(!IPA.w||ipaOf(k)){ job.done=true; return; }
+    try{ const r=await fetch("https://api.dictionaryapi.dev/api/v2/entries/en/"+encodeURIComponent(k));
+      if(r.status===404){ job.done=true; return; } if(!r.ok) return; const j=await r.json();
+      let ph=""; for(const e of j||[]){ const us=(e.phonetics||[]).find(x=>x.text&&/-us\.mp3$/.test(x.audio||"")); ph=ph||(us&&us.text)||e.phonetic||((e.phonetics||[]).find(x=>x.text)||{}).text||""; }
+      ph=ipaUs(String(ph).replace(/^[\/\[]+|[\/\]]+$/g,"").trim()); job.done=true; if(ph){ IPA.api.set(k,ph); ipaPaint(); } }catch(e){}
+  })().finally(()=>{ job.p=null; job.at=Date.now(); }); }
 function dxBase(w){
   const W=DX.data&&DX.data.w, F=DX.data&&DX.data.f; if(!W) return null;
   if(W[w]) return w; if(F[w]) return F[w];

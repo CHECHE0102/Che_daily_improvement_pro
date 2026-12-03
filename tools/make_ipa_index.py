@@ -32,6 +32,7 @@ def tidy(p):
     s = re.sub(r"ɚ([ˈˌ])(?=[iɪɛæɑɔʊuəʌaeo])", r"ə\1r", s)      # əˈraʊnd, not ɚˈaʊnd
     if len(NUC.findall(s.replace("ˈ", "").replace("ˌ", ""))) <= 1: s = s.replace("ˈ", "").replace("ˌ", "")
     elif "ˈ" not in s: s = s.replace("ˌ", "ˈ", 1)
+    while s.count("ˈ") > 1: s = s.replace("ˈ", "ˌ", 1)       # one main stress per word: the last one (ˌɛndʒəˈnɪr, ˌnɪrˈbaɪ)
     return s
 
 def bare(v): return v.replace("ˈ", "").replace("ˌ", "")
@@ -52,7 +53,7 @@ def pick(word, pos, vs):
         fs = [first_stressed(o) for o in vs]
         if any(fs) and not all(fs):    # noun/verb stress pairs: ˈɪnkris (n.) vs ɪnˈkris (v.)
             if pos.startswith("v"): sc += 0 if first_stressed(v) else 2
-            elif pos[:1] in ("n", "a"): sc += 2 if first_stressed(v) else 0
+            elif pos in ("n.", "adj."): sc += 2 if first_stressed(v) else 0
         if b[-1:] in "sz" and any(bare(o)[:-1] == b[:-1] and bare(o)[-1:] in "sz" and o != v for o in vs):
             sc += 1 if (b[-1] == "z") == pos.startswith("v") else 0   # close, use, abuse: verb ends in z
         return sc
@@ -164,7 +165,17 @@ def main():
         pos, guess = ent[0] or "", ent[1] != "PN"
         if k in ovr: out[w] = ovr[k]; continue
         if k.endswith("'s") and k[:-2] in ovr: out[w] = _plural(ovr[k[:-2]]); continue
+        b = F.get(k)
+        if b and b in ovr:
+            o = ovr[b]
+            if k in (b + "s", b + "es"): out[w] = _plural(o); continue
+            if k in (b + "ing", b[:-1] + "ing"): out[w] = ("" if "ˈ" in o or "ˌ" in o else "ˈ") + o + "ɪŋ"; continue
+            if k in (b + "d", b + "ed"):
+                e = bare(o)[-1:]; out[w] = (("ˈ" + o) if e in "td" and "ˈ" not in o else o) + ("ɪd" if e in "td" else "t" if e in "pkfsʃθ" else "d"); continue
         v = lookup(k, pos, src, guess)
+        if not v and "-" in k:
+            j = k.replace("-", "")
+            v = ovr.get(j) or (lookup(j, pos, src, guess) if j in src else "")
         if not v and guess:
             parts = [x for x in re.split(r"[ -]+", k) if x]
             if len(parts) > 1:
