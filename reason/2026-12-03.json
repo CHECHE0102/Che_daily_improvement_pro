@@ -1,0 +1,195 @@
+{
+ "date": "2026-12-03",
+ "items": {
+  "2026-12-03": [
+   {
+    "type": "main",
+    "q": "Which statement best captures the main point of the passage?",
+    "opts": [
+     "Irish unemployment rose sharply in November because of job losses in the retail sector.",
+     "Ireland's overall unemployment rate was unchanged at 4.7% in November and remains near a historic low, although youth unemployment rose slightly.",
+     "The CSO has changed the way it calculates unemployment, making monthly comparisons impossible.",
+     "Unemployment among women increased while unemployment among men fell substantially."
+    ],
+    "a": 1,
+    "exp": "The passage says the rate \"remained stable at 4.7% in November\" and \"can reasonably be described as remaining close to a historic low\", while the youth rate \"rose to 11.7%\". Nothing suggests a sharp rise (A) or a change of method (C); female unemployment actually \"fell more substantially, from 67,000 to 64,800\" (D)."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about the situation facing international students and working holidaymakers looking for work?",
+    "opts": [
+     "They are likely to find that entry-level jobs are almost impossible to obtain.",
+     "They will be unaffected by the labour market because they are not counted in the figures.",
+     "Jobs are generally available, but newcomers seeking junior roles may need to keep trying for longer.",
+     "They will mostly find temporary retail work that disappears after Christmas."
+    ],
+    "a": 2,
+    "exp": "The passage states the figures \"indicate a resilient labour market, although securing an entry-level position may be contingent upon greater persistence\" — work exists, but persistence may be needed. It does not say jobs are nearly impossible to find (A), that these groups are excluded from the figures (B), or that they will mostly get seasonal retail work (D); retail hiring is mentioned only as an example of what seasonal adjustment removes."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer explain what seasonal adjustment is designed to do?",
+    "opts": [
+     "To criticise the CSO for hiding the real level of unemployment.",
+     "To justify treating the month-to-month figures as a meaningful comparison and the headline rate as close to a historic low.",
+     "To suggest that Christmas recruitment is the main cause of falling unemployment.",
+     "To introduce a new statistic about the retail sector."
+    ],
+    "a": 1,
+    "exp": "The writer says seasonal adjustment eliminates \"predictable fluctuations, such as temporary recruitment in the retail sector prior to Christmas, thereby enabling meaningful comparisons between months. Consequently, the headline rate can reasonably be described as remaining close to a historic low.\" The explanation supports the conclusion; it is not a criticism (A), retail hiring is only an example (C), and no retail statistic follows (D)."
+   }
+  ],
+  "2026-12-03-2": [
+   {
+    "type": "main",
+    "q": "What is the passage mainly about?",
+    "opts": [
+     "A bill that would bring an EU cyber security directive into Irish law, put the National Cyber Security Centre on a legal footing and impose stricter duties on organisations in key sectors.",
+     "A ransomware attack on the HSE that happened earlier this year.",
+     "A decision by the EU to fine Ireland for failing to protect its essential services.",
+     "Plans to close the National Cyber Security Centre and replace it with twelve sectoral authorities."
+    ],
+    "a": 0,
+    "exp": "The passage describes the National Cyber Security Bill, which \"transposes the EU's NIS2 Directive into domestic law\", \"establishes the National Cyber Security Centre (NCSC) on a statutory basis\" and requires organisations in critical sectors to meet \"more demanding obligations\". The HSE attack was \"in 2021\" (B); no fine is mentioned (C); the NCSC will serve \"as the lead authority\" alongside the twelve authorities, not be replaced (D)."
+   },
+   {
+    "type": "infer",
+    "q": "What does the passage suggest about the NCSC's threat assessments?",
+    "opts": [
+     "The NCSC can carry them out on any organisation without warning.",
+     "They will be carried out only by the twelve sectoral authorities.",
+     "They are already required by the 2018 NIS Directive.",
+     "The NCSC will need an organisation's agreement before assessing it."
+    ],
+    "a": 3,
+    "exp": "The centre will be empowered \"to undertake threat assessments, contingent upon the consent of the organisations concerned\" — so it needs their agreement, which rules out A. The twelve authorities monitor \"compliance\", not threat assessments (B), and these powers are presented as new under this bill, not as part of the 2018 law (C)."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer mention the 2021 ransomware attack on the HSE?",
+    "opts": [
+     "To show that the HSE will be exempt from the new rules.",
+     "To argue that the bill is unnecessary because the HSE recovered.",
+     "To illustrate why the minister considers passing the bill a priority.",
+     "To explain how the NCSC's sensors work."
+    ],
+    "a": 2,
+    "exp": "Right after saying the minister \"intends to prioritise its passage through the Oireachtas\", the writer adds: \"This is particularly pertinent given that a ransomware attack caused considerable disruption to the HSE in 2021.\" The attack is evidence of why the law matters; it does not suggest an exemption (A), say the bill is unnecessary (B) or describe the sensors (D)."
+   }
+  ],
+  "2026-12-03-3": [
+   {
+    "type": "main",
+    "q": "Which statement best summarises the passage?",
+    "opts": [
+     "Met Éireann has stopped issuing weather warnings and replaced them with flood maps.",
+     "Met Éireann has launched a daily three-day flood risk forecast for the public, combining several types of information on colour-coded maps.",
+     "The River Slaney burst its banks this week, causing widespread damage in Wexford.",
+     "The Minister for Local Government has criticised Met Éireann for slow flood warnings."
+    ],
+    "a": 1,
+    "exp": "The passage says Met Éireann \"has introduced a daily flood forecast service that provides the public with a three-day assessment of flood risk\", consolidating weather, river, surface water and coastal information on \"colour-coded maps\". It \"complement[s] existing warnings\" rather than replacing them (A); the Slaney flood was \"earlier this year\" (C); the minister supports the service (D)."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about how often the forecast is updated during a storm?",
+    "opts": [
+     "It is updated more than twice a day.",
+     "It is updated only once a day.",
+     "It is not updated at all until the storm has passed.",
+     "It is updated once every three days."
+    ],
+    "a": 0,
+    "exp": "The passage says the forecast \"will be updated twice daily, and with greater frequency during periods of extreme weather\" — so during a storm it is updated more than twice a day. This rules out once a day (B), no updates (C) and every three days (D); \"three-day\" refers to how far ahead the forecast looks."
+   },
+   {
+    "type": "tone",
+    "q": "What is the attitude of James Browne and Rosemarie Lawlor towards the new service?",
+    "opts": [
+     "Sceptical and doubtful",
+     "Indifferent",
+     "Positive and supportive",
+     "Anxious and alarmed"
+    ],
+    "a": 2,
+    "exp": "Browne \"stated that timely information is essential in enabling people to make informed decisions\", and Lawlor \"characterised the service as a substantial development in the provision of guidance directly to the public\". Both speak favourably, so they are not sceptical (A), indifferent (B) or alarmed (D)."
+   }
+  ],
+  "2026-12-03-4": [
+   {
+    "type": "main",
+    "q": "What is the passage mainly about?",
+    "opts": [
+     "Irish Rail is permanently extending its night-time timetable across the country.",
+     "Irish Rail is raising fares for late-night journeys over the Christmas period.",
+     "Drumcondra station is closing until spring 2027.",
+     "Irish Rail is bringing back late-night Christmas trains in the Dublin area on certain nights in December, at standard fares."
+    ],
+    "a": 3,
+    "exp": "The passage says Irish Rail \"is reintroducing its late-night Christmas services in Dublin\" on \"Thursdays, Fridays and Saturdays between 3 December and 19 December\" and that \"standard fares will be charged\". The services are seasonal, not permanent (A), fares are not raised (B), and Drumcondra has \"timetable alterations\", not a closure (C)."
+   },
+   {
+    "type": "infer",
+    "q": "Which passenger is most likely to be able to use a late-night service under the arrangements described?",
+    "opts": [
+     "Someone travelling home on a Sunday night in mid-December.",
+     "Someone with a monthly season ticket travelling from Pearse to Howth after a Friday night party.",
+     "Someone travelling home on 24 December.",
+     "Someone who wants a late train from Pearse to Cork."
+    ],
+    "a": 1,
+    "exp": "Services run on \"Thursdays, Fridays and Saturdays between 3 December and 19 December\", late DARTs from Pearse serve \"all stations to Howth\", and \"monthly and annual season tickets will remain valid\" — so B fits. Sundays (A) and 24 December (C) fall outside the schedule, and no service to Cork is listed (D)."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer mention that security personnel will be on board?",
+    "opts": [
+     "To reassure readers that the late-night services will be safe to use.",
+     "To warn readers that the trains will be crowded.",
+     "To explain why fares will be higher.",
+     "To suggest that previous Christmas services were cancelled."
+    ],
+    "a": 0,
+    "exp": "The writer adds that Irish Rail \"has confirmed that security personnel will be present on board\" — information intended to reassure late-night passengers. Nothing is said about crowding (B), fares are \"standard\" (C), and earlier services are not described as cancelled (D)."
+   }
+  ],
+  "2026-12-03-world": [
+   {
+    "type": "main",
+    "q": "Which statement best captures the main point of the passage?",
+    "opts": [
+     "Kim Jong Un's state visit to China underlined close ties, with both sides pledging deeper exchanges and economic cooperation, even as North Korea moves closer to Russia.",
+     "Xi Jinping travelled to Pyongyang for the first time to sign a defence pact.",
+     "China announced that it would reduce trade with North Korea.",
+     "Kim Jong Un's visit to China was cancelled after talks broke down."
+    ],
+    "a": 0,
+    "exp": "The passage describes Kim's \"first state visit to China\", Xi's commitment to \"expanding high-level exchanges and economic cooperation\", and notes the visit \"takes place against the background of Pyongyang's increasingly close relationship with Moscow\". The defence pact is with Moscow, and Xi's trip to Pyongyang was in June (B); no trade cut is mentioned (C); the visit was \"concluded\", not cancelled (D)."
+   },
+   {
+    "type": "infer",
+    "q": "What does the trade figure from KOTRA suggest?",
+    "opts": [
+     "North Korea trades more with Russia than with China.",
+     "North Korea's recorded foreign trade is almost entirely with China, so it depends heavily on Beijing economically.",
+     "China depends on North Korea for most of its imports.",
+     "North Korea's trade with China has fallen to a very low level."
+    ],
+    "a": 1,
+    "exp": "\"China accounted for 98.2% of North Korea's recorded foreign trade in 2025\", which the writer calls \"substantial\" economic significance — North Korea relies almost wholly on China. That rules out more trade with Russia (A) and a low level (D); the figure says nothing about China's own imports (C)."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer mention that the visit was the first of its kind since 1982?",
+    "opts": [
+     "To suggest that Kim rarely leaves North Korea.",
+     "To criticise China for ignoring North Korea for decades.",
+     "To emphasise how unusual and significant the visit was.",
+     "To show that relations between the two countries have worsened."
+    ],
+    "a": 2,
+    "exp": "Stating that it was \"the first of its kind by a North Korean leader since 1982\" highlights how rare a full state visit is. The passage itself notes it was Kim's \"seventh trip to China since 2018\", so A is wrong; no criticism of China is made (B); and the visit shows warm, not worsening, relations (D)."
+   }
+  ]
+ }
+}
