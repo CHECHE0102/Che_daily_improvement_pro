@@ -945,6 +945,8 @@ body.pg-lock .toast{bottom:auto;top:calc(10px + env(safe-area-inset-top,0px));z-
 body.maint-lock{overflow:hidden}
 .ann-bn{display:flex;gap:10px;align-items:flex-start;margin:10px 0 0;padding:10px 12px;border-radius:12px;background:var(--accent-soft);border:1px solid var(--accent);font-size:14px;line-height:1.5}.ann-bn.warn{background:var(--gorse-soft);border-color:var(--gorse)}.ann-bn>b{font-size:18px;line-height:1.2}.ann-bn>div{flex:1;min-width:0;white-space:pre-line;overflow-wrap:anywhere}.ann-bn .ann-x{flex:none;border:0;background:none;color:inherit;font-size:18px;line-height:1;padding:2px 4px;cursor:pointer;opacity:.7}
 .fb-done{opacity:.55}.fb-rep{border-left:3px solid var(--bad);padding-left:8px}.fb-reply{margin-top:4px;padding:6px 8px;border-radius:8px;background:var(--accent-soft);font-size:13px}.fb-tools{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}.fb-item textarea{margin-top:6px}
+.fb-gift{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:6px 0}.fb-gift label{display:flex;align-items:center;gap:4px}.fb-gift input{width:84px;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:inherit;font:inherit}
+.ib-gift{margin-top:6px;font-weight:700;color:var(--accent)}
 #inboxPop .pd-scrim{z-index:74}#inboxPop .pd-card{z-index:75}.ib-ic{font-size:44px}.ib-item{text-align:left;padding:8px 10px;border-radius:10px;background:var(--paper);display:flex;flex-direction:column;gap:4px}
 .fn{display:flex;flex-direction:column;gap:4px}.fn-row{display:grid;grid-template-columns:7.5em 1fr 3em 6.5em;gap:6px;align-items:center;font-size:13px}.fn-bar{height:10px;border-radius:5px;background:var(--line);overflow:hidden}.fn-bar i{display:block;height:100%;background:var(--accent)}.fn-row b{text-align:right}
 .dev-tabs{margin:8px 0 4px;flex-wrap:wrap}.dev-tabs button{flex:1 1 40%;white-space:nowrap}.dev-body{display:flex;flex-direction:column;gap:10px;margin-bottom:10px}
@@ -4790,33 +4792,43 @@ function devFbHtml(L){
   if(!L||!L.length) return `<p class="muted sm-t">${L===null?T("dsDenied"):"–"}</p>`;
   const all=!!S.fbAll, open=L.filter(f=>!f.done), shown=all?L:open;
   const item=f=>`<div class="fb-item${f.done?" fb-done":""}${f.type==="report"?" fb-rep":""}" data-fbid="${esc(f._id||"")}"><div class="muted sm-t">${esc(String(f.at||"").slice(0,16).replace("T"," "))} · ${f.type==="report"?"🚩 ":""}${esc(f.type||"")} · ${esc(f.nick||f.name||"–")} · Lv ${num(f.lv)} · ${esc(f.lang||"")}/${esc(f.region||"")}</div><div>${esc(f.msg||"")}</div>${f.contact?`<div class="muted sm-t">✉ ${esc(f.contact)}</div>`:""}
-    ${f.reply?`<div class="fb-reply">↩ ${esc(f.reply)}</div>`:""}
+    ${f.reply?`<div class="fb-reply">↩ ${esc(f.reply)}${ibGiftTxt(f.gift)?` · 🎁 ${ibGiftTxt(f.gift)}`:""}</div>`:""}
     <div class="fb-tools"><button class="btn ghost sm" data-act="fbdone" data-k="${esc(f._id||"")}">${f.done?T("fbUndo"):"✓ "+T("fbDone")}</button>${f.uid&&!f.reply?`<button class="btn ghost sm" data-act="fbreply" data-k="${esc(f._id||"")}">💬 ${T("fbReply")}</button>`:""}</div>
-    ${S.fbReplyId===f._id?`<textarea id="fbReplyTx" class="search" maxlength="500" rows="3" placeholder="${T("fbReplyPh")}"></textarea><button class="btn sm" data-act="fbreplysend" data-k="${esc(f._id||"")}">${T("fbReplySend")}</button>`:""}</div>`;
+    ${S.fbReplyId===f._id?`<textarea id="fbReplyTx" class="search" maxlength="500" rows="3" placeholder="${T("fbReplyPh")}"></textarea><div class="fb-gift"><span class="sm-t">🎁 ${T("fbGiftLab")}</span><label>☘️ <input id="fbGiftL" type="number" inputmode="numeric" min="0" max="${IB_MAX.l}" step="1" placeholder="0"></label><label>🎫 <input id="fbGiftT" type="number" inputmode="numeric" min="0" max="${IB_MAX.t}" step="1" placeholder="0"></label></div><button class="btn sm" data-act="fbreplysend" data-k="${esc(f._id||"")}">${T("fbReplySend")}</button>`:""}</div>`;
   return `<div class="seg" role="group"><button data-act="fball" data-k="0" aria-pressed="${!all}">${T("fbOpen",{n:open.length})}</button><button data-act="fball" data-k="1" aria-pressed="${all}">${T("fbAllN",{n:L.length})}</button></div>
     ${shown.length?`<div class="fb-list">${shown.map(item).join("")}</div>`:`<p class="muted sm-t">${T("fbNoneOpen")}</p>`}`; }
 async function devFbDone(id){ const L=Array.isArray(S.devFbL)?S.devFbL:[], f=L.find(x=>x._id===id); if(!f||!CLOUD.fb||!isAdminUser()) return toast(T("mtNeedAdmin"));
   const {fsM,db}=CLOUD.fb; try{ await fsM.updateDoc(fsM.doc(db,"feedback",id),{done:!f.done}); f.done=!f.done; render(); }catch(e){ toast(e&&e.code==="permission-denied"?T("dsDenied"):T("syncFail")); } }
 async function devFbReply(id){ const L=Array.isArray(S.devFbL)?S.devFbL:[], f=L.find(x=>x._id===id); if(!f||!f.uid||!CLOUD.fb||!isAdminUser()) return toast(T("mtNeedAdmin"));
   const msg=(($("#fbReplyTx")||{}).value||"").trim().slice(0,500); if(!msg) return toast(T("annEmpty"));
+  const n=(sel,max)=>Math.max(0,Math.min(max,Math.floor(+(($(sel)||{}).value)||0))), gift={l:n("#fbGiftL",IB_MAX.l), t:n("#fbGiftT",IB_MAX.t)}, hasGift=gift.l>0||gift.t>0;
   const {fsM,db}=CLOUD.fb;
   try{ const B=fsM.writeBatch(db);
-    B.set(fsM.doc(fsM.collection(db,"inbox",f.uid,"m")),{msg, q:String(f.msg||"").slice(0,200), at:Date.now(), seen:false});
-    B.update(fsM.doc(db,"feedback",id),{done:true, reply:msg});
-    await B.commit(); f.done=true; f.reply=msg; S.fbReplyId=null; toast(T("fbReplied")); render(); }
+    B.set(fsM.doc(fsM.collection(db,"inbox",f.uid,"m")),{msg, q:String(f.msg||"").slice(0,200), at:Date.now(), seen:false, ...(hasGift?{gift}:{})});
+    B.update(fsM.doc(db,"feedback",id),{done:true, reply:msg, ...(hasGift?{gift}:{})});
+    await B.commit(); f.done=true; f.reply=msg; if(hasGift) f.gift=gift; S.fbReplyId=null; toast(T("fbReplied")); render(); }
   catch(e){ toast(e&&e.code==="permission-denied"?T("dsDenied"):T("syncFail")); } }
+/* thank-you gift with a reply (CheChe 2026-12-03): the admin may add 幸運草 (lotto) and 出征令 (quest passes) to a reply, never gold. The player gets them by
+   tapping 收下 on the reply pop-up: the message is marked seen first (the rules let the player change only "seen"), and only
+   when that worked is the gift added, so one reply pays once. */
+const IB_MAX={l:20,t:10};
+const ibGiftTxt=x=>{ if(!x) return ""; const l=Math.min(IB_MAX.l,+x.l||0)|0, t=Math.min(IB_MAX.t,+x.t||0)|0; return [l>0?`☘️ ${T("pLotto",{n:l})}`:"", t>0?`🎫 ${t} ${T("tickets")}`:""].filter(Boolean).join(" · "); };
+let IB_L=[];
 // the player's side: replies from BinBin to feedback they sent, shown once after sign-in
 async function inboxCheck(){ if(!CLOUD.user||!CLOUD.fb||DEV) return; const {fsM,db}=CLOUD.fb, me=CLOUD.user.uid;
   try{ const sn=await fsM.getDocs(fsM.query(fsM.collection(db,"inbox",me,"m"), fsM.where("seen","==",false), fsM.limit(3))); if(sn.empty) return;
     const L=[]; sn.forEach(d=>L.push({id:d.id, ...safeDoc(d.data())})); L.sort((a,b)=>(a.at||0)-(b.at||0)); inboxShow(L); }
   catch(e){ console.warn("inbox",e&&e.code); } }
-function inboxShow(L){ let el=document.getElementById("inboxPop"); if(!el){ el=document.createElement("div"); el.id="inboxPop"; document.body.appendChild(el); }
+function inboxShow(L){ IB_L=L; const anyGift=L.some(x=>ibGiftTxt(x.gift)); let el=document.getElementById("inboxPop"); if(!el){ el=document.createElement("div"); el.id="inboxPop"; document.body.appendChild(el); }
   el.innerHTML=`<div class="scrim pd-scrim"></div><div class="pd-card ib-card" role="dialog" aria-modal="true"><div class="ib-ic">💌</div><h2>${T("ibTitle")}</h2>
-    ${L.map(x=>`<div class="ib-item">${x.q?`<div class="muted sm-t">${T("ibYou")}「${esc(String(x.q))}」</div>`:""}<div>${esc(String(x.msg||""))}</div></div>`).join("")}
-    <button class="btn" data-ibok="${esc(L.map(x=>x.id).join(","))}">${T("genYes")}</button></div>`; }
+    ${L.map(x=>`<div class="ib-item">${x.q?`<div class="muted sm-t">${T("ibYou")}「${esc(String(x.q))}」</div>`:""}<div>${esc(String(x.msg||""))}</div>${ibGiftTxt(x.gift)?`<div class="ib-gift">🎁 ${T("ibGift")} ${ibGiftTxt(x.gift)}</div>`:""}</div>`).join("")}
+    <button class="btn" data-ibok="${esc(L.map(x=>x.id).join(","))}">${anyGift?"🎁 "+T("ibClaim"):T("genYes")}</button></div>`; }
 document.addEventListener("click",async e=>{ const b=e.target.closest("[data-ibok]"); if(!b) return; const el=document.getElementById("inboxPop"); if(el) el.remove();
   if(!CLOUD.fb||!CLOUD.user) return; const {fsM,db}=CLOUD.fb, me=CLOUD.user.uid;
-  for(const id of b.dataset.ibok.split(",").filter(Boolean)){ try{ await fsM.updateDoc(fsM.doc(db,"inbox",me,"m",id),{seen:true}); }catch(_){} } });
+  let gl=0, gt=0;
+  for(const id of b.dataset.ibok.split(",").filter(Boolean)){ try{ await fsM.updateDoc(fsM.doc(db,"inbox",me,"m",id),{seen:true});
+      const x=IB_L.find(m=>m.id===id), gf=x&&x.gift; if(gf){ gl+=Math.max(0,Math.min(IB_MAX.l,+gf.l||0))|0; gt+=Math.max(0,Math.min(IB_MAX.t,+gf.t||0))|0; } }catch(_){} }
+  if(gl||gt){ const g=game(); g.lotto=(g.lotto||0)+gl; g.tickets=(g.tickets||0)+gt; saveGame(); sfx("right"); toast(T("ibGot",{g:ibGiftTxt({l:gl,t:gt})})); render(); } });
 function devBadgeHtml(){
   const P=S.devBadge||(S.devBadge={k:"9.0",n:0});
   return `<div class="dev-badge"><div class="eyebrow">🎖 ${T("dBadge")}</div>
@@ -13204,6 +13216,12 @@ Object.assign(STR.hi,{"thNoNick":"अभी नाम नहीं","thOpen":"�
 Object.assign(STR.es,{"thNoNick":"Sin nombre aún","thOpen":"Abrir mi personaje"});
 Object.assign(STR.ja,{"thNoNick":"まだ名前がありません","thOpen":"キャラクターを開く"});
 Object.assign(STR.ko,{"thNoNick":"아직 이름 없음","thOpen":"내 캐릭터 열기"});
+Object.assign(STR.zh,{"fbGiftLab":"附送獎勵（可不填）","ibGift":"附送","ibClaim":"收下","ibGot":"收到 {g}！"});
+Object.assign(STR.en,{"fbGiftLab":"Add a gift (optional)","ibGift":"Gift:","ibClaim":"Accept","ibGot":"You got {g}!"});
+Object.assign(STR.hi,{"fbGiftLab":"उपहार जोड़ें (वैकल्पिक)","ibGift":"उपहार:","ibClaim":"स्वीकार करें","ibGot":"आपको {g} मिला!"});
+Object.assign(STR.es,{"fbGiftLab":"Añadir regalo (opcional)","ibGift":"Regalo:","ibClaim":"Aceptar","ibGot":"¡Has recibido {g}!"});
+Object.assign(STR.ja,{"fbGiftLab":"プレゼントを付ける（任意）","ibGift":"プレゼント：","ibClaim":"受け取る","ibGot":"{g} を受け取りました！"});
+Object.assign(STR.ko,{"fbGiftLab":"선물 추가 (선택)","ibGift":"선물:","ibClaim":"받기","ibGot":"{g} 받았어요!"});
 Object.assign(STR.zh,{"legalT": "關於、條款與退款", "legalSub": "營運者資訊、彩虹寶庫商品與價格、付款與退款政策、使用條款和隱私權政策。", "legalOpen": "查看", "vtLegal": "購買即表示你同意道具立即交付，並了解交付後不再適用 14 天撤回權。沒收到道具或重複扣款一定退款。", "vtLegalLink": "付款與退款政策"});
 Object.assign(STR.zh,{"grLooksNote":"你在字典查過單字的次數（同一個字再查也算）。","grWordsNote":"讀過的文章裡出現的單字，加上你查過的字，每個字只算一次。"});
 Object.assign(STR.zh,{"backOvw":"回總覽","tabOvw":"總覽","ovwToDict":"打開字典（{n} 個單字）"});
