@@ -13,12 +13,12 @@ async def one(k, text):
     sig = f"{v}|{r}|{text}"
     out = os.path.join(D, "out", k + ".mp3")
     if done.get(k) == sig and os.path.exists(out): return True
-    for i in range(4):
+    for i in range(2):
         try:
-            await asyncio.wait_for(edge_tts.Communicate(text, v, rate=r).save(out), 45)
-            if os.path.getsize(out) > 1000: done[k] = sig; return True
+            await asyncio.wait_for(edge_tts.Communicate(text, v, rate=r).save(out), 25)
+            if os.path.getsize(out) > 1000: done[k] = sig; json.dump(done, open(DONE_F, "w"), ensure_ascii=False, indent=0); return True
         except BaseException as e: print(k, "retry", type(e).__name__, str(e)[:80], flush=True)
-        await asyncio.sleep(4 * (i + 1))
+        await asyncio.sleep(3)
     return False
 async def main():
     bad = [k for k, t in cfg["lines"].items() if not await one(k, t)]
