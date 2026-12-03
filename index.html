@@ -229,6 +229,13 @@ input,textarea,select,[contenteditable]{-webkit-user-select:text;user-select:tex
 .qcard{display:flex;flex-direction:column;gap:14px}
 .qprompt{font-family:var(--f-read);font-size:32px;font-weight:600;line-height:1.2}
 .qprompt.zh{font-family:var(--f-ui);font-size:26px}
+/* 音標 IPA (player idea 2026-12-03): fonts that carry ʌ ɚ ˈ, quiet colour, hidden while empty */
+.ipa{font-family:"Charis SIL","Doulos SIL","Gentium Plus","Segoe UI","Lucida Grande","Helvetica Neue","Noto Sans",system-ui,sans-serif;font-weight:400;font-style:normal;color:var(--muted);letter-spacing:.01em;white-space:nowrap}
+.ipa:empty{display:none}
+.ipa-l{display:block;font-size:17px;margin-top:-4px}
+.ent .en .ipa{font-size:13px;margin-left:2px}
+.exp-head .ipa{font-size:14px}
+.qcard .ipa-q{font-size:18px;margin-top:-8px}
 .qprompt.cloze{font-size:20px;font-weight:400;line-height:1.5}
 .qprompt.cloze u{text-decoration:none;border-bottom:2px solid var(--accent);padding:0 1.5em}
 .opts{display:flex;flex-direction:column;gap:10px}
@@ -354,6 +361,25 @@ input,textarea,select,[contenteditable]{-webkit-user-select:text;user-select:tex
 .rw-row.lvup b{color:var(--accent);font-size:20px}
 .hero-card{background:var(--night);color:var(--night-ink);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:10px}
 .hero-card .eyebrow{color:color-mix(in srgb,var(--night-ink) 65%,transparent)}.hero-nick{opacity:1;font-size:13px;letter-spacing:0;text-transform:none}
+/* 今日頁角色狀態 (player idea 2026-12-03): one small night card, tap → 冒險 */
+.th-card{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:10px 14px 10px 8px;border-radius:16px;border:1px solid rgba(255,255,255,.1);background:var(--night);color:var(--night-ink);font:inherit;cursor:pointer}
+div.th-card{cursor:default}
+.th-fig{flex:none;width:64px;height:72px;position:relative;overflow:hidden;border-radius:12px;background:rgba(255,255,255,.06)}
+.th-fig .th-art{position:absolute;inset:-6px -10px -10px;width:auto;height:auto}
+.th-fig .look-ph{position:absolute;inset:0;font-size:30px}
+.th-main{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
+.th-name{display:flex;align-items:center;gap:5px;font-size:14px;min-width:0}
+.th-name b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+.th-name .sb-wrap{flex:none;display:inline-flex}
+.th-lv{display:flex;align-items:center;gap:6px;font-size:17px;font-weight:700;white-space:nowrap}
+.th-lv .job-bdg{width:22px;height:22px}
+.th-lv small{font-size:12px;font-weight:500;opacity:.8;overflow:hidden;text-overflow:ellipsis}
+.th-card .xp{height:6px}
+.th-st{font-size:12px;opacity:.75;white-space:nowrap;font-variant-numeric:tabular-nums}
+.th-st b{font-weight:700;opacity:1}
+.th-bd{flex:none;display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:center;gap:4px;max-width:72px}
+.th-bd .sb-wrap{display:inline-flex}
+.th-go{flex:none;opacity:.6;font-size:20px;margin-left:-4px}
 .nk{font-weight:800}.nk0{color:#9AA3A0}.nk1{color:#F2F5F3}.nk2{color:#5CD685;text-shadow:0 0 4px rgba(92,214,133,.35)}.nk3{color:#5AA9FF;text-shadow:0 0 5px rgba(90,169,255,.45)}
 .nk4{color:#C08BFF;text-shadow:0 0 6px rgba(192,139,255,.55)}.nk5{color:#FFA24A;text-shadow:0 0 7px rgba(255,162,74,.6)}.nk6{color:#FF5E5E;text-shadow:0 0 8px rgba(255,94,94,.7),0 0 2px #fff}
 .nk7{background:linear-gradient(90deg,#FF5E5E,#FFD25A,#5CD685,#5AA9FF,#C08BFF,#FF5E5E);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 6px rgba(255,210,90,.6));animation:nkflow 3s linear infinite}
@@ -2457,6 +2483,19 @@ function artCard(a, d){
   return `<button data-artid="${esc(a.id)}"><span class="row" style="gap:8px">${a.region?`<span class="chip reg">📍 ${esc(regionLabel(a.region))}</span>`:""}${a.world?`<span class="chip reg">🌍 ${T("worldTag")}</span>`:""}${a.topic&&!a.world?`<span class="chip topic">${esc(topicOf(a))}</span>`:""}<span class="eyebrow">${esc(fmtDate(a.date))}</span>${status}</span><b>${esc(a.title)}</b>${sumOf(a)?`<span class="muted" style="font-size:13px">${esc(sumOf(a))}</span>`:""}</button>`;
 }
 
+/* 今日頁角色狀態 (player idea 2026-12-03, Jeanne): the hero at a glance on the home page: figure, name + badges (封測先鋒,
+   streak title, supporter, IELTS band when shown), level + job, EXP bar, HP/ATK/DEF (gold and passes are already in the top bar). Tap opens 冒險 when it is unlocked.
+   The figure is drawn without cosmetics (they are animated; keep the home page light on iPhone). */
+function todayHero(){ const g=game(); if(!g) return "";
+  const need=expNeed(g.lv), L=g.gender?parseLook(myLook()):null, lock=!!featLock("adv"), tag=lock?"div":"button";
+  const fig=L?charArt(L.g,"idle",L.w&&ITEMS[L.w],L.a&&ITEMS[L.a],"th-art",{ws:L.ws,as:L.as,lazy:true},null):`<div class="look-ph">🙂</div>`;
+  const fl=flagOf(myFlag()), kd=heroKind(), r=jobRank(), s=stats(), bd=supB("me",30);   // badges: 封測先鋒, streak title / supporter, IELTS band
+  return `<${tag} class="th-card"${lock?"":` data-tab="adv" aria-label="${esc(T("thOpen"))}"`}><span class="th-fig">${fig}</span>
+    <span class="th-main"><span class="th-name">${fl?`<span>${fl}</span>`:""}<b class="${g.nick?nickTier(g.lv):"nk0"}">${esc(g.nick||T("thNoNick"))}</b></span>
+      <span class="th-lv">Lv ${g.lv} ${jobBadge(kd,r)}<small>${esc(jobTitle(kd,r))}</small></span>
+      <span class="xp" title="${esc(T("expLine",{e:g.exp,n:need}))}"><i style="width:${Math.min(100,g.exp/need*100)}%"></i></span>
+      <span class="th-st">HP <b>${s.hp}</b> · ${T("atk")} <b>${s.atk}</b> · ${T("def")} <b>${s.def}</b></span></span>
+    ${bd?`<span class="th-bd">${bd}</span>`:""}${lock?"":`<span class="th-go" aria-hidden="true">›</span>`}</${tag}>`; }
 function viewToday(){
   const d=dayRec(), art=mainArticle(), el=eligible();
   const preNeeded = el.length>0;
@@ -2474,6 +2513,7 @@ function viewToday(){
     ${regionNotice()}
     <section class="hero"><div class="eyebrow">${art.region?`📍 ${esc(regionLabel(art.region))} · `:""}${isToday?T("todayHead"):T("latestHead",{d:esc(fmtDate(art.date))})}</div><h1>${esc(art.title)}</h1></section>
     ${onbCoach()}${statsAskToday()}${betaCard()}
+    ${todayHero()}
     ${PLANS_ON?"":loginStrip()}
     ${preNeeded&&!d.preDone&&!readDone?preAsk(el):""}
     <div class="steps">
@@ -2703,7 +2743,7 @@ function dictList(){
     const col=a<0?"var(--line)":(a>=.8?"var(--good)":a>=.5?"var(--gorse)":"var(--bad)");
     const open=S.open===w.key;
     return `<div class="ent"><button data-open="${esc(w.key)}" aria-expanded="${open}">
-      <span class="en">${esc(w.word)} <span class="pos">${esc(w.pos||"")}</span></span>
+      <span class="en">${esc(w.word)} ${ipaHtml(w.word)} <span class="pos">${esc(w.pos||"")}</span></span>
       <span class="acc">${t?Math.round(a*100)+"% · "+T("qCount",{n:t}):`<span class="chip new">${T("newWord")}</span>`}<span class="meter"><i style="width:${a<0?0:a*100}%;background:${col}"></i></span></span>
       <span class="z">${esc(mean(w))}</span></button>
       ${open?`<div class="more">
@@ -2806,6 +2846,24 @@ function dxLoad(){
   return DX.p;
 }
 const dxNorm=t=>String(t||"").trim().toLowerCase().replace(/[’‘]/g,"'");
+/* ---------- 音標 (player idea 2026-12-03: "can't always play sound in public"). assets/dict/ipa.json is built daily by
+   tools/make_ipa_index.py (General American IPA, textbook style). Spans are drawn empty until it loads, then filled in place
+   (no re-render). A word the file lacks is asked from dictionaryapi.dev once, only when its word sheet opens. ---------- */
+const IPA={w:null,p:null,api:{},ask:{}};
+function ipaLoad(){ if(IPA.w) return Promise.resolve(IPA.w); if(IPA.p) return IPA.p;
+  IPA.p=fetch("assets/dict/ipa.json").then(r=>r.ok?r.json():{w:{}}).then(d=>{ IPA.w=(d&&d.w)||{}; IPA.p=null; ipaPaint(); return IPA.w; }).catch(()=>{ IPA.p=null; return null; });
+  return IPA.p; }
+const ipaKey=w=>dxNorm(w).replace(/'s$/,"").replace(/[^a-z' -]/g,"");
+function ipaOf(word){ const k=ipaKey(word); if(!k) return ""; if(!IPA.w){ ipaLoad(); return ""; }
+  if(IPA.w[k]) return IPA.w[k]; if(IPA.api[k]) return IPA.api[k];
+  const b=DX.data?dxBase(k):null; if(b&&b!==k&&IPA.w[b]&&!/(s|ed|ing)$/.test(k)) return IPA.w[b];
+  const ps=k.split(/[ -]+/).filter(Boolean); return ps.length>1&&ps.every(x=>IPA.w[x])?ps.map(x=>IPA.w[x]).join(" "):""; }
+const ipaHtml=(word,cls)=>{ const s=ipaOf(word); return `<span class="ipa${cls?" "+cls:""}" data-ipa="${esc(ipaKey(word))}">${s?"/"+esc(s)+"/":""}</span>`; };
+function ipaPaint(){ document.querySelectorAll(".ipa[data-ipa]").forEach(el=>{ if(el.textContent) return; const s=ipaOf(el.dataset.ipa); if(s) el.textContent="/"+s+"/"; }); }
+async function ipaAsk(word){ const k=ipaKey(word); if(!k||!/^[a-z][a-z'-]{1,30}$/.test(k)||IPA.ask[k]) return; await ipaLoad(); if(!IPA.w||ipaOf(k)) return;
+  IPA.ask[k]=1; try{ const r=await fetch("https://api.dictionaryapi.dev/api/v2/entries/en/"+encodeURIComponent(k)); if(!r.ok) return; const j=await r.json();
+    let ph=""; for(const e of j||[]){ ph=ph||e.phonetic||((e.phonetics||[]).find(x=>x.text)||{}).text||""; }
+    ph=String(ph).replace(/^[\/\[]+|[\/\]]+$/g,"").trim(); if(ph){ IPA.api[k]=ph; ipaPaint(); } }catch(e){} }
 function dxBase(w){
   const W=DX.data&&DX.data.w, F=DX.data&&DX.data.f; if(!W) return null;
   if(W[w]) return w; if(F[w]) return F[w];
@@ -3007,11 +3065,12 @@ function renderSheet(){
   if(S.levelSheet){ o.innerHTML=levelSheet(); return; }
   if(!S.sheet){ o.innerHTML=""; return; }
   const {surface,g,ex,loading,err,rec,isNew,skip}=S.sheet;
+  if(!S.sheet.api) ipaAsk(surface);
   if(S.sheet.api){ o.innerHTML=`<div class="scrim" data-act="close"></div><div class="sheet" role="dialog" aria-label="${T("wordTr")}"><div class="grab"></div>
     <div class="wd">${esc(surface)}<span style="flex:1"></span><button class="say" data-say="${esc(surface)}" aria-label="${T("pron")}">${SPEAK_SVG}</button></div>
     ${loading?`<div class="zh muted">…</div>`:dxApiBody(surface,S.sheet.api)}</div>`; return; }
   o.innerHTML=`<div class="scrim" data-act="close"></div><div class="sheet" role="dialog" aria-label="${T("wordTr")}"><div class="grab"></div>
-    <div class="wd">${esc(surface)} ${g&&g.pos?`<span class="pos">${esc(g.pos)}</span>`:""}<span style="flex:1"></span><button class="say" data-say="${esc(surface)}" aria-label="${T("pron")}">${SPEAK_SVG}</button></div>
+    <div class="wd">${esc(surface)} ${g&&g.pos?`<span class="pos">${esc(g.pos)}</span>`:""}<span style="flex:1"></span><button class="say" data-say="${esc(surface)}" aria-label="${T("pron")}">${SPEAK_SVG}</button></div>${ipaHtml(surface,"ipa-l")}
     ${loading?`<div class="zh muted">…</div>`:err?`<div class="zh" style="color:var(--bad);font-size:16px">${esc(err)}</div>`:`<div class="zh">${esc(mean(g))}</div>
     ${g.base&&g.base.toLowerCase()!==surface.toLowerCase()?`<div class="muted" style="font-size:13px">${T("base")}<b>${esc(g.base)}</b></div>`:""}
     ${wordExtras(g)}
@@ -3047,7 +3106,7 @@ function explainAnswer(ans){ if(ans.gq) return;
 function answerBlock(ans, full){
   if(ans.gq) return gistBlock(ans);
   const w=S.words.get(ans.w.key)||ans.w;
-  const head=`<div class="exp-head"><span class="mark ${ans.ok?"ok":"no"}">${ans.ok?"✓":"✗"}</span><span class="en">${esc(w.word)}</span><span class="pos">${esc(w.pos||"")}</span><span class="z">${esc(mean(w))}</span><button class="say" data-say="${esc(w.word)}" aria-label="${T("pron")}">${SPEAK_SVG}</button></div>`;
+  const head=`<div class="exp-head"><span class="mark ${ans.ok?"ok":"no"}">${ans.ok?"✓":"✗"}</span><span class="en">${esc(w.word)}</span>${ipaHtml(w.word)}<span class="pos">${esc(w.pos||"")}</span><span class="z">${esc(mean(w))}</span><button class="say" data-say="${esc(w.word)}" aria-label="${T("pron")}">${SPEAK_SVG}</button></div>`;
   const wrong = !ans.ok ? `<p class="mist"><span class="lab">${T("youPicked")}</span>${ans.picked.meaning?T("pickedMeans",{a:esc(ans.picked.label),b:esc(ans.picked.meaning)}):T("pickedPlain",{a:esc(ans.picked.label)})} ${T("correctIs",{w:esc(w.word),m:esc(mean(w))})}</p>` : "";
   const others=(w.forms||[]).filter(f=>f!==w.word.toLowerCase());
   const n=ans.exp?notePack(ans.exp):null, g=glossOf(w)||{};
@@ -3221,7 +3280,7 @@ function viewQuiz(){
   }
   const q=Q.qs[Q.i], pickedI=Q.picked, ans=Q.answers[Q.i];
   const prompt = q.type==="cloze" ? `<div class="qprompt cloze">${esc(q.prompt).replace(new RegExp("\\b"+reEsc(esc(q.blank))+"\\b"), "<u></u>")}</div>`
-    : `<div class="qprompt ${q.type==="zh2en"||q.type==="gist"?"zh":""}${q.type==="gist"?" gist-q":""}">${esc(q.prompt)}</div>`;
+    : `<div class="qprompt ${q.type==="zh2en"||q.type==="gist"?"zh":""}${q.type==="gist"?" gist-q":""}">${esc(q.prompt)}</div>${q.type==="en2zh"?ipaHtml(q.prompt,"ipa-l ipa-q"):""}`;
   const lead={en2zh:T("qMeaning"),zh2en:T("qWord"),cloze:T("qCloze"),gist:"📰 "+T("gistLead")}[q.type];
   return `<div class="view"><div class="row" style="justify-content:space-between"><span class="eyebrow">${title}</span><span class="muted" style="font-size:13px;font-variant-numeric:tabular-nums">${Q.i+1} / ${Q.qs.length}</span></div>
     <div class="qbar"><i style="width:${(Q.i+(pickedI!=null?1:0))/Q.qs.length*100}%"></i></div>
@@ -4959,7 +5018,7 @@ function devPanel(){
     <div class="dev-body">${body}</div>
     <button class="btn" data-act="devexit" style="background:var(--bad)">${T("devExit")}</button></section>`;
 }
-const APP_VERSION="2026.12.27";
+const APP_VERSION="2026.12.28";
 const SUPPORT_ON=false;   // 「贊助開發者」card: hidden until the official release (still shown in developer mode for preview)   // 年份.月份.版號 — bump the build number on every release, reset to 1 each new month
 function devFooter(){
   return `<div class="dev-foot"><button class="ver" data-act="devtap">${T("version")} ${APP_VERSION}</button><div class="muted sm-t copy-foot">© 2026 BinBin daily · All rights reserved</div>
@@ -13138,6 +13197,12 @@ Object.assign(STR.hi,{"emSafe": "आपका पासवर्ड Google Fireb
 Object.assign(STR.es,{"emSafe": "Tu contraseña la guarda cifrada Google Firebase. BinBin nunca la ve ni la toca."});
 Object.assign(STR.ja,{"emSafe": "パスワードは Google の Firebase が暗号化して保管します。BinBin が見ることはありません。"});
 Object.assign(STR.ko,{"emSafe": "비밀번호는 Google Firebase가 암호화해서 보관해요. BinBin은 비밀번호를 볼 수 없어요."});
+Object.assign(STR.zh,{"thNoNick":"還沒取名字","thOpen":"打開我的角色"});
+Object.assign(STR.en,{"thNoNick":"No name yet","thOpen":"Open my character"});
+Object.assign(STR.hi,{"thNoNick":"अभी नाम नहीं","thOpen":"मेरा किरदार खोलें"});
+Object.assign(STR.es,{"thNoNick":"Sin nombre aún","thOpen":"Abrir mi personaje"});
+Object.assign(STR.ja,{"thNoNick":"まだ名前がありません","thOpen":"キャラクターを開く"});
+Object.assign(STR.ko,{"thNoNick":"아직 이름 없음","thOpen":"내 캐릭터 열기"});
 Object.assign(STR.zh,{"legalT": "關於、條款與退款", "legalSub": "營運者資訊、彩虹寶庫商品與價格、付款與退款政策、使用條款和隱私權政策。", "legalOpen": "查看", "vtLegal": "購買即表示你同意道具立即交付，並了解交付後不再適用 14 天撤回權。沒收到道具或重複扣款一定退款。", "vtLegalLink": "付款與退款政策"});
 Object.assign(STR.zh,{"grLooksNote":"你在字典查過單字的次數（同一個字再查也算）。","grWordsNote":"讀過的文章裡出現的單字，加上你查過的字，每個字只算一次。"});
 Object.assign(STR.zh,{"backOvw":"回總覽","tabOvw":"總覽","ovwToDict":"打開字典（{n} 個單字）"});
