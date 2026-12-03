@@ -12,7 +12,7 @@
      "Unemployment among women increased while unemployment among men fell substantially."
     ],
     "a": 1,
-    "exp": "The passage says the rate \"remained stable at 4.7% in November\" and \"can reasonably be described as remaining close to a historic low\", while the youth rate \"rose to 11.7%\". Nothing suggests a sharp rise (A) or a change of method (C); female unemployment actually \"fell more substantially, from 67,000 to 64,800\" (D)."
+    "exp": "The passage says the rate \"remained stable at 4.7% in November\" and \"remains close to a historic low\", while the youth rate \"rose to 11.7%\". Nothing suggests a sharp rise (A) or a change of method (C); female unemployment actually \"fell more substantially, from 67,000 to 64,800\" (D)."
    },
    {
     "type": "infer",
@@ -31,12 +31,12 @@
     "q": "Why does the writer explain what seasonal adjustment is designed to do?",
     "opts": [
      "To criticise the CSO for hiding the real level of unemployment.",
-     "To justify treating the month-to-month figures as a meaningful comparison and the headline rate as close to a historic low.",
+     "To show that the monthly figures can be compared fairly by removing recurring seasonal changes.",
      "To suggest that Christmas recruitment is the main cause of falling unemployment.",
      "To introduce a new statistic about the retail sector."
     ],
     "a": 1,
-    "exp": "The writer says seasonal adjustment eliminates \"predictable fluctuations, such as temporary recruitment in the retail sector prior to Christmas, thereby enabling meaningful comparisons between months. Consequently, the headline rate can reasonably be described as remaining close to a historic low.\" The explanation supports the conclusion; it is not a criticism (A), retail hiring is only an example (C), and no retail statistic follows (D)."
+    "exp": "The writer says seasonal adjustment eliminates \"predictable fluctuations, such as temporary recruitment in the retail sector prior to Christmas, thereby enabling meaningful comparisons between months.\" Removing those recurring effects makes the monthly figures comparable (B); it is not a criticism (A), retail hiring is only an example (C), and no retail statistic follows (D)."
    }
   ],
   "2026-12-03-2": [
@@ -58,7 +58,7 @@
     "opts": [
      "The NCSC can carry them out on any organisation without warning.",
      "They will be carried out only by the twelve sectoral authorities.",
-     "They are already required by the 2018 NIS Directive.",
+     "They are already required under the first NIS Directive, transposed in 2018.",
      "The NCSC will need an organisation's agreement before assessing it."
     ],
     "a": 3,
@@ -92,7 +92,7 @@
    },
    {
     "type": "infer",
-    "q": "What can be inferred about how often the forecast is updated during a storm?",
+    "q": "What can be inferred about how often the forecast is updated during periods of extreme weather?",
     "opts": [
      "It is updated more than twice a day.",
      "It is updated only once a day.",
@@ -100,7 +100,7 @@
      "It is updated once every three days."
     ],
     "a": 0,
-    "exp": "The passage says the forecast \"will be updated twice daily, and with greater frequency during periods of extreme weather\" — so during a storm it is updated more than twice a day. This rules out once a day (B), no updates (C) and every three days (D); \"three-day\" refers to how far ahead the forecast looks."
+    "exp": "The passage says the forecast \"will be updated twice daily, and with greater frequency during periods of extreme weather\" — so during extreme weather it is updated more than twice a day. This rules out once a day (B), no updates (C) and every three days (D); \"three-day\" refers to how far ahead the forecast looks."
    },
    {
     "type": "tone",
@@ -126,7 +126,7 @@
      "Irish Rail is bringing back late-night Christmas trains in the Dublin area on certain nights in December, at standard fares."
     ],
     "a": 3,
-    "exp": "The passage says Irish Rail \"is reintroducing its late-night Christmas services in Dublin\" on \"Thursdays, Fridays and Saturdays between 3 December and 19 December\" and that \"standard fares will be charged\". The services are seasonal, not permanent (A), fares are not raised (B), and Drumcondra has \"timetable alterations\", not a closure (C)."
+    "exp": "The passage says Irish Rail \"is reintroducing its late-night Christmas services in Dublin\" on \"Thursday, Friday and Saturday nights between 3 December and 19 December\" and that \"standard fares will be charged\". The services are seasonal, not permanent (A), fares are not raised (B), and Drumcondra has \"timetable alterations\", not a closure (C)."
    },
    {
     "type": "infer",
@@ -138,7 +138,7 @@
      "Someone who wants a late train from Pearse to Cork."
     ],
     "a": 1,
-    "exp": "Services run on \"Thursdays, Fridays and Saturdays between 3 December and 19 December\", late DARTs from Pearse serve \"all stations to Howth\", and \"monthly and annual season tickets will remain valid\" — so B fits. Sundays (A) and 24 December (C) fall outside the schedule, and no service to Cork is listed (D)."
+    "exp": "Services run on \"Thursday, Friday and Saturday nights between 3 December and 19 December\", late DARTs from Pearse serve \"all stations to Howth\", and \"monthly and annual season tickets will remain valid\" — so B fits. Sunday nights (A) and 24 December (C) fall outside the schedule, and no service to Cork is listed (D)."
    },
    {
     "type": "purpose",
