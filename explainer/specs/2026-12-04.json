@@ -1,0 +1,38 @@
+{
+ "date": "2026-12-04",
+ "article": "2026-12-04",
+ "region": "IE",
+ "hosts": ["conor", "priya"],
+ "title": "WHY IS RENT SO HIGH?",
+ "titleZh": "都柏林新租約為何這麼貴？",
+ "summaryZh": "新規讓房東換房客時可把租金調到市價，都柏林新租約平均月租逼近2,500歐元，續租房客則只漲約1%。",
+ "lines": [
+  {"who": "A", "scene": 0, "en": "New rents in County Dublin are now almost two thousand five hundred euro a month.",
+   "zh": "都柏林郡的新租約，現在月租將近兩千五百歐元。", "key": ["New", "rents", "thousand"]},
+  {"who": "B", "scene": 1, "en": "Wow. Why so expensive?", "zh": "哇，為什麼這麼貴？", "key": ["expensive"]},
+  {"who": "A", "scene": 1, "en": "The rules changed in March. Landlords can reset the rent to market level when a new tenant moves in.",
+   "zh": "三月規定改了。現在換新房客時，房東可以把房租調到市場價格。", "key": ["rules", "reset", "market", "level"]},
+  {"who": "A", "scene": 2, "en": "For new tenancies, rents jumped twenty-four point five percent in a year.",
+   "zh": "所以新租約的房租，一年內漲了百分之二十四點五。", "key": ["jumped", "twenty-four"]},
+  {"who": "B", "scene": 2, "en": "And people who stay?", "zh": "那繼續住的人呢？", "key": ["stay"]},
+  {"who": "A", "scene": 2, "en": "Only about one percent. They are still protected.",
+   "zh": "只漲了大約百分之一，他們還是受到保護。", "key": ["one", "protected"]},
+  {"who": "A", "scene": 3, "en": "Across Ireland, new rents rose almost thirteen percent, to nearly two thousand euro.",
+   "zh": "全愛爾蘭的新租約房租漲了將近百分之十三，接近兩千歐元。", "key": ["Ireland", "thirteen", "thousand"]},
+  {"who": "B", "scene": 4, "en": "Is there any good news?", "zh": "有什麼好消息嗎？", "key": ["good", "news"]},
+  {"who": "A", "scene": 4, "en": "Yes. Eviction notices fell by thirty-one percent.",
+   "zh": "有。驅逐通知減少了百分之三十一。", "key": ["Eviction", "fell", "thirty-one"]},
+  {"who": "B", "scene": 5, "en": "So what happens next?", "zh": "那接下來呢？", "key": ["next"]},
+  {"who": "A", "scene": 5, "en": "Sinn Féin wants the rules dropped, but experts say it's too early. For working holidaymakers, a new room will probably cost much more.",
+   "zh": "新芬黨要政府取消新規，但專家說現在下結論還太早。對打工度假的人來說，租新房間可能會貴很多。", "key": ["dropped", "early", "cost"]}
+ ],
+ "scenes": [
+  {"t": "number", "icon": "house", "value": "€2,449", "label": "NEW RENT A MONTH, CO. DUBLIN", "at": "thousand"},
+  {"t": "icon", "icon": "key", "stamp": "NEW RULES", "note": "換房客時可調到市價", "anim": "pulse", "at": "rules"},
+  {"t": "compare", "items": [{"label": "SAME TENANT", "value": 1, "text": "+1%"}, {"label": "NEW TENANT", "value": 24.5, "text": "+24.5%"}], "highlight": 1, "at": "twenty-four"},
+  {"t": "compare", "items": [{"label": "DONEGAL", "value": 1087, "text": "€1,087"}, {"label": "IRELAND", "value": 1953, "text": "€1,953"}, {"label": "CO. DUBLIN", "value": 2449, "text": "€2,449"}], "highlight": 2, "at": "thirteen"},
+  {"t": "number", "icon": "law", "value": "-31%", "label": "EVICTION NOTICES", "at": "thirty-one"},
+  {"t": "versus", "left": {"icon": "ballot", "label": "DROP THE RULES"}, "right": {"icon": "clock", "label": "TOO EARLY TO TELL"}, "at": "dropped"}
+ ],
+ "vocab": [["tenant", "房客"], ["landlord", "房東"], ["market level", "市場價格"], ["eviction notice", "驅逐通知"]]
+}
