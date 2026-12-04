@@ -3255,7 +3255,7 @@ function postSignCard(Q){ if(CLOUD.user||!CLOUD.fb||SANDBOX()) return ""; const 
   const left=BETA_ON&&BETA.at?Math.max(0,betaShow()-BETA.n):0;
   return `<section class="card post-sign"><div class="beta-ic">${left?betaSvg(48):"☁️"}</div><div><b>${left?T("psBetaT",{n:left}):T("psSaveT")}</b><p class="muted sm-t">${T("psSub")}</p>
     <div class="acct-btns"><button class="btn gbtn" data-act="signin">${G_SVG}<span>${T("signIn")}</span></button><button class="btn ghost em-btn" data-act="signinem">✉️ <span>${T("emSignIn")}</span></button></div>${emInAppNote()}</div></section>`; }
-function ffGo(){ const g=game(); g.story=g.story||{}; if(!g.story.u1) g.story.u1=today(); saveGame(); S.quiz=null; S.advTab="go"; setTab("adv");
+function ffGo(){ const lk=featLock("adv"); if(lk) return toast("🔒 "+lockMsg(lk)); const g=game(); g.story=g.story||{}; if(!g.story.u1) g.story.u1=today(); saveGame(); S.quiz=null; S.advTab="go"; setTab("adv");
   if(g.gender&&g.story.intro&&!(g.battles||0)) startBattle(FF_MON,{first:true}); }
 /* 讀懂題: art.gist = {a: right option, q:{lang:text}, o:{lang:[4 options]}, ev:{level: the sentence that answers it}} */
 const gTxt=o=>o&&(o[LANG]||o.en||o.zh)||"";
@@ -7954,6 +7954,7 @@ function pgAct(a,t){
   if(a==="pgleave"){ S.pgQuitAsk=false; return pgLeave(); }
   if(a==="pgquit"){ S.pgQuitAsk=true; return pgRender(); }
   if(a==="pgquitno"){ S.pgQuitAsk=false; return pgRender(); }
+  if(/^(qz|dr|du|sy)/.test(a)&&!(S.pg&&S.pg.party)) return pgRender();   // room already closed (host left / connection dropped) but its buttons were still on screen
   if(a==="pgkey"){ if(!wdKey(t.dataset.k)) bmKey(t.dataset.k); return; }
   if(a==="qzans") return qzAnswer(+t.dataset.k);
   if(a==="dushield") return duShield();
