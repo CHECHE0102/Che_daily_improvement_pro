@@ -88,7 +88,7 @@
      "The Central Bank wants banks and payment firms to do more to support victims of growing APP fraud, including investigating promptly and consistently."
     ],
     "a": 3,
-    "exp": "The Central Bank \"has called upon banks and payment providers to substantially strengthen their support for fraud victims\" and \"stipulates that firms must investigate promptly and thoroughly\", as APP fraud rose to \"45 per cent of payment fraud by value\". Fraud has not been eliminated (A) and victim rates rose from 3.9% to over 10% (C); no fines are mentioned (B)."
+    "exp": "The Central Bank \"has called upon banks and payment providers to substantially strengthen their support for fraud victims\" and expects prompt and thorough investigation of each reported or suspected APP fraud case, as APP fraud rose to \"45 per cent of payment fraud by value\". Fraud has not been eliminated (A) and victim rates rose from 3.9% to over 10% (C); no fines are mentioned (B)."
    },
    {
     "type": "infer",
@@ -130,15 +130,15 @@
    },
    {
     "type": "infer",
-    "q": "What can be inferred from the fact that 59 per cent of Storm Éowyn faults were caused by trees?",
+    "q": "What can be inferred from the fact that 59 per cent of Storm Éowyn faults involved trees from nearby hedgerows and forestry?",
     "opts": [
-     "Clearing trees near lines could prevent a large share of future storm outages.",
+     "Clearing trees near lines could reduce the risk of future storm outages.",
      "Most power cuts during storms are caused by faulty equipment inside homes.",
      "Trees near power lines pose no real risk in normal weather.",
      "Co Leitrim has no forestry or hedgerows near its power lines."
     ],
     "a": 0,
-    "exp": "Since \"59 per cent of faults were attributable to trees from nearby hedgerows and forestry\", the Bill's cleared strips are meant to mitigate \"the risk of trees being blown down\" — removing that cause could prevent many outages. Home equipment is never mentioned (B); C and D contradict the passage, as Leitrim communities lost power for weeks because of trees."
+    "exp": "ESB Networks said trees were involved in 59 per cent of the recorded faults. Managing trees near overhead lines can reduce the risk that they damage the network and cause outages (A). The passage does not support B, C or D."
    },
    {
     "type": "tone",
