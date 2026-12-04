@@ -1,633 +1,746 @@
-# BinBin TEXT proofreading — 2026-12-03
-date: 2026-12-03 | 4 articles | read this WHOLE file, it is the complete job for today
+# BinBin TEXT proofreading — 2026-12-04
+date: 2026-12-04 | 4 articles | read this WHOLE file, it is the complete job for today
 
-# 2026-12-03  (Ireland national)
-date: 2026-12-03 | rank: 1 | topic: 勞資 | main level: B2
-file: articles/2026-12-03.json
+# 2026-12-04  (Ireland national)
+date: 2026-12-04 | rank: 1 | topic: 住房 | main level: B2
+file: articles/2026-12-04.json
 
 ## title
-Irish Unemployment Steady at 4.7%, but Youth Rate Edges Up
+Dublin Rents for New Tenants Near €2,500 After Rules Change
 
 ## summaries
-- summaryEn: Ireland's unemployment rate stayed at 4.7% in November, but the youth unemployment rate rose.
-- summaryZh: 愛爾蘭11月失業率持平4.7%，青年失業率升至11.7%。
-- summaryJa: アイルランドの11月の失業率は4.7%で横ばいだったが、若者の失業率は11.7%に上昇した。
-- summaryKo: 아일랜드의 11월 실업률은 4.7%로 변동이 없었지만 청년 실업률은 11.7%로 올랐다.
-- summaryEs: El desempleo en Irlanda se mantuvo en el 4,7% en noviembre, pero el juvenil subió al 11,7%.
-- summaryHi: आयरलैंड में नवंबर की बेरोज़गारी दर 4.7% पर स्थिर रही, लेकिन युवाओं की दर बढ़कर 11.7% हो गई।
+- summaryEn: New rules let landlords raise rents between tenants, so new rents in Dublin are near €2,500.
+- summaryZh: 新規讓房東換租時可調至市價，都柏林新租約月租逼近2,500歐元。
+- summaryJa: 規則変更で入居者交代時に家賃を市場水準にできるようになり、ダブリンの新規家賃は月2,500ユーロに迫る。
+- summaryKo: 규칙 변경 후 더블린의 신규 임대료가 월 2,500유로에 육박하고 있다.
+- summaryEs: Tras el cambio de normas, el alquiler para nuevos inquilinos en Dublín ronda los 2.500 euros al mes.
+- summaryHi: नए नियमों के बाद डबलिन में नए किरायेदारों का किराया लगभग €2,500 प्रति माह हो गया है।
 
 ## sources
-- The Irish Times: https://www.irishtimes.com/business/2026/12/02/unemployment-unchanged-at-47/
+- The Irish Times: https://www.irishtimes.com/ireland/2026/12/03/rent-for-new-tenancies-in-dublin-nears-2500-following-recent-rules-change/
+- RTÉ News: https://www.rte.ie/news/business/2026/1203/1601561-rent-rates-law/
 
 ## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
 
 ## level A2
-A2 P1 S1: New numbers show that jobs in Ireland are still strong.
-    zh: 新數據顯示，愛爾蘭的就業狀況依然強勁。
-A2 P1 S2: The Central Statistics Office (CSO) says the unemployment rate is 4.7%.
-    zh: 中央統計局（CSO）表示，失業率為4.7%。
-A2 P1 S3: This was the same in November as in October.
-    zh: 11月的數字和10月一樣。
-A2 P2 S1: About 140,000 people had no job in November.
-    zh: 11月約有14萬人沒有工作。
-A2 P2 S2: In October, the number was 142,600.
-    zh: 10月時這個數字是14萬2600人。
-A2 P2 S3: So the number went down a little.
-    zh: 所以人數稍微下降了。
-A2 P2 S4: But it is 4,100 higher than one year ago.
-    zh: 但比一年前多了4100人。
-A2 P3 S1: The number fell for both men and women.
-    zh: 男性和女性的失業人數都下降了。
-A2 P3 S2: There were 75,200 men and 64,800 women without a job.
-    zh: 共有7萬5200名男性和6萬4800名女性沒有工作。
-A2 P4 S1: Young people have a harder time.
-    zh: 年輕人的處境比較艱難。
-A2 P4 S2: For people aged 15 to 24, the rate went up to 11.7%.
-    zh: 15到24歲族群的失業率上升到11.7%。
-A2 P4 S3: Still, the total rate is close to a record low.
-    zh: 儘管如此，整體失業率仍接近歷史低點。
+A2 P1 S1: Rents for new tenants in Ireland are going up fast.
+    zh: 愛爾蘭新房客的房租正在快速上漲。
+A2 P1 S2: A new report from the Residential Tenancies Board (RTB) shows this.
+    zh: 住宅租賃委員會（RTB）的一份新報告顯示了這一點。
+A2 P1 S3: In County Dublin, a new home now costs about €2,449 a month.
+    zh: 在都柏林郡，一間新租的住處現在每月大約要2,449歐元。
+A2 P2 S1: Why is this happening?
+    zh: 為什麼會這樣？
+A2 P2 S2: The rules changed in March 2026.
+    zh: 規定在2026年3月改變了。
+A2 P2 S3: Now landlords can raise the rent to the market price when a new tenant moves in.
+    zh: 現在新房客搬進來時，房東可以把房租調到市場價格。
+A2 P2 S4: Before, rent rises were small.
+    zh: 以前，房租漲幅很小。
+A2 P2 S5: People who stay in their homes are still protected.
+    zh: 繼續住在原來住處的人仍然受到保護。
+A2 P3 S1: When a new tenant moved in, the rent went up by 24.5% on average.
+    zh: 新房客搬進來時，房租平均上漲了24.5%。
+A2 P3 S2: For people who stayed, it went up by about 1%.
+    zh: 對於繼續住下去的人，房租只漲了大約1%。
+A2 P4 S1: Rents in Cork and Limerick are now over €2,000 for the first time.
+    zh: 科克和利默里克的房租首次超過2,000歐元。
+A2 P4 S2: But landlords sent fewer eviction notices.
+    zh: 不過房東寄出的驅逐通知變少了。
+A2 P5 S1: Some politicians want the Government to stop the new rules.
+    zh: 一些政治人物希望政府停止新規定。
+A2 P5 S2: Are you looking for a new home?
+    zh: 你正在找新住處嗎？
+A2 P5 S3: You may need to pay much more than other tenants.
+    zh: 你可能需要比其他房客多付很多錢。
 
 ## level B1
-B1 P1 S1: Unemployment in Ireland stayed the same in November, according to new figures from the Central Statistics Office (CSO).
-    zh: 根據中央統計局（CSO）的最新數據，愛爾蘭11月的失業率維持不變。
-B1 P1 S2: The CSO is the State agency that collects official figures.
-    zh: 中央統計局是負責蒐集官方數據的國家機構。
-B1 P1 S3: The rate was 4.7%, the same as in October.
-    zh: 失業率為4.7%，與10月相同。
-B1 P1 S4: A year earlier, in November 2025, it was slightly lower at 4.6%.
-    zh: 一年前的2025年11月，失業率略低，為4.6%。
-B1 P2 S1: The CSO says about 140,000 people were unemployed last month.
-    zh: 中央統計局表示，上個月約有14萬人失業。
-B1 P2 S2: That is down from 142,600 in October.
-    zh: 這比10月的14萬2600人少。
-B1 P2 S3: However, it is 4,100 more than at the same time last year.
-    zh: 不過，比去年同期多了4100人。
-B1 P3 S1: The decline happened for both men and women.
-    zh: 男性和女性的失業人數都有下降。
-B1 P3 S2: The number of unemployed men dropped a little to 75,200, while the number of unemployed women fell from 67,000 to 64,800.
-    zh: 失業男性小幅減少至7萬5200人，失業女性則從6萬7000人降至6萬4800人。
-B1 P4 S1: The news was less good for young people.
-    zh: 對年輕人來說，消息就沒那麼好了。
-B1 P4 S2: Among people aged 15 to 24, the unemployment rate rose to 11.7%, up from 11.6% in October.
-    zh: 15到24歲族群的失業率從10月的11.6%升至11.7%。
-B1 P4 S3: This means more than one in nine young people who are working or looking for work do not have a job.
-    zh: 這表示在有工作或正在找工作的年輕人中，每九人就有超過一人沒有工作。
-B1 P5 S1: The CSO changes its figures to remove the effect of the seasons, because some jobs, like seasonal work in shops at Christmas, only last a few months.
-    zh: 中央統計局會調整數據以排除季節影響，因為有些工作，例如聖誕節期間的商店工作，只持續幾個月。
-B1 P5 S2: Even so, the overall rate is still close to the lowest level in Ireland's history.
-    zh: 即便如此，整體失業率仍接近愛爾蘭史上最低水準。
-B1 P6 S1: Many experts say that a rate below 5% means that almost everyone who wants a job can find one.
-    zh: 許多專家說，失業率低於5%代表幾乎每個想工作的人都能找到工作。
-B1 P6 S2: The figures suggest that the job market is still busy.
-    zh: 這些數據顯示就業市場依然活絡。
-B1 P6 S3: However, young people looking for their first job face more competition.
-    zh: 不過，找第一份工作的年輕人面臨更激烈的競爭。
+B1 P1 S1: Rents for new tenancies in Dublin are now close to €2,500 a month, according to a new report from the Residential Tenancies Board (RTB).
+    zh: 根據住宅租賃委員會（RTB）的新報告，都柏林新租約的房租現在每月接近2,500歐元。
+B1 P1 S2: The report looks at July to September 2026.
+    zh: 這份報告涵蓋2026年7月到9月。
+B1 P1 S3: In County Dublin, the average rent for a new tenancy was €2,449 a month, the highest in the country.
+    zh: 在都柏林郡，新租約的平均房租是每月2,449歐元，全國最高。
+B1 P1 S4: In Dublin city, it was €2,384.
+    zh: 在都柏林市則是2,384歐元。
+B1 P2 S1: The rules changed on 1 March 2026.
+    zh: 規定在2026年3月1日改變了。
+B1 P2 S2: Since then, landlords can raise the rent to the market level when one tenant leaves and a new one moves in.
+    zh: 從那時起，當一位房客搬走、新房客搬進來時，房東可以把房租調到市場水準。
+B1 P2 S3: Before the change, rent rises in many areas were limited to 2% a year.
+    zh: 改變之前，許多地區的房租漲幅每年限制在2%。
+B1 P2 S4: People who stay in their homes are still protected.
+    zh: 繼續住在原住處的人仍然受到保護。
+B1 P3 S1: The change shows clearly in the numbers.
+    zh: 這項改變在數字上很明顯。
+B1 P3 S2: When a new tenancy started, the rent went up by 24.5% on average.
+    zh: 新租約開始時，房租平均上漲了24.5%。
+B1 P3 S3: In homes where the same tenant stayed, rents rose by only about 1%.
+    zh: 在同一位房客繼續住的住處，房租只上漲了大約1%。
+B1 P4 S1: Across the country, the average rent for a new tenancy rose by 12.8% in a year to €1,953.
+    zh: 在全國，新租約的平均房租一年內上漲12.8%，達到1,953歐元。
+B1 P4 S2: Rents in Cork and Limerick went above €2,000 for the first time.
+    zh: 科克和利默里克的房租首次超過2,000歐元。
+B1 P4 S3: Limerick had the biggest rise, at 23.1%.
+    zh: 利默里克漲幅最大，達23.1%。
+B1 P4 S4: Donegal was the cheapest county, at €1,087.
+    zh: 多尼戈爾是最便宜的郡，為1,087歐元。
+B1 P5 S1: There was some good news too.
+    zh: 也有一些好消息。
+B1 P5 S2: Landlords sent 31% fewer eviction notices than a year earlier.
+    zh: 房東寄出的驅逐通知比一年前少了31%。
+B1 P5 S3: The number of landlords also grew to almost 105,000.
+    zh: 房東人數也增加到將近105,000人。
+B1 P5 S4: The RTB said these signs are important, but it is worried about the growing gap between old and new rents.
+    zh: RTB表示這些跡象很重要，但它擔心新舊房租之間的差距越來越大。
+B1 P6 S1: Sinn Féin wants the Government to drop the new rules.
+    zh: 新芬黨希望政府取消新規定。
+B1 P6 S2: An expert from the ESRI, Dr Rachel Slaymaker, said it is too early to know if the changes are working.
+    zh: 經濟與社會研究所（ESRI）的專家瑞秋·斯萊梅克博士表示，現在要知道這些改變是否有效還太早。
+B1 P6 S3: For young people in Ireland on a working holiday, this means a new flat or room will probably cost much more than the rent other tenants already pay.
+    zh: 對於在愛爾蘭打工度假的年輕人來說，這代表新的公寓或房間可能會比其他房客已經在付的房租貴很多。
 
 ## level B2
-B2 P1 S1: Ireland's unemployment rate held steady at 4.7% in November, according to the latest figures from the Central Statistics Office (CSO).
-    zh: 根據中央統計局（CSO）最新數據，愛爾蘭11月失業率持平於4.7%。
-B2 P1 S2: The seasonally adjusted rate was unchanged from October, but slightly higher than the 4.6% recorded in November 2025.
-    zh: 經季節調整後的失業率與10月相同，但略高於2025年11月的4.6%。
-B2 P2 S1: The number of people out of work fell to 140,000 last month, down from 142,600 in October.
-    zh: 上個月失業人數降至14萬人，低於10月的14萬2600人。
-B2 P2 S2: Compared with November 2025, however, the total has risen by 4,100.
-    zh: 不過，與2025年11月相比，失業人數增加了4100人。
-B2 P3 S1: Both men and women saw their unemployment numbers decline.
-    zh: 男性和女性的失業人數都有減少。
-B2 P3 S2: The figure for men edged down to 75,200 from 75,600, while the number of unemployed women dropped more sharply, from 67,000 to 64,800.
-    zh: 男性失業人數從7萬5600人小幅降至7萬5200人，女性失業人數則降幅較大，從6萬7000人降至6萬4800人。
-B2 P4 S1: Young people continue to face a much tougher job market.
-    zh: 年輕人持續面對嚴峻得多的就業市場。
-B2 P4 S2: The unemployment rate for those aged 15 to 24 rose to 11.7%, compared with a revised 11.6% in October.
-    zh: 15至24歲族群的失業率升至11.7%，10月的修正值為11.6%。
-B2 P4 S3: That is roughly two and a half times the rate for the workforce overall.
-    zh: 這大約是整體勞動力失業率的兩倍半。
-B2 P5 S1: Seasonal adjustment is used to remove regular patterns, such as temporary hiring before Christmas, so that one month can be fairly compared with another.
-    zh: 季節調整用來消除規律性的變化，例如聖誕節前的臨時招聘，讓各月份之間可以公平比較。
-B2 P5 S2: Even after this adjustment, the headline rate remains close to a historic low.
-    zh: 即使經過調整，整體失業率仍接近歷史低點。
-B2 P6 S1: Economists often regard a rate below 5% as close to full employment, when most people who want a job can find one.
-    zh: 經濟學家通常認為失業率低於5%就接近充分就業，也就是大多數想工作的人都能找到工作。
-B2 P6 S2: For the many students and working holiday visitors in Ireland, the figures point to a labour market that is still busy, though competition for entry-level roles appears stiffer.
-    zh: 對在愛爾蘭的眾多學生和打工度假者來說，這些數據顯示勞動市場依然活絡，但入門職位的競爭似乎更激烈。
+B2 P1 S1: Average rents for new tenancies in Dublin are approaching €2,500 a month, according to the latest figures from the Residential Tenancies Board (RTB).
+    zh: 根據住宅租賃委員會（RTB）的最新數據，都柏林新租約的平均房租正逼近每月2,500歐元。
+B2 P1 S2: The report, which covers the period from July to September 2026, found that the average new rent in County Dublin reached €2,449, the highest of any county, while in Dublin city it stood at €2,384.
+    zh: 這份涵蓋2026年7月至9月的報告發現，都柏林郡的新租約平均房租達到2,449歐元，為各郡最高，而都柏林市則為2,384歐元。
+B2 P2 S1: The figures follow a major change to rental rules on 1 March 2026.
+    zh: 這些數據出現在2026年3月1日租賃規定大幅改變之後。
+B2 P2 S2: Landlords are now allowed to reset rents to market levels between tenancies.
+    zh: 房東現在可以在新舊租約之間把房租重設為市場水準。
+B2 P2 S3: Previously, increases in rent pressure zones were capped at 2% a year or the rate of inflation, whichever was lower.
+    zh: 以前，租金壓力區的漲幅上限是每年2%或通膨率，以較低者為準。
+B2 P2 S4: Existing tenancies remain protected under the new system.
+    zh: 在新制度下，現有租約仍受到保護。
+B2 P3 S1: The impact is clear.
+    zh: 影響很明顯。
+B2 P3 S2: Where one tenancy ended and another began, rents jumped by an average of 24.5%.
+    zh: 在一份租約結束、另一份開始的情況下，房租平均跳升了24.5%。
+B2 P3 S3: This applied to 17% of the properties tracked.
+    zh: 這適用於被追蹤房屋中的17%。
+B2 P3 S4: In the remaining 83%, where tenants stayed put, rents rose by only about 1%.
+    zh: 在其餘83%房客沒有搬走的房屋中，房租只上漲了大約1%。
+B2 P4 S1: Nationally, the average rent for new tenancies climbed 12.8% year on year to €1,953, compared with €1,548 for existing tenancies.
+    zh: 在全國，新租約的平均房租年增12.8%，達到1,953歐元，而現有租約則為1,548歐元。
+B2 P4 S2: Rents in Cork and Limerick passed €2,000 for the first time, and Limerick, Galway and Sligo recorded the steepest increases, at 23.1%, 21.8% and 21% respectively.
+    zh: 科克和利默里克的房租首次超過2,000歐元，利默里克、高威和斯萊戈的漲幅最大，分別為23.1%、21.8%和21%。
+B2 P5 S1: On a more positive note, notices of termination fell by 31% compared with a year earlier, and the number of registered landlords rose to 104,925.
+    zh: 比較正面的是，終止租約通知比一年前減少了31%，登記的房東人數增加到104,925人。
+B2 P5 S2: The RTB also issued 1,264 compliance notices to landlords who failed to send the required rent-setting notice, and €152,000 in overcharged rent was returned to tenants.
+    zh: RTB也向沒有寄出規定的租金設定通知的房東發出1,264份合規通知，並有152,000歐元多收的房租退還給房客。
+B2 P5 S3: Its chief executive, Rosemary Steen, welcomed signs of stabilisation but expressed concern about the widening gap between new and existing rents.
+    zh: 執行長羅絲瑪麗·斯蒂恩對市場趨於穩定的跡象表示歡迎，但對新舊房租差距擴大表示擔憂。
+B2 P6 S1: Sinn Féin housing spokesman Eoin Ó Broin called on the Government to scrap the policy, while other opposition parties have demanded a rent freeze.
+    zh: 新芬黨住房發言人歐因·歐布羅因呼籲政府廢除這項政策，其他反對黨則要求凍漲房租。
+B2 P6 S2: However, Dr Rachel Slaymaker of the ESRI said it was too early to judge whether the changes, designed to keep landlords in the market, were working.
+    zh: 不過，ESRI的瑞秋·斯萊梅克博士表示，要判斷這些旨在把房東留在市場上的改變是否有效，現在還太早。
 
 ## level C1
-C1 P1 S1: Ireland's jobless rate remained static at 4.7% in November, the Central Statistics Office (CSO) has reported.
-    zh: 中央統計局（CSO）公布，愛爾蘭11月失業率停留在4.7%。
-C1 P1 S2: The seasonally adjusted figure was unchanged on October's reading, though fractionally above the 4.6% registered a year earlier.
-    zh: 經季節調整的數字與10月持平，但比一年前的4.6%略高一點。
-C1 P2 S1: The number of people out of work dipped to 140,000, from 142,600 the previous month.
-    zh: 失業人數從上個月的14萬2600人小降至14萬人。
-C1 P2 S2: On an annual basis, however, the jobless total has crept up by 4,100.
-    zh: 不過以年度計算，失業總數悄悄增加了4100人。
-C1 P3 S1: The monthly decline was shared across the sexes.
-    zh: 這次的月度下降在男女之間都有出現。
-C1 P3 S2: Male unemployment edged down to 75,200 from 75,600, whereas the female figure fell more markedly, from 67,000 to 64,800.
-    zh: 男性失業人數從7萬5600人微降至7萬5200人，女性則降得更明顯，從6萬7000人降至6萬4800人。
-C1 P4 S1: Younger workers, by contrast, continue to bear the brunt of a more competitive market.
-    zh: 相較之下，年輕勞工仍首當其衝，承受競爭更激烈的市場。
-C1 P4 S2: The rate among 15- to 24-year-olds climbed to 11.7%, up from a revised 11.6% in October, roughly two and a half times the national average.
-    zh: 15至24歲族群的失業率從10月修正後的11.6%攀升至11.7%，約為全國平均的兩倍半。
-C1 P4 S3: That disparity underlines how difficult it can be to gain a first foothold in the workforce.
-    zh: 這個落差凸顯出要在職場站穩第一步有多困難。
-C1 P5 S1: Seasonal adjustment strips out recurring fluctuations, such as the surge in temporary retail hiring before Christmas, allowing month-on-month comparisons to be made on a like-for-like basis.
-    zh: 季節調整會剔除反覆出現的波動，例如聖誕節前零售業臨時招聘的激增，讓逐月比較能在相同基礎上進行。
-C1 P5 S2: Even so adjusted, the headline rate hovers near a historic low.
-    zh: 即使經過這樣的調整，整體失業率仍徘徊在歷史低點附近。
-C1 P6 S1: Economists generally regard a rate below 5% as tantamount to full employment.
-    zh: 經濟學家普遍認為，失業率低於5%幾乎等同於充分就業。
-C1 P6 S2: For the sizeable cohort of international students and working holidaymakers in Ireland, the data suggest a labour market that is still robust, albeit one in which entry-level positions are more keenly contested.
-    zh: 對在愛爾蘭為數不少的國際學生和打工度假族群而言，這些數據顯示勞動市場依然穩健，只是入門職位的競爭更加激烈。
+C1 P1 S1: Rents for newly agreed tenancies in Dublin are edging towards €2,500 a month, the Residential Tenancies Board (RTB) has revealed.
+    zh: 住宅租賃委員會（RTB）透露，都柏林新簽租約的房租正逐步逼近每月2,500歐元。
+C1 P1 S2: Its latest report, covering the third quarter of 2026, puts the average new rent in County Dublin at €2,449, the steepest in the State, with Dublin city not far behind at €2,384.
+    zh: 其涵蓋2026年第三季的最新報告指出，都柏林郡新租約平均房租為2,449歐元，居全國之冠，都柏林市以2,384歐元緊追在後。
+C1 P2 S1: The data offer an early glimpse of the consequences of a contentious overhaul that took effect on 1 March 2026.
+    zh: 這些數據讓人初步窺見2026年3月1日生效、備受爭議的制度大改所帶來的後果。
+C1 P2 S2: Under the revised regime, landlords may reset rents to prevailing market rates whenever a tenancy changes hands.
+    zh: 在修訂後的制度下，每當租約易手，房東便可將房租重設為當前的市場行情。
+C1 P2 S3: Hitherto, rises in rent pressure zones had been capped at 2% annually or the rate of inflation, whichever was lower, and sitting tenants continue to enjoy that protection.
+    zh: 在此之前，租金壓力區的漲幅上限為每年2%或通膨率，以較低者為準，而現住房客仍繼續享有這項保護。
+C1 P3 S1: The divergence is stark.
+    zh: 兩者的落差十分懸殊。
+C1 P3 S2: In the 17% of tracked properties where a tenancy turned over, rents soared by an average of 24.5%, whereas the 83% of ongoing tenancies saw increases of roughly 1%.
+    zh: 在被追蹤房屋中有17%換了房客，其房租平均飆漲24.5%，而83%持續中的租約漲幅僅約1%。
+C1 P4 S1: Nationwide, the average rent for new tenancies surged 12.8% year on year to €1,953, eclipsing the €1,548 paid under existing agreements.
+    zh: 全國新租約的平均房租年增12.8%，衝上1,953歐元，遠高於現有租約所付的1,548歐元。
+C1 P4 S2: Cork and Limerick breached the €2,000 threshold for the first time, while Limerick, Galway and Sligo posted the sharpest increases, of 23.1%, 21.8% and 21% respectively.
+    zh: 科克和利默里克首度突破2,000歐元大關，而利默里克、高威和斯萊戈的漲幅最為劇烈，分別為23.1%、21.8%和21%。
+C1 P4 S3: Donegal remained the least expensive county, at €1,087.
+    zh: 多尼戈爾仍是最便宜的郡，為1,087歐元。
+C1 P5 S1: There were, nonetheless, some encouraging indicators.
+    zh: 儘管如此，仍有一些令人鼓舞的指標。
+C1 P5 S2: Notices of termination plummeted by 31% year on year, and the landlord population has swelled to 104,925.
+    zh: 終止租約通知年減31%，大幅下滑，房東人數也增加到104,925人。
+C1 P5 S3: The RTB has also cracked down on non-compliance, issuing 1,264 notices to landlords who neglected to file the mandatory rent-setting notice and recouping €152,000 in overcharged rent for tenants.
+    zh: RTB也嚴厲取締違規行為，向未依規定提交租金設定通知的房東發出1,264份通知，並為房客追回152,000歐元的超收房租。
+C1 P5 S4: Its chief executive, Rosemary Steen, described signs of stabilisation as significant but voiced unease at the widening chasm between new and existing rents.
+    zh: 執行長羅絲瑪麗·斯蒂恩形容趨穩的跡象意義重大，但對新舊房租之間日益擴大的鴻溝表示不安。
+C1 P6 S1: Sinn Féin's housing spokesman, Eoin Ó Broin, urged the Government to abandon the policy outright, and opposition parties have clamoured for a rent freeze.
+    zh: 新芬黨住房發言人歐因·歐布羅因敦促政府徹底放棄這項政策，反對黨也大聲疾呼凍漲房租。
+C1 P6 S2: Dr Rachel Slaymaker of the ESRI, however, cautioned that it was premature to determine whether the measures, intended to keep landlords in the market, were bearing fruit.
+    zh: 然而ESRI的瑞秋·斯萊梅克博士提醒，要判定這些旨在留住房東的措施是否已見成效，目前言之過早。
 
 ## level IELTS
-IELTS P1 S1: According to the most recent data published by the Central Statistics Office (CSO), Ireland's unemployment rate remained stable at 4.7% in November.
-    zh: 根據中央統計局（CSO）公布的最新數據，愛爾蘭11月失業率穩定維持在4.7%。
-IELTS P1 S2: This seasonally adjusted figure was identical to that of October, although it represented a marginal increase on the 4.6% recorded in November 2025.
-    zh: 這個經季節調整的數字與10月完全相同，但比2025年11月的4.6%略有上升。
-IELTS P2 S1: In absolute terms, the number of unemployed individuals declined to 140,000, compared with 142,600 in the preceding month.
-    zh: 以絕對數字而言，失業人數從前一個月的14萬2600人降至14萬人。
-IELTS P2 S2: Nevertheless, the total was 4,100 higher than it had been twelve months earlier.
-    zh: 儘管如此，總數仍比十二個月前多出4100人。
-IELTS P3 S1: This monthly reduction was evident among both men and women.
-    zh: 這次的月度減少在男性和女性中都很明顯。
-IELTS P3 S2: Male unemployment decreased slightly to 75,200 from 75,600, whereas female unemployment fell more substantially, from 67,000 to 64,800.
-    zh: 男性失業人數從7萬5600人略降至7萬5200人，而女性失業人數降幅較大，從6萬7000人降至6萬4800人。
-IELTS P4 S1: In contrast, the position of young people deteriorated marginally.
-    zh: 相比之下，年輕人的處境略為惡化。
-IELTS P4 S2: The unemployment rate among those aged 15 to 24 rose to 11.7%, up from a revised 11.6% in October.
-    zh: 15至24歲族群的失業率從10月修正後的11.6%升至11.7%。
-IELTS P4 S3: The November youth rate was approximately two and a half times the rate for the labour force as a whole.
-    zh: 11月的青年失業率約為整體勞動力失業率的兩倍半。
-IELTS P5 S1: It should be noted that seasonal adjustment is designed to eliminate predictable fluctuations, such as temporary recruitment in the retail sector prior to Christmas, thereby enabling meaningful comparisons between months.
-    zh: 值得注意的是，季節調整旨在消除可預期的波動，例如聖誕節前零售業的臨時招聘，從而讓各月份之間能進行有意義的比較。
-IELTS P5 S2: On this adjusted basis, the headline rate remains close to a historic low.
-    zh: 在這樣調整後的基礎上，整體失業率仍接近歷史低點。
-IELTS P6 S1: Economists commonly consider a rate below 5% to be broadly consistent with full employment.
-    zh: 經濟學家通常認為，低於5%的失業率大致符合充分就業。
-IELTS P6 S2: For the substantial population of international students and working holidaymakers in Ireland, the figures therefore indicate a resilient labour market, although securing an entry-level position may be contingent upon greater persistence.
-    zh: 因此，對在愛爾蘭人數眾多的國際學生和打工度假者而言，這些數據顯示勞動市場具有韌性，不過要找到入門職位，可能需要更多的堅持。
+IELTS P1 S1: According to the latest report from the Residential Tenancies Board (RTB), average rents for new tenancies in Dublin are now approaching €2,500 per month.
+    zh: 根據住宅租賃委員會（RTB）的最新報告，都柏林新租約的平均房租目前正逼近每月2,500歐元。
+IELTS P1 S2: The data, which relate to the period between July and September 2026, indicate that County Dublin recorded the highest average new rent of any county, at €2,449, while the corresponding figure for Dublin city was €2,384.
+    zh: 這些涵蓋2026年7月至9月的數據顯示，都柏林郡新租約平均房租為各郡最高，達2,449歐元，而都柏林市的相應數字為2,384歐元。
+IELTS P2 S1: These findings constitute some of the first evidence regarding the impact of a substantial regulatory reform introduced on 1 March 2026.
+    zh: 這些發現構成了關於2026年3月1日推行的重大法規改革之影響的首批證據之一。
+IELTS P2 S2: Under the new framework, landlords are permitted to reset rents to market levels between tenancies.
+    zh: 在新架構下，房東獲准在租約之間將房租重設為市場水準。
+IELTS P2 S3: Prior to this, increases in rent pressure zones were restricted to 2% per annum or the rate of inflation, whichever was lower; existing tenancies nevertheless remain protected.
+    zh: 在此之前，租金壓力區的漲幅限制為每年2%或通膨率，以較低者為準；不過現有租約仍然受到保護。
+IELTS P3 S1: Consequently, a pronounced disparity has emerged.
+    zh: 因此，出現了明顯的落差。
+IELTS P3 S2: Where a tenancy concluded and a new one commenced, which occurred in 17% of tracked properties, rents increased by an average of 24.5%.
+    zh: 在一份租約結束、新租約開始的情況下（占被追蹤房屋的17%），房租平均上漲24.5%。
+IELTS P3 S3: By contrast, the remaining 83% of ongoing tenancies experienced increases of approximately 1%.
+    zh: 相較之下，其餘83%持續中的租約漲幅約為1%。
+IELTS P4 S1: At a national level, the average rent for new tenancies rose by 12.8% year on year to €1,953, considerably higher than the figure of €1,548 for existing tenancies.
+    zh: 在全國層面，新租約的平均房租年增12.8%，達到1,953歐元，明顯高於現有租約的1,548歐元。
+IELTS P4 S2: Cork and Limerick exceeded €2,000 for the first time, and the most significant increases were observed in Limerick (23.1%), Galway (21.8%) and Sligo (21%).
+    zh: 科克和利默里克首度超過2,000歐元，而漲幅最顯著的是利默里克（23.1%）、高威（21.8%）和斯萊戈（21%）。
+IELTS P5 S1: Nevertheless, certain indicators are comparatively favourable.
+    zh: 儘管如此，某些指標相對樂觀。
+IELTS P5 S2: Notices of termination declined by 31% relative to the previous year, and the number of landlords rose to 104,925.
+    zh: 終止租約通知比前一年減少31%，房東人數則增加到104,925人。
+IELTS P5 S3: Furthermore, the RTB issued 1,264 compliance notices to landlords who had failed to submit the obligatory rent-setting notice, and €152,000 in overcharged rent was reimbursed to tenants.
+    zh: 此外，RTB向未提交規定之租金設定通知的房東發出1,264份合規通知，並有152,000歐元的超收房租退還給房客。
+IELTS P5 S4: The board's chief executive, Rosemary Steen, acknowledged that signs of stabilisation were important, while expressing concern about the growing gap between new and existing rents.
+    zh: 該委員會執行長羅絲瑪麗·斯蒂恩承認趨穩的跡象很重要，同時也對新舊房租差距擴大表示憂慮。
+IELTS P6 S1: The policy remains politically contentious.
+    zh: 這項政策在政治上仍具爭議。
+IELTS P6 S2: Sinn Féin's housing spokesman, Eoin Ó Broin, has demanded that the Government abolish it, and opposition parties advocate a rent freeze.
+    zh: 新芬黨住房發言人歐因·歐布羅因要求政府廢除該政策，反對黨則主張凍漲房租。
+IELTS P6 S3: Dr Rachel Slaymaker of the ESRI maintains, however, that it is too early to ascertain whether the reforms, which are intended to retain landlords in the market, are achieving their objective; any assessment is therefore contingent upon further data.
+    zh: 然而，ESRI的瑞秋·斯萊梅克博士認為，要確定這些旨在把房東留在市場上的改革是否達成目標還為時過早；因此任何評估都取決於更多數據。
 
-## reading questions (file reason/2026-12-03.json)
+## reading questions (file reason/2026-12-04.json)
 Q1 [main]: Which statement best captures the main point of the passage?
-   A. Irish unemployment rose sharply in November because of job losses in the retail sector.
-   B. Ireland's overall unemployment rate was unchanged at 4.7% in November and remains near a historic low, although youth unemployment rose slightly.  <- answer
-   C. The CSO has changed the way it calculates unemployment, making monthly comparisons impossible.
-   D. Unemployment among women increased while unemployment among men fell substantially.
-   explanation: The passage says the rate "remained stable at 4.7% in November" and "remains close to a historic low", while the youth rate "rose to 11.7%". Nothing suggests a sharp rise (A) or a change of method (C); female unemployment actually "fell more substantially, from 67,000 to 64,800" (D).
-Q2 [infer]: What can be inferred about the situation facing international students and working holidaymakers looking for work?
-   A. They are likely to find that entry-level jobs are almost impossible to obtain.
-   B. They will be unaffected by the labour market because they are not counted in the figures.
-   C. Jobs are generally available, but newcomers seeking junior roles may need to keep trying for longer.  <- answer
-   D. They will mostly find temporary retail work that disappears after Christmas.
-   explanation: The passage states the figures "indicate a resilient labour market, although securing an entry-level position may be contingent upon greater persistence" — work exists, but persistence may be needed. It does not say jobs are nearly impossible to find (A), that these groups are excluded from the figures (B), or that they will mostly get seasonal retail work (D); retail hiring is mentioned only as an example of what seasonal adjustment removes.
-Q3 [purpose]: Why does the writer explain what seasonal adjustment is designed to do?
-   A. To criticise the CSO for hiding the real level of unemployment.
-   B. To show that the monthly figures can be compared fairly by removing recurring seasonal changes.  <- answer
-   C. To suggest that Christmas recruitment is the main cause of falling unemployment.
-   D. To introduce a new statistic about the retail sector.
-   explanation: The writer says seasonal adjustment eliminates "predictable fluctuations, such as temporary recruitment in the retail sector prior to Christmas, thereby enabling meaningful comparisons between months." Removing those recurring effects makes the monthly figures comparable (B); it is not a criticism (A), retail hiring is only an example (C), and no retail statistic follows (D).
+   A. The RTB report shows that rents for all Dublin tenants have risen by about a quarter since March 2026.
+   B. Opposition parties have persuaded the Government to introduce a rent freeze in Dublin.
+   C. Early RTB data suggest the March 2026 reform has pushed rents for new tenancies sharply higher while existing tenancies remain largely protected, and its overall effect is still debated.  <- answer
+   D. Landlords are leaving the rental market in large numbers because of the new rules.
+   explanation: The passage reports new-tenancy rents "approaching €2,500" after the reform letting landlords "reset rents to market levels between tenancies", notes "existing tenancies nevertheless remain protected" and calls the policy "politically contentious". The 24.5% rise applied only to the 17% of properties with a new tenancy (A); opposition parties merely "advocate a rent freeze" (B); and the number of landlords actually "rose to 104,925" (D).
+Q2 [infer]: What can be inferred about a tenant who stays in the same rented home rather than moving?
+   A. They are likely to face a much smaller rent increase than someone starting a new tenancy.  <- answer
+   B. Their rent will automatically be reset to the market level each year.
+   C. They are entitled to a refund from the RTB for overcharged rent.
+   D. Their landlord must now issue them a notice of termination.
+   explanation: Ongoing tenancies "experienced increases of approximately 1%", compared with an average 24.5% where "a new one commenced", because "existing tenancies nevertheless remain protected". Resets happen only "between tenancies" (B); refunds went only to tenants who had been overcharged (C); and termination notices actually "declined by 31%" (D).
+Q3 [tone]: How would you describe Dr Rachel Slaymaker's view of the reform, as reported in the passage?
+   A. Enthusiastic: she says the reform has already succeeded.
+   B. Hostile: she wants the Government to abolish it immediately.
+   C. Indifferent: she believes rent levels are not important.
+   D. Cautious: she says it is too early to judge and more data are needed.  <- answer
+   explanation: She "maintains, however, that it is too early to ascertain whether the reforms ... are achieving their objective; any assessment is therefore contingent upon further data." It is Eoin Ó Broin, not Slaymaker, who "has demanded that the Government abolish it" (B), and she claims no success (A).
 
 
-# 2026-12-03-2  (Ireland national)
-date: 2026-12-03 | rank: 2 | topic: 科技 | main level: B2
-file: articles/2026-12-03-2.json
+# 2026-12-04-2  (Ireland national)
+date: 2026-12-04 | rank: 2 | topic: 經濟 | main level: B2
+file: articles/2026-12-04-2.json
 
 ## title
-New Bill to Give Ireland's Cyber Security Centre Stronger Powers
+Ireland's Tax Take Jumps Almost 10% to €106 Billion
 
 ## summaries
-- summaryEn: A new Irish bill would make key services protect themselves better from cyber attacks.
-- summaryZh: 內閣批准網路安全法案，強化關鍵服務防護與NCSC權力。
-- summaryJa: アイルランド政府がサイバーセキュリティ法案を承認し、重要サービスの防御と国家サイバーセキュリティセンターの権限を強化する。
-- summaryKo: 아일랜드 내각이 사이버보안 법안을 승인해 핵심 서비스 보호와 국가사이버보안센터의 권한을 강화한다.
-- summaryEs: El Gobierno aprobó un proyecto de ley de ciberseguridad que reforzaría la protección de servicios clave y los poderes del NCSC.
-- summaryHi: कैबिनेट ने साइबर सुरक्षा विधेयक को मंज़ूरी दी, जिससे ज़रूरी सेवाओं की सुरक्षा और NCSC की शक्तियाँ बढ़ेंगी।
+- summaryEn: Ireland collected almost 10 per cent more tax this year, but much of it comes from a few big companies.
+- summaryZh: 愛爾蘭前11個月稅收達1,064億歐元，年增近一成。
+- summaryJa: アイルランドの11月末までの税収は前年比約10%増の1064億ユーロに達した。
+- summaryKo: 아일랜드의 11월 말까지 세수가 약 10% 늘어 1,064억 유로에 달했다.
+- summaryEs: La recaudación fiscal de Irlanda subió casi un 10% hasta 106.400 millones de euros a finales de noviembre.
+- summaryHi: आयरलैंड का कर संग्रह नवंबर तक लगभग 10% बढ़कर €106.4 अरब हो गया, लेकिन कॉर्पोरेट कर पर निर्भरता की चेतावनी बनी हुई है।
 
 ## sources
-- Irish Legal News: https://www.irishlegal.com/articles/national-cyber-security-bill-2026-published
-- gov.ie: https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/press-releases/minister-jim-ocallaghan-to-publish-the-national-cyber-security-bill-2026/
+- RTÉ News: https://www.rte.ie/news/business/2026/1203/1601609-tax-revenues-to-end-november-up-almost-10-on-last-year/
 
 ## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
 
 ## level A2
-A2 P1 S1: The Government has a new plan to protect Ireland from online attacks.
-    zh: 政府提出新計畫，保護愛爾蘭免受網路攻擊。
-A2 P1 S2: Justice Minister Jim O'Callaghan will publish the National Cyber Security Bill.
-    zh: 司法部長吉姆·歐卡拉漢將公布《國家網路安全法案》。
-A2 P1 S3: A bill is a plan for a new law.
-    zh: 法案就是新法律的草案。
-A2 P2 S1: The bill follows EU rules.
-    zh: 這項法案依照歐盟的規定。
-A2 P2 S2: Important services must protect their computer systems better.
-    zh: 重要的服務必須更好地保護他們的電腦系統。
-A2 P2 S3: These include energy, transport, health and government offices.
-    zh: 這些服務包括能源、交通、醫療和政府機關。
-A2 P2 S4: They must also report attacks.
-    zh: 他們也必須通報攻擊事件。
-A2 P3 S1: The bill will also give more power to the National Cyber Security Centre (NCSC).
-    zh: 這項法案也會給國家網路安全中心（NCSC）更多權力。
-A2 P3 S2: It can check for dangers if a company agrees.
-    zh: 如果公司同意，它可以檢查是否有危險。
-A2 P3 S3: It can put sensors on computer networks to find attacks.
-    zh: 它可以在電腦網路上裝設感測器來發現攻擊。
-A2 P4 S1: In 2021, a big online attack hit Ireland's health service.
-    zh: 2021年，愛爾蘭的醫療服務遭到一次大規模網路攻擊。
-A2 P4 S2: The minister wants the new law to pass soon.
-    zh: 部長希望新法律能盡快通過。
+A2 P1 S1: Ireland is collecting more tax money this year.
+    zh: 愛爾蘭今年收到更多稅金。
+A2 P1 S2: From January to the end of November, the state got €106.4 billion in taxes.
+    zh: 從一月到十一月底，政府收了1,064億歐元的稅。
+A2 P1 S3: That is €9.5 billion more than last year.
+    zh: 這比去年多了95億歐元。
+A2 P1 S4: It is a rise of almost 10 per cent.
+    zh: 增加了將近10%。
+A2 P2 S1: Companies paid €34.7 billion in corporation tax.
+    zh: 企業繳了347億歐元的公司稅。
+A2 P2 S2: This is a tax on company profits.
+    zh: 這是針對公司利潤課的稅。
+A2 P2 S3: It went up by 18 per cent.
+    zh: 它增加了18%。
+A2 P2 S4: But the Department of Finance says the number is too high for a reason.
+    zh: 但財政部說，這個數字偏高是有原因的。
+A2 P2 S5: Some companies paid early, in September and October.
+    zh: 有些公司在九月和十月提早繳稅。
+A2 P3 S1: People paid €36.3 billion in income tax, up 7.6 per cent.
+    zh: 民眾繳了363億歐元的所得稅，增加7.6%。
+A2 P3 S2: More people have jobs, and pay is going up.
+    zh: 有工作的人變多了，薪水也在上漲。
+A2 P3 S3: VAT, a tax on things people buy, brought in €24.7 billion.
+    zh: 加值稅是對人們購買的東西課的稅，帶來247億歐元。
+A2 P4 S1: The Government spent €104.1 billion, 7 per cent more than last year.
+    zh: 政府支出1,041億歐元，比去年多7%。
+A2 P4 S2: Finance Minister Simon Harris says the money situation is quite good.
+    zh: 財政部長賽門·哈里斯說，財務狀況相當不錯。
+A2 P4 S3: But he warns that Ireland depends too much on a few big foreign companies.
+    zh: 但他警告，愛爾蘭太依賴少數幾家外國大公司。
 
 ## level B1
-B1 P1 S1: The Government has agreed to publish a new bill to protect Ireland from cyber attacks.
-    zh: 政府已同意公布一項保護愛爾蘭免受網路攻擊的新法案。
-B1 P1 S2: Justice Minister Jim O'Callaghan received Cabinet approval for the National Cyber Security Bill this week.
-    zh: 司法部長吉姆·歐卡拉漢本週就《國家網路安全法案》獲得內閣批准。
-B1 P2 S1: The bill brings an EU law, called the NIS2 Directive, into Irish law.
-    zh: 這項法案把一項名為NIS2指令的歐盟法律納入愛爾蘭法律。
-B1 P2 S2: It covers important areas such as energy, transport, health, public services and digital infrastructure.
-    zh: 它涵蓋能源、交通、醫療、公共服務和數位基礎設施等重要領域。
-B1 P2 S3: Organisations in these areas will have stronger duties to manage cyber risks, report attacks and check that their suppliers are safe.
-    zh: 這些領域的機構將負有更大的責任，必須管理網路風險、通報攻擊，並確認供應商是安全的。
-B1 P3 S1: The bill also gives the National Cyber Security Centre (NCSC) a proper legal basis for the first time.
-    zh: 這項法案也首次讓國家網路安全中心（NCSC）有正式的法律依據。
-B1 P3 S2: The centre will be able to check for threats when organisations agree, place sensors on networks to spot attacks and share warnings with others.
-    zh: 在機構同意的情況下，該中心將能檢查威脅、在網路上裝設感測器來發現攻擊，並與他人分享警告。
-B1 P3 S3: Twelve different authorities will watch over different sectors, with the NCSC leading them.
-    zh: 十二個不同的主管機關將監督不同的產業，由NCSC帶領。
-B1 P4 S1: Mr O'Callaghan said the bill is the biggest change to Ireland's cyber security laws since 2018.
-    zh: 歐卡拉漢說，這項法案是愛爾蘭自2018年以來網路安全法律最大的改變。
-B1 P4 S2: He wants the Oireachtas to pass it as a priority.
-    zh: 他希望國會優先通過它。
-B1 P4 S3: Many people remember the serious attack on the HSE's computer systems in 2021.
-    zh: 許多人還記得2021年HSE電腦系統遭受的嚴重攻擊。
+B1 P1 S1: Ireland's tax income has grown strongly this year.
+    zh: 愛爾蘭今年的稅收大幅成長。
+B1 P1 S2: Figures published this week show the state collected €106.4 billion in taxes between January and the end of November.
+    zh: 本週公布的數據顯示，從一月到十一月底，政府共收了1,064億歐元的稅。
+B1 P1 S3: That is €9.5 billion, or 9.7 per cent, more than in the same months of 2025.
+    zh: 這比2025年同期多了95億歐元，也就是9.7%。
+B1 P2 S1: Corporation tax, which companies pay on their profits, brought in €10.8 billion in November alone.
+    zh: 公司稅是企業就利潤繳納的稅，光是十一月就帶來108億歐元。
+B1 P2 S2: So far this year it has reached €34.7 billion, up 18 per cent.
+    zh: 今年到目前為止已達347億歐元，增加18%。
+B1 P2 S3: However, the Department of Finance says this figure looks higher than it really is, because some companies made payments early, in September and October, instead of later in the year.
+    zh: 不過，財政部說這個數字看起來比實際高，因為有些公司在九月和十月提早付款，而不是在年底較晚時才繳。
+B1 P3 S1: Income tax rose by 7.6 per cent to €36.3 billion, as more people are working and wages are rising.
+    zh: 所得稅增加7.6%，達到363億歐元，因為工作的人變多、薪資也在上漲。
+B1 P3 S2: VAT, the tax added to goods and services, reached €24.7 billion, which was close to what officials expected.
+    zh: 加值稅是加在商品和服務上的稅，達到247億歐元，接近官員的預期。
+B1 P4 S1: Government spending also increased, by 7 per cent to €104.1 billion.
+    zh: 政府支出也增加了7%，達到1,041億歐元。
+B1 P4 S2: This left a surplus of €9.2 billion, which means the state took in more than it spent.
+    zh: 這留下92億歐元的盈餘，意思是政府收入比支出多。
+B1 P5 S1: Finance Minister Simon Harris said the public finances were in fairly good shape.
+    zh: 財政部長賽門·哈里斯說，公共財政狀況相當好。
+B1 P5 S2: But he repeated a warning that Ireland depends too much on tax from a small number of large foreign companies.
+    zh: 但他再次警告，愛爾蘭太依賴少數大型外國公司繳的稅。
+B1 P5 S3: Public Expenditure Minister Jack Chambers said the extra spending shows the Government's support for public services.
+    zh: 公共支出部長傑克·錢伯斯說，增加的支出顯示政府對公共服務的支持。
 
 ## level B2
-B2 P1 S1: The Government has approved the publication of the National Cyber Security Bill, a major piece of legislation aimed at protecting Ireland's essential services from online attacks.
-    zh: 政府已批准公布《國家網路安全法案》，這是一項旨在保護愛爾蘭重要服務免受網路攻擊的重大立法。
-B2 P1 S2: Justice Minister Jim O'Callaghan secured Cabinet approval for the bill this week.
-    zh: 司法部長吉姆·歐卡拉漢本週為這項法案取得了內閣批准。
-B2 P2 S1: The bill transposes the EU's NIS2 Directive into Irish law.
-    zh: 這項法案將歐盟的NIS2指令轉化為愛爾蘭法律。
-B2 P2 S2: It will apply to a broad range of critical sectors, including energy, transport, health, public administration and digital infrastructure.
-    zh: 它將適用於廣泛的關鍵產業，包括能源、交通、醫療、公共行政和數位基礎設施。
-B2 P2 S3: Organisations in these sectors will face tougher obligations on cyber risk management, governance, incident reporting and the security of their supply chains.
-    zh: 這些產業的機構在網路風險管理、治理、事件通報和供應鏈安全方面，將面臨更嚴格的義務。
-B2 P3 S1: The legislation will also place the National Cyber Security Centre (NCSC) on a statutory footing.
-    zh: 這項立法也將賦予國家網路安全中心（NCSC）法定地位。
-B2 P3 S2: The centre will be allowed to carry out threat assessments with the consent of the organisations involved, deploy sensors to detect threats and share information to protect critical infrastructure.
-    zh: 該中心將可在相關機構同意下進行威脅評估，也可部署感測器偵測威脅，並分享資訊以保護關鍵基礎設施。
-B2 P3 S3: Twelve sectoral authorities will supervise compliance, with the NCSC acting as the lead authority.
-    zh: 十二個產業主管機關將監督法規遵循情況，由NCSC擔任主導機關。
-B2 P4 S1: Mr O'Callaghan described the bill as a significant expansion of the legal framework since the first NIS Directive was introduced in 2018.
-    zh: 歐卡拉漢形容，這項法案是自2018年首部NIS指令實施以來，法律框架的一次重大擴展。
-B2 P4 S2: He said he would push it through the Oireachtas as a priority.
-    zh: 他說會把它列為優先事項，推動國會通過。
-B2 P4 S3: The issue remains sensitive in Ireland after a ransomware attack severely disrupted the HSE in 2021.
-    zh: 自從2021年勒索軟體攻擊嚴重癱瘓HSE後，這個議題在愛爾蘭仍很敏感。
+B2 P1 S1: Ireland's tax revenues climbed by almost 10 per cent in the first eleven months of 2026, according to Exchequer figures published on Thursday.
+    zh: 根據週四公布的國庫數據，愛爾蘭2026年前十一個月的稅收成長將近10%。
+B2 P1 S2: Total receipts reached €106.4 billion by the end of November, an increase of €9.5 billion, or 9.7 per cent, on the same period last year.
+    zh: 截至十一月底，總收入達1,064億歐元，比去年同期增加95億歐元，即9.7%。
+B2 P2 S1: Corporation tax remained the biggest driver of growth.
+    zh: 公司稅仍是最大的成長動力。
+B2 P2 S2: Companies paid €10.8 billion in November, up 7.6 per cent, bringing the year-to-date total to €34.7 billion, a rise of 18 per cent.
+    zh: 企業十一月繳了108億歐元，增加7.6%，使年初至今總額達347億歐元，成長18%。
+B2 P2 S3: However, the Department of Finance said the cumulative figure had been artificially boosted by timing, as some payments that were due later were made in September and October.
+    zh: 不過，財政部表示，累計數字因時間因素而被人為推高，因為一些原本較晚到期的款項在九月和十月就已繳納。
+B2 P3 S1: Income tax, which reflects the strength of the jobs market and rising wages, brought in €36.3 billion, up 7.6 per cent.
+    zh: 所得稅反映出就業市場強勁與薪資上漲，帶來363億歐元，增加7.6%。
+B2 P3 S2: VAT receipts of €24.7 billion were 9.6 per cent higher and broadly in line with expectations.
+    zh: 加值稅收入247億歐元，增加9.6%，大致符合預期。
+B2 P4 S1: Government spending rose by 7 per cent to €104.1 billion, leaving an Exchequer surplus of €9.2 billion, €2.1 billion better than a year earlier.
+    zh: 政府支出增加7%至1,041億歐元，使國庫盈餘達92億歐元，比一年前多21億歐元。
+B2 P5 S1: Tánaiste and Minister for Finance Simon Harris said the public finances were in relatively good shape.
+    zh: 副總理兼財政部長賽門·哈里斯表示，公共財政狀況相對良好。
+B2 P5 S2: Nevertheless, he noted the Fiscal Advisory Council's warning about relying too heavily on corporation tax paid by a handful of multinationals, and said the Government must stick to its Medium-Term Plan.
+    zh: 儘管如此，他提到財政諮詢委員會的警告，即過度依賴少數跨國企業繳納的公司稅，並表示政府必須堅守其中期計畫。
+B2 P5 S3: Public Expenditure Minister Jack Chambers said the growth in spending reflected the Government's commitment to public services.
+    zh: 公共支出部長傑克·錢伯斯說，支出成長反映了政府對公共服務的承諾。
 
 ## level C1
-C1 P1 S1: Cabinet has signed off on the publication of the National Cyber Security Bill, a far-reaching measure designed to shore up the defences of Ireland's essential services against digital attacks.
-    zh: 內閣已批准公布《國家網路安全法案》，這項影響深遠的措施旨在加強愛爾蘭重要服務對數位攻擊的防禦。
-C1 P1 S2: The bill is being steered by Justice Minister Jim O'Callaghan.
-    zh: 這項法案由司法部長吉姆·歐卡拉漢主導推動。
-C1 P2 S1: At its core, the legislation transposes the EU's NIS2 Directive, extending stringent cyber security requirements across critical sectors such as energy, transport, health, public administration and digital infrastructure.
-    zh: 這項立法的核心是轉化歐盟的NIS2指令，把嚴格的網路安全要求擴及能源、交通、醫療、公共行政和數位基礎設施等關鍵產業。
-C1 P2 S2: Organisations in these fields will be subject to more rigorous obligations covering risk management, governance, incident reporting and supply-chain security.
-    zh: 這些領域的機構將受到更嚴格的義務約束，涵蓋風險管理、治理、事件通報和供應鏈安全。
-C1 P3 S1: The bill would also enshrine the National Cyber Security Centre (NCSC) in statute, conferring on it powers to conduct threat assessments with the consent of the bodies concerned, deploy sensors to detect intrusions and disseminate threat intelligence.
-    zh: 該法案也將以成文法確立國家網路安全中心（NCSC）的地位，賦予它在相關機構同意下進行威脅評估、部署感測器偵測入侵，以及傳播威脅情報的權力。
-C1 P3 S2: Oversight will be federated across twelve sectoral regulators, with the NCSC as the lead competent authority.
-    zh: 監督工作將分散由十二個產業監管機關負責，NCSC則為主導的主管機關。
-C1 P4 S1: Mr O'Callaghan characterised the bill as the most significant expansion of the State's cyber security framework since the original NIS Directive was transposed in 2018, and pledged to fast-track it through the Oireachtas.
-    zh: 歐卡拉漢形容，這項法案是自2018年轉化首部NIS指令以來，國家網路安全框架最重大的擴展，並承諾會加速推動國會通過。
-C1 P4 S2: The memory of the crippling 2021 ransomware attack on the HSE lends the measure added urgency.
-    zh: 2021年HSE遭受癱瘓性勒索軟體攻擊的記憶，讓這項措施更顯迫切。
+C1 P1 S1: Ireland's coffers swelled further this year, with tax receipts for the first eleven months of 2026 climbing to €106.4 billion, according to the latest Exchequer returns.
+    zh: 愛爾蘭國庫今年進一步充實，根據最新國庫收支報表，2026年前十一個月的稅收攀升至1,064億歐元。
+C1 P1 S2: The total represents an increase of €9.5 billion, or 9.7 per cent, on the corresponding period of 2025.
+    zh: 這個總額比2025年同期增加95億歐元，即9.7%。
+C1 P2 S1: Corporation tax once again accounted for the lion's share of the growth.
+    zh: 公司稅再次占了成長的最大部分。
+C1 P2 S2: November yielded €10.8 billion, up 7.6 per cent, lifting the cumulative take to €34.7 billion, a surge of 18 per cent.
+    zh: 十一月帶來108億歐元，增加7.6%，使累計稅收升至347億歐元，激增18%。
+C1 P2 S3: The Department of Finance cautioned, however, that the year-to-date figure had been artificially inflated because certain payments not due until later had been brought forward to September and October.
+    zh: 然而，財政部提醒，年初至今的數字被人為灌水，因為某些原本較晚才到期的款項被提前到九月和十月繳納。
+C1 P3 S1: Income tax, buoyed by robust employment and wage growth, generated €36.3 billion, a rise of 7.6 per cent, while VAT receipts of €24.7 billion were broadly in line with projections.
+    zh: 所得稅在強勁就業與薪資成長的支撐下，創造363億歐元的收入，增加7.6%，而加值稅收入247億歐元，大致符合預測。
+C1 P4 S1: Expenditure rose by 7 per cent to €104.1 billion, yielding an Exchequer surplus of €9.2 billion, an improvement of €2.1 billion year on year.
+    zh: 支出增加7%至1,041億歐元，產生92億歐元的國庫盈餘，比去年同期改善21億歐元。
+C1 P5 S1: Tánaiste and Finance Minister Simon Harris described the public finances as being in relatively good shape, but acknowledged the Fiscal Advisory Council's repeated warnings about an overreliance on corporation tax from a handful of multinationals.
+    zh: 副總理兼財政部長賽門·哈里斯形容公共財政狀況相對良好，但也承認財政諮詢委員會一再警告，過度依賴少數跨國企業的公司稅。
+C1 P5 S2: He insisted the Government must adhere to its Medium-Term Plan, while Public Expenditure Minister Jack Chambers argued that higher spending underscored a commitment to public services.
+    zh: 他堅持政府必須遵守中期計畫，而公共支出部長傑克·錢伯斯則主張，支出增加凸顯了對公共服務的承諾。
 
 ## level IELTS
-IELTS P1 S1: The Government has granted approval for the publication of the National Cyber Security Bill, a substantial legislative measure intended to strengthen the resilience of Ireland's essential services against cyber attacks.
-    zh: 政府已批准公布《國家網路安全法案》，這是一項重大的立法措施，旨在加強愛爾蘭重要服務抵禦網路攻擊的韌性。
-IELTS P1 S2: The bill is being introduced by the Minister for Justice, Jim O'Callaghan.
-    zh: 這項法案由司法部長吉姆·歐卡拉漢提出。
-IELTS P2 S1: Fundamentally, the legislation transposes the EU's NIS2 Directive into domestic law.
-    zh: 基本上，這項立法是把歐盟的NIS2指令轉化為國內法。
-IELTS P2 S2: Consequently, organisations operating in critical sectors, including energy, transport, health, public administration and digital infrastructure, will be required to comply with more demanding obligations regarding risk management, governance, incident reporting and supply-chain security.
-    zh: 因此，在能源、交通、醫療、公共行政和數位基礎設施等關鍵產業營運的機構，必須遵守在風險管理、治理、事件通報和供應鏈安全方面更嚴格的義務。
-IELTS P3 S1: In addition, the bill establishes the National Cyber Security Centre (NCSC) on a statutory basis.
-    zh: 此外，這項法案將賦予國家網路安全中心（NCSC）法定地位。
-IELTS P3 S2: The centre will be empowered to undertake threat assessments, contingent upon the consent of the organisations concerned, to deploy sensors for the purpose of detecting threats, and to share relevant information.
-    zh: 該中心將有權在相關機構同意的前提下進行威脅評估，也可部署感測器以偵測威脅，並分享相關資訊。
-IELTS P3 S3: Compliance will be monitored by twelve sectoral authorities, with the NCSC serving as the lead authority.
-    zh: 法規遵循情況將由十二個產業主管機關監督，NCSC則擔任主導機關。
-IELTS P4 S1: According to Mr O'Callaghan, the bill constitutes the most significant expansion of the national framework since the first NIS Directive was transposed in 2018, and he intends to prioritise its passage through the Oireachtas.
-    zh: 歐卡拉漢表示，這項法案是自2018年轉化首部NIS指令以來國家框架最重大的擴展，他打算優先推動其在國會通過。
-IELTS P4 S2: This is particularly pertinent given that a ransomware attack caused considerable disruption to the HSE in 2021.
-    zh: 考量到2021年一次勒索軟體攻擊曾對HSE造成相當大的混亂，這一點尤其切合時宜。
+IELTS P1 S1: Irish tax revenues rose substantially in 2026, with Exchequer returns indicating that total receipts for the period from January to the end of November amounted to €106.4 billion.
+    zh: 愛爾蘭2026年稅收大幅增加，國庫收支報表顯示，一月至十一月底的總收入達1,064億歐元。
+IELTS P1 S2: This constitutes an increase of €9.5 billion, or 9.7 per cent, relative to the equivalent period in the previous year.
+    zh: 這相當於比前一年同期增加95億歐元，即9.7%。
+IELTS P2 S1: Corporation tax remained the principal source of this growth.
+    zh: 公司稅仍是這波成長的主要來源。
+IELTS P2 S2: Receipts of €10.8 billion in November, up 7.6 per cent, raised the year-to-date total to €34.7 billion, representing an 18 per cent increase.
+    zh: 十一月收入108億歐元，增加7.6%，使年初至今總額升至347億歐元，增幅18%。
+IELTS P2 S3: Nevertheless, the Department of Finance emphasised that this figure had been artificially boosted, since a number of payments scheduled for later in the year had instead been made in September and October.
+    zh: 然而，財政部強調，這個數字被人為推高，因為一些原定在年底較晚時繳納的款項改在九月和十月就繳了。
+IELTS P3 S1: Income tax yielded €36.3 billion, an increase of 7.6 per cent that is largely attributable to sustained employment and rising wages.
+    zh: 所得稅帶來363億歐元，增加7.6%，主要歸因於持續的就業與薪資上漲。
+IELTS P3 S2: VAT receipts, at €24.7 billion, were broadly consistent with official forecasts.
+    zh: 加值稅收入為247億歐元，大致符合官方預測。
+IELTS P4 S1: Public expenditure grew by 7 per cent to €104.1 billion; consequently, the Exchequer recorded a surplus of €9.2 billion, a €2.1 billion improvement on the previous year.
+    zh: 公共支出增加7%至1,041億歐元；因此，國庫錄得92億歐元盈餘，比前一年改善21億歐元。
+IELTS P5 S1: Tánaiste and Finance Minister Simon Harris maintained that the public finances were in relatively good shape.
+    zh: 副總理兼財政部長賽門·哈里斯堅稱，公共財政狀況相對良好。
+IELTS P5 S2: However, he acknowledged concerns raised by the Fiscal Advisory Council regarding the country's excessive dependence on corporation tax from a small number of multinationals, and stressed that fiscal policy must remain consistent with the Medium-Term Plan.
+    zh: 然而，他承認財政諮詢委員會提出的疑慮，即國家過度依賴少數跨國企業的公司稅，並強調財政政策必須與中期計畫保持一致。
+IELTS P5 S3: Public Expenditure Minister Jack Chambers contended that the growth in spending demonstrated the Government's commitment to public services.
+    zh: 公共支出部長傑克·錢伯斯主張，支出成長顯示了政府對公共服務的承諾。
 
-## reading questions (file reason/2026-12-03.json)
+## reading questions (file reason/2026-12-04.json)
 Q1 [main]: What is the passage mainly about?
-   A. A bill that would bring an EU cyber security directive into Irish law, put the National Cyber Security Centre on a legal footing and impose stricter duties on organisations in key sectors.  <- answer
-   B. A ransomware attack on the HSE that happened earlier this year.
-   C. A decision by the EU to fine Ireland for failing to protect its essential services.
-   D. Plans to close the National Cyber Security Centre and replace it with twelve sectoral authorities.
-   explanation: The passage describes the National Cyber Security Bill, which "transposes the EU's NIS2 Directive into domestic law", "establishes the National Cyber Security Centre (NCSC) on a statutory basis" and requires organisations in critical sectors to meet "more demanding obligations". The HSE attack was "in 2021" (B); no fine is mentioned (C); the NCSC will serve "as the lead authority" alongside the twelve authorities, not be replaced (D).
-Q2 [infer]: What does the passage suggest about the NCSC's threat assessments?
-   A. The NCSC can carry them out on any organisation without warning.
-   B. They will be carried out only by the twelve sectoral authorities.
-   C. They are already required under the first NIS Directive, transposed in 2018.
-   D. The NCSC will need an organisation's agreement before assessing it.  <- answer
-   explanation: The centre will be empowered "to undertake threat assessments, contingent upon the consent of the organisations concerned" — so it needs their agreement, which rules out A. The twelve authorities monitor "compliance", not threat assessments (B), and these powers are presented as new under this bill, not as part of the 2018 law (C).
-Q3 [purpose]: Why does the writer mention the 2021 ransomware attack on the HSE?
-   A. To show that the HSE will be exempt from the new rules.
-   B. To argue that the bill is unnecessary because the HSE recovered.
-   C. To illustrate why the minister considers passing the bill a priority.  <- answer
-   D. To explain how the NCSC's sensors work.
-   explanation: Right after saying the minister "intends to prioritise its passage through the Oireachtas", the writer adds: "This is particularly pertinent given that a ransomware attack caused considerable disruption to the HSE in 2021." The attack is evidence of why the law matters; it does not suggest an exemption (A), say the bill is unnecessary (B) or describe the sensors (D).
+   A. Ireland's tax receipts rose strongly in the first eleven months of 2026, producing a large surplus, though reliance on corporation tax remains a concern.  <- answer
+   B. Corporation tax fell sharply in November, forcing the Government to cut public spending.
+   C. VAT has replaced corporation tax as the State's largest source of revenue.
+   D. The Fiscal Advisory Council has rejected the Government's Medium-Term Plan.
+   explanation: Receipts "amounted to €106.4 billion", up 9.7%, giving "a surplus of €9.2 billion", while the minister acknowledged concerns about "excessive dependence on corporation tax". November corporation tax was "up 7.6 per cent" and spending grew 7% (B); VAT was €24.7 billion, well below corporation tax (C); the Council raised concerns but did not reject the plan (D).
+Q2 [infer]: Why might the corporation tax total for the full year look less impressive than the 18 per cent rise to date suggests?
+   A. Because multinational companies are expected to leave Ireland in December.
+   B. Because some payments normally due later in the year were made early, so later months may bring in less.  <- answer
+   C. Because income tax receipts are expected to fall below forecast.
+   D. Because the Department of Finance plans to refund corporation tax to small firms.
+   explanation: The Department "emphasised that this figure had been artificially boosted, since a number of payments scheduled for later in the year had instead been made in September and October" — money brought forward will not arrive later. Nothing mentions firms leaving (A), weak income tax (C, it rose 7.6%), or refunds (D).
+Q3 [purpose]: Why does the writer mention the Fiscal Advisory Council?
+   A. To show that the Council has praised the Government's spending increases.
+   B. To explain how VAT forecasts are prepared.
+   C. To introduce a note of caution about the source of the strong tax figures.  <- answer
+   D. To announce that the Council will take over fiscal policy.
+   explanation: Harris "acknowledged concerns raised by the Fiscal Advisory Council regarding the country's excessive dependence on corporation tax from a small number of multinationals" — a warning balancing the good news. The Council is not linked to praise of spending (A), VAT forecasts (B) or taking over policy (D).
 
 
-# 2026-12-03-3  (Ireland national)
-date: 2026-12-03 | rank: 3 | topic: 環境 | main level: B2
-file: articles/2026-12-03-3.json
+# 2026-12-04-3  (Ireland national)
+date: 2026-12-04 | rank: 3 | topic: 經濟 | main level: B2
+file: articles/2026-12-04-3.json
 
 ## title
-Met Éireann Launches Daily Flood Forecast to Help the Public Prepare
+Central Bank Tells Banks to Do More for Scam Victims
 
 ## summaries
-- summaryEn: Ireland's weather service now shows the flood risk for the next three days on its website.
-- summaryZh: 氣象局推出每日洪水預報，提供未來三天各郡淹水風險。
-- summaryJa: アイルランド気象局が、今後3日間の郡ごとの洪水リスクを示す毎日の洪水予報を開始した。
-- summaryKo: 아일랜드 기상청이 앞으로 3일간 각 카운티의 홍수 위험을 알려 주는 일일 홍수 예보를 시작했다.
-- summaryEs: Met Éireann lanza un pronóstico diario de inundaciones con el riesgo por condado para los próximos tres días.
-- summaryHi: मेट एरन ने रोज़ाना बाढ़ पूर्वानुमान शुरू किया, जो अगले तीन दिनों में हर काउंटी का बाढ़ जोखिम बताता है।
+- summaryEn: Ireland's Central Bank wants banks to help scam victims more.
+- summaryZh: 愛爾蘭央行要求銀行加強調查詐騙並協助受害者。
+- summaryJa: アイルランド中央銀行は、銀行に詐欺被害者への支援強化を求めた。
+- summaryKo: 아일랜드 중앙은행이 은행들에 사기 피해자를 더 도우라고 요구했다.
+- summaryEs: El Banco Central de Irlanda pide a los bancos que ayuden más a las víctimas de estafas.
+- summaryHi: आयरलैंड के केंद्रीय बैंक ने बैंकों से ठगी के शिकार लोगों की ज़्यादा मदद करने को कहा।
 
 ## sources
-- RTÉ News: https://www.rte.ie/news/ireland/2026/1202/1601385-flood-forecast-service/
-- The Irish Times: https://www.irishtimes.com/ireland/2026/12/02/new-flood-forecast-service-launched-by-met-eireann/
+- RTÉ News: https://www.rte.ie/news/business/2026/1204/1601640-fraud-central-bank/
 
 ## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
 
 ## level A2
-A2 P1 S1: Met Éireann is Ireland's weather service.
-    zh: Met Éireann是愛爾蘭的氣象局。
-A2 P1 S2: It has started a new flood forecast on its website.
-    zh: 它在網站上推出了新的洪水預報。
-A2 P1 S3: It shows the flood risk for the next three days.
-    zh: 預報會顯示未來三天的淹水風險。
-A2 P2 S1: The forecast looks at rain, rivers, water on roads and the sea.
-    zh: 預報會考量降雨、河流、道路積水和海洋狀況。
-A2 P2 S2: Maps use colours to show the risk.
-    zh: 地圖用顏色表示風險高低。
-A2 P2 S3: The levels go from "Normal" to "Extremely High".
-    zh: 等級從「正常」到「極高」。
-A2 P2 S4: The forecast also gives advice to the public.
-    zh: 預報也會給民眾建議。
-A2 P3 S1: Met Éireann will update it two times a day.
-    zh: Met Éireann每天會更新兩次。
-A2 P3 S2: In very bad weather, it will update it more often.
-    zh: 天氣非常惡劣時，會更常更新。
-A2 P3 S3: It shows the risk for each county and the coast.
-    zh: 它會顯示每個郡和沿海地區的風險。
-A2 P4 S1: Minister James Browne said good information helps people make the right choices.
-    zh: 部長詹姆斯·布朗說，好的資訊能幫助人們做出正確的選擇。
-A2 P4 S2: Earlier this year, Storm Chandra caused bad floods in towns like Enniscorthy.
-    zh: 今年稍早，風暴Chandra在恩尼斯科西等城鎮造成嚴重水災。
+A2 P1 S1: Ireland's Central Bank wants banks to do more for scam victims.
+    zh: 愛爾蘭中央銀行希望銀行為詐騙受害者多做一些事。
+A2 P1 S2: It published a new report on the problem today.
+    zh: 它今天針對這個問題發表了一份新報告。
+A2 P2 S1: In some scams, a criminal tricks a person.
+    zh: 在一些詐騙中，罪犯會欺騙一個人。
+A2 P2 S2: The person then sends money to the criminal.
+    zh: 那個人接著就把錢匯給罪犯。
+A2 P2 S3: The tricks include fake investment ads and fake love stories.
+    zh: 這些騙術包括假的投資廣告和假的愛情故事。
+A2 P2 S4: Some criminals also pretend to be the bank.
+    zh: 有些罪犯也會假裝是銀行。
+A2 P3 S1: These scams are growing fast.
+    zh: 這類詐騙增加得很快。
+A2 P3 S2: Last year, they took €74.8 million.
+    zh: 去年，它們騙走了7480萬歐元。
+A2 P3 S3: More than one in ten people in Ireland say they were victims.
+    zh: 愛爾蘭有超過十分之一的人說自己曾是受害者。
+A2 P4 S1: The Central Bank says banks must check every scam quickly.
+    zh: 中央銀行說，銀行必須迅速調查每一件詐騙。
+A2 P4 S2: They should not wait for the customer to complain.
+    zh: 它們不應該等客戶投訴。
+A2 P4 S3: Victims should tell their bank about a scam very soon.
+    zh: 受害者應該儘快把詐騙告訴自己的銀行。
+A2 P4 S4: Then they have a better chance to get their money back.
+    zh: 這樣他們拿回錢的機會就比較大。
 
 ## level B1
-B1 P1 S1: Met Éireann, Ireland's national weather service, has launched a new daily flood forecast on its website.
-    zh: 愛爾蘭國家氣象局Met Éireann在其網站上推出了新的每日洪水預報。
-B1 P1 S2: The service shows the possible risk of flooding over the next three days.
-    zh: 這項服務顯示未來三天可能的淹水風險。
-B1 P2 S1: The forecast brings together information about the weather, rivers, surface water and coastal conditions.
-    zh: 預報整合了天氣、河流、地表水和沿海狀況的資訊。
-B1 P2 S2: Colour-coded maps show the level of risk, from "Normal" up to "Extremely High".
-    zh: 以顏色區分的地圖顯示風險等級，從「正常」一直到「極高」。
-B1 P2 S3: It also explains what might happen and gives advice to the public.
-    zh: 它也會說明可能發生的狀況，並提供民眾建議。
-B1 P3 S1: The forecast will be updated twice a day, and more often during extreme weather.
-    zh: 預報每天更新兩次，遇到極端天氣時會更頻繁更新。
-B1 P3 S2: It covers every county and coastal areas, and it works alongside Met Éireann's existing weather warnings.
-    zh: 它涵蓋每個郡和沿海地區，並與Met Éireann現有的天氣警報搭配使用。
-B1 P4 S1: Minister for Local Government James Browne welcomed the service.
-    zh: 地方政府部長詹姆斯·布朗對這項服務表示歡迎。
-B1 P4 S2: He said timely information is essential to help people make good decisions.
-    zh: 他說，及時的資訊對幫助人們做出好的決定至關重要。
-B1 P4 S3: Rosemarie Lawlor, who leads Met Éireann's flood forecasting team, called it an important step in giving guidance directly to the public.
-    zh: 帶領Met Éireann洪水預報團隊的羅絲瑪麗·勞勒表示，這是直接向民眾提供指引的重要一步。
-B1 P5 S1: Flooding is a growing worry in Ireland.
-    zh: 淹水在愛爾蘭是日益令人擔心的問題。
-B1 P5 S2: Earlier this year, the River Slaney burst its banks in Enniscorthy, Co Wexford, during Storm Chandra.
-    zh: 今年稍早風暴Chandra期間，斯萊尼河在韋克斯福德郡的恩尼斯科西河水暴漲溢出河岸。
+B1 P1 S1: Ireland's Central Bank has told banks and payment companies to do more to help people who lose money to scams.
+    zh: 愛爾蘭中央銀行要求銀行和支付公司多幫助因詐騙而損失金錢的人。
+B1 P1 S2: Its new review looked at a type of fraud in which criminals trick customers into sending money themselves.
+    zh: 它的新審查針對一種詐騙：罪犯騙客戶自己把錢匯出去。
+B1 P2 S1: The tricks include fake investment ads online, romance scams and criminals who pretend to be from the customer's bank.
+    zh: 騙術包括網路上的假投資廣告、愛情詐騙，以及假冒客戶銀行人員的罪犯。
+B1 P2 S2: This kind of fraud is now 45 per cent of all payment fraud by value, or €74.8 million.
+    zh: 以金額計算，這類詐騙現在占所有支付詐騙的45%，也就是7480萬歐元。
+B1 P2 S3: In 2024, it was 35 per cent.
+    zh: 2024年時，這個比例是35%。
+B1 P2 S4: More than one in ten people in Ireland said they were victims of fraud last year, compared with 3.9 per cent in 2019.
+    zh: 愛爾蘭有超過十分之一的人說自己去年曾是詐騙受害者，2019年則是3.9%。
+B1 P3 S1: The review looked at the main banks and some payment firms.
+    zh: 審查涵蓋主要銀行和一些支付公司。
+B1 P3 S2: It found that they have spent money on stopping fraud.
+    zh: 審查發現，它們已經花錢防止詐騙。
+B1 P3 S3: But in some cases, banks only investigated fully after a customer made a complaint.
+    zh: 但在某些案例中，銀行要等客戶投訴後才全面調查。
+B1 P3 S4: Some decisions about refunds were also unclear and not consistent.
+    zh: 有些退款決定也不清楚、不一致。
+B1 P4 S1: The Central Bank says banks should investigate scams quickly and carefully, without waiting for a complaint.
+    zh: 中央銀行說，銀行應該迅速且仔細地調查詐騙，不要等到有人投訴。
+B1 P4 S2: In one case, a customer sent more than €200,000 after seeing fake investment ads.
+    zh: 在一個案例中，一名客戶看到假投資廣告後匯出了超過20萬歐元。
+B1 P4 S3: In another, a romance scam victim lost over €100,000 in four months, but the bank paid it all back because it had made a mistake.
+    zh: 在另一個案例中，一名愛情詐騙受害者在四個月內損失超過10萬歐元，但由於銀行自己犯了錯，銀行全額退還。
+B1 P5 S1: Deputy Governor Colm Kincaid said scams are getting more clever, so banks must make their defences stronger.
+    zh: 副總裁科姆·金凱德說，詐騙越來越高明，所以銀行必須加強防禦。
+B1 P5 S2: Victims should report a scam to their bank as soon as possible to have a better chance of getting money back.
+    zh: 受害者應該儘快向銀行通報詐騙，才有比較大的機會拿回錢。
 
 ## level B2
-B2 P1 S1: Met Éireann has launched a new daily flood forecast service, giving the public a three-day outlook on the risk of flooding across the country.
-    zh: Met Éireann推出新的每日洪水預報服務，讓民眾掌握全國未來三天的淹水風險展望。
-B2 P2 S1: Published on the forecaster's website, the service summarises weather, river, surface water and coastal conditions.
-    zh: 這項服務發布在氣象局網站上，彙整天氣、河流、地表水和沿海狀況。
-B2 P2 S2: Colour-coded maps rate the risk on a scale from "Normal" to "Extremely High", with details of the expected impacts and advice on how to stay safe.
-    zh: 以顏色區分的地圖把風險分級，從「正常」到「極高」，並附上預期影響的細節和如何保持安全的建議。
-B2 P3 S1: The forecast will be updated twice daily, and more frequently during extreme weather.
-    zh: 預報每天更新兩次，遇到極端天氣時會更頻繁更新。
-B2 P3 S2: Developed with partners in the Flood Forecasting and Warning Service, it highlights potential flood risk for individual counties and coastal areas, complementing Met Éireann's existing warnings.
-    zh: 這項服務是與洪水預報及警報服務的合作夥伴共同開發，標示各郡和沿海地區可能的淹水風險，補充Met Éireann現有的警報。
-B2 P4 S1: Minister for Local Government James Browne said timely information is essential in helping people make informed decisions.
-    zh: 地方政府部長詹姆斯·布朗說，及時的資訊對幫助人們做出明智決定至關重要。
-B2 P4 S2: Rosemarie Lawlor, head of Met Éireann's Flood Forecasting Division, described the service as an important development in providing guidance directly to the public.
-    zh: Met Éireann洪水預報部門主管羅絲瑪麗·勞勒形容，這項服務是直接向民眾提供指引的重要進展。
-B2 P5 S1: The launch follows serious flooding earlier this year, when the River Slaney burst its banks in Enniscorthy, Co Wexford, during Storm Chandra.
-    zh: 這項服務推出之前，今年稍早曾發生嚴重水災，當時風暴Chandra期間斯萊尼河在韋克斯福德郡的恩尼斯科西河水暴漲溢出河岸。
+B2 P1 S1: The Central Bank of Ireland has called on banks and payment firms to do more to protect and support victims of scams.
+    zh: 愛爾蘭中央銀行呼籲銀行和支付公司加強保護和支援詐騙受害者。
+B2 P1 S2: Its review, published on 4 December, focused on authorised push payment (APP) fraud, in which criminals use social engineering to manipulate customers into transferring money themselves.
+    zh: 它於12月4日發表的審查聚焦於「授權推送支付」（APP）詐騙，也就是罪犯利用社交工程操縱客戶自行轉帳。
+B2 P2 S1: Common tactics include fake investment advertisements, romance scams and criminals impersonating a customer's bank.
+    zh: 常見手法包括假投資廣告、愛情詐騙，以及罪犯冒充客戶的銀行。
+B2 P2 S2: APP fraud now accounts for 45 per cent of all payment fraud by value, or €74.8 million, up from 35 per cent in 2024.
+    zh: 以金額計算，APP詐騙現在占所有支付詐騙的45%，即7480萬歐元，高於2024年的35%。
+B2 P2 S3: More than 10 per cent of people in Ireland reported being a fraud victim last year, compared with 3.9 per cent in 2019.
+    zh: 愛爾蘭有超過10%的人表示自己去年曾是詐騙受害者，而2019年只有3.9%。
+B2 P3 S1: The review covered the main retail banks and several payment firms, which recorded 43 per cent of fraudulent payments in 2025.
+    zh: 審查涵蓋主要零售銀行和數家支付公司，它們在2025年記錄了43%的詐騙支付。
+B2 P3 S2: While firms have invested in prevention, the regulator expects more progress on investigations, tracing stolen funds, refunds, oversight and support for vulnerable customers.
+    zh: 雖然業者已投資於預防，但監管機構期望在調查、追查被盜資金、退款、監督及支援弱勢客戶方面有更多進展。
+B2 P4 S1: In some cases, full investigations took place only after a customer complained, and some refund decisions lacked transparency and consistency.
+    zh: 在某些案例中，完整調查是在客戶投訴後才進行，而且有些退款決定缺乏透明度和一致性。
+B2 P4 S2: The Central Bank said firms must investigate promptly and thoroughly without waiting for a complaint.
+    zh: 中央銀行表示，業者必須迅速且徹底地調查，不能等到客戶投訴。
+B2 P4 S3: One customer sent over €200,000 after seeing fake investment ads, while a romance scam victim transferred more than €100,000 in four months and was refunded in full because of the bank's own error.
+    zh: 一名客戶看到假投資廣告後匯出超過20萬歐元；另一名愛情詐騙受害者在四個月內轉出超過10萬歐元，因銀行自身的錯誤而獲得全額退款。
+B2 P5 S1: Deputy Governor Colm Kincaid warned that firms must strengthen their defences as scams become more sophisticated.
+    zh: 副總裁科姆·金凱德警告，隨著詐騙越來越精密，業者必須強化防禦。
+B2 P5 S2: Victims are advised to report a scam to their bank or payment provider as soon as possible to improve their chances of recovering money.
+    zh: 建議受害者儘快向銀行或支付業者通報詐騙，以提高追回金錢的機會。
 
 ## level C1
-C1 P1 S1: Met Éireann has unveiled a daily flood forecast service, offering the public a three-day outlook on flood risk nationwide.
-    zh: Met Éireann推出了每日洪水預報服務，為民眾提供全國未來三天的淹水風險展望。
-C1 P2 S1: Hosted on the forecaster's website, the service distils weather, river, surface water and coastal conditions into colour-coded maps, which grade the threat on a scale running from "Normal" to "Extremely High" and spell out the likely impacts alongside practical advice.
-    zh: 這項服務放在氣象局網站上，把天氣、河流、地表水和沿海狀況濃縮成以顏色區分的地圖，將威脅從「正常」到「極高」分級，並清楚說明可能的影響和實用建議。
-C1 P3 S1: It will be refreshed twice a day, and more frequently when extreme weather looms.
-    zh: 它每天更新兩次，極端天氣逼近時更新得更頻繁。
-C1 P3 S2: Devised in tandem with partners in the Flood Forecasting and Warning Service, it pinpoints potential risk at county level and along the coast, supplementing rather than replacing existing warnings.
-    zh: 這項服務與洪水預報及警報服務的合作夥伴攜手設計，精確指出郡級和沿海的潛在風險，是補充而非取代現有的警報。
-C1 P4 S1: Minister for Local Government James Browne hailed the initiative, arguing that timely information is indispensable if people are to make informed decisions.
-    zh: 地方政府部長詹姆斯·布朗對此舉表示讚揚，認為若要讓人們做出明智決定，及時的資訊不可或缺。
-C1 P4 S2: Rosemarie Lawlor, who heads the Flood Forecasting Division, called it a significant step towards furnishing guidance directly to the public.
-    zh: 洪水預報部門主管羅絲瑪麗·勞勒稱，這是朝直接向民眾提供指引邁出的重要一步。
-C1 P5 S1: The launch comes in the wake of severe flooding earlier this year, when the River Slaney burst its banks in Enniscorthy, Co Wexford, during Storm Chandra.
-    zh: 這項服務是在今年稍早的嚴重水災之後推出的，當時風暴Chandra期間斯萊尼河在韋克斯福德郡的恩尼斯科西河水暴漲溢出河岸。
+C1 P1 S1: The Central Bank of Ireland has urged lenders and payment firms to step up their efforts on behalf of scam victims.
+    zh: 愛爾蘭中央銀行敦促放款機構和支付公司為詐騙受害者加把勁。
+C1 P1 S2: Its review scrutinised authorised push payment (APP) fraud, whereby criminals deploy social engineering to dupe customers into transferring funds themselves.
+    zh: 它的審查仔細檢視了「授權推送支付」（APP）詐騙，即罪犯運用社交工程誘騙客戶自行轉出資金。
+C1 P2 S1: Typical ploys range from bogus investment advertisements and romance scams to fraudsters masquerading as the victim's own bank.
+    zh: 典型的騙局從假投資廣告、愛情詐騙，到冒充受害者自家銀行的詐騙犯都有。
+C1 P2 S2: APP fraud now represents 45 per cent of payment fraud by value, some €74.8 million, up from 35 per cent in 2024.
+    zh: 以金額計算，APP詐騙現在占支付詐騙的45%，約7480萬歐元，高於2024年的35%。
+C1 P2 S3: Over one in ten people in Ireland said they had fallen victim to fraud last year, against 3.9 per cent in 2019.
+    zh: 愛爾蘭超過十分之一的人說自己去年成了詐騙受害者，相較之下2019年為3.9%。
+C1 P3 S1: The review encompassed the main retail banks and several payment firms, which accounted for 43 per cent of fraudulent payments logged in 2025.
+    zh: 審查涵蓋主要零售銀行和數家支付公司，它們占2025年所登記詐騙支付的43%。
+C1 P3 S2: Although firms have poured resources into prevention, the regulator expects tangible improvements in investigations, fund tracing, redress, oversight and support for vulnerable customers.
+    zh: 雖然業者已在預防上投入大量資源，但監管機構期望在調查、資金追查、賠償、監督及支援弱勢客戶方面看到具體改善。
+C1 P4 S1: Some thorough investigations were launched only once a customer had lodged a complaint, and certain refund decisions lacked transparency and consistency.
+    zh: 有些徹底調查直到客戶正式投訴後才展開，而某些退款決定缺乏透明度與一致性。
+C1 P4 S2: The Central Bank insists that firms investigate promptly and rigorously rather than waiting to be prompted.
+    zh: 中央銀行堅持業者應迅速而嚴謹地調查，而不是等人催促。
+C1 P4 S3: In one case, a customer handed over more than €200,000 after being lured by fake investment ads; in another, a romance scam victim transferred upwards of €100,000 within four months and was fully reimbursed owing to the bank's error.
+    zh: 在一個案例中，一名客戶受假投資廣告引誘，交出超過20萬歐元；在另一個案例中，一名愛情詐騙受害者在四個月內轉出逾10萬歐元，因銀行的錯誤而獲全額償還。
+C1 P5 S1: Deputy Governor Colm Kincaid cautioned that firms must bolster their defences as scams grow ever more sophisticated.
+    zh: 副總裁科姆·金凱德告誡，隨著詐騙日益精密，業者必須強化防禦。
+C1 P5 S2: Victims are urged to alert their payment provider without delay, as swift reporting improves the odds of recovery.
+    zh: 當局呼籲受害者立即通知支付業者，因為迅速通報能提高追回損失的機會。
 
 ## level IELTS
-IELTS P1 S1: Met Éireann has introduced a daily flood forecast service that provides the public with a three-day assessment of flood risk throughout the country.
-    zh: Met Éireann推出了每日洪水預報服務，為民眾提供全國未來三天的淹水風險評估。
-IELTS P2 S1: Available on the organisation's website, the service consolidates information on weather, river, surface water and coastal conditions.
-    zh: 這項服務可在該機構網站上取得，整合了天氣、河流、地表水和沿海狀況的資訊。
-IELTS P2 S2: Risk levels are presented on colour-coded maps, ranging from "Normal" to "Extremely High", accompanied by an indication of probable impacts and appropriate public advice.
-    zh: 風險等級以顏色區分的地圖呈現，範圍從「正常」到「極高」，並附有可能影響的說明和適當的民眾建議。
-IELTS P3 S1: The forecast will be updated twice daily, and with greater frequency during periods of extreme weather.
-    zh: 預報每天更新兩次，在極端天氣期間會更頻繁地更新。
-IELTS P3 S2: Having been developed in collaboration with partners in the Flood Forecasting and Warning Service, it identifies potential risk for individual counties and coastal areas, thereby complementing existing warnings.
-    zh: 它是與洪水預報及警報服務的合作夥伴共同開發，標示各郡和沿海地區的潛在風險，從而補充現有的警報。
-IELTS P4 S1: Minister for Local Government James Browne stated that timely information is essential in enabling people to make informed decisions.
-    zh: 地方政府部長詹姆斯·布朗表示，及時的資訊對讓人們做出明智決定至關重要。
-IELTS P4 S2: Similarly, Rosemarie Lawlor, Head of the Flood Forecasting Division, characterised the service as a substantial development in the provision of guidance directly to the public.
-    zh: 同樣地，洪水預報部門主管羅絲瑪麗·勞勒將這項服務描述為直接向民眾提供指引的重大進展。
-IELTS P5 S1: The initiative follows considerable flooding earlier this year, when the River Slaney burst its banks in Enniscorthy, Co Wexford, during Storm Chandra.
-    zh: 這項措施是在今年稍早相當嚴重的水災之後推出的，當時風暴Chandra期間斯萊尼河在韋克斯福德郡的恩尼斯科西河水暴漲溢出河岸。
+IELTS P1 S1: The Central Bank of Ireland has called upon banks and payment providers to substantially strengthen their support for fraud victims.
+    zh: 愛爾蘭中央銀行呼籲銀行和支付業者大幅加強對詐騙受害者的支援。
+IELTS P1 S2: Its review examined authorised push payment (APP) fraud, whereby criminals employ social engineering to persuade customers to transfer money themselves.
+    zh: 它的審查檢視了「授權推送支付」（APP）詐騙，即罪犯運用社交工程說服客戶自行轉帳。
+IELTS P2 S1: Such schemes frequently involve fraudulent investment advertisements, romance scams or the impersonation of a customer's bank.
+    zh: 這類騙局常涉及詐騙性的投資廣告、愛情詐騙或冒充客戶的銀行。
+IELTS P2 S2: APP fraud now constitutes 45 per cent of payment fraud by value (€74.8 million), a considerable increase from 35 per cent in 2024.
+    zh: 以金額計算，APP詐騙現在占支付詐騙的45%（7480萬歐元），較2024年的35%大幅增加。
+IELTS P2 S3: Over 10 per cent of Irish people reported having been a fraud victim last year, compared with 3.9 per cent in 2019.
+    zh: 超過10%的愛爾蘭人表示去年曾是詐騙受害者，而2019年為3.9%。
+IELTS P3 S1: The review encompassed the principal retail banks and several payment firms, which collectively recorded 43 per cent of fraudulent payments in 2025.
+    zh: 審查涵蓋主要零售銀行和數家支付公司，它們在2025年共記錄了43%的詐騙支付。
+IELTS P3 S2: Although firms have invested in prevention, the regulator nevertheless anticipates further progress regarding investigations, fund tracing, compensation, oversight and assistance for vulnerable customers.
+    zh: 雖然業者已投資於預防，監管機構仍期望在調查、資金追查、賠償、監督及協助弱勢客戶方面有進一步進展。
+IELTS P4 S1: Certain comprehensive investigations were initiated only subsequent to a customer complaint, and some refund decisions lacked transparency and consistency.
+    zh: 某些全面調查要到客戶投訴之後才展開，而且有些退款決定缺乏透明度和一致性。
+IELTS P4 S2: The Central Bank therefore stipulates that firms must investigate promptly and thoroughly, rather than making action contingent upon a complaint.
+    zh: 因此，中央銀行規定業者必須迅速且徹底地調查，而不是以投訴作為採取行動的前提。
+IELTS P4 S3: In one case, a customer transferred in excess of €200,000 after encountering fraudulent investment advertisements, whereas a romance scam victim transferred over €100,000 within four months and was fully reimbursed owing to the bank's error.
+    zh: 在一個案例中，一名客戶看到詐騙投資廣告後轉出超過20萬歐元，而一名愛情詐騙受害者在四個月內轉出逾10萬歐元，因銀行的錯誤而獲得全額償還。
+IELTS P5 S1: Deputy Governor Colm Kincaid emphasised that firms are obliged to reinforce their defences as scams become increasingly sophisticated.
+    zh: 副總裁科姆·金凱德強調，隨著詐騙日益精密，業者有義務強化防禦。
+IELTS P5 S2: Victims are advised to report any scam to their provider at the earliest opportunity, since prompt reporting enhances the likelihood of recovering funds.
+    zh: 建議受害者盡早向業者通報任何詐騙，因為及時通報能提高追回資金的可能性。
 
-## reading questions (file reason/2026-12-03.json)
+## reading questions (file reason/2026-12-04.json)
 Q1 [main]: Which statement best summarises the passage?
-   A. Met Éireann has stopped issuing weather warnings and replaced them with flood maps.
-   B. Met Éireann has launched a daily three-day flood risk forecast for the public, combining several types of information on colour-coded maps.  <- answer
-   C. The River Slaney burst its banks this week, causing widespread damage in Wexford.
-   D. The Minister for Local Government has criticised Met Éireann for slow flood warnings.
-   explanation: The passage says Met Éireann "has introduced a daily flood forecast service that provides the public with a three-day assessment of flood risk", consolidating weather, river, surface water and coastal information on "colour-coded maps". It "complement[s] existing warnings" rather than replacing them (A); the Slaney flood was "earlier this year" (C); the minister supports the service (D).
-Q2 [infer]: What can be inferred about how often the forecast is updated during periods of extreme weather?
-   A. It is updated more than twice a day.  <- answer
-   B. It is updated only once a day.
-   C. It is not updated at all until the storm has passed.
-   D. It is updated once every three days.
-   explanation: The passage says the forecast "will be updated twice daily, and with greater frequency during periods of extreme weather" — so during extreme weather it is updated more than twice a day. This rules out once a day (B), no updates (C) and every three days (D); "three-day" refers to how far ahead the forecast looks.
-Q3 [tone]: What is the attitude of James Browne and Rosemarie Lawlor towards the new service?
-   A. Sceptical and doubtful
-   B. Indifferent
-   C. Positive and supportive  <- answer
-   D. Anxious and alarmed
-   explanation: Browne "stated that timely information is essential in enabling people to make informed decisions", and Lawlor "characterised the service as a substantial development in the provision of guidance directly to the public". Both speak favourably, so they are not sceptical (A), indifferent (B) or alarmed (D).
+   A. Banks in Ireland have eliminated authorised push payment fraud through new technology.
+   B. The Central Bank is fining banks that refused to refund romance scam victims.
+   C. Fraud in Ireland has fallen since 2019 thanks to better customer awareness.
+   D. The Central Bank wants banks and payment firms to do more to support victims of growing APP fraud, including investigating promptly and consistently.  <- answer
+   explanation: The Central Bank "has called upon banks and payment providers to substantially strengthen their support for fraud victims" and "stipulates that firms must investigate promptly and thoroughly", as APP fraud rose to "45 per cent of payment fraud by value". Fraud has not been eliminated (A) and victim rates rose from 3.9% to over 10% (C); no fines are mentioned (B).
+Q2 [infer]: What does the passage suggest about how some firms handled fraud cases before the review?
+   A. Some only investigated thoroughly once a customer had complained.  <- answer
+   B. All firms refunded every victim in full within four months.
+   C. Firms refused to invest any money in fraud prevention.
+   D. Firms reported every case directly to the Gardaí.
+   explanation: "Certain comprehensive investigations were initiated only subsequent to a customer complaint", which is why the Bank says action should not be "contingent upon a complaint". Refunds were sometimes inconsistent, not universal (B); "firms have invested in prevention" (C); Garda reporting is not mentioned (D).
+Q3 [purpose]: Why does the writer include the advice in the final sentence?
+   A. To argue that victims are mainly to blame for scams.
+   B. To give readers a practical step that improves their chances of getting money back.  <- answer
+   C. To show that providers no longer need to investigate scams.
+   D. To explain how scammers make fake investment advertisements.
+   explanation: "Victims are advised to report any scam to their provider at the earliest opportunity, since prompt reporting enhances the likelihood of recovering funds" — practical guidance with a stated benefit. It does not blame victims (A), excuse providers (C) or describe scam techniques (D).
 
 
-# 2026-12-03-4  (Ireland national)
-date: 2026-12-03 | rank: 4 | topic: 社會 | main level: B2
-file: articles/2026-12-03-4.json
+# 2026-12-04-4  (Ireland national)
+date: 2026-12-04 | rank: 4 | topic: 環境 | main level: B2
+file: articles/2026-12-04-4.json
 
 ## title
-Late-Night Christmas Trains Return to Dublin From Tonight
+New Law Would Let ESB Cut Trees Faster to Prevent Storm Power Cuts
 
 ## summaries
-- summaryEn: Irish Rail is running extra late-night trains in Dublin for Christmas, at normal fares.
-- summaryZh: 愛爾蘭鐵路今晚起加開聖誕深夜列車，至12月19日。
-- summaryJa: アイルランド鉄道が今夜から12月19日まで、ダブリンでクリスマスの深夜列車を運行する。
-- summaryKo: 아일랜드 철도가 오늘 밤부터 12월 19일까지 더블린에서 크리스마스 심야 열차를 운행한다.
-- summaryEs: Irish Rail ofrece trenes nocturnos de Navidad en Dublín desde esta noche hasta el 19 de diciembre.
-- summaryHi: आयरिश रेल आज रात से 19 दिसंबर तक डबलिन में क्रिसमस की देर रात वाली ट्रेनें चलाएगी।
+- summaryEn: A new Irish law would let ESB cut trees near power lines quickly to stop storm power cuts.
+- summaryZh: 新法案擬讓ESB在暴風雨前後更快修剪電線旁樹木，減少停電。
+- summaryJa: 新法案により、ESBは嵐の前後に電線近くの木をより迅速に伐採できるようになる。
+- summaryKo: 새 법안은 ESB가 폭풍 전후로 전선 근처 나무를 더 빨리 벨 수 있도록 한다.
+- summaryEs: Un nuevo proyecto de ley permitiría a ESB cortar árboles junto a las líneas eléctricas antes y después de las tormentas.
+- summaryHi: नया विधेयक ESB को तूफ़ानों से पहले और बाद में बिजली लाइनों के पास पेड़ जल्दी काटने की शक्ति देगा।
 
 ## sources
-- TheJournal.ie: https://www.thejournal.ie/irish-rail-late-night-trains-7245504-Dec2026/
+- RTÉ News: https://www.rte.ie/news/ireland/2026/1203/1601646-esb-storm-powers/
 
 ## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
 
 ## level A2
-A2 P1 S1: Irish Rail is starting late-night trains for Christmas.
-    zh: 愛爾蘭鐵路公司將為聖誕節推出深夜列車。
-A2 P1 S2: They begin tonight, Thursday 3 December.
-    zh: 列車從今晚，也就是12月3日星期四開始行駛。
-A2 P1 S3: They will run until 19 December.
-    zh: 它們會一直行駛到12月19日。
-A2 P2 S1: The trains run on Thursday, Friday and Saturday nights.
-    zh: 列車在每週四、週五和週六晚上行駛。
-A2 P2 S2: They leave Dublin city centre late at night.
-    zh: 列車深夜從都柏林市中心出發。
-A2 P2 S3: The last train leaves Pearse station at 2.10am.
-    zh: 末班車凌晨2點10分從皮爾斯站開出。
-A2 P3 S1: There are DART trains to Howth and Greystones.
-    zh: 有開往霍斯和格雷斯通斯的DART列車。
-A2 P3 S2: There are also trains to Maynooth, Dundalk and Kildare.
-    zh: 也有開往梅努斯、鄧多克和基爾代爾的列車。
-A2 P3 S3: Many people go out in the city in December, and these trains help them get home.
-    zh: 12月很多人會到市區玩，這些列車能幫助他們回家。
-A2 P4 S1: Tickets cost the normal price.
-    zh: 車票是一般價格。
-A2 P4 S2: Weekly, monthly and yearly tickets are also fine to use.
-    zh: 週票、月票和年票也可以使用。
-A2 P4 S3: Security staff will be on the trains.
-    zh: 列車上會有保全人員。
-A2 P4 S4: Some train times at Drumcondra station are changing too.
-    zh: 德拉姆康德拉站的部分列車時間也會改變。
+A2 P1 S1: The Government wants a new law to help keep the lights on in storms.
+    zh: 政府想要一條新法律，幫助在暴風雨中保持供電。
+A2 P1 S2: The law would give ESB Networks more power.
+    zh: 這條法律會給ESB Networks更多權力。
+A2 P1 S3: ESB Networks looks after Ireland's power lines.
+    zh: ESB Networks負責管理愛爾蘭的電線。
+A2 P1 S4: Its workers could go onto land and cut trees near the lines.
+    zh: 它的工人可以進入土地，砍伐電線附近的樹木。
+A2 P2 S1: Storm Éowyn was very bad.
+    zh: 風暴埃奧溫非常嚴重。
+A2 P2 S2: About 768,000 homes and businesses lost power.
+    zh: 大約76萬8千戶住家和商家停電。
+A2 P2 S3: Most problems came from trees.
+    zh: 大部分問題來自樹木。
+A2 P2 S4: Trees caused 59 per cent of the faults on the lines.
+    zh: 線路故障中有59%是樹木造成的。
+A2 P2 S5: Some people in Co Leitrim had no power for three weeks.
+    zh: 利特里姆郡有些人停電長達三週。
+A2 P3 S1: Now ESB must tell landowners seven days before it comes.
+    zh: 現在ESB必須在前往之前七天通知地主。
+A2 P3 S2: The new law would end this rule in an emergency.
+    zh: 新法律會在緊急情況下取消這項規定。
+A2 P3 S3: Landowners would get money for their trees.
+    zh: 地主會因他們的樹木得到補償金。
+A2 P4 S1: Farmers say the money must be fair.
+    zh: 農民說補償金必須公平。
+A2 P4 S2: The Government hopes the law will start by summer 2027.
+    zh: 政府希望這條法律在2027年夏天前開始實施。
 
 ## level B1
-B1 P1 S1: Irish Rail is operating extra late-night trains in Dublin for the Christmas season.
-    zh: 愛爾蘭鐵路公司在聖誕節期間於都柏林加開深夜列車。
-B1 P1 S2: The services start tonight, Thursday 3 December, and will run on Thursday, Friday and Saturday nights until 19 December.
-    zh: 這項服務從今晚，也就是12月3日星期四開始，每週四、週五和週六晚上行駛，直到12月19日。
-B1 P2 S1: The trains leave Dublin city centre late at night.
-    zh: 列車在深夜從都柏林市中心出發。
-B1 P2 S2: DART services leave Pearse station at 12.30am and 1.30am for Howth, and Connolly station at 12.35am and 1.35am for Greystones.
-    zh: DART列車在凌晨12點30分和1點30分從皮爾斯站開往霍斯，並在凌晨12點35分和1點35分從康諾利站開往格雷斯通斯。
-B1 P2 S3: Other trains go north to Dundalk, west to Maynooth and south-west to Kildare.
-    zh: 其他列車往北開到鄧多克、往西開到梅努斯、往西南開到基爾代爾。
-B1 P2 S4: The latest train leaves Pearse at 2.10am for Maynooth.
-    zh: 最晚的一班車凌晨2點10分從皮爾斯站開往梅努斯。
-B1 P3 S1: Passengers will pay normal fares, and weekly, monthly and annual season tickets can be used.
-    zh: 乘客支付一般票價，週票、月票和年票的定期票都可以使用。
-B1 P3 S2: Irish Rail says security staff will travel on the trains.
-    zh: 愛爾蘭鐵路公司表示，保全人員會隨車同行。
-B1 P4 S1: The late trains are useful for commuters and people going to Christmas parties and nights out in the city.
-    zh: 深夜列車對通勤族以及參加聖誕派對和到市區過夜生活的人很有用。
-B1 P4 S2: Irish Rail has also revised some train times at Drumcondra station, and these changes are expected to last until February or March 2027.
-    zh: 愛爾蘭鐵路公司也調整了德拉姆康德拉站的部分列車時間，這些改變預計會持續到2027年2月或3月。
+B1 P1 S1: A new law could give ESB Networks more power to cut trees near electricity lines before and after big storms.
+    zh: 一條新法律可能讓ESB Networks有更多權力，在大風暴前後砍伐電線附近的樹木。
+B1 P1 S2: The Bill comes from the Department of Climate, Energy and the Environment.
+    zh: 這項法案來自氣候、能源與環境部。
+B1 P1 S3: It would let ESB workers go onto private land to do this work.
+    zh: 它會讓ESB的工人進入私人土地進行這項工作。
+B1 P2 S1: At the moment, ESB has to give landowners seven days' notice.
+    zh: 目前，ESB必須提前七天通知地主。
+B1 P2 S2: Under the new law, it would not need to wait in an emergency, for example to bring back power, keep people safe or protect the network.
+    zh: 根據新法律，在緊急情況下，例如為了恢復供電、保障民眾安全或保護電網，它不需要等待。
+B1 P3 S1: The Government wants the change because trees caused most of the damage during Storm Éowyn.
+    zh: 政府想要這項改變，是因為在風暴埃奧溫期間，大部分損害是樹木造成的。
+B1 P3 S2: The storm left 768,000 homes and businesses without electricity.
+    zh: 這場風暴讓76萬8千戶住家和商家沒有電。
+B1 P3 S3: ESB Networks says 59 per cent of the faults involved trees from nearby hedges and forests.
+    zh: ESB Networks表示，59%的故障與附近樹籬和森林的樹木有關。
+B1 P3 S4: Some people in Co Leitrim had no power for up to three weeks.
+    zh: 利特里姆郡有些人停電長達三週。
+B1 P4 S1: The Bill would also create clear strips along power lines, called forestry corridors, so trees are less likely to fall on them.
+    zh: 這項法案也會沿著電線建立空曠的狹長地帶，稱為「林地廊道」，讓樹木比較不會倒在電線上。
+B1 P4 S2: Landowners would get notice and could give their views, and there would be rules for payments.
+    zh: 地主會收到通知並可以表達意見，而且會有關於補償的規定。
+B1 P4 S3: Since the storm, ESB has worked with more than 1,900 forest owners.
+    zh: 自風暴以來，ESB已與超過1,900位森林擁有者合作。
+B1 P5 S1: Brian Smyth of Leitrim Public Participation Network welcomed the plan.
+    zh: 利特里姆公眾參與網絡的布萊恩·史密斯對這項計畫表示歡迎。
+B1 P5 S2: Local councillor Gary Prior, whose family had no power for 16 days, says farmers must be paid fairly.
+    zh: 地方議員蓋瑞·普萊爾的家人曾停電16天，他說農民必須得到公平的補償。
+B1 P5 S3: The Irish Farmers' Association wants talks first.
+    zh: 愛爾蘭農民協會希望先進行談判。
+B1 P5 S4: The Government hopes the law will be in place by summer 2027.
+    zh: 政府希望這條法律在2027年夏天前到位。
 
 ## level B2
-B2 P1 S1: Irish Rail's late-night Christmas trains return to Dublin from tonight, giving revellers a way home after festive nights out.
-    zh: 愛爾蘭鐵路公司的聖誕深夜列車今晚起重返都柏林，讓狂歡的人在節慶夜晚後有車可以回家。
-B2 P1 S2: The services will run on Thursday, Friday and Saturday nights from 3 December until 19 December.
-    zh: 這些班次將從12月3日到12月19日的每週四、週五和週六晚上行駛。
-B2 P2 S1: Late DART services will leave Pearse at 12.30am and 1.30am, calling at all stations to Howth, while trains from Connolly at 12.35am and 1.35am will serve all stations to Greystones.
-    zh: 深夜DART列車將在凌晨12點30分和1點30分從皮爾斯站出發，停靠開往霍斯的所有車站；凌晨12點35分和1點35分從康諾利站出發的列車，則停靠開往格雷斯通斯的所有車站。
-B2 P2 S2: Northbound trains from Pearse at 12.40am and 1.40am will run as far as Dundalk.
-    zh: 凌晨12點40分和1點40分從皮爾斯站出發的北行列車，將一路開到鄧多克。
-B2 P3 S1: There are also late services to Maynooth, departing Pearse at 12.27am and 2.10am, and to Kildare, departing at 11.55pm and 1.58am and serving Drumcondra and all stations from Park West.
-    zh: 另外也有開往梅努斯的深夜班次，於凌晨12點27分和2點10分從皮爾斯站出發；開往基爾代爾的班次則於晚上11點55分和凌晨1點58分出發，停靠德拉姆康德拉以及帕克西站起的所有車站。
-B2 P4 S1: Standard fares apply, and weekly, monthly and annual season tickets will be valid.
-    zh: 採用標準票價，週票、月票和年票的定期票都有效。
-B2 P4 S2: Irish Rail says security personnel will be on board.
-    zh: 愛爾蘭鐵路公司表示，車上會有保全人員。
-B2 P5 S1: Separately, the company has altered its timetable at Drumcondra station, with the changes expected to remain in place until February or March 2027.
-    zh: 另外，該公司已調整德拉姆康德拉站的時刻表，這些變更預計將維持到2027年2月或3月。
+B2 P1 S1: Proposed legislation would grant ESB Networks wider powers to enter land and cut back trees near power lines before and after severe storms.
+    zh: 擬議的立法將賦予ESB Networks更廣泛的權力，讓其在嚴重風暴前後進入土地並修剪電線附近的樹木。
+B2 P1 S2: The Bill, from the Department of Climate, Energy and the Environment, would also remove the seven-day notice requirement when urgent action is needed to restore supply, protect public safety or prevent damage to the network.
+    zh: 這項由氣候、能源與環境部提出的法案，也將在需要緊急行動以恢復供電、保護公共安全或防止電網受損時，取消七天前通知的規定。
+B2 P2 S1: The move follows Storm Éowyn, which left 768,000 homes and businesses without electricity.
+    zh: 此舉是在風暴埃奧溫之後提出的，該風暴讓76萬8千戶住家和商家斷電。
+B2 P2 S2: According to ESB Networks, 59 per cent of faults involved trees from nearby hedgerows and forestry, and some households in Co Leitrim were cut off for up to three weeks.
+    zh: 根據ESB Networks的資料，59%的故障與附近樹籬和林地的樹木有關，利特里姆郡有些家庭斷電長達三週。
+B2 P3 S1: The Bill would place forestry corridors, cleared strips of land along power lines, on a legal footing to reduce the risk of trees being blown down.
+    zh: 法案將為林地廊道（沿電線清出的狹長土地）提供法律基礎，以降低樹木被吹倒的風險。
+B2 P3 S2: ESB would have to notify landowners, who could make representations, and a legal compensation framework is included.
+    zh: ESB必須通知地主，地主可以陳述意見，法案也包含法定的補償框架。
+B2 P3 S3: Since the storm, voluntary agreements with more than 1,900 forestry owners have cleared over 40km of high-risk corridors.
+    zh: 自風暴以來，與超過1,900位林地擁有者達成的自願協議，已清理了超過40公里的高風險廊道。
+B2 P4 S1: Brian Smyth of Leitrim Public Participation Network welcomed the proposals.
+    zh: 利特里姆公眾參與網絡的布萊恩·史密斯對這些提案表示歡迎。
+B2 P4 S2: Fianna Fáil councillor Gary Prior, whose family home was without power for 16 days, said farmers must receive fair compensation.
+    zh: 共和黨地方議員蓋瑞·普萊爾的老家曾停電16天，他說農民必須獲得公平補償。
+B2 P4 S3: Irish Farmers' Association president Francie Gorman argued that negotiation should come before legislation, saying a 1992 forestry agreement with ESB is no longer fit for purpose.
+    zh: 愛爾蘭農民協會主席法蘭西·戈曼主張應先談判再立法，並表示1992年與ESB簽訂的林地協議已不再合用。
+B2 P5 S1: The Department hopes the Bill will pass the Dáil and Seanad in spring and early summer, with the law in force by summer 2027.
+    zh: 該部希望法案在春季和初夏通過眾議院和參議院，並在2027年夏天前生效。
 
 ## level C1
-C1 P1 S1: Irish Rail's late-night Christmas services return to the capital from tonight, offering revellers a means of getting home after festive outings.
-    zh: 愛爾蘭鐵路公司的聖誕深夜班次今晚起重返首都，讓狂歡的人在節慶外出後有辦法回家。
-C1 P1 S2: The trains will operate on Thursday, Friday and Saturday nights from 3 December through to 19 December.
-    zh: 列車將從12月3日一直到12月19日，每週四、週五和週六晚上營運。
-C1 P2 S1: Late DART services will depart Pearse at 12.30am and 1.30am, stopping at all stations to Howth, while those leaving Connolly at 12.35am and 1.35am will serve every station to Greystones.
-    zh: 深夜DART列車將在凌晨12點30分和1點30分從皮爾斯站發車，停靠開往霍斯的所有車站；凌晨12點35分和1點35分從康諾利站出發的列車則停靠開往格雷斯通斯的每一站。
-C1 P2 S2: Northbound departures from Pearse at 12.40am and 1.40am will extend as far as Dundalk.
-    zh: 凌晨12點40分和1點40分從皮爾斯站發出的北行班次將延伸到鄧多克。
-C1 P3 S1: Commuter routes are also catered for, with Maynooth trains leaving Pearse at 12.27am and 2.10am, and Kildare services departing at 11.55pm and 1.58am, calling at Drumcondra and all stations from Park West.
-    zh: 通勤路線也在照顧範圍內：梅努斯列車於凌晨12點27分和2點10分從皮爾斯站開出，基爾代爾班次則於晚上11點55分和凌晨1點58分發車，停靠德拉姆康德拉以及帕克西站起的所有車站。
-C1 P4 S1: Standard fares will apply and weekly, monthly and annual season tickets will be honoured.
-    zh: 將採用標準票價，週票、月票和年票的定期票都會被接受。
-C1 P4 S2: Irish Rail says security personnel will be deployed on board.
-    zh: 愛爾蘭鐵路公司表示，車上將部署保全人員。
-C1 P5 S1: In a separate development, the operator has revised its timetable at Drumcondra station, an arrangement expected to remain in force until February or March 2027.
-    zh: 另一方面，這家營運商已修改德拉姆康德拉站的時刻表，這項安排預計將持續到2027年2月或3月。
+C1 P1 S1: The Government is poised to hand ESB Networks sweeping new powers to enter land and fell or trim trees near overhead lines in the run-up to, and aftermath of, severe storms.
+    zh: 政府準備賦予ESB Networks全面的新權力，讓其在嚴重風暴來臨前及過後進入土地，砍伐或修剪架空電線附近的樹木。
+C1 P1 S2: Under a Bill drafted by the Department of Climate, Energy and the Environment, the utility would no longer be bound by the seven-day notice requirement where urgent intervention is warranted to restore supply, safeguard the public or avert damage to the network.
+    zh: 根據氣候、能源與環境部起草的法案，在有正當理由需要緊急介入以恢復供電、保護公眾或避免電網受損時，這家公用事業公司將不再受七天前通知規定的約束。
+C1 P2 S1: The impetus is Storm Éowyn, which plunged 768,000 homes and businesses into darkness.
+    zh: 推動此事的是風暴埃奧溫，它讓76萬8千戶住家和商家陷入黑暗。
+C1 P2 S2: ESB Networks attributes 59 per cent of the resulting faults to trees from adjacent hedgerows and forestry, while some residents of Co Leitrim endured outages lasting up to three weeks.
+    zh: ESB Networks將由此產生的故障中59%歸因於鄰近樹籬和林地的樹木，而利特里姆郡部分居民忍受了長達三週的停電。
+C1 P3 S1: The legislation would enshrine forestry corridors, cleared strips flanking the lines, in law to curb the risk of windblown trees.
+    zh: 這項立法將把林地廊道（電線兩側清出的狹長地帶）寫入法律，以遏止樹木被風吹倒的風險。
+C1 P3 S2: Landowners would be notified and entitled to make representations, and a statutory compensation framework is included.
+    zh: 地主將會收到通知並有權陳述意見，法案中也包含法定的補償框架。
+C1 P3 S3: Voluntary agreements with more than 1,900 forestry owners have already cleared over 40km of high-risk corridors.
+    zh: 與超過1,900位林地擁有者達成的自願協議，已清理了超過40公里的高風險廊道。
+C1 P4 S1: Brian Smyth of Leitrim Public Participation Network welcomed the move, while Fianna Fáil councillor Gary Prior, whose family home went without power for 16 days, insisted farmers be fairly compensated.
+    zh: 利特里姆公眾參與網絡的布萊恩·史密斯對此舉表示歡迎，而老家曾停電16天的共和黨地方議員蓋瑞·普萊爾則堅持農民應獲得公平補償。
+C1 P4 S2: Irish Farmers' Association president Francie Gorman contends that negotiation should precede legislation, describing the 1992 forestry accord with ESB as no longer fit for purpose.
+    zh: 愛爾蘭農民協會主席法蘭西·戈曼主張應先談判再立法，並形容1992年與ESB簽訂的林地協議已不再合用。
+C1 P5 S1: Officials hope the Bill will clear the Dáil and Seanad by early summer, putting the law in force by summer 2027.
+    zh: 官員希望法案在初夏前通過眾議院和參議院，讓法律在2027年夏天前生效。
 
 ## level IELTS
-IELTS P1 S1: Irish Rail is reintroducing its late-night Christmas services in Dublin from this evening, thereby providing a means of transport for those returning home after seasonal social events.
-    zh: 愛爾蘭鐵路公司從今晚起在都柏林恢復聖誕深夜班次，為季節性社交活動後返家的人提供交通工具。
-IELTS P1 S2: The services will operate on Thursday, Friday and Saturday nights between 3 December and 19 December.
-    zh: 這些班次將在12月3日至12月19日之間的每週四、週五和週六晚上營運。
-IELTS P2 S1: Specifically, late DART services will depart from Pearse at 12.30am and 1.30am, serving all stations to Howth, whereas services leaving Connolly at 12.35am and 1.35am will serve all stations to Greystones.
-    zh: 具體而言，深夜DART列車將於凌晨12點30分和1點30分從皮爾斯站出發，停靠開往霍斯的所有車站；而凌晨12點35分和1點35分從康諾利站出發的班次，則停靠開往格雷斯通斯的所有車站。
-IELTS P2 S2: In addition, departures from Pearse at 12.40am and 1.40am will travel northwards as far as Dundalk.
-    zh: 此外，凌晨12點40分和1點40分從皮爾斯站出發的班次將向北行駛至鄧多克。
-IELTS P3 S1: Commuter routes are also included: Maynooth services will leave Pearse at 12.27am and 2.10am, while Kildare services will depart at 11.55pm and 1.58am, serving Drumcondra and all stations from Park West.
-    zh: 通勤路線也包括在內：梅努斯班次將於凌晨12點27分和2點10分從皮爾斯站開出，基爾代爾班次則於晚上11點55分和凌晨1點58分出發，停靠德拉姆康德拉以及帕克西站起的所有車站。
-IELTS P4 S1: Standard fares will be charged, and weekly, monthly and annual season tickets will remain valid.
-    zh: 將收取標準票價，週票、月票和年票的定期票仍然有效。
-IELTS P4 S2: Furthermore, Irish Rail has confirmed that security personnel will be present on board.
-    zh: 此外，愛爾蘭鐵路公司已確認車上會有保全人員。
-IELTS P5 S1: Separately, the company has implemented timetable alterations at Drumcondra station, which are expected to remain in effect until February or March 2027.
-    zh: 另外，該公司已在德拉姆康德拉站實施時刻表調整，預計將持續到2027年2月或3月。
+IELTS P1 S1: Proposed legislation would confer substantially broader powers on ESB Networks, enabling it to enter land and remove trees in the vicinity of power lines both prior to and following severe storms.
+    zh: 擬議的立法將賦予ESB Networks大幅擴大的權力，使其能在嚴重風暴之前和之後進入土地，移除電線附近的樹木。
+IELTS P1 S2: Furthermore, the Bill would dispense with the seven-day notice requirement in circumstances where urgent action is necessary to restore electricity, protect public safety or prevent damage to the network.
+    zh: 此外，在需要緊急行動以恢復供電、保護公共安全或防止電網受損的情況下，法案將免除七天前通知的規定。
+IELTS P2 S1: The rationale for this measure is rooted in the experience of Storm Éowyn, which deprived 768,000 homes and businesses of electricity.
+    zh: 此措施的理由根源於風暴埃奧溫的經驗，該風暴使76萬8千戶住家和商家失去電力。
+IELTS P2 S2: According to ESB Networks, 59 per cent of faults were attributable to trees from nearby hedgerows and forestry; consequently, certain communities in Co Leitrim were without power for as long as three weeks.
+    zh: 根據ESB Networks的資料，59%的故障可歸因於附近樹籬和林地的樹木；因此，利特里姆郡部分社區停電長達三週。
+IELTS P3 S1: In addition, the Bill would establish a legal basis for forestry corridors, namely cleared strips along the lines, thereby mitigating the risk of trees being blown down.
+    zh: 此外，法案將為林地廊道（即沿電線清出的狹長地帶）建立法律依據，從而降低樹木被吹倒的風險。
+IELTS P3 S2: Landowners would receive prior notice and be entitled to make representations, and a statutory compensation framework would be introduced.
+    zh: 地主將事先收到通知並有權陳述意見，同時也將引入法定的補償框架。
+IELTS P4 S1: Although the Bill was welcomed by Brian Smyth of Leitrim Public Participation Network, Fianna Fáil councillor Gary Prior, whose household lacked power for 16 days, emphasised that farmers must be compensated equitably.
+    zh: 雖然利特里姆公眾參與網絡的布萊恩·史密斯歡迎這項法案，但家中曾停電16天的共和黨地方議員蓋瑞·普萊爾強調，農民必須獲得公平的補償。
+IELTS P4 S2: Nevertheless, Francie Gorman, president of the Irish Farmers' Association, maintains that negotiation ought to precede legislation and advocates a transparent, standardised compensation formula.
+    zh: 然而，愛爾蘭農民協會主席法蘭西·戈曼堅持應先談判再立法，並主張採用透明、標準化的補償計算公式。
+IELTS P5 S1: The Department anticipates that the Bill will pass the Dáil and Seanad in spring and early summer, with the law in force by summer 2027, while compensation rules are developed in parallel.
+    zh: 該部預期法案將在春季和初夏通過眾議院和參議院，並在2027年夏天前生效，同時補償規則也會並行制定。
 
-## reading questions (file reason/2026-12-03.json)
-Q1 [main]: What is the passage mainly about?
-   A. Irish Rail is permanently extending its night-time timetable across the country.
-   B. Irish Rail is raising fares for late-night journeys over the Christmas period.
-   C. Drumcondra station is closing until spring 2027.
-   D. Irish Rail is bringing back late-night Christmas trains in the Dublin area on certain nights in December, at standard fares.  <- answer
-   explanation: The passage says Irish Rail "is reintroducing its late-night Christmas services in Dublin" on "Thursday, Friday and Saturday nights between 3 December and 19 December" and that "standard fares will be charged". The services are seasonal, not permanent (A), fares are not raised (B), and Drumcondra has "timetable alterations", not a closure (C).
-Q2 [infer]: Which passenger is most likely to be able to use a late-night service under the arrangements described?
-   A. Someone travelling home on a Sunday night in mid-December.
-   B. Someone with a monthly season ticket travelling from Pearse to Howth after a Friday night party.  <- answer
-   C. Someone travelling home on 24 December.
-   D. Someone who wants a late train from Pearse to Cork.
-   explanation: Services run on "Thursday, Friday and Saturday nights between 3 December and 19 December", late DARTs from Pearse serve "all stations to Howth", and "monthly and annual season tickets will remain valid" — so B fits. Sunday nights (A) and 24 December (C) fall outside the schedule, and no service to Cork is listed (D).
-Q3 [purpose]: Why does the writer mention that security personnel will be on board?
-   A. To reassure readers that the late-night services will be safe to use.  <- answer
-   B. To warn readers that the trains will be crowded.
-   C. To explain why fares will be higher.
-   D. To suggest that previous Christmas services were cancelled.
-   explanation: The writer adds that Irish Rail "has confirmed that security personnel will be present on board" — information intended to reassure late-night passengers. Nothing is said about crowding (B), fares are "standard" (C), and earlier services are not described as cancelled (D).
+## reading questions (file reason/2026-12-04.json)
+Q1 [main]: What is the main focus of the passage?
+   A. Storm Éowyn caused damage mainly to underground cables in Co Leitrim.
+   B. Farmers have successfully blocked a Bill on tree clearance near power lines.
+   C. A proposed law would give ESB Networks wider powers to clear trees near power lines to reduce storm outages, with compensation for landowners still under discussion.  <- answer
+   D. ESB Networks has already cleared forestry corridors across the country.
+   explanation: The Bill "would confer substantially broader powers on ESB Networks, enabling it to enter land and remove trees in the vicinity of power lines", with "a statutory compensation framework" while farmers press for fair terms. Faults were caused by trees, not cables (A); the Bill is expected to pass, not blocked (B); corridors would only be given "a legal basis" by the Bill (D).
+Q2 [infer]: What can be inferred from the fact that 59 per cent of Storm Éowyn faults were caused by trees?
+   A. Clearing trees near lines could prevent a large share of future storm outages.  <- answer
+   B. Most power cuts during storms are caused by faulty equipment inside homes.
+   C. Trees near power lines pose no real risk in normal weather.
+   D. Co Leitrim has no forestry or hedgerows near its power lines.
+   explanation: Since "59 per cent of faults were attributable to trees from nearby hedgerows and forestry", the Bill's cleared strips are meant to mitigate "the risk of trees being blown down" — removing that cause could prevent many outages. Home equipment is never mentioned (B); C and D contradict the passage, as Leitrim communities lost power for weeks because of trees.
+Q3 [tone]: What is Francie Gorman's attitude to the Bill?
+   A. Fully supportive: he wants it passed without changes as soon as possible.
+   B. Reserved: he believes negotiation should come first and wants a clear compensation formula.  <- answer
+   C. Indifferent: he thinks it will not affect farmers.
+   D. Opposed to all compensation for landowners.
+   explanation: Gorman "maintains that negotiation ought to precede legislation and advocates a transparent, standardised compensation formula" — conditional reservations, not full support (A) or indifference (C), and he wants compensation rather than opposing it (D).
