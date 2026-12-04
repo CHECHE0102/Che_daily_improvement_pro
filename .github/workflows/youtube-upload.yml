@@ -15,7 +15,7 @@ on:
         default: ''
       privacy:
         description: 'private / unlisted / public (forced to private until the API audit passes)'
-        default: 'private'
+        default: 'public'
 permissions:
   contents: read
 jobs:
@@ -40,7 +40,7 @@ jobs:
           python - <<'PY'
           import json, os
           json.dump({"title": os.environ["TITLE"], "description": os.environ["DESC"],
-                     "privacy": os.environ["PRIVACY"] or "private",
+                     "privacy": os.environ["PRIVACY"] or "public",
                      "tags": ["英文學習", "每日英文", "BinBin"]}, open("/tmp/meta.json", "w"), ensure_ascii=False)
           PY
           python tools/youtube_upload.py /tmp/v.mp4 /tmp/meta.json
