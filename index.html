@@ -1061,6 +1061,7 @@ body.onb-open{overflow:hidden}
 .onb-card{position:relative;width:100%;max-width:420px;max-height:calc(100dvh - 32px);overflow:auto;background:var(--paper);border-radius:22px;padding:28px 20px 18px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;animation:up .35s ease-out}
 .onb-card h2{font-size:22px;margin:4px 0 0}.onb-card p{margin:0;color:var(--muted);line-height:1.6}
 .onb-dog{width:150px;height:auto;margin-top:6px}.onb-ic{font-size:44px;line-height:1}
+.onb-reg{display:flex;flex-direction:column;gap:8px;width:100%;margin-top:2px}.onb-reg select{width:100%;margin:0}.onb-rgot{width:100%;text-align:left;margin-top:4px}.onb-rgot>b{display:block;font-size:14px;margin:2px 2px 0}.onb-rgot .onb-steps li{padding:8px 10px;font-size:14px}.onb-rnote{margin:2px 0 0;line-height:1.45}
 .onb-opts{display:flex;flex-direction:column;gap:8px;width:100%;margin-top:6px;text-align:left}
 .onb-steps{list-style:none;padding:0;margin:6px 0 0;display:flex;flex-direction:column;gap:10px;width:100%;text-align:left}
 .onb-steps li{display:flex;gap:12px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px;font-size:15px;line-height:1.45}.onb-steps b{font-size:20px}
@@ -5053,7 +5054,7 @@ function devPanel(){
     <div class="dev-body">${body}</div>
     <button class="btn" data-act="devexit" style="background:var(--bad)">${T("devExit")}</button></section>`;
 }
-const APP_VERSION="2026.12.33";
+const APP_VERSION="2026.12.34";
 const SUPPORT_ON=false;   // 「贊助開發者」card: hidden until the official release (still shown in developer mode for preview)   // 年份.月份.版號 — bump the build number on every release, reset to 1 each new month
 function devFooter(){
   return `<div class="dev-foot"><button class="ver" data-act="devtap">${T("version")} ${APP_VERSION}</button><div class="muted sm-t copy-foot">© 2026 BinBin daily · All rights reserved</div>
@@ -8931,8 +8932,8 @@ Object.assign(STR.ja,{tabPlay:"みんなで遊ぶ", playSub:"友だちと遊ぼ�
 Object.assign(STR.ko,{tabPlay:"함께 놀기", playSub:"친구와 함께 놀아요! 방을 만들고 코드를 공유하면 바로 시작, 레벨업은 필요 없어요."});
 /* ================= onboarding (first launch) ================= */
 const ONB_KEY="che-pro-onb";
-// 4 pages: welcome · language · level · how to play. The funnel on the server counts page 4 as "finished intro", so the last page still reports 4.
-const ONB_N=4, onbO=st=>st>=ONB_N-1?4:st;
+// 5 pages: welcome · language · level · news region · how to play. The funnel on the server counts page 4 as "finished intro", so the last page still reports 4.
+const ONB_N=5, onbO=st=>st>=ONB_N-1?4:st;
 function onbMaybe(){
   let done=null; try{ done=localStorage.getItem(ONB_KEY); }catch(e){}
   const g=S.game, fresh=!S.words.size&&!S.days.size&&(!g||((g.lv||1)<=1&&!g.exp));
@@ -8947,12 +8948,40 @@ function onbPreload(){
   for(const src of new Set(srcs)){ const im=new Image(); im.decoding="async"; im.src=src; ONB_IMGS.push(im); if(im.decode) im.decode().catch(()=>{}); }
 }
 function onbClose(start){
+  onbRegApply();
   if(SANDBOX()){ DEV.onbDone=true; devSave(); } else try{ localStorage.setItem(ONB_KEY,"1"); }catch(e){}
   actPing({o:S.onb?onbO(S.onb.step):0});
   S.onb=null; onbRender();
   if(pgInvPending()){ S.tab="today"; S.view="today"; render(); return setTimeout(pgInvGo,200); }   // came from a friend's invite link: go to their room first
   if(start&&mainArticle()){ S.tab="today"; S.backTo="today"; S.articleId=mainArticle().id; S.view="read"; S.quiz=null; render(); window.scrollTo(0,0); } else { S.tab="today"; S.view="today"; render(); }
 }
+/* onboarding page 4: which region's news to show, and what that region's daily news contains.
+   The pick is only kept here until the tour closes; the default (Ireland, national) is not saved,
+   so a player who keeps it is not region-locked. Any other pick goes through setRegion (3-day lock). */
+function onbReg(){ return (S.onb&&S.onb.reg)||{c:REGION.c, county:REGION.county}; }
+function onbRegApply(){
+  const r=S.onb&&S.onb.reg; if(!r) return;
+  if(regKeyOf(r)===regionKey()||regLockLeft()) return;
+  setRegion(r.c, r.county);
+}
+function onbRegList(r){
+  const key=regKeyOf(r), li=(i,k,o)=>`<li><b>${i}</b><span>${T(k,o)}</span></li>`;
+  if(key==="IE") return li("📰","onbRegIE4")+li("🌍","onbRegWorld")+li("⚠️","onbRegWxIE");
+  if(key.startsWith("IE-")) return li("📰","onbRegIE2")+li("📍","onbRegCounty",{c:esc(r.county)})+li("🌍","onbRegWorld")+li("⚠️","onbRegWxLocal");
+  return li("📍","onbRegLocal",{r:esc(countryName(r.c))})+li("📰","onbRegIEalso")+li("🌍","onbRegWorld")+li("⚠️","onbRegWxLocal");
+}
+function onbRegHtml(){
+  const r=onbReg(), key=regKeyOf(r), left=regLockLeft(), dis=left?" disabled":"";
+  const opts=COUNTRIES.map(c=>`<option value="${c}"${c===r.c?" selected":""}>${esc(countryName(c))}</option>`).join("");
+  const counties=`<option value="">${T("regNational")}</option>`+COUNTIES.map(c=>`<option value="${c}"${c===r.county?" selected":""}>${T("countyOf",{c})}</option>`).join("");
+  return `<h2>📍 ${T("onbReg")}</h2><p class="sm-t">${T("onbRegSub")}</p>
+    <div class="onb-reg"><select id="onbRegC" class="search"${dis} aria-label="${T("regTitle")}">${opts}</select>
+    ${r.c==="IE"?`<select id="onbRegK" class="search"${dis} aria-label="${T("regTitle")}">${counties}</select>`:""}</div>
+    <div class="onb-rgot"><b>${T("onbRegGet",{r:esc(regionLabel(key))})}</b><ol class="onb-steps">${onbRegList(r)}</ol></div>
+    <p class="muted sm-t onb-rnote">${key==="IE"?"":T("onbRegStart")+(/。$/.test(T("onbRegStart"))?"":" ")}${regFree()?T("regFreeNote"):left?"":T("onbRegLock",{n:REG_LOCK_D})}</p>`;
+}
+document.addEventListener("change",e=>{ if(!S.onb) return; const id=e.target.id; if(id!=="onbRegC"&&id!=="onbRegK") return; e.stopPropagation();
+  S.onb.reg=id==="onbRegC"?{c:e.target.value, county:""}:{c:"IE", county:e.target.value}; onbRender(); }, true);
 function onbRender(){
   let el=document.getElementById("onb");
   if(!S.onb){ if(el) el.remove(); document.body.classList.remove("onb-open"); return; }
@@ -8964,6 +8993,7 @@ function onbRender(){
   if(st===0) body=`<img src="assets/art/scene-welcome.webp" alt="" class="onb-art"><h2>${bi("onbHi")}</h2><p>${bi("onbHiSub")}</p>`;
   else if(st===1) body=`<img src="assets/art/scene-read.webp" alt="" class="onb-art sm"><h2>${T("onbLang")}</h2><div class="onb-opts">${LANGS.map(l=>`<button class="opt set-opt${l.k===langKey()?" right":""}" data-act="onblang" data-k="${l.k}" data-nosc><b>${l.label}</b></button>`).join("")}</div>`;
   else if(st===2) body=`<img src="assets/art/scene-study.webp" alt="" class="onb-art sm"><h2>${T("onbLevel")}</h2><p class="sm-t">${T("onbLevelSub")}</p><div class="onb-opts">${LEVELS.map(l=>`<button class="opt set-opt${l.k===LEVEL?" right":""}" data-act="onblvl" data-k="${l.k}"><b>${l.k==="IELTS"?"IELTS 7–8":l.k}</b><span class="optm">${T("lv"+l.k)}</span></button>`).join("")}</div>`;
+  else if(st===3) body=onbRegHtml();
   else body=`<img src="assets/art/scene-party.webp" alt="" class="onb-art xs"><h2>${T("onbHow")}</h2><ol class="onb-steps"><li><b>📰</b><span>${T("onbHow1")}</span></li><li><b>✅</b><span>${T("onbHow2")}</span></li><li><b>🧠</b><span>${T("onbHow3")}</span></li><li><b>⚔️</b><span>${T("onbHow4f")}</span></li></ol>${statsAskHtml(false,true)}`;
   const nav=st===0?`<button class="btn" data-act="onbnext">${STR.zh.onbNext} · ${STR.en.onbNext}</button>`:st<N-1?`<button class="btn" data-act="onbnext">${T("onbNext")}</button>`:`<button class="btn" data-act="onbstart">${T("onbStart")}</button><button class="btn ghost" data-act="onblvt">🧭 ${T("onbLvt")}</button><button class="btn ghost" data-act="onblook">${T("onbLook")}</button>`;
   el.innerHTML=`<div class="onb-card">${st>0?`<button class="onb-back" data-act="onbback" aria-label="back">‹</button>`:""}<button class="onb-skip" data-act="onbskip">${st===0?`${STR.zh.onbSkip} · ${STR.en.onbSkip}`:T("onbSkip")}</button>${body}${dots}<div class="onb-nav">${nav}</div></div>`;
@@ -13245,7 +13275,7 @@ Object.assign(STR.hi,{"fbGiftLab":"उपहार जोड़ें (वैक
 Object.assign(STR.es,{"fbGiftLab":"Añadir regalo (opcional)","ibGift":"Regalo:","ibClaim":"Aceptar","ibGot":"¡Has recibido {g}!"});
 Object.assign(STR.ja,{"fbGiftLab":"プレゼントを付ける（任意）","ibGift":"プレゼント：","ibClaim":"受け取る","ibGot":"{g} を受け取りました！"});
 Object.assign(STR.ko,{"fbGiftLab":"선물 추가 (선택)","ibGift":"선물:","ibClaim":"받기","ibGot":"{g} 받았어요!"});
-Object.assign(STR.zh,{"legalT": "關於、條款與退款", "legalSub": "營運者資訊、彩虹寶庫商品與價格、付款與退款政策、使用條款和隱私權政策。", "legalOpen": "查看", "vtLegal": "購買即表示你同意道具立即交付，並了解交付後不再適用 14 天撤回權。沒收到道具或重複扣款一定退款。", "vtLegalLink": "付款與退款政策"});
+Object.assign(STR.zh,{"onbReg": "你想看哪裡的新聞？", "onbRegSub": "每天早上會準備新的英文新聞給你讀。選你住的地方，或你最關心的地方。", "onbRegGet": "選「{r}」，你每天會讀到：", "onbRegIE4": "愛爾蘭全國頭條 4 篇：當天最多人在討論的大新聞", "onbRegIE2": "愛爾蘭全國頭條 2 篇", "onbRegCounty": "{c} 郡在地新聞 2 篇", "onbRegLocal": "{r}在地新聞 2 篇", "onbRegIEalso": "愛爾蘭全國頭條也會一起列出，想讀就讀", "onbRegWorld": "世界頭條 1 篇：全世界都在關注的國際新聞", "onbRegWxIE": "氣象特報：愛爾蘭氣象局發布暴風、大雨等警報時，多加一篇", "onbRegWxLocal": "氣象特報：當地發布暴風、大雨等警報時，多加一篇", "onbRegStart": "在地新聞要登入後才會開始準備，通常從隔天早上開始。", "onbRegLock": "選好後 {n} 天內不能再改，之後可以到「設定 → 新聞地區」更改。"});Object.assign(STR.en,{"onbReg": "Which news do you want?", "onbRegSub": "Fresh English news is ready for you every morning. Pick where you live, or the place you care about most.", "onbRegGet": "With {r} you get every day:", "onbRegIE4": "4 national Irish headlines: the biggest stories people are talking about", "onbRegIE2": "2 national Irish headlines", "onbRegCounty": "2 local stories from County {c}", "onbRegLocal": "2 local stories from {r}", "onbRegIEalso": "The national Irish headlines are listed too, to read if you like", "onbRegWorld": "1 world headline: the international story everyone is following", "onbRegWxIE": "Weather warning: one extra story when Met Éireann warns of storms or heavy rain", "onbRegWxLocal": "Weather warning: one extra story when a storm or heavy-rain warning is issued there", "onbRegStart": "Local stories start once you're signed in, usually from the next morning.", "onbRegLock": "After choosing, you can't change it for {n} days. Later you can change it in Settings → News region."});Object.assign(STR.hi,{"onbReg": "आप कहाँ की ख़बरें पढ़ना चाहते हैं?", "onbRegSub": "हर सुबह आपके लिए नई अंग्रेज़ी ख़बरें तैयार होती हैं। जहाँ आप रहते हैं या जिस जगह की आपको सबसे ज़्यादा परवाह है, उसे चुनें।", "onbRegGet": "{r} चुनने पर आपको रोज़ मिलेगा:", "onbRegIE4": "आयरलैंड की 4 राष्ट्रीय सुर्खियाँ: दिन की सबसे बड़ी ख़बरें", "onbRegIE2": "आयरलैंड की 2 राष्ट्रीय सुर्खियाँ", "onbRegCounty": "काउंटी {c} की 2 स्थानीय ख़बरें", "onbRegLocal": "{r} की 2 स्थानीय ख़बरें", "onbRegIEalso": "आयरलैंड की राष्ट्रीय सुर्खियाँ भी दिखेंगी, चाहें तो पढ़ें", "onbRegWorld": "1 विश्व सुर्ख़ी: वह अंतरराष्ट्रीय ख़बर जिस पर सबकी नज़र है", "onbRegWxIE": "मौसम चेतावनी: जब Met Éireann तूफ़ान या भारी बारिश की चेतावनी दे, तो एक ख़बर और", "onbRegWxLocal": "मौसम चेतावनी: वहाँ तूफ़ान या भारी बारिश की चेतावनी होने पर एक ख़बर और", "onbRegStart": "स्थानीय ख़बरें साइन इन करने के बाद शुरू होती हैं, आमतौर पर अगली सुबह से।", "onbRegLock": "चुनने के बाद {n} दिन तक नहीं बदल सकते। बाद में सेटिंग्स → ख़बरों का क्षेत्र में बदल सकते हैं।"});Object.assign(STR.es,{"onbReg": "¿De dónde quieres las noticias?", "onbRegSub": "Cada mañana tendrás noticias nuevas en inglés para leer. Elige donde vives o el lugar que más te importa.", "onbRegGet": "Con {r} recibes cada día:", "onbRegIE4": "4 titulares nacionales de Irlanda: las noticias de las que más se habla", "onbRegIE2": "2 titulares nacionales de Irlanda", "onbRegCounty": "2 noticias locales del condado de {c}", "onbRegLocal": "2 noticias locales de {r}", "onbRegIEalso": "También verás los titulares nacionales de Irlanda, por si quieres leerlos", "onbRegWorld": "1 titular mundial: la noticia internacional que todos siguen", "onbRegWxIE": "Aviso meteorológico: una noticia extra cuando Met Éireann avisa de tormentas o lluvias fuertes", "onbRegWxLocal": "Aviso meteorológico: una noticia extra cuando allí hay aviso de tormenta o lluvias fuertes", "onbRegStart": "Las noticias locales empiezan cuando inicias sesión, normalmente a la mañana siguiente.", "onbRegLock": "Una vez elegida, no podrás cambiarla durante {n} días. Después puedes cambiarla en Ajustes → Región de noticias."});Object.assign(STR.ja,{"onbReg": "どこのニュースを読みたい？", "onbRegSub": "毎朝、新しい英語ニュースを用意します。住んでいる場所か、いちばん気になる場所を選んでください。", "onbRegGet": "「{r}」を選ぶと、毎日読めるのは：", "onbRegIE4": "アイルランド全国のトップニュース 4 本：その日いちばん話題の大きなニュース", "onbRegIE2": "アイルランド全国のトップニュース 2 本", "onbRegCounty": "{c} 州の地元ニュース 2 本", "onbRegLocal": "{r}の地元ニュース 2 本", "onbRegIEalso": "アイルランド全国のトップニュースも一緒に並びます（読むのは自由）", "onbRegWorld": "世界のトップニュース 1 本：世界中が注目する国際ニュース", "onbRegWxIE": "気象警報：アイルランド気象局が暴風・大雨などの警報を出した日は 1 本追加", "onbRegWxLocal": "気象警報：現地で暴風・大雨などの警報が出た日は 1 本追加", "onbRegStart": "地元ニュースはログイン後に準備が始まり、ふつうは翌朝から届きます。", "onbRegLock": "選ぶと {n} 日間は変更できません。あとで「設定 → ニュースの地域」から変更できます。"});Object.assign(STR.ko,{"onbReg": "어느 지역 뉴스를 볼까요?", "onbRegSub": "매일 아침 새 영어 뉴스를 준비해 드려요. 사는 곳이나 가장 관심 있는 곳을 고르세요.", "onbRegGet": "'{r}'을(를) 고르면 매일 읽게 되는 뉴스:", "onbRegIE4": "아일랜드 전국 헤드라인 4편: 그날 가장 화제인 큰 뉴스", "onbRegIE2": "아일랜드 전국 헤드라인 2편", "onbRegCounty": "{c} 카운티 지역 뉴스 2편", "onbRegLocal": "{r} 지역 뉴스 2편", "onbRegIEalso": "아일랜드 전국 헤드라인도 함께 보여요 (읽고 싶을 때 읽기)", "onbRegWorld": "세계 헤드라인 1편: 전 세계가 주목하는 국제 뉴스", "onbRegWxIE": "기상 특보: 아일랜드 기상청이 폭풍·폭우 경보를 내리면 1편 추가", "onbRegWxLocal": "기상 특보: 그 지역에 폭풍·폭우 경보가 나오면 1편 추가", "onbRegStart": "지역 뉴스는 로그인한 뒤 준비가 시작되고, 보통 다음 날 아침부터 와요.", "onbRegLock": "고른 뒤 {n}일 동안은 바꿀 수 없어요. 나중에 '설정 → 뉴스 지역'에서 바꿀 수 있어요."});Object.assign(STR.zh,{"legalT": "關於、條款與退款", "legalSub": "營運者資訊、彩虹寶庫商品與價格、付款與退款政策、使用條款和隱私權政策。", "legalOpen": "查看", "vtLegal": "購買即表示你同意道具立即交付，並了解交付後不再適用 14 天撤回權。沒收到道具或重複扣款一定退款。", "vtLegalLink": "付款與退款政策"});
 Object.assign(STR.zh,{"grLooksNote":"你在字典查過單字的次數（同一個字再查也算）。","grWordsNote":"讀過的文章裡出現的單字，加上你查過的字，每個字只算一次。"});
 Object.assign(STR.zh,{"backOvw":"回總覽","tabOvw":"總覽","ovwToDict":"打開字典（{n} 個單字）"});
 Object.assign(STR.zh,{"grT": "學習曲線", "grWords": "學過的單字", "grLooks": "查詢次數", "grD": "{n} 天", "grAll": "全部", "grWordsU": "個單字", "grLooksU": "次查詢", "grNone": "多查幾天字，這裡就會長出你的曲線。"});
