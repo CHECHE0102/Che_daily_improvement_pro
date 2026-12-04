@@ -3256,7 +3256,7 @@ function postSignCard(Q){ if(CLOUD.user||!CLOUD.fb||SANDBOX()) return ""; const 
   const left=BETA_ON&&BETA.at?Math.max(0,betaShow()-BETA.n):0;
   return `<section class="card post-sign"><div class="beta-ic">${left?betaSvg(48):"☁️"}</div><div><b>${left?T("psBetaT",{n:left}):T("psSaveT")}</b><p class="muted sm-t">${T("psSub")}</p>
     <div class="acct-btns"><button class="btn gbtn" data-act="signin">${G_SVG}<span>${T("signIn")}</span></button><button class="btn ghost em-btn" data-act="signinem">✉️ <span>${T("emSignIn")}</span></button></div>${emInAppNote()}</div></section>`; }
-function ffGo(){ const g=game(); g.story=g.story||{}; if(!g.story.u1) g.story.u1=today(); saveGame(); S.quiz=null; S.advTab="go"; setTab("adv");
+function ffGo(){ const lk=featLock("adv"); if(lk) return toast("🔒 "+lockMsg(lk)); const g=game(); g.story=g.story||{}; if(!g.story.u1) g.story.u1=today(); saveGame(); S.quiz=null; S.advTab="go"; setTab("adv");
   if(g.gender&&g.story.intro&&!(g.battles||0)) startBattle(FF_MON,{first:true}); }
 /* 讀懂題: art.gist = {a: right option, q:{lang:text}, o:{lang:[4 options]}, ev:{level: the sentence that answers it}} */
 const gTxt=o=>o&&(o[LANG]||o.en||o.zh)||"";
@@ -3316,7 +3316,7 @@ function viewQuiz(){
     ${ans?`<div class="fb ${ans.ok?"ok":"no"}">${ans.ok?T("right"):T("wrong")}</div>${answerBlock(ans,false)}<button class="btn" data-act="next">${Q.i+1<Q.qs.length?T("next"):T("seeAll")}</button>`:""}</div></div>`;
 }
 function pick(i){
-  const Q=S.quiz, q=Q.qs[Q.i]; if(Q.picked!=null) return;
+  const Q=S.quiz, q=Q&&Q.qs[Q.i]; if(!q){ render(); return; } if(Q.picked!=null) return;
   if(q.type==="gist"){ Q.picked=i; const ok=!!q.opts[i].ok; sfx(ok?"right":"wrong"); if(ok) Q.score++; Q.answers[Q.i]={w:q.w, ok, picked:q.opts[i], gq:q};
     if(Q.i+1>=Q.qs.length){ const art=S.articles.find(a=>a.id===Q.artId)||mainArticle(); finishPost(art, Q.score, Q.qs.length); Q.reward=awardQuiz("post",Q.score,Q.qs.length,isMain(art),art); }
     return render(); }
@@ -5054,7 +5054,7 @@ function devPanel(){
     <div class="dev-body">${body}</div>
     <button class="btn" data-act="devexit" style="background:var(--bad)">${T("devExit")}</button></section>`;
 }
-const APP_VERSION="2026.12.33";
+const APP_VERSION="2026.12.34";
 const SUPPORT_ON=false;   // 「贊助開發者」card: hidden until the official release (still shown in developer mode for preview)   // 年份.月份.版號 — bump the build number on every release, reset to 1 each new month
 function devFooter(){
   return `<div class="dev-foot"><button class="ver" data-act="devtap">${T("version")} ${APP_VERSION}</button><div class="muted sm-t copy-foot">© 2026 BinBin daily · All rights reserved</div>
@@ -5520,7 +5520,7 @@ document.addEventListener("click", e=>{
   if(t.dataset.act==="alno") return allyAnswer(false);
   if(t.dataset.spell!=null) return castSpell(+t.dataset.spell);
   if(t.dataset.bq!=null) return quizAnswer(+t.dataset.bq);
-  if(t.dataset.tab){ S.quiz=null; S.battle=null; if(S.view==="ielts"){ ieStopAudio(); S.ieResult=null; } if(S.view==="toeic"){ toStop(); S.toResult=null; } return setTab(t.dataset.tab); }
+  if(t.dataset.tab){ const lk=featLock(t.dataset.tab); if(lk) return toast("🔒 "+lockMsg(lk)); S.quiz=null; S.battle=null; if(S.view==="ielts"){ ieStopAudio(); S.ieResult=null; } if(S.view==="toeic"){ toStop(); S.toResult=null; } return setTab(t.dataset.tab); }
   if(t.dataset.say){ speak(t.dataset.say); return; }
   if(t.dataset.w){ lookup(t.dataset.w); return; }
   if(t.dataset.pick!=null) return pick(+t.dataset.pick);
@@ -5659,7 +5659,7 @@ document.addEventListener("click", e=>{
   if(a==="lnequip"){ const g=game(), it=ITEMS[t.dataset.k]; if(it&&g.inv.includes(it.id)&&g.weapon!==it.id){ g.weapon=it.id; saveGame(); toast(T("lnEquipped",{i:itemName(it)})); } renderBattleOnly(); return; }
   if(a==="lnshop"){ clearInterval(S.btimer); S.battle=null; S.shopEl=t.dataset.k; S.advTab="shop"; S.tab="adv"; S.view="adv"; render(); window.scrollTo(0,0); return; }
   if(a==="lnmiss"){ const B=S.battle; S.missW=(B&&B.missW)||[]; clearInterval(S.btimer); S.battle=null; return startQuiz("miss"); }
-  if(a==="next"){ S.quiz.i++; S.quiz.picked=null; render(); window.scrollTo(0,0); return; }
+  if(a==="next"){ if(!S.quiz){ render(); return; } S.quiz.i++; S.quiz.picked=null; render(); window.scrollTo(0,0); return; }
 });
 document.addEventListener("change", e=>{ if(e.target.dataset&&e.target.dataset.allygear){ const g=game(); const cur=g.allyGear&&g.allyGear.date===today()?g.allyGear:{date:today()}; cur[e.target.dataset.allygear==="weapon"?"w":"a"]=e.target.value||null; g.allyGear=cur; saveGame(); render(); return; } if(e.target.id==="ieVoiceF"||e.target.id==="ieVoiceM"){ let v={}; try{ v=JSON.parse(localStorage.getItem("che-pro-voice")||"{}"); }catch(_){} v[e.target.id==="ieVoiceF"?"F":"M"]=e.target.value; try{ localStorage.setItem("che-pro-voice",JSON.stringify(v)); }catch(_){} return; } if(e.target.id==="flagSel"){ game().flag=e.target.value; saveGame(); CLOUD.lbSig=null; lbPush(); render(); return; } if(e.target.id==="regCountry"){ regAsk(e.target.value,""); return; } if(e.target.id==="regCounty"){ regAsk("IE",e.target.value); return; } if(e.target.id==="importFile" && e.target.files[0]) importData(e.target.files[0]); });
 document.addEventListener("click", e=>{
@@ -7955,6 +7955,7 @@ function pgAct(a,t){
   if(a==="pgleave"){ S.pgQuitAsk=false; return pgLeave(); }
   if(a==="pgquit"){ S.pgQuitAsk=true; return pgRender(); }
   if(a==="pgquitno"){ S.pgQuitAsk=false; return pgRender(); }
+  if(/^(qz|dr|du|sy)/.test(a)&&!(S.pg&&S.pg.party)) return pgRender();   // room already closed (host left / connection dropped) but its buttons were still on screen
   if(a==="pgkey"){ if(!wdKey(t.dataset.k)) bmKey(t.dataset.k); return; }
   if(a==="qzans") return qzAnswer(+t.dataset.k);
   if(a==="dushield") return duShield();
