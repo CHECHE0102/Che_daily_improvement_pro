@@ -61,8 +61,8 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-12-04-4:so | so | conj. | A1 | in order that | 以便 | 〜するように | ~하도록 | para que | ताकि |  |  |  | 
 2026-12-04-4:start | start | v. | A1 | begin | 開始（生效） | 始まる | 시작하다 | empezar | शुरू होना | The new rules start in May. | begin, come in, take effect | end | start work, start soon
 2026-12-04-4:strips | strip | n. | B2 | long narrow pieces of land | 狹長地帶 | 帯状の土地 | 띠 모양의 땅 | franjas | पट्टियाँ | Strips of grass divide the fields. | bands, belts, corridors |  | cleared strips, narrow strips
-2026-12-04-4:supply | supply | n. | B1 | the electricity sent to homes | 供應（電力） | 供給 | 공급 | suministro | आपूर्ति | The water supply was cut. | provision, service, flow | shortage | restore supply, power supply
-2026-12-04-4:there | there | pron. | A1 | used to say something exists | （there would be）會有 | 〜がある（there would be） | ~이 있을 것이다 | habría (there would be) | वहाँ (there would be: होगा) |  |  |  | 
+2026-12-04-4:supply | supply | n. | B1 | the amount or flow of something provided, such as water or electricity | 供應（電力） | 供給 | 공급 | suministro | आपूर्ति | The water supply was cut. | provision, service, flow | shortage | restore supply, power supply
+2026-12-04-4:there | there | pron. | A1 | used to say something exists | （there would be）會有 | 〜がある（there would be） | ~이 있을 것이다 | habría (there would be) | होना (अस्तित्व बताने के लिए; there would be: होगा) |  |  |  | 
 2026-12-04-4:trim | trim | v. | B2 | cut a little to make neat | 修剪 | 刈り込む | 다듬다 | podar | छाँटना | He trims the hedge each month. | cut back, prune, clip | grow | trim trees, trim back
 2026-12-04-4:up | up | adv. | A1 | (up to) as much as | （up to）最多 | 最大〜（up to） | 최대 (up to) | hasta (up to) | तक (up to) | The trip takes up to two hours. | as much as |  | up to, up to three weeks
 2026-12-04-4:vicinity | vicinity | n. | C2 | the area near a place | 附近 | 付近 | 부근 | proximidades | आसपास | There are shops in the vicinity. | area, neighbourhood, surroundings | distance | in the vicinity of, immediate vicinity
@@ -72,7 +72,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-12-04-4:went | go | v. | A1 | (went without) had none of | （went without）沒有 | 〜なしで過ごした | ~없이 지냈다 | estuvo sin (went without) | बिना रहा (went without) | We went without heat for a week. | managed, lived |  | went without, went on
 2026-12-04-4:where | where | conj. | A2 | in cases or places in which | 在……情況下 | 〜の場合 | ~하는 경우 | cuando; donde | जहाँ |  |  |  | 
 2026-12-04-4:which | which | pron. | A2 | used to add facts about a thing | 它（指前述事物） | それは | 그것은 | que; el cual | जो |  |  |  | 
-2026-12-04-4:who | who | pron. | A1 | used to add facts about people | 他們（指人） | 〜する人 | ~하는 사람 | quienes | जो |  |  |  | 
+2026-12-04-4:who | who | pron. | A1 | used to add facts about people | （指人的關係代名詞，引導子句補充說明） | 〜する人 | ~하는 사람 | quienes | जो |  |  |  | 
 2026-12-04-4:whose | whose | pron. | B1 | of whom | 其（某人的） | その人の | 그의 | cuya; cuyo | जिसका |  |  |  | 
 2026-12-04-4:windblown | windblown | adj. | C2 | knocked over by the wind | 被風吹倒的 | 風で倒れた | 바람에 쓰러진 | derribado por el viento | हवा से गिरा | Windblown branches blocked the lane. | wind-felled, storm-damaged |  | windblown trees, windblown debris
 2026-12-04-4:worked | work | v. | A1 | done tasks with others | 合作；工作 | 協力した | 협력했다 | ha trabajado | काम किया | We worked with local groups. | cooperated, collaborated, dealt |  | worked with, worked hard
