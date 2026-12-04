@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "heat": {
   "dublin": 5,
   "east": 2,
@@ -13,41 +13,6 @@
   "ni": 4
  },
  "community": [
-  {
-   "t": "Latin American Christmas \"All together\" 2026",
-   "d": "2026-12-06",
-   "tm": "13:00",
-   "w": "D Two, 60 Harcourt Street",
-   "c": "dublin",
-   "cc": [
-    "MX",
-    "CO",
-    "AR",
-    "CL",
-    "PE",
-    "VE"
-   ],
-   "n": "Live Latin music, dancing and food with the Latin American community.",
-   "u": "https://www.eventbrite.ie/e/latin-american-christmas-all-together-2026-tickets-2002977420383"
-  },
-  {
-   "t": "New In Dublin Christmas Party",
-   "d": "2026-12-12",
-   "tm": "20:00",
-   "w": "Turk's Head, Dublin 2",
-   "c": "dublin",
-   "n": "International Christmas party for newcomers from every country.",
-   "u": "https://www.eventbrite.ie/e/christmas-party-tickets-2003816304508"
-  },
-  {
-   "t": "dlr Celebrating Cultures: December gathering",
-   "d": "2026-12-12",
-   "tm": "14:00",
-   "w": "Comhaltas, 32 Belgrave Square, Monkstown",
-   "c": "dublin",
-   "n": "Free multicultural music, dance and crafts; date may change, check page.",
-   "u": "https://www.dlrcoco.ie/dlr-events/event/dlr-celebrating-cultures-cultuir-gceiliuradh"
-  },
   {
    "t": "Dublin Lunar New Year festival (next: around 6 Feb 2027)",
    "c": "dublin",
@@ -89,6 +54,41 @@
    ],
    "n": "Passports, emergency help and Taiwanese community events in Ireland.",
    "u": "https://www.roc-taiwan.org/ie_en/index.html"
+  },
+  {
+   "t": "Latin American Christmas \"All together\" 2026",
+   "d": "2026-12-06",
+   "tm": "13:00",
+   "w": "D Two, 60 Harcourt Street",
+   "c": "dublin",
+   "cc": [
+    "MX",
+    "CO",
+    "AR",
+    "CL",
+    "PE",
+    "VE"
+   ],
+   "n": "Live Latin music, dancing and food with the Latin American community.",
+   "u": "https://www.eventbrite.ie/e/latin-american-christmas-all-together-2026-tickets-2002977420383"
+  },
+  {
+   "t": "New In Dublin Christmas Party",
+   "d": "2026-12-12",
+   "tm": "20:00",
+   "w": "Turk's Head, Dublin 2",
+   "c": "dublin",
+   "n": "International Christmas party for newcomers from every country.",
+   "u": "https://www.eventbrite.ie/e/christmas-party-tickets-2003816304508"
+  },
+  {
+   "t": "dlr Celebrating Cultures: December gathering",
+   "d": "2026-12-12",
+   "tm": "14:00",
+   "w": "Comhaltas, 32 Belgrave Square, Monkstown",
+   "c": "dublin",
+   "n": "Free multicultural music, dance and crafts; date may change, check page.",
+   "u": "https://www.dlrcoco.ie/dlr-events/event/dlr-celebrating-cultures-cultuir-gceiliuradh"
   }
  ],
  "local": [
@@ -200,6 +200,15 @@
    "u": "https://www.theirishroadtrip.com/glow-cork-christmas-market/"
   },
   {
+   "t": "Marina Market Christmas weekends",
+   "d": "2026-12-05",
+   "d2": "2026-12-31",
+   "w": "Marina Market, Cork",
+   "c": "cork",
+   "n": "Free entry, food and festive stalls on selected dates.",
+   "u": "https://corkcity.ie/en/a-cork-christmas-celebration/whats-on-citywide/corkmas-in-the-city/marina-market-christmas-events"
+  },
+  {
    "t": "SoCircular Christmas Market",
    "d": "2026-12-06",
    "c": "dublin",
@@ -231,6 +240,15 @@
    "n": "Festive family afternoon from Limerick's Christmas guide."
   },
   {
+   "t": "Family weekends at Bishop Lucey Park",
+   "d": "2026-12-06",
+   "d2": "2026-12-21",
+   "w": "Bishop Lucey Park, Cork",
+   "c": "cork",
+   "n": "Free weekend craft and circus workshops for families.",
+   "u": "https://www.corkcity.ie/en/a-cork-christmas-celebration/bishop-lucey-park/"
+  },
+  {
    "t": "Ireland's Christmas Traditions Walking Tour",
    "d": "2026-12-08",
    "d2": "2026-12-09",
@@ -247,6 +265,25 @@
    "c": "dublin",
    "n": "Choir Christmas concerts.",
    "u": "https://christchurchcathedral.ie/christmas-at-christ-church-cathedral-2/"
+  },
+  {
+   "t": "The Promise of Christmas: light and sound experience",
+   "d": "2026-12-09",
+   "d2": "2026-12-19",
+   "w": "St Fin Barre's Cathedral, Cork",
+   "c": "cork",
+   "n": "New for 2026; tickets required.",
+   "u": "https://www.discoverireland.ie/cork/christmas-in-cork-2026"
+  },
+  {
+   "t": "Goldie Festive Market",
+   "d": "2026-12-10",
+   "d2": "2026-12-18",
+   "tm": "10:00",
+   "w": "Emmet Place, Cork",
+   "c": "cork",
+   "n": "Free, on 10-11 and 17-18 Dec, with Cork choirs.",
+   "u": "https://www.corkcity.ie/en/a-cork-christmas-celebration/what-s-on/goldiefish-festive-market/"
   },
   {
    "t": "Santa's Christmas Magic at Brigit's Garden",
