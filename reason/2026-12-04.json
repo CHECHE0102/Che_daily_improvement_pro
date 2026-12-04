@@ -1,0 +1,195 @@
+{
+ "date": "2026-12-04",
+ "items": {
+  "2026-12-04": [
+   {
+    "type": "main",
+    "q": "Which statement best captures the main point of the passage?",
+    "opts": [
+     "The RTB report shows that rents for all Dublin tenants have risen by about a quarter since March 2026.",
+     "Opposition parties have persuaded the Government to introduce a rent freeze in Dublin.",
+     "Early RTB data suggest the March 2026 reform has pushed rents for new tenancies sharply higher while existing tenancies remain largely protected, and its overall effect is still debated.",
+     "Landlords are leaving the rental market in large numbers because of the new rules."
+    ],
+    "a": 2,
+    "exp": "The passage reports new-tenancy rents \"approaching €2,500\" after the reform letting landlords \"reset rents to market levels between tenancies\", notes \"existing tenancies nevertheless remain protected\" and calls the policy \"politically contentious\". The 24.5% rise applied only to the 17% of properties with a new tenancy (A); opposition parties merely \"advocate a rent freeze\" (B); and the number of landlords actually \"rose to 104,925\" (D)."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about a tenant who stays in the same rented home rather than moving?",
+    "opts": [
+     "They are likely to face a much smaller rent increase than someone starting a new tenancy.",
+     "Their rent will automatically be reset to the market level each year.",
+     "They are entitled to a refund from the RTB for overcharged rent.",
+     "Their landlord must now issue them a notice of termination."
+    ],
+    "a": 0,
+    "exp": "Ongoing tenancies \"experienced increases of approximately 1%\", compared with an average 24.5% where \"a new one commenced\", because \"existing tenancies nevertheless remain protected\". Resets happen only \"between tenancies\" (B); refunds went only to tenants who had been overcharged (C); and termination notices actually \"declined by 31%\" (D)."
+   },
+   {
+    "type": "tone",
+    "q": "How would you describe Dr Rachel Slaymaker's view of the reform, as reported in the passage?",
+    "opts": [
+     "Enthusiastic: she says the reform has already succeeded.",
+     "Hostile: she wants the Government to abolish it immediately.",
+     "Indifferent: she believes rent levels are not important.",
+     "Cautious: she says it is too early to judge and more data are needed."
+    ],
+    "a": 3,
+    "exp": "She \"maintains, however, that it is too early to ascertain whether the reforms ... are achieving their objective; any assessment is therefore contingent upon further data.\" It is Eoin Ó Broin, not Slaymaker, who \"has demanded that the Government abolish it\" (B), and she claims no success (A)."
+   }
+  ],
+  "2026-12-04-2": [
+   {
+    "type": "main",
+    "q": "What is the passage mainly about?",
+    "opts": [
+     "Ireland's tax receipts rose strongly in the first eleven months of 2026, producing a large surplus, though reliance on corporation tax remains a concern.",
+     "Corporation tax fell sharply in November, forcing the Government to cut public spending.",
+     "VAT has replaced corporation tax as the State's largest source of revenue.",
+     "The Fiscal Advisory Council has rejected the Government's Medium-Term Plan."
+    ],
+    "a": 0,
+    "exp": "Receipts \"amounted to €106.4 billion\", up 9.7%, giving \"a surplus of €9.2 billion\", while the minister acknowledged concerns about \"excessive dependence on corporation tax\". November corporation tax was \"up 7.6 per cent\" and spending grew 7% (B); VAT was €24.7 billion, well below corporation tax (C); the Council raised concerns but did not reject the plan (D)."
+   },
+   {
+    "type": "infer",
+    "q": "Why might the corporation tax total for the full year look less impressive than the 18 per cent rise to date suggests?",
+    "opts": [
+     "Because multinational companies are expected to leave Ireland in December.",
+     "Because some payments normally due later in the year were made early, so later months may bring in less.",
+     "Because income tax receipts are expected to fall below forecast.",
+     "Because the Department of Finance plans to refund corporation tax to small firms."
+    ],
+    "a": 1,
+    "exp": "The Department \"emphasised that this figure had been artificially boosted, since a number of payments scheduled for later in the year had instead been made in September and October\" — money brought forward will not arrive later. Nothing mentions firms leaving (A), weak income tax (C, it rose 7.6%), or refunds (D)."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer mention the Fiscal Advisory Council?",
+    "opts": [
+     "To show that the Council has praised the Government's spending increases.",
+     "To explain how VAT forecasts are prepared.",
+     "To introduce a note of caution about the source of the strong tax figures.",
+     "To announce that the Council will take over fiscal policy."
+    ],
+    "a": 2,
+    "exp": "Harris \"acknowledged concerns raised by the Fiscal Advisory Council regarding the country's excessive dependence on corporation tax from a small number of multinationals\" — a warning balancing the good news. The Council is not linked to praise of spending (A), VAT forecasts (B) or taking over policy (D)."
+   }
+  ],
+  "2026-12-04-3": [
+   {
+    "type": "main",
+    "q": "Which statement best summarises the passage?",
+    "opts": [
+     "Banks in Ireland have eliminated authorised push payment fraud through new technology.",
+     "The Central Bank is fining banks that refused to refund romance scam victims.",
+     "Fraud in Ireland has fallen since 2019 thanks to better customer awareness.",
+     "The Central Bank wants banks and payment firms to do more to support victims of growing APP fraud, including investigating promptly and consistently."
+    ],
+    "a": 3,
+    "exp": "The Central Bank \"has called upon banks and payment providers to substantially strengthen their support for fraud victims\" and expects prompt and thorough investigation of each reported or suspected APP fraud case, as APP fraud rose to \"45 per cent of payment fraud by value\". Fraud has not been eliminated (A) and victim rates rose from 3.9% to over 10% (C); no fines are mentioned (B)."
+   },
+   {
+    "type": "infer",
+    "q": "What does the passage suggest about how some firms handled fraud cases before the review?",
+    "opts": [
+     "Some only investigated thoroughly once a customer had complained.",
+     "All firms refunded every victim in full within four months.",
+     "Firms refused to invest any money in fraud prevention.",
+     "Firms reported every case directly to the Gardaí."
+    ],
+    "a": 0,
+    "exp": "\"Certain comprehensive investigations were initiated only subsequent to a customer complaint\", which is why the Bank says action should not be \"contingent upon a complaint\". Refunds were sometimes inconsistent, not universal (B); \"firms have invested in prevention\" (C); Garda reporting is not mentioned (D)."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer include the advice in the final sentence?",
+    "opts": [
+     "To argue that victims are mainly to blame for scams.",
+     "To give readers a practical step that improves their chances of getting money back.",
+     "To show that providers no longer need to investigate scams.",
+     "To explain how scammers make fake investment advertisements."
+    ],
+    "a": 1,
+    "exp": "\"Victims are advised to report any scam to their provider at the earliest opportunity, since prompt reporting enhances the likelihood of recovering funds\" — practical guidance with a stated benefit. It does not blame victims (A), excuse providers (C) or describe scam techniques (D)."
+   }
+  ],
+  "2026-12-04-4": [
+   {
+    "type": "main",
+    "q": "What is the main focus of the passage?",
+    "opts": [
+     "Storm Éowyn caused damage mainly to underground cables in Co Leitrim.",
+     "Farmers have successfully blocked a Bill on tree clearance near power lines.",
+     "A proposed law would give ESB Networks wider powers to clear trees near power lines to reduce storm outages, with compensation for landowners still under discussion.",
+     "ESB Networks has already cleared forestry corridors across the country."
+    ],
+    "a": 2,
+    "exp": "The Bill \"would confer substantially broader powers on ESB Networks, enabling it to enter land and remove trees in the vicinity of power lines\", with \"a statutory compensation framework\" while farmers press for fair terms. Faults were caused by trees, not cables (A); the Bill is expected to pass, not blocked (B); corridors would only be given \"a legal basis\" by the Bill (D)."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred from the fact that 59 per cent of Storm Éowyn faults involved trees from nearby hedgerows and forestry?",
+    "opts": [
+     "Clearing trees near lines could reduce the risk of future storm outages.",
+     "Most power cuts during storms are caused by faulty equipment inside homes.",
+     "Trees near power lines pose no real risk in normal weather.",
+     "Co Leitrim has no forestry or hedgerows near its power lines."
+    ],
+    "a": 0,
+    "exp": "ESB Networks said trees were involved in 59 per cent of the recorded faults. Managing trees near overhead lines can reduce the risk that they damage the network and cause outages (A). The passage does not support B, C or D."
+   },
+   {
+    "type": "tone",
+    "q": "What is Francie Gorman's attitude to the Bill?",
+    "opts": [
+     "Fully supportive: he wants it passed without changes as soon as possible.",
+     "Reserved: he believes negotiation should come first and wants a clear compensation formula.",
+     "Indifferent: he thinks it will not affect farmers.",
+     "Opposed to all compensation for landowners."
+    ],
+    "a": 1,
+    "exp": "Gorman \"maintains that negotiation ought to precede legislation and advocates a transparent, standardised compensation formula\" — conditional reservations, not full support (A) or indifference (C), and he wants compensation rather than opposing it (D)."
+   }
+  ],
+  "2026-12-04-world": [
+   {
+    "type": "main",
+    "q": "What is the main point of the passage?",
+    "opts": [
+     "El Niño has ended, and global temperatures are expected to return to normal next year.",
+     "The WMO says the current El Niño is the strongest on record and is raising the risk of floods, droughts and food insecurity worldwide.",
+     "Peru and Ecuador are the only countries affected by this year's El Niño.",
+     "The UN has moved the WMO's headquarters from Geneva to the Pacific."
+    ],
+    "a": 1,
+    "exp": "The WMO announced that \"the current El Niño constitutes the strongest such event since modern records commenced in 1950\" and that it \"substantially elevates the risk of floods, droughts and extreme heat\", with up to 49 million more people facing food insecurity. It is expected to \"persist into the following year\" (A); Fiji and Colombia are also affected (C); the WMO is \"headquartered in Geneva\" (D)."
+   },
+   {
+    "type": "infer",
+    "q": "What does Kamal Kishore's \"a marathon, not a sprint\" suggest about the crisis?",
+    "opts": [
+     "It will be resolved within a few weeks.",
+     "Only athletes will be affected by the extreme heat.",
+     "Its effects will last a long time, so responses need sustained effort.",
+     "The UN has already finished its emergency response."
+    ],
+    "a": 2,
+    "exp": "Calling the response \"a marathon, not a sprint\" implies a long, sustained effort, consistent with the event persisting \"into the following year\" and food insecurity forecast \"by the end of 2027\". A quick resolution (A) or a finished response (D) contradicts this; B takes the metaphor literally."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer mention the UN urging governments to act pre-emptively?",
+    "opts": [
+     "To show what the UN wants governments to do before the worst impacts arrive.",
+     "To criticise Peru and Ecuador for declaring emergencies.",
+     "To prove that El Niño can be stopped by budget decisions.",
+     "To explain how sea surface temperatures are measured."
+    ],
+    "a": 0,
+    "exp": "The final sentence says the UN is \"urging governments to act pre-emptively and allocate budgetary resources accordingly\" — a call to prepare before impacts worsen. It does not criticise emergency declarations (B), claim El Niño can be stopped (C) or explain measurement (D)."
+   }
+  ]
+ }
+}

@@ -3,7 +3,7 @@ name: Daily news story (IG + FB + YouTube)
 # (the video is the BinBin 圖解新聞 explainer when today's spec exists, see tools/explainer/SPEC.md)
 # (tools/daily_story/build.py) and posts both to the Instagram and Facebook Stories through
 # tools/social_post.py. Media goes onto the `social` branch only until it is posted.
-# The voiced video is also uploaded to YouTube as a PRIVATE Short (CheChe flips it to public by hand);
+# The voiced video is also uploaded to YouTube as a PUBLIC Short (CheChe 2026-12-04);
 # it is recorded as "V<yyyymmdd>:yt" in social/posted.json so it is uploaded only once.
 on:
   # Started at 09:07 and 12:07 UTC by the Cloudflare Worker "binbin-timer" (GitHub's own schedule ran hours late).
@@ -124,7 +124,7 @@ jobs:
           git add -A && git commit -qm "Queue news story ${{ steps.day.outputs.date }}" && git push -q origin HEAD:social
           cd .. && sleep 20
           bad=0; for id in S${{ steps.day.outputs.key }} V${{ steps.day.outputs.key }}; do ONLY=$id python tools/social_post.py || bad=1; done; exit $bad
-      - name: YouTube (private Short)
+      - name: YouTube (public Short)
         id: yt
         if: always() && steps.day.outputs.done != '1' && github.event.inputs.build_only != 'true' && hashFiles('out/story.mp4') != ''
         env:
