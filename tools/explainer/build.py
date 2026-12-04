@@ -180,7 +180,7 @@ desc = [f"BinBin 圖解新聞 🍀 {int(mo)}月{int(d)}日" if DATE else "BinBin
         S.get("summaryZh", ""), "", "今日單字："] + [f"・{a}（{b}）" for a, b in voc] + \
        ["", f"主播：{A['name']}（{A['zh']}）、{B['name']}（{B['zh']}）", "", "👉 每天一則新聞練英文，來玩：https://binbindaily.com", "",
         "#英文學習 #每日英文 #英文新聞 #BinBin #Shorts"]
-json.dump(dict(title=title, description="\n".join(x for x in desc if x is not None), privacy="private",
+json.dump(dict(title=title, description="\n".join(x for x in desc if x is not None), privacy="public",
                tags=["英文學習", "每日英文", "英文新聞", "BinBin", "Shorts"]),
           open(os.path.join(OUT, "youtube.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print("explainer built", DATE, round(total, 1), "s, hosts", A["key"], B["key"])

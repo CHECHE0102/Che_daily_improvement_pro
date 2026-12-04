@@ -107,7 +107,7 @@ lines += [["s5", "en", f"Today, the game has {said}. Can't see your area? Pick i
           ["s6", "en", "One news story a day, to learn English. Come and play at BinBin daily dot com!"]]
 json.dump(dict(date=DATE, lines=lines), open(os.path.join(OUT, "script.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
-# ---------- YouTube title + description (uploaded private by the workflow) ----------
+# ---------- YouTube title + description (uploaded public by the workflow) ----------
 def clip(t, n=13):
     t = re.split(r"[，,；;：:]", t)[0].rstrip("。")
     return t if len(t) <= n else t[:n - 1] + "…"
@@ -124,7 +124,7 @@ for i, n in enumerate(news, 1):
     if n.get("word"): desc.append(f"   今日單字：{n['word']}（{n['wordZh']}）")
 desc += ["", "👉 每天一則新聞練英文，來玩：https://binbindaily.com", "",
          "#英文學習 #每日英文 #英文新聞 #BinBin #Shorts"]
-json.dump(dict(title=title, description="\n".join(desc), privacy="private",
+json.dump(dict(title=title, description="\n".join(desc), privacy="public",
                tags=["英文學習", "每日英文", "英文新聞", "BinBin", "Shorts"]),
           open(os.path.join(OUT, "youtube.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
