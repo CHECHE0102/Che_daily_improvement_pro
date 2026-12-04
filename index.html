@@ -5054,7 +5054,7 @@ function devPanel(){
     <div class="dev-body">${body}</div>
     <button class="btn" data-act="devexit" style="background:var(--bad)">${T("devExit")}</button></section>`;
 }
-const APP_VERSION="2026.12.35";
+const APP_VERSION="2026.12.36";
 const SUPPORT_ON=false;   // 「贊助開發者」card: hidden until the official release (still shown in developer mode for preview)   // 年份.月份.版號 — bump the build number on every release, reset to 1 each new month
 function devFooter(){
   return `<div class="dev-foot"><button class="ver" data-act="devtap">${T("version")} ${APP_VERSION}</button><div class="muted sm-t copy-foot">© 2026 BinBin daily · All rights reserved</div>
@@ -12029,7 +12029,7 @@ async function plzCard(o){ lookCard({id:o.id, name:o.kind==="me"?game().nick:o.n
    the player taps "apply" → gets a short code (memberReq/{uid}) → DMs it to the IG account → the admin pastes the codes in the
    developer panel → members/{uid} is written. Admin and developer mode always count as members. */
 const IG_MEMBER_ON=true;
-const IG_DM="https://ig.me/m/binbin.daily.english", MEM_AB="ABCDEFGHJKLMNPQRSTUVWXYZ23456789", MEM_RE=/BB-[A-HJ-NP-Z2-9]{4}/g;
+const XHS_NAME="BinBin每日英文", isSC=()=>SC&&LANG==="zh", IG_DM="https://ig.me/m/binbin.daily.english", MEM_AB="ABCDEFGHJKLMNPQRSTUVWXYZ23456789", MEM_RE=/BB-[A-HJ-NP-Z2-9]{4}/g;
 let MEM={on:undefined, req:undefined, busy:false};
 const isMember=()=>!!(DEV||MEM.on);   // the owner account is a normal player outside developer mode
 async function memLoad(){ if(!CLOUD.fb||!CLOUD.user||MEM.busy) return; MEM.busy=true; const {fsM,db}=CLOUD.fb, me=CLOUD.user.uid;
@@ -12039,19 +12039,19 @@ async function memLoad(){ if(!CLOUD.fb||!CLOUD.user||MEM.busy) return; MEM.busy=
 async function memApply(){ if(!CLOUD.fb||!CLOUD.user) return toast(T("invLogin")); const {fsM,db}=CLOUD.fb, me=CLOUD.user.uid;
   try{ let R=MEM.req; if(!R){ let c="BB-"; for(let k=0;k<4;k++) c+=MEM_AB[Math.floor(Math.random()*MEM_AB.length)];
       R={code:c, nick:(game().nick||"").slice(0,16), at:Date.now()}; await fsM.setDoc(fsM.doc(db,"memberReq",me),R); MEM.req=R; }
-    (navigator.clipboard?navigator.clipboard.writeText(R.code):Promise.reject()).then(()=>toast(T("memCopied",{c:R.code})),()=>{});
-    render(); window.open(IG_DM,"_blank","noopener"); }
+    (navigator.clipboard?navigator.clipboard.writeText(R.code):Promise.reject()).then(()=>toast(T(isSC()?"memCopiedSc":"memCopied",{c:R.code})),()=>{});
+    render(); if(!isSC()) window.open(IG_DM,"_blank","noopener"); }
   catch(e){ console.warn("member apply",e&&(e.code||e.message)); toast(T("syncFail")); } }
 function memCard(){ if(PLANS_ON||!IG_MEMBER_ON) return ""; const on=isMember(), R=MEM.req;
   if(CLOUD.user&&MEM.on===undefined&&!MEM.busy) setTimeout(memLoad,0);
   const perks=["memPerk1","memPerk2","memPerk3","memPerk4"].map(k=>`<li>${T(k)}</li>`).join("");
   const body=on?`<p class="mem-on">✓ ${T("memYes")}</p>`
     :!CLOUD.user?`<p class="muted sm-t">${T("invLogin")}</p>`
-    :R?`<p class="sm-t">${T("memWait")}</p><div class="mem-code">${esc(R.code)}</div><a class="btn sm comm-ig" href="${IG_DM}" target="_blank" rel="noopener">${T("memDmAgain")}</a>`
-    :`<ol class="mem-steps"><li>${T("memStep1")}</li><li>${T("memStep2")}</li><li>${T("memStep3")}</li></ol><button class="btn comm-ig" data-act="memapply">${T("memApply")}</button>`;
+    :R?`<p class="sm-t">${T(isSC()?"memWaitSc":"memWait")}</p><div class="mem-code">${esc(R.code)}</div><a class="btn sm comm-ig" href="${IG_DM}" target="_blank" rel="noopener">${T("memDmAgain")}</a>${isSC()?`<p class="sm-t mem-xhs">📕 ${T("memXhs",{n:XHS_NAME})}</p>`:""}`
+    :`<ol class="mem-steps"><li>${T("memStep1")}</li><li>${T(isSC()?"memStep2Sc":"memStep2",{n:XHS_NAME})}</li><li>${T(isSC()?"memStep3Sc":"memStep3")}</li></ol><button class="btn comm-ig" data-act="memapply">${T(isSC()?"memApplySc":"memApply")}</button>`;
   return `<section class="card set-sec comm-card mem-card" id="memCard"><b>🌟 ${T("memTitle")}</b><ul class="sub-perks">${perks}</ul>${body}</section>`; }
 function memGo(){ try{ if(ROOM) plazaClose(); }catch(e){} S.view="set"; S.tab="set"; render(); setTimeout(()=>{ const c=document.getElementById("memCard"); if(c) c.scrollIntoView({behavior:"smooth",block:"center"}); },60); }
-const memLockBtn=()=>PLANS_ON?"":`<button class="btn sm comm-ig" data-act="memgo">${T("memUnlock")}</button>`;
+const memLockBtn=()=>PLANS_ON?"":`<button class="btn sm comm-ig" data-act="memgo">${T(isSC()?"memUnlockSc":"memUnlock")}</button>`;
 // admin: paste the DMs (or just the codes) → every BB-XXXX found becomes a member
 async function memGrant(){ if(!CLOUD.fb||!isAdminUser()) return toast(T("mtNeedAdmin"));
   const codes=[...new Set((((document.getElementById("memCodes")||{}).value||"").toUpperCase().match(MEM_RE))||[])]; if(!codes.length) return toast(T("memNoCodes"));
@@ -13395,6 +13395,8 @@ Object.assign(STR.hi,{"plzSpot_cv": "CV डेस्क", "cvLoadErr": "लो�
 Object.assign(STR.es,{"plzSpot_cv": "Mesa del CV", "cvLoadErr": "No se pudo cargar, inténtalo de nuevo"});
 Object.assign(STR.ja,{"plzSpot_cv": "履歴書デスク", "cvLoadErr": "読み込めませんでした。もう一度どうぞ"});
 Object.assign(STR.ko,{"plzSpot_cv": "이력서 책상", "cvLoadErr": "불러오지 못했어요. 다시 시도해 주세요"});
+Object.assign(STR.zh,{"memStep2Sc":"關注 BinBin 的 IG 或小紅書（在小紅書搜尋「{n}」）","memStep3Sc":"把申請碼私信給 BinBin（IG 或小紅書都可以），24 小時內開通","memApplySc":"取得申請碼","memUnlockSc":"免費開通會員","memCopiedSc":"已複製申請碼 {c}，請私信給 BinBin 的 IG 或小紅書","memXhs":"沒有 IG？在小紅書搜尋「{n}」，關注後把申請碼私信給我們也可以。","memWaitSc":"審核中：請把下面的申請碼私信給 BinBin 的 IG 或小紅書，24 小時內開通。"});
+Object.assign(STR.en,{"memStep2Sc":"Follow BinBin on Instagram or Xiaohongshu (search \"{n}\")","memStep3Sc":"Send the code to BinBin in a DM (Instagram or Xiaohongshu); it is switched on within 24 hours","memApplySc":"Get my code","memUnlockSc":"Get free membership","memCopiedSc":"Code {c} copied. DM it to BinBin on Instagram or Xiaohongshu","memWaitSc":"Pending: DM the code below to BinBin on Instagram or Xiaohongshu; it is switched on within 24 hours.","memXhs":"No Instagram? Search \"{n}\" on Xiaohongshu, follow and DM us the code."});
 Object.assign(STR.zh,{"legalT": "關於、條款與退款", "legalSub": "營運者資訊、彩虹寶庫商品與價格、付款與退款政策、使用條款和隱私權政策。", "legalOpen": "查看", "vtLegal": "購買即表示你同意道具立即交付，並了解交付後不再適用 14 天撤回權。沒收到道具或重複扣款一定退款。", "vtLegalLink": "付款與退款政策"});
 Object.assign(STR.en,{"legalT": "About, terms and refunds", "legalSub": "Who runs the app, Rainbow Vault items and prices, payment and refund policy, terms of use and privacy policy.", "legalOpen": "Open", "vtLegal": "By buying you ask for immediate delivery and accept that the 14-day right of withdrawal ends once items are delivered. If an item doesn't arrive or you're charged twice, you'll always get a refund.", "vtLegalLink": "Payment and refund policy"});
 Object.assign(STR.hi,{"legalT": "परिचय, शर्तें और रिफ़ंड", "legalSub": "ऐप कौन चलाता है, इंद्रधनुष ख़ज़ाने की चीज़ें और कीमतें, भुगतान व रिफ़ंड नीति, उपयोग की शर्तें और गोपनीयता नीति।", "legalOpen": "खोलें", "vtLegal": "खरीदकर आप तुरंत डिलीवरी माँगते हैं और मानते हैं कि डिलीवरी के बाद 14 दिन का वापसी अधिकार नहीं रहता। चीज़ न मिले या दो बार पैसे कटें तो रिफ़ंड ज़रूर मिलेगा।", "vtLegalLink": "भुगतान और रिफ़ंड नीति"});
