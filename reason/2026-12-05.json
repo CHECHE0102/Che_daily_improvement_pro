@@ -1,0 +1,195 @@
+{
+ "date": "2026-12-05",
+ "items": {
+  "2026-12-05": [
+   {
+    "type": "main",
+    "q": "Which statement best captures the main point of the passage?",
+    "opts": [
+     "The Health Minister has resigned after admitting she threatened the head of Cork University Hospital.",
+     "The CUH chief executive's testimony that she felt threatened by the Health Minister has created a political crisis, with opposition parties pressing for the minister's removal through a no-confidence motion.",
+     "The Government has agreed to fill more than 1,000 vacant posts at Cork University Hospital before the winter.",
+     "Sinn Féin and Fine Gael have united to defend the minister against claims made by the HSE."
+    ],
+    "a": 1,
+    "exp": "The passage opens by saying the minister \"is confronting a substantial political crisis\" after Ms Kearney \"testified that she had felt threatened\", and ends with the Social Democrats planning to \"table a motion of no confidence\". She has not resigned but \"committed to contacting Ms Kearney ... in order to apologise\" (A); no posts have been filled (C); and Sinn Féin wants her dismissed, not defended (D)."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about Tánaiste Simon Harris's position during the week?",
+    "opts": [
+     "He consistently argued that Ms Kearney had misunderstood the minister.",
+     "He called for the minister to be dismissed from the start.",
+     "He has decided to support the Social Democrats' motion of no confidence.",
+     "He moved from defending the minister towards partly conceding that she had acted wrongly."
+    ],
+    "a": 3,
+    "exp": "Mr Harris \"initially rejected opposition demands for her removal\", but \"on Friday ... acknowledged that she had got this one wrong\" – a shift in position. He did not stay consistent (A), never called for dismissal (B), and nothing suggests he backs the motion (C)."
+   },
+   {
+    "type": "tone",
+    "q": "How would you describe Ms Kearney's attitude to the suggestion that the episode was a misunderstanding?",
+    "opts": [
+     "Firmly dismissive",
+     "Quietly accepting",
+     "Openly amused",
+     "Uncertain and hesitant"
+    ],
+    "a": 0,
+    "exp": "The passage says she \"categorically rejected the notion of a misunderstanding\" and called Mr Harris's earlier description \"highly disrespectful\" – a firm, dismissive stance, not acceptance, amusement or hesitation."
+   }
+  ],
+  "2026-12-05-2": [
+   {
+    "type": "main",
+    "q": "What is the passage mainly about?",
+    "opts": [
+     "Fórsa members rejecting a pay offer and preparing for industrial action.",
+     "The Government's plan to cut public sector pay to save €5.2 billion.",
+     "Fórsa members' strong vote in favour of a new public sector pay deal, and what the deal contains.",
+     "A dispute between Fórsa and other unions over how the vote should be counted."
+    ],
+    "a": 2,
+    "exp": "The passage reports that \"77.8% of participating members had endorsed the proposals\" and then sets out the deal's \"general increases totalling 9.75%\". Members accepted rather than rejected it (A); €5.2 billion is the cost of the rises, not a cut (B); and no dispute between unions is mentioned (D)."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about whether the pay deal is now certain to take effect?",
+    "opts": [
+     "It is guaranteed, because Fórsa is the largest public sector union.",
+     "It is not yet final, since it depends on the combined result of ballots in other unions as well.",
+     "It has already been rejected by the other public service unions.",
+     "It will only apply to workers who joined Fórsa after September."
+    ],
+    "a": 1,
+    "exp": "\"Ballots are ongoing in other public service unions, and the final outcome, contingent upon the aggregate vote, is expected on 18 December\" – so Fórsa's vote alone does not settle it (A). No other union has rejected it (C), and nothing limits it to new members (D)."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer mention that five of the increases include a minimum cash amount?",
+    "opts": [
+     "To explain why lower-paid workers will get proportionately larger rises.",
+     "To show that the deal will cost the Government less than expected.",
+     "To suggest that higher-paid workers voted against the deal.",
+     "To explain why the deal will last for 33 months."
+    ],
+    "a": 0,
+    "exp": "The sentence states: \"Since five of the increases incorporate a minimum cash amount, lower-paid employees will consequently receive proportionately larger rises.\" It says nothing about lower costs (B), how higher earners voted (C) or the deal's length (D)."
+   }
+  ],
+  "2026-12-05-3": [
+   {
+    "type": "main",
+    "q": "Which statement best summarises the passage?",
+    "opts": [
+     "Ireland's economy shrank in the third quarter because exports to the US fell.",
+     "Irish GDP grew more slowly in the third quarter, though the economy shows resilience, with experts pointing to inflation as a risk and AI investment as a growing factor.",
+     "The CSO has decided to stop using GDP as a measure of the Irish economy.",
+     "Personal consumption was the main reason for Ireland's 5.9% GDP growth."
+    ],
+    "a": 1,
+    "exp": "The passage says GDP \"continued to grow ... although the rate of expansion moderated considerably\", quotes Kate English on \"considerable resilience\" and inflation as \"the principal risk\", and Rossa White on AI. The economy grew rather than shrank (A); GDP is called unreliable but not dropped (C); and the CSO credited \"the industrial sector and ... information and communication\", not consumption (D)."
+   },
+   {
+    "type": "infer",
+    "q": "What does the passage suggest about the 5.9% GDP figure?",
+    "opts": [
+     "It probably overstates how much ordinary domestic activity in Ireland grew.",
+     "It shows that households spent much more money in the third quarter.",
+     "It is the highest quarterly growth Ireland has recorded this year.",
+     "It proves that trade with the US is now increasing again."
+    ],
+    "a": 0,
+    "exp": "GDP is \"heavily influenced by the activities of multinational corporations\", while modified domestic demand, which \"excludes a considerable proportion of multinational activity, rose by 0.5%\" – far less. Consumption rose only 0.8% (B); second-quarter growth of 10.2% was higher (C); and US exports \"have declined significantly\" (D)."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer state that GDP is widely regarded as an unreliable indicator for Ireland?",
+    "opts": [
+     "To argue that the CSO's figures are incorrect.",
+     "To show that the 7% contraction earlier in the year never really happened.",
+     "To explain why economists praised the multinational sector.",
+     "To warn readers that the headline growth figure may not reflect the real domestic economy."
+    ],
+    "a": 3,
+    "exp": "The writer adds that GDP \"is heavily influenced by the activities of multinational corporations\" and then gives modified domestic demand, which strips much of that out – a caution about the headline figure. It does not say the data are wrong (A), deny the contraction (B) or praise multinationals (C)."
+   }
+  ],
+  "2026-12-05-4": [
+   {
+    "type": "main",
+    "q": "What is the main point of the passage?",
+    "opts": [
+     "Ireland has already received €600 million from the EU to buy naval ships.",
+     "The EU has refused Ireland's late application for defence funding.",
+     "Ireland plans to seek up to €600 million in EU defence loans, mainly for maritime security, marking a reversal of its earlier refusal.",
+     "Defence Minister Helen McEntee has cancelled the national maritime security strategy."
+    ],
+    "a": 2,
+    "exp": "The passage says Ireland \"intends to apply for up to €600 million in loans\", mostly \"allocated to maritime security\", and calls this \"a significant policy reversal\" after the 2025 veto. No money has been received (A); the Commission is looking for a way \"to accept the late application\", not refusing it (B); and the strategy was launched, not cancelled (D)."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about the European Commission's attitude to Ireland's application?",
+    "opts": [
+     "It is likely to try to accept it despite the missed deadline, because it wants to use up the available funds.",
+     "It wants Ireland to repay the loans within one year.",
+     "It believes Ireland does not need maritime security equipment.",
+     "It has already approved the application in full."
+    ],
+    "a": 0,
+    "exp": "The Commission \"will ... be required to identify a legal mechanism to accept the late application, although it is anxious to allocate as much of the available funding as possible prior to a year-end deadline\" – suggesting it is motivated to accept. Loans may be repaid \"over a period of up to 45 years\" (B); nothing suggests (C); and no approval is reported (D)."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer mention Paschal Donohoe's 2025 veto?",
+    "opts": [
+     "To criticise the current Defence Minister.",
+     "To explain why the SAFE deadline was 30 November.",
+     "To show that Ireland has always supported EU defence funds.",
+     "To highlight how much the Government's position has changed."
+    ],
+    "a": 3,
+    "exp": "The veto is introduced with \"This represents a significant policy reversal, since in 2025 the then finance minister, Paschal Donohoe, vetoed a proposal to seek €100 million\" – it contrasts past and present policy. It is not a criticism of McEntee (A), it does not explain the deadline (B), and it shows the opposite of constant support (C)."
+   }
+  ],
+  "2026-12-05-world": [
+   {
+    "type": "main",
+    "q": "What is the passage mainly about?",
+    "opts": [
+     "A new agreement between Iran and the US to reopen the Strait of Hormuz.",
+     "Iran's claim that three tankers hit mines in the Strait of Hormuz, set against months of disrupted shipping in the region.",
+     "An AP investigation that confirmed the names of the damaged tankers.",
+     "The decision by Gulf states to stop exporting oil through pipelines."
+    ],
+    "a": 1,
+    "exp": "The passage reports that \"Iran has stated that three oil tankers struck mines\" and explains that traffic \"has been substantially disrupted since late February\". The ceasefire and June agreement \"both collapsed\" (A); AP said the claims \"could not be independently verified\" and Iran did not identify the ships (C); and oil still leaves through \"pipelines that bypass the strait\" (D)."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred from the final paragraph about global oil supplies?",
+    "opts": [
+     "Oil exports from the Gulf have completely stopped since February.",
+     "The US has stopped escorting ships through the strait.",
+     "Despite the disruption, a significant amount of oil is still getting out of the Gulf.",
+     "Iran's threats are aimed mainly at ships from Oman."
+    ],
+    "a": 2,
+    "exp": "\"Considerable quantities of oil continue to leave the Gulf through escorted transits and pipelines that bypass the strait\" – so supplies have not stopped (A). Escorts are still happening (B), and the threats target \"vessels operating under US military protection\", not Omani ships (D)."
+   },
+   {
+    "type": "tone",
+    "q": "Which best describes how the writer treats Iran's claims about the tankers?",
+    "opts": [
+     "With open disbelief, calling them propaganda",
+     "With enthusiastic support",
+     "With amusement",
+     "With caution, noting they have not been independently confirmed"
+    ],
+    "a": 3,
+    "exp": "The writer uses reporting phrases such as \"Iran has stated\", \"reportedly returned\" and notes that \"the claims could not be independently verified\" – cautious and neutral. The writer neither calls them propaganda (A), supports them (B) nor treats them as amusing (C)."
+   }
+  ]
+ }
+}
