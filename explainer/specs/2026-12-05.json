@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-05",
+ "article": "2026-12-05",
+ "region": "IE",
+ "hosts": ["niamh", "tunde"],
+ "title": "WHY A NO-CONFIDENCE?",
+ "titleZh": "衛生部長為何面臨不信任？",
+ "summaryZh": "科克大學醫院執行長稱曾感到受衛生部長威脅，社民黨下週將在國會提出不信任動議。",
+ "lines": [
+  {"who": "A", "scene": 0, "en": "Ireland's Health Minister is in big trouble. A hospital boss says she felt threatened by her.",
+   "zh": "愛爾蘭衛生部長麻煩大了。一位醫院主管說，她曾感到受到部長威脅。", "key": ["Health", "Minister", "threatened"]},
+  {"who": "B", "scene": 1, "en": "Threatened? What happened?", "zh": "威脅？發生了什麼事？", "key": ["Threatened"]},
+  {"who": "A", "scene": 1, "en": "The head of Cork University Hospital warned that over one thousand empty jobs made winter staffing unsafe.",
+   "zh": "科克大學醫院的執行長警告，一千多個職缺沒補，冬天的人力會不安全。", "key": ["thousand", "empty", "unsafe"]},
+  {"who": "A", "scene": 2, "en": "She says the minister warned she would become isolated if she did not go along with everyone.",
+   "zh": "她說部長警告她，如果不跟大家配合，她會變得很孤立。", "key": ["isolated", "go", "along"]},
+  {"who": "B", "scene": 3, "en": "What does the minister say?", "zh": "那部長怎麼說？", "key": ["minister"]},
+  {"who": "A", "scene": 3, "en": "She says she never meant to threaten anyone, and she will apologise.",
+   "zh": "她說自己從來沒有要威脅任何人，而且會去道歉。", "key": ["never", "meant", "apologise"]},
+  {"who": "B", "scene": 4, "en": "Why should ordinary people care?", "zh": "為什麼一般人要在意？", "key": ["ordinary", "care"]},
+  {"who": "A", "scene": 4, "en": "The opposition says this is about patient safety in our hospitals.",
+   "zh": "反對黨說，這關係到我們醫院裡的病人安全。", "key": ["patient", "safety"]},
+  {"who": "B", "scene": 5, "en": "So what happens next?", "zh": "那接下來呢？", "key": ["next"]},
+  {"who": "A", "scene": 5, "en": "Next week, the Dáil votes on a motion of no confidence. But the Taoiseach still backs her.",
+   "zh": "下週國會將表決不信任動議。不過總理仍然支持她。", "key": ["votes", "confidence", "backs"]}
+ ],
+ "scenes": [
+  {"t": "icon", "icon": "hospital", "stamp": "THREATENED?", "note": "醫院執行長 vs 衛生部長", "anim": "shake", "at": "threatened"},
+  {"t": "number", "icon": "people", "value": "1,000+", "label": "EMPTY POSTS AT CUH", "at": "thousand"},
+  {"t": "quote", "text": "She would become very isolated if she did not go along with everybody else", "who": "CUH CHIEF ON THE MINISTER", "icon": "warning", "at": "isolated"},
+  {"t": "icon", "icon": "person", "stamp": "SORRY", "note": "部長：從無威脅之意，將道歉", "anim": "pulse", "at": "apologise"},
+  {"t": "icon", "icon": "heart", "stamp": "PATIENT SAFETY", "note": "反對黨：關乎病人安全", "anim": "pulse", "at": "safety"},
+  {"t": "versus", "left": {"icon": "ballot", "label": "NO CONFIDENCE"}, "right": {"icon": "government", "label": "TAOISEACH BACKS HER"}, "at": "confidence"}
+ ],
+ "vocab": [["threatened", "受到威脅的"], ["isolated", "孤立的"], ["apologise", "道歉"], ["motion of no confidence", "不信任動議"]]
+}
