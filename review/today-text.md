@@ -10,8 +10,8 @@ Health Minister Faces No-Confidence Vote After Hospital Chief Says She Felt Thre
 
 ## summaries
 - summaryEn: A hospital chief says the Health Minister made her feel threatened, and the minister now faces a no-confidence vote.
-- summaryZh: 科克大學醫院執行長稱受衛生部長威脅，部長將面臨不信任動議。
-- summaryJa: コーク大学病院の院長が保健相から脅されたと証言し、保健相は不信任動議に直面する。
+- summaryZh: 科克大學醫院執行長稱感到受衛生部長威脅，部長將面臨不信任動議。
+- summaryJa: コーク大学病院の院長が保健相から脅されたと感じたと証言し、保健相は不信任動議に直面する。
 - summaryKo: 코크대학병원장이 보건장관에게 위협을 느꼈다고 밝혀 장관이 불신임 동의안에 직면했다.
 - summaryEs: La directora del Hospital Universitario de Cork dice que se sintió amenazada por la ministra de Sanidad, que afrontará una moción de censura.
 - summaryHi: कॉर्क अस्पताल की प्रमुख ने कहा कि स्वास्थ्य मंत्री से उन्हें धमकी महसूस हुई; अब मंत्री के ख़िलाफ़ अविश्वास प्रस्ताव आएगा।
@@ -27,8 +27,8 @@ A2 P1 S1: Ireland's Minister for Health, Jennifer Carroll MacNeill, is in troubl
     zh: 愛爾蘭衛生部長珍妮佛·卡羅爾·麥克尼爾遇上了麻煩。
 A2 P1 S2: The head of Cork University Hospital is Jennifer Kearney.
     zh: 科克大學醫院的負責人是珍妮佛·基爾尼。
-A2 P1 S3: On Wednesday, she spoke to a group of TDs.
-    zh: 週三，她在一群國會議員面前發言。
+A2 P1 S3: On Thursday, she spoke to a group of TDs.
+    zh: 週四，她在一群國會議員面前發言。
 A2 P1 S4: She said she felt threatened by the minister.
     zh: 她說她感到受到部長的威脅。
 A2 P2 S1: The two women talked in September.
@@ -55,8 +55,8 @@ A2 P4 S3: They say patients' safety is the most important thing.
 ## level B1
 B1 P1 S1: Health Minister Jennifer Carroll MacNeill is under strong pressure after the head of a major hospital said she felt threatened by her.
     zh: 衛生部長珍妮佛·卡羅爾·麥克尼爾承受巨大壓力，因為一家大型醫院的負責人表示自己感到受她威脅。
-B1 P1 S2: Jennifer Kearney, the chief executive of Cork University Hospital (CUH), spoke to the Dáil's Public Accounts Committee on Wednesday.
-    zh: 科克大學醫院執行長珍妮佛·基爾尼週三在國會公共帳目委員會發言。
+B1 P1 S2: Jennifer Kearney, the chief executive of Cork University Hospital (CUH), spoke to the Dáil's Public Accounts Committee on Thursday.
+    zh: 科克大學醫院執行長珍妮佛·基爾尼週四在國會公共帳目委員會發言。
 B1 P2 S1: Ms Kearney described a conversation with the minister in September at the opening of a new unit at the hospital.
     zh: 基爾尼描述了九月在醫院新單位啟用時與部長的一段對話。
 B1 P2 S2: Before that, she had warned that more than 1,000 empty posts at CUH would make staffing unsafe during the winter.
@@ -89,8 +89,8 @@ B1 P5 S4: Two Independent TDs, Michael Lowry and Kevin Moran, have said they wil
 ## level B2
 B2 P1 S1: Health Minister Jennifer Carroll MacNeill is facing a motion of no confidence after the chief executive of Cork University Hospital (CUH) told TDs she had felt threatened by the minister.
     zh: 衛生部長珍妮佛·卡羅爾·麥克尼爾面臨不信任動議，因為科克大學醫院執行長向國會議員表示，她曾感到受部長威脅。
-B2 P1 S2: Jennifer Kearney made the claim at the Dáil's Public Accounts Committee on Wednesday, describing herself as shocked and intimidated by the exchange.
-    zh: 珍妮佛·基爾尼週三在國會公共帳目委員會上提出這項說法，形容自己對那次交談感到震驚和受到恐嚇。
+B2 P1 S2: Jennifer Kearney made the claim at the Dáil's Public Accounts Committee on Thursday, describing herself as shocked and intimidated by the exchange.
+    zh: 珍妮佛·基爾尼週四在國會公共帳目委員會上提出這項說法，形容自己對那次交談感到震驚和受到恐嚇。
 B2 P2 S1: The conversation took place in September at the opening of a new unit at the hospital.
     zh: 這段對話發生在九月醫院新單位的啟用典禮上。
 B2 P2 S2: It followed warnings from Ms Kearney that more than 1,000 unfilled posts would leave CUH with unsafe staffing levels over the winter.
@@ -117,8 +117,8 @@ B2 P5 S3: Independent TDs Michael Lowry and Kevin Moran have said they will back
 ## level C1
 C1 P1 S1: Health Minister Jennifer Carroll MacNeill is fighting for her political survival after the chief executive of Cork University Hospital (CUH) told an Oireachtas committee that the minister had left her feeling threatened.
     zh: 衛生部長珍妮佛·卡羅爾·麥克尼爾正為政治生存奮戰，因為科克大學醫院執行長向國會委員會表示，部長曾讓她感到受到威脅。
-C1 P1 S2: Giving evidence to the Public Accounts Committee on Wednesday, Jennifer Kearney said she had been shocked and intimidated by their exchange.
-    zh: 珍妮佛·基爾尼週三在公共帳目委員會作證時表示，她對兩人的交談感到震驚並受到恐嚇。
+C1 P1 S2: Giving evidence to the Public Accounts Committee on Thursday, Jennifer Kearney said she had been shocked and intimidated by their exchange.
+    zh: 珍妮佛·基爾尼週四在公共帳目委員會作證時表示，她對兩人的交談感到震驚並受到恐嚇。
 C1 P2 S1: The encounter occurred in September, at the opening of a new unit at the hospital, shortly after Ms Kearney had warned that more than 1,000 vacancies would leave CUH dangerously short-staffed over the winter.
     zh: 這次會面發生在九月醫院新單位的啟用儀式上，就在基爾尼警告超過一千個職缺將使科克大學醫院在冬季嚴重人手不足之後不久。
 C1 P2 S2: In her telling, a cordial conversation soured once they clashed over the vacancy figures, culminating in a warning that she would find herself isolated unless she fell into line with the rest of the HSE.
@@ -143,8 +143,8 @@ C1 P5 S3: Independent TDs Michael Lowry and Kevin Moran have pledged to support 
 ## level IELTS
 IELTS P1 S1: Health Minister Jennifer Carroll MacNeill is confronting a substantial political crisis after the chief executive of Cork University Hospital (CUH) testified that she had felt threatened by the minister.
     zh: 衛生部長珍妮佛·卡羅爾·麥克尼爾正面臨一場重大政治危機，因為科克大學醫院執行長作證表示，她曾感到受部長威脅。
-IELTS P1 S2: Appearing before the Public Accounts Committee on Wednesday, Jennifer Kearney stated that the exchange had left her shocked and intimidated.
-    zh: 珍妮佛·基爾尼週三出席公共帳目委員會時表示，那次交談讓她感到震驚並受到恐嚇。
+IELTS P1 S2: Appearing before the Public Accounts Committee on Thursday, Jennifer Kearney stated that the exchange had left her shocked and intimidated.
+    zh: 珍妮佛·基爾尼週四出席公共帳目委員會時表示，那次交談讓她感到震驚並受到恐嚇。
 IELTS P2 S1: The conversation in question took place in September at the opening of a new hospital unit, subsequent to Ms Kearney's warning that more than 1,000 unfilled positions would result in unsafe staffing levels throughout the winter.
     zh: 所涉及的談話發生在九月醫院新單位的啟用典禮上，此前基爾尼曾警告，超過一千個未補職位將導致整個冬季人力水準不安全。
 IELTS P2 S2: According to her testimony, an initially supportive discussion deteriorated following a disagreement over vacancy figures, and she was consequently warned that she would become isolated were she not to align herself with the rest of the HSE.
@@ -199,8 +199,8 @@ Fórsa Members Vote to Accept Public Sector Pay Deal
 - summaryZh: 最大公部門工會Fórsa以77.8%贊成接受新薪資協議。
 - summaryJa: 最大の公務員労組Fórsaが77.8%の賛成で新しい賃金協定を受け入れた。
 - summaryKo: 최대 공공부문 노조 포르사가 77.8% 찬성으로 새 임금 협약을 수용했다.
-- summaryEs: El 77,8% de los miembros de Fórsa, el mayor sindicato del sector público, aprobó el nuevo acuerdo salarial.
-- summaryHi: सबसे बड़ी सरकारी कर्मचारी यूनियन फ़ोर्सा के 77.8% सदस्यों ने नए वेतन समझौते को स्वीकार किया।
+- summaryEs: El 77,8% de los votantes de Fórsa, el mayor sindicato del sector público, aprobó el nuevo acuerdo salarial.
+- summaryHi: सबसे बड़ी सरकारी कर्मचारी यूनियन फ़ोर्सा के मतदान करने वाले सदस्यों में से 77.8% ने नए वेतन समझौते को स्वीकार किया।
 
 ## sources
 - The Irish Times: https://www.irishtimes.com/ireland/2026/12/04/countrys-largest-public-sector-union-votes-to-accept-national-pay-deal/
@@ -223,9 +223,9 @@ A2 P2 S3: The union said it was its biggest vote ever.
     zh: 工會說這是它有史以來規模最大的投票。
 A2 P3 S1: Workers will get pay rises until March 2029.
     zh: 員工將獲得加薪，一直到2029年3月。
-A2 P3 S2: The rises add up to about 10.75%.
-    zh: 加薪幅度合計約10.75%。
-A2 P3 S3: People on lower pay will get a bigger rise in percent.
+A2 P3 S2: The general rises add up to 9.75%, and there is another 1% for some workers.
+    zh: 一般加薪幅度合計9.75%，另有1%給部分員工。
+A2 P3 S3: People on lower pay will get a bigger percentage rise.
     zh: 薪水較低的人，加薪的百分比會更高。
 A2 P3 S4: The deal will cost the Government €5.2 billion.
     zh: 這份協議將花費政府52億歐元。
@@ -235,8 +235,8 @@ A2 P4 S2: The final result will come on 18 December.
     zh: 最終結果將於12月18日公布。
 A2 P4 S3: Workers may see more money in January.
     zh: 員工可能會在一月看到更多薪水。
-A2 P4 S4: The rises start from 1 September, so workers will get extra money for those months too.
-    zh: 加薪從9月1日起算，所以員工也會拿到那幾個月的額外薪水。
+A2 P4 S4: If the deal is approved, the first rise will count from 1 September, so workers will get extra money for those months too.
+    zh: 如果協議通過，第一次加薪將從9月1日起算，所以員工也會拿到那幾個月的額外薪水。
 
 ## level B1
 B1 P1 S1: Members of Fórsa, Ireland's largest public sector union, have voted to accept a new national pay deal.
@@ -259,8 +259,8 @@ B1 P3 S4: The Government says the deal will cost €5.2 billion.
     zh: 政府表示這份協議將花費52億歐元。
 B1 P4 S1: Other unions are still voting, and the final result is expected on 18 December.
     zh: 其他工會仍在投票，最終結果預計於12月18日出爐。
-B1 P4 S2: If the deal is approved, the pay rises will be backdated to 1 September, and workers could see the extra money in January.
-    zh: 如果協議獲得通過，加薪將追溯至9月1日，員工可能在一月拿到額外的錢。
+B1 P4 S2: If the deal is approved, the first rise will be backdated to 1 September, and workers could see the extra money in January.
+    zh: 如果協議獲得通過，第一次加薪將追溯至9月1日，員工可能在一月拿到額外的錢。
 
 ## level B2
 B2 P1 S1: Members of Fórsa, the country's largest public sector union, have voted by a clear majority to accept a new national pay agreement.
@@ -279,8 +279,8 @@ B2 P3 S3: The Government estimates the total cost at €5.2 billion.
     zh: 政府估計總成本為52億歐元。
 B2 P4 S1: Other unions in the public sector are still balloting, and the final result is due on 18 December, when the unions' Public Services Committee is expected to ratify the deal.
     zh: 公部門的其他工會仍在投票，最終結果預定在12月18日公布，屆時工會的公共服務委員會預計將正式批准這份協議。
-B2 P4 S2: The increases will be backdated to 1 September and are likely to appear in pay packets from January.
-    zh: 加薪將追溯至9月1日，並可能從一月起出現在薪資中。
+B2 P4 S2: If the deal is ratified, the first increase will be backdated to 1 September and is likely to appear in pay packets from January.
+    zh: 如果協議獲得批准，第一次加薪將追溯至9月1日，並可能從一月起出現在薪資中。
 
 ## level C1
 C1 P1 S1: Members of Fórsa, Ireland's biggest public sector union, have resoundingly endorsed a new national pay accord.
@@ -299,8 +299,8 @@ C1 P3 S3: The Government has put the overall bill at €5.2 billion.
     zh: 政府估計總費用為52億歐元。
 C1 P4 S1: Balloting continues across other public service unions, with the aggregate result scheduled for 18 December, when ratification by the unions' Public Services Committee is anticipated.
     zh: 其他公共服務工會仍在投票，總結果預定於12月18日公布，屆時預期工會的公共服務委員會將予以批准。
-C1 P4 S2: The rises will be backdated to 1 September and should begin to filter through to pay packets in January.
-    zh: 加薪將追溯至9月1日，並應會在一月開始反映在薪資中。
+C1 P4 S2: If the deal is ratified, the first rise will be backdated to 1 September and should begin to filter through to pay packets in January.
+    zh: 如果協議獲得批准，第一次加薪將追溯至9月1日，並應會在一月開始反映在薪資中。
 
 ## level IELTS
 IELTS P1 S1: Members of Fórsa, the largest public sector trade union in Ireland, have voted decisively in favour of a new national pay agreement.
@@ -319,8 +319,8 @@ IELTS P3 S3: The Government estimates the cumulative cost at €5.2 billion.
     zh: 政府估計累計成本為52億歐元。
 IELTS P4 S1: Ballots are ongoing in other public service unions, and the final outcome, contingent upon the aggregate vote, is expected on 18 December.
     zh: 其他公共服務工會的投票仍在進行，最終結果取決於總票數，預計將於12月18日出爐。
-IELTS P4 S2: The increases will be applied retrospectively from 1 September and are expected to be reflected in salaries from January.
-    zh: 加薪將自9月1日起追溯適用，預計從一月起反映在薪資中。
+IELTS P4 S2: If ratified, the deal would backdate the first increase to 1 September, with the extra pay expected to be reflected in salaries from January.
+    zh: 如果協議獲得批准，第一次加薪將追溯至9月1日，額外薪資預計從一月起反映在薪資中。
 
 ## reading questions (file reason/2026-12-05.json)
 Q1 [main]: What is the passage mainly about?

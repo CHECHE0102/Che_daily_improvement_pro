@@ -13,6 +13,6 @@ Paths are files on the main branch of GitHub repo CHECHE0102/Che_daily_improveme
 - 2026-12-05-4 (Ireland national, 政治): Ireland to Seek €600 Million in EU Loans to Protect Its Seas
   - review/2026-12-05/2026-12-05-4.md
 
-## WORDS job: 146 new glossary entries today, in 2 part(s)
+## WORDS job: 145 new glossary entries today, in 2 part(s)
 - review/2026-12-05/words-new-1.md
 - review/2026-12-05/words-new-2.md
