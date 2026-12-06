@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-06",
+ "article": "2026-12-06",
+ "region": "IE",
+ "hosts": ["conor", "carmen"],
+ "title": "WHY FEAR A TECH TAX?",
+ "titleZh": "愛爾蘭為何怕數位稅？",
+ "summaryZh": "雇主團體Ibec致函總理，警告歐盟擬課3%數位稅是嚴重風險。",
+ "lines": [
+  {"who": "A", "scene": 0, "en": "The EU wants a new tax on big tech companies. Irish employers call it a severe risk.",
+   "zh": "歐盟想對大型科技公司課新稅。愛爾蘭雇主說這是嚴重的風險。", "key": ["tax", "severe", "risk"]},
+  {"who": "B", "scene": 1, "en": "How big is the tax?", "zh": "這個稅有多重？", "key": ["big"]},
+  {"who": "A", "scene": 1, "en": "Three percent of their revenue, to help pay for the EU budget.",
+   "zh": "營收的百分之三，用來幫忙支付歐盟預算。", "key": ["Three", "percent", "revenue"]},
+  {"who": "B", "scene": 2, "en": "Why does Ireland care so much?", "zh": "愛爾蘭為什麼這麼在意？", "key": ["Ireland", "care"]},
+  {"who": "A", "scene": 2, "en": "Many of these American firms have their European headquarters here in Ireland.",
+   "zh": "這些美國公司很多都把歐洲總部設在愛爾蘭。", "key": ["American", "headquarters"]},
+  {"who": "B", "scene": 3, "en": "Does it affect ordinary people?", "zh": "這會影響一般人嗎？", "key": ["ordinary", "people"]},
+  {"who": "A", "scene": 3, "en": "Yes. Because it taxes sales, not profit, economists say customers will pay much of the cost.",
+   "zh": "會。因為它課的是營業額而不是利潤，經濟學家說很多成本會由消費者負擔。", "key": ["sales", "profit", "customers"]},
+  {"who": "A", "scene": 4, "en": "And Donald Trump could hit back, which could hurt jobs and investment here.",
+   "zh": "而且川普可能會報復，這可能傷害這裡的工作和投資。", "key": ["Trump", "hit", "back"]},
+  {"who": "B", "scene": 5, "en": "So what happens next?", "zh": "那接下來呢？", "key": ["next"]},
+  {"who": "A", "scene": 5, "en": "France supports the tax. EU leaders try again in mid-December, and Ireland might use its veto.",
+   "zh": "法國支持這個稅。歐盟領袖十二月中會再談一次，愛爾蘭可能動用否決權。", "key": ["December", "veto"]}
+ ],
+ "scenes": [
+  {"t": "icon", "icon": "phone", "stamp": "SEVERE RISK", "note": "歐盟擬向科技巨頭課稅", "anim": "shake", "at": "risk"},
+  {"t": "number", "icon": "euro", "value": "3%", "label": "TAX ON TECH REVENUE", "at": "percent"},
+  {"t": "flow", "from": "globe", "to": "building", "item": "briefcase", "label": "US FIRMS' EU HQ IN IRELAND", "at": "headquarters"},
+  {"t": "flow", "from": "building", "to": "person", "item": "euro", "label": "COST PASSED TO CUSTOMERS", "at": "customers"},
+  {"t": "list", "items": [{"icon": "warning", "text": "US RETALIATION", "at": "Trump"}, {"icon": "briefcase", "text": "JOBS AT RISK", "at": "jobs"}, {"icon": "down", "text": "LESS INVESTMENT", "at": "investment"}], "at": "Trump"},
+  {"t": "versus", "left": {"icon": "ballot", "label": "FRANCE: YES"}, "right": {"icon": "cross", "label": "IRELAND: VETO?"}, "at": "veto"}
+ ],
+ "vocab": [["severe", "嚴重的"], ["revenue", "營收"], ["hit back", "報復、反擊"], ["veto", "否決權"]]
+}
