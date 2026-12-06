@@ -1,0 +1,195 @@
+{
+ "date": "2026-12-06",
+ "items": {
+  "2026-12-06": [
+   {
+    "type": "main",
+    "q": "Which statement best captures the main point of the passage?",
+    "opts": [
+     "The EU has agreed to introduce a 3% digital services levy from next year.",
+     "Ibec has warned the Taoiseach that a proposed EU levy on large digital firms poses a serious risk to Ireland, as the plan remains under negotiation in Brussels.",
+     "France has asked Ireland to use its veto to block the EU's long-term budget.",
+     "US technology companies have announced that they will move their European headquarters out of Ireland."
+    ],
+    "a": 1,
+    "exp": "The passage opens with Ibec conveying \"its substantial concerns regarding a proposed EU levy on large digital enterprises\", calling it a \"'severe risk' to national economic interests\", and ends by noting that talks concluded \"without agreement\" and its fate \"remains contingent upon the outcome of these talks\". Nothing has been agreed (A); France supports the levy (C); no firm has announced a move (D)."
+   },
+   {
+    "type": "infer",
+    "q": "Why do economists expect the levy to affect ordinary consumers?",
+    "opts": [
+     "Because it would be charged on revenue, companies are likely to pass much of the cost on through higher prices.",
+     "Because the EU plans to collect the levy directly from consumers' bank accounts.",
+     "Because it would replace Ireland's corporate tax with a sales tax.",
+     "Because US retaliation would only target consumer goods."
+    ],
+    "a": 0,
+    "exp": "The passage says that \"given that the levy would be calculated on revenue rather than profit, economists predict that the cost would, to a considerable extent, be transferred to consumers.\" Nothing suggests direct collection from consumers (B), the replacement of corporate tax (C), or that retaliation would target only consumer goods (D)."
+   },
+   {
+    "type": "tone",
+    "q": "How would you describe Ibec's attitude towards the proposed levy, as reported in the passage?",
+    "opts": [
+     "Enthusiastic",
+     "Indifferent",
+     "Strongly opposed and apprehensive",
+     "Cautiously supportive"
+    ],
+    "a": 2,
+    "exp": "Ibec regards the levy as a \"'severe risk'\", insists it \"would by no means be cost-free\", and warns it \"could provoke retaliation\" that might \"undermine investment and diminish Ireland's corporate tax revenue\" — clear opposition combined with worry, not enthusiasm, indifference or support."
+   }
+  ],
+  "2026-12-06-2": [
+   {
+    "type": "main",
+    "q": "What is the passage mainly about?",
+    "opts": [
+     "A new study showing that weight-loss injections are unsafe.",
+     "Novo Nordisk's decision to close its Athlone plant.",
+     "The arrival in Irish pharmacies of a once-daily Wegovy tablet, including its price, effectiveness and side effects.",
+     "A government plan to remove VAT from all medicines."
+    ],
+    "a": 2,
+    "exp": "The passage begins by confirming that \"an oral formulation of its weight-loss medication Wegovy will become available in Irish pharmacies from 1 January\", then covers its cost, trial results and side effects. It does not say injections are unsafe (A), mentions Athlone only as a possible production site (B), and the VAT exemption already applies to oral medicines (D)."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about the price difference between the tablets and the injections?",
+    "opts": [
+     "The tablets will cost more because they must be taken every day.",
+     "Tax rules partly explain why the tablets should be cheaper than the injections.",
+     "Both forms will cost exactly the same because they contain the same ingredient.",
+     "The injections will no longer be sold once the tablets arrive."
+    ],
+    "a": 1,
+    "exp": "The tablets are \"anticipated to be considerably less expensive than the injections\", and \"this is partly attributable to the fact that oral medicines are exempt from the 23% VAT applied to other drugs.\" The passage contradicts A and C, and says nothing about withdrawing the injections (D)."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer mention that 74% of participants reported gastrointestinal side effects?",
+    "opts": [
+     "To show that the tablet did not help people lose weight.",
+     "To explain why the European Commission refused approval.",
+     "To prove that the placebo caused more problems than the drug.",
+     "To balance the positive trial results with a notable drawback."
+    ],
+    "a": 3,
+    "exp": "The sentence begins with \"Nevertheless\", directly after the impressive figure of 16.6% weight loss, signalling a contrast: \"gastrointestinal side effects, including nausea and diarrhoea, were reported by a substantial 74% of participants\". The drug did work (A), it was approved in July (B), and no placebo side-effect figure is given (C)."
+   }
+  ],
+  "2026-12-06-3": [
+   {
+    "type": "main",
+    "q": "Which statement best summarises the passage?",
+    "opts": [
+     "An Irish expert says that, despite a US warning about weaknesses in encryption, people should not panic, although a busy period of updates lies ahead.",
+     "The NSA has announced that all encryption systems have already been broken by AI.",
+     "Brian Honan has advised individuals to stop using online banking immediately.",
+     "Small businesses in Ireland have been fined under GDPR for failing to patch their systems."
+    ],
+    "a": 0,
+    "exp": "The passage opens with an expert who \"has advised against panic following an unusual joint warning\", and reports that he \"anticipated a challenging period of 12 to 18 months, characterised by a substantial volume of patches and updates\". The NSA said the threat is \"neither immediate nor widespread\" (B); users \"are not required to take immediate action\" (C); no fines are mentioned (D)."
+   },
+   {
+    "type": "infer",
+    "q": "What does Mr Honan's warning about criminals 'retaining stolen data' suggest?",
+    "opts": [
+     "Stolen data is useless once it has been encrypted.",
+     "Data that is safe today could be exposed in future if encryption is weakened.",
+     "Criminals have already decrypted most stolen banking data.",
+     "Software updates will allow companies to recover stolen data."
+    ],
+    "a": 1,
+    "exp": "He warned that \"criminals may be retaining stolen data with the intention of decrypting it subsequently\", implying that encrypted data stolen now may become readable later. This contradicts A, is not claimed to have already happened (C), and updates are not said to recover data (D)."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer mention GDPR in the final paragraph?",
+    "opts": [
+     "To argue that GDPR has made encryption unnecessary.",
+     "To criticise the NSA for ignoring European law.",
+     "To show that small businesses may have a legal duty, not just a practical reason, to keep software patched.",
+     "To explain why individuals must update their own devices immediately."
+    ],
+    "a": 2,
+    "exp": "Mr Honan recommended that small businesses find software that does not update automatically, \"observing that they may be legally obliged under GDPR to ensure that their systems remain patched.\" The point concerns businesses' legal obligations; individuals \"are not required to take immediate action\" (D), and A and B are not suggested."
+   }
+  ],
+  "2026-12-06-4": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "The Government has decided to stop funding social housing.",
+     "The LDA plans to borrow up to €500m privately, as State bodies increasingly turn to private and international finance.",
+     "EirGrid has already raised €500m through its first bond issue.",
+     "The European Investment Bank has refused to lend to the LDA."
+    ],
+    "a": 1,
+    "exp": "The passage states that the LDA \"intends to secure up to €500 million in private borrowing\" and that the Government wants \"to attract private capital\", then notes EirGrid's preparations and a prediction that \"five State or semi-State bodies would be issuing bonds by 2029\". The Government aims only to \"reduce its dependence\" (A); EirGrid has not yet issued bonds (C); EIB talks are ongoing (D)."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about the €1.25 billion figure mentioned in the passage?",
+    "opts": [
+     "It is the amount the LDA has already borrowed from the State.",
+     "It is the total cost of building 30,000 homes.",
+     "It is the amount EirGrid hopes to raise.",
+     "It places a legal ceiling on how much the LDA's subsidiaries can borrow, so the planned €500m falls within that limit."
+    ],
+    "a": 3,
+    "exp": "The passage says that \"under the legislation which established the agency in 2021, borrowing by its subsidiaries is limited to €1.25 billion.\" It is a legal limit, not money already borrowed (A), a building cost (B), or EirGrid's target (C); the €500m plan sits below it."
+   },
+   {
+    "type": "tone",
+    "q": "What is the overall tone of the passage?",
+    "opts": [
+     "Factual and informative",
+     "Angry and critical",
+     "Humorous and light-hearted",
+     "Sentimental and nostalgic"
+    ],
+    "a": 0,
+    "exp": "The passage reports plans and figures neutrally — for example, the LDA \"intends to secure up to €500 million\" and EirGrid \"stated that it would shortly commence the process of obtaining a credit rating\" — without criticism, humour or emotion."
+   }
+  ],
+  "2026-12-06-world": [
+   {
+    "type": "main",
+    "q": "Which statement best captures the main point of the passage?",
+    "opts": [
+     "A bus crash on a Chinese motorway injured four people.",
+     "A fire in a motorway tunnel in eastern China killed 26 people, prompting calls for inspections and a high-level investigation.",
+     "Chinese authorities have closed all road tunnels in Fujian province.",
+     "The truck driver died after his vehicle caught fire in the tunnel."
+    ],
+    "a": 1,
+    "exp": "The passage reports that \"a fire in a motorway tunnel in eastern China has resulted in 26 deaths\" and that officials \"called for comprehensive inspections\" while \"the State Council ... will directly supervise the investigation\". It was a fire, not a crash with only injuries (A); no tunnel closures are mentioned (C); the driver \"survived\" (D)."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred from the fact that the State Council will directly supervise the investigation?",
+    "opts": [
+     "The authorities regard the disaster as especially serious.",
+     "The local police have already identified the cause of the fire.",
+     "The investigation will be handled by the truck's owners.",
+     "The fire was caused deliberately by the bus passengers."
+    ],
+    "a": 0,
+    "exp": "The State Council \"functions as China's cabinet\", so its direct supervision of the investigation signals that the disaster is treated at the highest level — consistent with it being \"one of the most serious road tunnel fires recorded worldwide in recent years\". The cause is still under investigation (B, D) and no role for the owners is mentioned (C)."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer mention that the truck was carrying plastic products?",
+    "opts": [
+     "To show that the truck was carrying illegal goods.",
+     "To explain why the bus was trapped behind it.",
+     "To help explain how the fire grew and filled the tunnel with dense smoke.",
+     "To suggest that the driver was responsible for the deaths."
+    ],
+    "a": 2,
+    "exp": "The passage says the tyres caught fire and \"subsequently, the flames spread to its cargo of plastic products, and the tunnel was rapidly filled with dense smoke.\" The detail explains the fire's spread; nothing says the goods were illegal (A), the cargo did not cause the trapping (B), and no blame is assigned (D)."
+   }
+  ]
+ }
+}
