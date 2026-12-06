@@ -66,7 +66,7 @@
    },
    {
     "type": "purpose",
-    "q": "Why does the writer mention that 74% of participants reported gastrointestinal side effects?",
+    "q": "Why does the writer mention that 74% of participants taking the drug reported gastrointestinal side effects?",
     "opts": [
      "To show that the tablet did not help people lose weight.",
      "To explain why the European Commission refused approval.",
@@ -74,7 +74,7 @@
      "To balance the positive trial results with a notable drawback."
     ],
     "a": 3,
-    "exp": "The sentence begins with \"Nevertheless\", directly after the impressive figure of 16.6% weight loss, signalling a contrast: \"gastrointestinal side effects, including nausea and diarrhoea, were reported by a substantial 74% of participants\". The drug did work (A), it was approved in July (B), and no placebo side-effect figure is given (C)."
+    "exp": "The sentence begins with \"Nevertheless\", directly after the impressive figure of 16.6% weight loss, signalling a contrast: \"gastrointestinal side effects, including nausea and diarrhoea, were reported by a substantial 74% of participants taking the drug\". The drug did work (A), it was approved in July (B), and no placebo side-effect figure is given (C)."
    }
   ],
   "2026-12-06-3": [
@@ -135,10 +135,10 @@
      "It is the amount the LDA has already borrowed from the State.",
      "It is the total cost of building 30,000 homes.",
      "It is the amount EirGrid hopes to raise.",
-     "It places a legal ceiling on how much the LDA's subsidiaries can borrow, so the planned €500m falls within that limit."
+     "It places a legal ceiling on how much the LDA's subsidiaries can borrow. The planned €500m is smaller than the ceiling."
     ],
     "a": 3,
-    "exp": "The passage says that \"under the legislation which established the agency in 2021, borrowing by its subsidiaries is limited to €1.25 billion.\" It is a legal limit, not money already borrowed (A), a building cost (B), or EirGrid's target (C); the €500m plan sits below it."
+    "exp": "The passage says that \"under the legislation which established the agency in 2021, borrowing by its subsidiaries is limited to €1.25 billion.\" It is a legal limit, not money already borrowed (A), a building cost (B), or EirGrid's target (C); €500m is smaller than the ceiling, but the passage does not give the total that would count towards it."
    },
    {
     "type": "tone",
