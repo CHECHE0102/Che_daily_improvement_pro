@@ -1921,6 +1921,8 @@ img.mflip,.rig-mon.mflip{transform:scaleX(-1)}.mon-cv{position:absolute;inset:0;
 .ad-pz{margin:2px 0;text-align:center;font-weight:700;font-size:14px}
 .ad-yours{text-align:center;margin:2px 0}
 .ad-rib{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:2px 3px;margin:4px 0;font-size:11px;font-weight:800}
+.rt-top .ad-rib{margin:2px 0 0;gap:2px;font-size:11px}.rt-top .ad-rib span{opacity:1;padding:1px 5px}.rt-top .ad-rib i{font-size:10px}
+.rt-top .ad-rib:has(.on) span:not(.on){opacity:.35}
 .ad-rib span{padding:1px 6px;border-radius:999px;border:1.5px solid currentColor;opacity:.55}.ad-rib span.on{opacity:1;background:var(--card)}
 .ad-rib i{font-style:normal;color:var(--muted)}
 .ad-rv{font-size:15px}.ad-rv b{font-weight:900}
@@ -5088,7 +5090,7 @@ function devPanel(){
     <div class="dev-body">${body}</div>
     <button class="btn" data-act="devexit" style="background:var(--bad)">${T("devExit")}</button></section>`;
 }
-const APP_VERSION="2026.12.43";
+const APP_VERSION="2026.12.44";
 const SUPPORT_ON=false;   // 「贊助開發者」card: hidden until the official release (still shown in developer mode for preview)   // 年份.月份.版號 — bump the build number on every release, reset to 1 each new month
 function devFooter(){
   return `<div class="dev-foot"><button class="ver" data-act="devtap">${T("version")} ${APP_VERSION}</button><div class="muted sm-t copy-foot">© 2026 BinBin daily · All rights reserved</div>
@@ -7360,12 +7362,13 @@ function adSections(){
   if(now<P.start) return [["pgStage",`<div class="sp-wait"><div class="eyebrow">${T("pgGetReady")}</div><div class="sp-count">${Math.max(0,Math.ceil((P.start-now)/1000))}</div><p class="muted sm-t">${T("adHow")}</p>${adRibbon()}</div>`]];
   const C=adCur(), F=adPhase(now), A=adItem(C.i), tot=adTotal(), sc=adScores(), ids=Object.keys(P.players||{}), R=adRound(C.i), mine=adRec(pgMe(),C.i);
   if(pg.adFor!==C.i){ pg.adFor=C.i; pg.adSel=[]; }
+  if(pg.adPre!==C.i){ pg.adPre=C.i; const N=adItem(C.i+1); if(N.id) new Image().src="assets/art/adj/"+N.id+".webp"; }
   const until={intro:F.a, ans:F.rv, rev:F.next}[F.k], span={intro:AD.intro, ans:adAns(A), rev:AD.rev}[F.k], left=Math.max(0,until-now), secs=Math.ceil(left/1000), crit=F.k==="ans"&&secs<=5&&!mine;
-  const top=`<div class="rt-top"><div class="row" style="justify-content:space-between"><span class="eyebrow">${T("pgRound",{i:C.i+1,n:tot})} · ${T("adNAdj",{n:A.a.length})}</span><b class="rt-sec${crit?" bad-t":""}">${T({intro:"rtPhIntro",ans:"rtPhAns",rev:"rtPhRev"}[F.k])} · ${secs}s</b></div><div class="rt-bar ${F.k}${crit?" crit":""}"><i style="width:${(left/span*100).toFixed(1)}%"></i></div></div>`;
+  const top=`<div class="rt-top"><div class="row" style="justify-content:space-between"><span class="eyebrow">${T("pgRound",{i:C.i+1,n:tot})} · ${T("adNAdj",{n:A.a.length})}</span><b class="rt-sec${crit?" bad-t":""}">${T({intro:"rtPhIntro",ans:"rtPhAns",rev:"rtPhRev"}[F.k])} · ${secs}s</b></div><div class="rt-bar ${F.k}${crit?" crit":""}"><i style="width:${(left/span*100).toFixed(1)}%"></i></div>${adRibbon(F.k==="rev"?A.c:null)}</div>`;
   const board=`<div class="pg-board ad-board">${ids.map(u=>{ const x=R[u]||{}, st=x.r?(F.k==="rev"||u===pgMe()?(x.ok?"✅":"❌"):"✋"):(F.k==="rev"?"⌛":"🤔"); return `<div class="pg-chip${u===pgMe()?" me":""}"><b>${esc(pgNm(u))}</b><span>${st} ${sc[u]||0}${F.k==="rev"&&x.p?` <i class="ad-plus">+${x.p}</i>`:""}</span></div>`; }).join("")}</div>`;
   const pic=`<div class="ad-card${F.k==="intro"?" pop":""}">${adPic(A)}</div>`;
   let play;
-  if(F.k==="intro") play=`<p class="dr-st muted">${T("adIntro",{n:A.a.length})}</p>${adRibbon()}`;
+  if(F.k==="intro") play=`<p class="dr-st muted">${T("adIntro",{n:A.a.length})}</p>`;
   else if(F.k==="ans"&&!mine){ const sel=pg.adSel||[], shake=pg.shake&&now-pg.shake<500;
     const slots=A.a.map((_,k)=>sel[k]!=null?`<button class="ad-slot full" data-adk="${sel[k]}">${esc(A.a[sel[k]])}</button>`:`<span class="ad-slot${k===sel.length?" next":""}">${k+1}</span>`).join("");
     play=`<div class="ad-line${shake?" shake":""}">${A.pl?"":`<span class="ad-art">${sel.length?adArt(A,A.a[sel[0]]):"a/an"}</span>`}${slots}<span class="ad-noun">${esc(A.n)}</span></div>
@@ -7376,7 +7379,7 @@ function adSections(){
     play=`<div class="ad-ans">${art?`<span class="ad-art">${art}</span>`:""}${A.a.map((w,k)=>`<span class="ad-tile ad-c-${A.c[k]}"><b>${esc(w)}</b><small>${esc(adCat(A.c[k]))}</small>${LANG==="zh"&&A.z&&A.z[k]?`<small class="ad-z">${esc(A.z[k])}</small>`:""}</span>`).join("")}<span class="ad-noun">${esc(A.n)}</span></div>
       ${LANG==="zh"&&A.pz?`<p class="ad-pz">${esc(A.pz)}</p>`:""}
       ${mine&&!adOk(mine)?`<p class="muted sm-t ad-yours">${T("adYours")}<s>${mine.o.map(k=>esc(A.a[k])).join(" ")}</s></p>`:""}${!mine?`<p class="muted sm-t ad-yours">${T("adTimeUp")}</p>`:""}
-      ${adRibbon(A.c)}<p class="dr-st muted">${C.i+1>=tot?T("rtLast"):T("rtNext",{s:secs})}</p>`; }
+      <p class="dr-st muted">${C.i+1>=tot?T("rtLast"):T("rtNext",{s:secs})}</p>`; }
   return [["pgAdTop",top],["pgAdBoard",board],["pgAdPic"+C.i,pic],["pgAdPlay",play]];
 }
 function adRows(){ const P=S.pg.party, ids=Object.keys(P.players), tot=adTotal(), sc={}, ok={}, first={}, fast={};
