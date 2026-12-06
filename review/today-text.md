@@ -1,649 +1,618 @@
-# BinBin TEXT proofreading — 2026-12-05
-date: 2026-12-05 | 4 articles | read this WHOLE file, it is the complete job for today
+# BinBin TEXT proofreading — 2026-12-06
+date: 2026-12-06 | 4 articles | read this WHOLE file, it is the complete job for today
 
-# 2026-12-05  (Ireland national)
-date: 2026-12-05 | rank: 1 | topic: 政治 | main level: B2
-file: articles/2026-12-05.json
+# 2026-12-06  (Ireland national)
+date: 2026-12-06 | rank: 1 | topic: 經濟 | main level: B2
+file: articles/2026-12-06.json
 
 ## title
-Health Minister Faces No-Confidence Vote After Hospital Chief Says She Felt Threatened
+Business Group Warns Taoiseach Over EU Plan to Tax Big Tech Firms
 
 ## summaries
-- summaryEn: A hospital chief says the Health Minister made her feel threatened, and the minister now faces a no-confidence vote.
-- summaryZh: 科克大學醫院執行長稱感到受衛生部長威脅，部長將面臨不信任動議。
-- summaryJa: コーク大学病院の院長が保健相から脅されたと感じたと証言し、保健相は不信任動議に直面する。
-- summaryKo: 코크대학병원장이 보건장관에게 위협을 느꼈다고 밝혀 장관이 불신임 동의안에 직면했다.
-- summaryEs: La directora del Hospital Universitario de Cork dice que se sintió amenazada por la ministra de Sanidad, que afrontará una moción de censura.
-- summaryHi: कॉर्क अस्पताल की प्रमुख ने कहा कि स्वास्थ्य मंत्री से उन्हें धमकी महसूस हुई; अब मंत्री के ख़िलाफ़ अविश्वास प्रस्ताव आएगा।
+- summaryEn: Irish businesses warn that a new EU tax on big tech firms could hurt Ireland.
+- summaryZh: 雇主團體Ibec致函總理，警告歐盟擬課3%數位稅是嚴重風險。
+- summaryJa: 経営者団体Ibecが首相に書簡を送り、EUが検討する3%のデジタル課税は深刻なリスクだと警告した。
+- summaryKo: 고용주 단체 Ibec이 총리에게 서한을 보내 EU의 3% 디지털세 구상이 심각한 위험이라고 경고했다.
+- summaryEs: La patronal Ibec advierte al Taoiseach de que el impuesto digital del 3 % que propone la UE es un riesgo grave para Irlanda.
+- summaryHi: नियोक्ता संगठन Ibec ने ताओशेक को पत्र लिखकर चेताया कि बड़ी टेक कंपनियों पर EU का प्रस्तावित 3% डिजिटल कर आयरलैंड के लिए गंभीर ख़तरा है।
 
 ## sources
-- The Irish Times: https://www.irishtimes.com/politics/2026/12/04/harris-needs-to-sack-carroll-macneill-after-very-chilling-cuh-meeting-says-mcdonald/
-- RTÉ News: https://www.rte.ie/news/ireland/2026/1203/1601572-politics-dail-leaders/
+- The Irish Times: https://www.irishtimes.com/business/2026/11/29/eu-digital-levy-would-be-bad-for-ireland-and-could-stoke-trumps-ire/
+- The Irish Times (Business): https://www.irishtimes.com/business/
 
 ## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
 
 ## level A2
-A2 P1 S1: Ireland's Minister for Health, Jennifer Carroll MacNeill, is in trouble.
-    zh: 愛爾蘭衛生部長珍妮佛·卡羅爾·麥克尼爾遇上了麻煩。
-A2 P1 S2: The head of Cork University Hospital is Jennifer Kearney.
-    zh: 科克大學醫院的負責人是珍妮佛·基爾尼。
-A2 P1 S3: On Thursday, she spoke to a group of TDs.
-    zh: 週四，她在一群國會議員面前發言。
-A2 P1 S4: She said she felt threatened by the minister.
-    zh: 她說她感到受到部長的威脅。
-A2 P2 S1: The two women talked in September.
-    zh: 兩人在九月談過話。
-A2 P2 S2: Ms Kearney said more than 1,000 jobs at the hospital were empty.
-    zh: 基爾尼說醫院有超過一千個職缺沒有補上。
-A2 P2 S3: She said this was not safe for the winter.
-    zh: 她說這樣在冬天並不安全。
-A2 P2 S4: She said the minister warned her that she would be left alone.
-    zh: 她說部長警告她，她會被孤立。
-A2 P3 S1: The minister said she never wanted to upset Ms Kearney.
-    zh: 部長說她從來沒有想讓基爾尼難過。
-A2 P3 S2: She said she wants to say sorry.
-    zh: 她說她想道歉。
-A2 P3 S3: The Taoiseach and the Tánaiste still support her.
-    zh: 總理和副總理仍然支持她。
-A2 P4 S1: Opposition parties want her to lose her job.
-    zh: 反對黨希望她丟掉工作。
-A2 P4 S2: The Social Democrats will ask TDs to vote on her next week.
-    zh: 社會民主黨下週將要求議員對她進行投票。
-A2 P4 S3: They say patients' safety is the most important thing.
-    zh: 他們說病人的安全最重要。
+A2 P1 S1: The European Union needs money for its next long-term budget.
+    zh: 歐盟的下一個長期預算需要錢。
+A2 P1 S2: One new idea is a tax on big digital companies.
+    zh: 其中一個新點子是對大型數位公司課稅。
+A2 P1 S3: The tax would be 3% of their sales.
+    zh: 這項稅將是它們銷售額的3%。
+A2 P2 S1: Many of these companies are from the United States.
+    zh: 這些公司很多來自美國。
+A2 P2 S2: Their European offices are often in Ireland.
+    zh: 它們的歐洲辦公室常常設在愛爾蘭。
+A2 P3 S1: Ibec is a big group for Irish businesses.
+    zh: Ibec是愛爾蘭一個大型商業團體。
+A2 P3 S2: It wrote a letter to the Taoiseach, Micheál Martin.
+    zh: 它寫了一封信給總理米歇爾·馬丁。
+A2 P3 S3: It said it is very worried about the plan.
+    zh: 它說它非常擔心這項計畫。
+A2 P3 S4: It said customers could pay higher prices.
+    zh: 它說顧客可能要付更高的價格。
+A2 P4 S1: The US has said it does not like the tax.
+    zh: 美國已經表示不喜歡這項稅。
+A2 P4 S2: Ibec thinks it could make President Donald Trump angry.
+    zh: Ibec認為這可能會激怒川普總統。
+A2 P5 S1: The Taoiseach has said Ireland is against the plan.
+    zh: 總理已表示愛爾蘭反對這項計畫。
+A2 P5 S2: France supports it.
+    zh: 法國則支持。
+A2 P5 S3: EU leaders will try to agree on the budget in mid-December.
+    zh: 歐盟領袖將在十二月中旬嘗試就預算達成協議。
 
 ## level B1
-B1 P1 S1: Health Minister Jennifer Carroll MacNeill is under strong pressure after the head of a major hospital said she felt threatened by her.
-    zh: 衛生部長珍妮佛·卡羅爾·麥克尼爾承受巨大壓力，因為一家大型醫院的負責人表示自己感到受她威脅。
-B1 P1 S2: Jennifer Kearney, the chief executive of Cork University Hospital (CUH), spoke to the Dáil's Public Accounts Committee on Thursday.
-    zh: 科克大學醫院執行長珍妮佛·基爾尼週四在國會公共帳目委員會發言。
-B1 P2 S1: Ms Kearney described a conversation with the minister in September at the opening of a new unit at the hospital.
-    zh: 基爾尼描述了九月在醫院新單位啟用時與部長的一段對話。
-B1 P2 S2: Before that, she had warned that more than 1,000 empty posts at CUH would make staffing unsafe during the winter.
-    zh: 在那之前，她曾警告科克大學醫院有超過一千個職位空缺，會讓冬季人力配置變得不安全。
-B1 P2 S3: She said the talk started in a friendly way, but the two women disagreed about the number of empty jobs.
-    zh: 她說談話一開始很友善，但兩人對空缺數量意見不同。
-B1 P2 S4: She said the minister then warned her that she would become very isolated if she did not go along with everybody else in the HSE.
-    zh: 她說部長接著警告她，如果不像健康服務署其他人一樣配合，她會變得非常孤立。
-B1 P3 S1: The minister said it was never her intention to make Ms Kearney feel threatened.
-    zh: 部長表示，她從未有意讓基爾尼感到受威脅。
-B1 P3 S2: She said she had wanted to support her and to keep the hospital closely linked with the rest of the region.
-    zh: 她說她原本是想支持基爾尼，並讓這家醫院與區域其他部分緊密連結。
-B1 P3 S3: She planned to contact Ms Kearney on Friday to apologise.
-    zh: 她計劃週五聯絡基爾尼並道歉。
-B1 P4 S1: Taoiseach Micheál Martin said he has confidence in the minister.
-    zh: 總理米歇爾·馬丁表示他對部長有信心。
-B1 P4 S2: Tánaiste Simon Harris, who leads her party, Fine Gael, rejected calls to sack her, but on Friday he said she got this one wrong.
-    zh: 帶領她所屬政黨愛爾蘭統一黨的副總理賽門·哈里斯拒絕了撤換她的要求，但他週五表示她這次做錯了。
-B1 P4 S3: Ms Kearney said there was no misunderstanding, and she called the Tánaiste's description of the conversation highly disrespectful.
-    zh: 基爾尼說這不是誤會，並稱副總理對那段對話的描述極不尊重。
-B1 P5 S1: Sinn Féin leader Mary Lou McDonald said the minister's message was very chilling and that Mr Harris must sack her.
-    zh: 新芬黨黨魁瑪麗·露·麥當勞說部長傳達的訊息非常令人不寒而慄，哈里斯必須撤換她。
-B1 P5 S2: The Social Democrats will bring a motion of no confidence in the minister to the Dáil next week.
-    zh: 社會民主黨下週將在國會提出對部長的不信任動議。
-B1 P5 S3: They say the issue is about patient safety.
-    zh: 他們說這件事關乎病人安全。
-B1 P5 S4: Two Independent TDs, Michael Lowry and Kevin Moran, have said they will support the minister.
-    zh: 兩位無黨籍議員麥可·洛瑞和凱文·莫蘭表示將支持部長。
+B1 P1 S1: Ireland's biggest business group has told the Taoiseach that it is deeply worried about a new EU plan to tax large technology companies.
+    zh: 愛爾蘭最大的商業團體告訴總理，它對歐盟一項向大型科技公司課稅的新計畫深感憂慮。
+B1 P2 S1: The idea came from António Costa, the President of the European Council, in late November.
+    zh: 這個構想來自歐洲理事會主席安東尼奧·科斯塔，於十一月下旬提出。
+B1 P2 S2: He suggested a 3% 'digital services levy' on the sales of major digital firms.
+    zh: 他建議對大型數位公司的銷售額徵收3%的「數位服務稅」。
+B1 P2 S3: The money would help pay for the EU's next long-term budget, which countries are finding hard to agree on.
+    zh: 這筆錢將用來支付歐盟下一個長期預算，而各國對此一直難以達成共識。
+B1 P3 S1: Many of the companies that would pay the levy are American, and a large number have their European headquarters in Ireland.
+    zh: 要繳這項稅的公司很多是美國企業，其中不少把歐洲總部設在愛爾蘭。
+B1 P3 S2: Because the charge would be on sales, not profits, experts say the firms would probably pass the cost on to customers.
+    zh: 由於這項費用是針對銷售額而非利潤，專家說這些公司很可能會把成本轉嫁給顧客。
+B1 P4 S1: In a letter to Taoiseach Micheál Martin, Ibec said the plan was a 'severe risk'.
+    zh: Ibec在致總理米歇爾·馬丁的信中表示，這項計畫是「嚴重風險」。
+B1 P4 S2: Its chief economist, Ger Brady, has warned that the tax is not a free lunch, because people and businesses would end up paying higher prices.
+    zh: 其首席經濟學家格爾·布雷迪警告，這項稅並不是白吃的午餐，因為民眾和企業最終會付出更高的價格。
+B1 P4 S3: The group also fears it could provoke US President Donald Trump.
+    zh: 該團體也擔心這可能會激怒美國總統川普。
+B1 P4 S4: The US government has already said it is against the levy.
+    zh: 美國政府已經表示反對這項稅。
+B1 P5 S1: Mr Martin made it clear at an EU summit that Ireland opposes the idea.
+    zh: 馬丁在一場歐盟高峰會上明確表示愛爾蘭反對這個構想。
+B1 P5 S2: However, other countries, especially France, support it.
+    zh: 然而，其他國家，特別是法國，則表示支持。
+B1 P5 S3: Ireland is worried that the tax could hurt investment and reduce its own tax income.
+    zh: 愛爾蘭擔心這項稅可能傷害投資，並減少本國的稅收。
+B1 P6 S1: EU budget talks in Brussels ended without a deal last week.
+    zh: 上週在布魯塞爾的歐盟預算談判未能達成協議。
+B1 P6 S2: Leaders will try again in mid-December, while Ireland holds the rotating presidency of the EU.
+    zh: 領袖們將於十二月中旬再試一次，屆時愛爾蘭正擔任歐盟輪值主席國。
+B1 P6 S3: It is not yet clear if the levy will survive, or whether Ireland might need to use its veto.
+    zh: 目前還不清楚這項稅是否會保留下來，也不清楚愛爾蘭是否可能需要動用否決權。
 
 ## level B2
-B2 P1 S1: Health Minister Jennifer Carroll MacNeill is facing a motion of no confidence after the chief executive of Cork University Hospital (CUH) told TDs she had felt threatened by the minister.
-    zh: 衛生部長珍妮佛·卡羅爾·麥克尼爾面臨不信任動議，因為科克大學醫院執行長向國會議員表示，她曾感到受部長威脅。
-B2 P1 S2: Jennifer Kearney made the claim at the Dáil's Public Accounts Committee on Thursday, describing herself as shocked and intimidated by the exchange.
-    zh: 珍妮佛·基爾尼週四在國會公共帳目委員會上提出這項說法，形容自己對那次交談感到震驚和受到恐嚇。
-B2 P2 S1: The conversation took place in September at the opening of a new unit at the hospital.
-    zh: 這段對話發生在九月醫院新單位的啟用典禮上。
-B2 P2 S2: It followed warnings from Ms Kearney that more than 1,000 unfilled posts would leave CUH with unsafe staffing levels over the winter.
-    zh: 在此之前，基爾尼曾警告超過一千個未補職缺將使科克大學醫院冬季的人力水準不安全。
-B2 P2 S3: According to her account, the discussion began supportively but turned when they disagreed over vacancy figures, and the minister warned that she would become isolated unless she got on board like everyone else in the HSE.
-    zh: 根據她的說法，談話一開始是支持性的，但兩人對職缺數字意見分歧後氣氛轉變，部長警告她除非像健康服務署所有人一樣配合，否則會被孤立。
-B2 P3 S1: In a statement, Ms Carroll MacNeill said she had never intended to make Ms Kearney feel threatened and had not realised she felt that way.
-    zh: 卡羅爾·麥克尼爾在聲明中表示，她從未有意讓基爾尼感到受威脅，也沒有意識到對方有這種感受。
-B2 P3 S2: She said her aim had been to support the hospital chief and keep CUH connected at regional level, and she arranged to contact her on Friday to apologise.
-    zh: 她說她的目的是支持這位醫院主管，並讓科克大學醫院在區域層級保持連結，她也安排週五聯絡對方道歉。
-B2 P4 S1: Taoiseach Micheál Martin has expressed confidence in the minister, and Tánaiste Simon Harris, the Fine Gael leader, rejected opposition demands that she be sacked.
-    zh: 總理米歇爾·馬丁表示對部長有信心，愛爾蘭統一黨黨魁、副總理賽門·哈里斯也拒絕了反對黨要求撤換她的訴求。
-B2 P4 S2: However, Mr Harris admitted on Friday that the minister had got this one wrong.
-    zh: 不過，哈里斯週五承認部長這次做錯了。
-B2 P4 S3: Ms Kearney insisted there had been no misunderstanding and described his earlier characterisation of the conversation as highly disrespectful.
-    zh: 基爾尼堅稱並沒有誤會，並形容他先前對那段對話的定性極不尊重。
-B2 P5 S1: Sinn Féin leader Mary Lou McDonald called the minister's message very chilling and said Mr Harris must remove her.
-    zh: 新芬黨黨魁瑪麗·露·麥當勞稱部長的訊息非常令人不寒而慄，並說哈里斯必須撤換她。
-B2 P5 S2: The Social Democrats will table their no-confidence motion next week, arguing that patient safety is at stake.
-    zh: 社會民主黨將於下週提出不信任動議，認為病人安全岌岌可危。
-B2 P5 S3: Independent TDs Michael Lowry and Kevin Moran have said they will back the minister in the vote.
-    zh: 無黨籍議員麥可·洛瑞和凱文·莫蘭表示會在投票中支持部長。
+B2 P1 S1: Ibec, the lobby group representing Irish employers, has written to the Taoiseach to express deep concern about a proposed EU tax on large digital companies, describing it as a 'severe risk' to Ireland.
+    zh: 代表愛爾蘭雇主的遊說團體Ibec致函總理，對歐盟擬向大型數位公司課徵的稅表達深切關注，並稱其對愛爾蘭是「嚴重風險」。
+B2 P2 S1: The proposal was put forward in late November by European Council President António Costa as part of efforts to break a deadlock over the EU's next long-term budget.
+    zh: 這項提案由歐洲理事會主席安東尼奧·科斯塔於十一月下旬提出，目的是打破歐盟下一個長期預算的僵局。
+B2 P2 S2: It would impose a 3% digital services levy on the revenues of major technology firms, providing Brussels with a new source of its own income.
+    zh: 它將對大型科技公司的營收課徵3%的數位服務稅，為布魯塞爾提供一項新的自有收入來源。
+B2 P3 S1: Many of the businesses affected are US multinationals with their European bases in Ireland.
+    zh: 受影響的企業許多是在愛爾蘭設有歐洲據點的美國跨國公司。
+B2 P3 S2: As the levy would apply to sales rather than profits, economists expect the companies to pass much of the cost on to consumers.
+    zh: 由於這項稅針對的是銷售額而非利潤，經濟學家預期這些公司會把大部分成本轉嫁給消費者。
+B2 P3 S3: Ibec's chief economist, Ger Brady, has argued that the measure would be far from a free lunch.
+    zh: Ibec首席經濟學家格爾·布雷迪主張，這項措施絕非白吃的午餐。
+B2 P4 S1: The business group also warned that the levy could provoke a response from US President Donald Trump, whose administration has already signalled its opposition.
+    zh: 該商業團體也警告，這項稅可能招致美國總統川普的反應，而其政府已表明反對立場。
+B2 P4 S2: A row with Washington could damage investment and put pressure on Ireland's corporate tax receipts.
+    zh: 與華盛頓的爭端可能損害投資，並對愛爾蘭的企業稅收入造成壓力。
+B2 P5 S1: Taoiseach Micheál Martin set out Ireland's objections at a recent EU leaders' summit, but the idea has won backing in other capitals, most notably Paris.
+    zh: 總理米歇爾·馬丁在近期的歐盟領袖高峰會上闡明了愛爾蘭的反對意見，但這個構想已在其他國家首都獲得支持，尤其是巴黎。
+B2 P5 S2: Budget negotiations collapsed in Brussels last week, and another attempt at a deal is planned for mid-December, during Ireland's EU presidency.
+    zh: 上週布魯塞爾的預算談判破裂，下一次達成協議的嘗試預定在十二月中旬，也就是愛爾蘭擔任歐盟主席國期間。
+B2 P5 S3: Whether the levy survives, and whether Ireland would consider a veto, remains uncertain.
+    zh: 這項稅能否保留，以及愛爾蘭是否會考慮行使否決權，目前仍不確定。
 
 ## level C1
-C1 P1 S1: Health Minister Jennifer Carroll MacNeill is fighting for her political survival after the chief executive of Cork University Hospital (CUH) told an Oireachtas committee that the minister had left her feeling threatened.
-    zh: 衛生部長珍妮佛·卡羅爾·麥克尼爾正為政治生存奮戰，因為科克大學醫院執行長向國會委員會表示，部長曾讓她感到受到威脅。
-C1 P1 S2: Giving evidence to the Public Accounts Committee on Thursday, Jennifer Kearney said she had been shocked and intimidated by their exchange.
-    zh: 珍妮佛·基爾尼週四在公共帳目委員會作證時表示，她對兩人的交談感到震驚並受到恐嚇。
-C1 P2 S1: The encounter occurred in September, at the opening of a new unit at the hospital, shortly after Ms Kearney had warned that more than 1,000 vacancies would leave CUH dangerously short-staffed over the winter.
-    zh: 這次會面發生在九月醫院新單位的啟用儀式上，就在基爾尼警告超過一千個職缺將使科克大學醫院在冬季嚴重人手不足之後不久。
-C1 P2 S2: In her telling, a cordial conversation soured once they clashed over the vacancy figures, culminating in a warning that she would find herself isolated unless she fell into line with the rest of the HSE.
-    zh: 據她描述，一場融洽的談話在兩人就職缺數字發生衝突後變調，最後部長警告她，除非與健康服務署其他人步調一致，否則她將陷入孤立。
-C1 P3 S1: The minister responded that it had never been her intention to intimidate Ms Kearney and that she had been unaware of the distress caused.
-    zh: 部長回應說，她從未有意恐嚇基爾尼，也不知道造成了對方的困擾。
-C1 P3 S2: She maintained that she had sought to support the hospital and ensure it remained integrated within the regional structure, and she undertook to contact Ms Kearney on Friday to apologise.
-    zh: 她堅稱自己是想支持醫院，並確保它仍融入區域架構之中，她也承諾週五聯絡基爾尼道歉。
-C1 P4 S1: Taoiseach Micheál Martin has voiced confidence in his minister, while Tánaiste Simon Harris, whose Fine Gael party she belongs to, dismissed opposition calls for her dismissal.
-    zh: 總理米歇爾·馬丁表達了對部長的信心，而她所屬的愛爾蘭統一黨黨魁、副總理賽門·哈里斯則駁回了反對黨要求將她免職的呼聲。
-C1 P4 S2: By Friday, however, Mr Harris conceded that she had got this one wrong.
-    zh: 然而到了週五，哈里斯承認她這次做錯了。
-C1 P4 S3: Ms Kearney, for her part, rejected any suggestion of a misunderstanding and branded his initial portrayal of the episode highly disrespectful.
-    zh: 基爾尼則否認任何誤會的說法，並斥責他最初對此事的描述極不尊重。
-C1 P5 S1: Sinn Féin leader Mary Lou McDonald described the episode as very chilling and insisted the Tánaiste must dismiss the minister.
-    zh: 新芬黨黨魁瑪麗·露·麥當勞形容此事非常令人不寒而慄，並堅持副總理必須將部長免職。
-C1 P5 S2: The Social Democrats intend to table a motion of no confidence next week, framing the controversy as a matter of patient safety.
-    zh: 社會民主黨打算下週提出不信任動議，將這場爭議定調為病人安全問題。
-C1 P5 S3: Independent TDs Michael Lowry and Kevin Moran have pledged to support her in the vote.
-    zh: 無黨籍議員麥可·洛瑞和凱文·莫蘭已承諾在投票中支持她。
+C1 P1 S1: Ibec, the influential employers' lobby, has written to the Taoiseach voicing profound misgivings about a mooted EU levy on large digital companies, which it characterises as a 'severe risk' to the Irish economy.
+    zh: 具影響力的雇主遊說團體Ibec致函總理，對歐盟一項被提議的大型數位公司稅表達深刻疑慮，並將其形容為對愛爾蘭經濟的「嚴重風險」。
+C1 P2 S1: The proposal was floated in late November by European Council President António Costa in a bid to unlock stalled negotiations on the bloc's next multi-annual budget.
+    zh: 這項提案由歐洲理事會主席安東尼奧·科斯塔於十一月下旬提出，試圖讓歐盟下一個多年期預算的停滯談判重新啟動。
+C1 P2 S2: It envisages a 3% digital services levy on the turnover of major technology firms, furnishing Brussels with a fresh stream of its own revenue.
+    zh: 它設想對大型科技公司的營業額課徵3%的數位服務稅，為布魯塞爾帶來一股新的自有收入來源。
+C1 P3 S1: A considerable share of the companies in question are US multinationals headquartered in Ireland for their European operations.
+    zh: 相關公司中有相當比例是將歐洲營運總部設在愛爾蘭的美國跨國企業。
+C1 P3 S2: Since the charge would fall on turnover rather than profits, economists anticipate that much of the burden would ultimately be shouldered by consumers.
+    zh: 由於這項費用是針對營業額而非利潤，經濟學家預料大部分負擔最終將由消費者承擔。
+C1 P3 S3: Ibec's chief economist, Ger Brady, has cautioned that the measure is anything but a free lunch.
+    zh: Ibec首席經濟學家格爾·布雷迪提醒，這項措施絕不是白吃的午餐。
+C1 P4 S1: The lobby group further warned that the levy risks antagonising US President Donald Trump, whose administration has already made its hostility plain.
+    zh: 該遊說團體進一步警告，這項稅有激怒美國總統川普的風險，而其政府早已明白表示敵意。
+C1 P4 S2: A transatlantic spat could deter investment and erode Ireland's lucrative corporate tax receipts.
+    zh: 一場跨大西洋的爭端可能嚇阻投資，並侵蝕愛爾蘭豐厚的企業稅收入。
+C1 P5 S1: Taoiseach Micheál Martin spelled out Ireland's opposition at a recent summit of EU leaders, yet the idea has garnered support elsewhere, notably in Paris.
+    zh: 總理米歇爾·馬丁在最近一場歐盟領袖高峰會上清楚闡明了愛爾蘭的反對立場，但這個構想已在其他地方獲得支持，特別是巴黎。
+C1 P5 S2: Budget talks in Brussels foundered last week, and a renewed push for agreement is slated for mid-December, while Ireland holds the EU presidency.
+    zh: 上週布魯塞爾的預算談判觸礁，新一輪爭取協議的努力預定於十二月中旬進行，屆時愛爾蘭擔任歐盟主席國。
+C1 P5 S3: It remains an open question whether the levy will survive the final round of horse-trading, and whether Dublin might ultimately contemplate wielding its veto.
+    zh: 這項稅能否在最後一輪討價還價中存活，以及都柏林最終是否會考慮行使否決權，仍是懸而未決的問題。
 
 ## level IELTS
-IELTS P1 S1: Health Minister Jennifer Carroll MacNeill is confronting a substantial political crisis after the chief executive of Cork University Hospital (CUH) testified that she had felt threatened by the minister.
-    zh: 衛生部長珍妮佛·卡羅爾·麥克尼爾正面臨一場重大政治危機，因為科克大學醫院執行長作證表示，她曾感到受部長威脅。
-IELTS P1 S2: Appearing before the Public Accounts Committee on Thursday, Jennifer Kearney stated that the exchange had left her shocked and intimidated.
-    zh: 珍妮佛·基爾尼週四出席公共帳目委員會時表示，那次交談讓她感到震驚並受到恐嚇。
-IELTS P2 S1: The conversation in question took place in September at the opening of a new hospital unit, subsequent to Ms Kearney's warning that more than 1,000 unfilled positions would result in unsafe staffing levels throughout the winter.
-    zh: 所涉及的談話發生在九月醫院新單位的啟用典禮上，此前基爾尼曾警告，超過一千個未補職位將導致整個冬季人力水準不安全。
-IELTS P2 S2: According to her testimony, an initially supportive discussion deteriorated following a disagreement over vacancy figures, and she was consequently warned that she would become isolated were she not to align herself with the rest of the HSE.
-    zh: 根據她的證詞，一場起初具支持性的討論在雙方對職缺數字產生分歧後惡化，她因此被警告，若不與健康服務署其他人保持一致，就會遭到孤立。
-IELTS P3 S1: The minister asserted that she had never intended to cause Ms Kearney to feel threatened and had been unaware of her perception of the encounter.
-    zh: 部長聲稱，她從未有意讓基爾尼感到受威脅，也不知道對方對那次會面的感受。
-IELTS P3 S2: She contended that her objective had been to support the hospital and to ensure its integration at regional level, and she committed to contacting Ms Kearney on Friday in order to apologise.
-    zh: 她主張自己的目的是支持醫院並確保其在區域層級的整合，並承諾週五聯絡基爾尼以表達歉意。
-IELTS P4 S1: Taoiseach Micheál Martin has affirmed his confidence in the minister, and Tánaiste Simon Harris, the leader of her party, Fine Gael, initially rejected opposition demands for her removal.
-    zh: 總理米歇爾·馬丁重申對部長的信心，她所屬政黨愛爾蘭統一黨的黨魁、副總理賽門·哈里斯起初也拒絕了反對黨要求將她撤職的訴求。
-IELTS P4 S2: Nevertheless, on Friday Mr Harris acknowledged that she had got this one wrong.
-    zh: 儘管如此，哈里斯週五承認她這次做錯了。
-IELTS P4 S3: Ms Kearney categorically rejected the notion of a misunderstanding and characterised his earlier description of the conversation as highly disrespectful.
-    zh: 基爾尼斷然否認誤會之說，並將他先前對那段對話的描述定性為極不尊重。
-IELTS P5 S1: Sinn Féin leader Mary Lou McDonald characterised the minister's remarks as very chilling and maintained that the Tánaiste was obliged to dismiss her.
-    zh: 新芬黨黨魁瑪麗·露·麥當勞將部長的言論定性為非常令人不寒而慄，並堅稱副總理有責任將她免職。
-IELTS P5 S2: The Social Democrats will table a motion of no confidence next week, contending that patient safety is fundamentally at stake.
-    zh: 社會民主黨將於下週提出不信任動議，主張病人安全根本上岌岌可危。
-IELTS P5 S3: Independent TDs Michael Lowry and Kevin Moran, however, have indicated that they will support the minister in the forthcoming vote.
-    zh: 不過，無黨籍議員麥可·洛瑞和凱文·莫蘭已表示會在即將到來的投票中支持部長。
+IELTS P1 S1: Ibec, the principal organisation representing Irish employers, has formally conveyed to the Taoiseach its substantial concerns regarding a proposed EU levy on large digital enterprises, which it regards as a 'severe risk' to national economic interests.
+    zh: 代表愛爾蘭雇主的主要組織Ibec已正式向總理表達其對歐盟擬向大型數位企業課稅的重大關切，並認為此舉對國家經濟利益構成「嚴重風險」。
+IELTS P2 S1: The proposal was advanced in late November by the President of the European Council, António Costa, as a means of resolving the impasse in negotiations over the Union's forthcoming long-term budget.
+    zh: 這項提案由歐洲理事會主席安東尼奧·科斯塔於十一月下旬提出，作為化解歐盟即將到來的長期預算談判僵局的方法。
+IELTS P2 S2: It would entail a 3% digital services levy on the revenues of major technology companies, thereby providing the EU with an additional independent source of income.
+    zh: 它將對大型科技公司的營收課徵3%的數位服務稅，從而為歐盟提供額外的獨立收入來源。
+IELTS P3 S1: A significant proportion of the firms concerned are US multinationals whose European headquarters are located in Ireland.
+    zh: 相關公司中有相當大的比例是歐洲總部設在愛爾蘭的美國跨國企業。
+IELTS P3 S2: Given that the levy would be calculated on revenue rather than profit, economists predict that the cost would, to a considerable extent, be transferred to consumers.
+    zh: 由於這項稅將以營收而非利潤計算，經濟學家預測成本在相當程度上將被轉嫁給消費者。
+IELTS P3 S3: Consequently, Ibec's chief economist, Ger Brady, has emphasised that the measure would by no means be cost-free.
+    zh: 因此，Ibec首席經濟學家格爾·布雷迪強調，這項措施絕不會是沒有代價的。
+IELTS P4 S1: Ibec has further contended that the levy could provoke retaliation from US President Donald Trump, whose administration has already indicated its opposition.
+    zh: Ibec進一步主張，這項稅可能招致美國總統川普的報復，而其政府已表明反對。
+IELTS P4 S2: Such a dispute could, in turn, undermine investment and diminish Ireland's corporate tax revenue.
+    zh: 這樣的爭端進而可能削弱投資，並減少愛爾蘭的企業稅收入。
+IELTS P5 S1: Although Taoiseach Micheál Martin articulated Ireland's opposition at a recent European summit, the proposal has nevertheless attracted support from other member states, most notably France.
+    zh: 儘管總理米歇爾·馬丁在近期一場歐洲高峰會上清楚表達了愛爾蘭的反對立場，這項提案仍獲得其他成員國的支持，尤其是法國。
+IELTS P5 S2: Budget negotiations in Brussels concluded without agreement last week, and a further attempt is scheduled for mid-December, during Ireland's presidency of the EU.
+    zh: 上週布魯塞爾的預算談判未能達成協議，下一次嘗試預定於十二月中旬，也就是愛爾蘭擔任歐盟主席國期間。
+IELTS P5 S3: Whether the levy will be retained, and whether Ireland may ultimately be compelled to exercise its veto, remains contingent upon the outcome of these talks.
+    zh: 這項稅是否會被保留，以及愛爾蘭最終是否可能被迫行使否決權，取決於這些談判的結果。
 
-## reading questions (file reason/2026-12-05.json)
+## reading questions (file reason/2026-12-06.json)
 Q1 [main]: Which statement best captures the main point of the passage?
-   A. The Health Minister has resigned after admitting she threatened the head of Cork University Hospital.
-   B. The CUH chief executive's testimony that she felt threatened by the Health Minister has created a political crisis, with opposition parties pressing for the minister's removal through a no-confidence motion.  <- answer
-   C. The Government has agreed to fill more than 1,000 vacant posts at Cork University Hospital before the winter.
-   D. Sinn Féin and Fine Gael have united to defend the minister against claims made by the HSE.
-   explanation: The passage opens by saying the minister "is confronting a substantial political crisis" after Ms Kearney "testified that she had felt threatened", and ends with the Social Democrats planning to "table a motion of no confidence". She has not resigned but "committed to contacting Ms Kearney ... in order to apologise" (A); no posts have been filled (C); and Sinn Féin wants her dismissed, not defended (D).
-Q2 [infer]: What can be inferred about Tánaiste Simon Harris's position during the week?
-   A. He consistently argued that Ms Kearney had misunderstood the minister.
-   B. He called for the minister to be dismissed from the start.
-   C. He has decided to support the Social Democrats' motion of no confidence.
-   D. He moved from defending the minister towards partly conceding that she had acted wrongly.  <- answer
-   explanation: Mr Harris "initially rejected opposition demands for her removal", but "on Friday ... acknowledged that she had got this one wrong" – a shift in position. He did not stay consistent (A), never called for dismissal (B), and nothing suggests he backs the motion (C).
-Q3 [tone]: How would you describe Ms Kearney's attitude to the suggestion that the episode was a misunderstanding?
-   A. Firmly dismissive  <- answer
-   B. Quietly accepting
-   C. Openly amused
-   D. Uncertain and hesitant
-   explanation: The passage says she "categorically rejected the notion of a misunderstanding" and called Mr Harris's earlier description "highly disrespectful" – a firm, dismissive stance, not acceptance, amusement or hesitation.
+   A. The EU has agreed to introduce a 3% digital services levy from next year.
+   B. Ibec has warned the Taoiseach that a proposed EU levy on large digital firms poses a serious risk to Ireland, as the plan remains under negotiation in Brussels.  <- answer
+   C. France has asked Ireland to use its veto to block the EU's long-term budget.
+   D. US technology companies have announced that they will move their European headquarters out of Ireland.
+   explanation: The passage opens with Ibec conveying "its substantial concerns regarding a proposed EU levy on large digital enterprises", calling it a "'severe risk' to national economic interests", and ends by noting that talks concluded "without agreement" and its fate "remains contingent upon the outcome of these talks". Nothing has been agreed (A); France supports the levy (C); no firm has announced a move (D).
+Q2 [infer]: Why do economists expect the levy to affect ordinary consumers?
+   A. Because it would be charged on revenue, companies are likely to pass much of the cost on through higher prices.  <- answer
+   B. Because the EU plans to collect the levy directly from consumers' bank accounts.
+   C. Because it would replace Ireland's corporate tax with a sales tax.
+   D. Because US retaliation would only target consumer goods.
+   explanation: The passage says that "given that the levy would be calculated on revenue rather than profit, economists predict that the cost would, to a considerable extent, be transferred to consumers." Nothing suggests direct collection from consumers (B), the replacement of corporate tax (C), or that retaliation would target only consumer goods (D).
+Q3 [tone]: How would you describe Ibec's attitude towards the proposed levy, as reported in the passage?
+   A. Enthusiastic
+   B. Indifferent
+   C. Strongly opposed and apprehensive  <- answer
+   D. Cautiously supportive
+   explanation: Ibec regards the levy as a "'severe risk'", insists it "would by no means be cost-free", and warns it "could provoke retaliation" that might "undermine investment and diminish Ireland's corporate tax revenue" — clear opposition combined with worry, not enthusiasm, indifference or support.
 
 
-# 2026-12-05-2  (Ireland national)
-date: 2026-12-05 | rank: 2 | topic: 勞資 | main level: B2
-file: articles/2026-12-05-2.json
+# 2026-12-06-2  (Ireland national)
+date: 2026-12-06 | rank: 2 | topic: 健康 | main level: B2
+file: articles/2026-12-06-2.json
 
 ## title
-Fórsa Members Vote to Accept Public Sector Pay Deal
+Wegovy Weight-Loss Pill to Go on Sale in Ireland From January
 
 ## summaries
-- summaryEn: Most members of Fórsa, Ireland's biggest public sector union, voted yes to a new pay deal.
-- summaryZh: 最大公部門工會Fórsa以77.8%贊成接受新薪資協議。
-- summaryJa: 最大の公務員労組Fórsaが77.8%の賛成で新しい賃金協定を受け入れた。
-- summaryKo: 최대 공공부문 노조 포르사가 77.8% 찬성으로 새 임금 협약을 수용했다.
-- summaryEs: El 77,8% de los votantes de Fórsa, el mayor sindicato del sector público, aprobó el nuevo acuerdo salarial.
-- summaryHi: सबसे बड़ी सरकारी कर्मचारी यूनियन फ़ोर्सा के मतदान करने वाले सदस्यों में से 77.8% ने नए वेतन समझौते को स्वीकार किया।
+- summaryEn: A pill form of the weight-loss drug Wegovy goes on sale in Ireland on 1 January.
+- summaryZh: 減重藥Wegovy藥丸版明年1月起在愛爾蘭藥局販售，比注射劑便宜。
+- summaryJa: 減量薬ウゴービの錠剤が1月1日からアイルランドの薬局で発売され、注射より安くなる見込み。
+- summaryKo: 비만 치료제 위고비 알약이 1월 1일부터 아일랜드 약국에서 판매되며 주사제보다 저렴할 전망이다.
+- summaryEs: La versión en pastilla del fármaco para adelgazar Wegovy llegará a las farmacias irlandesas el 1 de enero y costará menos que las inyecciones.
+- summaryHi: वज़न घटाने की दवा Wegovy की गोली 1 जनवरी से आयरलैंड की फ़ार्मेसियों में मिलेगी और इंजेक्शन से सस्ती होगी।
 
 ## sources
-- The Irish Times: https://www.irishtimes.com/ireland/2026/12/04/countrys-largest-public-sector-union-votes-to-accept-national-pay-deal/
-- RTÉ News: https://www.rte.ie/news/business/2026/1204/1601636-forsa-pay-deal/
+- RTÉ News: https://www.rte.ie/news/ireland/2026/1205/1601808-wegovy-tablet/
+- TheJournal.ie: https://www.thejournal.ie/wegovy-pill-ireland-7249057-Dec2026/
 
 ## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
 
 ## level A2
-A2 P1 S1: Fórsa is the biggest union for public sector workers in Ireland.
-    zh: Fórsa是愛爾蘭最大的公部門工會。
-A2 P1 S2: Its members voted on a new pay deal.
-    zh: 它的會員對一份新的薪資協議進行了投票。
-A2 P1 S3: On Friday, the union said 77.8% voted yes to the deal.
-    zh: 週五，工會表示77.8%的人對協議投下贊成票。
-A2 P2 S1: Almost 100,000 members voted.
-    zh: 將近十萬名會員參與投票。
-A2 P2 S2: That is 87% of all members.
-    zh: 這是全體會員的87%。
-A2 P2 S3: The union said it was its biggest vote ever.
-    zh: 工會說這是它有史以來規模最大的投票。
-A2 P3 S1: Workers will get pay rises until March 2029.
-    zh: 員工將獲得加薪，一直到2029年3月。
-A2 P3 S2: The general rises add up to 9.75%, and there is another 1% for some workers.
-    zh: 一般加薪幅度合計9.75%，另有1%給部分員工。
-A2 P3 S3: People on lower pay will get a bigger percentage rise.
-    zh: 薪水較低的人，加薪的百分比會更高。
-A2 P3 S4: The deal will cost the Government €5.2 billion.
-    zh: 這份協議將花費政府52億歐元。
-A2 P4 S1: Other unions are still voting.
-    zh: 其他工會仍在投票。
-A2 P4 S2: The final result will come on 18 December.
-    zh: 最終結果將於12月18日公布。
-A2 P4 S3: Workers may see more money in January.
-    zh: 員工可能會在一月看到更多薪水。
-A2 P4 S4: If the deal is approved, the first rise will count from 1 September, so workers will get extra money for those months too.
-    zh: 如果協議通過，第一次加薪將從9月1日起算，所以員工也會拿到那幾個月的額外薪水。
+A2 P1 S1: Wegovy is a medicine that helps people lose weight.
+    zh: Wegovy是一種幫助人減重的藥。
+A2 P1 S2: Until now, people in Ireland took it as an injection.
+    zh: 到目前為止，愛爾蘭人是用注射的方式使用它。
+A2 P1 S3: From 1 January, a pill version will be on sale in Irish pharmacies.
+    zh: 從1月1日起，愛爾蘭的藥局將開始販售藥丸版本。
+A2 P2 S1: The company Novo Nordisk makes the medicine.
+    zh: 這種藥由諾和諾德公司製造。
+A2 P2 S2: People take one tablet every day.
+    zh: 人們每天吃一顆藥片。
+A2 P2 S3: They take it with a little water when their stomach is empty.
+    zh: 他們要在空腹時配一點水服用。
+A2 P3 S1: The pill should cost less than the injections.
+    zh: 藥丸應該會比注射劑便宜。
+A2 P3 S2: The injections cost between €200 and €380 a month.
+    zh: 注射劑每月要價200到380歐元。
+A2 P3 S3: Tablets do not have VAT in Ireland, but injections do.
+    zh: 在愛爾蘭，藥片不用繳增值稅，但注射劑要。
+A2 P4 S1: In a study, people on the pill lost about 17% of their body weight.
+    zh: 在一項研究中，服用藥丸的人減掉了大約17%的體重。
+A2 P4 S2: Many had stomach problems, like feeling sick.
+    zh: 很多人有胃部問題，例如噁心。
 
 ## level B1
-B1 P1 S1: Members of Fórsa, Ireland's largest public sector union, have voted to accept a new national pay deal.
-    zh: 愛爾蘭最大公部門工會Fórsa的會員已投票接受一份新的全國薪資協議。
-B1 P1 S2: The union said on Friday that 77.8% of those who voted said yes.
-    zh: 工會週五表示，投票者中有77.8%投下贊成票。
-B1 P2 S1: Fórsa has about 115,000 members, and almost 100,000 of them voted, a turnout of 87%.
-    zh: Fórsa約有11萬5千名會員，其中將近十萬人投票，投票率為87%。
-B1 P2 S2: General secretary Kevin Callinan said it was the biggest ballot in the union's history.
-    zh: 秘書長凱文·卡利南說這是工會史上規模最大的投票。
-B1 P2 S3: He said it was always up to the members to decide.
-    zh: 他說一直都是由會員來決定。
-B1 P3 S1: The deal gives general pay rises of 9.75% in eight steps until the end of March 2029, plus another 1% for specific grades.
-    zh: 協議在2029年3月底前分八次給予共9.75%的全面加薪，另外再為特定職級加薪1%。
-B1 P3 S2: Several rises have a minimum cash amount, so lower-paid workers get a bigger percentage.
-    zh: 其中幾次加薪設有最低金額，因此低薪員工獲得的百分比更高。
-B1 P3 S3: For example, the first rise is 2% or €1,200, whichever is bigger.
-    zh: 例如，第一次加薪是2%或1,200歐元，取較高者。
-B1 P3 S4: The Government says the deal will cost €5.2 billion.
-    zh: 政府表示這份協議將花費52億歐元。
-B1 P4 S1: Other unions are still voting, and the final result is expected on 18 December.
-    zh: 其他工會仍在投票，最終結果預計於12月18日出爐。
-B1 P4 S2: If the deal is approved, the first rise will be backdated to 1 September, and workers could see the extra money in January.
-    zh: 如果協議獲得通過，第一次加薪將追溯至9月1日，員工可能在一月拿到額外的錢。
+B1 P1 S1: A tablet version of the weight-loss drug Wegovy will be available in Irish pharmacies from 1 January, the Danish company Novo Nordisk has confirmed.
+    zh: 丹麥公司諾和諾德已證實，減重藥Wegovy的藥片版本將從1月1日起在愛爾蘭藥局販售。
+B1 P1 S2: Until now, the medicine has only been sold in Ireland as a weekly injection.
+    zh: 到目前為止，這種藥在愛爾蘭只以每週一次的注射劑形式販售。
+B1 P2 S1: The pill contains semaglutide, the same active ingredient as the injection.
+    zh: 這種藥丸含有司美格魯肽，和注射劑的活性成分相同。
+B1 P2 S2: Patients take one tablet a day on an empty stomach with a small sip of water.
+    zh: 病人每天空腹服用一顆，配一小口水。
+B1 P2 S3: It was approved by the European Commission in July and has been sold in the US since January.
+    zh: 它在七月獲歐盟執委會核准，並從一月起在美國販售。
+B1 P3 S1: The tablets are expected to be cheaper than the injections, which cost between €200 and €380 a month.
+    zh: 藥片預計會比注射劑便宜，注射劑每月要價200到380歐元。
+B1 P3 S2: One reason is tax: medicines taken by mouth do not have the 23% VAT that is charged on injections.
+    zh: 原因之一是稅：口服藥不必繳注射劑要繳的23%增值稅。
+B1 P3 S3: A pack of 30 tablets will cost pharmacies between about €127 and €181, depending on the strength.
+    zh: 一盒30顆的藥片，依劑量強度不同，藥局的進貨成本約在127到181歐元之間。
+B1 P4 S1: In a study of 307 adults, people taking the highest dose lost 16.6% of their body weight on average after 64 weeks, compared with 2.7% for people on a dummy pill.
+    zh: 在一項針對307名成人的研究中，服用最高劑量的人在64週後平均減掉16.6%的體重，服用假藥的人則只減掉2.7%。
+B1 P4 S2: However, three in four had stomach problems such as nausea.
+    zh: 不過，每四人中有三人出現噁心等胃部問題。
+B1 P5 S1: The pill may be made at Novo Nordisk's factory in Athlone, but the company would not confirm this.
+    zh: 這種藥丸可能在諾和諾德位於阿斯隆的工廠生產，但公司不願證實。
 
 ## level B2
-B2 P1 S1: Members of Fórsa, the country's largest public sector union, have voted by a clear majority to accept a new national pay agreement.
-    zh: 全國最大公部門工會Fórsa的會員以明顯多數投票接受新的全國薪資協議。
-B2 P1 S2: The union announced on Friday that 77.8% of members who voted backed the deal.
-    zh: 工會週五宣布，參與投票的會員中有77.8%支持這份協議。
-B2 P2 S1: Almost 100,000 of Fórsa's 115,000 members cast a vote, giving a turnout of 87%.
-    zh: Fórsa的11萬5千名會員中有將近十萬人投票，投票率達87%。
-B2 P2 S2: General secretary Kevin Callinan described it as the largest ballot in the union's history and said the decision had always been up to members.
-    zh: 秘書長凱文·卡利南形容這是工會史上最大規模的投票，並說決定權一直在會員手上。
-B2 P3 S1: The 33-month agreement provides general pay increases totalling 9.75%, paid in eight instalments up to March 2029, along with a further 1% through local bargaining for particular grades.
-    zh: 這份為期33個月的協議提供總計9.75%的全面加薪，分八期發放至2029年3月，另外透過地方協商為特定職級再加1%。
-B2 P3 S2: Five of the increases include a minimum cash amount, which means lower-paid staff receive a larger percentage rise.
-    zh: 其中五次加薪設有最低現金金額，這代表低薪員工獲得更高的加薪比例。
-B2 P3 S3: The Government estimates the total cost at €5.2 billion.
-    zh: 政府估計總成本為52億歐元。
-B2 P4 S1: Other unions in the public sector are still balloting, and the final result is due on 18 December, when the unions' Public Services Committee is expected to ratify the deal.
-    zh: 公部門的其他工會仍在投票，最終結果預定在12月18日公布，屆時工會的公共服務委員會預計將正式批准這份協議。
-B2 P4 S2: If the deal is ratified, the first increase will be backdated to 1 September and is likely to appear in pay packets from January.
-    zh: 如果協議獲得批准，第一次加薪將追溯至9月1日，並可能從一月起出現在薪資中。
+B2 P1 S1: Novo Nordisk has confirmed that a tablet form of its weight-loss drug Wegovy will go on sale in Irish pharmacies from 1 January, offering an alternative to the weekly injections that have been available until now.
+    zh: 諾和諾德證實，其減重藥Wegovy的錠劑將從1月1日起在愛爾蘭藥局上市，為目前所提供的每週注射劑提供另一個選擇。
+B2 P2 S1: The once-daily pill contains semaglutide, the same active ingredient as the injectable version, and must be taken on an empty stomach with a sip of water.
+    zh: 這種每日一次的藥丸含有和注射版相同的活性成分司美格魯肽，必須空腹配一口水服用。
+B2 P2 S2: It received European Commission approval in July, following a positive recommendation from the European Medicines Agency, and was launched in the United States at the start of this year.
+    zh: 它在歐洲藥品管理局給予正面建議後，於七月獲得歐盟執委會核准，並在今年初於美國上市。
+B2 P3 S1: The tablets are set to be cheaper than the injections, which typically cost between €200 and €380 a month.
+    zh: 這種錠劑預計會比注射劑便宜，注射劑通常每月要價200到380歐元。
+B2 P3 S2: Unlike injectable medicines, oral drugs are exempt from the 23% VAT rate.
+    zh: 與注射藥物不同，口服藥免徵23%的增值稅。
+B2 P3 S3: The wholesale price of a 30-tablet pack will range from €127.25 to €181.21, depending on the dose.
+    zh: 依劑量不同，一盒30顆的批發價將介於127.25到181.21歐元之間。
+B2 P4 S1: In a clinical trial involving 307 adults with obesity or overweight, participants on the highest dose lost an average of 16.6% of their body weight over 64 weeks, compared with 2.7% for those given a placebo.
+    zh: 在一項有307名肥胖或過重成人參與的臨床試驗中，服用最高劑量的受試者在64週內平均減掉16.6%的體重，而服用安慰劑者為2.7%。
+B2 P4 S2: Stomach-related side effects, including nausea and diarrhoea, were reported by 74% of those on the drug.
+    zh: 服藥者中有74%回報出現噁心和腹瀉等與胃有關的副作用。
+B2 P5 S1: It is understood the pill may be produced at the company's plant in Athlone, although Novo Nordisk declined to confirm this.
+    zh: 據了解，這種藥丸可能在該公司位於阿斯隆的工廠生產，但諾和諾德拒絕證實。
 
 ## level C1
-C1 P1 S1: Members of Fórsa, Ireland's biggest public sector union, have resoundingly endorsed a new national pay accord.
-    zh: 愛爾蘭最大公部門工會Fórsa的會員壓倒性地支持一項新的全國薪資協議。
-C1 P1 S2: The union revealed on Friday that 77.8% of those who voted had come out in favour.
-    zh: 工會週五公布，投票者中有77.8%表示贊成。
-C1 P2 S1: Close to 100,000 of its 115,000 members took part, an unusually high turnout of 87%.
-    zh: 其11萬5千名會員中近十萬人參與，投票率高達87%，十分罕見。
-C1 P2 S2: General secretary Kevin Callinan hailed it as the largest ballot the union had ever held, stressing that the verdict had rested with members from the outset.
-    zh: 秘書長凱文·卡利南稱讚這是工會有史以來規模最大的投票，並強調決定權從一開始就在會員手中。
-C1 P3 S1: Spanning 33 months, the agreement delivers general increases amounting to 9.75%, staggered across eight instalments until March 2029, supplemented by an additional 1% under local bargaining for specific grades.
-    zh: 這份協議為期33個月，提供總計9.75%的全面加薪，分八期錯開發放至2029年3月，並透過地方協商為特定職級額外增加1%。
-C1 P3 S2: Because five of the increases carry a guaranteed minimum cash sum, the lowest earners stand to gain proportionately more.
-    zh: 由於其中五次加薪有保證的最低現金金額，收入最低者可望按比例獲得更多。
-C1 P3 S3: The Government has put the overall bill at €5.2 billion.
-    zh: 政府估計總費用為52億歐元。
-C1 P4 S1: Balloting continues across other public service unions, with the aggregate result scheduled for 18 December, when ratification by the unions' Public Services Committee is anticipated.
-    zh: 其他公共服務工會仍在投票，總結果預定於12月18日公布，屆時預期工會的公共服務委員會將予以批准。
-C1 P4 S2: If the deal is ratified, the first rise will be backdated to 1 September and should begin to filter through to pay packets in January.
-    zh: 如果協議獲得批准，第一次加薪將追溯至9月1日，並應會在一月開始反映在薪資中。
+C1 P1 S1: Novo Nordisk has confirmed that an oral version of its blockbuster weight-loss drug Wegovy will be stocked by Irish pharmacies from 1 January, giving patients an alternative to the weekly injections that have hitherto been the only option.
+    zh: 諾和諾德證實，其暢銷減重藥Wegovy的口服版本將從1月1日起在愛爾蘭藥局販售，讓病人在迄今唯一的每週注射劑之外多了一個選擇。
+C1 P2 S1: The once-daily tablet contains semaglutide, the same active compound found in the injectable formulation, and must be swallowed on an empty stomach with a mere sip of water.
+    zh: 這種每日一次的錠劑含有和注射劑型相同的活性化合物司美格魯肽，必須空腹配一小口水吞服。
+C1 P2 S2: It secured European Commission authorisation in July on the back of a favourable opinion from the European Medicines Agency, and made its US debut at the start of the year.
+    zh: 它在歐洲藥品管理局給予正面意見後，於七月取得歐盟執委會核准，並在年初於美國首度上市。
+C1 P3 S1: The pills are poised to undercut the injections, which generally retail at between €200 and €380 a month, partly because oral medicines are exempt from the 23% VAT levied on other drugs.
+    zh: 這種藥丸可望比注射劑便宜，注射劑零售價一般每月200到380歐元，部分原因是口服藥免徵對其他藥物課徵的23%增值稅。
+C1 P3 S2: Wholesale prices for a 30-tablet pack will range from €127.25 to €181.21, contingent on the strength prescribed.
+    zh: 一盒30顆的批發價將介於127.25到181.21歐元之間，視處方劑量而定。
+C1 P4 S1: In a clinical trial of 307 adults living with obesity or overweight, those on the highest dose shed an average of 16.6% of their body weight over 64 weeks, against 2.7% for the placebo group.
+    zh: 在一項有307名肥胖或過重成人參與的臨床試驗中，服用最高劑量者在64週內平均減掉16.6%的體重，安慰劑組則為2.7%。
+C1 P4 S2: Gastrointestinal side effects such as nausea and diarrhoea were, however, commonplace, affecting 74% of participants on the drug.
+    zh: 不過，噁心和腹瀉等腸胃副作用相當常見，影響了74%的服藥受試者。
+C1 P5 S1: There is speculation that the tablet will be manufactured at the firm's Athlone facility, though Novo Nordisk declined to be drawn on the matter.
+    zh: 外界推測這種錠劑將在該公司的阿斯隆廠區生產，但諾和諾德不願就此表態。
 
 ## level IELTS
-IELTS P1 S1: Members of Fórsa, the largest public sector trade union in Ireland, have voted decisively in favour of a new national pay agreement.
-    zh: 愛爾蘭最大公部門工會Fórsa的會員以壓倒性票數支持一項新的全國薪資協議。
-IELTS P1 S2: The union announced on Friday that 77.8% of participating members had endorsed the proposals.
-    zh: 工會週五宣布，參與投票的會員中有77.8%支持這些提案。
-IELTS P2 S1: Approximately 100,000 of its 115,000 members participated, constituting a substantial turnout of 87%.
-    zh: 其11萬5千名會員中約有十萬人參與，投票率高達87%。
-IELTS P2 S2: General secretary Kevin Callinan characterised it as the largest ballot in the union's history, emphasising that the decision had invariably rested with the membership.
-    zh: 秘書長凱文·卡利南將其定性為工會史上最大規模的投票，並強調決定權始終在會員手中。
-IELTS P3 S1: The 33-month agreement provides for general increases totalling 9.75%, distributed across eight instalments until March 2029, in addition to a further 1% allocated through local bargaining.
-    zh: 這份為期33個月的協議規定總計9.75%的全面加薪，分八期發放至2029年3月，另外透過地方協商再分配1%。
-IELTS P3 S2: Since five of the increases incorporate a minimum cash amount, lower-paid employees will consequently receive proportionately larger rises.
-    zh: 由於其中五次加薪包含最低現金金額，低薪員工因此將獲得按比例更高的加薪。
-IELTS P3 S3: The Government estimates the cumulative cost at €5.2 billion.
-    zh: 政府估計累計成本為52億歐元。
-IELTS P4 S1: Ballots are ongoing in other public service unions, and the final outcome, contingent upon the aggregate vote, is expected on 18 December.
-    zh: 其他公共服務工會的投票仍在進行，最終結果取決於總票數，預計將於12月18日出爐。
-IELTS P4 S2: If ratified, the deal would backdate the first increase to 1 September, with the extra pay expected to be reflected in salaries from January.
-    zh: 如果協議獲得批准，第一次加薪將追溯至9月1日，額外薪資預計從一月起反映在薪資中。
+IELTS P1 S1: Novo Nordisk has confirmed that an oral formulation of its weight-loss medication Wegovy will become available in Irish pharmacies from 1 January, thereby providing an alternative to the weekly injections which have, until now, constituted the sole option.
+    zh: 諾和諾德證實，其減重藥物Wegovy的口服劑型將從1月1日起在愛爾蘭藥局供應，從而為迄今唯一選擇的每週注射劑提供替代方案。
+IELTS P2 S1: The tablet, which is taken once daily, contains semaglutide, the identical active ingredient to that of the injectable version, and must be administered on an empty stomach with a minimal quantity of water.
+    zh: 這種每日服用一次的錠劑含有和注射版本完全相同的活性成分司美格魯肽，必須在空腹時以極少量的水服用。
+IELTS P2 S2: It obtained European Commission approval in July, subsequent to a positive assessment by the European Medicines Agency, and was introduced in the United States at the beginning of the year.
+    zh: 它在歐洲藥品管理局給予正面評估後，於七月獲得歐盟執委會核准，並於年初在美國推出。
+IELTS P3 S1: The tablets are anticipated to be considerably less expensive than the injections, which typically cost between €200 and €380 per month.
+    zh: 這種錠劑預計將比注射劑便宜許多，注射劑通常每月200到380歐元。
+IELTS P3 S2: This is partly attributable to the fact that oral medicines are exempt from the 23% VAT applied to other drugs.
+    zh: 部分原因在於口服藥免徵適用於其他藥物的23%增值稅。
+IELTS P3 S3: Wholesale prices for a pack of 30 tablets will vary from €127.25 to €181.21, depending on the dosage.
+    zh: 依劑量不同，一盒30顆的批發價將介於127.25到181.21歐元之間。
+IELTS P4 S1: In a clinical trial involving 307 adults with obesity or overweight, participants receiving the highest dose lost, on average, 16.6% of their body weight over 64 weeks, in comparison with 2.7% among those given a placebo.
+    zh: 在一項有307名肥胖或過重成人參與的臨床試驗中，接受最高劑量的受試者在64週內平均減掉16.6%的體重，而服用安慰劑者為2.7%。
+IELTS P4 S2: Nevertheless, gastrointestinal side effects, including nausea and diarrhoea, were reported by a substantial 74% of participants taking the drug.
+    zh: 然而，服藥受試者中有高達74%回報出現噁心和腹瀉等腸胃副作用。
+IELTS P5 S1: It has been suggested that the tablet may be manufactured at the company's facility in Athlone, although Novo Nordisk declined to confirm this.
+    zh: 有人指出這種錠劑可能在該公司位於阿斯隆的廠房生產，但諾和諾德拒絕證實。
 
-## reading questions (file reason/2026-12-05.json)
+## reading questions (file reason/2026-12-06.json)
 Q1 [main]: What is the passage mainly about?
-   A. Fórsa members rejecting a pay offer and preparing for industrial action.
-   B. The Government's plan to cut public sector pay to save €5.2 billion.
-   C. Fórsa members' strong vote in favour of a new public sector pay deal, and what the deal contains.  <- answer
-   D. A dispute between Fórsa and other unions over how the vote should be counted.
-   explanation: The passage reports that "77.8% of participating members had endorsed the proposals" and then sets out the deal's "general increases totalling 9.75%". Members accepted rather than rejected it (A); €5.2 billion is the cost of the rises, not a cut (B); and no dispute between unions is mentioned (D).
-Q2 [infer]: What can be inferred about whether the pay deal is now certain to take effect?
-   A. It is guaranteed, because Fórsa is the largest public sector union.
-   B. It is not yet final, since it depends on the combined result of ballots in other unions as well.  <- answer
-   C. It has already been rejected by the other public service unions.
-   D. It will only apply to workers who joined Fórsa after September.
-   explanation: "Ballots are ongoing in other public service unions, and the final outcome, contingent upon the aggregate vote, is expected on 18 December" – so Fórsa's vote alone does not settle it (A). No other union has rejected it (C), and nothing limits it to new members (D).
-Q3 [purpose]: Why does the writer mention that five of the increases include a minimum cash amount?
-   A. To explain why lower-paid workers will get proportionately larger rises.  <- answer
-   B. To show that the deal will cost the Government less than expected.
-   C. To suggest that higher-paid workers voted against the deal.
-   D. To explain why the deal will last for 33 months.
-   explanation: The sentence states: "Since five of the increases incorporate a minimum cash amount, lower-paid employees will consequently receive proportionately larger rises." It says nothing about lower costs (B), how higher earners voted (C) or the deal's length (D).
+   A. A new study showing that weight-loss injections are unsafe.
+   B. Novo Nordisk's decision to close its Athlone plant.
+   C. The arrival in Irish pharmacies of a once-daily Wegovy tablet, including its price, effectiveness and side effects.  <- answer
+   D. A government plan to remove VAT from all medicines.
+   explanation: The passage begins by confirming that "an oral formulation of its weight-loss medication Wegovy will become available in Irish pharmacies from 1 January", then covers its cost, trial results and side effects. It does not say injections are unsafe (A), mentions Athlone only as a possible production site (B), and the VAT exemption already applies to oral medicines (D).
+Q2 [infer]: What can be inferred about the price difference between the tablets and the injections?
+   A. The tablets will cost more because they must be taken every day.
+   B. Tax rules partly explain why the tablets should be cheaper than the injections.  <- answer
+   C. Both forms will cost exactly the same because they contain the same ingredient.
+   D. The injections will no longer be sold once the tablets arrive.
+   explanation: The tablets are "anticipated to be considerably less expensive than the injections", and "this is partly attributable to the fact that oral medicines are exempt from the 23% VAT applied to other drugs." The passage contradicts A and C, and says nothing about withdrawing the injections (D).
+Q3 [purpose]: Why does the writer mention that 74% of participants reported gastrointestinal side effects?
+   A. To show that the tablet did not help people lose weight.
+   B. To explain why the European Commission refused approval.
+   C. To prove that the placebo caused more problems than the drug.
+   D. To balance the positive trial results with a notable drawback.  <- answer
+   explanation: The sentence begins with "Nevertheless", directly after the impressive figure of 16.6% weight loss, signalling a contrast: "gastrointestinal side effects, including nausea and diarrhoea, were reported by a substantial 74% of participants". The drug did work (A), it was approved in July (B), and no placebo side-effect figure is given (C).
 
 
-# 2026-12-05-3  (Ireland national)
-date: 2026-12-05 | rank: 3 | topic: 經濟 | main level: B2
-file: articles/2026-12-05-3.json
+# 2026-12-06-3  (Ireland national)
+date: 2026-12-06 | rank: 3 | topic: 科技 | main level: B2
+file: articles/2026-12-06-3.json
 
 ## title
-Irish Economy Keeps Growing, but at a Slower Pace
+Irish Expert Says No Need to Panic Over AI Threat to Encryption
 
 ## summaries
-- summaryEn: Ireland's economy grew again from July to September, but more slowly than before.
-- summaryZh: 愛爾蘭第三季GDP成長5.9%，延續成長但步伐放緩。
-- summaryJa: アイルランドの第3四半期GDPは5.9%増、成長は続くもペースは鈍化。
-- summaryKo: 아일랜드 3분기 GDP가 5.9% 성장해 성장세는 이어졌지만 속도는 둔화됐다.
-- summaryEs: El PIB irlandés creció un 5,9% en el tercer trimestre: la economía sigue creciendo, pero más despacio.
-- summaryHi: तीसरी तिमाही में आयरलैंड की जीडीपी 5.9% बढ़ी; विकास जारी है पर रफ़्तार धीमी हुई।
+- summaryEn: An Irish expert says don't panic about an AI warning on encryption, but expect many updates.
+- summaryZh: 美國與科技巨頭警告AI威脅加密，愛爾蘭專家：別恐慌但需更新。
+- summaryJa: 米政府とIT大手がAIによる暗号化への脅威を警告。アイルランドの専門家は「慌てる必要はないが更新は必要」と話す。
+- summaryKo: 미국과 빅테크가 AI의 암호화 위협을 경고했고, 아일랜드 전문가는 당황할 필요는 없지만 업데이트가 필요하다고 말했다.
+- summaryEs: EE. UU. y grandes tecnológicas alertan de que la IA amenaza el cifrado; un experto irlandés pide calma, pero avisa de muchas actualizaciones.
+- summaryHi: अमेरिका और बड़ी टेक कंपनियों ने AI से एन्क्रिप्शन को ख़तरे की चेतावनी दी; आयरिश विशेषज्ञ कहते हैं घबराएँ नहीं, पर अपडेट ज़रूरी हैं।
 
 ## sources
-- The Irish Times: https://www.irishtimes.com/business/2026/12/04/gdp-continues-to-rise-but-pace-of-economic-growth-begins-to-slow/
+- TheJournal.ie: https://www.thejournal.ie/irish-cybersecurity-expert-says-not-to-panic-over-encryption-but-warns-of-rocky-18-months-ahead-7247062-Dec2026/
+- Al Jazeera: https://www.aljazeera.com/news/2026/12/4/tech-giants-sound-alarm-over-encryption-tech-what-you-need-to-know
 
 ## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
 
 ## level A2
-A2 P1 S1: Ireland's economy is still growing, but more slowly.
-    zh: 愛爾蘭的經濟仍在成長，但速度變慢了。
-A2 P1 S2: New numbers came out on Friday.
-    zh: 新的數字在週五公布。
-A2 P1 S3: They come from the Central Statistics Office.
-    zh: 它們來自中央統計局。
-A2 P2 S1: GDP grew by 5.9% from July to September.
-    zh: 國內生產毛額在7月到9月間成長了5.9%。
-A2 P2 S2: From April to June, it grew by 10.2%.
-    zh: 4月到6月，它成長了10.2%。
-A2 P2 S3: Big foreign companies change this number a lot.
-    zh: 大型外國公司對這個數字影響很大。
-A2 P3 S1: Another number shows spending by people, the Government and businesses in Ireland.
-    zh: 另一個數字顯示愛爾蘭民眾、政府和企業的支出。
-A2 P3 S2: It went up by 0.5%.
-    zh: 它上升了0.5%。
-A2 P3 S3: People spent 0.8% more on goods and services.
-    zh: 民眾在商品和服務上的花費增加了0.8%。
-A2 P3 S4: Workers' pay also went up.
-    zh: 員工的薪水也上升了。
-A2 P4 S1: Ireland sold less to the US this year.
-    zh: 今年愛爾蘭賣給美國的東西減少了。
-A2 P4 S2: But trade with the UK and the EU went up.
-    zh: 但與英國和歐盟的貿易增加了。
-A2 P4 S3: One economist said the economy is still strong.
-    zh: 一位經濟學家說經濟仍然強勁。
-A2 P4 S4: But she said higher energy bills next year are a big risk.
-    zh: 但她說明年更高的能源帳單是一大風險。
+A2 P1 S1: Encryption keeps our messages, bank details and online data safe.
+    zh: 加密技術保護我們的訊息、銀行資料和網路資料的安全。
+A2 P1 S2: This week, the US government and big tech companies gave a warning about it.
+    zh: 這個星期，美國政府和大型科技公司對此發出了警告。
+A2 P2 S1: They said new AI tools may find weak points in some encryption.
+    zh: 他們說新的AI工具可能會找到某些加密方式的弱點。
+A2 P2 S2: They asked companies to move to newer and safer systems quickly.
+    zh: 他們要求公司盡快改用更新、更安全的系統。
+A2 P3 S1: Brian Honan is a cyber security expert in Ireland.
+    zh: 布萊恩·霍南是愛爾蘭的網路安全專家。
+A2 P3 S2: He says there is no need to panic.
+    zh: 他說沒有必要恐慌。
+A2 P3 S3: But he thinks the next 12 to 18 months will be difficult, with many updates.
+    zh: 但他認為接下來12到18個月會很辛苦，會有很多更新。
+A2 P4 S1: Ordinary people do not need to do anything now.
+    zh: 一般民眾現在不需要做任何事。
+A2 P4 S2: Companies will send updates.
+    zh: 公司會推送更新。
+A2 P4 S3: Small businesses should check that their software updates itself.
+    zh: 小型企業應該檢查它們的軟體會不會自動更新。
 
 ## level B1
-B1 P1 S1: Ireland's economy continued to grow in the third quarter of the year, but more slowly than before, new figures show.
-    zh: 新數據顯示，愛爾蘭經濟在今年第三季持續成長，但速度比之前慢。
-B1 P1 S2: The Central Statistics Office (CSO) said gross domestic product (GDP) rose by 5.9% between July and September.
-    zh: 中央統計局表示，國內生產毛額在7月至9月間成長了5.9%。
-B1 P2 S1: This was lower than the 10.2% growth in the second quarter, but it continued the recovery after a fall of 7% at the start of the year.
-    zh: 這低於第二季10.2%的成長，但延續了年初下跌7%之後的復甦。
-B1 P2 S2: GDP in Ireland often moves up and down because of the activity of large multinational companies.
-    zh: 愛爾蘭的國內生產毛額經常因大型跨國公司的活動而大起大落。
-B1 P2 S3: The CSO said growth came mainly from industry and from the information and communication sector.
-    zh: 中央統計局說成長主要來自工業以及資訊與通訊業。
-B1 P3 S1: A better measure of the home economy, called modified domestic demand, rose by 0.5%.
-    zh: 一個更能反映國內經濟的指標，稱為修正後國內需求，上升了0.5%。
-B1 P3 S2: Personal spending went up by 0.8%, and the total paid to workers rose by 3.4%.
-    zh: 個人消費增加了0.8%，支付給員工的總薪酬增加了3.4%。
-B1 P4 S1: Exports to the US have fallen a lot this year, while trade with the UK and the EU has grown.
-    zh: 今年對美國的出口大幅下降，而與英國和歐盟的貿易則有所成長。
-B1 P4 S2: Kate English of Deloitte said the economy is strong, but rising prices are the biggest risk, with higher energy bills coming next year.
-    zh: 德勤的凱特·英格利希表示經濟強勁，但物價上漲是最大的風險，明年能源帳單還會更高。
+B1 P1 S1: An Irish cyber security expert says people should not panic after an unusual warning from the US government and some of the world's biggest technology companies about the safety of encryption.
+    zh: 一位愛爾蘭網路安全專家說，在美國政府和一些全球最大的科技公司就加密安全發出不尋常的警告後，民眾不應恐慌。
+B1 P2 S1: Encryption is the technology that protects online banking, messages and other private data.
+    zh: 加密是保護網路銀行、訊息和其他私人資料的技術。
+B1 P2 S2: On 3 December, US security agencies, including the National Security Agency (NSA), said AI companies had found new weaknesses in some encryption systems.
+    zh: 12月3日，包括美國國家安全局（NSA）在內的美國安全機構表示，AI公司在某些加密系統中發現了新的弱點。
+B1 P2 S3: The NSA said the risk is not yet immediate or widespread, but it asked organisations to move quickly to newer, safer standards.
+    zh: NSA說風險還不是迫在眉睫或廣泛存在，但要求各組織盡快改用更新、更安全的標準。
+B1 P2 S4: OpenAI, Anthropic, Apple, Google, Oracle and Cloudflare all supported the warning.
+    zh: OpenAI、Anthropic、蘋果、Google、甲骨文和Cloudflare都支持這項警告。
+B1 P3 S1: Brian Honan, an Irish expert, said there is no reason to panic.
+    zh: 愛爾蘭專家布萊恩·霍南說沒有理由恐慌。
+B1 P3 S2: However, he expects a difficult 12 to 18 months, with many security updates.
+    zh: 不過，他預期接下來12到18個月會很辛苦，會有很多安全更新。
+B1 P3 S3: He said AI could find old weaknesses that nobody had noticed, and criminals might keep stolen data to unlock later.
+    zh: 他說AI可能找到沒人注意到的舊弱點，而罪犯可能會保存偷來的資料，等以後再解開。
+B1 P4 S1: Ordinary users do not need to take action now, because technology companies will send updates.
+    zh: 一般使用者現在不需要採取行動，因為科技公司會推送更新。
+B1 P4 S2: Mr Honan advised small businesses to check for software that does not update by itself.
+    zh: 霍南建議小型企業檢查有沒有不會自動更新的軟體。
+B1 P4 S3: He added that under data protection law, businesses may have to keep their systems up to date.
+    zh: 他補充說，根據資料保護法，企業可能必須讓系統保持最新。
 
 ## level B2
-B2 P1 S1: Ireland's economy kept expanding in the third quarter, although the pace of growth slowed, according to figures from the Central Statistics Office (CSO).
-    zh: 根據中央統計局的數據，愛爾蘭經濟在第三季持續擴張，雖然成長步伐放緩。
-B2 P1 S2: Gross domestic product (GDP) increased by 5.9% between July and September.
-    zh: 國內生產毛額在7月至9月間增加了5.9%。
-B2 P2 S1: That was well below the 10.2% recorded in the second quarter, but it extended the recovery from a 7% drop in the first three months of the year.
-    zh: 這遠低於第二季記錄的10.2%，但延續了自今年前三個月下跌7%以來的復甦。
-B2 P2 S2: GDP is often seen as an unreliable guide to the Irish economy because of the large influence of multinationals.
-    zh: 由於跨國公司影響力龐大，國內生產毛額常被視為衡量愛爾蘭經濟的不可靠指標。
-B2 P2 S3: The CSO said the increase was driven by the industrial sector and by information and communication.
-    zh: 中央統計局表示，這次成長是由工業部門以及資訊與通訊業帶動的。
-B2 P3 S1: Modified domestic demand, which strips out much of the multinational activity, grew by 0.5%.
-    zh: 剔除大部分跨國公司活動的修正後國內需求成長了0.5%。
-B2 P3 S2: Consumer spending rose by 0.8%, and total employee pay climbed by 3.4%.
-    zh: 消費支出增加了0.8%，員工總薪酬上升了3.4%。
-B2 P4 S1: Monthly trade data show that exports to the US have fallen sharply this year, while trade with the UK and the EU has risen steadily.
-    zh: 每月貿易數據顯示，今年對美國的出口急劇下降，而與英國和歐盟的貿易則穩定成長。
-B2 P4 S2: Deloitte economist Kate English said the economy was showing resilience but warned that inflation was the main risk, with households facing higher energy bills next year.
-    zh: 德勤經濟學家凱特·英格利希表示經濟展現韌性，但警告通膨是主要風險，家庭明年將面臨更高的能源帳單。
-B2 P4 S3: EY's Rossa White pointed to the growing role of artificial intelligence, noting that investment in computer equipment is up 29% this year.
-    zh: 安永的羅薩·懷特指出人工智慧日益重要的角色，並提到今年電腦設備投資增加了29%。
+B2 P1 S1: An Irish cyber security specialist has urged the public not to panic following an unusual joint warning from US authorities and leading technology companies about the security of encryption.
+    zh: 一位愛爾蘭網路安全專家呼籲大眾不要恐慌，此前美國當局與主要科技公司就加密安全發出了一份不尋常的聯合警告。
+B2 P2 S1: Encryption underpins online banking, messaging and the protection of sensitive data.
+    zh: 加密是網路銀行、訊息傳送和敏感資料保護的基礎。
+B2 P2 S2: On 3 December, the US National Security Agency (NSA) and other federal agencies said AI companies had disclosed recent discoveries affecting some encryption systems currently in use.
+    zh: 12月3日，美國國家安全局（NSA）和其他聯邦機構表示，AI公司已披露近期影響某些現行加密系統的發現。
+B2 P2 S3: While the NSA stressed that the threat is not yet immediate or widespread, it urged industry to speed up the switch to new 'post-quantum' standards.
+    zh: 雖然NSA強調威脅尚未迫在眉睫或廣泛存在，但它敦促業界加快轉換到新的「後量子」標準。
+B2 P2 S4: OpenAI, Anthropic, Apple, Google, Oracle and Cloudflare issued a statement backing the guidance.
+    zh: OpenAI、Anthropic、蘋果、Google、甲骨文和Cloudflare發表聲明支持這份指引。
+B2 P3 S1: Brian Honan, an Irish cyber security consultant, said there was no need for alarm but predicted a rocky 12 to 18 months, with a flood of software patches and updates.
+    zh: 愛爾蘭網路安全顧問布萊恩·霍南說無須驚慌，但預測接下來12到18個月會很不平順，將湧現大量軟體修補和更新。
+B2 P3 S2: He warned that AI could expose long-standing flaws, and that criminals may be storing stolen data in the hope of decrypting it later.
+    zh: 他警告AI可能揭露長期存在的漏洞，而罪犯可能正儲存偷來的資料，希望日後能夠解密。
+B2 P4 S1: Individual users are not required to act immediately, as software providers will roll out updates.
+    zh: 個人使用者不需要立即行動，因為軟體供應商會推出更新。
+B2 P4 S2: However, Mr Honan advised small firms to identify any software that does not update automatically, noting that they may be legally obliged under GDPR to keep their systems patched.
+    zh: 不過，霍南建議小公司找出任何不會自動更新的軟體，並指出根據GDPR，它們在法律上可能有義務讓系統保持修補。
 
 ## level C1
-C1 P1 S1: The Irish economy continued to expand in the third quarter, albeit at a more subdued pace, figures from the Central Statistics Office (CSO) reveal.
-    zh: 中央統計局的數據顯示，愛爾蘭經濟在第三季持續擴張，儘管步伐較為溫和。
-C1 P1 S2: Gross domestic product (GDP) grew by 5.9% between July and September.
-    zh: 國內生產毛額在7月至9月間成長了5.9%。
-C1 P2 S1: That represents a sharp slowdown from the 10.2% surge in the second quarter, though it prolongs the rebound from a 7% contraction early in the year.
-    zh: 這比第二季10.2%的激增明顯放緩，但延續了年初7%萎縮後的反彈。
-C1 P2 S2: Economists have long regarded GDP as a distorted gauge of Irish performance, given the outsized footprint of multinationals.
-    zh: 由於跨國公司的影響過大，經濟學家長期以來認為國內生產毛額是衡量愛爾蘭表現的失真指標。
-C1 P2 S3: According to the CSO, the expansion was fuelled by industry and the information and communication sector.
-    zh: 根據中央統計局，這次擴張是由工業以及資訊與通訊業推動的。
-C1 P3 S1: Modified domestic demand, a measure that filters out much of the multinational distortion, edged up by 0.5%.
-    zh: 修正後國內需求是一項過濾掉大部分跨國公司扭曲的指標，小幅上升了0.5%。
-C1 P3 S2: Household consumption rose by 0.8%, while total employee compensation climbed by 3.4%.
-    zh: 家庭消費上升了0.8%，員工總報酬則攀升了3.4%。
-C1 P4 S1: Exports to the US have slumped this year, whereas trade with the UK and the EU has grown steadily.
-    zh: 今年對美國的出口大幅下滑，而與英國和歐盟的貿易則穩定成長。
-C1 P4 S2: Deloitte's chief economist, Kate English, said the figures pointed to remarkable resilience, but she identified inflation as the foremost risk, with households bracing for steeper energy bills next year.
-    zh: 德勤首席經濟學家凱特·英格利希表示，這些數據顯示經濟具有驚人的韌性，但她指出通膨是首要風險，家庭正為明年更高的能源帳單做準備。
-C1 P4 S3: EY's Rossa White highlighted the mounting influence of artificial intelligence, noting a 29% jump in investment in computer equipment so far this year.
-    zh: 安永的羅薩·懷特強調人工智慧日益增長的影響力，並指出今年迄今電腦設備投資躍升了29%。
+C1 P1 S1: A prominent Irish cyber security specialist has counselled calm in the wake of an unprecedented joint warning from US authorities and leading tech firms about the robustness of encryption.
+    zh: 一位知名愛爾蘭網路安全專家呼籲保持冷靜，此前美國當局與領先科技公司就加密的穩固性發出前所未有的聯合警告。
+C1 P2 S1: Encryption is the bedrock of online banking, messaging and the safeguarding of sensitive data.
+    zh: 加密是網路銀行、訊息傳送和敏感資料保護的基石。
+C1 P2 S2: On 3 December, the US National Security Agency (NSA) and other federal bodies revealed that AI companies had disclosed recent breakthroughs affecting certain encryption systems in current use.
+    zh: 12月3日，美國國家安全局（NSA）和其他聯邦機構透露，AI公司已披露近期影響某些現行加密系統的突破。
+C1 P2 S3: Although the NSA was at pains to stress that the threat is neither imminent nor widespread, it exhorted industry to expedite the migration to new 'post-quantum' standards.
+    zh: 雖然NSA特別強調威脅既非迫在眉睫也非廣泛存在，但它力勸業界加快遷移到新的「後量子」標準。
+C1 P2 S4: OpenAI, Anthropic, Apple, Google, Oracle and Cloudflare publicly endorsed the guidance.
+    zh: OpenAI、Anthropic、蘋果、Google、甲骨文和Cloudflare公開支持這份指引。
+C1 P3 S1: Brian Honan, an Irish cyber security consultant, said there was no cause for alarm but forecast a turbulent 12 to 18 months, marked by a deluge of patches and updates.
+    zh: 愛爾蘭網路安全顧問布萊恩·霍南說無須驚慌，但預測接下來12到18個月將動盪不安，修補程式和更新會大量湧現。
+C1 P3 S2: He cautioned that AI could unearth long-dormant vulnerabilities, and that criminals may be stockpiling stolen data in anticipation of decrypting it at a later date.
+    zh: 他提醒AI可能挖出長期潛伏的漏洞，而罪犯可能正囤積偷來的資料，預期日後能夠解密。
+C1 P4 S1: Individual users need not take any immediate action, since software vendors will roll out fixes.
+    zh: 個人使用者不必立即採取任何行動，因為軟體供應商會推出修正。
+C1 P4 S2: Mr Honan nonetheless urged small businesses to pinpoint any software that does not update automatically, pointing out that they may be legally bound under GDPR to keep their systems patched.
+    zh: 儘管如此，霍南敦促小企業找出任何不會自動更新的軟體，並指出根據GDPR，它們在法律上可能有義務讓系統保持修補。
 
 ## level IELTS
-IELTS P1 S1: The Irish economy continued to grow in the third quarter, although the rate of expansion moderated considerably, according to data published by the Central Statistics Office (CSO).
-    zh: 根據中央統計局公布的數據，愛爾蘭經濟在第三季持續成長，但擴張速度明顯放緩。
-IELTS P1 S2: Gross domestic product (GDP) increased by 5.9% between July and September.
-    zh: 國內生產毛額在7月至9月間增加了5.9%。
-IELTS P2 S1: This figure represents a substantial deceleration from the 10.2% growth recorded in the second quarter; nevertheless, it sustains the recovery from a 7% contraction at the beginning of the year.
-    zh: 這個數字比第二季記錄的10.2%成長大幅減速；儘管如此，它延續了自年初7%萎縮以來的復甦。
-IELTS P2 S2: GDP is widely regarded as an unreliable indicator of Irish economic performance, since it is heavily influenced by the activities of multinational corporations.
-    zh: 國內生產毛額被普遍視為衡量愛爾蘭經濟表現的不可靠指標，因為它深受跨國企業活動的影響。
-IELTS P2 S3: The CSO attributed the growth primarily to the industrial sector and to information and communication.
-    zh: 中央統計局將這次成長主要歸因於工業部門以及資訊與通訊業。
-IELTS P3 S1: Modified domestic demand, which excludes a considerable proportion of multinational activity, rose by 0.5%.
-    zh: 排除相當比例跨國公司活動的修正後國內需求上升了0.5%。
-IELTS P3 S2: Personal consumption increased by 0.8%, and aggregate employee compensation grew by 3.4%.
-    zh: 個人消費增加了0.8%，員工總報酬成長了3.4%。
-IELTS P4 S1: Exports to the US have declined significantly this year, whereas trade with the UK and the EU has expanded steadily.
-    zh: 今年對美國的出口顯著下降，而與英國和歐盟的貿易則穩定擴張。
-IELTS P4 S2: Kate English, chief economist at Deloitte, argued that the data demonstrate considerable resilience, but she identified inflation as the principal risk, as households are expected to face higher energy costs next year.
-    zh: 德勤首席經濟學家凱特·英格利希認為，這些數據展現出相當的韌性，但她指出通膨是主要風險，因為家庭預計明年將面臨更高的能源成本。
-IELTS P4 S3: Rossa White of EY emphasised the increasing significance of artificial intelligence, citing a 29% rise in investment in computer equipment during 2026.
-    zh: 安永的羅薩·懷特強調人工智慧日益重要，並引用2026年電腦設備投資增加29%的數據。
+IELTS P1 S1: A leading Irish cyber security expert has advised against panic following an unusual joint warning issued by US authorities and major technology companies concerning the reliability of encryption.
+    zh: 一位頂尖愛爾蘭網路安全專家建議大眾不要恐慌，此前美國當局與大型科技公司就加密的可靠性發布了一份不尋常的聯合警告。
+IELTS P2 S1: Encryption constitutes the foundation of online banking, digital communication and the protection of sensitive information.
+    zh: 加密構成網路銀行、數位通訊和敏感資訊保護的基礎。
+IELTS P2 S2: On 3 December, the US National Security Agency (NSA) and other federal agencies stated that AI companies had disclosed recent discoveries affecting certain encryption systems currently in use.
+    zh: 12月3日，美國國家安全局（NSA）和其他聯邦機構表示，AI公司已披露近期影響某些現行加密系統的發現。
+IELTS P2 S3: Although the NSA emphasised that the threat is neither immediate nor widespread, it urged industry to accelerate the transition to new 'post-quantum' standards.
+    zh: 雖然NSA強調威脅既非迫在眉睫也非廣泛存在，但它敦促業界加速轉換到新的「後量子」標準。
+IELTS P2 S4: OpenAI, Anthropic, Apple, Google, Oracle and Cloudflare subsequently issued a statement endorsing this guidance.
+    zh: OpenAI、Anthropic、蘋果、Google、甲骨文和Cloudflare隨後發表聲明支持這份指引。
+IELTS P3 S1: Brian Honan, an Irish cyber security consultant, maintained that there was no justification for alarm; nevertheless, he anticipated a challenging period of 12 to 18 months, characterised by a substantial volume of patches and updates.
+    zh: 愛爾蘭網路安全顧問布萊恩·霍南堅稱沒有理由驚慌；然而，他預期將有一段12到18個月的艱難時期，特點是大量的修補程式與更新。
+IELTS P3 S2: He also warned that AI could identify long-standing vulnerabilities, and that criminals may be retaining stolen data with the intention of decrypting it subsequently.
+    zh: 他也警告AI可能找出長期存在的漏洞，而罪犯可能保留偷來的資料，打算日後解密。
+IELTS P4 S1: Individual users are not required to take immediate action, since software providers will distribute updates.
+    zh: 個人使用者不需要立即採取行動，因為軟體供應商會發布更新。
+IELTS P4 S2: However, Mr Honan recommended that small businesses identify any software which does not update automatically, observing that they may be legally obliged under GDPR to ensure that their systems remain patched.
+    zh: 不過，霍南建議小企業找出任何不會自動更新的軟體，並指出根據GDPR，它們在法律上可能有義務確保系統保持修補。
 
-## reading questions (file reason/2026-12-05.json)
+## reading questions (file reason/2026-12-06.json)
 Q1 [main]: Which statement best summarises the passage?
-   A. Ireland's economy shrank in the third quarter because exports to the US fell.
-   B. Irish GDP grew more slowly in the third quarter, though the economy shows resilience, with experts pointing to inflation as a risk and AI investment as a growing factor.  <- answer
-   C. The CSO has decided to stop using GDP as a measure of the Irish economy.
-   D. Personal consumption was the main reason for Ireland's 5.9% GDP growth.
-   explanation: The passage says GDP "continued to grow ... although the rate of expansion moderated considerably", quotes Kate English on "considerable resilience" and inflation as "the principal risk", and Rossa White on AI. The economy grew rather than shrank (A); GDP is called unreliable but not dropped (C); and the CSO credited "the industrial sector and ... information and communication", not consumption (D).
-Q2 [infer]: What does the passage suggest about the 5.9% GDP figure?
-   A. It probably overstates how much ordinary domestic activity in Ireland grew.  <- answer
-   B. It shows that households spent much more money in the third quarter.
-   C. It is the highest quarterly growth Ireland has recorded this year.
-   D. It proves that trade with the US is now increasing again.
-   explanation: GDP is "heavily influenced by the activities of multinational corporations", while modified domestic demand, which "excludes a considerable proportion of multinational activity, rose by 0.5%" – far less. Consumption rose only 0.8% (B); second-quarter growth of 10.2% was higher (C); and US exports "have declined significantly" (D).
-Q3 [purpose]: Why does the writer state that GDP is widely regarded as an unreliable indicator for Ireland?
-   A. To argue that the CSO's figures are incorrect.
-   B. To show that the 7% contraction earlier in the year never really happened.
-   C. To explain why economists praised the multinational sector.
-   D. To warn readers that the headline growth figure may not reflect the real domestic economy.  <- answer
-   explanation: The writer adds that GDP "is heavily influenced by the activities of multinational corporations" and then gives modified domestic demand, which strips much of that out – a caution about the headline figure. It does not say the data are wrong (A), deny the contraction (B) or praise multinationals (C).
+   A. An Irish expert says that, despite a US warning about weaknesses in encryption, people should not panic, although a busy period of updates lies ahead.  <- answer
+   B. The NSA has announced that all encryption systems have already been broken by AI.
+   C. Brian Honan has advised individuals to stop using online banking immediately.
+   D. Small businesses in Ireland have been fined under GDPR for failing to patch their systems.
+   explanation: The passage opens with an expert who "has advised against panic following an unusual joint warning", and reports that he "anticipated a challenging period of 12 to 18 months, characterised by a substantial volume of patches and updates". The NSA said the threat is "neither immediate nor widespread" (B); users "are not required to take immediate action" (C); no fines are mentioned (D).
+Q2 [infer]: What does Mr Honan's warning about criminals 'retaining stolen data' suggest?
+   A. Stolen data is useless once it has been encrypted.
+   B. Data that is safe today could be exposed in future if encryption is weakened.  <- answer
+   C. Criminals have already decrypted most stolen banking data.
+   D. Software updates will allow companies to recover stolen data.
+   explanation: He warned that "criminals may be retaining stolen data with the intention of decrypting it subsequently", implying that encrypted data stolen now may become readable later. This contradicts A, is not claimed to have already happened (C), and updates are not said to recover data (D).
+Q3 [purpose]: Why does the writer mention GDPR in the final paragraph?
+   A. To argue that GDPR has made encryption unnecessary.
+   B. To criticise the NSA for ignoring European law.
+   C. To show that small businesses may have a legal duty, not just a practical reason, to keep software patched.  <- answer
+   D. To explain why individuals must update their own devices immediately.
+   explanation: Mr Honan recommended that small businesses find software that does not update automatically, "observing that they may be legally obliged under GDPR to ensure that their systems remain patched." The point concerns businesses' legal obligations; individuals "are not required to take immediate action" (D), and A and B are not suggested.
 
 
-# 2026-12-05-4  (Ireland national)
-date: 2026-12-05 | rank: 4 | topic: 政治 | main level: B2
-file: articles/2026-12-05-4.json
+# 2026-12-06-4  (Ireland national)
+date: 2026-12-06 | rank: 4 | topic: 住房 | main level: B2
+file: articles/2026-12-06-4.json
 
 ## title
-Ireland to Seek €600 Million in EU Loans to Protect Its Seas
+Land Development Agency Plans to Borrow Up to €500m to Build More Homes
 
 ## summaries
-- summaryEn: Ireland plans to borrow up to €600 million from an EU defence fund, mainly to protect its seas.
-- summaryZh: 愛爾蘭將向歐盟申請最多6億歐元國防貸款，加強海上安全。
-- summaryJa: アイルランドは海上安全保障のためEUに最大6億ユーロの防衛融資を申請する。
-- summaryKo: 아일랜드가 해상 안보를 위해 EU에 최대 6억 유로의 국방 대출을 신청한다.
-- summaryEs: Irlanda pedirá hasta 600 millones de euros en préstamos de defensa de la UE para proteger sus mares.
-- summaryHi: आयरलैंड समुद्री सुरक्षा के लिए यूरोपीय संघ से 60 करोड़ यूरो तक का रक्षा ऋण माँगेगा।
+- summaryEn: Ireland's State housing agency wants to borrow up to €500 million from private lenders.
+- summaryZh: 土地開發署計畫三年內向私人借最多5億歐元，興建社會與平價住宅。
+- summaryJa: 土地開発庁が公営・手頃な住宅建設のため、3年以内に民間から最大5億ユーロを借り入れる計画。
+- summaryKo: 토지개발청이 사회·저렴주택 건설을 위해 3년 안에 민간에서 최대 5억 유로를 빌릴 계획이다.
+- summaryEs: La Agencia de Desarrollo del Suelo quiere pedir prestados hasta 500 millones de euros a inversores privados para construir viviendas sociales y asequibles.
+- summaryHi: भूमि विकास एजेंसी सामाजिक और किफ़ायती घरों के लिए तीन साल में निजी स्रोतों से €500 मिलियन तक उधार लेना चाहती है।
 
 ## sources
-- The Irish Times: https://www.irishtimes.com/ireland/2026/12/04/ireland-to-seek-600m-in-loans-for-military-equipment-under-eu-defence-fund/
+- The Irish Times: https://www.irishtimes.com/business/2026/12/05/lda-targets-up-to-500m-in-private-borrowing-as-eirgrid-prepares-for-first-bond-sale/
 
 ## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
 
 ## level A2
-A2 P1 S1: Ireland wants to borrow up to €600 million from the EU.
-    zh: 愛爾蘭想向歐盟借最多6億歐元。
-A2 P1 S2: The money is to protect the sea.
-    zh: 這筆錢是用來保護海域。
-A2 P2 S1: Ireland wants to buy drones that can fly for a long time over the sea.
-    zh: 愛爾蘭想購買能在海上長時間飛行的無人機。
-A2 P2 S2: It also wants navy helicopters and sonar.
-    zh: 它也想要海軍直升機和聲納。
-A2 P2 S3: Sonar helps people watch what happens under the water.
-    zh: 聲納幫助人們監看水下發生的事情。
-A2 P3 S1: Many important cables under the sea carry internet and energy to Ireland.
-    zh: 許多重要的海底電纜為愛爾蘭輸送網路和能源。
-A2 P3 S2: There are more threats to these cables now.
-    zh: 現在這些電纜面臨更多威脅。
-A2 P3 S3: The Government wants to protect them.
-    zh: 政府想保護它們。
-A2 P4 S1: Ministers will decide in the next few days.
-    zh: 部長們將在接下來幾天做出決定。
-A2 P4 S2: The last day to ask was 30 November, so Ireland is late.
-    zh: 申請的最後一天是11月30日，所以愛爾蘭晚了。
-A2 P4 S3: The EU may still say yes.
-    zh: 歐盟可能仍會同意。
-A2 P4 S4: In 2025, Ireland said no to these loans.
-    zh: 2025年，愛爾蘭拒絕了這些貸款。
-A2 P4 S5: Ireland can pay the money back over 45 years.
-    zh: 愛爾蘭可以用45年償還這筆錢。
+A2 P1 S1: The Land Development Agency, or LDA, is a State body.
+    zh: 土地開發署（LDA）是一個國家機構。
+A2 P1 S2: It builds social and affordable homes in Ireland.
+    zh: 它在愛爾蘭興建社會住宅和平價住宅。
+A2 P1 S3: Until now, all its money came from the Government.
+    zh: 到目前為止，它所有的錢都來自政府。
+A2 P2 S1: Now the LDA wants to borrow up to €500 million from private investors.
+    zh: 現在LDA想向私人投資者借最多5億歐元。
+A2 P2 S2: It hopes to do this in the next three years.
+    zh: 它希望在接下來三年內做到。
+A2 P3 S1: The LDA plans to build up to 30,000 homes.
+    zh: LDA計畫興建最多3萬戶住宅。
+A2 P3 S2: The Government wants it to depend less on State money.
+    zh: 政府希望它少依賴國家的錢。
+A2 P3 S3: The LDA is also talking to the European Investment Bank about more loans.
+    zh: LDA也在和歐洲投資銀行洽談更多貸款。
+A2 P4 S1: EirGrid runs Ireland's electricity grid.
+    zh: EirGrid負責營運愛爾蘭的電網。
+A2 P4 S2: It is also getting ready to borrow money from investors for the first time.
+    zh: 它也正準備第一次向投資者借錢。
 
 ## level B1
-B1 P1 S1: Ireland plans to ask the European Union for loans of up to €600 million to pay for military equipment, mostly to protect its seas.
-    zh: 愛爾蘭計劃向歐盟申請最多6億歐元的貸款來購買軍事裝備，主要用於保護其海域。
-B1 P1 S2: Ministers are expected to approve the request in the next few days.
-    zh: 部長們預計將在接下來幾天批准這項申請。
-B1 P2 S1: The money would buy drones that can watch the sea for long periods, navy helicopters and sonar equipment to check what is happening under the water.
-    zh: 這筆錢將用來購買能長時間監視海面的無人機、海軍直升機，以及檢查水下動態的聲納設備。
-B1 P2 S2: Protecting the sea has become more important because of threats to undersea internet cables and to gas and electricity connections.
-    zh: 由於海底網路電纜以及天然氣和電力連接線受到威脅，保護海域變得更加重要。
-B1 P3 S1: The loans come from an EU programme called Security Action for Europe (SAFE).
-    zh: 這些貸款來自歐盟一項名為「歐洲安全行動」的計畫。
-B1 P3 S2: The deadline to apply was 30 November, but the European Commission is expected to find a legal way to accept Ireland's late request.
-    zh: 申請截止日是11月30日，但歐盟執委會預計會找到合法方式接受愛爾蘭的逾期申請。
-B1 P3 S3: All the loans must be signed before the end of the year.
-    zh: 所有貸款都必須在年底前簽署。
-B1 P4 S1: In 2025, the Government decided not to take part in the programme, which annoyed the Commission.
-    zh: 2025年，政府決定不參加這項計畫，令執委會不滿。
-B1 P4 S2: The loans can be paid back over as long as 45 years.
-    zh: 這些貸款最長可分45年償還。
+B1 P1 S1: The Land Development Agency (LDA), the State body that builds social and affordable homes, plans to borrow up to €500 million from private lenders over the next three years.
+    zh: 負責興建社會住宅和平價住宅的國家機構土地開發署（LDA），計畫在接下來三年向私人放款機構借最多5億歐元。
+B1 P2 S1: Until now, all of the LDA's work has been paid for by the State.
+    zh: 到目前為止，LDA的所有工作都由國家出資。
+B1 P2 S2: The Government wants the agency to rely less on public money and to bring in private investment instead.
+    zh: 政府希望該機構少依賴公帑，改為引進私人投資。
+B1 P2 S3: The LDA has asked the financial firm Goodbody to help it raise the money.
+    zh: LDA已請金融公司Goodbody協助籌措資金。
+B1 P3 S1: The agency has plans for up to 30,000 homes.
+    zh: 該機構計畫興建最多3萬戶住宅。
+B1 P3 S2: It is also in separate talks with the European Investment Bank about borrowing hundreds of millions of euros more for housing.
+    zh: 它也另外和歐洲投資銀行洽談，再借數億歐元用於住宅。
+B1 P3 S3: A 2021 law allows the LDA to borrow money.
+    zh: 一項2021年的法律允許LDA借款。
+B1 P4 S1: EirGrid, which runs the national electricity grid, is also preparing to sell bonds to investors for the first time.
+    zh: 負責營運全國電網的EirGrid也正準備首次向投資者出售債券。
+B1 P4 S2: It says it will soon apply for a credit rating, and any borrowing will need a minister's approval.
+    zh: 它說很快會申請信用評級，而任何借款都需要部長批准。
+B1 P5 S1: One expert from the stockbroker Davy said international investors are very interested.
+    zh: 證券經紀公司Davy的一位專家說，國際投資者非常感興趣。
+B1 P5 S2: He expects five State companies to be selling bonds by 2029.
+    zh: 他預期到2029年會有五家國營公司發行債券。
 
 ## level B2
-B2 P1 S1: Ireland is set to seek up to €600 million in loans from a European Union defence fund, with the money mainly intended for maritime security.
-    zh: 愛爾蘭準備向歐盟國防基金申請最多6億歐元的貸款，這筆錢主要用於海上安全。
-B2 P1 S2: Ministers are expected to be asked to approve the application within days.
-    zh: 部長們預計將在幾天內被要求批准這項申請。
-B2 P2 S1: The funding would pay for long-range maritime surveillance drones, naval helicopters and sonar equipment for underwater monitoring.
-    zh: 這筆資金將用於購買遠程海上監視無人機、海軍直升機及水下監測用的聲納設備。
-B2 P2 S2: Sea security has become a bigger priority because of geopolitical tensions and threats to undersea cables and energy interconnectors.
-    zh: 由於地緣政治緊張局勢及海底電纜和能源互連線路受到的威脅，海上安全已成為更優先的事項。
-B2 P2 S3: In February, Defence Minister Helen McEntee published the country's first national maritime security strategy.
-    zh: 二月，國防部長海倫·麥肯蒂發布了該國第一份國家海上安全戰略。
-B2 P3 S1: The loans are part of the EU's Security Action for Europe (SAFE) programme, which had a deadline of 30 November.
-    zh: 這些貸款屬於歐盟「歐洲安全行動」計畫的一部分，該計畫的截止日期為11月30日。
-B2 P3 S2: The European Commission is likely to need a legal workaround to accept Ireland's late request, but Brussels is keen to hand out as much of the money as possible before a year-end deadline.
-    zh: 歐盟執委會可能需要法律上的變通辦法來接受愛爾蘭的逾期申請，但布魯塞爾急於在年底期限前盡可能撥出這筆資金。
-B2 P4 S1: Last year, then-finance minister Paschal Donohoe blocked a Department of Defence plan to seek €100 million, and the Government chose not to take part.
-    zh: 去年，時任財政部長帕斯卡·多諾霍否決了國防部申請1億歐元的計畫，政府也選擇不參加。
-B2 P4 S2: The loans can be repaid over up to 45 years.
-    zh: 這些貸款最長可分45年償還。
+B2 P1 S1: The Land Development Agency (LDA), the State body tasked with delivering social and affordable housing, is aiming to raise up to €500 million in private borrowing over the next three years.
+    zh: 負責提供社會住宅與平價住宅的國家機構土地開發署（LDA），目標是在未來三年透過私人借貸籌集最多5億歐元。
+B2 P2 S1: The agency's programme has so far been funded entirely by the State, but the Government wants to reduce its reliance on public money and attract private finance.
+    zh: 該機構的計畫至今完全由國家出資，但政府希望降低它對公帑的依賴並吸引私人資金。
+B2 P2 S2: The LDA has appointed the stockbroker Goodbody to advise it, and is expected to use loan notes to set up a revolving credit facility rather than issue bonds.
+    zh: LDA已聘請證券經紀公司Goodbody擔任顧問，預計將利用貸款票據設立循環信貸額度，而非發行債券。
+B2 P3 S1: The LDA has a pipeline of up to 30,000 homes.
+    zh: LDA手上有最多3萬戶住宅的項目儲備。
+B2 P3 S2: It is also in separate talks with the European Investment Bank about borrowing several hundred million euros.
+    zh: 它也另外和歐洲投資銀行洽談借貸數億歐元。
+B2 P3 S3: Under the law that set up the agency in 2021, borrowing by its subsidiaries is capped at €1.25 billion.
+    zh: 根據2021年成立該機構的法律，其子公司的借款上限為12.5億歐元。
+B2 P4 S1: Meanwhile, EirGrid, the electricity grid operator, is preparing for its first sale of bonds.
+    zh: 與此同時，電網營運商EirGrid正準備首次出售債券。
+B2 P4 S2: The company said it would shortly begin the process of obtaining a credit rating, and that any fundraising would require ministerial consent.
+    zh: 該公司表示將很快開始取得信用評級的程序，而任何募資都需要部長同意。
+B2 P5 S1: Michael Cummins of Davy said international investors had shown considerable appetite, and he expects five State or semi-State bodies to be issuing bonds by 2029.
+    zh: Davy的麥可·卡明斯說，國際投資者展現了相當大的興趣，他預期到2029年將有五家國營或半國營機構發行債券。
 
 ## level C1
-C1 P1 S1: Ireland is poised to seek as much as €600 million in loans from a European Union defence fund, earmarked chiefly for safeguarding its waters.
-    zh: 愛爾蘭準備向歐盟國防基金申請多達6億歐元的貸款，主要專用於保護其水域。
-C1 P1 S2: Ministers are expected to be asked to sign off on the application within days.
-    zh: 部長們預計將在幾天內被要求簽准這項申請。
-C1 P2 S1: The funds would be spent on long-endurance surveillance drones, naval helicopters and sonar to monitor activity beneath the surface.
-    zh: 這些資金將用於長航時監視無人機、海軍直升機以及監測水面下活動的聲納。
-C1 P2 S2: Maritime security has climbed up the agenda amid geopolitical tensions and mounting concern over the vulnerability of undersea cables and energy interconnectors.
-    zh: 在地緣政治緊張局勢下，加上對海底電纜和能源互連線路脆弱性的日益擔憂，海上安全的重要性已大幅提升。
-C1 P2 S3: Defence Minister Helen McEntee unveiled the State's first maritime security strategy in February.
-    zh: 國防部長海倫·麥肯蒂於二月公布了國家首份海上安全戰略。
-C1 P3 S1: The loans would come from the EU's Security Action for Europe (SAFE) scheme, whose application window closed on 30 November.
-    zh: 這些貸款將來自歐盟的「歐洲安全行動」計畫，其申請期限已於11月30日截止。
-C1 P3 S2: The European Commission will probably have to devise a legal workaround to accommodate the belated request, although Brussels is eager to disburse as much of the remaining money as it can before a year-end deadline.
-    zh: 歐盟執委會可能必須設計法律上的變通辦法來接納這項遲來的申請，不過布魯塞爾渴望在年底期限前盡可能發放剩餘的資金。
-C1 P4 S1: The move marks a reversal: last year, then-finance minister Paschal Donohoe vetoed a proposal to seek €100 million, and the Government opted to stay out of the scheme altogether.
-    zh: 此舉標誌著政策轉向：去年，時任財政部長帕斯卡·多諾霍否決了申請1億歐元的提案，政府也選擇完全不參與該計畫。
-C1 P4 S2: Repayments can be spread over as long as 45 years.
-    zh: 還款最長可分攤於45年。
+C1 P1 S1: The Land Development Agency (LDA), the State body charged with delivering social and affordable housing, is seeking to raise as much as €500 million in private borrowing over the next three years.
+    zh: 負責提供社會住宅與平價住宅的國家機構土地開發署（LDA），正尋求在未來三年透過私人借貸籌集多達5億歐元。
+C1 P2 S1: Hitherto, the agency's programme has been bankrolled entirely by the Exchequer, but the Government is keen to wean it off public funds and tap into private capital.
+    zh: 迄今為止，該機構的計畫完全由國庫出資，但政府希望讓它擺脫對公帑的依賴並利用私人資本。
+C1 P2 S2: The LDA has enlisted the stockbroker Goodbody as an adviser and is expected to issue loan notes to establish a revolving credit facility, rather than venturing into the bond market.
+    zh: LDA已延請證券經紀公司Goodbody擔任顧問，預計將發行貸款票據以設立循環信貸額度，而不是進軍債券市場。
+C1 P3 S1: The agency has a pipeline of up to 30,000 homes and is separately in discussions with the European Investment Bank over loans worth several hundred million euros.
+    zh: 該機構手上有最多3萬戶住宅的項目儲備，並另外和歐洲投資銀行洽談價值數億歐元的貸款。
+C1 P3 S2: Under its founding legislation of 2021, borrowing by its subsidiaries is capped at €1.25 billion.
+    zh: 根據其2021年的成立法律，子公司的借款上限為12.5億歐元。
+C1 P4 S1: In a parallel development, EirGrid, the electricity grid operator, is gearing up for its debut bond sale.
+    zh: 在一項平行發展中，電網營運商EirGrid正為首次發行債券做準備。
+C1 P4 S2: The company said it would shortly embark on securing a credit rating, and that any fundraising would be contingent on ministerial consent.
+    zh: 該公司表示將很快著手取得信用評級，而任何募資都將取決於部長是否同意。
+C1 P5 S1: Michael Cummins of Davy said international investors had displayed a considerable appetite, predicting that five State or semi-State entities would be tapping the bond markets by 2029.
+    zh: Davy的麥可·卡明斯說，國際投資者展現出相當大的興趣，並預測到2029年將有五家國營或半國營機構進入債券市場籌資。
 
 ## level IELTS
-IELTS P1 S1: Ireland intends to apply for up to €600 million in loans from a European Union defence fund, the majority of which would be allocated to maritime security.
-    zh: 愛爾蘭打算向歐盟國防基金申請最多6億歐元的貸款，其中大部分將分配給海上安全。
-IELTS P1 S2: Ministers are expected to be asked to authorise the application within the coming days.
-    zh: 部長們預計將在未來幾天內被要求授權這項申請。
-IELTS P2 S1: The funding would facilitate the acquisition of long-endurance surveillance drones, naval helicopters and sonar equipment for underwater monitoring.
-    zh: 這筆資金將有助於購置長航時監視無人機、海軍直升機及水下監測用的聲納設備。
-IELTS P2 S2: Maritime security has acquired greater significance as a consequence of geopolitical tensions and potential threats to undersea cables and energy interconnectors.
-    zh: 由於地緣政治緊張局勢以及海底電纜和能源互連線路面臨的潛在威脅，海上安全變得更加重要。
-IELTS P2 S3: In February, Defence Minister Helen McEntee launched the first national maritime security strategy.
-    zh: 二月，國防部長海倫·麥肯蒂推出了首份國家海上安全戰略。
-IELTS P3 S1: The loans would be provided under the EU's Security Action for Europe (SAFE) programme, for which the application deadline expired on 30 November.
-    zh: 這些貸款將在歐盟「歐洲安全行動」計畫下提供，該計畫的申請期限已於11月30日屆滿。
-IELTS P3 S2: The European Commission will consequently be required to identify a legal mechanism to accept the late application, although it is anxious to allocate as much of the available funding as possible prior to a year-end deadline.
-    zh: 歐盟執委會因此需要找出法律機制來接受這項逾期申請，不過它急於在年底期限前盡可能分配可用的資金。
-IELTS P4 S1: This represents a significant policy reversal, since in 2025 the then finance minister, Paschal Donohoe, vetoed a proposal to seek €100 million, and the Government subsequently declined to participate.
-    zh: 這代表一項重大的政策轉向，因為在2025年，時任財政部長帕斯卡·多諾霍否決了申請1億歐元的提案，政府隨後也拒絕參與。
-IELTS P4 S2: The loans may be repaid over a period of up to 45 years.
-    zh: 這些貸款可在最長45年的期間內償還。
+IELTS P1 S1: The Land Development Agency (LDA), the State body responsible for the provision of social and affordable housing, intends to secure up to €500 million in private borrowing within the next three years.
+    zh: 負責提供社會住宅與平價住宅的國家機構土地開發署（LDA），打算在未來三年內取得最多5億歐元的私人借貸。
+IELTS P2 S1: To date, the agency's programme has been financed exclusively by the State; however, the Government aims to reduce its dependence on public funding and to attract private capital.
+    zh: 迄今為止，該機構的計畫完全由國家出資；然而，政府的目標是降低其對公共資金的依賴並吸引私人資本。
+IELTS P2 S2: The LDA has appointed the stockbroker Goodbody in an advisory capacity, and it is expected to issue loan notes in order to establish a revolving credit facility, as opposed to issuing bonds.
+    zh: LDA已聘請證券經紀公司Goodbody擔任顧問，預計將發行貸款票據以設立循環信貸額度，而非發行債券。
+IELTS P3 S1: The agency has a substantial pipeline of up to 30,000 homes and is also engaged in separate negotiations with the European Investment Bank regarding loans amounting to several hundred million euros.
+    zh: 該機構擁有多達3萬戶住宅的可觀項目儲備，並且也正與歐洲投資銀行另行協商總額數億歐元的貸款。
+IELTS P3 S2: Under the legislation which established the agency in 2021, borrowing by its subsidiaries is limited to €1.25 billion.
+    zh: 根據2021年成立該機構的法律，其子公司的借款上限為12.5億歐元。
+IELTS P4 S1: Concurrently, EirGrid, the operator of the electricity grid, is preparing for its inaugural bond issuance.
+    zh: 同時，電網營運商EirGrid正在為其首次債券發行做準備。
+IELTS P4 S2: The company stated that it would shortly commence the process of obtaining a credit rating, and that any fundraising would be contingent upon ministerial consent.
+    zh: 該公司表示將很快啟動取得信用評級的程序，而任何募資都將取決於部長的同意。
+IELTS P5 S1: Michael Cummins of Davy observed that international investors had demonstrated considerable demand, and he predicted that five State or semi-State bodies would be issuing bonds by 2029.
+    zh: Davy的麥可·卡明斯指出，國際投資者表現出相當大的需求，他並預測到2029年將有五家國營或半國營機構發行債券。
 
-## reading questions (file reason/2026-12-05.json)
-Q1 [main]: What is the main point of the passage?
-   A. Ireland has already received €600 million from the EU to buy naval ships.
-   B. The EU has refused Ireland's late application for defence funding.
-   C. Ireland plans to seek up to €600 million in EU defence loans, mainly for maritime security, marking a reversal of its earlier refusal.  <- answer
-   D. Defence Minister Helen McEntee has cancelled the national maritime security strategy.
-   explanation: The passage says Ireland "intends to apply for up to €600 million in loans", mostly "allocated to maritime security", and calls this "a significant policy reversal" after the 2025 veto. No money has been received (A); the Commission is looking for a way "to accept the late application", not refusing it (B); and the strategy was launched, not cancelled (D).
-Q2 [infer]: What can be inferred about the European Commission's attitude to Ireland's application?
-   A. It is likely to try to accept it despite the missed deadline, because it wants to use up the available funds.  <- answer
-   B. It wants Ireland to repay the loans within one year.
-   C. It believes Ireland does not need maritime security equipment.
-   D. It has already approved the application in full.
-   explanation: The Commission "will ... be required to identify a legal mechanism to accept the late application, although it is anxious to allocate as much of the available funding as possible prior to a year-end deadline" – suggesting it is motivated to accept. Loans may be repaid "over a period of up to 45 years" (B); nothing suggests (C); and no approval is reported (D).
-Q3 [purpose]: Why does the writer mention Paschal Donohoe's 2025 veto?
-   A. To criticise the current Defence Minister.
-   B. To explain why the SAFE deadline was 30 November.
-   C. To show that Ireland has always supported EU defence funds.
-   D. To highlight how much the Government's position has changed.  <- answer
-   explanation: The veto is introduced with "This represents a significant policy reversal, since in 2025 the then finance minister, Paschal Donohoe, vetoed a proposal to seek €100 million" – it contrasts past and present policy. It is not a criticism of McEntee (A), it does not explain the deadline (B), and it shows the opposite of constant support (C).
+## reading questions (file reason/2026-12-06.json)
+Q1 [main]: What is the main idea of the passage?
+   A. The Government has decided to stop funding social housing.
+   B. The LDA plans to borrow up to €500m privately, as State bodies increasingly turn to private and international finance.  <- answer
+   C. EirGrid has already raised €500m through its first bond issue.
+   D. The European Investment Bank has refused to lend to the LDA.
+   explanation: The passage states that the LDA "intends to secure up to €500 million in private borrowing" and that the Government wants "to attract private capital", then notes EirGrid's preparations and a prediction that "five State or semi-State bodies would be issuing bonds by 2029". The Government aims only to "reduce its dependence" (A); EirGrid has not yet issued bonds (C); EIB talks are ongoing (D).
+Q2 [infer]: What can be inferred about the €1.25 billion figure mentioned in the passage?
+   A. It is the amount the LDA has already borrowed from the State.
+   B. It is the total cost of building 30,000 homes.
+   C. It is the amount EirGrid hopes to raise.
+   D. It places a legal ceiling on how much the LDA's subsidiaries can borrow, so the planned €500m falls within that limit.  <- answer
+   explanation: The passage says that "under the legislation which established the agency in 2021, borrowing by its subsidiaries is limited to €1.25 billion." It is a legal limit, not money already borrowed (A), a building cost (B), or EirGrid's target (C); the €500m plan sits below it.
+Q3 [tone]: What is the overall tone of the passage?
+   A. Factual and informative  <- answer
+   B. Angry and critical
+   C. Humorous and light-hearted
+   D. Sentimental and nostalgic
+   explanation: The passage reports plans and figures neutrally — for example, the LDA "intends to secure up to €500 million" and EirGrid "stated that it would shortly commence the process of obtaining a credit rating" — without criticism, humour or emotion.
