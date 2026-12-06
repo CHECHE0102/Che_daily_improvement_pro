@@ -187,11 +187,11 @@ file: articles/2026-12-06-2.json
 Wegovy Weight-Loss Pill to Go on Sale in Ireland From January
 
 ## summaries
-- summaryEn: A pill form of the weight-loss drug Wegovy goes on sale in Ireland on 1 January.
-- summaryZh: 減重藥Wegovy藥丸版明年1月起在愛爾蘭藥局販售，比注射劑便宜。
+- summaryEn: A pill form of the weight-loss drug Wegovy will be available on prescription in Ireland from 1 January.
+- summaryZh: 減重藥Wegovy藥丸版明年1月起在愛爾蘭藥局販售，預計比注射劑便宜。
 - summaryJa: 減量薬ウゴービの錠剤が1月1日からアイルランドの薬局で発売され、注射より安くなる見込み。
 - summaryKo: 비만 치료제 위고비 알약이 1월 1일부터 아일랜드 약국에서 판매되며 주사제보다 저렴할 전망이다.
-- summaryEs: La versión en pastilla del fármaco para adelgazar Wegovy llegará a las farmacias irlandesas el 1 de enero y costará menos que las inyecciones.
+- summaryEs: La versión en pastilla del fármaco para adelgazar Wegovy llegará a las farmacias irlandesas el 1 de enero y se espera que cueste menos que las inyecciones.
 - summaryHi: वज़न घटाने की दवा Wegovy की गोली 1 जनवरी से आयरलैंड की फ़ार्मेसियों में मिलेगी और इंजेक्शन से सस्ती होगी।
 
 ## sources
@@ -205,8 +205,8 @@ A2 P1 S1: Wegovy is a medicine that helps people lose weight.
     zh: Wegovy是一種幫助人減重的藥。
 A2 P1 S2: Until now, people in Ireland took it as an injection.
     zh: 到目前為止，愛爾蘭人是用注射的方式使用它。
-A2 P1 S3: From 1 January, a pill version will be on sale in Irish pharmacies.
-    zh: 從1月1日起，愛爾蘭的藥局將開始販售藥丸版本。
+A2 P1 S3: From 1 January, people with a prescription can get a pill version in Irish pharmacies.
+    zh: 從1月1日起，有處方的人可以在愛爾蘭藥局拿到藥丸版本。
 A2 P2 S1: The company Novo Nordisk makes the medicine.
     zh: 這種藥由諾和諾德公司製造。
 A2 P2 S2: People take one tablet every day.
@@ -219,8 +219,8 @@ A2 P3 S2: The injections cost between €200 and €380 a month.
     zh: 注射劑每月要價200到380歐元。
 A2 P3 S3: Tablets do not have VAT in Ireland, but injections do.
     zh: 在愛爾蘭，藥片不用繳增值稅，但注射劑要。
-A2 P4 S1: In a study, people on the pill lost about 17% of their body weight.
-    zh: 在一項研究中，服用藥丸的人減掉了大約17%的體重。
+A2 P4 S1: In a study, people who kept taking the pill lost about 17% of their body weight on average.
+    zh: 在一項研究中，持續服用藥丸的人平均減掉了大約17%的體重。
 A2 P4 S2: Many had stomach problems, like feeling sick.
     zh: 很多人有胃部問題，例如噁心。
 
@@ -241,10 +241,10 @@ B1 P3 S2: One reason is tax: medicines taken by mouth do not have the 23% VAT th
     zh: 原因之一是稅：口服藥不必繳注射劑要繳的23%增值稅。
 B1 P3 S3: A pack of 30 tablets will cost pharmacies between about €127 and €181, depending on the strength.
     zh: 一盒30顆的藥片，依劑量強度不同，藥局的進貨成本約在127到181歐元之間。
-B1 P4 S1: In a study of 307 adults, people taking the highest dose lost 16.6% of their body weight on average after 64 weeks, compared with 2.7% for people on a dummy pill.
-    zh: 在一項針對307名成人的研究中，服用最高劑量的人在64週後平均減掉16.6%的體重，服用假藥的人則只減掉2.7%。
-B1 P4 S2: However, three in four had stomach problems such as nausea.
-    zh: 不過，每四人中有三人出現噁心等胃部問題。
+B1 P4 S1: In a study of 307 adults, people who kept taking the pill lost 16.6% of their body weight on average after 64 weeks, compared with 2.7% for people on a dummy pill.
+    zh: 在一項針對307名成人的研究中，持續服藥的人在64週後平均減掉16.6%的體重，服用安慰劑的人則只減掉2.7%。
+B1 P4 S2: However, three in four people taking the pill had stomach problems such as nausea.
+    zh: 不過，服藥者每四人中有三人出現噁心等胃部問題。
 B1 P5 S1: The pill may be made at Novo Nordisk's factory in Athlone, but the company would not confirm this.
     zh: 這種藥丸可能在諾和諾德位於阿斯隆的工廠生產，但公司不願證實。
 
@@ -261,8 +261,8 @@ B2 P3 S2: Unlike injectable medicines, oral drugs are exempt from the 23% VAT ra
     zh: 與注射藥物不同，口服藥免徵23%的增值稅。
 B2 P3 S3: The wholesale price of a 30-tablet pack will range from €127.25 to €181.21, depending on the dose.
     zh: 依劑量不同，一盒30顆的批發價將介於127.25到181.21歐元之間。
-B2 P4 S1: In a clinical trial involving 307 adults with obesity or overweight, participants on the highest dose lost an average of 16.6% of their body weight over 64 weeks, compared with 2.7% for those given a placebo.
-    zh: 在一項有307名肥胖或過重成人參與的臨床試驗中，服用最高劑量的受試者在64週內平均減掉16.6%的體重，而服用安慰劑者為2.7%。
+B2 P4 S1: In a clinical trial involving 307 adults with obesity or overweight, participants who stayed on the drug lost an average of 16.6% of their body weight over 64 weeks, compared with 2.7% for those who stayed on a placebo.
+    zh: 在一項有307名肥胖或過重成人參與的臨床試驗中，持續服藥的受試者在64週內平均減掉16.6%的體重，而持續服用安慰劑者為2.7%。
 B2 P4 S2: Stomach-related side effects, including nausea and diarrhoea, were reported by 74% of those on the drug.
     zh: 服藥者中有74%回報出現噁心和腹瀉等與胃有關的副作用。
 B2 P5 S1: It is understood the pill may be produced at the company's plant in Athlone, although Novo Nordisk declined to confirm this.
@@ -279,8 +279,8 @@ C1 P3 S1: The pills are poised to undercut the injections, which generally retai
     zh: 這種藥丸可望比注射劑便宜，注射劑零售價一般每月200到380歐元，部分原因是口服藥免徵對其他藥物課徵的23%增值稅。
 C1 P3 S2: Wholesale prices for a 30-tablet pack will range from €127.25 to €181.21, contingent on the strength prescribed.
     zh: 一盒30顆的批發價將介於127.25到181.21歐元之間，視處方劑量而定。
-C1 P4 S1: In a clinical trial of 307 adults living with obesity or overweight, those on the highest dose shed an average of 16.6% of their body weight over 64 weeks, against 2.7% for the placebo group.
-    zh: 在一項有307名肥胖或過重成人參與的臨床試驗中，服用最高劑量者在64週內平均減掉16.6%的體重，安慰劑組則為2.7%。
+C1 P4 S1: In a clinical trial of 307 adults living with obesity or overweight, those who stayed on the treatment shed an average of 16.6% of their body weight over 64 weeks, against 2.7% for the placebo group.
+    zh: 在一項有307名肥胖或過重成人參與的臨床試驗中，持續接受治療者在64週內平均減掉16.6%的體重，安慰劑組則為2.7%。
 C1 P4 S2: Gastrointestinal side effects such as nausea and diarrhoea were, however, commonplace, affecting 74% of participants on the drug.
     zh: 不過，噁心和腹瀉等腸胃副作用相當常見，影響了74%的服藥受試者。
 C1 P5 S1: There is speculation that the tablet will be manufactured at the firm's Athlone facility, though Novo Nordisk declined to be drawn on the matter.
@@ -289,8 +289,8 @@ C1 P5 S1: There is speculation that the tablet will be manufactured at the firm'
 ## level IELTS
 IELTS P1 S1: Novo Nordisk has confirmed that an oral formulation of its weight-loss medication Wegovy will become available in Irish pharmacies from 1 January, thereby providing an alternative to the weekly injections which have, until now, constituted the sole option.
     zh: 諾和諾德證實，其減重藥物Wegovy的口服劑型將從1月1日起在愛爾蘭藥局供應，從而為迄今唯一選擇的每週注射劑提供替代方案。
-IELTS P2 S1: The tablet, which is taken once daily, contains semaglutide, the identical active ingredient to that of the injectable version, and must be administered on an empty stomach with a minimal quantity of water.
-    zh: 這種每日服用一次的錠劑含有和注射版本完全相同的活性成分司美格魯肽，必須在空腹時以極少量的水服用。
+IELTS P2 S1: The tablet, which is taken once daily, contains semaglutide, the same active ingredient as the injectable version, and must be administered on an empty stomach with a minimal quantity of water.
+    zh: 這種每日服用一次的錠劑含有和注射版本相同的有效成分司美格魯肽，必須在空腹時以極少量的水服用。
 IELTS P2 S2: It obtained European Commission approval in July, subsequent to a positive assessment by the European Medicines Agency, and was introduced in the United States at the beginning of the year.
     zh: 它在歐洲藥品管理局給予正面評估後，於七月獲得歐盟執委會核准，並於年初在美國推出。
 IELTS P3 S1: The tablets are anticipated to be considerably less expensive than the injections, which typically cost between €200 and €380 per month.
@@ -299,8 +299,8 @@ IELTS P3 S2: This is partly attributable to the fact that oral medicines are exe
     zh: 部分原因在於口服藥免徵適用於其他藥物的23%增值稅。
 IELTS P3 S3: Wholesale prices for a pack of 30 tablets will vary from €127.25 to €181.21, depending on the dosage.
     zh: 依劑量不同，一盒30顆的批發價將介於127.25到181.21歐元之間。
-IELTS P4 S1: In a clinical trial involving 307 adults with obesity or overweight, participants receiving the highest dose lost, on average, 16.6% of their body weight over 64 weeks, in comparison with 2.7% among those given a placebo.
-    zh: 在一項有307名肥胖或過重成人參與的臨床試驗中，接受最高劑量的受試者在64週內平均減掉16.6%的體重，而服用安慰劑者為2.7%。
+IELTS P4 S1: In a clinical trial involving 307 adults with obesity or overweight, participants who continued the treatment lost, on average, 16.6% of their body weight over 64 weeks, in comparison with 2.7% among those given a placebo.
+    zh: 在一項有307名肥胖或過重成人參與的臨床試驗中，持續接受治療的受試者在64週內平均減掉16.6%的體重，而服用安慰劑者為2.7%。
 IELTS P4 S2: Nevertheless, gastrointestinal side effects, including nausea and diarrhoea, were reported by a substantial 74% of participants taking the drug.
     zh: 然而，服藥受試者中有高達74%回報出現噁心和腹瀉等腸胃副作用。
 IELTS P5 S1: It has been suggested that the tablet may be manufactured at the company's facility in Athlone, although Novo Nordisk declined to confirm this.
@@ -319,12 +319,12 @@ Q2 [infer]: What can be inferred about the price difference between the tablets 
    C. Both forms will cost exactly the same because they contain the same ingredient.
    D. The injections will no longer be sold once the tablets arrive.
    explanation: The tablets are "anticipated to be considerably less expensive than the injections", and "this is partly attributable to the fact that oral medicines are exempt from the 23% VAT applied to other drugs." The passage contradicts A and C, and says nothing about withdrawing the injections (D).
-Q3 [purpose]: Why does the writer mention that 74% of participants reported gastrointestinal side effects?
+Q3 [purpose]: Why does the writer mention that 74% of participants taking the drug reported gastrointestinal side effects?
    A. To show that the tablet did not help people lose weight.
    B. To explain why the European Commission refused approval.
    C. To prove that the placebo caused more problems than the drug.
    D. To balance the positive trial results with a notable drawback.  <- answer
-   explanation: The sentence begins with "Nevertheless", directly after the impressive figure of 16.6% weight loss, signalling a contrast: "gastrointestinal side effects, including nausea and diarrhoea, were reported by a substantial 74% of participants". The drug did work (A), it was approved in July (B), and no placebo side-effect figure is given (C).
+   explanation: The sentence begins with "Nevertheless", directly after the impressive figure of 16.6% weight loss, signalling a contrast: "gastrointestinal side effects, including nausea and diarrhoea, were reported by a substantial 74% of participants taking the drug". The drug did work (A), it was approved in July (B), and no placebo side-effect figure is given (C).
 
 
 # 2026-12-06-3  (Ireland national)
@@ -375,8 +375,8 @@ B1 P1 S1: An Irish cyber security expert says people should not panic after an u
     zh: 一位愛爾蘭網路安全專家說，在美國政府和一些全球最大的科技公司就加密安全發出不尋常的警告後，民眾不應恐慌。
 B1 P2 S1: Encryption is the technology that protects online banking, messages and other private data.
     zh: 加密是保護網路銀行、訊息和其他私人資料的技術。
-B1 P2 S2: On 3 December, US security agencies, including the National Security Agency (NSA), said AI companies had found new weaknesses in some encryption systems.
-    zh: 12月3日，包括美國國家安全局（NSA）在內的美國安全機構表示，AI公司在某些加密系統中發現了新的弱點。
+B1 P2 S2: On 2 December, US security agencies, including the National Security Agency (NSA), said AI companies had found new weaknesses in some encryption systems.
+    zh: 12月2日，包括美國國家安全局（NSA）在內的美國安全機構表示，AI公司在某些加密系統中發現了新的弱點。
 B1 P2 S3: The NSA said the risk is not yet immediate or widespread, but it asked organisations to move quickly to newer, safer standards.
     zh: NSA說風險還不是迫在眉睫或廣泛存在，但要求各組織盡快改用更新、更安全的標準。
 B1 P2 S4: OpenAI, Anthropic, Apple, Google, Oracle and Cloudflare all supported the warning.
@@ -399,8 +399,8 @@ B2 P1 S1: An Irish cyber security specialist has urged the public not to panic f
     zh: 一位愛爾蘭網路安全專家呼籲大眾不要恐慌，此前美國當局與主要科技公司就加密安全發出了一份不尋常的聯合警告。
 B2 P2 S1: Encryption underpins online banking, messaging and the protection of sensitive data.
     zh: 加密是網路銀行、訊息傳送和敏感資料保護的基礎。
-B2 P2 S2: On 3 December, the US National Security Agency (NSA) and other federal agencies said AI companies had disclosed recent discoveries affecting some encryption systems currently in use.
-    zh: 12月3日，美國國家安全局（NSA）和其他聯邦機構表示，AI公司已披露近期影響某些現行加密系統的發現。
+B2 P2 S2: On 2 December, the US National Security Agency (NSA) and other federal agencies said AI companies had disclosed recent discoveries affecting some encryption systems currently in use.
+    zh: 12月2日，美國國家安全局（NSA）和其他聯邦機構表示，AI公司已披露近期影響某些現行加密系統的發現。
 B2 P2 S3: While the NSA stressed that the threat is not yet immediate or widespread, it urged industry to speed up the switch to new 'post-quantum' standards.
     zh: 雖然NSA強調威脅尚未迫在眉睫或廣泛存在，但它敦促業界加快轉換到新的「後量子」標準。
 B2 P2 S4: OpenAI, Anthropic, Apple, Google, Oracle and Cloudflare issued a statement backing the guidance.
@@ -412,15 +412,15 @@ B2 P3 S2: He warned that AI could expose long-standing flaws, and that criminals
 B2 P4 S1: Individual users are not required to act immediately, as software providers will roll out updates.
     zh: 個人使用者不需要立即行動，因為軟體供應商會推出更新。
 B2 P4 S2: However, Mr Honan advised small firms to identify any software that does not update automatically, noting that they may be legally obliged under GDPR to keep their systems patched.
-    zh: 不過，霍南建議小公司找出任何不會自動更新的軟體，並指出根據GDPR，它們在法律上可能有義務讓系統保持修補。
+    zh: 不過，霍南建議小公司找出任何不會自動更新的軟體，並指出根據GDPR，它們在法律上可能有義務及時為系統安裝安全修補程式。
 
 ## level C1
 C1 P1 S1: A prominent Irish cyber security specialist has counselled calm in the wake of an unprecedented joint warning from US authorities and leading tech firms about the robustness of encryption.
     zh: 一位知名愛爾蘭網路安全專家呼籲保持冷靜，此前美國當局與領先科技公司就加密的穩固性發出前所未有的聯合警告。
 C1 P2 S1: Encryption is the bedrock of online banking, messaging and the safeguarding of sensitive data.
     zh: 加密是網路銀行、訊息傳送和敏感資料保護的基石。
-C1 P2 S2: On 3 December, the US National Security Agency (NSA) and other federal bodies revealed that AI companies had disclosed recent breakthroughs affecting certain encryption systems in current use.
-    zh: 12月3日，美國國家安全局（NSA）和其他聯邦機構透露，AI公司已披露近期影響某些現行加密系統的突破。
+C1 P2 S2: On 2 December, the US National Security Agency (NSA) and other federal bodies revealed that AI companies had disclosed recent breakthroughs affecting certain encryption systems in current use.
+    zh: 12月2日，美國國家安全局（NSA）和其他聯邦機構透露，AI公司已披露近期影響某些現行加密系統的突破。
 C1 P2 S3: Although the NSA was at pains to stress that the threat is neither imminent nor widespread, it exhorted industry to expedite the migration to new 'post-quantum' standards.
     zh: 雖然NSA特別強調威脅既非迫在眉睫也非廣泛存在，但它力勸業界加快遷移到新的「後量子」標準。
 C1 P2 S4: OpenAI, Anthropic, Apple, Google, Oracle and Cloudflare publicly endorsed the guidance.
@@ -432,15 +432,15 @@ C1 P3 S2: He cautioned that AI could unearth long-dormant vulnerabilities, and t
 C1 P4 S1: Individual users need not take any immediate action, since software vendors will roll out fixes.
     zh: 個人使用者不必立即採取任何行動，因為軟體供應商會推出修正。
 C1 P4 S2: Mr Honan nonetheless urged small businesses to pinpoint any software that does not update automatically, pointing out that they may be legally bound under GDPR to keep their systems patched.
-    zh: 儘管如此，霍南敦促小企業找出任何不會自動更新的軟體，並指出根據GDPR，它們在法律上可能有義務讓系統保持修補。
+    zh: 儘管如此，霍南敦促小企業找出任何不會自動更新的軟體，並指出根據GDPR，它們在法律上可能有義務及時為系統安裝安全修補程式。
 
 ## level IELTS
 IELTS P1 S1: A leading Irish cyber security expert has advised against panic following an unusual joint warning issued by US authorities and major technology companies concerning the reliability of encryption.
     zh: 一位頂尖愛爾蘭網路安全專家建議大眾不要恐慌，此前美國當局與大型科技公司就加密的可靠性發布了一份不尋常的聯合警告。
 IELTS P2 S1: Encryption constitutes the foundation of online banking, digital communication and the protection of sensitive information.
     zh: 加密構成網路銀行、數位通訊和敏感資訊保護的基礎。
-IELTS P2 S2: On 3 December, the US National Security Agency (NSA) and other federal agencies stated that AI companies had disclosed recent discoveries affecting certain encryption systems currently in use.
-    zh: 12月3日，美國國家安全局（NSA）和其他聯邦機構表示，AI公司已披露近期影響某些現行加密系統的發現。
+IELTS P2 S2: On 2 December, the US National Security Agency (NSA) and other federal agencies stated that AI companies had disclosed recent discoveries affecting certain encryption systems currently in use.
+    zh: 12月2日，美國國家安全局（NSA）和其他聯邦機構表示，AI公司已披露近期影響某些現行加密系統的發現。
 IELTS P2 S3: Although the NSA emphasised that the threat is neither immediate nor widespread, it urged industry to accelerate the transition to new 'post-quantum' standards.
     zh: 雖然NSA強調威脅既非迫在眉睫也非廣泛存在，但它敦促業界加速轉換到新的「後量子」標準。
 IELTS P2 S4: OpenAI, Anthropic, Apple, Google, Oracle and Cloudflare subsequently issued a statement endorsing this guidance.
@@ -452,7 +452,7 @@ IELTS P3 S2: He also warned that AI could identify long-standing vulnerabilities
 IELTS P4 S1: Individual users are not required to take immediate action, since software providers will distribute updates.
     zh: 個人使用者不需要立即採取行動，因為軟體供應商會發布更新。
 IELTS P4 S2: However, Mr Honan recommended that small businesses identify any software which does not update automatically, observing that they may be legally obliged under GDPR to ensure that their systems remain patched.
-    zh: 不過，霍南建議小企業找出任何不會自動更新的軟體，並指出根據GDPR，它們在法律上可能有義務確保系統保持修補。
+    zh: 不過，霍南建議小企業找出任何不會自動更新的軟體，並指出根據GDPR，它們在法律上可能有義務確保及時為系統安裝安全修補程式。
 
 ## reading questions (file reason/2026-12-06.json)
 Q1 [main]: Which statement best summarises the passage?
@@ -485,7 +485,7 @@ Land Development Agency Plans to Borrow Up to €500m to Build More Homes
 ## summaries
 - summaryEn: Ireland's State housing agency wants to borrow up to €500 million from private lenders.
 - summaryZh: 土地開發署計畫三年內向私人借最多5億歐元，興建社會與平價住宅。
-- summaryJa: 土地開発庁が公営・手頃な住宅建設のため、3年以内に民間から最大5億ユーロを借り入れる計画。
+- summaryJa: 土地開発庁が社会住宅・手頃な価格の住宅建設のため、3年以内に民間から最大5億ユーロを借り入れる計画。
 - summaryKo: 토지개발청이 사회·저렴주택 건설을 위해 3년 안에 민간에서 최대 5억 유로를 빌릴 계획이다.
 - summaryEs: La Agencia de Desarrollo del Suelo quiere pedir prestados hasta 500 millones de euros a inversores privados para construir viviendas sociales y asequibles.
 - summaryHi: भूमि विकास एजेंसी सामाजिक और किफ़ायती घरों के लिए तीन साल में निजी स्रोतों से €500 मिलियन तक उधार लेना चाहती है।
@@ -500,8 +500,8 @@ A2 P1 S1: The Land Development Agency, or LDA, is a State body.
     zh: 土地開發署（LDA）是一個國家機構。
 A2 P1 S2: It builds social and affordable homes in Ireland.
     zh: 它在愛爾蘭興建社會住宅和平價住宅。
-A2 P1 S3: Until now, all its money came from the Government.
-    zh: 到目前為止，它所有的錢都來自政府。
+A2 P1 S3: Until now, the Government paid for all its housing work.
+    zh: 到目前為止，它所有的住宅工作都由政府出錢。
 A2 P2 S1: Now the LDA wants to borrow up to €500 million from private investors.
     zh: 現在LDA想向私人投資者借最多5億歐元。
 A2 P2 S2: It hopes to do this in the next three years.
@@ -514,14 +514,14 @@ A2 P3 S3: The LDA is also talking to the European Investment Bank about more loa
     zh: LDA也在和歐洲投資銀行洽談更多貸款。
 A2 P4 S1: EirGrid runs Ireland's electricity grid.
     zh: EirGrid負責營運愛爾蘭的電網。
-A2 P4 S2: It is also getting ready to borrow money from investors for the first time.
-    zh: 它也正準備第一次向投資者借錢。
+A2 P4 S2: It is also getting ready to sell bonds to investors for the first time.
+    zh: 它也正準備第一次向投資者出售債券。
 
 ## level B1
 B1 P1 S1: The Land Development Agency (LDA), the State body that builds social and affordable homes, plans to borrow up to €500 million from private lenders over the next three years.
     zh: 負責興建社會住宅和平價住宅的國家機構土地開發署（LDA），計畫在接下來三年向私人放款機構借最多5億歐元。
-B1 P2 S1: Until now, all of the LDA's work has been paid for by the State.
-    zh: 到目前為止，LDA的所有工作都由國家出資。
+B1 P2 S1: Until now, the LDA's housing programme has been paid for entirely by the State.
+    zh: 到目前為止，LDA的住宅計畫完全由國家出資。
 B1 P2 S2: The Government wants the agency to rely less on public money and to bring in private investment instead.
     zh: 政府希望該機構少依賴公帑，改為引進私人投資。
 B1 P2 S3: The LDA has asked the financial firm Goodbody to help it raise the money.
@@ -538,8 +538,8 @@ B1 P4 S2: It says it will soon apply for a credit rating, and any borrowing will
     zh: 它說很快會申請信用評級，而任何借款都需要部長批准。
 B1 P5 S1: One expert from the stockbroker Davy said international investors are very interested.
     zh: 證券經紀公司Davy的一位專家說，國際投資者非常感興趣。
-B1 P5 S2: He expects five State companies to be selling bonds by 2029.
-    zh: 他預期到2029年會有五家國營公司發行債券。
+B1 P5 S2: He expects five State or semi-State bodies to be selling bonds by 2029.
+    zh: 他預期到2029年會有五家國營或半國營機構發行債券。
 
 ## level B2
 B2 P1 S1: The Land Development Agency (LDA), the State body tasked with delivering social and affordable housing, is aiming to raise up to €500 million in private borrowing over the next three years.
@@ -549,7 +549,7 @@ B2 P2 S1: The agency's programme has so far been funded entirely by the State, b
 B2 P2 S2: The LDA has appointed the stockbroker Goodbody to advise it, and is expected to use loan notes to set up a revolving credit facility rather than issue bonds.
     zh: LDA已聘請證券經紀公司Goodbody擔任顧問，預計將利用貸款票據設立循環信貸額度，而非發行債券。
 B2 P3 S1: The LDA has a pipeline of up to 30,000 homes.
-    zh: LDA手上有最多3萬戶住宅的項目儲備。
+    zh: LDA正在規劃或籌備最多3萬戶住宅。
 B2 P3 S2: It is also in separate talks with the European Investment Bank about borrowing several hundred million euros.
     zh: 它也另外和歐洲投資銀行洽談借貸數億歐元。
 B2 P3 S3: Under the law that set up the agency in 2021, borrowing by its subsidiaries is capped at €1.25 billion.
@@ -569,7 +569,7 @@ C1 P2 S1: Hitherto, the agency's programme has been bankrolled entirely by the E
 C1 P2 S2: The LDA has enlisted the stockbroker Goodbody as an adviser and is expected to issue loan notes to establish a revolving credit facility, rather than venturing into the bond market.
     zh: LDA已延請證券經紀公司Goodbody擔任顧問，預計將發行貸款票據以設立循環信貸額度，而不是進軍債券市場。
 C1 P3 S1: The agency has a pipeline of up to 30,000 homes and is separately in discussions with the European Investment Bank over loans worth several hundred million euros.
-    zh: 該機構手上有最多3萬戶住宅的項目儲備，並另外和歐洲投資銀行洽談價值數億歐元的貸款。
+    zh: 該機構正在規劃或籌備最多3萬戶住宅，並另外和歐洲投資銀行洽談價值數億歐元的貸款。
 C1 P3 S2: Under its founding legislation of 2021, borrowing by its subsidiaries is capped at €1.25 billion.
     zh: 根據其2021年的成立法律，子公司的借款上限為12.5億歐元。
 C1 P4 S1: In a parallel development, EirGrid, the electricity grid operator, is gearing up for its debut bond sale.
@@ -587,7 +587,7 @@ IELTS P2 S1: To date, the agency's programme has been financed exclusively by th
 IELTS P2 S2: The LDA has appointed the stockbroker Goodbody in an advisory capacity, and it is expected to issue loan notes in order to establish a revolving credit facility, as opposed to issuing bonds.
     zh: LDA已聘請證券經紀公司Goodbody擔任顧問，預計將發行貸款票據以設立循環信貸額度，而非發行債券。
 IELTS P3 S1: The agency has a substantial pipeline of up to 30,000 homes and is also engaged in separate negotiations with the European Investment Bank regarding loans amounting to several hundred million euros.
-    zh: 該機構擁有多達3萬戶住宅的可觀項目儲備，並且也正與歐洲投資銀行另行協商總額數億歐元的貸款。
+    zh: 該機構正在規劃或籌備多達3萬戶住宅，並且也正與歐洲投資銀行另行協商總額數億歐元的貸款。
 IELTS P3 S2: Under the legislation which established the agency in 2021, borrowing by its subsidiaries is limited to €1.25 billion.
     zh: 根據2021年成立該機構的法律，其子公司的借款上限為12.5億歐元。
 IELTS P4 S1: Concurrently, EirGrid, the operator of the electricity grid, is preparing for its inaugural bond issuance.
@@ -608,8 +608,8 @@ Q2 [infer]: What can be inferred about the €1.25 billion figure mentioned in t
    A. It is the amount the LDA has already borrowed from the State.
    B. It is the total cost of building 30,000 homes.
    C. It is the amount EirGrid hopes to raise.
-   D. It places a legal ceiling on how much the LDA's subsidiaries can borrow, so the planned €500m falls within that limit.  <- answer
-   explanation: The passage says that "under the legislation which established the agency in 2021, borrowing by its subsidiaries is limited to €1.25 billion." It is a legal limit, not money already borrowed (A), a building cost (B), or EirGrid's target (C); the €500m plan sits below it.
+   D. It places a legal ceiling on how much the LDA's subsidiaries can borrow. The planned €500m is smaller than the ceiling.  <- answer
+   explanation: The passage says that "under the legislation which established the agency in 2021, borrowing by its subsidiaries is limited to €1.25 billion." It is a legal limit, not money already borrowed (A), a building cost (B), or EirGrid's target (C); €500m is smaller than the ceiling, but the passage does not give the total that would count towards it.
 Q3 [tone]: What is the overall tone of the passage?
    A. Factual and informative  <- answer
    B. Angry and critical
