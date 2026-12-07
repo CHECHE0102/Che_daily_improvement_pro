@@ -18,6 +18,7 @@ Topic areas (rotate; check existing ids/titles first and never repeat a phrase a
 4. Health & services: GP, pharmacy, PPS, bank, Leap card, bus
 5. Social: pub, ordering, invitations, saying no politely
 6. Grammar that confuses learners: used to / be used to, present perfect, would vs will, phrasal verbs
+7. Fun themes: star signs & horoscopes, health (sleep, exercise, food, stress), luck & superstitions
 
 Rules
 - Teacher lines (`"v": "T"`) are spoken Chinese; keep English inside them short (a word or phrase). English is voiced separately by a native voice.
@@ -50,6 +51,7 @@ Set `"teacher"` and copy that teacher's `voices` and `prosody` into the script. 
 | L001–L010 | `cian` (default) | Cian 老師, early 30s man | `zh-TW-YunJheNeural` / `en-IE-ConnorNeural` | leave out (built-in) |
 | L011–L020 | `aoife` | Aoife 老師, late 20s woman | `zh-TW-HsiaoChenNeural` / `en-IE-EmilyNeural` | `{"T": ["+4%", "+0Hz"], "TE": ["-6%", "+2Hz"]}` |
 | L021–L030 | `declan` | Declan 老師, mid 40s man | `zh-TW-YunJheNeural` / `en-GB-RyanNeural` | `{"T": ["-4%", "-14Hz"], "TE": ["-8%", "-4Hz"]}` |
+| L041–L050 | `aoife` | Aoife 老師 again: fun themes (star signs, health, luck), B1 | `zh-TW-HsiaoChenNeural` / `en-IE-EmilyNeural` | `{"T": ["+4%", "+0Hz"], "TE": ["-6%", "+2Hz"]}` |
 
 Art lives in `assets/art/lesson/<prefix>-{talk,yay,hi,bye,think,wow,point}.webp` (Cian's prefix is `teacher`). A new teacher needs all 7 poses before its first lesson; register it in `TEACHERS` in `lessons/lesson-render.js`.
 
