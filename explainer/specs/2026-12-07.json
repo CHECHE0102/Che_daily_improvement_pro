@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-07",
+ "article": "2026-12-07-tw-2",
+ "region": "TW",
+ "hosts": ["ting", "hafiz"],
+ "title": "WHY STOP THE CASH?",
+ "titleZh": "普發2萬元為何卡關？",
+ "summaryZh": "卓榮泰拒副署普發2萬元，政院改提1萬元，最快農曆年前發放。",
+ "lines": [
+  {"who": "A", "scene": 0, "en": "In Taiwan, a plan to give people free cash has hit a wall.",
+   "zh": "在台灣，一個發給民眾現金的計畫碰壁了。", "key": ["cash", "hit", "wall"]},
+  {"who": "B", "scene": 1, "en": "How much money are we talking about?", "zh": "我們說的是多少錢？", "key": ["money"]},
+  {"who": "A", "scene": 1, "en": "Twenty thousand Taiwan dollars each. That's about six hundred US dollars.",
+   "zh": "每人新台幣兩萬元，大約六百美元。", "key": ["Twenty", "thousand", "each"]},
+  {"who": "B", "scene": 2, "en": "So why is it stuck?", "zh": "那為什麼卡住了？", "key": ["stuck"]},
+  {"who": "A", "scene": 2, "en": "The premier refused to sign it. He says it would cost four hundred and seventy billion, all borrowed.",
+   "zh": "行政院長拒絕副署。他說這要花四千七百億，全部得舉債。", "key": ["refused", "billion", "borrowed"]},
+  {"who": "B", "scene": 3, "en": "Are people happy about that?", "zh": "大家對此滿意嗎？", "key": ["happy"]},
+  {"who": "A", "scene": 3, "en": "No. The opposition KMT is angry. They say ordinary people deserve a share of this year's strong growth.",
+   "zh": "不滿意。在野的國民黨很生氣，他們說一般人應該分享今年強勁的經濟成長。", "key": ["angry", "share", "growth"]},
+  {"who": "B", "scene": 4, "en": "So will people get nothing?", "zh": "所以大家什麼都拿不到嗎？", "key": ["nothing"]},
+  {"who": "A", "scene": 4, "en": "The Cabinet offers ten thousand instead, paid with extra tax from the tech industry.",
+   "zh": "行政院改提一萬元，用科技業的額外稅收來支付。", "key": ["ten", "instead", "tax"]},
+  {"who": "B", "scene": 5, "en": "What happens next?", "zh": "接下來呢？", "key": ["next"]},
+  {"who": "A", "scene": 5, "en": "If lawmakers agree by January fifth, the money could arrive before Lunar New Year.",
+   "zh": "如果立委在一月五日前同意，這筆錢可能在農曆新年前入帳。", "key": ["January", "Lunar", "New", "Year"]}
+ ],
+ "scenes": [
+  {"t": "place", "flag": "🇹🇼", "name": "TAIWAN", "nameZh": "台灣", "at": "Taiwan"},
+  {"t": "price", "icon": "money", "amount": "NT$20,000", "unit": "/PERSON", "note": "約 607 美元", "at": "Twenty"},
+  {"t": "number", "icon": "government", "value": "NT$470bn", "label": "COST — ALL BORROWED", "at": "billion"},
+  {"t": "versus", "left": {"icon": "ballot", "label": "KMT: SHARE THE GROWTH"}, "right": {"icon": "government", "label": "CABINET: NO NEW DEBT"}, "at": "angry"},
+  {"t": "compare", "items": [{"label": "KMT PLAN", "value": 20000, "text": "NT$20,000"}, {"label": "CABINET PLAN", "value": 10000, "text": "NT$10,000"}], "highlight": 1, "at": "ten"},
+  {"t": "timeline", "points": [{"when": "JAN 5", "text": "LAWMAKERS VOTE", "at": "January"}, {"when": "LUNAR NEW YEAR", "text": "CASH ARRIVES?", "at": "Lunar"}], "at": "January"}
+ ],
+ "vocab": [["hit a wall", "碰壁、卡關"], ["refuse", "拒絕"], ["borrow", "借錢、舉債"], ["instead", "改為、取而代之"]]
+}
