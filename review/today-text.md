@@ -117,7 +117,7 @@ C1 P1 S1: Close to two-thirds of the electorate have no confidence in Health Min
     zh: 一項民調顯示，近三分之二的選民對衛生部長珍妮佛·卡羅爾·麥克尼爾沒有信心；這項民調出現的時機相當尷尬，因為幾天後下議院就要對她的去留進行關鍵表決。
 C1 P2 S1: The Ireland Thinks survey, conducted among 1,200 voters for the Sunday Independent, found that 64% lacked confidence in the embattled minister, with 61% of the view that her tenure should end.
     zh: Ireland Thinks為《星期日獨立報》對1,200名選民所做的調查發現，64%的人對這位處境艱難的部長缺乏信心，61%認為她的任期應該結束。
-C1 P3 S1: The controversy appears to be taking its toll on Fine Gael, whose support has slumped to 17%, its lowest ebb since May.
+C1 P3 S1: The controversy appears to be taking its toll on Fine Gael, whose support has fallen to 17%, its lowest ebb since May.
     zh: 這場爭議似乎正對統一黨造成傷害，該黨支持率跌至17%，為5月以來低點。
 C1 P3 S2: Sinn Féin retains a slender lead on 19%, despite shedding two points, while Fianna Fáil has edged up to 18% and the Social Democrats to 12%.
     zh: 新芬黨雖然流失兩個百分點，仍以19%保持些微領先，共和黨則小幅升至18%，社會民主黨升至12%。
@@ -140,7 +140,7 @@ C1 P7 S2: That backing will be put to the test this week, when a motion of no co
 
 ## level IELTS
 IELTS P1 S1: A substantial majority of Irish voters have no confidence in Health Minister Jennifer Carroll MacNeill, according to an opinion poll published shortly before a parliamentary vote that could determine her political future.
-    zh: 一項民調顯示，絕大多數愛爾蘭選民對衛生部長珍妮佛·卡羅爾·麥克尼爾沒有信心；不久後，國會將舉行一場可能決定她政治前途的表決。
+    zh: 一項民調顯示，有明顯多數的愛爾蘭選民對衛生部長珍妮佛·卡羅爾·麥克尼爾沒有信心；不久後，國會將舉行一場可能決定她政治前途的表決。
 IELTS P2 S1: The survey, conducted by Ireland Thinks for the Sunday Independent, involved 1,200 participants.
     zh: 這項調查由Ireland Thinks為《星期日獨立報》進行，共有1,200人參與。
 IELTS P2 S2: It indicated that 64% lacked confidence in the minister, whereas 61% considered that she should not continue in office.
@@ -296,7 +296,7 @@ C1 P1 S1: The Government appears to have mustered the numbers it needs to disman
 C1 P2 S1: As matters stand, any deployment of more than 12 members of the Defence Forces hinges on the assent of the Government, the Dáil and the United Nations (UN).
     zh: 依目前情況，部署超過12名國防軍成員，須取決於政府、下議院和聯合國的同意。
 C1 P3 S1: The bill would dispense with UN approval for peacekeeping missions and permit up to 50 personnel to be sent without recourse to a Dáil vote.
-    zh: 法案將免除維和任務須經聯合國批准的要求，並允許不訴諸下議院表決就派出最多50名人員。
+    zh: 法案將免除維和任務須經聯合國批准的要求，並允許無須下議院表決就派出最多50名人員。
 C1 P3 S2: The UN has not established a new peacekeeping mission since 2014.
     zh: 聯合國自2014年以來就沒有設立新的維和任務。
 C1 P4 S1: Disquiet among Fianna Fáil backbenchers had threatened to derail the legislation.
@@ -318,7 +318,7 @@ C1 P5 S4: The bill now returns to the Dáil for its final stages before proceedi
 IELTS P1 S1: The Irish Government appears to have obtained sufficient parliamentary support to abolish the 'triple lock', the mechanism that currently regulates the deployment of Irish troops overseas.
     zh: 愛爾蘭政府似乎已取得足夠的國會支持，可廢除目前規範愛爾蘭部隊海外部署的「三重鎖」機制。
 IELTS P2 S1: Under existing legislation, the deployment of more than 12 members of the Defence Forces is contingent upon authorisation from the Government, the Dáil and the United Nations (UN).
-    zh: 根據現行法律，部署超過12名國防軍成員，須取決於政府、下議院和聯合國的授權。
+    zh: 根據現行法律，部署超過12名國防軍成員，須取得政府、下議院和聯合國的授權。
 IELTS P3 S1: The proposed bill would eliminate the requirement for UN approval in the case of peacekeeping missions.
     zh: 擬議中的法案將取消維和任務須經聯合國批准的規定。
 IELTS P3 S2: Furthermore, it would permit the deployment of up to 50 personnel without a Dáil vote.
@@ -332,7 +332,7 @@ IELTS P4 S2: This follows a commitment by Defence Minister Helen McEntee to intr
 IELTS P5 S1: Opposition parties nevertheless contend that the revisions are inadequate and advocate a referendum on the matter.
     zh: 然而，反對黨主張這些修改並不充分，並提倡就此事舉行公投。
 IELTS P5 S2: Their TDs withdrew from the Dáil last Tuesday in protest.
-    zh: 他們的議員上週二退出下議院以示抗議。
+    zh: 他們的議員上週二離開下議院議場以示抗議。
 IELTS P5 S3: The bill must now complete its remaining stages in the Dáil before being considered by the Seanad.
     zh: 法案現在必須在下議院完成其餘階段，再由參議院審議。
 
@@ -390,7 +390,7 @@ A2 P2 S3: Last year, it was €250 million.
     zh: 去年同期是2.5億歐元。
 A2 P3 S1: Many of the jobs are in the main office at Dublin Airport.
     zh: 其中許多職位在都柏林機場的總部。
-A2 P3 S2: The airline also wants to lose 70 pilots.
+A2 P3 S2: The airline also wants to cut 70 pilot jobs.
     zh: 公司也想減少70名機師。
 A2 P4 S1: Workers can choose to leave and get money.
     zh: 員工可以選擇離職並領取一筆錢。
@@ -410,10 +410,10 @@ B1 P1 S1: Aer Lingus is due to meet trade unions this week as the deadline gets 
     zh: 愛爾蘭航空預定本週與工會會面，有意離職員工的申請期限也越來越近。
 B1 P2 S1: The company plans to cut 500 jobs.
     zh: 公司計畫裁減500個職位。
-B1 P2 S2: About 290 of them are at its head office at Dublin Airport, and 70 are pilots.
-    zh: 其中約290個在都柏林機場的總部，70個是機師。
+B1 P2 S2: About 290 of them are at its head office at Dublin Airport, and 70 are pilot jobs.
+    zh: 其中約290個在都柏林機場的總部，70個是機師職位。
 B1 P3 S1: Office staff have until later this week to apply for voluntary redundancy, which means choosing to leave in return for a payment.
-    zh: 辦公室員工可在本週稍晚前申請自願離職，也就是選擇離開以換取一筆補償金。
+    zh: 辦公室員工可在本週的截止時間前申請自願離職，也就是選擇離開以換取一筆補償金。
 B1 P3 S2: Some workers could receive up to €180,000.
     zh: 有些員工最多可拿到18萬歐元。
 B1 P3 S3: However, by the middle of last month, not enough people had applied.
@@ -432,8 +432,8 @@ B1 P5 S3: Chief executive Lynne Embleton hopes most of the changes will be finis
 ## level B2
 B2 P1 S1: Aer Lingus management is due to meet trade unions this week as a key deadline approaches in the airline's plan to cut 500 jobs.
     zh: 隨著愛爾蘭航空裁減500個職位計畫的關鍵期限接近，公司管理層預定本週與工會會面。
-B2 P2 S1: The cuts include about 290 positions at its Dublin Airport head office and 70 pilots.
-    zh: 裁減對象包括都柏林機場總部約290個職位和70名機師。
+B2 P2 S1: The cuts include about 290 positions at its Dublin Airport head office and 70 pilot jobs.
+    zh: 裁減對象包括都柏林機場總部約290個職位和70個機師職位。
 B2 P2 S2: Head office staff have until later this week to apply for voluntary redundancy, with packages worth up to €180,000.
     zh: 總部員工可在本週稍晚前申請自願離職，補償方案最高達18萬歐元。
 B2 P2 S3: The schemes had not attracted enough applicants by the middle of last month.
@@ -473,7 +473,7 @@ C1 P5 S1: Chief executive Lynne Embleton has voiced optimism that the overhaul w
 IELTS P1 S1: Aer Lingus is scheduled to hold discussions with trade unions this week as a significant deadline approaches in its programme to eliminate 500 positions.
     zh: 隨著愛爾蘭航空裁減500個職位計畫的重要期限接近，公司預定本週與工會進行討論。
 IELTS P2 S1: Approximately 290 of the reductions concern the company's head office at Dublin Airport, whereas a further 70 relate to pilots.
-    zh: 其中約290個裁減涉及公司在都柏林機場的總部，另外70個則與機師有關。
+    zh: 裁減涉及都柏林機場總部約290個職位，另有70個機師職位。
 IELTS P2 S2: Head office employees have until later this week to apply for voluntary redundancy, under which compensation of up to €180,000 is available.
     zh: 總部員工可在本週稍晚前申請自願離職，最高可獲18萬歐元補償。
 IELTS P2 S3: Nevertheless, by the middle of last month the number of applications remained insufficient.
@@ -554,7 +554,7 @@ A2 P5 S2: This can be dangerous.
 A2 P5 S3: One mother borrowed just over €1,000 and had to pay back more than double.
     zh: 一位母親借了1,000歐元出頭，卻得還超過兩倍的錢。
 A2 P6 S1: The children's charity Barnardos gives this advice: do not use moneylenders.
-    zh: 兒童慈善團體Barnardos建議：不要找放款人借錢。
+    zh: 兒童慈善團體Barnardos建議：不要向收取高利率的放款業者借錢。
 A2 P6 S2: Time together is more important than presents.
     zh: 在一起的時光比禮物更重要。
 
@@ -598,7 +598,7 @@ B2 P4 S2: One mother of seven told The Irish Times that she had borrowed just ov
 B2 P4 S3: By the time she cleared the debt, she had repaid more than double the original loan.
     zh: 等到還清債務時，她已償還超過原貸款兩倍的金額。
 B2 P5 S1: The children's charity Barnardos has urged families to avoid moneylenders.
-    zh: 兒童慈善團體Barnardos呼籲家庭避開放款人。
+    zh: 兒童慈善團體Barnardos呼籲家庭避免向高成本放款業者借款。
 B2 P5 S2: It is encouraging parents to focus on spending time with their children rather than on expensive presents.
     zh: 它鼓勵父母把重心放在陪伴孩子，而不是昂貴的禮物。
 
@@ -632,7 +632,7 @@ IELTS P2 S2: The impact is disproportionately severe for women, lower-income hou
 IELTS P3 S1: The Society of St Vincent de Paul has observed considerable anxiety among the families it assists.
     zh: 聖文森特德保羅協會觀察到，它所協助的家庭普遍相當焦慮。
 IELTS P3 S2: Many of these households have already accumulated arrears on their utility bills and are consequently more vulnerable to additional seasonal expenditure.
-    zh: 其中許多家庭已累積拖欠水電瓦斯等帳單，因此更難承受額外的節慶支出。
+    zh: 其中許多家庭已積欠水電瓦斯等費用，因此更難承受額外的節慶支出。
 IELTS P4 S1: Financial pressure of this kind may, in turn, encourage reliance on high-cost credit.
     zh: 這類財務壓力可能進而促使人們依賴高成本的借貸。
 IELTS P4 S2: One mother of seven informed The Irish Times that she had obtained just over €1,000 from an unregistered moneylender two years ago.
@@ -640,7 +640,7 @@ IELTS P4 S2: One mother of seven informed The Irish Times that she had obtained 
 IELTS P4 S3: Her repayments ultimately exceeded twice the value of the original loan.
     zh: 她的還款最終超過原貸款金額的兩倍。
 IELTS P5 S1: The children's charity Barnardos therefore advises families to refrain from using moneylenders.
-    zh: 因此，兒童慈善團體Barnardos建議家庭不要找放款人借錢。
+    zh: 因此，兒童慈善團體Barnardos建議家庭不要向高成本放款業者借款。
 IELTS P5 S2: Furthermore, it emphasises that time spent together is of greater benefit to children than material gifts.
     zh: 此外，它強調，相聚的時光對孩子的益處大於物質上的禮物。
 
@@ -673,7 +673,7 @@ file: articles/2026-12-07-tw-1.json
 Taiwan Considers Tighter Export Controls on Advanced Chips
 
 ## summaries
-- summaryEn: Taiwan may tighten export controls on advanced chips as it works with the US to investigate AI servers sent illegally to China.
+- summaryEn: Taiwan may tighten export controls on advanced chips as it works with the US to investigate suspected illegal shipments of AI servers to China.
 - summaryZh: 經濟部研議擴大先進晶片出口管制 並與美合查AI伺服器轉運中國
 - summaryJa: 台湾、先端半導体の輸出規制強化を検討。AIサーバーの中国流出も米国と捜査。
 - summaryKo: 대만, 첨단 반도체 수출 통제 강화 검토…AI 서버 중국 유출도 미국과 조사.
@@ -701,12 +701,12 @@ A2 P3 S1: Why is this happening?
     zh: 為什麼會這樣？
 A2 P3 S2: Some people may be sending powerful AI computers to China in secret.
     zh: 有些人可能正偷偷把強大的AI電腦送到中國。
-A2 P3 S3: The computers go to another country first, and then to China.
-    zh: 這些電腦先到另一個國家，然後再到中國。
+A2 P3 S3: They may go to another country first, and then to China.
+    zh: 這些電腦可能先到另一個國家，然後再到中國。
 A2 P3 S4: Taiwan and the US are working together to stop this.
     zh: 台灣和美國正在合作阻止這種事。
 A2 P4 S1: The US also has a plan for new chip rules.
-    zh: 美國也有一項新的晶片規定計畫。
+    zh: 美國也有一項制定晶片新規的計畫。
 A2 P4 S2: Some Taiwanese companies say the plan will not change their work.
     zh: 一些台灣公司說，這項計畫不會改變他們的業務。
 A2 P4 S3: But one company, Gigabyte, is waiting for permission to send some orders.
@@ -721,8 +721,8 @@ B1 P1 S2: The Ministry of Economic Affairs says it is thinking about stricter ex
     zh: 經濟部表示，正在考慮更嚴格的出口管制，類似美國所採用的措施。
 B1 P2 S1: The new rules could cover advanced chips and other high-tech products.
     zh: 新規定可能涵蓋先進晶片和其他高科技產品。
-B1 P2 S2: They would be part of a trade agreement between Taiwan and the US.
-    zh: 這些規定會是台美貿易協定的一部分。
+B1 P2 S2: They would help Taiwan keep its promises in a trade agreement with the US.
+    zh: 這些規定將幫助台灣履行台美貿易協定中的承諾。
 B1 P2 S3: The ministry has already started asking companies for their opinions.
     zh: 經濟部已經開始徵詢企業的意見。
 B1 P3 S1: The government is also worried about smuggling.
@@ -770,7 +770,7 @@ B2 P5 S1: Taiwan's server makers appear calm.
 B2 P5 S2: Quanta and Wistron expect no impact, while Inventec and Compal say it will be limited.
     zh: 廣達和緯創預期不會受到衝擊，英業達和仁寶則表示影響有限。
 B2 P5 S3: Gigabyte, which does up to a quarter of its server business in Southeast Asia, has put some orders on hold until licences are approved.
-    zh: 技嘉的伺服器業務最多有四分之一在東南亞，該公司已暫緩部分訂單，直到許可證獲准。
+    zh: 技嘉的伺服器業務最多有四分之一在東南亞，該公司已暫緩部分訂單，直到許可證核發為止。
 B2 P5 S4: Analysts expect delays and higher costs rather than weaker demand.
     zh: 分析師預期會出現延誤和成本上升，而不是需求減弱。
 
@@ -794,7 +794,7 @@ C1 P4 S2: Approved foundries and packaging plants would lose an exemption they c
 C1 P5 S1: For now, manufacturers are playing down the impact.
     zh: 目前，製造商都淡化其影響。
 C1 P5 S2: Quanta and Wistron foresee no disruption, although Gigabyte has temporarily held back some orders pending licences.
-    zh: 廣達和緯創預料營運不會受到干擾，不過技嘉已暫時保留部分訂單，等候許可證核發。
+    zh: 廣達和緯創預料營運不會受到干擾，不過技嘉已暫緩處理部分訂單，等候許可證核發。
 C1 P5 S3: Analysts anticipate higher compliance costs and later deliveries, but see little sign that overall demand is fading.
     zh: 分析師預期法規遵循成本會上升、交貨會延後，但幾乎看不到整體需求消退的跡象。
 
@@ -805,8 +805,8 @@ IELTS P1 S2: According to the Ministry of Economic Affairs, the proposed measure
     zh: 根據經濟部的說法，擬議中的措施將與美國政策以及雙邊貿易協定下的承諾一致。
 IELTS P2 S1: The scope of the regulations could be broadened to encompass advanced chips and other high-tech goods.
     zh: 法規的範圍可能擴大，涵蓋先進晶片和其他高科技產品。
-IELTS P2 S2: Officials have initiated consultations with industry, a sector on which the economy depends heavily.
-    zh: 官員已開始與業界進行諮詢，而該產業正是經濟高度依賴的部門。
+IELTS P2 S2: Officials have initiated consultations with the semiconductor industry, on which Taiwan's economy depends heavily.
+    zh: 官員已開始與半導體業界進行諮詢，而台灣經濟高度依賴這個產業。
 IELTS P3 S1: The initiative coincides with intensified scrutiny of illicit trade.
     zh: 這項行動推出之際，正值對非法貿易的審查趨嚴。
 IELTS P3 S2: High-end AI servers have allegedly been transferred to China through intermediary countries, thereby circumventing American restrictions.
@@ -830,15 +830,15 @@ date: 2026-12-07 | rank: 2 | topic: 政治 | main level: B2
 file: articles/2026-12-07-tw-2.json
 
 ## title
-Taiwan's Premier Refuses to Sign NT$20,000 Cash Handout Bill
+Taiwan's Premier Refuses to Countersign NT$20,000 Cash Handout Bill
 
 ## summaries
-- summaryEn: Taiwan's premier will not sign a bill giving people NT$20,000 in cash; the Cabinet is offering NT$10,000 instead.
+- summaryEn: Taiwan's premier will not countersign a bill giving people NT$20,000 in cash; the Cabinet is offering NT$10,000 instead.
 - summaryZh: 卓榮泰拒副署普發2萬元 政院改提1萬元 最快農曆年前發放
-- summaryJa: 台湾の行政院長、2万台湾元の現金給付法案への副署を拒否。代わりに1万元を提案。
-- summaryKo: 대만 행정원장, 2만 대만달러 현금 지급 법안 서명 거부…1만 대만달러 대안 제시.
-- summaryEs: El primer ministro de Taiwán se niega a firmar la ayuda de 20.000 dólares taiwaneses y propone una de 10.000.
-- summaryHi: ताइवान के प्रधानमंत्री ने NT$20,000 नकद सहायता विधेयक पर हस्ताक्षर करने से इनकार किया और NT$10,000 का प्रस्ताव रखा।
+- summaryJa: 台湾の行政院長、2万台湾元の現金給付法案への副署を拒否。代わりに1万台湾元を提案。
+- summaryKo: 대만 행정원장, 2만 대만달러 현금 지급 법안 부서(副署) 거부…1만 대만달러 대안 제시.
+- summaryEs: El primer ministro de Taiwán se niega a refrendar la ley que prevé una ayuda de 20.000 dólares taiwaneses y propone otra de 10.000.
+- summaryHi: ताइवान के प्रधानमंत्री ने NT$20,000 नकद सहायता विधेयक पर प्रतिहस्ताक्षर करने से इनकार किया और NT$10,000 का प्रस्ताव रखा।
 
 ## sources
 - Focus Taiwan: https://focustaiwan.tw/politics/202612040006
@@ -862,8 +862,8 @@ A2 P2 S3: It said the economy was very strong this year, so people should get so
     zh: 國民黨說今年經濟非常好，所以人民應該分到一些錢。
 A2 P3 S1: But a new law also needs the premier's signature.
     zh: 但新法律也需要行政院長簽名。
-A2 P3 S2: On Friday, Premier Cho Jung-tai said he would not sign it.
-    zh: 星期五，行政院長卓榮泰說他不會簽署。
+A2 P3 S2: On Friday, Premier Cho Jung-tai said he would not add his signature to it.
+    zh: 星期五，行政院長卓榮泰說他不會副署。
 A2 P3 S3: He said the plan was bad for the country's money.
     zh: 他說這項計畫對國家財政不好。
 A2 P3 S4: The government would have to borrow NT$470 billion.
@@ -880,8 +880,8 @@ A2 P5 S2: If they say yes by 5 January, people may get the money before Lunar Ne
     zh: 如果他們在1月5日前同意，民眾可能在農曆新年前拿到錢。
 
 ## level B1
-B1 P1 S1: Taiwan's premier has refused to sign a bill that would give people NT$20,000 each, or about US$607.
-    zh: 台灣的行政院長拒絕簽署一項法案，該法案原本要發給每人新台幣2萬元，約607美元。
+B1 P1 S1: Taiwan's premier has refused to countersign a bill that would give people NT$20,000 each, or about US$607.
+    zh: 台灣的行政院長拒絕副署一項法案，該法案原本要發給每人新台幣2萬元，約607美元。
 B1 P1 S2: Cho Jung-tai announced the decision in the legislature on Friday.
     zh: 卓榮泰星期五在立法院宣布這項決定。
 B1 P2 S1: The bill was supported by the main opposition party, the KMT, and passed on 20 November, just before the local elections.
@@ -925,7 +925,7 @@ B2 P4 S3: Local media report that this is the 11th time Cho has refused to count
 B2 P5 S1: The Cabinet has proposed a payment of NT$10,000 instead, funded by extra tax revenue from the tech sector.
     zh: 行政院改為提議發放新台幣1萬元，經費來自科技業的額外稅收。
 B2 P5 S2: If the legislature approves it by 5 January and the president signs the budget by 20 January, people could receive the money before Lunar New Year without any new borrowing.
-    zh: 如果立法院在1月5日前批准，且總統在1月20日前簽署預算，民眾就能在農曆新年前領到錢，而且不必新增舉債。
+    zh: 如果立法院在1月5日前批准，且總統在1月20日前簽署預算，民眾就有可能在農曆新年前領到錢，而且不必新增舉債。
 
 ## level C1
 C1 P1 S1: Taiwan's long-running power struggle between the Cabinet and the legislature has flared up again, this time over money that would have gone straight into people's pockets.
@@ -945,7 +945,7 @@ C1 P4 S1: The legal ground is contested, too.
 C1 P4 S2: At least one commentator maintains that the constitution gives the premier no veto through countersigning, whereas the Cabinet insists it is exercising its constitutional powers.
     zh: 至少有一名評論者認為，憲法並未讓行政院長透過副署行使否決權，而行政院則堅稱是在行使憲法賦予的權力。
 C1 P5 S1: As an alternative, the Cabinet has earmarked payments of NT$10,000 in the 2027 budget, financed by a windfall in tax revenue from the tech sector.
-    zh: 作為替代方案，行政院已在2027年預算中編列新台幣1萬元的發放款，經費來自科技業帶來的意外稅收。
+    zh: 作為替代方案，行政院已在2027年預算中編列新台幣1萬元的發放款，經費來自科技業帶來的超出預期的稅收。
 C1 P5 S2: With the KMT and the TPP holding a combined majority, the fate of that plan also rests with the legislature.
     zh: 由於國民黨和民眾黨合計握有多數席次，該計畫的命運也取決於立法院。
 C1 P5 S3: Approval by 5 January could put cash in people's hands before Lunar New Year.
@@ -971,6 +971,6 @@ IELTS P4 S1: Critics have condemned the refusal as detrimental to public welfare
 IELTS P5 S1: The Cabinet has instead proposed a more modest payment of NT$10,000, to be allocated from surplus tax revenue generated by the technology sector.
     zh: 行政院改為提議發放金額較小的新台幣1萬元，由科技業產生的超額稅收中撥付。
 IELTS P5 S2: Provided that the legislature endorses the proposal by 5 January and the budget is promulgated by 20 January, the funds could be distributed prior to Lunar New Year.
-    zh: 只要立法院在1月5日前支持該提案，且預算在1月20日前公布，這筆資金就能在農曆新年前發放。
+    zh: 只要立法院在1月5日前支持該提案，且預算在1月20日前公布，這筆資金就有可能在農曆新年前發放。
 IELTS P5 S3: Since the opposition commands a majority, however, the outcome remains uncertain.
     zh: 然而，由於在野黨握有多數席次，結果仍不明朗。
