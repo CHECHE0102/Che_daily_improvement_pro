@@ -1,0 +1,197 @@
+{
+ "id": "L048",
+ "title": "想吃健康一點",
+ "subtitle": "cut down on・sweet tooth・a takeaway",
+ "level": "B1",
+ "kind": "phrase",
+ "date": "2026-12-07",
+ "teacher": "aoife",
+ "voices": {
+  "T": "zh-TW-HsiaoChenNeural",
+  "TE": "en-IE-EmilyNeural",
+  "A": "en-IE-EmilyNeural",
+  "B": "en-IE-ConnorNeural"
+ },
+ "prosody": {
+  "T": [
+   "+4%",
+   "+0Hz"
+  ],
+  "TE": [
+   "-6%",
+   "+2Hz"
+  ]
+ },
+ "slides": [
+  {
+   "type": "hook",
+   "big": [
+    "少吃垃圾食物",
+    "Cut down",
+    "英文怎麼說？"
+   ],
+   "emoji": "🥗",
+   "lines": [
+    {
+     "v": "T",
+     "say": "想吃健康一點，卻每次都破功？"
+    },
+    {
+     "v": "T",
+     "say": "今天學三句聊飲食的英文！"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "num": "1",
+   "phrase": "cut down on",
+   "meaning": "減少吃",
+   "img": "scene-study",
+   "scene": "scene-welcome",
+   "lines": [
+    {
+     "v": "T",
+     "say": "第一個，cut down on，減少吃某樣東西。"
+    },
+    {
+     "v": "A",
+     "say": "No crisps for you today?",
+     "zh": "今天不吃洋芋片？"
+    },
+    {
+     "v": "B",
+     "say": "I'm cutting down on junk food.",
+     "zh": "我在少吃垃圾食物。"
+    },
+    {
+     "v": "T",
+     "say": "完全不吃是 cut out，比 cut down 更徹底。"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "num": "2",
+   "phrase": "have a sweet tooth",
+   "meaning": "愛吃甜食",
+   "img": "scene-party",
+   "scene": "scene-welcome",
+   "lines": [
+    {
+     "v": "T",
+     "say": "第二個，have a sweet tooth，愛吃甜食。"
+    },
+    {
+     "v": "A",
+     "say": "Another slice of cake? Really?",
+     "zh": "又一塊蛋糕？真的假的？"
+    },
+    {
+     "v": "B",
+     "say": "What can I say? I've a sweet tooth.",
+     "zh": "沒辦法，我就是愛吃甜的。"
+    },
+    {
+     "v": "T",
+     "say": "不是甜的牙齒喔，是天生愛吃甜食的人！"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "num": "3",
+   "phrase": "a takeaway",
+   "meaning": "外帶、外送餐",
+   "img": "scene-rest",
+   "scene": "scene-welcome",
+   "lines": [
+    {
+     "v": "T",
+     "say": "第三個，a takeaway，愛爾蘭說外帶或外送的餐。"
+    },
+    {
+     "v": "A",
+     "say": "I'm too tired to cook tonight.",
+     "zh": "今晚累到不想煮。"
+    },
+    {
+     "v": "B",
+     "say": "Will we get a takeaway?",
+     "zh": "那我們叫外送？"
+    },
+    {
+     "v": "T",
+     "say": "美國說 takeout，愛爾蘭和英國說 takeaway。"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "q": "I've a sweet tooth.",
+   "ask": "她是什麼意思？",
+   "opts": [
+    "她牙齒痛",
+    "她愛吃甜食",
+    "她牙齒很白"
+   ],
+   "ans": 1,
+   "lines": [
+    {
+     "v": "T",
+     "say": "小測驗！朋友這樣說："
+    },
+    {
+     "v": "A",
+     "say": "I've a sweet tooth.",
+     "zh": "？？？"
+    },
+    {
+     "v": "T",
+     "say": "她是什麼意思？A、B、還是 C？"
+    },
+    {
+     "v": "T",
+     "say": "",
+     "cap": "倒數⋯⋯",
+     "pause": 3,
+     "countdown": true
+    },
+    {
+     "v": "T",
+     "say": "答案是 B！have a sweet tooth，就是愛吃甜食。",
+     "reveal": true
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "img": "scene-win",
+   "items": [
+    [
+     "cut down on",
+     "減少吃"
+    ],
+    [
+     "have a sweet tooth",
+     "愛吃甜食"
+    ],
+    [
+     "a takeaway",
+     "外帶、外送餐"
+    ]
+   ],
+   "lines": [
+    {
+     "v": "T",
+     "say": "今天學會了三句聊飲食的英文！"
+    },
+    {
+     "v": "T",
+     "say": "打開 BinBin，每天用一則新聞練英文。我們下次見！",
+     "end": true
+    }
+   ]
+  }
+ ]
+}

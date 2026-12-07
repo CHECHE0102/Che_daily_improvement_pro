@@ -1,0 +1,197 @@
+{
+ "id": "L041",
+ "title": "你是什麼星座？",
+ "subtitle": "star sign・I'm a Leo・Typical Leo!",
+ "level": "B1",
+ "kind": "phrase",
+ "date": "2026-12-07",
+ "teacher": "aoife",
+ "voices": {
+  "T": "zh-TW-HsiaoChenNeural",
+  "TE": "en-IE-EmilyNeural",
+  "A": "en-IE-EmilyNeural",
+  "B": "en-IE-ConnorNeural"
+ },
+ "prosody": {
+  "T": [
+   "+4%",
+   "+0Hz"
+  ],
+  "TE": [
+   "-6%",
+   "+2Hz"
+  ]
+ },
+ "slides": [
+  {
+   "type": "hook",
+   "big": [
+    "聊天被問",
+    "Star sign",
+    "怎麼回答？"
+   ],
+   "emoji": "♌",
+   "lines": [
+    {
+     "v": "T",
+     "say": "在愛爾蘭交朋友，很常被問到星座喔！"
+    },
+    {
+     "v": "T",
+     "say": "今天學三句聊星座的英文！"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "num": "1",
+   "phrase": "What's your star sign?",
+   "meaning": "你是什麼星座？",
+   "img": "scene-party",
+   "scene": "scene-welcome",
+   "lines": [
+    {
+     "v": "T",
+     "say": "第一句，What's your star sign? 問對方星座。"
+    },
+    {
+     "v": "A",
+     "say": "So, what's your star sign?",
+     "zh": "所以你是什麼星座？"
+    },
+    {
+     "v": "B",
+     "say": "Not sure. My birthday's in March.",
+     "zh": "不確定耶，我生日在三月。"
+    },
+    {
+     "v": "T",
+     "say": "星座英文是 star sign，也可以只說 sign。"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "num": "2",
+   "phrase": "I'm a Leo",
+   "meaning": "我是獅子座",
+   "img": "scene-win",
+   "scene": "scene-welcome",
+   "lines": [
+    {
+     "v": "T",
+     "say": "第二句，說自己的星座：I'm a Leo，前面要加 a。"
+    },
+    {
+     "v": "A",
+     "say": "I'm a Leo, born in August.",
+     "zh": "我是獅子座，八月生的。"
+    },
+    {
+     "v": "B",
+     "say": "Ah, that explains a lot!",
+     "zh": "啊，難怪！"
+    },
+    {
+     "v": "T",
+     "say": "牡羊座 Aries 是母音開頭，要說 I'm an Aries。"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "num": "3",
+   "phrase": "Typical Leo!",
+   "meaning": "果然是獅子座！",
+   "img": "scene-quiz",
+   "scene": "scene-welcome",
+   "lines": [
+    {
+     "v": "T",
+     "say": "第三句，Typical Leo! 意思是「果然是獅子座」。"
+    },
+    {
+     "v": "A",
+     "say": "I love being the centre of attention.",
+     "zh": "我超愛當大家的焦點。"
+    },
+    {
+     "v": "B",
+     "say": "Typical Leo!",
+     "zh": "果然是獅子座！"
+    },
+    {
+     "v": "T",
+     "say": "typical 加星座，就是開玩笑說很符合星座個性。"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "q": "Typical Scorpio!",
+   "ask": "朋友這樣說，是什麼意思？",
+   "opts": [
+    "天蠍座很普通",
+    "果然是天蠍座",
+    "你不是天蠍座"
+   ],
+   "ans": 1,
+   "lines": [
+    {
+     "v": "T",
+     "say": "小測驗！朋友這樣說："
+    },
+    {
+     "v": "A",
+     "say": "Typical Scorpio!",
+     "zh": "？？？"
+    },
+    {
+     "v": "T",
+     "say": "朋友這樣說，是什麼意思？A、B、還是 C？"
+    },
+    {
+     "v": "T",
+     "say": "",
+     "cap": "倒數⋯⋯",
+     "pause": 3,
+     "countdown": true
+    },
+    {
+     "v": "T",
+     "say": "答案是 B！Typical Scorpio，就是「果然是天蠍座」。",
+     "reveal": true
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "img": "scene-win",
+   "items": [
+    [
+     "What's your star sign?",
+     "你是什麼星座？"
+    ],
+    [
+     "I'm a Leo",
+     "我是獅子座"
+    ],
+    [
+     "Typical Leo!",
+     "果然是獅子座！"
+    ]
+   ],
+   "lines": [
+    {
+     "v": "T",
+     "say": "今天學會了三句聊星座的英文！"
+    },
+    {
+     "v": "T",
+     "say": "打開 BinBin，每天用一則新聞練英文。我們下次見！",
+     "end": true
+    }
+   ]
+  }
+ ]
+}
