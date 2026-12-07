@@ -1,0 +1,197 @@
+{
+ "id": "L043",
+ "title": "今天運勢如何？",
+ "subtitle": "horoscope・Mercury retrograde・I don't buy it",
+ "level": "B1",
+ "kind": "phrase",
+ "date": "2026-12-07",
+ "teacher": "aoife",
+ "voices": {
+  "T": "zh-TW-HsiaoChenNeural",
+  "TE": "en-IE-EmilyNeural",
+  "A": "en-IE-EmilyNeural",
+  "B": "en-IE-ConnorNeural"
+ },
+ "prosody": {
+  "T": [
+   "+4%",
+   "+0Hz"
+  ],
+  "TE": [
+   "-6%",
+   "+2Hz"
+  ]
+ },
+ "slides": [
+  {
+   "type": "hook",
+   "big": [
+    "今天的運勢",
+    "Horoscope",
+    "英文怎麼說？"
+   ],
+   "emoji": "🔮",
+   "lines": [
+    {
+     "v": "T",
+     "say": "你會看每天的星座運勢嗎？"
+    },
+    {
+     "v": "T",
+     "say": "今天學三句跟運勢有關的英文！"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "num": "1",
+   "phrase": "horoscope",
+   "meaning": "星座運勢",
+   "img": "scene-read",
+   "scene": "scene-welcome",
+   "lines": [
+    {
+     "v": "T",
+     "say": "第一個，horoscope，就是星座運勢。"
+    },
+    {
+     "v": "A",
+     "say": "My horoscope says I'll meet someone new.",
+     "zh": "我的運勢說我會認識新朋友。"
+    },
+    {
+     "v": "B",
+     "say": "Ooh, maybe at work today!",
+     "zh": "喔～說不定今天在公司！"
+    },
+    {
+     "v": "T",
+     "say": "my horoscope says 後面直接接運勢內容。"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "num": "2",
+   "phrase": "Mercury is in retrograde",
+   "meaning": "水逆",
+   "img": "scene-rest",
+   "scene": "scene-welcome",
+   "lines": [
+    {
+     "v": "T",
+     "say": "第二個，水逆！英文是 Mercury is in retrograde。"
+    },
+    {
+     "v": "A",
+     "say": "My laptop crashed again today.",
+     "zh": "我的筆電今天又當機了。"
+    },
+    {
+     "v": "B",
+     "say": "Mercury must be in retrograde!",
+     "zh": "一定是水逆！"
+    },
+    {
+     "v": "T",
+     "say": "倒楣的時候怪水逆，英文母語者也會這樣開玩笑。"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "num": "3",
+   "phrase": "I don't buy it",
+   "meaning": "我才不信",
+   "img": "scene-quiz",
+   "scene": "scene-welcome",
+   "lines": [
+    {
+     "v": "T",
+     "say": "第三個，I don't buy it，不是不買，是「我不信」。"
+    },
+    {
+     "v": "A",
+     "say": "The stars say it's my lucky week.",
+     "zh": "星星說這週是我的幸運週。"
+    },
+    {
+     "v": "B",
+     "say": "Ah, I don't buy it.",
+     "zh": "哎，我才不信。"
+    },
+    {
+     "v": "T",
+     "say": "buy 在這裡是相信，也可以說 I don't buy that。"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "q": "I don't buy it.",
+   "ask": "朋友這樣說，是什麼意思？",
+   "opts": [
+    "我不想買",
+    "我買不起",
+    "我不相信"
+   ],
+   "ans": 2,
+   "lines": [
+    {
+     "v": "T",
+     "say": "小測驗！朋友這樣說："
+    },
+    {
+     "v": "A",
+     "say": "I don't buy it.",
+     "zh": "？？？"
+    },
+    {
+     "v": "T",
+     "say": "朋友這樣說，是什麼意思？A、B、還是 C？"
+    },
+    {
+     "v": "T",
+     "say": "",
+     "cap": "倒數⋯⋯",
+     "pause": 3,
+     "countdown": true
+    },
+    {
+     "v": "T",
+     "say": "答案是 C！I don't buy it，就是「我不相信」。",
+     "reveal": true
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "img": "scene-win",
+   "items": [
+    [
+     "horoscope",
+     "星座運勢"
+    ],
+    [
+     "Mercury is in retrograde",
+     "水逆"
+    ],
+    [
+     "I don't buy it",
+     "我才不信"
+    ]
+   ],
+   "lines": [
+    {
+     "v": "T",
+     "say": "今天學會了三句聊運勢的英文！"
+    },
+    {
+     "v": "T",
+     "say": "打開 BinBin，每天用一則新聞練英文。我們下次見！",
+     "end": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,197 @@
+{
+ "id": "L044",
+ "title": "你們合不合？",
+ "subtitle": "compatible・we clicked・opposites attract",
+ "level": "B1",
+ "kind": "phrase",
+ "date": "2026-12-07",
+ "teacher": "aoife",
+ "voices": {
+  "T": "zh-TW-HsiaoChenNeural",
+  "TE": "en-IE-EmilyNeural",
+  "A": "en-IE-EmilyNeural",
+  "B": "en-IE-ConnorNeural"
+ },
+ "prosody": {
+  "T": [
+   "+4%",
+   "+0Hz"
+  ],
+  "TE": [
+   "-6%",
+   "+2Hz"
+  ]
+ },
+ "slides": [
+  {
+   "type": "hook",
+   "big": [
+    "你們兩個",
+    "Compatible",
+    "合不合？"
+   ],
+   "emoji": "💞",
+   "lines": [
+    {
+     "v": "T",
+     "say": "朋友總愛問：你們兩個星座合不合？"
+    },
+    {
+     "v": "T",
+     "say": "今天學三句聊「合不合」的英文！"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "num": "1",
+   "phrase": "compatible",
+   "meaning": "合得來",
+   "img": "scene-party",
+   "scene": "scene-welcome",
+   "lines": [
+    {
+     "v": "T",
+     "say": "第一個，compatible，合得來、很配。"
+    },
+    {
+     "v": "A",
+     "say": "Are Leos and Libras compatible?",
+     "zh": "獅子座跟天秤座合嗎？"
+    },
+    {
+     "v": "B",
+     "say": "Apparently they're a great match.",
+     "zh": "聽說超配的。"
+    },
+    {
+     "v": "T",
+     "say": "a great match 也是「很配」，可以一起記。"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "num": "2",
+   "phrase": "We clicked",
+   "meaning": "一見面就很合",
+   "img": "scene-win",
+   "scene": "scene-welcome",
+   "lines": [
+    {
+     "v": "T",
+     "say": "第二個，we clicked，一見面就很合拍。"
+    },
+    {
+     "v": "A",
+     "say": "How did you two become friends?",
+     "zh": "你們兩個怎麼變朋友的？"
+    },
+    {
+     "v": "B",
+     "say": "We just clicked on the first day.",
+     "zh": "第一天就超合拍。"
+    },
+    {
+     "v": "T",
+     "say": "click 就像拼圖喀一聲對上，很形象吧！"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "num": "3",
+   "phrase": "opposites attract",
+   "meaning": "個性相反更相吸",
+   "img": "scene-welcome",
+   "scene": "scene-welcome",
+   "lines": [
+    {
+     "v": "T",
+     "say": "第三個，opposites attract，個性相反反而相吸。"
+    },
+    {
+     "v": "A",
+     "say": "She's so loud and he's so quiet.",
+     "zh": "她超吵，他超安靜。"
+    },
+    {
+     "v": "B",
+     "say": "Well, opposites attract!",
+     "zh": "嘛，相反才會相吸！"
+    },
+    {
+     "v": "T",
+     "say": "個性差很多卻很合的一對，就用這句。"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "q": "We just clicked.",
+   "ask": "這是什麼意思？",
+   "opts": [
+    "我們吵架了",
+    "我們很合拍",
+    "我們按了按鈕"
+   ],
+   "ans": 1,
+   "lines": [
+    {
+     "v": "T",
+     "say": "小測驗！朋友這樣說："
+    },
+    {
+     "v": "A",
+     "say": "We just clicked.",
+     "zh": "？？？"
+    },
+    {
+     "v": "T",
+     "say": "這是什麼意思？A、B、還是 C？"
+    },
+    {
+     "v": "T",
+     "say": "",
+     "cap": "倒數⋯⋯",
+     "pause": 3,
+     "countdown": true
+    },
+    {
+     "v": "T",
+     "say": "答案是 B！we clicked，就是一見面就很合拍。",
+     "reveal": true
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "img": "scene-win",
+   "items": [
+    [
+     "compatible",
+     "合得來"
+    ],
+    [
+     "We clicked",
+     "一見面就很合"
+    ],
+    [
+     "opposites attract",
+     "個性相反更相吸"
+    ]
+   ],
+   "lines": [
+    {
+     "v": "T",
+     "say": "今天學會了三句聊「合不合」的英文！"
+    },
+    {
+     "v": "T",
+     "say": "打開 BinBin，每天用一則新聞練英文。我們下次見！",
+     "end": true
+    }
+   ]
+  }
+ ]
+}

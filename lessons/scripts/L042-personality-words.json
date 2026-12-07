@@ -1,0 +1,197 @@
+{
+ "id": "L042",
+ "title": "星座個性怎麼說？",
+ "subtitle": "stubborn・outgoing・down-to-earth",
+ "level": "B1",
+ "kind": "phrase",
+ "date": "2026-12-07",
+ "teacher": "aoife",
+ "voices": {
+  "T": "zh-TW-HsiaoChenNeural",
+  "TE": "en-IE-EmilyNeural",
+  "A": "en-IE-EmilyNeural",
+  "B": "en-IE-ConnorNeural"
+ },
+ "prosody": {
+  "T": [
+   "+4%",
+   "+0Hz"
+  ],
+  "TE": [
+   "-6%",
+   "+2Hz"
+  ]
+ },
+ "slides": [
+  {
+   "type": "hook",
+   "big": [
+    "金牛座很固執？",
+    "stubborn",
+    "還有哪些？"
+   ],
+   "emoji": "🐂",
+   "lines": [
+    {
+     "v": "T",
+     "say": "聊星座，一定會聊到個性！"
+    },
+    {
+     "v": "T",
+     "say": "今天學三個形容個性的英文。"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "num": "1",
+   "phrase": "stubborn",
+   "meaning": "固執、很拗",
+   "img": "scene-study",
+   "scene": "scene-welcome",
+   "lines": [
+    {
+     "v": "T",
+     "say": "第一個，stubborn，固執、很拗。"
+    },
+    {
+     "v": "A",
+     "say": "He won't change his mind. So stubborn!",
+     "zh": "他就是不改主意，超固執！"
+    },
+    {
+     "v": "B",
+     "say": "Well, he is a Taurus.",
+     "zh": "嗯，他是金牛座嘛。"
+    },
+    {
+     "v": "T",
+     "say": "Taurus 是金牛座，常被開玩笑說 stubborn。"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "num": "2",
+   "phrase": "outgoing",
+   "meaning": "外向、很好聊",
+   "img": "scene-party",
+   "scene": "scene-welcome",
+   "lines": [
+    {
+     "v": "T",
+     "say": "第二個，outgoing，外向、很好聊。"
+    },
+    {
+     "v": "A",
+     "say": "She chats to everyone at parties.",
+     "zh": "她在派對上跟每個人聊天。"
+    },
+    {
+     "v": "B",
+     "say": "Yeah, she's really outgoing.",
+     "zh": "對啊，她真的很外向。"
+    },
+    {
+     "v": "T",
+     "say": "相反可以說 shy 害羞，或 a bit quiet 比較安靜。"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "num": "3",
+   "phrase": "down-to-earth",
+   "meaning": "實在、不做作",
+   "img": "scene-welcome",
+   "scene": "scene-welcome",
+   "lines": [
+    {
+     "v": "T",
+     "say": "第三個，down-to-earth，實在、不做作。"
+    },
+    {
+     "v": "A",
+     "say": "I thought he'd be posh, but he's lovely.",
+     "zh": "我以為他很跩，結果人超好。"
+    },
+    {
+     "v": "B",
+     "say": "Yeah, he's very down-to-earth.",
+     "zh": "對，他很實在、不做作。"
+    },
+    {
+     "v": "T",
+     "say": "這是稱讚人的好話，很適合用在朋友身上。"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "q": "She's very outgoing.",
+   "ask": "她是怎樣的人？",
+   "opts": [
+    "很外向",
+    "很害羞",
+    "很固執"
+   ],
+   "ans": 0,
+   "lines": [
+    {
+     "v": "T",
+     "say": "小測驗！朋友這樣說："
+    },
+    {
+     "v": "A",
+     "say": "She's very outgoing.",
+     "zh": "？？？"
+    },
+    {
+     "v": "T",
+     "say": "她是怎樣的人？A、B、還是 C？"
+    },
+    {
+     "v": "T",
+     "say": "",
+     "cap": "倒數⋯⋯",
+     "pause": 3,
+     "countdown": true
+    },
+    {
+     "v": "T",
+     "say": "答案是 A！outgoing，就是很外向、很好聊。",
+     "reveal": true
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "img": "scene-win",
+   "items": [
+    [
+     "stubborn",
+     "固執、很拗"
+    ],
+    [
+     "outgoing",
+     "外向、很好聊"
+    ],
+    [
+     "down-to-earth",
+     "實在、不做作"
+    ]
+   ],
+   "lines": [
+    {
+     "v": "T",
+     "say": "今天學會了三個形容個性的英文！"
+    },
+    {
+     "v": "T",
+     "say": "打開 BinBin，每天用一則新聞練英文。我們下次見！",
+     "end": true
+    }
+   ]
+  }
+ ]
+}
