@@ -1,0 +1,195 @@
+{
+ "date": "2026-12-07",
+ "items": {
+  "2026-12-07": [
+   {
+    "type": "main",
+    "q": "Which statement best summarises the passage?",
+    "opts": [
+     "The Health Minister has resigned after losing a confidence vote in the Dáil.",
+     "An opinion poll shows that Sinn Féin would win the next general election.",
+     "A poll shows that most voters lack confidence in the Health Minister, whose future depends on a forthcoming Dáil vote.",
+     "The HSE board has been blamed by most voters for the recent instability in the health service."
+    ],
+    "a": 2,
+    "exp": "The passage opens with \"A substantial majority of Irish voters have no confidence in Health Minister Jennifer Carroll MacNeill\" and closes by saying her future is \"contingent upon the outcome of a no-confidence motion\". The vote has not yet taken place (A); party support is only a supporting detail (B); and only 30% \"identified the HSE board\" (D)."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred from the poll results about responsibility for the instability in the HSE?",
+    "opts": [
+     "Most respondents blamed the Government as a whole.",
+     "Although the minister was the most common answer, fewer than half of respondents held her mainly responsible.",
+     "Respondents who lacked confidence in the minister all blamed her for the instability.",
+     "The HSE board was blamed by more people than the minister was."
+    ],
+    "a": 1,
+    "exp": "The passage says \"Approximately 36% of respondents attributed primary responsibility to the minister, compared with 30% who identified the HSE board and 20% who identified the Government.\" So she was the top answer, but well short of half. The Government was named by only 20% (A), the board by fewer people than the minister (D), and 64% lacked confidence in her while only 36% blamed her most, so (C) cannot be right."
+   },
+   {
+    "type": "tone",
+    "q": "How would you describe the public position of the Taoiseach and the Tánaiste towards the minister?",
+    "opts": [
+     "Supportive",
+     "Openly critical",
+     "Undecided",
+     "Indifferent"
+    ],
+    "a": 0,
+    "exp": "The passage states that the two leaders \"maintain that they have full confidence in their colleague\", which is a clear expression of support rather than criticism, doubt or indifference."
+   }
+  ],
+  "2026-12-07-2": [
+   {
+    "type": "main",
+    "q": "What is the passage mainly about?",
+    "opts": [
+     "The UN has decided to end its peacekeeping missions around the world.",
+     "Ireland will hold a referendum on sending troops overseas.",
+     "Fianna Fáil TDs have blocked a bill on the deployment of Irish troops.",
+     "The Government seems to have enough support to change the rules on sending Irish troops abroad, despite opposition criticism."
+    ],
+    "a": 3,
+    "exp": "The first sentence says the Government \"appears to have obtained sufficient parliamentary support to abolish the 'triple lock'\", and the last paragraph reports that opposition parties \"contend that the revisions are inadequate\". The UN simply \"has not established a new peacekeeping mission since 2014\" (A); a referendum is only what the opposition wants (B); and the group of Fianna Fáil TDs \"has subsequently agreed to endorse the bill\" (C)."
+   },
+   {
+    "type": "infer",
+    "q": "If the bill became law as described, which deployment could go ahead without a Dáil vote?",
+    "opts": [
+     "A peacekeeping mission involving 40 Irish personnel",
+     "A peacekeeping mission involving 80 Irish personnel",
+     "Any peacekeeping mission, whatever its size",
+     "No deployment of more than 12 personnel"
+    ],
+    "a": 0,
+    "exp": "The bill \"would permit the deployment of up to 50 personnel without a Dáil vote\", so 40 is within the limit, while 80 is above it (B) and size clearly matters (C). The limit of 12 belongs to the \"existing legislation\", not to the proposed rules (D)."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer mention the Defence Minister's commitment to introduce amendments?",
+    "opts": [
+     "To show that the bill has been abandoned",
+     "To explain why some TDs who had doubts now support the bill",
+     "To prove that the opposition parties are satisfied with the changes",
+     "To argue that the UN should have no role in Irish defence policy"
+    ],
+    "a": 1,
+    "exp": "The TDs \"initially expressed reservations\" but agreed to endorse the bill, and the writer links this directly to the amendments: \"This follows a commitment by Defence Minister Helen McEntee to introduce amendments\". The bill is still progressing (A), the opposition finds the revisions \"inadequate\" (C), and the writer takes no side on the role of the UN (D)."
+   }
+  ],
+  "2026-12-07-3": [
+   {
+    "type": "main",
+    "q": "Which statement best captures the main point of the passage?",
+    "opts": [
+     "Aer Lingus is to meet unions as a deadline approaches in its plan to cut 500 jobs.",
+     "Aer Lingus has closed its head office at Dublin Airport.",
+     "Aer Lingus pilots have gone on strike over compulsory redundancies.",
+     "Aer Lingus has made a loss for the first time in its history."
+    ],
+    "a": 0,
+    "exp": "The opening sentence says Aer Lingus \"is scheduled to hold discussions with trade unions this week as a significant deadline approaches in its programme to eliminate 500 positions.\" The head office is losing positions, not closing (B); no strike is mentioned (C); and the company still made a profit of \"€108 million\" (D)."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about the voluntary redundancy scheme for head office staff?",
+    "opts": [
+     "It had attracted more applicants than the company could accept by mid-November.",
+     "It offers every applicant exactly €180,000.",
+     "It had not attracted enough applicants by mid-November, despite the compensation on offer.",
+     "It was closed to new applicants in the middle of last month."
+    ],
+    "a": 2,
+    "exp": "Compensation of \"up to €180,000 is available\", but \"by the middle of last month the number of applications remained insufficient.\" That rules out too many applicants (A). \"Up to\" means the sum varies (B), and employees still \"have until later this week to apply\" (D)."
+   },
+   {
+    "type": "tone",
+    "q": "Which phrase best describes the unions' stance on the job cuts, as reported in the passage?",
+    "opts": [
+     "Enthusiastic about the savings",
+     "Unconcerned about how the cuts are made",
+     "Willing to accept compulsory redundancies",
+     "Firm that nobody should be forced to leave"
+    ],
+    "a": 3,
+    "exp": "The passage says the unions \"insist that all departures must be voluntary rather than compulsory.\" The verb \"insist\" signals a firm position, which contradicts (B) and (C), and no enthusiasm is expressed (A)."
+   }
+  ],
+  "2026-12-07-4": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "Credit unions have decided to stop lending money before Christmas.",
+     "Many people in Ireland have less to spend this Christmas, and the pressure may push some towards expensive borrowing.",
+     "Most Irish families plan to spend more on gifts than they did last year.",
+     "Charities are offering low-cost loans to families at Christmas."
+    ],
+    "a": 1,
+    "exp": "The passage reports that \"Half of consumers in Ireland possess less purchasing power this Christmas than they did a year ago\" and warns that such pressure may \"encourage reliance on high-cost credit\". Credit unions appear only as the source of the research (A), no rise in gift spending is reported (C), and no charity is said to offer loans (D)."
+   },
+   {
+    "type": "infer",
+    "q": "What does the mother's experience suggest about borrowing from an unregistered moneylender?",
+    "opts": [
+     "It is usually cheaper than borrowing from a bank.",
+     "It is available only to large families.",
+     "It allows borrowers to delay repayment for two years.",
+     "It can cost a borrower far more than the sum originally borrowed."
+    ],
+    "a": 3,
+    "exp": "She borrowed \"just over €1,000\" and \"Her repayments ultimately exceeded twice the value of the original loan.\" The passage makes no comparison with banks (A), does not say such loans are limited to large families (B), and \"two years ago\" is when she took out the loan, not a repayment delay (C)."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer include Barnardos' comments at the end?",
+    "opts": [
+     "To criticise parents who buy gifts for their children",
+     "To advertise a new savings product",
+     "To offer families advice and reassurance in response to the pressure described",
+     "To show that the survey results are wrong"
+    ],
+    "a": 2,
+    "exp": "Barnardos \"advises families to refrain from using moneylenders\" and stresses that \"time spent together is of greater benefit to children than material gifts.\" This is advice and reassurance, not criticism of parents (A), advertising (B) or a challenge to the survey (D)."
+   }
+  ],
+  "2026-12-07-world": [
+   {
+    "type": "main",
+    "q": "Which statement best summarises the passage?",
+    "opts": [
+     "Benjamin Netanyahu has formed a unity government with Gadi Eisenkot.",
+     "Israel will hold a new election because no party won a majority.",
+     "Gadi Eisenkot has announced a government that could replace Netanyahu's, but it must first win a confidence vote.",
+     "Gadi Eisenkot has already been confirmed as prime minister by the Knesset."
+    ],
+    "a": 2,
+    "exp": "Mr Eisenkot \"has announced the formation of a government that could potentially conclude Benjamin Netanyahu's tenure\", but his appointment is \"contingent upon a confidence vote in Israel's parliament\". The vote has not yet been held (D), no unity government has been agreed (A), and no new election is mentioned (B)."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about the proposed coalition?",
+    "opts": [
+     "It may be difficult to hold together because its members want different things.",
+     "It would be made up of a single party with a clear majority.",
+     "It has already settled every question about military service.",
+     "It has the support of Likud."
+    ],
+    "a": 0,
+    "exp": "The coalition \"would depend on the cooperation of groups with substantially different political objectives\", which suggests that unity could be hard to maintain. \"No party obtained a majority\" (B), talks on military service exemptions \"remained incomplete on Sunday\" (C), and Likud has stated \"its intention to bring the new administration down\" (D)."
+   },
+   {
+    "type": "tone",
+    "q": "How would you describe the writer's tone in reporting the dispute between Mr Eisenkot and Mr Netanyahu?",
+    "opts": [
+     "Strongly supportive of Mr Netanyahu",
+     "Neutral and factual",
+     "Mocking towards both men",
+     "Openly celebratory about a change of leader"
+    ],
+    "a": 1,
+    "exp": "The writer reports each side's position with neutral verbs: Mr Netanyahu \"advocated a unity government\", while Mr Eisenkot, \"by contrast, maintains that Likud consistently rejected his proposals for unity\". No side is praised (A, D) or ridiculed (C)."
+   }
+  ]
+ }
+}
