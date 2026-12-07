@@ -1,0 +1,197 @@
+{
+ "id": "L047",
+ "title": "開始運動吧！",
+ "subtitle": "work out・get in shape・I'm wrecked",
+ "level": "B1",
+ "kind": "phrase",
+ "date": "2026-12-07",
+ "teacher": "aoife",
+ "voices": {
+  "T": "zh-TW-HsiaoChenNeural",
+  "TE": "en-IE-EmilyNeural",
+  "A": "en-IE-EmilyNeural",
+  "B": "en-IE-ConnorNeural"
+ },
+ "prosody": {
+  "T": [
+   "+4%",
+   "+0Hz"
+  ],
+  "TE": [
+   "-6%",
+   "+2Hz"
+  ]
+ },
+ "slides": [
+  {
+   "type": "hook",
+   "big": [
+    "新年新希望",
+    "Get in shape",
+    "英文怎麼說？"
+   ],
+   "emoji": "💪",
+   "lines": [
+    {
+     "v": "T",
+     "say": "新年快到了，你也想開始運動嗎？"
+    },
+    {
+     "v": "T",
+     "say": "今天學三句運動健身的英文！"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "num": "1",
+   "phrase": "work out",
+   "meaning": "健身、運動",
+   "img": "scene-win",
+   "scene": "scene-welcome",
+   "lines": [
+    {
+     "v": "T",
+     "say": "第一個，work out，去健身、運動。"
+    },
+    {
+     "v": "A",
+     "say": "Do you work out?",
+     "zh": "你有在健身嗎？"
+    },
+    {
+     "v": "B",
+     "say": "Yeah, I go to the gym three times a week.",
+     "zh": "有啊，一週去健身房三次。"
+    },
+    {
+     "v": "T",
+     "say": "名詞是 a workout，例如 a quick workout。"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "num": "2",
+   "phrase": "get in shape",
+   "meaning": "把身體練好",
+   "img": "scene-study",
+   "scene": "scene-welcome",
+   "lines": [
+    {
+     "v": "T",
+     "say": "第二個，get in shape，把身體練好、變健康。"
+    },
+    {
+     "v": "A",
+     "say": "Why are you walking to work now?",
+     "zh": "你為什麼現在走路上班？"
+    },
+    {
+     "v": "B",
+     "say": "I'm trying to get in shape.",
+     "zh": "我想把身體練好。"
+    },
+    {
+     "v": "T",
+     "say": "相反是 out of shape，體能變差、身材走樣。"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "num": "3",
+   "phrase": "I'm wrecked",
+   "meaning": "累爆了",
+   "img": "scene-rest",
+   "scene": "scene-welcome",
+   "lines": [
+    {
+     "v": "T",
+     "say": "第三個，I'm wrecked，愛爾蘭人說累到不行。"
+    },
+    {
+     "v": "A",
+     "say": "How was your first spin class?",
+     "zh": "第一次飛輪課怎麼樣？"
+    },
+    {
+     "v": "B",
+     "say": "Brilliant, but I'm wrecked now.",
+     "zh": "超棒，但我現在累爆了。"
+    },
+    {
+     "v": "T",
+     "say": "wrecked 本來是「毀壞」，愛爾蘭口語就是超累。"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "q": "I'm wrecked after the gym.",
+   "ask": "他是什麼意思？",
+   "opts": [
+    "他受傷了",
+    "他累爆了",
+    "他把健身房弄壞了"
+   ],
+   "ans": 1,
+   "lines": [
+    {
+     "v": "T",
+     "say": "小測驗！朋友這樣說："
+    },
+    {
+     "v": "A",
+     "say": "I'm wrecked after the gym.",
+     "zh": "？？？"
+    },
+    {
+     "v": "T",
+     "say": "他是什麼意思？A、B、還是 C？"
+    },
+    {
+     "v": "T",
+     "say": "",
+     "cap": "倒數⋯⋯",
+     "pause": 3,
+     "countdown": true
+    },
+    {
+     "v": "T",
+     "say": "答案是 B！I'm wrecked，就是累爆了。",
+     "reveal": true
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "img": "scene-win",
+   "items": [
+    [
+     "work out",
+     "健身、運動"
+    ],
+    [
+     "get in shape",
+     "把身體練好"
+    ],
+    [
+     "I'm wrecked",
+     "累爆了"
+    ]
+   ],
+   "lines": [
+    {
+     "v": "T",
+     "say": "今天學會了三句運動健身的英文！"
+    },
+    {
+     "v": "T",
+     "say": "打開 BinBin，每天用一則新聞練英文。我們下次見！",
+     "end": true
+    }
+   ]
+  }
+ ]
+}

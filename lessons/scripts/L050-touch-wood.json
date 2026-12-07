@@ -1,0 +1,197 @@
+{
+ "id": "L050",
+ "title": "愛爾蘭人的好運迷信",
+ "subtitle": "touch wood・fingers crossed・one for sorrow",
+ "level": "B1",
+ "kind": "phrase",
+ "date": "2026-12-07",
+ "teacher": "aoife",
+ "voices": {
+  "T": "zh-TW-HsiaoChenNeural",
+  "TE": "en-IE-EmilyNeural",
+  "A": "en-IE-EmilyNeural",
+  "B": "en-IE-ConnorNeural"
+ },
+ "prosody": {
+  "T": [
+   "+4%",
+   "+0Hz"
+  ],
+  "TE": [
+   "-6%",
+   "+2Hz"
+  ]
+ },
+ "slides": [
+  {
+   "type": "hook",
+   "big": [
+    "看到喜鵲",
+    "One for sorrow",
+    "是什麼意思？"
+   ],
+   "emoji": "🐦",
+   "lines": [
+    {
+     "v": "T",
+     "say": "愛爾蘭人看到喜鵲，會跟牠打招呼！"
+    },
+    {
+     "v": "T",
+     "say": "今天學三句跟好運有關的英文。"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "num": "1",
+   "phrase": "touch wood",
+   "meaning": "摸木頭保平安",
+   "img": "scene-welcome",
+   "scene": "scene-welcome",
+   "lines": [
+    {
+     "v": "T",
+     "say": "第一個，touch wood，說了好事就摸木頭，怕破功。"
+    },
+    {
+     "v": "A",
+     "say": "I haven't been sick all year.",
+     "zh": "我今年都沒生病。"
+    },
+    {
+     "v": "B",
+     "say": "Touch wood!",
+     "zh": "摸摸木頭，保佑！"
+    },
+    {
+     "v": "T",
+     "say": "美國人說 knock on wood，意思一樣。"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "num": "2",
+   "phrase": "fingers crossed",
+   "meaning": "祈求好運",
+   "img": "scene-quiz",
+   "scene": "scene-welcome",
+   "lines": [
+    {
+     "v": "T",
+     "say": "第二個，fingers crossed，手指交叉，祈求好運。"
+    },
+    {
+     "v": "A",
+     "say": "I've a job interview tomorrow.",
+     "zh": "我明天有面試。"
+    },
+    {
+     "v": "B",
+     "say": "Fingers crossed for you!",
+     "zh": "祝你好運！"
+    },
+    {
+     "v": "T",
+     "say": "說的時候，可以把食指和中指交叉。"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "num": "3",
+   "phrase": "one for sorrow",
+   "meaning": "一隻喜鵲＝不吉利",
+   "img": "scene-bell",
+   "scene": "scene-welcome",
+   "lines": [
+    {
+     "v": "T",
+     "say": "第三個，愛爾蘭童謠：one for sorrow, two for joy。"
+    },
+    {
+     "v": "A",
+     "say": "Look, a magpie! One for sorrow.",
+     "zh": "你看，一隻喜鵲！代表悲傷。"
+    },
+    {
+     "v": "B",
+     "say": "Quick, say 'Morning, Mr Magpie'!",
+     "zh": "快，跟喜鵲先生說早安！"
+    },
+    {
+     "v": "T",
+     "say": "看到一隻喜鵲，愛爾蘭人會跟牠問好來化解。"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "q": "Fingers crossed!",
+   "ask": "朋友這樣說，是什麼意思？",
+   "opts": [
+    "手指受傷了",
+    "祝你好運",
+    "我不相信"
+   ],
+   "ans": 1,
+   "lines": [
+    {
+     "v": "T",
+     "say": "小測驗！朋友這樣說："
+    },
+    {
+     "v": "A",
+     "say": "Fingers crossed!",
+     "zh": "？？？"
+    },
+    {
+     "v": "T",
+     "say": "朋友這樣說，是什麼意思？A、B、還是 C？"
+    },
+    {
+     "v": "T",
+     "say": "",
+     "cap": "倒數⋯⋯",
+     "pause": 3,
+     "countdown": true
+    },
+    {
+     "v": "T",
+     "say": "答案是 B！fingers crossed，就是祝你好運。",
+     "reveal": true
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "img": "scene-win",
+   "items": [
+    [
+     "touch wood",
+     "摸木頭保平安"
+    ],
+    [
+     "fingers crossed",
+     "祈求好運"
+    ],
+    [
+     "one for sorrow",
+     "一隻喜鵲＝不吉利"
+    ]
+   ],
+   "lines": [
+    {
+     "v": "T",
+     "say": "今天學會了三句跟好運有關的英文！"
+    },
+    {
+     "v": "T",
+     "say": "打開 BinBin，每天用一則新聞練英文。我們下次見！",
+     "end": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,197 @@
+{
+ "id": "L046",
+ "title": "身體有點不舒服",
+ "subtitle": "under the weather・coming down with・splitting headache",
+ "level": "B1",
+ "kind": "phrase",
+ "date": "2026-12-07",
+ "teacher": "aoife",
+ "voices": {
+  "T": "zh-TW-HsiaoChenNeural",
+  "TE": "en-IE-EmilyNeural",
+  "A": "en-IE-EmilyNeural",
+  "B": "en-IE-ConnorNeural"
+ },
+ "prosody": {
+  "T": [
+   "+4%",
+   "+0Hz"
+  ],
+  "TE": [
+   "-6%",
+   "+2Hz"
+  ]
+ },
+ "slides": [
+  {
+   "type": "hook",
+   "big": [
+    "身體怪怪的",
+    "Under the weather",
+    "怎麼說？"
+   ],
+   "emoji": "🤒",
+   "lines": [
+    {
+     "v": "T",
+     "say": "覺得自己快感冒了，英文要怎麼說？"
+    },
+    {
+     "v": "T",
+     "say": "今天學三句身體不舒服的說法！"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "num": "1",
+   "phrase": "under the weather",
+   "meaning": "身體不太舒服",
+   "img": "scene-rest",
+   "scene": "scene-welcome",
+   "lines": [
+    {
+     "v": "T",
+     "say": "第一個，under the weather，身體有點不舒服。"
+    },
+    {
+     "v": "A",
+     "say": "You okay? You look a bit pale.",
+     "zh": "你還好嗎？臉色有點白。"
+    },
+    {
+     "v": "B",
+     "say": "I'm feeling a bit under the weather.",
+     "zh": "我覺得有點不舒服。"
+    },
+    {
+     "v": "T",
+     "say": "不是天氣，是身體！小病小痛最常用這句。"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "num": "2",
+   "phrase": "coming down with something",
+   "meaning": "好像快生病了",
+   "img": "scene-bell",
+   "scene": "scene-welcome",
+   "lines": [
+    {
+     "v": "T",
+     "say": "第二個，coming down with something，好像快生病了。"
+    },
+    {
+     "v": "A",
+     "say": "I think I'm coming down with something.",
+     "zh": "我好像快生病了。"
+    },
+    {
+     "v": "B",
+     "say": "Go home and get some rest.",
+     "zh": "回家好好休息吧。"
+    },
+    {
+     "v": "T",
+     "say": "也可以說清楚：coming down with a cold，快感冒了。"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "num": "3",
+   "phrase": "a splitting headache",
+   "meaning": "頭痛欲裂",
+   "img": "scene-study",
+   "scene": "scene-welcome",
+   "lines": [
+    {
+     "v": "T",
+     "say": "第三個，a splitting headache，頭痛到快裂開。"
+    },
+    {
+     "v": "A",
+     "say": "Turn it down, I've a splitting headache.",
+     "zh": "小聲點，我頭痛到快裂開。"
+    },
+    {
+     "v": "B",
+     "say": "Sorry! Do you want some water?",
+     "zh": "抱歉！要不要喝點水？"
+    },
+    {
+     "v": "T",
+     "say": "I've a… 是愛爾蘭常見說法，等於 I have a…。"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "q": "I'm a bit under the weather.",
+   "ask": "同事是什麼意思？",
+   "opts": [
+    "他不喜歡天氣",
+    "他在外面淋雨",
+    "他身體不舒服"
+   ],
+   "ans": 2,
+   "lines": [
+    {
+     "v": "T",
+     "say": "小測驗！朋友這樣說："
+    },
+    {
+     "v": "A",
+     "say": "I'm a bit under the weather.",
+     "zh": "？？？"
+    },
+    {
+     "v": "T",
+     "say": "同事是什麼意思？A、B、還是 C？"
+    },
+    {
+     "v": "T",
+     "say": "",
+     "cap": "倒數⋯⋯",
+     "pause": 3,
+     "countdown": true
+    },
+    {
+     "v": "T",
+     "say": "答案是 C！under the weather，就是身體不太舒服。",
+     "reveal": true
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "img": "scene-win",
+   "items": [
+    [
+     "under the weather",
+     "身體不太舒服"
+    ],
+    [
+     "coming down with something",
+     "好像快生病了"
+    ],
+    [
+     "a splitting headache",
+     "頭痛欲裂"
+    ]
+   ],
+   "lines": [
+    {
+     "v": "T",
+     "say": "今天學會了三句身體不舒服的說法！"
+    },
+    {
+     "v": "T",
+     "say": "打開 BinBin，每天用一則新聞練英文。我們下次見！",
+     "end": true
+    }
+   ]
+  }
+ ]
+}

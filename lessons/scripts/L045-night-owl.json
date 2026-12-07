@@ -1,0 +1,197 @@
+{
+ "id": "L045",
+ "title": "你是夜貓子嗎？",
+ "subtitle": "night owl・early bird・tossed and turned",
+ "level": "B1",
+ "kind": "phrase",
+ "date": "2026-12-07",
+ "teacher": "aoife",
+ "voices": {
+  "T": "zh-TW-HsiaoChenNeural",
+  "TE": "en-IE-EmilyNeural",
+  "A": "en-IE-EmilyNeural",
+  "B": "en-IE-ConnorNeural"
+ },
+ "prosody": {
+  "T": [
+   "+4%",
+   "+0Hz"
+  ],
+  "TE": [
+   "-6%",
+   "+2Hz"
+  ]
+ },
+ "slides": [
+  {
+   "type": "hook",
+   "big": [
+    "你是",
+    "Night owl",
+    "還是早鳥？"
+   ],
+   "emoji": "🦉",
+   "lines": [
+    {
+     "v": "T",
+     "say": "健康的第一步，先從睡好開始！"
+    },
+    {
+     "v": "T",
+     "say": "今天學三句聊睡眠的英文。"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "num": "1",
+   "phrase": "a night owl",
+   "meaning": "夜貓子",
+   "img": "scene-rest",
+   "scene": "scene-welcome",
+   "lines": [
+    {
+     "v": "T",
+     "say": "第一個，a night owl，夜貓子，像貓頭鷹晚上才精神。"
+    },
+    {
+     "v": "A",
+     "say": "You're still up at two again?",
+     "zh": "你又兩點還沒睡？"
+    },
+    {
+     "v": "B",
+     "say": "I'm a total night owl.",
+     "zh": "我根本是夜貓子。"
+    },
+    {
+     "v": "T",
+     "say": "total 是「徹底的」，用來加強語氣。"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "num": "2",
+   "phrase": "an early bird",
+   "meaning": "早起的人",
+   "img": "scene-welcome",
+   "scene": "scene-welcome",
+   "lines": [
+    {
+     "v": "T",
+     "say": "第二個，an early bird，很早起的人。"
+    },
+    {
+     "v": "A",
+     "say": "I go for a run at six every day.",
+     "zh": "我每天六點去跑步。"
+    },
+    {
+     "v": "B",
+     "say": "Wow, you're a real early bird.",
+     "zh": "哇，你真的很早起。"
+    },
+    {
+     "v": "T",
+     "say": "諺語 the early bird catches the worm，早起的鳥兒有蟲吃。"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "num": "3",
+   "phrase": "I tossed and turned",
+   "meaning": "翻來覆去睡不著",
+   "img": "scene-bell",
+   "scene": "scene-welcome",
+   "lines": [
+    {
+     "v": "T",
+     "say": "第三個，tossed and turned，翻來覆去睡不著。"
+    },
+    {
+     "v": "A",
+     "say": "You look tired. Bad night?",
+     "zh": "你看起來好累，沒睡好？"
+    },
+    {
+     "v": "B",
+     "say": "I tossed and turned all night.",
+     "zh": "我整晚翻來覆去。"
+    },
+    {
+     "v": "T",
+     "say": "整晚沒睡也可以說 I didn't sleep a wink。"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "q": "I'm a night owl.",
+   "ask": "這個人怎麼樣？",
+   "opts": [
+    "很晚睡",
+    "很早起",
+    "很怕鳥"
+   ],
+   "ans": 0,
+   "lines": [
+    {
+     "v": "T",
+     "say": "小測驗！朋友這樣說："
+    },
+    {
+     "v": "A",
+     "say": "I'm a night owl.",
+     "zh": "？？？"
+    },
+    {
+     "v": "T",
+     "say": "這個人怎麼樣？A、B、還是 C？"
+    },
+    {
+     "v": "T",
+     "say": "",
+     "cap": "倒數⋯⋯",
+     "pause": 3,
+     "countdown": true
+    },
+    {
+     "v": "T",
+     "say": "答案是 A！night owl，就是很晚睡的夜貓子。",
+     "reveal": true
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "img": "scene-win",
+   "items": [
+    [
+     "a night owl",
+     "夜貓子"
+    ],
+    [
+     "an early bird",
+     "早起的人"
+    ],
+    [
+     "I tossed and turned",
+     "翻來覆去睡不著"
+    ]
+   ],
+   "lines": [
+    {
+     "v": "T",
+     "say": "今天學會了三句聊睡眠的英文！"
+    },
+    {
+     "v": "T",
+     "say": "打開 BinBin，每天用一則新聞練英文。我們下次見！",
+     "end": true
+    }
+   ]
+  }
+ ]
+}
