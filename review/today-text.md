@@ -52,8 +52,8 @@ A2 P5 S2: Many people get a 'no' when they ask for asylum.
     zh: 許多人申請庇護時被拒絕。
 A2 P5 S3: They can ask for a new decision.
     zh: 他們可以要求重新決定。
-A2 P5 S4: In October, more than 21,000 people were waiting for one.
-    zh: 10月時，有超過21,000人在等待新的決定。
+A2 P5 S4: In October, more than 21,000 appeals were waiting for a decision.
+    zh: 10月時，有超過21,000件上訴在等待決定。
 A2 P6 S1: The Minister for Justice is happy with the report.
     zh: 司法部長對這份報告感到滿意。
 A2 P6 S2: He says there is less pressure now.
@@ -94,10 +94,10 @@ B1 P5 S2: Officials made 19,143 decisions last year, and 80% of them were refusa
     zh: 官員去年做出19,143項決定，其中80%是拒絕。
 B1 P5 S3: People can then ask for a new decision, which is called an appeal.
     zh: 當事人接著可以要求重新決定，這稱為上訴。
-B1 P5 S4: The number of people waiting for an appeal almost doubled in 2025.
-    zh: 等待上訴結果的人數在2025年幾乎增加了一倍。
-B1 P5 S5: By October this year, it had reached a record 21,203.
-    zh: 到今年10月，已達到創紀錄的21,203人。
+B1 P5 S4: The number of appeals waiting for a decision almost doubled in 2025.
+    zh: 等待結果的上訴案件在2025年幾乎增加了一倍。
+B1 P5 S5: By October this year, it had reached a record 21,203 cases.
+    zh: 到今年10月，已達到創紀錄的21,203件。
 B1 P6 S1: Minister for Justice Jim O'Callaghan welcomed the report and said the pressure from migration was easing.
     zh: 司法部長吉姆·歐卡拉漢歡迎這份報告，並表示移民帶來的壓力正在減輕。
 B1 P6 S2: But Gary Gannon, a Social Democrats TD, said the Minister must explain why so many people are still waiting.
@@ -132,16 +132,16 @@ B2 P5 S1: Meanwhile, the asylum system remains under strain.
     zh: 與此同時，庇護制度仍承受壓力。
 B2 P5 S2: Officials issued 19,143 decisions in 2025, 46% more than the previous year, and 80% were refusals.
     zh: 官員在2025年發出19,143項決定，比前一年多46%，其中80%是拒絕。
-B2 P5 S3: As a result, the backlog of appeals grew by 94% in a year.
-    zh: 結果，積壓的上訴案件在一年內增加了94%。
+B2 P5 S3: At the same time, the backlog of appeals grew by 94% in a year.
+    zh: 同時，積壓的上訴案件在一年內增加了94%。
 B2 P5 S4: It had reached a record 21,203 cases by October 2026.
     zh: 到2026年10月，已達到創紀錄的21,203件。
 B2 P6 S1: Minister for Justice Jim O'Callaghan welcomed the findings, saying that migration pressures had eased.
     zh: 司法部長吉姆·歐卡拉漢歡迎這些調查結果，並表示移民壓力已經緩解。
 B2 P6 S2: However, Social Democrats TD Gary Gannon said the Minister needed to explain the backlog.
     zh: 不過，社會民主黨議員加里·甘農說，部長需要解釋積壓的原因。
-B2 P6 S3: He also questioned the quality of decisions, as more than a quarter were overturned on appeal or review.
-    zh: 他也質疑決定的品質，因為有超過四分之一在上訴或複審時被推翻。
+B2 P6 S3: He also questioned the quality of decisions, as more than a quarter of refusals were overturned on appeal or review.
+    zh: 他也質疑決定的品質，因為有超過四分之一的拒絕決定在上訴或複審時被推翻。
 
 ## level C1
 C1 P1 S1: The influx of people into Ireland is tapering off, with both asylum applications and work permits down markedly, according to a new report.
@@ -170,16 +170,16 @@ C1 P5 S1: Behind the headline figures, however, the asylum system is still creak
     zh: 然而，在這些主要數字背後，庇護制度仍不堪負荷。
 C1 P5 S2: Officials accelerated their work, issuing 19,143 decisions in 2025, four in five of them refusals.
     zh: 官員加快了工作，在2025年發出19,143項決定，其中五分之四是拒絕。
-C1 P5 S3: This merely shifted the bottleneck further down the line, as the backlog of appeals soared by 94%.
-    zh: 這只是把瓶頸移到後面的階段，因為積壓的上訴案件飆升了94%。
+C1 P5 S3: At the same time, the backlog of appeals soared by 94%.
+    zh: 與此同時，積壓的上訴案件飆升了94%。
 C1 P5 S4: By October 2026 it stood at an unprecedented 21,203 cases.
     zh: 到2026年10月，案件數達到前所未有的21,203件。
 C1 P6 S1: Minister for Justice Jim O'Callaghan hailed the findings as evidence that migration pressures were abating.
     zh: 司法部長吉姆·歐卡拉漢稱讚這些結果，認為證明移民壓力正在減弱。
 C1 P6 S2: Social Democrats TD Gary Gannon was less sanguine, insisting that the Minister account for the backlog.
     zh: 社會民主黨議員加里·甘農則沒那麼樂觀，堅持要部長對積壓案件做出說明。
-C1 P6 S3: He argued that decision-making itself merited scrutiny, given that more than a quarter of decisions were overturned on appeal or review.
-    zh: 他主張決策過程本身就值得檢視，因為有超過四分之一的決定在上訴或複審時被推翻。
+C1 P6 S3: He argued that decision-making itself merited scrutiny, given that more than a quarter of refusals were overturned on appeal or review.
+    zh: 他主張決策過程本身就值得檢視，因為有超過四分之一的拒絕決定在上訴或複審時被推翻。
 
 ## level IELTS
 IELTS P1 S1: A recent report by the Economic and Social Research Institute (ESRI) indicates that immigration into Ireland has declined considerably.
@@ -208,12 +208,12 @@ IELTS P5 S1: Furthermore, substantial difficulties persist within the asylum sys
     zh: 此外，庇護制度內部仍存在重大困難。
 IELTS P5 S2: Although officials issued 46% more decisions in 2025 than in the previous year, approximately 80% were refusals.
     zh: 雖然官員在2025年發出的決定比前一年多46%，但約有80%是拒絕。
-IELTS P5 S3: Consequently, the backlog of appeals expanded by 94%, and it had reached an unprecedented 21,203 cases by October 2026.
-    zh: 因此，積壓的上訴案件增加了94%，到2026年10月已達到前所未有的21,203件。
+IELTS P5 S3: Meanwhile, the backlog of appeals expanded by 94%, and it had reached an unprecedented 21,203 cases by October 2026.
+    zh: 與此同時，積壓的上訴案件增加了94%，到2026年10月已達到前所未有的21,203件。
 IELTS P6 S1: Minister for Justice Jim O'Callaghan interpreted the findings as evidence of a moderation in migration pressures.
     zh: 司法部長吉姆·歐卡拉漢將這些結果解讀為移民壓力趨緩的證據。
-IELTS P6 S2: By contrast, Social Democrats TD Gary Gannon questioned the quality of initial decisions, more than a quarter of which were overturned on appeal or review.
-    zh: 相較之下，社會民主黨議員加里·甘農質疑初次決定的品質，其中超過四分之一在上訴或複審時被推翻。
+IELTS P6 S2: By contrast, Social Democrats TD Gary Gannon questioned the quality of initial decisions, noting that more than a quarter of refusals were overturned on appeal or review.
+    zh: 相較之下，社會民主黨議員加里·甘農質疑初次決定的品質，並指出超過四分之一的拒絕決定在上訴或複審時被推翻。
 
 ## reading questions (file reason/2026-12-08.json)
 Q1 [main]: What is the main idea of the passage?
@@ -228,12 +228,12 @@ Q2 [infer]: What can be inferred about the stricter permit criteria introduced i
    C. They made it easier for permit holders to bring family members to Ireland.
    D. According to Teresa Buczkowska's account, they cannot have been what started the fall in permits.  <- answer
    explanation: Buczkowska says "the reduction preceded the introduction of more stringent criteria in March", so the fall had begun before the new rules existed. Nothing suggests the rules were withdrawn (A) or limited to two sectors (B), and permit holders must now "demonstrate that they can provide accommodation" for relatives, which is an extra condition (C).
-Q3 [purpose]: Why does the writer mention that more than a quarter of initial decisions were overturned?
+Q3 [purpose]: Why does the writer mention that more than a quarter of initial refusals were overturned?
    A. To explain the basis of Gary Gannon's doubts about the quality of those decisions  <- answer
    B. To show that the number of asylum applications is rising again
    C. To support the minister's view that migration pressures are easing
    D. To prove that most refused applicants eventually win their appeals
-   explanation: The figure is attached to the statement that Gary Gannon "questioned the quality of initial decisions, more than a quarter of which were overturned on appeal or review". It is introduced with "By contrast", so it does not support the minister (C); applications "fell by 29%" (B); and "more than a quarter" does not mean most (D).
+   explanation: The figure is attached to the statement that Gary Gannon "questioned the quality of initial decisions, noting that more than a quarter of refusals were overturned on appeal or review". It is introduced with "By contrast", so it does not support the minister (C); applications "fell by 29%" (B); and "more than a quarter" does not mean most (D).
 
 
 # 2026-12-08-2  (Ireland national)
@@ -373,7 +373,7 @@ IELTS P2 S1: The proposed line, which extends for 16 kilometres, would connect S
 IELTS P2 S2: It would comprise 18 new stops, in addition to eight that would be shared with the existing Red Line.
     zh: 它將包括18個新站，另外還有8個與現有紅線共用的站。
 IELTS P3 S1: It is anticipated that the line will accommodate 20 million passengers annually.
-    zh: 預計這條路線每年可容納2,000萬名乘客。
+    zh: 預計這條路線每年將載運約2,000萬人次。
 IELTS P3 S2: Moreover, it is intended to facilitate residential development, most notably at City Edge, a regeneration area with the capacity for up to 40,000 homes.
     zh: 此外，它旨在促進住宅開發，最值得注意的是City Edge，這個再生區可容納多達40,000戶住宅。
 IELTS P3 S3: The route would also improve access to healthcare, as it would serve two major hospitals.
@@ -494,7 +494,7 @@ B1 P5 S2: No decision is expected this week.
 
 ## level B2
 B2 P1 S1: A Tipperary businessman is in advanced talks to buy the Irish Dealz stores, in a deal that he says would save about 1,150 jobs.
-    zh: 一位蒂珀雷里商人正就收購愛爾蘭Dealz商店進行深入洽談，他表示這筆交易將保住約1,150個工作。
+    zh: 一位蒂珀雷里商人收購愛爾蘭Dealz商店的談判已進入後期，他表示這筆交易將保住約1,150個工作。
 B2 P2 S1: Martin Healy hopes to complete the purchase of more than 60 stores in the coming weeks.
     zh: 馬丁·希利希望在未來幾週內完成超過60家店的收購。
 B2 P2 S2: He has reportedly submitted a formal bid, with proof of funding, to the administrators of Poundland, the British discount chain that owns Dealz.
@@ -520,7 +520,7 @@ B2 P5 S3: No agreement is expected this week.
 C1 P1 S1: A Tipperary businessman has emerged as a potential saviour of the Irish arm of Dealz, the discount retailer whose 1,150 staff face an anxious wait.
     zh: 一位蒂珀雷里商人成為折扣零售商Dealz愛爾蘭分支的潛在救星，該公司1,150名員工正焦急等待。
 C1 P2 S1: Martin Healy is in advanced talks to acquire all of the chain's Irish outlets, which number more than 60.
-    zh: 馬丁·希利正就收購這家連鎖店超過60家的所有愛爾蘭門市進行深入洽談。
+    zh: 馬丁·希利收購該連鎖店在愛爾蘭全部60多家門市的談判已進入後期。
 C1 P2 S2: He has reportedly tabled a formal bid, backed by proof of funding, with the administrators of the parent company, Poundland.
     zh: 據報導，他已向母公司Poundland的管理人提出正式出價，並附有資金證明。
 C1 P3 S1: Healy remained tight-lipped about the negotiations on Monday, but underlined the human dimension of the affair and the groundswell of public support.
@@ -578,7 +578,7 @@ Q3 [purpose]: Why does the writer compare revenue in Britain and Ireland?
    B. To suggest that Martin Healy's bid is too low
    C. To argue that Gordon Brothers should keep the British stores
    D. To explain why the Irish stores have lost most of their customers
-   explanation: The passage contrasts the two markets: "revenue declined by 13% in Britain, whereas it increased marginally in Ireland, by just over 1%". The value of the bid is never given (B), the writer makes no recommendation to Gordon Brothers (C), and rising Irish revenue does not fit a loss of most customers (D).
+   explanation: The passage contrasts the two markets: "revenue declined by 13% in Britain, whereas it increased marginally in Ireland, by just over 1%". The value of the bid is never given (B), the writer makes no recommendation to Gordon Brothers (C), and the passage gives no evidence that the Irish stores lost most of their customers (D).
 
 
 # 2026-12-08-4  (Ireland national)
@@ -630,8 +630,8 @@ A2 P5 S3: There may be more wind at the weekend.
     zh: 週末可能會有更多風。
 A2 P5 S4: But very cold weather could be a problem.
     zh: 但非常寒冷的天氣可能會是問題。
-A2 P5 S5: People would then use more electricity than ever before.
-    zh: 那時人們用的電會比以往任何時候都多。
+A2 P5 S5: People could then use more electricity than ever before.
+    zh: 那時人們用的電可能會比以往任何時候都多。
 
 ## level B1
 B1 P1 S1: Ireland's electricity supply is under pressure because there has been very little wind.
@@ -713,7 +713,7 @@ IELTS P1 S1: Ireland's electricity supply has been constrained in recent days, p
 IELTS P2 S1: On Monday, the grid operator, EirGrid, issued its fourth warning in a week concerning a reduction in spare generating capacity.
     zh: 週一，電網營運商EirGrid就備用發電容量減少發出一週內的第四次警告。
 IELTS P2 S2: The shortfall was attributed to a combination of factors, including minimal wind generation and diminished solar output in the evenings.
-    zh: 這項短缺歸因於多種因素，包括極少的風力發電和傍晚減弱的太陽能發電量。
+    zh: 備用容量減少歸因於多種因素，包括極少的風力發電和傍晚減弱的太陽能發電量。
 IELTS P3 S1: EirGrid maintained that such notifications are not uncommon and that consumers would experience no immediate impact.
     zh: EirGrid堅稱這類通知並不罕見，消費者不會受到立即影響。
 IELTS P3 S2: Nevertheless, the company was obliged to utilise the Moneypoint power station in County Clare for several days last week.
@@ -725,7 +725,7 @@ IELTS P4 S1: Renewable sources generate over a third of the country's electricit
 IELTS P4 S2: The system is consequently susceptible to fluctuations in weather conditions, and imports cannot always offset a deficit.
     zh: 因此，這個系統容易受天氣狀況波動影響，而進口不一定總能彌補不足。
 IELTS P5 S1: According to Met Éireann, wind speeds are expected to increase towards the weekend.
-    zh: 據愛爾蘭氣象局表示，接近週末時風速預計會增加。
+    zh: 愛爾蘭氣象局表示，接近週末時風速預計會增加。
 IELTS P5 S2: However, EirGrid anticipates that a period of severe cold could raise demand to an unprecedented 6,100 megawatts, surpassing the previous peak of 6,024.
     zh: 不過，EirGrid預期，一段嚴寒期可能使需求升至前所未有的6,100百萬瓦，超過先前6,024百萬瓦的高峰。
 
@@ -1068,7 +1068,7 @@ IELTS P3 S2: It is anticipated that this will accelerate the assessment of intel
 IELTS P4 S1: The acquisition comprises four drones together with ground stations and associated equipment, for which over NT$21.7 billion has been allocated between 2022 and 2029.
     zh: 這項採購包括四架無人機，以及地面控制站和相關設備，2022年至2029年間已編列超過新台幣217億元。
 IELTS P4 S2: The initial pair must undergo further evaluation prior to entering operational service, while the remaining two are expected next year.
-    zh: 首批兩架在投入作戰服役前必須接受進一步評估，其餘兩架則預計明年抵達。
+    zh: 首批兩架在正式服役前必須接受進一步評估，其餘兩架則預計明年抵達。
 IELTS P5 S1: Public opinion in the United States remains broadly favourable to Taiwan, although support has diminished.
     zh: 美國輿論整體上仍對台灣友善，不過支持度已經下降。
 IELTS P5 S2: In a national survey conducted in November, 70% of respondents considered it important for the US military to defend the island against Chinese aggression, a decrease of seven percentage points from the previous year.
@@ -1190,9 +1190,9 @@ B2 P5 S2: Anyone flying to Kinmen or Matsu should check their flight, as fog can
 C1 P1 S1: After a warm start to the week, northern and eastern Taiwan are in for a spell of damp, unsettled weather, and some areas could be in for a soaking.
     zh: 在本週初的溫暖天氣之後，台灣北部和東部將迎來一段潮濕不穩定的天氣，部分地區可能會有大雨。
 C1 P2 S1: A foretaste came on Monday night, when a heavy rain advisory was issued for Keelung, New Taipei's coastal districts and the mountains of Yilan and Hualien.
-    zh: 星期一晚上已先出現預兆，基隆、新北沿海各區以及宜蘭和花蓮山區都發布了大雨特報。
+    zh: 星期一晚上已先出現預兆，大雨特報涵蓋基隆、新北沿海各區以及宜蘭和花蓮山區。
 C1 P2 S2: The Central Weather Administration withdrew it in the early hours of Tuesday as the downpours subsided.
-    zh: 隨著豪雨趨緩，中央氣象署在星期二凌晨解除特報。
+    zh: 隨著雨勢趨緩，中央氣象署在星期二凌晨解除特報。
 C1 P2 S3: The lull looks set to be brief, however.
     zh: 然而，這段平靜看來會很短暫。
 C1 P3 S1: A front is closing in, and behind it the north-east monsoon will pick up on Wednesday.
@@ -1201,7 +1201,7 @@ C1 P3 S2: The Keelung coast, the hills around Taipei and Yilan are likely to bea
     zh: 基隆沿海、台北周圍山丘和宜蘭在星期三和星期四可能首當其衝，北海岸和宜蘭的局部大雨會持續到星期六。
 C1 P3 S3: No fresh advisory had been reported by late Tuesday morning, but one could be issued at short notice.
     zh: 到星期二上午稍晚，尚無發布新特報的報導，但隨時可能臨時發布。
-C1 P4 S1: Northern highs will slide from around 30 degrees to 24 or 25, and a stronger surge of cold air is forecast for late Monday.
+C1 P4 S1: Northern highs will slide from around 30 degrees to 24 or 25, and a stronger surge of cold air is forecast for late next Monday.
     zh: 北部高溫將從約30度降至24或25度，預計下週一晚間會有更強的冷空氣南下。
 C1 P5 S1: Anyone heading into the mountains should heed the advice given on Monday: ease off the accelerator, watch for rockfalls and landslides, and steer clear of streams, which can swell without warning.
     zh: 任何前往山區的人都應聽從星期一的建議：放慢車速，注意落石和坍方，並遠離可能毫無預警暴漲的溪流。
