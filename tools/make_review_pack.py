@@ -28,19 +28,29 @@ def article_files(date):
     out = []
     for p in sorted(glob.glob(f"articles/{date}*.json")):
         name = os.path.basename(p)[:-5]
-        if re.fullmatch(rf"{date}(-\d+|-wx|-[a-z]{{2}}-\d+|-[a-z]{{2}}-wx)?", name):
+        if re.fullmatch(rf"{date}(-\d+|-world|-wx|-[a-z]{{2}}-\d+|-[a-z]{{2}}-wx)?", name):
             out.append(p)
-    # national first (rank order), then regions
+    # National first (rank order), then World, then regions.
     def key(p):
         a = load(p)
-        return (1 if a.get("region") else 0, a.get("region") or "", a.get("rank") or 99, p)
+        is_world = a.get("world") or p.endswith("-world.json")
+        group = 1 if is_world else 2 if a.get("region") else 0
+        return (group, a.get("region") or "", a.get("rank") or 99, p)
     return sorted(out, key=key)
+
+
+def article_scope(a):
+    if a.get("world") or a["id"].endswith("-world"):
+        return "World"
+    if a.get("region"):
+        return f"region {a['region']}"
+    return "Ireland national"
 
 
 def text_pack(a, questions):
     L = []
     aid = a.get("id")
-    L.append(f"# {aid}  ({'region ' + a['region'] if a.get('region') else 'Ireland national'})")
+    L.append(f"# {aid}  ({article_scope(a)})")
     L.append(f"date: {a.get('date')} | rank: {a.get('rank')} | topic: {a.get('topic')} | main level: {a.get('level')}")
     L.append(f"file: articles/{aid}.json")
     L.append("")
@@ -193,7 +203,7 @@ def main():
             aid = a["id"]
             with open(f"{out}/{date}/{aid}.md", "w", encoding="utf-8") as f:
                 f.write(text_pack(a, rq.get(aid)))
-            where = f"region {a['region']}" if a.get("region") else "Ireland national"
+            where = article_scope(a)
             idx.append(f"- {aid} ({where}, {a.get('topic')}): {a.get('title')}")
             idx.append(f"  - review/{date}/{aid}.md")
         wp, nw = new_words_parts(date, arts, seen)
