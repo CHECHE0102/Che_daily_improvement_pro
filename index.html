@@ -1033,6 +1033,7 @@ body.maint-lock{overflow:hidden}
 .hero-stage{display:grid;grid-template-columns:1fr 132px 1fr;align-items:center;gap:6px;padding:12px 10px;background:linear-gradient(180deg,var(--paper) 55%,color-mix(in srgb,var(--hs-tint) 22%,var(--paper)))}
 .hs-fig{position:relative;height:150px}.hs-fig .hero-svg{position:relative;z-index:1;animation:hsidle 3.2s ease-in-out infinite;transform-origin:50% 95%}
 .hs-ground{position:absolute;left:8%;right:8%;bottom:4px;height:22px;border-radius:50%;background:radial-gradient(closest-side,color-mix(in srgb,var(--hs-tint) 55%,transparent),transparent)}
+.slot-go{cursor:pointer;-webkit-tap-highlight-color:transparent;transition:transform .08s}.slot-go:active{transform:scale(.96)}
 .hs-side{display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px;min-width:0;font-size:12px;line-height:1.3}
 .hs-side small{color:var(--muted);font-size:11px}.hs-side b{font-size:12.5px;overflow-wrap:anywhere}.hs-side .tile,.hs-side svg{max-width:44px}
 @keyframes hsidle{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px) scale(1.01)}}
@@ -4495,7 +4496,7 @@ function viewAdv(){ restCheck();
       <div class="hc-top"><div><div class="eyebrow">${T("hero")}${g.nick?` · <b class="hero-nick ${nickTier(g.lv)}">${esc(g.nick)}</b>${supB(CLOUD.user?CLOUD.user.uid:"me",20,1)}`:""}</div><h2>Lv ${g.lv} ${jobBadge(heroKind(),jobRank(),"jb-h")}<small class="job-tt">${esc(jobTitle(heroKind(),jobRank()))}</small>${(()=>{ const b=(ieState().best||{}).band; return b>=6?` <span class="hero-badge">${badgeSvg(fmtBand(b),0,30)}</span>`:""; })()}</h2></div><div class="purses"><div class="purse"><b>${g.gold}</b><span>${T("gold")}</span></div><div class="purse"><b>${g.tickets}</b><span>${T("tickets")}</span></div><div class="purse"><b>${g.lotto||0}</b><span>${T("lotto")}</span></div></div></div>
       <div class="xp"><i style="width:${g.exp/need*100}%"></i></div><div class="muted sm-t">${T("expLine",{e:g.exp,n:need})}</div>
       <div class="hc-stats"><span>HP <b>${s.hp}</b></span><span>${T("atk")} <b>${s.atk}</b></span><span>${T("def")} <b>${s.def}</b></span></div>
-      <div class="slots"><div class="slot">${g.weapon?itemTile(ITEMS[g.weapon],true):elBadge(null)}<span><small>${T("weapon")}</small>${g.weapon?esc(itemName(ITEMS[g.weapon])):T("bare")}</span></div><div class="slot">${g.armor?itemTile(ITEMS[g.armor],true):elBadge(null)}<span><small>${T("armor")}</small>${g.armor?esc(itemName(ITEMS[g.armor])):T("cloth")}</span></div></div>
+      <div class="slots"><div class="slot slot-go" data-advtab="bag" data-jump="1">${g.weapon?itemTile(ITEMS[g.weapon],true):elBadge(null)}<span><small>${T("weapon")}</small>${g.weapon?esc(itemName(ITEMS[g.weapon])):T("bare")}</span></div><div class="slot slot-go" data-advtab="bag" data-jump="1">${g.armor?itemTile(ITEMS[g.armor],true):elBadge(null)}<span><small>${T("armor")}</small>${g.armor?esc(itemName(ITEMS[g.armor])):T("cloth")}</span></div></div>
       ${futureSlots()}
     </section>
     ${game().gender?heroStage():genderPick()+`<section class="card aq-card">${advQuick()}</section>`}
@@ -5091,7 +5092,7 @@ function devPanel(){
     <div class="dev-body">${body}</div>
     <button class="btn" data-act="devexit" style="background:var(--bad)">${T("devExit")}</button></section>`;
 }
-const APP_VERSION="2026.12.55";
+const APP_VERSION="2026.12.56";
 const SUPPORT_ON=false;   // 「贊助開發者」card: hidden until the official release (still shown in developer mode for preview)   // 年份.月份.版號 — bump the build number on every release, reset to 1 each new month
 function devFooter(){
   return `<div class="dev-foot"><button class="ver" data-act="devtap">${T("version")} ${APP_VERSION}</button><div class="muted sm-t copy-foot">© 2026 BinBin daily · All rights reserved</div>
@@ -5546,7 +5547,7 @@ document.addEventListener("click", e=>{
   if(t.dataset.town){ S.selTown=S.selTown===t.dataset.town?null:t.dataset.town; render(); if(S.selTown&&t.tagName==="BUTTON"){ const m=document.querySelector(".map-wrap"); if(m) m.scrollIntoView({behavior:"smooth",block:"start"}); } return; }
   if(t.dataset.co!==undefined) return coTap(+t.dataset.co);
   if(t.dataset.rkby){ S.rkBy=t.dataset.rkby; S.rk=null; return render(); }
-  if(t.dataset.advtab){ const lk=featLock(t.dataset.advtab); if(lk) return toast("🔒 "+lockMsg(lk)); S.advTab=t.dataset.advtab; if(t.dataset.advtab==="rank") S.rk=null; return render(); }
+  if(t.dataset.advtab){ const lk=featLock(t.dataset.advtab); if(lk) return toast("🔒 "+lockMsg(lk)); S.advTab=t.dataset.advtab; if(t.dataset.advtab==="rank") S.rk=null; render(); if(t.dataset.jump){ const h=document.querySelector(".sub-h"); if(h) h.scrollIntoView({behavior:"smooth",block:"start"}); } return; }
   if(t.dataset.shopel){ S.shopEl=t.dataset.shopel; return render(); }
   if(t.dataset.buy) return buy(t.dataset.buy);
   if(t.dataset.equip) return equip(t.dataset.equip);
@@ -8369,7 +8370,7 @@ Object.assign(STR.zh,{supHiddenNote:"玩家看不到"}); for(const k of ["en","h
 // the player's hero, dressed in the equipped weapon and armour (shown above the element guide)
 function heroStage(){
   const g=game(), w=g.weapon&&ITEMS[g.weapon], a=g.armor&&ITEMS[g.armor];
-  const side=(it,slot,none)=>`<div class="hs-side"><small>${T(slot)}</small>${it?`${itemTile(it,true)}<b>${esc(itemName(it))}</b><span class="hs-el">${elBadge(it.el)}</span>`:`${elBadge(null)}<b class="muted">${T(none)}</b>`}</div>`;
+  const side=(it,slot,none)=>`<div class="hs-side slot-go" data-advtab="bag" data-jump="1"><small>${T(slot)}</small>${it?`${itemTile(it,true)}<b>${esc(itemName(it))}</b><span class="hs-el">${elBadge(it.el)}</span>`:`${elBadge(null)}<b class="muted">${T(none)}</b>`}</div>`;
   const tint=a?ARMC[a.el][1]:"#C8B89A";
   return `<section class="card hero-stage" style="--hs-tint:${tint}">${side(w,"weapon","bare")}<div class="hs-fig"><div class="hs-ground"></div>${heroArt("idle")}</div>${side(a,"armor","cloth")}${advQuick()}</section>`;
 }
