@@ -1,120 +1,156 @@
 {
- "voice": "zh-TW-HsiaoChenNeural",
- "rate": "+12%",
+ "voice": "ja-JP-NanamiNeural",
+ "rate": "+0%",
  "lines": {
-  "l0": "嗨，我是小婷！帶你看看 BinBin 裡面可以玩什麼。",
-  "l1": "每天一則真的新聞，看不懂的字點一下，就有中文解釋。",
-  "l2": "查過的單字會變成打怪的題目，答對就出手，打贏還能拿金幣、換裝備。",
-  "l3": "還有小教室，一兩分鐘學一個生活或上班常用的說法。",
-  "l4": "線上廣場可以散步、解謎，路上還會遇到其他玩家。",
-  "l5": "累了就坐下來彈個琴。",
-  "l6": "十款派對遊戲，兩到六個人一起玩，野餐或等上菜的時候剛好。",
-  "l7": "跟人聊天聽到不懂的字，直接查。BinBin 會幫你存起來，之後出題考你。",
-  "l8": "會員還可以用 AI，照愛爾蘭的格式幫你寫履歷。現在限時開放，免費加入會員！",
-  "l9": "手機打開 binbindaily.com 就能玩，我們廣場見！",
-  "lg": "大門廣場有公告欄，看看愛爾蘭各地最近有什麼活動，還能搭公車逛地圖。",
-  "l2s": "查過的單字變成打怪題目，答對就出手，打贏拿金幣、換裝備。",
-  "l6s": "十款派對遊戲，兩到六人一起玩，野餐、等上菜剛好。",
-  "l7s": "聽到不懂的字，直接查。BinBin 幫你存起來，之後出題考你。",
-  "e0": {
-   "v": "es-ES-ElviraNeural",
+  "j0": {
+   "v": "ja-JP-NanamiNeural",
    "r": "+8%",
-   "t": "¡Hola, soy Carmen! Te enseño todo lo que puedes hacer en BinBin."
+   "t": "こんにちは、ユイです！ビンビンでできることを紹介しますね。"
   },
-  "e1": {
-   "v": "es-ES-ElviraNeural",
+  "j1": {
+   "v": "ja-JP-NanamiNeural",
    "r": "+8%",
-   "t": "Cada día, una noticia real. Si no entiendes una palabra, la tocas y ves qué significa."
+   "t": "毎日ひとつ、本物のニュースが読めます。わからない単語は、タップするだけで意味がわかります。"
   },
-  "e2": {
-   "v": "es-ES-ElviraNeural",
+  "j2": {
+   "v": "ja-JP-NanamiNeural",
    "r": "+8%",
-   "t": "Con esas palabras luchas contra monstruos. ¡Aciertas, atacas, y ganas oro y equipo!"
+   "t": "調べた単語は、モンスターとのバトルの問題になります。正解すれば攻撃、勝てばゴールドや装備がもらえます！"
   },
-  "e3": {
-   "v": "es-ES-ElviraNeural",
+  "j3": {
+   "v": "ja-JP-NanamiNeural",
    "r": "+8%",
-   "t": "En la plaza online puedes pasear, resolver acertijos y encontrarte con otros jugadores."
+   "t": "オンライン広場では、お散歩したり、謎解きをしたり、ほかのプレイヤーにも会えます。"
   },
-  "e4": {
-   "v": "es-ES-ElviraNeural",
+  "j4": {
+   "v": "ja-JP-NanamiNeural",
    "r": "+8%",
-   "t": "Y si te apetece, te sientas a tocar el piano."
+   "t": "ひと休みしたいときは、ピアノを弾いてみて。"
   },
-  "e5": {
-   "v": "es-ES-ElviraNeural",
+  "j5": {
+   "v": "ja-JP-NanamiNeural",
    "r": "+8%",
-   "t": "En la plaza de la puerta hay tablones con planes por toda Irlanda, y un autobús para recorrer el mapa."
+   "t": "門の広場の掲示板では、アイルランド各地のイベントをチェック。バスに乗って、マップをめぐることもできます。"
   },
-  "e6": {
-   "v": "es-ES-ElviraNeural",
+  "j6": {
+   "v": "ja-JP-NanamiNeural",
    "r": "+8%",
-   "t": "Diez juegos de fiesta, de dos a seis personas. Perfectos para un pícnic."
+   "t": "パーティーゲームは10種類。2人から6人で遊べるので、ピクニックにもぴったりです。"
   },
-  "e7": {
-   "v": "es-ES-ElviraNeural",
+  "j7": {
+   "v": "ja-JP-NanamiNeural",
    "r": "+8%",
-   "t": "¿Oyes una palabra que no conoces? Búscala. BinBin la guarda y luego te la pregunta."
+   "t": "知らない単語を耳にしたら、すぐに検索。ビンビンが保存して、あとでクイズにしてくれます。"
   },
-  "e8": {
-   "v": "es-ES-ElviraNeural",
+  "j8": {
+   "v": "ja-JP-NanamiNeural",
    "r": "+8%",
-   "t": "Los miembros pueden hacer su CV al estilo irlandés con IA. ¡Y ahora, por tiempo limitado, hacerte miembro es gratis!"
+   "t": "メンバーなら、AIでアイルランド式の履歴書も作れます。しかも今なら期間限定で、メンバー登録が無料です！"
   },
-  "e9": {
-   "v": "es-ES-ElviraNeural",
+  "j9": {
+   "v": "ja-JP-NanamiNeural",
    "r": "+8%",
-   "t": "Abre binbindaily.com en el móvil y a jugar. ¡Nos vemos en la plaza!"
+   "t": "スマホで、ビンビンデイリー・ドットコムを開けば、すぐに遊べます。広場で会いましょう！"
   },
-  "n0": {
-   "v": "en-IE-EmilyNeural",
+  "k0": {
+   "v": "ko-KR-SunHiNeural",
    "r": "+5%",
-   "t": "Hi, I'm Niamh! Let me show you what you can do in BinBin."
+   "t": "안녕하세요, 서연이에요! 빈빈에서 뭘 할 수 있는지 보여 드릴게요."
   },
-  "n1": {
-   "v": "en-IE-EmilyNeural",
+  "k1": {
+   "v": "ko-KR-SunHiNeural",
    "r": "+5%",
-   "t": "Every day there's a real news story. Tap any word you don't know to see what it means."
+   "t": "매일 진짜 뉴스를 하나씩 읽을 수 있어요. 모르는 단어는 톡 누르기만 하면 뜻이 바로 나와요."
   },
-  "n2": {
-   "v": "en-IE-EmilyNeural",
+  "k2": {
+   "v": "ko-KR-SunHiNeural",
    "r": "+5%",
-   "t": "The words you look up become questions in monster battles. Get them right to win gold and gear!"
+   "t": "찾아본 단어는 몬스터 배틀의 문제로 나와요. 맞히면 공격하고, 이기면 골드랑 장비도 받아요!"
   },
-  "n3": {
-   "v": "en-IE-EmilyNeural",
+  "k3": {
+   "v": "ko-KR-SunHiNeural",
    "r": "+5%",
-   "t": "In the online plaza you can walk around, solve puzzles and meet other players."
+   "t": "온라인 광장에서는 산책도 하고, 퍼즐도 풀고, 다른 플레이어들도 만날 수 있어요."
   },
-  "n4": {
-   "v": "en-IE-EmilyNeural",
+  "k4": {
+   "v": "ko-KR-SunHiNeural",
    "r": "+5%",
-   "t": "Or just sit down and play the piano."
+   "t": "쉬고 싶을 땐 앉아서 피아노를 쳐 보세요."
   },
-  "n5": {
-   "v": "en-IE-EmilyNeural",
+  "k5": {
+   "v": "ko-KR-SunHiNeural",
    "r": "+5%",
-   "t": "At the gate plaza, notice boards show what's on around Ireland, and a bus takes you round the map."
+   "t": "정문 광장 게시판에서는 아일랜드 곳곳의 행사를 확인하고, 버스를 타고 지도를 한 바퀴 둘러볼 수도 있어요."
   },
-  "n6": {
-   "v": "en-IE-EmilyNeural",
+  "k6": {
+   "v": "ko-KR-SunHiNeural",
    "r": "+5%",
-   "t": "Ten party games for two to six people. Perfect for a picnic."
+   "t": "파티 게임이 무려 열 가지! 두 명부터 여섯 명까지, 피크닉 갈 때 딱이에요."
   },
-  "n7": {
-   "v": "en-IE-EmilyNeural",
+  "k7": {
+   "v": "ko-KR-SunHiNeural",
    "r": "+5%",
-   "t": "Hear a word you don't know? Look it up. BinBin saves it and quizzes you later."
+   "t": "모르는 단어를 들었다면 바로 찾아보세요. 빈빈이 저장해 뒀다가 나중에 퀴즈로 내 줘요."
   },
-  "n8": {
-   "v": "en-IE-EmilyNeural",
+  "k8": {
+   "v": "ko-KR-SunHiNeural",
    "r": "+5%",
-   "t": "Members can write an Irish-style CV with AI. And right now, for a limited time, membership is free!"
+   "t": "회원이라면 AI로 아일랜드식 이력서도 쓸 수 있어요. 지금은 기간 한정으로 회원 가입이 무료예요!"
   },
-  "n9": {
-   "v": "en-IE-EmilyNeural",
+  "k9": {
+   "v": "ko-KR-SunHiNeural",
    "r": "+5%",
-   "t": "Open binbindaily.com on your phone and play. See you in the plaza!"
+   "t": "휴대폰으로 빈빈데일리 닷컴에 들어오면 바로 플레이할 수 있어요. 광장에서 만나요!"
+  },
+  "h0": {
+   "v": "hi-IN-SwaraNeural",
+   "r": "+5%",
+   "t": "नमस्ते, मैं प्रिया हूँ! चलिए, आपको दिखाती हूँ कि बिनबिन में क्या-क्या कर सकते हैं।"
+  },
+  "h1": {
+   "v": "hi-IN-SwaraNeural",
+   "r": "+5%",
+   "t": "हर दिन एक असली ख़बर। कोई शब्द समझ न आए, तो बस उस पर टैप कीजिए और उसका मतलब देखिए।"
+  },
+  "h2": {
+   "v": "hi-IN-SwaraNeural",
+   "r": "+5%",
+   "t": "जो शब्द आप ढूँढते हैं, वही मॉन्स्टर से लड़ाई में सवाल बन जाते हैं। सही जवाब दीजिए, और गोल्ड और गियर जीतिए!"
+  },
+  "h3": {
+   "v": "hi-IN-SwaraNeural",
+   "r": "+5%",
+   "t": "ऑनलाइन प्लाज़ा में आप घूम सकते हैं, पहेलियाँ सुलझा सकते हैं और दूसरे खिलाड़ियों से मिल सकते हैं।"
+  },
+  "h4": {
+   "v": "hi-IN-SwaraNeural",
+   "r": "+5%",
+   "t": "या फिर आराम से बैठकर पियानो बजाइए।"
+  },
+  "h5": {
+   "v": "hi-IN-SwaraNeural",
+   "r": "+5%",
+   "t": "गेट प्लाज़ा के नोटिस बोर्ड पर देखिए कि आयरलैंड में कहाँ क्या हो रहा है, और बस में बैठकर पूरे नक्शे की सैर कीजिए।"
+  },
+  "h6": {
+   "v": "hi-IN-SwaraNeural",
+   "r": "+5%",
+   "t": "दो से छह लोगों के लिए दस पार्टी गेम्स। पिकनिक के लिए एकदम बढ़िया।"
+  },
+  "h7": {
+   "v": "hi-IN-SwaraNeural",
+   "r": "+5%",
+   "t": "कोई नया शब्द सुना? तुरंत ढूँढिए। बिनबिन उसे सेव कर लेता है और बाद में क्विज़ में आपसे पूछता है।"
+  },
+  "h8": {
+   "v": "hi-IN-SwaraNeural",
+   "r": "+5%",
+   "t": "मेंबर्स AI की मदद से आयरिश स्टाइल का CV भी बना सकते हैं। और अभी, सीमित समय के लिए, मेंबरशिप मुफ़्त है!"
+  },
+  "h9": {
+   "v": "hi-IN-SwaraNeural",
+   "r": "+5%",
+   "t": "अपने फ़ोन पर बिनबिन डेली डॉट कॉम खोलिए और खेलना शुरू कीजिए। प्लाज़ा में मिलते हैं!"
   }
  }
 }
