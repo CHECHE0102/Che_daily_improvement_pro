@@ -2101,6 +2101,7 @@ select.search:disabled{opacity:.55}
 .mast-bx i{position:absolute;top:-5px;right:-7px;min-width:16px;height:16px;padding:0 4px;box-sizing:border-box;border-radius:8px;background:#e5484d;color:#fff;font:700 10px/16px system-ui,sans-serif;font-style:normal;text-align:center}
 @keyframes mastBx{0%,80%,100%{transform:none}86%{transform:rotate(-10deg)}92%{transform:rotate(8deg)}}
 @media (prefers-reduced-motion:reduce){.mast-bx{animation:none}}
+.bx-tile em{font:800 15px system-ui,sans-serif;font-style:normal}
 </style>
 
 </head>
@@ -4156,8 +4157,8 @@ function awardQuiz(kind, score, total, isMainPost, art){
   }
   r.gold=r.base+r.acc+r.bonus;
   r.exp=score*QUIZ_EXP.per+(acc>=0.8?QUIZ_EXP.acc:0);
-  r.boxes=[]; if(r.base+r.acc+r.tickets>0){ const t=bxLoot(r.base+r.acc,r.tickets); r.boxes.push({t,s:T(r.tickets?"bxUsuallyT":"bxUsuallyG",{g:r.base+r.acc,t:r.tickets})}); }   // quiz gold + passes come in a box
-  if(r.dayBox){ const d2=bxDaily(); r.boxes.push({t:d2.t,s:T("lootDay")}); if(d2.wk) r.boxes.push({t:3,s:T("bxGotW")}); }
+  r.boxes=[]; if(r.base+r.acc+r.tickets>0){ const t=bxLoot(r.base+r.acc,r.tickets); r.boxes.push({t}); }   // quiz gold + passes come in a box
+  if(r.dayBox){ const d2=bxDaily(); r.boxes.push({t:d2.t}); if(d2.wk) r.boxes.push({t:3}); }
   r.lvUp=gainExp(g,r.exp); r.lv=g.lv; saveGame();
   if(r.lvUp) setTimeout(()=>sfx("lvup"),400);
   return r;
@@ -4462,7 +4463,7 @@ function viewBattle(){
     ? `<div class="reward win job-win"><div class="eyebrow">${T("jqWinE")}</div>${jobBadge(heroKind(),B.jobUp,"jb-win")}<b class="job-new">${esc(jobTitle(heroKind(),B.jobUp))}</b><p>${T("jqNewMove",{m:esc(T((JOB_MOVE[heroKind()]||JOB_MOVE.sword)[B.jobUp]))})}</p><button class="btn" data-act="advback">🎁 ${T("jqGetGift")}</button></div>`
     : `<div class="reward lose"><div class="eyebrow">${T("lose")}</div><p style="margin:0">${T("jqLose")}</p></div>`)
     : B.stage==="end" ? (B.res.win
-    ? `<div class="reward win"><div class="eyebrow">${T("win")}</div>${B.free?`<div class="rw-row"><span>${T("exp")}</span><b>+0</b><small class="muted"> ${T("plzNoExp")}</small></div>`:""}<div class="rw-row"${B.free?" hidden":""}><span>${T("exp")}${B.rest?` <small class="chip rest">😴 ×${REST.mult}</small>`:""}</span><b>+${B.exp||m.exp}</b></div>${B.box!=null?"":`<div class="rw-row"><span>${T("gold")}</span><b>+${B.gold!=null?B.gold:m.gold}</b>${m.wild&&B.gold<m.gold?`<small class="muted"> ${T("wildLess")}</small>`:""}</div>`}${B.lvUp?`<div class="rw-row lvup"><span>${T("lvUp")}</span><b>Lv ${g.lv}</b></div>`:""}${B.shard?`<div class="rw-row lvup"><span>💎 ${esc(T("pShard",{e:elName(B.shard.el),t:TIER[B.shard.t].n,n:1}))}</span></div>`:""}${B.box!=null?`<div class="rw-row lvup"><span><img src="${bxArt(B.box)}" alt="" style="width:30px;height:30px;vertical-align:middle"> ${T("bxGot",{b:esc(bxName(B.box))})} <small class="muted">${esc(T(B.boxSh?"bxUsuallyS":"bxUsuallyG",{g:B.gold}))}</small></span><button class="btn sm" data-act="bxopen">${T("bxGo")}</button></div>`:""}${B.conquered?`<div class="rw-row lvup"><span>${T("conqNew",{c:esc(townName(m))})}</span></div><div class="rw-row muted"><span>${T("taxLine",{n:m.tax})}</span></div>`:""}</div>`
+    ? `<div class="reward win"><div class="eyebrow">${T("win")}</div>${B.free?`<div class="rw-row"><span>${T("exp")}</span><b>+0</b><small class="muted"> ${T("plzNoExp")}</small></div>`:""}<div class="rw-row"${B.free?" hidden":""}><span>${T("exp")}${B.rest?` <small class="chip rest">😴 ×${REST.mult}</small>`:""}</span><b>+${B.exp||m.exp}</b></div>${B.box!=null?"":`<div class="rw-row"><span>${T("gold")}</span><b>+${B.gold!=null?B.gold:m.gold}</b>${m.wild&&B.gold<m.gold?`<small class="muted"> ${T("wildLess")}</small>`:""}</div>`}${B.lvUp?`<div class="rw-row lvup"><span>${T("lvUp")}</span><b>Lv ${g.lv}</b></div>`:""}${B.shard?`<div class="rw-row lvup"><span>💎 ${esc(T("pShard",{e:elName(B.shard.el),t:TIER[B.shard.t].n,n:1}))}</span></div>`:""}${B.box!=null?`<div class="rw-row lvup"><span><img src="${bxArt(B.box)}" alt="" style="width:30px;height:30px;vertical-align:middle"> ${T("bxGot",{b:esc(bxName(B.box))})}</span><button class="btn sm" data-act="bxopen">${T("bxGo")}</button></div>`:""}${B.conquered?`<div class="rw-row lvup"><span>${T("conqNew",{c:esc(townName(m))})}</span></div><div class="rw-row muted"><span>${T("taxLine",{n:m.tax})}</span></div>`:""}</div>`
     : `<div class="reward lose"><div class="eyebrow">${T("lose")}</div>${loseNext(B)||`<p style="margin:0">${T("loseTip",{m:esc(monName(m)),e:elName(m.el),c:elName(Object.keys(BEATS).find(k=>BEATS[k]===m.el))})}</p>`}${B.scarNew?`<p class="sm-t" style="margin:6px 0 0">🩹 ${T("scarNew",{m:esc(monName(m)),p:B.scarNew})}</p>`:""}</div>`) : "";
   const A=B.stage==="fight"&&B.ask, Q=B.quiz, asking=A&&(A.picked==null||!A.go);   // after answering, keep the last round's hit hidden until the new events play (else the monster's old hit replays first)
   const qcard=A?(()=>{ const q=A.q, p=A.picked, ok=p!=null&&p>=0&&q.opts[p].ok;
@@ -9181,14 +9182,14 @@ function bxOpenAll(){ const q=bxQ(); if(!q.length) return; const sum={}, extra=[
     for(const r of res){ if(r.big) extra.push(r); else { const k=r.emo+"|"+r.t.replace(/[0-9]+/g,"#"); const m=/([0-9]+)/.exec(r.t); (sum[k]=sum[k]||{emo:r.emo,t:r.t,n:0,num:!!m}).n+=m?+m[1]:1; } } }
   const list=Object.values(sum).map(x=>({emo:x.emo,t:x.num?x.t.replace(/[0-9]+/,x.n):x.t}));
   S.bxRun={t:0,done:true,all:n,res:extra.concat(list),item:null,hits:0}; saveGame(); render(); }
-function bxLootRows(r){ return (r.boxes||[]).map(b=>`<div class="rw-row lvup"><span><img src="${bxArt(b.t)}" alt="" style="width:30px;height:30px;vertical-align:middle"> ${T("bxGot",{b:esc(bxName(b.t))})}${b.s?` <small class="muted">${esc(b.s)}</small>`:""}</span></div>`).join("")+(r.boxes&&r.boxes.length?`<div class="muted sm-t" style="white-space:normal;margin:2px 0 6px">${T("bxInBox")}</div><button class="btn" data-act="bxopen" style="align-self:flex-start;padding:6px 14px;font-size:13px">🎁 ${T("bxGo")}</button>`:""); }
+function bxCount(list){ const c={}; for(const x of list) c[x.t]=(c[x.t]||0)+1; return Object.keys(c).map(Number).sort((a,b)=>b-a).map(t=>({t,n:c[t]})); }
+function bxLootRows(r){ const g=bxCount(r.boxes||[]); return g.map(b=>`<div class="rw-row lvup"><span><img src="${bxArt(b.t)}" alt="" style="width:30px;height:30px;vertical-align:middle"> ${esc(bxName(b.t))}</span><b>×${b.n}</b></div>`).join("")+(g.length?`<button class="btn" data-act="bxopen" style="align-self:flex-start;padding:6px 14px;font-size:13px">🎁 ${T("bxGo")}</button>`:""); }
 
 /* 寶箱庫 (CheChe 2026-12-08): boxes wait here; the player picks which one to open, or opens them all */
 const BX_SRC={quiz:"bxSrcQuiz",day:"bxSrcDay",week:"bxSrcWeek",mon:"bxSrcMon",shard:"bxSrcMon",dev:"bxSrcDev"};
 function bxLib(q){ if(!q.length) return `<section class="card"><b>🎁 ${T("bxNone")}</b><p class="muted sm-t">${T("bxHow")}</p></section>`;
-  const ord=q.map((x,i)=>i).sort((a,b)=>q[b].t-q[a].t||a-b);
   return `<section class="card bx-lib"><div class="bx-lib-h"><b>🎁 ${T("bxHave",{n:q.length})}</b>${q.length>1?`<button class="btn ghost sm" data-act="bxall">⚡ ${T("bxAll")}</button>`:""}</div><p class="muted sm-t">${T("bxPick")}</p>
-    <div class="bx-grid">${ord.map(i=>{ const x=q[i]; return `<button class="bx-tile${x.w?" wk":""}" data-act="bxpick" data-k="${i}" style="--gc:${BX[x.t].c}"><img src="${bxArt(x.t)}" alt=""><b>${esc(bxName(x.t))}</b><small>${esc(T(BX_SRC[x.src]||"bxSrcDev"))}${x.d?" · "+esc(x.d.slice(5).replace("-","/")):""}</small></button>`; }).join("")}</div></section>`; }
+    <div class="bx-grid">${bxCount(q).map(b=>`<button class="bx-tile" data-act="bxpick" data-k="${q.findIndex(x=>x.t===b.t)}" style="--gc:${BX[b.t].c}"><img src="${bxArt(b.t)}" alt=""><b>${esc(bxName(b.t))}</b><em>×${b.n}</em></button>`).join("")}</div></section>`; }
 function bxMastBtn(){ let n=0; try{ n=bxQ().length; }catch(e){} return n?`<button class="mast-bx" data-act="bxopen" aria-label="${esc(T("bxHave",{n}))}"><img src="${bxArt(2)}" alt=""><i>${n>99?"99+":n}</i></button>`:""; }
 function heroRank(){ return RIG.rankOvr!=null?RIG.rankOvr:jobRank(); }
 const JOB_KS={sword:"Sw",hammer:"Hm",trident:"Tr",staff:"St",bow:"Bw"}; const jobTitle=(kind,r)=>T("jb"+(JOB_KS[kind]||"Sw")+(r|0));   // job title follows the held weapon kind and the rank
