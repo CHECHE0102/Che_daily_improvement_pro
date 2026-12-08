@@ -1893,6 +1893,43 @@ img.mflip,.rig-mon.mflip{transform:scaleX(-1)}.mon-cv{position:absolute;inset:0;
 @keyframes rtroll{0%{transform:rotate(0)}100%{transform:rotate(360deg)}}
 @keyframes rtblink{50%{opacity:0}}
 @media (prefers-reduced-motion:reduce){.rt-card.pop,.rt-pl.ok .rt-bub,.rt-dice,.rt-caret{animation:none}}
+/* adjective order (形容詞排序) */
+.pg-full [id^="pgAdPic"]{flex:1 1 auto;min-height:0;display:flex}
+.ad-board{margin:0}
+.ad-plus{font-style:normal;color:var(--good);font-weight:800}
+.ad-card{flex:1;display:flex;align-items:center;justify-content:center;min-height:0;width:100%;background:var(--card);border:2px solid var(--line);border-radius:18px;box-shadow:0 4px 0 var(--line);padding:6px;overflow:hidden}
+.ad-card.pop{animation:rtpop .45s cubic-bezier(.2,1.6,.4,1)}
+.ad-pic{position:relative;height:100%;max-height:340px;aspect-ratio:1;max-width:100%;display:flex;align-items:center;justify-content:center;border-radius:14px;background:radial-gradient(circle at 50% 45%,var(--gorse-soft),var(--paper) 70%)}
+.ad-pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.ad-emo{font-size:min(110px,22vh);line-height:1}.ad-emo[hidden]{display:none}
+.ad-line{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:5px;margin:4px 0}
+.ad-line.shake{animation:shake .4s}
+.ad-art,.ad-noun{font-size:17px;font-weight:800;color:var(--muted)}.ad-noun{color:var(--ink)}
+.ad-slot{min-width:58px;height:38px;padding:0 9px;display:inline-flex;align-items:center;justify-content:center;border:2px dashed var(--line);border-radius:10px;font-size:15px;font-weight:800;color:var(--muted);background:var(--paper)}
+.ad-slot.next{border-color:var(--accent);color:var(--accent)}
+.ad-slot.full{border-style:solid;border-color:var(--accent);background:var(--card);color:var(--ink);font-family:inherit;cursor:pointer}
+.ad-slot.bad{border-style:solid;border-color:var(--bad);background:var(--bad-soft);color:var(--ink);text-decoration:line-through}
+.ad-chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:6px 0}
+.ad-chip{min-height:46px;padding:0 16px;border-radius:14px;border:2px solid var(--ink);background:var(--card);color:var(--ink);font:inherit;font-size:18px;font-weight:900;box-shadow:0 3px 0 var(--ink);cursor:pointer;touch-action:manipulation}
+.ad-chip:active{transform:translateY(2px);box-shadow:0 1px 0 var(--ink)}
+.ad-chip.used{opacity:.25;box-shadow:none}
+.ad-btns{justify-content:center;gap:8px}.ad-btns .btn{flex:none;min-width:110px}
+.ad-ans{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:5px;margin:2px 0}
+.ad-ans .ad-art,.ad-ans .ad-noun{padding-top:8px}
+.ad-tile{display:flex;flex-direction:column;align-items:center;padding:4px 8px;border-radius:10px;border:2px solid currentColor;background:var(--card);line-height:1.15;animation:rtpop .35s ease-out}
+.ad-tile b{font-size:16px;color:var(--ink)}.ad-tile small{font-size:11px;font-weight:800}.ad-tile .ad-z{color:var(--muted);font-weight:600}
+.ad-pz{margin:2px 0;text-align:center;font-weight:700;font-size:14px}
+.ad-yours{text-align:center;margin:2px 0}
+.ad-xs{text-align:center;margin:2px 0;color:var(--bad)}.ad-xs small{color:var(--muted)}.ad-xhint{text-align:center;margin:0}
+.ad-rib{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:2px 3px;margin:4px 0;font-size:11px;font-weight:800}
+.rt-top .ad-rib{margin:2px 0 0;gap:2px;font-size:11px}.rt-top .ad-rib span{opacity:1;padding:1px 5px}.rt-top .ad-rib i{font-size:10px}
+.rt-top .ad-rib:has(.on) span:not(.on){opacity:.35}
+.ad-rib span{padding:1px 6px;border-radius:999px;border:1.5px solid currentColor;opacity:.55}.ad-rib span.on{opacity:1;background:var(--card)}
+.ad-rib i{font-style:normal;color:var(--muted)}
+.ad-rv{font-size:15px}.ad-rv b{font-weight:900}
+.ad-c-op{color:#D0406E}.ad-c-sz{color:#E07B1F}.ad-c-ag{color:#A2791A}.ad-c-sh{color:#2E8B57}.ad-c-co{color:#2563C9}.ad-c-or{color:#7B3FC4}.ad-c-ma{color:#8A5A3B}.ad-c-pu{color:#0F8A8A}
+body.dark .ad-c-op{color:#F07AA0}body.dark .ad-c-sz{color:#F5A55A}body.dark .ad-c-ag{color:#D9B24E}body.dark .ad-c-sh{color:#5FC28A}body.dark .ad-c-co{color:#6E9EF0}body.dark .ad-c-or{color:#B08AF0}body.dark .ad-c-ma{color:#C9967A}body.dark .ad-c-pu{color:#4CC6C6}
+@media (prefers-reduced-motion:reduce){.ad-card.pop,.ad-tile{animation:none}}
 /* odd one out (誰是臥底) */
 .pg-full #pgSyArena{flex:1 1 auto;min-height:0;display:flex}
 .pg-full #pgSyKb{max-height:40vh;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
@@ -4819,7 +4856,7 @@ function devStatsHtml(){
     <div class="stats ds-tiles">${tile(num(X.users),T("dsUsers"))}${tile(num(X.today),T("dsToday"))}${tile(num(X.week),T("dsWeek"))}${tile(num(X.avgLv),T("dsAvgLv"))}${tile(X.words==null?"–":num(X.words),T("dsWords"))}${tile(num(X.daysPlayed),T("dsDays"))}${tile(num(X.quizzes),T("dsQuiz"))}${tile(X.lbN==null?"–":num(X.lbN),T("dsLb"))}${tile(num(X.rooms),T("dsRooms"))}${tile(num(X.conqAll),T("dsConq"))}${tile(S.index.filter(a=>!a.region).length,T("dsArts"))}${tile(regional,T("dsRegArts"))}</div>
     <p class="muted sm-t">${T("dsLatest",{d:latest})}</p>
     <div class="eyebrow">🎮 ${T("dsGames")}</div>
-    <table class="ds-t"><tr><th>${T("dsGame")}</th><th>${T("dsGPlayers")}</th><th>${T("dsGPlays")}</th></tr>${[["five","feName"],["spy","syName"],["root","rtName"],["duel","duName"],["draw","drName"],["hunt","huName"],["bomb","bmName"],["quiz","qzName"],["spell","pgSpell"],["drop","pgDrop"],["coop","cmCoop"],["coopSolo","coSolo"],["ielts","dsGIelts"],["ieltsPrac","dsGIeltsP"],["battle","dsGBattle"]].map(([k,l])=>{ const x=(X.games||{})[k]||{players:0,plays:0}; return `<tr><td>${esc(T(l))}</td><td>${num(x.players)}</td><td>${num(x.plays)}</td></tr>`; }).join("")}</table>
+    <table class="ds-t"><tr><th>${T("dsGame")}</th><th>${T("dsGPlayers")}</th><th>${T("dsGPlays")}</th></tr>${[["adj","adName"],["five","feName"],["spy","syName"],["root","rtName"],["duel","duName"],["draw","drName"],["hunt","huName"],["bomb","bmName"],["quiz","qzName"],["spell","pgSpell"],["drop","pgDrop"],["coop","cmCoop"],["coopSolo","coSolo"],["ielts","dsGIelts"],["ieltsPrac","dsGIeltsP"],["battle","dsGBattle"]].map(([k,l])=>{ const x=(X.games||{})[k]||{players:0,plays:0}; return `<tr><td>${esc(T(l))}</td><td>${num(x.players)}</td><td>${num(x.plays)}</td></tr>`; }).join("")}</table>
     ${devRetHtml(X.ret)}
     ${devFunnelHtml(X.ret)}
     ${errHtml}
@@ -5096,7 +5133,7 @@ function devPanel(){
     <div class="dev-body">${body}</div>
     <button class="btn" data-act="devexit" style="background:var(--bad)">${T("devExit")}</button></section>`;
 }
-const APP_VERSION="2026.12.48";
+const APP_VERSION="2026.12.55";
 const SUPPORT_ON=false;   // 「贊助開發者」card: hidden until the official release (still shown in developer mode for preview)   // 年份.月份.版號 — bump the build number on every release, reset to 1 each new month
 function devFooter(){
   return `<div class="dev-foot"><button class="ver" data-act="devtap">${T("version")} ${APP_VERSION}</button><div class="muted sm-t copy-foot">© 2026 BinBin daily · All rights reserved</div>
@@ -6349,7 +6386,7 @@ const PG_LOCAL_FS={ setDoc:async(r,d,opt)=>pgLocalApply(r.path,JSON.parse(JSON.s
   deleteDoc:async()=>{}, deleteField:()=>undefined,
   runTransaction:async(db,fn)=>fn({get:async r=>{ const parts=r.path.split("/"); const d=parts.length<=2?S.pg.party:S.pg.ps[parts[3]]; return {exists:()=>!!d, data:()=>JSON.parse(JSON.stringify(d||{}))}; }, update:(r,d)=>pgLocalApply(r.path,JSON.parse(JSON.stringify(d)),"update"), set:(r,d)=>pgLocalApply(r.path,JSON.parse(JSON.stringify(d)),"set")}) };
 function pgBotRoom(kind){ if(!DEV) return; pgStop(); const s=stats(), now=Date.now(), j=x=>Math.round(x*(0.9+Math.random()*0.2));
-  S.pg={code:"BOT", local:true, party:{host:"me", game:kind, state:"wait", created:now, rr:kind==="root"?3:1, players:{me:pgNameLocal(), [PG_BOT]:"BinBot 🤖", ...(kind==="five"?{bot2:"BinBot 2 🤖", bot3:"BinBot 3 🤖"}:{})}}, ps:{me:{n:pgNameLocal()}, [PG_BOT]:{n:"BinBot 🤖", look:"f|||||", st:{hp:j(s.hp), atk:j(s.atk), def:j(s.def)}}}, subbed:{}, unsubs:[], L:null, bot:{}};
+  S.pg={code:"BOT", local:true, party:{host:"me", game:kind, state:"wait", created:now, rr:kind==="root"?3:kind==="adj"?8:1, players:{me:pgNameLocal(), [PG_BOT]:"BinBot 🤖", ...(kind==="five"?{bot2:"BinBot 2 🤖", bot3:"BinBot 3 🤖"}:{})}}, ps:{me:{n:pgNameLocal()}, [PG_BOT]:{n:"BinBot 🤖", look:"f|||||", st:{hp:j(s.hp), atk:j(s.atk), def:j(s.def)}}}, subbed:{}, unsubs:[], L:null, bot:{}};
   if(kind==="spy") syBotSeat();
   pgLoadWords(); pgRender(true); }
 const pgNameLocal=()=>(game().nick||"Player").slice(0,16);
@@ -6365,6 +6402,7 @@ function botTick(){ const pg=S.pg, P=pg&&pg.party; if(!pg||!pg.local||!P||P.stat
       const m=duClamp(Math.pow((b.st.atk/avg("atk"))/(pg.D.st.def/avg("def")),0.3),0.88,1.15), h=Math.max(1,Math.round(duBase(w.length)*m)); b.words.push(w);
       pgLocalApply("parties/BOT/p/me",{["gifts.b"+now]:{h, w, f:PG_BOT, at:now}},"update"); } return; }
   if(P.game==="root") return rtBotTick(now);
+  if(P.game==="adj") return adBotTick(now);
   if(P.game==="spy") return syBotTick(now);
   if(P.game==="draw"){ if(now<P.start) return; const C=drCur(), F=drPhase(now), d=drDealer(C.i), key=C.i+"-"+drPhNum(F.k);
     if(d===PG_BOT&&(F.k==="d1"||F.k==="d2")){ const W=drWord(C.i).w, pts=B.dots&&B.dots.w===W?B.dots.st:(B.dots={w:W, st:botDots(W)}).st, frac=Math.min(1,(now-(F.k==="d1"?F.L.d1:F.L.d2))/(DR.draw*0.8));
@@ -6387,7 +6425,7 @@ async function pgCreate(kind){
   try{
     let code;
     for(let k=0;k<8;k++){ code=String(1000+Math.floor(Math.random()*9000)); const s=await netTO(fsM.getDoc(pgRef(code))); if(!s.exists()||s.data().state==="done"||Date.now()-(s.data().created||0)>3600e3) break; }
-    await netTO(fsM.setDoc(pgRef(code),{host:pgMe(), game:kind, state:"wait", created:Date.now(), players:{[pgMe()]:pgName()}, ...(kind==="root"?{rr:3}:kind==="spy"?{rr:6}:{})}));
+    await netTO(fsM.setDoc(pgRef(code),{host:pgMe(), game:kind, state:"wait", created:Date.now(), players:{[pgMe()]:pgName()}, ...(kind==="root"?{rr:3}:kind==="spy"?{rr:6}:kind==="adj"?{rr:8}:{})}));
     await netTO(fsM.setDoc(pgRef(code,"p",pgMe()),{n:pgName(), seenSp:pgSeen().sp.slice(-200)}));
     S.pgBusy=null; pgListen(code);
   }catch(e){ S.pgBusy=null; toast(netFailMsg(e,"syncFail")); pgRender(); }
@@ -6427,7 +6465,7 @@ function pgListen(code){
     me.party=safeDoc(snap.data());
     for(const u of Object.keys(me.party.players||{})) if(!me.subbed[u]){ me.subbed[u]=1; me.unsubs.push(fsM.onSnapshot(pgRef(code,"p",u), s=>{ if(S.pg!==me) return; me.ps[u]=s.exists()?safeDoc(s.data()):{}; if(u===pgMe()) pgGifts(); pgRender(); }, ()=>{})); }
     if(me.party.state==="play"&&me.party.game==="spell"&&me.party.words&&!me.seenSaved){ me.seenSaved=1; pgSeenAdd("sp",me.party.words.map(o=>o.w),300); }
-    if(me.party.state==="play"){ pgLoadWords(); if(me.party.game==="bomb") pgLoadSyl(); if(me.party.game==="quiz") pgLoadQuiz(); if(me.party.game==="root"){ rtLoad(); rtLoadExtra(); } if(me.party.game==="spy"){ syLoad(); rtLoadExtra(); } }
+    if(me.party.state==="play"){ pgLoadWords(); if(me.party.game==="bomb") pgLoadSyl(); if(me.party.game==="quiz") pgLoadQuiz(); if(me.party.game==="root"){ rtLoad(); rtLoadExtra(); } if(me.party.game==="spy"){ syLoad(); rtLoadExtra(); } if(me.party.game==="adj") adLoad(); }
     if(me.party.state==="done") pgFinish();
     pgTickStart(); pgRender();
   }, ()=>{}));
@@ -6470,6 +6508,8 @@ async function pgStartGame(){
     up.order=pgShuffle([...ids]); up.rr=P.rr||1; up.dm=P.dm==="c"?"c":"n"; up.cur={i:0, ts:up.start}; }
   if(P.game==="root"){ const ids=Object.keys(P.players||{}), rr=P.rr||3, lib=await rtLoad(); if(!lib.length) return toast(T("loading"));
     up.affs=pgShuffle([...lib]).slice(0,Math.min(lib.length,rr*ids.length)).map(A=>({...A, ex:(A.ex||[]).map(e=>e.join("|"))})); up.order=pgShuffle([...ids]); up.rr=rr; up.cur={i:0, ts:up.start}; }
+  if(P.game==="adj"){ const lib=await adLoad(); if(lib.length<10) return toast(T("loading"));
+    up.adj=adPick(lib, P.rr||8); up.ld=true; up.ldAt=Date.now(); up.start=Date.now()+AD.ldMax+60000; up.cur={i:0, ts:up.start}; }
   if(P.game==="spy"){ const ids=Object.keys(P.players||{}), lib=await syLoad(); if(!lib.p||!lib.p.length) return toast(T("loading"));
     const Q=lib.p[Math.floor(Math.random()*lib.p.length)], sw=Math.random()<0.5;
     up.sy=sw?{a:Q.b, b:Q.a, s:Q.s, a1:Q.b1, b1:Q.a1}:{a:Q.a, b:Q.b, s:Q.s, a1:Q.a1, b1:Q.b1};
@@ -6484,7 +6524,7 @@ function pgTickStart(){ if(S.pgTimer) return; S.pgTimer=setInterval(pgTick,250);
 function pgTick(){
   const pg=S.pg; if(!pg||!pg.party){ clearInterval(S.pgTimer); S.pgTimer=null; return; }
   const P=pg.party; if(P.state!=="play"){ if(P.state==="done"){ clearInterval(S.pgTimer); S.pgTimer=null; } return; }
-  ({spell:pgSpellTick, drop:pgDropTick, bomb:bmTick, quiz:qzTick, hunt:huTick, duel:duTick, draw:drTick, root:rtTick, spy:syTick, five:feTick}[P.game]||pgDropTick)();
+  ({spell:pgSpellTick, drop:pgDropTick, bomb:bmTick, quiz:qzTick, hunt:huTick, duel:duTick, draw:drTick, root:rtTick, adj:adTick, spy:syTick, five:feTick}[P.game]||pgDropTick)();
   if(pg.local) botTick();
   pgRender();
 }
@@ -7086,6 +7126,7 @@ function pgRows(){
   if(P.game==="duel") return duRows();
   if(P.game==="draw") return drRows();
   if(P.game==="root") return rtRows();
+  if(P.game==="adj") return adRows();
   if(P.game==="spy") return syRows();
   if(P.game==="five") return feRows();
   if(P.game==="quiz") return ids.map(u=>{ const p=u===pgMe()&&pg.Q?pg.Q:(pg.ps[u]||{}), gold=Math.round(p.gold||0), ok=p.ok||0, ng=p.ng||0; return {u, gold, ok, ng, best:p.best||0, acc:ok+ng?Math.round(ok/(ok+ng)*100):0, miss:p.miss||[], score:Math.min(120,Math.round(gold/25))}; }).sort((a,b)=>b.gold-a.gold||b.acc-a.acc);
@@ -7124,7 +7165,7 @@ function pgFinish(){
 }
 function pgConfetti(){ const cs=["#F0BE45","#E0457B","#2563C9","#2E8B57","#7B3FC4","#E3A16B"]; return `<div class="confetti" aria-hidden="true">${Array.from({length:36},(_,k)=>`<i style="left:${(k*37)%100}%;background:${cs[k%cs.length]};animation-delay:${(k%12)*0.18}s;animation-duration:${2.4+(k%5)*0.35}s"></i>`).join("")}</div>`; }
 function pgPodium(rows){
-  const gm=S.pg.party.game, lab=r=>gm==="five"?(r.win?"🏆 "+T("feLeftN",{n:0}):T("feLeftN",{n:r.left})):gm==="draw"||gm==="root"||gm==="spy"?T("pgPtsN",{n:r.score}):gm==="duel"?(r.win?"🏆 ":"")+"❤️ "+Math.round(r.hp)+"/"+r.max:gm==="hunt"?"🔍 "+r.n:gm==="spell"?T("pgPtsN",{n:r.score}):gm==="quiz"?"🪙 "+r.gold:gm==="bomb"?(r.alive?"🏆 "+T("bmSurvive"):T("pgWordsN",{n:r.n})):T("pgWordsN",{n:r.n});
+  const gm=S.pg.party.game, lab=r=>gm==="five"?(r.win?"🏆 "+T("feLeftN",{n:0}):T("feLeftN",{n:r.left})):gm==="draw"||gm==="root"||gm==="spy"||gm==="adj"?T("pgPtsN",{n:r.score}):gm==="duel"?(r.win?"🏆 ":"")+"❤️ "+Math.round(r.hp)+"/"+r.max:gm==="hunt"?"🔍 "+r.n:gm==="spell"?T("pgPtsN",{n:r.score}):gm==="quiz"?"🪙 "+r.gold:gm==="bomb"?(r.alive?"🏆 "+T("bmSurvive"):T("pgWordsN",{n:r.n})):T("pgWordsN",{n:r.n});
   const slot=(r,place)=>r?`<div class="pd-col p${place}"><div class="pd-medal">${["🥇","🥈","🥉"][place-1]}</div><div class="pd-name ${r.u===pgMe()?"me":""}">${esc(pgNm(r.u))}${supB(r.u,18)}</div><div class="pd-score">${lab(r)}</div><div class="pd-block">${place}</div></div>`:`<div class="pd-col p${place} empty"><div class="pd-block">${place}</div></div>`;
   return `<div class="podium">${pgConfetti()}${slot(rows[1],2)}${slot(rows[0],1)}${slot(rows[2],3)}</div>`;
 }
@@ -7143,6 +7184,8 @@ function pgResults(){
     ({stats, extra}=syResults(rows));
   } else if(P.game==="root"){
     ({stats, extra}=rtResults(rows));
+  } else if(P.game==="adj"){
+    ({stats, extra}=adResults(rows));
   } else if(P.game==="five"){
     ({stats, extra}=feResults(rows));
   } else if(P.game==="duel"){
@@ -7297,6 +7340,121 @@ function rtBotTick(now){ const pg=S.pg, B=pg.bot, b=pg.ps[PG_BOT], P=pg.party; i
   const A=rtAff(C.i), taken=new Set(rtList(C.i).map(x=>x.w)), L=[...PG_WORDS].filter(w=>rtFits(w,A)&&w.length<=A.a.length+6&&!taken.has(w)&&!PG_BLOCK.has(w));
   if(L.length) b.ra={...(b.ra||{}), [C.i]:{w:L[Math.floor(Math.random()*L.length)], e:now-F.a}}; }
 function rtWord(w,A){ if(!rtFits(w,A)) return esc(w); const n=A.a.length; return A.t==="p"?`<b>${esc(w.slice(0,n))}</b>${esc(w.slice(n))}`:`${esc(w.slice(0,-n))}<b>${esc(w.slice(-n))}</b>`; }
+
+/* ----- game: Adjective order (形容詞排序) — everyone sees the same picture and its adjectives in a jumbled row,
+   and races to put them in English order (opinion, size, age, shape, colour, origin, material, purpose) before the time runs out ----- */
+const AD={ldMax:20000, intro:2500, ans3:20000, ans4:26000, xMs:4000, rev:7000, base:40, spd:60, first:20, seenMax:40};
+const AD_ORD=["op","sz","ag","sh","co","or","ma","pu"], AD_SEEN="che-pro-adseen";
+let AD_LIB=null;
+async function adLoad(){ if(AD_LIB) return AD_LIB; try{ AD_LIB=(await (await fetch("games/adj.json")).json()).i||[]; }catch(e){ AD_LIB=[]; } return AD_LIB; }
+function adSeen(){ try{ return JSON.parse(localStorage.getItem(AD_SEEN)||"[]"); }catch(e){ return []; } }
+function adSeenAdd(ids){ try{ localStorage.setItem(AD_SEEN,JSON.stringify([...adSeen().filter(x=>!ids.includes(x)), ...ids].slice(-AD.seenMax))); }catch(e){} }
+// the game gets harder in quarters: 3 blanks → 3 blanks + 1 word that has nothing to do with the picture → 4 blanks → 4 blanks + 1–2 such words.
+// the extra words come from each picture's hand-checked list (x in games/adj.json: colours / materials / shapes / origins the picture does not show)
+function adQuarters(rr){ const q=[0,0,0,0]; for(let k=0;k<rr;k++) q[k%4]++; return q; }
+function adPick(lib, rr){ const seen=new Set(adSeen()), take=(L,n)=>[...pgShuffle(L.filter(o=>!seen.has(o.id))), ...pgShuffle(L.filter(o=>seen.has(o.id)))].slice(0,n);
+  const q=adQuarters(rr), p3=take(lib.filter(o=>o.a.length===3),q[0]+q[1]), p4=take(lib.filter(o=>o.a.length===4),q[2]+q[3]);
+  const plan=[...p3.slice(0,q[0]).map(o=>[o,0]), ...p3.slice(q[0]).map(o=>[o,1]), ...p4.slice(0,q[2]).map(o=>[o,0]), ...p4.slice(q[2]).map(o=>[o,Math.random()<0.5?1:2])];
+  const out=plan.map(([o,nx])=>{ const xi=pgShuffle((o.x||[]).map((_,k)=>k)).slice(0,nx), w=[...o.a, ...xi.map(k=>o.x[k])];
+    let sh; do{ sh=pgShuffle(w.map((_,k)=>k)); }while(sh.slice(0,o.a.length).every((v,k)=>v===k));
+    const it={id:o.id, e:o.e, n:o.n, nz:o.nz, pl:o.pl, a:o.a, c:o.c, z:o.z, pz:o.pz, w, wc:[...o.c, ...xi.map(k=>o.xc[k])], wz:[...(o.z||[]), ...xi.map(k=>(o.xz||[])[k]||"")], nx:xi.length, sh}; return it; });
+  adSeenAdd(out.map(o=>o.id)); return out; }
+function adCur(){ const P=S.pg.party; return P.cur||{i:0, ts:P.start}; }
+function adItem(i){ const A=(S.pg.party.adj||[])[i]||{id:"", e:"❓", n:"?", a:[], c:[], z:[], sh:[]}; return A.w?A:{...A, w:A.a, wc:A.c, wz:A.z||[], nx:0}; }
+const adAns=A=>(A.a.length>3?AD.ans4:AD.ans3)+(A.nx||0)*AD.xMs;
+function adPhase(now){ const C=adCur(), A=adItem(C.i), a=C.ts+AD.intro, rv=Math.min(C.end||Infinity, a+adAns(A)); return {k:now<a?"intro":now<rv?"ans":"rev", a, rv, next:rv+AD.rev}; }
+const adTotal=()=>(S.pg.party.adj||[]).length;
+function adAo(u){ const pg=S.pg; return u===pgMe()&&pg.AO?pg.AO:((pg.ps[u]||{}).ao||{}); }
+function adRec(u,i){ const r=adAo(u)[i], A=adItem(i); return r&&Array.isArray(r.o)&&r.o.length===A.a.length&&r.o.every(k=>k>=0&&k<A.w.length)&&r.e<=adAns(A)+500?r:null; }
+const adOk=r=>!!r&&r.o.every((v,k)=>v===k);
+// a correct answer earns 40 + up to 60 for speed; the first correct one in the round adds 20
+function adRound(i){ const A=adItem(i), ans=adAns(A), ids=Object.keys(S.pg.party.players||{}), out={};
+  const oks=ids.map(u=>({u, r:adRec(u,i)})).filter(x=>adOk(x.r)).sort((a,b)=>a.r.e-b.r.e||(a.u<b.u?-1:1));
+  for(const u of ids){ const r=adRec(u,i); out[u]={r, ok:adOk(r), p:0, first:false}; }
+  oks.forEach((x,k)=>{ out[x.u].p=AD.base+Math.round(AD.spd*Math.max(0,1-x.r.e/ans))+(k===0?AD.first:0); out[x.u].first=k===0; }); return out; }
+function adAllIn(i){ const ids=Object.keys(S.pg.party.players||{}); return ids.length>0&&ids.every(u=>adRec(u,i)); }
+function adScores(){ const P=S.pg.party, sc={}; Object.keys(P.players||{}).forEach(u=>sc[u]=0);
+  const C=adCur(), upto=P.state==="done"?adTotal():Math.min(adTotal(), C.i+(adPhase(Date.now()).k==="rev"?1:0));
+  for(let i=0;i<upto;i++){ const R=adRound(i); for(const u in R) if(u in sc) sc[u]+=R[u].p; } return sc; }
+const adArt=(A,first)=>A.pl?"":/^[aeiou]/i.test(first||"")?"an":"a";
+const adCat=c=>T("adC_"+c);
+function adPick1(k){ const pg=S.pg, now=Date.now(), C=adCur(), F=adPhase(now), A=adItem(C.i); if(F.k!=="ans"||adRec(pgMe(),C.i)) return;
+  const sel=pg.adSel||(pg.adSel=[]); if(sel.includes(k)){ pg.adSel=sel.filter(x=>x!==k); sfx(330,0.06,"triangle",0.05); }
+  else if(sel.length<A.a.length){ sel.push(k); sfx(520+sel.length*90,0.07,"triangle",0.06); }
+  pgRender(); }
+function adSubmit(){ const pg=S.pg, now=Date.now(), C=adCur(), F=adPhase(now), A=adItem(C.i), sel=pg.adSel||[];
+  if(F.k!=="ans"||adRec(pgMe(),C.i)||sel.length!==A.a.length) return;
+  pg.AO={...adAo(pgMe()), [C.i]:{o:[...sel], e:now-F.a}};
+  pgFs().setDoc(pgRef(pg.code,"p",pgMe()),{n:pgName(), ao:pg.AO},{merge:true}).catch(()=>toast(T("syncFail")));
+  if(adOk(pg.AO[C.i])) sfx(880,0.12,"triangle",0.08,1320); else { pg.shake=now; sfx(180,0.18,"sawtooth",0.06,120); }
+  pgRender(); }
+document.addEventListener("pointerdown",e=>{ const t=e.target.closest("[data-adk]"); if(!t||t.disabled) return; e.preventDefault(); sfxUnlock();
+  const k=t.dataset.adk; if(k==="go") adSubmit(); else if(k==="clr"){ if(S.pg){ S.pg.adSel=[]; pgRender(); } } else adPick1(+k); });
+// before the first round every player downloads all of this game's pictures and reports how many are ready (field ld);
+// the host starts the countdown once everyone is done, or after AD.ldMax so one slow phone can't hold the room forever
+function adPreload(){ const pg=S.pg, P=pg.party; if(pg.adLd) return; const ids=(P.adj||[]).map(o=>o.id).filter(Boolean), st=pg.adLd={n:0, tot:ids.length, sent:-1};
+  const push=()=>{ if(S.pg!==pg||st.sent===st.n) return; st.sent=st.n; pgFs().setDoc(pgRef(pg.code,"p",pgMe()),{n:pgName(), ld:st.n},{merge:true}).catch(()=>{ st.sent=-1; }); };
+  if(!ids.length) return push();
+  ids.forEach(id=>{ const im=new Image(); im.onload=im.onerror=()=>{ st.n++; if(st.n===st.tot||st.n%3===0) push(); pgRender(); }; im.src="assets/art/adj/"+id+".webp"; }); }
+function adLdOf(u){ const pg=S.pg; return u===pgMe()&&pg.adLd?pg.adLd.n:(/^bot\d*$/.test(u)?(pg.party.adj||[]).length:((pg.ps[u]||{}).ld||0)); }
+function adLdTick(now){ const pg=S.pg, P=pg.party; adPreload(); if(P.host!==pgMe()||pg.adGo) return;
+  const tot=(P.adj||[]).length, done=Object.keys(P.players||{}).every(u=>adLdOf(u)>=tot);
+  if(done||now>(P.ldAt||0)+AD.ldMax){ pg.adGo=1; const st=now+3500; pgFs().updateDoc(pgRef(pg.code),{ld:false, start:st, cur:{i:0, ts:st}}).catch(()=>{ pg.adGo=0; }); } }
+function adTick(){ const pg=S.pg, P=pg.party, now=Date.now(); if(!AD_LIB) adLoad(); if(P.ld) return adLdTick(now); if(now<P.start) return;
+  const C=adCur(), F=adPhase(now), host=P.host===pgMe();
+  if(pg.adFor!==C.i){ pg.adFor=C.i; pg.adSel=[]; }
+  if(host&&!C.end&&F.k==="ans"&&adAllIn(C.i)&&pg.adEndSent!==C.i){ pg.adEndSent=C.i; pgFs().updateDoc(pgRef(pg.code),{cur:{...C, end:now+700}}).catch(()=>{ pg.adEndSent=null; }); }
+  if(F.k==="rev"&&now>=F.next&&(host||now>F.next+6000)) adAdvance(C.i); }
+async function adAdvance(i){ const pg=S.pg; if(pg.adAdv===i) return; pg.adAdv=i; const fsM=pgFs(), db=CLOUD.fb&&CLOUD.fb.db, ref=pgRef(pg.code);
+  try{ await fsM.runTransaction(db, async tx=>{ const s=await tx.get(ref); const d=s.exists()?s.data():null; if(!d||d.state!=="play") return; const c=d.cur||{i:0};
+    if(c.i!==i) return; if(i+1>=(d.adj||[]).length) tx.update(ref,{state:"done", end:Date.now()}); else tx.update(ref,{cur:{i:i+1, ts:Date.now()+400}}); }); }
+  catch(e){ pg.adAdv=null; } }
+function adBotTick(now){ const pg=S.pg, B=pg.bot, P=pg.party; if(P.ld||now<P.start) return; const C=adCur(), F=adPhase(now), A=adItem(C.i);
+  for(const u of Object.keys(P.players||{}).filter(x=>/^bot\d*$/.test(x))){ const b=pg.ps[u]=pg.ps[u]||{}; if(F.k!=="ans"||adRec(u,C.i)) continue;
+    const k=u+":"+C.i; B.ad=B.ad||{}; if(!B.ad[k]) B.ad[k]={t:F.a+3500+Math.random()*adAns(A)*0.7, ok:Math.random()<0.7};
+    if(now<B.ad[k].t) continue; const o=A.a.map((_,j)=>j); if(!B.ad[k].ok){ const j=Math.floor(Math.random()*(o.length-1)); [o[j],o[j+1]]=[o[j+1],o[j]]; }
+    b.ao={...(b.ao||{}), [C.i]:{o, e:now-F.a}}; } }
+function adRibbon(hl){ return `<div class="ad-rib">${AD_ORD.map(c=>`<span class="ad-c-${c}${hl&&hl.includes(c)?" on":""}">${esc(adCat(c))}</span>`).join("<i>›</i>")}</div>`; }
+// the emoji only shows when the picture can't load (behind a transparent picture it showed through, e.g. 👓 under the reading glasses)
+function adPic(A){ return `<div class="ad-pic">${A.id?`<span class="ad-emo" hidden>${esc(A.e)}</span><img src="assets/art/adj/${esc(A.id)}.webp" alt="" onerror="this.previousElementSibling.hidden=false;this.remove()">`:`<span class="ad-emo">${esc(A.e)}</span>`}</div>`; }
+function adSections(){
+  const pg=S.pg, P=pg.party, now=Date.now();
+  if(P.ld){ adPreload(); const tot=(P.adj||[]).length, ids=Object.keys(P.players||{}), mine=adLdOf(pgMe()), ready=ids.filter(u=>adLdOf(u)>=tot).length;
+    return [["pgStage",`<div class="sp-wait"><div class="eyebrow">${T("adLoading")}</div><div class="rt-bar" style="width:220px;margin:10px auto"><i style="width:${tot?(mine/tot*100).toFixed(0):100}%"></i></div><p class="sm-t">${T("adLoadPics",{n:mine,t:tot})}</p><p class="muted sm-t">${T("adLoadWait",{n:ready,t:ids.length})}</p>${adRibbon()}</div>`]]; }
+  if(now<P.start) return [["pgStage",`<div class="sp-wait"><div class="eyebrow">${T("pgGetReady")}</div><div class="sp-count">${Math.max(0,Math.ceil((P.start-now)/1000))}</div><p class="muted sm-t">${T("adHow")}</p>${adRibbon()}</div>`]];
+  const C=adCur(), F=adPhase(now), A=adItem(C.i), tot=adTotal(), sc=adScores(), ids=Object.keys(P.players||{}), R=adRound(C.i), mine=adRec(pgMe(),C.i);
+  if(pg.adFor!==C.i){ pg.adFor=C.i; pg.adSel=[]; }
+  if(pg.adPre!==C.i){ pg.adPre=C.i; const N=adItem(C.i+1); if(N.id) new Image().src="assets/art/adj/"+N.id+".webp"; }
+  const until={intro:F.a, ans:F.rv, rev:F.next}[F.k], span={intro:AD.intro, ans:adAns(A), rev:AD.rev}[F.k], left=Math.max(0,until-now), secs=Math.ceil(left/1000), crit=F.k==="ans"&&secs<=5&&!mine;
+  const top=`<div class="rt-top"><div class="row" style="justify-content:space-between"><span class="eyebrow">${T("pgRound",{i:C.i+1,n:tot})} · ${A.nx?T("adNAdjX",{n:A.a.length,x:A.nx}):T("adNAdj",{n:A.a.length})}</span><b class="rt-sec${crit?" bad-t":""}">${T({intro:"rtPhIntro",ans:"rtPhAns",rev:"rtPhRev"}[F.k])} · ${secs}s</b></div><div class="rt-bar ${F.k}${crit?" crit":""}"><i style="width:${(left/span*100).toFixed(1)}%"></i></div>${adRibbon(F.k==="rev"?A.c:null)}</div>`;
+  const board=`<div class="pg-board ad-board">${ids.map(u=>{ const x=R[u]||{}, st=x.r?(F.k==="rev"||u===pgMe()?(x.ok?"✅":"❌"):"✋"):(F.k==="rev"?"⌛":"🤔"); return `<div class="pg-chip${u===pgMe()?" me":""}"><b>${esc(pgNm(u))}</b><span>${st} ${sc[u]||0}${F.k==="rev"&&x.p?` <i class="ad-plus">+${x.p}</i>`:""}</span></div>`; }).join("")}</div>`;
+  const pic=`<div class="ad-card${F.k==="intro"?" pop":""}">${adPic(A)}</div>`;
+  let play;
+  if(F.k==="intro") play=`<p class="dr-st${A.nx?" ng":" muted"}">${A.nx?T("adIntroX",{n:A.a.length,x:A.nx}):T("adIntro",{n:A.a.length})}</p>`;
+  else if(F.k==="ans"&&!mine){ const sel=pg.adSel||[], shake=pg.shake&&now-pg.shake<500;
+    const slots=A.a.map((_,k)=>sel[k]!=null?`<button class="ad-slot full" data-adk="${sel[k]}">${esc(A.w[sel[k]])}</button>`:`<span class="ad-slot${k===sel.length?" next":""}">${k+1}</span>`).join("");
+    play=`<div class="ad-line${shake?" shake":""}">${A.pl?"":`<span class="ad-art">${sel.length?adArt(A,A.w[sel[0]]):"a/an"}</span>`}${slots}<span class="ad-noun">${esc(A.n)}</span></div>
+      <div class="ad-chips">${A.sh.map(k=>`<button class="ad-chip${sel.includes(k)?" used":""}" data-adk="${k}" ${sel.includes(k)?"disabled":""}>${esc(A.w[k])}</button>`).join("")}</div>${A.nx?`<p class="muted sm-t ad-xhint">${T("adXHint",{x:A.nx})}</p>`:""}
+      <div class="row ad-btns"><button class="btn ghost sm" data-adk="clr" ${sel.length?"":"disabled"}>↺ ${T("adClear")}</button><button class="btn" data-adk="go" ${sel.length===A.a.length?"":"disabled"}>${T("rtSend")}</button></div>`; }
+  else if(F.k==="ans"){ const ok=adOk(mine); play=`<p class="dr-st ${ok?"ok":"ng"}">${ok?"✅ "+T("adRight"):"❌ "+T("adWrong")} · ${T("rtWaitAll")}</p>${ok?"":`<div class="ad-line mine">${mine.o.map(k=>`<span class="ad-slot bad">${esc(A.w[k])}</span>`).join("")}</div>`}`; }
+  else { const art=adArt(A,A.a[0]);
+    play=`<div class="ad-ans">${art?`<span class="ad-art">${art}</span>`:""}${A.a.map((w,k)=>`<span class="ad-tile ad-c-${A.c[k]}"><b>${esc(w)}</b><small>${esc(adCat(A.c[k]))}</small>${LANG==="zh"&&A.z&&A.z[k]?`<small class="ad-z">${esc(A.z[k])}</small>`:""}</span>`).join("")}<span class="ad-noun">${esc(A.n)}</span></div>
+      ${LANG==="zh"&&A.pz?`<p class="ad-pz">${esc(A.pz)}</p>`:""}
+      ${A.nx?`<p class="sm-t ad-xs">${T("adXOut")}${A.w.slice(A.a.length).map((w,k)=>`<s>${esc(w)}</s>${LANG==="zh"&&A.wz[A.a.length+k]?` <small>${esc(A.wz[A.a.length+k])}</small>`:""}`).join("、")}</p>`:""}
+      ${mine&&!adOk(mine)?`<p class="muted sm-t ad-yours">${T("adYours")}<s>${mine.o.map(k=>esc(A.w[k])).join(" ")}</s></p>`:""}${!mine?`<p class="muted sm-t ad-yours">${T("adTimeUp")}</p>`:""}
+      <p class="dr-st muted">${C.i+1>=tot?T("rtLast"):T("rtNext",{s:secs})}</p>`; }
+  return [["pgAdTop",top],["pgAdBoard",board],["pgAdPic"+C.i,pic],["pgAdPlay",play]];
+}
+function adRows(){ const P=S.pg.party, ids=Object.keys(P.players), tot=adTotal(), sc={}, ok={}, first={}, fast={};
+  ids.forEach(u=>{ sc[u]=0; ok[u]=0; first[u]=0; fast[u]=null; });
+  for(let i=0;i<tot;i++){ const R=adRound(i); for(const u of ids){ const x=R[u]; if(!x) continue; sc[u]+=x.p; if(x.ok){ ok[u]++; const e=x.r.e/1000; fast[u]=fast[u]==null?e:Math.min(fast[u],e); } if(x.first) first[u]++; } }
+  return ids.map(u=>({u, score:sc[u], ok:ok[u], first:first[u], fast:fast[u], acc:tot?Math.round(ok[u]/tot*100):0})).sort((a,b)=>b.score-a.score||b.ok-a.ok); }
+function adResults(rows){ const tot=adTotal();
+  const stats=`<table class="ds-t pg-t"><tr><th>#</th><th>${T("pgPlayers")}</th><th>${T("pgScore")}</th><th>✅</th><th>⚡</th><th>${T("adFastest")}</th></tr>${rows.map((r,k)=>`<tr class="${r.u===pgMe()?"me":""}"><td>${k+1}</td><td><b>${esc(pgNm(r.u))}</b></td><td>${r.score}</td><td>${r.ok}/${tot}</td><td>${r.first}</td><td>${r.fast==null?"–":r.fast.toFixed(1)+"s"}</td></tr>`).join("")}</table><p class="muted sm-t">${T("adLegend")}</p>`;
+  const extra=`<h3>${T("adReview")}</h3>${adRibbon()}<div class="co-list">${Array.from({length:tot},(_,i)=>{ const A=adItem(i), R=adRound(i), me=R[pgMe()]||{}, art=adArt(A,A.a[0]);
+    return `<div class="co-err"><span class="chip ${me.ok?"done":"new"}">${me.ok?"✓":"✗"}</span><div style="flex:1"><div class="ad-rv">${esc(A.e)} ${art?esc(art)+" ":""}${A.a.map((w,k)=>`<b class="ad-c-${A.c[k]}">${esc(w)}</b>`).join(" ")} ${esc(A.n)}</div>
+      <div class="muted sm-t">${A.c.map(adCat).join(" › ")}${LANG==="zh"&&A.pz?" · "+esc(A.pz):""}</div>${A.nx?`<div class="muted sm-t">${T("adXOut")}<s>${A.w.slice(A.a.length).map(esc).join("、")}</s></div>`:""}${me.r&&!me.ok?`<div class="sm-t bad-t"><s>${me.r.o.map(k=>esc(A.w[k])).join(" ")}</s></div>`:""}</div></div>`; }).join("")}</div>`;
+  return {stats, extra}; }
 
 /* ----- game: Odd One Out (誰是臥底) — everyone gets a similar word, one player (the odd one) gets a different one and doesn't know it;
    players take turns describing their word with one adjective, then vote anonymously; the top vote loses a heart (tie = nobody) ----- */
@@ -7935,7 +8093,7 @@ function pgSections(){
   const pg=S.pg;
   if(!pg){
     const login=CLOUD.user?"":`<p class="muted sm-t">${T("pgNeedLogin")}</p>${accountCard(true)}`;
-    const card=(k,ic)=>`<div class="card pg-game"><div class="pg-ic">${ic}</div><div style="flex:1"><span class="pg-ppl">👥 ${T("pgPpl",{n:PG_PPL[k]||"2–6"})}</span><b>${T({spell:"pgSpell",drop:"pgDrop",bomb:"bmName",quiz:"qzName",hunt:"huName",duel:"duName",draw:"drName",root:"rtName",spy:"syName",five:"feName"}[k])}${k==="spy"||k==="five"?` <span class="chip new">NEW</span>`:""}</b><p class="muted sm-t" style="margin:4px 0 8px">${T({spell:"pgSpellSub",drop:"pgDropSub",bomb:"bmSub",quiz:"qzSub",hunt:"huSub",duel:"duSub",draw:"drSub",root:"rtSub",spy:"sySub",five:"feSub"}[k],{s:PG.life})}</p>${CLOUD.user?`<button class="btn sm" data-act="pgcreate" data-k="${k}">${T("pgCreate")}</button>`:""}${DEV&&(k==="duel"||k==="draw"||k==="root"||k==="spy"||k==="five")?` <button class="btn ghost sm" data-act="pgbot" data-k="${k}">🤖 ${T("botPractice")}</button>`:""}</div></div>`;
+    const card=(k,ic)=>`<div class="card pg-game"><div class="pg-ic">${ic}</div><div style="flex:1"><span class="pg-ppl">👥 ${T("pgPpl",{n:PG_PPL[k]||"2–6"})}</span><b>${T({spell:"pgSpell",drop:"pgDrop",bomb:"bmName",quiz:"qzName",hunt:"huName",duel:"duName",draw:"drName",root:"rtName",spy:"syName",five:"feName",adj:"adName"}[k])}${PG_NEW.has(k)?` <span class="chip new">NEW</span>`:""}</b><p class="muted sm-t" style="margin:4px 0 8px">${T({spell:"pgSpellSub",drop:"pgDropSub",bomb:"bmSub",quiz:"qzSub",hunt:"huSub",duel:"duSub",draw:"drSub",root:"rtSub",spy:"sySub",five:"feSub",adj:"adSub"}[k],{s:PG.life})}</p>${CLOUD.user?`<button class="btn sm" data-act="pgcreate" data-k="${k}">${T("pgCreate")}</button>`:""}${DEV&&(k==="duel"||k==="draw"||k==="root"||k==="spy"||k==="five"||k==="adj")?` <button class="btn ghost sm" data-act="pgbot" data-k="${k}">🤖 ${T("botPractice")}</button>`:""}</div></div>`;
     const last=CLOUD.user&&pgLastRoom();
     const back=last?`<div class="card pg-back"><div><b>${T("pgBackT",{c:esc(last)})}</b><p class="muted sm-t" style="margin:2px 0 0">${T("pgBackSub")}</p></div><button class="btn sm" data-act="pgrejoin" data-k="${esc(last)}">${T("pgBackBtn")}</button></div>`:"";
     const joinBox=CLOUD.user?back+`<div class="card pg-joinbox"><b>${T("pgJoinTitle")}</b><div class="row" style="flex-wrap:nowrap;margin-top:8px"><input id="pgCode" class="search" inputmode="numeric" maxlength="4" placeholder="${T("pgCodePh")}" autocomplete="off"><button class="btn" data-act="pgjoin" style="flex:none">${T("pgJoin")}</button></div></div>`:"";
@@ -7943,7 +8101,7 @@ function pgSections(){
       ${pgCatsHtml(card)}`]];
   }
   const P=pg.party; if(!P) return [["pgMain",`<p class="muted">${T("loading")}</p>`]];
-  const kind=T({spell:"pgSpell",drop:"pgDrop",bomb:"bmName",quiz:"qzName",hunt:"huName",duel:"duName",draw:"drName",root:"rtName",spy:"syName",five:"feName"}[P.game]||"pgDrop");
+  const kind=T({spell:"pgSpell",drop:"pgDrop",bomb:"bmName",quiz:"qzName",hunt:"huName",duel:"duName",draw:"drName",root:"rtName",spy:"syName",five:"feName",adj:"adName"}[P.game]||"pgDrop");
   if(P.state==="wait"){
     const ids=Object.keys(P.players||{}), host=P.host===pgMe();
     return [["pgMain",`<div class="card co-wait"><div class="eyebrow">${kind}</div><div class="muted">${T("coShare")}</div><div class="co-code">${esc(pg.code)}</div>${pg.local?"":`<button class="btn sm ghost pg-invbtn" data-act="pginv">🔗 ${T("pgInvBtn")}</button>`}
@@ -7951,18 +8109,19 @@ function pgSections(){
       <div class="muted">${P.game==="duel"?T("duWaiting",{n:ids.length}):P.game==="five"?T("pgWaiting",{n:ids.length}).replace("/6","/"+FV.max):T("pgWaiting",{n:ids.length})}</div>
       ${P.game==="draw"?`<div class="dr-rr"><span class="sm-t">${T("drRounds")}</span>${host?`<div class="seg">${[1,3,5].map(n=>`<button data-act="drrr" data-k="${n}" aria-pressed="${(P.rr||1)===n}">${T("drRoundsN",{n})}</button>`).join("")}</div>`:`<b>${T("drRoundsN",{n:P.rr||1})}</b>`}<span class="muted sm-t">${T("drRoundsSub",{n:P.rr||1, t:(P.rr||1)*ids.length})}</span></div><div class="dr-rr"><span class="sm-t">${T("drMode")}</span>${host?`<div class="seg">${["n","c"].map(m=>`<button data-act="drdm" data-k="${m}" aria-pressed="${(P.dm==="c"?"c":"n")===m}">${T(m==="c"?"drModeC":"drModeN")}</button>`).join("")}</div>`:`<b>${T(P.dm==="c"?"drModeC":"drModeN")}</b>`}<span class="muted sm-t">${T(P.dm==="c"?"drModeCSub":"drModeNSub")}</span></div>`:""}
       ${P.game==="root"?`<div class="dr-rr"><span class="sm-t">${T("drRounds")}</span>${host?`<div class="seg">${[1,3,5].map(n=>`<button data-act="drrr" data-k="${n}" aria-pressed="${(P.rr||3)===n}">${T("drRoundsN",{n})}</button>`).join("")}</div>`:`<b>${T("drRoundsN",{n:P.rr||3})}</b>`}<span class="muted sm-t">${T("drRoundsSub",{n:P.rr||3, t:(P.rr||3)*ids.length})}</span></div>`:""}
+      ${P.game==="adj"?`<div class="dr-rr"><span class="sm-t">${T("adRoundsQ")}</span>${host?`<div class="seg">${[5,8,10].map(n=>`<button data-act="drrr" data-k="${n}" aria-pressed="${(P.rr||8)===n}">${T("adRoundsN",{n})}</button>`).join("")}</div>`:`<b>${T("adRoundsN",{n:P.rr||8})}</b>`}<span class="muted sm-t">${T("adRoundsSub")}</span></div>${adRibbon()}`:""}
       ${P.game==="spy"?`<div class="dr-rr"><span class="sm-t">${T("syRoundsQ")}</span>${host?`<div class="seg">${[4,6,8].map(n=>`<button data-act="drrr" data-k="${n}" aria-pressed="${(P.rr||6)===n}">${T("drRoundsN",{n})}</button>`).join("")}</div>`:`<b>${T("drRoundsN",{n:P.rr||6})}</b>`}<span class="muted sm-t">${T("syRoundsSub",{n:P.rr||6})}</span></div>`:""}
       ${P.game==="five"?`${host&&!pg.local?`<div class="fe-bots"><button class="btn ghost sm" data-act="feaddbot" ${ids.length>=FV.max?"disabled":""}>${T("feAddBot")}</button><button class="btn ghost sm" data-act="fermbot" ${ids.some(feIsBot)?"":"disabled"}>${T("feRmBot")}</button></div>`:""}${feRulesHtml()}`:""}
       ${host?(P.game==="spy"&&ids.length<SY.min?`<button class="btn" disabled>${T("syNeed4")}</button>`:(P.game==="draw"||P.game==="root"||P.game==="five")&&ids.length<2?`<button class="btn" disabled>${T("drNeed2")}</button>`:P.game==="duel"&&ids.length<2?`<button class="btn" disabled>${T("duNeed2")}</button>`:`<button class="btn" data-act="pgstart">${ids.length<2?T("pgStartSolo"):T("pgStart")}</button>`):`<p class="muted sm-t">${T("pgHostStarts")}</p>`}
       <button class="btn ghost" data-act="pgleave">${T("pgLeave")}</button></div>`]];
   }
   if(P.state==="done") return [["pgMain",pgResults()]];
-  const secs=({spell:spSections, drop:dpSections, bomb:bmSections, quiz:qzSections, hunt:huSections, duel:duSections, draw:drSections, root:rtSections, spy:sySections, five:feSections}[P.game]||dpSections)();
+  const secs=({spell:spSections, drop:dpSections, bomb:bmSections, quiz:qzSections, hunt:huSections, duel:duSections, draw:drSections, root:rtSections, adj:adSections, spy:sySections, five:feSections}[P.game]||dpSections)();
   return [["pgHead",`<div class="row" style="justify-content:space-between"><b>${kind}</b><button class="btn ghost sm" data-act="pgquit">${T("pgLeave")}</button></div>${S.pgQuitAsk?`<div class="ie-exitask"><b>${T("pgQuitQ")}</b><div class="row"><button class="btn danger sm" data-act="pgleave">${T("pgLeave")}</button><button class="btn ghost sm" data-act="pgquitno">${T("ieExitNo")}</button></div></div>`:""}`], ...secs];
 }
 /* game folders: grouped by how you play, so new games slot into a folder instead of a longer list */
-const PG_CATS=[["race","⚡",[["root","🌱"],["quiz","🎯"]]],["guess","🎭",[["spy","🕵️"],["draw","🌀"],["spell","🟩"]]],["battle","⚔️",[["duel","⚔️"],["bomb","💣"],["drop","🌧"]]],["cards","🃏",[["five","🃏"]]],["coop","🤝",[["hunt","🔍"]]]];
-const PG_PPL={duel:"2",spy:"4–6",five:"2–5",draw:"2–6",root:"2–6",spell:"1–6",drop:"1–6",bomb:"1–6",quiz:"1–6",hunt:"1–6"}, PG_NEW=new Set(["spy","five"]);
+const PG_CATS=[["race","⚡",[["adj","🧩"],["root","🌱"],["quiz","🎯"]]],["guess","🎭",[["spy","🕵️"],["draw","🌀"],["spell","🟩"]]],["battle","⚔️",[["duel","⚔️"],["bomb","💣"],["drop","🌧"]]],["cards","🃏",[["five","🃏"]]],["coop","🤝",[["hunt","🔍"]]]];
+const PG_PPL={adj:"1–6",duel:"2",spy:"4–6",five:"2–5",draw:"2–6",root:"2–6",spell:"1–6",drop:"1–6",bomb:"1–6",quiz:"1–6",hunt:"1–6"}, PG_NEW=new Set(["adj"]);
 const pgCatKey=k=>"pgCat_"+k;
 function pgCatsHtml(card){
   const cat=PG_CATS.find(c=>c[0]===S.pgCat);
@@ -8567,13 +8726,15 @@ function rigPaint(c,o,R,f,G,rec){
     M["arm"+K+"u"]=M.root.multiply(new DOMMatrix().translate(Sh[0],Sh[1]).rotate(sol.ua-A.ru).multiply(dS(A.ru,sol.st)).translate(-A.sh[0],-A.sh[1]));
     M["arm"+K+"l"]=M.root.multiply(new DOMMatrix().translate(E[0],E[1]).rotate(sol.fa-A.rf).multiply(dS(A.rf,sol.st)).translate(-A.el[0],-A.el[1])); }
   const man=RIG.man.h[o.key];
-  const part=(m,n)=>{ const p=man[n]; if(!p) return; const im=rigImg(`assets/art/rig/h/${o.key}/${n}.webp`); if(!im.naturalWidth) return; c.setTransform(base.multiply(m)); c.drawImage(im,p[0],p[1],p[2],p[3]); };
+  const part=(m,n)=>{ const p=man[n]; if(!p) return; const im=rigImg(`assets/art/rig/h/${o.key}/${n}.webp`); if(!im.naturalWidth) return; c.setTransform(base.multiply(m)); c.drawImage(im,p[0],p[1],p[2],p[3]);
+    if(o.paint&&o.masks&&o.masks.has(n)){ const tc=rigTint(`assets/art/rig/h/${o.key}/${n}-m.webp`,rigPaintCol(o,performance.now())); if(tc){ c.globalCompositeOperation="multiply"; c.drawImage(tc,p[0],p[1],p[2],p[3]); c.globalCompositeOperation="source-over"; } } };
   const rootM=base.multiply(M.root), rootInv=M.root.inverse();
   const fist=K=>{ const p=M[K==="N"?"armNl":"armFl"].transformPoint(new DOMPoint(...(K==="N"?RIG_HP.gripN:RIG_HP.gripF))); const q=rootInv.transformPoint(p); return [q.x,q.y]; };
   let wb=null, gpx=null;
   const weapon=()=>{ if(!o.wimg) return; const im=rigImg(o.wimg); if(!im.naturalWidth) return; const g1=fist(mainK), S_=o.grip[2]*1010, gx=(R.grip||o.grip)[0], gy=(R.grip||o.grip)[1];
     c.setTransform(rootM); c.translate(g1[0],g1[1]); c.rotate((f.H[2]+45)*RIG_D2R);
-    if(rec){ const m=c.getTransform(), tp=RIG_TIP[o.kind]||RIG_TIP.sword, q=m.transformPoint(new DOMPoint((tp[0]-gx)*S_,(tp[1]-gy)*S_)); RIG.tipP=[q.x,q.y]; }
+    if(rec){ const m=c.getTransform(), tp=RIG_TIP[o.kind]||RIG_TIP.sword, q=m.transformPoint(new DOMPoint((tp[0]-gx)*S_,(tp[1]-gy)*S_)); RIG.tipP=[q.x,q.y]; RIG.fistP=[m.e,m.f]; }
+    if(R.hideW&&RIG.act==="atk"&&R.hideW.some(w=>f.dt>=w[0]&&f.dt<=w[1])) return;   // thrown or unrolled: drawn by the move's effect instead
     if(rec&&R.trail&&(o.rank||o.vr)&&R.trail.some(w=>f.dt>=w[0]&&f.dt<=w[1])){ const m=c.getTransform(), tp=RIG_TIP[o.kind]||RIG_TIP.sword, P=(u,v)=>{ const q=m.transformPoint(new DOMPoint((u-gx)*S_,(v-gy)*S_)); return [q.x,q.y]; };
       const mu=gx+(tp[0]-gx)*.45, mv=gy+(tp[1]-gy)*.45; (RIG.trail=RIG.trail||[]).push({t:f.dt,a:P(mu,mv),b:P(tp[0],tp[1])}); }
     const st=o.kind==="bow"&&(RIG_BOW[o.tier]||RIG_BOW[0]);
@@ -8597,12 +8758,13 @@ function rigPaint(c,o,R,f,G,rec){
       c.fillStyle="#FF6A2A"; c.beginPath(); c.moveTo(Lr+50*px1,0); c.lineTo(Lr,-22*px1); c.lineTo(Lr,22*px1); c.fill(); c.restore(); } };
   // weapon always sits in the layer of the hand holding it, never behind the torso
   const two=!!R.two&&tk>.5, farFront=two||mainK==="F";
-  if(!farFront) part(M.armFl,"armFl");
-  part(M.armFu,"armFu"); part(M.legF,"legF"); part(M.legN,"legN"); part(M.hips,"torso"); part(M.head,f.head in man?f.head:"head");
+  if(!farFront&&!R.ff) part(M.armFl,"armFl");
+  if(!R.ff) part(M.armFu,"armFu"); part(M.legF,"legF"); part(M.legN,"legN"); part(M.hips,"torso"); part(M.head,f.head in man?f.head:"head");
+  if(o.simg){ const im=rigImg(o.simg), q=fist("F"); if(im.naturalWidth){ const S_=o.sgrip[2]*1010; c.setTransform(rootM); c.translate(q[0],q[1]); c.rotate((-6+f.lean*.3)*RIG_D2R); c.drawImage(im,-o.sgrip[0]*S_,-o.sgrip[1]*S_,S_,S_); if(rec){ const m=c.getTransform(); RIG.shP=[m.e,m.f]; } } }   // fionn's shield in the far hand
   // arms sit behind the shaft, only the fist wraps over it (CheChe 2026-11-30)
   const fistOver=K=>{ const q=fist(K); c.save(); c.setTransform(rootM); c.beginPath(); c.arc(q[0],q[1],46,0,Math.PI*2); c.clip(); part(M["arm"+K+"l"],"arm"+K+"l"); c.restore(); };
   if(mainK==="F"){ part(M.armFl,"armFl"); weapon(); bowString(); part(M.armNu,"armNu"); part(M.armNl,"armNl"); }
-  else { if(two) part(M.armFl,"armFl"); part(M.armNu,"armNu"); part(M.armNl,"armNl"); weapon(); if(o.wimg){ fistOver("N"); if(two) fistOver("F"); } }
+  else { if(two) part(M.armFl,"armFl"); part(M.armNu,"armNu"); part(M.armNl,"armNl"); weapon(); if(o.wimg){ fistOver("N"); if(two) fistOver("F"); } if(R.ff){ part(M.armFu,"armFu"); part(M.armFl,"armFl"); } }
   if(f.flash>0){ c.setTransform(1,0,0,1,0,0); c.globalCompositeOperation="source-atop"; c.fillStyle=`rgba(255,255,255,${f.flash*.75})`; c.fillRect(0,0,W,Hh); c.globalCompositeOperation="source-over"; }
   if(rec) RIG.hp={x:sx*DPR,y:sy*DPR,gy:(oy+SW*.963)*DPR,k:k*DPR};   // feet point (canvas px) for the ground effects
 }
@@ -8863,18 +9025,141 @@ function rigFx(c,o,R,f,G){
       c.strokeStyle=c1; c.lineWidth=10*k; c.beginPath(); c.ellipse(cx,gy,90*k,22*k,0,0,7); c.stroke(); }
     else if(e.k==="rocks"){ for(let j=0;j<9;j++){ const a=-Math.PI*(.15+.7*rigRnd(j+11)), v=(300+rigRnd(j+5)*400)*k, rx=x+Math.cos(a)*v*p, ry=gy+Math.sin(a)*v*p+700*k*p*p; c.globalAlpha=1-p*.5; c.fillStyle=j%3?"#8a6a48":"#5e4630";
         c.beginPath(); c.arc(rx,ry,(16+rigRnd(j)*16)*k,0,7); c.fill(); } }
+    else if(RIG_FX2[e.k]) RIG_FX2[e.k](c,o,R,f,G,e,p,x,y,gy,k,c1,c2,V,t0);
     else if(e.k==="flash"){ c.globalAlpha=.3*(1-p); c.fillStyle="#fff"; c.fillRect(0,0,G.W,G.Hh); }
   }
   c.restore();
 }
+/* ===== hidden characters on the parts rig (CheChe 2026-12-08: "攻擊的樣子要跟部件版一樣精緻"). Codex drew every outfit as parts on the
+   hero skeleton (assets/art/rig/h/<id>-<rank>) and each character's own weapon (assets/art/rig/w). Four new move kinds:
+   ring 月輪 (thrown, flies to the monster and comes back), harp 戰琴 (held in the near hand, the far hand strums, notes and sound waves fly),
+   chain 蛇腹劍 (slashes like a sword, then unrolls into a whip of blade segments), aegis 神諭浮刃 (blade + shield, summons floating blades).
+   Higher rarity and rank = longer, flashier moves. Grip = [x, y, size] of the handle in the weapon picture, like KIND_GRIP. */
+const HC_RW={
+ ring:{img:r=>`aoife-${r}`, grip:[.33,.68,.46]},
+ harp:{img:r=>`oisin-${r}`, grip:[[.27,.58,.56],[.30,.60,.56],[.36,.68,.56]]},
+ chain:{img:r=>`scathach-${r}`, grip:[[.28,.73,.46],[.26,.77,.48]], seg:r=>`scathach-${r}-seg`},
+ aegis:{img:()=>"fionn-blade", grip:[.29,.69,.44], shield:"fionn-shield", sgrip:[.5,.45,.34]}};
+Object.assign(RIG_TIP,{ring:[.52,.48],harp:[.55,.22],chain:[.92,.08],aegis:[.88,.12]});
+function rigHcHtml(c,fallback){ const r=hcRank(c), key=`${c.id}-${r}`, man=RIG.man; if(!man.h[key]) return fallback();
+  const W=HC_RW[c.wpn], gp=Array.isArray(W.grip[0])?W.grip[r]:W.grip, lv=Math.min(3,1+Math.floor((c.fx+2*r)/3)), A="assets/art/rig/w/";
+  RIG.cur={key, hc:c.id, kind:c.wpn, rank:r, tier:lv-1, vr:lv, el:c.els[0], els:c.els, wimg:`${A}${W.img(r)}.webp`, grip:gp,
+    seg:W.seg?`${A}${W.seg(r)}.webp`:null, simg:W.shield?`${A}${W.shield}.webp`:null, sgrip:W.sgrip, paint:c.r==="O"?hcPaintCol():null, masks:new Set((man.hm||{})[key]||[])};
+  const o=RIG.cur; if(!rigReady(key)) Object.keys(man.h[key]).forEach(n=>rigImg(`assets/art/rig/h/${key}/${n}.webp`));
+  [o.wimg,o.seg,o.simg].forEach(s=>s&&rigImg(s)); if(o.paint) o.masks.forEach(n=>rigImg(`assets/art/rig/h/${key}/${n}-m.webp`));
+  setTimeout(rigStart,0);
+  return `<div class="hero-svg rig-host hero-art"><canvas id="rigHero" class="rig-cv" aria-hidden="true"></canvas></div>`; }
+/* O's paint on the parts: the white areas (mask from Codex's magenta key picture) multiplied by the paint colour; rainbow steps through 12 hues */
+function rigTint(src,col){ const id=src+col, ca=RIG.tint=RIG.tint||{}; if(ca[id]) return ca[id]; const im=rigImg(src); if(!im.naturalWidth) return null;
+  const cv=document.createElement("canvas"); cv.width=im.naturalWidth; cv.height=im.naturalHeight; const x=cv.getContext("2d"); x.drawImage(im,0,0); x.globalCompositeOperation="source-in"; x.fillStyle=col; x.fillRect(0,0,cv.width,cv.height); return ca[id]=cv; }
+function rigPaintCol(o,t){ return o.paint==="rainbow"?`hsl(${Math.floor(t/250)%12*30},75%,58%)`:o.paint; }
+/* extra effects for the hidden characters' moves (drawn by rigFx; x,y = monster, gy = its ground) */
+function rigWpnAt(c,src,x,y,size,rot,al){ const im=rigImg(src); if(!im.naturalWidth) return; c.save(); c.globalAlpha=al==null?1:al; c.translate(x,y); c.rotate(rot); c.drawImage(im,-size/2,-size/2,size,size); c.restore(); }
+const RIG_FX2={
+ throw(c,o,R,f,G,e,p,x,y,gy,k,c1,c2,V,t0){   // chakram flies out on an arc, spins through the monster and returns to the hand; n copies 80 ms apart
+  const n=e.n||1, D=(Array.isArray(e.t)?e.t[1]:e.t+500)-t0-(n-1)*80, key="thr"+t0, st=RIG.fxs&&(RIG.fxs[key]||(RIG.fxs[key]=(RIG.tipP||[x-600*k,y]).slice())); if(!st) return;
+  const S=o.grip[2]*1010*k*(e.big||1), back=RIG.tipP||st;
+  for(let j=0;j<n;j++){ const q=rigClamp((f.dt-t0-j*80)/D); if(q<=0||q>=1) continue; const side=j%2?-1:1, bulge=(e.arc||160)*k*(1+j*.5)*side;
+    const pos=u=>{ if(u<.5){ const s=RIG_E.outQ(u*2); return [st[0]+(x-st[0])*s, st[1]+(y-st[1])*s-Math.sin(Math.PI*s)*bulge]; }
+      const s=RIG_E.inQ((u-.5)*2); return [x+(back[0]-x)*s, y+(back[1]-y)*s+Math.sin(Math.PI*s)*bulge]; };
+    for(let g=4;g>=1;g--){ const P=pos(Math.max(0,q-g*.025)); c.globalAlpha=.13*(5-g); c.fillStyle=c2; c.beginPath(); c.arc(P[0],P[1],S*.3,0,7); c.fill(); }
+    const P=pos(q); c.globalAlpha=.55; c.strokeStyle=c1; c.lineWidth=10*k; c.beginPath(); c.arc(P[0],P[1],S*.36,0,7); c.stroke();
+    rigWpnAt(c,o.wimg,P[0],P[1],S,f.dt/38*side,1);
+    if(V>=2){ c.fillStyle="#fff"; for(let s=0;s<3;s++){ const a=f.dt/90+s*2.1; c.globalAlpha=.9; rigStar(c,P[0]+Math.cos(a)*S*.42,P[1]+Math.sin(a)*S*.42,(10+V*3)*k); } } } },
+ whip(c,o,R,f,G,e,p,x,y,gy,k,c1,c2,V){   // the chain blade unrolls from the fist to the monster and snaps back
+  const F=RIG.fistP; if(!F) return; const ext=p<.4?RIG_E.outC(p/.4):p>.75?1-RIG_E.inQ((p-.75)/.25):1; if(ext<=0) return;
+  const dx=x-F[0], dy=(y+(e.dy||0)*k)-F[1], D=Math.hypot(dx,dy)*1.04*ext, ux=dx/Math.hypot(dx,dy), uy=dy/Math.hypot(dx,dy), nx=-uy, ny=ux, amp=(e.amp||90)*k, w=f.dt/55;
+  const P=s=>{ const off=amp*Math.sin(Math.PI*s)*Math.sin(w+s*7)*(e.curl?1+s:1); return [F[0]+ux*D*s+nx*off, F[1]+uy*D*s+ny*off]; };
+  const segL=73*k, n=Math.max(2,Math.ceil(D/(segL*.92))), im=o.seg&&rigImg(o.seg);
+  c.globalAlpha=.45; c.strokeStyle=c2; c.lineWidth=26*k; c.beginPath(); for(let i=0;i<=24;i++){ const q=P(i/24); i?c.lineTo(q[0],q[1]):c.moveTo(q[0],q[1]); } c.stroke();
+  c.globalAlpha=1; for(let i=0;i<n;i++){ const s0=i/n, s1=(i+1)/n, a=P(s0), b=P(s1), an=Math.atan2(b[1]-a[1],b[0]-a[0]);
+    if(im&&im.naturalWidth){ const h=segL*im.naturalHeight/im.naturalWidth; c.save(); c.translate((a[0]+b[0])/2,(a[1]+b[1])/2); c.rotate(an); c.drawImage(im,-segL/2,-h/2,segL,h); c.restore(); }
+    else { c.strokeStyle="#cfc6e8"; c.lineWidth=16*k; c.beginPath(); c.moveTo(...a); c.lineTo(...b); c.stroke(); } }
+  const tp=P(1), tq=P(.97), an=Math.atan2(tp[1]-tq[1],tp[0]-tq[0]); c.save(); c.translate(tp[0],tp[1]); c.rotate(an);
+  c.fillStyle="#2a2140"; c.beginPath(); c.moveTo(70*k,0); c.lineTo(-10*k,-26*k); c.lineTo(-10*k,26*k); c.fill(); c.fillStyle="#efe9ff"; c.beginPath(); c.moveTo(58*k,0); c.lineTo(-4*k,-17*k); c.lineTo(-4*k,17*k); c.fill(); c.restore();
+  if(V>=2){ c.fillStyle="#fff"; for(let i=1;i<5;i++){ const q=P(i/5); c.globalAlpha=.8; rigStar(c,q[0],q[1],(8+V*3)*k*(.6+.4*Math.sin(w*2+i))); } } },
+ blades(c,o,R,f,G,e,p,x,y,gy,k,c1,c2,V){   // floating blades appear in a fan above the hero, aim, then fly at the monster one by one
+  const h=RIG.hp; if(!h) return; const n=e.n||6, S=o.grip[2]*1010*k*.75, cx=h.x+60*k, cy=h.y-560*k;
+  for(let j=0;j<n;j++){ const a=Math.PI*(-.92+.84*j/(n-1)), hx=cx+Math.cos(a)*340*k, hy=cy+Math.sin(a)*180*k+Math.sin(f.dt/180+j)*12*k;
+    const ap=RIG_E.outBack?RIG_E.outC(rigClamp(p/.3-j*.08)):rigClamp(p/.3), l0=.4+j*.06, q=rigClamp((p-l0)/.16); if(ap<=0||q>=1) continue;
+    const px=hx+(x-hx)*RIG_E.inQ(q), py=hy+(y-hy)*RIG_E.inQ(q), an=Math.atan2(y-hy,x-hx);
+    if(q>0){ c.globalAlpha=.5; c.strokeStyle=c2; c.lineWidth=22*k; c.beginPath(); c.moveTo(hx+(x-hx)*Math.max(0,RIG_E.inQ(q)-.35),hy+(y-hy)*Math.max(0,RIG_E.inQ(q)-.35)); c.lineTo(px,py); c.stroke(); }
+    c.globalAlpha=.35*ap; c.fillStyle=c1; c.beginPath(); c.arc(px,py,S*.42,0,7); c.fill();
+    rigWpnAt(c,o.wimg,px,py,S*ap,an+Math.PI/4,ap); } },
+ notes(c,o,R,f,G,e,p,x,y,gy,k,c1,c2,V,t0){   // music notes float from the harp to the monster, with sound arcs
+  const key="nt"+t0, st=RIG.fxs&&(RIG.fxs[key]||(RIG.fxs[key]=(RIG.tipP||[x-600*k,y]).slice())); if(!st) return; const n=e.n||5;
+  for(let j=0;j<n;j++){ const q=rigClamp(p*1.6-j/n*.6); if(q<=0||q>=1) continue; const s=RIG_E.io(q), wob=Math.sin(q*9+j)*60*k;
+    const px=st[0]+(x-st[0])*s, py=st[1]+(y-st[1])*s-Math.sin(Math.PI*q)*(120+40*(j%3))*k+wob; c.globalAlpha=q<.85?1:(1-q)/.15;
+    c.font=`bold ${Math.round((70+V*10)*k)}px serif`; c.textAlign="center"; c.textBaseline="middle"; c.lineWidth=10*k; c.strokeStyle="#fff"; const g=j%3?"♪":"♫"; c.strokeText(g,px,py); c.fillStyle=j%2?c2:c1; c.fillText(g,px,py); }
+  for(let a=0;a<3;a++){ const q=rigClamp(p*1.4-a*.18); if(q<=0||q>=1) continue; const r=(80+q*520)*k, an=Math.atan2(y-st[1],x-st[0]);
+    c.globalAlpha=(1-q)*.8; c.strokeStyle=a%2?c1:c2; c.lineWidth=(16-10*q)*k; c.beginPath(); c.arc(st[0],st[1],r,an-.5,an+.5); c.stroke(); } },
+ shield(c,o,R,f,G,e,p,x,y,gy,k,c1,c2){   // bright dome flash around the shield (fionn's guard)
+  const F=RIG.shP; if(!F) return; c.globalAlpha=(1-p)*.8; c.strokeStyle=c1; c.lineWidth=14*k*(1-p); c.beginPath(); c.arc(F[0],F[1],(120+300*RIG_E.outC(p))*k,0,7); c.stroke();
+  c.globalAlpha=(1-p)*.35; c.fillStyle="#fff"; c.beginPath(); c.arc(F[0],F[1],(100+180*RIG_E.outC(p))*k,0,7); c.fill(); }
+};
+/* moves. rank 0 goes in RIG_RW, ranks 1+ in RIG_RANK. hideW = windows where the weapon has left the hand (thrown / unrolled); ff = far arm drawn over the weapon (harp strumming) */
+const rigCp=o=>JSON.parse(JSON.stringify(o));
+const RING_REST=[470,700,-60], HARP_REST=[450,710,-35];
+const rigThrow=(t,ext)=>Object.assign({main:"N",shout:[t-120,t+500],
+  hand:[[0,[...RING_REST]],[t-120,[370,620,-160],"outQ"],[t-30,[380,610,-165]],[t+40,[730,560,-20],"inQ"],[t+200,[690,600,-30]],[t+ext,[680,610,-30]],[t+ext+90,[640,640,-40],"outQ"],[t+ext+420,[...RING_REST],"io"]],
+  far:[[0,[720,700]],[t-120,[790,600],"outQ"],[t+40,[620,690],"inQ"],[t+ext+420,[720,700],"io"]],
+  lean:[[0,0],[t-120,-16,"outQ"],[t-30,-18],[t+40,20,"inQ"],[t+200,14],[t+ext,10],[t+ext+90,-6],[t+ext+420,0,"io"]],
+  x:[[0,0],[t-120,-.04,"outQ"],[t+40,.07,"inQ"],[t+ext,.06],[t+ext+420,0,"io"]],
+  sq:[[0,0],[t-120,.05],[t+40,-.05,"inQ"],[t+200,0],[t+ext+90,.04],[t+ext+250,0]],
+  legN:[[0,0],[t-120,-12],[t+40,26,"inQ"],[t+ext,20],[t+ext+420,0,"io"]],legF:[[0,0],[t-120,12],[t+40,-26,"inQ"],[t+ext,-20],[t+ext+420,0,"io"]],
+  hideW:[[t+40,t+ext]],dur:t+ext+420},{});
+Object.assign(RIG_RW,{
+ ring:Object.assign(rigThrow(260,620),{impact:600,hits:[600],fx:[{k:"throw",t:[300,900]},{k:"burst",t:600,n:6}]}),
+ harp:{impact:640,hits:[640],shout:[200,800],main:"N",ff:1,dur:1200,
+  hand:[[0,[...HARP_REST]],[200,[480,680,-28],"outQ"],[900,[480,680,-28]],[1200,[...HARP_REST],"io"]],
+  far:[[0,[600,690]],[200,[640,600],"outQ"],[300,[630,600]],[420,[610,730],"inQ"],[520,[640,600],"outQ"],[620,[610,730],"inQ"],[900,[620,700]],[1200,[600,690],"io"]],
+  lean:[[0,0],[200,-8,"outQ"],[420,6],[620,10],[900,6],[1200,0,"io"]], x:[[0,0],[200,.02],[1200,0,"io"]], y:[[0,0],[200,-.02,"outQ"],[700,-.02],[900,0,"io"]],
+  sq:[[0,0],[300,-.03],[420,.03],[520,-.03],[620,.03],[760,0]], legN:[[0,0],[200,8],[1000,8],[1200,0,"io"]],legF:[[0,0],[200,-8],[1000,-8],[1200,0,"io"]],
+  fx:[{k:"notes",t:[360,980],n:4},{k:"wave",t:[440,640],r:.8},{k:"burst",t:640,n:6}]},
+ chain:Object.assign(rigCp(RIG_RANK.sword[1]),{hits:[330,640],hideW:[[250,440],[480,760]],trail:[],x:[[0,0],[170,-.04,"outQ"],[290,.05,"inQ"],[800,.05],[1150,0,"outC"]],
+  fx:[{k:"whip",t:[250,470],amp:60},{k:"burst",t:330,n:6},{k:"whip",t:[480,800]},{k:"burst",t:640,n:9}]}),
+ aegis:Object.assign(rigCp(RIG_RANK.sword[3]),{hits:[780,860,980,1100,1220],shake:[[780,1.6],[1100,1],[1220,2.6]],
+  glow:[[0,0],[340,1,"outQ"],[1300,1],[1600,0]],
+  fx:[{k:"charge",t:[0,340],at:"hero"},{k:"shield",t:120,dur:500},{k:"blades",t:[200,1200],n:7},{k:"dust",t:360,at:"hero",dur:450},{k:"crack",t:780,at:"front",dur:900},{k:"ring",t:780,at:"front",dur:500,r:520},{k:"burst",t:780,n:12,r:200},
+      {k:"circle",t:[700,1500],r:340},{k:"wave",t:[1040,1220],r:1.4},{k:"pillar",t:1220,dur:700,w:260},{k:"burst",t:1220,n:16,r:300},{k:"ring",t:1220,dur:500,r:600},{k:"flash",t:1220,dur:240}]})
+});
+Object.assign(RIG_RANK,{
+ ring:[null,
+  Object.assign(rigThrow(260,700),{impact:640,hits:[640,720],fx:[{k:"throw",t:[300,1060],n:2},{k:"burst",t:640,n:6},{k:"burst",t:720,n:8},{k:"ring",t:720,dur:400}],trail:[[150,300]]}),
+  Object.assign(rigThrow(420,780),{impact:750,hits:[750,830,910],ghost:[150,480],glow:[[0,0],[300,.6],[1100,.6],[1400,0]],shake:[[910,1]],
+   y:[[0,0],[150,.02],[300,-.12,"outQ"],[460,-.12],[600,0,"inQ"]],rot:[[0,0],[160,0],[420,-360,"io"],[1700,-360]],
+   fx:[{k:"charge",t:[0,300],at:"hero"},{k:"throw",t:[460,1200],n:3,arc:200},{k:"burst",t:750,n:7},{k:"burst",t:830,n:7},{k:"burst",t:910,n:10,r:200},{k:"ring",t:910,dur:450,r:480}]}),
+  Object.assign(rigThrow(560,900),{impact:870,hits:[870,950,1030,1110,1400],ghost:[200,640],glow:[[0,0],[400,1,"outQ"],[1400,1],[1800,0]],shake:[[1110,1.2],[1400,2.2]],
+   y:[[0,0],[200,.03],[420,-.16,"outQ"],[600,-.16],[760,0,"inQ"]],rot:[[0,0],[240,0],[560,-360,"io"],[2000,-360]],
+   fx:[{k:"charge",t:[0,420],at:"hero"},{k:"circle",t:[0,1700],r:320,at:"hero"},{k:"throw",t:[600,1460],n:5,arc:240,big:1.15},{k:"burst",t:870,n:8},{k:"burst",t:950,n:8},{k:"burst",t:1030,n:8},{k:"burst",t:1110,n:10,r:200},
+       {k:"pillar",t:1400,dur:650},{k:"burst",t:1400,n:16,r:280},{k:"ring",t:1400,dur:500,r:600},{k:"flash",t:1400,dur:220}]})],
+ harp:[null,
+  Object.assign(rigCp(RIG_RW.harp),{hits:[600,900],dur:1400,glow:[[0,0],[300,.5],[1000,.5],[1300,0]],
+   far:[[0,[600,690]],[200,[640,600],"outQ"],[300,[630,600]],[420,[610,730],"inQ"],[520,[640,600],"outQ"],[620,[610,730],"inQ"],[720,[640,600],"outQ"],[820,[610,730],"inQ"],[1100,[620,700]],[1400,[600,690],"io"]],
+   hand:[[0,[...HARP_REST]],[200,[480,675,-28],"outQ"],[1100,[480,675,-28]],[1400,[...HARP_REST],"io"]],
+   fx:[{k:"notes",t:[330,1100],n:7},{k:"wave",t:[420,600],r:.9},{k:"burst",t:600,n:7},{k:"wave",t:[720,900],r:1.1},{k:"burst",t:900,n:9},{k:"ring",t:900,dur:450,r:460}]}),
+  {impact:700,hits:[700,950,1250],shout:[250,1400],main:"N",ff:1,dur:1900,ghost:[1000,1300],glow:[[0,0],[400,1,"outQ"],[1500,1],[1900,0]],shake:[[950,.8],[1250,2]],
+   hand:[[0,[...HARP_REST]],[300,[470,690,-20],"outQ"],[1500,[470,690,-20]],[1900,[...HARP_REST],"io"]],
+   far:[[0,[600,690]],[300,[650,560],"outQ"],[420,[620,690],"inQ"],[520,[650,560],"outQ"],[620,[620,690],"inQ"],[720,[650,560],"outQ"],[880,[620,700],"inQ"],[1000,[660,550],"outQ"],[1180,[620,710],"inQ"],[1500,[640,650]],[1900,[600,690],"io"]],
+   lean:[[0,0],[300,-14,"outQ"],[1180,-6],[1500,-8],[1900,0,"io"]], y:[[0,0],[300,-.06,"outQ"],[1300,-.06],[1600,0,"io"]],
+   sq:[[0,0],[420,.03],[620,.03],[880,.04],[1180,-.06],[1300,0]], legN:[[0,0],[300,-14],[1500,-14],[1900,0,"io"]],legF:[[0,0],[300,14],[1500,14],[1900,0,"io"]],
+   fx:[{k:"charge",t:[0,400],at:"hero"},{k:"circle",t:[200,1700],r:360},{k:"notes",t:[380,1400],n:12},{k:"wave",t:[520,700],r:1},{k:"burst",t:700,n:8},{k:"wave",t:[780,950],r:1.2},{k:"burst",t:950,n:10},
+       {k:"pillar",t:1250,dur:650},{k:"burst",t:1250,n:16,r:280},{k:"ring",t:1250,dur:500,r:580},{k:"flash",t:1250,dur:220}]}],
+ chain:[null,
+  Object.assign(rigCp(RIG_RANK.sword[2]),{hits:[370,530,800,900],hideW:[[290,460],[450,620],[700,1080]],trail:[],x:[[0,0],[160,-.05,"outQ"],[300,.07,"outQ"],[960,.07],[1500,0,"io"]],ghost:[150,740],shake:[[330,.6],[490,.8],[900,2]],glow:[[0,0],[600,.8],[1200,.8],[1500,0]],
+   fx:[{k:"dust",t:170,at:"hero",dur:400},{k:"whip",t:[290,480],amp:70},{k:"burst",t:370,n:7},{k:"whip",t:[450,640],amp:-70},{k:"burst",t:530,n:7},{k:"whip",t:[700,1120],amp:150,curl:1},{k:"burst",t:800,n:9},{k:"circle",t:[750,1400],r:300},
+       {k:"burst",t:900,n:14,r:240},{k:"ring",t:900,dur:500,r:560},{k:"crack",t:900,dur:800},{k:"flash",t:900,dur:200}]})]
+});
 function rigLoop(){ RIG.raf=0; const cv=document.getElementById("rigHero"); if(!cv||!RIG.cur) return;
-  try{ rigDraw(cv,RIG.cur,performance.now()); }catch(e){ console.warn(e); }
+  const o=RIG.cur, now=performance.now(); if(o.els&&o.els.length>1) o.el=RIG.act==="atk"?o.els[Math.floor((now-RIG.t0)/260)%o.els.length]:o.els[0];   // hidden characters: effects cycle through their elements
+  try{ rigDraw(cv,o,now); }catch(e){ console.warn(e); }
   RIG.raf=requestAnimationFrame(rigLoop); }
 function rigStart(){ if(!RIG.raf) RIG.raf=requestAnimationFrame(rigLoop); }
 /* the hero figure for the practice arena: a canvas once the parts are loaded, the old single drawing until then */
 function rigHeroHtml(gen,w,armor,fallback,cos){
-  if(rigReduced()||!gen||hcCur()) return fallback();   // hidden characters are drawn as whole pictures, not the parts rig
+  if(rigReduced()||!gen) return fallback();
   if(!RIG.man){ rigLoad().then(j=>{ if(j){ const b=document.getElementById("trStage"); if(b){ if(!(S.train&&S.train.busy)) b.innerHTML=trainScene(); } else if(document.querySelector(".sty-stage")) render(); else if(S.view==="battle"&&S.battle&&S.battle.stage==="fight") renderBattleOnly(); } }); return fallback(); }
+  const hcc=hcCur(); if(hcc) return rigHcHtml(hcc,fallback);   // hidden characters: their own parts and weapon
   const key=rigOutfit(gen,armor); if(!key) return fallback();
   const kind=w?WKIND[w.el][w.tier]:"sword", pk=w&&picOfItem(w);
   RIG.cur={key, tier:w?w.tier:0, el:w?w.el:"metal", rank:heroRank(), vr:w&&w.var|0, kind:RIG_KIND[kind]||"sword", wimg:pk?`assets/art/${pk}.webp`:null, grip:KIND_GRIP[kind]||[.24,.76,.42]};
@@ -10869,7 +11154,63 @@ const TRACKS={
     [81,1],[83,1],[85,1],[86,1],[85,1],[83,1],[81,1],[78,1], [79,1],[81,1],[83,1],[79,1],[78,1],[76,1],[74,1],[76,1],
     [78,1],[76,1],[74,1],[73,1],[71,1],[73,1],[74,1],[76,1], [78,1],[76,1],[73,1],[69,1],[74,2],[0,2]],
     bass:[[50,4],[50,4],[45,4],[45,4],[50,4],[50,4],[45,4],[50,4]],
-    drum:"K.t.K.t.", dv:.45, lead:{type:"triangle", vib:false, v:0.22}, bassV:0.2}
+    drum:"K.t.K.t.", dv:.45, lead:{type:"triangle", vib:false, v:0.22}, bassV:0.2},
+  // 2026-12-08 (CheChe): tunes everyone knows. All public domain (composers died 100+ years ago / traditional); our own simple arrangements.
+  pzTwinkle:{bpm:96, mel:[   // Twinkle, Twinkle (French folk tune, Mozart's variations)
+    [72,2],[72,2],[79,2],[79,2],[81,2],[81,2],[79,4], [77,2],[77,2],[76,2],[76,2],[74,2],[74,2],[72,4],
+    [79,2],[79,2],[77,2],[77,2],[76,2],[76,2],[74,4], [79,2],[79,2],[77,2],[77,2],[76,2],[76,2],[74,4],
+    [72,2],[72,2],[79,2],[79,2],[81,2],[81,2],[79,4], [77,2],[77,2],[76,2],[76,2],[74,2],[74,2],[72,4]],
+    bass:[[48,8],[53,4],[48,4],[53,4],[48,4],[43,4],[48,4], [48,4],[43,4],[48,4],[43,4],[48,4],[43,4],[48,4],[43,4], [48,8],[53,4],[48,4],[53,4],[48,4],[43,4],[48,4]],
+    drum:"", lead:{type:"triangle", vib:true, v:0.22}, bassV:0.16, harp:4},
+  pzOde:{bpm:108, mel:[   // Ode to Joy (Beethoven, 9th symphony)
+    [76,2],[76,2],[77,2],[79,2],[79,2],[77,2],[76,2],[74,2],[72,2],[72,2],[74,2],[76,2],[76,3],[74,1],[74,4],
+    [76,2],[76,2],[77,2],[79,2],[79,2],[77,2],[76,2],[74,2],[72,2],[72,2],[74,2],[76,2],[74,3],[72,1],[72,4],
+    [74,2],[74,2],[76,2],[72,2],[74,2],[76,1],[77,1],[76,2],[72,2],[74,2],[76,1],[77,1],[76,2],[74,2],[72,2],[74,2],[67,4],
+    [76,2],[76,2],[77,2],[79,2],[79,2],[77,2],[76,2],[74,2],[72,2],[72,2],[74,2],[76,2],[74,3],[72,1],[72,4]],
+    bass:[[48,8],[43,8],[48,8],[43,8], [48,8],[43,8],[48,8],[43,4],[48,4], [43,8],[48,8],[43,8],[48,4],[43,4], [48,8],[43,8],[48,8],[43,4],[48,4]],
+    drum:"K...t...", dv:.45, lead:{type:"triangle", vib:true, v:0.22}, bassV:0.17},
+  pzElise:{bpm:140, mel:[   // Für Elise (Beethoven); one step = a sixteenth here
+    [0,4],[76,1],[75,1], [76,1],[75,1],[76,1],[71,1],[74,1],[72,1], [69,2],[0,1],[60,1],[64,1],[69,1], [71,2],[0,1],[64,1],[68,1],[71,1], [72,2],[0,1],[64,1],[76,1],[75,1],
+    [76,1],[75,1],[76,1],[71,1],[74,1],[72,1], [69,2],[0,1],[60,1],[64,1],[69,1], [71,2],[0,1],[64,1],[72,1],[71,1], [69,2],[0,1],[71,1],[72,1],[74,1],
+    [76,3],[67,1],[77,1],[76,1], [74,3],[65,1],[76,1],[74,1], [72,3],[64,1],[74,1],[72,1], [71,2],[0,2],[76,1],[75,1],
+    [76,1],[75,1],[76,1],[71,1],[74,1],[72,1], [69,2],[0,1],[60,1],[64,1],[69,1], [71,2],[0,1],[64,1],[68,1],[71,1], [72,2],[0,1],[64,1],[76,1],[75,1],
+    [76,1],[75,1],[76,1],[71,1],[74,1],[72,1], [69,2],[0,1],[60,1],[64,1],[69,1], [71,2],[0,1],[64,1],[72,1],[71,1], [69,4],[0,2]],
+    bass:[[0,6],[0,6],[45,6],[40,6],[45,6],[0,6],[45,6],[40,6],[45,6],[48,6],[43,6],[45,6],[40,6],[0,6],[45,6],[40,6],[45,6],[0,6],[45,6],[40,6],[45,6]],
+    drum:"", lead:{type:"triangle", vib:false, v:0.22}, bassV:0.15},
+  pzTurk:{bpm:220, mel:[   // Turkish March (Mozart, Rondo alla turca); one step = a sixteenth here
+    [71,1],[69,1],[68,1],[69,1],[72,2],[0,2], [74,1],[72,1],[71,1],[72,1],[76,2],[0,2], [77,1],[76,1],[75,1],[76,1],[83,1],[81,1],[80,1],[81,1], [83,1],[81,1],[80,1],[81,1],[84,4],
+    [81,2],[84,2],[83,2],[81,2], [79,2],[81,2],[83,2],[81,2], [79,2],[81,2],[83,2],[81,2], [79,2],[78,2],[76,4]],
+    bass:[[45,8],[45,8],[40,8],[45,8],[45,8],[48,8],[43,8],[40,8]],
+    drum:"K...t...K...t.t.", dv:.5, lead:{type:"square", vib:false, v:0.1}, bassV:0.17},
+  pzSilent:{bpm:100, mel:[   // Silent Night (Gruber, 1818)
+    [67,3],[69,1],[67,2],[64,6], [67,3],[69,1],[67,2],[64,6], [74,4],[74,2],[71,6], [72,4],[72,2],[67,6],
+    [69,4],[69,2],[72,3],[71,1],[69,2], [67,3],[69,1],[67,2],[64,6], [69,4],[69,2],[72,3],[71,1],[69,2], [67,3],[69,1],[67,2],[64,6],
+    [74,4],[74,2],[77,3],[74,1],[71,2], [72,6],[76,6], [72,3],[67,1],[64,2],[67,3],[65,1],[62,2], [60,12]],
+    bass:[[48,12],[48,12],[43,12],[48,12],[41,12],[48,12],[41,12],[48,12],[43,12],[48,12],[48,6],[43,6],[48,12]],
+    drum:"", lead:{type:"sine", vib:true, v:0.26}, bassV:0.16, harp:6},
+  pzJingle:{bpm:120, mel:[   // Jingle Bells (Pierpont, 1857)
+    [76,2],[76,2],[76,4], [76,2],[76,2],[76,4], [76,2],[79,2],[72,3],[74,1], [76,8], [77,2],[77,2],[77,3],[77,1], [77,2],[76,2],[76,2],[76,1],[76,1], [76,2],[74,2],[74,2],[76,2], [74,4],[79,4],
+    [76,2],[76,2],[76,4], [76,2],[76,2],[76,4], [76,2],[79,2],[72,3],[74,1], [76,8], [77,2],[77,2],[77,2],[77,2], [77,2],[76,2],[76,2],[76,1],[76,1], [79,2],[79,2],[77,2],[74,2], [72,8]],
+    bass:[[48,8],[48,8],[48,8],[48,8],[53,8],[48,8],[43,8],[43,8],[48,8],[48,8],[48,8],[48,8],[53,8],[48,8],[43,8],[48,8]],
+    drum:"K.t.K.tt", dv:.55, lead:{type:"triangle", vib:false, v:0.22}, bassV:0.18},
+  pzWish:{bpm:132, mel:[   // We Wish You a Merry Christmas (traditional English)
+    [72,2],[72,1],[74,1],[72,1],[71,1], [69,2],[69,2],[69,2], [74,2],[74,1],[76,1],[74,1],[72,1], [71,2],[67,2],[67,2],
+    [76,2],[76,1],[77,1],[76,1],[74,1], [72,2],[69,2],[67,1],[67,1], [69,2],[74,2],[71,2], [72,4],[67,2]],
+    bass:[[48,6],[53,6],[43,6],[43,6],[48,6],[53,6],[43,6],[48,6]],
+    drum:"K.t.t.", dv:.5, lead:{type:"triangle", vib:false, v:0.22}, bassV:0.18, harp:6},
+  pzCarol:{bpm:168, mel:[   // Carol of the Bells (Leontovych, 1916; tune only)
+    [70,2],[69,1],[70,1],[67,2], [70,2],[69,1],[70,1],[67,2], [70,2],[69,1],[70,1],[67,2], [70,2],[69,1],[70,1],[67,2],
+    [74,2],[72,1],[74,1],[70,2], [74,2],[72,1],[74,1],[70,2], [74,2],[72,1],[74,1],[70,2], [74,2],[72,1],[74,1],[70,2],
+    [79,1],[79,1],[79,1],[77,1],[75,1],[74,1], [72,1],[72,1],[72,1],[70,1],[69,1],[67,1], [69,1],[69,1],[69,1],[70,1],[72,1],[69,1], [67,2],[69,1],[70,1],[67,2],
+    [70,2],[69,1],[70,1],[67,2], [70,2],[69,1],[70,1],[67,2], [70,2],[69,1],[70,1],[67,2], [70,2],[69,1],[70,1],[67,2]],
+    bass:[[43,6],[41,6],[39,6],[38,6]],
+    drum:"K.t.t.", dv:.45, lead:{type:"triangle", vib:false, v:0.22}, bassV:0.17},
+  pzHall:{bpm:144, mel:[   // In the Hall of the Mountain King (Grieg, 1875)
+    [71,1],[73,1],[74,1],[76,1],[78,1],[74,1],[78,2], [77,1],[73,1],[77,2],[76,1],[72,1],[76,2], [71,1],[73,1],[74,1],[76,1],[78,1],[74,1],[78,1],[83,1], [81,1],[78,1],[74,1],[78,1],[81,4],
+    [71,1],[73,1],[74,1],[76,1],[78,1],[74,1],[78,2], [77,1],[73,1],[77,2],[76,1],[72,1],[76,2], [71,1],[73,1],[74,1],[76,1],[78,1],[74,1],[78,1],[83,1], [81,1],[78,1],[74,1],[78,1],[81,4],
+    [78,1],[80,1],[81,1],[83,1],[85,1],[81,1],[85,2], [84,1],[80,1],[84,2],[83,1],[79,1],[83,2], [78,1],[80,1],[81,1],[83,1],[85,1],[81,1],[85,1],[90,1], [88,1],[85,1],[81,1],[85,1],[88,4]],
+    bass:[[47,8],[42,8],[47,8],[50,8],[47,8],[42,8],[47,8],[50,8],[42,8],[49,8],[42,8],[45,8]],
+    drum:"K.t.K.t.", dv:.6, lead:{type:"square", vib:false, v:0.1}, bassV:0.2}
 };
 function musicSchedule(){
   const c=SND.ctx, T0=TRACKS[SND.track]; if(!c||!T0) return; const st=60/T0.bpm/2;   // seconds per eighth
@@ -10882,7 +11223,7 @@ function musicSchedule(){
     const t=SND.next, i=SND.step%melLen, n=melAt[i];
     if(n&&n[0]) tone(SND.mus, t, hz(n[0]), n[1]*st*0.95, {type:T0.lead.type, vib:T0.lead.vib, v:T0.lead.v, a:0.012});
     if(n&&n[0]&&T0.harp&&i%T0.harp===0) tone(SND.mus, t, hz(n[0]-12), st*2.5, {type:"sine", v:0.08, r:st*2.4});   // harp-like doubling
-    const b=bassAt[SND.step%bassLen]; if(b) tone(SND.mus, t, hz(b[0]), b[1]*st*0.9, {type:"sine", v:T0.bassV, a:0.01, r:b[1]*st*0.8});
+    const b=bassAt[SND.step%bassLen]; if(b&&b[0]) tone(SND.mus, t, hz(b[0]), b[1]*st*0.9, {type:"sine", v:T0.bassV, a:0.01, r:b[1]*st*0.8});
     const d=dr[SND.step%dr.length];
     const dv=T0.dv||1;
     if(d==="K") { tone(SND.mus, t, 120, 0.18, {type:"sine", to:45, v:0.5*dv, a:0.002, r:0.17}); }
@@ -11194,7 +11535,7 @@ function plzGround(el,zone){ el.src=plzBg(zone); el.style.height=plzZoneH(zone)+
 function plzEnt(p,kind){ const R=ROOM, e=document.createElement("div"); e.className="pz-ent pz-"+kind+(R.star&&R.star.id===p.id?" pz-star":"");
   const ex=lookExtra(p.id), tier=p.s!=null?p.s:ex.t;
   e.innerHTML=`<div class="pz-sh"></div><div class="pz-bob"><div class="pz-fig">${lookArt(p.look,"pz-art")}</div></div><div class="pz-tuft"></div><div class="pz-tag">${kind==="pod"?(PLZ_PODIUM[p.rank]||{}).m+" ":""}${tier?`<span class="pz-tt">${sbArt(tier,14,false)}</span>`:""}${flagOf(p.flag)?flagOf(p.flag)+" ":""}${esc(kind==="me"?T("plzMe"):p.name||"?")}${kind==="off"?` <small>${T("plzOff")}</small>`:""}${kind==="pod"&&p.pv?` <small class="pz-pv">${esc(p.pv)}</small>`:""}</div><div class="pz-bub"></div>`;
-  R.world.appendChild(e); const [x,y]=p.x!=null?[p.x,p.y]:plzSpot();
+  R.world.appendChild(e); const [x,y]=p.x!=null?[p.x,p.y]:kind==="off"?plzOffStart():plzSpot();
   const o={...p, kind, el:e, bob:e.querySelector(".pz-bob"), fig:e.querySelector(".pz-fig"), bub:e.querySelector(".pz-bub"), x, y, tx:x, ty:y, vx:0, vy:0, face:p.d||1, phase:Math.random()*6, wait:Math.random()*2, sp:plzRnd(45,75), bubT:0, said:0};
   e.addEventListener("click",ev=>{ if(R.dragged||(R.lawn&&(R.lawn.race||performance.now()-(R.lawn.tapAt||0)<800))) return; ev.stopPropagation(); plzCard(o); });   // grabbing the mower: taps never open someone's card
   return o; }
@@ -11367,6 +11708,33 @@ function plzSwitch(x,along){ const R=ROOM; R.switching=true; const back=(PLZ_EXI
     const J=R.J&&R.J.moved?{...R.J}:null, kt=R.box.querySelector(".pz-joy i").style.transform; R.keepBox=!!J;
     plazaOpen(x.to,at); const N=ROOM; if(N){ N.keys=keys; if(J){ N.J=J; N.dragged=true; const joy=N.box.querySelector(".pz-joy"); joy.classList.remove("rest"); joy.style.display="block"; joy.style.left=J.x0+"px"; joy.style.top=J.y0+"px"; joy.firstElementChild.style.transform=kt; const h=N.box.querySelector(".pz-hint"); if(h) h.style.opacity=0; } }
     requestAnimationFrame(()=>requestAnimationFrame(()=>f.classList.remove("on"))); },170); }
+/* Offline players (CheChe 2026-12-08 "全部人卡在那邊沒在動"): they used to pick any spot on screen and walk to it in a
+   straight line, so a spot behind the bandstand pinned them against its railing for good. Now each one picks a nearby spot it
+   can see in a straight line, gives up after 1.2 s without getting closer, and once there stands, jumps / dances / spins, or sits
+   a while. Nobody chooses a spot next to someone else, the piano steps, a music note, a landmark spot or a reading chair. */
+function plzOffOk(o,x,y){ const R=ROOM; if(!R) return true;
+  if(R.zone==="band"&&(plzAtStage({x,y},70)||PLZ_NOTES.some(n=>Math.hypot(n.x-x,n.y-y)<80))) return false;
+  if((PLZ_SPOTS[R.zone]||[]).some(sp=>Math.hypot(sp.x-x,(sp.y-y)*1.2)<Math.min(sp.r,140))) return false;
+  if(R.zone==="pond"&&PLZ_SEATS.some(st=>Math.hypot(st.x-x,st.y-y)<60)) return false;
+  for(const e of R.ents.values()){ if(e===o||e.kind==="pod") continue; const ex=e.kind==="off"?e.tx:e.x, ey=e.kind==="off"?e.ty:e.y; if(Math.hypot(ex-x,(ey-y)*1.4)<90) return false; }
+  return true; }
+function plzSeeLine(x0,y0,x1,y1){ const n=Math.ceil(Math.hypot(x1-x0,y1-y0)/10); for(let i=1;i<=n;i++){ const t=i/n; if(!plzOpenAt(x0+(x1-x0)*t,y0+(y1-y0)*t)) return false; } return true; }
+function plzOffStart(){ for(let i=0;i<40;i++){ const q=plzSpot(); if(plzOffOk(null,q[0],q[1])) return q; } return plzSpot(); }
+function plzOffSpot(o){ const v=plzView();
+  for(let i=0;i<50;i++){ const a=Math.random()*6.283, r=plzRnd(70,280), x=o.x+Math.cos(a)*r, y=o.y+Math.sin(a)*r*.8;
+    if(v&&(x<v.x0+50||x>v.x1-70||y<v.y0+150||y>v.y1-30)) continue; if(plzOpenAt(x,y)&&plzOffOk(o,x,y)&&plzSeeLine(o.x,o.y,x,y)) return [x,y]; }
+  for(let i=0;i<30;i++){ const q=plzSpot(); if(plzOffOk(o,q[0],q[1])) return q; } return plzSpot(); }
+function plzOffStep(o,dt){
+  if(o.wait>0){ o.wait-=dt; o.vx=o.vy=0; if(o.wait<=0){ if(o.act==="sit") o.actT=0; [o.tx,o.ty]=plzOffSpot(o); o.bd=Math.hypot(o.tx-o.x,o.ty-o.y); o.stk=0; } return; }
+  const dx=o.tx-o.x, dy=o.ty-o.y, d=Math.hypot(dx,dy);
+  if(d<6){ o.vx=o.vy=0; return plzOffIdle(o); }
+  o.vx=dx/d*o.sp; o.vy=dy/d*o.sp; plzMove(o,o.vx,o.vy,dt);
+  const nd=Math.hypot(o.tx-o.x,o.ty-o.y); if(nd<(o.bd||1e9)-4){ o.bd=nd; o.stk=0; }
+  else if((o.stk=(o.stk||0)+dt)>1.2){ o.tx=o.x; o.ty=o.y; o.vx=o.vy=0; o.wait=plzRnd(.4,1.2); } }   // not getting closer: stop and choose again
+function plzOffIdle(o){ const r=Math.random();
+  if(r<.18&&plzOffOk(o,o.x,o.y)){ o.act="sit"; o.actT=o.actD=plzRnd(5,11); o.wait=o.actT+plzRnd(.3,1); }
+  else if(r<.55){ plzDo(o,["jump","dance","spin","jump","dance"][Math.random()*5|0]); o.wait=(o.actT||0)+plzRnd(.8,2.5); }
+  else o.wait=plzRnd(1.2,3.5); }
 function plzStep(now){ const R=ROOM; if(!R) return; if(R.piano){ R.last=now; R.raf=requestAnimationFrame(plzStep); return; } const dt=Math.min(.05,(now-R.last)/1000); R.last=now; const K=R.keys, m=R.me;
   let ix=(K.arrowright||K.d?1:0)-(K.arrowleft||K.a?1:0), iy=(K.arrowdown||K.s?1:0)-(K.arrowup||K.w?1:0);
   if(R.goTo){ const G=R.goTo, dx=G.x-m.x, dy=G.y-m.y, d=Math.hypot(dx,dy); G.t=(G.t||0)+dt; if(d<10||G.t>3){ m.x=G.x; m.y=G.y; R.goTo=null; G.cb&&G.cb(); } else if(!(R.J&&R.J.moved)&&!ix&&!iy){ ix=dx/d; iy=dy/d; } else R.goTo=null; }   // walking by itself (to a reading chair)
@@ -11377,9 +11745,7 @@ function plzStep(now){ const R=ROOM; if(!R) return; if(R.piano){ R.last=now; R.r
   if(Math.abs(m.vx)>4) m.face=m.vx<0?-1:1; if(m.mv||ox!==m.x||oy!==m.y) plzSend(false); else if(R.sent&&R.sent.endsWith(",1")) plzSend(false);
   for(const o of R.ents.values()){ if(o===m) continue;
     if(o.kind==="live"){ const dx=o.tx-o.x, dy=o.ty-o.y, d=Math.hypot(dx,dy); if(d>300){ o.x=o.tx; o.y=o.ty; } else if(d>1){ const k=Math.min(1,dt*8); o.x+=dx*k; o.y+=dy*k; } o.vx=d>2?dx:0; o.vy=d>2?dy:0; }
-    else if(o.kind==="off"){ if(o.wait>0){ o.wait-=dt; o.vx=o.vy=0; if(o.wait<=0){ [o.tx,o.ty]=plzSpot(); } }
-      else { const dx=o.tx-o.x, dy=o.ty-o.y, d=Math.hypot(dx,dy); if(d<6){ o.wait=plzRnd(1,4.5); }
-        else { o.vx=dx/d*o.sp; o.vy=dy/d*o.sp; if(!plzMove(o,o.vx,o.vy,dt)) o.wait=.5; } } }
+    else if(o.kind==="off") plzOffStep(o,dt);
     else { o.vx=o.vy=0; }
     if(o.kind!=="live"&&Math.hypot(o.x-m.x,o.y-m.y)<95&&!(o.vx||o.vy)){ o.face=m.x<o.x?-1:1; if(o.kind==="off"&&now/1000-o.said>15){ o.said=now/1000; plzSay(o,"👋"); } } }
   const reduce=rigReduced&&rigReduced();
@@ -11977,7 +12343,11 @@ function plzHoldSet(o){ const h=o.h||"", k=h+"|"+(o.hw||""); if(k===o.holdK) ret
   else { const n=PLZ_NOTES[+h.slice(1)]; el.className="pz-hold n"; el.style.setProperty("--c",n?n.c:"#888"); el.innerHTML=`<b>${n?n.ic:"♪"}</b>`; } }
 
 /* ---- 音符點歌 at the bandstand ---- */
-const PLZ_NOTES=[{tr:"pzWaltz",ic:"♪",c:"#E5484D",x:300,y:470},{tr:"pzLofi",ic:"♫",c:"#8E4EC6",x:1236,y:470},{tr:"pzChip",ic:"♪",c:"#3E63DD",x:430,y:900},{tr:"pzHorn",ic:"♫",c:"#F76B15",x:1106,y:900},{tr:"pzLull",ic:"♪",c:"#12A594",x:768,y:190},{tr:"pzJazz",ic:"♫",c:"#B8860B",x:190,y:700},{tr:"pzBossa",ic:"♪",c:"#D6409F",x:1346,y:700},{tr:"pzPenta",ic:"♫",c:"#0090FF",x:560,y:240},{tr:"pzRain",ic:"♪",c:"#5B7BA6",x:976,y:240},{tr:"pzSea",ic:"♫",c:"#0D9488",x:280,y:890},{tr:"pzSamba",ic:"♪",c:"#E5A000",x:1256,y:890},{tr:"pzReel",ic:"♫",c:"#2F9E44",x:1272,y:306}];
+const PLZ_NOTES=[{tr:"pzWaltz",ic:"♪",c:"#E5484D",x:300,y:470},{tr:"pzLofi",ic:"♫",c:"#8E4EC6",x:1236,y:470},{tr:"pzChip",ic:"♪",c:"#3E63DD",x:430,y:900},{tr:"pzHorn",ic:"♫",c:"#F76B15",x:1106,y:900},{tr:"pzLull",ic:"♪",c:"#12A594",x:768,y:190},{tr:"pzJazz",ic:"♫",c:"#B8860B",x:190,y:700},{tr:"pzBossa",ic:"♪",c:"#D6409F",x:1346,y:700},{tr:"pzPenta",ic:"♫",c:"#0090FF",x:560,y:240},{tr:"pzRain",ic:"♪",c:"#5B7BA6",x:976,y:240},{tr:"pzSea",ic:"♫",c:"#0D9488",x:280,y:890},{tr:"pzSamba",ic:"♪",c:"#E5A000",x:1256,y:890},{tr:"pzReel",ic:"♫",c:"#2F9E44",x:1272,y:306},
+  // 2026-12-08 classical + Christmas tunes (public domain). Appended so the old note numbers (presence pn) keep their tune.
+  {tr:"pzTwinkle",ic:"♪",c:"#E5A000",x:400,y:340},{tr:"pzOde",ic:"♫",c:"#6E56CF",x:1110,y:380},{tr:"pzElise",ic:"♪",c:"#AB4ABA",x:430,y:640},{tr:"pzTurk",ic:"♫",c:"#CE2C31",x:1106,y:640},
+  {tr:"pzSilent",ic:"♪",c:"#3E63DD",x:600,y:930},{tr:"pzJingle",ic:"♫",c:"#E5484D",x:936,y:930},{tr:"pzWish",ic:"♪",c:"#2F9E44",x:768,y:985},{tr:"pzCarol",ic:"♫",c:"#B8860B",x:206,y:585},
+  {tr:"pzHall",ic:"♫",c:"#7C3AED",x:1330,y:585}];   // 6★ (2026-12-08)
 const PLZ_STAGE={x:768, y:800, r:105, nx:768, ny:520};
 // at the stage = the ring in front of the steps, or anywhere on the gazebo floor (CheChe 2026-11-24)
 const plzAtStage=(m,pad)=>Math.hypot(m.x-PLZ_STAGE.x,(m.y-PLZ_STAGE.y)*1.3)<PLZ_STAGE.r+(pad||0)||Math.hypot((m.x-768)/215,(m.y-675)/125)<1;   // drop ring in front of the bandstand steps; nx,ny = where the playing note floats
@@ -12004,87 +12374,141 @@ function plzNotesSync(force){ const R=ROOM; if(!R||!R.notes) return; const tk=pl
   const hold=((R.me&&R.me.h)||"")[0]==="n"; if(hold!==R.dropOn){ R.dropOn=hold; R.drop.classList.toggle("on",hold); }
   const ni=plzNoteNear(); if(ni!==R.noteTg){ if(R.notes[R.noteTg]) R.notes[R.noteTg].classList.remove("tg"); R.noteTg=ni; if(R.notes[ni]) R.notes[ni].classList.add("tg"); } }
 /* ---- 舞台彈琴 (CheChe 2026-11-24, "別踩白塊兒" style): stand in front of the bandstand steps with empty hands and press 🎹.
-   Four lanes scroll down. Hit the lowest dark tiles before they leave the screen; each hit plays the next note of the song now
+   Lanes scroll down (3 lanes at 1 star up to 6 at 5 stars, PLZ_LANES; 5+ lanes tilt back so you see further). Hit the lowest dark tiles before they leave the screen; each hit plays the next note of the song now
    playing at the bandstand (town tune if none), so a good run plays the whole tune. Three kinds of tile:
    tap (one row), double (two lanes in the same row, hit both) and long (several rows: press and keep holding, every row you hold
    scores). Tapping a white spot or letting a tile pass ends the run. Each tune has a star level (PLZ_STARS) that sets the speed
-   and how often doubles and long tiles show up. Best score kept in g.plzPiano. ---- */
+   and how often doubles and long tiles show up. Best score kept per tune in g.plzPB {tune: best}. ---- */
 const PLZ_PIANO={lanes:4, rows:4.6, half:.5};
-const PLZ_STARS={pzLull:1, pzRain:1, pzWaltz:2, pzLofi:2, town:2, pzBossa:3, pzPenta:3, pzJazz:3, pzSea:3, pzHorn:4, pzSamba:4, pzChip:5, pzReel:5};
-const plzStarsOf=tr=>PLZ_STARS[tr]||2, plzStarTxt=tr=>"★".repeat(plzStarsOf(tr))+"☆".repeat(5-plzStarsOf(tr));
+// lanes per star level (CheChe 2026-12-08): easy tunes 3 keys, hard ones 5-6. With 5+ lanes the board leans back like a road:
+// k = width of the far (top) edge vs the near edge, rows = rows you can see. k 1 = flat, as before.
+// PLZ_SLACK: how far (in lanes) a tap may miss a tile's lane and still count, if nothing is in the lane you hit
+// (CheChe 2026-12-08: with 6 keys it was easy to hit the lane next to it)
+const PLZ_SLACK={3:.12, 4:.18, 5:.32, 6:.42};
+const PLZ_LANES=[4,3,4,4,5,5,5], PLZ_TILT={5:{k:.62, rows:6.2}, 6:{k:.52, rows:7}};
+// projection between board units (lane x 0..N, row v up from the bottom edge) and canvas pixels
+function plzPianoPj(N,W,H){ const t=PLZ_TILT[N]||{k:1, rows:PLZ_PIANO.rows}, k=t.k, RV=t.rows, flat=k>=1, b=flat?0:(1/k-1)/RV, hY=flat?0:-k*H/(1-k);
+  const sc=v=>flat?1:1/(1+b*Math.max(-.9/Math.max(b,1e-6),v));
+  const y=v=>flat?H-v*H/RV:hY+(H-hY)*sc(v), x=(l,v)=>W/2+(l/N*W-W/2)*sc(v);
+  const inv=(px,py)=>{ const s=flat?1:Math.max(.05,(py-hY)/(H-hY)); return {l:((px-W/2)/s+W/2)/W*N, v:flat?(H-py)/H*RV:(1/s-1)/b}; };
+  return {N, W, H, k, RV, flat, sc, x, y, inv}; }
+// personal best per tune (CheChe 2026-12-08: every song showed the same best). Before this there was one shared number
+// g.plzPiano; it moves to the town tune (小鎮吉格) once, the tune whose sign showed it. A tune sign that lists this player as
+// the all-time holder also lifts their own best to that score.
+function plzPianoBest(tk){ const g=game(); if(!g.plzPB||typeof g.plzPB!=="object"){ g.plzPB={}; if(g.plzPiano>0) g.plzPB.town=g.plzPiano; }
+  if("plzPiano" in g){ delete g.plzPiano; saveGame(); }
+  let b=+g.plzPB[tk]||0; try{ const x=PLZ_PTOP.t[tk], me=CLOUD.user&&CLOUD.user.uid; if(me&&x&&x.a_u===me&&x.a_s>b){ b=x.a_s; g.plzPB[tk]=b; } }catch(e){}
+  return b; }
+const PLZ_STARS={pzLull:1, pzRain:1, pzWaltz:2, pzLofi:2, town:2, pzBossa:3, pzPenta:3, pzJazz:3, pzSea:3, pzHorn:4, pzSamba:4, pzChip:5, pzReel:5, pzTwinkle:1, pzSilent:1, pzOde:2, pzJingle:2, pzElise:3, pzWish:3, pzCarol:4, pzTurk:5, pzHall:6};
+const plzStarsOf=tr=>PLZ_STARS[tr]||2, plzStarTxt=tr=>"★".repeat(plzStarsOf(tr))+"☆".repeat(Math.max(0,5-plzStarsOf(tr)));   // 6 = six full stars
 // speed (rows a second) and tile mix for each star level. Warm-up: speed grows with the score up to vmax.
 // After that (CheChe 2026-11-28: every tune must keep speeding up, or a run never ends) it keeps rising by acc rows/s every second
 // of play, for every tune, until it hits the hard ceiling vtop.
-const plzPianoLv=st=>({v0:1.5+st*.35, dv:.025+st*.008, vmax:2.6+st*.85, acc:.035+st*.005, vtop:14, dbl:[0,0,0,.12,.2,.28][st], lng:[0,.55,.5,.45,.4,.35][st]});
+const plzPianoLv=st=>({v0:1.5+st*.35, dv:.025+st*.008, vmax:2.6+st*.85, acc:.035+st*.005, vtop:14, dbl:[0,0,0,.12,.2,.3,.32][st], lng:[0,.55,.5,.45,.4,.35,.5][st],
+  // harder tunes without more keys (CheChe 2026-12-08): tri = three tiles in one row, combo = a long tile plus a tap in another lane
+  // at the same moment (hold with one finger, tap with another)
+  tri:[0,0,0,0,0,.1,.12][st], combo:[0,0,0,0,.15,.3,.3][st],
+  // 6 stars (CheChe 2026-12-08): long tiles that turn into another lane halfway; slide your finger along the bend
+  turn:[0,0,0,0,0,0,.7][st]});
+// centre (in lanes) of a tile d rows above its bottom: a turning tile (tu {at, to}) runs in its lane up to row at, slants over one
+// row, then runs in lane to
+const plzPianoLc=(t,d)=>!t.tu||d<t.tu.at?t.lane+.5:d<t.tu.at+1?t.lane+.5+(t.tu.to-t.lane)*(d-t.tu.at):t.tu.to+.5;
 function plzPianoOpen(){ const R=ROOM; if(!R||R.piano) return; sndInit(); const tk=plzTrack()||"town", tr=TRACKS[tk]||TRACKS.town, st=plzStarsOf(tk);
-  const el=document.createElement("div"); el.className="pz-piano"; el.innerHTML=`<div class="pz-pih"><button data-pz="pianox" aria-label="${T("plzBack")}">✕</button><span class="pz-pit"><small>${esc(T("plzSong_"+tk))} <em>${plzStarTxt(tk)}</em></small><b id="pzPiS">0</b></span><small>${T("plzPianoBest",{n:(game().plzPiano||0)})}</small></div><canvas></canvas><div class="pz-pio" hidden></div>`;
+  const el=document.createElement("div"); el.className="pz-piano"; el.innerHTML=`<div class="pz-pih"><button data-pz="pianox" aria-label="${T("plzBack")}">✕</button><span class="pz-pit"><small>${esc(T("plzSong_"+tk))} <em>${plzStarTxt(tk)}</em></small><b id="pzPiS">0</b></span><small>${T("plzPianoBest",{n:plzPianoBest(tk)})}</small></div><canvas></canvas><div class="pz-pio" hidden></div>`;
   R.box.appendChild(el); R.box.classList.add("pz-pi"); const cv=el.querySelector("canvas");
   ["touchstart","touchmove","dblclick","contextmenu"].forEach(t=>el.addEventListener(t,e=>{ if(!e.target.closest("button")) e.preventDefault(); },{passive:false}));
-  const P=R.piano={el, cv, tr, tk, st, lv:plzPianoLv(st), mel:tr.mel.filter(n=>n[0]), mi:0, ev:[], nextRow:0, off:0, v:0, tp:0, score:0, on:false, over:false, last:performance.now(), flash:null, holds:{}};
+  const P=R.piano={el, cv, tr, tk, st, N:PLZ_LANES[st]||4, lv:plzPianoLv(st), mel:tr.mel.filter(n=>n[0]), mi:0, ev:[], nextRow:0, off:0, v:0, tp:0, score:0, on:false, over:false, last:performance.now(), flash:null, holds:{}};
   P.v=P.lv.v0; while(P.nextRow<40) plzPianoEv(P);
   musicDuck(true); plzSay(R.me,"🎹"); plzSend(false,{b:"🎹", bt:Date.now()});
   cv.addEventListener("pointerdown",ev=>{ ev.preventDefault(); try{ cv.setPointerCapture(ev.pointerId); }catch(e){} plzPianoTap(ev); });
   const up=ev=>plzPianoUp(ev.pointerId); cv.addEventListener("pointerup",up); cv.addEventListener("pointercancel",up);
-  cv.addEventListener("pointermove",ev=>{ const h=P.holds[ev.pointerId]; if(!h) return; const r=cv.getBoundingClientRect(); h.t.fy=Math.max(0,(r.height-(ev.clientY-r.top))/(r.height/PLZ_PIANO.rows)); });
+  cv.addEventListener("pointermove",ev=>{ const h=P.holds[ev.pointerId]; if(!h) return; const r=cv.getBoundingClientRect(); const q=plzPianoPj(P.N,r.width,r.height).inv(ev.clientX-r.left,ev.clientY-r.top); h.t.fy=Math.max(0,q.v); h.t.fl=q.l; });
+  el.classList.toggle("pz-tilt",!!PLZ_TILT[P.N]);
   const loop=now=>{ if(ROOM!==R||R.piano!==P) return; plzPianoStep(P,now); P.raf=requestAnimationFrame(loop); }; P.raf=requestAnimationFrame(loop); }
 // next event from the melody: a long note may become a long tile, some notes a double; the first one is always a plain tap
-function plzPianoEv(P){ const n=P.mel[P.mi++%P.mel.length], first=!P.ev.length, prev=P.ev.length?P.ev[P.ev.length-1].tiles.map(t=>t.lane):[];
-  const free=[0,1,2,3].filter(l=>!prev.includes(l)), pick=a=>a[Math.floor(Math.random()*a.length)], r0=P.nextRow;
+function plzPianoEv(P){ const n=P.mel[P.mi++%P.mel.length], first=!P.ev.length, prev=P.ev.length?P.ev[P.ev.length-1].tiles.map(t=>t.tu?t.tu.to:t.lane):[];
+  const all=[...Array(P.N).keys()], free=all.filter(l=>!prev.includes(l)), pick=a=>a[Math.floor(Math.random()*a.length)], r0=P.nextRow;
   let tiles; const r=Math.random();
-  if(!first&&(n[1]>=3||(P.st>=4&&n[1]>=2))&&r<P.lv.lng){ const len=Math.min(4,Math.max(2,Math.round(n[1]/1.5))); tiles=[{lane:pick(free.length?free:[0,1,2,3]), len}]; }
-  else if(!first&&Math.random()<P.lv.dbl){ const a=pick([[0,2],[1,3],[0,3],[0,1],[2,3],[1,2]]); tiles=a.map(l=>({lane:l, len:1})); }
-  else tiles=[{lane:pick(free.length?free:[0,1,2,3]), len:1}];
+  if(!first&&(n[1]>=3||(P.st>=4&&n[1]>=2))&&r<P.lv.lng){ let len=Math.min(4,Math.max(2,Math.round(n[1]/1.5))); tiles=[{lane:pick(free.length?free:all), len}];
+    if(Math.random()<P.lv.turn){ const t=tiles[0]; t.len=len=Math.min(5,Math.max(4,len+2)); t.tu={at:1+Math.floor(Math.random()*(len-3)), to:pick(all.filter(l=>l!==t.lane&&Math.abs(l-t.lane)<=2))}; }
+    if(Math.random()<P.lv.combo){ const t=tiles[0], o=all.filter(l=>l!==t.lane&&(!t.tu||l!==t.tu.to)); tiles.push({lane:pick(o), len:1}); } }
+  else if(!first&&Math.random()<P.lv.tri){ const a=[...all].sort(()=>Math.random()-.5).slice(0,3); tiles=a.map(l=>({lane:l, len:1})); }
+  else if(!first&&Math.random()<P.lv.dbl){ const a=pick(all.flatMap(i=>all.filter(j=>j>i).map(j=>[i,j]))); tiles=a.map(l=>({lane:l, len:1})); }
+  else tiles=[{lane:pick(free.length?free:all), len:1}];
   const len=Math.max(...tiles.map(t=>t.len)); P.ev.push({r0, len, m:n[0], tiles:tiles.map(t=>({...t, hit:0, held:0, done:false}))}); P.nextRow+=len; }
 function plzPianoClose(){ const R=ROOM, P=R&&R.piano; if(!P) return; cancelAnimationFrame(P.raf); if(P.cv){ P.cv.width=0; P.cv.height=0; } P.el.remove(); R.piano=null; R.box.classList.remove("pz-pi"); musicDuck(false); if(SND.ctx) musicForView(); }
 function plzPianoNote(P,m,len,chord){ const c=sndInit(); if(!c) return; const t=c.currentTime+.005, L=P.tr.lead||{}, sq=L.type==="square", d=len>1?.25*len+.2:.42;
   tone(SND.master, t, hz(m), d, {type:sq?"square":"triangle", v:sq?.12:.26, vib:!!L.vib||len>1, a:.006, r:d*.95}); tone(SND.master, t, hz(m-12), d+.08, {type:"sine", v:.1});
   if(chord) tone(SND.master, t, hz(m-5), d, {type:"triangle", v:.14}); }
 const plzPianoCur=P=>P.ev.find(e=>e.tiles.some(t=>!t.hit));   // the lowest event that still has a tile to hit
-function plzPianoTap(ev){ const R=ROOM, P=R&&R.piano; if(!P||P.over) return; const r=P.cv.getBoundingClientRect(), lane=Math.floor((ev.clientX-r.left)/r.width*PLZ_PIANO.lanes), rh=r.height/PLZ_PIANO.rows, yRow=(r.height-(ev.clientY-r.top))/rh+P.off;
-  const now=performance.now(), fy=yRow-P.off;
-  // pressing the dark part of a long tile again (before it ends) is fine: it picks the hold back up. A second quick tap on a tile you just hit is ignored too.
-  for(const F of P.ev){ if(F.r0+F.len<P.off-.5) continue; if(F.r0>P.off+PLZ_PIANO.rows+1) break;
-    for(const x of F.tiles){ if(!x.hit||x.lane!==lane||yRow<F.r0-.4||yRow>F.r0+x.len+.4) continue;
-      if(x.len>1){ if(!x.ok){ x.fy=fy; P.holds[ev.pointerId]={t:x, E:F}; } return; }
-      if(now-x.hit<300) return; } }
-  const E=plzPianoCur(P); if(!E) return; const t=E.tiles.find(x=>!x.hit&&x.lane===lane);
-  if(t&&yRow>E.r0-.6&&yRow<E.r0+t.len+.9){ t.hit=now; P.score++; if(!P.on){ P.on=true; P.last=now; }
+function plzPianoTap(ev){ const R=ROOM, P=R&&R.piano; if(!P||P.over) return; const r=P.cv.getBoundingClientRect(), pj=plzPianoPj(P.N,r.width,r.height), q=pj.inv(ev.clientX-r.left,ev.clientY-r.top);
+  if(q.l<-.25||q.l>P.N+.25) return;   // beside the tilted board
+  const lane=Math.max(0,Math.min(P.N-1,Math.floor(q.l))), fy=q.v, yRow=fy+P.off, now=performance.now(), sl=PLZ_SLACK[P.N]||0, dl=x=>Math.abs(q.l-(x.lane+.5)), near=x=>x.lane===lane||dl(x)<.5+sl, nearAt=(x,d)=>x.tu?Math.abs(q.l-plzPianoLc(x,d))<.5+sl:near(x);
+  const E=plzPianoCur(P), win=x=>E&&yRow>E.r0-.6&&yRow<E.r0+x.len+.9;
+  const hit=t=>{ t.hit=now; P.score++; if(!P.on){ P.on=true; P.last=now; }
     const dbl=E.tiles.length>1; if(!dbl||E.tiles.every(x=>x.hit)) plzPianoNote(P,E.m,t.len,dbl); else if(dbl) plzPianoNote(P,E.m,1,false);
-    if(t.len>1){ t.fy=fy; P.holds[ev.pointerId]={t, E}; } else t.done=true;
-    const s=document.getElementById("pzPiS"); if(s) s.textContent=P.score; return; }
+    if(t.len>1){ t.fy=fy; t.fl=q.l; P.holds[ev.pointerId]={t, E}; } else t.done=true;
+    const s=document.getElementById("pzPiS"); if(s) s.textContent=P.score; };
+  // a tile waiting right in the lane you pressed always wins (fast tunes put the next tile in the same lane within 300 ms)
+  let t=E&&E.tiles.find(x=>!x.hit&&x.lane===lane&&win(x)); if(t) return hit(t);
+  // pressing the dark part of a long tile again (before it ends) is fine: it picks the hold back up. A second quick tap on a tile you just hit is ignored too.
+  for(const F of P.ev){ if(F.r0+F.len<P.off-.5) continue; if(F.r0>P.off+pj.RV+1) break;
+    for(const x of F.tiles){ if(!x.hit||!nearAt(x,yRow-F.r0)||yRow<F.r0-.4||yRow>F.r0+x.len+.4) continue;
+      if(x.len>1){ if(!x.ok){ x.fy=fy; x.fl=q.l; P.holds[ev.pointerId]={t:x, E:F}; } return; }
+      if(x.lane===lane&&now-x.hit<300) return; } }
+  // just beside a tile (PLZ_SLACK) still counts
+  t=E&&E.tiles.filter(x=>!x.hit&&near(x)&&win(x)).sort((a,b)=>dl(a)-dl(b))[0]; if(t) return hit(t);
   if(!P.on) return; P.flash={lane, y:Math.floor(yRow)}; plzPianoEnd(P); }
 // let go after half the tile has passed your finger: it counts (like Piano Tiles, holding on only adds points).
 // let go before half: the tile waits; press its dark part again before its end passes, or the run ends
 function plzPianoUp(id){ const P=ROOM&&ROOM.piano, h=P&&P.holds[id]; if(!h) return; delete P.holds[id]; const {t,E}=h;
-  if(!t.ok&&(P.off+(t.fy||0)-E.r0)/t.len>=PLZ_PIANO.half&&!Object.values(P.holds).some(x=>x.t===t)){ t.ok=true; t.done=true; } }
+  if(!t.ok&&(P.off+(t.fy||0)-E.r0)/t.len>=Math.max(PLZ_PIANO.half,t.tu?(t.tu.at+1)/t.len:0)&&!Object.values(P.holds).some(x=>x.t===t)){ t.ok=true; t.done=true; } }
 function plzPianoStep(P,now){ const dt=Math.min(.05,(now-P.last)/1000); P.last=now;
   if(P.on&&!P.over){ P.tp+=dt; P.v=Math.min(P.lv.vtop,Math.min(P.lv.vmax,P.lv.v0+P.score*P.lv.dv)+P.tp*P.lv.acc); P.off+=P.v*dt;
     // holding a long tile: +1 for every row of it that passes while you hold
     // a long tile is done once its top end has passed your finger (you held it the whole way)
-    for(const id in P.holds){ const {t,E}=P.holds[id]; let rows=Math.min(t.len-1,Math.floor(P.off-E.r0)); const fin=P.off+(t.fy||0)>=E.r0+t.len-.45; if(fin) rows=t.len-1;
+    for(const id in P.holds){ const {t,E}=P.holds[id]; if(t.tu&&t.fl!=null){ const d=P.off+(t.fy||0)-E.r0; if(d>0&&d<t.len&&Math.abs(t.fl-plzPianoLc(t,d))>.7+(PLZ_SLACK[P.N]||0)){ plzPianoUp(id); continue; } }
+      let rows=Math.min(t.len-1,Math.floor(P.off-E.r0)); const fin=P.off+(t.fy||0)>=E.r0+t.len-.45; if(fin) rows=t.len-1;
       if(rows>t.held){ P.score+=rows-t.held; t.held=rows; const s=document.getElementById("pzPiS"); if(s) s.textContent=P.score; } if(fin){ t.ok=true; t.done=true; delete P.holds[id]; } }
     // let go too early and never pressed again: when its top end reaches the bottom, the run ends
     for(const F of P.ev){ if(F.r0>P.off) break; if(F.r0+F.len<P.off-1) continue;
-      for(const t of F.tiles) if(t.len>1&&t.hit&&!t.ok&&P.off>=F.r0+t.len-.15&&!Object.values(P.holds).some(h=>h.t===t)){ P.flash={lane:t.lane, y:F.r0+t.len-1, miss:1}; P.off=Math.max(0,F.r0+t.len-1.6); plzPianoEnd(P); return plzPianoDraw(P,now); } }
+      for(const t of F.tiles) if(t.len>1&&t.hit&&!t.ok&&P.off>=F.r0+t.len-.15&&!Object.values(P.holds).some(h=>h.t===t)){ P.flash={lane:t.tu?t.tu.to:t.lane, y:F.r0+t.len-1, miss:1}; P.off=Math.max(0,F.r0+t.len-1.6); plzPianoEnd(P); return plzPianoDraw(P,now); } }
     const E=plzPianoCur(P); if(E&&E.r0<P.off-.05){ const t=E.tiles.find(x=>!x.hit); P.flash={lane:t.lane, y:E.r0, miss:1}; P.off=Math.max(0,E.r0-.6); plzPianoEnd(P); }
     while(P.nextRow<P.off+14) plzPianoEv(P); }
   plzPianoDraw(P,now); }
 function plzPianoDraw(P,now){ const cv=P.cv, W=cv.clientWidth, H=cv.clientHeight, D=Math.min(2,devicePixelRatio||1); if(!W) return; if(cv.width!==Math.round(W*D)){ cv.width=Math.round(W*D); cv.height=Math.round(H*D); }
-  const c=cv.getContext("2d"); c.setTransform(D,0,0,D,0,0); c.fillStyle="#FBF8EF"; c.fillRect(0,0,W,H); const N=PLZ_PIANO.lanes, lw=W/N, rh=H/PLZ_PIANO.rows, col=(PLZ_NOTES.find(n=>n.tr===P.tk)||{c:"#1F6F5C"}).c;
-  c.strokeStyle="rgba(27,36,33,.12)"; c.lineWidth=1; for(let k=1;k<N;k++){ c.beginPath(); c.moveTo(k*lw,0); c.lineTo(k*lw,H); c.stroke(); }
-  const rr=(x,y,w,h,r)=>{ c.beginPath(); if(c.roundRect) c.roundRect(x,y,w,h,r); else c.rect(x,y,w,h); };
-  for(const E of P.ev){ if(E.r0+E.len<P.off-1) continue; if(E.r0>P.off+PLZ_PIANO.rows+1) break;
-    for(const t of E.tiles){ const x=t.lane*lw, y=H-(E.r0-P.off+t.len)*rh, h=t.len*rh;
-      if(t.hit&&t.len===1){ const a=Math.max(0,1-(now-t.hit)/260); c.fillStyle=`rgba(27,36,33,${(.12+.5*a).toFixed(2)})`; c.fillRect(x+3,y+3,lw-6,h-6); continue; }
-      c.fillStyle=t.ok?"rgba(27,36,33,.35)":"#1B2421"; rr(x+3,y+3,lw-6,h-6,10); c.fill();
+  const c=cv.getContext("2d"); c.setTransform(D,0,0,D,0,0); const N=P.N, pj=plzPianoPj(N,W,H), lw=W/N, col=(PLZ_NOTES.find(n=>n.tr===P.tk)||{c:"#1F6F5C"}).c;
+  const X=pj.x, Y=pj.y, RV=pj.RV, top=RV+.3, du=3/lw;   // du: 3px inset, in lane units
+  // a quad on the board, lanes l0..l1, rows v0..v1 (from the bottom edge), rounded corners r px (scaled with depth)
+  const quad=(l0,l1,v0,v1,rad)=>{ v0=Math.max(v0,-1); v1=Math.min(v1,top+2); const p=[[X(l0,v0),Y(v0)],[X(l1,v0),Y(v0)],[X(l1,v1),Y(v1)],[X(l0,v1),Y(v1)]]; c.beginPath();
+    if(!rad){ c.moveTo(p[0][0],p[0][1]); for(let i=1;i<4;i++) c.lineTo(p[i][0],p[i][1]); c.closePath(); return; }
+    const rs=[rad*pj.sc(v0),rad*pj.sc(v0),rad*pj.sc(v1),rad*pj.sc(v1)], m=[(p[0][0]+p[1][0])/2,(p[0][1]+p[1][1])/2]; c.moveTo(m[0],m[1]);
+    for(let i=1;i<=4;i++){ const a=p[i%4], b=p[(i+1)%4]; c.arcTo(a[0],a[1],b[0],b[1],Math.min(rs[i%4],Math.abs(b[1]-a[1])/2||rs[i%4])); } c.closePath(); };
+  if(pj.flat){ c.fillStyle="#FBF8EF"; c.fillRect(0,0,W,H); }
+  else { c.fillStyle="#2A3632"; c.fillRect(0,0,W,H); c.fillStyle="#FBF8EF"; quad(0,N,-1,top,0); c.fill(); }
+  c.strokeStyle="rgba(27,36,33,.12)"; c.lineWidth=1; for(let k=1;k<N;k++){ c.beginPath(); c.moveTo(X(k,-1),Y(-1)); c.lineTo(X(k,top),Y(top)); c.stroke(); }
+  for(const E of P.ev){ if(E.r0+E.len<P.off-1) continue; if(E.r0>P.off+top+1) break;
+    for(const t of E.tiles){ const v0=E.r0-P.off, v1=v0+t.len, l0=t.lane+du, l1=t.lane+1-du, lm=t.lane+.5;
+      if(t.hit&&t.len===1){ const a=Math.max(0,1-(now-t.hit)/260); c.fillStyle=`rgba(27,36,33,${(.12+.5*a).toFixed(2)})`; quad(l0,l1,v0+.02,v1-.02,0); c.fill(); continue; }
+      // a turning tile: one outline that runs up its lane, slants across, and goes on in the new lane
+      const bent=(ins,dv)=>{ const A=t.lane, B=t.tu.to, a=v0+t.tu.at, b=a+1, pts=[[A+ins,v0+dv],[A+ins,a],[B+ins,b],[B+ins,v1-dv],[B+1-ins,v1-dv],[B+1-ins,b],[A+1-ins,a],[A+1-ins,v0+dv]];
+        c.beginPath(); pts.forEach(([l,v],i)=>i?c.lineTo(X(l,v),Y(v)):c.moveTo(X(l,v),Y(v))); c.closePath(); };
+      const path=(d0,d1)=>{ c.beginPath(); for(let d=d0,i=0;;d=Math.min(d1,d+.1),i++){ const v=v0+d; if(i) c.lineTo(X(plzPianoLc(t,d),v),Y(v)); else c.moveTo(X(plzPianoLc(t,d),v),Y(v)); if(d>=d1) break; } };
+      c.fillStyle=t.ok?"rgba(27,36,33,.35)":"#1B2421"; if(t.tu) bent(du,.02); else quad(l0,l1,v0+.02,v1-.02,10); c.fill();
       if(t.len>1){ // long tile: a coloured bar fills up while you hold it
-        const p=t.ok?1:t.hit?Math.min(1,Math.max(0,(P.off+(t.fy||0)-E.r0)/t.len)):0; c.fillStyle=col; c.globalAlpha=.9; rr(x+lw/2-5,y+h-6-(h-12)*p,10,(h-12)*p,5); c.fill(); c.globalAlpha=1;
-        c.fillStyle="rgba(255,255,255,.75)"; c.beginPath(); c.arc(x+lw/2,y+h-26,9,0,7); c.fill(); c.strokeStyle="rgba(255,255,255,.35)"; c.lineWidth=3; c.beginPath(); c.moveTo(x+lw/2,y+h-40); c.lineTo(x+lw/2,y+16); c.stroke(); }
-      else { c.fillStyle=col; c.fillRect(x+3,y+h-12,lw-6,6); }
-      if(E.tiles.length>1&&!t.hit){ c.strokeStyle=col; c.lineWidth=3; rr(x+6,y+6,lw-12,h-12,8); c.stroke(); }
-      if(!P.on&&E===P.ev[0]){ c.fillStyle="#fff"; c.font="800 18px system-ui,sans-serif"; c.textAlign="center"; c.textBaseline="middle"; c.fillText(T("plzPianoGo"),x+lw/2,y+h/2); } } }
-  if(P.flash){ const f=P.flash, y=H-(f.y-P.off+1)*rh; c.fillStyle="rgba(229,72,77,.45)"; c.fillRect(f.lane*lw+3,y+3,lw-6,rh-6); } }
-function plzPianoEnd(P){ P.over=true; P.holds={}; const R=ROOM, g=game(), best=g.plzPiano||0, nb=P.score>best; if(nb){ g.plzPiano=P.score; saveGame(); } sfx(nb?"win":"lose");
+        const p=t.ok?1:t.hit?Math.min(1,Math.max(0,(P.off+(t.fy||0)-E.r0)/t.len)):0, bw=5/lw;
+        if(p>0){ c.globalAlpha=.9; if(t.tu){ c.strokeStyle=col; c.lineCap="round"; c.lineWidth=10*pj.sc(v0+t.len*p); path(.1,.06+(t.len-.12)*p); c.stroke(); c.lineCap="butt"; } else { c.fillStyle=col; quad(lm-bw,lm+bw,v0+.06,v0+.06+(t.len-.12)*p,5); c.fill(); } c.globalAlpha=1; }
+        const cv0=v0+.28, s0=pj.sc(cv0); c.fillStyle="rgba(255,255,255,.75)"; c.beginPath(); c.arc(X(lm,cv0),Y(cv0),9*s0,0,7); c.fill();
+        c.strokeStyle=t.tu?"rgba(255,255,255,.6)":"rgba(255,255,255,.35)"; c.lineWidth=3*s0; c.lineJoin="round"; path(.42,t.len-.17); c.stroke(); }
+      else { c.fillStyle=col; quad(l0,l1,v0+.03,v0+.03+6/(H/RV)*(pj.flat?1:1.15),0); c.fill(); }
+      if((E.tiles.length>1||t.tu)&&!t.hit){ c.strokeStyle=col; c.lineWidth=3*pj.sc(v0); if(t.tu) bent(2*du,.05); else quad(l0+du,l1-du,v0+.05,v1-.05,8); c.stroke(); }
+      if(!P.on&&E===P.ev[0]){ const vm=(v0+v1)/2; c.fillStyle="#fff"; const tw=(X(l1,vm)-X(l0,vm))-10, gs=T("plzPianoGo"); let fz=Math.round(18*pj.sc(vm)); c.font=`800 ${fz}px system-ui,sans-serif`; const fit=t=>Math.min(fz,Math.floor(fz*tw/c.measureText(t).width)); c.textAlign="center"; c.textBaseline="middle";
+        if(fit(gs)>=13){ c.font=`800 ${fit(gs)}px system-ui,sans-serif`; c.fillText(gs,X(lm,vm),Y(vm)); }
+        else { const cut=gs.includes(" ")?gs.lastIndexOf(" ",Math.ceil(gs.length/2)+1):Math.ceil(gs.length/2), a1=gs.slice(0,cut>0?cut:Math.ceil(gs.length/2)).trim(), a2=gs.slice(a1.length).trim(), f2=Math.max(10,Math.min(fit(a1),fit(a2)));
+          c.font=`800 ${f2}px system-ui,sans-serif`; c.fillText(a1,X(lm,vm),Y(vm)-f2*.6); c.fillText(a2,X(lm,vm),Y(vm)+f2*.6); } } } }
+  if(!pj.flat){ const g=c.createLinearGradient(0,0,0,H*.3); g.addColorStop(0,"rgba(42,54,50,.85)"); g.addColorStop(1,"rgba(42,54,50,0)"); c.fillStyle=g; c.fillRect(0,0,W,H*.3); }
+  if(P.flash){ const f=P.flash, v0=f.y-P.off; c.fillStyle="rgba(229,72,77,.45)"; quad(f.lane+du,f.lane+1-du,v0+.02,v0+.98,0); c.fill(); } }
+function plzPianoEnd(P){ P.over=true; P.holds={}; const R=ROOM, g=game(), best=plzPianoBest(P.tk), nb=P.score>best; if(nb){ g.plzPB[P.tk]=P.score; saveGame(); } sfx(nb?"win":"lose");
   plzSay(R.me,`🎹 ${P.score}`); plzSend(false,{b:`🎹 ${P.score}`, bt:Date.now()}); plzPianoTopSave(P.tk,P.score);
   const o=P.el.querySelector(".pz-pio"); o.hidden=false; o.innerHTML=`<b>${P.score}</b><small>${nb&&P.score?T("plzPianoNew"):T("plzPianoBest",{n:Math.max(best,P.score)})}</small><div class="row"><button class="btn" data-pz="pianore">🔁 ${T("plzPianoAgain")}</button><button class="btn ghost" data-pz="pianox">${T("plzBack")}</button></div>`; }
 function plzPianoAgain(){ plzPianoClose(); plzPianoOpen(); }
@@ -13535,6 +13959,18 @@ Object.assign(STR.hi,{"plzSong_pzRain":"बरसात का दिन","plzSo
 Object.assign(STR.es,{"plzSong_pzRain":"Día de lluvia","plzSong_pzSea":"Brisa marina","plzSong_pzSamba":"Samba de carnaval","plzSong_pzReel":"Reel irlandés"});
 Object.assign(STR.ja,{"plzSong_pzRain":"雨の日","plzSong_pzSea":"海風の舟歌","plzSong_pzSamba":"カーニバル・サンバ","plzSong_pzReel":"アイリッシュ・リール"});
 Object.assign(STR.ko,{"plzSong_pzRain":"비 오는 날","plzSong_pzSea":"바닷바람","plzSong_pzSamba":"카니발 삼바","plzSong_pzReel":"아일랜드 릴"});
+Object.assign(STR.zh,{"plzSong_pzHall":"山魔王的宮殿"});
+Object.assign(STR.en,{"plzSong_pzHall":"In the Hall of the Mountain King"});
+Object.assign(STR.hi,{"plzSong_pzHall":"पहाड़ी राजा का महल"});
+Object.assign(STR.es,{"plzSong_pzHall":"En la gruta del rey de la montaña"});
+Object.assign(STR.ja,{"plzSong_pzHall":"山の魔王の宮殿にて"});
+Object.assign(STR.ko,{"plzSong_pzHall":"산속 마왕의 궁전에서"});
+Object.assign(STR.zh,{"plzSong_pzTwinkle":"小星星","plzSong_pzOde":"快樂頌","plzSong_pzElise":"給愛麗絲","plzSong_pzTurk":"土耳其進行曲","plzSong_pzSilent":"平安夜","plzSong_pzJingle":"聖誕鈴聲","plzSong_pzWish":"祝你聖誕快樂","plzSong_pzCarol":"鐘聲頌"});
+Object.assign(STR.en,{"plzSong_pzTwinkle":"Twinkle, Twinkle","plzSong_pzOde":"Ode to Joy","plzSong_pzElise":"Für Elise","plzSong_pzTurk":"Turkish March","plzSong_pzSilent":"Silent Night","plzSong_pzJingle":"Jingle Bells","plzSong_pzWish":"We Wish You a Merry Christmas","plzSong_pzCarol":"Carol of the Bells"});
+Object.assign(STR.hi,{"plzSong_pzTwinkle":"ट्विंकल ट्विंकल","plzSong_pzOde":"आनंद का गीत","plzSong_pzElise":"फ़्यूर एलीज़","plzSong_pzTurk":"तुर्की मार्च","plzSong_pzSilent":"साइलेंट नाइट","plzSong_pzJingle":"जिंगल बेल्स","plzSong_pzWish":"मेरी क्रिसमस गीत","plzSong_pzCarol":"घंटियों का गीत"});
+Object.assign(STR.es,{"plzSong_pzTwinkle":"Estrellita","plzSong_pzOde":"Himno de la alegría","plzSong_pzElise":"Para Elisa","plzSong_pzTurk":"Marcha turca","plzSong_pzSilent":"Noche de paz","plzSong_pzJingle":"Cascabel","plzSong_pzWish":"Feliz Navidad (We Wish You)","plzSong_pzCarol":"Villancico de las campanas"});
+Object.assign(STR.ja,{"plzSong_pzTwinkle":"きらきら星","plzSong_pzOde":"歓喜の歌","plzSong_pzElise":"エリーゼのために","plzSong_pzTurk":"トルコ行進曲","plzSong_pzSilent":"きよしこの夜","plzSong_pzJingle":"ジングルベル","plzSong_pzWish":"おめでとうクリスマス","plzSong_pzCarol":"キャロル・オブ・ザ・ベル"});
+Object.assign(STR.ko,{"plzSong_pzTwinkle":"반짝반짝 작은 별","plzSong_pzOde":"환희의 송가","plzSong_pzElise":"엘리제를 위하여","plzSong_pzTurk":"터키 행진곡","plzSong_pzSilent":"고요한 밤","plzSong_pzJingle":"징글벨","plzSong_pzWish":"우리 모두 즐거운 성탄","plzSong_pzCarol":"캐롤 오브 더 벨"});
 Object.assign(STR.zh,{"plzSpot_news": "拿書", "plzNewsT": "閱讀角", "plzNewsSub": "挑一本書，你會走到旁邊的椅子坐下來看。已讀 {n}/{t} 篇", "plzNewsAll": "全部", "plzNewsList": "所有故事", "plzNewsTip": "點任何單字看意思，🔊 朗讀這一段", "plzNewsFin": "讀完了", "plzNewsDone": "已讀完", "plzZd2_pond": "下水游泳、閱讀角看愛爾蘭小故事", "plzNewsSub2": "換一本來看。已讀 {n}/{t} 篇", "plzNewsClose": "闔上書", "plzSpot_seat": "拿書坐這裡"});
 Object.assign(STR.en,{"plzSpot_news": "Take a book", "plzNewsT": "Reading corner", "plzNewsSub": "Pick a book and you'll sit down in a chair to read it. Read {n}/{t}", "plzNewsAll": "All", "plzNewsList": "All stories", "plzNewsTip": "Tap any word for its meaning, 🔊 reads the paragraph", "plzNewsFin": "Finished", "plzNewsDone": "Read", "plzZd2_pond": "Go for a swim, read Irish stories in the reading corner", "plzNewsSub2": "Pick another book. Read {n}/{t}", "plzNewsClose": "Close book", "plzSpot_seat": "Take a book, sit here"});
 Object.assign(STR.hi,{"plzSpot_news": "किताब लो", "plzNewsT": "पढ़ने का कोना", "plzNewsSub": "एक किताब चुनो, तुम कुर्सी पर बैठकर पढ़ोगे। पढ़ीं {n}/{t}", "plzNewsAll": "सभी", "plzNewsList": "सभी कहानियाँ", "plzNewsTip": "किसी भी शब्द पर टैप करें, 🔊 पैराग्राफ़ पढ़ता है", "plzNewsFin": "पढ़ लिया", "plzNewsDone": "पढ़ी गई", "plzZd2_pond": "तैरो, पढ़ने के कोने में आयरिश कहानियाँ पढ़ो", "plzNewsSub2": "दूसरी किताब चुनो। पढ़ीं {n}/{t}", "plzNewsClose": "किताब बंद करो", "plzSpot_seat": "किताब लो, यहाँ बैठो"});
@@ -13562,6 +13998,18 @@ Object.assign(STR.ja,{"plzSpot_cv": "履歴書デスク", "cvLoadErr": "読み�
 Object.assign(STR.ko,{"plzSpot_cv": "이력서 책상", "cvLoadErr": "불러오지 못했어요. 다시 시도해 주세요"});
 Object.assign(STR.zh,{"memStep2Sc":"關注 BinBin 的 IG 或小紅書（在小紅書搜尋「{n}」）","memStep3Sc":"把申請碼私信給 BinBin（IG 或小紅書都可以），24 小時內開通","memApplySc":"取得申請碼","memUnlockSc":"免費開通會員","memCopiedSc":"已複製申請碼 {c}，請私信給 BinBin 的 IG 或小紅書","memXhs":"沒有 IG？在小紅書搜尋「{n}」，關注後把申請碼私信給我們也可以。","memWaitSc":"審核中：請把下面的申請碼私信給 BinBin 的 IG 或小紅書，24 小時內開通。"});
 Object.assign(STR.en,{"memStep2Sc":"Follow BinBin on Instagram or Xiaohongshu (search \"{n}\")","memStep3Sc":"Send the code to BinBin in a DM (Instagram or Xiaohongshu); it is switched on within 24 hours","memApplySc":"Get my code","memUnlockSc":"Get free membership","memCopiedSc":"Code {c} copied. DM it to BinBin on Instagram or Xiaohongshu","memWaitSc":"Pending: DM the code below to BinBin on Instagram or Xiaohongshu; it is switched on within 24 hours.","memXhs":"No Instagram? Search \"{n}\" on Xiaohongshu, follow and DM us the code."});
+Object.assign(STR.zh,{"adLoading": "載入圖片中", "adLoadPics": "圖片 {n}/{t}", "adLoadWait": "已準備好的玩家：{n}/{t}，全部好了就開始"});
+Object.assign(STR.zh,{"adRoundsQ": "要玩幾題？", "adRoundsN": "{n} 題", "adName": "🧩 形容詞排序", "adSub": "1–6 人。每回合出現一張圖和幾個打亂的形容詞，在時間內照英文的順序排好來形容它：觀點 › 大小 › 新舊 › 形狀 › 顏色 › 來源 › 材質 › 用途。答對越快分數越高！越後面越難，最後還會混進跟圖無關的字！", "adHow": "照英文形容詞的順序把字排好", "adNAdj": "{n} 個形容詞", "adIntro": "看圖！{n} 個形容詞馬上出現…", "adClear": "重排", "adRight": "順序正確！", "adWrong": "順序不對", "adYours": "你排的：", "adTimeUp": "時間到，沒有送出", "adRoundsSub": "越後面越難：3 格 → 3 格＋1 個不相關的字 → 4 格 → 4 格＋1～2 個不相關的字", "adFastest": "最快", "adLegend": "✅ 答對題數 · ⚡ 全場最快答對 · 答對得 40 分＋速度最多 60 分，最快答對再 +20", "adReview": "這場的圖和正確順序", "adC_op": "觀點", "adC_sz": "大小", "adC_ag": "新舊", "adC_sh": "形狀", "adC_co": "顏色", "adC_or": "來源", "adC_ma": "材質", "adC_pu": "用途", "adNAdjX": "{n} 格＋{x} 個陷阱", "adIntroX": "注意！這題混了 {x} 個跟圖完全無關的形容詞，不要放進去", "adXHint": "有 {x} 個字跟圖無關，留在下面別用", "adXOut": "跟圖無關："});
+Object.assign(STR.en,{"adLoading": "Loading pictures", "adLoadPics": "Pictures {n}/{t}", "adLoadWait": "Players ready: {n}/{t}. We start when everyone is ready"});
+Object.assign(STR.en,{"adRoundsQ": "How many pictures?", "adRoundsN": "{n} pictures", "adName": "🧩 Adjective order", "adSub": "1–6 players. Each round shows a picture and some jumbled adjectives. Put them in English order to describe it before time runs out: opinion › size › age › shape › colour › origin › material › purpose. Faster right answers score more! It gets harder, and later rounds hide words that don't fit the picture!", "adHow": "Put the adjectives in English order", "adNAdj": "{n} adjectives", "adIntro": "Look at the picture! {n} adjectives coming…", "adClear": "Reset", "adRight": "Right order!", "adWrong": "Wrong order", "adYours": "Yours: ", "adTimeUp": "Time's up, nothing sent", "adRoundsSub": "Gets harder: 3 blanks → 3 + 1 word that doesn't fit → 4 blanks → 4 + 1–2 words that don't fit", "adFastest": "Fastest", "adLegend": "✅ right answers · ⚡ fastest right answer in the room · right = 40 + up to 60 for speed, fastest +20", "adReview": "Pictures and the right order", "adC_op": "opinion", "adC_sz": "size", "adC_ag": "age", "adC_sh": "shape", "adC_co": "colour", "adC_or": "origin", "adC_ma": "material", "adC_pu": "purpose", "adNAdjX": "{n} blanks + {x} trap", "adIntroX": "Careful! {x} adjective(s) here have nothing to do with the picture. Leave them out", "adXHint": "{x} word(s) don't fit the picture: leave them out", "adXOut": "Doesn't fit: "});
+Object.assign(STR.hi,{"adLoading": "तस्वीरें लोड हो रही हैं", "adLoadPics": "तस्वीरें {n}/{t}", "adLoadWait": "तैयार खिलाड़ी: {n}/{t}। सब तैयार होते ही शुरू"});
+Object.assign(STR.hi,{"adRoundsQ": "कितनी तस्वीरें?", "adRoundsN": "{n} तस्वीरें", "adName": "🧩 विशेषण क्रम", "adSub": "1–6 खिलाड़ी। हर राउंड में एक तस्वीर और कुछ उलझे विशेषण आते हैं। समय खत्म होने से पहले उन्हें अंग्रेज़ी क्रम में लगाएँ: opinion › size › age › shape › colour › origin › material › purpose। जितनी जल्दी सही, उतने ज़्यादा अंक! आगे और कठिन होता है, बाद में ऐसे शब्द भी आते हैं जो तस्वीर से मेल नहीं खाते!", "adHow": "विशेषणों को अंग्रेज़ी क्रम में लगाएँ", "adNAdj": "{n} विशेषण", "adIntro": "तस्वीर देखें! {n} विशेषण आ रहे हैं…", "adClear": "फिर से", "adRight": "सही क्रम!", "adWrong": "गलत क्रम", "adYours": "आपका: ", "adTimeUp": "समय खत्म, कुछ नहीं भेजा", "adRoundsSub": "धीरे-धीरे कठिन: 3 खाली → 3 + 1 बेमेल शब्द → 4 खाली → 4 + 1–2 बेमेल शब्द", "adFastest": "सबसे तेज़", "adLegend": "✅ सही जवाब · ⚡ सबसे तेज़ सही · सही = 40 + गति के लिए 60 तक, सबसे तेज़ +20", "adReview": "तस्वीरें और सही क्रम", "adC_op": "राय", "adC_sz": "आकार", "adC_ag": "उम्र", "adC_sh": "आकृति", "adC_co": "रंग", "adC_or": "मूल", "adC_ma": "सामग्री", "adC_pu": "उद्देश्य", "adNAdjX": "{n} खाली + {x} जाल", "adIntroX": "ध्यान दें! यहाँ {x} विशेषण तस्वीर से मेल नहीं खाते। उन्हें न लगाएँ", "adXHint": "{x} शब्द तस्वीर से मेल नहीं खाते: उन्हें छोड़ दें", "adXOut": "मेल नहीं: "});
+Object.assign(STR.es,{"adLoading": "Cargando imágenes", "adLoadPics": "Imágenes {n}/{t}", "adLoadWait": "Jugadores listos: {n}/{t}. Empezamos cuando estén todos"});
+Object.assign(STR.es,{"adRoundsQ": "¿Cuántas imágenes?", "adRoundsN": "{n} imágenes", "adName": "🧩 Orden de adjetivos", "adSub": "De 1 a 6 jugadores. En cada ronda sale una imagen y varios adjetivos desordenados. Ordénalos como en inglés para describirla antes de que acabe el tiempo: opinión › tamaño › edad › forma › color › origen › material › uso. ¡Cuanto más rápido aciertes, más puntos! Se pone más difícil, ¡y al final se cuelan palabras que no encajan con la imagen!", "adHow": "Ordena los adjetivos como en inglés", "adNAdj": "{n} adjetivos", "adIntro": "¡Mira la imagen! Vienen {n} adjetivos…", "adClear": "Borrar", "adRight": "¡Orden correcto!", "adWrong": "Orden incorrecto", "adYours": "El tuyo: ", "adTimeUp": "Se acabó el tiempo, no enviaste nada", "adRoundsSub": "Cada vez más difícil: 3 huecos → 3 + 1 palabra que no encaja → 4 huecos → 4 + 1–2 que no encajan", "adFastest": "Más rápido", "adLegend": "✅ aciertos · ⚡ acierto más rápido de la sala · acierto = 40 + hasta 60 por rapidez, el más rápido +20", "adReview": "Imágenes y orden correcto", "adC_op": "opinión", "adC_sz": "tamaño", "adC_ag": "edad", "adC_sh": "forma", "adC_co": "color", "adC_or": "origen", "adC_ma": "material", "adC_pu": "uso", "adNAdjX": "{n} huecos + {x} trampa", "adIntroX": "¡Ojo! {x} adjetivo(s) no tienen nada que ver con la imagen. No los uses", "adXHint": "{x} palabra(s) no encajan con la imagen: déjalas fuera", "adXOut": "No encaja: "});
+Object.assign(STR.ja,{"adLoading": "画像を読み込み中", "adLoadPics": "画像 {n}/{t}", "adLoadWait": "準備OKのプレイヤー：{n}/{t}、全員そろったらスタート"});
+Object.assign(STR.ja,{"adRoundsQ": "何問やる？", "adRoundsN": "{n} 問", "adName": "🧩 形容詞ならべ", "adSub": "1〜6人。毎ラウンド、絵とバラバラの形容詞が出ます。時間内に英語の順番に並べて絵を説明しよう：意見 › 大きさ › 新旧 › 形 › 色 › 出身 › 材料 › 用途。速く正解するほど高得点！だんだん難しくなり、後半は絵と関係ない語もまざるよ！", "adHow": "形容詞を英語の順番に並べよう", "adNAdj": "形容詞 {n} 個", "adIntro": "絵を見て！形容詞が {n} 個出ます…", "adClear": "やり直す", "adRight": "正しい順番！", "adWrong": "順番がちがう", "adYours": "あなた：", "adTimeUp": "時間切れ、未送信", "adRoundsSub": "だんだん難しく：3つ → 3つ＋関係ない語1つ → 4つ → 4つ＋関係ない語1〜2つ", "adFastest": "最速", "adLegend": "✅ 正解数 · ⚡ 部屋で最速の正解 · 正解 = 40 ＋ スピード最大60、最速 +20", "adReview": "今回の絵と正しい順番", "adC_op": "意見", "adC_sz": "大きさ", "adC_ag": "新旧", "adC_sh": "形", "adC_co": "色", "adC_or": "出身", "adC_ma": "材料", "adC_pu": "用途", "adNAdjX": "{n} つ＋ワナ {x}", "adIntroX": "注意！絵と関係ない形容詞が {x} 個まざっています。使わないで", "adXHint": "絵と関係ない語が {x} 個：使わずに残そう", "adXOut": "関係ない語："});
+Object.assign(STR.ko,{"adLoading": "그림 불러오는 중", "adLoadPics": "그림 {n}/{t}", "adLoadWait": "준비된 플레이어: {n}/{t}, 모두 준비되면 시작"});
+Object.assign(STR.ko,{"adRoundsQ": "몇 문제 할까요?", "adRoundsN": "{n}문제", "adName": "🧩 형용사 순서", "adSub": "1~6명. 매 라운드 그림과 섞인 형용사가 나와요. 시간 안에 영어 순서대로 놓아 그림을 묘사하세요: 의견 › 크기 › 나이 › 모양 › 색 › 출신 › 재료 › 용도. 빨리 맞힐수록 점수가 높아요! 점점 어려워지고, 뒤로 갈수록 그림과 상관없는 단어도 섞여요!", "adHow": "형용사를 영어 순서대로 놓으세요", "adNAdj": "형용사 {n}개", "adIntro": "그림을 보세요! 형용사 {n}개가 나와요…", "adClear": "다시", "adRight": "순서 정답!", "adWrong": "순서가 틀렸어요", "adYours": "내 답: ", "adTimeUp": "시간 종료, 보내지 않음", "adRoundsSub": "점점 어려워져요: 3칸 → 3칸+상관없는 단어 1개 → 4칸 → 4칸+상관없는 단어 1~2개", "adFastest": "최고 속도", "adLegend": "✅ 정답 수 · ⚡ 방에서 가장 빠른 정답 · 정답 = 40 + 속도 최대 60, 가장 빠르면 +20", "adReview": "이번 그림과 정답 순서", "adC_op": "의견", "adC_sz": "크기", "adC_ag": "나이", "adC_sh": "모양", "adC_co": "색", "adC_or": "출신", "adC_ma": "재료", "adC_pu": "용도", "adNAdjX": "{n}칸 + 함정 {x}", "adIntroX": "주의! 그림과 상관없는 형용사가 {x}개 섞여 있어요. 넣지 마세요", "adXHint": "그림과 상관없는 단어 {x}개: 쓰지 말고 남겨 두세요", "adXOut": "상관없음: "});
 Object.assign(STR.zh,{"legalT": "關於、條款與退款", "legalSub": "營運者資訊、彩虹寶庫商品與價格、付款與退款政策、使用條款和隱私權政策。", "legalOpen": "查看", "vtLegal": "購買即表示你同意道具立即交付，並了解交付後不再適用 14 天撤回權。沒收到道具或重複扣款一定退款。", "vtLegalLink": "付款與退款政策"});
 Object.assign(STR.en,{"legalT": "About, terms and refunds", "legalSub": "Who runs the app, Rainbow Vault items and prices, payment and refund policy, terms of use and privacy policy.", "legalOpen": "Open", "vtLegal": "By buying you ask for immediate delivery and accept that the 14-day right of withdrawal ends once items are delivered. If an item doesn't arrive or you're charged twice, you'll always get a refund.", "vtLegalLink": "Payment and refund policy"});
 Object.assign(STR.hi,{"legalT": "परिचय, शर्तें और रिफ़ंड", "legalSub": "ऐप कौन चलाता है, इंद्रधनुष ख़ज़ाने की चीज़ें और कीमतें, भुगतान व रिफ़ंड नीति, उपयोग की शर्तें और गोपनीयता नीति।", "legalOpen": "खोलें", "vtLegal": "खरीदकर आप तुरंत डिलीवरी माँगते हैं और मानते हैं कि डिलीवरी के बाद 14 दिन का वापसी अधिकार नहीं रहता। चीज़ न मिले या दो बार पैसे कटें तो रिफ़ंड ज़रूर मिलेगा।", "vtLegalLink": "भुगतान और रिफ़ंड नीति"});
