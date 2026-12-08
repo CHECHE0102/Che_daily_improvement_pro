@@ -5054,7 +5054,7 @@ function devPanel(){
     <div class="dev-body">${body}</div>
     <button class="btn" data-act="devexit" style="background:var(--bad)">${T("devExit")}</button></section>`;
 }
-const APP_VERSION="2026.12.46";
+const APP_VERSION="2026.12.48";
 const SUPPORT_ON=false;   // 「贊助開發者」card: hidden until the official release (still shown in developer mode for preview)   // 年份.月份.版號 — bump the build number on every release, reset to 1 each new month
 function devFooter(){
   return `<div class="dev-foot"><button class="ver" data-act="devtap">${T("version")} ${APP_VERSION}</button><div class="muted sm-t copy-foot">© 2026 BinBin daily · All rights reserved</div>
@@ -11029,7 +11029,7 @@ function plzGround(el,zone){ el.src=plzBg(zone); el.style.height=plzZoneH(zone)+
 function plzEnt(p,kind){ const R=ROOM, e=document.createElement("div"); e.className="pz-ent pz-"+kind+(R.star&&R.star.id===p.id?" pz-star":"");
   const ex=lookExtra(p.id), tier=p.s!=null?p.s:ex.t;
   e.innerHTML=`<div class="pz-sh"></div><div class="pz-bob"><div class="pz-fig">${lookArt(p.look,"pz-art")}</div></div><div class="pz-tuft"></div><div class="pz-tag">${kind==="pod"?(PLZ_PODIUM[p.rank]||{}).m+" ":""}${tier?`<span class="pz-tt">${sbArt(tier,14,false)}</span>`:""}${flagOf(p.flag)?flagOf(p.flag)+" ":""}${esc(kind==="me"?T("plzMe"):p.name||"?")}${kind==="off"?` <small>${T("plzOff")}</small>`:""}${kind==="pod"&&p.pv?` <small class="pz-pv">${esc(p.pv)}</small>`:""}</div><div class="pz-bub"></div>`;
-  R.world.appendChild(e); const [x,y]=p.x!=null?[p.x,p.y]:plzSpot();
+  R.world.appendChild(e); const [x,y]=p.x!=null?[p.x,p.y]:kind==="off"?plzOffStart():plzSpot();
   const o={...p, kind, el:e, bob:e.querySelector(".pz-bob"), fig:e.querySelector(".pz-fig"), bub:e.querySelector(".pz-bub"), x, y, tx:x, ty:y, vx:0, vy:0, face:p.d||1, phase:Math.random()*6, wait:Math.random()*2, sp:plzRnd(45,75), bubT:0, said:0};
   e.addEventListener("click",ev=>{ if(R.dragged||(R.lawn&&(R.lawn.race||performance.now()-(R.lawn.tapAt||0)<800))) return; ev.stopPropagation(); plzCard(o); });   // grabbing the mower: taps never open someone's card
   return o; }
@@ -11202,6 +11202,33 @@ function plzSwitch(x,along){ const R=ROOM; R.switching=true; const back=(PLZ_EXI
     const J=R.J&&R.J.moved?{...R.J}:null, kt=R.box.querySelector(".pz-joy i").style.transform; R.keepBox=!!J;
     plazaOpen(x.to,at); const N=ROOM; if(N){ N.keys=keys; if(J){ N.J=J; N.dragged=true; const joy=N.box.querySelector(".pz-joy"); joy.classList.remove("rest"); joy.style.display="block"; joy.style.left=J.x0+"px"; joy.style.top=J.y0+"px"; joy.firstElementChild.style.transform=kt; const h=N.box.querySelector(".pz-hint"); if(h) h.style.opacity=0; } }
     requestAnimationFrame(()=>requestAnimationFrame(()=>f.classList.remove("on"))); },170); }
+/* Offline players (CheChe 2026-12-08 "全部人卡在那邊沒在動"): they used to pick any spot on screen and walk to it in a
+   straight line, so a spot behind the bandstand pinned them against its railing for good. Now each one picks a nearby spot it
+   can see in a straight line, gives up after 1.2 s without getting closer, and once there stands, jumps / dances / spins, or sits
+   a while. Nobody chooses a spot next to someone else, the piano steps, a music note, a landmark spot or a reading chair. */
+function plzOffOk(o,x,y){ const R=ROOM; if(!R) return true;
+  if(R.zone==="band"&&(plzAtStage({x,y},70)||PLZ_NOTES.some(n=>Math.hypot(n.x-x,n.y-y)<80))) return false;
+  if((PLZ_SPOTS[R.zone]||[]).some(sp=>Math.hypot(sp.x-x,(sp.y-y)*1.2)<Math.min(sp.r,140))) return false;
+  if(R.zone==="pond"&&PLZ_SEATS.some(st=>Math.hypot(st.x-x,st.y-y)<60)) return false;
+  for(const e of R.ents.values()){ if(e===o||e.kind==="pod") continue; const ex=e.kind==="off"?e.tx:e.x, ey=e.kind==="off"?e.ty:e.y; if(Math.hypot(ex-x,(ey-y)*1.4)<90) return false; }
+  return true; }
+function plzSeeLine(x0,y0,x1,y1){ const n=Math.ceil(Math.hypot(x1-x0,y1-y0)/10); for(let i=1;i<=n;i++){ const t=i/n; if(!plzOpenAt(x0+(x1-x0)*t,y0+(y1-y0)*t)) return false; } return true; }
+function plzOffStart(){ for(let i=0;i<40;i++){ const q=plzSpot(); if(plzOffOk(null,q[0],q[1])) return q; } return plzSpot(); }
+function plzOffSpot(o){ const v=plzView();
+  for(let i=0;i<50;i++){ const a=Math.random()*6.283, r=plzRnd(70,280), x=o.x+Math.cos(a)*r, y=o.y+Math.sin(a)*r*.8;
+    if(v&&(x<v.x0+50||x>v.x1-70||y<v.y0+150||y>v.y1-30)) continue; if(plzOpenAt(x,y)&&plzOffOk(o,x,y)&&plzSeeLine(o.x,o.y,x,y)) return [x,y]; }
+  for(let i=0;i<30;i++){ const q=plzSpot(); if(plzOffOk(o,q[0],q[1])) return q; } return plzSpot(); }
+function plzOffStep(o,dt){
+  if(o.wait>0){ o.wait-=dt; o.vx=o.vy=0; if(o.wait<=0){ if(o.act==="sit") o.actT=0; [o.tx,o.ty]=plzOffSpot(o); o.bd=Math.hypot(o.tx-o.x,o.ty-o.y); o.stk=0; } return; }
+  const dx=o.tx-o.x, dy=o.ty-o.y, d=Math.hypot(dx,dy);
+  if(d<6){ o.vx=o.vy=0; return plzOffIdle(o); }
+  o.vx=dx/d*o.sp; o.vy=dy/d*o.sp; plzMove(o,o.vx,o.vy,dt);
+  const nd=Math.hypot(o.tx-o.x,o.ty-o.y); if(nd<(o.bd||1e9)-4){ o.bd=nd; o.stk=0; }
+  else if((o.stk=(o.stk||0)+dt)>1.2){ o.tx=o.x; o.ty=o.y; o.vx=o.vy=0; o.wait=plzRnd(.4,1.2); } }   // not getting closer: stop and choose again
+function plzOffIdle(o){ const r=Math.random();
+  if(r<.18&&plzOffOk(o,o.x,o.y)){ o.act="sit"; o.actT=o.actD=plzRnd(5,11); o.wait=o.actT+plzRnd(.3,1); }
+  else if(r<.55){ plzDo(o,["jump","dance","spin","jump","dance"][Math.random()*5|0]); o.wait=(o.actT||0)+plzRnd(.8,2.5); }
+  else o.wait=plzRnd(1.2,3.5); }
 function plzStep(now){ const R=ROOM; if(!R) return; if(R.piano){ R.last=now; R.raf=requestAnimationFrame(plzStep); return; } const dt=Math.min(.05,(now-R.last)/1000); R.last=now; const K=R.keys, m=R.me;
   let ix=(K.arrowright||K.d?1:0)-(K.arrowleft||K.a?1:0), iy=(K.arrowdown||K.s?1:0)-(K.arrowup||K.w?1:0);
   if(R.goTo){ const G=R.goTo, dx=G.x-m.x, dy=G.y-m.y, d=Math.hypot(dx,dy); G.t=(G.t||0)+dt; if(d<10||G.t>3){ m.x=G.x; m.y=G.y; R.goTo=null; G.cb&&G.cb(); } else if(!(R.J&&R.J.moved)&&!ix&&!iy){ ix=dx/d; iy=dy/d; } else R.goTo=null; }   // walking by itself (to a reading chair)
@@ -11212,9 +11239,7 @@ function plzStep(now){ const R=ROOM; if(!R) return; if(R.piano){ R.last=now; R.r
   if(Math.abs(m.vx)>4) m.face=m.vx<0?-1:1; if(m.mv||ox!==m.x||oy!==m.y) plzSend(false); else if(R.sent&&R.sent.endsWith(",1")) plzSend(false);
   for(const o of R.ents.values()){ if(o===m) continue;
     if(o.kind==="live"){ const dx=o.tx-o.x, dy=o.ty-o.y, d=Math.hypot(dx,dy); if(d>300){ o.x=o.tx; o.y=o.ty; } else if(d>1){ const k=Math.min(1,dt*8); o.x+=dx*k; o.y+=dy*k; } o.vx=d>2?dx:0; o.vy=d>2?dy:0; }
-    else if(o.kind==="off"){ if(o.wait>0){ o.wait-=dt; o.vx=o.vy=0; if(o.wait<=0){ [o.tx,o.ty]=plzSpot(); } }
-      else { const dx=o.tx-o.x, dy=o.ty-o.y, d=Math.hypot(dx,dy); if(d<6){ o.wait=plzRnd(1,4.5); }
-        else { o.vx=dx/d*o.sp; o.vy=dy/d*o.sp; if(!plzMove(o,o.vx,o.vy,dt)) o.wait=.5; } } }
+    else if(o.kind==="off") plzOffStep(o,dt);
     else { o.vx=o.vy=0; }
     if(o.kind!=="live"&&Math.hypot(o.x-m.x,o.y-m.y)<95&&!(o.vx||o.vy)){ o.face=m.x<o.x?-1:1; if(o.kind==="off"&&now/1000-o.said>15){ o.said=now/1000; plzSay(o,"👋"); } } }
   const reduce=rigReduced&&rigReduced();
