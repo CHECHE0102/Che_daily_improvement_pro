@@ -5054,7 +5054,7 @@ function devPanel(){
     <div class="dev-body">${body}</div>
     <button class="btn" data-act="devexit" style="background:var(--bad)">${T("devExit")}</button></section>`;
 }
-const APP_VERSION="2026.12.48";
+const APP_VERSION="2026.12.49";
 const SUPPORT_ON=false;   // 「贊助開發者」card: hidden until the official release (still shown in developer mode for preview)   // 年份.月份.版號 — bump the build number on every release, reset to 1 each new month
 function devFooter(){
   return `<div class="dev-foot"><button class="ver" data-act="devtap">${T("version")} ${APP_VERSION}</button><div class="muted sm-t copy-foot">© 2026 BinBin daily · All rights reserved</div>
@@ -10704,7 +10704,57 @@ const TRACKS={
     [81,1],[83,1],[85,1],[86,1],[85,1],[83,1],[81,1],[78,1], [79,1],[81,1],[83,1],[79,1],[78,1],[76,1],[74,1],[76,1],
     [78,1],[76,1],[74,1],[73,1],[71,1],[73,1],[74,1],[76,1], [78,1],[76,1],[73,1],[69,1],[74,2],[0,2]],
     bass:[[50,4],[50,4],[45,4],[45,4],[50,4],[50,4],[45,4],[50,4]],
-    drum:"K.t.K.t.", dv:.45, lead:{type:"triangle", vib:false, v:0.22}, bassV:0.2}
+    drum:"K.t.K.t.", dv:.45, lead:{type:"triangle", vib:false, v:0.22}, bassV:0.2},
+  // 2026-12-08 (CheChe): tunes everyone knows. All public domain (composers died 100+ years ago / traditional); our own simple arrangements.
+  pzTwinkle:{bpm:96, mel:[   // Twinkle, Twinkle (French folk tune, Mozart's variations)
+    [72,2],[72,2],[79,2],[79,2],[81,2],[81,2],[79,4], [77,2],[77,2],[76,2],[76,2],[74,2],[74,2],[72,4],
+    [79,2],[79,2],[77,2],[77,2],[76,2],[76,2],[74,4], [79,2],[79,2],[77,2],[77,2],[76,2],[76,2],[74,4],
+    [72,2],[72,2],[79,2],[79,2],[81,2],[81,2],[79,4], [77,2],[77,2],[76,2],[76,2],[74,2],[74,2],[72,4]],
+    bass:[[48,8],[53,4],[48,4],[53,4],[48,4],[43,4],[48,4], [48,4],[43,4],[48,4],[43,4],[48,4],[43,4],[48,4],[43,4], [48,8],[53,4],[48,4],[53,4],[48,4],[43,4],[48,4]],
+    drum:"", lead:{type:"triangle", vib:true, v:0.22}, bassV:0.16, harp:4},
+  pzOde:{bpm:108, mel:[   // Ode to Joy (Beethoven, 9th symphony)
+    [76,2],[76,2],[77,2],[79,2],[79,2],[77,2],[76,2],[74,2],[72,2],[72,2],[74,2],[76,2],[76,3],[74,1],[74,4],
+    [76,2],[76,2],[77,2],[79,2],[79,2],[77,2],[76,2],[74,2],[72,2],[72,2],[74,2],[76,2],[74,3],[72,1],[72,4],
+    [74,2],[74,2],[76,2],[72,2],[74,2],[76,1],[77,1],[76,2],[72,2],[74,2],[76,1],[77,1],[76,2],[74,2],[72,2],[74,2],[67,4],
+    [76,2],[76,2],[77,2],[79,2],[79,2],[77,2],[76,2],[74,2],[72,2],[72,2],[74,2],[76,2],[74,3],[72,1],[72,4]],
+    bass:[[48,8],[43,8],[48,8],[43,8], [48,8],[43,8],[48,8],[43,4],[48,4], [43,8],[48,8],[43,8],[48,4],[43,4], [48,8],[43,8],[48,8],[43,4],[48,4]],
+    drum:"K...t...", dv:.45, lead:{type:"triangle", vib:true, v:0.22}, bassV:0.17},
+  pzElise:{bpm:140, mel:[   // Für Elise (Beethoven); one step = a sixteenth here
+    [0,4],[76,1],[75,1], [76,1],[75,1],[76,1],[71,1],[74,1],[72,1], [69,2],[0,1],[60,1],[64,1],[69,1], [71,2],[0,1],[64,1],[68,1],[71,1], [72,2],[0,1],[64,1],[76,1],[75,1],
+    [76,1],[75,1],[76,1],[71,1],[74,1],[72,1], [69,2],[0,1],[60,1],[64,1],[69,1], [71,2],[0,1],[64,1],[72,1],[71,1], [69,2],[0,1],[71,1],[72,1],[74,1],
+    [76,3],[67,1],[77,1],[76,1], [74,3],[65,1],[76,1],[74,1], [72,3],[64,1],[74,1],[72,1], [71,2],[0,2],[76,1],[75,1],
+    [76,1],[75,1],[76,1],[71,1],[74,1],[72,1], [69,2],[0,1],[60,1],[64,1],[69,1], [71,2],[0,1],[64,1],[68,1],[71,1], [72,2],[0,1],[64,1],[76,1],[75,1],
+    [76,1],[75,1],[76,1],[71,1],[74,1],[72,1], [69,2],[0,1],[60,1],[64,1],[69,1], [71,2],[0,1],[64,1],[72,1],[71,1], [69,4],[0,2]],
+    bass:[[0,6],[0,6],[45,6],[40,6],[45,6],[0,6],[45,6],[40,6],[45,6],[48,6],[43,6],[45,6],[40,6],[0,6],[45,6],[40,6],[45,6],[0,6],[45,6],[40,6],[45,6]],
+    drum:"", lead:{type:"triangle", vib:false, v:0.22}, bassV:0.15},
+  pzTurk:{bpm:220, mel:[   // Turkish March (Mozart, Rondo alla turca); one step = a sixteenth here
+    [71,1],[69,1],[68,1],[69,1],[72,2],[0,2], [74,1],[72,1],[71,1],[72,1],[76,2],[0,2], [77,1],[76,1],[75,1],[76,1],[83,1],[81,1],[80,1],[81,1], [83,1],[81,1],[80,1],[81,1],[84,4],
+    [81,2],[84,2],[83,2],[81,2], [79,2],[81,2],[83,2],[81,2], [79,2],[81,2],[83,2],[81,2], [79,2],[78,2],[76,4]],
+    bass:[[45,8],[45,8],[40,8],[45,8],[45,8],[48,8],[43,8],[40,8]],
+    drum:"K...t...K...t.t.", dv:.5, lead:{type:"square", vib:false, v:0.1}, bassV:0.17},
+  pzSilent:{bpm:100, mel:[   // Silent Night (Gruber, 1818)
+    [67,3],[69,1],[67,2],[64,6], [67,3],[69,1],[67,2],[64,6], [74,4],[74,2],[71,6], [72,4],[72,2],[67,6],
+    [69,4],[69,2],[72,3],[71,1],[69,2], [67,3],[69,1],[67,2],[64,6], [69,4],[69,2],[72,3],[71,1],[69,2], [67,3],[69,1],[67,2],[64,6],
+    [74,4],[74,2],[77,3],[74,1],[71,2], [72,6],[76,6], [72,3],[67,1],[64,2],[67,3],[65,1],[62,2], [60,12]],
+    bass:[[48,12],[48,12],[43,12],[48,12],[41,12],[48,12],[41,12],[48,12],[43,12],[48,12],[48,6],[43,6],[48,12]],
+    drum:"", lead:{type:"sine", vib:true, v:0.26}, bassV:0.16, harp:6},
+  pzJingle:{bpm:120, mel:[   // Jingle Bells (Pierpont, 1857)
+    [76,2],[76,2],[76,4], [76,2],[76,2],[76,4], [76,2],[79,2],[72,3],[74,1], [76,8], [77,2],[77,2],[77,3],[77,1], [77,2],[76,2],[76,2],[76,1],[76,1], [76,2],[74,2],[74,2],[76,2], [74,4],[79,4],
+    [76,2],[76,2],[76,4], [76,2],[76,2],[76,4], [76,2],[79,2],[72,3],[74,1], [76,8], [77,2],[77,2],[77,2],[77,2], [77,2],[76,2],[76,2],[76,1],[76,1], [79,2],[79,2],[77,2],[74,2], [72,8]],
+    bass:[[48,8],[48,8],[48,8],[48,8],[53,8],[48,8],[43,8],[43,8],[48,8],[48,8],[48,8],[48,8],[53,8],[48,8],[43,8],[48,8]],
+    drum:"K.t.K.tt", dv:.55, lead:{type:"triangle", vib:false, v:0.22}, bassV:0.18},
+  pzWish:{bpm:132, mel:[   // We Wish You a Merry Christmas (traditional English)
+    [72,2],[72,1],[74,1],[72,1],[71,1], [69,2],[69,2],[69,2], [74,2],[74,1],[76,1],[74,1],[72,1], [71,2],[67,2],[67,2],
+    [76,2],[76,1],[77,1],[76,1],[74,1], [72,2],[69,2],[67,1],[67,1], [69,2],[74,2],[71,2], [72,4],[67,2]],
+    bass:[[48,6],[53,6],[43,6],[43,6],[48,6],[53,6],[43,6],[48,6]],
+    drum:"K.t.t.", dv:.5, lead:{type:"triangle", vib:false, v:0.22}, bassV:0.18, harp:6},
+  pzCarol:{bpm:168, mel:[   // Carol of the Bells (Leontovych, 1916; tune only)
+    [70,2],[69,1],[70,1],[67,2], [70,2],[69,1],[70,1],[67,2], [70,2],[69,1],[70,1],[67,2], [70,2],[69,1],[70,1],[67,2],
+    [74,2],[72,1],[74,1],[70,2], [74,2],[72,1],[74,1],[70,2], [74,2],[72,1],[74,1],[70,2], [74,2],[72,1],[74,1],[70,2],
+    [79,1],[79,1],[79,1],[77,1],[75,1],[74,1], [72,1],[72,1],[72,1],[70,1],[69,1],[67,1], [69,1],[69,1],[69,1],[70,1],[72,1],[69,1], [67,2],[69,1],[70,1],[67,2],
+    [70,2],[69,1],[70,1],[67,2], [70,2],[69,1],[70,1],[67,2], [70,2],[69,1],[70,1],[67,2], [70,2],[69,1],[70,1],[67,2]],
+    bass:[[43,6],[41,6],[39,6],[38,6]],
+    drum:"K.t.t.", dv:.45, lead:{type:"triangle", vib:false, v:0.22}, bassV:0.17}
 };
 function musicSchedule(){
   const c=SND.ctx, T0=TRACKS[SND.track]; if(!c||!T0) return; const st=60/T0.bpm/2;   // seconds per eighth
@@ -10717,7 +10767,7 @@ function musicSchedule(){
     const t=SND.next, i=SND.step%melLen, n=melAt[i];
     if(n&&n[0]) tone(SND.mus, t, hz(n[0]), n[1]*st*0.95, {type:T0.lead.type, vib:T0.lead.vib, v:T0.lead.v, a:0.012});
     if(n&&n[0]&&T0.harp&&i%T0.harp===0) tone(SND.mus, t, hz(n[0]-12), st*2.5, {type:"sine", v:0.08, r:st*2.4});   // harp-like doubling
-    const b=bassAt[SND.step%bassLen]; if(b) tone(SND.mus, t, hz(b[0]), b[1]*st*0.9, {type:"sine", v:T0.bassV, a:0.01, r:b[1]*st*0.8});
+    const b=bassAt[SND.step%bassLen]; if(b&&b[0]) tone(SND.mus, t, hz(b[0]), b[1]*st*0.9, {type:"sine", v:T0.bassV, a:0.01, r:b[1]*st*0.8});
     const d=dr[SND.step%dr.length];
     const dv=T0.dv||1;
     if(d==="K") { tone(SND.mus, t, 120, 0.18, {type:"sine", to:45, v:0.5*dv, a:0.002, r:0.17}); }
@@ -11812,7 +11862,10 @@ function plzHoldSet(o){ const h=o.h||"", k=h+"|"+(o.hw||""); if(k===o.holdK) ret
   else { const n=PLZ_NOTES[+h.slice(1)]; el.className="pz-hold n"; el.style.setProperty("--c",n?n.c:"#888"); el.innerHTML=`<b>${n?n.ic:"♪"}</b>`; } }
 
 /* ---- 音符點歌 at the bandstand ---- */
-const PLZ_NOTES=[{tr:"pzWaltz",ic:"♪",c:"#E5484D",x:300,y:470},{tr:"pzLofi",ic:"♫",c:"#8E4EC6",x:1236,y:470},{tr:"pzChip",ic:"♪",c:"#3E63DD",x:430,y:900},{tr:"pzHorn",ic:"♫",c:"#F76B15",x:1106,y:900},{tr:"pzLull",ic:"♪",c:"#12A594",x:768,y:190},{tr:"pzJazz",ic:"♫",c:"#B8860B",x:190,y:700},{tr:"pzBossa",ic:"♪",c:"#D6409F",x:1346,y:700},{tr:"pzPenta",ic:"♫",c:"#0090FF",x:560,y:240},{tr:"pzRain",ic:"♪",c:"#5B7BA6",x:976,y:240},{tr:"pzSea",ic:"♫",c:"#0D9488",x:280,y:890},{tr:"pzSamba",ic:"♪",c:"#E5A000",x:1256,y:890},{tr:"pzReel",ic:"♫",c:"#2F9E44",x:1272,y:306}];
+const PLZ_NOTES=[{tr:"pzWaltz",ic:"♪",c:"#E5484D",x:300,y:470},{tr:"pzLofi",ic:"♫",c:"#8E4EC6",x:1236,y:470},{tr:"pzChip",ic:"♪",c:"#3E63DD",x:430,y:900},{tr:"pzHorn",ic:"♫",c:"#F76B15",x:1106,y:900},{tr:"pzLull",ic:"♪",c:"#12A594",x:768,y:190},{tr:"pzJazz",ic:"♫",c:"#B8860B",x:190,y:700},{tr:"pzBossa",ic:"♪",c:"#D6409F",x:1346,y:700},{tr:"pzPenta",ic:"♫",c:"#0090FF",x:560,y:240},{tr:"pzRain",ic:"♪",c:"#5B7BA6",x:976,y:240},{tr:"pzSea",ic:"♫",c:"#0D9488",x:280,y:890},{tr:"pzSamba",ic:"♪",c:"#E5A000",x:1256,y:890},{tr:"pzReel",ic:"♫",c:"#2F9E44",x:1272,y:306},
+  // 2026-12-08 classical + Christmas tunes (public domain). Appended so the old note numbers (presence pn) keep their tune.
+  {tr:"pzTwinkle",ic:"♪",c:"#E5A000",x:400,y:340},{tr:"pzOde",ic:"♫",c:"#6E56CF",x:1110,y:380},{tr:"pzElise",ic:"♪",c:"#AB4ABA",x:430,y:640},{tr:"pzTurk",ic:"♫",c:"#CE2C31",x:1106,y:640},
+  {tr:"pzSilent",ic:"♪",c:"#3E63DD",x:600,y:930},{tr:"pzJingle",ic:"♫",c:"#E5484D",x:936,y:930},{tr:"pzWish",ic:"♪",c:"#2F9E44",x:768,y:985},{tr:"pzCarol",ic:"♫",c:"#B8860B",x:206,y:585}];
 const PLZ_STAGE={x:768, y:800, r:105, nx:768, ny:520};
 // at the stage = the ring in front of the steps, or anywhere on the gazebo floor (CheChe 2026-11-24)
 const plzAtStage=(m,pad)=>Math.hypot(m.x-PLZ_STAGE.x,(m.y-PLZ_STAGE.y)*1.3)<PLZ_STAGE.r+(pad||0)||Math.hypot((m.x-768)/215,(m.y-675)/125)<1;   // drop ring in front of the bandstand steps; nx,ny = where the playing note floats
@@ -11864,7 +11917,7 @@ function plzPianoBest(tk){ const g=game(); if(!g.plzPB||typeof g.plzPB!=="object
   if("plzPiano" in g){ delete g.plzPiano; saveGame(); }
   let b=+g.plzPB[tk]||0; try{ const x=PLZ_PTOP.t[tk], me=CLOUD.user&&CLOUD.user.uid; if(me&&x&&x.a_u===me&&x.a_s>b){ b=x.a_s; g.plzPB[tk]=b; } }catch(e){}
   return b; }
-const PLZ_STARS={pzLull:1, pzRain:1, pzWaltz:2, pzLofi:2, town:2, pzBossa:3, pzPenta:3, pzJazz:3, pzSea:3, pzHorn:4, pzSamba:4, pzChip:5, pzReel:5};
+const PLZ_STARS={pzLull:1, pzRain:1, pzWaltz:2, pzLofi:2, town:2, pzBossa:3, pzPenta:3, pzJazz:3, pzSea:3, pzHorn:4, pzSamba:4, pzChip:5, pzReel:5, pzTwinkle:1, pzSilent:1, pzOde:2, pzJingle:2, pzElise:3, pzWish:3, pzCarol:4, pzTurk:5};
 const plzStarsOf=tr=>PLZ_STARS[tr]||2, plzStarTxt=tr=>"★".repeat(plzStarsOf(tr))+"☆".repeat(5-plzStarsOf(tr));
 // speed (rows a second) and tile mix for each star level. Warm-up: speed grows with the score up to vmax.
 // After that (CheChe 2026-11-28: every tune must keep speeding up, or a run never ends) it keeps rising by acc rows/s every second
@@ -13403,6 +13456,12 @@ Object.assign(STR.hi,{"plzSong_pzRain":"बरसात का दिन","plzSo
 Object.assign(STR.es,{"plzSong_pzRain":"Día de lluvia","plzSong_pzSea":"Brisa marina","plzSong_pzSamba":"Samba de carnaval","plzSong_pzReel":"Reel irlandés"});
 Object.assign(STR.ja,{"plzSong_pzRain":"雨の日","plzSong_pzSea":"海風の舟歌","plzSong_pzSamba":"カーニバル・サンバ","plzSong_pzReel":"アイリッシュ・リール"});
 Object.assign(STR.ko,{"plzSong_pzRain":"비 오는 날","plzSong_pzSea":"바닷바람","plzSong_pzSamba":"카니발 삼바","plzSong_pzReel":"아일랜드 릴"});
+Object.assign(STR.zh,{"plzSong_pzTwinkle":"小星星","plzSong_pzOde":"快樂頌","plzSong_pzElise":"給愛麗絲","plzSong_pzTurk":"土耳其進行曲","plzSong_pzSilent":"平安夜","plzSong_pzJingle":"聖誕鈴聲","plzSong_pzWish":"祝你聖誕快樂","plzSong_pzCarol":"鐘聲頌"});
+Object.assign(STR.en,{"plzSong_pzTwinkle":"Twinkle, Twinkle","plzSong_pzOde":"Ode to Joy","plzSong_pzElise":"Für Elise","plzSong_pzTurk":"Turkish March","plzSong_pzSilent":"Silent Night","plzSong_pzJingle":"Jingle Bells","plzSong_pzWish":"We Wish You a Merry Christmas","plzSong_pzCarol":"Carol of the Bells"});
+Object.assign(STR.hi,{"plzSong_pzTwinkle":"ट्विंकल ट्विंकल","plzSong_pzOde":"आनंद का गीत","plzSong_pzElise":"फ़्यूर एलीज़","plzSong_pzTurk":"तुर्की मार्च","plzSong_pzSilent":"साइलेंट नाइट","plzSong_pzJingle":"जिंगल बेल्स","plzSong_pzWish":"मेरी क्रिसमस गीत","plzSong_pzCarol":"घंटियों का गीत"});
+Object.assign(STR.es,{"plzSong_pzTwinkle":"Estrellita","plzSong_pzOde":"Himno de la alegría","plzSong_pzElise":"Para Elisa","plzSong_pzTurk":"Marcha turca","plzSong_pzSilent":"Noche de paz","plzSong_pzJingle":"Cascabel","plzSong_pzWish":"Feliz Navidad (We Wish You)","plzSong_pzCarol":"Villancico de las campanas"});
+Object.assign(STR.ja,{"plzSong_pzTwinkle":"きらきら星","plzSong_pzOde":"歓喜の歌","plzSong_pzElise":"エリーゼのために","plzSong_pzTurk":"トルコ行進曲","plzSong_pzSilent":"きよしこの夜","plzSong_pzJingle":"ジングルベル","plzSong_pzWish":"おめでとうクリスマス","plzSong_pzCarol":"キャロル・オブ・ザ・ベル"});
+Object.assign(STR.ko,{"plzSong_pzTwinkle":"반짝반짝 작은 별","plzSong_pzOde":"환희의 송가","plzSong_pzElise":"엘리제를 위하여","plzSong_pzTurk":"터키 행진곡","plzSong_pzSilent":"고요한 밤","plzSong_pzJingle":"징글벨","plzSong_pzWish":"우리 모두 즐거운 성탄","plzSong_pzCarol":"캐롤 오브 더 벨"});
 Object.assign(STR.zh,{"plzSpot_news": "拿書", "plzNewsT": "閱讀角", "plzNewsSub": "挑一本書，你會走到旁邊的椅子坐下來看。已讀 {n}/{t} 篇", "plzNewsAll": "全部", "plzNewsList": "所有故事", "plzNewsTip": "點任何單字看意思，🔊 朗讀這一段", "plzNewsFin": "讀完了", "plzNewsDone": "已讀完", "plzZd2_pond": "下水游泳、閱讀角看愛爾蘭小故事", "plzNewsSub2": "換一本來看。已讀 {n}/{t} 篇", "plzNewsClose": "闔上書", "plzSpot_seat": "拿書坐這裡"});
 Object.assign(STR.en,{"plzSpot_news": "Take a book", "plzNewsT": "Reading corner", "plzNewsSub": "Pick a book and you'll sit down in a chair to read it. Read {n}/{t}", "plzNewsAll": "All", "plzNewsList": "All stories", "plzNewsTip": "Tap any word for its meaning, 🔊 reads the paragraph", "plzNewsFin": "Finished", "plzNewsDone": "Read", "plzZd2_pond": "Go for a swim, read Irish stories in the reading corner", "plzNewsSub2": "Pick another book. Read {n}/{t}", "plzNewsClose": "Close book", "plzSpot_seat": "Take a book, sit here"});
 Object.assign(STR.hi,{"plzSpot_news": "किताब लो", "plzNewsT": "पढ़ने का कोना", "plzNewsSub": "एक किताब चुनो, तुम कुर्सी पर बैठकर पढ़ोगे। पढ़ीं {n}/{t}", "plzNewsAll": "सभी", "plzNewsList": "सभी कहानियाँ", "plzNewsTip": "किसी भी शब्द पर टैप करें, 🔊 पैराग्राफ़ पढ़ता है", "plzNewsFin": "पढ़ लिया", "plzNewsDone": "पढ़ी गई", "plzZd2_pond": "तैरो, पढ़ने के कोने में आयरिश कहानियाँ पढ़ो", "plzNewsSub2": "दूसरी किताब चुनो। पढ़ीं {n}/{t}", "plzNewsClose": "किताब बंद करो", "plzSpot_seat": "किताब लो, यहाँ बैठो"});
