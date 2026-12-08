@@ -1893,6 +1893,43 @@ img.mflip,.rig-mon.mflip{transform:scaleX(-1)}.mon-cv{position:absolute;inset:0;
 @keyframes rtroll{0%{transform:rotate(0)}100%{transform:rotate(360deg)}}
 @keyframes rtblink{50%{opacity:0}}
 @media (prefers-reduced-motion:reduce){.rt-card.pop,.rt-pl.ok .rt-bub,.rt-dice,.rt-caret{animation:none}}
+/* adjective order (形容詞排序) */
+.pg-full [id^="pgAdPic"]{flex:1 1 auto;min-height:0;display:flex}
+.ad-board{margin:0}
+.ad-plus{font-style:normal;color:var(--good);font-weight:800}
+.ad-card{flex:1;display:flex;align-items:center;justify-content:center;min-height:0;width:100%;background:var(--card);border:2px solid var(--line);border-radius:18px;box-shadow:0 4px 0 var(--line);padding:6px;overflow:hidden}
+.ad-card.pop{animation:rtpop .45s cubic-bezier(.2,1.6,.4,1)}
+.ad-pic{position:relative;height:100%;max-height:340px;aspect-ratio:1;max-width:100%;display:flex;align-items:center;justify-content:center;border-radius:14px;background:radial-gradient(circle at 50% 45%,var(--gorse-soft),var(--paper) 70%)}
+.ad-pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.ad-emo{font-size:min(110px,22vh);line-height:1}.ad-emo[hidden]{display:none}
+.ad-line{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:5px;margin:4px 0}
+.ad-line.shake{animation:shake .4s}
+.ad-art,.ad-noun{font-size:17px;font-weight:800;color:var(--muted)}.ad-noun{color:var(--ink)}
+.ad-slot{min-width:58px;height:38px;padding:0 9px;display:inline-flex;align-items:center;justify-content:center;border:2px dashed var(--line);border-radius:10px;font-size:15px;font-weight:800;color:var(--muted);background:var(--paper)}
+.ad-slot.next{border-color:var(--accent);color:var(--accent)}
+.ad-slot.full{border-style:solid;border-color:var(--accent);background:var(--card);color:var(--ink);font-family:inherit;cursor:pointer}
+.ad-slot.bad{border-style:solid;border-color:var(--bad);background:var(--bad-soft);color:var(--ink);text-decoration:line-through}
+.ad-chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:6px 0}
+.ad-chip{min-height:46px;padding:0 16px;border-radius:14px;border:2px solid var(--ink);background:var(--card);color:var(--ink);font:inherit;font-size:18px;font-weight:900;box-shadow:0 3px 0 var(--ink);cursor:pointer;touch-action:manipulation}
+.ad-chip:active{transform:translateY(2px);box-shadow:0 1px 0 var(--ink)}
+.ad-chip.used{opacity:.25;box-shadow:none}
+.ad-btns{justify-content:center;gap:8px}.ad-btns .btn{flex:none;min-width:110px}
+.ad-ans{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:5px;margin:2px 0}
+.ad-ans .ad-art,.ad-ans .ad-noun{padding-top:8px}
+.ad-tile{display:flex;flex-direction:column;align-items:center;padding:4px 8px;border-radius:10px;border:2px solid currentColor;background:var(--card);line-height:1.15;animation:rtpop .35s ease-out}
+.ad-tile b{font-size:16px;color:var(--ink)}.ad-tile small{font-size:11px;font-weight:800}.ad-tile .ad-z{color:var(--muted);font-weight:600}
+.ad-pz{margin:2px 0;text-align:center;font-weight:700;font-size:14px}
+.ad-yours{text-align:center;margin:2px 0}
+.ad-xs{text-align:center;margin:2px 0;color:var(--bad)}.ad-xs small{color:var(--muted)}.ad-xhint{text-align:center;margin:0}
+.ad-rib{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:2px 3px;margin:4px 0;font-size:11px;font-weight:800}
+.rt-top .ad-rib{margin:2px 0 0;gap:2px;font-size:11px}.rt-top .ad-rib span{opacity:1;padding:1px 5px}.rt-top .ad-rib i{font-size:10px}
+.rt-top .ad-rib:has(.on) span:not(.on){opacity:.35}
+.ad-rib span{padding:1px 6px;border-radius:999px;border:1.5px solid currentColor;opacity:.55}.ad-rib span.on{opacity:1;background:var(--card)}
+.ad-rib i{font-style:normal;color:var(--muted)}
+.ad-rv{font-size:15px}.ad-rv b{font-weight:900}
+.ad-c-op{color:#D0406E}.ad-c-sz{color:#E07B1F}.ad-c-ag{color:#A2791A}.ad-c-sh{color:#2E8B57}.ad-c-co{color:#2563C9}.ad-c-or{color:#7B3FC4}.ad-c-ma{color:#8A5A3B}.ad-c-pu{color:#0F8A8A}
+body.dark .ad-c-op{color:#F07AA0}body.dark .ad-c-sz{color:#F5A55A}body.dark .ad-c-ag{color:#D9B24E}body.dark .ad-c-sh{color:#5FC28A}body.dark .ad-c-co{color:#6E9EF0}body.dark .ad-c-or{color:#B08AF0}body.dark .ad-c-ma{color:#C9967A}body.dark .ad-c-pu{color:#4CC6C6}
+@media (prefers-reduced-motion:reduce){.ad-card.pop,.ad-tile{animation:none}}
 /* odd one out (誰是臥底) */
 .pg-full #pgSyArena{flex:1 1 auto;min-height:0;display:flex}
 .pg-full #pgSyKb{max-height:40vh;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
@@ -4777,7 +4814,7 @@ function devStatsHtml(){
     <div class="stats ds-tiles">${tile(num(X.users),T("dsUsers"))}${tile(num(X.today),T("dsToday"))}${tile(num(X.week),T("dsWeek"))}${tile(num(X.avgLv),T("dsAvgLv"))}${tile(X.words==null?"–":num(X.words),T("dsWords"))}${tile(num(X.daysPlayed),T("dsDays"))}${tile(num(X.quizzes),T("dsQuiz"))}${tile(X.lbN==null?"–":num(X.lbN),T("dsLb"))}${tile(num(X.rooms),T("dsRooms"))}${tile(num(X.conqAll),T("dsConq"))}${tile(S.index.filter(a=>!a.region).length,T("dsArts"))}${tile(regional,T("dsRegArts"))}</div>
     <p class="muted sm-t">${T("dsLatest",{d:latest})}</p>
     <div class="eyebrow">🎮 ${T("dsGames")}</div>
-    <table class="ds-t"><tr><th>${T("dsGame")}</th><th>${T("dsGPlayers")}</th><th>${T("dsGPlays")}</th></tr>${[["five","feName"],["spy","syName"],["root","rtName"],["duel","duName"],["draw","drName"],["hunt","huName"],["bomb","bmName"],["quiz","qzName"],["spell","pgSpell"],["drop","pgDrop"],["coop","cmCoop"],["coopSolo","coSolo"],["ielts","dsGIelts"],["ieltsPrac","dsGIeltsP"],["battle","dsGBattle"]].map(([k,l])=>{ const x=(X.games||{})[k]||{players:0,plays:0}; return `<tr><td>${esc(T(l))}</td><td>${num(x.players)}</td><td>${num(x.plays)}</td></tr>`; }).join("")}</table>
+    <table class="ds-t"><tr><th>${T("dsGame")}</th><th>${T("dsGPlayers")}</th><th>${T("dsGPlays")}</th></tr>${[["adj","adName"],["five","feName"],["spy","syName"],["root","rtName"],["duel","duName"],["draw","drName"],["hunt","huName"],["bomb","bmName"],["quiz","qzName"],["spell","pgSpell"],["drop","pgDrop"],["coop","cmCoop"],["coopSolo","coSolo"],["ielts","dsGIelts"],["ieltsPrac","dsGIeltsP"],["battle","dsGBattle"]].map(([k,l])=>{ const x=(X.games||{})[k]||{players:0,plays:0}; return `<tr><td>${esc(T(l))}</td><td>${num(x.players)}</td><td>${num(x.plays)}</td></tr>`; }).join("")}</table>
     ${devRetHtml(X.ret)}
     ${devFunnelHtml(X.ret)}
     ${errHtml}
@@ -5054,7 +5091,7 @@ function devPanel(){
     <div class="dev-body">${body}</div>
     <button class="btn" data-act="devexit" style="background:var(--bad)">${T("devExit")}</button></section>`;
 }
-const APP_VERSION="2026.12.52";
+const APP_VERSION="2026.12.54";
 const SUPPORT_ON=false;   // 「贊助開發者」card: hidden until the official release (still shown in developer mode for preview)   // 年份.月份.版號 — bump the build number on every release, reset to 1 each new month
 function devFooter(){
   return `<div class="dev-foot"><button class="ver" data-act="devtap">${T("version")} ${APP_VERSION}</button><div class="muted sm-t copy-foot">© 2026 BinBin daily · All rights reserved</div>
@@ -6306,7 +6343,7 @@ const PG_LOCAL_FS={ setDoc:async(r,d,opt)=>pgLocalApply(r.path,JSON.parse(JSON.s
   deleteDoc:async()=>{}, deleteField:()=>undefined,
   runTransaction:async(db,fn)=>fn({get:async r=>{ const parts=r.path.split("/"); const d=parts.length<=2?S.pg.party:S.pg.ps[parts[3]]; return {exists:()=>!!d, data:()=>JSON.parse(JSON.stringify(d||{}))}; }, update:(r,d)=>pgLocalApply(r.path,JSON.parse(JSON.stringify(d)),"update"), set:(r,d)=>pgLocalApply(r.path,JSON.parse(JSON.stringify(d)),"set")}) };
 function pgBotRoom(kind){ if(!DEV) return; pgStop(); const s=stats(), now=Date.now(), j=x=>Math.round(x*(0.9+Math.random()*0.2));
-  S.pg={code:"BOT", local:true, party:{host:"me", game:kind, state:"wait", created:now, rr:kind==="root"?3:1, players:{me:pgNameLocal(), [PG_BOT]:"BinBot 🤖", ...(kind==="five"?{bot2:"BinBot 2 🤖", bot3:"BinBot 3 🤖"}:{})}}, ps:{me:{n:pgNameLocal()}, [PG_BOT]:{n:"BinBot 🤖", look:"f|||||", st:{hp:j(s.hp), atk:j(s.atk), def:j(s.def)}}}, subbed:{}, unsubs:[], L:null, bot:{}};
+  S.pg={code:"BOT", local:true, party:{host:"me", game:kind, state:"wait", created:now, rr:kind==="root"?3:kind==="adj"?8:1, players:{me:pgNameLocal(), [PG_BOT]:"BinBot 🤖", ...(kind==="five"?{bot2:"BinBot 2 🤖", bot3:"BinBot 3 🤖"}:{})}}, ps:{me:{n:pgNameLocal()}, [PG_BOT]:{n:"BinBot 🤖", look:"f|||||", st:{hp:j(s.hp), atk:j(s.atk), def:j(s.def)}}}, subbed:{}, unsubs:[], L:null, bot:{}};
   if(kind==="spy") syBotSeat();
   pgLoadWords(); pgRender(true); }
 const pgNameLocal=()=>(game().nick||"Player").slice(0,16);
@@ -6322,6 +6359,7 @@ function botTick(){ const pg=S.pg, P=pg&&pg.party; if(!pg||!pg.local||!P||P.stat
       const m=duClamp(Math.pow((b.st.atk/avg("atk"))/(pg.D.st.def/avg("def")),0.3),0.88,1.15), h=Math.max(1,Math.round(duBase(w.length)*m)); b.words.push(w);
       pgLocalApply("parties/BOT/p/me",{["gifts.b"+now]:{h, w, f:PG_BOT, at:now}},"update"); } return; }
   if(P.game==="root") return rtBotTick(now);
+  if(P.game==="adj") return adBotTick(now);
   if(P.game==="spy") return syBotTick(now);
   if(P.game==="draw"){ if(now<P.start) return; const C=drCur(), F=drPhase(now), d=drDealer(C.i), key=C.i+"-"+drPhNum(F.k);
     if(d===PG_BOT&&(F.k==="d1"||F.k==="d2")){ const W=drWord(C.i).w, pts=B.dots&&B.dots.w===W?B.dots.st:(B.dots={w:W, st:botDots(W)}).st, frac=Math.min(1,(now-(F.k==="d1"?F.L.d1:F.L.d2))/(DR.draw*0.8));
@@ -6344,7 +6382,7 @@ async function pgCreate(kind){
   try{
     let code;
     for(let k=0;k<8;k++){ code=String(1000+Math.floor(Math.random()*9000)); const s=await netTO(fsM.getDoc(pgRef(code))); if(!s.exists()||s.data().state==="done"||Date.now()-(s.data().created||0)>3600e3) break; }
-    await netTO(fsM.setDoc(pgRef(code),{host:pgMe(), game:kind, state:"wait", created:Date.now(), players:{[pgMe()]:pgName()}, ...(kind==="root"?{rr:3}:kind==="spy"?{rr:6}:{})}));
+    await netTO(fsM.setDoc(pgRef(code),{host:pgMe(), game:kind, state:"wait", created:Date.now(), players:{[pgMe()]:pgName()}, ...(kind==="root"?{rr:3}:kind==="spy"?{rr:6}:kind==="adj"?{rr:8}:{})}));
     await netTO(fsM.setDoc(pgRef(code,"p",pgMe()),{n:pgName(), seenSp:pgSeen().sp.slice(-200)}));
     S.pgBusy=null; pgListen(code);
   }catch(e){ S.pgBusy=null; toast(netFailMsg(e,"syncFail")); pgRender(); }
@@ -6384,7 +6422,7 @@ function pgListen(code){
     me.party=safeDoc(snap.data());
     for(const u of Object.keys(me.party.players||{})) if(!me.subbed[u]){ me.subbed[u]=1; me.unsubs.push(fsM.onSnapshot(pgRef(code,"p",u), s=>{ if(S.pg!==me) return; me.ps[u]=s.exists()?safeDoc(s.data()):{}; if(u===pgMe()) pgGifts(); pgRender(); }, ()=>{})); }
     if(me.party.state==="play"&&me.party.game==="spell"&&me.party.words&&!me.seenSaved){ me.seenSaved=1; pgSeenAdd("sp",me.party.words.map(o=>o.w),300); }
-    if(me.party.state==="play"){ pgLoadWords(); if(me.party.game==="bomb") pgLoadSyl(); if(me.party.game==="quiz") pgLoadQuiz(); if(me.party.game==="root"){ rtLoad(); rtLoadExtra(); } if(me.party.game==="spy"){ syLoad(); rtLoadExtra(); } }
+    if(me.party.state==="play"){ pgLoadWords(); if(me.party.game==="bomb") pgLoadSyl(); if(me.party.game==="quiz") pgLoadQuiz(); if(me.party.game==="root"){ rtLoad(); rtLoadExtra(); } if(me.party.game==="spy"){ syLoad(); rtLoadExtra(); } if(me.party.game==="adj") adLoad(); }
     if(me.party.state==="done") pgFinish();
     pgTickStart(); pgRender();
   }, ()=>{}));
@@ -6427,6 +6465,8 @@ async function pgStartGame(){
     up.order=pgShuffle([...ids]); up.rr=P.rr||1; up.dm=P.dm==="c"?"c":"n"; up.cur={i:0, ts:up.start}; }
   if(P.game==="root"){ const ids=Object.keys(P.players||{}), rr=P.rr||3, lib=await rtLoad(); if(!lib.length) return toast(T("loading"));
     up.affs=pgShuffle([...lib]).slice(0,Math.min(lib.length,rr*ids.length)).map(A=>({...A, ex:(A.ex||[]).map(e=>e.join("|"))})); up.order=pgShuffle([...ids]); up.rr=rr; up.cur={i:0, ts:up.start}; }
+  if(P.game==="adj"){ const lib=await adLoad(); if(lib.length<10) return toast(T("loading"));
+    up.adj=adPick(lib, P.rr||8); up.ld=true; up.ldAt=Date.now(); up.start=Date.now()+AD.ldMax+60000; up.cur={i:0, ts:up.start}; }
   if(P.game==="spy"){ const ids=Object.keys(P.players||{}), lib=await syLoad(); if(!lib.p||!lib.p.length) return toast(T("loading"));
     const Q=lib.p[Math.floor(Math.random()*lib.p.length)], sw=Math.random()<0.5;
     up.sy=sw?{a:Q.b, b:Q.a, s:Q.s, a1:Q.b1, b1:Q.a1}:{a:Q.a, b:Q.b, s:Q.s, a1:Q.a1, b1:Q.b1};
@@ -6441,7 +6481,7 @@ function pgTickStart(){ if(S.pgTimer) return; S.pgTimer=setInterval(pgTick,250);
 function pgTick(){
   const pg=S.pg; if(!pg||!pg.party){ clearInterval(S.pgTimer); S.pgTimer=null; return; }
   const P=pg.party; if(P.state!=="play"){ if(P.state==="done"){ clearInterval(S.pgTimer); S.pgTimer=null; } return; }
-  ({spell:pgSpellTick, drop:pgDropTick, bomb:bmTick, quiz:qzTick, hunt:huTick, duel:duTick, draw:drTick, root:rtTick, spy:syTick, five:feTick}[P.game]||pgDropTick)();
+  ({spell:pgSpellTick, drop:pgDropTick, bomb:bmTick, quiz:qzTick, hunt:huTick, duel:duTick, draw:drTick, root:rtTick, adj:adTick, spy:syTick, five:feTick}[P.game]||pgDropTick)();
   if(pg.local) botTick();
   pgRender();
 }
@@ -7043,6 +7083,7 @@ function pgRows(){
   if(P.game==="duel") return duRows();
   if(P.game==="draw") return drRows();
   if(P.game==="root") return rtRows();
+  if(P.game==="adj") return adRows();
   if(P.game==="spy") return syRows();
   if(P.game==="five") return feRows();
   if(P.game==="quiz") return ids.map(u=>{ const p=u===pgMe()&&pg.Q?pg.Q:(pg.ps[u]||{}), gold=Math.round(p.gold||0), ok=p.ok||0, ng=p.ng||0; return {u, gold, ok, ng, best:p.best||0, acc:ok+ng?Math.round(ok/(ok+ng)*100):0, miss:p.miss||[], score:Math.min(120,Math.round(gold/25))}; }).sort((a,b)=>b.gold-a.gold||b.acc-a.acc);
@@ -7081,7 +7122,7 @@ function pgFinish(){
 }
 function pgConfetti(){ const cs=["#F0BE45","#E0457B","#2563C9","#2E8B57","#7B3FC4","#E3A16B"]; return `<div class="confetti" aria-hidden="true">${Array.from({length:36},(_,k)=>`<i style="left:${(k*37)%100}%;background:${cs[k%cs.length]};animation-delay:${(k%12)*0.18}s;animation-duration:${2.4+(k%5)*0.35}s"></i>`).join("")}</div>`; }
 function pgPodium(rows){
-  const gm=S.pg.party.game, lab=r=>gm==="five"?(r.win?"🏆 "+T("feLeftN",{n:0}):T("feLeftN",{n:r.left})):gm==="draw"||gm==="root"||gm==="spy"?T("pgPtsN",{n:r.score}):gm==="duel"?(r.win?"🏆 ":"")+"❤️ "+Math.round(r.hp)+"/"+r.max:gm==="hunt"?"🔍 "+r.n:gm==="spell"?T("pgPtsN",{n:r.score}):gm==="quiz"?"🪙 "+r.gold:gm==="bomb"?(r.alive?"🏆 "+T("bmSurvive"):T("pgWordsN",{n:r.n})):T("pgWordsN",{n:r.n});
+  const gm=S.pg.party.game, lab=r=>gm==="five"?(r.win?"🏆 "+T("feLeftN",{n:0}):T("feLeftN",{n:r.left})):gm==="draw"||gm==="root"||gm==="spy"||gm==="adj"?T("pgPtsN",{n:r.score}):gm==="duel"?(r.win?"🏆 ":"")+"❤️ "+Math.round(r.hp)+"/"+r.max:gm==="hunt"?"🔍 "+r.n:gm==="spell"?T("pgPtsN",{n:r.score}):gm==="quiz"?"🪙 "+r.gold:gm==="bomb"?(r.alive?"🏆 "+T("bmSurvive"):T("pgWordsN",{n:r.n})):T("pgWordsN",{n:r.n});
   const slot=(r,place)=>r?`<div class="pd-col p${place}"><div class="pd-medal">${["🥇","🥈","🥉"][place-1]}</div><div class="pd-name ${r.u===pgMe()?"me":""}">${esc(pgNm(r.u))}${supB(r.u,18)}</div><div class="pd-score">${lab(r)}</div><div class="pd-block">${place}</div></div>`:`<div class="pd-col p${place} empty"><div class="pd-block">${place}</div></div>`;
   return `<div class="podium">${pgConfetti()}${slot(rows[1],2)}${slot(rows[0],1)}${slot(rows[2],3)}</div>`;
 }
@@ -7100,6 +7141,8 @@ function pgResults(){
     ({stats, extra}=syResults(rows));
   } else if(P.game==="root"){
     ({stats, extra}=rtResults(rows));
+  } else if(P.game==="adj"){
+    ({stats, extra}=adResults(rows));
   } else if(P.game==="five"){
     ({stats, extra}=feResults(rows));
   } else if(P.game==="duel"){
@@ -7254,6 +7297,121 @@ function rtBotTick(now){ const pg=S.pg, B=pg.bot, b=pg.ps[PG_BOT], P=pg.party; i
   const A=rtAff(C.i), taken=new Set(rtList(C.i).map(x=>x.w)), L=[...PG_WORDS].filter(w=>rtFits(w,A)&&w.length<=A.a.length+6&&!taken.has(w)&&!PG_BLOCK.has(w));
   if(L.length) b.ra={...(b.ra||{}), [C.i]:{w:L[Math.floor(Math.random()*L.length)], e:now-F.a}}; }
 function rtWord(w,A){ if(!rtFits(w,A)) return esc(w); const n=A.a.length; return A.t==="p"?`<b>${esc(w.slice(0,n))}</b>${esc(w.slice(n))}`:`${esc(w.slice(0,-n))}<b>${esc(w.slice(-n))}</b>`; }
+
+/* ----- game: Adjective order (形容詞排序) — everyone sees the same picture and its adjectives in a jumbled row,
+   and races to put them in English order (opinion, size, age, shape, colour, origin, material, purpose) before the time runs out ----- */
+const AD={ldMax:20000, intro:2500, ans3:20000, ans4:26000, xMs:4000, rev:7000, base:40, spd:60, first:20, seenMax:40};
+const AD_ORD=["op","sz","ag","sh","co","or","ma","pu"], AD_SEEN="che-pro-adseen";
+let AD_LIB=null;
+async function adLoad(){ if(AD_LIB) return AD_LIB; try{ AD_LIB=(await (await fetch("games/adj.json")).json()).i||[]; }catch(e){ AD_LIB=[]; } return AD_LIB; }
+function adSeen(){ try{ return JSON.parse(localStorage.getItem(AD_SEEN)||"[]"); }catch(e){ return []; } }
+function adSeenAdd(ids){ try{ localStorage.setItem(AD_SEEN,JSON.stringify([...adSeen().filter(x=>!ids.includes(x)), ...ids].slice(-AD.seenMax))); }catch(e){} }
+// the game gets harder in quarters: 3 blanks → 3 blanks + 1 word that has nothing to do with the picture → 4 blanks → 4 blanks + 1–2 such words.
+// the extra words come from each picture's hand-checked list (x in games/adj.json: colours / materials / shapes / origins the picture does not show)
+function adQuarters(rr){ const q=[0,0,0,0]; for(let k=0;k<rr;k++) q[k%4]++; return q; }
+function adPick(lib, rr){ const seen=new Set(adSeen()), take=(L,n)=>[...pgShuffle(L.filter(o=>!seen.has(o.id))), ...pgShuffle(L.filter(o=>seen.has(o.id)))].slice(0,n);
+  const q=adQuarters(rr), p3=take(lib.filter(o=>o.a.length===3),q[0]+q[1]), p4=take(lib.filter(o=>o.a.length===4),q[2]+q[3]);
+  const plan=[...p3.slice(0,q[0]).map(o=>[o,0]), ...p3.slice(q[0]).map(o=>[o,1]), ...p4.slice(0,q[2]).map(o=>[o,0]), ...p4.slice(q[2]).map(o=>[o,Math.random()<0.5?1:2])];
+  const out=plan.map(([o,nx])=>{ const xi=pgShuffle((o.x||[]).map((_,k)=>k)).slice(0,nx), w=[...o.a, ...xi.map(k=>o.x[k])];
+    let sh; do{ sh=pgShuffle(w.map((_,k)=>k)); }while(sh.slice(0,o.a.length).every((v,k)=>v===k));
+    const it={id:o.id, e:o.e, n:o.n, nz:o.nz, pl:o.pl, a:o.a, c:o.c, z:o.z, pz:o.pz, w, wc:[...o.c, ...xi.map(k=>o.xc[k])], wz:[...(o.z||[]), ...xi.map(k=>(o.xz||[])[k]||"")], nx:xi.length, sh}; return it; });
+  adSeenAdd(out.map(o=>o.id)); return out; }
+function adCur(){ const P=S.pg.party; return P.cur||{i:0, ts:P.start}; }
+function adItem(i){ const A=(S.pg.party.adj||[])[i]||{id:"", e:"❓", n:"?", a:[], c:[], z:[], sh:[]}; return A.w?A:{...A, w:A.a, wc:A.c, wz:A.z||[], nx:0}; }
+const adAns=A=>(A.a.length>3?AD.ans4:AD.ans3)+(A.nx||0)*AD.xMs;
+function adPhase(now){ const C=adCur(), A=adItem(C.i), a=C.ts+AD.intro, rv=Math.min(C.end||Infinity, a+adAns(A)); return {k:now<a?"intro":now<rv?"ans":"rev", a, rv, next:rv+AD.rev}; }
+const adTotal=()=>(S.pg.party.adj||[]).length;
+function adAo(u){ const pg=S.pg; return u===pgMe()&&pg.AO?pg.AO:((pg.ps[u]||{}).ao||{}); }
+function adRec(u,i){ const r=adAo(u)[i], A=adItem(i); return r&&Array.isArray(r.o)&&r.o.length===A.a.length&&r.o.every(k=>k>=0&&k<A.w.length)&&r.e<=adAns(A)+500?r:null; }
+const adOk=r=>!!r&&r.o.every((v,k)=>v===k);
+// a correct answer earns 40 + up to 60 for speed; the first correct one in the round adds 20
+function adRound(i){ const A=adItem(i), ans=adAns(A), ids=Object.keys(S.pg.party.players||{}), out={};
+  const oks=ids.map(u=>({u, r:adRec(u,i)})).filter(x=>adOk(x.r)).sort((a,b)=>a.r.e-b.r.e||(a.u<b.u?-1:1));
+  for(const u of ids){ const r=adRec(u,i); out[u]={r, ok:adOk(r), p:0, first:false}; }
+  oks.forEach((x,k)=>{ out[x.u].p=AD.base+Math.round(AD.spd*Math.max(0,1-x.r.e/ans))+(k===0?AD.first:0); out[x.u].first=k===0; }); return out; }
+function adAllIn(i){ const ids=Object.keys(S.pg.party.players||{}); return ids.length>0&&ids.every(u=>adRec(u,i)); }
+function adScores(){ const P=S.pg.party, sc={}; Object.keys(P.players||{}).forEach(u=>sc[u]=0);
+  const C=adCur(), upto=P.state==="done"?adTotal():Math.min(adTotal(), C.i+(adPhase(Date.now()).k==="rev"?1:0));
+  for(let i=0;i<upto;i++){ const R=adRound(i); for(const u in R) if(u in sc) sc[u]+=R[u].p; } return sc; }
+const adArt=(A,first)=>A.pl?"":/^[aeiou]/i.test(first||"")?"an":"a";
+const adCat=c=>T("adC_"+c);
+function adPick1(k){ const pg=S.pg, now=Date.now(), C=adCur(), F=adPhase(now), A=adItem(C.i); if(F.k!=="ans"||adRec(pgMe(),C.i)) return;
+  const sel=pg.adSel||(pg.adSel=[]); if(sel.includes(k)){ pg.adSel=sel.filter(x=>x!==k); sfx(330,0.06,"triangle",0.05); }
+  else if(sel.length<A.a.length){ sel.push(k); sfx(520+sel.length*90,0.07,"triangle",0.06); }
+  pgRender(); }
+function adSubmit(){ const pg=S.pg, now=Date.now(), C=adCur(), F=adPhase(now), A=adItem(C.i), sel=pg.adSel||[];
+  if(F.k!=="ans"||adRec(pgMe(),C.i)||sel.length!==A.a.length) return;
+  pg.AO={...adAo(pgMe()), [C.i]:{o:[...sel], e:now-F.a}};
+  pgFs().setDoc(pgRef(pg.code,"p",pgMe()),{n:pgName(), ao:pg.AO},{merge:true}).catch(()=>toast(T("syncFail")));
+  if(adOk(pg.AO[C.i])) sfx(880,0.12,"triangle",0.08,1320); else { pg.shake=now; sfx(180,0.18,"sawtooth",0.06,120); }
+  pgRender(); }
+document.addEventListener("pointerdown",e=>{ const t=e.target.closest("[data-adk]"); if(!t||t.disabled) return; e.preventDefault(); sfxUnlock();
+  const k=t.dataset.adk; if(k==="go") adSubmit(); else if(k==="clr"){ if(S.pg){ S.pg.adSel=[]; pgRender(); } } else adPick1(+k); });
+// before the first round every player downloads all of this game's pictures and reports how many are ready (field ld);
+// the host starts the countdown once everyone is done, or after AD.ldMax so one slow phone can't hold the room forever
+function adPreload(){ const pg=S.pg, P=pg.party; if(pg.adLd) return; const ids=(P.adj||[]).map(o=>o.id).filter(Boolean), st=pg.adLd={n:0, tot:ids.length, sent:-1};
+  const push=()=>{ if(S.pg!==pg||st.sent===st.n) return; st.sent=st.n; pgFs().setDoc(pgRef(pg.code,"p",pgMe()),{n:pgName(), ld:st.n},{merge:true}).catch(()=>{ st.sent=-1; }); };
+  if(!ids.length) return push();
+  ids.forEach(id=>{ const im=new Image(); im.onload=im.onerror=()=>{ st.n++; if(st.n===st.tot||st.n%3===0) push(); pgRender(); }; im.src="assets/art/adj/"+id+".webp"; }); }
+function adLdOf(u){ const pg=S.pg; return u===pgMe()&&pg.adLd?pg.adLd.n:(/^bot\d*$/.test(u)?(pg.party.adj||[]).length:((pg.ps[u]||{}).ld||0)); }
+function adLdTick(now){ const pg=S.pg, P=pg.party; adPreload(); if(P.host!==pgMe()||pg.adGo) return;
+  const tot=(P.adj||[]).length, done=Object.keys(P.players||{}).every(u=>adLdOf(u)>=tot);
+  if(done||now>(P.ldAt||0)+AD.ldMax){ pg.adGo=1; const st=now+3500; pgFs().updateDoc(pgRef(pg.code),{ld:false, start:st, cur:{i:0, ts:st}}).catch(()=>{ pg.adGo=0; }); } }
+function adTick(){ const pg=S.pg, P=pg.party, now=Date.now(); if(!AD_LIB) adLoad(); if(P.ld) return adLdTick(now); if(now<P.start) return;
+  const C=adCur(), F=adPhase(now), host=P.host===pgMe();
+  if(pg.adFor!==C.i){ pg.adFor=C.i; pg.adSel=[]; }
+  if(host&&!C.end&&F.k==="ans"&&adAllIn(C.i)&&pg.adEndSent!==C.i){ pg.adEndSent=C.i; pgFs().updateDoc(pgRef(pg.code),{cur:{...C, end:now+700}}).catch(()=>{ pg.adEndSent=null; }); }
+  if(F.k==="rev"&&now>=F.next&&(host||now>F.next+6000)) adAdvance(C.i); }
+async function adAdvance(i){ const pg=S.pg; if(pg.adAdv===i) return; pg.adAdv=i; const fsM=pgFs(), db=CLOUD.fb&&CLOUD.fb.db, ref=pgRef(pg.code);
+  try{ await fsM.runTransaction(db, async tx=>{ const s=await tx.get(ref); const d=s.exists()?s.data():null; if(!d||d.state!=="play") return; const c=d.cur||{i:0};
+    if(c.i!==i) return; if(i+1>=(d.adj||[]).length) tx.update(ref,{state:"done", end:Date.now()}); else tx.update(ref,{cur:{i:i+1, ts:Date.now()+400}}); }); }
+  catch(e){ pg.adAdv=null; } }
+function adBotTick(now){ const pg=S.pg, B=pg.bot, P=pg.party; if(P.ld||now<P.start) return; const C=adCur(), F=adPhase(now), A=adItem(C.i);
+  for(const u of Object.keys(P.players||{}).filter(x=>/^bot\d*$/.test(x))){ const b=pg.ps[u]=pg.ps[u]||{}; if(F.k!=="ans"||adRec(u,C.i)) continue;
+    const k=u+":"+C.i; B.ad=B.ad||{}; if(!B.ad[k]) B.ad[k]={t:F.a+3500+Math.random()*adAns(A)*0.7, ok:Math.random()<0.7};
+    if(now<B.ad[k].t) continue; const o=A.a.map((_,j)=>j); if(!B.ad[k].ok){ const j=Math.floor(Math.random()*(o.length-1)); [o[j],o[j+1]]=[o[j+1],o[j]]; }
+    b.ao={...(b.ao||{}), [C.i]:{o, e:now-F.a}}; } }
+function adRibbon(hl){ return `<div class="ad-rib">${AD_ORD.map(c=>`<span class="ad-c-${c}${hl&&hl.includes(c)?" on":""}">${esc(adCat(c))}</span>`).join("<i>›</i>")}</div>`; }
+// the emoji only shows when the picture can't load (behind a transparent picture it showed through, e.g. 👓 under the reading glasses)
+function adPic(A){ return `<div class="ad-pic">${A.id?`<span class="ad-emo" hidden>${esc(A.e)}</span><img src="assets/art/adj/${esc(A.id)}.webp" alt="" onerror="this.previousElementSibling.hidden=false;this.remove()">`:`<span class="ad-emo">${esc(A.e)}</span>`}</div>`; }
+function adSections(){
+  const pg=S.pg, P=pg.party, now=Date.now();
+  if(P.ld){ adPreload(); const tot=(P.adj||[]).length, ids=Object.keys(P.players||{}), mine=adLdOf(pgMe()), ready=ids.filter(u=>adLdOf(u)>=tot).length;
+    return [["pgStage",`<div class="sp-wait"><div class="eyebrow">${T("adLoading")}</div><div class="rt-bar" style="width:220px;margin:10px auto"><i style="width:${tot?(mine/tot*100).toFixed(0):100}%"></i></div><p class="sm-t">${T("adLoadPics",{n:mine,t:tot})}</p><p class="muted sm-t">${T("adLoadWait",{n:ready,t:ids.length})}</p>${adRibbon()}</div>`]]; }
+  if(now<P.start) return [["pgStage",`<div class="sp-wait"><div class="eyebrow">${T("pgGetReady")}</div><div class="sp-count">${Math.max(0,Math.ceil((P.start-now)/1000))}</div><p class="muted sm-t">${T("adHow")}</p>${adRibbon()}</div>`]];
+  const C=adCur(), F=adPhase(now), A=adItem(C.i), tot=adTotal(), sc=adScores(), ids=Object.keys(P.players||{}), R=adRound(C.i), mine=adRec(pgMe(),C.i);
+  if(pg.adFor!==C.i){ pg.adFor=C.i; pg.adSel=[]; }
+  if(pg.adPre!==C.i){ pg.adPre=C.i; const N=adItem(C.i+1); if(N.id) new Image().src="assets/art/adj/"+N.id+".webp"; }
+  const until={intro:F.a, ans:F.rv, rev:F.next}[F.k], span={intro:AD.intro, ans:adAns(A), rev:AD.rev}[F.k], left=Math.max(0,until-now), secs=Math.ceil(left/1000), crit=F.k==="ans"&&secs<=5&&!mine;
+  const top=`<div class="rt-top"><div class="row" style="justify-content:space-between"><span class="eyebrow">${T("pgRound",{i:C.i+1,n:tot})} · ${A.nx?T("adNAdjX",{n:A.a.length,x:A.nx}):T("adNAdj",{n:A.a.length})}</span><b class="rt-sec${crit?" bad-t":""}">${T({intro:"rtPhIntro",ans:"rtPhAns",rev:"rtPhRev"}[F.k])} · ${secs}s</b></div><div class="rt-bar ${F.k}${crit?" crit":""}"><i style="width:${(left/span*100).toFixed(1)}%"></i></div>${adRibbon(F.k==="rev"?A.c:null)}</div>`;
+  const board=`<div class="pg-board ad-board">${ids.map(u=>{ const x=R[u]||{}, st=x.r?(F.k==="rev"||u===pgMe()?(x.ok?"✅":"❌"):"✋"):(F.k==="rev"?"⌛":"🤔"); return `<div class="pg-chip${u===pgMe()?" me":""}"><b>${esc(pgNm(u))}</b><span>${st} ${sc[u]||0}${F.k==="rev"&&x.p?` <i class="ad-plus">+${x.p}</i>`:""}</span></div>`; }).join("")}</div>`;
+  const pic=`<div class="ad-card${F.k==="intro"?" pop":""}">${adPic(A)}</div>`;
+  let play;
+  if(F.k==="intro") play=`<p class="dr-st${A.nx?" ng":" muted"}">${A.nx?T("adIntroX",{n:A.a.length,x:A.nx}):T("adIntro",{n:A.a.length})}</p>`;
+  else if(F.k==="ans"&&!mine){ const sel=pg.adSel||[], shake=pg.shake&&now-pg.shake<500;
+    const slots=A.a.map((_,k)=>sel[k]!=null?`<button class="ad-slot full" data-adk="${sel[k]}">${esc(A.w[sel[k]])}</button>`:`<span class="ad-slot${k===sel.length?" next":""}">${k+1}</span>`).join("");
+    play=`<div class="ad-line${shake?" shake":""}">${A.pl?"":`<span class="ad-art">${sel.length?adArt(A,A.w[sel[0]]):"a/an"}</span>`}${slots}<span class="ad-noun">${esc(A.n)}</span></div>
+      <div class="ad-chips">${A.sh.map(k=>`<button class="ad-chip${sel.includes(k)?" used":""}" data-adk="${k}" ${sel.includes(k)?"disabled":""}>${esc(A.w[k])}</button>`).join("")}</div>${A.nx?`<p class="muted sm-t ad-xhint">${T("adXHint",{x:A.nx})}</p>`:""}
+      <div class="row ad-btns"><button class="btn ghost sm" data-adk="clr" ${sel.length?"":"disabled"}>↺ ${T("adClear")}</button><button class="btn" data-adk="go" ${sel.length===A.a.length?"":"disabled"}>${T("rtSend")}</button></div>`; }
+  else if(F.k==="ans"){ const ok=adOk(mine); play=`<p class="dr-st ${ok?"ok":"ng"}">${ok?"✅ "+T("adRight"):"❌ "+T("adWrong")} · ${T("rtWaitAll")}</p>${ok?"":`<div class="ad-line mine">${mine.o.map(k=>`<span class="ad-slot bad">${esc(A.w[k])}</span>`).join("")}</div>`}`; }
+  else { const art=adArt(A,A.a[0]);
+    play=`<div class="ad-ans">${art?`<span class="ad-art">${art}</span>`:""}${A.a.map((w,k)=>`<span class="ad-tile ad-c-${A.c[k]}"><b>${esc(w)}</b><small>${esc(adCat(A.c[k]))}</small>${LANG==="zh"&&A.z&&A.z[k]?`<small class="ad-z">${esc(A.z[k])}</small>`:""}</span>`).join("")}<span class="ad-noun">${esc(A.n)}</span></div>
+      ${LANG==="zh"&&A.pz?`<p class="ad-pz">${esc(A.pz)}</p>`:""}
+      ${A.nx?`<p class="sm-t ad-xs">${T("adXOut")}${A.w.slice(A.a.length).map((w,k)=>`<s>${esc(w)}</s>${LANG==="zh"&&A.wz[A.a.length+k]?` <small>${esc(A.wz[A.a.length+k])}</small>`:""}`).join("、")}</p>`:""}
+      ${mine&&!adOk(mine)?`<p class="muted sm-t ad-yours">${T("adYours")}<s>${mine.o.map(k=>esc(A.w[k])).join(" ")}</s></p>`:""}${!mine?`<p class="muted sm-t ad-yours">${T("adTimeUp")}</p>`:""}
+      <p class="dr-st muted">${C.i+1>=tot?T("rtLast"):T("rtNext",{s:secs})}</p>`; }
+  return [["pgAdTop",top],["pgAdBoard",board],["pgAdPic"+C.i,pic],["pgAdPlay",play]];
+}
+function adRows(){ const P=S.pg.party, ids=Object.keys(P.players), tot=adTotal(), sc={}, ok={}, first={}, fast={};
+  ids.forEach(u=>{ sc[u]=0; ok[u]=0; first[u]=0; fast[u]=null; });
+  for(let i=0;i<tot;i++){ const R=adRound(i); for(const u of ids){ const x=R[u]; if(!x) continue; sc[u]+=x.p; if(x.ok){ ok[u]++; const e=x.r.e/1000; fast[u]=fast[u]==null?e:Math.min(fast[u],e); } if(x.first) first[u]++; } }
+  return ids.map(u=>({u, score:sc[u], ok:ok[u], first:first[u], fast:fast[u], acc:tot?Math.round(ok[u]/tot*100):0})).sort((a,b)=>b.score-a.score||b.ok-a.ok); }
+function adResults(rows){ const tot=adTotal();
+  const stats=`<table class="ds-t pg-t"><tr><th>#</th><th>${T("pgPlayers")}</th><th>${T("pgScore")}</th><th>✅</th><th>⚡</th><th>${T("adFastest")}</th></tr>${rows.map((r,k)=>`<tr class="${r.u===pgMe()?"me":""}"><td>${k+1}</td><td><b>${esc(pgNm(r.u))}</b></td><td>${r.score}</td><td>${r.ok}/${tot}</td><td>${r.first}</td><td>${r.fast==null?"–":r.fast.toFixed(1)+"s"}</td></tr>`).join("")}</table><p class="muted sm-t">${T("adLegend")}</p>`;
+  const extra=`<h3>${T("adReview")}</h3>${adRibbon()}<div class="co-list">${Array.from({length:tot},(_,i)=>{ const A=adItem(i), R=adRound(i), me=R[pgMe()]||{}, art=adArt(A,A.a[0]);
+    return `<div class="co-err"><span class="chip ${me.ok?"done":"new"}">${me.ok?"✓":"✗"}</span><div style="flex:1"><div class="ad-rv">${esc(A.e)} ${art?esc(art)+" ":""}${A.a.map((w,k)=>`<b class="ad-c-${A.c[k]}">${esc(w)}</b>`).join(" ")} ${esc(A.n)}</div>
+      <div class="muted sm-t">${A.c.map(adCat).join(" › ")}${LANG==="zh"&&A.pz?" · "+esc(A.pz):""}</div>${A.nx?`<div class="muted sm-t">${T("adXOut")}<s>${A.w.slice(A.a.length).map(esc).join("、")}</s></div>`:""}${me.r&&!me.ok?`<div class="sm-t bad-t"><s>${me.r.o.map(k=>esc(A.w[k])).join(" ")}</s></div>`:""}</div></div>`; }).join("")}</div>`;
+  return {stats, extra}; }
 
 /* ----- game: Odd One Out (誰是臥底) — everyone gets a similar word, one player (the odd one) gets a different one and doesn't know it;
    players take turns describing their word with one adjective, then vote anonymously; the top vote loses a heart (tie = nobody) ----- */
@@ -7892,7 +8050,7 @@ function pgSections(){
   const pg=S.pg;
   if(!pg){
     const login=CLOUD.user?"":`<p class="muted sm-t">${T("pgNeedLogin")}</p>${accountCard(true)}`;
-    const card=(k,ic)=>`<div class="card pg-game"><div class="pg-ic">${ic}</div><div style="flex:1"><span class="pg-ppl">👥 ${T("pgPpl",{n:PG_PPL[k]||"2–6"})}</span><b>${T({spell:"pgSpell",drop:"pgDrop",bomb:"bmName",quiz:"qzName",hunt:"huName",duel:"duName",draw:"drName",root:"rtName",spy:"syName",five:"feName"}[k])}${k==="spy"||k==="five"?` <span class="chip new">NEW</span>`:""}</b><p class="muted sm-t" style="margin:4px 0 8px">${T({spell:"pgSpellSub",drop:"pgDropSub",bomb:"bmSub",quiz:"qzSub",hunt:"huSub",duel:"duSub",draw:"drSub",root:"rtSub",spy:"sySub",five:"feSub"}[k],{s:PG.life})}</p>${CLOUD.user?`<button class="btn sm" data-act="pgcreate" data-k="${k}">${T("pgCreate")}</button>`:""}${DEV&&(k==="duel"||k==="draw"||k==="root"||k==="spy"||k==="five")?` <button class="btn ghost sm" data-act="pgbot" data-k="${k}">🤖 ${T("botPractice")}</button>`:""}</div></div>`;
+    const card=(k,ic)=>`<div class="card pg-game"><div class="pg-ic">${ic}</div><div style="flex:1"><span class="pg-ppl">👥 ${T("pgPpl",{n:PG_PPL[k]||"2–6"})}</span><b>${T({spell:"pgSpell",drop:"pgDrop",bomb:"bmName",quiz:"qzName",hunt:"huName",duel:"duName",draw:"drName",root:"rtName",spy:"syName",five:"feName",adj:"adName"}[k])}${PG_NEW.has(k)?` <span class="chip new">NEW</span>`:""}</b><p class="muted sm-t" style="margin:4px 0 8px">${T({spell:"pgSpellSub",drop:"pgDropSub",bomb:"bmSub",quiz:"qzSub",hunt:"huSub",duel:"duSub",draw:"drSub",root:"rtSub",spy:"sySub",five:"feSub",adj:"adSub"}[k],{s:PG.life})}</p>${CLOUD.user?`<button class="btn sm" data-act="pgcreate" data-k="${k}">${T("pgCreate")}</button>`:""}${DEV&&(k==="duel"||k==="draw"||k==="root"||k==="spy"||k==="five"||k==="adj")?` <button class="btn ghost sm" data-act="pgbot" data-k="${k}">🤖 ${T("botPractice")}</button>`:""}</div></div>`;
     const last=CLOUD.user&&pgLastRoom();
     const back=last?`<div class="card pg-back"><div><b>${T("pgBackT",{c:esc(last)})}</b><p class="muted sm-t" style="margin:2px 0 0">${T("pgBackSub")}</p></div><button class="btn sm" data-act="pgrejoin" data-k="${esc(last)}">${T("pgBackBtn")}</button></div>`:"";
     const joinBox=CLOUD.user?back+`<div class="card pg-joinbox"><b>${T("pgJoinTitle")}</b><div class="row" style="flex-wrap:nowrap;margin-top:8px"><input id="pgCode" class="search" inputmode="numeric" maxlength="4" placeholder="${T("pgCodePh")}" autocomplete="off"><button class="btn" data-act="pgjoin" style="flex:none">${T("pgJoin")}</button></div></div>`:"";
@@ -7900,7 +8058,7 @@ function pgSections(){
       ${pgCatsHtml(card)}`]];
   }
   const P=pg.party; if(!P) return [["pgMain",`<p class="muted">${T("loading")}</p>`]];
-  const kind=T({spell:"pgSpell",drop:"pgDrop",bomb:"bmName",quiz:"qzName",hunt:"huName",duel:"duName",draw:"drName",root:"rtName",spy:"syName",five:"feName"}[P.game]||"pgDrop");
+  const kind=T({spell:"pgSpell",drop:"pgDrop",bomb:"bmName",quiz:"qzName",hunt:"huName",duel:"duName",draw:"drName",root:"rtName",spy:"syName",five:"feName",adj:"adName"}[P.game]||"pgDrop");
   if(P.state==="wait"){
     const ids=Object.keys(P.players||{}), host=P.host===pgMe();
     return [["pgMain",`<div class="card co-wait"><div class="eyebrow">${kind}</div><div class="muted">${T("coShare")}</div><div class="co-code">${esc(pg.code)}</div>${pg.local?"":`<button class="btn sm ghost pg-invbtn" data-act="pginv">🔗 ${T("pgInvBtn")}</button>`}
@@ -7908,18 +8066,19 @@ function pgSections(){
       <div class="muted">${P.game==="duel"?T("duWaiting",{n:ids.length}):P.game==="five"?T("pgWaiting",{n:ids.length}).replace("/6","/"+FV.max):T("pgWaiting",{n:ids.length})}</div>
       ${P.game==="draw"?`<div class="dr-rr"><span class="sm-t">${T("drRounds")}</span>${host?`<div class="seg">${[1,3,5].map(n=>`<button data-act="drrr" data-k="${n}" aria-pressed="${(P.rr||1)===n}">${T("drRoundsN",{n})}</button>`).join("")}</div>`:`<b>${T("drRoundsN",{n:P.rr||1})}</b>`}<span class="muted sm-t">${T("drRoundsSub",{n:P.rr||1, t:(P.rr||1)*ids.length})}</span></div><div class="dr-rr"><span class="sm-t">${T("drMode")}</span>${host?`<div class="seg">${["n","c"].map(m=>`<button data-act="drdm" data-k="${m}" aria-pressed="${(P.dm==="c"?"c":"n")===m}">${T(m==="c"?"drModeC":"drModeN")}</button>`).join("")}</div>`:`<b>${T(P.dm==="c"?"drModeC":"drModeN")}</b>`}<span class="muted sm-t">${T(P.dm==="c"?"drModeCSub":"drModeNSub")}</span></div>`:""}
       ${P.game==="root"?`<div class="dr-rr"><span class="sm-t">${T("drRounds")}</span>${host?`<div class="seg">${[1,3,5].map(n=>`<button data-act="drrr" data-k="${n}" aria-pressed="${(P.rr||3)===n}">${T("drRoundsN",{n})}</button>`).join("")}</div>`:`<b>${T("drRoundsN",{n:P.rr||3})}</b>`}<span class="muted sm-t">${T("drRoundsSub",{n:P.rr||3, t:(P.rr||3)*ids.length})}</span></div>`:""}
+      ${P.game==="adj"?`<div class="dr-rr"><span class="sm-t">${T("adRoundsQ")}</span>${host?`<div class="seg">${[5,8,10].map(n=>`<button data-act="drrr" data-k="${n}" aria-pressed="${(P.rr||8)===n}">${T("adRoundsN",{n})}</button>`).join("")}</div>`:`<b>${T("adRoundsN",{n:P.rr||8})}</b>`}<span class="muted sm-t">${T("adRoundsSub")}</span></div>${adRibbon()}`:""}
       ${P.game==="spy"?`<div class="dr-rr"><span class="sm-t">${T("syRoundsQ")}</span>${host?`<div class="seg">${[4,6,8].map(n=>`<button data-act="drrr" data-k="${n}" aria-pressed="${(P.rr||6)===n}">${T("drRoundsN",{n})}</button>`).join("")}</div>`:`<b>${T("drRoundsN",{n:P.rr||6})}</b>`}<span class="muted sm-t">${T("syRoundsSub",{n:P.rr||6})}</span></div>`:""}
       ${P.game==="five"?`${host&&!pg.local?`<div class="fe-bots"><button class="btn ghost sm" data-act="feaddbot" ${ids.length>=FV.max?"disabled":""}>${T("feAddBot")}</button><button class="btn ghost sm" data-act="fermbot" ${ids.some(feIsBot)?"":"disabled"}>${T("feRmBot")}</button></div>`:""}${feRulesHtml()}`:""}
       ${host?(P.game==="spy"&&ids.length<SY.min?`<button class="btn" disabled>${T("syNeed4")}</button>`:(P.game==="draw"||P.game==="root"||P.game==="five")&&ids.length<2?`<button class="btn" disabled>${T("drNeed2")}</button>`:P.game==="duel"&&ids.length<2?`<button class="btn" disabled>${T("duNeed2")}</button>`:`<button class="btn" data-act="pgstart">${ids.length<2?T("pgStartSolo"):T("pgStart")}</button>`):`<p class="muted sm-t">${T("pgHostStarts")}</p>`}
       <button class="btn ghost" data-act="pgleave">${T("pgLeave")}</button></div>`]];
   }
   if(P.state==="done") return [["pgMain",pgResults()]];
-  const secs=({spell:spSections, drop:dpSections, bomb:bmSections, quiz:qzSections, hunt:huSections, duel:duSections, draw:drSections, root:rtSections, spy:sySections, five:feSections}[P.game]||dpSections)();
+  const secs=({spell:spSections, drop:dpSections, bomb:bmSections, quiz:qzSections, hunt:huSections, duel:duSections, draw:drSections, root:rtSections, adj:adSections, spy:sySections, five:feSections}[P.game]||dpSections)();
   return [["pgHead",`<div class="row" style="justify-content:space-between"><b>${kind}</b><button class="btn ghost sm" data-act="pgquit">${T("pgLeave")}</button></div>${S.pgQuitAsk?`<div class="ie-exitask"><b>${T("pgQuitQ")}</b><div class="row"><button class="btn danger sm" data-act="pgleave">${T("pgLeave")}</button><button class="btn ghost sm" data-act="pgquitno">${T("ieExitNo")}</button></div></div>`:""}`], ...secs];
 }
 /* game folders: grouped by how you play, so new games slot into a folder instead of a longer list */
-const PG_CATS=[["race","⚡",[["root","🌱"],["quiz","🎯"]]],["guess","🎭",[["spy","🕵️"],["draw","🌀"],["spell","🟩"]]],["battle","⚔️",[["duel","⚔️"],["bomb","💣"],["drop","🌧"]]],["cards","🃏",[["five","🃏"]]],["coop","🤝",[["hunt","🔍"]]]];
-const PG_PPL={duel:"2",spy:"4–6",five:"2–5",draw:"2–6",root:"2–6",spell:"1–6",drop:"1–6",bomb:"1–6",quiz:"1–6",hunt:"1–6"}, PG_NEW=new Set(["spy","five"]);
+const PG_CATS=[["race","⚡",[["adj","🧩"],["root","🌱"],["quiz","🎯"]]],["guess","🎭",[["spy","🕵️"],["draw","🌀"],["spell","🟩"]]],["battle","⚔️",[["duel","⚔️"],["bomb","💣"],["drop","🌧"]]],["cards","🃏",[["five","🃏"]]],["coop","🤝",[["hunt","🔍"]]]];
+const PG_PPL={adj:"1–6",duel:"2",spy:"4–6",five:"2–5",draw:"2–6",root:"2–6",spell:"1–6",drop:"1–6",bomb:"1–6",quiz:"1–6",hunt:"1–6"}, PG_NEW=new Set(["adj"]);
 const pgCatKey=k=>"pgCat_"+k;
 function pgCatsHtml(card){
   const cat=PG_CATS.find(c=>c[0]===S.pgCat);
@@ -13548,6 +13707,18 @@ Object.assign(STR.ja,{"plzSpot_cv": "履歴書デスク", "cvLoadErr": "読み�
 Object.assign(STR.ko,{"plzSpot_cv": "이력서 책상", "cvLoadErr": "불러오지 못했어요. 다시 시도해 주세요"});
 Object.assign(STR.zh,{"memStep2Sc":"關注 BinBin 的 IG 或小紅書（在小紅書搜尋「{n}」）","memStep3Sc":"把申請碼私信給 BinBin（IG 或小紅書都可以），24 小時內開通","memApplySc":"取得申請碼","memUnlockSc":"免費開通會員","memCopiedSc":"已複製申請碼 {c}，請私信給 BinBin 的 IG 或小紅書","memXhs":"沒有 IG？在小紅書搜尋「{n}」，關注後把申請碼私信給我們也可以。","memWaitSc":"審核中：請把下面的申請碼私信給 BinBin 的 IG 或小紅書，24 小時內開通。"});
 Object.assign(STR.en,{"memStep2Sc":"Follow BinBin on Instagram or Xiaohongshu (search \"{n}\")","memStep3Sc":"Send the code to BinBin in a DM (Instagram or Xiaohongshu); it is switched on within 24 hours","memApplySc":"Get my code","memUnlockSc":"Get free membership","memCopiedSc":"Code {c} copied. DM it to BinBin on Instagram or Xiaohongshu","memWaitSc":"Pending: DM the code below to BinBin on Instagram or Xiaohongshu; it is switched on within 24 hours.","memXhs":"No Instagram? Search \"{n}\" on Xiaohongshu, follow and DM us the code."});
+Object.assign(STR.zh,{"adLoading": "載入圖片中", "adLoadPics": "圖片 {n}/{t}", "adLoadWait": "已準備好的玩家：{n}/{t}，全部好了就開始"});
+Object.assign(STR.zh,{"adRoundsQ": "要玩幾題？", "adRoundsN": "{n} 題", "adName": "🧩 形容詞排序", "adSub": "1–6 人。每回合出現一張圖和幾個打亂的形容詞，在時間內照英文的順序排好來形容它：觀點 › 大小 › 新舊 › 形狀 › 顏色 › 來源 › 材質 › 用途。答對越快分數越高！越後面越難，最後還會混進跟圖無關的字！", "adHow": "照英文形容詞的順序把字排好", "adNAdj": "{n} 個形容詞", "adIntro": "看圖！{n} 個形容詞馬上出現…", "adClear": "重排", "adRight": "順序正確！", "adWrong": "順序不對", "adYours": "你排的：", "adTimeUp": "時間到，沒有送出", "adRoundsSub": "越後面越難：3 格 → 3 格＋1 個不相關的字 → 4 格 → 4 格＋1～2 個不相關的字", "adFastest": "最快", "adLegend": "✅ 答對題數 · ⚡ 全場最快答對 · 答對得 40 分＋速度最多 60 分，最快答對再 +20", "adReview": "這場的圖和正確順序", "adC_op": "觀點", "adC_sz": "大小", "adC_ag": "新舊", "adC_sh": "形狀", "adC_co": "顏色", "adC_or": "來源", "adC_ma": "材質", "adC_pu": "用途", "adNAdjX": "{n} 格＋{x} 個陷阱", "adIntroX": "注意！這題混了 {x} 個跟圖完全無關的形容詞，不要放進去", "adXHint": "有 {x} 個字跟圖無關，留在下面別用", "adXOut": "跟圖無關："});
+Object.assign(STR.en,{"adLoading": "Loading pictures", "adLoadPics": "Pictures {n}/{t}", "adLoadWait": "Players ready: {n}/{t}. We start when everyone is ready"});
+Object.assign(STR.en,{"adRoundsQ": "How many pictures?", "adRoundsN": "{n} pictures", "adName": "🧩 Adjective order", "adSub": "1–6 players. Each round shows a picture and some jumbled adjectives. Put them in English order to describe it before time runs out: opinion › size › age › shape › colour › origin › material › purpose. Faster right answers score more! It gets harder, and later rounds hide words that don't fit the picture!", "adHow": "Put the adjectives in English order", "adNAdj": "{n} adjectives", "adIntro": "Look at the picture! {n} adjectives coming…", "adClear": "Reset", "adRight": "Right order!", "adWrong": "Wrong order", "adYours": "Yours: ", "adTimeUp": "Time's up, nothing sent", "adRoundsSub": "Gets harder: 3 blanks → 3 + 1 word that doesn't fit → 4 blanks → 4 + 1–2 words that don't fit", "adFastest": "Fastest", "adLegend": "✅ right answers · ⚡ fastest right answer in the room · right = 40 + up to 60 for speed, fastest +20", "adReview": "Pictures and the right order", "adC_op": "opinion", "adC_sz": "size", "adC_ag": "age", "adC_sh": "shape", "adC_co": "colour", "adC_or": "origin", "adC_ma": "material", "adC_pu": "purpose", "adNAdjX": "{n} blanks + {x} trap", "adIntroX": "Careful! {x} adjective(s) here have nothing to do with the picture. Leave them out", "adXHint": "{x} word(s) don't fit the picture: leave them out", "adXOut": "Doesn't fit: "});
+Object.assign(STR.hi,{"adLoading": "तस्वीरें लोड हो रही हैं", "adLoadPics": "तस्वीरें {n}/{t}", "adLoadWait": "तैयार खिलाड़ी: {n}/{t}। सब तैयार होते ही शुरू"});
+Object.assign(STR.hi,{"adRoundsQ": "कितनी तस्वीरें?", "adRoundsN": "{n} तस्वीरें", "adName": "🧩 विशेषण क्रम", "adSub": "1–6 खिलाड़ी। हर राउंड में एक तस्वीर और कुछ उलझे विशेषण आते हैं। समय खत्म होने से पहले उन्हें अंग्रेज़ी क्रम में लगाएँ: opinion › size › age › shape › colour › origin › material › purpose। जितनी जल्दी सही, उतने ज़्यादा अंक! आगे और कठिन होता है, बाद में ऐसे शब्द भी आते हैं जो तस्वीर से मेल नहीं खाते!", "adHow": "विशेषणों को अंग्रेज़ी क्रम में लगाएँ", "adNAdj": "{n} विशेषण", "adIntro": "तस्वीर देखें! {n} विशेषण आ रहे हैं…", "adClear": "फिर से", "adRight": "सही क्रम!", "adWrong": "गलत क्रम", "adYours": "आपका: ", "adTimeUp": "समय खत्म, कुछ नहीं भेजा", "adRoundsSub": "धीरे-धीरे कठिन: 3 खाली → 3 + 1 बेमेल शब्द → 4 खाली → 4 + 1–2 बेमेल शब्द", "adFastest": "सबसे तेज़", "adLegend": "✅ सही जवाब · ⚡ सबसे तेज़ सही · सही = 40 + गति के लिए 60 तक, सबसे तेज़ +20", "adReview": "तस्वीरें और सही क्रम", "adC_op": "राय", "adC_sz": "आकार", "adC_ag": "उम्र", "adC_sh": "आकृति", "adC_co": "रंग", "adC_or": "मूल", "adC_ma": "सामग्री", "adC_pu": "उद्देश्य", "adNAdjX": "{n} खाली + {x} जाल", "adIntroX": "ध्यान दें! यहाँ {x} विशेषण तस्वीर से मेल नहीं खाते। उन्हें न लगाएँ", "adXHint": "{x} शब्द तस्वीर से मेल नहीं खाते: उन्हें छोड़ दें", "adXOut": "मेल नहीं: "});
+Object.assign(STR.es,{"adLoading": "Cargando imágenes", "adLoadPics": "Imágenes {n}/{t}", "adLoadWait": "Jugadores listos: {n}/{t}. Empezamos cuando estén todos"});
+Object.assign(STR.es,{"adRoundsQ": "¿Cuántas imágenes?", "adRoundsN": "{n} imágenes", "adName": "🧩 Orden de adjetivos", "adSub": "De 1 a 6 jugadores. En cada ronda sale una imagen y varios adjetivos desordenados. Ordénalos como en inglés para describirla antes de que acabe el tiempo: opinión › tamaño › edad › forma › color › origen › material › uso. ¡Cuanto más rápido aciertes, más puntos! Se pone más difícil, ¡y al final se cuelan palabras que no encajan con la imagen!", "adHow": "Ordena los adjetivos como en inglés", "adNAdj": "{n} adjetivos", "adIntro": "¡Mira la imagen! Vienen {n} adjetivos…", "adClear": "Borrar", "adRight": "¡Orden correcto!", "adWrong": "Orden incorrecto", "adYours": "El tuyo: ", "adTimeUp": "Se acabó el tiempo, no enviaste nada", "adRoundsSub": "Cada vez más difícil: 3 huecos → 3 + 1 palabra que no encaja → 4 huecos → 4 + 1–2 que no encajan", "adFastest": "Más rápido", "adLegend": "✅ aciertos · ⚡ acierto más rápido de la sala · acierto = 40 + hasta 60 por rapidez, el más rápido +20", "adReview": "Imágenes y orden correcto", "adC_op": "opinión", "adC_sz": "tamaño", "adC_ag": "edad", "adC_sh": "forma", "adC_co": "color", "adC_or": "origen", "adC_ma": "material", "adC_pu": "uso", "adNAdjX": "{n} huecos + {x} trampa", "adIntroX": "¡Ojo! {x} adjetivo(s) no tienen nada que ver con la imagen. No los uses", "adXHint": "{x} palabra(s) no encajan con la imagen: déjalas fuera", "adXOut": "No encaja: "});
+Object.assign(STR.ja,{"adLoading": "画像を読み込み中", "adLoadPics": "画像 {n}/{t}", "adLoadWait": "準備OKのプレイヤー：{n}/{t}、全員そろったらスタート"});
+Object.assign(STR.ja,{"adRoundsQ": "何問やる？", "adRoundsN": "{n} 問", "adName": "🧩 形容詞ならべ", "adSub": "1〜6人。毎ラウンド、絵とバラバラの形容詞が出ます。時間内に英語の順番に並べて絵を説明しよう：意見 › 大きさ › 新旧 › 形 › 色 › 出身 › 材料 › 用途。速く正解するほど高得点！だんだん難しくなり、後半は絵と関係ない語もまざるよ！", "adHow": "形容詞を英語の順番に並べよう", "adNAdj": "形容詞 {n} 個", "adIntro": "絵を見て！形容詞が {n} 個出ます…", "adClear": "やり直す", "adRight": "正しい順番！", "adWrong": "順番がちがう", "adYours": "あなた：", "adTimeUp": "時間切れ、未送信", "adRoundsSub": "だんだん難しく：3つ → 3つ＋関係ない語1つ → 4つ → 4つ＋関係ない語1〜2つ", "adFastest": "最速", "adLegend": "✅ 正解数 · ⚡ 部屋で最速の正解 · 正解 = 40 ＋ スピード最大60、最速 +20", "adReview": "今回の絵と正しい順番", "adC_op": "意見", "adC_sz": "大きさ", "adC_ag": "新旧", "adC_sh": "形", "adC_co": "色", "adC_or": "出身", "adC_ma": "材料", "adC_pu": "用途", "adNAdjX": "{n} つ＋ワナ {x}", "adIntroX": "注意！絵と関係ない形容詞が {x} 個まざっています。使わないで", "adXHint": "絵と関係ない語が {x} 個：使わずに残そう", "adXOut": "関係ない語："});
+Object.assign(STR.ko,{"adLoading": "그림 불러오는 중", "adLoadPics": "그림 {n}/{t}", "adLoadWait": "준비된 플레이어: {n}/{t}, 모두 준비되면 시작"});
+Object.assign(STR.ko,{"adRoundsQ": "몇 문제 할까요?", "adRoundsN": "{n}문제", "adName": "🧩 형용사 순서", "adSub": "1~6명. 매 라운드 그림과 섞인 형용사가 나와요. 시간 안에 영어 순서대로 놓아 그림을 묘사하세요: 의견 › 크기 › 나이 › 모양 › 색 › 출신 › 재료 › 용도. 빨리 맞힐수록 점수가 높아요! 점점 어려워지고, 뒤로 갈수록 그림과 상관없는 단어도 섞여요!", "adHow": "형용사를 영어 순서대로 놓으세요", "adNAdj": "형용사 {n}개", "adIntro": "그림을 보세요! 형용사 {n}개가 나와요…", "adClear": "다시", "adRight": "순서 정답!", "adWrong": "순서가 틀렸어요", "adYours": "내 답: ", "adTimeUp": "시간 종료, 보내지 않음", "adRoundsSub": "점점 어려워져요: 3칸 → 3칸+상관없는 단어 1개 → 4칸 → 4칸+상관없는 단어 1~2개", "adFastest": "최고 속도", "adLegend": "✅ 정답 수 · ⚡ 방에서 가장 빠른 정답 · 정답 = 40 + 속도 최대 60, 가장 빠르면 +20", "adReview": "이번 그림과 정답 순서", "adC_op": "의견", "adC_sz": "크기", "adC_ag": "나이", "adC_sh": "모양", "adC_co": "색", "adC_or": "출신", "adC_ma": "재료", "adC_pu": "용도", "adNAdjX": "{n}칸 + 함정 {x}", "adIntroX": "주의! 그림과 상관없는 형용사가 {x}개 섞여 있어요. 넣지 마세요", "adXHint": "그림과 상관없는 단어 {x}개: 쓰지 말고 남겨 두세요", "adXOut": "상관없음: "});
 Object.assign(STR.zh,{"legalT": "關於、條款與退款", "legalSub": "營運者資訊、彩虹寶庫商品與價格、付款與退款政策、使用條款和隱私權政策。", "legalOpen": "查看", "vtLegal": "購買即表示你同意道具立即交付，並了解交付後不再適用 14 天撤回權。沒收到道具或重複扣款一定退款。", "vtLegalLink": "付款與退款政策"});
 Object.assign(STR.en,{"legalT": "About, terms and refunds", "legalSub": "Who runs the app, Rainbow Vault items and prices, payment and refund policy, terms of use and privacy policy.", "legalOpen": "Open", "vtLegal": "By buying you ask for immediate delivery and accept that the 14-day right of withdrawal ends once items are delivered. If an item doesn't arrive or you're charged twice, you'll always get a refund.", "vtLegalLink": "Payment and refund policy"});
 Object.assign(STR.hi,{"legalT": "परिचय, शर्तें और रिफ़ंड", "legalSub": "ऐप कौन चलाता है, इंद्रधनुष ख़ज़ाने की चीज़ें और कीमतें, भुगतान व रिफ़ंड नीति, उपयोग की शर्तें और गोपनीयता नीति।", "legalOpen": "खोलें", "vtLegal": "खरीदकर आप तुरंत डिलीवरी माँगते हैं और मानते हैं कि डिलीवरी के बाद 14 दिन का वापसी अधिकार नहीं रहता। चीज़ न मिले या दो बार पैसे कटें तो रिफ़ंड ज़रूर मिलेगा।", "vtLegalLink": "भुगतान और रिफ़ंड नीति"});
