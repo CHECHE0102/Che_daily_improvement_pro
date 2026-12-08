@@ -11847,6 +11847,9 @@ function plzNotesSync(force){ const R=ROOM; if(!R||!R.notes) return; const tk=pl
 const PLZ_PIANO={lanes:4, rows:4.6, half:.5};
 // lanes per star level (CheChe 2026-12-08): easy tunes 3 keys, hard ones 5-6. With 5+ lanes the board leans back like a road:
 // k = width of the far (top) edge vs the near edge, rows = rows you can see. k 1 = flat, as before.
+// PLZ_SLACK: how far (in lanes) a tap may miss a tile's lane and still count, if nothing is in the lane you hit
+// (CheChe 2026-12-08: with 6 keys it was easy to hit the lane next to it)
+const PLZ_SLACK={3:.12, 4:.18, 5:.32, 6:.42};
 const PLZ_LANES=[4,3,4,4,5,6], PLZ_TILT={5:{k:.62, rows:6.2}, 6:{k:.52, rows:7}};
 // projection between board units (lane x 0..N, row v up from the bottom edge) and canvas pixels
 function plzPianoPj(N,W,H){ const t=PLZ_TILT[N]||{k:1, rows:PLZ_PIANO.rows}, k=t.k, RV=t.rows, flat=k>=1, b=flat?0:(1/k-1)/RV, hY=flat?0:-k*H/(1-k);
@@ -11894,13 +11897,13 @@ function plzPianoNote(P,m,len,chord){ const c=sndInit(); if(!c) return; const t=
 const plzPianoCur=P=>P.ev.find(e=>e.tiles.some(t=>!t.hit));   // the lowest event that still has a tile to hit
 function plzPianoTap(ev){ const R=ROOM, P=R&&R.piano; if(!P||P.over) return; const r=P.cv.getBoundingClientRect(), pj=plzPianoPj(P.N,r.width,r.height), q=pj.inv(ev.clientX-r.left,ev.clientY-r.top);
   if(q.l<-.25||q.l>P.N+.25) return;   // beside the tilted board
-  const lane=Math.max(0,Math.min(P.N-1,Math.floor(q.l))), fy=q.v, yRow=fy+P.off, now=performance.now();
+  const lane=Math.max(0,Math.min(P.N-1,Math.floor(q.l))), fy=q.v, yRow=fy+P.off, now=performance.now(), sl=PLZ_SLACK[P.N]||0, dl=x=>Math.abs(q.l-(x.lane+.5)), near=x=>x.lane===lane||dl(x)<.5+sl;
   // pressing the dark part of a long tile again (before it ends) is fine: it picks the hold back up. A second quick tap on a tile you just hit is ignored too.
   for(const F of P.ev){ if(F.r0+F.len<P.off-.5) continue; if(F.r0>P.off+pj.RV+1) break;
-    for(const x of F.tiles){ if(!x.hit||x.lane!==lane||yRow<F.r0-.4||yRow>F.r0+x.len+.4) continue;
+    for(const x of F.tiles){ if(!x.hit||!near(x)||yRow<F.r0-.4||yRow>F.r0+x.len+.4) continue;
       if(x.len>1){ if(!x.ok){ x.fy=fy; P.holds[ev.pointerId]={t:x, E:F}; } return; }
-      if(now-x.hit<300) return; } }
-  const E=plzPianoCur(P); if(!E) return; const t=E.tiles.find(x=>!x.hit&&x.lane===lane);
+      if(x.lane===lane&&now-x.hit<300) return; } }
+  const E=plzPianoCur(P); if(!E) return; const t=E.tiles.find(x=>!x.hit&&x.lane===lane)||E.tiles.filter(x=>!x.hit&&near(x)).sort((a,b)=>dl(a)-dl(b))[0];
   if(t&&yRow>E.r0-.6&&yRow<E.r0+t.len+.9){ t.hit=now; P.score++; if(!P.on){ P.on=true; P.last=now; }
     const dbl=E.tiles.length>1; if(!dbl||E.tiles.every(x=>x.hit)) plzPianoNote(P,E.m,t.len,dbl); else if(dbl) plzPianoNote(P,E.m,1,false);
     if(t.len>1){ t.fy=fy; P.holds[ev.pointerId]={t, E}; } else t.done=true;
