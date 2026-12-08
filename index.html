@@ -5054,7 +5054,7 @@ function devPanel(){
     <div class="dev-body">${body}</div>
     <button class="btn" data-act="devexit" style="background:var(--bad)">${T("devExit")}</button></section>`;
 }
-const APP_VERSION="2026.12.46";
+const APP_VERSION="2026.12.47";
 const SUPPORT_ON=false;   // 「贊助開發者」card: hidden until the official release (still shown in developer mode for preview)   // 年份.月份.版號 — bump the build number on every release, reset to 1 each new month
 function devFooter(){
   return `<div class="dev-foot"><button class="ver" data-act="devtap">${T("version")} ${APP_VERSION}</button><div class="muted sm-t copy-foot">© 2026 BinBin daily · All rights reserved</div>
@@ -11843,8 +11843,15 @@ function plzNotesSync(force){ const R=ROOM; if(!R||!R.notes) return; const tk=pl
    playing at the bandstand (town tune if none), so a good run plays the whole tune. Three kinds of tile:
    tap (one row), double (two lanes in the same row, hit both) and long (several rows: press and keep holding, every row you hold
    scores). Tapping a white spot or letting a tile pass ends the run. Each tune has a star level (PLZ_STARS) that sets the speed
-   and how often doubles and long tiles show up. Best score kept in g.plzPiano. ---- */
+   and how often doubles and long tiles show up. Best score kept per tune in g.plzPB {tune: best}. ---- */
 const PLZ_PIANO={lanes:4, rows:4.6, half:.5};
+// personal best per tune (CheChe 2026-12-08: every song showed the same best). Before this there was one shared number
+// g.plzPiano; it moves to the town tune (小鎮吉格) once, the tune whose sign showed it. A tune sign that lists this player as
+// the all-time holder also lifts their own best to that score.
+function plzPianoBest(tk){ const g=game(); if(!g.plzPB||typeof g.plzPB!=="object"){ g.plzPB={}; if(g.plzPiano>0) g.plzPB.town=g.plzPiano; }
+  if("plzPiano" in g){ delete g.plzPiano; saveGame(); }
+  let b=+g.plzPB[tk]||0; try{ const x=PLZ_PTOP.t[tk], me=CLOUD.user&&CLOUD.user.uid; if(me&&x&&x.a_u===me&&x.a_s>b){ b=x.a_s; g.plzPB[tk]=b; } }catch(e){}
+  return b; }
 const PLZ_STARS={pzLull:1, pzRain:1, pzWaltz:2, pzLofi:2, town:2, pzBossa:3, pzPenta:3, pzJazz:3, pzSea:3, pzHorn:4, pzSamba:4, pzChip:5, pzReel:5};
 const plzStarsOf=tr=>PLZ_STARS[tr]||2, plzStarTxt=tr=>"★".repeat(plzStarsOf(tr))+"☆".repeat(5-plzStarsOf(tr));
 // speed (rows a second) and tile mix for each star level. Warm-up: speed grows with the score up to vmax.
@@ -11852,7 +11859,7 @@ const plzStarsOf=tr=>PLZ_STARS[tr]||2, plzStarTxt=tr=>"★".repeat(plzStarsOf(tr
 // of play, for every tune, until it hits the hard ceiling vtop.
 const plzPianoLv=st=>({v0:1.5+st*.35, dv:.025+st*.008, vmax:2.6+st*.85, acc:.035+st*.005, vtop:14, dbl:[0,0,0,.12,.2,.28][st], lng:[0,.55,.5,.45,.4,.35][st]});
 function plzPianoOpen(){ const R=ROOM; if(!R||R.piano) return; sndInit(); const tk=plzTrack()||"town", tr=TRACKS[tk]||TRACKS.town, st=plzStarsOf(tk);
-  const el=document.createElement("div"); el.className="pz-piano"; el.innerHTML=`<div class="pz-pih"><button data-pz="pianox" aria-label="${T("plzBack")}">✕</button><span class="pz-pit"><small>${esc(T("plzSong_"+tk))} <em>${plzStarTxt(tk)}</em></small><b id="pzPiS">0</b></span><small>${T("plzPianoBest",{n:(game().plzPiano||0)})}</small></div><canvas></canvas><div class="pz-pio" hidden></div>`;
+  const el=document.createElement("div"); el.className="pz-piano"; el.innerHTML=`<div class="pz-pih"><button data-pz="pianox" aria-label="${T("plzBack")}">✕</button><span class="pz-pit"><small>${esc(T("plzSong_"+tk))} <em>${plzStarTxt(tk)}</em></small><b id="pzPiS">0</b></span><small>${T("plzPianoBest",{n:plzPianoBest(tk)})}</small></div><canvas></canvas><div class="pz-pio" hidden></div>`;
   R.box.appendChild(el); R.box.classList.add("pz-pi"); const cv=el.querySelector("canvas");
   ["touchstart","touchmove","dblclick","contextmenu"].forEach(t=>el.addEventListener(t,e=>{ if(!e.target.closest("button")) e.preventDefault(); },{passive:false}));
   const P=R.piano={el, cv, tr, tk, st, lv:plzPianoLv(st), mel:tr.mel.filter(n=>n[0]), mi:0, ev:[], nextRow:0, off:0, v:0, tp:0, score:0, on:false, over:false, last:performance.now(), flash:null, holds:{}};
@@ -11919,7 +11926,7 @@ function plzPianoDraw(P,now){ const cv=P.cv, W=cv.clientWidth, H=cv.clientHeight
       if(E.tiles.length>1&&!t.hit){ c.strokeStyle=col; c.lineWidth=3; rr(x+6,y+6,lw-12,h-12,8); c.stroke(); }
       if(!P.on&&E===P.ev[0]){ c.fillStyle="#fff"; c.font="800 18px system-ui,sans-serif"; c.textAlign="center"; c.textBaseline="middle"; c.fillText(T("plzPianoGo"),x+lw/2,y+h/2); } } }
   if(P.flash){ const f=P.flash, y=H-(f.y-P.off+1)*rh; c.fillStyle="rgba(229,72,77,.45)"; c.fillRect(f.lane*lw+3,y+3,lw-6,rh-6); } }
-function plzPianoEnd(P){ P.over=true; P.holds={}; const R=ROOM, g=game(), best=g.plzPiano||0, nb=P.score>best; if(nb){ g.plzPiano=P.score; saveGame(); } sfx(nb?"win":"lose");
+function plzPianoEnd(P){ P.over=true; P.holds={}; const R=ROOM, g=game(), best=plzPianoBest(P.tk), nb=P.score>best; if(nb){ g.plzPB[P.tk]=P.score; saveGame(); } sfx(nb?"win":"lose");
   plzSay(R.me,`🎹 ${P.score}`); plzSend(false,{b:`🎹 ${P.score}`, bt:Date.now()}); plzPianoTopSave(P.tk,P.score);
   const o=P.el.querySelector(".pz-pio"); o.hidden=false; o.innerHTML=`<b>${P.score}</b><small>${nb&&P.score?T("plzPianoNew"):T("plzPianoBest",{n:Math.max(best,P.score)})}</small><div class="row"><button class="btn" data-pz="pianore">🔁 ${T("plzPianoAgain")}</button><button class="btn ghost" data-pz="pianox">${T("plzBack")}</button></div>`; }
 function plzPianoAgain(){ plzPianoClose(); plzPianoOpen(); }
