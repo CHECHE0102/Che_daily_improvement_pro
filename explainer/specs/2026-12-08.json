@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-08",
+ "article": "2026-12-08-tw-1",
+ "region": "TW",
+ "hosts": ["jay", "camila"],
+ "title": "WHY DID STOCKS CRASH?",
+ "titleZh": "台股為何重挫兩千點？",
+ "summaryZh": "輝達重新檢視在台出貨，台股單日重挫逾2000點，國安基金否認縮手。",
+ "lines": [
+  {"who": "A", "scene": 0, "en": "In Taiwan, the stock market just had one of its worst days ever.",
+   "zh": "在台灣，股市剛經歷了史上最慘的日子之一。", "key": ["stock", "market", "worst"]},
+  {"who": "B", "scene": 1, "en": "Really? How bad was it?", "zh": "真的嗎？有多慘？", "key": ["bad"]},
+  {"who": "A", "scene": 1, "en": "On Monday it lost over two thousand points. That's about five percent in one day.",
+   "zh": "週一股市跌了超過兩千點，一天大約跌了百分之五。", "key": ["two", "thousand", "five", "percent"]},
+  {"who": "B", "scene": 2, "en": "Wow. Why did that happen?", "zh": "哇，為什麼會這樣？", "key": ["Why"]},
+  {"who": "A", "scene": 2, "en": "Nvidia, the American AI chip company, said it was checking some shipments in Taiwan against US export rules.",
+   "zh": "美國AI晶片公司輝達說，它正在檢查在台灣的部分出貨是否符合美國出口規定。", "key": ["checking", "shipments", "rules"]},
+  {"who": "A", "scene": 3, "en": "Investors got scared and sold. Even TSMC, the giant chip maker, dropped over five percent.",
+   "zh": "投資人害怕而賣股，連晶片巨頭台積電也跌了超過百分之五。", "key": ["Investors", "sold", "TSMC"]},
+  {"who": "B", "scene": 4, "en": "Can the government do anything?", "zh": "政府能做什麼嗎？", "key": ["government"]},
+  {"who": "A", "scene": 4, "en": "A government fund buys shares when prices fall. Media say it has spent about two hundred billion Taiwan dollars.",
+   "zh": "政府有個基金會在股價下跌時進場買股。媒體估計它已花了約新台幣兩千億元。", "key": ["fund", "shares", "billion"]},
+  {"who": "B", "scene": 5, "en": "So what happens next?", "zh": "那接下來呢？", "key": ["next"]},
+  {"who": "A", "scene": 5, "en": "The premier may make the fund bigger, from five hundred billion to up to two trillion.",
+   "zh": "行政院長可能擴大基金規模，從五千億提高到最多兩兆元。", "key": ["bigger", "trillion"]}
+ ],
+ "scenes": [
+  {"t": "place", "flag": "🇹🇼", "name": "TAIWAN", "nameZh": "台灣", "at": "Taiwan"},
+  {"t": "number", "icon": "down", "value": "-5.07%", "label": "TAIEX: -2,077 POINTS", "at": "thousand"},
+  {"t": "icon", "icon": "warning", "stamp": "CHECK", "note": "輝達檢視在台出貨", "anim": "shake", "at": "checking"},
+  {"t": "compare", "items": [{"label": "TAIEX", "value": 5.07, "text": "-5.07%"}, {"label": "TSMC", "value": 5.3, "text": "-5.3%"}], "highlight": 1, "at": "TSMC"},
+  {"t": "price", "icon": "government", "amount": "NT$200bn", "unit": " SPENT", "note": "國安基金（媒體估計）", "at": "billion"},
+  {"t": "trend", "from": "NT$500bn", "to": "NT$2tn", "fromLabel": "FUND NOW", "toLabel": "UP TO", "dir": "up", "at": "bigger"}
+ ],
+ "vocab": [["stock market", "股市"], ["shipment", "出貨、貨物"], ["investor", "投資人"], ["shares", "股票、股份"]]
+}
