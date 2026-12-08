@@ -5054,7 +5054,7 @@ function devPanel(){
     <div class="dev-body">${body}</div>
     <button class="btn" data-act="devexit" style="background:var(--bad)">${T("devExit")}</button></section>`;
 }
-const APP_VERSION="2026.12.51";
+const APP_VERSION="2026.12.52";
 const SUPPORT_ON=false;   // 「贊助開發者」card: hidden until the official release (still shown in developer mode for preview)   // 年份.月份.版號 — bump the build number on every release, reset to 1 each new month
 function devFooter(){
   return `<div class="dev-foot"><button class="ver" data-act="devtap">${T("version")} ${APP_VERSION}</button><div class="muted sm-t copy-foot">© 2026 BinBin daily · All rights reserved</div>
@@ -10704,7 +10704,63 @@ const TRACKS={
     [81,1],[83,1],[85,1],[86,1],[85,1],[83,1],[81,1],[78,1], [79,1],[81,1],[83,1],[79,1],[78,1],[76,1],[74,1],[76,1],
     [78,1],[76,1],[74,1],[73,1],[71,1],[73,1],[74,1],[76,1], [78,1],[76,1],[73,1],[69,1],[74,2],[0,2]],
     bass:[[50,4],[50,4],[45,4],[45,4],[50,4],[50,4],[45,4],[50,4]],
-    drum:"K.t.K.t.", dv:.45, lead:{type:"triangle", vib:false, v:0.22}, bassV:0.2}
+    drum:"K.t.K.t.", dv:.45, lead:{type:"triangle", vib:false, v:0.22}, bassV:0.2},
+  // 2026-12-08 (CheChe): tunes everyone knows. All public domain (composers died 100+ years ago / traditional); our own simple arrangements.
+  pzTwinkle:{bpm:96, mel:[   // Twinkle, Twinkle (French folk tune, Mozart's variations)
+    [72,2],[72,2],[79,2],[79,2],[81,2],[81,2],[79,4], [77,2],[77,2],[76,2],[76,2],[74,2],[74,2],[72,4],
+    [79,2],[79,2],[77,2],[77,2],[76,2],[76,2],[74,4], [79,2],[79,2],[77,2],[77,2],[76,2],[76,2],[74,4],
+    [72,2],[72,2],[79,2],[79,2],[81,2],[81,2],[79,4], [77,2],[77,2],[76,2],[76,2],[74,2],[74,2],[72,4]],
+    bass:[[48,8],[53,4],[48,4],[53,4],[48,4],[43,4],[48,4], [48,4],[43,4],[48,4],[43,4],[48,4],[43,4],[48,4],[43,4], [48,8],[53,4],[48,4],[53,4],[48,4],[43,4],[48,4]],
+    drum:"", lead:{type:"triangle", vib:true, v:0.22}, bassV:0.16, harp:4},
+  pzOde:{bpm:108, mel:[   // Ode to Joy (Beethoven, 9th symphony)
+    [76,2],[76,2],[77,2],[79,2],[79,2],[77,2],[76,2],[74,2],[72,2],[72,2],[74,2],[76,2],[76,3],[74,1],[74,4],
+    [76,2],[76,2],[77,2],[79,2],[79,2],[77,2],[76,2],[74,2],[72,2],[72,2],[74,2],[76,2],[74,3],[72,1],[72,4],
+    [74,2],[74,2],[76,2],[72,2],[74,2],[76,1],[77,1],[76,2],[72,2],[74,2],[76,1],[77,1],[76,2],[74,2],[72,2],[74,2],[67,4],
+    [76,2],[76,2],[77,2],[79,2],[79,2],[77,2],[76,2],[74,2],[72,2],[72,2],[74,2],[76,2],[74,3],[72,1],[72,4]],
+    bass:[[48,8],[43,8],[48,8],[43,8], [48,8],[43,8],[48,8],[43,4],[48,4], [43,8],[48,8],[43,8],[48,4],[43,4], [48,8],[43,8],[48,8],[43,4],[48,4]],
+    drum:"K...t...", dv:.45, lead:{type:"triangle", vib:true, v:0.22}, bassV:0.17},
+  pzElise:{bpm:140, mel:[   // Für Elise (Beethoven); one step = a sixteenth here
+    [0,4],[76,1],[75,1], [76,1],[75,1],[76,1],[71,1],[74,1],[72,1], [69,2],[0,1],[60,1],[64,1],[69,1], [71,2],[0,1],[64,1],[68,1],[71,1], [72,2],[0,1],[64,1],[76,1],[75,1],
+    [76,1],[75,1],[76,1],[71,1],[74,1],[72,1], [69,2],[0,1],[60,1],[64,1],[69,1], [71,2],[0,1],[64,1],[72,1],[71,1], [69,2],[0,1],[71,1],[72,1],[74,1],
+    [76,3],[67,1],[77,1],[76,1], [74,3],[65,1],[76,1],[74,1], [72,3],[64,1],[74,1],[72,1], [71,2],[0,2],[76,1],[75,1],
+    [76,1],[75,1],[76,1],[71,1],[74,1],[72,1], [69,2],[0,1],[60,1],[64,1],[69,1], [71,2],[0,1],[64,1],[68,1],[71,1], [72,2],[0,1],[64,1],[76,1],[75,1],
+    [76,1],[75,1],[76,1],[71,1],[74,1],[72,1], [69,2],[0,1],[60,1],[64,1],[69,1], [71,2],[0,1],[64,1],[72,1],[71,1], [69,4],[0,2]],
+    bass:[[0,6],[0,6],[45,6],[40,6],[45,6],[0,6],[45,6],[40,6],[45,6],[48,6],[43,6],[45,6],[40,6],[0,6],[45,6],[40,6],[45,6],[0,6],[45,6],[40,6],[45,6]],
+    drum:"", lead:{type:"triangle", vib:false, v:0.22}, bassV:0.15},
+  pzTurk:{bpm:220, mel:[   // Turkish March (Mozart, Rondo alla turca); one step = a sixteenth here
+    [71,1],[69,1],[68,1],[69,1],[72,2],[0,2], [74,1],[72,1],[71,1],[72,1],[76,2],[0,2], [77,1],[76,1],[75,1],[76,1],[83,1],[81,1],[80,1],[81,1], [83,1],[81,1],[80,1],[81,1],[84,4],
+    [81,2],[84,2],[83,2],[81,2], [79,2],[81,2],[83,2],[81,2], [79,2],[81,2],[83,2],[81,2], [79,2],[78,2],[76,4]],
+    bass:[[45,8],[45,8],[40,8],[45,8],[45,8],[48,8],[43,8],[40,8]],
+    drum:"K...t...K...t.t.", dv:.5, lead:{type:"square", vib:false, v:0.1}, bassV:0.17},
+  pzSilent:{bpm:100, mel:[   // Silent Night (Gruber, 1818)
+    [67,3],[69,1],[67,2],[64,6], [67,3],[69,1],[67,2],[64,6], [74,4],[74,2],[71,6], [72,4],[72,2],[67,6],
+    [69,4],[69,2],[72,3],[71,1],[69,2], [67,3],[69,1],[67,2],[64,6], [69,4],[69,2],[72,3],[71,1],[69,2], [67,3],[69,1],[67,2],[64,6],
+    [74,4],[74,2],[77,3],[74,1],[71,2], [72,6],[76,6], [72,3],[67,1],[64,2],[67,3],[65,1],[62,2], [60,12]],
+    bass:[[48,12],[48,12],[43,12],[48,12],[41,12],[48,12],[41,12],[48,12],[43,12],[48,12],[48,6],[43,6],[48,12]],
+    drum:"", lead:{type:"sine", vib:true, v:0.26}, bassV:0.16, harp:6},
+  pzJingle:{bpm:120, mel:[   // Jingle Bells (Pierpont, 1857)
+    [76,2],[76,2],[76,4], [76,2],[76,2],[76,4], [76,2],[79,2],[72,3],[74,1], [76,8], [77,2],[77,2],[77,3],[77,1], [77,2],[76,2],[76,2],[76,1],[76,1], [76,2],[74,2],[74,2],[76,2], [74,4],[79,4],
+    [76,2],[76,2],[76,4], [76,2],[76,2],[76,4], [76,2],[79,2],[72,3],[74,1], [76,8], [77,2],[77,2],[77,2],[77,2], [77,2],[76,2],[76,2],[76,1],[76,1], [79,2],[79,2],[77,2],[74,2], [72,8]],
+    bass:[[48,8],[48,8],[48,8],[48,8],[53,8],[48,8],[43,8],[43,8],[48,8],[48,8],[48,8],[48,8],[53,8],[48,8],[43,8],[48,8]],
+    drum:"K.t.K.tt", dv:.55, lead:{type:"triangle", vib:false, v:0.22}, bassV:0.18},
+  pzWish:{bpm:132, mel:[   // We Wish You a Merry Christmas (traditional English)
+    [72,2],[72,1],[74,1],[72,1],[71,1], [69,2],[69,2],[69,2], [74,2],[74,1],[76,1],[74,1],[72,1], [71,2],[67,2],[67,2],
+    [76,2],[76,1],[77,1],[76,1],[74,1], [72,2],[69,2],[67,1],[67,1], [69,2],[74,2],[71,2], [72,4],[67,2]],
+    bass:[[48,6],[53,6],[43,6],[43,6],[48,6],[53,6],[43,6],[48,6]],
+    drum:"K.t.t.", dv:.5, lead:{type:"triangle", vib:false, v:0.22}, bassV:0.18, harp:6},
+  pzCarol:{bpm:168, mel:[   // Carol of the Bells (Leontovych, 1916; tune only)
+    [70,2],[69,1],[70,1],[67,2], [70,2],[69,1],[70,1],[67,2], [70,2],[69,1],[70,1],[67,2], [70,2],[69,1],[70,1],[67,2],
+    [74,2],[72,1],[74,1],[70,2], [74,2],[72,1],[74,1],[70,2], [74,2],[72,1],[74,1],[70,2], [74,2],[72,1],[74,1],[70,2],
+    [79,1],[79,1],[79,1],[77,1],[75,1],[74,1], [72,1],[72,1],[72,1],[70,1],[69,1],[67,1], [69,1],[69,1],[69,1],[70,1],[72,1],[69,1], [67,2],[69,1],[70,1],[67,2],
+    [70,2],[69,1],[70,1],[67,2], [70,2],[69,1],[70,1],[67,2], [70,2],[69,1],[70,1],[67,2], [70,2],[69,1],[70,1],[67,2]],
+    bass:[[43,6],[41,6],[39,6],[38,6]],
+    drum:"K.t.t.", dv:.45, lead:{type:"triangle", vib:false, v:0.22}, bassV:0.17},
+  pzHall:{bpm:144, mel:[   // In the Hall of the Mountain King (Grieg, 1875)
+    [71,1],[73,1],[74,1],[76,1],[78,1],[74,1],[78,2], [77,1],[73,1],[77,2],[76,1],[72,1],[76,2], [71,1],[73,1],[74,1],[76,1],[78,1],[74,1],[78,1],[83,1], [81,1],[78,1],[74,1],[78,1],[81,4],
+    [71,1],[73,1],[74,1],[76,1],[78,1],[74,1],[78,2], [77,1],[73,1],[77,2],[76,1],[72,1],[76,2], [71,1],[73,1],[74,1],[76,1],[78,1],[74,1],[78,1],[83,1], [81,1],[78,1],[74,1],[78,1],[81,4],
+    [78,1],[80,1],[81,1],[83,1],[85,1],[81,1],[85,2], [84,1],[80,1],[84,2],[83,1],[79,1],[83,2], [78,1],[80,1],[81,1],[83,1],[85,1],[81,1],[85,1],[90,1], [88,1],[85,1],[81,1],[85,1],[88,4]],
+    bass:[[47,8],[42,8],[47,8],[50,8],[47,8],[42,8],[47,8],[50,8],[42,8],[49,8],[42,8],[45,8]],
+    drum:"K.t.K.t.", dv:.6, lead:{type:"square", vib:false, v:0.1}, bassV:0.2}
 };
 function musicSchedule(){
   const c=SND.ctx, T0=TRACKS[SND.track]; if(!c||!T0) return; const st=60/T0.bpm/2;   // seconds per eighth
@@ -10717,7 +10773,7 @@ function musicSchedule(){
     const t=SND.next, i=SND.step%melLen, n=melAt[i];
     if(n&&n[0]) tone(SND.mus, t, hz(n[0]), n[1]*st*0.95, {type:T0.lead.type, vib:T0.lead.vib, v:T0.lead.v, a:0.012});
     if(n&&n[0]&&T0.harp&&i%T0.harp===0) tone(SND.mus, t, hz(n[0]-12), st*2.5, {type:"sine", v:0.08, r:st*2.4});   // harp-like doubling
-    const b=bassAt[SND.step%bassLen]; if(b) tone(SND.mus, t, hz(b[0]), b[1]*st*0.9, {type:"sine", v:T0.bassV, a:0.01, r:b[1]*st*0.8});
+    const b=bassAt[SND.step%bassLen]; if(b&&b[0]) tone(SND.mus, t, hz(b[0]), b[1]*st*0.9, {type:"sine", v:T0.bassV, a:0.01, r:b[1]*st*0.8});
     const d=dr[SND.step%dr.length];
     const dv=T0.dv||1;
     if(d==="K") { tone(SND.mus, t, 120, 0.18, {type:"sine", to:45, v:0.5*dv, a:0.002, r:0.17}); }
@@ -11837,7 +11893,11 @@ function plzHoldSet(o){ const h=o.h||"", k=h+"|"+(o.hw||""); if(k===o.holdK) ret
   else { const n=PLZ_NOTES[+h.slice(1)]; el.className="pz-hold n"; el.style.setProperty("--c",n?n.c:"#888"); el.innerHTML=`<b>${n?n.ic:"♪"}</b>`; } }
 
 /* ---- 音符點歌 at the bandstand ---- */
-const PLZ_NOTES=[{tr:"pzWaltz",ic:"♪",c:"#E5484D",x:300,y:470},{tr:"pzLofi",ic:"♫",c:"#8E4EC6",x:1236,y:470},{tr:"pzChip",ic:"♪",c:"#3E63DD",x:430,y:900},{tr:"pzHorn",ic:"♫",c:"#F76B15",x:1106,y:900},{tr:"pzLull",ic:"♪",c:"#12A594",x:768,y:190},{tr:"pzJazz",ic:"♫",c:"#B8860B",x:190,y:700},{tr:"pzBossa",ic:"♪",c:"#D6409F",x:1346,y:700},{tr:"pzPenta",ic:"♫",c:"#0090FF",x:560,y:240},{tr:"pzRain",ic:"♪",c:"#5B7BA6",x:976,y:240},{tr:"pzSea",ic:"♫",c:"#0D9488",x:280,y:890},{tr:"pzSamba",ic:"♪",c:"#E5A000",x:1256,y:890},{tr:"pzReel",ic:"♫",c:"#2F9E44",x:1272,y:306}];
+const PLZ_NOTES=[{tr:"pzWaltz",ic:"♪",c:"#E5484D",x:300,y:470},{tr:"pzLofi",ic:"♫",c:"#8E4EC6",x:1236,y:470},{tr:"pzChip",ic:"♪",c:"#3E63DD",x:430,y:900},{tr:"pzHorn",ic:"♫",c:"#F76B15",x:1106,y:900},{tr:"pzLull",ic:"♪",c:"#12A594",x:768,y:190},{tr:"pzJazz",ic:"♫",c:"#B8860B",x:190,y:700},{tr:"pzBossa",ic:"♪",c:"#D6409F",x:1346,y:700},{tr:"pzPenta",ic:"♫",c:"#0090FF",x:560,y:240},{tr:"pzRain",ic:"♪",c:"#5B7BA6",x:976,y:240},{tr:"pzSea",ic:"♫",c:"#0D9488",x:280,y:890},{tr:"pzSamba",ic:"♪",c:"#E5A000",x:1256,y:890},{tr:"pzReel",ic:"♫",c:"#2F9E44",x:1272,y:306},
+  // 2026-12-08 classical + Christmas tunes (public domain). Appended so the old note numbers (presence pn) keep their tune.
+  {tr:"pzTwinkle",ic:"♪",c:"#E5A000",x:400,y:340},{tr:"pzOde",ic:"♫",c:"#6E56CF",x:1110,y:380},{tr:"pzElise",ic:"♪",c:"#AB4ABA",x:430,y:640},{tr:"pzTurk",ic:"♫",c:"#CE2C31",x:1106,y:640},
+  {tr:"pzSilent",ic:"♪",c:"#3E63DD",x:600,y:930},{tr:"pzJingle",ic:"♫",c:"#E5484D",x:936,y:930},{tr:"pzWish",ic:"♪",c:"#2F9E44",x:768,y:985},{tr:"pzCarol",ic:"♫",c:"#B8860B",x:206,y:585},
+  {tr:"pzHall",ic:"♫",c:"#7C3AED",x:1330,y:585}];   // 6★ (2026-12-08)
 const PLZ_STAGE={x:768, y:800, r:105, nx:768, ny:520};
 // at the stage = the ring in front of the steps, or anywhere on the gazebo floor (CheChe 2026-11-24)
 const plzAtStage=(m,pad)=>Math.hypot(m.x-PLZ_STAGE.x,(m.y-PLZ_STAGE.y)*1.3)<PLZ_STAGE.r+(pad||0)||Math.hypot((m.x-768)/215,(m.y-675)/125)<1;   // drop ring in front of the bandstand steps; nx,ny = where the playing note floats
@@ -11864,87 +11924,141 @@ function plzNotesSync(force){ const R=ROOM; if(!R||!R.notes) return; const tk=pl
   const hold=((R.me&&R.me.h)||"")[0]==="n"; if(hold!==R.dropOn){ R.dropOn=hold; R.drop.classList.toggle("on",hold); }
   const ni=plzNoteNear(); if(ni!==R.noteTg){ if(R.notes[R.noteTg]) R.notes[R.noteTg].classList.remove("tg"); R.noteTg=ni; if(R.notes[ni]) R.notes[ni].classList.add("tg"); } }
 /* ---- 舞台彈琴 (CheChe 2026-11-24, "別踩白塊兒" style): stand in front of the bandstand steps with empty hands and press 🎹.
-   Four lanes scroll down. Hit the lowest dark tiles before they leave the screen; each hit plays the next note of the song now
+   Lanes scroll down (3 lanes at 1 star up to 6 at 5 stars, PLZ_LANES; 5+ lanes tilt back so you see further). Hit the lowest dark tiles before they leave the screen; each hit plays the next note of the song now
    playing at the bandstand (town tune if none), so a good run plays the whole tune. Three kinds of tile:
    tap (one row), double (two lanes in the same row, hit both) and long (several rows: press and keep holding, every row you hold
    scores). Tapping a white spot or letting a tile pass ends the run. Each tune has a star level (PLZ_STARS) that sets the speed
-   and how often doubles and long tiles show up. Best score kept in g.plzPiano. ---- */
+   and how often doubles and long tiles show up. Best score kept per tune in g.plzPB {tune: best}. ---- */
 const PLZ_PIANO={lanes:4, rows:4.6, half:.5};
-const PLZ_STARS={pzLull:1, pzRain:1, pzWaltz:2, pzLofi:2, town:2, pzBossa:3, pzPenta:3, pzJazz:3, pzSea:3, pzHorn:4, pzSamba:4, pzChip:5, pzReel:5};
-const plzStarsOf=tr=>PLZ_STARS[tr]||2, plzStarTxt=tr=>"★".repeat(plzStarsOf(tr))+"☆".repeat(5-plzStarsOf(tr));
+// lanes per star level (CheChe 2026-12-08): easy tunes 3 keys, hard ones 5-6. With 5+ lanes the board leans back like a road:
+// k = width of the far (top) edge vs the near edge, rows = rows you can see. k 1 = flat, as before.
+// PLZ_SLACK: how far (in lanes) a tap may miss a tile's lane and still count, if nothing is in the lane you hit
+// (CheChe 2026-12-08: with 6 keys it was easy to hit the lane next to it)
+const PLZ_SLACK={3:.12, 4:.18, 5:.32, 6:.42};
+const PLZ_LANES=[4,3,4,4,5,5,5], PLZ_TILT={5:{k:.62, rows:6.2}, 6:{k:.52, rows:7}};
+// projection between board units (lane x 0..N, row v up from the bottom edge) and canvas pixels
+function plzPianoPj(N,W,H){ const t=PLZ_TILT[N]||{k:1, rows:PLZ_PIANO.rows}, k=t.k, RV=t.rows, flat=k>=1, b=flat?0:(1/k-1)/RV, hY=flat?0:-k*H/(1-k);
+  const sc=v=>flat?1:1/(1+b*Math.max(-.9/Math.max(b,1e-6),v));
+  const y=v=>flat?H-v*H/RV:hY+(H-hY)*sc(v), x=(l,v)=>W/2+(l/N*W-W/2)*sc(v);
+  const inv=(px,py)=>{ const s=flat?1:Math.max(.05,(py-hY)/(H-hY)); return {l:((px-W/2)/s+W/2)/W*N, v:flat?(H-py)/H*RV:(1/s-1)/b}; };
+  return {N, W, H, k, RV, flat, sc, x, y, inv}; }
+// personal best per tune (CheChe 2026-12-08: every song showed the same best). Before this there was one shared number
+// g.plzPiano; it moves to the town tune (小鎮吉格) once, the tune whose sign showed it. A tune sign that lists this player as
+// the all-time holder also lifts their own best to that score.
+function plzPianoBest(tk){ const g=game(); if(!g.plzPB||typeof g.plzPB!=="object"){ g.plzPB={}; if(g.plzPiano>0) g.plzPB.town=g.plzPiano; }
+  if("plzPiano" in g){ delete g.plzPiano; saveGame(); }
+  let b=+g.plzPB[tk]||0; try{ const x=PLZ_PTOP.t[tk], me=CLOUD.user&&CLOUD.user.uid; if(me&&x&&x.a_u===me&&x.a_s>b){ b=x.a_s; g.plzPB[tk]=b; } }catch(e){}
+  return b; }
+const PLZ_STARS={pzLull:1, pzRain:1, pzWaltz:2, pzLofi:2, town:2, pzBossa:3, pzPenta:3, pzJazz:3, pzSea:3, pzHorn:4, pzSamba:4, pzChip:5, pzReel:5, pzTwinkle:1, pzSilent:1, pzOde:2, pzJingle:2, pzElise:3, pzWish:3, pzCarol:4, pzTurk:5, pzHall:6};
+const plzStarsOf=tr=>PLZ_STARS[tr]||2, plzStarTxt=tr=>"★".repeat(plzStarsOf(tr))+"☆".repeat(Math.max(0,5-plzStarsOf(tr)));   // 6 = six full stars
 // speed (rows a second) and tile mix for each star level. Warm-up: speed grows with the score up to vmax.
 // After that (CheChe 2026-11-28: every tune must keep speeding up, or a run never ends) it keeps rising by acc rows/s every second
 // of play, for every tune, until it hits the hard ceiling vtop.
-const plzPianoLv=st=>({v0:1.5+st*.35, dv:.025+st*.008, vmax:2.6+st*.85, acc:.035+st*.005, vtop:14, dbl:[0,0,0,.12,.2,.28][st], lng:[0,.55,.5,.45,.4,.35][st]});
+const plzPianoLv=st=>({v0:1.5+st*.35, dv:.025+st*.008, vmax:2.6+st*.85, acc:.035+st*.005, vtop:14, dbl:[0,0,0,.12,.2,.3,.32][st], lng:[0,.55,.5,.45,.4,.35,.5][st],
+  // harder tunes without more keys (CheChe 2026-12-08): tri = three tiles in one row, combo = a long tile plus a tap in another lane
+  // at the same moment (hold with one finger, tap with another)
+  tri:[0,0,0,0,0,.1,.12][st], combo:[0,0,0,0,.15,.3,.3][st],
+  // 6 stars (CheChe 2026-12-08): long tiles that turn into another lane halfway; slide your finger along the bend
+  turn:[0,0,0,0,0,0,.7][st]});
+// centre (in lanes) of a tile d rows above its bottom: a turning tile (tu {at, to}) runs in its lane up to row at, slants over one
+// row, then runs in lane to
+const plzPianoLc=(t,d)=>!t.tu||d<t.tu.at?t.lane+.5:d<t.tu.at+1?t.lane+.5+(t.tu.to-t.lane)*(d-t.tu.at):t.tu.to+.5;
 function plzPianoOpen(){ const R=ROOM; if(!R||R.piano) return; sndInit(); const tk=plzTrack()||"town", tr=TRACKS[tk]||TRACKS.town, st=plzStarsOf(tk);
-  const el=document.createElement("div"); el.className="pz-piano"; el.innerHTML=`<div class="pz-pih"><button data-pz="pianox" aria-label="${T("plzBack")}">✕</button><span class="pz-pit"><small>${esc(T("plzSong_"+tk))} <em>${plzStarTxt(tk)}</em></small><b id="pzPiS">0</b></span><small>${T("plzPianoBest",{n:(game().plzPiano||0)})}</small></div><canvas></canvas><div class="pz-pio" hidden></div>`;
+  const el=document.createElement("div"); el.className="pz-piano"; el.innerHTML=`<div class="pz-pih"><button data-pz="pianox" aria-label="${T("plzBack")}">✕</button><span class="pz-pit"><small>${esc(T("plzSong_"+tk))} <em>${plzStarTxt(tk)}</em></small><b id="pzPiS">0</b></span><small>${T("plzPianoBest",{n:plzPianoBest(tk)})}</small></div><canvas></canvas><div class="pz-pio" hidden></div>`;
   R.box.appendChild(el); R.box.classList.add("pz-pi"); const cv=el.querySelector("canvas");
   ["touchstart","touchmove","dblclick","contextmenu"].forEach(t=>el.addEventListener(t,e=>{ if(!e.target.closest("button")) e.preventDefault(); },{passive:false}));
-  const P=R.piano={el, cv, tr, tk, st, lv:plzPianoLv(st), mel:tr.mel.filter(n=>n[0]), mi:0, ev:[], nextRow:0, off:0, v:0, tp:0, score:0, on:false, over:false, last:performance.now(), flash:null, holds:{}};
+  const P=R.piano={el, cv, tr, tk, st, N:PLZ_LANES[st]||4, lv:plzPianoLv(st), mel:tr.mel.filter(n=>n[0]), mi:0, ev:[], nextRow:0, off:0, v:0, tp:0, score:0, on:false, over:false, last:performance.now(), flash:null, holds:{}};
   P.v=P.lv.v0; while(P.nextRow<40) plzPianoEv(P);
   musicDuck(true); plzSay(R.me,"🎹"); plzSend(false,{b:"🎹", bt:Date.now()});
   cv.addEventListener("pointerdown",ev=>{ ev.preventDefault(); try{ cv.setPointerCapture(ev.pointerId); }catch(e){} plzPianoTap(ev); });
   const up=ev=>plzPianoUp(ev.pointerId); cv.addEventListener("pointerup",up); cv.addEventListener("pointercancel",up);
-  cv.addEventListener("pointermove",ev=>{ const h=P.holds[ev.pointerId]; if(!h) return; const r=cv.getBoundingClientRect(); h.t.fy=Math.max(0,(r.height-(ev.clientY-r.top))/(r.height/PLZ_PIANO.rows)); });
+  cv.addEventListener("pointermove",ev=>{ const h=P.holds[ev.pointerId]; if(!h) return; const r=cv.getBoundingClientRect(); const q=plzPianoPj(P.N,r.width,r.height).inv(ev.clientX-r.left,ev.clientY-r.top); h.t.fy=Math.max(0,q.v); h.t.fl=q.l; });
+  el.classList.toggle("pz-tilt",!!PLZ_TILT[P.N]);
   const loop=now=>{ if(ROOM!==R||R.piano!==P) return; plzPianoStep(P,now); P.raf=requestAnimationFrame(loop); }; P.raf=requestAnimationFrame(loop); }
 // next event from the melody: a long note may become a long tile, some notes a double; the first one is always a plain tap
-function plzPianoEv(P){ const n=P.mel[P.mi++%P.mel.length], first=!P.ev.length, prev=P.ev.length?P.ev[P.ev.length-1].tiles.map(t=>t.lane):[];
-  const free=[0,1,2,3].filter(l=>!prev.includes(l)), pick=a=>a[Math.floor(Math.random()*a.length)], r0=P.nextRow;
+function plzPianoEv(P){ const n=P.mel[P.mi++%P.mel.length], first=!P.ev.length, prev=P.ev.length?P.ev[P.ev.length-1].tiles.map(t=>t.tu?t.tu.to:t.lane):[];
+  const all=[...Array(P.N).keys()], free=all.filter(l=>!prev.includes(l)), pick=a=>a[Math.floor(Math.random()*a.length)], r0=P.nextRow;
   let tiles; const r=Math.random();
-  if(!first&&(n[1]>=3||(P.st>=4&&n[1]>=2))&&r<P.lv.lng){ const len=Math.min(4,Math.max(2,Math.round(n[1]/1.5))); tiles=[{lane:pick(free.length?free:[0,1,2,3]), len}]; }
-  else if(!first&&Math.random()<P.lv.dbl){ const a=pick([[0,2],[1,3],[0,3],[0,1],[2,3],[1,2]]); tiles=a.map(l=>({lane:l, len:1})); }
-  else tiles=[{lane:pick(free.length?free:[0,1,2,3]), len:1}];
+  if(!first&&(n[1]>=3||(P.st>=4&&n[1]>=2))&&r<P.lv.lng){ let len=Math.min(4,Math.max(2,Math.round(n[1]/1.5))); tiles=[{lane:pick(free.length?free:all), len}];
+    if(Math.random()<P.lv.turn){ const t=tiles[0]; t.len=len=Math.min(5,Math.max(4,len+2)); t.tu={at:1+Math.floor(Math.random()*(len-3)), to:pick(all.filter(l=>l!==t.lane&&Math.abs(l-t.lane)<=2))}; }
+    if(Math.random()<P.lv.combo){ const t=tiles[0], o=all.filter(l=>l!==t.lane&&(!t.tu||l!==t.tu.to)); tiles.push({lane:pick(o), len:1}); } }
+  else if(!first&&Math.random()<P.lv.tri){ const a=[...all].sort(()=>Math.random()-.5).slice(0,3); tiles=a.map(l=>({lane:l, len:1})); }
+  else if(!first&&Math.random()<P.lv.dbl){ const a=pick(all.flatMap(i=>all.filter(j=>j>i).map(j=>[i,j]))); tiles=a.map(l=>({lane:l, len:1})); }
+  else tiles=[{lane:pick(free.length?free:all), len:1}];
   const len=Math.max(...tiles.map(t=>t.len)); P.ev.push({r0, len, m:n[0], tiles:tiles.map(t=>({...t, hit:0, held:0, done:false}))}); P.nextRow+=len; }
 function plzPianoClose(){ const R=ROOM, P=R&&R.piano; if(!P) return; cancelAnimationFrame(P.raf); if(P.cv){ P.cv.width=0; P.cv.height=0; } P.el.remove(); R.piano=null; R.box.classList.remove("pz-pi"); musicDuck(false); if(SND.ctx) musicForView(); }
 function plzPianoNote(P,m,len,chord){ const c=sndInit(); if(!c) return; const t=c.currentTime+.005, L=P.tr.lead||{}, sq=L.type==="square", d=len>1?.25*len+.2:.42;
   tone(SND.master, t, hz(m), d, {type:sq?"square":"triangle", v:sq?.12:.26, vib:!!L.vib||len>1, a:.006, r:d*.95}); tone(SND.master, t, hz(m-12), d+.08, {type:"sine", v:.1});
   if(chord) tone(SND.master, t, hz(m-5), d, {type:"triangle", v:.14}); }
 const plzPianoCur=P=>P.ev.find(e=>e.tiles.some(t=>!t.hit));   // the lowest event that still has a tile to hit
-function plzPianoTap(ev){ const R=ROOM, P=R&&R.piano; if(!P||P.over) return; const r=P.cv.getBoundingClientRect(), lane=Math.floor((ev.clientX-r.left)/r.width*PLZ_PIANO.lanes), rh=r.height/PLZ_PIANO.rows, yRow=(r.height-(ev.clientY-r.top))/rh+P.off;
-  const now=performance.now(), fy=yRow-P.off;
-  // pressing the dark part of a long tile again (before it ends) is fine: it picks the hold back up. A second quick tap on a tile you just hit is ignored too.
-  for(const F of P.ev){ if(F.r0+F.len<P.off-.5) continue; if(F.r0>P.off+PLZ_PIANO.rows+1) break;
-    for(const x of F.tiles){ if(!x.hit||x.lane!==lane||yRow<F.r0-.4||yRow>F.r0+x.len+.4) continue;
-      if(x.len>1){ if(!x.ok){ x.fy=fy; P.holds[ev.pointerId]={t:x, E:F}; } return; }
-      if(now-x.hit<300) return; } }
-  const E=plzPianoCur(P); if(!E) return; const t=E.tiles.find(x=>!x.hit&&x.lane===lane);
-  if(t&&yRow>E.r0-.6&&yRow<E.r0+t.len+.9){ t.hit=now; P.score++; if(!P.on){ P.on=true; P.last=now; }
+function plzPianoTap(ev){ const R=ROOM, P=R&&R.piano; if(!P||P.over) return; const r=P.cv.getBoundingClientRect(), pj=plzPianoPj(P.N,r.width,r.height), q=pj.inv(ev.clientX-r.left,ev.clientY-r.top);
+  if(q.l<-.25||q.l>P.N+.25) return;   // beside the tilted board
+  const lane=Math.max(0,Math.min(P.N-1,Math.floor(q.l))), fy=q.v, yRow=fy+P.off, now=performance.now(), sl=PLZ_SLACK[P.N]||0, dl=x=>Math.abs(q.l-(x.lane+.5)), near=x=>x.lane===lane||dl(x)<.5+sl, nearAt=(x,d)=>x.tu?Math.abs(q.l-plzPianoLc(x,d))<.5+sl:near(x);
+  const E=plzPianoCur(P), win=x=>E&&yRow>E.r0-.6&&yRow<E.r0+x.len+.9;
+  const hit=t=>{ t.hit=now; P.score++; if(!P.on){ P.on=true; P.last=now; }
     const dbl=E.tiles.length>1; if(!dbl||E.tiles.every(x=>x.hit)) plzPianoNote(P,E.m,t.len,dbl); else if(dbl) plzPianoNote(P,E.m,1,false);
-    if(t.len>1){ t.fy=fy; P.holds[ev.pointerId]={t, E}; } else t.done=true;
-    const s=document.getElementById("pzPiS"); if(s) s.textContent=P.score; return; }
+    if(t.len>1){ t.fy=fy; t.fl=q.l; P.holds[ev.pointerId]={t, E}; } else t.done=true;
+    const s=document.getElementById("pzPiS"); if(s) s.textContent=P.score; };
+  // a tile waiting right in the lane you pressed always wins (fast tunes put the next tile in the same lane within 300 ms)
+  let t=E&&E.tiles.find(x=>!x.hit&&x.lane===lane&&win(x)); if(t) return hit(t);
+  // pressing the dark part of a long tile again (before it ends) is fine: it picks the hold back up. A second quick tap on a tile you just hit is ignored too.
+  for(const F of P.ev){ if(F.r0+F.len<P.off-.5) continue; if(F.r0>P.off+pj.RV+1) break;
+    for(const x of F.tiles){ if(!x.hit||!nearAt(x,yRow-F.r0)||yRow<F.r0-.4||yRow>F.r0+x.len+.4) continue;
+      if(x.len>1){ if(!x.ok){ x.fy=fy; x.fl=q.l; P.holds[ev.pointerId]={t:x, E:F}; } return; }
+      if(x.lane===lane&&now-x.hit<300) return; } }
+  // just beside a tile (PLZ_SLACK) still counts
+  t=E&&E.tiles.filter(x=>!x.hit&&near(x)&&win(x)).sort((a,b)=>dl(a)-dl(b))[0]; if(t) return hit(t);
   if(!P.on) return; P.flash={lane, y:Math.floor(yRow)}; plzPianoEnd(P); }
 // let go after half the tile has passed your finger: it counts (like Piano Tiles, holding on only adds points).
 // let go before half: the tile waits; press its dark part again before its end passes, or the run ends
 function plzPianoUp(id){ const P=ROOM&&ROOM.piano, h=P&&P.holds[id]; if(!h) return; delete P.holds[id]; const {t,E}=h;
-  if(!t.ok&&(P.off+(t.fy||0)-E.r0)/t.len>=PLZ_PIANO.half&&!Object.values(P.holds).some(x=>x.t===t)){ t.ok=true; t.done=true; } }
+  if(!t.ok&&(P.off+(t.fy||0)-E.r0)/t.len>=Math.max(PLZ_PIANO.half,t.tu?(t.tu.at+1)/t.len:0)&&!Object.values(P.holds).some(x=>x.t===t)){ t.ok=true; t.done=true; } }
 function plzPianoStep(P,now){ const dt=Math.min(.05,(now-P.last)/1000); P.last=now;
   if(P.on&&!P.over){ P.tp+=dt; P.v=Math.min(P.lv.vtop,Math.min(P.lv.vmax,P.lv.v0+P.score*P.lv.dv)+P.tp*P.lv.acc); P.off+=P.v*dt;
     // holding a long tile: +1 for every row of it that passes while you hold
     // a long tile is done once its top end has passed your finger (you held it the whole way)
-    for(const id in P.holds){ const {t,E}=P.holds[id]; let rows=Math.min(t.len-1,Math.floor(P.off-E.r0)); const fin=P.off+(t.fy||0)>=E.r0+t.len-.45; if(fin) rows=t.len-1;
+    for(const id in P.holds){ const {t,E}=P.holds[id]; if(t.tu&&t.fl!=null){ const d=P.off+(t.fy||0)-E.r0; if(d>0&&d<t.len&&Math.abs(t.fl-plzPianoLc(t,d))>.7+(PLZ_SLACK[P.N]||0)){ plzPianoUp(id); continue; } }
+      let rows=Math.min(t.len-1,Math.floor(P.off-E.r0)); const fin=P.off+(t.fy||0)>=E.r0+t.len-.45; if(fin) rows=t.len-1;
       if(rows>t.held){ P.score+=rows-t.held; t.held=rows; const s=document.getElementById("pzPiS"); if(s) s.textContent=P.score; } if(fin){ t.ok=true; t.done=true; delete P.holds[id]; } }
     // let go too early and never pressed again: when its top end reaches the bottom, the run ends
     for(const F of P.ev){ if(F.r0>P.off) break; if(F.r0+F.len<P.off-1) continue;
-      for(const t of F.tiles) if(t.len>1&&t.hit&&!t.ok&&P.off>=F.r0+t.len-.15&&!Object.values(P.holds).some(h=>h.t===t)){ P.flash={lane:t.lane, y:F.r0+t.len-1, miss:1}; P.off=Math.max(0,F.r0+t.len-1.6); plzPianoEnd(P); return plzPianoDraw(P,now); } }
+      for(const t of F.tiles) if(t.len>1&&t.hit&&!t.ok&&P.off>=F.r0+t.len-.15&&!Object.values(P.holds).some(h=>h.t===t)){ P.flash={lane:t.tu?t.tu.to:t.lane, y:F.r0+t.len-1, miss:1}; P.off=Math.max(0,F.r0+t.len-1.6); plzPianoEnd(P); return plzPianoDraw(P,now); } }
     const E=plzPianoCur(P); if(E&&E.r0<P.off-.05){ const t=E.tiles.find(x=>!x.hit); P.flash={lane:t.lane, y:E.r0, miss:1}; P.off=Math.max(0,E.r0-.6); plzPianoEnd(P); }
     while(P.nextRow<P.off+14) plzPianoEv(P); }
   plzPianoDraw(P,now); }
 function plzPianoDraw(P,now){ const cv=P.cv, W=cv.clientWidth, H=cv.clientHeight, D=Math.min(2,devicePixelRatio||1); if(!W) return; if(cv.width!==Math.round(W*D)){ cv.width=Math.round(W*D); cv.height=Math.round(H*D); }
-  const c=cv.getContext("2d"); c.setTransform(D,0,0,D,0,0); c.fillStyle="#FBF8EF"; c.fillRect(0,0,W,H); const N=PLZ_PIANO.lanes, lw=W/N, rh=H/PLZ_PIANO.rows, col=(PLZ_NOTES.find(n=>n.tr===P.tk)||{c:"#1F6F5C"}).c;
-  c.strokeStyle="rgba(27,36,33,.12)"; c.lineWidth=1; for(let k=1;k<N;k++){ c.beginPath(); c.moveTo(k*lw,0); c.lineTo(k*lw,H); c.stroke(); }
-  const rr=(x,y,w,h,r)=>{ c.beginPath(); if(c.roundRect) c.roundRect(x,y,w,h,r); else c.rect(x,y,w,h); };
-  for(const E of P.ev){ if(E.r0+E.len<P.off-1) continue; if(E.r0>P.off+PLZ_PIANO.rows+1) break;
-    for(const t of E.tiles){ const x=t.lane*lw, y=H-(E.r0-P.off+t.len)*rh, h=t.len*rh;
-      if(t.hit&&t.len===1){ const a=Math.max(0,1-(now-t.hit)/260); c.fillStyle=`rgba(27,36,33,${(.12+.5*a).toFixed(2)})`; c.fillRect(x+3,y+3,lw-6,h-6); continue; }
-      c.fillStyle=t.ok?"rgba(27,36,33,.35)":"#1B2421"; rr(x+3,y+3,lw-6,h-6,10); c.fill();
+  const c=cv.getContext("2d"); c.setTransform(D,0,0,D,0,0); const N=P.N, pj=plzPianoPj(N,W,H), lw=W/N, col=(PLZ_NOTES.find(n=>n.tr===P.tk)||{c:"#1F6F5C"}).c;
+  const X=pj.x, Y=pj.y, RV=pj.RV, top=RV+.3, du=3/lw;   // du: 3px inset, in lane units
+  // a quad on the board, lanes l0..l1, rows v0..v1 (from the bottom edge), rounded corners r px (scaled with depth)
+  const quad=(l0,l1,v0,v1,rad)=>{ v0=Math.max(v0,-1); v1=Math.min(v1,top+2); const p=[[X(l0,v0),Y(v0)],[X(l1,v0),Y(v0)],[X(l1,v1),Y(v1)],[X(l0,v1),Y(v1)]]; c.beginPath();
+    if(!rad){ c.moveTo(p[0][0],p[0][1]); for(let i=1;i<4;i++) c.lineTo(p[i][0],p[i][1]); c.closePath(); return; }
+    const rs=[rad*pj.sc(v0),rad*pj.sc(v0),rad*pj.sc(v1),rad*pj.sc(v1)], m=[(p[0][0]+p[1][0])/2,(p[0][1]+p[1][1])/2]; c.moveTo(m[0],m[1]);
+    for(let i=1;i<=4;i++){ const a=p[i%4], b=p[(i+1)%4]; c.arcTo(a[0],a[1],b[0],b[1],Math.min(rs[i%4],Math.abs(b[1]-a[1])/2||rs[i%4])); } c.closePath(); };
+  if(pj.flat){ c.fillStyle="#FBF8EF"; c.fillRect(0,0,W,H); }
+  else { c.fillStyle="#2A3632"; c.fillRect(0,0,W,H); c.fillStyle="#FBF8EF"; quad(0,N,-1,top,0); c.fill(); }
+  c.strokeStyle="rgba(27,36,33,.12)"; c.lineWidth=1; for(let k=1;k<N;k++){ c.beginPath(); c.moveTo(X(k,-1),Y(-1)); c.lineTo(X(k,top),Y(top)); c.stroke(); }
+  for(const E of P.ev){ if(E.r0+E.len<P.off-1) continue; if(E.r0>P.off+top+1) break;
+    for(const t of E.tiles){ const v0=E.r0-P.off, v1=v0+t.len, l0=t.lane+du, l1=t.lane+1-du, lm=t.lane+.5;
+      if(t.hit&&t.len===1){ const a=Math.max(0,1-(now-t.hit)/260); c.fillStyle=`rgba(27,36,33,${(.12+.5*a).toFixed(2)})`; quad(l0,l1,v0+.02,v1-.02,0); c.fill(); continue; }
+      // a turning tile: one outline that runs up its lane, slants across, and goes on in the new lane
+      const bent=(ins,dv)=>{ const A=t.lane, B=t.tu.to, a=v0+t.tu.at, b=a+1, pts=[[A+ins,v0+dv],[A+ins,a],[B+ins,b],[B+ins,v1-dv],[B+1-ins,v1-dv],[B+1-ins,b],[A+1-ins,a],[A+1-ins,v0+dv]];
+        c.beginPath(); pts.forEach(([l,v],i)=>i?c.lineTo(X(l,v),Y(v)):c.moveTo(X(l,v),Y(v))); c.closePath(); };
+      const path=(d0,d1)=>{ c.beginPath(); for(let d=d0,i=0;;d=Math.min(d1,d+.1),i++){ const v=v0+d; if(i) c.lineTo(X(plzPianoLc(t,d),v),Y(v)); else c.moveTo(X(plzPianoLc(t,d),v),Y(v)); if(d>=d1) break; } };
+      c.fillStyle=t.ok?"rgba(27,36,33,.35)":"#1B2421"; if(t.tu) bent(du,.02); else quad(l0,l1,v0+.02,v1-.02,10); c.fill();
       if(t.len>1){ // long tile: a coloured bar fills up while you hold it
-        const p=t.ok?1:t.hit?Math.min(1,Math.max(0,(P.off+(t.fy||0)-E.r0)/t.len)):0; c.fillStyle=col; c.globalAlpha=.9; rr(x+lw/2-5,y+h-6-(h-12)*p,10,(h-12)*p,5); c.fill(); c.globalAlpha=1;
-        c.fillStyle="rgba(255,255,255,.75)"; c.beginPath(); c.arc(x+lw/2,y+h-26,9,0,7); c.fill(); c.strokeStyle="rgba(255,255,255,.35)"; c.lineWidth=3; c.beginPath(); c.moveTo(x+lw/2,y+h-40); c.lineTo(x+lw/2,y+16); c.stroke(); }
-      else { c.fillStyle=col; c.fillRect(x+3,y+h-12,lw-6,6); }
-      if(E.tiles.length>1&&!t.hit){ c.strokeStyle=col; c.lineWidth=3; rr(x+6,y+6,lw-12,h-12,8); c.stroke(); }
-      if(!P.on&&E===P.ev[0]){ c.fillStyle="#fff"; c.font="800 18px system-ui,sans-serif"; c.textAlign="center"; c.textBaseline="middle"; c.fillText(T("plzPianoGo"),x+lw/2,y+h/2); } } }
-  if(P.flash){ const f=P.flash, y=H-(f.y-P.off+1)*rh; c.fillStyle="rgba(229,72,77,.45)"; c.fillRect(f.lane*lw+3,y+3,lw-6,rh-6); } }
-function plzPianoEnd(P){ P.over=true; P.holds={}; const R=ROOM, g=game(), best=g.plzPiano||0, nb=P.score>best; if(nb){ g.plzPiano=P.score; saveGame(); } sfx(nb?"win":"lose");
+        const p=t.ok?1:t.hit?Math.min(1,Math.max(0,(P.off+(t.fy||0)-E.r0)/t.len)):0, bw=5/lw;
+        if(p>0){ c.globalAlpha=.9; if(t.tu){ c.strokeStyle=col; c.lineCap="round"; c.lineWidth=10*pj.sc(v0+t.len*p); path(.1,.06+(t.len-.12)*p); c.stroke(); c.lineCap="butt"; } else { c.fillStyle=col; quad(lm-bw,lm+bw,v0+.06,v0+.06+(t.len-.12)*p,5); c.fill(); } c.globalAlpha=1; }
+        const cv0=v0+.28, s0=pj.sc(cv0); c.fillStyle="rgba(255,255,255,.75)"; c.beginPath(); c.arc(X(lm,cv0),Y(cv0),9*s0,0,7); c.fill();
+        c.strokeStyle=t.tu?"rgba(255,255,255,.6)":"rgba(255,255,255,.35)"; c.lineWidth=3*s0; c.lineJoin="round"; path(.42,t.len-.17); c.stroke(); }
+      else { c.fillStyle=col; quad(l0,l1,v0+.03,v0+.03+6/(H/RV)*(pj.flat?1:1.15),0); c.fill(); }
+      if((E.tiles.length>1||t.tu)&&!t.hit){ c.strokeStyle=col; c.lineWidth=3*pj.sc(v0); if(t.tu) bent(2*du,.05); else quad(l0+du,l1-du,v0+.05,v1-.05,8); c.stroke(); }
+      if(!P.on&&E===P.ev[0]){ const vm=(v0+v1)/2; c.fillStyle="#fff"; const tw=(X(l1,vm)-X(l0,vm))-10, gs=T("plzPianoGo"); let fz=Math.round(18*pj.sc(vm)); c.font=`800 ${fz}px system-ui,sans-serif`; const fit=t=>Math.min(fz,Math.floor(fz*tw/c.measureText(t).width)); c.textAlign="center"; c.textBaseline="middle";
+        if(fit(gs)>=13){ c.font=`800 ${fit(gs)}px system-ui,sans-serif`; c.fillText(gs,X(lm,vm),Y(vm)); }
+        else { const cut=gs.includes(" ")?gs.lastIndexOf(" ",Math.ceil(gs.length/2)+1):Math.ceil(gs.length/2), a1=gs.slice(0,cut>0?cut:Math.ceil(gs.length/2)).trim(), a2=gs.slice(a1.length).trim(), f2=Math.max(10,Math.min(fit(a1),fit(a2)));
+          c.font=`800 ${f2}px system-ui,sans-serif`; c.fillText(a1,X(lm,vm),Y(vm)-f2*.6); c.fillText(a2,X(lm,vm),Y(vm)+f2*.6); } } } }
+  if(!pj.flat){ const g=c.createLinearGradient(0,0,0,H*.3); g.addColorStop(0,"rgba(42,54,50,.85)"); g.addColorStop(1,"rgba(42,54,50,0)"); c.fillStyle=g; c.fillRect(0,0,W,H*.3); }
+  if(P.flash){ const f=P.flash, v0=f.y-P.off; c.fillStyle="rgba(229,72,77,.45)"; quad(f.lane+du,f.lane+1-du,v0+.02,v0+.98,0); c.fill(); } }
+function plzPianoEnd(P){ P.over=true; P.holds={}; const R=ROOM, g=game(), best=plzPianoBest(P.tk), nb=P.score>best; if(nb){ g.plzPB[P.tk]=P.score; saveGame(); } sfx(nb?"win":"lose");
   plzSay(R.me,`🎹 ${P.score}`); plzSend(false,{b:`🎹 ${P.score}`, bt:Date.now()}); plzPianoTopSave(P.tk,P.score);
   const o=P.el.querySelector(".pz-pio"); o.hidden=false; o.innerHTML=`<b>${P.score}</b><small>${nb&&P.score?T("plzPianoNew"):T("plzPianoBest",{n:Math.max(best,P.score)})}</small><div class="row"><button class="btn" data-pz="pianore">🔁 ${T("plzPianoAgain")}</button><button class="btn ghost" data-pz="pianox">${T("plzBack")}</button></div>`; }
 function plzPianoAgain(){ plzPianoClose(); plzPianoOpen(); }
@@ -13395,6 +13509,18 @@ Object.assign(STR.hi,{"plzSong_pzRain":"बरसात का दिन","plzSo
 Object.assign(STR.es,{"plzSong_pzRain":"Día de lluvia","plzSong_pzSea":"Brisa marina","plzSong_pzSamba":"Samba de carnaval","plzSong_pzReel":"Reel irlandés"});
 Object.assign(STR.ja,{"plzSong_pzRain":"雨の日","plzSong_pzSea":"海風の舟歌","plzSong_pzSamba":"カーニバル・サンバ","plzSong_pzReel":"アイリッシュ・リール"});
 Object.assign(STR.ko,{"plzSong_pzRain":"비 오는 날","plzSong_pzSea":"바닷바람","plzSong_pzSamba":"카니발 삼바","plzSong_pzReel":"아일랜드 릴"});
+Object.assign(STR.zh,{"plzSong_pzHall":"山魔王的宮殿"});
+Object.assign(STR.en,{"plzSong_pzHall":"In the Hall of the Mountain King"});
+Object.assign(STR.hi,{"plzSong_pzHall":"पहाड़ी राजा का महल"});
+Object.assign(STR.es,{"plzSong_pzHall":"En la gruta del rey de la montaña"});
+Object.assign(STR.ja,{"plzSong_pzHall":"山の魔王の宮殿にて"});
+Object.assign(STR.ko,{"plzSong_pzHall":"산속 마왕의 궁전에서"});
+Object.assign(STR.zh,{"plzSong_pzTwinkle":"小星星","plzSong_pzOde":"快樂頌","plzSong_pzElise":"給愛麗絲","plzSong_pzTurk":"土耳其進行曲","plzSong_pzSilent":"平安夜","plzSong_pzJingle":"聖誕鈴聲","plzSong_pzWish":"祝你聖誕快樂","plzSong_pzCarol":"鐘聲頌"});
+Object.assign(STR.en,{"plzSong_pzTwinkle":"Twinkle, Twinkle","plzSong_pzOde":"Ode to Joy","plzSong_pzElise":"Für Elise","plzSong_pzTurk":"Turkish March","plzSong_pzSilent":"Silent Night","plzSong_pzJingle":"Jingle Bells","plzSong_pzWish":"We Wish You a Merry Christmas","plzSong_pzCarol":"Carol of the Bells"});
+Object.assign(STR.hi,{"plzSong_pzTwinkle":"ट्विंकल ट्विंकल","plzSong_pzOde":"आनंद का गीत","plzSong_pzElise":"फ़्यूर एलीज़","plzSong_pzTurk":"तुर्की मार्च","plzSong_pzSilent":"साइलेंट नाइट","plzSong_pzJingle":"जिंगल बेल्स","plzSong_pzWish":"मेरी क्रिसमस गीत","plzSong_pzCarol":"घंटियों का गीत"});
+Object.assign(STR.es,{"plzSong_pzTwinkle":"Estrellita","plzSong_pzOde":"Himno de la alegría","plzSong_pzElise":"Para Elisa","plzSong_pzTurk":"Marcha turca","plzSong_pzSilent":"Noche de paz","plzSong_pzJingle":"Cascabel","plzSong_pzWish":"Feliz Navidad (We Wish You)","plzSong_pzCarol":"Villancico de las campanas"});
+Object.assign(STR.ja,{"plzSong_pzTwinkle":"きらきら星","plzSong_pzOde":"歓喜の歌","plzSong_pzElise":"エリーゼのために","plzSong_pzTurk":"トルコ行進曲","plzSong_pzSilent":"きよしこの夜","plzSong_pzJingle":"ジングルベル","plzSong_pzWish":"おめでとうクリスマス","plzSong_pzCarol":"キャロル・オブ・ザ・ベル"});
+Object.assign(STR.ko,{"plzSong_pzTwinkle":"반짝반짝 작은 별","plzSong_pzOde":"환희의 송가","plzSong_pzElise":"엘리제를 위하여","plzSong_pzTurk":"터키 행진곡","plzSong_pzSilent":"고요한 밤","plzSong_pzJingle":"징글벨","plzSong_pzWish":"우리 모두 즐거운 성탄","plzSong_pzCarol":"캐롤 오브 더 벨"});
 Object.assign(STR.zh,{"plzSpot_news": "拿書", "plzNewsT": "閱讀角", "plzNewsSub": "挑一本書，你會走到旁邊的椅子坐下來看。已讀 {n}/{t} 篇", "plzNewsAll": "全部", "plzNewsList": "所有故事", "plzNewsTip": "點任何單字看意思，🔊 朗讀這一段", "plzNewsFin": "讀完了", "plzNewsDone": "已讀完", "plzZd2_pond": "下水游泳、閱讀角看愛爾蘭小故事", "plzNewsSub2": "換一本來看。已讀 {n}/{t} 篇", "plzNewsClose": "闔上書", "plzSpot_seat": "拿書坐這裡"});
 Object.assign(STR.en,{"plzSpot_news": "Take a book", "plzNewsT": "Reading corner", "plzNewsSub": "Pick a book and you'll sit down in a chair to read it. Read {n}/{t}", "plzNewsAll": "All", "plzNewsList": "All stories", "plzNewsTip": "Tap any word for its meaning, 🔊 reads the paragraph", "plzNewsFin": "Finished", "plzNewsDone": "Read", "plzZd2_pond": "Go for a swim, read Irish stories in the reading corner", "plzNewsSub2": "Pick another book. Read {n}/{t}", "plzNewsClose": "Close book", "plzSpot_seat": "Take a book, sit here"});
 Object.assign(STR.hi,{"plzSpot_news": "किताब लो", "plzNewsT": "पढ़ने का कोना", "plzNewsSub": "एक किताब चुनो, तुम कुर्सी पर बैठकर पढ़ोगे। पढ़ीं {n}/{t}", "plzNewsAll": "सभी", "plzNewsList": "सभी कहानियाँ", "plzNewsTip": "किसी भी शब्द पर टैप करें, 🔊 पैराग्राफ़ पढ़ता है", "plzNewsFin": "पढ़ लिया", "plzNewsDone": "पढ़ी गई", "plzZd2_pond": "तैरो, पढ़ने के कोने में आयरिश कहानियाँ पढ़ो", "plzNewsSub2": "दूसरी किताब चुनो। पढ़ीं {n}/{t}", "plzNewsClose": "किताब बंद करो", "plzSpot_seat": "किताब लो, यहाँ बैठो"});
