@@ -88,7 +88,7 @@
      "Employers have agreed to give women five days' leave voluntarily until a law is passed."
     ],
     "a": 2,
-    "exp": "The passage says the Cabinet \"approved proposals\" for \"five days of paid leave\" after a miscarriage \"before 23 weeks\", that the proposals \"do not at present extend to the woman's partner\", and that \"Until its enactment\" women will \"continue to lack any statutory right to leave\". Partners are excluded (A), nothing removes existing maternity leave after 23 weeks (B), and no voluntary employer scheme is mentioned (D)."
+    "exp": "The passage says the Cabinet \"approved proposals\" for \"five days of paid leave\" after a miscarriage \"before 23 weeks\", that the proposals \"do not at present extend to the woman's partner\", and that \"Until its enactment\" women will \"continue to lack a specific statutory right to leave\". Partners are excluded (A), nothing removes existing maternity leave after 23 weeks (B), and no voluntary employer scheme is mentioned (D)."
    },
    {
     "type": "infer",
@@ -112,7 +112,7 @@
      "To explain the gap in current employment protection that the proposal is meant to fill."
     ],
     "a": 3,
-    "exp": "The second paragraph states that maternity leave is \"available only in cases of pregnancy loss after 23 weeks\", so women who miscarry earlier \"have no statutory entitlement to leave\", and the legislation is \"intended to address a significant deficiency in employment protection\". Certification (A) and the timetable (C) appear in later paragraphs, and the paragraph does not criticise any delay (B)."
+    "exp": "The second paragraph states that maternity leave is \"available only in cases of pregnancy loss at 23 weeks or later\", so women who miscarry earlier \"have no specific statutory entitlement to leave\", and the legislation is \"intended to address a significant deficiency in employment protection\". Certification (A) and the timetable (C) appear in later paragraphs, and the paragraph does not criticise any delay (B)."
    }
   ],
   "2026-12-09-4": [
@@ -135,10 +135,10 @@
      "Ireland has rejected the directive and will not apply it.",
      "The directive was the reason mandatory reporting began in 2022.",
      "Ireland had not completed the legal steps required by the directive when the deadline passed.",
-     "Most EU member states also failed to meet the deadline."
+     "Every other EU member state also failed to meet the deadline."
     ],
     "a": 2,
-    "exp": "Ireland \"failed to transpose the EU Pay Transparency Directive by the deadline of June 2026\", meaning it had not turned the directive into national law in time. Missing a deadline is not the same as rejecting it (A), no link to the 2022 reporting rules is stated (B), and 22 states is not shown to be most of the EU in the passage (D)."
+    "exp": "Ireland \"failed to transpose the EU Pay Transparency Directive by the deadline of June 2026\", meaning it had not turned the directive into national law in time. Missing a deadline is not the same as rejecting it (A), no link to the 2022 reporting rules is stated (B), and only 22 member states missed it, so not every other state did (D)."
    },
    {
     "type": "purpose",
@@ -176,7 +176,7 @@
      "The ballot will have to be repeated because it was secret."
     ],
     "a": 2,
-    "exp": "Siegmund received 44 votes, which \"exceeded the AfD's own representation by five seats\", so at least five votes came from outside the AfD, though \"it remains unclear which members of other parties supported him\". This rules out A; the AfD has only 39 seats, not a majority of 83 (B); and nothing suggests a repeat vote (D)."
+    "exp": "Siegmund received 44 votes, which was \"five more votes than the AfD had seats\", so at least five votes came from outside the AfD, though \"it remains unclear which members of other parties supported him\". This rules out A; the AfD has only 39 seats, not a majority of 83 (B); and nothing suggests a repeat vote (D)."
    },
    {
     "type": "purpose",
