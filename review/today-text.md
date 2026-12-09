@@ -9,7 +9,7 @@ file: articles/2026-12-09.json
 Government Approves Tougher Citizenship Rules: Eight Years' Residence and Language Test
 
 ## summaries
-- summaryEn: People will need to live in Ireland for eight years and pass tests to become citizens.
+- summaryEn: Under a new bill, most people would need to live in Ireland for eight years and pass tests to apply for citizenship.
 - summaryZh: 政府通過入籍新規：須住滿八年並通過語言與公民測驗
 - summaryJa: 政府が国籍取得の新ルールを承認：8年の居住と語学・公民テストが必要に。
 - summaryKo: 정부가 새 시민권 규정을 승인: 8년 거주와 언어·시민 시험이 필요해진다.
@@ -33,8 +33,8 @@ A2 P2 S2: The new law will make this eight years.
     zh: 新法律會把這個期限改成八年。
 A2 P3 S1: People will also need to pass two new tests.
     zh: 人們還需要通過兩項新的測驗。
-A2 P3 S2: One is a language test in English or Irish.
-    zh: 一項是英語或愛爾蘭語的語言測驗。
+A2 P3 S2: One is a language test in English, Irish or Irish Sign Language.
+    zh: 一項是英語、愛爾蘭語或愛爾蘭手語的語言測驗。
 A2 P3 S3: The other is a test about Irish life, society and politics.
     zh: 另一項是關於愛爾蘭生活、社會和政治的測驗。
 A2 P4 S1: People must not owe money to the State.
@@ -61,8 +61,8 @@ B1 P2 S3: People who are already living here and are close to the five-year mark
     zh: 已經住在這裡、快要滿五年的人，預計不會得到例外處理。
 B1 P3 S1: Applicants will also have to pass a language test.
     zh: 申請人還必須通過語言測驗。
-B1 P3 S2: They can show they speak English, Irish or Irish Sign Language well.
-    zh: 他們可以證明自己能說好英語、愛爾蘭語或愛爾蘭手語。
+B1 P3 S2: They can show they can use English, Irish or Irish Sign Language well.
+    zh: 他們可以證明自己能熟練使用英語、愛爾蘭語或愛爾蘭手語。
 B1 P3 S3: There will be a new test on Irish civics, too, which covers society and politics.
     zh: 另外還會有一項新的愛爾蘭公民知識測驗，內容涵蓋社會和政治。
 B1 P4 S1: Other conditions are also changing.
@@ -117,8 +117,8 @@ C1 P2 S1: The centrepiece of the Irish Nationality and Citizenship (Amendment) B
     zh: 《2026年愛爾蘭國籍與公民身分（修正）法案》的核心，是把合格居住期從五年延長到八年。
 C1 P2 S2: Crucially, no grandfather clause is anticipated, so long-term residents who are within touching distance of the current threshold are unlikely to be spared.
     zh: 關鍵在於，預計不會有祖父條款，因此即將達到現行門檻的長期居民也不太可能倖免。
-C1 P3 S1: Prospective citizens will also have to demonstrate proficiency in English, Irish or Irish Sign Language and sit a civics test on Irish society and politics.
-    zh: 準公民也必須證明自己精通英語、愛爾蘭語或愛爾蘭手語，並參加關於愛爾蘭社會和政治的公民測驗。
+C1 P3 S1: Prospective citizens will also have to demonstrate proficiency in English, Irish or Irish Sign Language and pass a civics test on Irish society and politics.
+    zh: 準公民也必須證明自己精通英語、愛爾蘭語或愛爾蘭手語，並通過關於愛爾蘭社會和政治的公民測驗。
 C1 P3 S2: On top of that, they must be financially self-sufficient and free of any outstanding debts or fines owed to the State.
     zh: 除此之外，他們必須在經濟上自給自足，且沒有積欠國家任何債務或罰款。
 C1 P4 S1: Moreover, the legislation spells out explicit grounds on which naturalised citizenship may be revoked, namely where a person poses a threat to national security or to other essential interests of the State.
@@ -215,8 +215,8 @@ A2 P3 S1: Councils will also get more money to spend.
     zh: 地方議會也會有更多錢可以花。
 A2 P3 S2: From next year, they can borrow more.
     zh: 從明年開始，他們可以借更多錢。
-A2 P3 S3: They could spend over €300 million a year.
-    zh: 他們每年可以花超過3億歐元。
+A2 P3 S3: Together, they could spend over €300 million a year.
+    zh: 他們每年合計可以花超過3億歐元。
 A2 P4 S1: New numbers show fewer homes got planning permission this summer.
     zh: 新的數字顯示，今年夏天獲得建築許可的房屋變少了。
 A2 P4 S2: In Dublin, the number fell by about a quarter.
@@ -265,8 +265,8 @@ B2 P2 S3: In addition, rules requiring infrastructure to be in place before buil
     zh: 此外，要求基礎設施到位後才能開工的規定將暫停最多兩年。
 B2 P3 S1: Councils will also gain greater financial flexibility.
     zh: 地方議會也將獲得更大的財務彈性。
-B2 P3 S2: From next year, a new framework will replace strict rules introduced after the financial crash, allowing local authorities to spend over €300 million a year from reserves or borrowing, compared with a borrowing limit of €110 million this year.
-    zh: 從明年起，新的框架將取代金融危機後實施的嚴格規定，讓地方政府每年可從儲備金或借款中花費超過3億歐元，而今年的借款上限是1.1億歐元。
+B2 P3 S2: From next year, a new framework will replace strict rules introduced after the financial crash, allowing local authorities collectively to spend over €300 million a year from reserves or borrowing, compared with a borrowing limit of €110 million this year.
+    zh: 從明年起，新的框架將取代金融危機後實施的嚴格規定，讓全國地方政府每年合計可從儲備金或借款中花費超過3億歐元，而今年的借款上限是1.1億歐元。
 B2 P4 S1: The changes come as Central Statistics Office figures showed that 10,720 homes were granted planning permission between July and September, down 3.8% on the same period last year.
     zh: 這些改變推出之際，中央統計局的數據顯示，7月到9月間有10,720戶住宅獲得建築許可，比去年同期減少3.8%。
 B2 P4 S2: Dublin recorded the steepest fall, at 26.6%.
@@ -285,8 +285,8 @@ C1 P2 S3: Furthermore, constraints that oblige developers to wait for infrastruc
     zh: 此外，迫使開發商等待基礎設施分階段到位的限制，將取消最多兩年。
 C1 P3 S1: Meanwhile, the stringent post-crash rules that have hamstrung council finances are being scrapped.
     zh: 與此同時，長期束縛地方議會財政的金融危機後嚴格規定即將廢除。
-C1 P3 S2: From next year, local authorities will be able to draw on reserves or borrowing to spend in excess of €300 million annually, dwarfing this year's €110 million cap.
-    zh: 從明年起，地方政府每年可動用儲備金或借款支出超過3億歐元，遠遠超過今年1.1億歐元的上限。
+C1 P3 S2: From next year, local authorities will be able to draw on reserves or borrowing to spend in excess of €300 million annually, compared with this year's €110 million borrowing cap.
+    zh: 從明年起，地方政府每年可動用儲備金或借款支出超過3億歐元，而今年的借款上限為1.1億歐元。
 C1 P4 S1: The announcement coincided with Central Statistics Office data revealing that planning permission was granted for 10,720 homes in the third quarter, a 3.8% dip year on year, with Dublin bearing the brunt of a 26.6% slump.
     zh: 這項宣布恰逢中央統計局公布數據，顯示第三季有10,720戶住宅獲得建築許可，年減3.8%，其中都柏林首當其衝，大跌26.6%。
 C1 P5 S1: Even so, approvals for the year to date are up 15.9%, and Mr Browne acknowledged that the real test lies in converting permissions into homes.
@@ -358,14 +358,14 @@ A2 P1 S1: Women in Ireland who lose a baby early in pregnancy will get paid time
     zh: 在愛爾蘭，懷孕早期失去寶寶的女性將可以請有薪假。
 A2 P1 S2: The Government agreed the plan on Tuesday.
     zh: 政府在星期二同意了這項計畫。
-A2 P2 S1: Losing a baby before birth is called a miscarriage.
-    zh: 在出生前失去寶寶叫做流產。
-A2 P2 S2: Under the new law, women will get five days of paid leave after a miscarriage before 23 weeks.
-    zh: 根據新法律，在23週前流產的女性可以得到五天有薪假。
-A2 P3 S1: Now, there is only leave for losses after 23 weeks.
-    zh: 目前，只有23週以後的流產才有假可請。
-A2 P3 S2: There is no leave for earlier losses.
-    zh: 更早的流產沒有任何假。
+A2 P2 S1: Losing a baby early in pregnancy is called a miscarriage.
+    zh: 在懷孕早期失去寶寶叫做流產。
+A2 P2 S2: Under the planned law, women will get five days of paid leave after a miscarriage before 23 weeks.
+    zh: 根據計畫中的新法律，在23週前流產的女性可以得到五天有薪假。
+A2 P3 S1: Now, there is only leave for losses at 23 weeks or later.
+    zh: 目前，只有23週或之後的流產才有假可請。
+A2 P3 S2: There is no special leave for earlier losses.
+    zh: 更早的流產沒有專門的假。
 A2 P4 S1: A doctor must confirm the miscarriage.
     zh: 流產必須由醫生確認。
 A2 P4 S2: It does not matter how early the miscarriage happens.
@@ -384,8 +384,8 @@ B1 P1 S1: Women who have a miscarriage early in pregnancy are set to get paid le
     zh: 根據政府在星期二通過的計畫，懷孕早期流產的女性將可以請有薪假。
 B1 P2 S1: The new law would give five days of paid leave to women who lose a pregnancy before 23 weeks.
     zh: 新法律將給予在23週前失去胎兒的女性五天有薪假。
-B1 P2 S2: At the moment, maternity leave is only available after a loss at 23 weeks or later, and there is no leave at all for earlier losses.
-    zh: 目前，只有在23週或之後流產才能請產假，更早的流產則完全沒有假。
+B1 P2 S2: At the moment, maternity leave is only available after a loss at 23 weeks or later, and there is no special leave for earlier losses.
+    zh: 目前，只有在23週或之後流產才能請產假，更早的流產則沒有專門的假。
 B1 P3 S1: There will be no limit on how early in the pregnancy the miscarriage happens.
     zh: 流產發生在懷孕多早的階段都沒有限制。
 B1 P3 S2: This means that very early losses will also be covered.
@@ -400,14 +400,14 @@ B1 P5 S1: The law has been given priority, which means it will be written quickl
     zh: 這項法律已被列為優先，代表它會被快速起草。
 B1 P5 S2: Enterprise Minister Peter Burke hopes to bring it to the Oireachtas early next year.
     zh: 企業部長彼得·伯克希望在明年初把它提交國會。
-B1 P5 S3: Until then, women who miscarry early have no right to leave.
-    zh: 在那之前，早期流產的女性沒有請假的權利。
+B1 P5 S3: Until then, women who miscarry early have no special right to leave.
+    zh: 在那之前，早期流產的女性沒有專門的請假權利。
 
 ## level B2
 B2 P1 S1: Women who suffer a miscarriage before 23 weeks of pregnancy are set to receive five days of paid leave from work, under proposals approved by the Cabinet on Tuesday.
     zh: 根據內閣在星期二通過的提案，懷孕23週前流產的女性將可獲得五天有薪假。
-B2 P2 S1: Currently, maternity leave applies only to pregnancy losses that occur after 23 weeks, and there is no statutory leave of any kind for earlier miscarriages.
-    zh: 目前，產假只適用於23週後發生的流產，更早的流產則沒有任何法定假期。
+B2 P2 S1: Currently, maternity leave applies only to pregnancy losses that occur at 23 weeks or later, and there is no specific statutory leave for earlier miscarriages.
+    zh: 目前，產假只適用於23週或之後發生的流產，更早的流產則沒有專門的法定假期。
 B2 P2 S2: The new entitlement would close that gap.
     zh: 這項新權利將填補這個缺口。
 B2 P3 S1: There will be no minimum point in the pregnancy for the leave to apply, but the miscarriage will need to be certified by a doctor.
@@ -420,14 +420,14 @@ B2 P4 S2: The Government says it is taking an 'incremental approach' to introduc
     zh: 政府說，它在推出這項新權利時採取「漸進式做法」，而不是一次全部推出。
 B2 P5 S1: The legislation has been approved for priority drafting, and Enterprise Minister Peter Burke hopes to introduce it early next year.
     zh: 這項立法已獲准優先起草，企業部長彼得·伯克希望在明年初提出。
-B2 P5 S2: Until it becomes law, women who miscarry before 23 weeks will continue to have no legal right to time off.
-    zh: 在它成為法律之前，23週前流產的女性仍然沒有請假的法定權利。
+B2 P5 S2: Until it becomes law, women who miscarry before 23 weeks will continue to have no specific legal right to pregnancy-loss leave.
+    zh: 在它成為法律之前，23週前流產的女性仍然沒有專門的流產假法定權利。
 
 ## level C1
 C1 P1 S1: Women who endure a miscarriage before the 23-week mark are poised to be granted five days' paid leave, after the Cabinet gave its blessing to the proposals on Tuesday.
     zh: 內閣在星期二批准相關提案後，在23週前經歷流產的女性即將獲得五天有薪假。
-C1 P2 S1: As things stand, maternity leave kicks in only for losses beyond 23 weeks, leaving those who miscarry earlier with no statutory entitlement whatsoever.
-    zh: 就目前而言，產假只在23週以後的流產才會生效，使更早流產的女性完全沒有任何法定權利。
+C1 P2 S1: As things stand, maternity leave kicks in only for losses at 23 weeks or later, leaving those who miscarry earlier without any specific statutory entitlement to leave.
+    zh: 就目前而言，產假只在23週或之後的流產才會生效，使更早流產的女性沒有任何專門的法定請假權利。
 C1 P2 S2: The reform is intended to plug that glaring gap.
     zh: 這項改革旨在填補這個明顯的缺口。
 C1 P3 S1: Notably, the leave will apply regardless of how early in the pregnancy the loss occurs, although it must be certified by a doctor.
@@ -446,8 +446,8 @@ C1 P5 S2: Until then, women who miscarry early will remain without any guarantee
 ## level IELTS
 IELTS P1 S1: The Cabinet has approved proposals under which women who experience a miscarriage before 23 weeks of pregnancy would be entitled to five days of paid leave.
     zh: 內閣已通過提案，根據提案，懷孕23週前流產的女性將有權享有五天有薪假。
-IELTS P2 S1: Under the existing framework, maternity leave is available only in cases of pregnancy loss after 23 weeks; consequently, women who miscarry earlier currently have no statutory entitlement to leave.
-    zh: 在現行制度下，產假只適用於23週後流產的情況；因此，更早流產的女性目前沒有法定的請假權利。
+IELTS P2 S1: Under the existing framework, maternity leave is available only in cases of pregnancy loss at 23 weeks or later; consequently, women who miscarry earlier currently have no specific statutory entitlement to leave.
+    zh: 在現行制度下，產假只適用於23週或之後流產的情況；因此，更早流產的女性目前沒有專門的法定請假權利。
 IELTS P2 S2: The proposed legislation is therefore intended to address a significant deficiency in employment protection.
     zh: 因此，這項擬議的立法旨在彌補就業保障上的重大缺陷。
 IELTS P3 S1: The entitlement would not be contingent upon the stage of pregnancy at which the loss occurs, although certification by a medical practitioner would be required.
@@ -458,8 +458,8 @@ IELTS P4 S1: Nevertheless, the proposals do not at present extend to the woman's
     zh: 然而，這些提案目前並未延伸到女性的伴侶，政府將此解釋為實施這項新權利的「漸進式做法」。
 IELTS P5 S1: The legislation has been approved for priority drafting, and the Minister for Enterprise, Peter Burke, anticipates that it will be introduced early next year.
     zh: 這項立法已獲准優先起草，企業部長彼得·伯克預計將在明年初提出。
-IELTS P5 S2: Until its enactment, women who miscarry before 23 weeks will continue to lack any statutory right to leave.
-    zh: 在立法通過之前，23週前流產的女性仍將缺乏任何法定的請假權利。
+IELTS P5 S2: Until its enactment, women who miscarry before 23 weeks will continue to lack a specific statutory right to leave.
+    zh: 在立法通過之前，23週前流產的女性仍將缺乏專門的法定請假權利。
 
 ## reading questions (file reason/2026-12-09.json)
 Q1 [main]: What is the main idea of the passage?
@@ -467,7 +467,7 @@ Q1 [main]: What is the main idea of the passage?
    B. Women who miscarry after 23 weeks will lose their right to maternity leave.
    C. The Cabinet has approved five days' paid leave for women who miscarry before 23 weeks, though the law is not yet in force and does not cover partners.  <- answer
    D. Employers have agreed to give women five days' leave voluntarily until a law is passed.
-   explanation: The passage says the Cabinet "approved proposals" for "five days of paid leave" after a miscarriage "before 23 weeks", that the proposals "do not at present extend to the woman's partner", and that "Until its enactment" women will "continue to lack any statutory right to leave". Partners are excluded (A), nothing removes existing maternity leave after 23 weeks (B), and no voluntary employer scheme is mentioned (D).
+   explanation: The passage says the Cabinet "approved proposals" for "five days of paid leave" after a miscarriage "before 23 weeks", that the proposals "do not at present extend to the woman's partner", and that "Until its enactment" women will "continue to lack a specific statutory right to leave". Partners are excluded (A), nothing removes existing maternity leave after 23 weeks (B), and no voluntary employer scheme is mentioned (D).
 Q2 [infer]: What can be inferred from the Government's description of its policy as an 'incremental approach'?
    A. The right to leave may be extended to partners at a later stage.  <- answer
    B. The five days of leave will be increased gradually each year.
@@ -479,7 +479,7 @@ Q3 [purpose]: What is the main purpose of the second paragraph?
    B. To criticise the Government for delaying the legislation.
    C. To explain when the Minister expects the law to be introduced.
    D. To explain the gap in current employment protection that the proposal is meant to fill.  <- answer
-   explanation: The second paragraph states that maternity leave is "available only in cases of pregnancy loss after 23 weeks", so women who miscarry earlier "have no statutory entitlement to leave", and the legislation is "intended to address a significant deficiency in employment protection". Certification (A) and the timetable (C) appear in later paragraphs, and the paragraph does not criticise any delay (B).
+   explanation: The second paragraph states that maternity leave is "available only in cases of pregnancy loss at 23 weeks or later", so women who miscarry earlier "have no specific statutory entitlement to leave", and the legislation is "intended to address a significant deficiency in employment protection". Certification (A) and the timetable (C) appear in later paragraphs, and the paragraph does not criticise any delay (B).
 
 
 # 2026-12-09-4  (Ireland national)
@@ -547,8 +547,8 @@ B1 P3 S3: This shows that many senior jobs still go mostly to men.
     zh: 這顯示許多高階職位仍然大多由男性擔任。
 B1 P4 S1: The study used more than 4,000 reports from employers, collected by the website PayGap.ie, as well as official figures.
     zh: 這項研究使用了網站PayGap.ie收集的4,000多份雇主報告，以及官方數據。
-B1 P4 S2: Since 2022, companies with 50 or more workers must publish their gender pay gap.
-    zh: 自2022年起，有50名以上員工的公司必須公布其性別薪資差距。
+B1 P4 S2: Reporting began in 2022, and now companies with 50 or more workers must publish their gender pay gap.
+    zh: 這項申報從2022年開始，現在有50名以上員工的公司都必須公布其性別薪資差距。
 B1 P4 S3: The deadline for this year's reports was the end of November.
     zh: 今年報告的截止日期是11月底。
 B1 P5 S1: The EU has also passed a law to make pay more transparent.
@@ -580,7 +580,7 @@ C1 P1 S1: Women in Ireland pocket €8,755 a year less than their male counterpa
 C1 P2 S1: Close The Gap's State of Pay study puts the median female salary for 2025 at €41,765, against €50,520 for men.
     zh: Close The Gap的《薪資現況》研究估計，2025年女性薪資中位數為41,765歐元，男性則為50,520歐元。
 C1 P2 S2: The resulting 17.3% disparity has not budged since 2023.
-    zh: 由此產生的17.3%差距自2023年以來文風不動。
+    zh: 由此產生的17.3%差距自2023年以來紋風不動。
 C1 P3 S1: The data also lay bare a persistent dearth of women in senior positions.
     zh: 數據也揭露了高階職位長期缺乏女性的情況。
 C1 P3 S2: Women account for 51% of the lowest-paid quarter of jobs yet a mere 40% of the top quarter, and they are under-represented in leadership at three in every four employers.
@@ -621,8 +621,8 @@ Q2 [infer]: What can be inferred about Ireland and the EU Pay Transparency Direc
    A. Ireland has rejected the directive and will not apply it.
    B. The directive was the reason mandatory reporting began in 2022.
    C. Ireland had not completed the legal steps required by the directive when the deadline passed.  <- answer
-   D. Most EU member states also failed to meet the deadline.
-   explanation: Ireland "failed to transpose the EU Pay Transparency Directive by the deadline of June 2026", meaning it had not turned the directive into national law in time. Missing a deadline is not the same as rejecting it (A), no link to the 2022 reporting rules is stated (B), and 22 states is not shown to be most of the EU in the passage (D).
+   D. Every other EU member state also failed to meet the deadline.
+   explanation: Ireland "failed to transpose the EU Pay Transparency Directive by the deadline of June 2026", meaning it had not turned the directive into national law in time. Missing a deadline is not the same as rejecting it (A), no link to the 2022 reporting rules is stated (B), and only 22 member states missed it, so not every other state did (D).
 Q3 [purpose]: Why does the writer mention that women are 51% of employees in the lowest-paid quartile but only 40% in the highest-paid quartile?
    A. To show that women prefer lower-paid jobs.
    B. To illustrate the imbalance in how jobs are distributed, which helps explain the pay gap.  <- answer
@@ -659,8 +659,8 @@ A2 P1 S2: In November, prices were 2.53% higher than one year ago.
     zh: 11月的物價比一年前高了2.53%。
 A2 P1 S3: In October, they were 2.35% higher.
     zh: 10月時則高了2.35%。
-A2 P2 S1: The government says 2% is a warning line.
-    zh: 政府說2%是一條警戒線。
+A2 P2 S1: The central bank says 2% is a warning line.
+    zh: 央行說2%是一條警戒線。
 A2 P2 S2: Prices have been above this line for seven months now.
     zh: 物價已經連續七個月高於這條線。
 A2 P3 S1: Some things went up a lot.
@@ -687,8 +687,8 @@ B1 P1 S1: Prices in Taiwan rose 2.53% in November compared with a year earlier, 
     zh: 根據政府週二公布的數字，台灣11月物價比一年前上漲2.53%。
 B1 P1 S2: This was higher than October's increase of 2.35%.
     zh: 這比10月2.35%的漲幅還高。
-B1 P2 S1: The government treats 2% as an alert line for inflation.
-    zh: 政府把2%視為通膨警戒線。
+B1 P2 S1: The central bank treats 2% as an alert line for inflation.
+    zh: 央行把2%視為通膨警戒線。
 B1 P2 S2: November was the seventh month in a row above that level.
     zh: 11月是連續第七個月高於這個水準。
 B1 P2 S3: Core prices, which leave out fruit, vegetables and energy, also rose 2.31%.
@@ -713,8 +713,8 @@ B1 P5 S2: Several financial companies expect the central bank to raise interest 
 ## level B2
 B2 P1 S1: Taiwan's consumer price index rose 2.53% year on year in November, up from 2.35% in October, the statistics agency said on Tuesday.
     zh: 主計總處週二表示，台灣11月消費者物價指數年增2.53%，高於10月的2.35%。
-B2 P1 S2: It was the seventh straight month that inflation stayed above the 2% level the government regards as an alert line.
-    zh: 這是通膨連續第七個月高於政府視為警戒線的2%。
+B2 P1 S2: It was the seventh straight month that inflation stayed above the 2% level the central bank regards as an alert line.
+    zh: 這是通膨連續第七個月高於央行視為警戒線的2%。
 B2 P2 S1: Core inflation, which strips out fruit, vegetables and energy, came in at 2.31%, suggesting that price pressure is spreading beyond a few volatile items.
     zh: 剔除蔬果和能源的核心通膨為2.31%，顯示物價壓力正擴散到少數波動項目之外。
 B2 P2 S2: From January to November, prices rose 2.04% on average.
@@ -777,8 +777,8 @@ IELTS P4 S1: Eating out has become noticeably more costly, with restaurant price
     zh: 外食明顯變得更貴，餐廳價格上漲3.16%，已連續六個月超過3%。
 IELTS P4 S2: Officials cited rising beef and cooking oil prices together with a shortage of workers, and noted that some vendors intend to raise prices again in December.
     zh: 官員舉出牛肉和食用油價格上漲以及人手短缺為原因，並指出部分攤商打算在12月再次漲價。
-IELTS P5 S1: Although statistics official Tsai Hsiu-hui characterised the pace as moderate and expects little change next month, producer prices have soared by over 20%.
-    zh: 雖然統計官員蔡秀慧形容漲速溫和，並預期下個月變化不大，但躉售物價已飆漲逾20%。
+IELTS P5 S1: Although statistics official Tsai Hsiu-hui characterised the pace as moderate and expects little change in December, producer prices have soared by over 20%.
+    zh: 雖然統計官員蔡秀慧形容漲速溫和，並預期12月變化不大，但躉售物價已飆漲逾20%。
 IELTS P5 S2: Consequently, several financial institutions anticipate that the central bank will raise interest rates at its quarterly meeting next week.
     zh: 因此，數家金融機構預期央行將在下週的季會上升息。
 
@@ -788,7 +788,7 @@ date: 2026-12-09 | rank: 2 | topic: 政治 | main level: B2
 file: articles/2026-12-09-tw-2.json
 
 ## title
-KMT Blocks Bill on Lawmakers' Trips to China After Kinmen Visit Row
+KMT Blocks Bill on Lawmakers' Trips to China After Beijing Trip Row
 
 ## summaries
 - summaryEn: After Chen Yu-jen's disputed trip to Beijing, the KMT again blocked a bill requiring lawmakers to get permission to visit China.
@@ -905,7 +905,7 @@ C1 P5 S1: On Tuesday, however, KMT members of the Procedure Committee kept the b
     zh: 然而週二，國民黨的程序委員會成員以9比8的些微差距讓法案無法排入議程，這已是沈伯洋的提案第154次遭擱置。
 
 ## level IELTS
-IELTS P1 S1: The opposition Kuomintang has once again prevented a bill from reaching the floor of Taiwan's legislature which would require lawmakers to seek official approval before travelling to China.
+IELTS P1 S1: The opposition Kuomintang has once again blocked a bill requiring lawmakers to seek official approval before travelling to China from reaching the floor of Taiwan's legislature.
     zh: 在野的國民黨再次阻止一項法案進入台灣立法院院會，該法案要求立委赴中國前須尋求官方核准。
 IELTS P1 S2: The decision follows widespread criticism of a KMT legislator who met Beijing's senior official responsible for Taiwan policy.
     zh: 此決定是在一名國民黨立委會見北京負責對台政策的高層官員、遭到廣泛批評之後作出的。
@@ -1019,8 +1019,8 @@ B2 P2 S3: A marine wind warning is also in place for waters off northern Taiwan,
     zh: 台灣北部海面也有海上強風特報，雷雨區陣風最高可達10級。
 B2 P3 S1: Localised heavy rain is possible along the Keelung coast, in the mountains around Taipei and in Yilan.
     zh: 基隆沿海、大台北山區和宜蘭可能有局部大雨。
-B2 P3 S2: Keelung faces a 90% chance of rain today, and heavier showers may reach the east and Hualien and Taitung tonight.
-    zh: 基隆今天降雨機率90%，今晚較大陣雨可能擴及東部和花東地區。
+B2 P3 S2: Keelung faces a 90% chance of rain today, and heavier showers may reach the east, including Hualien and Taitung tonight.
+    zh: 基隆今天降雨機率90%，今晚較大陣雨可能擴及東部，包括花蓮和台東。
 B2 P4 S1: Temperatures are sliding.
     zh: 氣溫正在下滑。
 B2 P4 S2: Northern highs of 23 to 25 degrees today will fall to around 20 or 21 degrees in Taipei on Thursday, and lows could dip to about 16 degrees by next Monday.

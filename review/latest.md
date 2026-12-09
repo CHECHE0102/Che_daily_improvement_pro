@@ -14,7 +14,7 @@ Paths are files on the main branch of GitHub repo CHECHE0102/Che_daily_improveme
   - review/2026-12-09/2026-12-09-4.md
 - 2026-12-09-tw-1 (region TW, 經濟): Taiwan's Prices Rise 2.53% as Inflation Stays Above Alert Line
   - review/2026-12-09/2026-12-09-tw-1.md
-- 2026-12-09-tw-2 (region TW, 政治): KMT Blocks Bill on Lawmakers' Trips to China After Kinmen Visit Row
+- 2026-12-09-tw-2 (region TW, 政治): KMT Blocks Bill on Lawmakers' Trips to China After Beijing Trip Row
   - review/2026-12-09/2026-12-09-tw-2.md
 - 2026-12-09-tw-3 (region TW, 環境): Cold Front Brings Rain and Strong Winds to Taiwan
   - review/2026-12-09/2026-12-09-tw-3.md
