@@ -1,0 +1,195 @@
+{
+ "date": "2026-12-09",
+ "items": {
+  "2026-12-09": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "Ireland has reduced the residence requirement for citizenship to match Germany's.",
+     "The Government plans to revoke the citizenship of most naturalised residents for security reasons.",
+     "The Government has approved stricter citizenship requirements, which it defends as bringing Ireland into line with other EU states but which critics question.",
+     "Migrant rights groups have welcomed new language and civics tests for applicants."
+    ],
+    "a": 2,
+    "exp": "The passage describes a \"substantial reform of Ireland's naturalisation regime\" (eight years' residence, language and civics tests, revocation grounds), the minister's claim that it would \"align Ireland with 14 other EU member states\", and the fact that \"the proposals have been criticised on several grounds\". It is Germany, not Ireland, that \"reduced its own requirement from eight years to five\" (A); revocation applies only where someone is \"deemed to pose a threat\" (B); and Nasc criticises the plans (D)."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about a resident who has lived in Ireland for four and a half years?",
+    "opts": [
+     "They will probably have to wait several more years than they expected before applying.",
+     "They will be exempted from the new rules because they are close to the old threshold.",
+     "They will be able to apply immediately if they pass the civics examination.",
+     "They will no longer need to show that they have no outstanding debts."
+    ],
+    "a": 0,
+    "exp": "The passage says \"It is not anticipated that transitional arrangements will be introduced\" and that residents \"approaching the existing five-year threshold are unlikely to be exempted\", so with the minimum rising \"from five years to eight\" such a person would likely need to wait about three more years. This contradicts B, nothing allows immediate applications (C), and applicants must have \"no outstanding debts or fines owed to the State\" (D)."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer mention that Germany has recently reduced its requirement from eight years to five?",
+    "opts": [
+     "To show that Ireland's new rules are copied from German law.",
+     "To explain why Germany has fewer labour shortages than Ireland.",
+     "To prove that the Government's figure of 14 EU states is incorrect.",
+     "To support Nasc's argument that a longer qualifying period is not clearly needed for integration."
+    ],
+    "a": 3,
+    "exp": "Germany is cited by Nasc, which \"argues that there is little empirical evidence that a longer qualifying period enhances integration, noting that Germany has recently reduced its own requirement from eight years to five\". The example backs up a criticism; it is not presented as a model for Ireland (A), a point about labour shortages in Germany (B) or a challenge to the \"14 other EU member states\" figure (C)."
+   }
+  ],
+  "2026-12-09-2": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "Planning permissions in Dublin have fallen so sharply that the Government has abandoned its housing targets.",
+     "The Government has approved measures to speed up housebuilding and let councils spend more, as new figures show a mixed picture for planning permissions.",
+     "Councils will no longer be able to refuse planning permission for any residential development.",
+     "The financial crisis has forced councils to cut their spending on housing to €110 million."
+    ],
+    "a": 1,
+    "exp": "The passage reports \"reforms intended to accelerate housing delivery\" and a framework that \"substantially expands the borrowing capacity of local authorities\", then gives CSO data: a quarterly \"decline of 3.8%\" but year-to-date permissions that \"have risen by 15.9%\". No targets are abandoned (A); authorities \"would nevertheless retain discretion to refuse permission\" (C); and €110 million is the current limit, which will rise to \"over €300 million\" (D)."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about the minister's view of the rise in planning permissions?",
+    "opts": [
+     "He believes the rise proves the new reforms are unnecessary.",
+     "He blames councils for the fall in permissions in Dublin.",
+     "He expects the number of permissions to fall again next year.",
+     "He does not regard more permissions on their own as success unless the homes are actually built."
+    ],
+    "a": 3,
+    "exp": "Although permissions \"have risen by 15.9%\", the minister \"acknowledged that the conversion of approvals into completed dwellings remains the critical objective\", implying that approvals alone are not enough. He does not call the reforms unnecessary (A), blame councils (B) or forecast a fall (C)."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer include the Central Statistics Office figures in the fourth paragraph?",
+    "opts": [
+     "To give context showing that permissions fell in the latest quarter even as the reforms were announced.",
+     "To show that the reforms have already reduced permissions in Dublin.",
+     "To explain why the fiscal rules were introduced after the financial crisis.",
+     "To argue that flood risk is the main reason sites are refused."
+    ],
+    "a": 0,
+    "exp": "The writer says the reforms \"coincided with the publication of Central Statistics Office data\" showing that 10,720 homes got permission in the third quarter, \"a decline of 3.8%\", with the steepest fall \"of 26.6%\" in Dublin. The figures provide background; the reforms have not yet taken effect (B), and the data say nothing about fiscal rules (C) or flood risk (D)."
+   }
+  ],
+  "2026-12-09-3": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "Maternity leave will now be available for pregnancy loss at any stage, for both parents.",
+     "Women who miscarry after 23 weeks will lose their right to maternity leave.",
+     "The Cabinet has approved five days' paid leave for women who miscarry before 23 weeks, though the law is not yet in force and does not cover partners.",
+     "Employers have agreed to give women five days' leave voluntarily until a law is passed."
+    ],
+    "a": 2,
+    "exp": "The passage says the Cabinet \"approved proposals\" for \"five days of paid leave\" after a miscarriage \"before 23 weeks\", that the proposals \"do not at present extend to the woman's partner\", and that \"Until its enactment\" women will \"continue to lack a specific statutory right to leave\". Partners are excluded (A), nothing removes existing maternity leave after 23 weeks (B), and no voluntary employer scheme is mentioned (D)."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred from the Government's description of its policy as an 'incremental approach'?",
+    "opts": [
+     "The right to leave may be extended to partners at a later stage.",
+     "The five days of leave will be increased gradually each year.",
+     "The leave will be introduced only for women in certain sectors first.",
+     "The Government intends to replace maternity leave with the new entitlement."
+    ],
+    "a": 0,
+    "exp": "The exclusion of partners is justified as an \"'incremental approach' to implementing the new right\", and the proposals do not cover partners \"at present\", which suggests they could be included later. Nothing indicates yearly increases in the number of days (B), a sector-by-sector rollout (C) or the replacement of maternity leave (D)."
+   },
+   {
+    "type": "purpose",
+    "q": "What is the main purpose of the second paragraph?",
+    "opts": [
+     "To describe how medical certificates will be issued.",
+     "To criticise the Government for delaying the legislation.",
+     "To explain when the Minister expects the law to be introduced.",
+     "To explain the gap in current employment protection that the proposal is meant to fill."
+    ],
+    "a": 3,
+    "exp": "The second paragraph states that maternity leave is \"available only in cases of pregnancy loss at 23 weeks or later\", so women who miscarry earlier \"have no specific statutory entitlement to leave\", and the legislation is \"intended to address a significant deficiency in employment protection\". Certification (A) and the timetable (C) appear in later paragraphs, and the paragraph does not criticise any delay (B)."
+   }
+  ],
+  "2026-12-09-4": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "A new study finds that Irish women still earn substantially less than men and that the gap has not narrowed since 2023.",
+     "Mandatory pay reporting has eliminated the gender pay gap in large Irish companies.",
+     "Women now make up most of the employees in the highest-paid jobs in Ireland.",
+     "Ireland was the only EU country to miss the deadline for the Pay Transparency Directive."
+    ],
+    "a": 0,
+    "exp": "The passage reports that women earn \"€8,755 less per year than men\" and that the 17.3% gap \"has remained constant since 2023\", so progress \"has stagnated\". The gap has not been eliminated (B), women are \"only 40%\" of the highest-paid quartile (C), and Ireland was \"one of 22 EU member states\" to miss the deadline (D)."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about Ireland and the EU Pay Transparency Directive?",
+    "opts": [
+     "Ireland has rejected the directive and will not apply it.",
+     "The directive was the reason mandatory reporting began in 2022.",
+     "Ireland had not completed the legal steps required by the directive when the deadline passed.",
+     "Every other EU member state also failed to meet the deadline."
+    ],
+    "a": 2,
+    "exp": "Ireland \"failed to transpose the EU Pay Transparency Directive by the deadline of June 2026\", meaning it had not turned the directive into national law in time. Missing a deadline is not the same as rejecting it (A), no link to the 2022 reporting rules is stated (B), and only 22 member states missed it, so not every other state did (D)."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer mention that women are 51% of employees in the lowest-paid quartile but only 40% in the highest-paid quartile?",
+    "opts": [
+     "To show that women prefer lower-paid jobs.",
+     "To illustrate the imbalance in how jobs are distributed, which helps explain the pay gap.",
+     "To prove that the median salary figures are inaccurate.",
+     "To argue that employers with fewer than 50 staff should report their figures."
+    ],
+    "a": 1,
+    "exp": "The figures follow the statement that the study \"identified a substantial imbalance in the distribution of employment\": women are over-represented at the bottom and under-represented at the top, which illustrates one side of the earnings gap. The passage says nothing about women's preferences (A), does not question the medians (C), and the reporting threshold appears later without any such argument (D)."
+   }
+  ],
+  "2026-12-09-world": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "The AfD won an absolute majority in Saxony-Anhalt's state election in September.",
+     "Germany's intelligence agency has removed the AfD's extremist classification.",
+     "Chancellor Merz has called for new elections in Saxony-Anhalt.",
+     "The AfD has led a German state government for the first time, a development that has drawn concern from national leaders and protesters."
+    ],
+    "a": 3,
+    "exp": "The passage says the AfD \"has, for the first time, assumed control of a German state government\" with Siegmund's election, and reports Merz's \"'profound turning point'\", Steinmeier's reminder about the constitution, and \"substantial demonstrations\". The AfD \"did not secure an absolute majority\" (A), the agency \"classifies its regional branch as right-wing extremist\" (B), and Merz calls for no new elections (C)."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred from the result of the second-round ballot?",
+    "opts": [
+     "All members of the other parties voted against Siegmund.",
+     "The AfD holds a majority of the 83 seats in the state parliament.",
+     "At least some members of other parties voted for Siegmund.",
+     "The ballot will have to be repeated because it was secret."
+    ],
+    "a": 2,
+    "exp": "Siegmund received 44 votes, which was \"five more votes than the AfD had seats\", so at least five votes came from outside the AfD, though \"it remains unclear which members of other parties supported him\". This rules out A; the AfD has only 39 seats, not a majority of 83 (B); and nothing suggests a repeat vote (D)."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer include the final paragraph about Merz, Steinmeier and the demonstrations?",
+    "opts": [
+     "To show that Siegmund's election has been welcomed across Germany.",
+     "To show the reaction to the result, including concern about respect for the constitution.",
+     "To explain how Siegmund plans to revise school history curricula.",
+     "To argue that Germany's institutions cannot defend themselves."
+    ],
+    "a": 1,
+    "exp": "The final paragraph reports reactions: Merz's \"'profound turning point'\", Steinmeier reminding Siegmund \"of his obligation to respect the constitution\", and \"substantial demonstrations\" in Magdeburg. These show concern, not a welcome (A); the curricula are mentioned earlier (C); and Merz maintains that institutions \"are capable of defending themselves\" (D)."
+   }
+  ]
+ }
+}
