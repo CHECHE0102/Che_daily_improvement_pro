@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-09",
+ "article": "2026-12-09",
+ "region": "IE",
+ "hosts": ["niamh", "jay"],
+ "title": "WHY WAIT EIGHT YEARS?",
+ "titleZh": "愛爾蘭入籍為何要等八年？",
+ "summaryZh": "政府通過入籍新規：居住期從五年延長到八年，還要通過語言與公民測驗，預計沒有過渡安排。",
+ "lines": [
+  {"who": "A", "scene": 0, "en": "Big news for migrants. Ireland wants people to live here eight years before they can become citizens.",
+   "zh": "移民的大消息。愛爾蘭要人在這裡住滿八年，才能申請成為公民。", "key": ["migrants", "eight", "citizens"]},
+  {"who": "B", "scene": 1, "en": "Eight? What is it now?", "zh": "八年？那現在是幾年？", "key": ["now"]},
+  {"who": "A", "scene": 1, "en": "Now it's five years. And people close to five years will probably not get an exception.",
+   "zh": "現在是五年。而且快滿五年的人，大概也不會有例外。", "key": ["five", "exception"]},
+  {"who": "B", "scene": 2, "en": "Anything else?", "zh": "還有別的嗎？", "key": ["else"]},
+  {"who": "A", "scene": 2, "en": "Yes. You must pass a language test and a civics exam, and have no debts to the State.",
+   "zh": "有。你必須通過語言測驗和公民考試，而且不能積欠國家債務。", "key": ["language", "civics", "debts"]},
+  {"who": "B", "scene": 3, "en": "Why is the government doing this?", "zh": "政府為什麼要這樣做？", "key": ["Why"]},
+  {"who": "A", "scene": 3, "en": "The minister says citizenship should be earned, like in fourteen other EU countries.",
+   "zh": "部長說公民身分應該是努力換來的，就像另外十四個歐盟國家一樣。", "key": ["earned", "fourteen"]},
+  {"who": "A", "scene": 4, "en": "But critics point to Germany. It just cut its wait from eight years to five.",
+   "zh": "但批評者舉德國為例。德國才剛把等待期從八年縮短成五年。", "key": ["critics", "Germany", "cut"]},
+  {"who": "B", "scene": 5, "en": "So what happens next?", "zh": "那接下來呢？", "key": ["next"]},
+  {"who": "A", "scene": 5, "en": "If the bill passes, some fear it could scare away nurses and builders Ireland badly needs.",
+   "zh": "如果法案通過，有人擔心這會嚇跑愛爾蘭急需的護理師和建築工人。", "key": ["bill", "passes", "nurses", "builders"]}
+ ],
+ "scenes": [
+  {"t": "number", "icon": "key", "value": "8 YEARS", "label": "TO BECOME AN IRISH CITIZEN", "at": "eight"},
+  {"t": "trend", "from": 5, "to": 8, "fromLabel": "NOW: 5 YEARS", "toLabel": "NEW: 8 YEARS", "dir": "up", "at": "five"},
+  {"t": "list", "items": [{"icon": "phone", "text": "LANGUAGE TEST", "at": "language"}, {"icon": "school", "text": "CIVICS EXAM", "at": "civics"}, {"icon": "euro", "text": "NO DEBTS TO THE STATE", "at": "debts"}], "at": "language"},
+  {"t": "quote", "text": "A privilege that is earned rather than automatically conferred.", "who": "Justice Minister Jim O'Callaghan", "icon": "government", "at": "earned"},
+  {"t": "compare", "items": [{"label": "GERMANY", "value": 5, "text": "5 YRS"}, {"label": "IRELAND (NEW)", "value": 8, "text": "8 YRS"}], "highlight": 1, "at": "Germany"},
+  {"t": "flow", "from": "law", "to": "hospital", "item": "people", "label": "FEWER NURSES & BUILDERS?", "blocked": true, "stamp": "RISK?", "at": "nurses"}
+ ],
+ "vocab": [["citizen", "公民"], ["exception", "例外"], ["civics exam", "公民考試"], ["critic", "批評者"]]
+}
