@@ -5091,7 +5091,7 @@ function devPanel(){
     <div class="dev-body">${body}</div>
     <button class="btn" data-act="devexit" style="background:var(--bad)">${T("devExit")}</button></section>`;
 }
-const APP_VERSION="2026.12.59";
+const APP_VERSION="2026.12.60";
 const SUPPORT_ON=false;   // 「贊助開發者」card: hidden until the official release (still shown in developer mode for preview)   // 年份.月份.版號 — bump the build number on every release, reset to 1 each new month
 function devFooter(){
   return `<div class="dev-foot"><button class="ver" data-act="devtap">${T("version")} ${APP_VERSION}</button><div class="muted sm-t copy-foot">© 2026 BinBin daily · All rights reserved</div>
@@ -9865,12 +9865,14 @@ function tkSents(art){ const res=[]; tkParas(art).forEach((p,pi)=>tkSplit(p).for
 function tkLinked(sent, before){ if(TK_CUE.test(sent)) return true; const m=sent.match(/^(?:The|This|These|That|Those|Such|Its|Their|His|Her)\s+(?:[a-z-]+\s+)?([A-Za-z-]{4,})/); if(!m) return false;
   const n=m[1].toLowerCase().replace(/s$/,""); return before.toLowerCase().includes(n); }
 function tkWords(s){ return new Set((s.toLowerCase().match(/[a-z][a-z'-]+/g)||[]).filter(w=>w.length>3&&!TK_STOP.has(w))); }
-function tkArts(){ return (S.articles||[]).filter(a=>a&&!a.region&&tkSents(a).length>=6); }
+/* national + world news, plus the regional news of the player's own region (other regions' stories never show) */
+const tkRegOk=a=>!!a&&(!a.region||a.region===regionKey());
+function tkArts(){ return (S.articles||[]).filter(a=>tkRegOk(a)&&tkSents(a).length>=6); }
 let TK_EXTRA=[];
-function tkPool(){ const ids=new Set(tkArts().map(a=>a.id)); return tkArts().concat(TK_EXTRA.filter(a=>!ids.has(a.id)&&tkSents(a).length>=6)); }
+function tkPool(){ const ids=new Set(tkArts().map(a=>a.id)); return tkArts().concat(TK_EXTRA.filter(a=>!ids.has(a.id)&&tkRegOk(a)&&tkSents(a).length>=6)); }
 async function tkLoadMore(){ if(tkLoadMore.busy) return; tkLoadMore.busy=1;
   const have=new Set(tkPool().map(a=>a.id)), cut=new Date(); cut.setDate(cut.getDate()-14); const lim=ymd(cut);
-  const want=(S.index||[]).filter(a=>!a.region&&a.date>=lim&&!have.has(a.id)).slice(0,40);
+  const want=(S.index||[]).filter(a=>tkRegOk(a)&&a.date>=lim&&!have.has(a.id)).slice(0,40);
   const docs=await Promise.all(want.map(a=>fetchT(ART_BASE+encodeURIComponent(a.id)+".json",20000).then(r=>r.ok?r.json():null).catch(()=>null)));
   docs.forEach((d,i)=>{ if(d) TK_EXTRA.push({...d, id:want[i].id}); });
   await tkLoadAuth(true); }
@@ -9938,11 +9940,11 @@ async function tkLoadWeek(){
   try{ const r=await fetchT("reason/index.json",15000); const idx=r.ok?await r.json():{dates:[]}; const plan=tkWeekPlan(idx.dates||[]);
     if(plan){ const items={}; await Promise.all(plan.dates.map(async d=>{ try{ const x=await fetchT("reason/"+d+".json",15000); if(x.ok){ const j=await x.json(); Object.assign(items, j.items||{}); Object.assign(TK_AUTH, j.items||{}); TK_AUTH_LOADED[d]=1; } }catch(e){} }));
       const have=new Map(tkPool().map(a=>[a.id,a])), arts=[];
-      await Promise.all(Object.keys(items).map(async id=>{ let a=have.get(id); if(!a){ try{ const x=await fetchT(ART_BASE+encodeURIComponent(id)+".json",20000); if(x.ok) a={...(await x.json()), id}; }catch(e){} } if(a) arts.push(a); }));
+      await Promise.all(Object.keys(items).map(async id=>{ let a=have.get(id); if(!a){ try{ const x=await fetchT(ART_BASE+encodeURIComponent(id)+".json",20000); if(x.ok) a={...(await x.json()), id}; }catch(e){} } if(a&&tkRegOk(a)) arts.push(a); }));
       TK_WEEK={...plan, day:today(), arts}; }
     else TK_WEEK={day:today(), arts:[]};
   }catch(e){} tkLoadWeek.busy=0; if(S.advTab==="think"&&S.view==="adv") render(); }
-function tkWeekAuth(){ return TK_WEEK&&TK_WEEK.arts.length ? tkAuthored(TK_WEEK.arts) : tkAuthored(tkPool()); }
+function tkWeekAuth(){ const wa=TK_WEEK&&TK_WEEK.arts.filter(tkRegOk); return wa&&wa.length ? tkAuthored(wa) : tkAuthored(tkPool()); }
 function tkPractice(type){
   const arts=tkPool(); if(!arts.length) return null; const r=tkRng(Date.now()), N=5;
   if(["main","infer","tone"].includes(type)){ (TK_WEEK&&TK_WEEK.arts||[]).forEach(a=>{ if(!(S.articles||[]).some(x=>x.id===a.id)&&!TK_EXTRA.some(x=>x.id===a.id)) TK_EXTRA.push(a); });
@@ -10020,7 +10022,7 @@ function tkQHtml(q, R){
     return `<p class="tk-q">${T("tkQ_insert")}</p><blockquote class="tk-miss">${esc(q.miss)}</blockquote><div class="tk-para">${q.sents.map((s,k)=>slot(k)+" "+esc(s)+" ").join("")}${slot(4)}</div>`;
   }
   // hand-written reading-comprehension question: passage + 4 options
-  const art=(S.articles||[]).find(a=>a.id===q.art);
+  const art=(S.articles||[]).find(a=>a.id===q.art)||tkPool().find(a=>a.id===q.art);
   const passage=art?`<details class="tk-passage" ${R.openP===q.art||!done?"open":""}><summary>📄 ${esc(q.title)}</summary>${tkParas(art).map(p=>`<p>${esc(p)}</p>`).join("")}</details>`:"";
   return `${passage}<div class="eyebrow">${T("tkT_"+(q.type==="summary"?"main":q.type==="purpose"?"tone":q.type))}</div><p class="tk-q">${esc(q.q)}</p>${q.opts.map((o,i)=>`<button class="tk-opt${done?(i===q.a?" right":i===picked?" wrong":""):""}" data-act="tkpick" data-k="${i}" ${done?"disabled":""}><b>${TK_LET[i]}</b><span>${esc(o)}</span></button>`).join("")}`;
 }
