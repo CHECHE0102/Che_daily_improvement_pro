@@ -1,5 +1,635 @@
 # BinBin TEXT proofreading — 2026-12-09
-date: 2026-12-09 | 3 articles | read this WHOLE file, it is the complete job for today
+date: 2026-12-09 | 7 articles | read this WHOLE file, it is the complete job for today
+
+# 2026-12-09  (Ireland national)
+date: 2026-12-09 | rank: 1 | topic: 政治 | main level: B2
+file: articles/2026-12-09.json
+
+## title
+Government Approves Tougher Citizenship Rules: Eight Years' Residence and Language Test
+
+## summaries
+- summaryEn: People will need to live in Ireland for eight years and pass tests to become citizens.
+- summaryZh: 政府通過入籍新規：須住滿八年並通過語言與公民測驗
+- summaryJa: 政府が国籍取得の新ルールを承認：8年の居住と語学・公民テストが必要に。
+- summaryKo: 정부가 새 시민권 규정을 승인: 8년 거주와 언어·시민 시험이 필요해진다.
+- summaryEs: El Gobierno aprueba nuevas normas de ciudadanía: ocho años de residencia y exámenes de idioma y cívica.
+- summaryHi: सरकार ने नागरिकता के नए नियम मंज़ूर किए: अब आठ साल का निवास और भाषा व नागरिक-शास्त्र परीक्षा ज़रूरी होगी।
+
+## sources
+- Irish Examiner: https://www.irishexaminer.com/news/politics/arid-41948122.html
+- TheJournal.ie: https://www.thejournal.ie/irish-citizenship-rule-changes-7252408-Dec2026/
+
+## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
+
+## level A2
+A2 P1 S1: The Irish Government has agreed to change the rules for Irish citizenship.
+    zh: 愛爾蘭政府同意修改愛爾蘭公民身分的規定。
+A2 P1 S2: Citizenship means you can get an Irish passport.
+    zh: 取得公民身分代表你可以拿到愛爾蘭護照。
+A2 P2 S1: Now, people must live in Ireland for five years before they can ask for citizenship.
+    zh: 目前，人們必須在愛爾蘭住滿五年才能申請公民身分。
+A2 P2 S2: The new law will make this eight years.
+    zh: 新法律會把這個期限改成八年。
+A2 P3 S1: People will also need to pass two new tests.
+    zh: 人們還需要通過兩項新的測驗。
+A2 P3 S2: One is a language test in English or Irish.
+    zh: 一項是英語或愛爾蘭語的語言測驗。
+A2 P3 S3: The other is a test about Irish life, society and politics.
+    zh: 另一項是關於愛爾蘭生活、社會和政治的測驗。
+A2 P4 S1: People must not owe money to the State.
+    zh: 申請人不能欠國家錢。
+A2 P4 S2: They must also be able to pay for their own lives.
+    zh: 他們也必須能夠負擔自己的生活。
+A2 P5 S1: The Justice Minister, Jim O'Callaghan, says citizenship is a privilege that people earn.
+    zh: 司法部長吉姆·奧卡拉漢說，公民身分是人們努力爭取來的特權。
+A2 P5 S2: Some migrant groups are unhappy.
+    zh: 一些移民團體不滿意。
+A2 P5 S3: They say the change is unfair to people who already live here.
+    zh: 他們說這項改變對已經住在這裡的人不公平。
+
+## level B1
+B1 P1 S1: The Government has approved big changes to the rules for becoming an Irish citizen.
+    zh: 政府已經通過成為愛爾蘭公民的規定的重大改變。
+B1 P1 S2: The plans are part of a new law, the Irish Nationality and Citizenship (Amendment) Bill 2026, from Justice Minister Jim O'Callaghan.
+    zh: 這些計畫是司法部長吉姆·奧卡拉漢提出的新法律《2026年愛爾蘭國籍與公民身分（修正）法案》的一部分。
+B1 P2 S1: At the moment, most people can apply for citizenship after living in Ireland for five years.
+    zh: 目前，大多數人在愛爾蘭住滿五年後就可以申請公民身分。
+B1 P2 S2: Under the new rules, they will have to wait eight years.
+    zh: 根據新規定，他們必須等八年。
+B1 P2 S3: People who are already living here and are close to the five-year mark are not expected to get an exception.
+    zh: 已經住在這裡、快要滿五年的人，預計不會得到例外處理。
+B1 P3 S1: Applicants will also have to pass a language test.
+    zh: 申請人還必須通過語言測驗。
+B1 P3 S2: They can show they speak English, Irish or Irish Sign Language well.
+    zh: 他們可以證明自己能說好英語、愛爾蘭語或愛爾蘭手語。
+B1 P3 S3: There will be a new test on Irish civics, too, which covers society and politics.
+    zh: 另外還會有一項新的愛爾蘭公民知識測驗，內容涵蓋社會和政治。
+B1 P4 S1: Other conditions are also changing.
+    zh: 其他條件也在改變。
+B1 P4 S2: People must not owe money to the State or have unpaid fines when they apply, and they must be able to support themselves.
+    zh: 人們申請時不能欠國家錢或有未繳的罰款，而且必須能夠養活自己。
+B1 P4 S3: The Government will also have clear reasons to take citizenship away from someone who is a threat to national security.
+    zh: 政府也將有明確的理由，取消對國家安全構成威脅者的公民身分。
+B1 P5 S1: The minister says citizenship is 'an earned privilege'.
+    zh: 部長說，公民身分是「努力換來的特權」。
+B1 P5 S2: He says 14 other EU countries already ask for eight years of residence.
+    zh: 他說，另外14個歐盟國家已經要求八年的居住期。
+B1 P6 S1: Migrant groups do not agree.
+    zh: 移民團體不同意。
+B1 P6 S2: A lawyer for the rights group Nasc says there is no clear proof that a longer wait helps people fit in.
+    zh: 人權團體Nasc的一名律師說，沒有明確證據顯示等待更久能幫助人們融入。
+B1 P6 S3: She also points out that Germany recently cut its rule from eight years to five.
+    zh: 她也指出，德國最近才把規定從八年縮短為五年。
+B1 P6 S4: Others worry that fewer workers will come to sectors like healthcare and construction, which badly need staff.
+    zh: 其他人擔心，來到醫療和營建等非常缺人的產業的工作者會變少。
+
+## level B2
+B2 P1 S1: The Government has approved sweeping reforms to Ireland's citizenship rules, in a bill brought forward by Justice Minister Jim O'Callaghan.
+    zh: 政府已通過對愛爾蘭公民身分規定的全面改革，這項法案由司法部長吉姆·奧卡拉漢提出。
+B2 P2 S1: Under the Irish Nationality and Citizenship (Amendment) Bill 2026, the period of residence required before a person can apply for naturalisation will rise from five years to eight.
+    zh: 根據《2026年愛爾蘭國籍與公民身分（修正）法案》，申請歸化前所需的居住期將從五年提高到八年。
+B2 P2 S2: There is not expected to be a 'grandfather clause', meaning people already living in Ireland who are close to meeting the current requirement are unlikely to be exempt.
+    zh: 預計不會有「祖父條款」，也就是說，已經住在愛爾蘭、快要符合現行要求的人不太可能獲得豁免。
+B2 P3 S1: Applicants will have to pass a language proficiency test in English, Irish or Irish Sign Language, as well as a new civics test on Irish society and politics.
+    zh: 申請人必須通過英語、愛爾蘭語或愛爾蘭手語的語言能力測驗，以及一項關於愛爾蘭社會和政治的新公民測驗。
+B2 P3 S2: They must also be self-sufficient and must not owe debts or have outstanding fines to the State.
+    zh: 他們也必須能自給自足，且不能欠國家債務或有未繳罰款。
+B2 P4 S1: The bill also sets out explicit grounds for revoking citizenship from naturalised people who pose a threat to national security or to other essential interests of the State.
+    zh: 法案也明訂了撤銷歸化者公民身分的明確理由，適用於對國家安全或國家其他重要利益構成威脅的人。
+B2 P4 S2: A Government source linked this to a changing security environment in Europe and beyond.
+    zh: 一名政府消息人士將此與歐洲及其他地區不斷變化的安全環境連結在一起。
+B2 P5 S1: Mr O'Callaghan told ministers that the changes would bring Ireland into line with 14 other EU member states that require eight years of residence.
+    zh: 奧卡拉漢告訴各部長，這些改變將使愛爾蘭與另外14個要求八年居住期的歐盟成員國一致。
+B2 P5 S2: He described citizenship as an earned privilege that should reflect an established connection to the country.
+    zh: 他形容公民身分是一種努力換來的特權，應該反映與這個國家已建立的連結。
+B2 P6 S1: Critics, however, have questioned the evidence behind the reforms.
+    zh: 然而，批評者質疑這些改革背後的證據。
+B2 P6 S2: The migrant rights group Nasc argued that a longer wait would not improve integration, noting that Germany recently reduced its requirement from eight years to five.
+    zh: 移民權利團體Nasc認為，等待更久並不會改善融入，並指出德國最近才把要求從八年降為五年。
+B2 P6 S3: Others have warned that the stricter rules could discourage workers from coming to sectors such as healthcare and construction, which face serious staff shortages.
+    zh: 其他人警告，更嚴格的規定可能使工作者不願前來醫療和營建等面臨嚴重人手短缺的產業。
+
+## level C1
+C1 P1 S1: Ireland is set to tighten its path to citizenship considerably, after the Government signed off on a far-reaching overhaul drawn up by Justice Minister Jim O'Callaghan.
+    zh: 政府批准了司法部長吉姆·奧卡拉漢擬定的全面改革後，愛爾蘭的入籍之路將大幅收緊。
+C1 P2 S1: The centrepiece of the Irish Nationality and Citizenship (Amendment) Bill 2026 is an extension of the qualifying residence period from five years to eight.
+    zh: 《2026年愛爾蘭國籍與公民身分（修正）法案》的核心，是把合格居住期從五年延長到八年。
+C1 P2 S2: Crucially, no grandfather clause is anticipated, so long-term residents who are within touching distance of the current threshold are unlikely to be spared.
+    zh: 關鍵在於，預計不會有祖父條款，因此即將達到現行門檻的長期居民也不太可能倖免。
+C1 P3 S1: Prospective citizens will also have to demonstrate proficiency in English, Irish or Irish Sign Language and sit a civics test on Irish society and politics.
+    zh: 準公民也必須證明自己精通英語、愛爾蘭語或愛爾蘭手語，並參加關於愛爾蘭社會和政治的公民測驗。
+C1 P3 S2: On top of that, they must be financially self-sufficient and free of any outstanding debts or fines owed to the State.
+    zh: 除此之外，他們必須在經濟上自給自足，且沒有積欠國家任何債務或罰款。
+C1 P4 S1: Moreover, the legislation spells out explicit grounds on which naturalised citizenship may be revoked, namely where a person poses a threat to national security or to other essential interests of the State.
+    zh: 此外，這項立法明確列出可撤銷歸化公民身分的理由，也就是當一個人對國家安全或國家其他重要利益構成威脅時。
+C1 P4 S2: Government sources attribute this to an increasingly volatile security climate.
+    zh: 政府消息人士將此歸因於日益動盪的安全局勢。
+C1 P5 S1: Mr O'Callaghan contends that the reforms merely align Ireland with 14 other EU member states, framing naturalisation as an earned privilege rather than an entitlement.
+    zh: 奧卡拉漢主張，這些改革只是讓愛爾蘭與另外14個歐盟成員國看齊，並把歸化定位為努力換來的特權，而非一種應得的權利。
+C1 P6 S1: Detractors are unconvinced.
+    zh: 批評者並不信服。
+C1 P6 S2: Nasc, a migrant rights organisation, maintains that there is scant evidence that a longer wait fosters integration, pointedly observing that Germany has just slashed its own requirement from eight years to five.
+    zh: 移民權利組織Nasc堅稱，幾乎沒有證據顯示等待更久能促進融入，並尖銳地指出德國才剛把自己的要求從八年大砍到五年。
+C1 P6 S3: Others fear the clampdown could deter much-needed workers in healthcare and construction, two sectors already grappling with acute shortages.
+    zh: 其他人擔心，這次緊縮可能嚇退醫療和營建業急需的工作者，而這兩個產業早已在努力應付嚴重的人手短缺。
+
+## level IELTS
+IELTS P1 S1: The Government has approved a substantial reform of Ireland's naturalisation regime, as set out in the Irish Nationality and Citizenship (Amendment) Bill 2026, which was proposed by the Minister for Justice, Jim O'Callaghan.
+    zh: 政府已通過對愛爾蘭歸化制度的重大改革，內容載於司法部長吉姆·奧卡拉漢提出的《2026年愛爾蘭國籍與公民身分（修正）法案》。
+IELTS P2 S1: The most significant provision extends the minimum period of residence from five years to eight.
+    zh: 最重要的條文是把最低居住期從五年延長到八年。
+IELTS P2 S2: It is not anticipated that transitional arrangements will be introduced; consequently, residents who are approaching the existing five-year threshold are unlikely to be exempted.
+    zh: 預計不會引入過渡安排；因此，即將達到現行五年門檻的居民不太可能獲得豁免。
+IELTS P3 S1: In addition, eligibility will be contingent upon passing a language proficiency assessment in English, Irish or Irish Sign Language, together with a civics examination.
+    zh: 此外，申請資格將取決於能否通過英語、愛爾蘭語或愛爾蘭手語的語言能力評估，以及一項公民考試。
+IELTS P3 S2: Applicants will also be required to demonstrate self-sufficiency and to have no outstanding debts or fines owed to the State.
+    zh: 申請人也必須證明能自給自足，且沒有積欠國家任何債務或罰款。
+IELTS P4 S1: Furthermore, the bill establishes explicit grounds for revoking citizenship where a naturalised individual is deemed to pose a threat to national security or to other essential interests of the State, a measure which the Government attributes to a deteriorating international security environment.
+    zh: 再者，法案為撤銷公民身分訂定了明確理由，適用於被認定對國家安全或國家其他重要利益構成威脅的歸化者；政府將這項措施歸因於日益惡化的國際安全環境。
+IELTS P5 S1: According to the minister, these requirements would align Ireland with 14 other EU member states, and citizenship should therefore be regarded as a privilege that is earned rather than automatically conferred.
+    zh: 部長表示，這些要求將使愛爾蘭與另外14個歐盟成員國一致，因此公民身分應被視為努力換來的特權，而非自動授予的。
+IELTS P6 S1: Nevertheless, the proposals have been criticised on several grounds.
+    zh: 儘管如此，這些提案仍因多項理由受到批評。
+IELTS P6 S2: Nasc, a migrant rights organisation, argues that there is little empirical evidence that a longer qualifying period enhances integration, noting that Germany has recently reduced its own requirement from eight years to five.
+    zh: 移民權利組織Nasc認為，幾乎沒有實證顯示較長的合格期能增進融入，並指出德國最近已把自己的要求從八年降為五年。
+IELTS P6 S3: It has also been suggested that the reforms may discourage prospective workers in healthcare and construction, sectors which are already experiencing considerable labour shortages.
+    zh: 也有人指出，這些改革可能使醫療和營建業的潛在工作者卻步，而這些產業已經面臨相當嚴重的勞動力短缺。
+
+## reading questions (file reason/2026-12-09.json)
+Q1 [main]: What is the main idea of the passage?
+   A. Ireland has reduced the residence requirement for citizenship to match Germany's.
+   B. The Government plans to revoke the citizenship of most naturalised residents for security reasons.
+   C. The Government has approved stricter citizenship requirements, which it defends as bringing Ireland into line with other EU states but which critics question.  <- answer
+   D. Migrant rights groups have welcomed new language and civics tests for applicants.
+   explanation: The passage describes a "substantial reform of Ireland's naturalisation regime" (eight years' residence, language and civics tests, revocation grounds), the minister's claim that it would "align Ireland with 14 other EU member states", and the fact that "the proposals have been criticised on several grounds". It is Germany, not Ireland, that "reduced its own requirement from eight years to five" (A); revocation applies only where someone is "deemed to pose a threat" (B); and Nasc criticises the plans (D).
+Q2 [infer]: What can be inferred about a resident who has lived in Ireland for four and a half years?
+   A. They will probably have to wait several more years than they expected before applying.  <- answer
+   B. They will be exempted from the new rules because they are close to the old threshold.
+   C. They will be able to apply immediately if they pass the civics examination.
+   D. They will no longer need to show that they have no outstanding debts.
+   explanation: The passage says "It is not anticipated that transitional arrangements will be introduced" and that residents "approaching the existing five-year threshold are unlikely to be exempted", so with the minimum rising "from five years to eight" such a person would likely need to wait about three more years. This contradicts B, nothing allows immediate applications (C), and applicants must have "no outstanding debts or fines owed to the State" (D).
+Q3 [purpose]: Why does the writer mention that Germany has recently reduced its requirement from eight years to five?
+   A. To show that Ireland's new rules are copied from German law.
+   B. To explain why Germany has fewer labour shortages than Ireland.
+   C. To prove that the Government's figure of 14 EU states is incorrect.
+   D. To support Nasc's argument that a longer qualifying period is not clearly needed for integration.  <- answer
+   explanation: Germany is cited by Nasc, which "argues that there is little empirical evidence that a longer qualifying period enhances integration, noting that Germany has recently reduced its own requirement from eight years to five". The example backs up a criticism; it is not presented as a model for Ireland (A), a point about labour shortages in Germany (B) or a challenge to the "14 other EU member states" figure (C).
+
+
+# 2026-12-09-2  (Ireland national)
+date: 2026-12-09 | rank: 2 | topic: 住房 | main level: B2
+file: articles/2026-12-09-2.json
+
+## title
+Government Plans Faster Housebuilding and More Borrowing Power for Councils
+
+## summaries
+- summaryEn: The Government wants councils to approve more homes and spend more money on housing.
+- summaryZh: 政府推動加快建屋，並放寬地方議會借款上限
+- summaryJa: 政府が住宅建設の迅速化と地方議会の借入枠拡大を計画。
+- summaryKo: 정부가 주택 건설을 앞당기고 지방의회의 차입 권한을 늘리는 계획을 내놓았다.
+- summaryEs: El Gobierno quiere acelerar la construcción de viviendas y dar más capacidad de préstamo a los ayuntamientos.
+- summaryHi: सरकार घर तेज़ी से बनाने और काउंसिलों को ज़्यादा उधार लेने की छूट देने की योजना लाई है।
+
+## sources
+- The Irish Times: https://www.irishtimes.com/politics/2026/12/08/women-who-suffer-miscarriage-set-to-get-paid-leave-from-work-early-next-year/
+- RTÉ News: https://www.rte.ie/news/business/2026/1208/1602143-3-drop-in-planning-permissions-granted-cso/
+
+## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
+
+## level A2
+A2 P1 S1: The Government wants to build more homes faster.
+    zh: 政府希望更快蓋更多房子。
+A2 P1 S2: Ministers talked about new plans on Tuesday.
+    zh: 部長們在星期二討論了新計畫。
+A2 P2 S1: Some land is ready for houses.
+    zh: 有些土地已經準備好用來蓋房子。
+A2 P2 S2: This is called zoned land.
+    zh: 這叫做已劃定用途的土地。
+A2 P2 S3: Under the new plan, councils should usually say yes to homes on this land.
+    zh: 根據新計畫，地方議會通常應該同意在這種土地上蓋房子。
+A2 P2 S4: But they can say no if the land may flood.
+    zh: 但如果土地可能淹水，他們可以拒絕。
+A2 P3 S1: Councils will also get more money to spend.
+    zh: 地方議會也會有更多錢可以花。
+A2 P3 S2: From next year, they can borrow more.
+    zh: 從明年開始，他們可以借更多錢。
+A2 P3 S3: They could spend over €300 million a year.
+    zh: 他們每年可以花超過3億歐元。
+A2 P4 S1: New numbers show fewer homes got planning permission this summer.
+    zh: 新的數字顯示，今年夏天獲得建築許可的房屋變少了。
+A2 P4 S2: In Dublin, the number fell by about a quarter.
+    zh: 在都柏林，數量減少了大約四分之一。
+A2 P4 S3: But the Housing Minister says Ireland is building homes very fast.
+    zh: 但住房部長說，愛爾蘭蓋房子的速度非常快。
+A2 P4 S4: The changes should come next year.
+    zh: 這些改變預計明年上路。
+
+## level B1
+B1 P1 S1: The Government has agreed on new plans to help build homes more quickly.
+    zh: 政府已同意新的計畫，幫助更快地蓋房子。
+B1 P1 S2: Housing Minister James Browne brought the ideas to the Cabinet on Tuesday.
+    zh: 住房部長詹姆斯·布朗在星期二把這些構想提交內閣。
+B1 P2 S1: One change is about land that is already zoned, or marked, for housing.
+    zh: 其中一項改變與已經劃定（標明）作為住宅用途的土地有關。
+B1 P2 S2: Planners will have to start from a 'yes' when someone wants to build homes there.
+    zh: 當有人想在那裡蓋房子時，規劃人員必須以「同意」為出發點。
+B1 P2 S3: They can still refuse if the land is not suitable, for example if it is at risk of flooding.
+    zh: 如果土地不適合，例如有淹水風險，他們仍然可以拒絕。
+B1 P2 S4: For up to two years, homes may also be allowed to start before roads, water pipes and other services are finished.
+    zh: 在最多兩年的期間內，房屋也可能獲准在道路、水管和其他設施完成前就開工。
+B1 P3 S1: Councils will get more power to borrow money.
+    zh: 地方議會將有更大的借款權力。
+B1 P3 S2: From next year, they could spend more than €300 million a year from their savings or from loans.
+    zh: 從明年開始，他們每年可以從儲備金或貸款中花費超過3億歐元。
+B1 P3 S3: This year, their borrowing limit was €110 million.
+    zh: 今年，他們的借款上限是1.1億歐元。
+B1 P4 S1: On the same day, new figures showed that planning permission was given for 10,720 homes between July and September.
+    zh: 同一天，新的數據顯示，7月到9月間有10,720戶住宅獲得建築許可。
+B1 P4 S2: That is 3.8% fewer than a year earlier, and Dublin saw a fall of more than a quarter.
+    zh: 這比一年前少了3.8%，而都柏林的降幅超過四分之一。
+B1 P5 S1: However, the number of homes approved so far this year is up by almost 16%.
+    zh: 不過，今年到目前為止獲批的住宅數量增加了將近16%。
+B1 P5 S2: Mr Browne says he now wants to see these permissions turn into real homes.
+    zh: 布朗說，他現在希望看到這些許可變成真正的房子。
+
+## level B2
+B2 P1 S1: The Government has approved a package of reforms aimed at speeding up housing delivery, along with new rules allowing councils to borrow significantly more money.
+    zh: 政府已通過一套旨在加快住宅供應的改革方案，同時推出讓地方議會能大幅增加借款的新規定。
+B2 P2 S1: Under proposals from Housing Minister James Browne and Minister of State John Cummins, there will be a 'presumption in favour' of housing on land that is zoned for residential use.
+    zh: 根據住房部長詹姆斯·布朗和國務部長約翰·卡明斯的提案，在劃定為住宅用途的土地上蓋房子將採取「預設同意」原則。
+B2 P2 S2: Planning authorities could still turn down projects in unsuitable locations, such as areas at risk of flooding.
+    zh: 規劃機關仍可駁回位在不適合地點的計畫，例如有淹水風險的地區。
+B2 P2 S3: In addition, rules requiring infrastructure to be in place before building begins will be suspended for up to two years.
+    zh: 此外，要求基礎設施到位後才能開工的規定將暫停最多兩年。
+B2 P3 S1: Councils will also gain greater financial flexibility.
+    zh: 地方議會也將獲得更大的財務彈性。
+B2 P3 S2: From next year, a new framework will replace strict rules introduced after the financial crash, allowing local authorities to spend over €300 million a year from reserves or borrowing, compared with a borrowing limit of €110 million this year.
+    zh: 從明年起，新的框架將取代金融危機後實施的嚴格規定，讓地方政府每年可從儲備金或借款中花費超過3億歐元，而今年的借款上限是1.1億歐元。
+B2 P4 S1: The changes come as Central Statistics Office figures showed that 10,720 homes were granted planning permission between July and September, down 3.8% on the same period last year.
+    zh: 這些改變推出之際，中央統計局的數據顯示，7月到9月間有10,720戶住宅獲得建築許可，比去年同期減少3.8%。
+B2 P4 S2: Dublin recorded the steepest fall, at 26.6%.
+    zh: 都柏林的降幅最大，達26.6%。
+B2 P5 S1: Nevertheless, permissions for the first nine months of the year were up 15.9%, and Mr Browne said the challenge now was to turn approvals into completed homes.
+    zh: 儘管如此，今年前九個月的許可數增加了15.9%，布朗說現在的挑戰是把核准變成完工的住宅。
+
+## level C1
+C1 P1 S1: The Government has signed off on a raft of measures designed to fast-track housebuilding, coupled with a significant loosening of the purse strings for local councils.
+    zh: 政府批准了一系列旨在加速建屋的措施，同時大幅放寬地方議會的財政限制。
+C1 P2 S1: At the heart of the plan, drawn up by Housing Minister James Browne and junior minister John Cummins, is a 'presumption in favour' of housing on residentially zoned land.
+    zh: 這項由住房部長詹姆斯·布朗和副部長約翰·卡明斯擬定的計畫，核心是對住宅用地上的建屋採取「預設同意」原則。
+C1 P2 S2: Councils would retain the power to reject schemes in unsuitable spots, notably flood-prone areas.
+    zh: 地方議會將保留駁回位於不適合地點之計畫的權力，特別是容易淹水的地區。
+C1 P2 S3: Furthermore, constraints that oblige developers to wait for infrastructure to be phased in will be lifted for up to two years.
+    zh: 此外，迫使開發商等待基礎設施分階段到位的限制，將取消最多兩年。
+C1 P3 S1: Meanwhile, the stringent post-crash rules that have hamstrung council finances are being scrapped.
+    zh: 與此同時，長期束縛地方議會財政的金融危機後嚴格規定即將廢除。
+C1 P3 S2: From next year, local authorities will be able to draw on reserves or borrowing to spend in excess of €300 million annually, dwarfing this year's €110 million cap.
+    zh: 從明年起，地方政府每年可動用儲備金或借款支出超過3億歐元，遠遠超過今年1.1億歐元的上限。
+C1 P4 S1: The announcement coincided with Central Statistics Office data revealing that planning permission was granted for 10,720 homes in the third quarter, a 3.8% dip year on year, with Dublin bearing the brunt of a 26.6% slump.
+    zh: 這項宣布恰逢中央統計局公布數據，顯示第三季有10,720戶住宅獲得建築許可，年減3.8%，其中都柏林首當其衝，大跌26.6%。
+C1 P5 S1: Even so, approvals for the year to date are up 15.9%, and Mr Browne acknowledged that the real test lies in converting permissions into homes.
+    zh: 即便如此，今年迄今的核准數仍增加了15.9%，布朗也承認，真正的考驗在於把許可轉化為住宅。
+
+## level IELTS
+IELTS P1 S1: The Government has approved a series of reforms intended to accelerate housing delivery, in conjunction with a framework that substantially expands the borrowing capacity of local authorities.
+    zh: 政府已通過一系列旨在加速住宅供應的改革，並搭配一套大幅擴大地方政府借款能力的框架。
+IELTS P2 S1: The principal measure, proposed by the Minister for Housing, James Browne, and the Minister of State for Planning, John Cummins, would establish a 'presumption in favour' of residential development on appropriately zoned land.
+    zh: 由住房部長詹姆斯·布朗和規劃國務部長約翰·卡明斯提出的主要措施，將對適當劃定用途土地上的住宅開發確立「預設同意」原則。
+IELTS P2 S2: Planning authorities would nevertheless retain discretion to refuse permission where a site is unsuitable, for instance owing to flood risk.
+    zh: 不過，若基地不適合，例如因淹水風險，規劃機關仍保有拒絕許可的裁量權。
+IELTS P2 S3: In addition, requirements relating to the phasing of infrastructure would be suspended for a period of up to two years.
+    zh: 此外，與基礎設施分階段建設相關的要求將暫停最多兩年。
+IELTS P3 S1: Furthermore, the restrictive fiscal rules imposed after the financial crisis are to be replaced.
+    zh: 再者，金融危機後實施的限制性財政規則將被取代。
+IELTS P3 S2: Consequently, from next year, councils will be permitted to spend over €300 million annually from reserves or borrowing, a considerable increase on the current limit of €110 million.
+    zh: 因此，從明年起，地方議會每年可從儲備金或借款中支出超過3億歐元，比目前1.1億歐元的上限大幅增加。
+IELTS P4 S1: These developments coincided with the publication of Central Statistics Office data indicating that 10,720 homes received planning permission in the third quarter, representing a decline of 3.8% compared with the corresponding period of the previous year.
+    zh: 這些發展恰逢中央統計局公布數據，顯示第三季有10,720戶住宅獲得建築許可，比前一年同期下降3.8%。
+IELTS P4 S2: The most pronounced decrease, of 26.6%, was recorded in Dublin.
+    zh: 最明顯的降幅出現在都柏林，達26.6%。
+IELTS P5 S1: Nevertheless, cumulative permissions for the year to date have risen by 15.9%, although the minister acknowledged that the conversion of approvals into completed dwellings remains the critical objective.
+    zh: 儘管如此，今年迄今的累計許可數已上升15.9%，但部長承認，把核准轉化為完工住宅仍是關鍵目標。
+
+## reading questions (file reason/2026-12-09.json)
+Q1 [main]: What is the main idea of the passage?
+   A. Planning permissions in Dublin have fallen so sharply that the Government has abandoned its housing targets.
+   B. The Government has approved measures to speed up housebuilding and let councils spend more, as new figures show a mixed picture for planning permissions.  <- answer
+   C. Councils will no longer be able to refuse planning permission for any residential development.
+   D. The financial crisis has forced councils to cut their spending on housing to €110 million.
+   explanation: The passage reports "reforms intended to accelerate housing delivery" and a framework that "substantially expands the borrowing capacity of local authorities", then gives CSO data: a quarterly "decline of 3.8%" but year-to-date permissions that "have risen by 15.9%". No targets are abandoned (A); authorities "would nevertheless retain discretion to refuse permission" (C); and €110 million is the current limit, which will rise to "over €300 million" (D).
+Q2 [infer]: What can be inferred about the minister's view of the rise in planning permissions?
+   A. He believes the rise proves the new reforms are unnecessary.
+   B. He blames councils for the fall in permissions in Dublin.
+   C. He expects the number of permissions to fall again next year.
+   D. He does not regard more permissions on their own as success unless the homes are actually built.  <- answer
+   explanation: Although permissions "have risen by 15.9%", the minister "acknowledged that the conversion of approvals into completed dwellings remains the critical objective", implying that approvals alone are not enough. He does not call the reforms unnecessary (A), blame councils (B) or forecast a fall (C).
+Q3 [purpose]: Why does the writer include the Central Statistics Office figures in the fourth paragraph?
+   A. To give context showing that permissions fell in the latest quarter even as the reforms were announced.  <- answer
+   B. To show that the reforms have already reduced permissions in Dublin.
+   C. To explain why the fiscal rules were introduced after the financial crisis.
+   D. To argue that flood risk is the main reason sites are refused.
+   explanation: The writer says the reforms "coincided with the publication of Central Statistics Office data" showing that 10,720 homes got permission in the third quarter, "a decline of 3.8%", with the steepest fall "of 26.6%" in Dublin. The figures provide background; the reforms have not yet taken effect (B), and the data say nothing about fiscal rules (C) or flood risk (D).
+
+
+# 2026-12-09-3  (Ireland national)
+date: 2026-12-09 | rank: 3 | topic: 勞資 | main level: B2
+file: articles/2026-12-09-3.json
+
+## title
+Women Who Have an Early Miscarriage to Get Five Days' Paid Leave
+
+## summaries
+- summaryEn: Women who lose a pregnancy before 23 weeks will get five days of paid leave.
+- summaryZh: 23週前流產的女性將可享五天有薪假
+- summaryJa: 妊娠23週未満で流産した女性に5日間の有給休暇が認められる見通し。
+- summaryKo: 임신 23주 전에 유산한 여성에게 5일의 유급휴가가 주어진다.
+- summaryEs: Las mujeres que sufran un aborto espontáneo antes de las 23 semanas tendrán cinco días de permiso pagado.
+- summaryHi: 23 हफ़्ते से पहले गर्भपात होने पर महिलाओं को पाँच दिन की सवेतन छुट्टी मिलेगी।
+
+## sources
+- The Irish Times: https://www.irishtimes.com/politics/2026/12/08/women-who-suffer-miscarriage-set-to-get-paid-leave-from-work-early-next-year/
+
+## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
+
+## level A2
+A2 P1 S1: Women in Ireland who lose a baby early in pregnancy will get paid time off work.
+    zh: 在愛爾蘭，懷孕早期失去寶寶的女性將可以請有薪假。
+A2 P1 S2: The Government agreed the plan on Tuesday.
+    zh: 政府在星期二同意了這項計畫。
+A2 P2 S1: Losing a baby before birth is called a miscarriage.
+    zh: 在出生前失去寶寶叫做流產。
+A2 P2 S2: Under the new law, women will get five days of paid leave after a miscarriage before 23 weeks.
+    zh: 根據新法律，在23週前流產的女性可以得到五天有薪假。
+A2 P3 S1: Now, there is only leave for losses after 23 weeks.
+    zh: 目前，只有23週以後的流產才有假可請。
+A2 P3 S2: There is no leave for earlier losses.
+    zh: 更早的流產沒有任何假。
+A2 P4 S1: A doctor must confirm the miscarriage.
+    zh: 流產必須由醫生確認。
+A2 P4 S2: It does not matter how early the miscarriage happens.
+    zh: 流產發生得多早都沒有關係。
+A2 P4 S3: The leave is only for the woman.
+    zh: 這個假只給女性本人。
+A2 P4 S4: Her partner will not get leave for now.
+    zh: 她的伴侶目前不會得到假。
+A2 P5 S1: Minister Peter Burke hopes to bring in the law early next year.
+    zh: 部長彼得·伯克希望在明年初推出這項法律。
+A2 P5 S2: The Government says it will make changes step by step.
+    zh: 政府說它會一步一步地做出改變。
+
+## level B1
+B1 P1 S1: Women who have a miscarriage early in pregnancy are set to get paid leave from work, under plans approved by the Government on Tuesday.
+    zh: 根據政府在星期二通過的計畫，懷孕早期流產的女性將可以請有薪假。
+B1 P2 S1: The new law would give five days of paid leave to women who lose a pregnancy before 23 weeks.
+    zh: 新法律將給予在23週前失去胎兒的女性五天有薪假。
+B1 P2 S2: At the moment, maternity leave is only available after a loss at 23 weeks or later, and there is no leave at all for earlier losses.
+    zh: 目前，只有在23週或之後流產才能請產假，更早的流產則完全沒有假。
+B1 P3 S1: There will be no limit on how early in the pregnancy the miscarriage happens.
+    zh: 流產發生在懷孕多早的階段都沒有限制。
+B1 P3 S2: This means that very early losses will also be covered.
+    zh: 這代表非常早期的流產也會受到保障。
+B1 P3 S3: However, a doctor will have to confirm it.
+    zh: 不過，必須由醫生確認。
+B1 P4 S1: The plan does not include paid leave for the woman's partner for now.
+    zh: 這項計畫目前不包括女性伴侶的有薪假。
+B1 P4 S2: The Government says it is taking a step-by-step approach to the new right.
+    zh: 政府說，它對這項新權利採取循序漸進的做法。
+B1 P5 S1: The law has been given priority, which means it will be written quickly.
+    zh: 這項法律已被列為優先，代表它會被快速起草。
+B1 P5 S2: Enterprise Minister Peter Burke hopes to bring it to the Oireachtas early next year.
+    zh: 企業部長彼得·伯克希望在明年初把它提交國會。
+B1 P5 S3: Until then, women who miscarry early have no right to leave.
+    zh: 在那之前，早期流產的女性沒有請假的權利。
+
+## level B2
+B2 P1 S1: Women who suffer a miscarriage before 23 weeks of pregnancy are set to receive five days of paid leave from work, under proposals approved by the Cabinet on Tuesday.
+    zh: 根據內閣在星期二通過的提案，懷孕23週前流產的女性將可獲得五天有薪假。
+B2 P2 S1: Currently, maternity leave applies only to pregnancy losses that occur after 23 weeks, and there is no statutory leave of any kind for earlier miscarriages.
+    zh: 目前，產假只適用於23週後發生的流產，更早的流產則沒有任何法定假期。
+B2 P2 S2: The new entitlement would close that gap.
+    zh: 這項新權利將填補這個缺口。
+B2 P3 S1: There will be no minimum point in the pregnancy for the leave to apply, but the miscarriage will need to be certified by a doctor.
+    zh: 這項假期的適用不設懷孕階段的下限，但流產必須由醫生證明。
+B2 P3 S2: This means that very early losses will also be covered.
+    zh: 這代表非常早期的流產也會受到保障。
+B2 P4 S1: The proposals do not currently extend paid leave to the woman's partner.
+    zh: 這些提案目前並未把有薪假延伸到女性的伴侶。
+B2 P4 S2: The Government says it is taking an 'incremental approach' to introducing the new right, rather than introducing everything at once.
+    zh: 政府說，它在推出這項新權利時採取「漸進式做法」，而不是一次全部推出。
+B2 P5 S1: The legislation has been approved for priority drafting, and Enterprise Minister Peter Burke hopes to introduce it early next year.
+    zh: 這項立法已獲准優先起草，企業部長彼得·伯克希望在明年初提出。
+B2 P5 S2: Until it becomes law, women who miscarry before 23 weeks will continue to have no legal right to time off.
+    zh: 在它成為法律之前，23週前流產的女性仍然沒有請假的法定權利。
+
+## level C1
+C1 P1 S1: Women who endure a miscarriage before the 23-week mark are poised to be granted five days' paid leave, after the Cabinet gave its blessing to the proposals on Tuesday.
+    zh: 內閣在星期二批准相關提案後，在23週前經歷流產的女性即將獲得五天有薪假。
+C1 P2 S1: As things stand, maternity leave kicks in only for losses beyond 23 weeks, leaving those who miscarry earlier with no statutory entitlement whatsoever.
+    zh: 就目前而言，產假只在23週以後的流產才會生效，使更早流產的女性完全沒有任何法定權利。
+C1 P2 S2: The reform is intended to plug that glaring gap.
+    zh: 這項改革旨在填補這個明顯的缺口。
+C1 P3 S1: Notably, the leave will apply regardless of how early in the pregnancy the loss occurs, although it must be certified by a doctor.
+    zh: 值得注意的是，無論流產發生在懷孕多早的階段，這項假期都適用，不過必須由醫生證明。
+C1 P3 S2: Even the earliest losses would therefore qualify.
+    zh: 因此，即使是最早期的流產也符合資格。
+C1 P4 S1: Partners, however, have been left out of the scheme for the time being.
+    zh: 然而，伴侶暫時被排除在這項制度之外。
+C1 P4 S2: The Government has characterised its stance as an 'incremental approach' to rolling out the new entitlement.
+    zh: 政府把自己的立場形容為推行這項新權利的「漸進式做法」。
+C1 P5 S1: The bill has been fast-tracked for priority drafting, and Enterprise Minister Peter Burke aims to have it introduced early in the new year.
+    zh: 這項法案已被快速列入優先起草，企業部長彼得·伯克的目標是在新年初提出。
+C1 P5 S2: Until then, women who miscarry early will remain without any guaranteed time off.
+    zh: 在那之前，早期流產的女性仍將沒有任何有保障的休假。
+
+## level IELTS
+IELTS P1 S1: The Cabinet has approved proposals under which women who experience a miscarriage before 23 weeks of pregnancy would be entitled to five days of paid leave.
+    zh: 內閣已通過提案，根據提案，懷孕23週前流產的女性將有權享有五天有薪假。
+IELTS P2 S1: Under the existing framework, maternity leave is available only in cases of pregnancy loss after 23 weeks; consequently, women who miscarry earlier currently have no statutory entitlement to leave.
+    zh: 在現行制度下，產假只適用於23週後流產的情況；因此，更早流產的女性目前沒有法定的請假權利。
+IELTS P2 S2: The proposed legislation is therefore intended to address a significant deficiency in employment protection.
+    zh: 因此，這項擬議的立法旨在彌補就業保障上的重大缺陷。
+IELTS P3 S1: The entitlement would not be contingent upon the stage of pregnancy at which the loss occurs, although certification by a medical practitioner would be required.
+    zh: 這項權利不會取決於流產發生時的懷孕階段，但需要由醫師出具證明。
+IELTS P3 S2: Accordingly, losses occurring in the earliest weeks of pregnancy would also be covered.
+    zh: 因此，在懷孕最初幾週發生的流產也會受到保障。
+IELTS P4 S1: Nevertheless, the proposals do not at present extend to the woman's partner, which the Government has justified as an 'incremental approach' to implementing the new right.
+    zh: 然而，這些提案目前並未延伸到女性的伴侶，政府將此解釋為實施這項新權利的「漸進式做法」。
+IELTS P5 S1: The legislation has been approved for priority drafting, and the Minister for Enterprise, Peter Burke, anticipates that it will be introduced early next year.
+    zh: 這項立法已獲准優先起草，企業部長彼得·伯克預計將在明年初提出。
+IELTS P5 S2: Until its enactment, women who miscarry before 23 weeks will continue to lack any statutory right to leave.
+    zh: 在立法通過之前，23週前流產的女性仍將缺乏任何法定的請假權利。
+
+## reading questions (file reason/2026-12-09.json)
+Q1 [main]: What is the main idea of the passage?
+   A. Maternity leave will now be available for pregnancy loss at any stage, for both parents.
+   B. Women who miscarry after 23 weeks will lose their right to maternity leave.
+   C. The Cabinet has approved five days' paid leave for women who miscarry before 23 weeks, though the law is not yet in force and does not cover partners.  <- answer
+   D. Employers have agreed to give women five days' leave voluntarily until a law is passed.
+   explanation: The passage says the Cabinet "approved proposals" for "five days of paid leave" after a miscarriage "before 23 weeks", that the proposals "do not at present extend to the woman's partner", and that "Until its enactment" women will "continue to lack any statutory right to leave". Partners are excluded (A), nothing removes existing maternity leave after 23 weeks (B), and no voluntary employer scheme is mentioned (D).
+Q2 [infer]: What can be inferred from the Government's description of its policy as an 'incremental approach'?
+   A. The right to leave may be extended to partners at a later stage.  <- answer
+   B. The five days of leave will be increased gradually each year.
+   C. The leave will be introduced only for women in certain sectors first.
+   D. The Government intends to replace maternity leave with the new entitlement.
+   explanation: The exclusion of partners is justified as an "'incremental approach' to implementing the new right", and the proposals do not cover partners "at present", which suggests they could be included later. Nothing indicates yearly increases in the number of days (B), a sector-by-sector rollout (C) or the replacement of maternity leave (D).
+Q3 [purpose]: What is the main purpose of the second paragraph?
+   A. To describe how medical certificates will be issued.
+   B. To criticise the Government for delaying the legislation.
+   C. To explain when the Minister expects the law to be introduced.
+   D. To explain the gap in current employment protection that the proposal is meant to fill.  <- answer
+   explanation: The second paragraph states that maternity leave is "available only in cases of pregnancy loss after 23 weeks", so women who miscarry earlier "have no statutory entitlement to leave", and the legislation is "intended to address a significant deficiency in employment protection". Certification (A) and the timetable (C) appear in later paragraphs, and the paragraph does not criticise any delay (B).
+
+
+# 2026-12-09-4  (Ireland national)
+date: 2026-12-09 | rank: 4 | topic: 勞資 | main level: B2
+file: articles/2026-12-09-4.json
+
+## title
+Women Earn Almost €9,000 a Year Less Than Men, and the Gap Is Not Closing
+
+## summaries
+- summaryEn: Women in Ireland earn about €9,000 less than men each year, and this has not changed.
+- summaryZh: 女性年薪比男性少近九千歐元，差距未縮小
+- summaryJa: 女性の年収は男性より約9千ユーロ低く、格差は縮まっていない。
+- summaryKo: 여성은 남성보다 연간 약 9천 유로를 덜 벌며, 격차가 줄지 않고 있다.
+- summaryEs: Las mujeres ganan casi 9.000 euros al año menos que los hombres y la brecha no se reduce.
+- summaryHi: आयरलैंड में महिलाएँ पुरुषों से साल में लगभग €9,000 कम कमाती हैं, और यह अंतर कम नहीं हो रहा।
+
+## sources
+- RTÉ News: https://www.rte.ie/news/business/2026/1208/1602124-gender-pay-gap-report/
+
+## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
+
+## level A2
+A2 P1 S1: Women in Ireland earn almost €9,000 a year less than men, a new study says.
+    zh: 一項新研究說，愛爾蘭女性每年比男性少賺將近9,000歐元。
+A2 P2 S1: In 2025, a typical woman earned €41,765 a year.
+    zh: 在2025年，一般女性一年賺41,765歐元。
+A2 P2 S2: A typical man earned €50,520.
+    zh: 一般男性賺50,520歐元。
+A2 P2 S3: The gap is 17.3%.
+    zh: 差距是17.3%。
+A2 P2 S4: It has not changed since 2023.
+    zh: 這個差距從2023年以來就沒有改變。
+A2 P3 S1: Women do more of the lowest-paid jobs.
+    zh: 女性做比較多薪水最低的工作。
+A2 P3 S2: Only 40% of the best-paid jobs go to women.
+    zh: 薪水最高的工作只有40%由女性擔任。
+A2 P3 S3: In most companies, there are fewer women in top jobs.
+    zh: 在大多數公司裡，高層職位的女性比較少。
+A2 P4 S1: Big companies must share their pay gap numbers every year.
+    zh: 大公司每年都必須公布他們的薪資差距數字。
+A2 P4 S2: Companies with 50 or more workers must do this.
+    zh: 有50名以上員工的公司都必須這麼做。
+A2 P4 S3: The study used more than 4,000 of these reports.
+    zh: 這項研究使用了超過4,000份這樣的報告。
+A2 P5 S1: The EU has a new law to make pay more open.
+    zh: 歐盟有一項讓薪資更公開的新法律。
+A2 P5 S2: Ireland was late in bringing it in.
+    zh: 愛爾蘭太晚才實施它。
+A2 P5 S3: Twenty-one other EU countries were late too.
+    zh: 另外21個歐盟國家也遲到了。
+
+## level B1
+B1 P1 S1: Women in Ireland take home almost €9,000 less a year than men, according to a new study called State of Pay.
+    zh: 根據一項名為《薪資現況》的新研究，愛爾蘭女性每年的實得收入比男性少將近9,000歐元。
+B1 P2 S1: The study found that in 2025 the typical, or median, woman earned €41,765 a year, while the median man earned €50,520.
+    zh: 研究發現，2025年一般（中位數）女性一年賺41,765歐元，而中位數男性賺50,520歐元。
+B1 P2 S2: That is a gap of 17.3%, and it has not got smaller since 2023.
+    zh: 這是17.3%的差距，而且從2023年以來沒有縮小。
+B1 P3 S1: Women hold 51% of the lowest-paid jobs but only 40% of the best-paid jobs.
+    zh: 女性占薪水最低工作的51%，但只占薪水最高工作的40%。
+B1 P3 S2: In three out of four companies, women are not equally represented at the top.
+    zh: 在四分之三的公司裡，女性在高層的比例不平等。
+B1 P3 S3: This shows that many senior jobs still go mostly to men.
+    zh: 這顯示許多高階職位仍然大多由男性擔任。
+B1 P4 S1: The study used more than 4,000 reports from employers, collected by the website PayGap.ie, as well as official figures.
+    zh: 這項研究使用了網站PayGap.ie收集的4,000多份雇主報告，以及官方數據。
+B1 P4 S2: Since 2022, companies with 50 or more workers must publish their gender pay gap.
+    zh: 自2022年起，有50名以上員工的公司必須公布其性別薪資差距。
+B1 P4 S3: The deadline for this year's reports was the end of November.
+    zh: 今年報告的截止日期是11月底。
+B1 P5 S1: The EU has also passed a law to make pay more transparent.
+    zh: 歐盟也通過了一項讓薪資更透明的法律。
+B1 P5 S2: Ireland was one of 22 EU countries that missed the June 2026 deadline to put it into Irish law.
+    zh: 愛爾蘭是錯過2026年6月期限、未能將其納入本國法律的22個歐盟國家之一。
+
+## level B2
+B2 P1 S1: Women in Ireland take home €8,755 less a year than men, according to a new report that shows no progress on closing the gender pay gap.
+    zh: 一份新報告指出，愛爾蘭女性每年的實得收入比男性少8,755歐元，顯示縮小性別薪資差距毫無進展。
+B2 P2 S1: The State of Pay study by Close The Gap found that the median annual salary for women in 2025 was €41,765, compared with €50,520 for men.
+    zh: Close The Gap的《薪資現況》研究發現，2025年女性的年薪中位數是41,765歐元，男性則是50,520歐元。
+B2 P2 S2: The resulting gap of 17.3% has remained unchanged since 2023.
+    zh: 由此產生的17.3%差距自2023年以來維持不變。
+B2 P3 S1: The research also highlighted a lack of women in senior roles.
+    zh: 這項研究也凸顯了高階職位女性不足的問題。
+B2 P3 S2: Women make up 51% of workers in the lowest-paid quarter of jobs but just 40% in the highest-paid quarter, and they are under-represented at the top in three out of four organisations.
+    zh: 在薪資最低的四分之一工作中，女性占51%，但在薪資最高的四分之一中只占40%，而且在四分之三的機構中，女性在高層的比例偏低。
+B2 P4 S1: The findings are based on more than 4,000 gender pay gap reports gathered by PayGap.ie since mandatory reporting began in 2022, along with national earnings data from the Central Statistics Office.
+    zh: 這些發現根據的是PayGap.ie自2022年強制申報開始以來收集的4,000多份性別薪資差距報告，以及中央統計局的全國收入數據。
+B2 P4 S2: Employers with 50 or more staff had until the end of November to publish this year's figures.
+    zh: 員工50人以上的雇主必須在11月底前公布今年的數字。
+B2 P5 S1: Meanwhile, Ireland was one of 22 EU member states that failed to meet the June 2026 deadline to transpose the EU Pay Transparency Directive into national law.
+    zh: 與此同時，愛爾蘭是未能在2026年6月期限前將歐盟《薪資透明指令》轉化為國內法的22個歐盟成員國之一。
+
+## level C1
+C1 P1 S1: Women in Ireland pocket €8,755 a year less than their male counterparts, according to new research which suggests that efforts to narrow the gender pay gap have stalled.
+    zh: 新研究指出，愛爾蘭女性每年的收入比男性同儕少8,755歐元，顯示縮小性別薪資差距的努力已經停滯。
+C1 P2 S1: Close The Gap's State of Pay study puts the median female salary for 2025 at €41,765, against €50,520 for men.
+    zh: Close The Gap的《薪資現況》研究估計，2025年女性薪資中位數為41,765歐元，男性則為50,520歐元。
+C1 P2 S2: The resulting 17.3% disparity has not budged since 2023.
+    zh: 由此產生的17.3%差距自2023年以來文風不動。
+C1 P3 S1: The data also lay bare a persistent dearth of women in senior positions.
+    zh: 數據也揭露了高階職位長期缺乏女性的情況。
+C1 P3 S2: Women account for 51% of the lowest-paid quarter of jobs yet a mere 40% of the top quarter, and they are under-represented in leadership at three in every four employers.
+    zh: 女性占薪資最低四分之一工作的51%，卻只占最高四分之一的40%，而且在每四個雇主中就有三個，女性在領導層的比例偏低。
+C1 P4 S1: The analysis draws on upwards of 4,000 reports compiled by PayGap.ie since disclosure became mandatory in 2022, supplemented by Central Statistics Office earnings data.
+    zh: 這項分析採用了PayGap.ie自2022年強制揭露以來彙整的4,000多份報告，並以中央統計局的收入數據作為補充。
+C1 P4 S2: Firms with a workforce of 50 or more were obliged to publish this year's figures by the end of November.
+    zh: 員工人數50人以上的公司必須在11月底前公布今年的數字。
+C1 P5 S1: Ireland, moreover, was among 22 EU member states that missed the June 2026 deadline for transposing the EU Pay Transparency Directive.
+    zh: 此外，愛爾蘭是錯過2026年6月轉化歐盟《薪資透明指令》期限的22個成員國之一。
+
+## level IELTS
+IELTS P1 S1: Recent research indicates that women in Ireland earn €8,755 less per year than men, suggesting that progress towards eliminating the gender pay gap has stagnated.
+    zh: 最新研究顯示，愛爾蘭女性每年比男性少賺8,755歐元，意味著消除性別薪資差距的進展已經停滯。
+IELTS P2 S1: According to the State of Pay study published by Close The Gap, the median annual salary for women in 2025 was €41,765, whereas the corresponding figure for men was €50,520.
+    zh: 根據Close The Gap發表的《薪資現況》研究，2025年女性的年薪中位數為41,765歐元，而男性的相應數字為50,520歐元。
+IELTS P2 S2: This disparity of 17.3% has remained constant since 2023.
+    zh: 這17.3%的差距自2023年以來一直維持不變。
+IELTS P3 S1: Furthermore, the study identified a substantial imbalance in the distribution of employment.
+    zh: 此外，研究發現就業分布存在相當大的失衡。
+IELTS P3 S2: Women constitute 51% of employees in the lowest-paid quartile of jobs, but only 40% of those in the highest-paid quartile, and they are under-represented in leadership positions at approximately three-quarters of employers.
+    zh: 女性占薪資最低四分位工作員工的51%，但只占最高四分位的40%，而且在大約四分之三的雇主中，女性在領導職位的比例偏低。
+IELTS P4 S1: The findings are derived from more than 4,000 reports compiled by PayGap.ie since mandatory reporting was introduced in 2022, in conjunction with national earnings statistics from the Central Statistics Office.
+    zh: 這些發現來自PayGap.ie自2022年實施強制申報以來彙整的4,000多份報告，並結合中央統計局的全國收入統計。
+IELTS P4 S2: Organisations with 50 or more employees were required to publish their figures by the end of November.
+    zh: 員工50人以上的機構必須在11月底前公布其數字。
+IELTS P5 S1: In addition, Ireland was one of 22 EU member states that failed to transpose the EU Pay Transparency Directive by the deadline of June 2026.
+    zh: 此外，愛爾蘭是未能在2026年6月期限前轉化歐盟《薪資透明指令》的22個歐盟成員國之一。
+
+## reading questions (file reason/2026-12-09.json)
+Q1 [main]: What is the main idea of the passage?
+   A. A new study finds that Irish women still earn substantially less than men and that the gap has not narrowed since 2023.  <- answer
+   B. Mandatory pay reporting has eliminated the gender pay gap in large Irish companies.
+   C. Women now make up most of the employees in the highest-paid jobs in Ireland.
+   D. Ireland was the only EU country to miss the deadline for the Pay Transparency Directive.
+   explanation: The passage reports that women earn "€8,755 less per year than men" and that the 17.3% gap "has remained constant since 2023", so progress "has stagnated". The gap has not been eliminated (B), women are "only 40%" of the highest-paid quartile (C), and Ireland was "one of 22 EU member states" to miss the deadline (D).
+Q2 [infer]: What can be inferred about Ireland and the EU Pay Transparency Directive?
+   A. Ireland has rejected the directive and will not apply it.
+   B. The directive was the reason mandatory reporting began in 2022.
+   C. Ireland had not completed the legal steps required by the directive when the deadline passed.  <- answer
+   D. Most EU member states also failed to meet the deadline.
+   explanation: Ireland "failed to transpose the EU Pay Transparency Directive by the deadline of June 2026", meaning it had not turned the directive into national law in time. Missing a deadline is not the same as rejecting it (A), no link to the 2022 reporting rules is stated (B), and 22 states is not shown to be most of the EU in the passage (D).
+Q3 [purpose]: Why does the writer mention that women are 51% of employees in the lowest-paid quartile but only 40% in the highest-paid quartile?
+   A. To show that women prefer lower-paid jobs.
+   B. To illustrate the imbalance in how jobs are distributed, which helps explain the pay gap.  <- answer
+   C. To prove that the median salary figures are inaccurate.
+   D. To argue that employers with fewer than 50 staff should report their figures.
+   explanation: The figures follow the statement that the study "identified a substantial imbalance in the distribution of employment": women are over-represented at the bottom and under-represented at the top, which illustrates one side of the earnings gap. The passage says nothing about women's preferences (A), does not question the medians (C), and the reporting threshold appears later without any such argument (D).
+
 
 # 2026-12-09-tw-1  (region TW)
 date: 2026-12-09 | rank: 1 | topic: 經濟 | main level: B2
