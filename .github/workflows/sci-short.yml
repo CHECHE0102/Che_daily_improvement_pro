@@ -20,7 +20,7 @@ on:
         default: false
   push:
     branches: ['claude/**']
-    paths: ['sci/specs/**', 'tools/sci_short/**']
+    paths: ['sci/specs/**', 'tools/sci_short/**', '.github/workflows/sci-short.yml']
 permissions:
   contents: write
 concurrency:
