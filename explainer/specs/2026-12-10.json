@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-10",
+ "article": "2026-12-10-2",
+ "region": "IE",
+ "hosts": ["conor", "zanele"],
+ "title": "A CHRISTMAS STRIKE?",
+ "titleZh": "愛爾蘭航空聖誕要罷工？",
+ "summaryZh": "愛爾蘭航空要強制裁員，工會發起罷工投票，最快可能在12月22日聖誕週行動。",
+ "lines": [
+  {"who": "A", "scene": 0, "en": "Flying home for Christmas? Aer Lingus workers are voting on a possible strike.",
+   "zh": "要搭機回家過聖誕嗎？愛爾蘭航空的員工正在投票，可能要罷工。", "key": ["Christmas", "voting", "strike"]},
+  {"who": "B", "scene": 1, "en": "A strike? How many workers?", "zh": "罷工？有多少員工？", "key": ["How", "many"]},
+  {"who": "A", "scene": 1, "en": "Up to two thousand cabin crew and office staff.",
+   "zh": "最多兩千名空服員和辦公室員工。", "key": ["thousand", "cabin", "crew"]},
+  {"who": "B", "scene": 2, "en": "Why are they angry?", "zh": "他們為什麼生氣？", "key": ["angry"]},
+  {"who": "A", "scene": 2, "en": "The airline wants to cut up to five hundred jobs, even if some staff don't agree.",
+   "zh": "航空公司想裁掉最多五百個職位，即使有些員工不同意。", "key": ["cut", "jobs", "agree"]},
+  {"who": "A", "scene": 3, "en": "But the union says it made a profit of one hundred and forty-two million euro in just three months.",
+   "zh": "但工會說，公司光是三個月就賺了一億四千兩百萬歐元。", "key": ["union", "profit", "million"]},
+  {"who": "B", "scene": 4, "en": "So when could flights stop?", "zh": "那航班什麼時候可能停飛？", "key": ["when", "flights"]},
+  {"who": "A", "scene": 4, "en": "The vote closes on December fifteenth. The first possible strike day is December twenty-second.",
+   "zh": "投票在12月15日截止，最早可能的罷工日是12月22日。", "key": ["fifteenth", "twenty-second"]},
+  {"who": "B", "scene": 5, "en": "Should I worry?", "zh": "我該擔心嗎？", "key": ["worry"]},
+  {"who": "A", "scene": 5, "en": "Not yet. Talks are continuing, and some insiders think a Christmas strike is unlikely.",
+   "zh": "還不用。談判仍在進行，有些知情人士認為聖誕罷工不太可能發生。", "key": ["Talks", "continuing", "unlikely"]}
+ ],
+ "scenes": [
+  {"t": "icon", "icon": "plane", "stamp": "STRIKE?", "note": "AER LINGUS", "anim": "shake", "at": "strike"},
+  {"t": "number", "icon": "people", "value": "2,000", "label": "CABIN CREW & OFFICE STAFF", "at": "thousand"},
+  {"t": "number", "icon": "briefcase", "value": "500", "label": "JOBS TO BE CUT", "at": "jobs"},
+  {"t": "versus", "left": {"icon": "cross", "label": "JOB CUTS"}, "right": {"icon": "euro", "label": "€142M PROFIT"}, "at": "profit"},
+  {"t": "timeline", "points": [{"when": "DEC 15", "text": "VOTE CLOSES", "at": "fifteenth"}, {"when": "DEC 22", "text": "FIRST STRIKE DAY", "at": "twenty-second"}], "at": "fifteenth"},
+  {"t": "icon", "icon": "phone", "stamp": "TALKS", "note": "STRIKE UNLIKELY?", "anim": "pulse", "at": "Talks"}
+ ],
+ "vocab": [["strike", "罷工"], ["cabin crew", "空服員"], ["profit", "利潤"], ["unlikely", "不太可能的"]]
+}
