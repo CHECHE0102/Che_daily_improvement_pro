@@ -10,7 +10,7 @@ Watchdog Wants Energy Bills to Show How Much Loyal Customers Lose
 
 ## summaries
 - summaryEn: A watchdog wants energy bills to show how much people lose by not changing to a cheaper deal.
-- summaryZh: 消保機構提議帳單標示「忠誠懲罰」，催促民眾換電力公司省錢
+- summaryZh: 消保機構提議帳單標示「忠誠懲罰」，催促民眾改用較便宜的能源方案省錢
 - summaryJa: 消費者保護当局が、契約を変えない客がいくら損しているかを電気・ガス料金の請求書に示す案を提示。
 - summaryKo: 소비자 감시기관이 공급사를 바꾸지 않는 고객이 얼마나 손해 보는지 전기·가스 요금 고지서에 표시하자고 제안했다.
 - summaryEs: El regulador de consumo propone que las facturas de luz y gas muestren cuánto pierden los clientes que no cambian de compañía.
@@ -31,7 +31,7 @@ A2 P2 S1: Now the consumer watchdog, the CCPC, has some new ideas.
 A2 P2 S2: One idea is a “loyalty penalty” on bills.
     zh: 其中一個點子是在帳單上標示「忠誠懲罰」。
 A2 P2 S3: The bill will show how much money you lose when you stay with the same company.
-    zh: 帳單會顯示你一直待在同一家公司損失了多少錢。
+    zh: 帳單會顯示你一直使用同一家公司的能源服務損失了多少錢。
 A2 P3 S1: Many people never change their energy company.
     zh: 許多人從來不換能源公司。
 A2 P3 S2: In 2025, more than 1.4 million homes did not switch or ask for a better deal.
@@ -91,7 +91,7 @@ B2 P1 S2: The Competition and Consumer Protection Commission (CCPC) has opened a
 B2 P2 S1: The central proposal is a “loyalty penalty” figure printed on bills, showing how much extra a customer pays by not switching to a better deal.
     zh: 核心提案是在帳單上印出「忠誠懲罰」金額，顯示客戶因為沒有換到更好的方案而多付了多少錢。
 B2 P2 S2: Other options include a league table ranking suppliers by their loyalty penalty, technology that compares offers and switches customers automatically, support for collective switching groups, and a requirement to reset customers to their supplier's best available tariff.
-    zh: 其他選項包括依忠誠懲罰為供應商排名的排行榜、能比較方案並自動為客戶轉換的科技、支持集體轉換團體，以及規定把客戶重設到供應商最好的費率方案。
+    zh: 其他選項包括依忠誠懲罰為供應商排名的排行榜、能比較方案並自動為客戶轉換的科技、支持集體轉換團體，以及要求供應商將客戶轉至其最優惠的費率方案。
 B2 P3 S1: The proposals follow a request from Enterprise Minister Peter Burke, who asked the CCPC to study how other countries tackle the problem.
     zh: 這些提案源於企業部長彼得·伯克的要求，他請CCPC研究其他國家如何處理這個問題。
 B2 P3 S2: They come at a time of severe pressure on household budgets.
@@ -119,7 +119,7 @@ C1 P1 S2: The Competition and Consumer Protection Commission (CCPC) has launched
 C1 P2 S1: Chief among them is a so-called “loyalty penalty” displayed on every bill, quantifying the premium a customer pays for failing to shop around.
     zh: 其中最主要的是在每張帳單上顯示所謂的「忠誠懲罰」，量化客戶因不貨比三家而多付的額外費用。
 C1 P2 S2: The regulator is also weighing a league table naming and shaming suppliers with the steepest penalties, tools that automatically compare and switch tariffs, the facilitation of collective switching, and a mandatory reset of customers onto their supplier's most competitive offer.
-    zh: 監管機構也在考慮推出點名批評懲罰最重供應商的排行榜、能自動比較並轉換費率的工具、促進集體轉換，以及強制把客戶重設到供應商最具競爭力的方案。
+    zh: 監管機構也在考慮推出點名批評懲罰最重供應商的排行榜、能自動比較並轉換費率的工具、促進集體轉換，以及要求供應商將客戶轉至其最具競爭力的方案。
 C1 P3 S1: The initiative stems from a request by Enterprise Minister Peter Burke, and it lands amid acute strain on household finances.
     zh: 這項計畫源於企業部長彼得·伯克的要求，推出時正值家庭財務承受沉重壓力。
 C1 P3 S2: Eurostat data show that Ireland endured the steepest electricity prices in the EU during the first half of 2026, while the number of households in arrears on electricity bills climbed to 319,104 in September, up from 297,313 twelve months earlier.
@@ -154,8 +154,8 @@ IELTS P4 S1: Nevertheless, consumer engagement with the market remains limited.
     zh: 儘管如此，消費者對市場的參與仍然有限。
 IELTS P4 S2: Over 1.4 million households neither switched nor renegotiated their electricity contracts in 2025, and approximately 362,000 remained with their existing gas provider.
     zh: 2025年有超過140萬戶家庭既未轉換也未重新談判電力合約，約36萬2千戶仍使用原有的瓦斯業者。
-IELTS P4 S3: The energy regulator estimates that average savings of approximately €395 on electricity and €184 on gas would be attainable simply by transferring to a supplier's optimal offer.
-    zh: 能源監管機構估計，只要轉到供應商的最佳方案，平均就能在電費上省下約395歐元、瓦斯費上省下184歐元。
+IELTS P4 S3: The energy regulator estimates that average annual savings of approximately €395 on electricity and €184 on gas would be attainable simply by transferring to a supplier's optimal offer.
+    zh: 能源監管機構估計，只要轉到供應商的最佳方案，平均每年就能在電費上省下約395歐元、瓦斯費上省下184歐元。
 IELTS P5 S1: CCPC member Geoffrey Gray characterised this low level of switching as profoundly concerning in the context of escalating costs.
     zh: CCPC委員傑弗里·格雷形容，在成本不斷攀升的背景下，如此低的轉換比例極度令人擔憂。
 IELTS P5 S2: Daragh Cassidy, representing a price comparison website, contended that consistent switching could yield substantial savings over a number of years.
@@ -194,7 +194,7 @@ Aer Lingus Staff Vote on Possible Strike Over Compulsory Job Cuts
 ## summaries
 - summaryEn: Aer Lingus workers are voting on a strike because the airline wants to cut jobs.
 - summaryZh: 愛爾蘭航空員工投票是否罷工，最快可能在12月22日行動
-- summaryJa: エアリンガスの客室乗務員らが強制的な人員削減に反対し、スト実施の是非を投票。最短で12月22日。
+- summaryJa: エアリンガスの客室乗務員らが強制的な人員削減に反対し、スト実施の是非を問う投票を実施。最短で12月22日。
 - summaryKo: 에어링구스 직원들이 강제 감원에 반대해 파업 여부를 투표 중이며, 가장 빠른 행동일은 12월 22일이다.
 - summaryEs: El personal de Aer Lingus vota una posible huelga contra despidos forzosos; la primera fecha posible es el 22 de diciembre.
 - summaryHi: एयर लिंगस के कर्मचारी ज़बरन छँटनी के ख़िलाफ़ हड़ताल पर वोट दे रहे हैं; पहली संभावित तारीख़ 22 दिसंबर है।
@@ -207,8 +207,8 @@ Aer Lingus Staff Vote on Possible Strike Over Compulsory Job Cuts
 ## level A2
 A2 P1 S1: Some Aer Lingus workers are voting on a strike.
     zh: 一些愛爾蘭航空的員工正在投票決定是否罷工。
-A2 P1 S2: The union Fórsa is asking up to 2,000 cabin crew and office workers.
-    zh: Fórsa工會正在詢問多達2,000名空服員和辦公室員工。
+A2 P1 S2: The union Fórsa is asking up to 2,000 cabin crew and office workers to vote.
+    zh: Fórsa工會正請多達2,000名空服員和辦公室員工投票。
 A2 P2 S1: In July, Aer Lingus said it wants to cut up to 500 jobs.
     zh: 7月時，愛爾蘭航空說它想裁減多達500個職位。
 A2 P2 S2: Some workers may lose their jobs even if they do not want to leave.
@@ -236,7 +236,7 @@ B1 P2 S1: The dispute is about job cuts.
 B1 P2 S2: In July, the airline said it planned to cut up to 500 jobs and reduce some flights and routes.
     zh: 7月時，這家航空公司表示計畫裁減多達500個職位，並減少部分航班和航線。
 B1 P2 S3: It now wants to make some head office staff redundant even if they do not agree.
-    zh: 它現在想讓部分總部員工在不同意的情況下被裁員。
+    zh: 它現在打算強制裁掉部分總部員工。
 B1 P2 S4: Aer Lingus says this is needed to reach profit targets set by its owner, IAG.
     zh: 愛爾蘭航空說，這是為了達到母公司IAG設定的獲利目標。
 B1 P3 S1: Fórsa says it is against any compulsory redundancies.
@@ -276,7 +276,7 @@ B2 P4 S2: Sources suggest that strikes during the festive period remain unlikely
 
 ## level C1
 C1 P1 S1: Up to 2,000 cabin crew and clerical staff at Aer Lingus are being balloted on industrial action, with their union earmarking 22 December, in the thick of the Christmas getaway, as the earliest possible date for a stoppage.
-    zh: 愛爾蘭航空多達2,000名空服員和文書人員正被徵詢是否採取勞工行動，工會把聖誕出遊潮最熱鬧的12月22日，定為最早可能停工的日期。
+    zh: 愛爾蘭航空多達2,000名空服員和文書人員正投票決定是否採取勞工行動，工會把聖誕出遊潮最熱鬧的12月22日，定為最早可能停工的日期。
 C1 P1 S2: The Fórsa ballot opened on Wednesday and runs until noon on Tuesday, 15 December.
     zh: Fórsa的投票於週三開始，持續到12月15日週二中午。
 C1 P2 S1: At the heart of the row is the airline's intention to push through compulsory redundancies as part of an overhaul of its head office.
@@ -346,7 +346,7 @@ Dáil Votes to Drop UN Approval Rule for Sending Irish Troops Abroad
 - summaryJa: アイルランド下院が、軍の海外派遣に国連の承認を必要とする条件を撤廃する法案を可決。
 - summaryKo: 아일랜드 하원이 군 해외 파병 때 유엔 승인을 요구하던 조건을 없애는 법안을 통과시켰다.
 - summaryEs: El Dáil aprueba eliminar el requisito de un mandato de la ONU para enviar tropas irlandesas al extranjero.
-- summaryHi: डॉइल ने विदेश में आयरिश सैनिक भेजने के लिए संयुक्त राष्ट्र की मंज़ूरी वाली शर्त हटाने का क़ानून पास किया।
+- summaryHi: डॉइल ने विदेश में आयरिश सैनिक भेजने के लिए संयुक्त राष्ट्र की मंज़ूरी वाली शर्त हटाने का विधेयक पारित किया।
 
 ## sources
 - TheJournal.ie: https://www.thejournal.ie/triple-lock-leaders-questions-7252957-Dec2026/
@@ -370,8 +370,8 @@ A2 P2 S3: In the future, the UN will not need to agree.
     zh: 未來將不再需要聯合國同意。
 A2 P3 S1: The Government and the Dáil must still agree.
     zh: 政府和眾議院仍然必須同意。
-A2 P3 S2: The new law now goes to the Seanad and then to the President.
-    zh: 這項新法律現在將送交參議院，然後交給總統。
+A2 P3 S2: The bill now goes to the Seanad and then to the President.
+    zh: 這項法案現在將送交參議院，然後交給總統。
 A2 P4 S1: Opposition parties are angry.
     zh: 反對黨很生氣。
 A2 P4 S2: They say Ireland's neutrality is in danger.
@@ -384,12 +384,12 @@ A2 P4 S4: The Taoiseach says these fears are wrong.
 ## level B1
 B1 P1 S1: The Dáil has voted to remove part of the “triple lock”, the rule that controls when Irish soldiers can go on peace missions abroad.
     zh: 眾議院已投票取消「三重鎖」的一部分，這項規定控管愛爾蘭士兵何時可以到國外執行維和任務。
-B1 P1 S2: TDs passed the new law by 89 votes to 76 on Wednesday.
-    zh: 議員們週三以89票對76票通過了新法律。
+B1 P1 S2: TDs passed the bill by 89 votes to 76 on Wednesday.
+    zh: 議員們週三以89票對76票通過了這項法案。
 B1 P2 S1: Under the triple lock, sending more than 12 Irish troops overseas needed three approvals: a United Nations mandate, a Government decision and a vote in the Dáil.
     zh: 根據三重鎖，派遣超過12名愛爾蘭士兵到海外需要三項批准：聯合國授權、政府決定和眾議院表決。
-B1 P2 S2: The new law removes the need for UN approval.
-    zh: 新法律取消了需要聯合國批准的規定。
+B1 P2 S2: The bill would remove the need for UN approval.
+    zh: 法案若生效，將取消需要聯合國批准的規定。
 B1 P2 S3: The Government and the Dáil will still have to agree.
     zh: 政府和眾議院仍然必須同意。
 B1 P3 S1: Opposition parties strongly criticised the change.
@@ -404,8 +404,8 @@ B1 P4 S1: Taoiseach Micheál Martin said Ms McDonald was wrong and was spreading
     zh: 總理米歇爾·馬丁說麥當諾女士是錯的，並在散播不實的恐懼。
 B1 P4 S2: He said the Constitution stops Ireland from joining an EU defence pact.
     zh: 他說憲法禁止愛爾蘭加入歐盟防衛協定。
-B1 P5 S1: The law will now go to the Seanad and then to President Catherine Connolly.
-    zh: 這項法律現在將送交參議院，然後交給凱瑟琳·康諾利總統。
+B1 P5 S1: The bill will now go to the Seanad and then to President Catherine Connolly.
+    zh: 這項法案現在將送交參議院，然後交給凱瑟琳·康諾利總統。
 
 ## level B2
 B2 P1 S1: The Dáil has passed legislation removing one of the three conditions of the so-called triple lock, which governs the deployment of Irish troops on overseas peace missions.
@@ -414,8 +414,8 @@ B2 P1 S2: The Defence (Amendment) Bill 2026 was approved by 89 votes to 76 on We
     zh: 《2026年國防（修正）法案》在週三經過激烈辯論後，以89票對76票獲得通過。
 B2 P2 S1: Until now, sending more than 12 members of the Defence Forces abroad required a United Nations mandate, approval from the Government and a resolution of the Dáil.
     zh: 在此之前，派遣超過12名國防軍成員到國外，需要聯合國授權、政府批准和眾議院決議。
-B2 P2 S2: The new law drops the requirement for a UN mandate, although Government and Dáil approval will still be needed.
-    zh: 新法律刪除了聯合國授權的要求，但仍需要政府和眾議院的批准。
+B2 P2 S2: The bill would drop the requirement for a UN mandate, although Government and Dáil approval will still be needed.
+    zh: 法案若生效，將取消聯合國授權的要求，但仍需要政府和眾議院的批准。
 B2 P3 S1: Sinn Féin leader Mary Lou McDonald described the change as a profound betrayal and argued that it should be put to a referendum.
     zh: 新芬黨黨魁瑪麗·露·麥當諾形容這項改變是嚴重的背叛，並主張應交付公投。
 B2 P3 S2: She also accused the Government of limiting scrutiny of the bill.
@@ -436,8 +436,8 @@ C1 P1 S2: The Defence (Amendment) Bill 2026 cleared the chamber by 89 votes to 7
     zh: 《2026年國防（修正）法案》週三以89票對76票在議院過關，此前的火爆交鋒一再引來眾議院議長出面介入。
 C1 P2 S1: Hitherto, deploying more than 12 Defence Forces personnel overseas hinged on three approvals: a United Nations mandate, a Government decision and a Dáil resolution.
     zh: 迄今為止，派遣超過12名國防軍人員到海外取決於三項批准：聯合國授權、政府決定以及眾議院決議。
-C1 P2 S2: The legislation scraps the UN requirement while retaining the other two safeguards.
-    zh: 這項立法廢除了聯合國的要求，但保留另外兩項保障措施。
+C1 P2 S2: The bill would scrap the UN requirement while retaining the other two safeguards.
+    zh: 法案若生效，將取消聯合國的要求，但保留另外兩項保障措施。
 C1 P3 S1: Sinn Féin leader Mary Lou McDonald branded the move a profound betrayal, insisting it ought to be put to the people in a referendum and accusing the Government of stifling scrutiny.
     zh: 新芬黨黨魁瑪麗·露·麥當諾痛批此舉是嚴重的背叛，堅持應交由人民公投決定，並指責政府壓制審查。
 C1 P3 S2: The Social Democrats charged the coalition with eroding neutrality without a popular mandate, as demonstrators rallied outside Leinster House.
@@ -454,8 +454,8 @@ IELTS P1 S2: The Defence (Amendment) Bill 2026 was passed by 89 votes to 76 on W
     zh: 《2026年國防（修正）法案》在週三一場爭議激烈的辯論後，以89票對76票通過。
 IELTS P2 S1: Previously, the deployment of more than 12 members of the Defence Forces abroad was contingent upon three forms of authorisation: a United Nations mandate, a Government decision and a Dáil resolution.
     zh: 過去，派遣超過12名國防軍成員出國取決於三種授權：聯合國授權、政府決定和眾議院決議。
-IELTS P2 S2: The legislation eliminates the requirement for a UN mandate, whereas Government and Dáil approval will remain obligatory.
-    zh: 這項立法取消了聯合國授權的要求，而政府和眾議院的批准仍是必要條件。
+IELTS P2 S2: The bill would eliminate the requirement for a UN mandate, whereas Government and Dáil approval will remain obligatory.
+    zh: 若法案生效，將取消聯合國授權的要求，而政府和眾議院的批准仍是必要條件。
 IELTS P3 S1: Sinn Féin leader Mary Lou McDonald characterised the amendment as a profound betrayal and maintained that it should be subject to a referendum, while also asserting that parliamentary scrutiny had been curtailed.
     zh: 新芬黨黨魁瑪麗·露·麥當諾形容這項修正案是嚴重的背叛，堅持應交付公投，同時聲稱國會審查遭到縮減。
 IELTS P3 S2: The Social Democrats contended that the coalition was undermining neutrality without an explicit mandate from the electorate, and protesters assembled outside Leinster House.
@@ -525,8 +525,8 @@ A2 P4 S1: The groups want more trains and more seats.
     zh: 這些團體希望有更多火車和座位。
 A2 P4 S2: They also want money back when trains are late.
     zh: 他們也希望火車誤點時可以退錢。
-A2 P4 S3: Bus and train fares will go up by about 15% in January.
-    zh: 明年1月，公車和火車票價將上漲約15%。
+A2 P4 S3: Adult bus and train fares will go up by about 15% on average in January.
+    zh: 明年1月，成人公車和火車票價將平均上漲約15%。
 
 ## level B1
 B1 P1 S1: Passengers fainting on crowded trains and Luas trams has become common in recent months, a group of TDs and senators has heard.
@@ -580,7 +580,7 @@ C1 P1 S2: Advocates for rail users and students gave a bleak account of conditio
 C1 P2 S1: Jason Cullen, who chairs the Dublin Commuter Coalition, said commuters were being crammed into stuffy carriages with small windows.
     zh: 擔任都柏林通勤者聯盟主席的傑森·卡倫說，通勤族被塞進只有小窗戶、悶熱不通風的車廂。
 C1 P2 S2: He cautioned that such crushes would pose a grave hazard in the event of a derailment and left disabled passengers at a particular disadvantage, while attributing delays to poor rail adhesion, a perennial autumn problem.
-    zh: 他提醒，一旦出軌，這種人群擠壓將構成嚴重危險，也讓身心障礙乘客處於格外不利的處境；他並把延誤歸因於輪軌附著力不佳，這是秋天年年出現的問題。
+    zh: 他提醒，一旦出軌，這種過度擁擠將構成嚴重危險，也讓身心障礙乘客處於格外不利的處境；他並把延誤歸因於輪軌附著力不佳，這是秋天年年出現的問題。
 C1 P3 S1: Lauren Joyce of Aontas na Mac Léinn in Éirinn, the national students' union, singled out the morning service from Maynooth to Dublin, where she said fainting was rife.
     zh: 全國學生會（Aontas na Mac Léinn in Éirinn）的勞倫·喬伊斯特別點出梅努斯開往都柏林的早班列車，說車上昏倒的情況十分普遍。
 C1 P3 S2: She tied gruelling commutes to the student accommodation crisis, noting that some students endure round trips of roughly eight hours.
@@ -644,7 +644,7 @@ Taiwan's November Exports Jump 44.8% on AI Demand
 - summaryJa: 台湾の11月輸出は前年比44.8%増の927億ドル、過去2番目の高水準。AI需要がけん引。
 - summaryKo: 대만 11월 수출 44.8% 늘어 927억 달러, 역대 두 번째 최고치…AI 수요 견인.
 - summaryEs: Las exportaciones de Taiwán subieron un 44,8 % en noviembre, hasta 92.730 millones de dólares, la segunda cifra más alta de su historia.
-- summaryHi: AI की माँग से ताइवान का नवंबर निर्यात 44.8% बढ़कर 92.73 अरब डॉलर, इतिहास में दूसरा सबसे ऊँचा।
+- summaryHi: AI की माँग से ताइवान का नवंबर निर्यात 44.8% बढ़कर 92.73 अरब डॉलर पर पहुँच गया, जो अब तक का दूसरा सबसे ऊँचा आँकड़ा है।
 
 ## sources
 - Focus Taiwan: https://focustaiwan.tw/business/202612090019
@@ -749,8 +749,8 @@ C1 P4 S1: Demand was broad-based geographically.
     zh: 需求在地理上相當廣泛。
 C1 P4 S2: Exports to the United States, Taiwan's largest market, rose 35.2% to a record US$33.01 billion, while shipments to Southeast Asia soared 69.8%.
     zh: 對台灣最大市場美國的出口成長35.2%，達到創紀錄的330.1億美元，而對東南亞的出貨則飆升69.8%。
-C1 P4 S3: Europe and Japan likewise set monthly records, whereas growth to China and Hong Kong lagged at 22.8%.
-    zh: 歐洲和日本同樣創下單月紀錄，而對中國和香港的成長則落後，為22.8%。
+C1 P4 S3: Exports to Europe and Japan likewise set monthly records, whereas growth in shipments to China and Hong Kong lagged at 22.8%.
+    zh: 對歐洲和日本的出口同樣創下單月紀錄，而對中國和香港出貨的成長則落後，為22.8%。
 C1 P5 S1: With imports also hitting a record US$76.84 billion, the monthly surplus came to US$15.9 billion.
     zh: 由於進口也創下768.4億美元的紀錄，當月順差為159億美元。
 C1 P5 S2: The ministry forecasts December growth of 40% to 46%, though it flagged geopolitical friction, expanding US restrictions on advanced chip exports and tariff uncertainty as potential headwinds.
@@ -771,8 +771,8 @@ IELTS P3 S2: Electronic components, predominantly semiconductors, rose 54.8% to 
     zh: 以半導體為主的電子零組件成長54.8%至334.9億美元，而涵蓋支撐AI資料中心之伺服器的資通訊產品，則創造約418億美元。
 IELTS P4 S1: The growth was geographically diverse.
     zh: 這波成長在地理分布上相當多元。
-IELTS P4 S2: Shipments to the United States, Taiwan's foremost trading partner, climbed 35.2% to a record US$33.01 billion, whereas exports to Southeast Asia expanded by a striking 69.8%.
-    zh: 對台灣首要貿易夥伴美國的出貨攀升35.2%，創下330.1億美元的紀錄，而對東南亞的出口則大幅擴張69.8%。
+IELTS P4 S2: Shipments to the United States, Taiwan's largest export market, climbed 35.2% to a record US$33.01 billion, whereas exports to Southeast Asia expanded by a striking 69.8%.
+    zh: 對台灣最大出口市場美國的出貨攀升35.2%，創下330.1億美元的紀錄，而對東南亞的出口則大幅擴張69.8%。
 IELTS P4 S3: By contrast, sales to China and Hong Kong grew at a comparatively modest 22.8%.
     zh: 相較之下，對中國和香港的銷售成長相對溫和，為22.8%。
 IELTS P5 S1: Imports likewise reached an all-time high of US$76.84 billion, yielding a monthly trade surplus of US$15.9 billion.
@@ -863,7 +863,7 @@ B1 P3 S1: According to the study, the posts often change history to attack defen
 B1 P3 S2: For Taiwan, many posts ask whether partners such as the US and Japan would really help in a crisis.
     zh: 針對台灣，許多貼文質疑美國和日本等夥伴在危機時是否真的會幫忙。
 B1 P4 S1: Fumiya Takahashi, a Japanese researcher, said China's methods changed a lot from this spring.
-    zh: 日本研究人員高橋文哉說，從今年春天開始，中國的手法有很大的改變。
+    zh: 日本研究人員高橋史彌說，從今年春天開始，中國的手法有很大的改變。
 B1 P4 S2: The posts now use arguments inside Japanese society and repeat the same messages again and again.
     zh: 這些貼文現在利用日本社會內部的爭論，並一再重複相同的訊息。
 B1 P4 S3: Many Japanese users shared them, and he said checking facts alone is no longer enough.
@@ -889,7 +889,7 @@ B2 P3 S2: They distort history to discredit defence policies, exploit public fru
 B2 P3 S3: Messages aimed at Taiwan frequently question whether its partners would honour their security commitments in a crisis.
     zh: 針對台灣的訊息經常質疑其夥伴在危機時是否會兌現安全承諾。
 B2 P4 S1: Fumiya Takahashi of Japan Nexus Intelligence said the tactics had shifted noticeably since the spring, focusing on divisions within Japanese society and relying on constant repetition.
-    zh: 日本Nexus Intelligence的高橋文哉說，自春天以來，這些策略有明顯轉變，著重於日本社會內部的分歧，並仰賴不斷的重複。
+    zh: 日本Nexus Intelligence的高橋史彌說，自春天以來，這些策略有明顯轉變，著重於日本社會內部的分歧，並仰賴不斷的重複。
 B2 P4 S2: Japanese Prime Minister Sanae Takaichi has been a particular target since her remarks about a possible Taiwan emergency.
     zh: 日本首相高市早苗自從發表關於台灣可能發生緊急狀況的言論後，就成為特別的攻擊目標。
 B2 P4 S3: Takahashi argued that fact-checking is no longer an adequate response.
@@ -909,7 +909,7 @@ C1 P3 S1: The researchers identified a recurring playbook: distorting history to
 C1 P3 S2: In Taiwan's case, the messaging persistently raises doubts about whether partners would honour security guarantees should a crisis erupt.
     zh: 以台灣而言，這些訊息持續引發外界懷疑，一旦危機爆發，夥伴是否會兌現安全保證。
 C1 P4 S1: Fumiya Takahashi of Japan Nexus Intelligence noted a marked shift since the spring towards exploiting fault lines within Japanese society through relentless repetition, with many Japanese users unwittingly sharing the content.
-    zh: 日本Nexus Intelligence的高橋文哉指出，自春天以來出現明顯轉變，開始透過無止盡的重複來利用日本社會內部的裂痕，許多日本用戶在不知情的情況下分享了這些內容。
+    zh: 日本Nexus Intelligence的高橋史彌指出，自春天以來出現明顯轉變，開始透過無止盡的重複來利用日本社會內部的裂痕，許多日本用戶在不知情的情況下分享了這些內容。
 C1 P4 S2: Prime Minister Sanae Takaichi has been singled out over her comments on a Taiwan contingency.
     zh: 首相高市早苗因其對台灣有事的言論而成為特定攻擊對象。
 C1 P4 S3: Fact-checking alone, he argued, is no longer sufficient.
@@ -933,7 +933,7 @@ IELTS P3 S1: The campaigns reportedly employ a consistent set of strategies: dis
 IELTS P3 S2: Content directed at Taiwan, in particular, insinuates that its partners would abandon their security commitments in a crisis.
     zh: 特別是針對台灣的內容，暗示其夥伴在危機中會放棄安全承諾。
 IELTS P4 S1: According to Fumiya Takahashi, these tactics evolved significantly from the spring onwards, increasingly exploiting existing divisions within Japanese society.
-    zh: 據高橋文哉表示，這些手法從春天起有顯著演變，越來越常利用日本社會中既有的分歧。
+    zh: 高橋史彌表示，這些手法從春天起有顯著演變，越來越常利用日本社會中既有的分歧。
 IELTS P4 S2: He contended that conventional fact-checking has become inadequate, as relentless repetition enables misleading narratives to permeate mainstream discourse.
     zh: 他主張傳統的事實查核已經不足，因為無止盡的重複會讓誤導性的敘事滲透到主流論述中。
 IELTS P5 S1: The researchers anticipate that such operations will intensify in the lead-up to Taiwan's 2028 presidential election.
