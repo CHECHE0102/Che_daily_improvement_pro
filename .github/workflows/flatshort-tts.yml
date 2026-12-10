@@ -1,0 +1,26 @@
+name: Flat short voice
+# voices flatshort/tts/lines.json (flat-style sample short) and commits the mp3s back to the same claude/* branch
+on:
+  push:
+    branches: ['claude/**']
+    paths: ['flatshort/tts/lines.json', 'flatshort/tts/make.py', '.github/workflows/flatshort-tts.yml']
+permissions:
+  contents: write
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install "edge-tts>=7,<8"
+      - run: python flatshort/tts/make.py
+        timeout-minutes: 25
+        continue-on-error: true
+      - if: always()
+        run: |
+          git config user.name "CHECHE0102"
+          git config user.email "CHECHE0102@users.noreply.github.com"
+          git add flatshort/tts/out
+          git commit -qm "Flat short narration audio" && git push -q origin "HEAD:$GITHUB_REF_NAME" || echo "nothing to commit"
