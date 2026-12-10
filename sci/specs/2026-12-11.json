@@ -3,26 +3,83 @@
  "topic": "Why Christmas is written Xmas",
  "chip": "聖誕冷知識",
  "music": "pzJingle",
- "sources": ["https://www.merriam-webster.com/wordplay/the-real-meaning-of-the-x-in-xmas", "https://www.etymonline.com/word/Xmas"],
+ "sources": [
+  "https://www.merriam-webster.com/wordplay/the-real-meaning-of-the-x-in-xmas",
+  "https://www.etymonline.com/word/Xmas"
+ ],
  "lines": [
-  {"en": "Why do people write Christmas as Xmas?", "zh": "為什麼 Christmas 常被寫成 <b>Xmas</b>？", "key": ["xmas"],
-   "art": "(t, L, H) => { const s = H.pop(t, 0, .5), m = H.fade(t, H.wt(L, 'xmas') - .1, .4); return H.spot(s) + H.at(H.C, H.CY + 40, s * .9, H.tree(1, 1, t)) + H.at(H.C, H.CY - 300, 1, H.text('Christmas', 0, 0, 110 * (1 - m), '#fff') + H.text('Xmas', 0, 0, 140 * m, 'var(--gorse)')) + H.snow(t, 22); }"},
-  {"en": "Some say it takes Christ out of Christmas.", "zh": "有人說這樣是把「基督」從聖誕節拿掉了。", "key": ["christ"],
-   "art": "(t, L, H) => { const u = H.fade(t, H.wt(L, 'christ') - .1, .5); return H.spot(1) + H.at(H.C, H.CY + 140, .85, H.person(t, {shirt: 'var(--red)', mouth: 'flat'})) + `<g transform=\"translate(${H.C},${H.CY - 300})\"><text x=\"-110\" y=\"0\" font-size=\"120\" text-anchor=\"end\" fill=\"#fff\" opacity=\"${1 - u * .7}\" transform=\"translate(${-60 * u},${-40 * u}) rotate(${-12 * u})\">Christ</text><text x=\"-110\" y=\"0\" font-size=\"120\" text-anchor=\"start\" fill=\"#fff\">mas</text></g>` + H.bubble('Hmm?', 800, 560, H.pop(t, .3)); }"},
-  {"en": "But this X is not really an English letter.", "zh": "但這個 X 其實不是英文字母。", "key": ["x"],
-   "art": "(t, L, H) => { const s = H.pop(t, H.wt(L, 'x') - .1, .45), q = H.pop(t, H.wt(L, 'english') , .4); return H.spot(1) + H.at(H.C, H.CY + 90, s, H.text('X', 0, 0, 520, 'var(--gorse)')) + H.at(H.C + 300, H.CY - 230, q, `<circle r=\"80\" fill=\"#fff\"/>` + H.text('?', 0, 34, 110, 'var(--ink)')); }"},
-  {"en": "It is the Greek letter chi.", "zh": "它是希臘字母 <b>chi</b>（唸作「凱」）。", "key": ["chi"],
-   "art": "(t, L, H) => { const s = H.pop(t, 0, .4), c = H.pop(t, H.wt(L, 'chi') - .1, .45); return H.spot(1) + H.at(H.C, H.CY - 40, s, `<rect x=\"-230\" y=\"-290\" width=\"460\" height=\"500\" rx=\"60\" fill=\"var(--paper)\"/>` + H.text('Χ', 0, 120, 420, '#3C2A1A') ) + H.pill('Greek', H.C - 250, H.CY - 330, H.pop(t, H.wt(L, 'greek') - .1), 56, 'var(--sky)') + H.pill('chi', H.C, H.CY + 330, c, 80); }"},
-  {"en": "Christ in Greek is Christos, and it starts with chi.", "zh": "希臘文的「基督」是 <b>Christos</b>，第一個字母就是 chi。", "key": ["christos", "chi"],
-   "art": "(t, L, H) => { const ls = ['Χ','Ρ','Ι','Σ','Τ','Ο','Σ']; const st = H.wt(L, 'christos') - .1; let s = ''; ls.forEach((c, i) => { const p = H.pop(t, st + i * .07, .35); s += H.at(H.C - 390 + i * 130, H.CY + 40, p, `<rect x=\"-58\" y=\"-90\" width=\"116\" height=\"150\" rx=\"22\" fill=\"${i === 0 ? 'var(--gorse)' : 'rgba(255,255,255,.12)'}\"/>` + H.text(c, 0, 40, 110, i === 0 ? 'var(--ink)' : '#fff')); }); const a = H.fade(t, H.wt(L, 'starts') - .1, .4); return H.spot(1) + s + H.arrow(H.C - 390, H.CY - 330, H.C - 390, H.CY - 80, a) + H.text('= Christ', H.C, H.CY + 280, 90 * H.fade(t, H.wt(L, 'christos') + .3, .4), 'var(--mint)'); }"},
-  {"en": "So X plus mas simply means Christmas.", "zh": "所以 X 加上 mas，意思就是 Christmas。", "key": ["x", "mas", "christmas"],
-   "art": "(t, L, H) => { const a = H.pop(t, H.wt(L, 'x') - .1), b = H.pop(t, H.wt(L, 'mas') - .1), c = H.pop(t, H.wt(L, 'christmas') - .1, .45); return H.spot(1) + H.pill('X', H.C - 300, H.CY - 120, a, 110) + H.at(H.C - 120, H.CY - 150, b, H.text('+', 0, 0, 110)) + H.pill('mas', H.C + 160, H.CY - 120, b, 110, '#fff') + H.at(H.C, H.CY + 60, c, H.text('=', 0, 0, 110)) + H.at(H.C, H.CY + 240, c, H.text('Christmas', 0, 0, 130, 'var(--gorse)')) + H.twinkles(t, H.wt(L, 'christmas'), [[200, 1300], [880, 1340, .2], [860, 720, .35]]); }"},
-  {"en": "Monks used this shortcut in old books for centuries.", "zh": "幾百年前，修士抄寫古書時就常用這個縮寫。", "key": ["monks", "centuries"],
-   "art": "(t, L, H) => { const u = H.ease(t / .6), n = Math.floor(H.cl((t - .7) / 1.1, 0, 1) * 4); return H.spot(1) + H.parchment(u) + (u > .9 ? H.hand('Xmas'.slice(0, n), H.C, H.CY + 40, 170) + H.hand('~ 1100s ~', H.C, H.CY + 190, 56, '#8A6A45') : '') + (n > 0 && n < 4 ? H.quill(H.C - 140 + n * 95, H.CY + 40, 0) : ''); }"},
-  {"en": "So writing Xmas is fine, and very, very old!", "zh": "所以寫 Xmas 完全沒問題，而且歷史超悠久！", "key": ["xmas", "old"],
-   "art": "(t, L, H) => H.spot(1) + H.at(H.C - 150, H.CY + 80, .8, H.tree(1, 1, t)) + H.at(H.C + 240, H.CY + 260, H.pop(t, .2), H.gift(.9)) + H.tick(H.C + 250, H.CY - 230, H.pop(t, H.wt(L, 'fine') - .1)) + H.twinkles(t, H.wt(L, 'old'), [[180, 620], [900, 900, .2], [200, 1400, .4], [880, 1460, .55]]) + H.snow(t, 22, 3)"}
+  {
+   "en": "Why do people write Christmas as Xmas?",
+   "zh": "為什麼 Christmas 常被寫成 <b>Xmas</b>？",
+   "key": [
+    "xmas"
+   ],
+   "art": "(t, L, H) => { const s = H.pop(t, 0, .5), m = H.fade(t, H.wt(L, 'xmas') - .1, .4); return H.spot(s) + H.at(H.C, H.CY + 40, s * .9, H.tree(1, 1, t)) + H.at(H.C, H.CY - 300, 1, H.text('Christmas', 0, 0, 110 * (1 - m), '#fff') + H.text('Xmas', 0, 0, 140 * m, 'var(--gorse)')) + H.snow(t, 22); }"
+  },
+  {
+   "en": "Some say it takes Christ out of Christmas.",
+   "zh": "有人說這樣是把「基督」從聖誕節拿掉了。",
+   "key": [
+    "christ"
+   ],
+   "art": "(t, L, H) => { const u = H.fade(t, H.wt(L, 'christ') - .1, .5); return H.spot(1) + H.at(H.C, H.CY + 140, .85, H.person(t, {shirt: 'var(--red)', mouth: 'flat'})) + `<g transform=\"translate(${H.C},${H.CY - 300})\"><text x=\"-110\" y=\"0\" font-size=\"120\" text-anchor=\"end\" fill=\"#fff\" opacity=\"${1 - u * .7}\" transform=\"translate(${-60 * u},${-40 * u}) rotate(${-12 * u})\">Christ</text><text x=\"-110\" y=\"0\" font-size=\"120\" text-anchor=\"start\" fill=\"#fff\">mas</text></g>` + H.bubble('Hmm?', 800, 560, H.pop(t, .3)); }"
+  },
+  {
+   "en": "But this X is not really an English letter.",
+   "zh": "但這個 X 其實不是英文字母。",
+   "key": [
+    "x"
+   ],
+   "art": "(t, L, H) => { const s = H.pop(t, H.wt(L, 'x') - .1, .45), q = H.pop(t, H.wt(L, 'english') , .4); return H.spot(1) + H.at(H.C, H.CY + 90, s, H.text('X', 0, 0, 520, 'var(--gorse)')) + H.at(H.C + 300, H.CY - 230, q, `<circle r=\"80\" fill=\"#fff\"/>` + H.text('?', 0, 34, 110, 'var(--ink)')); }"
+  },
+  {
+   "en": "It is the Greek letter chi.",
+   "zh": "它是希臘字母 <b>chi</b>（唸作「凱」）。",
+   "key": [
+    "chi"
+   ],
+   "art": "(t, L, H) => { const s = H.pop(t, 0, .4), c = H.pop(t, H.wt(L, 'chi') - .1, .45); return H.spot(1) + H.at(H.C, H.CY - 40, s, `<rect x=\"-230\" y=\"-290\" width=\"460\" height=\"500\" rx=\"60\" fill=\"var(--paper)\"/>` + H.text('Χ', 0, 120, 420, '#3C2A1A') ) + H.pill('Greek', H.C - 250, H.CY - 330, H.pop(t, H.wt(L, 'greek') - .1), 56, 'var(--sky)') + H.pill('chi', H.C, H.CY + 330, c, 80); }"
+  },
+  {
+   "en": "Christ in Greek is Christos, and it starts with chi.",
+   "zh": "希臘文的「基督」是 <b>Christos</b>，第一個字母就是 chi。",
+   "key": [
+    "christos",
+    "chi"
+   ],
+   "art": "(t, L, H) => { const ls = ['Χ','Ρ','Ι','Σ','Τ','Ο','Σ']; const st = H.wt(L, 'christos') - .1; let s = ''; ls.forEach((c, i) => { const p = H.pop(t, st + i * .07, .35); s += H.at(H.C - 390 + i * 130, H.CY + 40, p, `<rect x=\"-58\" y=\"-90\" width=\"116\" height=\"150\" rx=\"22\" fill=\"${i === 0 ? 'var(--gorse)' : 'rgba(255,255,255,.12)'}\"/>` + H.text(c, 0, 40, 110, i === 0 ? 'var(--ink)' : '#fff')); }); const a = H.fade(t, H.wt(L, 'starts') - .1, .4); return H.spot(1) + s + H.arrow(H.C - 390, H.CY - 330, H.C - 390, H.CY - 80, a) + H.text('= Christ', H.C, H.CY + 280, 90 * H.fade(t, H.wt(L, 'christos') + .3, .4), 'var(--mint)'); }"
+  },
+  {
+   "en": "So X plus mas simply means Christmas.",
+   "zh": "所以 X 加上 mas，意思就是 Christmas。",
+   "key": [
+    "x",
+    "mas",
+    "christmas"
+   ],
+   "art": "(t, L, H) => { const a = H.pop(t, H.wt(L, 'x') - .1), b = H.pop(t, H.wt(L, 'mas') - .1), c = H.pop(t, H.wt(L, 'christmas') - .1, .45); return H.spot(1) + H.pill('X', H.C - 300, H.CY - 120, a, 110) + H.at(H.C - 120, H.CY - 150, b, H.text('+', 0, 0, 110)) + H.pill('mas', H.C + 160, H.CY - 120, b, 110, '#fff') + H.at(H.C, H.CY + 60, c, H.text('=', 0, 0, 110)) + H.at(H.C, H.CY + 240, c, H.text('Christmas', 0, 0, 130, 'var(--gorse)')) + H.twinkles(t, H.wt(L, 'christmas'), [[200, 1300], [880, 1340, .2], [860, 720, .35]]); }"
+  },
+  {
+   "en": "Monks used this shortcut in old books for centuries.",
+   "zh": "幾百年前，修士抄寫古書時就常用這個縮寫。",
+   "key": [
+    "monks",
+    "centuries"
+   ],
+   "art": "(t, L, H) => { const u = H.ease(t / .6), n = Math.floor(H.cl((t - .7) / 1.1, 0, 1) * 4); return H.spot(1) + H.parchment(u) + (u > .9 ? H.hand('Xmas'.slice(0, n), H.C, H.CY + 40, 170) + H.hand('~ 1100s ~', H.C, H.CY + 190, 56, '#8A6A45') : '') + (n > 0 && n < 4 ? H.quill(H.C - 140 + n * 95, H.CY + 40, 0) : ''); }"
+  },
+  {
+   "en": "So writing Xmas is fine, and very, very old!",
+   "zh": "所以寫 Xmas 完全沒問題，而且歷史超悠久！",
+   "key": [
+    "xmas",
+    "old"
+   ],
+   "art": "(t, L, H) => H.spot(1) + H.at(H.C - 150, H.CY + 80, .8, H.tree(1, 1, t)) + H.at(H.C + 240, H.CY + 260, H.pop(t, .2), H.gift(.9)) + H.tick(H.C + 250, H.CY - 230, H.pop(t, H.wt(L, 'fine') - .1)) + H.twinkles(t, H.wt(L, 'old'), [[180, 620], [900, 900, .2], [200, 1400, .4], [880, 1460, .55]]) + H.snow(t, 22, 3)"
+  }
  ],
  "caption": "🎄 為什麼 Christmas 可以寫成 Xmas？\n\n很多人以為 Xmas 是偷懶、甚至不尊重的寫法，其實 X 是希臘字母 chi（Χ），也就是希臘文「基督」Χριστός 的第一個字母。幾百年前的修士抄書時就這樣縮寫了！\n\n📌 今天學到：\nXmas = Christmas\nchi /kaɪ/ 希臘字母 Χ",
  "yt_title": "為什麼 Christmas 寫成 Xmas？X 其實是希臘字母 🎄 #Shorts",
- "hashtags": "#Xmas #Christmas #聖誕節 #英文 #英文學習 #冷知識 #LearnEnglish #BinBinDaily"
+ "hashtags": "#Xmas #Christmas #聖誕節 #英文 #英文學習 #冷知識 #LearnEnglish #BinBinDaily",
+ "kind": "holiday"
 }

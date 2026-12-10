@@ -1,0 +1,4 @@
+# 冷知識 topics already made (date | kind | topic)
+
+2026-12-10 | english | Where goodbye comes from (God be with you) [sample, not posted]
+2026-12-11 | holiday | Why Christmas is written Xmas
