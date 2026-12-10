@@ -780,6 +780,26 @@ IELTS P5 S1: Imports likewise reached an all-time high of US$76.84 billion, yiel
 IELTS P5 S2: Nevertheless, the ministry cautioned that geopolitical volatility, intensifying US restrictions on advanced semiconductor exports and persistent tariff uncertainty could undermine this momentum.
     zh: 然而，財政部提醒，地緣政治動盪、美國加強限制先進半導體出口以及持續的關稅不確定性，都可能削弱這股動能。
 
+## reading questions (file reason/2026-12-10.json)
+Q1 [main]: Which statement best summarises the passage?
+   A. Taiwan's November exports set an all-time high, and the finance ministry expects growth to slow because imports fell.
+   B. Taiwan's exports rose sharply in November on AI-related demand, although the ministry identified risks to further growth.  <- answer
+   C. Taiwan's annual exports had already exceeded US$900 billion by November, mainly thanks to demand from China and Hong Kong.
+   D. Taiwan's November export growth was confined to the United States, despite the worldwide expansion of AI.
+   explanation: The passage reports 44.8% year-on-year export growth, identifies AI demand as the main driver and ends with risks flagged by the ministry. November was the second-highest month and imports rose to a record (A). The January–November total was US$851.02 billion (C), and exports grew in several markets (D).
+Q2 [infer]: What can be inferred from the figures for exports to the United States, Southeast Asia, and China and Hong Kong?
+   A. All three destinations recorded roughly the same percentage growth.
+   B. The United States was no longer an important export market for Taiwan.
+   C. Growth in one market offset falling shipments to China and Hong Kong.
+   D. Export demand grew across those markets, but at substantially different rates.  <- answer
+   explanation: The rates were 35.2%, 69.8% and 22.8% respectively. All were positive and they varied widely (A and C). Shipments to the United States hit a record, so it remained an important export market (B).
+Q3 [purpose]: Why does the final paragraph mention restrictions on advanced semiconductor exports and tariff uncertainty?
+   A. To show why the ministry thinks the current export momentum may be difficult to sustain.  <- answer
+   B. To explain how the ministry calculated the November trade surplus.
+   C. To identify what drove the rise in demand for AI servers in November.
+   D. To demonstrate that the risks had already pushed November exports below the previous year's level.
+   explanation: The ministry presents the restrictions and tariff uncertainty as threats to continued export growth. The surplus follows from the export and import totals (B), AI demand is discussed separately as a driver of growth (C), and November exports were well above the previous year's level (D).
+
 
 # 2026-12-10-tw-2  (region TW)
 date: 2026-12-10 | rank: 2 | topic: 政治 | main level: B2
@@ -920,3 +940,23 @@ IELTS P5 S1: The researchers anticipate that such operations will intensify in t
     zh: 研究人員預期，在台灣2028年總統大選前，這類行動將會加劇。
 IELTS P5 S2: Consequently, they advocated enhanced governmental transparency, the safeguarding of press freedom and the systematic disclosure of foreign interference, alongside closer cooperation among civil society groups.
     zh: 因此，他們主張提升政府透明度、捍衛新聞自由、有系統地揭露外國干預，同時加強公民社會團體之間的合作。
+
+## reading questions (file reason/2026-12-10.json)
+Q1 [main]: Which statement best summarises the passage?
+   A. The study concludes that researchers can counter foreign influence by relying on fact-checking alone.
+   B. The study focuses on a decline in attempts to influence audiences outside China.
+   C. A regional study describes increasingly sophisticated online influence campaigns linked to China and proposes ways to respond.  <- answer
+   D. The passage mainly explains how Taiwan administers its presidential elections.
+   explanation: The study identifies coordinated tactics for influencing opinion and recommends transparency, press freedom and disclosure. The passage says fact-checking alone is inadequate (A), describes increasingly sophisticated activity (B), and mentions Taiwan's election as a context for future risk (D).
+Q2 [infer]: What does Takahashi's account suggest about why fact-checking alone may be inadequate?
+   A. Repeated exposure can help misleading claims spread into mainstream discussion.  <- answer
+   B. Audiences in Japan generally avoid passing on misleading posts.
+   C. The researchers could not tell whether any posts had been repeated.
+   D. The influence campaigns had stopped using domestic divisions by the spring.
+   explanation: Takahashi says relentless repetition lets misleading narratives enter mainstream discourse. The C1 text says users sometimes share the material unwittingly (B), the study identifies exact duplicates (C), and the campaigns increasingly exploited divisions from the spring onwards (D).
+Q3 [purpose]: Why does the passage give figures of 21% and 33.9% in its second paragraph?
+   A. To compare the shares of posts written in two of the three languages.
+   B. To predict the share of voters who will encounter the campaigns in 2028.
+   C. To quantify how often fact-checking successfully corrected misleading posts.
+   D. To give evidence that duplication and signs of coordination were present in the material studied.  <- answer
+   explanation: The first figure measures exact duplication and the second measures signs consistent with coordinated inauthentic behaviour. Neither figure is a language breakdown (A), a forecast of voter exposure (B), or a measure of successful fact-checking (C).
