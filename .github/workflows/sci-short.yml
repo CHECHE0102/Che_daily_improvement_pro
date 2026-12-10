@@ -1,0 +1,87 @@
+name: Daily 冷知識 short (IG + FB Reels + YouTube)
+# Builds the flat-animation 冷知識 short for a date from sci/specs/<date>.json on branch claude/sci-specs
+# (written each morning by the scheduled task "BinBin 每日冷知識短片腳本", format: tools/sci_short/SPEC.md),
+# then queues it on the `social` branch as a reel for FB + IG + YouTube at 12:30 Dublin;
+# social-post.yml (Cloudflare timer, every 30 min) does the posting.
+# A push of sci/specs/*.json to any claude/** branch only builds a preview (branch sci-preview).
+on:
+  workflow_dispatch:
+    inputs:
+      date:
+        description: 'Date (YYYY-MM-DD, default today in Dublin)'
+        default: ''
+      spec_ref:
+        description: 'Branch holding sci/specs/<date>.json'
+        default: 'claude/sci-specs'
+      build_only:
+        description: 'Only build a preview (branch sci-preview), do not queue'
+        type: boolean
+        default: false
+  push:
+    branches: ['claude/**']
+    paths: ['sci/specs/**', 'tools/sci_short/**']
+permissions:
+  contents: write
+concurrency:
+  group: sci-short-${{ github.event_name }}
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Which spec
+        id: day
+        run: |
+          if [ "${{ github.event_name }}" = "push" ]; then
+            F=$(git diff --name-only HEAD~1 HEAD -- sci/specs | grep '\.json$' | tail -1)
+            [ -n "$F" ] || F=$(ls sci/specs/*.json | sort | tail -1)
+            cp "$F" /tmp/spec.json; D=$(basename "$F" .json); echo "preview=1" >> $GITHUB_OUTPUT
+          else
+            D="${{ github.event.inputs.date }}"; [ -n "$D" ] || D=$(TZ=Europe/Dublin date +%F)
+            git fetch -q --depth 1 origin "${{ github.event.inputs.spec_ref }}" && git show FETCH_HEAD:sci/specs/$D.json > /tmp/spec.json || { echo "::error::no spec for $D"; exit 1; }
+            [ "${{ github.event.inputs.build_only }}" = "true" ] && echo "preview=1" >> $GITHUB_OUTPUT
+          fi
+          echo "date=$D" >> $GITHUB_OUTPUT; echo "key=$(echo $D | tr -d -)" >> $GITHUB_OUTPUT
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-cjk >/dev/null
+          pip install -q "edge-tts>=7,<8"
+          mkdir -p /tmp/pw && cd /tmp/pw && npm init -y >/dev/null && npm i -s playwright@1.49.1 && npx playwright install --with-deps chromium >/dev/null
+      - name: Build
+        env:
+          NODE_PATH: /tmp/pw/node_modules
+        run: python tools/sci_short/build.py /tmp/spec.json out
+      - name: Preview branch
+        if: steps.day.outputs.preview == '1'
+        run: |
+          mkdir -p /tmp/pv && cp out/video.mp4 /tmp/pv/${{ steps.day.outputs.date }}.mp4 && cp out/meta.json /tmp/pv/${{ steps.day.outputs.date }}.json && cd /tmp/pv && git init -q -b sci-preview
+          git config user.name "CHECHE0102"; git config user.email "CHECHE0102@users.noreply.github.com"
+          git add -A && git commit -qm "冷知識 preview ${{ steps.day.outputs.date }}" && git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" sci-preview
+      - name: Queue on the social branch
+        if: steps.day.outputs.preview != '1'
+        run: |
+          D=${{ steps.day.outputs.date }}; K=SCI${{ steps.day.outputs.key }}
+          for a in 1 2 3 4; do
+            rm -rf social && git clone -q --depth 1 -b social "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" social
+            if grep -q "\"$K\"" social/schedule.json || grep -q "\"$K:" social/posted.json; then echo "already queued"; exit 0; fi
+            mkdir -p social/videos && cp out/video.mp4 social/videos/$K.mp4
+            python - <<PY
+          import json
+          p = "social/schedule.json"; s = json.load(open(p, encoding="utf-8")); m = json.load(open("out/meta.json", encoding="utf-8"))
+          spec = json.load(open("/tmp/spec.json", encoding="utf-8"))
+          s.append({"id": "$K", "when": "$D " + spec.get("time", "12:30"), "type": "reel", "to": ["fb", "ig", "yt"],
+                    "media": ["videos/$K.mp4"], "caption": m["caption"], "yt": m["yt"]})
+          json.dump(s, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+          PY
+            cd social && git config user.name "CHECHE0102" && git config user.email "CHECHE0102@users.noreply.github.com"
+            git add -A && git commit -qm "Queue 冷知識 short $D" && git push -q origin HEAD:social && { echo "queued $K"; exit 0; }
+            cd .. && sleep $((a * 15))
+          done
+          exit 1
