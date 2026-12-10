@@ -3,7 +3,8 @@ name: Daily 冷知識 short (IG + FB Reels + YouTube)
 # (written each morning by the scheduled task "BinBin 每日冷知識短片腳本", format: tools/sci_short/SPEC.md),
 # then queues it on the `social` branch as a reel for FB + IG + YouTube at 12:30 Dublin;
 # social-post.yml (Cloudflare timer, every 30 min) does the posting.
-# A push of sci/specs/*.json to any claude/** branch only builds a preview (branch sci-preview).
+# A push of sci/specs/<date>.json to claude/sci-specs builds + queues that date; a push to any other
+# claude/** branch only builds a preview (branch sci-preview).
 on:
   workflow_dispatch:
     inputs:
@@ -23,7 +24,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: sci-short-${{ github.event_name }}
+  group: sci-short-${{ github.ref_name }}
   cancel-in-progress: false
 jobs:
   build:
@@ -39,7 +40,9 @@ jobs:
           if [ "${{ github.event_name }}" = "push" ]; then
             F=$(git diff --name-only HEAD~1 HEAD -- sci/specs | grep '\.json$' | tail -1)
             [ -n "$F" ] || F=$(ls sci/specs/*.json | sort | tail -1)
-            cp "$F" /tmp/spec.json; D=$(basename "$F" .json); echo "preview=1" >> $GITHUB_OUTPUT
+            cp "$F" /tmp/spec.json; D=$(basename "$F" .json)
+            # the daily task pushes to claude/sci-specs: build and queue; any other claude/** branch: preview only
+            [ "$GITHUB_REF_NAME" = "claude/sci-specs" ] || echo "preview=1" >> $GITHUB_OUTPUT
           else
             D="${{ github.event.inputs.date }}"; [ -n "$D" ] || D=$(TZ=Europe/Dublin date +%F)
             git fetch -q --depth 1 origin "${{ github.event.inputs.spec_ref }}" && git show FETCH_HEAD:sci/specs/$D.json > /tmp/spec.json || { echo "::error::no spec for $D"; exit 1; }
