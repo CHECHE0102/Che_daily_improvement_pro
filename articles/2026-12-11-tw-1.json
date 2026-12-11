@@ -6,9 +6,9 @@
  "topic": "環境",
  "title": "Taiwan's Cabinet Moves to Drop 'Nuclear-Free Homeland' Goal From Law",
  "level": "B2",
- "summaryZh": "政院通過修法刪除「非核家園」，改以淨零排放為目標",
+ "summaryZh": "政院通過修法草案，擬刪除「非核家園」，改以淨零排放為目標",
  "summaryHi": "ताइवान की कैबिनेट ने कानून से 'परमाणु-मुक्त मातृभूमि' का लक्ष्य हटाने और उसकी जगह नेट ज़ीरो उत्सर्जन का लक्ष्य रखने वाले संशोधनों को मंज़ूरी दी।",
- "summaryEs": "El Gobierno de Taiwán aprobó reformas para eliminar de la ley el objetivo de un «hogar sin energía nuclear» y sustituirlo por la meta de cero emisiones netas.",
+ "summaryEs": "El Gobierno de Taiwán aprobó un proyecto de reforma para eliminar de la ley el objetivo de un «hogar sin energía nuclear» y sustituirlo por la meta de cero emisiones netas.",
  "summaryJa": "台湾行政院、法律から「非核家園」の目標を削除し、ネットゼロ排出を目標とする改正案を承認。",
  "summaryKo": "대만 행정원, 법에서 '비핵 국가' 목표 삭제하고 탄소중립 목표로 대체하는 개정안 승인.",
  "summaryEn": "Taiwan's Cabinet approved amendments to remove the 'nuclear-free homeland' goal from law and replace it with a net zero emissions target.",
@@ -163,7 +163,7 @@
     "In a decisive break with decades of energy policy, Taiwan's Cabinet on Thursday endorsed draft legislation that would erase the aspiration of a \"nuclear-free homeland\" and instead commit the nation to a gradual transition towards net zero greenhouse gas emissions.",
     "The proposed amendments would revise Article 23 of the Basic Environment Act and three provisions of the Climate Change Response Act, codifying a trio of principles for nuclear power: operational safety, the prudent management of radioactive waste and the cultivation of broad public consensus.",
     "Cabinet spokeswoman Michelle Lee framed the package as a response to last month's referendum, in which voters favoured reinstating nuclear generation, and to the escalating power requirements of artificial intelligence and other energy-intensive industries. Premier Cho Jung-tai urged the environment ministry to secure cross-party support.",
-    "Perhaps the most notable element is the replacement of fixed renewable energy targets with medium- and long-term plans. Officials insisted that Taipower would handle nuclear waste in accordance with international practice, subject to scrutiny by the Nuclear Safety Commission.",
+    "Perhaps the most notable element is the replacement of fixed renewable energy targets with medium- and long-term plans. Officials said Taipower was studying ways to handle nuclear waste in line with international practice, subject to scrutiny by the Nuclear Safety Commission.",
     "Opponents, led by the National Nuclear Abolition Action Platform, maintained that the referendum concerned policy rather than statute and that the Cabinet had acted prematurely, without verifiable criteria for assessing risk. The fate of the amendments now rests with the Legislative Yuan."
    ],
    "sentZh": [
@@ -179,7 +179,7 @@
     ],
     [
      "或許最值得注意的部分，是以中長期計畫取代固定的再生能源目標。",
-     "官員堅稱，台電將依照國際做法處理核廢料，並接受核能安全委員會的審查。"
+     "官員表示，台電正在研究符合國際做法的核廢料處理方案，並接受核能安全委員會的審查。"
     ],
     [
      "以全國廢核行動平台為首的反對者堅持，公投涉及的是政策而非法規，並認為行政院在沒有可驗證的風險評估標準下就倉促行事。",
@@ -344,7 +344,7 @@
    "zh": "達成；取得"
   },
   "act": {
-   "zh": "法（法案名稱）",
+   "zh": "法（法律名稱）",
    "hi": "अधिनियम",
    "es": "ley",
    "ja": "法（法律名）",
@@ -834,7 +834,6 @@
    "base": "anti-nuclear",
    "lvl": "B2",
    "syn": [
-    "nuclear-free",
     "anti-atomic"
    ],
    "ant": [
@@ -1988,7 +1987,7 @@
   },
   "cross-party": {
    "zh": "跨黨派的",
-   "hi": "सर्वदलीय",
+   "hi": "एक से अधिक राजनीतिक दलों से जुड़ा",
    "es": "interpartidista",
    "ja": "超党派の",
    "ko": "초당적",
@@ -2208,7 +2207,7 @@
    "en": "helping verb used with 'not'",
    "es": "auxiliar (no)",
    "ex": "She does not drive to work.",
-   "hi": "करता है (सहायक)",
+   "hi": "(वर्तमान काल के नकार में प्रयुक्त सहायक क्रिया)",
    "ja": "（否定の助動詞）",
    "ko": "조동사(부정)",
    "lvl": "A1",
@@ -2474,7 +2473,7 @@
    "lvl": "C1",
    "syn": [
     "power-hungry",
-    "high-energy"
+    "energy-hungry"
    ],
    "ant": [
     "energy-efficient"
@@ -4333,7 +4332,7 @@
    "ja": "より多く",
    "ko": "더 많이",
    "lvl": "A1",
-   "pos": "adv.",
+   "pos": "det.",
    "syn": [
     "extra",
     "additional",
@@ -4509,7 +4508,7 @@
    "es": "neto",
    "ja": "正味の（ネット）",
    "ko": "순(넷)",
-   "en": "net zero: no extra gases added overall",
+   "en": "remaining after relevant amounts are subtracted (net zero: emissions are balanced by removals)",
    "pos": "adj.",
    "base": "net",
    "lvl": "B2",
@@ -4608,9 +4607,7 @@
    "ko": "아니다",
    "lvl": "A1",
    "pos": "adv.",
-   "syn": [
-    "never"
-   ],
+   "syn": [],
    "zh": "不"
   },
   "notable": {
@@ -6494,10 +6491,11 @@
    "hi": "कुछ",
    "es": "algunos",
    "ja": "いくつかの",
-   "ko": "a number of; not all",
-   "en": "det.",
-   "pos": "some",
-   "base": "A1"
+   "ko": "일부",
+   "en": "a number of, but not all",
+   "pos": "det.",
+   "base": "some",
+   "lvl": "A1"
   },
   "spokeswoman": {
    "ant": [],

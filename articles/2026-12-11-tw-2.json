@@ -33,8 +33,8 @@
   "A2": {
    "paragraphs": [
     "Taiwan says 132 people have lost their \"Taiwan status\". These people got ID papers from China.",
-    "Taiwan's law says its people cannot have a Chinese ID card or a Chinese passport. If they get one, they can lose their Taiwan household registration. They also lose many rights.",
-    "A YouTuber made a video about this. He said some groups help people get Chinese ID cards. They promise easy bank loans in China. Later, people with big debts may be pushed to help China as spies.",
+    "Taiwan's law says its people cannot register a household in China or get a Chinese passport. If they do, they can lose their Taiwan household registration. They also lose many rights.",
+    "A YouTuber made a video about this. He said some groups help people get Chinese ID cards. They promise easy bank loans in China. He said people with big debts may be pushed to help China as spies.",
     "Liang Wen-chieh works at the Mainland Affairs Council. He told people not to do this for a little money. People who lose their status also lose health insurance.",
     "Government offices are now looking into the groups."
    ],
@@ -44,15 +44,15 @@
      "這些人拿了中國的身分證件。"
     ],
     [
-     "台灣的法律說，台灣人不能有中國身分證或中國護照。",
-     "如果他們拿了，就可能失去台灣的戶籍。",
+     "台灣的法律說，台灣人不得在中國設戶籍或領用中國護照。",
+     "如果他們這樣做，就可能失去台灣的戶籍。",
      "他們也會失去很多權利。"
     ],
     [
      "一位YouTuber做了一支關於這件事的影片。",
      "他說有些集團幫人辦中國身分證。",
      "他們承諾在中國可以輕鬆拿到銀行貸款。",
-     "之後，欠下大筆債務的人可能會被逼著當中國的間諜。"
+     "他說，欠下大筆債務的人可能會被逼著當中國的間諜。"
     ],
     [
      "梁文傑在大陸委員會工作。",
@@ -67,7 +67,7 @@
   "B1": {
    "paragraphs": [
     "Taiwan's Mainland Affairs Council (MAC) said on Thursday that 132 people have lost their \"Taiwan status\" since the start of 2025 because they held Chinese identity documents.",
-    "Under Taiwan's law on cross-strait relations, Taiwanese people may not register as residents in China or hold Chinese passports. People who break this rule usually lose their household registration in Taiwan, and with it their rights as citizens.",
+    "Under Taiwan's law on cross-strait relations, Taiwanese people may not register a household in China or hold Chinese passports. People who break this rule usually lose their household registration in Taiwan, and with it their rights as citizens.",
     "The news came after a popular YouTuber, Pa Chiung, posted a video. He said middlemen linked to criminal gangs were persuading people to get Chinese ID cards by promising bank loans that would never have to be paid back. Some borrowers were later pressured to work as spies for China, he claimed.",
     "MAC spokesman Liang Wen-chieh warned people not to do \"something so foolish for a small financial gain\". He said anyone who loses their status will also lose benefits such as National Health Insurance.",
     "Liang said the government is investigating. The cases could break several laws, including the National Security Act and the Anti-Infiltration Act."
@@ -77,7 +77,7 @@
      "台灣大陸委員會（陸委會）星期四說，自2025年初以來，有132人因為持有中國身分證件而失去「台灣身分」。"
     ],
     [
-     "根據台灣的兩岸關係法律，台灣人不得在中國登記為居民，也不得持有中國護照。",
+     "根據台灣的兩岸關係法律，台灣人不得在中國設立戶籍，也不得持有中國護照。",
      "違反這項規定的人通常會失去在台灣的戶籍，並因此失去公民權利。"
     ],
     [
@@ -269,7 +269,7 @@
    ]
   },
   "act": {
-   "zh": "法（法案名稱）",
+   "zh": "法（法律名稱）",
    "hi": "अधिनियम",
    "es": "ley",
    "ja": "法（法律名）",
@@ -4196,9 +4196,7 @@
    "ko": "아니다",
    "lvl": "A1",
    "pos": "adv.",
-   "syn": [
-    "never"
-   ],
+   "syn": [],
    "zh": "不"
   },
   "notably": {

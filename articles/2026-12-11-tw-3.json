@@ -6,7 +6,7 @@
  "topic": "環境",
  "title": "Heavy Rain Advisory Issued for Taiwan's North Coast",
  "level": "B2",
- "summaryZh": "⚠️ 北海岸豪雨特報：基隆、新北防局部大雨",
+ "summaryZh": "⚠️ 北海岸大雨特報：基隆、新北防局部大雨",
  "summaryHi": "⚠️ ताइवान के उत्तरी तट के लिए भारी बारिश की चेतावनी: कीलुंग और न्यू ताइपे में तेज़ बौछारें संभव, सोमवार से फिर ठंडी हवा और बारिश।",
  "summaryEs": "⚠️ Aviso por lluvias intensas en la costa norte de Taiwán: chaparrones en Keelung y Nuevo Taipéi; más lluvia y frío desde el lunes.",
  "summaryJa": "⚠️ 台湾北海岸に大雨注意報。基隆・新北で局地的な強い雨、月曜から再び北東季節風で雨と冷え込み。",
@@ -33,19 +33,19 @@
   "A2": {
    "paragraphs": [
     "There is a heavy rain warning for Taiwan's north coast on Friday. The weather office says it is mostly for Keelung and New Taipei.",
-    "Strong winds from the northeast are bringing a lot of rain. In some places, more than 80 millimetres of rain can fall in one day. Or 40 millimetres can fall in just one hour.",
+    "Strong winds from the northeast are bringing a lot of rain. In some places, 80 millimetres or more of rain can fall in one day. Or 40 millimetres can fall in just one hour.",
     "It is cooler in the north and east on Friday and Saturday. There will be more rain there. Other parts of Taiwan will be cloudy or sunny.",
     "On Sunday, the rain should stop for a short time, and it will be warmer. But on Monday and Tuesday, more cold wind and rain will come to the north.",
     "If you live in these areas, take an umbrella. Stay away from rivers and hillsides in heavy rain. Check the news before you travel."
    ],
    "sentZh": [
     [
-     "星期五，台灣北海岸有豪雨特報。",
+     "星期五，台灣北海岸有大雨特報。",
      "氣象署說，主要是針對基隆和新北。"
     ],
     [
      "來自東北方的強風帶來很多雨。",
-     "在一些地方，一天可能下超過80毫米的雨。",
+     "在一些地方，一天可能下80毫米或更多的雨。",
      "或者一小時內就可能下40毫米。"
     ],
     [
@@ -74,7 +74,7 @@
    ],
    "sentZh": [
     [
-     "中央氣象署星期五上午對台灣北海岸發布豪雨特報。",
+     "中央氣象署星期五上午對台灣北海岸發布大雨特報。",
      "基隆和新北是主要受影響的地區。"
     ],
     [
@@ -105,7 +105,7 @@
    ],
    "sentZh": [
     [
-     "中央氣象署星期五近中午時對台灣北海岸發布豪雨特報，警告隨著東北風增強，會有局部大雨。",
+     "中央氣象署星期五近中午時對台灣北海岸發布大雨特報，警告隨著東北風增強，會有局部大雨。",
      "基隆和新北是風險最高的地區。"
     ],
     [
@@ -135,7 +135,7 @@
    ],
    "sentZh": [
     [
-     "台灣中央氣象署星期五對北海岸發布豪雨特報，提醒隨著東北季風增強，很可能出現局部豪大雨。",
+     "台灣中央氣象署星期五對北海岸發布大雨特報，提醒隨著東北季風增強，很可能出現局部豪大雨。",
      "預計基隆和新北將首當其衝。"
     ],
     [
@@ -151,7 +151,7 @@
      "吳德榮預計東北氣流星期一和星期二會再度增強，為北部再次帶來降雨和氣溫下降，他並形容這是大約每三天就出現一波的循環。"
     ],
     [
-     "受影響地區的居民被建議出門多預留時間，在大豪雨期間避開河岸和不穩定的山坡，並留意氣象署的最新公告。"
+     "受影響地區的居民被建議出門多預留時間，在強降雨期間避開河岸和不穩定的山坡，並留意氣象署的最新公告。"
     ]
    ]
   },
@@ -165,7 +165,7 @@
    ],
    "sentZh": [
     [
-     "中央氣象署星期五對台灣北海岸發布豪雨特報，警告增強的東北風可能引發局部豪大雨，其中基隆和新北是最容易受影響的地區。"
+     "中央氣象署星期五對台灣北海岸發布大雨特報，警告增強的東北風可能引發局部豪大雨，其中基隆和新北是最容易受影響的地區。"
     ],
     [
      "當預估雨量在24小時內至少達到80毫米，或單一小時內達40毫米時，就達到這項特報的門檻。",
@@ -3234,7 +3234,7 @@
    "ja": "より多く",
    "ko": "더 많이",
    "lvl": "A1",
-   "pos": "adv.",
+   "pos": "det.",
    "syn": [
     "extra",
     "additional",
@@ -3721,7 +3721,7 @@
    "ex": "Over half of the students passed.",
    "hi": "से अधिक",
    "ja": "〜以上",
-   "ko": "~이상",
+   "ko": "~을 넘는; ~을 초과하는",
    "lvl": "A1",
    "pos": "adv.",
    "syn": [
@@ -4877,10 +4877,11 @@
    "hi": "कुछ",
    "es": "algunos",
    "ja": "いくつかの",
-   "ko": "a number of; not all",
-   "en": "det.",
-   "pos": "some",
-   "base": "A1"
+   "ko": "일부",
+   "en": "a number of, but not all",
+   "pos": "det.",
+   "base": "some",
+   "lvl": "A1"
   },
   "southern": {
    "ant": [
