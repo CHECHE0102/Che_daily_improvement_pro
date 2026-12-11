@@ -1,0 +1,271 @@
+{
+  "date": "2026-12-10",
+  "items": {
+    "2026-12-10": [
+      {
+        "type": "main",
+        "q": "What is the main idea of the passage?",
+        "opts": [
+          "Ireland's energy regulator has ordered suppliers to cut gas and electricity prices by up to €395.",
+          "The competition watchdog is consulting on measures, led by a proposed \"loyalty penalty\" on bills, to help households pay less for energy by encouraging switching.",
+          "Enterprise Minister Peter Burke has introduced a law forcing all customers to change energy supplier every year.",
+          "Most Irish households regularly switch energy supplier, so the CCPC's proposals are largely unnecessary."
+        ],
+        "a": 1,
+        "exp": "The passage says the CCPC \"has initiated a public consultation on a series of measures designed to reduce gas and electricity expenditure\", with \"The principal proposal\" being a \"loyalty penalty\" on bills. The €395 is an estimated saving from switching, not a price cut (A); the minister only made \"a request\" (C); and \"consumer engagement with the market remains limited\" (D)."
+      },
+      {
+        "type": "infer",
+        "q": "What can be inferred about the 1.4 million households that did not switch or renegotiate in 2025?",
+        "opts": [
+          "They were all in arrears on their electricity bills.",
+          "They had already moved to their supplier's best offer.",
+          "Many of them were probably paying more than they needed to for electricity.",
+          "They will be legally required to switch before 28 January 2027."
+        ],
+        "a": 2,
+        "exp": "Customers \"remaining on a standard tariff rather than seeking a more competitive arrangement\" pay an \"additional amount\", and the regulator estimates average savings of \"approximately €395 on electricity\" from \"transferring to a supplier's optimal offer\". Only 319,104 households were in arrears (A), and 28 January 2027 is merely the deadline for submissions (D)."
+      },
+      {
+        "type": "purpose",
+        "q": "Why does the writer mention the Eurostat data and the rise in households in arrears?",
+        "opts": [
+          "To show the financial pressure on consumers that forms the background to the proposals.",
+          "To prove that energy suppliers have broken competition law.",
+          "To argue that switching supplier would not save households any money.",
+          "To explain why the consultation has been postponed until 2027."
+        ],
+        "a": 0,
+        "exp": "These figures follow the statement that the proposals' \"publication coincides with considerable financial pressure on consumers\": Ireland had \"the highest electricity prices in the EU\" and arrears \"rose to 319,104\". Nothing suggests law-breaking (B), the passage says switching saves money (C), and nothing is postponed (D)."
+      }
+    ],
+    "2026-12-10-2": [
+      {
+        "type": "main",
+        "q": "What is the main idea of the passage?",
+        "opts": [
+          "Aer Lingus staff have begun a strike that will disrupt Christmas flights.",
+          "Aer Lingus has cancelled its restructuring plan after making a large profit.",
+          "IAG has ordered Aer Lingus to close its head office by 22 December.",
+          "Aer Lingus workers are voting on industrial action over planned compulsory redundancies, though a strike is not certain."
+        ],
+        "a": 3,
+        "exp": "Staff \"are participating in a ballot on industrial action\" because of \"the airline's intention to implement compulsory redundancies\", and the airline stresses \"a vote does not inevitably result in action\". No strike has begun (A), the plan has not been cancelled (B), and 22 December is only \"the earliest date\" action could start (C)."
+      },
+      {
+        "type": "infer",
+        "q": "Why does Hazel Nolan mention the third-quarter profit of €142 million?",
+        "opts": [
+          "She wants to praise management for meeting IAG's targets.",
+          "She believes the profit shows the company can afford to drop the threat of redundancy.",
+          "She is explaining why the ballot will close on 15 December.",
+          "She is announcing that staff will receive a Christmas bonus."
+        ],
+        "a": 1,
+        "exp": "Nolan \"cited a third-quarter profit of €142 million ... as justification for withdrawing the threat of redundancy\", implying that a profitable airline does not need compulsory job cuts. She is criticising, not praising, management (A), and the passage mentions no bonus (D)."
+      },
+      {
+        "type": "tone",
+        "q": "How does Aer Lingus's response to the ballot come across?",
+        "opts": [
+          "Angry and threatening towards the union.",
+          "Resigned, as if a strike were already certain.",
+          "Calm and downplaying, stressing that talks are continuing.",
+          "Enthusiastic about the union's proposed alternatives."
+        ],
+        "a": 2,
+        "exp": "Aer Lingus \"expressed surprise\" but emphasised \"that a vote does not inevitably result in action and that consultation is ongoing\" — a measured response that plays down the risk. There is no threat (A), it does not treat a strike as certain (B), and it does not endorse the union's proposals (D)."
+      }
+    ],
+    "2026-12-10-3": [
+      {
+        "type": "main",
+        "q": "What is the main idea of the passage?",
+        "opts": [
+          "The Dáil has passed a bill removing the UN-mandate requirement for overseas troop deployments, despite strong opposition.",
+          "Ireland has voted to join an EU defence pact.",
+          "A referendum has been called on Irish neutrality.",
+          "The Dáil has abolished all three parts of the triple lock."
+        ],
+        "a": 0,
+        "exp": "The passage says the Dáil \"approved legislation that removes one of the three components of the so-called triple lock\" — the UN mandate — by \"89 votes to 76 ... following a contentious debate\". The Taoiseach says the Constitution \"prohibits Ireland from joining an EU defence pact\" (B); a referendum is only demanded by Sinn Féin (C); and Government and Dáil approval \"will remain obligatory\" (D)."
+      },
+      {
+        "type": "infer",
+        "q": "What can be inferred about the bill's current status?",
+        "opts": [
+          "It has already become law.",
+          "It has been rejected by the Seanad.",
+          "It will be put to the people in a referendum next month.",
+          "It still has further stages to pass before it becomes law."
+        ],
+        "a": 3,
+        "exp": "The final paragraph says \"The bill will subsequently proceed to the Seanad before being presented to President Catherine Connolly\", so it has not yet completed the process. Nothing says the Seanad has voted (B) or that a referendum will be held (C)."
+      },
+      {
+        "type": "purpose",
+        "q": "Why does the writer include the Taoiseach's response?",
+        "opts": [
+          "To show that the Government now supports a referendum.",
+          "To present the Government's rebuttal of the opposition's criticisms.",
+          "To explain why the vote was so close.",
+          "To report that the protesters outside Leinster House had dispersed."
+        ],
+        "a": 1,
+        "exp": "After the criticisms from Sinn Féin and the Social Democrats, Micheál Martin \"asserted that Ms McDonald was factually incorrect and was generating unwarranted anxiety\", giving the other side of the argument. He does not back a referendum (A), and the passage does not explain the margin (C) or mention protesters dispersing (D)."
+      }
+    ],
+    "2026-12-10-4": [
+      {
+        "type": "main",
+        "q": "What is the main idea of the passage?",
+        "opts": [
+          "Irish Rail has announced a major expansion of capacity from 1 January.",
+          "Students have called for free public transport during the accommodation crisis.",
+          "Commuter and student groups told an Oireachtas committee that overcrowding on trains and Luas is severe, and criticised upcoming fare rises.",
+          "Delays on Irish railways are caused mainly by derailments in autumn."
+        ],
+        "a": 2,
+        "exp": "The passage reports \"evidence presented to an Oireachtas committee\" that fainting on \"overcrowded trains and Luas trams\" has become \"commonplace\", and adds that \"The groups were also critical of forthcoming fare increases\". Expansion is only \"advocated\" (A), free transport is not requested (B), and delays are linked to \"insufficient rail adhesion\", not derailments (D)."
+      },
+      {
+        "type": "infer",
+        "q": "What does Lauren Joyce suggest about why some students have such long journeys?",
+        "opts": [
+          "They are unable to find affordable housing closer to their college.",
+          "They prefer to live at home with their parents.",
+          "Bus services from Maynooth have been cancelled.",
+          "Their classes begin very early in the morning."
+        ],
+        "a": 0,
+        "exp": "Joyce \"attributed prolonged journeys to the student accommodation crisis\", implying students live far away because they cannot find accommodation near college, leading to \"round trips of approximately eight hours\". Personal preference (B), bus cancellations (C) and class times (D) are not mentioned."
+      },
+      {
+        "type": "tone",
+        "q": "What is the overall tone of the groups' evidence to the committee?",
+        "opts": [
+          "Satisfied with recent improvements.",
+          "Critical and concerned about conditions and costs.",
+          "Neutral and purely statistical.",
+          "Humorous and light-hearted."
+        ],
+        "a": 1,
+        "exp": "The groups describe \"deteriorating conditions\", \"a significant safety risk\" and passengers fainting, and \"were also critical of forthcoming fare increases\" — clearly critical and worried. Nothing suggests satisfaction (A) or humour (D), and the evidence is largely descriptive rather than statistical (C)."
+      }
+    ],
+    "2026-12-10-world": [
+      {
+        "type": "main",
+        "q": "What is the main idea of the passage?",
+        "opts": [
+          "The Paris Agreement's 1.5C goal has now been officially abandoned.",
+          "El Niño has ended, so global temperatures are expected to fall next year.",
+          "Long-term global warming has now reached 2C.",
+          "November was the first month on record more than 2C above pre-industrial levels, though experts say this alone does not breach the Paris goals."
+        ],
+        "a": 3,
+        "exp": "Copernicus confirmed November was \"the first month on record in which global temperatures exceeded 2C above pre-industrial levels\", while Buontempo said the 1.5C objective \"has not necessarily become unattainable\". Long-term warming is \"approximately 1.4C\" (C), and El Niño is described as \"exceptionally strong\", not ended (B)."
+      },
+      {
+        "type": "infer",
+        "q": "What can be inferred from the passage about the Paris targets?",
+        "opts": [
+          "A single very warm month does not by itself mean the targets have been missed.",
+          "They are measured using monthly temperature records.",
+          "They have already been exceeded by long-term warming.",
+          "They were set by the Copernicus Climate Change Service."
+        ],
+        "a": 0,
+        "exp": "The passage explains that \"The Paris targets refer to warming averaged over several decades rather than individual months\", so November's 2.05C does not alone mean failure. This contradicts B, long-term warming of \"approximately 1.4C\" is below 1.5C (C), and Copernicus only monitors the climate (D)."
+      },
+      {
+        "type": "purpose",
+        "q": "Why does the writer mention El Niño?",
+        "opts": [
+          "To argue that human activity plays no part in recent warming.",
+          "To explain part of the reason for the record temperatures, alongside long-term human-caused warming.",
+          "To predict that 2026 will definitely be cooler than 2024.",
+          "To describe a new method Copernicus uses to measure temperature."
+        ],
+        "a": 1,
+        "exp": "Scientists \"attribute this anomaly to an exceptionally strong El Niño ... which has been superimposed on long-term anthropogenic warming\" — both factors are involved, so A is wrong. The passage says there is a greater than 70% chance 2026 will equal or exceed 2024 (C)."
+      }
+    ],
+    "2026-12-10-tw-1": [
+      {
+        "type": "main",
+        "q": "Which statement best summarises the passage?",
+        "opts": [
+          "Taiwan's November exports set an all-time high, and the finance ministry expects growth to slow because imports fell.",
+          "Taiwan's exports rose sharply in November on AI-related demand, although the ministry identified risks to further growth.",
+          "Taiwan's annual exports had already exceeded US$900 billion by November, mainly thanks to demand from China and Hong Kong.",
+          "Taiwan's November export growth was confined to the United States, despite the worldwide expansion of AI."
+        ],
+        "a": 1,
+        "exp": "The passage reports 44.8% year-on-year export growth, identifies AI demand as the main driver and ends with risks flagged by the ministry. November was the second-highest month and imports rose to a record (A). The January–November total was US$851.02 billion (C), and exports grew in several markets (D)."
+      },
+      {
+        "type": "infer",
+        "q": "What can be inferred from the figures for exports to the United States, Southeast Asia, and China and Hong Kong?",
+        "opts": [
+          "All three destinations recorded roughly the same percentage growth.",
+          "The United States was no longer an important export market for Taiwan.",
+          "Growth in one market offset falling shipments to China and Hong Kong.",
+          "Export demand grew across those markets, but at substantially different rates."
+        ],
+        "a": 3,
+        "exp": "The rates were 35.2%, 69.8% and 22.8% respectively. All were positive and they varied widely (A and C). Shipments to the United States hit a record, so it remained an important export market (B)."
+      },
+      {
+        "type": "purpose",
+        "q": "Why does the final paragraph mention restrictions on advanced semiconductor exports and tariff uncertainty?",
+        "opts": [
+          "To show why the ministry thinks the current export momentum may be difficult to sustain.",
+          "To explain how the ministry calculated the November trade surplus.",
+          "To identify what drove the rise in demand for AI servers in November.",
+          "To demonstrate that the risks had already pushed November exports below the previous year's level."
+        ],
+        "a": 0,
+        "exp": "The ministry presents the restrictions and tariff uncertainty as threats to continued export growth. The surplus follows from the export and import totals (B), AI demand is discussed separately as a driver of growth (C), and November exports were well above the previous year's level (D)."
+      }
+    ],
+    "2026-12-10-tw-2": [
+      {
+        "type": "main",
+        "q": "Which statement best summarises the passage?",
+        "opts": [
+          "The study concludes that researchers can counter foreign influence by relying on fact-checking alone.",
+          "The study focuses on a decline in attempts to influence audiences outside China.",
+          "A regional study describes increasingly sophisticated online influence campaigns linked to China and proposes ways to respond.",
+          "The passage mainly explains how Taiwan administers its presidential elections."
+        ],
+        "a": 2,
+        "exp": "The study identifies coordinated tactics for influencing opinion and recommends transparency, press freedom and disclosure. The passage says fact-checking alone is inadequate (A), describes increasingly sophisticated activity (B), and mentions Taiwan's election as a context for future risk (D)."
+      },
+      {
+        "type": "infer",
+        "q": "What does Takahashi's account suggest about why fact-checking alone may be inadequate?",
+        "opts": [
+          "Repeated exposure can help misleading claims spread into mainstream discussion.",
+          "Audiences in Japan generally avoid passing on misleading posts.",
+          "The researchers could not tell whether any posts had been repeated.",
+          "The influence campaigns had stopped using domestic divisions by the spring."
+        ],
+        "a": 0,
+        "exp": "Takahashi says relentless repetition lets misleading narratives enter mainstream discourse. The C1 text says users sometimes share the material unwittingly (B), the study identifies exact duplicates (C), and the campaigns increasingly exploited divisions from the spring onwards (D)."
+      },
+      {
+        "type": "purpose",
+        "q": "Why does the passage give figures of 21% and 33.9% in its second paragraph?",
+        "opts": [
+          "To compare the shares of posts written in two of the three languages.",
+          "To predict the share of voters who will encounter the campaigns in 2028.",
+          "To quantify how often fact-checking successfully corrected misleading posts.",
+          "To give evidence that duplication and signs of coordination were present in the material studied."
+        ],
+        "a": 3,
+        "exp": "The first figure measures exact duplication and the second measures signs consistent with coordinated inauthentic behaviour. Neither figure is a language breakdown (A), a forecast of voter exposure (B), or a measure of successful fact-checking (C)."
+      }
+    ]
+  }
+}

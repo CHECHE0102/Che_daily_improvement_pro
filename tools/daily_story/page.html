@@ -106,14 +106,32 @@ fetch('day.json').then(r=>r.json()).then(D=>{
    <div class="pill" style="top:1600px;font-size:52px;padding:22px 56px">binbindaily.com</div>`;
  }
  document.getElementById('root').innerHTML=h;
- // long headlines: shrink text until a box no longer runs into the box below it
- const fit=(box,below,sel,gap)=>{if(!box||!below)return;const els=[...box.querySelectorAll(sel)];
-  for(let k=0;k<30&&box.getBoundingClientRect().bottom>below.getBoundingClientRect().top-gap;k++)
-   els.forEach(e=>{const f=parseFloat(getComputedStyle(e).fontSize);e.style.fontSize=(f*0.95)+'px'})};
+ // long headlines: shrink text until a box no longer runs into the box below it.
+ // Runs only once the real web fonts are loaded: measuring with a fallback font gave a too-short
+ // card, and the real font then pushed it into the row below (12/08 story).
  const R=document.getElementById('root');
- fit(R.querySelector('.card'),R.querySelector('.win'),'.en,.zh',24);
- fit(R.querySelector('.mini'),R.querySelector('.reg'),'.z,.e',10);
- fit(R.querySelector('.list'),R.querySelector('.new'),'.li',24);
- document.fonts.ready.then(()=>setTimeout(()=>document.body.dataset.ready=1,300));
+ const fit=(box,below,sel,gap)=>{if(!box||!below)return;const els=[...box.querySelectorAll(sel)];
+  for(let k=0;k<40&&box.getBoundingClientRect().bottom>below.getBoundingClientRect().top-gap;k++)
+   els.forEach(e=>{const f=parseFloat(getComputedStyle(e).fontSize);e.style.fontSize=(f*0.95)+'px'})};
+ // story picture: first use the empty space at the bottom by moving the region row, line and button down
+ const roomStory=()=>{const mini=R.querySelector('.mini'),reg=R.querySelector('.reg'),pill=R.querySelector('.pill');
+  if(S!=='story'||!mini||!reg||!pill)return;
+  const need=mini.getBoundingClientRect().bottom+30-reg.getBoundingClientRect().top;
+  const room=1880-pill.getBoundingClientRect().bottom-10; // pill has a 10px shadow
+  const d=Math.max(0,Math.min(need,room));
+  if(d>0)[reg,R.querySelector('.sub'),pill].forEach(e=>{if(e)e.style.top=(parseFloat(e.style.top)+d)+'px'})};
+ const layout=()=>{roomStory();
+  fit(R.querySelector('.card'),R.querySelector('.win'),'.en,.zh,.word',24);
+  fit(R.querySelector('.mini'),R.querySelector('.reg'),'.z,.e',30);
+  fit(R.querySelector('.list'),R.querySelector('.new'),'.li',24)};
+ // final check: no block may run into the next one or off the bottom (shot.js refuses to save if it does)
+ const check=()=>{const bs=[...R.children].map(e=>[e.className.split(' ')[0],e.getBoundingClientRect()]).filter(b=>b[1].height>0)
+   .sort((a,b)=>a[1].top-b[1].top),bad=[];
+  for(let k=0;k<bs.length;k++){const [n,r]=bs[k];if(r.bottom>1920)bad.push(n+' off page');
+   const nx=bs[k+1];if(nx&&r.bottom>nx[1].top+1&&!(n==='top'))bad.push(n+' runs into '+nx[0]+' by '+Math.round(r.bottom-nx[1].top)+'px')}
+  if(bad.length)document.body.dataset.overlap=bad.join('; ')};
+ const want=['900 50px "Noto Sans TC"','700 50px "Noto Sans TC"','800 50px Poppins','600 28px Poppins'];
+ Promise.all(want.map(f=>document.fonts.load(f,'漢字 Aa').catch(()=>{}))).then(()=>document.fonts.ready).then(()=>{
+  layout();setTimeout(()=>{layout();check();document.body.dataset.ready=1},300)});
 });
 </script></body></html>

@@ -61,9 +61,13 @@ export async function runStats(db, now = new Date()) {
     conqAll: users.filter(u => u.game && Object.keys(u.game.conq || {}).length >= 23).length,
   };
   // games: per-player counters + finished party / co-op rooms
-  const per = {}; const bump = (u, k, n) => { per[k] = per[k] || {}; per[k][u] = Math.max(per[k][u] || 0, n); };
+  // a player counts only after at least one finished game (n > 0)
+  const per = {}; const bump = (u, k, n) => { if (!(n > 0)) return; per[k] = per[k] || {}; per[k][u] = Math.max(per[k][u] || 0, n); };
+  // older saves: finished IELTS / TOEIC mock tests are the days that hold a band/score number.
+  // Opening the exam page creates an empty days:{} and starting a test writes "started", neither is a finished test.
+  const doneDays = x => Object.values((x && x.days) || {}).filter(v => typeof v === "number").length;
   users.forEach(u => { const g = u.game || {}; for (const [k, n] of Object.entries(g.plays || {})) bump(u.id, k, +n || 0);
-    if (g.ielts && g.ielts.days) bump(u.id, "ielts", Object.keys(g.ielts.days).length); if (g.battles) bump(u.id, "battle", +g.battles || 0); });
+    bump(u.id, "ielts", doneDays(g.ielts)); bump(u.id, "toeic", doneDays(g.toeic)); bump(u.id, "battle", +g.battles || 0); });
   let rooms = 0;
   try { const ps = await db.collection("parties").where("state", "==", "done").get(); const c = {};
     ps.forEach(d => { const x = d.data(); for (const u of Object.keys(x.players || {})) { const k = x.game + "|" + u; c[k] = (c[k] || 0) + 1; } });
@@ -77,7 +81,14 @@ export async function runStats(db, now = new Date()) {
     return { nick: String(g.nick || "").slice(0, 16), name: String(u.name || "").slice(0, 40), lv: +g.lv || 1, gold: +g.gold || 0, days: Object.keys(u.days || {}).length, conq: Object.keys(g.conq || {}).length, region: String(u.region || "").slice(0, 8), last: day(u.updatedAt) }; });
   const act = (await db.collection("act").get()).docs.map(d => d.data());
   let errors24 = null; try { errors24 = (await db.collection("errors").where("at", ">", now.getTime() - DAY).count().get()).data().count; } catch (e) {}
-  const out = { at: now.getTime(), day: t, ...sum, rooms, games, players, ret: act.length ? retention(act, t) : null, errors24 };
+  // who has news notifications on (admin panel only: stats/summary is admin-read). No endpoints or keys leave the push docs.
+  let pushList = null;
+  try { const byId = new Map(users.map(u => [u.id, u]));
+    pushList = (await db.collection("push").get()).docs.map(d => d.data()).filter(x => x.endpoint && x.on !== false && x.on !== "false").map(x => {
+      const u = x.uid && byId.get(String(x.uid)), g = (u && u.game) || {};
+      return { uid: u ? u.id : null, nick: u ? String(g.nick || "").slice(0, 16) : "", name: u ? String(u.name || "").slice(0, 40) : "", ts: +x.ts || 0, lang: String(x.lang || "").slice(0, 5), last: String(x.lastRead || "").slice(0, 10) };
+    }).sort((a, b) => (b.uid ? 1 : 0) - (a.uid ? 1 : 0) || b.ts - a.ts).slice(0, 200); } catch (e) {}
+  const out = { at: now.getTime(), day: t, ...sum, rooms, games, players, pushList, ret: act.length ? retention(act, t) : null, errors24 };
   await db.doc("stats/summary").set(out);
   return out;
 }

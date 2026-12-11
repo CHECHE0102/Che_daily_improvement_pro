@@ -1,1075 +1,1081 @@
-# BinBin TEXT proofreading — 2026-12-09
-date: 2026-12-09 | 7 articles | read this WHOLE file, it is the complete job for today
+# BinBin TEXT proofreading — 2026-12-11
+date: 2026-12-11 | 7 articles | read this WHOLE file, it is the complete job for today
 
-# 2026-12-09  (Ireland national)
-date: 2026-12-09 | rank: 1 | topic: 政治 | main level: B2
-file: articles/2026-12-09.json
+# 2026-12-11  (Ireland national)
+date: 2026-12-11 | rank: 1 | topic: 健康 | main level: B2
+file: articles/2026-12-11.json
 
 ## title
-Government Approves Tougher Citizenship Rules: Eight Years' Residence and Language Test
+Minister Says Senior HSE Manager Leaked a Patient's Medical Details to the Media
 
 ## summaries
-- summaryEn: Under a new bill, most people would need to live in Ireland for eight years and pass tests to apply for citizenship.
-- summaryZh: 政府通過入籍新規：須住滿八年並通過語言與公民測驗
-- summaryJa: 政府が国籍取得の新ルールを承認：8年の居住と語学・公民テストが必要に。
-- summaryKo: 정부가 새 시민권 규정을 승인: 8년 거주와 언어·시민 시험이 필요해진다.
-- summaryEs: El Gobierno aprueba nuevas normas de ciudadanía: ocho años de residencia y exámenes de idioma y cívica.
-- summaryHi: सरकार ने नागरिकता के नए नियम मंज़ूर किए: अब आठ साल का निवास और भाषा व नागरिक-शास्त्र परीक्षा ज़रूरी होगी।
+- summaryEn: A minister says a senior HSE manager gave a cancer patient's private medical details to the media.
+- summaryZh: 部長在國會表示，HSE高層將一名癌症病人的病歷洩漏給媒體。
+- summaryJa: 閣僚が議会で、HSE幹部ががん患者の医療情報をメディアに漏らしたと述べた。
+- summaryKo: 한 장관이 의회에서 HSE 고위 관리자가 암 환자의 의료 정보를 언론에 유출했다고 밝혔다.
+- summaryEs: Una ministra dijo en el Parlamento que un alto directivo del HSE filtró a la prensa los datos médicos de una paciente con cáncer.
+- summaryHi: एक मंत्री ने संसद में कहा कि HSE के एक वरिष्ठ प्रबंधक ने कैंसर से पीड़ित एक मरीज़ की निजी मेडिकल जानकारी मीडिया को लीक की।
 
 ## sources
-- Irish Examiner: https://www.irishexaminer.com/news/politics/arid-41948122.html
-- TheJournal.ie: https://www.thejournal.ie/irish-citizenship-rule-changes-7252408-Dec2026/
+- The Irish Times: https://www.irishtimes.com/health/2026/12/10/helen-mcentee-tells-dail-that-member-of-hse-management-shared-private-medical-data-to-media/
+- RTÉ News: https://www.rte.ie/news/2026/1210/1602489-hse-patient-information/
 
 ## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
 
 ## level A2
-A2 P1 S1: The Irish Government has agreed to change the rules for Irish citizenship.
-    zh: 愛爾蘭政府同意修改愛爾蘭公民身分的規定。
-A2 P1 S2: Citizenship means you can get an Irish passport.
-    zh: 取得公民身分代表你可以拿到愛爾蘭護照。
-A2 P2 S1: Now, people must live in Ireland for five years before they can ask for citizenship.
-    zh: 目前，人們必須在愛爾蘭住滿五年才能申請公民身分。
-A2 P2 S2: The new law will make this eight years.
-    zh: 新法律會把這個期限改成八年。
-A2 P3 S1: People will also need to pass two new tests.
-    zh: 人們還需要通過兩項新的測驗。
-A2 P3 S2: One is a language test in English, Irish or Irish Sign Language.
-    zh: 一項是英語、愛爾蘭語或愛爾蘭手語的語言測驗。
-A2 P3 S3: The other is a test about Irish life, society and politics.
-    zh: 另一項是關於愛爾蘭生活、社會和政治的測驗。
-A2 P4 S1: People must not owe money to the State.
-    zh: 申請人不能欠國家錢。
-A2 P4 S2: They must also be able to pay for their own lives.
-    zh: 他們也必須能夠負擔自己的生活。
-A2 P5 S1: The Justice Minister, Jim O'Callaghan, says citizenship is a privilege that people earn.
-    zh: 司法部長吉姆·奧卡拉漢說，公民身分是人們努力爭取來的特權。
-A2 P5 S2: Some migrant groups are unhappy.
-    zh: 一些移民團體不滿意。
-A2 P5 S3: They say the change is unfair to people who already live here.
-    zh: 他們說這項改變對已經住在這裡的人不公平。
+A2 P1 S1: A government minister says a senior manager in the HSE gave private medical information to the media.
+    zh: 一位政府部長說，HSE的一名高層主管把私人醫療資訊給了媒體。
+A2 P1 S2: The HSE runs Ireland's public health service.
+    zh: HSE負責經營愛爾蘭的公共醫療服務。
+A2 P2 S1: Helen McEntee spoke in the Dáil on Thursday.
+    zh: Helen McEntee星期四在眾議院發言。
+A2 P2 S2: She said sharing a patient's medical details without permission is a crime.
+    zh: 她說，未經同意對外提供病人的醫療資料是犯罪。
+A2 P3 S1: The patient is a friend of the Health Minister, Jennifer Carroll MacNeill.
+    zh: 這位病人是衛生部長Jennifer Carroll MacNeill的朋友。
+A2 P3 S2: The friend has serious cancer.
+    zh: 這位朋友罹患嚴重的癌症。
+A2 P3 S3: The minister said the details were shared without permission.
+    zh: 部長說，這些細節是在沒有得到同意的情況下被分享出去的。
+A2 P4 S1: The HSE has started an investigation.
+    zh: HSE已經展開調查。
+A2 P4 S2: It also told the Data Protection Commission.
+    zh: 它也通知了資料保護委員會。
+A2 P4 S3: It asked TDs and senators to send back any leaked patient data.
+    zh: 它要求國會議員和參議員把任何外洩的病人資料送回來。
+A2 P5 S1: Earlier this week, the Health Minister won a vote of confidence in the Dáil.
+    zh: 本週稍早，衛生部長在眾議院贏得信任投票。
+A2 P5 S2: The Taoiseach said any leak of patient data is very serious.
+    zh: 總理說，任何病人資料外洩都非常嚴重。
 
 ## level B1
-B1 P1 S1: The Government has approved big changes to the rules for becoming an Irish citizen.
-    zh: 政府已經通過成為愛爾蘭公民的規定的重大改變。
-B1 P1 S2: The plans are part of a new law, the Irish Nationality and Citizenship (Amendment) Bill 2026, from Justice Minister Jim O'Callaghan.
-    zh: 這些計畫是司法部長吉姆·奧卡拉漢提出的新法律《2026年愛爾蘭國籍與公民身分（修正）法案》的一部分。
-B1 P2 S1: At the moment, most people can apply for citizenship after living in Ireland for five years.
-    zh: 目前，大多數人在愛爾蘭住滿五年後就可以申請公民身分。
-B1 P2 S2: Under the new rules, they will have to wait eight years.
-    zh: 根據新規定，他們必須等八年。
-B1 P2 S3: People who are already living here and are close to the five-year mark are not expected to get an exception.
-    zh: 已經住在這裡、快要滿五年的人，預計不會得到例外處理。
-B1 P3 S1: Applicants will also have to pass a language test.
-    zh: 申請人還必須通過語言測驗。
-B1 P3 S2: They can show they can use English, Irish or Irish Sign Language well.
-    zh: 他們可以證明自己能熟練使用英語、愛爾蘭語或愛爾蘭手語。
-B1 P3 S3: There will be a new test on Irish civics, too, which covers society and politics.
-    zh: 另外還會有一項新的愛爾蘭公民知識測驗，內容涵蓋社會和政治。
-B1 P4 S1: Other conditions are also changing.
-    zh: 其他條件也在改變。
-B1 P4 S2: People must not owe money to the State or have unpaid fines when they apply, and they must be able to support themselves.
-    zh: 人們申請時不能欠國家錢或有未繳的罰款，而且必須能夠養活自己。
-B1 P4 S3: The Government will also have clear reasons to take citizenship away from someone who is a threat to national security.
-    zh: 政府也將有明確的理由，取消對國家安全構成威脅者的公民身分。
-B1 P5 S1: The minister says citizenship is 'an earned privilege'.
-    zh: 部長說，公民身分是「努力換來的特權」。
-B1 P5 S2: He says 14 other EU countries already ask for eight years of residence.
-    zh: 他說，另外14個歐盟國家已經要求八年的居住期。
-B1 P6 S1: Migrant groups do not agree.
-    zh: 移民團體不同意。
-B1 P6 S2: A lawyer for the rights group Nasc says there is no clear proof that a longer wait helps people fit in.
-    zh: 人權團體Nasc的一名律師說，沒有明確證據顯示等待更久能幫助人們融入。
-B1 P6 S3: She also points out that Germany recently cut its rule from eight years to five.
-    zh: 她也指出，德國最近才把規定從八年縮短為五年。
-B1 P6 S4: Others worry that fewer workers will come to sectors like healthcare and construction, which badly need staff.
-    zh: 其他人擔心，來到醫療和營建等非常缺人的產業的工作者會變少。
+B1 P1 S1: A government minister has told the Dáil that a senior manager in the HSE, Ireland's public health service, gave a patient's private medical information to the media.
+    zh: 一位政府部長在眾議院表示，愛爾蘭公共醫療服務機構HSE的一名高層主管，把一名病人的私人醫療資訊交給了媒體。
+B1 P2 S1: Helen McEntee, the Minister for Foreign Affairs and Defence, spoke on Thursday.
+    zh: 外交及國防部長Helen McEntee於星期四發言。
+B1 P2 S2: She was answering a question from Paul Lawless, a TD for the Aontú party.
+    zh: 她當時在回答Aontú黨國會議員Paul Lawless的提問。
+B1 P2 S3: She said that sharing a person's medical information in this way was a crime.
+    zh: 她說，用這種方式分享一個人的醫療資訊是犯罪。
+B1 P3 S1: The patient is a friend of the Health Minister, Jennifer Carroll MacNeill, who has known them for about 20 years.
+    zh: 這位病人是衛生部長Jennifer Carroll MacNeill認識約20年的朋友。
+B1 P3 S2: The friend has stage-four cancer.
+    zh: 這位朋友罹患第四期癌症。
+B1 P3 S3: On Tuesday, the minister told the Dáil that their details had been leaked without their permission.
+    zh: 部長星期二在眾議院表示，對方的資料在未經同意下遭到洩漏。
+B1 P3 S4: She also said she had never asked for special treatment for anyone.
+    zh: 她也說，她從未替任何人要求特殊待遇。
+B1 P4 S1: The HSE says it is taking immediate steps to find out what happened.
+    zh: HSE表示正立即採取措施，查明事情經過。
+B1 P4 S2: It has reported the suspected data breach to the Data Protection Commission, and it has started its own investigation.
+    zh: 它已向資料保護委員會通報這起疑似資料外洩事件，並展開內部調查。
+B1 P5 S1: The HSE has also written to all TDs and senators.
+    zh: HSE也已寫信給所有國會議員和參議員。
+B1 P5 S2: It asked them to return any private patient information they may have and not to keep copies.
+    zh: 它要求他們歸還手上可能持有的任何病人私人資料，且不要保留副本。
+B1 P6 S1: The leak is the latest part of a long row about the health service.
+    zh: 這起洩密事件是醫療服務長期風波的最新發展。
+B1 P6 S2: Last month, the HSE board dismissed its chief executive, Anne O'Connor, after only eight months in the job.
+    zh: 上個月，HSE董事會在執行長Anne O'Connor上任僅八個月後將她解職。
+B1 P6 S3: She later received a payment of €764,000.
+    zh: 她後來獲得一筆76萬4千歐元的款項。
+B1 P6 S4: This week, the Health Minister won a vote of confidence in the Dáil by 91 votes to 75.
+    zh: 本週，衛生部長在眾議院以91票對75票贏得信任投票。
+B1 P7 S1: The Taoiseach said any leak of patient data would be extremely serious.
+    zh: 總理表示，任何病人資料外洩都極為嚴重。
+B1 P7 S2: McEntee said such leaks damage the trust that patients should have in the health system.
+    zh: McEntee說，這類洩密會損害病人對醫療體系應有的信任。
 
 ## level B2
-B2 P1 S1: The Government has approved sweeping reforms to Ireland's citizenship rules, in a bill brought forward by Justice Minister Jim O'Callaghan.
-    zh: 政府已通過對愛爾蘭公民身分規定的全面改革，這項法案由司法部長吉姆·奧卡拉漢提出。
-B2 P2 S1: Under the Irish Nationality and Citizenship (Amendment) Bill 2026, the period of residence required before a person can apply for naturalisation will rise from five years to eight.
-    zh: 根據《2026年愛爾蘭國籍與公民身分（修正）法案》，申請歸化前所需的居住期將從五年提高到八年。
-B2 P2 S2: There is not expected to be a 'grandfather clause', meaning people already living in Ireland who are close to meeting the current requirement are unlikely to be exempt.
-    zh: 預計不會有「祖父條款」，也就是說，已經住在愛爾蘭、快要符合現行要求的人不太可能獲得豁免。
-B2 P3 S1: Applicants will have to pass a language proficiency test in English, Irish or Irish Sign Language, as well as a new civics test on Irish society and politics.
-    zh: 申請人必須通過英語、愛爾蘭語或愛爾蘭手語的語言能力測驗，以及一項關於愛爾蘭社會和政治的新公民測驗。
-B2 P3 S2: They must also be self-sufficient and must not owe debts or have outstanding fines to the State.
-    zh: 他們也必須能自給自足，且不能欠國家債務或有未繳罰款。
-B2 P4 S1: The bill also sets out explicit grounds for revoking citizenship from naturalised people who pose a threat to national security or to other essential interests of the State.
-    zh: 法案也明訂了撤銷歸化者公民身分的明確理由，適用於對國家安全或國家其他重要利益構成威脅的人。
-B2 P4 S2: A Government source linked this to a changing security environment in Europe and beyond.
-    zh: 一名政府消息人士將此與歐洲及其他地區不斷變化的安全環境連結在一起。
-B2 P5 S1: Mr O'Callaghan told ministers that the changes would bring Ireland into line with 14 other EU member states that require eight years of residence.
-    zh: 奧卡拉漢告訴各部長，這些改變將使愛爾蘭與另外14個要求八年居住期的歐盟成員國一致。
-B2 P5 S2: He described citizenship as an earned privilege that should reflect an established connection to the country.
-    zh: 他形容公民身分是一種努力換來的特權，應該反映與這個國家已建立的連結。
-B2 P6 S1: Critics, however, have questioned the evidence behind the reforms.
-    zh: 然而，批評者質疑這些改革背後的證據。
-B2 P6 S2: The migrant rights group Nasc argued that a longer wait would not improve integration, noting that Germany recently reduced its requirement from eight years to five.
-    zh: 移民權利團體Nasc認為，等待更久並不會改善融入，並指出德國最近才把要求從八年降為五年。
-B2 P6 S3: Others have warned that the stricter rules could discourage workers from coming to sectors such as healthcare and construction, which face serious staff shortages.
-    zh: 其他人警告，更嚴格的規定可能使工作者不願前來醫療和營建等面臨嚴重人手短缺的產業。
+B2 P1 S1: A senior manager in the HSE leaked a patient's confidential medical information to the media, Minister Helen McEntee has told the Dáil.
+    zh: 部長Helen McEntee在眾議院表示，HSE一名高層主管將一位病人的機密醫療資訊洩漏給媒體。
+B2 P2 S1: Speaking during Leaders' Questions on Thursday, McEntee, the Minister for Foreign Affairs and Defence, was responding to Aontú TD Paul Lawless.
+    zh: 星期四在領袖質詢時間發言時，外交及國防部長McEntee是在回應Aontú黨議員Paul Lawless。
+B2 P2 S2: She said that releasing a person's most private information constituted a crime.
+    zh: 她說，公開一個人最私密的資訊構成犯罪。
+B2 P3 S1: The patient is a long-standing friend of Health Minister Jennifer Carroll MacNeill and is being treated for stage-four cancer.
+    zh: 這位病人是衛生部長Jennifer Carroll MacNeill的多年好友，正在接受第四期癌症治療。
+B2 P3 S2: Earlier in the week, Carroll MacNeill told the Dáil that her friend's details had been disclosed without consent, and she insisted she had not sought preferential treatment for anyone.
+    zh: 本週稍早，Carroll MacNeill在眾議院表示，她朋友的資料在未經同意下被公開，並堅稱她從未替任何人尋求特殊待遇。
+B2 P4 S1: The HSE said it was taking immediate steps to establish the nature of the suspected data breach.
+    zh: HSE表示正立即採取措施，以查明這起疑似資料外洩事件的性質。
+B2 P4 S2: It has notified the Data Protection Commission and launched an internal investigation into how the information reached journalists.
+    zh: 它已通報資料保護委員會，並對資訊如何流到記者手中展開內部調查。
+B2 P5 S1: In an unusual move, the HSE's data protection officer has written to every TD and senator, asking them to return any leaked patient data in their possession and to confirm they have kept no copies.
+    zh: HSE的資料保護專員罕見地寫信給每一位國會議員和參議員，要求他們歸還手中任何外洩的病人資料，並確認沒有保留副本。
+B2 P6 S1: The controversy is the latest chapter in a turbulent period for the health service.
+    zh: 這起爭議是醫療服務動盪時期的最新篇章。
+B2 P6 S2: Last month, the HSE board dismissed chief executive Anne O'Connor after just eight months, later agreeing a settlement of €764,000.
+    zh: 上個月，HSE董事會在執行長Anne O'Connor上任僅八個月後將她解職，之後同意支付76萬4千歐元的和解金。
+B2 P6 S3: Carroll MacNeill survived a Dáil confidence vote this week by 91 votes to 75.
+    zh: Carroll MacNeill本週以91票對75票撐過眾議院的信任投票。
+B2 P7 S1: The Taoiseach described any leak of patient data as extremely serious, while McEntee warned that it undermines the trust patients should have in the health system.
+    zh: 總理形容任何病人資料外洩都極為嚴重，McEntee則警告，這會削弱病人對醫療體系應有的信任。
 
 ## level C1
-C1 P1 S1: Ireland is set to tighten its path to citizenship considerably, after the Government signed off on a far-reaching overhaul drawn up by Justice Minister Jim O'Callaghan.
-    zh: 政府批准了司法部長吉姆·奧卡拉漢擬定的全面改革後，愛爾蘭的入籍之路將大幅收緊。
-C1 P2 S1: The centrepiece of the Irish Nationality and Citizenship (Amendment) Bill 2026 is an extension of the qualifying residence period from five years to eight.
-    zh: 《2026年愛爾蘭國籍與公民身分（修正）法案》的核心，是把合格居住期從五年延長到八年。
-C1 P2 S2: Crucially, no grandfather clause is anticipated, so long-term residents who are within touching distance of the current threshold are unlikely to be spared.
-    zh: 關鍵在於，預計不會有祖父條款，因此即將達到現行門檻的長期居民也不太可能倖免。
-C1 P3 S1: Prospective citizens will also have to demonstrate proficiency in English, Irish or Irish Sign Language and pass a civics test on Irish society and politics.
-    zh: 準公民也必須證明自己精通英語、愛爾蘭語或愛爾蘭手語，並通過關於愛爾蘭社會和政治的公民測驗。
-C1 P3 S2: On top of that, they must be financially self-sufficient and free of any outstanding debts or fines owed to the State.
-    zh: 除此之外，他們必須在經濟上自給自足，且沒有積欠國家任何債務或罰款。
-C1 P4 S1: Moreover, the legislation spells out explicit grounds on which naturalised citizenship may be revoked, namely where a person poses a threat to national security or to other essential interests of the State.
-    zh: 此外，這項立法明確列出可撤銷歸化公民身分的理由，也就是當一個人對國家安全或國家其他重要利益構成威脅時。
-C1 P4 S2: Government sources attribute this to an increasingly volatile security climate.
-    zh: 政府消息人士將此歸因於日益動盪的安全局勢。
-C1 P5 S1: Mr O'Callaghan contends that the reforms merely align Ireland with 14 other EU member states, framing naturalisation as an earned privilege rather than an entitlement.
-    zh: 奧卡拉漢主張，這些改革只是讓愛爾蘭與另外14個歐盟成員國看齊，並把歸化定位為努力換來的特權，而非一種應得的權利。
-C1 P6 S1: Detractors are unconvinced.
+C1 P1 S1: A senior figure in HSE management passed a patient's confidential medical records to the media, Minister Helen McEntee has told the Dáil, in a striking escalation of the controversy engulfing the health service.
+    zh: 部長Helen McEntee在眾議院表示，HSE管理層的一名高層人物將一位病人的機密病歷交給媒體，使籠罩醫療服務的爭議明顯升級。
+C1 P2 S1: Responding to Aontú TD Paul Lawless during Leaders' Questions on Thursday, the Minister for Foreign Affairs and Defence declared that divulging someone's most intimate information constituted a crime.
+    zh: 外交及國防部長星期四在領袖質詢時間回應Aontú黨議員Paul Lawless時宣稱，洩露一個人最私密的資訊構成犯罪。
+C1 P3 S1: The patient, a friend of Health Minister Jennifer Carroll MacNeill for some two decades, is undergoing treatment for stage-four cancer.
+    zh: 這位病人是衛生部長Jennifer Carroll MacNeill約二十年的朋友，正在接受第四期癌症治療。
+C1 P3 S2: Carroll MacNeill had earlier told the Dáil that her friend's details were disclosed without consent, and she was adamant that she had never sought preferential treatment on anyone's behalf.
+    zh: Carroll MacNeill稍早曾在眾議院表示，她朋友的資料在未經同意下遭到披露，並堅決表示她從未替任何人尋求特殊待遇。
+C1 P4 S1: The HSE said it was taking immediate steps to ascertain the nature of the suspected breach.
+    zh: HSE表示正立即採取措施，以查明這起疑似外洩事件的性質。
+C1 P4 S2: It has alerted the Data Protection Commission and commenced an internal inquiry into how the material came into the public domain.
+    zh: 它已通知資料保護委員會，並針對這些資料如何進入公眾領域展開內部調查。
+C1 P5 S1: In a highly unusual step, the executive's data protection officer has written to every member of the Oireachtas, requesting the return of any leaked patient data and confirmation that no copies have been retained.
+    zh: 該機構的資料保護專員極不尋常地寫信給每一位國會議員，要求歸還任何外洩的病人資料，並確認沒有保留任何副本。
+C1 P6 S1: The affair is the latest twist in a turbulent saga.
+    zh: 這起事件是一連串動盪風波的最新轉折。
+C1 P6 S2: Last month the HSE board abruptly dismissed chief executive Anne O'Connor after only eight months in the post, subsequently agreeing a €764,000 settlement, and Carroll MacNeill weathered a Dáil confidence vote this week by 91 votes to 75.
+    zh: 上個月，HSE董事會在執行長Anne O'Connor任職僅八個月後突然將她解職，隨後同意支付76萬4千歐元的和解金；而Carroll MacNeill本週以91票對75票挺過眾議院的信任投票。
+C1 P7 S1: The Taoiseach characterised any such leak as extremely serious, while McEntee cautioned that it erodes the trust patients ought to place in the health system.
+    zh: 總理形容任何此類洩密都極為嚴重，McEntee則提醒，這會侵蝕病人理應對醫療體系抱持的信任。
+
+## level IELTS
+IELTS P1 S1: A senior member of HSE management disclosed a patient's confidential medical data to the media, according to Minister Helen McEntee, who addressed the Dáil on Thursday.
+    zh: 根據星期四在眾議院發言的部長Helen McEntee，HSE管理層的一名高層成員向媒體披露了一位病人的機密醫療資料。
+IELTS P2 S1: In response to a question from Aontú TD Paul Lawless, the Minister for Foreign Affairs and Defence asserted that the disclosure of an individual's most sensitive information constituted a crime.
+    zh: 在回應Aontú黨議員Paul Lawless的提問時，外交及國防部長斷言，披露個人最敏感的資訊構成犯罪。
+IELTS P3 S1: The patient in question, who has been a close friend of Health Minister Jennifer Carroll MacNeill for approximately twenty years, is currently receiving treatment for stage-four cancer.
+    zh: 這位病人與衛生部長Jennifer Carroll MacNeill是將近二十年的好友，目前正在接受第四期癌症治療。
+IELTS P3 S2: Carroll MacNeill had previously informed the Dáil that these details were released without consent, and she maintained that she had at no point sought preferential treatment for any individual.
+    zh: Carroll MacNeill先前曾告知眾議院，這些資料是在未經同意下被公開，並堅稱她從未替任何人尋求特殊待遇。
+IELTS P4 S1: The HSE stated that it was taking immediate measures to determine the nature of the suspected breach.
+    zh: HSE表示正立即採取措施，以確定這起疑似外洩事件的性質。
+IELTS P4 S2: Consequently, it has notified the Data Protection Commission and initiated an internal investigation into how the information entered the public domain.
+    zh: 因此，它已通知資料保護委員會，並針對資訊如何進入公眾領域展開內部調查。
+IELTS P5 S1: Furthermore, its data protection officer has written to all members of the Oireachtas, requesting the return of any leaked patient data and confirmation that no copies have been retained.
+    zh: 此外，其資料保護專員已致函全體國會議員，要求歸還任何外洩的病人資料，並確認未保留任何副本。
+IELTS P6 S1: This development constitutes the latest episode in a substantial controversy.
+    zh: 這項發展是一場重大爭議中的最新事件。
+IELTS P6 S2: The HSE board dismissed its chief executive, Anne O'Connor, last month after merely eight months in office, subsequently agreeing a settlement of €764,000.
+    zh: HSE董事會上個月在執行長Anne O'Connor任職僅八個月後將她解職，隨後同意支付76萬4千歐元的和解金。
+IELTS P6 S3: Nevertheless, Carroll MacNeill retained the confidence of the Dáil this week by 91 votes to 75.
+    zh: 儘管如此，Carroll MacNeill本週仍以91票對75票保住眾議院的信任。
+IELTS P7 S1: The Taoiseach characterised any such leak as extremely serious, whereas McEntee contended that it fundamentally undermines public trust in the health system.
+    zh: 總理形容任何此類洩密都極為嚴重，而McEntee則主張，這從根本上破壞了公眾對醫療體系的信任。
+
+## reading questions (file reason/2026-12-11.json)
+Q1 [main]: What is the main idea of the passage?
+   A. Health Minister Jennifer Carroll MacNeill lost a Dáil confidence vote after a patient's data was leaked.
+   B. A minister told the Dáil that a senior HSE manager leaked a patient's confidential medical data, prompting an HSE investigation amid a wider controversy.  <- answer
+   C. The HSE dismissed its chief executive for leaking a patient's medical records to the media.
+   D. Aontú TD Paul Lawless admitted releasing a cancer patient's details to journalists.
+   explanation: The passage opens by reporting that "a senior member of HSE management disclosed a patient's confidential medical data to the media" and then describes the HSE's response, calling it "the latest episode in a substantial controversy". Carroll MacNeill actually "retained the confidence of the Dáil".
+Q2 [infer]: What can be inferred about why the leak attracted political attention?
+   A. The patient was a senior HSE manager seeking compensation.
+   B. The leak showed that the HSE had refused the patient treatment.
+   C. The patient's link to the Health Minister made the leak relevant to claims about preferential treatment.  <- answer
+   D. The Data Protection Commission had already fined the HSE for the breach.
+   explanation: The patient "has been a close friend of Health Minister Jennifer Carroll MacNeill for approximately twenty years", and she "maintained that she had at no point sought preferential treatment for any individual", implying the leak touched on such suspicions.
+Q3 [tone]: How would you describe the tone of McEntee's comments as reported in the passage?
+   A. Strongly condemnatory  <- answer
+   B. Mildly amused
+   C. Cautiously supportive of the HSE manager
+   D. Indifferent
+   explanation: McEntee said the disclosure was a crime and "contended that it fundamentally undermines public trust in the health system" — clearly condemnatory language.
+
+
+# 2026-12-11-2  (Ireland national)
+date: 2026-12-11 | rank: 2 | topic: 經濟 | main level: B2
+file: articles/2026-12-11-2.json
+
+## title
+Inflation Eases Slightly to 4.2%, but Energy and Rents Keep Prices High
+
+## summaries
+- summaryEn: Prices rose 4.2% in the year to November, a little less than before, but energy and rent are still expensive.
+- summaryZh: 11月通膨微降至4.2%，但能源和房租仍讓物價居高不下。
+- summaryJa: 11月のインフレ率は4.2%にわずかに低下したが、エネルギーと家賃で物価は高いまま。
+- summaryKo: 11월 물가상승률이 4.2%로 소폭 내렸지만 에너지와 임대료 때문에 물가는 여전히 높다.
+- summaryEs: La inflación bajó un poco al 4,2% en noviembre, pero la energía y los alquileres mantienen los precios altos.
+- summaryHi: नवंबर में महंगाई थोड़ी घटकर 4.2% हुई, लेकिन ऊर्जा और किराए की वजह से क़ीमतें अब भी ऊँची हैं।
+
+## sources
+- Central Statistics Office: https://www.cso.ie/en/releasesandpublications/ep/p-cpi/consumerpriceindexnovember2026/
+- RTÉ News: https://www.rte.ie/news/business/2026/1210/1602457-inflation-prices-cso/
+
+## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
+
+## level A2
+A2 P1 S1: Prices in Ireland are still going up, but a little more slowly.
+    zh: 愛爾蘭的物價仍在上漲，但速度慢了一點。
+A2 P1 S2: The Central Statistics Office, or CSO, gave new numbers on Thursday.
+    zh: 中央統計局（CSO）星期四公布了新的數字。
+A2 P2 S1: Prices were 4.2% higher in November than one year before.
+    zh: 11月的物價比一年前高4.2%。
+A2 P2 S2: In October, the number was 4.3%.
+    zh: 10月的數字是4.3%。
+A2 P2 S3: From October to November, prices fell by 0.3%.
+    zh: 從10月到11月，物價下跌了0.3%。
+A2 P3 S1: Energy is the main problem.
+    zh: 能源是主要問題。
+A2 P3 S2: Diesel cost €2.16 a litre on average.
+    zh: 柴油平均每公升2.16歐元。
+A2 P3 S3: That is 42 cent more than last year.
+    zh: 比去年貴42歐分。
+A2 P3 S4: Home heating oil is much more expensive too.
+    zh: 家用暖氣燃油也貴了很多。
+A2 P3 S5: Electricity and gas also cost more than last year.
+    zh: 電和天然氣也比去年貴。
+A2 P3 S6: Petrol and diesel got a little cheaper in November because the price of oil fell.
+    zh: 因為油價下跌，汽油和柴油在11月變得便宜了一點。
+A2 P4 S1: Private rents went up by 5.1% in a year.
+    zh: 私人租屋的租金一年內上漲了5.1%。
+A2 P4 S2: But food prices went up by less than 1%.
+    zh: 但食物價格上漲不到1%。
+
+## level B1
+B1 P1 S1: Prices in Ireland are still rising quickly, but a little more slowly than before, according to new figures from the Central Statistics Office (CSO).
+    zh: 根據中央統計局（CSO）的新數據，愛爾蘭物價仍在快速上漲，但速度比之前稍慢。
+B1 P2 S1: The CSO says prices were 4.2% higher in November than a year earlier.
+    zh: CSO表示，11月物價比一年前高4.2%。
+B1 P2 S2: In October, the rate was 4.3%.
+    zh: 10月的比率是4.3%。
+B1 P2 S3: Between October and November, prices actually fell by 0.3%, partly because petrol and diesel became a bit cheaper as the price of oil dropped.
+    zh: 從10月到11月，物價其實下跌了0.3%，部分原因是油價下跌，讓汽油和柴油便宜了一些。
+B1 P3 S1: Energy is still the main reason for high inflation.
+    zh: 能源仍是通膨居高不下的主因。
+B1 P3 S2: The cost of housing, water, electricity, gas and other fuels was 10.2% higher than a year ago.
+    zh: 住宅、水、電、天然氣和其他燃料的費用比一年前高10.2%。
+B1 P3 S3: A litre of diesel cost €2.16 on average, 42 cent more than last year, while petrol cost €1.96.
+    zh: 柴油平均每公升2.16歐元，比去年多42歐分，汽油則是1.96歐元。
+B1 P3 S4: Home heating oil was almost 60% more expensive.
+    zh: 家用暖氣燃油貴了將近60%。
+B1 P3 S5: Electricity cost 6.7% more, and gas cost 7.2% more.
+    zh: 電費貴了6.7%，天然氣貴了7.2%。
+B1 P4 S1: Renters are also paying more.
+    zh: 租屋者也付得更多。
+B1 P4 S2: Private rents rose by 5.1%, and mortgage interest costs went up by 11.1%.
+    zh: 私人租金上漲5.1%，房貸利息成本上升11.1%。
+B1 P5 S1: There was some good news for shoppers.
+    zh: 對購物者來說也有好消息。
+B1 P5 S2: Food prices rose by less than 1%, and the price of butter fell by 58 cent.
+    zh: 食物價格漲幅不到1%，奶油價格下降了58歐分。
+
+## level B2
+B2 P1 S1: Inflation in Ireland eased marginally last month, but households are still facing sharply higher energy and housing costs, according to the Central Statistics Office (CSO).
+    zh: 根據中央統計局（CSO），愛爾蘭上個月通膨略為緩和，但家庭仍面臨大幅上漲的能源與住房成本。
+B2 P2 S1: The CSO's Consumer Price Index shows that prices rose by 4.2% in the 12 months to November, down from 4.3% in October.
+    zh: CSO的消費者物價指數顯示，截至11月的12個月內物價上漲4.2%，低於10月的4.3%。
+B2 P2 S2: On a monthly basis, prices fell by 0.3%, helped by a drop in fuel costs as global oil prices slipped below $100 a barrel.
+    zh: 以月計算，物價下跌0.3%，原因是全球油價滑落到每桶100美元以下，燃料成本下降。
+B2 P3 S1: Energy remains the main driver of inflation.
+    zh: 能源仍是通膨的主要推手。
+B2 P3 S2: Costs in the category covering housing, water, electricity, gas and other fuels were 10.2% higher than a year earlier.
+    zh: 涵蓋住宅、水、電、天然氣及其他燃料的類別，費用比一年前高10.2%。
+B2 P3 S3: Diesel averaged €2.16 a litre, up 42 cent, while home heating oil soared by almost 60%.
+    zh: 柴油平均每公升2.16歐元，上漲42歐分，家用暖氣燃油更飆漲近60%。
+B2 P3 S4: Electricity prices were up 6.7% and gas prices 7.2%.
+    zh: 電價上漲6.7%，天然氣價格上漲7.2%。
+B2 P4 S1: Housing costs continued to climb, with private rents up 5.1% and mortgage interest up 11.1%.
+    zh: 住房成本持續攀升，私人租金上漲5.1%，房貸利息上漲11.1%。
+B2 P4 S2: When energy and unprocessed food are excluded, inflation stood at 3.3%.
+    zh: 若排除能源和未加工食品，通膨率為3.3%。
+B2 P5 S1: Food was a rare bright spot, with prices rising by less than 1% over the year, and butter falling by 58 cent.
+    zh: 食物是少見的亮點，全年價格漲幅不到1%，奶油還便宜了58歐分。
+
+## level C1
+C1 P1 S1: Irish inflation edged down last month, yet households continue to grapple with steep energy and housing costs, figures from the Central Statistics Office (CSO) reveal.
+    zh: 中央統計局（CSO）的數據顯示，愛爾蘭通膨上個月小幅下降，但家庭仍苦於高昂的能源和住房成本。
+C1 P2 S1: The Consumer Price Index rose by 4.2% in the year to November, a marginal decline from 4.3% in October.
+    zh: 截至11月的一年內，消費者物價指數上漲4.2%，比10月的4.3%略降。
+C1 P2 S2: Month on month, prices actually dipped by 0.3%, aided by cheaper fuel as global oil prices retreated below $100 a barrel.
+    zh: 與上月相比，物價其實小跌0.3%，原因是全球油價回落到每桶100美元以下，燃料變便宜。
+C1 P3 S1: Energy remains the principal culprit.
+    zh: 能源仍是罪魁禍首。
+C1 P3 S2: The category encompassing housing, water, electricity, gas and other fuels was up 10.2% year on year.
+    zh: 涵蓋住宅、水、電、天然氣及其他燃料的類別年增10.2%。
+C1 P3 S3: Diesel averaged €2.16 a litre, 42 cent dearer than a year ago, while home heating oil surged by almost 60%.
+    zh: 柴油平均每公升2.16歐元，比一年前貴42歐分，家用暖氣燃油則暴漲近60%。
+C1 P3 S4: Electricity cost 6.7% more than a year earlier, and gas 7.2% more.
+    zh: 電費比一年前貴6.7%，天然氣貴7.2%。
+C1 P4 S1: Accommodation costs also kept climbing, with private rents up 5.1% and mortgage interest up 11.1%.
+    zh: 居住成本也持續攀升，私人租金上漲5.1%，房貸利息上漲11.1%。
+C1 P4 S2: Stripping out energy and unprocessed food, underlying inflation stood at 3.3%.
+    zh: 剔除能源和未加工食品後，基本通膨率為3.3%。
+C1 P5 S1: Grocery shoppers enjoyed some respite, however: food prices rose by less than 1% over the year, and butter became 58 cent cheaper.
+    zh: 不過，買菜的民眾稍微喘了口氣：全年食物價格漲幅不到1%，奶油也便宜了58歐分。
+
+## level IELTS
+IELTS P1 S1: Inflation in Ireland declined marginally in November; nevertheless, households remain under substantial pressure from elevated energy and housing costs, according to the Central Statistics Office (CSO).
+    zh: 根據中央統計局（CSO），愛爾蘭11月通膨略為下降；儘管如此，家庭仍因偏高的能源和住房成本而承受龐大壓力。
+IELTS P2 S1: The Consumer Price Index increased by 4.2% in the twelve months to November, compared with 4.3% in October.
+    zh: 截至11月的十二個月內，消費者物價指數上漲4.2%，10月則為4.3%。
+IELTS P2 S2: On a monthly basis, prices fell by 0.3%, largely attributable to lower fuel costs as global oil prices declined below $100 a barrel.
+    zh: 以月計算，物價下跌0.3%，主要可歸因於全球油價跌破每桶100美元，使燃料成本降低。
+IELTS P3 S1: Energy remains the predominant source of inflationary pressure.
+    zh: 能源仍是通膨壓力的主要來源。
+IELTS P3 S2: Costs in the category comprising housing, water, electricity, gas and other fuels were 10.2% higher than a year earlier.
+    zh: 包含住宅、水、電、天然氣及其他燃料的類別，費用比一年前高10.2%。
+IELTS P3 S3: Diesel averaged €2.16 per litre, an increase of 42 cent, while the price of home heating oil rose by almost 60%.
+    zh: 柴油平均每公升2.16歐元，上漲42歐分，家用暖氣燃油價格則上漲近60%。
+IELTS P3 S4: Electricity and gas prices rose by 6.7% and 7.2% respectively.
+    zh: 電價和天然氣價格分別上漲6.7%和7.2%。
+IELTS P4 S1: Housing costs also continued to rise, with private rents increasing by 5.1% and mortgage interest by 11.1%.
+    zh: 住房成本也持續上升，私人租金上漲5.1%，房貸利息上漲11.1%。
+IELTS P4 S2: Excluding energy and unprocessed food, the underlying rate of inflation was 3.3%.
+    zh: 排除能源和未加工食品後，基本通膨率為3.3%。
+IELTS P5 S1: Food prices, by contrast, increased by less than 1% over the year, and the average price of butter fell by 58 cent.
+    zh: 相較之下，食物價格全年漲幅不到1%，奶油平均價格還下降了58歐分。
+
+## reading questions (file reason/2026-12-11.json)
+Q1 [main]: What is the main idea of the passage?
+   A. Food prices are the main reason Irish inflation stayed above 4% in November.
+   B. Irish inflation rose sharply in November because oil passed $100 a barrel.
+   C. Mortgage interest has fallen, easing pressure on Irish households.
+   D. Irish inflation eased slightly to 4.2% in November, but energy and housing costs keep pressure on households.  <- answer
+   explanation: The CSO figures show inflation "declined marginally in November; nevertheless, households remain under substantial pressure from elevated energy and housing costs"; the index rose "4.2% in the twelve months to November, compared with 4.3% in October".
+Q2 [infer]: What can be inferred from the passage about the monthly fall in prices?
+   A. It was mainly caused by cheaper food such as butter.
+   B. It was largely driven by a drop in global oil prices feeding through to fuel costs.  <- answer
+   C. It means the annual inflation rate is now below 3%.
+   D. It shows that rents fell in November.
+   explanation: The passage says prices "fell by 0.3%, largely attributable to lower fuel costs as global oil prices declined below $100 a barrel".
+Q3 [purpose]: Why does the writer mention food and butter prices in the final paragraph?
+   A. To show that food is the main cause of high inflation
+   B. To argue that the CSO figures are unreliable
+   C. To provide a contrast with the much faster rise in energy and housing costs  <- answer
+   D. To predict that energy prices will soon fall as well
+   explanation: The paragraph begins "Food prices, by contrast, increased by less than 1% over the year", setting them against the combined housing, water, electricity, gas and other fuels category, up 10.2%, and rents up 5.1%.
+
+
+# 2026-12-11-3  (Ireland national)
+date: 2026-12-11 | rank: 3 | topic: 經濟 | main level: B2
+file: articles/2026-12-11-3.json
+
+## title
+EU Agrees Rules for a Digital Euro That Could Arrive in 2029
+
+## summaries
+- summaryEn: The EU agreed rules for a digital euro, which could start in 2029 and help Europe rely less on US payment firms.
+- summaryZh: 歐盟談妥數位歐元規則，最快2029年上路，減少依賴美國支付公司。
+- summaryJa: EUがデジタルユーロのルールで合意。2029年にも導入され、米国の決済企業への依存を減らす。
+- summaryKo: EU가 디지털 유로 규칙에 합의했다. 2029년 도입될 수 있으며 미국 결제 기업 의존을 줄이려는 것이다.
+- summaryEs: La UE acordó las normas del euro digital, que podría llegar en 2029 para depender menos de empresas de pago estadounidenses.
+- summaryHi: EU ने डिजिटल यूरो के नियमों पर सहमति दी; यह 2029 से आ सकता है और अमेरिकी भुगतान कंपनियों पर निर्भरता घटाएगा।
+
+## sources
+- The Journal: https://www.thejournal.ie/eu-digital-euro-deal-7253944-Dec2026/
+
+## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
+
+## level A2
+A2 P1 S1: The European Union has agreed on rules for a digital euro.
+    zh: 歐盟已經談妥數位歐元的規則。
+A2 P1 S2: People may be able to use it from 2029.
+    zh: 民眾可能從2029年起就能使用。
+A2 P2 S1: A digital euro is like cash, but it is on your phone or a card.
+    zh: 數位歐元就像現金，只是存在你的手機或卡片裡。
+A2 P2 S2: You can pay in shops, online or to friends.
+    zh: 你可以在商店、網路上付款，或轉給朋友。
+A2 P2 S3: Basic use will be free for people.
+    zh: 基本使用對民眾是免費的。
+A2 P2 S4: Each person can probably keep about €3,000 in digital euros.
+    zh: 每個人大概可以存約3,000歐元的數位歐元。
+A2 P3 S1: The EU wants Europe to depend less on American payment companies like Visa and Mastercard.
+    zh: 歐盟希望歐洲減少依賴Visa和萬事達卡這類美國支付公司。
+A2 P3 S2: Irish minister Simon Harris called the deal historic.
+    zh: 愛爾蘭部長Simon Harris稱這項協議具有歷史意義。
+A2 P4 S1: People will still be able to use normal cash.
+    zh: 民眾仍然可以使用一般現金。
+A2 P4 S2: But some banks are worried.
+    zh: 但有些銀行很擔心。
+A2 P4 S3: They say the change will cost a lot of money.
+    zh: 他們說這項改變會花很多錢。
+
+## level B1
+B1 P1 S1: The European Union agreed on Thursday on the rules for a digital euro, a new kind of money that people could start using in 2029.
+    zh: 歐盟星期四就數位歐元的規則達成一致，這是一種民眾可能在2029年開始使用的新型貨幣。
+B1 P2 S1: A digital euro would have the same value as cash, but it would be kept in a digital wallet on a phone or card.
+    zh: 數位歐元的價值和現金相同，但會存放在手機或卡片上的數位錢包裡。
+B1 P2 S2: People could open a wallet with a bank or a public office, like a post office, and pay for free in shops, online or to other people.
+    zh: 民眾可以透過銀行或郵局之類的公家單位開設錢包，並在商店、網路上或與他人之間免費付款。
+B1 P2 S3: Each person would probably be able to hold about €3,000.
+    zh: 每個人大概可以持有約3,000歐元。
+B1 P3 S1: The EU wants to depend less on American companies such as Visa and Mastercard, which handle more than 60% of card payments in the euro area.
+    zh: 歐盟希望減少依賴Visa和萬事達卡等美國公司，它們處理了歐元區超過60%的刷卡付款。
+B1 P3 S2: Tánaiste and Minister for Finance Simon Harris called the deal "truly historic" and said people would still be able to use cash.
+    zh: 副總理兼財政部長Simon Harris稱這項協議「真正具有歷史意義」，並表示民眾仍可使用現金。
+B1 P4 S1: Officials say payments would be private, and an offline mode would work almost like cash.
+    zh: 官員說付款會保有隱私，而且離線模式的運作幾乎和現金一樣。
+B1 P5 S1: However, many banks are not happy.
+    zh: 不過，許多銀行並不滿意。
+B1 P5 S2: A European banking group says the change could cost banks €18 billion, and banks fear people may move money out of their accounts.
+    zh: 一個歐洲銀行業團體說，這項改變可能讓銀行花費180億歐元，銀行也擔心民眾會把錢從帳戶移走。
+
+## level B2
+B2 P1 S1: The European Union reached agreement on Thursday on the legal framework for a digital euro, paving the way for the new form of money to be in use from 2029.
+    zh: 歐盟星期四就數位歐元的法律框架達成協議，為這種新形式的貨幣從2029年起上路鋪路。
+B2 P2 S1: A digital euro would have the same value as cash but would be stored in a virtual wallet, opened through a bank or a public body such as a post office.
+    zh: 數位歐元的價值和現金相同，但會存放在虛擬錢包中，可透過銀行或郵局等公家機構開設。
+B2 P2 S2: Users could pay free of charge in shops, online or person to person, using a card, an app or a phone.
+    zh: 使用者可在商店、網路上或個人之間免費付款，使用卡片、應用程式或手機皆可。
+B2 P2 S3: The European Central Bank (ECB) plans to limit how much each person can hold, with a cap of around €3,000 under discussion.
+    zh: 歐洲中央銀行（ECB）計畫限制每人可持有的金額，目前討論的上限約為3,000歐元。
+B2 P3 S1: The EU wants to reduce its reliance on American payment giants such as Visa and Mastercard, which, according to the ECB, process more than 60% of card payments in the euro area.
+    zh: 歐盟希望減少對Visa和萬事達卡等美國支付巨頭的依賴；根據ECB，它們處理了歐元區超過60%的刷卡付款。
+B2 P3 S2: Tánaiste and Finance Minister Simon Harris described the deal as "truly historic", saying it would modernise the euro while protecting people's right to use cash.
+    zh: 副總理兼財政部長Simon Harris形容這項協議「真正具有歷史意義」，說它將讓歐元現代化，同時保障民眾使用現金的權利。
+B2 P4 S1: Officials insist that transactions would be private and that an offline mode would offer a similar level of confidentiality to cash.
+    zh: 官員堅稱交易將保有隱私，而離線模式能提供與現金相近程度的保密性。
+B2 P5 S1: Banks, however, remain sceptical.
+    zh: 然而，銀行仍抱持懷疑。
+B2 P5 S2: The European Banking Federation estimates that adapting their systems could cost €18 billion, and lenders fear customers could move deposits out of their accounts.
+    zh: 歐洲銀行業聯合會估計，調整系統可能要花180億歐元，放款機構也擔心客戶會把存款移出帳戶。
+
+## level C1
+C1 P1 S1: The European Union struck a deal on Thursday on the legal framework for a digital euro, clearing the way for an electronic counterpart to the single currency to be rolled out from 2029.
+    zh: 歐盟星期四就數位歐元的法律框架達成協議，為單一貨幣的電子版從2029年起推出掃除障礙。
+C1 P2 S1: A digital euro would be on a par with cash but held in a virtual wallet, opened through a bank or a public institution such as a post office.
+    zh: 數位歐元將與現金等值，但存放在虛擬錢包中，可透過銀行或郵局等公共機構開設。
+C1 P2 S2: Holders could pay free of charge in shops, online or to one another, via a card, an app or a phone.
+    zh: 持有人可在商店、網路上或彼此之間免費付款，透過卡片、應用程式或手機進行。
+C1 P2 S3: The European Central Bank (ECB) intends to cap individual holdings, with a ceiling of roughly €3,000 being mooted.
+    zh: 歐洲中央銀行（ECB）打算為個人持有量設限，目前提出的上限約為3,000歐元。
+C1 P3 S1: The initiative is designed to curb Europe's dependence on American payment behemoths such as Visa and Mastercard, which, according to the ECB, handle more than 60% of card transactions in the euro area.
+    zh: 這項計畫旨在抑制歐洲對Visa和萬事達卡等美國支付巨擘的依賴；根據ECB，它們處理了歐元區超過60%的刷卡交易。
+C1 P3 S2: Tánaiste and Finance Minister Simon Harris hailed the agreement as "truly historic", arguing it would modernise the single currency while safeguarding the right to use cash.
+    zh: 副總理兼財政部長Simon Harris盛讚這項協議「真正具有歷史意義」，認為它將使單一貨幣現代化，同時維護使用現金的權利。
+C1 P4 S1: Officials maintain that transactions would be subject to privacy safeguards, and that an offline mode would afford a degree of confidentiality comparable to cash.
+    zh: 官員堅稱交易將受到隱私保障，而離線模式能提供與現金相當的保密程度。
+C1 P5 S1: Banks, though, remain unconvinced.
+    zh: 不過，銀行仍未被說服。
+C1 P5 S2: The European Banking Federation puts the cost of adapting their systems at €18 billion, and lenders fear a drain on deposits.
+    zh: 歐洲銀行業聯合會估計調整系統的成本為180億歐元，放款機構也擔心存款流失。
+
+## level IELTS
+IELTS P1 S1: The European Union reached an agreement on Thursday regarding the legal framework for a digital euro, thereby enabling the introduction of an electronic form of the currency from 2029.
+    zh: 歐盟星期四就數位歐元的法律框架達成協議，從而使電子形式的歐元能從2029年起推出。
+IELTS P2 S1: A digital euro would be equivalent in value to cash but would be held in a virtual wallet, which could be opened through a bank or a public institution such as a post office.
+    zh: 數位歐元的價值將等同於現金，但會存放在虛擬錢包中，可透過銀行或郵局等公共機構開設。
+IELTS P2 S2: Users would be able to make payments free of charge in shops, online or between individuals, by means of a card, an application or a phone.
+    zh: 使用者將能在商店、網路上或個人之間免費付款，方式包括卡片、應用程式或手機。
+IELTS P2 S3: The European Central Bank (ECB) intends to impose a limit on individual holdings, with a threshold of approximately €3,000 under consideration.
+    zh: 歐洲中央銀行（ECB）打算對個人持有量設定上限，目前考慮的門檻約為3,000歐元。
+IELTS P3 S1: The primary objective is to reduce Europe's reliance on American payment providers such as Visa and Mastercard, which, according to the ECB, process more than 60% of card payments in the euro area.
+    zh: 主要目標是減少歐洲對Visa和萬事達卡等美國支付業者的依賴；根據ECB，它們處理了歐元區超過60%的刷卡付款。
+IELTS P3 S2: Tánaiste and Minister for Finance Simon Harris described the agreement as "truly historic", contending that it would modernise the single currency while preserving the right to use cash.
+    zh: 副總理兼財政部長Simon Harris形容這項協議「真正具有歷史意義」，主張它將使單一貨幣現代化，同時保留使用現金的權利。
+IELTS P4 S1: Officials maintain that transactions would remain confidential and that an offline mode would provide a level of privacy comparable to that of cash.
+    zh: 官員堅稱交易將保持機密，而離線模式能提供與現金相當程度的隱私。
+IELTS P5 S1: Nevertheless, the banking sector remains sceptical.
+    zh: 儘管如此，銀行業仍抱持懷疑。
+IELTS P5 S2: The European Banking Federation estimates that adapting existing systems could cost €18 billion, and lenders are concerned about a substantial outflow of deposits.
+    zh: 歐洲銀行業聯合會估計，調整現有系統可能花費180億歐元，放款機構也擔心存款大量流出。
+
+## reading questions (file reason/2026-12-11.json)
+Q1 [main]: What is the main idea of the passage?
+   A. The EU has agreed a legal framework for a digital euro that could be introduced from 2029, though banks remain sceptical.  <- answer
+   B. The European Central Bank has replaced cash with a digital euro across the euro area.
+   C. Visa and Mastercard have agreed to process digital euro payments free of charge.
+   D. Ireland has decided to leave the single currency because of digital payment risks.
+   explanation: The passage reports that the EU "reached an agreement on Thursday regarding the legal framework for a digital euro, thereby enabling the introduction ... from 2029", and later that "the banking sector remains sceptical".
+Q2 [infer]: Why might banks be worried about "a substantial outflow of deposits"?
+   A. Because the digital euro will be more expensive to use than cash.
+   B. Because customers may move money from bank accounts into digital euro wallets.  <- answer
+   C. Because the ECB plans to close all bank branches in 2029.
+   D. Because Visa and Mastercard will stop accepting bank cards.
+   explanation: A digital euro "would be held in a virtual wallet" with a proposed cap of "approximately €3,000", so money could leave bank deposits; the ECB's planned "limit on individual holdings" suggests this concern.
+Q3 [tone]: How does Simon Harris view the agreement?
+   A. Doubtful
+   B. Neutral
+   C. Hostile
+   D. Enthusiastic  <- answer
+   explanation: Harris "described the agreement as 'truly historic'", saying it would "modernise the single currency while preserving the right to use cash".
+
+
+# 2026-12-11-4  (Ireland national)
+date: 2026-12-11 | rank: 4 | topic: 住房 | main level: B2
+file: articles/2026-12-11-4.json
+
+## title
+Developers to Get Grants to Turn Empty Dublin Buildings Into Homes
+
+## summaries
+- summaryEn: A new Dublin company will pay developers up to 25% of the cost of turning empty city-centre buildings into homes.
+- summaryZh: 都柏林新公司將補助開發商最多25%工程費，把市中心閒置建物改建成住宅。
+- summaryJa: ダブリンの新会社が、市中心部の空き建物を住宅に改修する費用の最大25%を開発業者に補助する。
+- summaryKo: 더블린의 새 회사가 도심 빈 건물을 주택으로 바꾸는 비용의 최대 25%를 개발업자에게 지원한다.
+- summaryEs: Una nueva empresa de Dublín dará a promotores ayudas de hasta el 25% para convertir edificios vacíos del centro en viviendas.
+- summaryHi: डबलिन की नई कंपनी खाली इमारतों को घरों में बदलने की लागत का 25% तक अनुदान डेवलपर्स को देगी।
+
+## sources
+- The Irish Times: https://www.irishtimes.com/ireland/dublin/2026/12/10/developers-to-get-grants-covering-25-of-cost-of-converting-vacant-buildings-in-dublin/
+- RTÉ News: https://www.rte.ie/news/2026/1209/1602230-vacant-homes/
+
+## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
+
+## level A2
+A2 P1 S1: Dublin has many empty old buildings, and Ireland needs many more homes.
+    zh: 都柏林有許多空著的老建築，而愛爾蘭需要更多住宅。
+A2 P1 S2: A new plan wants to turn these buildings into homes.
+    zh: 一項新計畫想把這些建築變成住家。
+A2 P2 S1: A new company, the Dublin City Development Company, will start on 1 January.
+    zh: 一家新公司「都柏林市發展公司」將在1月1日開始運作。
+A2 P2 S2: The government is giving it €175 million.
+    zh: 政府撥給它1億7,500萬歐元。
+A2 P3 S1: The company will give grants to builders and other companies.
+    zh: 這家公司會補助建商和其他公司。
+A2 P3 S2: A grant can pay up to a quarter of the building costs.
+    zh: 一筆補助最多可支付四分之一的工程費。
+A2 P3 S3: The buildings must be in the city centre, mostly near O'Connell Street.
+    zh: 建築必須位於市中心，大多在奧康諾街附近。
+A2 P4 S1: After the work, the owners must rent out the homes for some time.
+    zh: 完工後，屋主必須把房子出租一段時間。
+A2 P4 S2: The company's boss, Robert Watt, says the old grants were too difficult to use.
+    zh: 公司負責人Robert Watt說，舊的補助太難申請使用。
+
+## level B1
+B1 P1 S1: Builders and property companies will be able to get grants to turn empty and run-down buildings in Dublin city centre into homes, the head of a new city company has said.
+    zh: 一家新的市政公司負責人表示，建商和房地產公司將可以獲得補助，把都柏林市中心空置和破舊的建築改建成住宅。
+B1 P2 S1: Robert Watt is the chief executive of the new Dublin City Development Company, which will start on 1 January with €175 million from the Government.
+    zh: Robert Watt是新成立的都柏林市發展公司執行長，該公司將於1月1日起運作，並獲得政府1億7,500萬歐元。
+B1 P2 S2: He says the grants will pay up to 25% of the building costs.
+    zh: 他說，補助最多可支付25%的工程費用。
+B1 P3 S1: The grants will only be for buildings in a special area of the city centre, mostly around O'Connell Street.
+    zh: 補助只適用於市中心某個特定區域的建築，大多位於奧康諾街周邊。
+B1 P3 S2: They will focus on old Georgian houses, many of which are now used as offices, and empty flats above shops.
+    zh: 重點會放在老舊的喬治亞式房屋（其中許多現在被當成辦公室）以及商店樓上的空公寓。
+B1 P3 S3: Owners who get a grant will have to rent out the homes for a period of time.
+    zh: 拿到補助的屋主必須把房子出租一段時間。
+B1 P4 S1: This is the first time that developers and companies, not only people who live in the building or small landlords, can get this kind of grant.
+    zh: 這是首次讓開發商和公司，而不只是自住者或小房東，能申請這類補助。
+B1 P4 S2: Watt says the grants that exist now have too many "strings attached".
+    zh: Watt說，現有的補助「附帶條件」太多。
+B1 P5 S1: There are about 70,000 long-term empty homes in Ireland, according to the Central Statistics Office.
+    zh: 根據中央統計局，愛爾蘭約有7萬間長期空置的住宅。
+
+## level B2
+B2 P1 S1: Property developers will be able to receive grants covering up to 25% of the cost of converting vacant and derelict buildings in Dublin city centre into housing, according to the head of a new regeneration company.
+    zh: 一家新的都市再開發公司負責人表示，房地產開發商將可獲得補助，最高可補助改建費用的25%，用於把都柏林市中心空置及荒廢的建物改建為住宅。
+B2 P2 S1: Robert Watt, chief executive designate of the Dublin City Development Company, said the scheme would be run by the new body, which will be set up on 1 January with €175 million in Government funding.
+    zh: 都柏林市發展公司候任執行長Robert Watt表示，這項計畫將由這個新機構負責執行，該機構將於1月1日成立，並獲得政府1億7,500萬歐元資金。
+B2 P3 S1: The grants will only be available in the city's taskforce area, largely around O'Connell Street.
+    zh: 補助只適用於市內的專案小組區域，大致在奧康諾街周邊。
+B2 P3 S2: They will focus on bringing Georgian houses, many of which are used as offices, and empty flats over shops back into use as homes.
+    zh: 重點是讓喬治亞式房屋（其中許多被當作辦公室）和商店樓上的空公寓重新作為住宅使用。
+B2 P3 S3: Recipients will have to make the properties available to rent for a set period.
+    zh: 受補助者必須在一段固定期間內將房產開放出租。
+B2 P4 S1: For the first time, the grants will be open to developers and companies, not just owner-occupiers or individual landlords.
+    zh: 補助首次開放給開發商和公司，而不只是自住屋主或個人房東。
+B2 P4 S2: Watt said existing grants come with too many "strings attached".
+    zh: Watt說，現有補助的「附帶條件」太多。
+B2 P5 S1: According to the Central Statistics Office, about 70,000 homes across Ireland are long-term vacant.
+    zh: 根據中央統計局，全愛爾蘭約有7萬間住宅長期空置。
+
+## level C1
+C1 P1 S1: Property developers will be eligible for grants worth up to a quarter of the cost of converting vacant and derelict buildings in Dublin's city centre into homes, the head of a new regeneration body has announced.
+    zh: 一家新的再開發機構負責人宣布，房地產開發商將有資格獲得補助，金額最高可達把都柏林市中心空置及荒廢建築改建成住宅費用的四分之一。
+C1 P2 S1: Robert Watt, chief executive designate of the Dublin City Development Company, said the scheme would be administered by the new entity, which is to be incorporated on 1 January with €175 million in State funding.
+    zh: 都柏林市發展公司候任執行長Robert Watt表示，這項計畫將由這個新實體管理，該實體將於1月1日正式成立，並獲得1億7,500萬歐元的國家資金。
+C1 P3 S1: Eligibility will be confined to the city's taskforce area, centred on O'Connell Street.
+    zh: 申請資格僅限於以奧康諾街為中心的市內專案小組區域。
+C1 P3 S2: The focus will be on reviving Georgian houses, many of which have been repurposed as offices, and dormant flats above shops.
+    zh: 重點將放在重振喬治亞式房屋（其中許多已改作辦公室）以及商店樓上閒置的公寓。
+C1 P3 S3: Recipients will be obliged to let the properties for a stipulated period.
+    zh: 受補助者有義務在規定期間內出租這些房產。
+C1 P4 S1: Crucially, the grants will for the first time be open to developers and companies, rather than solely owner-occupiers or individual landlords.
+    zh: 關鍵在於，補助將首次開放給開發商和公司，而不僅限於自住屋主或個人房東。
+C1 P4 S2: Watt contended that existing grants carry too many "strings attached".
+    zh: Watt主張，現有補助「附帶條件」過多。
+C1 P5 S1: Some 70,000 dwellings nationwide are classed as long-term vacant, according to the Central Statistics Office.
+    zh: 根據中央統計局，全國約有7萬間住宅被列為長期空置。
+
+## level IELTS
+IELTS P1 S1: Property developers will be eligible to receive grants covering up to 25% of the cost of converting vacant and derelict buildings in Dublin city centre into residential accommodation, according to the head of a newly established regeneration company.
+    zh: 一家新成立的再開發公司負責人表示，房地產開發商將有資格獲得補助，最多支付把都柏林市中心空置及荒廢建築改建為住宅的25%費用。
+IELTS P2 S1: Robert Watt, chief executive designate of the Dublin City Development Company, stated that the scheme would be administered by the new organisation, which is scheduled to be incorporated on 1 January with €175 million in State funding.
+    zh: 都柏林市發展公司候任執行長Robert Watt表示，這項計畫將由這個新組織負責管理，該組織預定於1月1日正式成立，並獲得1億7,500萬歐元的國家資金。
+IELTS P3 S1: Eligibility will be restricted to the city's designated taskforce area, which is predominantly centred on O'Connell Street.
+    zh: 申請資格將限於市內指定的專案小組區域，該區主要以奧康諾街為中心。
+IELTS P3 S2: The initiative will prioritise the restoration of Georgian houses, a substantial proportion of which are currently used as offices, together with unoccupied flats above shops.
+    zh: 這項計畫將優先修復喬治亞式房屋（其中相當大比例目前被當作辦公室），以及商店樓上無人居住的公寓。
+IELTS P3 S3: Consequently, recipients will be required to make the properties available for rent for a specified period.
+    zh: 因此，受補助者必須在指定期間內將房產開放出租。
+IELTS P4 S1: Significantly, the grants will be accessible to developers and companies for the first time, rather than exclusively to owner-occupiers or individual landlords.
+    zh: 值得注意的是，補助將首次開放給開發商和公司，而不再只限於自住屋主或個人房東。
+IELTS P4 S2: Watt argued that existing grants are subject to too many "strings attached".
+    zh: Watt認為，現有補助受到太多「附帶條件」限制。
+IELTS P5 S1: According to the Central Statistics Office, approximately 70,000 dwellings nationwide are classified as long-term vacant.
+    zh: 根據中央統計局，全國約有7萬間住宅被歸類為長期空置。
+
+## reading questions (file reason/2026-12-11.json)
+Q1 [main]: What is the main idea of the passage?
+   A. Dublin City Council will buy and demolish derelict buildings near O'Connell Street.
+   B. A new Dublin company will offer developers grants of up to 25% to convert empty city-centre buildings into homes.  <- answer
+   C. Owner-occupiers will no longer be able to receive any housing grants.
+   D. The CSO has found that 70,000 homes in Dublin city centre are empty.
+   explanation: Developers "will be eligible to receive grants covering up to 25% of the cost of converting vacant and derelict buildings in Dublin city centre into residential accommodation", run by "the Dublin City Development Company".
+Q2 [infer]: What does Watt's comment about "strings attached" suggest?
+   A. Existing grants come with so many conditions that they discourage people from using them.  <- answer
+   B. Existing grants are too large and waste State money.
+   C. The new grants will have no conditions at all.
+   D. Developers have refused to restore Georgian houses.
+   explanation: Watt "argued that existing grants are subject to too many 'strings attached'", implying the conditions deter take-up; the new scheme still requires recipients to rent the properties "for a specified period", so option C is wrong.
+Q3 [purpose]: Why does the writer include the CSO figure in the final paragraph?
+   A. To show that the scheme has already solved the housing shortage
+   B. To criticise Robert Watt's leadership
+   C. To indicate the wider scale of vacancy that schemes like this aim to address  <- answer
+   D. To explain how the €175 million will be spent
+   explanation: The closing line notes "approximately 70,000 dwellings nationwide are classified as long-term vacant", placing the Dublin scheme in the context of a large national problem.
+
+
+# 2026-12-11-tw-1  (region TW)
+date: 2026-12-11 | rank: 1 | topic: 環境 | main level: B2
+file: articles/2026-12-11-tw-1.json
+
+## title
+Taiwan's Cabinet Moves to Drop 'Nuclear-Free Homeland' Goal From Law
+
+## summaries
+- summaryEn: Taiwan's Cabinet approved amendments to remove the 'nuclear-free homeland' goal from law and replace it with a net zero emissions target.
+- summaryZh: 政院通過修法草案，擬刪除「非核家園」，改以淨零排放為目標
+- summaryJa: 台湾行政院、法律から「非核家園」の目標を削除し、ネットゼロ排出を目標とする改正案を承認。
+- summaryKo: 대만 행정원, 법에서 '비핵 국가' 목표 삭제하고 탄소중립 목표로 대체하는 개정안 승인.
+- summaryEs: El Gobierno de Taiwán aprobó un proyecto de reforma para eliminar de la ley el objetivo de un «hogar sin energía nuclear» y sustituirlo por la meta de cero emisiones netas.
+- summaryHi: ताइवान की कैबिनेट ने कानून से 'परमाणु-मुक्त मातृभूमि' का लक्ष्य हटाने और उसकी जगह नेट ज़ीरो उत्सर्जन का लक्ष्य रखने वाले संशोधनों को मंज़ूरी दी।
+
+## sources
+- Taipei Times: https://www.taipeitimes.com/News/front/archives/2026/12/11/2003869260
+
+## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
+
+## level A2
+A2 P1 S1: Taiwan's government wants to change its energy plan.
+    zh: 台灣政府想要改變能源計畫。
+A2 P1 S2: For many years, the plan said Taiwan should have no nuclear power.
+    zh: 多年來，這個計畫說台灣不應該有核能。
+A2 P1 S3: Now the government wants to take these words out of the law.
+    zh: 現在政府想把這些字從法律中拿掉。
+A2 P2 S1: On Thursday, the Cabinet agreed on the changes.
+    zh: 星期四，行政院同意了這些修改。
+A2 P2 S2: The new goal is net zero.
+    zh: 新的目標是淨零。
+A2 P2 S3: This means Taiwan will try to stop adding more greenhouse gases to the air.
+    zh: 這表示台灣會努力不再往空氣中增加更多溫室氣體。
+A2 P3 S1: Last month, many people voted in a referendum.
+    zh: 上個月，很多人在公投中投票。
+A2 P3 S2: Most of them wanted Taiwan to use nuclear power again.
+    zh: 他們大多數希望台灣再次使用核能。
+A2 P3 S3: The government says it is listening to the voters.
+    zh: 政府說它正在聽取選民的意見。
+A2 P3 S4: Also, AI companies need a lot of electricity.
+    zh: 此外，AI公司需要很多電。
+A2 P4 S1: The government has three rules for nuclear power.
+    zh: 政府對核能有三個原則。
+A2 P4 S2: Plants must be safe.
+    zh: 電廠必須安全。
+A2 P4 S3: Nuclear waste must be stored well.
+    zh: 核廢料必須妥善存放。
+A2 P4 S4: And the public must agree.
+    zh: 而且民眾必須同意。
+A2 P5 S1: Some groups do not like the plan.
+    zh: 有些團體不喜歡這個計畫。
+A2 P5 S2: They say the law does not need to change so fast.
+    zh: 他們說法律不需要改得這麼快。
+A2 P5 S3: Lawmakers will now look at the changes.
+    zh: 立法委員現在會審查這些修改。
+
+## level B1
+B1 P1 S1: Taiwan's Cabinet has approved plans to remove the goal of a "nuclear-free homeland" from the country's laws.
+    zh: 台灣行政院已通過計畫，要把「非核家園」的目標從國家法律中刪除。
+B1 P1 S2: The idea had been a key part of government energy policy for years.
+    zh: 這個理念多年來一直是政府能源政策的重要部分。
+B1 P2 S1: Under the changes, approved on Thursday, the old goal would be replaced by a new one: reaching net zero greenhouse gas emissions step by step.
+    zh: 根據星期四通過的修改，舊目標將被新目標取代：逐步達成溫室氣體淨零排放。
+B1 P2 S2: The changes affect the Basic Environment Act and the Climate Change Response Act.
+    zh: 這些修改涉及《環境基本法》和《氣候變遷因應法》。
+B1 P3 S1: Cabinet spokeswoman Michelle Lee said the changes follow the result of last month's referendum, in which voters supported bringing back nuclear power.
+    zh: 行政院發言人李慧芝說，這些修改是依循上個月公投的結果，選民在公投中支持恢復核能。
+B1 P3 S2: She added that industries such as AI need more and more electricity.
+    zh: 她補充說，像AI這樣的產業需要越來越多的電力。
+B1 P4 S1: The plan also writes three principles into law: nuclear safety, proper handling of nuclear waste, and building agreement among the public.
+    zh: 這項計畫也把三個原則寫進法律：核能安全、妥善處理核廢料，以及建立社會共識。
+B1 P4 S2: Instead of fixed targets for renewable energy, the government would make medium- and long-term plans.
+    zh: 政府將制定中長期計畫，而不是設定再生能源的固定目標。
+B1 P5 S1: An anti-nuclear group criticised the move.
+    zh: 一個反核團體批評了這項做法。
+B1 P5 S2: It said the referendum was about policy, not the law, and that clear safety standards were still missing.
+    zh: 該團體說，公投針對的是政策而不是法律，而且明確的安全標準仍然缺乏。
+B1 P5 S3: The changes now go to the Legislative Yuan for review.
+    zh: 這些修改現在送交立法院審查。
+
+## level B2
+B2 P1 S1: Taiwan's Cabinet on Thursday approved draft amendments that would drop the long-standing goal of a "nuclear-free homeland" from the country's laws, replacing it with a commitment to gradually achieve net zero greenhouse gas emissions.
+    zh: 台灣行政院星期四通過修正草案，將把長期以來的「非核家園」目標從國家法律中刪除，改為承諾逐步達成溫室氣體淨零排放。
+B2 P2 S1: The changes target Article 23 of the Basic Environment Act and three articles of the Climate Change Response Act.
+    zh: 這些修改針對《環境基本法》第23條和《氣候變遷因應法》的三個條文。
+B2 P2 S2: They would also put into law the government's three principles on nuclear power: safety, proper management of nuclear waste, and building public consensus.
+    zh: 它們也會把政府的三項核能原則寫入法律：安全、妥善管理核廢料，以及建立社會共識。
+B2 P3 S1: Cabinet spokeswoman Michelle Lee said Premier Cho Jung-tai approved the amendments to reflect the outcome of last month's referendum, which backed a return to nuclear power.
+    zh: 行政院發言人李慧芝說，行政院長卓榮泰核定這些修正，是為了反映上個月公投的結果，該公投支持恢復核能。
+B2 P3 S2: She said the move would also help meet rising electricity demand from AI and other industries.
+    zh: 她說，此舉也有助於滿足AI及其他產業不斷增加的用電需求。
+B2 P4 S1: Rather than setting fixed renewable energy targets, the government would draw up medium- and long-term plans.
+    zh: 政府將擬定中長期計畫，而不是設定固定的再生能源目標。
+B2 P4 S2: Deputy Economic Affairs Minister Lai Chien-hsin said Taipower is studying how to deal with nuclear waste in line with international practice.
+    zh: 經濟部次長賴建信說，台電正在研究如何依照國際做法處理核廢料。
+B2 P5 S1: The National Nuclear Abolition Action Platform opposed the amendments, arguing that the referendum concerned policy rather than law.
+    zh: 全國廢核行動平台反對這些修正，認為公投涉及的是政策而不是法律。
+B2 P5 S2: It said clear criteria for judging nuclear risk and safety were still missing.
+    zh: 該平台說，判斷核能風險與安全的明確標準仍然缺乏。
+B2 P5 S3: The bills now go to the Legislative Yuan.
+    zh: 這些法案現在送交立法院。
+
+## level C1
+C1 P1 S1: Taiwan's Cabinet has moved to strip the phrase "nuclear-free homeland" from the statute books, approving draft amendments on Thursday that would substitute a pledge to progressively reach net zero greenhouse gas emissions.
+    zh: 台灣行政院已著手將「非核家園」一詞從法典中刪除，星期四通過修正草案，改以逐步達成溫室氣體淨零排放的承諾取而代之。
+C1 P2 S1: The revisions cover Article 23 of the Basic Environment Act along with Articles 2, 5 and 8 of the Climate Change Response Act.
+    zh: 這些修正涵蓋《環境基本法》第23條，以及《氣候變遷因應法》第2、5、8條。
+C1 P2 S2: They would also enshrine three principles that the government says must guide any use of nuclear energy: safety, responsible management of radioactive waste and the cultivation of public consensus.
+    zh: 它們也將把政府所稱任何核能使用都必須遵循的三項原則入法：安全、負責任地管理放射性廢料，以及凝聚社會共識。
+C1 P3 S1: According to Cabinet spokeswoman Michelle Lee, Premier Cho Jung-tai signed off on the package to honour last month's referendum, in which voters endorsed reviving nuclear power, and to cope with surging electricity demand from artificial intelligence.
+    zh: 據行政院發言人李慧芝表示，行政院長卓榮泰核定這套修法，是為了尊重上個月的公投結果（選民在公投中支持恢復核能），並因應人工智慧帶來的激增用電需求。
+C1 P3 S2: Cho also instructed the environment ministry to seek cross-party backing in the legislature.
+    zh: 卓榮泰也指示環境部在立法院爭取跨黨派支持。
+C1 P4 S1: In a notable shift, the government would replace binding renewable energy targets with medium- and long-term plans.
+    zh: 一個值得注意的轉變是，政府將以中長期計畫取代具約束力的再生能源目標。
+C1 P4 S2: Deputy Economic Affairs Minister Lai Chien-hsin said Taipower was exploring waste-disposal options consistent with international norms, subject to review by the Nuclear Safety Commission.
+    zh: 經濟部次長賴建信說，台電正在探索符合國際規範的廢料處置方案，並須經核能安全委員會審查。
+C1 P5 S1: Critics were unconvinced.
     zh: 批評者並不信服。
-C1 P6 S2: Nasc, a migrant rights organisation, maintains that there is scant evidence that a longer wait fosters integration, pointedly observing that Germany has just slashed its own requirement from eight years to five.
-    zh: 移民權利組織Nasc堅稱，幾乎沒有證據顯示等待更久能促進融入，並尖銳地指出德國才剛把自己的要求從八年大砍到五年。
-C1 P6 S3: Others fear the clampdown could deter much-needed workers in healthcare and construction, two sectors already grappling with acute shortages.
-    zh: 其他人擔心，這次緊縮可能嚇退醫療和營建業急需的工作者，而這兩個產業早已在努力應付嚴重的人手短缺。
+C1 P5 S2: The National Nuclear Abolition Action Platform contended that the referendum addressed policy, not legislation, and accused the Cabinet of acting without first defining testable safety standards.
+    zh: 全國廢核行動平台主張，公投處理的是政策而非立法，並指責行政院在尚未訂出可檢驗的安全標準前就採取行動。
+C1 P5 S3: The amendments now face scrutiny in the Legislative Yuan.
+    zh: 這些修正案現在將在立法院接受審查。
 
 ## level IELTS
-IELTS P1 S1: The Government has approved a substantial reform of Ireland's naturalisation regime, as set out in the Irish Nationality and Citizenship (Amendment) Bill 2026, which was proposed by the Minister for Justice, Jim O'Callaghan.
-    zh: 政府已通過對愛爾蘭歸化制度的重大改革，內容載於司法部長吉姆·奧卡拉漢提出的《2026年愛爾蘭國籍與公民身分（修正）法案》。
-IELTS P2 S1: The most significant provision extends the minimum period of residence from five years to eight.
-    zh: 最重要的條文是把最低居住期從五年延長到八年。
-IELTS P2 S2: It is not anticipated that transitional arrangements will be introduced; consequently, residents who are approaching the existing five-year threshold are unlikely to be exempted.
-    zh: 預計不會引入過渡安排；因此，即將達到現行五年門檻的居民不太可能獲得豁免。
-IELTS P3 S1: In addition, eligibility will be contingent upon passing a language proficiency assessment in English, Irish or Irish Sign Language, together with a civics examination.
-    zh: 此外，申請資格將取決於能否通過英語、愛爾蘭語或愛爾蘭手語的語言能力評估，以及一項公民考試。
-IELTS P3 S2: Applicants will also be required to demonstrate self-sufficiency and to have no outstanding debts or fines owed to the State.
-    zh: 申請人也必須證明能自給自足，且沒有積欠國家任何債務或罰款。
-IELTS P4 S1: Furthermore, the bill establishes explicit grounds for revoking citizenship where a naturalised individual is deemed to pose a threat to national security or to other essential interests of the State, a measure which the Government attributes to a deteriorating international security environment.
-    zh: 再者，法案為撤銷公民身分訂定了明確理由，適用於被認定對國家安全或國家其他重要利益構成威脅的歸化者；政府將這項措施歸因於日益惡化的國際安全環境。
-IELTS P5 S1: According to the minister, these requirements would align Ireland with 14 other EU member states, and citizenship should therefore be regarded as a privilege that is earned rather than automatically conferred.
-    zh: 部長表示，這些要求將使愛爾蘭與另外14個歐盟成員國一致，因此公民身分應被視為努力換來的特權，而非自動授予的。
-IELTS P6 S1: Nevertheless, the proposals have been criticised on several grounds.
-    zh: 儘管如此，這些提案仍因多項理由受到批評。
-IELTS P6 S2: Nasc, a migrant rights organisation, argues that there is little empirical evidence that a longer qualifying period enhances integration, noting that Germany has recently reduced its own requirement from eight years to five.
-    zh: 移民權利組織Nasc認為，幾乎沒有實證顯示較長的合格期能增進融入，並指出德國最近已把自己的要求從八年降為五年。
-IELTS P6 S3: It has also been suggested that the reforms may discourage prospective workers in healthcare and construction, sectors which are already experiencing considerable labour shortages.
-    zh: 也有人指出，這些改革可能使醫療和營建業的潛在工作者卻步，而這些產業已經面臨相當嚴重的勞動力短缺。
+IELTS P1 S1: In a decisive break with decades of energy policy, Taiwan's Cabinet on Thursday endorsed draft legislation that would erase the aspiration of a "nuclear-free homeland" and instead commit the nation to a gradual transition towards net zero greenhouse gas emissions.
+    zh: 台灣行政院星期四通過法律草案，將抹去「非核家園」的願景，改為讓國家致力於逐步轉型邁向溫室氣體淨零排放，與數十年來的能源政策果斷決裂。
+IELTS P2 S1: The proposed amendments would revise Article 23 of the Basic Environment Act and three provisions of the Climate Change Response Act, codifying a trio of principles for nuclear power: operational safety, the prudent management of radioactive waste and the cultivation of broad public consensus.
+    zh: 擬議的修正將修訂《環境基本法》第23條及《氣候變遷因應法》的三項條文，把核能的三大原則明文化：運轉安全、審慎管理放射性廢料，以及凝聚廣泛的社會共識。
+IELTS P3 S1: Cabinet spokeswoman Michelle Lee framed the package as a response to last month's referendum, in which voters favoured reinstating nuclear generation, and to the escalating power requirements of artificial intelligence and other energy-intensive industries.
+    zh: 行政院發言人李慧芝將這套修法定位為對上個月公投（選民支持恢復核能發電）的回應，也是對人工智慧及其他高耗能產業日益攀升的電力需求的回應。
+IELTS P3 S2: Premier Cho Jung-tai urged the environment ministry to secure cross-party support.
+    zh: 行政院長卓榮泰敦促環境部爭取跨黨派支持。
+IELTS P4 S1: Perhaps the most notable element is the replacement of fixed renewable energy targets with medium- and long-term plans.
+    zh: 或許最值得注意的部分，是以中長期計畫取代固定的再生能源目標。
+IELTS P4 S2: Officials said Taipower was studying ways to handle nuclear waste in line with international practice, subject to scrutiny by the Nuclear Safety Commission.
+    zh: 官員表示，台電正在研究符合國際做法的核廢料處理方案，並接受核能安全委員會的審查。
+IELTS P5 S1: Opponents, led by the National Nuclear Abolition Action Platform, maintained that the referendum concerned policy rather than statute and that the Cabinet had acted prematurely, without verifiable criteria for assessing risk.
+    zh: 以全國廢核行動平台為首的反對者堅持，公投涉及的是政策而非法規，並認為行政院在沒有可驗證的風險評估標準下就倉促行事。
+IELTS P5 S2: The fate of the amendments now rests with the Legislative Yuan.
+    zh: 這些修正案的命運現在掌握在立法院手中。
 
-## reading questions (file reason/2026-12-09.json)
-Q1 [main]: What is the main idea of the passage?
-   A. Ireland has reduced the residence requirement for citizenship to match Germany's.
-   B. The Government plans to revoke the citizenship of most naturalised residents for security reasons.
-   C. The Government has approved stricter citizenship requirements, which it defends as bringing Ireland into line with other EU states but which critics question.  <- answer
-   D. Migrant rights groups have welcomed new language and civics tests for applicants.
-   explanation: The passage describes a "substantial reform of Ireland's naturalisation regime" (eight years' residence, language and civics tests, revocation grounds), the minister's claim that it would "align Ireland with 14 other EU member states", and the fact that "the proposals have been criticised on several grounds". It is Germany, not Ireland, that "reduced its own requirement from eight years to five" (A); revocation applies only where someone is "deemed to pose a threat" (B); and Nasc criticises the plans (D).
-Q2 [infer]: What can be inferred about a resident who has lived in Ireland for four and a half years?
-   A. They will probably have to wait several more years than they expected before applying.  <- answer
-   B. They will be exempted from the new rules because they are close to the old threshold.
-   C. They will be able to apply immediately if they pass the civics examination.
-   D. They will no longer need to show that they have no outstanding debts.
-   explanation: The passage says "It is not anticipated that transitional arrangements will be introduced" and that residents "approaching the existing five-year threshold are unlikely to be exempted", so with the minimum rising "from five years to eight" such a person would likely need to wait about three more years. This contradicts B, nothing allows immediate applications (C), and applicants must have "no outstanding debts or fines owed to the State" (D).
-Q3 [purpose]: Why does the writer mention that Germany has recently reduced its requirement from eight years to five?
-   A. To show that Ireland's new rules are copied from German law.
-   B. To explain why Germany has fewer labour shortages than Ireland.
-   C. To prove that the Government's figure of 14 EU states is incorrect.
-   D. To support Nasc's argument that a longer qualifying period is not clearly needed for integration.  <- answer
-   explanation: Germany is cited by Nasc, which "argues that there is little empirical evidence that a longer qualifying period enhances integration, noting that Germany has recently reduced its own requirement from eight years to five". The example backs up a criticism; it is not presented as a model for Ireland (A), a point about labour shortages in Germany (B) or a challenge to the "14 other EU member states" figure (C).
+## reading questions (file reason/2026-12-11.json)
+Q1 [main]: Which statement best summarises the passage?
+   A. The Cabinet endorsed draft amendments that would replace the nuclear-free goal with a transition to net zero, and the Legislative Yuan still has to consider them.  <- answer
+   B. The Legislative Yuan has already removed all legal requirements for managing nuclear waste.
+   C. The referendum directly amended the law, leaving the Cabinet with no decision to make.
+   D. The Cabinet voted to keep the nuclear-free goal and raise fixed renewable energy targets.
+   explanation: The opening describes Cabinet approval of draft amendments, and the final paragraph says their fate rests with the Legislative Yuan. The draft includes waste management principles (B); opponents distinguish the referendum from a statutory change (C); and the draft would remove the nuclear-free goal and replace fixed targets with plans (D).
+Q2 [infer]: What does the proposal suggest about the future role of nuclear power?
+   A. Cabinet approval alone authorises the immediate restart of every nuclear power plant.
+   B. Nuclear waste would no longer be subject to regulatory scrutiny.
+   C. Nuclear power could have a role, subject to considerations such as safety, waste management and public consensus.  <- answer
+   D. The proposed transition to net zero rules out any use of nuclear power.
+   explanation: The second paragraph lists nuclear safety, waste management and public consensus as principles, and the fourth identifies regulatory scrutiny. Nothing authorises immediate restarts (A); scrutiny would continue (B); and the draft would drop the nuclear-free goal (D).
+Q3 [purpose]: Why does the writer include the opponents' response in the final paragraph?
+   A. To explain the technical process Taipower will use to store radioactive waste.
+   B. To show why critics believe the referendum did not settle the legal question and the Cabinet moved too quickly.  <- answer
+   C. To announce that the Legislative Yuan has voted down the amendments.
+   D. To explain how the government calculates electricity demand from artificial intelligence.
+   explanation: The opponents distinguish policy from statute and say the Cabinet lacked verifiable risk criteria. The paragraph gives no technical storage process (A), reports no legislative vote (C), and does not discuss calculating electricity demand (D).
 
 
-# 2026-12-09-2  (Ireland national)
-date: 2026-12-09 | rank: 2 | topic: 住房 | main level: B2
-file: articles/2026-12-09-2.json
+# 2026-12-11-tw-2  (region TW)
+date: 2026-12-11 | rank: 2 | topic: 政治 | main level: B2
+file: articles/2026-12-11-tw-2.json
 
 ## title
-Government Plans Faster Housebuilding and More Borrowing Power for Councils
+132 Lose 'Taiwan Status' Over Chinese ID Documents
 
 ## summaries
-- summaryEn: The Government wants councils to approve more homes and spend more money on housing.
-- summaryZh: 政府推動加快建屋，並放寬地方議會借款上限
-- summaryJa: 政府が住宅建設の迅速化と地方議会の借入枠拡大を計画。
-- summaryKo: 정부가 주택 건설을 앞당기고 지방의회의 차입 권한을 늘리는 계획을 내놓았다.
-- summaryEs: El Gobierno quiere acelerar la construcción de viviendas y dar más capacidad de préstamo a los ayuntamientos.
-- summaryHi: सरकार घर तेज़ी से बनाने और काउंसिलों को ज़्यादा उधार लेने की छूट देने की योजना लाई है।
+- summaryEn: Taiwan's Mainland Affairs Council said 132 people have lost their 'Taiwan status' since 2025 for holding Chinese identity documents.
+- summaryZh: 陸委會：132人因持中國身分證件遭註銷台灣身分
+- summaryJa: 台湾の大陸委員会、中国の身分証を持っていたとして2025年以降132人の「台湾身分」を取り消したと発表。
+- summaryKo: 대만 대륙위원회, 중국 신분증 보유로 2025년 이후 132명의 '대만 신분' 박탈했다고 밝혀.
+- summaryEs: El Consejo de Asuntos Continentales de Taiwán informó que 132 personas han perdido su «estatus taiwanés» desde 2025 por tener documentos de identidad chinos.
+- summaryHi: ताइवान की मेनलैंड अफेयर्स काउंसिल ने कहा कि चीनी पहचान दस्तावेज़ रखने पर 2025 से अब तक 132 लोगों का 'ताइवान दर्जा' रद्द किया गया है।
 
 ## sources
-- The Irish Times: https://www.irishtimes.com/politics/2026/12/08/women-who-suffer-miscarriage-set-to-get-paid-leave-from-work-early-next-year/
-- RTÉ News: https://www.rte.ie/news/business/2026/1208/1602143-3-drop-in-planning-permissions-granted-cso/
+- Focus Taiwan: https://focustaiwan.tw/politics/202612100022
+- Taipei Times: https://www.taipeitimes.com/News/taiwan/archives/2026/12/11/2003869273
 
 ## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
 
 ## level A2
-A2 P1 S1: The Government wants to build more homes faster.
-    zh: 政府希望更快蓋更多房子。
-A2 P1 S2: Ministers talked about new plans on Tuesday.
-    zh: 部長們在星期二討論了新計畫。
-A2 P2 S1: Some land is ready for houses.
-    zh: 有些土地已經準備好用來蓋房子。
-A2 P2 S2: This is called zoned land.
-    zh: 這叫做已劃定用途的土地。
-A2 P2 S3: Under the new plan, councils should usually say yes to homes on this land.
-    zh: 根據新計畫，地方議會通常應該同意在這種土地上蓋房子。
-A2 P2 S4: But they can say no if the land may flood.
-    zh: 但如果土地可能淹水，他們可以拒絕。
-A2 P3 S1: Councils will also get more money to spend.
-    zh: 地方議會也會有更多錢可以花。
-A2 P3 S2: From next year, they can borrow more.
-    zh: 從明年開始，他們可以借更多錢。
-A2 P3 S3: Together, they could spend over €300 million a year.
-    zh: 他們每年合計可以花超過3億歐元。
-A2 P4 S1: New numbers show fewer homes got planning permission this summer.
-    zh: 新的數字顯示，今年夏天獲得建築許可的房屋變少了。
-A2 P4 S2: In Dublin, the number fell by about a quarter.
-    zh: 在都柏林，數量減少了大約四分之一。
-A2 P4 S3: But the Housing Minister says Ireland is building homes very fast.
-    zh: 但住房部長說，愛爾蘭蓋房子的速度非常快。
-A2 P4 S4: The changes should come next year.
-    zh: 這些改變預計明年上路。
+A2 P1 S1: Taiwan says 132 people have lost their "Taiwan status".
+    zh: 台灣說有132人失去了他們的「台灣身分」。
+A2 P1 S2: These people got ID papers from China.
+    zh: 這些人拿了中國的身分證件。
+A2 P2 S1: Taiwan's law says its people cannot register a household in China or get a Chinese passport.
+    zh: 台灣的法律說，台灣人不得在中國設戶籍或領用中國護照。
+A2 P2 S2: If they do, they can lose their Taiwan household registration.
+    zh: 如果他們這樣做，就可能失去台灣的戶籍。
+A2 P2 S3: They also lose many rights.
+    zh: 他們也會失去很多權利。
+A2 P3 S1: A YouTuber made a video about this.
+    zh: 一位YouTuber做了一支關於這件事的影片。
+A2 P3 S2: He said some groups help people get Chinese ID cards.
+    zh: 他說有些集團幫人辦中國身分證。
+A2 P3 S3: They promise easy bank loans in China.
+    zh: 他們承諾在中國可以輕鬆拿到銀行貸款。
+A2 P3 S4: He said people with big debts may be pushed to help China as spies.
+    zh: 他說，欠下大筆債務的人可能會被逼著當中國的間諜。
+A2 P4 S1: Liang Wen-chieh works at the Mainland Affairs Council.
+    zh: 梁文傑在大陸委員會工作。
+A2 P4 S2: He told people not to do this for a little money.
+    zh: 他告訴大家不要為了一點錢做這種事。
+A2 P4 S3: People who lose their status also lose health insurance.
+    zh: 失去身分的人也會失去健保。
+A2 P5 S1: Government offices are now looking into the groups.
+    zh: 政府機關現在正在調查這些集團。
 
 ## level B1
-B1 P1 S1: The Government has agreed on new plans to help build homes more quickly.
-    zh: 政府已同意新的計畫，幫助更快地蓋房子。
-B1 P1 S2: Housing Minister James Browne brought the ideas to the Cabinet on Tuesday.
-    zh: 住房部長詹姆斯·布朗在星期二把這些構想提交內閣。
-B1 P2 S1: One change is about land that is already zoned, or marked, for housing.
-    zh: 其中一項改變與已經劃定（標明）作為住宅用途的土地有關。
-B1 P2 S2: Planners will have to start from a 'yes' when someone wants to build homes there.
-    zh: 當有人想在那裡蓋房子時，規劃人員必須以「同意」為出發點。
-B1 P2 S3: They can still refuse if the land is not suitable, for example if it is at risk of flooding.
-    zh: 如果土地不適合，例如有淹水風險，他們仍然可以拒絕。
-B1 P2 S4: For up to two years, homes may also be allowed to start before roads, water pipes and other services are finished.
-    zh: 在最多兩年的期間內，房屋也可能獲准在道路、水管和其他設施完成前就開工。
-B1 P3 S1: Councils will get more power to borrow money.
-    zh: 地方議會將有更大的借款權力。
-B1 P3 S2: From next year, they could spend more than €300 million a year from their savings or from loans.
-    zh: 從明年開始，他們每年可以從儲備金或貸款中花費超過3億歐元。
-B1 P3 S3: This year, their borrowing limit was €110 million.
-    zh: 今年，他們的借款上限是1.1億歐元。
-B1 P4 S1: On the same day, new figures showed that planning permission was given for 10,720 homes between July and September.
-    zh: 同一天，新的數據顯示，7月到9月間有10,720戶住宅獲得建築許可。
-B1 P4 S2: That is 3.8% fewer than a year earlier, and Dublin saw a fall of more than a quarter.
-    zh: 這比一年前少了3.8%，而都柏林的降幅超過四分之一。
-B1 P5 S1: However, the number of homes approved so far this year is up by almost 16%.
-    zh: 不過，今年到目前為止獲批的住宅數量增加了將近16%。
-B1 P5 S2: Mr Browne says he now wants to see these permissions turn into real homes.
-    zh: 布朗說，他現在希望看到這些許可變成真正的房子。
+B1 P1 S1: Taiwan's Mainland Affairs Council (MAC) said on Thursday that 132 people have lost their "Taiwan status" since the start of 2025 because they held Chinese identity documents.
+    zh: 台灣大陸委員會（陸委會）星期四說，自2025年初以來，有132人因為持有中國身分證件而失去「台灣身分」。
+B1 P2 S1: Under Taiwan's law on cross-strait relations, Taiwanese people may not register a household in China or hold Chinese passports.
+    zh: 根據台灣的兩岸關係法律，台灣人不得在中國設立戶籍，也不得持有中國護照。
+B1 P2 S2: People who break this rule usually lose their household registration in Taiwan, and with it their rights as citizens.
+    zh: 違反這項規定的人通常會失去在台灣的戶籍，並因此失去公民權利。
+B1 P3 S1: The news came after a popular YouTuber, Pa Chiung, posted a video.
+    zh: 這則消息是在知名YouTuber八炯發布一支影片之後傳出的。
+B1 P3 S2: He said middlemen linked to criminal gangs were persuading people to get Chinese ID cards by promising bank loans that would never have to be paid back.
+    zh: 他說，與犯罪集團有關的仲介以承諾「永遠不必償還的銀行貸款」來說服人們辦中國身分證。
+B1 P3 S3: Some borrowers were later pressured to work as spies for China, he claimed.
+    zh: 他聲稱，有些借款人後來被施壓去當中國的間諜。
+B1 P4 S1: MAC spokesman Liang Wen-chieh warned people not to do "something so foolish for a small financial gain".
+    zh: 陸委會發言人梁文傑警告民眾不要「為了一點小錢做這麼愚蠢的事」。
+B1 P4 S2: He said anyone who loses their status will also lose benefits such as National Health Insurance.
+    zh: 他說，任何失去身分的人也會失去全民健保等福利。
+B1 P5 S1: Liang said the government is investigating.
+    zh: 梁文傑說政府正在調查。
+B1 P5 S2: The cases could break several laws, including the National Security Act and the Anti-Infiltration Act.
+    zh: 這些案件可能違反多項法律，包括《國家安全法》和《反滲透法》。
 
 ## level B2
-B2 P1 S1: The Government has approved a package of reforms aimed at speeding up housing delivery, along with new rules allowing councils to borrow significantly more money.
-    zh: 政府已通過一套旨在加快住宅供應的改革方案，同時推出讓地方議會能大幅增加借款的新規定。
-B2 P2 S1: Under proposals from Housing Minister James Browne and Minister of State John Cummins, there will be a 'presumption in favour' of housing on land that is zoned for residential use.
-    zh: 根據住房部長詹姆斯·布朗和國務部長約翰·卡明斯的提案，在劃定為住宅用途的土地上蓋房子將採取「預設同意」原則。
-B2 P2 S2: Planning authorities could still turn down projects in unsuitable locations, such as areas at risk of flooding.
-    zh: 規劃機關仍可駁回位在不適合地點的計畫，例如有淹水風險的地區。
-B2 P2 S3: In addition, rules requiring infrastructure to be in place before building begins will be suspended for up to two years.
-    zh: 此外，要求基礎設施到位後才能開工的規定將暫停最多兩年。
-B2 P3 S1: Councils will also gain greater financial flexibility.
-    zh: 地方議會也將獲得更大的財務彈性。
-B2 P3 S2: From next year, a new framework will replace strict rules introduced after the financial crash, allowing local authorities collectively to spend over €300 million a year from reserves or borrowing, compared with a borrowing limit of €110 million this year.
-    zh: 從明年起，新的框架將取代金融危機後實施的嚴格規定，讓全國地方政府每年合計可從儲備金或借款中花費超過3億歐元，而今年的借款上限是1.1億歐元。
-B2 P4 S1: The changes come as Central Statistics Office figures showed that 10,720 homes were granted planning permission between July and September, down 3.8% on the same period last year.
-    zh: 這些改變推出之際，中央統計局的數據顯示，7月到9月間有10,720戶住宅獲得建築許可，比去年同期減少3.8%。
-B2 P4 S2: Dublin recorded the steepest fall, at 26.6%.
-    zh: 都柏林的降幅最大，達26.6%。
-B2 P5 S1: Nevertheless, permissions for the first nine months of the year were up 15.9%, and Mr Browne said the challenge now was to turn approvals into completed homes.
-    zh: 儘管如此，今年前九個月的許可數增加了15.9%，布朗說現在的挑戰是把核准變成完工的住宅。
+B2 P1 S1: A total of 132 people have been stripped of their "Taiwan status" since January 2025 after being found to hold Chinese identity documents, the Mainland Affairs Council (MAC) said on Thursday.
+    zh: 大陸委員會（陸委會）星期四表示，自2025年1月以來，共有132人被發現持有中國身分證件，因而遭註銷「台灣身分」。
+B2 P2 S1: The documents included Chinese ID cards, residence permits, passports and single-use travel passes.
+    zh: 這些證件包括中國身分證、定居證、護照和一次性通行證。
+B2 P2 S2: Under Article 9-1 of the Cross-Strait Act, Taiwanese nationals are banned from registering a household in China or holding a Chinese passport, and those who do generally lose their household registration and the rights of citizenship.
+    zh: 根據《兩岸條例》第9-1條，台灣人民不得在中國設立戶籍或持有中國護照，違者一般會喪失戶籍及公民權利。
+B2 P3 S1: The figure was released after YouTuber Pa Chiung alleged in a video that brokers with ties to criminal gangs were luring people into applying for Chinese ID cards with promises of loans that would never need repaying.
+    zh: 這個數字是在YouTuber八炯於影片中指控後公布的；他指稱與犯罪集團有關的仲介以「永遠不用還的貸款」為誘餌，引誘民眾申請中國身分證。
+B2 P3 S2: Borrowers who fell into debt, he said, could then be pressured into spying for Beijing.
+    zh: 他說，陷入債務的借款人接著可能被施壓為北京從事間諜活動。
+B2 P4 S1: MAC deputy head Liang Wen-chieh urged the public not to do "something so foolish for a small financial gain", noting that Taiwan status was extremely valuable.
+    zh: 陸委會副主委梁文傑呼籲民眾不要「為了一點小錢做這麼愚蠢的事」，並指出台灣身分極為珍貴。
+B2 P4 S2: Those who lose it also lose welfare benefits, including National Health Insurance coverage.
+    zh: 失去身分的人也會失去福利，包括全民健保的保障。
+B2 P5 S1: Liang said investigators were looking into the claims, which could involve breaches of the National Security Act, the Anti-Infiltration Act and organised crime laws.
+    zh: 梁文傑說，調查人員正在調查這些指控，案件可能涉及違反《國家安全法》、《反滲透法》及組織犯罪相關法律。
 
 ## level C1
-C1 P1 S1: The Government has signed off on a raft of measures designed to fast-track housebuilding, coupled with a significant loosening of the purse strings for local councils.
-    zh: 政府批准了一系列旨在加速建屋的措施，同時大幅放寬地方議會的財政限制。
-C1 P2 S1: At the heart of the plan, drawn up by Housing Minister James Browne and junior minister John Cummins, is a 'presumption in favour' of housing on residentially zoned land.
-    zh: 這項由住房部長詹姆斯·布朗和副部長約翰·卡明斯擬定的計畫，核心是對住宅用地上的建屋採取「預設同意」原則。
-C1 P2 S2: Councils would retain the power to reject schemes in unsuitable spots, notably flood-prone areas.
-    zh: 地方議會將保留駁回位於不適合地點之計畫的權力，特別是容易淹水的地區。
-C1 P2 S3: Furthermore, constraints that oblige developers to wait for infrastructure to be phased in will be lifted for up to two years.
-    zh: 此外，迫使開發商等待基礎設施分階段到位的限制，將取消最多兩年。
-C1 P3 S1: Meanwhile, the stringent post-crash rules that have hamstrung council finances are being scrapped.
-    zh: 與此同時，長期束縛地方議會財政的金融危機後嚴格規定即將廢除。
-C1 P3 S2: From next year, local authorities will be able to draw on reserves or borrowing to spend in excess of €300 million annually, compared with this year's €110 million borrowing cap.
-    zh: 從明年起，地方政府每年可動用儲備金或借款支出超過3億歐元，而今年的借款上限為1.1億歐元。
-C1 P4 S1: The announcement coincided with Central Statistics Office data revealing that planning permission was granted for 10,720 homes in the third quarter, a 3.8% dip year on year, with Dublin bearing the brunt of a 26.6% slump.
-    zh: 這項宣布恰逢中央統計局公布數據，顯示第三季有10,720戶住宅獲得建築許可，年減3.8%，其中都柏林首當其衝，大跌26.6%。
-C1 P5 S1: Even so, approvals for the year to date are up 15.9%, and Mr Browne acknowledged that the real test lies in converting permissions into homes.
-    zh: 即便如此，今年迄今的核准數仍增加了15.9%，布朗也承認，真正的考驗在於把許可轉化為住宅。
+C1 P1 S1: Taiwan has revoked the "Taiwan status" of 132 people since the beginning of 2025 after discovering that they held Chinese identity documents, the Mainland Affairs Council (MAC) disclosed on Thursday.
+    zh: 大陸委員會（陸委會）星期四披露，自2025年初以來，台灣在發現132人持有中國身分證件後，已註銷他們的「台灣身分」。
+C1 P2 S1: The documents ranged from Chinese ID cards and settlement permits to passports and single-use "border travel passports".
+    zh: 這些證件從中國身分證、定居證，到護照和一次性「出入境通行證」都有。
+C1 P2 S2: Article 9-1 of the Cross-Strait Act forbids Taiwanese from establishing household registration in China or obtaining Chinese passports, and violators typically forfeit their Taiwanese household registration, effectively losing their citizenship rights.
+    zh: 《兩岸條例》第9-1條禁止台灣人在中國設立戶籍或取得中國護照，違者通常會喪失台灣戶籍，實際上就是失去公民權利。
+C1 P3 S1: The disclosure followed a widely shared video by YouTuber Pa Chiung, who alleged that intermediaries linked to organised crime were enticing people to acquire Chinese ID cards with the promise of loans they would never have to repay.
+    zh: 這項披露是在YouTuber八炯一支廣為流傳的影片之後；他指控與組織犯罪有關的仲介，以永遠不必償還的貸款為誘餌，引誘民眾取得中國身分證。
+C1 P3 S2: Once indebted, he claimed, some were coerced through intimidation into collaborating with the Chinese Communist Party.
+    zh: 他聲稱，一旦負債，有些人會在恐嚇下被迫與中國共產黨合作。
+C1 P4 S1: MAC deputy head Liang Wen-chieh described Taiwan status as extremely valuable and urged people not to jeopardise it for minor financial rewards.
+    zh: 陸委會副主委梁文傑形容台灣身分極為珍貴，並呼籲民眾不要為了蠅頭小利而危及它。
+C1 P4 S2: Anyone affected, he warned, would also forfeit welfare entitlements such as National Health Insurance.
+    zh: 他警告，任何受影響的人也將喪失全民健保等福利權益。
+C1 P5 S1: Liang said an investigation was under way and that the activities could contravene several statutes, including the National Security Act, the Anti-Infiltration Act and the Organized Crime Prevention Act.
+    zh: 梁文傑說調查正在進行，這些行為可能違反多項法規，包括《國家安全法》、《反滲透法》和《組織犯罪防制條例》。
 
 ## level IELTS
-IELTS P1 S1: The Government has approved a series of reforms intended to accelerate housing delivery, in conjunction with a framework that substantially expands the borrowing capacity of local authorities.
-    zh: 政府已通過一系列旨在加速住宅供應的改革，並搭配一套大幅擴大地方政府借款能力的框架。
-IELTS P2 S1: The principal measure, proposed by the Minister for Housing, James Browne, and the Minister of State for Planning, John Cummins, would establish a 'presumption in favour' of residential development on appropriately zoned land.
-    zh: 由住房部長詹姆斯·布朗和規劃國務部長約翰·卡明斯提出的主要措施，將對適當劃定用途土地上的住宅開發確立「預設同意」原則。
-IELTS P2 S2: Planning authorities would nevertheless retain discretion to refuse permission where a site is unsuitable, for instance owing to flood risk.
-    zh: 不過，若基地不適合，例如因淹水風險，規劃機關仍保有拒絕許可的裁量權。
-IELTS P2 S3: In addition, requirements relating to the phasing of infrastructure would be suspended for a period of up to two years.
-    zh: 此外，與基礎設施分階段建設相關的要求將暫停最多兩年。
-IELTS P3 S1: Furthermore, the restrictive fiscal rules imposed after the financial crisis are to be replaced.
-    zh: 再者，金融危機後實施的限制性財政規則將被取代。
-IELTS P3 S2: Consequently, from next year, councils will be permitted to spend over €300 million annually from reserves or borrowing, a considerable increase on the current limit of €110 million.
-    zh: 因此，從明年起，地方議會每年可從儲備金或借款中支出超過3億歐元，比目前1.1億歐元的上限大幅增加。
-IELTS P4 S1: These developments coincided with the publication of Central Statistics Office data indicating that 10,720 homes received planning permission in the third quarter, representing a decline of 3.8% compared with the corresponding period of the previous year.
-    zh: 這些發展恰逢中央統計局公布數據，顯示第三季有10,720戶住宅獲得建築許可，比前一年同期下降3.8%。
-IELTS P4 S2: The most pronounced decrease, of 26.6%, was recorded in Dublin.
-    zh: 最明顯的降幅出現在都柏林，達26.6%。
-IELTS P5 S1: Nevertheless, cumulative permissions for the year to date have risen by 15.9%, although the minister acknowledged that the conversion of approvals into completed dwellings remains the critical objective.
-    zh: 儘管如此，今年迄今的累計許可數已上升15.9%，但部長承認，把核准轉化為完工住宅仍是關鍵目標。
+IELTS P1 S1: Taiwan's Mainland Affairs Council (MAC) revealed on Thursday that 132 individuals have been deprived of their "Taiwan status" since January 2025 for possessing Chinese identity documents, underscoring the government's determination to police the boundary between the two sides of the Taiwan Strait.
+    zh: 台灣大陸委員會（陸委會）星期四透露，自2025年1月以來，已有132人因持有中國身分證件而被剝奪「台灣身分」，凸顯政府嚴守台灣海峽兩岸界線的決心。
+IELTS P2 S1: The documents in question ranged from identity cards and settlement permits to passports and single-use border travel passes.
+    zh: 相關證件從身分證、定居證到護照和一次性出入境通行證都有。
+IELTS P2 S2: Under Article 9-1 of the Cross-Strait Act, Taiwanese citizens are prohibited from registering households in China or acquiring Chinese passports; transgressors ordinarily forfeit their household registration and, with it, the privileges of citizenship.
+    zh: 根據《兩岸條例》第9-1條，台灣公民不得在中國設立戶籍或取得中國護照；違者一般會喪失戶籍，並隨之喪失公民的各項權益。
+IELTS P3 S1: The announcement came in the wake of allegations by YouTuber Pa Chiung that brokers affiliated with criminal syndicates were enticing people to obtain Chinese ID cards by dangling loans that would supposedly never need to be repaid.
+    zh: 這項宣布是在YouTuber八炯提出指控之後；他指稱與犯罪集團有關的仲介，以號稱永遠不必償還的貸款為誘餌，引誘民眾取得中國身分證。
+IELTS P3 S2: Those who subsequently became mired in debt, he asserted, were vulnerable to coercion into espionage on Beijing's behalf.
+    zh: 他斷言，那些後來深陷債務的人，很容易被脅迫替北京從事間諜活動。
+IELTS P4 S1: MAC deputy head Liang Wen-chieh cautioned against sacrificing such a valuable status for trivial monetary gain, stressing that those affected would also relinquish welfare entitlements, notably National Health Insurance coverage.
+    zh: 陸委會副主委梁文傑告誡民眾不要為了微不足道的金錢利益犧牲如此珍貴的身分，並強調受影響者也將失去福利權益，尤其是全民健保的保障。
+IELTS P5 S1: An investigation is under way into possible breaches of national security, anti-infiltration and organised crime legislation, although Liang declined to elaborate on how officials identify offenders beyond referring to "various channels".
+    zh: 當局正在調查可能違反國家安全、反滲透及組織犯罪相關法律的情事，不過除了提到「各種管道」之外，梁文傑拒絕進一步說明官員如何找出違法者。
 
-## reading questions (file reason/2026-12-09.json)
-Q1 [main]: What is the main idea of the passage?
-   A. Planning permissions in Dublin have fallen so sharply that the Government has abandoned its housing targets.
-   B. The Government has approved measures to speed up housebuilding and let councils spend more, as new figures show a mixed picture for planning permissions.  <- answer
-   C. Councils will no longer be able to refuse planning permission for any residential development.
-   D. The financial crisis has forced councils to cut their spending on housing to €110 million.
-   explanation: The passage reports "reforms intended to accelerate housing delivery" and a framework that "substantially expands the borrowing capacity of local authorities", then gives CSO data: a quarterly "decline of 3.8%" but year-to-date permissions that "have risen by 15.9%". No targets are abandoned (A); authorities "would nevertheless retain discretion to refuse permission" (C); and €110 million is the current limit, which will rise to "over €300 million" (D).
-Q2 [infer]: What can be inferred about the minister's view of the rise in planning permissions?
-   A. He believes the rise proves the new reforms are unnecessary.
-   B. He blames councils for the fall in permissions in Dublin.
-   C. He expects the number of permissions to fall again next year.
-   D. He does not regard more permissions on their own as success unless the homes are actually built.  <- answer
-   explanation: Although permissions "have risen by 15.9%", the minister "acknowledged that the conversion of approvals into completed dwellings remains the critical objective", implying that approvals alone are not enough. He does not call the reforms unnecessary (A), blame councils (B) or forecast a fall (C).
-Q3 [purpose]: Why does the writer include the Central Statistics Office figures in the fourth paragraph?
-   A. To give context showing that permissions fell in the latest quarter even as the reforms were announced.  <- answer
-   B. To show that the reforms have already reduced permissions in Dublin.
-   C. To explain why the fiscal rules were introduced after the financial crisis.
-   D. To argue that flood risk is the main reason sites are refused.
-   explanation: The writer says the reforms "coincided with the publication of Central Statistics Office data" showing that 10,720 homes got permission in the third quarter, "a decline of 3.8%", with the steepest fall "of 26.6%" in Dublin. The figures provide background; the reforms have not yet taken effect (B), and the data say nothing about fiscal rules (C) or flood risk (D).
+## reading questions (file reason/2026-12-11.json)
+Q1 [main]: Which statement best summarises the passage?
+   A. Taiwan has introduced new loans for people who give up Chinese identity documents.
+   B. Taiwan's government has restored household registration and health coverage for 132 people.
+   C. A court has found all 132 people guilty of espionage.
+   D. Taiwan's Mainland Affairs Council reported 132 losses of Taiwan status linked to Chinese identity documents, and an investigation into possible offences is under way.  <- answer
+   explanation: The opening reports the 132 losses of status, and the final paragraph describes the ongoing investigation. The loans were part of an allegation about brokers (A); the passage discusses lost benefits (B); and it reports no verdicts (C).
+Q2 [infer]: What does Liang's warning suggest about the practical effect of losing Taiwan status?
+   A. It can affect access to public benefits, in addition to household registration.  <- answer
+   B. It automatically proves that someone has committed espionage.
+   C. It has no effect on access to National Health Insurance.
+   D. Its only effect is to prevent people from applying for loans.
+   explanation: Liang points to lost welfare entitlements, including National Health Insurance. The article distinguishes loss of status from an investigation into possible offences (B), explicitly mentions health insurance (C), and does not restrict the consequences to loans (D).
+Q3 [purpose]: Why does the writer mention Pa Chiung's allegations about brokers offering loans?
+   A. To describe an official benefit offered by the Mainland Affairs Council.
+   B. To show that the authorities have publicly explained how they identify every offender.
+   C. To give context for the announcement and explain a possible route from recruitment to coercion.  <- answer
+   D. To establish that each of the 132 cases involved an identical loan arrangement.
+   explanation: The article introduces the allegations as background and attributes the possible coercion to Pa Chiung. The offer is attributed to brokers (A), Liang declined to give details of detection methods (B), and the passage does not link every case to an identical arrangement (D).
 
 
-# 2026-12-09-3  (Ireland national)
-date: 2026-12-09 | rank: 3 | topic: 勞資 | main level: B2
-file: articles/2026-12-09-3.json
+# 2026-12-11-tw-3  (region TW)
+date: 2026-12-11 | rank: 3 | topic: 環境 | main level: B2
+file: articles/2026-12-11-tw-3.json
 
 ## title
-Women Who Have an Early Miscarriage to Get Five Days' Paid Leave
+Heavy Rain Advisory Issued for Taiwan's North Coast
 
 ## summaries
-- summaryEn: Women who lose a pregnancy before 23 weeks will get five days of paid leave.
-- summaryZh: 23週前流產的女性將可享五天有薪假
-- summaryJa: 妊娠23週未満で流産した女性に5日間の有給休暇が認められる見通し。
-- summaryKo: 임신 23주 전에 유산한 여성에게 5일의 유급휴가가 주어진다.
-- summaryEs: Las mujeres que sufran un aborto espontáneo antes de las 23 semanas tendrán cinco días de permiso pagado.
-- summaryHi: 23 हफ़्ते से पहले गर्भपात होने पर महिलाओं को पाँच दिन की सवेतन छुट्टी मिलेगी।
+- summaryEn: ⚠️ Heavy rain advisory for Taiwan's north coast: downpours in Keelung and New Taipei, with more rain and cooler air from Monday.
+- summaryZh: ⚠️ 北海岸大雨特報：基隆、新北防局部大雨
+- summaryJa: ⚠️ 台湾北海岸に大雨注意報。基隆・新北で局地的な強い雨、月曜から再び北東季節風で雨と冷え込み。
+- summaryKo: ⚠️ 대만 북부 해안 호우 주의보: 지룽·신베이 국지성 폭우, 월요일부터 다시 북동계절풍으로 비와 추위.
+- summaryEs: ⚠️ Aviso por lluvias intensas en la costa norte de Taiwán: chaparrones en Keelung y Nuevo Taipéi; más lluvia y frío desde el lunes.
+- summaryHi: ⚠️ ताइवान के उत्तरी तट के लिए भारी बारिश की चेतावनी: कीलुंग और न्यू ताइपे में तेज़ बौछारें संभव, सोमवार से फिर ठंडी हवा और बारिश।
 
 ## sources
-- The Irish Times: https://www.irishtimes.com/politics/2026/12/08/women-who-suffer-miscarriage-set-to-get-paid-leave-from-work-early-next-year/
+- Focus Taiwan: https://focustaiwan.tw/society/202612110006
+- Focus Taiwan: https://focustaiwan.tw/society/202612100005
 
 ## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
 
 ## level A2
-A2 P1 S1: Women in Ireland who lose a baby early in pregnancy will get paid time off work.
-    zh: 在愛爾蘭，懷孕早期失去寶寶的女性將可以請有薪假。
-A2 P1 S2: The Government agreed the plan on Tuesday.
-    zh: 政府在星期二同意了這項計畫。
-A2 P2 S1: Losing a baby early in pregnancy is called a miscarriage.
-    zh: 在懷孕早期失去寶寶叫做流產。
-A2 P2 S2: Under the planned law, women will get five days of paid leave after a miscarriage before 23 weeks.
-    zh: 根據計畫中的新法律，在23週前流產的女性可以得到五天有薪假。
-A2 P3 S1: Now, there is only leave for losses at 23 weeks or later.
-    zh: 目前，只有23週或之後的流產才有假可請。
-A2 P3 S2: There is no special leave for earlier losses.
-    zh: 更早的流產沒有專門的假。
-A2 P4 S1: A doctor must confirm the miscarriage.
-    zh: 流產必須由醫生確認。
-A2 P4 S2: It does not matter how early the miscarriage happens.
-    zh: 流產發生得多早都沒有關係。
-A2 P4 S3: The leave is only for the woman.
-    zh: 這個假只給女性本人。
-A2 P4 S4: Her partner will not get leave for now.
-    zh: 她的伴侶目前不會得到假。
-A2 P5 S1: Minister Peter Burke hopes to bring in the law early next year.
-    zh: 部長彼得·伯克希望在明年初推出這項法律。
-A2 P5 S2: The Government says it will make changes step by step.
-    zh: 政府說它會一步一步地做出改變。
+A2 P1 S1: There is a heavy rain warning for Taiwan's north coast on Friday.
+    zh: 星期五，台灣北海岸有大雨特報。
+A2 P1 S2: The weather office says it is mostly for Keelung and New Taipei.
+    zh: 氣象署說，主要是針對基隆和新北。
+A2 P2 S1: Strong winds from the northeast are bringing a lot of rain.
+    zh: 來自東北方的強風帶來很多雨。
+A2 P2 S2: In some places, 80 millimetres or more of rain can fall in one day.
+    zh: 在一些地方，一天可能下80毫米或更多的雨。
+A2 P2 S3: Or 40 millimetres can fall in just one hour.
+    zh: 或者一小時內就可能下40毫米。
+A2 P3 S1: It is cooler in the north and east on Friday and Saturday.
+    zh: 星期五和星期六，北部和東部比較涼。
+A2 P3 S2: There will be more rain there.
+    zh: 那裡會有更多雨。
+A2 P3 S3: Other parts of Taiwan will be cloudy or sunny.
+    zh: 台灣其他地方會是多雲或晴天。
+A2 P4 S1: On Sunday, the rain should stop for a short time, and it will be warmer.
+    zh: 星期天，雨應該會短暫停一下，而且會比較暖。
+A2 P4 S2: But on Monday and Tuesday, more cold wind and rain will come to the north.
+    zh: 但是星期一和星期二，會有更多冷風和雨來到北部。
+A2 P5 S1: If you live in these areas, take an umbrella.
+    zh: 如果你住在這些地區，要帶傘。
+A2 P5 S2: Stay away from rivers and hillsides in heavy rain.
+    zh: 下大雨時要遠離河邊和山坡。
+A2 P5 S3: Check the news before you travel.
+    zh: 出門前先看新聞。
 
 ## level B1
-B1 P1 S1: Women who have a miscarriage early in pregnancy are set to get paid leave from work, under plans approved by the Government on Tuesday.
-    zh: 根據政府在星期二通過的計畫，懷孕早期流產的女性將可以請有薪假。
-B1 P2 S1: The new law would give five days of paid leave to women who lose a pregnancy before 23 weeks.
-    zh: 新法律將給予在23週前失去胎兒的女性五天有薪假。
-B1 P2 S2: At the moment, maternity leave is only available after a loss at 23 weeks or later, and there is no special leave for earlier losses.
-    zh: 目前，只有在23週或之後流產才能請產假，更早的流產則沒有專門的假。
-B1 P3 S1: There will be no limit on how early in the pregnancy the miscarriage happens.
-    zh: 流產發生在懷孕多早的階段都沒有限制。
-B1 P3 S2: This means that very early losses will also be covered.
-    zh: 這代表非常早期的流產也會受到保障。
-B1 P3 S3: However, a doctor will have to confirm it.
-    zh: 不過，必須由醫生確認。
-B1 P4 S1: The plan does not include paid leave for the woman's partner for now.
-    zh: 這項計畫目前不包括女性伴侶的有薪假。
-B1 P4 S2: The Government says it is taking a step-by-step approach to the new right.
-    zh: 政府說，它對這項新權利採取循序漸進的做法。
-B1 P5 S1: The law has been given priority, which means it will be written quickly.
-    zh: 這項法律已被列為優先，代表它會被快速起草。
-B1 P5 S2: Enterprise Minister Peter Burke hopes to bring it to the Oireachtas early next year.
-    zh: 企業部長彼得·伯克希望在明年初把它提交國會。
-B1 P5 S3: Until then, women who miscarry early have no special right to leave.
-    zh: 在那之前，早期流產的女性沒有專門的請假權利。
+B1 P1 S1: The Central Weather Administration (CWA) issued a heavy rain advisory for Taiwan's north coast on Friday morning.
+    zh: 中央氣象署星期五上午對台灣北海岸發布大雨特報。
+B1 P1 S2: Keelung and New Taipei are the main areas affected.
+    zh: 基隆和新北是主要受影響的地區。
+B1 P2 S1: Stronger northeasterly winds are bringing sudden downpours.
+    zh: 增強的東北風正帶來突然的大雨。
+B1 P2 S2: Heavy rain means at least 80 millimetres in 24 hours, or 40 millimetres or more in one hour.
+    zh: 大雨是指24小時內至少80毫米，或一小時內40毫米以上。
+B1 P3 S1: Northern and north-eastern Taiwan will feel cooler on Friday and Saturday, with showers in the north and east.
+    zh: 星期五和星期六，北台灣和東北部會感覺比較涼，北部和東部有陣雨。
+B1 P3 S2: The rest of the island will be cloudy to sunny, although mountain areas in central and southern Taiwan may get a few showers.
+    zh: 島上其他地方多雲到晴，不過中南部山區可能有零星陣雨。
+B1 P4 S1: Forecaster Wu Der-rong expects a short break on Sunday, when temperatures rise.
+    zh: 氣象專家吳德榮預計星期天雨會短暫停歇，氣溫回升。
+B1 P4 S2: However, the winds will get stronger again on Monday and Tuesday, bringing more rain and colder weather to the north.
+    zh: 不過，星期一和星期二風會再度增強，為北部帶來更多雨和更冷的天氣。
+B1 P4 S3: He says a new wave of cold wind is arriving about every three days.
+    zh: 他說，大約每三天就有一波新的冷風到來。
+B1 P5 S1: People in Keelung and New Taipei should take care on wet roads, avoid rivers and steep slopes during heavy rain, and check the latest CWA updates.
+    zh: 基隆和新北的民眾在濕滑路面上要小心，大雨時避開河邊和陡坡，並留意氣象署的最新消息。
 
 ## level B2
-B2 P1 S1: Women who suffer a miscarriage before 23 weeks of pregnancy are set to receive five days of paid leave from work, under proposals approved by the Cabinet on Tuesday.
-    zh: 根據內閣在星期二通過的提案，懷孕23週前流產的女性將可獲得五天有薪假。
-B2 P2 S1: Currently, maternity leave applies only to pregnancy losses that occur at 23 weeks or later, and there is no specific statutory leave for earlier miscarriages.
-    zh: 目前，產假只適用於23週或之後發生的流產，更早的流產則沒有專門的法定假期。
-B2 P2 S2: The new entitlement would close that gap.
-    zh: 這項新權利將填補這個缺口。
-B2 P3 S1: There will be no minimum point in the pregnancy for the leave to apply, but the miscarriage will need to be certified by a doctor.
-    zh: 這項假期的適用不設懷孕階段的下限，但流產必須由醫生證明。
-B2 P3 S2: This means that very early losses will also be covered.
-    zh: 這代表非常早期的流產也會受到保障。
-B2 P4 S1: The proposals do not currently extend paid leave to the woman's partner.
-    zh: 這些提案目前並未把有薪假延伸到女性的伴侶。
-B2 P4 S2: The Government says it is taking an 'incremental approach' to introducing the new right, rather than introducing everything at once.
-    zh: 政府說，它在推出這項新權利時採取「漸進式做法」，而不是一次全部推出。
-B2 P5 S1: The legislation has been approved for priority drafting, and Enterprise Minister Peter Burke hopes to introduce it early next year.
-    zh: 這項立法已獲准優先起草，企業部長彼得·伯克希望在明年初提出。
-B2 P5 S2: Until it becomes law, women who miscarry before 23 weeks will continue to have no specific legal right to pregnancy-loss leave.
-    zh: 在它成為法律之前，23週前流產的女性仍然沒有專門的流產假法定權利。
+B2 P1 S1: The Central Weather Administration (CWA) issued a heavy rain advisory for Taiwan's north coast late on Friday morning, warning of localised downpours as northeasterly winds strengthen.
+    zh: 中央氣象署星期五近中午時對台灣北海岸發布大雨特報，警告隨著東北風增強，會有局部大雨。
+B2 P1 S2: Keelung and New Taipei are the areas most at risk.
+    zh: 基隆和新北是風險最高的地區。
+B2 P2 S1: Under the CWA's definition, heavy rain means 80 millimetres or more within 24 hours, or at least 40 millimetres in a single hour.
+    zh: 根據氣象署的定義，大雨是指24小時內雨量達80毫米以上，或單一小時內至少40毫米。
+B2 P2 S2: Similar heavy rain was also forecast for the north coast and parts of eastern Taiwan earlier this week.
+    zh: 本週稍早，北海岸和東部部分地區也曾預報有類似的大雨。
+B2 P3 S1: Northern and northeastern areas will stay cool on Friday and Saturday, with scattered showers in the north and east.
+    zh: 星期五和星期六，北部和東北部地區仍然偏涼，北部和東部有零星陣雨。
+B2 P3 S2: Elsewhere, skies will be cloudy to sunny, with isolated showers possible in the mountains of central and southern Taiwan.
+    zh: 其他地方天空多雲到晴，中南部山區可能有局部陣雨。
+B2 P4 S1: Independent meteorologist Wu Der-rong said the winds should weaken on Saturday and the rain should pause briefly on Sunday, when temperatures climb.
+    zh: 獨立氣象專家吳德榮說，星期六風勢應會減弱，星期天雨會短暫停歇，氣溫上升。
+B2 P4 S2: Another northeasterly surge is expected on Monday and Tuesday, bringing more rain and cooler air to the north, in a pattern that repeats roughly every three days.
+    zh: 預計星期一和星期二會有另一波東北季風增強，為北部帶來更多雨和較冷的空氣，這種模式大約每三天重複一次。
+B2 P5 S1: Residents along the north coast should expect wet, slippery roads, keep away from rivers and hillsides during downpours, and follow CWA updates before travelling.
+    zh: 北海岸沿線的居民應預期路面濕滑，大雨時遠離河邊和山坡，並在出門前留意氣象署的最新消息。
 
 ## level C1
-C1 P1 S1: Women who endure a miscarriage before the 23-week mark are poised to be granted five days' paid leave, after the Cabinet gave its blessing to the proposals on Tuesday.
-    zh: 內閣在星期二批准相關提案後，在23週前經歷流產的女性即將獲得五天有薪假。
-C1 P2 S1: As things stand, maternity leave kicks in only for losses at 23 weeks or later, leaving those who miscarry earlier without any specific statutory entitlement to leave.
-    zh: 就目前而言，產假只在23週或之後的流產才會生效，使更早流產的女性沒有任何專門的法定請假權利。
-C1 P2 S2: The reform is intended to plug that glaring gap.
-    zh: 這項改革旨在填補這個明顯的缺口。
-C1 P3 S1: Notably, the leave will apply regardless of how early in the pregnancy the loss occurs, although it must be certified by a doctor.
-    zh: 值得注意的是，無論流產發生在懷孕多早的階段，這項假期都適用，不過必須由醫生證明。
-C1 P3 S2: Even the earliest losses would therefore qualify.
-    zh: 因此，即使是最早期的流產也符合資格。
-C1 P4 S1: Partners, however, have been left out of the scheme for the time being.
-    zh: 然而，伴侶暫時被排除在這項制度之外。
-C1 P4 S2: The Government has characterised its stance as an 'incremental approach' to rolling out the new entitlement.
-    zh: 政府把自己的立場形容為推行這項新權利的「漸進式做法」。
-C1 P5 S1: The bill has been fast-tracked for priority drafting, and Enterprise Minister Peter Burke aims to have it introduced early in the new year.
-    zh: 這項法案已被快速列入優先起草，企業部長彼得·伯克的目標是在新年初提出。
-C1 P5 S2: Until then, women who miscarry early will remain without any guaranteed time off.
-    zh: 在那之前，早期流產的女性仍將沒有任何有保障的休假。
+C1 P1 S1: Taiwan's Central Weather Administration (CWA) issued a heavy rain advisory for the north coast on Friday, cautioning that localised cloudbursts were likely as the northeasterly monsoon intensified.
+    zh: 台灣中央氣象署星期五對北海岸發布大雨特報，提醒隨著東北季風增強，很可能出現局部豪大雨。
+C1 P1 S2: Keelung and New Taipei are expected to bear the brunt.
+    zh: 預計基隆和新北將首當其衝。
+C1 P2 S1: The advisory is triggered when rainfall is forecast to reach at least 80 millimetres over 24 hours or 40 millimetres within a single hour.
+    zh: 當預報雨量在24小時內至少達到80毫米，或單一小時內達到40毫米時，就會發布這項特報。
+C1 P2 S2: Showers will persist across northern and eastern Taiwan, while other regions should see cloudy to sunny conditions, with only isolated showers in central and southern mountain areas.
+    zh: 北台灣和東台灣將持續有陣雨，其他地區則多雲到晴，只有中南部山區有局部陣雨。
+C1 P3 S1: Temperatures in the north and northeast will remain cool through Saturday.
+    zh: 北部和東北部的氣溫到星期六都會維持偏涼。
+C1 P3 S2: According to independent meteorologist Wu Der-rong, the monsoon should ease slightly on Saturday, giving way to a brief dry spell and warmer easterly winds on Sunday.
+    zh: 根據獨立氣象專家吳德榮的說法，東北季風星期六應會稍微減弱，星期天轉為短暫的乾燥天氣，並吹較暖的東風。
+C1 P4 S1: The respite will be short-lived, however.
+    zh: 不過，這段喘息時間很短暫。
+C1 P4 S2: Wu expects the northeasterly flow to strengthen again on Monday and Tuesday, bringing renewed rain and a drop in temperatures to the north, and he described a recurring cycle of surges arriving roughly every three days.
+    zh: 吳德榮預計東北氣流星期一和星期二會再度增強，為北部再次帶來降雨和氣溫下降，他並形容這是大約每三天就出現一波的循環。
+C1 P5 S1: Residents of affected districts are advised to allow extra time for travel, steer clear of riverbanks and unstable slopes during intense downpours, and monitor the latest CWA bulletins.
+    zh: 受影響地區的居民被建議出門多預留時間，在強降雨期間避開河岸和不穩定的山坡，並留意氣象署的最新公告。
 
 ## level IELTS
-IELTS P1 S1: The Cabinet has approved proposals under which women who experience a miscarriage before 23 weeks of pregnancy would be entitled to five days of paid leave.
-    zh: 內閣已通過提案，根據提案，懷孕23週前流產的女性將有權享有五天有薪假。
-IELTS P2 S1: Under the existing framework, maternity leave is available only in cases of pregnancy loss at 23 weeks or later; consequently, women who miscarry earlier currently have no specific statutory entitlement to leave.
-    zh: 在現行制度下，產假只適用於23週或之後流產的情況；因此，更早流產的女性目前沒有專門的法定請假權利。
-IELTS P2 S2: The proposed legislation is therefore intended to address a significant deficiency in employment protection.
-    zh: 因此，這項擬議的立法旨在彌補就業保障上的重大缺陷。
-IELTS P3 S1: The entitlement would not be contingent upon the stage of pregnancy at which the loss occurs, although certification by a medical practitioner would be required.
-    zh: 這項權利不會取決於流產發生時的懷孕階段，但需要由醫師出具證明。
-IELTS P3 S2: Accordingly, losses occurring in the earliest weeks of pregnancy would also be covered.
-    zh: 因此，在懷孕最初幾週發生的流產也會受到保障。
-IELTS P4 S1: Nevertheless, the proposals do not at present extend to the woman's partner, which the Government has justified as an 'incremental approach' to implementing the new right.
-    zh: 然而，這些提案目前並未延伸到女性的伴侶，政府將此解釋為實施這項新權利的「漸進式做法」。
-IELTS P5 S1: The legislation has been approved for priority drafting, and the Minister for Enterprise, Peter Burke, anticipates that it will be introduced early next year.
-    zh: 這項立法已獲准優先起草，企業部長彼得·伯克預計將在明年初提出。
-IELTS P5 S2: Until its enactment, women who miscarry before 23 weeks will continue to lack a specific statutory right to leave.
-    zh: 在立法通過之前，23週前流產的女性仍將缺乏專門的法定請假權利。
+IELTS P1 S1: The Central Weather Administration (CWA) issued a heavy rain advisory for Taiwan's north coast on Friday, warning that intensifying northeasterly winds could unleash localised torrential downpours, with Keelung and New Taipei the most vulnerable areas.
+    zh: 中央氣象署星期五對台灣北海岸發布大雨特報，警告增強的東北風可能引發局部豪大雨，其中基隆和新北是最容易受影響的地區。
+IELTS P2 S1: The advisory threshold is met when rainfall is projected to reach at least 80 millimetres within 24 hours or 40 millimetres in a single hour.
+    zh: 當預估雨量在24小時內至少達到80毫米，或單一小時內達40毫米時，就達到這項特報的門檻。
+IELTS P2 S2: While showers are set to linger across the north and east, much of the rest of the island can anticipate cloudy to sunny skies, punctuated by isolated showers in the central and southern mountains.
+    zh: 雖然北部和東部的陣雨將持續不散，但島上其他大部分地區可望多雲到晴，中南部山區偶有局部陣雨。
+IELTS P3 S1: Temperatures in northern and northeastern Taiwan are forecast to remain subdued through Saturday.
+    zh: 預報指出，北台灣和東北部的氣溫到星期六都將偏低。
+IELTS P3 S2: Independent meteorologist Wu Der-rong predicted that the winds would abate slightly on Saturday, ushering in a brief interlude of dry, milder weather on Sunday.
+    zh: 獨立氣象專家吳德榮預測，星期六風勢將稍微減弱，星期天迎來短暫的乾燥、較溫和天氣。
+IELTS P4 S1: Any reprieve is likely to be fleeting, however, as a fresh northeasterly surge is expected on Monday and Tuesday, bringing renewed rain and cooler air to the north.
+    zh: 然而，任何喘息可能都很短暫，因為預計星期一和星期二會有新一波東北季風增強，為北部再度帶來降雨和較冷的空氣。
+IELTS P4 S2: Wu characterised the pattern as a recurring cycle, with surges arriving approximately every three days.
+    zh: 吳德榮形容這種模式是一種循環，大約每三天就有一波冷空氣增強。
+IELTS P5 S1: Residents in the affected districts are urged to exercise caution on slippery roads, avoid riverbanks and hillsides prone to landslides during intense rainfall, and consult the CWA's latest bulletins before setting out.
+    zh: 受影響地區的居民被呼籲在濕滑路面上小心行駛，強降雨期間避開河岸及容易坍方的山坡，並在出門前查看氣象署的最新公告。
 
-## reading questions (file reason/2026-12-09.json)
-Q1 [main]: What is the main idea of the passage?
-   A. Maternity leave will now be available for pregnancy loss at any stage, for both parents.
-   B. Women who miscarry after 23 weeks will lose their right to maternity leave.
-   C. The Cabinet has approved five days' paid leave for women who miscarry before 23 weeks, though the law is not yet in force and does not cover partners.  <- answer
-   D. Employers have agreed to give women five days' leave voluntarily until a law is passed.
-   explanation: The passage says the Cabinet "approved proposals" for "five days of paid leave" after a miscarriage "before 23 weeks", that the proposals "do not at present extend to the woman's partner", and that "Until its enactment" women will "continue to lack a specific statutory right to leave". Partners are excluded (A), nothing removes existing maternity leave after 23 weeks (B), and no voluntary employer scheme is mentioned (D).
-Q2 [infer]: What can be inferred from the Government's description of its policy as an 'incremental approach'?
-   A. The right to leave may be extended to partners at a later stage.  <- answer
-   B. The five days of leave will be increased gradually each year.
-   C. The leave will be introduced only for women in certain sectors first.
-   D. The Government intends to replace maternity leave with the new entitlement.
-   explanation: The exclusion of partners is justified as an "'incremental approach' to implementing the new right", and the proposals do not cover partners "at present", which suggests they could be included later. Nothing indicates yearly increases in the number of days (B), a sector-by-sector rollout (C) or the replacement of maternity leave (D).
-Q3 [purpose]: What is the main purpose of the second paragraph?
-   A. To describe how medical certificates will be issued.
-   B. To criticise the Government for delaying the legislation.
-   C. To explain when the Minister expects the law to be introduced.
-   D. To explain the gap in current employment protection that the proposal is meant to fill.  <- answer
-   explanation: The second paragraph states that maternity leave is "available only in cases of pregnancy loss at 23 weeks or later", so women who miscarry earlier "have no specific statutory entitlement to leave", and the legislation is "intended to address a significant deficiency in employment protection". Certification (A) and the timetable (C) appear in later paragraphs, and the paragraph does not criticise any delay (B).
-
-
-# 2026-12-09-4  (Ireland national)
-date: 2026-12-09 | rank: 4 | topic: 勞資 | main level: B2
-file: articles/2026-12-09-4.json
-
-## title
-Women Earn Almost €9,000 a Year Less Than Men, and the Gap Is Not Closing
-
-## summaries
-- summaryEn: Women in Ireland earn about €9,000 less than men each year, and this has not changed.
-- summaryZh: 女性年薪比男性少近九千歐元，差距未縮小
-- summaryJa: 女性の年収は男性より約9千ユーロ低く、格差は縮まっていない。
-- summaryKo: 여성은 남성보다 연간 약 9천 유로를 덜 벌며, 격차가 줄지 않고 있다.
-- summaryEs: Las mujeres ganan casi 9.000 euros al año menos que los hombres y la brecha no se reduce.
-- summaryHi: आयरलैंड में महिलाएँ पुरुषों से साल में लगभग €9,000 कम कमाती हैं, और यह अंतर कम नहीं हो रहा।
-
-## sources
-- RTÉ News: https://www.rte.ie/news/business/2026/1208/1602124-gender-pay-gap-report/
-
-## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
-
-## level A2
-A2 P1 S1: Women in Ireland earn almost €9,000 a year less than men, a new study says.
-    zh: 一項新研究說，愛爾蘭女性每年比男性少賺將近9,000歐元。
-A2 P2 S1: In 2025, a typical woman earned €41,765 a year.
-    zh: 在2025年，一般女性一年賺41,765歐元。
-A2 P2 S2: A typical man earned €50,520.
-    zh: 一般男性賺50,520歐元。
-A2 P2 S3: The gap is 17.3%.
-    zh: 差距是17.3%。
-A2 P2 S4: It has not changed since 2023.
-    zh: 這個差距從2023年以來就沒有改變。
-A2 P3 S1: Women do more of the lowest-paid jobs.
-    zh: 女性做比較多薪水最低的工作。
-A2 P3 S2: Only 40% of the best-paid jobs go to women.
-    zh: 薪水最高的工作只有40%由女性擔任。
-A2 P3 S3: In most companies, there are fewer women in top jobs.
-    zh: 在大多數公司裡，高層職位的女性比較少。
-A2 P4 S1: Big companies must share their pay gap numbers every year.
-    zh: 大公司每年都必須公布他們的薪資差距數字。
-A2 P4 S2: Companies with 50 or more workers must do this.
-    zh: 有50名以上員工的公司都必須這麼做。
-A2 P4 S3: The study used more than 4,000 of these reports.
-    zh: 這項研究使用了超過4,000份這樣的報告。
-A2 P5 S1: The EU has a new law to make pay more open.
-    zh: 歐盟有一項讓薪資更公開的新法律。
-A2 P5 S2: Ireland was late in bringing it in.
-    zh: 愛爾蘭太晚才實施它。
-A2 P5 S3: Twenty-one other EU countries were late too.
-    zh: 另外21個歐盟國家也遲到了。
-
-## level B1
-B1 P1 S1: Women in Ireland take home almost €9,000 less a year than men, according to a new study called State of Pay.
-    zh: 根據一項名為《薪資現況》的新研究，愛爾蘭女性每年的實得收入比男性少將近9,000歐元。
-B1 P2 S1: The study found that in 2025 the typical, or median, woman earned €41,765 a year, while the median man earned €50,520.
-    zh: 研究發現，2025年一般（中位數）女性一年賺41,765歐元，而中位數男性賺50,520歐元。
-B1 P2 S2: That is a gap of 17.3%, and it has not got smaller since 2023.
-    zh: 這是17.3%的差距，而且從2023年以來沒有縮小。
-B1 P3 S1: Women hold 51% of the lowest-paid jobs but only 40% of the best-paid jobs.
-    zh: 女性占薪水最低工作的51%，但只占薪水最高工作的40%。
-B1 P3 S2: In three out of four companies, women are not equally represented at the top.
-    zh: 在四分之三的公司裡，女性在高層的比例不平等。
-B1 P3 S3: This shows that many senior jobs still go mostly to men.
-    zh: 這顯示許多高階職位仍然大多由男性擔任。
-B1 P4 S1: The study used more than 4,000 reports from employers, collected by the website PayGap.ie, as well as official figures.
-    zh: 這項研究使用了網站PayGap.ie收集的4,000多份雇主報告，以及官方數據。
-B1 P4 S2: Reporting began in 2022, and now companies with 50 or more workers must publish their gender pay gap.
-    zh: 這項申報從2022年開始，現在有50名以上員工的公司都必須公布其性別薪資差距。
-B1 P4 S3: The deadline for this year's reports was the end of November.
-    zh: 今年報告的截止日期是11月底。
-B1 P5 S1: The EU has also passed a law to make pay more transparent.
-    zh: 歐盟也通過了一項讓薪資更透明的法律。
-B1 P5 S2: Ireland was one of 22 EU countries that missed the June 2026 deadline to put it into Irish law.
-    zh: 愛爾蘭是錯過2026年6月期限、未能將其納入本國法律的22個歐盟國家之一。
-
-## level B2
-B2 P1 S1: Women in Ireland take home €8,755 less a year than men, according to a new report that shows no progress on closing the gender pay gap.
-    zh: 一份新報告指出，愛爾蘭女性每年的實得收入比男性少8,755歐元，顯示縮小性別薪資差距毫無進展。
-B2 P2 S1: The State of Pay study by Close The Gap found that the median annual salary for women in 2025 was €41,765, compared with €50,520 for men.
-    zh: Close The Gap的《薪資現況》研究發現，2025年女性的年薪中位數是41,765歐元，男性則是50,520歐元。
-B2 P2 S2: The resulting gap of 17.3% has remained unchanged since 2023.
-    zh: 由此產生的17.3%差距自2023年以來維持不變。
-B2 P3 S1: The research also highlighted a lack of women in senior roles.
-    zh: 這項研究也凸顯了高階職位女性不足的問題。
-B2 P3 S2: Women make up 51% of workers in the lowest-paid quarter of jobs but just 40% in the highest-paid quarter, and they are under-represented at the top in three out of four organisations.
-    zh: 在薪資最低的四分之一工作中，女性占51%，但在薪資最高的四分之一中只占40%，而且在四分之三的機構中，女性在高層的比例偏低。
-B2 P4 S1: The findings are based on more than 4,000 gender pay gap reports gathered by PayGap.ie since mandatory reporting began in 2022, along with national earnings data from the Central Statistics Office.
-    zh: 這些發現根據的是PayGap.ie自2022年強制申報開始以來收集的4,000多份性別薪資差距報告，以及中央統計局的全國收入數據。
-B2 P4 S2: Employers with 50 or more staff had until the end of November to publish this year's figures.
-    zh: 員工50人以上的雇主必須在11月底前公布今年的數字。
-B2 P5 S1: Meanwhile, Ireland was one of 22 EU member states that failed to meet the June 2026 deadline to transpose the EU Pay Transparency Directive into national law.
-    zh: 與此同時，愛爾蘭是未能在2026年6月期限前將歐盟《薪資透明指令》轉化為國內法的22個歐盟成員國之一。
-
-## level C1
-C1 P1 S1: Women in Ireland pocket €8,755 a year less than their male counterparts, according to new research which suggests that efforts to narrow the gender pay gap have stalled.
-    zh: 新研究指出，愛爾蘭女性每年的收入比男性同儕少8,755歐元，顯示縮小性別薪資差距的努力已經停滯。
-C1 P2 S1: Close The Gap's State of Pay study puts the median female salary for 2025 at €41,765, against €50,520 for men.
-    zh: Close The Gap的《薪資現況》研究估計，2025年女性薪資中位數為41,765歐元，男性則為50,520歐元。
-C1 P2 S2: The resulting 17.3% disparity has not budged since 2023.
-    zh: 由此產生的17.3%差距自2023年以來紋風不動。
-C1 P3 S1: The data also lay bare a persistent dearth of women in senior positions.
-    zh: 數據也揭露了高階職位長期缺乏女性的情況。
-C1 P3 S2: Women account for 51% of the lowest-paid quarter of jobs yet a mere 40% of the top quarter, and they are under-represented in leadership at three in every four employers.
-    zh: 女性占薪資最低四分之一工作的51%，卻只占最高四分之一的40%，而且在每四個雇主中就有三個，女性在領導層的比例偏低。
-C1 P4 S1: The analysis draws on upwards of 4,000 reports compiled by PayGap.ie since disclosure became mandatory in 2022, supplemented by Central Statistics Office earnings data.
-    zh: 這項分析採用了PayGap.ie自2022年強制揭露以來彙整的4,000多份報告，並以中央統計局的收入數據作為補充。
-C1 P4 S2: Firms with a workforce of 50 or more were obliged to publish this year's figures by the end of November.
-    zh: 員工人數50人以上的公司必須在11月底前公布今年的數字。
-C1 P5 S1: Ireland, moreover, was among 22 EU member states that missed the June 2026 deadline for transposing the EU Pay Transparency Directive.
-    zh: 此外，愛爾蘭是錯過2026年6月轉化歐盟《薪資透明指令》期限的22個成員國之一。
-
-## level IELTS
-IELTS P1 S1: Recent research indicates that women in Ireland earn €8,755 less per year than men, suggesting that progress towards eliminating the gender pay gap has stagnated.
-    zh: 最新研究顯示，愛爾蘭女性每年比男性少賺8,755歐元，意味著消除性別薪資差距的進展已經停滯。
-IELTS P2 S1: According to the State of Pay study published by Close The Gap, the median annual salary for women in 2025 was €41,765, whereas the corresponding figure for men was €50,520.
-    zh: 根據Close The Gap發表的《薪資現況》研究，2025年女性的年薪中位數為41,765歐元，而男性的相應數字為50,520歐元。
-IELTS P2 S2: This disparity of 17.3% has remained constant since 2023.
-    zh: 這17.3%的差距自2023年以來一直維持不變。
-IELTS P3 S1: Furthermore, the study identified a substantial imbalance in the distribution of employment.
-    zh: 此外，研究發現就業分布存在相當大的失衡。
-IELTS P3 S2: Women constitute 51% of employees in the lowest-paid quartile of jobs, but only 40% of those in the highest-paid quartile, and they are under-represented in leadership positions at approximately three-quarters of employers.
-    zh: 女性占薪資最低四分位工作員工的51%，但只占最高四分位的40%，而且在大約四分之三的雇主中，女性在領導職位的比例偏低。
-IELTS P4 S1: The findings are derived from more than 4,000 reports compiled by PayGap.ie since mandatory reporting was introduced in 2022, in conjunction with national earnings statistics from the Central Statistics Office.
-    zh: 這些發現來自PayGap.ie自2022年實施強制申報以來彙整的4,000多份報告，並結合中央統計局的全國收入統計。
-IELTS P4 S2: Organisations with 50 or more employees were required to publish their figures by the end of November.
-    zh: 員工50人以上的機構必須在11月底前公布其數字。
-IELTS P5 S1: In addition, Ireland was one of 22 EU member states that failed to transpose the EU Pay Transparency Directive by the deadline of June 2026.
-    zh: 此外，愛爾蘭是未能在2026年6月期限前轉化歐盟《薪資透明指令》的22個歐盟成員國之一。
-
-## reading questions (file reason/2026-12-09.json)
-Q1 [main]: What is the main idea of the passage?
-   A. A new study finds that Irish women still earn substantially less than men and that the gap has not narrowed since 2023.  <- answer
-   B. Mandatory pay reporting has eliminated the gender pay gap in large Irish companies.
-   C. Women now make up most of the employees in the highest-paid jobs in Ireland.
-   D. Ireland was the only EU country to miss the deadline for the Pay Transparency Directive.
-   explanation: The passage reports that women earn "€8,755 less per year than men" and that the 17.3% gap "has remained constant since 2023", so progress "has stagnated". The gap has not been eliminated (B), women are "only 40%" of the highest-paid quartile (C), and Ireland was "one of 22 EU member states" to miss the deadline (D).
-Q2 [infer]: What can be inferred about Ireland and the EU Pay Transparency Directive?
-   A. Ireland has rejected the directive and will not apply it.
-   B. The directive was the reason mandatory reporting began in 2022.
-   C. Ireland had not completed the legal steps required by the directive when the deadline passed.  <- answer
-   D. Every other EU member state also failed to meet the deadline.
-   explanation: Ireland "failed to transpose the EU Pay Transparency Directive by the deadline of June 2026", meaning it had not turned the directive into national law in time. Missing a deadline is not the same as rejecting it (A), no link to the 2022 reporting rules is stated (B), and only 22 member states missed it, so not every other state did (D).
-Q3 [purpose]: Why does the writer mention that women are 51% of employees in the lowest-paid quartile but only 40% in the highest-paid quartile?
-   A. To show that women prefer lower-paid jobs.
-   B. To illustrate the imbalance in how jobs are distributed, which helps explain the pay gap.  <- answer
-   C. To prove that the median salary figures are inaccurate.
-   D. To argue that employers with fewer than 50 staff should report their figures.
-   explanation: The figures follow the statement that the study "identified a substantial imbalance in the distribution of employment": women are over-represented at the bottom and under-represented at the top, which illustrates one side of the earnings gap. The passage says nothing about women's preferences (A), does not question the medians (C), and the reporting threshold appears later without any such argument (D).
-
-
-# 2026-12-09-tw-1  (region TW)
-date: 2026-12-09 | rank: 1 | topic: 經濟 | main level: B2
-file: articles/2026-12-09-tw-1.json
-
-## title
-Taiwan's Prices Rise 2.53% as Inflation Stays Above Alert Line
-
-## summaries
-- summaryEn: Taiwan's consumer prices rose 2.53% in November, the seventh month in a row above the 2% alert line.
-- summaryZh: 11月CPI年增2.53%，連續7個月超過2%警戒線
-- summaryJa: 台湾の11月の消費者物価は前年比2.53%上昇、7カ月連続で警戒ラインの2%を超えた。
-- summaryKo: 대만 11월 소비자물가 2.53% 상승, 7개월 연속 2% 경계선 넘어.
-- summaryEs: La inflación de Taiwán subió al 2,53 % en noviembre, siete meses seguidos por encima del umbral del 2 %.
-- summaryHi: नवंबर में ताइवान की महंगाई 2.53% रही, लगातार सातवें महीने 2% की चेतावनी रेखा से ऊपर।
-
-## sources
-- Focus Taiwan: https://focustaiwan.tw/business/202612080026
-- BigGo Finance: https://finance.biggo.com/news/07c9a0ad-ff9c-495d-9b31-663135a54559
-
-## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
-
-## level A2
-A2 P1 S1: Things in Taiwan cost more this year.
-    zh: 今年台灣的東西變貴了。
-A2 P1 S2: In November, prices were 2.53% higher than one year ago.
-    zh: 11月的物價比一年前高了2.53%。
-A2 P1 S3: In October, they were 2.35% higher.
-    zh: 10月時則高了2.35%。
-A2 P2 S1: The central bank says 2% is a warning line.
-    zh: 央行說2%是一條警戒線。
-A2 P2 S2: Prices have been above this line for seven months now.
-    zh: 物價已經連續七個月高於這條線。
-A2 P3 S1: Some things went up a lot.
-    zh: 有些東西漲了很多。
-A2 P3 S2: Plane tickets cost 14% more.
-    zh: 機票貴了14%。
-A2 P3 S3: Petrol and other fuel also cost 14% more.
-    zh: 汽油和其他燃料也貴了14%。
-A2 P3 S4: Eggs and vegetables cost more too.
-    zh: 雞蛋和蔬菜也變貴了。
-A2 P4 S1: Eating out is more expensive.
-    zh: 外食更貴了。
-A2 P4 S2: Meals in restaurants cost 3.16% more than last year.
-    zh: 餐廳的餐點比去年貴了3.16%。
-A2 P4 S3: Beef and oil are more expensive, and restaurants cannot find enough workers.
-    zh: 牛肉和油變貴了，餐廳也找不到足夠的員工。
-A2 P5 S1: The government thinks prices in December will be about the same.
-    zh: 政府認為12月的物價會差不多。
-A2 P5 S2: Some banks think the central bank may make interest rates higher next week.
-    zh: 有些銀行認為央行下週可能會升息。
-
-## level B1
-B1 P1 S1: Prices in Taiwan rose 2.53% in November compared with a year earlier, according to government figures released on Tuesday.
-    zh: 根據政府週二公布的數字，台灣11月物價比一年前上漲2.53%。
-B1 P1 S2: This was higher than October's increase of 2.35%.
-    zh: 這比10月2.35%的漲幅還高。
-B1 P2 S1: The central bank treats 2% as an alert line for inflation.
-    zh: 央行把2%視為通膨警戒線。
-B1 P2 S2: November was the seventh month in a row above that level.
-    zh: 11月是連續第七個月高於這個水準。
-B1 P2 S3: Core prices, which leave out fruit, vegetables and energy, also rose 2.31%.
-    zh: 不含蔬果和能源的核心物價也上漲了2.31%。
-B1 P3 S1: Transport was one of the biggest reasons.
-    zh: 交通是最主要的原因之一。
-B1 P3 S2: Fuel prices jumped about 14%, and airline tickets rose 14.34%, the fastest increase in five years.
-    zh: 燃料價格大漲約14%，機票上漲14.34%，是五年來最大漲幅。
-B1 P3 S3: Food prices went up 2.48%, with eggs and vegetables among the items that cost more.
-    zh: 食物價格上漲2.48%，雞蛋和蔬菜都是變貴的項目。
-B1 P4 S1: Eating out also became more expensive.
-    zh: 外食也變得更貴。
-B1 P4 S2: Restaurant meals rose 3.16%, the sixth month in a row above 3%.
-    zh: 餐廳餐點上漲3.16%，連續第六個月超過3%。
-B1 P4 S3: Officials said beef and cooking oil prices were higher, and many restaurants are short of staff.
-    zh: 官員表示，牛肉和食用油價格上漲，而且許多餐廳缺人手。
-B1 P5 S1: A statistics official said December prices should rise at a similar, mild pace.
-    zh: 一位統計官員說，12月物價應會以相近的溫和速度上漲。
-B1 P5 S2: Several financial companies expect the central bank to raise interest rates at its meeting next week.
-    zh: 幾家金融公司預期央行會在下週的會議上升息。
-
-## level B2
-B2 P1 S1: Taiwan's consumer price index rose 2.53% year on year in November, up from 2.35% in October, the statistics agency said on Tuesday.
-    zh: 主計總處週二表示，台灣11月消費者物價指數年增2.53%，高於10月的2.35%。
-B2 P1 S2: It was the seventh straight month that inflation stayed above the 2% level the central bank regards as an alert line.
-    zh: 這是通膨連續第七個月高於央行視為警戒線的2%。
-B2 P2 S1: Core inflation, which strips out fruit, vegetables and energy, came in at 2.31%, suggesting that price pressure is spreading beyond a few volatile items.
-    zh: 剔除蔬果和能源的核心通膨為2.31%，顯示物價壓力正擴散到少數波動項目之外。
-B2 P2 S2: From January to November, prices rose 2.04% on average.
-    zh: 1至11月物價平均上漲2.04%。
-B2 P3 S1: Transport and communication costs were the main driver, climbing 4.68%.
-    zh: 交通及通訊費用是主要推手，上漲4.68%。
-B2 P3 S2: Fuel prices rose about 14% and airline tickets 14.34%, the sharpest jump in five years, as fuel surcharges and airport fees went up.
-    zh: 由於燃油附加費和機場費用調漲，燃料價格上漲約14%，機票上漲14.34%，為五年來最大漲幅。
-B2 P3 S3: Food rose 2.48%, led by eggs, vegetables and fish.
-    zh: 食物上漲2.48%，以雞蛋、蔬菜和魚類領漲。
-B2 P4 S1: Dining out rose 3.16%, staying above 3% for a sixth month.
-    zh: 外食上漲3.16%，連續第六個月高於3%。
-B2 P4 S2: Officials pointed to more expensive beef and cooking oil, as well as labour shortages, and said some food sellers have already announced price rises for December.
-    zh: 官員指出牛肉和食用油變貴，加上缺工，並表示部分食品業者已宣布12月漲價。
-B2 P5 S1: Tsai Hsiu-hui of the statistics agency said December inflation should be little changed and described the pace as mild.
-    zh: 主計總處的蔡秀慧表示，12月通膨應變化不大，並形容漲勢溫和。
-B2 P5 S2: However, producer prices jumped more than 20%, and several financial groups now expect the central bank to raise interest rates next week.
-    zh: 不過，躉售物價大漲超過20%，數家金融集團現在預期央行下週將升息。
-
-## level C1
-C1 P1 S1: Taiwan's consumer prices climbed 2.53% year on year in November, accelerating from 2.35% in October and marking the seventh consecutive month above the 2% threshold that policymakers treat as an inflation warning sign, according to data released on Tuesday.
-    zh: 根據週二公布的數據，台灣11月消費者物價年增2.53%，較10月的2.35%加速，連續第七個月高於決策者視為通膨警訊的2%門檻。
-C1 P2 S1: Perhaps more telling was core inflation, which excludes fruit, vegetables and energy.
-    zh: 或許更能說明問題的是排除蔬果與能源的核心通膨。
-C1 P2 S2: It reached 2.31%, indicating that rising costs are no longer confined to a handful of volatile goods.
-    zh: 它達到2.31%，顯示成本上漲已不再侷限於少數波動大的商品。
-C1 P2 S3: Over the first eleven months, headline inflation averaged 2.04%.
-    zh: 前十一個月整體通膨平均為2.04%。
-C1 P3 S1: Transport and communication led the increase at 4.68%.
-    zh: 交通及通訊以4.68%的漲幅居首。
-C1 P3 S2: Fuel was up roughly 14%, while airfares surged 14.34%, their steepest rise in five years, reflecting higher fuel surcharges and airport fees.
-    zh: 燃料上漲約14%，機票飆漲14.34%，為五年來最陡的漲幅，反映燃油附加費與機場費用提高。
-C1 P3 S3: Food prices rose 2.48%, driven by eggs, vegetables and seafood.
-    zh: 食物價格上漲2.48%，主要受雞蛋、蔬菜和海鮮帶動。
-C1 P4 S1: Restaurant prices offered little relief, rising 3.16% and remaining above 3% for a sixth straight month.
-    zh: 餐廳價格也未見緩解，上漲3.16%，連續第六個月維持在3%以上。
-C1 P4 S2: Officials attributed this to pricier beef and cooking oil and persistent labour shortages, adding that some vendors have already flagged further increases in December.
-    zh: 官員將此歸因於牛肉和食用油變貴以及持續缺工，並補充說部分攤商已預告12月將再漲價。
-C1 P5 S1: Statistics official Tsai Hsiu-hui insisted that the pace remains mild and forecast little change in December.
-    zh: 統計官員蔡秀慧堅稱漲速仍屬溫和，並預測12月變化不大。
-C1 P5 S2: Yet with producer prices soaring more than 20%, several financial holding companies are betting that the central bank will raise interest rates at its quarterly meeting next week.
-    zh: 然而，在躉售物價飆漲超過20%之下，數家金融控股公司押注央行將在下週的季會上升息。
-
-## level IELTS
-IELTS P1 S1: Official figures published on Tuesday show that Taiwan's consumer price index rose by 2.53% year on year in November, up from 2.35% the previous month.
-    zh: 週二公布的官方數據顯示，台灣11月消費者物價指數年增2.53%，高於上個月的2.35%。
-IELTS P1 S2: This marks the seventh successive month in which inflation has exceeded the 2% benchmark that the authorities regard as an alert threshold.
-    zh: 這是通膨連續第七個月超過當局視為警戒門檻的2%基準。
-IELTS P2 S1: Arguably the more significant indicator is core inflation, which disregards fruit, vegetables and energy because their prices tend to fluctuate.
-    zh: 可以說更重要的指標是核心通膨，它因蔬果和能源價格容易波動而將其排除。
-IELTS P2 S2: This measure stood at 2.31%, implying that upward pressure on prices has become more widespread across the economy.
-    zh: 這項指標為2.31%，意味著物價上漲壓力已在整體經濟中更為普遍。
-IELTS P3 S1: The largest contribution came from transport and communication, which rose by 4.68%.
-    zh: 最大的貢獻來自交通及通訊，上漲了4.68%。
-IELTS P3 S2: Fuel costs increased by approximately 14%, and airfares rose by 14.34%, the most substantial increase in five years, owing to higher fuel surcharges and airport charges.
-    zh: 由於燃油附加費和機場收費提高，燃料成本上漲約14%，機票上漲14.34%，為五年來最大漲幅。
-IELTS P3 S3: Food prices went up by 2.48%, with eggs, vegetables and seafood all more expensive.
-    zh: 食物價格上漲2.48%，雞蛋、蔬菜和海鮮都變貴了。
-IELTS P4 S1: Eating out has become noticeably more costly, with restaurant prices up 3.16% and above 3% for six consecutive months.
-    zh: 外食明顯變得更貴，餐廳價格上漲3.16%，已連續六個月超過3%。
-IELTS P4 S2: Officials cited rising beef and cooking oil prices together with a shortage of workers, and noted that some vendors intend to raise prices again in December.
-    zh: 官員舉出牛肉和食用油價格上漲以及人手短缺為原因，並指出部分攤商打算在12月再次漲價。
-IELTS P5 S1: Although statistics official Tsai Hsiu-hui characterised the pace as moderate and expects little change in December, producer prices have soared by over 20%.
-    zh: 雖然統計官員蔡秀慧形容漲速溫和，並預期12月變化不大，但躉售物價已飆漲逾20%。
-IELTS P5 S2: Consequently, several financial institutions anticipate that the central bank will raise interest rates at its quarterly meeting next week.
-    zh: 因此，數家金融機構預期央行將在下週的季會上升息。
-
-
-# 2026-12-09-tw-2  (region TW)
-date: 2026-12-09 | rank: 2 | topic: 政治 | main level: B2
-file: articles/2026-12-09-tw-2.json
-
-## title
-KMT Blocks Bill on Lawmakers' Trips to China After Beijing Trip Row
-
-## summaries
-- summaryEn: After Chen Yu-jen's disputed trip to Beijing, the KMT again blocked a bill requiring lawmakers to get permission to visit China.
-- summaryZh: 陳玉珍訪中引爭議，國民黨再擋立委赴中須許可修法
-- summaryJa: 陳玉珍氏の訪中が波紋、国民党が立法委員の訪中に許可を求める法改正案を再び阻止。
-- summaryKo: 천위전 의원 방중 논란 속 국민당, 의원 방중 허가제 법안 또 저지.
-- summaryEs: Tras el polémico viaje de Chen Yu-jen, el KMT vuelve a bloquear la ley sobre viajes de legisladores a China.
-- summaryHi: चेन यू-जेन की विवादित चीन यात्रा के बाद KMT ने सांसदों की चीन यात्रा पर नियम वाला विधेयक फिर रोका।
-
-## sources
-- Taipei Times (via Liberty Times): https://news.ltn.com.tw/news/focus/breakingnews/5667093
-- Taipei Times: https://www.taipeitimes.com/News/front/archives/2026/12/02/2003868725
-
-## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
-
-## level A2
-A2 P1 S1: In Taiwan, some leaders must ask the government before they go to China.
-    zh: 在台灣，有些首長去中國前必須先問政府。
-A2 P1 S2: Mayors must ask.
-    zh: 市長必須申請。
-A2 P1 S3: But lawmakers do not need to ask.
-    zh: 但立法委員不需要申請。
-A2 P2 S1: Chen Yu-jen is a lawmaker from the KMT party.
-    zh: 陳玉珍是國民黨的立委。
-A2 P2 S2: She will soon be the leader of Kinmen, a group of islands near China.
-    zh: 她即將成為金門的首長，金門是靠近中國的一群島嶼。
-A2 P2 S3: After the elections on November 28, she went to Beijing.
-    zh: 11月28日選舉後，她去了北京。
-A2 P2 S4: There, she met Song Tao, a top Chinese official for Taiwan.
-    zh: 在那裡，她見了中國負責台灣事務的高層官員宋濤。
-A2 P3 S1: Many people did not like this trip.
-    zh: 很多人不喜歡這次訪問。
-A2 P3 S2: The DPP party wants a new law.
-    zh: 民進黨想要一條新法律。
-A2 P3 S3: Under this law, lawmakers and local council members must ask before they visit China.
-    zh: 根據這條法律，立委和地方議員去中國前必須先申請。
-A2 P3 S4: They must also report meetings with Chinese officials.
-    zh: 他們也必須申報和中國官員的會面。
-A2 P4 S1: On Tuesday, KMT lawmakers stopped the plan.
-    zh: 週二，國民黨立委擋下了這個提案。
-A2 P4 S2: They won a vote 9 to 8 in a committee.
-    zh: 他們在一個委員會以9比8贏得表決。
-A2 P4 S3: So the plan cannot go to the full parliament now.
-    zh: 所以這個提案現在無法送到立法院院會。
-A2 P5 S1: The KMT has stopped plans like this many times before.
-    zh: 國民黨以前已經擋下這類提案很多次。
-
-## level B1
-B1 P1 S1: Taiwan's opposition KMT has again blocked a plan that would make lawmakers ask for permission before visiting China.
-    zh: 台灣在野的國民黨再次擋下一項要求立委訪中前須申請許可的提案。
-B1 P1 S2: The decision came a week after a KMT lawmaker made a controversial trip to Beijing.
-    zh: 這項決定發生在一位國民黨立委爭議性地訪問北京一週後。
-B1 P2 S1: Chen Yu-jen, who will soon become the head of Kinmen County, travelled to Beijing two days after the November 28 local elections.
-    zh: 即將成為金門縣長的陳玉珍，在11月28日地方選舉兩天後前往北京。
-B1 P2 S2: She went with a KMT vice chairman and met Song Tao, the head of China's Taiwan Affairs Office.
-    zh: 她與一位國民黨副主席同行，並會見中國國台辦主任宋濤。
-B1 P2 S3: She says she asked for more Chinese tourists to visit Kinmen.
-    zh: 她說她爭取更多中國遊客到金門。
-B1 P3 S1: Under current rules, mayors and county heads need permission to visit China, but lawmakers do not.
-    zh: 根據現行規定，市長和縣長訪中需要許可，但立委不用。
-B1 P3 S2: Chen had not yet started her new job, so she did not need approval.
-    zh: 陳玉珍還沒上任，所以不需要核准。
-B1 P4 S1: DPP lawmaker Puma Shen wants to change the law.
-    zh: 民進黨立委沈伯洋想修改法律。
-B1 P4 S2: His plan would cover lawmakers and local council members.
-    zh: 他的提案將涵蓋立委和地方議員。
-B1 P4 S3: Officials would have to report contact with Chinese officials or face up to three years in prison.
-    zh: 官員必須申報與中國官員的接觸，否則最高可處三年徒刑。
-B1 P5 S1: On Tuesday, KMT members of a key committee kept the plan off the agenda in a 9 to 8 vote.
-    zh: 週二，國民黨在一個關鍵委員會的成員以9比8的表決結果，讓提案無法排入議程。
-B1 P5 S2: The party has blocked similar plans more than 1,200 times.
-    zh: 該黨已擋下類似提案超過1,200次。
-
-## level B2
-B2 P1 S1: Taiwan's main opposition party, the Kuomintang (KMT), has once again blocked a bill that would require lawmakers to get government approval before travelling to China, just days after one of its legislators sparked controversy with a trip to Beijing.
-    zh: 台灣最大在野黨國民黨再次擋下一項要求立委赴中國前須取得政府核准的法案，就在幾天前，該黨一名立委才因訪問北京引發爭議。
-B2 P2 S1: Chen Yu-jen, a KMT lawmaker who is about to take office as Kinmen County commissioner, visited Beijing two days after the November 28 local elections.
-    zh: 即將就任金門縣長的國民黨立委陳玉珍，在11月28日地方選舉兩天後訪問北京。
-B2 P2 S2: Accompanied by KMT Vice Chairman Chang Jung-kung, she met Song Tao, director of China's Taiwan Affairs Office.
-    zh: 她在國民黨副主席張榮恭陪同下，會見中國國台辦主任宋濤。
-B2 P2 S3: Chen said she raised issues such as attracting more Chinese tourists and exporting Kinmen products.
-    zh: 陳玉珍說，她提出了吸引更多中國遊客及出口金門產品等議題。
-B2 P3 S1: Under current law, mayors and county commissioners must seek permission before visiting China, but legislators are exempt.
-    zh: 依現行法律，市長和縣長訪中前須申請許可，但立委不受此限。
-B2 P3 S2: Because Chen had not yet been sworn in, the Mainland Affairs Council said she did not need approval, although it urged people to consider national security.
-    zh: 由於陳玉珍尚未宣誓就職，陸委會表示她不需核准，但呼籲民眾考量國家安全。
-B2 P4 S1: DPP legislator Puma Shen has proposed amendments that would extend the rule to lawmakers and local councillors.
-    zh: 民進黨立委沈伯洋提出修正案，將此規定擴及立委和地方議員。
-B2 P4 S2: Officials would also have to report contact with Chinese government, military or Communist Party members, or face up to three years in prison and fines of up to NT$10 million.
-    zh: 官員也必須申報與中國政府、軍方或共產黨成員的接觸，否則最高可處三年徒刑及最高新台幣1千萬元罰金。
-B2 P5 S1: On Tuesday, KMT members of the legislature's Procedure Committee kept the bill off the agenda by nine votes to eight.
-    zh: 週二，國民黨在立法院程序委員會的成員以9票對8票，讓法案無法排入議程。
-B2 P5 S2: Shen's proposal has now been blocked 154 times.
-    zh: 沈伯洋的提案至今已被擋下154次。
-
-## level C1
-C1 P1 S1: The Kuomintang has once again thwarted legislation that would oblige Taiwanese lawmakers to obtain government permission before visiting China, a move that comes amid lingering criticism of a KMT legislator's recent meeting with Beijing's top official for Taiwan affairs.
-    zh: 國民黨再次阻撓一項要求台灣立委訪中前須取得政府許可的立法，而外界對一名國民黨立委近期會見北京對台事務最高官員的批評仍未平息。
-C1 P2 S1: Chen Yu-jen, who is poised to become Kinmen County commissioner, travelled to Beijing just two days after the November 28 local elections.
-    zh: 即將出任金門縣長的陳玉珍，在11月28日地方選舉僅兩天後便前往北京。
-C1 P2 S2: Alongside KMT Vice Chairman Chang Jung-kung, she met Song Tao, head of the Taiwan Affairs Office, and said she pressed for more Chinese tourism to Kinmen and new export opportunities for local products.
-    zh: 她與國民黨副主席張榮恭一同會見國台辦主任宋濤，並表示她力爭更多中國遊客赴金門以及當地產品的新出口機會。
-C1 P3 S1: The trip exposed a gap in the rules.
-    zh: 這次訪問暴露了規定上的漏洞。
-C1 P3 S2: Mayors and county commissioners require approval for such visits, but legislators do not, and since Chen had not yet been sworn in, the Mainland Affairs Council conceded that no permission was needed.
-    zh: 市長和縣長進行這類訪問需要核准，但立委不需要；而由於陳玉珍尚未宣誓就職，陸委會也承認她無須許可。
-C1 P3 S3: Officials nonetheless urged those involved in cross-strait exchanges to weigh national security and public sentiment.
-    zh: 官員仍呼籲參與兩岸交流者權衡國家安全與民意。
-C1 P4 S1: Amendments drafted by DPP lawmaker Puma Shen would close that gap by covering legislators and local councillors.
-    zh: 民進黨立委沈伯洋草擬的修正案將把立委和地方議員納入規範，以填補這個漏洞。
-C1 P4 S2: They would also compel officials to disclose contact with Chinese government, military or party figures, with violations punishable by up to three years in prison and fines of up to NT$10 million.
-    zh: 修正案也將強制官員揭露與中國政府、軍方或黨方人士的接觸，違者最高可處三年徒刑及新台幣1千萬元罰金。
-C1 P5 S1: On Tuesday, however, KMT members of the Procedure Committee kept the bill off the agenda by a narrow nine-to-eight vote, the 154th time Shen's proposal has been sidelined.
-    zh: 然而週二，國民黨的程序委員會成員以9比8的些微差距讓法案無法排入議程，這已是沈伯洋的提案第154次遭擱置。
-
-## level IELTS
-IELTS P1 S1: The opposition Kuomintang has once again blocked a bill requiring lawmakers to seek official approval before travelling to China from reaching the floor of Taiwan's legislature.
-    zh: 在野的國民黨再次阻止一項法案進入台灣立法院院會，該法案要求立委赴中國前須尋求官方核准。
-IELTS P1 S2: The decision follows widespread criticism of a KMT legislator who met Beijing's senior official responsible for Taiwan policy.
-    zh: 此決定是在一名國民黨立委會見北京負責對台政策的高層官員、遭到廣泛批評之後作出的。
-IELTS P2 S1: Chen Yu-jen, who is due to take office as Kinmen County commissioner, visited Beijing two days after the local elections on November 28.
-    zh: 預定就任金門縣長的陳玉珍，在11月28日地方選舉兩天後訪問北京。
-IELTS P2 S2: Together with KMT Vice Chairman Chang Jung-kung, she held talks with Song Tao, director of the Taiwan Affairs Office, during which she reportedly requested more Chinese tourists for Kinmen and greater access for local exports.
-    zh: 她與國民黨副主席張榮恭一同和國台辦主任宋濤會談，據報導她在會中要求讓更多中國遊客赴金門，並擴大當地產品的出口管道。
-IELTS P3 S1: Critics argue that the visit highlighted an inconsistency in the current regulations.
-    zh: 批評者認為，這次訪問凸顯了現行法規的不一致。
-IELTS P3 S2: Whereas mayors and county commissioners are obliged to apply for permission, legislators are exempt, and because Chen had not yet been sworn in, the Mainland Affairs Council acknowledged that she required no authorisation.
-    zh: 市長和縣長有義務申請許可，立委卻獲得豁免；而由於陳玉珍尚未宣誓就職，陸委會也承認她不需任何授權。
-IELTS P4 S1: Under amendments proposed by DPP legislator Puma Shen, the requirement would be extended to lawmakers and local councillors.
-    zh: 根據民進黨立委沈伯洋提出的修正案，這項規定將擴及立委和地方議員。
-IELTS P4 S2: Furthermore, officials would be required to report any contact with members of the Chinese government, military or Communist Party, with offenders facing up to three years in prison and fines of up to NT$10 million.
-    zh: 此外，官員將被要求申報與中國政府、軍方或共產黨成員的任何接觸，違者最高可處三年徒刑及新台幣1千萬元罰金。
-IELTS P5 S1: Nevertheless, KMT members of the Procedure Committee voted nine to eight on Tuesday to exclude the bill from the agenda, meaning it has now been blocked on 154 occasions.
-    zh: 儘管如此，國民黨的程序委員會成員週二以9比8表決將該法案排除於議程之外，這表示它至今已被阻擋154次。
-
-
-# 2026-12-09-tw-3  (region TW)
-date: 2026-12-09 | rank: 3 | topic: 環境 | main level: B2
-file: articles/2026-12-09-tw-3.json
-
-## title
-Cold Front Brings Rain and Strong Winds to Taiwan
-
-## summaries
-- summaryEn: ⚠️ A cold front brings a strong-wind advisory for five areas and possible heavy local rain in the north and Yilan.
-- summaryZh: ⚠️ 鋒面報到！中彰雲澎馬強風特報，北部及宜蘭防局部大雨
-- summaryJa: ⚠️ 前線通過、中部など5地域に陸上強風特報。北部と宜蘭は局地的な大雨に注意。
-- summaryKo: ⚠️ 한랭전선 통과, 5개 지역 강풍 특보…북부·이란 국지성 폭우 주의.
-- summaryEs: ⚠️ Llega un frente frío: aviso de vientos fuertes en cinco zonas y posibles lluvias intensas en el norte y Yilan.
-- summaryHi: ⚠️ ठंडा मोर्चा आया: पाँच इलाकों में तेज़ हवा की चेतावनी, उत्तर और यीलान में भारी बारिश संभव।
-
-## sources
-- yam News: https://n.yam.com/Article/20261209817387
-- Newtalk: https://newtalk.tw/news/view/2026-12-09/1075997
-
-## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
-
-## level A2
-A2 P1 S1: The weather in Taiwan is changing.
-    zh: 台灣的天氣正在改變。
-A2 P1 S2: A cold front came to the north on Wednesday.
-    zh: 週三有一道冷鋒來到北部。
-A2 P1 S3: It is bringing rain, wind and cooler air.
-    zh: 它帶來雨、風和較冷的空氣。
-A2 P2 S1: The weather office has a strong wind warning.
-    zh: 氣象署發布了強風特報。
-A2 P2 S2: It is for parts of Taichung, Changhua, Yunlin, Penghu and Matsu.
-    zh: 範圍是台中、彰化、雲林、澎湖和馬祖的部分地區。
-A2 P2 S3: The warning lasts until 11 at night.
-    zh: 特報持續到晚上11點。
-A2 P2 S4: The wind is also strong at sea in the north.
-    zh: 北部海上的風也很強。
-A2 P3 S1: There may be heavy rain in some places.
-    zh: 有些地方可能下大雨。
-A2 P3 S2: These are the coast near Keelung, the mountains around Taipei, and Yilan.
-    zh: 包括基隆附近的海岸、台北周圍的山區和宜蘭。
-A2 P3 S3: In Keelung, the chance of rain is 90%.
-    zh: 基隆的降雨機率是90%。
-A2 P4 S1: It will be colder.
-    zh: 天氣會變冷。
-A2 P4 S2: On Thursday, Taipei will be only 20 or 21 degrees.
-    zh: 週四台北只有20到21度。
-A2 P4 S3: Next Monday it may be 16 degrees.
-    zh: 下週一可能只有16度。
-A2 P5 S1: Take a jacket and an umbrella.
-    zh: 帶件外套和雨傘。
-A2 P5 S2: Be careful on bridges and near the sea, because strong wind can push cars and bikes.
-    zh: 在橋上和海邊要小心，因為強風會吹動汽車和自行車。
-A2 P5 S3: Check the news before you travel by boat.
-    zh: 搭船前先看新聞。
-
-## level B1
-B1 P1 S1: A cold front reached northern Taiwan on Wednesday, ending a spell of warm weather and bringing rain, strong winds and cooler temperatures.
-    zh: 週三一道冷鋒抵達北台灣，結束了一段溫暖天氣，帶來雨、強風和較低的氣溫。
-B1 P1 S2: The northeast monsoon is expected to keep the north wet and cool for several days.
-    zh: 預計東北季風將讓北部連續數天濕涼。
-B1 P2 S1: The Central Weather Administration issued a strong wind advisory at 4:29 a.m.
-    zh: 中央氣象署在清晨4點29分發布強風特報。
-B1 P2 S2: It covers parts of Taichung, Changhua, Yunlin, Penghu and Matsu, where average winds may reach force 6 and gusts force 8, and it lasts until 11 p.m.
-    zh: 範圍包括台中、彰化、雲林、澎湖和馬祖的部分地區，平均風力可達6級、陣風8級，特報持續到晚上11點。
-B1 P2 S3: Winds are also strong over the sea north of Taiwan.
-    zh: 台灣北方海面的風也很強。
-B1 P3 S1: Heavier rain is possible on the Keelung coast, in the mountains around Taipei and in Yilan.
-    zh: 基隆沿海、大台北山區和宜蘭可能有較大雨勢。
-B1 P3 S2: Keelung has a 90% chance of rain during the day, and rain may spread to the east tonight.
-    zh: 基隆白天降雨機率為90%，今晚雨區可能擴及東部。
-B1 P4 S1: Temperatures are falling.
-    zh: 氣溫正在下降。
-B1 P4 S2: Highs in the north are about 23 to 25 degrees today, but on Thursday Taipei may only reach 20 or 21 degrees.
-    zh: 今天北部高溫約23到25度，但週四台北可能只有20或21度。
-B1 P4 S3: Lows could drop to about 16 degrees next Monday.
-    zh: 下週一低溫可能降到約16度。
-B1 P5 S1: People should carry a jacket and rain gear.
-    zh: 民眾應攜帶外套和雨具。
-B1 P5 S2: Drivers and cyclists should watch out for sudden side winds on bridges, open roads and near the coast, and ferry passengers should check for changes.
-    zh: 駕駛和自行車騎士在橋上、空曠道路及沿海應注意突然的側風，搭渡輪的旅客應留意班次異動。
-
-## level B2
-B2 P1 S1: A cold front swept into northern Taiwan on Wednesday, bringing an end to unusually warm weather.
-    zh: 週三一道冷鋒橫掃北台灣，結束了異常溫暖的天氣。
-B2 P1 S2: Rain, strong winds and a drop in temperature are expected, and a strengthening northeast monsoon should keep the north damp and chilly for several days.
-    zh: 預計將有雨、強風和氣溫下降，增強的東北季風應會讓北部連續數天濕冷。
-B2 P2 S1: The Central Weather Administration issued a land strong wind advisory early on Wednesday for parts of Taichung, Changhua, Yunlin, Penghu and Matsu, where average winds could reach force 6 with gusts of force 8 or more.
-    zh: 中央氣象署週三清晨針對台中、彰化、雲林、澎湖和馬祖部分地區發布陸上強風特報，平均風力可能達6級，陣風8級以上。
-B2 P2 S2: The advisory runs until 11 p.m.
-    zh: 特報持續到晚上11點。
-B2 P2 S3: A marine wind warning is also in place for waters off northern Taiwan, with gusts of up to force 10 near thunderstorms.
-    zh: 台灣北部海面也有海上強風特報，雷雨區陣風最高可達10級。
-B2 P3 S1: Localised heavy rain is possible along the Keelung coast, in the mountains around Taipei and in Yilan.
-    zh: 基隆沿海、大台北山區和宜蘭可能有局部大雨。
-B2 P3 S2: Keelung faces a 90% chance of rain today, and heavier showers may reach the east, including Hualien and Taitung tonight.
-    zh: 基隆今天降雨機率90%，今晚較大陣雨可能擴及東部，包括花蓮和台東。
-B2 P4 S1: Temperatures are sliding.
-    zh: 氣溫正在下滑。
-B2 P4 S2: Northern highs of 23 to 25 degrees today will fall to around 20 or 21 degrees in Taipei on Thursday, and lows could dip to about 16 degrees by next Monday.
-    zh: 北部今天高溫23到25度，週四台北將降到約20或21度，到下週一低溫可能降到約16度。
-B2 P5 S1: Forecasters advise commuters to bring a jacket and rain gear.
-    zh: 預報員建議通勤族攜帶外套和雨具。
-B2 P5 S2: Drivers, cyclists and scooter riders should be careful of sudden crosswinds on bridges, coastal roads and open highways, while anyone travelling by ferry should check for delays.
-    zh: 汽車駕駛、自行車騎士和機車騎士在橋樑、沿海道路和空曠公路上應小心突然的側風，搭渡輪者應留意延誤。
-
-## level C1
-C1 P1 S1: A cold front pushed into northern Taiwan on Wednesday, abruptly ending a stretch of unseasonably warm weather.
-    zh: 週三一道冷鋒推進北台灣，驟然結束了一段反常的溫暖天氣。
-C1 P1 S2: The front is bringing rain, gusty winds and falling temperatures, and an intensifying northeast monsoon is set to keep the north damp and chilly for the rest of the week and beyond.
-    zh: 鋒面帶來降雨、陣風和氣溫下降，而增強中的東北季風將讓北部在本週剩餘時間及之後持續濕冷。
-C1 P2 S1: The Central Weather Administration issued a land strong wind advisory before dawn covering parts of Taichung, Changhua, Yunlin, Penghu and Matsu, where sustained winds may reach force 6 and gusts force 8 or above until 11 p.m.
-    zh: 中央氣象署在天亮前發布陸上強風特報，涵蓋台中、彰化、雲林、澎湖和馬祖部分地區，直到晚上11點平均風力可能達6級、陣風8級以上。
-C1 P2 S2: Mariners face similar conditions off the north coast, with gusts of up to force 10 possible in thunderstorms.
-    zh: 北部沿海的海上也有類似狀況，雷雨中陣風最高可能達10級。
-C1 P3 S1: Forecasters also warn of localised downpours along the Keelung coast, in the mountains surrounding Taipei and in Yilan.
-    zh: 預報員也警告，基隆沿海、大台北周邊山區和宜蘭可能有局部豪大雨。
-C1 P3 S2: Keelung has a 90% chance of rain during the day, and heavier bursts could spread to the east coast, including Hualien and Taitung, overnight.
-    zh: 基隆白天降雨機率90%，入夜後較強的雨勢可能擴及包括花蓮和台東在內的東部沿海。
-C1 P4 S1: The cooling will be noticeable.
-    zh: 降溫將很明顯。
-C1 P4 S2: Northern highs of 23 to 25 degrees today are expected to slip to about 20 or 21 degrees in Taipei on Thursday, with overnight lows potentially sinking to around 16 degrees next Monday.
-    zh: 北部今天23到25度的高溫，預計週四在台北將降到約20或21度，下週一夜間低溫可能降到約16度。
-C1 P5 S1: Residents are urged to carry warm layers and rain gear.
-    zh: 呼籲民眾攜帶保暖衣物和雨具。
-C1 P5 S2: Motorists, cyclists and scooter riders should brace for sudden crosswinds on bridges, coastal routes and exposed highways, and ferry passengers are advised to check for disruption before setting out.
-    zh: 汽機車駕駛和自行車騎士在橋樑、沿海路線和無遮蔽的公路上要做好應對突然側風的準備，渡輪旅客出發前應確認是否受影響。
-
-## level IELTS
-IELTS P1 S1: A cold front moved into northern Taiwan on Wednesday, bringing a period of unseasonably warm weather to an end.
-    zh: 週三一道冷鋒移入北台灣，結束了一段反常的溫暖天氣。
-IELTS P1 S2: The system is expected to produce rain, strong winds and a marked fall in temperature, while a strengthening northeast monsoon is likely to keep the north wet and cool for several days.
-    zh: 預計此天氣系統將帶來降雨、強風和明顯的降溫，而增強的東北季風可能讓北部連續數天濕涼。
-IELTS P2 S1: In response, the Central Weather Administration issued a land strong wind advisory in the early hours for parts of Taichung, Changhua, Yunlin, Penghu and Matsu, where average winds may reach force 6, with gusts of force 8 or higher, until 11 p.m.
-    zh: 為此，中央氣象署在清晨針對台中、彰化、雲林、澎湖和馬祖部分地區發布陸上強風特報，直到晚上11點平均風力可能達6級，陣風8級或以上。
-IELTS P2 S2: A marine warning also applies to waters north of Taiwan, where gusts could reach force 10 in thunderstorms.
-    zh: 台灣北方海域也有海上警報，雷雨中陣風可能達10級。
-IELTS P3 S1: In addition, localised heavy rain is possible on the Keelung coast, in the mountainous areas surrounding Taipei and in Yilan.
-    zh: 此外，基隆沿海、大台北周邊山區和宜蘭可能有局部大雨。
-IELTS P3 S2: Keelung has a 90% probability of rain during the day, and heavier showers may extend to the east, including Hualien and Taitung, overnight.
-    zh: 基隆白天降雨機率90%，入夜後較大的陣雨可能延伸到包括花蓮和台東在內的東部。
-IELTS P4 S1: Temperatures are forecast to decline considerably.
-    zh: 預測氣溫將大幅下降。
-IELTS P4 S2: Northern highs of 23 to 25 degrees today are expected to fall to around 20 or 21 degrees in Taipei on Thursday, and lows could drop to approximately 16 degrees by next Monday.
-    zh: 北部今天23到25度的高溫，預計週四在台北將降到約20或21度，到下週一低溫可能降到約16度。
-IELTS P5 S1: The authorities recommend that commuters carry warm clothing and waterproofs.
-    zh: 當局建議通勤族攜帶保暖衣物和防水衣物。
-IELTS P5 S2: Motorists, cyclists and scooter riders should remain alert to sudden crosswinds on bridges, coastal roads and exposed highways, and ferry passengers are advised to check for disruption before travelling.
-    zh: 汽機車駕駛和自行車騎士在橋樑、沿海道路和無遮蔽的公路上應留意突然的側風，渡輪旅客出行前應確認是否受影響。
+## reading questions (file reason/2026-12-11.json)
+Q1 [main]: Which statement best summarises the passage?
+   A. Taiwan's entire island is under the same advisory and will remain wet throughout Sunday.
+   B. Taiwan's north coast faces heavy rain, with a possible break on Sunday before rain and cooler weather return early next week.  <- answer
+   C. The north coast is expected to stay warm and dry until Tuesday.
+   D. The advisory applies chiefly to the central and southern mountains.
+   explanation: The advisory concerns Keelung and New Taipei on the north coast. Wu forecasts a brief break on Sunday and a return of rain and cooler air on Monday and Tuesday. The advisory is not island-wide (A); rain is expected sooner (C); and the mountains are mentioned only for isolated showers (D).
+Q2 [infer]: What can be inferred about the expected improvement on Sunday?
+   A. It is likely to mark the end of northeasterly winds for the season.
+   B. The north coast should expect the strongest rain of the period on Sunday.
+   C. The improvement means the weather will be the same across the island.
+   D. The break in the weather may be brief because another northeasterly surge is expected soon afterwards.  <- answer
+   explanation: The passage describes Sunday as a short dry, milder interval before another surge on Monday and Tuesday. It does not predict a seasonal end to the winds (A) or peak rainfall on Sunday (B), and it describes regional variation (C).
+Q3 [purpose]: Why does the writer give rainfall amounts for a 24-hour period and for a single hour?
+   A. To explain the conditions that can trigger the heavy rain advisory.  <- answer
+   B. To state how much rain every part of the north coast has already received.
+   C. To compare Friday temperatures in Keelung and New Taipei.
+   D. To explain why the wind is expected to ease on Saturday.
+   explanation: The amounts are rainfall thresholds used for issuing the advisory. They are forecast criteria, not readings for every locality (B); they do not measure temperature (C) or explain a change in wind strength (D).
