@@ -766,6 +766,26 @@ IELTS P5 S1: Opponents, led by the National Nuclear Abolition Action Platform, m
 IELTS P5 S2: The fate of the amendments now rests with the Legislative Yuan.
     zh: 這些修正案的命運現在掌握在立法院手中。
 
+## reading questions (file reason/2026-12-11.json)
+Q1 [main]: Which statement best summarises the passage?
+   A. The Cabinet endorsed draft amendments that would replace the nuclear-free goal with a transition to net zero, and the Legislative Yuan still has to consider them.  <- answer
+   B. The Legislative Yuan has already removed all legal requirements for managing nuclear waste.
+   C. The referendum directly amended the law, leaving the Cabinet with no decision to make.
+   D. The Cabinet voted to keep the nuclear-free goal and raise fixed renewable energy targets.
+   explanation: The opening describes Cabinet approval of draft amendments, and the final paragraph says their fate rests with the Legislative Yuan. The draft includes waste management principles (B); opponents distinguish the referendum from a statutory change (C); and the draft would remove the nuclear-free goal and replace fixed targets with plans (D).
+Q2 [infer]: What does the proposal suggest about the future role of nuclear power?
+   A. Cabinet approval alone authorises the immediate restart of every nuclear power plant.
+   B. Nuclear waste would no longer be subject to regulatory scrutiny.
+   C. Nuclear power could have a role, subject to considerations such as safety, waste management and public consensus.  <- answer
+   D. The proposed transition to net zero rules out any use of nuclear power.
+   explanation: The second paragraph lists nuclear safety, waste management and public consensus as principles, and the fourth identifies regulatory scrutiny. Nothing authorises immediate restarts (A); scrutiny would continue (B); and the draft would drop the nuclear-free goal (D).
+Q3 [purpose]: Why does the writer include the opponents' response in the final paragraph?
+   A. To explain the technical process Taipower will use to store radioactive waste.
+   B. To show why critics believe the referendum did not settle the legal question and the Cabinet moved too quickly.  <- answer
+   C. To announce that the Legislative Yuan has voted down the amendments.
+   D. To explain how the government calculates electricity demand from artificial intelligence.
+   explanation: The opponents distinguish policy from statute and say the Cabinet lacked verifiable risk criteria. The paragraph gives no technical storage process (A), reports no legislative vote (C), and does not discuss calculating electricity demand (D).
+
 
 # 2026-12-11-tw-2  (region TW)
 date: 2026-12-11 | rank: 2 | topic: 政治 | main level: B2
@@ -889,6 +909,26 @@ IELTS P4 S1: MAC deputy head Liang Wen-chieh cautioned against sacrificing such 
     zh: 陸委會副主委梁文傑告誡民眾不要為了微不足道的金錢利益犧牲如此珍貴的身分，並強調受影響者也將失去福利權益，尤其是全民健保的保障。
 IELTS P5 S1: An investigation is under way into possible breaches of national security, anti-infiltration and organised crime legislation, although Liang declined to elaborate on how officials identify offenders beyond referring to "various channels".
     zh: 當局正在調查可能違反國家安全、反滲透及組織犯罪相關法律的情事，不過除了提到「各種管道」之外，梁文傑拒絕進一步說明官員如何找出違法者。
+
+## reading questions (file reason/2026-12-11.json)
+Q1 [main]: Which statement best summarises the passage?
+   A. Taiwan has introduced new loans for people who give up Chinese identity documents.
+   B. Taiwan's government has restored household registration and health coverage for 132 people.
+   C. A court has found all 132 people guilty of espionage.
+   D. Taiwan's Mainland Affairs Council reported 132 losses of Taiwan status linked to Chinese identity documents, and an investigation into possible offences is under way.  <- answer
+   explanation: The opening reports the 132 losses of status, and the final paragraph describes the ongoing investigation. The loans were part of an allegation about brokers (A); the passage discusses lost benefits (B); and it reports no verdicts (C).
+Q2 [infer]: What does Liang's warning suggest about the practical effect of losing Taiwan status?
+   A. It can affect access to public benefits, in addition to household registration.  <- answer
+   B. It automatically proves that someone has committed espionage.
+   C. It has no effect on access to National Health Insurance.
+   D. Its only effect is to prevent people from applying for loans.
+   explanation: Liang points to lost welfare entitlements, including National Health Insurance. The article distinguishes loss of status from an investigation into possible offences (B), explicitly mentions health insurance (C), and does not restrict the consequences to loans (D).
+Q3 [purpose]: Why does the writer mention Pa Chiung's allegations about brokers offering loans?
+   A. To describe an official benefit offered by the Mainland Affairs Council.
+   B. To show that the authorities have publicly explained how they identify every offender.
+   C. To give context for the announcement and explain a possible route from recruitment to coercion.  <- answer
+   D. To establish that each of the 132 cases involved an identical loan arrangement.
+   explanation: The article introduces the allegations as background and attributes the possible coercion to Pa Chiung. The offer is attributed to brokers (A), Liang declined to give details of detection methods (B), and the passage does not link every case to an identical arrangement (D).
 
 
 # 2026-12-11-tw-3  (region TW)
@@ -1019,3 +1059,23 @@ IELTS P4 S2: Wu characterised the pattern as a recurring cycle, with surges arri
     zh: 吳德榮形容這種模式是一種循環，大約每三天就有一波冷空氣增強。
 IELTS P5 S1: Residents in the affected districts are urged to exercise caution on slippery roads, avoid riverbanks and hillsides prone to landslides during intense rainfall, and consult the CWA's latest bulletins before setting out.
     zh: 受影響地區的居民被呼籲在濕滑路面上小心行駛，強降雨期間避開河岸及容易坍方的山坡，並在出門前查看氣象署的最新公告。
+
+## reading questions (file reason/2026-12-11.json)
+Q1 [main]: Which statement best summarises the passage?
+   A. Taiwan's entire island is under the same advisory and will remain wet throughout Sunday.
+   B. Taiwan's north coast faces heavy rain, with a possible break on Sunday before rain and cooler weather return early next week.  <- answer
+   C. The north coast is expected to stay warm and dry until Tuesday.
+   D. The advisory applies chiefly to the central and southern mountains.
+   explanation: The advisory concerns Keelung and New Taipei on the north coast. Wu forecasts a brief break on Sunday and a return of rain and cooler air on Monday and Tuesday. The advisory is not island-wide (A); rain is expected sooner (C); and the mountains are mentioned only for isolated showers (D).
+Q2 [infer]: What can be inferred about the expected improvement on Sunday?
+   A. It is likely to mark the end of northeasterly winds for the season.
+   B. The north coast should expect the strongest rain of the period on Sunday.
+   C. The improvement means the weather will be the same across the island.
+   D. The break in the weather may be brief because another northeasterly surge is expected soon afterwards.  <- answer
+   explanation: The passage describes Sunday as a short dry, milder interval before another surge on Monday and Tuesday. It does not predict a seasonal end to the winds (A) or peak rainfall on Sunday (B), and it describes regional variation (C).
+Q3 [purpose]: Why does the writer give rainfall amounts for a 24-hour period and for a single hour?
+   A. To explain the conditions that can trigger the heavy rain advisory.  <- answer
+   B. To state how much rain every part of the north coast has already received.
+   C. To compare Friday temperatures in Keelung and New Taipei.
+   D. To explain why the wind is expected to ease on Saturday.
+   explanation: The amounts are rainfall thresholds used for issuing the advisory. They are forecast criteria, not readings for every locality (B); they do not measure temperature (C) or explain a change in wind strength (D).
