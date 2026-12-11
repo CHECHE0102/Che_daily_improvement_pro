@@ -1,5 +1,628 @@
 # BinBin TEXT proofreading — 2026-12-11
-date: 2026-12-11 | 3 articles | read this WHOLE file, it is the complete job for today
+date: 2026-12-11 | 7 articles | read this WHOLE file, it is the complete job for today
+
+# 2026-12-11  (Ireland national)
+date: 2026-12-11 | rank: 1 | topic: 健康 | main level: B2
+file: articles/2026-12-11.json
+
+## title
+Minister Says Senior HSE Manager Leaked a Patient's Medical Details to the Media
+
+## summaries
+- summaryEn: A minister says a senior HSE manager gave a cancer patient's private medical details to the media.
+- summaryZh: 部長在國會表示，HSE高層將一名癌症病人的病歷洩漏給媒體。
+- summaryJa: 閣僚が議会で、HSE幹部ががん患者の医療情報をメディアに漏らしたと述べた。
+- summaryKo: 한 장관이 의회에서 HSE 고위 관리자가 암 환자의 의료 정보를 언론에 유출했다고 밝혔다.
+- summaryEs: Una ministra dijo en el Parlamento que un alto directivo del HSE filtró a la prensa los datos médicos de una paciente con cáncer.
+- summaryHi: एक मंत्री ने संसद में कहा कि HSE के एक वरिष्ठ प्रबंधक ने कैंसर से पीड़ित एक मरीज़ की निजी मेडिकल जानकारी मीडिया को लीक की।
+
+## sources
+- The Irish Times: https://www.irishtimes.com/health/2026/12/10/helen-mcentee-tells-dail-that-member-of-hse-management-shared-private-medical-data-to-media/
+- RTÉ News: https://www.rte.ie/news/2026/1210/1602489-hse-patient-information/
+
+## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
+
+## level A2
+A2 P1 S1: A government minister says a senior manager in the HSE gave private medical information to the media.
+    zh: 一位政府部長說，HSE的一名高層主管把私人醫療資訊給了媒體。
+A2 P1 S2: The HSE runs Ireland's public health service.
+    zh: HSE負責經營愛爾蘭的公共醫療服務。
+A2 P2 S1: Helen McEntee spoke in the Dáil on Thursday.
+    zh: Helen McEntee星期四在眾議院發言。
+A2 P2 S2: She said sharing a patient's medical details is a crime.
+    zh: 她說，分享病人的醫療細節是犯罪。
+A2 P3 S1: The patient is a friend of the Health Minister, Jennifer Carroll MacNeill.
+    zh: 這位病人是衛生部長Jennifer Carroll MacNeill的朋友。
+A2 P3 S2: The friend has serious cancer.
+    zh: 這位朋友罹患嚴重的癌症。
+A2 P3 S3: The minister said the details were shared without permission.
+    zh: 部長說，這些細節是在沒有得到同意的情況下被分享出去的。
+A2 P4 S1: The HSE has started an investigation.
+    zh: HSE已經展開調查。
+A2 P4 S2: It also told the Data Protection Commission.
+    zh: 它也通知了資料保護委員會。
+A2 P4 S3: It asked TDs and senators to send back any leaked patient data.
+    zh: 它要求國會議員和參議員把任何外洩的病人資料送回來。
+A2 P5 S1: Earlier this week, the Health Minister won a vote of confidence in the Dáil.
+    zh: 本週稍早，衛生部長在眾議院贏得信任投票。
+A2 P5 S2: The Taoiseach said any leak of patient data is very serious.
+    zh: 總理說，任何病人資料外洩都非常嚴重。
+
+## level B1
+B1 P1 S1: A government minister has told the Dáil that a senior manager in the HSE, Ireland's public health service, gave a patient's private medical information to the media.
+    zh: 一位政府部長在眾議院表示，愛爾蘭公共醫療服務機構HSE的一名高層主管，把一名病人的私人醫療資訊交給了媒體。
+B1 P2 S1: Helen McEntee, the Minister for Foreign Affairs and Defence, spoke on Thursday.
+    zh: 外交及國防部長Helen McEntee於星期四發言。
+B1 P2 S2: She was answering a question from Paul Lawless, a TD for the Aontú party.
+    zh: 她當時在回答Aontú黨國會議員Paul Lawless的提問。
+B1 P2 S3: She said that sharing a person's medical information in this way was "not wrong, it is a crime".
+    zh: 她說，用這種方式分享一個人的醫療資訊「不只是錯誤，而是犯罪」。
+B1 P3 S1: The patient is a friend of the Health Minister, Jennifer Carroll MacNeill, who has known them for about 20 years.
+    zh: 這位病人是衛生部長Jennifer Carroll MacNeill認識約20年的朋友。
+B1 P3 S2: The friend has stage-four cancer.
+    zh: 這位朋友罹患第四期癌症。
+B1 P3 S3: On Tuesday, the minister told the Dáil that their details had been leaked without their permission.
+    zh: 部長星期二在眾議院表示，對方的資料在未經同意下遭到洩漏。
+B1 P3 S4: She also said she had never asked for special treatment for anyone.
+    zh: 她也說，她從未替任何人要求特殊待遇。
+B1 P4 S1: The HSE says it is taking immediate steps to find out what happened.
+    zh: HSE表示正立即採取措施，查明事情經過。
+B1 P4 S2: It has reported the suspected data breach to the Data Protection Commission, and it has started its own investigation.
+    zh: 它已向資料保護委員會通報這起疑似資料外洩事件，並展開內部調查。
+B1 P5 S1: The HSE has also written to all TDs and senators.
+    zh: HSE也已寫信給所有國會議員和參議員。
+B1 P5 S2: It asked them to return any private patient information they may have and not to keep copies.
+    zh: 它要求他們歸還手上可能持有的任何病人私人資料，且不要保留副本。
+B1 P6 S1: The leak is the latest part of a long row about the health service.
+    zh: 這起洩密事件是醫療服務長期風波的最新發展。
+B1 P6 S2: Last month, the HSE board dismissed its chief executive, Anne O'Connor, after only eight months in the job.
+    zh: 上個月，HSE董事會在執行長Anne O'Connor上任僅八個月後將她解職。
+B1 P6 S3: She later received a payment of €764,000.
+    zh: 她後來獲得一筆76萬4千歐元的款項。
+B1 P6 S4: This week, the Health Minister won a vote of confidence in the Dáil by 91 votes to 75.
+    zh: 本週，衛生部長在眾議院以91票對75票贏得信任投票。
+B1 P7 S1: The Taoiseach said any leak of patient data would be extremely serious.
+    zh: 總理表示，任何病人資料外洩都極為嚴重。
+B1 P7 S2: McEntee said such leaks damage the trust that patients should have in the health system.
+    zh: McEntee說，這類洩密會損害病人對醫療體系應有的信任。
+
+## level B2
+B2 P1 S1: A senior manager in the HSE leaked a patient's confidential medical information to the media, Minister Helen McEntee has told the Dáil.
+    zh: 部長Helen McEntee在眾議院表示，HSE一名高層主管將一位病人的機密醫療資訊洩漏給媒體。
+B2 P2 S1: Speaking during Leaders' Questions on Thursday, McEntee, the Minister for Foreign Affairs and Defence, was responding to Aontú TD Paul Lawless.
+    zh: 星期四在領袖質詢時間發言時，外交及國防部長McEntee是在回應Aontú黨議員Paul Lawless。
+B2 P2 S2: She said that releasing a person's most private information was "not wrong, it is a crime".
+    zh: 她說，公開一個人最私密的資訊「不只是錯誤，而是犯罪」。
+B2 P3 S1: The patient is a long-standing friend of Health Minister Jennifer Carroll MacNeill and is being treated for stage-four cancer.
+    zh: 這位病人是衛生部長Jennifer Carroll MacNeill的多年好友，正在接受第四期癌症治療。
+B2 P3 S2: Earlier in the week, Carroll MacNeill told the Dáil that her friend's details had been disclosed without consent, and she insisted she had not sought preferential treatment for anyone.
+    zh: 本週稍早，Carroll MacNeill在眾議院表示，她朋友的資料在未經同意下被公開，並堅稱她從未替任何人尋求特殊待遇。
+B2 P4 S1: The HSE said it was taking immediate steps to establish the nature of the suspected data breach.
+    zh: HSE表示正立即採取措施，以查明這起疑似資料外洩事件的性質。
+B2 P4 S2: It has notified the Data Protection Commission and launched an internal investigation into how the information reached journalists.
+    zh: 它已通報資料保護委員會，並對資訊如何流到記者手中展開內部調查。
+B2 P5 S1: In an unusual move, the HSE's data protection officer has written to every TD and senator, asking them to return any leaked patient data in their possession and to confirm they have kept no copies.
+    zh: HSE的資料保護專員罕見地寫信給每一位國會議員和參議員，要求他們歸還手中任何外洩的病人資料，並確認沒有保留副本。
+B2 P6 S1: The controversy is the latest chapter in a turbulent period for the health service.
+    zh: 這起爭議是醫療服務動盪時期的最新篇章。
+B2 P6 S2: Last month, the HSE board dismissed chief executive Anne O'Connor after just eight months, later agreeing a settlement of €764,000.
+    zh: 上個月，HSE董事會在執行長Anne O'Connor上任僅八個月後將她解職，之後同意支付76萬4千歐元的和解金。
+B2 P6 S3: Carroll MacNeill survived a Dáil confidence vote this week by 91 votes to 75.
+    zh: Carroll MacNeill本週以91票對75票撐過眾議院的信任投票。
+B2 P7 S1: The Taoiseach described any leak of patient data as extremely serious, while McEntee warned that it undermines the trust patients should have in the health system.
+    zh: 總理形容任何病人資料外洩都極為嚴重，McEntee則警告，這會削弱病人對醫療體系應有的信任。
+
+## level C1
+C1 P1 S1: A senior figure in HSE management passed a patient's confidential medical records to the media, Minister Helen McEntee has told the Dáil, in a striking escalation of the controversy engulfing the health service.
+    zh: 部長Helen McEntee在眾議院表示，HSE管理層的一名高層人物將一位病人的機密病歷交給媒體，使籠罩醫療服務的爭議明顯升級。
+C1 P2 S1: Responding to Aontú TD Paul Lawless during Leaders' Questions on Thursday, the Minister for Foreign Affairs and Defence declared that divulging someone's most intimate information was "not wrong, it is a crime".
+    zh: 外交及國防部長星期四在領袖質詢時間回應Aontú黨議員Paul Lawless時宣稱，洩露一個人最私密的資訊「不只是錯誤，而是犯罪」。
+C1 P3 S1: The patient, a friend of Health Minister Jennifer Carroll MacNeill for some two decades, is undergoing treatment for stage-four cancer.
+    zh: 這位病人是衛生部長Jennifer Carroll MacNeill約二十年的朋友，正在接受第四期癌症治療。
+C1 P3 S2: Carroll MacNeill had earlier told the Dáil that her friend's details were disclosed without consent, and she was adamant that she had never sought preferential treatment on anyone's behalf.
+    zh: Carroll MacNeill稍早曾在眾議院表示，她朋友的資料在未經同意下遭到披露，並堅決表示她從未替任何人尋求特殊待遇。
+C1 P4 S1: The HSE said it was taking immediate steps to ascertain the nature of the suspected breach.
+    zh: HSE表示正立即採取措施，以查明這起疑似外洩事件的性質。
+C1 P4 S2: It has alerted the Data Protection Commission and commenced an internal inquiry into how the material came into the public domain.
+    zh: 它已通知資料保護委員會，並針對這些資料如何進入公眾領域展開內部調查。
+C1 P5 S1: In a highly unusual step, the executive's data protection officer has written to every member of the Oireachtas, requesting the return of any leaked patient data and confirmation that no copies have been retained.
+    zh: 該機構的資料保護專員極不尋常地寫信給每一位國會議員，要求歸還任何外洩的病人資料，並確認沒有保留任何副本。
+C1 P6 S1: The affair is the latest twist in a turbulent saga.
+    zh: 這起事件是一連串動盪風波的最新轉折。
+C1 P6 S2: Last month the HSE board abruptly dismissed chief executive Anne O'Connor after only eight months in the post, subsequently agreeing a €764,000 settlement, and Carroll MacNeill weathered a Dáil confidence vote this week by 91 votes to 75.
+    zh: 上個月，HSE董事會在執行長Anne O'Connor任職僅八個月後突然將她解職，隨後同意支付76萬4千歐元的和解金；而Carroll MacNeill本週以91票對75票挺過眾議院的信任投票。
+C1 P7 S1: The Taoiseach characterised any such leak as extremely serious, while McEntee cautioned that it erodes the trust patients ought to place in the health system.
+    zh: 總理形容任何此類洩密都極為嚴重，McEntee則提醒，這會侵蝕病人理應對醫療體系抱持的信任。
+
+## level IELTS
+IELTS P1 S1: A senior member of HSE management disclosed a patient's confidential medical data to the media, according to Minister Helen McEntee, who addressed the Dáil on Thursday.
+    zh: 根據星期四在眾議院發言的部長Helen McEntee，HSE管理層的一名高層成員向媒體披露了一位病人的機密醫療資料。
+IELTS P2 S1: In response to a question from Aontú TD Paul Lawless, the Minister for Foreign Affairs and Defence asserted that the disclosure of an individual's most sensitive information was "not wrong, it is a crime".
+    zh: 在回應Aontú黨議員Paul Lawless的提問時，外交及國防部長斷言，披露個人最敏感的資訊「不只是錯誤，而是犯罪」。
+IELTS P3 S1: The patient in question, who has been a close friend of Health Minister Jennifer Carroll MacNeill for approximately twenty years, is currently receiving treatment for stage-four cancer.
+    zh: 這位病人與衛生部長Jennifer Carroll MacNeill是將近二十年的好友，目前正在接受第四期癌症治療。
+IELTS P3 S2: Carroll MacNeill had previously informed the Dáil that these details were released without consent, and she maintained that she had at no point sought preferential treatment for any individual.
+    zh: Carroll MacNeill先前曾告知眾議院，這些資料是在未經同意下被公開，並堅稱她從未替任何人尋求特殊待遇。
+IELTS P4 S1: The HSE stated that it was taking immediate measures to determine the nature of the suspected breach.
+    zh: HSE表示正立即採取措施，以確定這起疑似外洩事件的性質。
+IELTS P4 S2: Consequently, it has notified the Data Protection Commission and initiated an internal investigation into how the information entered the public domain.
+    zh: 因此，它已通知資料保護委員會，並針對資訊如何進入公眾領域展開內部調查。
+IELTS P5 S1: Furthermore, its data protection officer has written to all members of the Oireachtas, requesting the return of any leaked patient data and confirmation that no copies have been retained.
+    zh: 此外，其資料保護專員已致函全體國會議員，要求歸還任何外洩的病人資料，並確認未保留任何副本。
+IELTS P6 S1: This development constitutes the latest episode in a substantial controversy.
+    zh: 這項發展是一場重大爭議中的最新事件。
+IELTS P6 S2: The HSE board dismissed its chief executive, Anne O'Connor, last month after merely eight months in office, subsequently agreeing a settlement of €764,000.
+    zh: HSE董事會上個月在執行長Anne O'Connor任職僅八個月後將她解職，隨後同意支付76萬4千歐元的和解金。
+IELTS P6 S3: Nevertheless, Carroll MacNeill retained the confidence of the Dáil this week by 91 votes to 75.
+    zh: 儘管如此，Carroll MacNeill本週仍以91票對75票保住眾議院的信任。
+IELTS P7 S1: The Taoiseach characterised any such leak as extremely serious, whereas McEntee contended that it fundamentally undermines public trust in the health system.
+    zh: 總理形容任何此類洩密都極為嚴重，而McEntee則主張，這從根本上破壞了公眾對醫療體系的信任。
+
+## reading questions (file reason/2026-12-11.json)
+Q1 [main]: What is the main idea of the passage?
+   A. Health Minister Jennifer Carroll MacNeill lost a Dáil confidence vote after a patient's data was leaked.
+   B. A minister told the Dáil that a senior HSE manager leaked a patient's confidential medical data, prompting an HSE investigation amid a wider controversy.  <- answer
+   C. The HSE dismissed its chief executive for leaking a patient's medical records to the media.
+   D. Aontú TD Paul Lawless admitted releasing a cancer patient's details to journalists.
+   explanation: The passage opens by reporting that "a senior member of HSE management disclosed a patient's confidential medical data to the media" and then describes the HSE's response, calling it "the latest episode in a substantial controversy". Carroll MacNeill actually "retained the confidence of the Dáil".
+Q2 [infer]: What can be inferred about why the leak attracted political attention?
+   A. The patient was a senior HSE manager seeking compensation.
+   B. The leak showed that the HSE had refused the patient treatment.
+   C. The patient's link to the Health Minister made the leak relevant to claims about preferential treatment.  <- answer
+   D. The Data Protection Commission had already fined the HSE for the breach.
+   explanation: The patient "has been a close friend of Health Minister Jennifer Carroll MacNeill for approximately twenty years", and she "maintained that she had at no point sought preferential treatment for any individual", implying the leak touched on such suspicions.
+Q3 [tone]: How would you describe the tone of McEntee's comments as reported in the passage?
+   A. Strongly condemnatory  <- answer
+   B. Mildly amused
+   C. Cautiously supportive of the HSE manager
+   D. Indifferent
+   explanation: McEntee said the disclosure was "not wrong, it is a crime" and "contended that it fundamentally undermines public trust in the health system" — clearly condemnatory language.
+
+
+# 2026-12-11-2  (Ireland national)
+date: 2026-12-11 | rank: 2 | topic: 經濟 | main level: B2
+file: articles/2026-12-11-2.json
+
+## title
+Inflation Eases Slightly to 4.2%, but Energy and Rents Keep Prices High
+
+## summaries
+- summaryEn: Prices rose 4.2% in a year to November, a little less than before, but energy and rent are still expensive.
+- summaryZh: 11月通膨微降至4.2%，但能源和房租仍讓物價居高不下。
+- summaryJa: 11月のインフレ率は4.2%にわずかに低下したが、エネルギーと家賃で物価は高いまま。
+- summaryKo: 11월 물가상승률이 4.2%로 소폭 내렸지만 에너지와 임대료 때문에 물가는 여전히 높다.
+- summaryEs: La inflación bajó un poco al 4,2% en noviembre, pero la energía y los alquileres mantienen los precios altos.
+- summaryHi: नवंबर में महंगाई थोड़ी घटकर 4.2% हुई, लेकिन ऊर्जा और किराए की वजह से क़ीमतें अब भी ऊँची हैं।
+
+## sources
+- Central Statistics Office: https://www.cso.ie/en/releasesandpublications/ep/p-cpi/consumerpriceindexnovember2026/
+- RTÉ News: https://www.rte.ie/news/business/2026/1210/1602457-inflation-prices-cso/
+
+## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
+
+## level A2
+A2 P1 S1: Prices in Ireland are still going up, but a little more slowly.
+    zh: 愛爾蘭的物價仍在上漲，但速度慢了一點。
+A2 P1 S2: The Central Statistics Office, or CSO, gave new numbers on Thursday.
+    zh: 中央統計局（CSO）星期四公布了新的數字。
+A2 P2 S1: Prices were 4.2% higher in November than one year before.
+    zh: 11月的物價比一年前高4.2%。
+A2 P2 S2: In October, the number was 4.3%.
+    zh: 10月的數字是4.3%。
+A2 P2 S3: From October to November, prices fell by 0.3%.
+    zh: 從10月到11月，物價下跌了0.3%。
+A2 P3 S1: Energy is the main problem.
+    zh: 能源是主要問題。
+A2 P3 S2: Diesel cost €2.16 a litre on average.
+    zh: 柴油平均每公升2.16歐元。
+A2 P3 S3: That is 42 cent more than last year.
+    zh: 比去年貴42歐分。
+A2 P3 S4: Home heating oil is much more expensive too.
+    zh: 家用暖氣燃油也貴了很多。
+A2 P3 S5: Electricity and gas also cost more than last year.
+    zh: 電和天然氣也比去年貴。
+A2 P3 S6: Petrol and diesel got a little cheaper in November because the price of oil fell.
+    zh: 因為油價下跌，汽油和柴油在11月變得便宜了一點。
+A2 P4 S1: Rents went up by 5.1%.
+    zh: 房租上漲了5.1%。
+A2 P4 S2: But food prices went up by less than 1%.
+    zh: 但食物價格上漲不到1%。
+
+## level B1
+B1 P1 S1: Prices in Ireland are still rising quickly, but a little more slowly than before, according to new figures from the Central Statistics Office (CSO).
+    zh: 根據中央統計局（CSO）的新數據，愛爾蘭物價仍在快速上漲，但速度比之前稍慢。
+B1 P2 S1: The CSO says prices were 4.2% higher in November than a year earlier.
+    zh: CSO表示，11月物價比一年前高4.2%。
+B1 P2 S2: In October, the rate was 4.3%.
+    zh: 10月的比率是4.3%。
+B1 P2 S3: Between October and November, prices actually fell by 0.3%, partly because petrol and diesel became a bit cheaper as the price of oil dropped.
+    zh: 從10月到11月，物價其實下跌了0.3%，部分原因是油價下跌，讓汽油和柴油便宜了一些。
+B1 P3 S1: Energy is still the main reason for high inflation.
+    zh: 能源仍是通膨居高不下的主因。
+B1 P3 S2: The cost of housing, water, electricity, gas and other fuels was 10.2% higher than a year ago.
+    zh: 住宅、水、電、天然氣和其他燃料的費用比一年前高10.2%。
+B1 P3 S3: A litre of diesel cost €2.16 on average, 42 cent more than last year, while petrol cost €1.96.
+    zh: 柴油平均每公升2.16歐元，比去年多42歐分，汽油則是1.96歐元。
+B1 P3 S4: Home heating oil was almost 60% more expensive.
+    zh: 家用暖氣燃油貴了將近60%。
+B1 P3 S5: Electricity cost 6.7% more, and gas cost 7.2% more.
+    zh: 電費貴了6.7%，天然氣貴了7.2%。
+B1 P4 S1: Renters are also paying more.
+    zh: 租屋者也付得更多。
+B1 P4 S2: Private rents rose by 5.1%, and mortgage interest costs went up by 11.1%.
+    zh: 私人租金上漲5.1%，房貸利息成本上升11.1%。
+B1 P5 S1: There was some good news for shoppers.
+    zh: 對購物者來說也有好消息。
+B1 P5 S2: Food prices rose by less than 1%, and the price of butter fell by 58 cent.
+    zh: 食物價格漲幅不到1%，奶油價格下降了58歐分。
+
+## level B2
+B2 P1 S1: Inflation in Ireland eased marginally last month, but households are still facing sharply higher energy and housing costs, according to the Central Statistics Office (CSO).
+    zh: 根據中央統計局（CSO），愛爾蘭上個月通膨略為緩和，但家庭仍面臨大幅上漲的能源與住房成本。
+B2 P2 S1: The CSO's Consumer Price Index shows that prices rose by 4.2% in the 12 months to November, down from 4.3% in October.
+    zh: CSO的消費者物價指數顯示，截至11月的12個月內物價上漲4.2%，低於10月的4.3%。
+B2 P2 S2: On a monthly basis, prices fell by 0.3%, helped by a drop in fuel costs as global oil prices slipped below $100 a barrel.
+    zh: 以月計算，物價下跌0.3%，原因是全球油價滑落到每桶100美元以下，燃料成本下降。
+B2 P3 S1: Energy remains the main driver of inflation.
+    zh: 能源仍是通膨的主要推手。
+B2 P3 S2: Costs in the category covering housing, water, electricity, gas and other fuels were 10.2% higher than a year earlier.
+    zh: 涵蓋住宅、水、電、天然氣及其他燃料的類別，費用比一年前高10.2%。
+B2 P3 S3: Diesel averaged €2.16 a litre, up 42 cent, while home heating oil soared by almost 60%.
+    zh: 柴油平均每公升2.16歐元，上漲42歐分，家用暖氣燃油更飆漲近60%。
+B2 P3 S4: Electricity prices were up 6.7% and gas prices 7.2%.
+    zh: 電價上漲6.7%，天然氣價格上漲7.2%。
+B2 P4 S1: Housing costs continued to climb, with private rents up 5.1% and mortgage interest up 11.1%.
+    zh: 住房成本持續攀升，私人租金上漲5.1%，房貸利息上漲11.1%。
+B2 P4 S2: When energy and unprocessed food are excluded, inflation stood at 3.3%.
+    zh: 若排除能源和未加工食品，通膨率為3.3%。
+B2 P5 S1: Food was a rare bright spot, with prices rising by less than 1% over the year, and butter falling by 58 cent.
+    zh: 食物是少見的亮點，全年價格漲幅不到1%，奶油還便宜了58歐分。
+
+## level C1
+C1 P1 S1: Irish inflation edged down last month, yet households continue to grapple with steep energy and housing costs, figures from the Central Statistics Office (CSO) reveal.
+    zh: 中央統計局（CSO）的數據顯示，愛爾蘭通膨上個月小幅下降，但家庭仍苦於高昂的能源和住房成本。
+C1 P2 S1: The Consumer Price Index rose by 4.2% in the year to November, a marginal decline from 4.3% in October.
+    zh: 截至11月的一年內，消費者物價指數上漲4.2%，比10月的4.3%略降。
+C1 P2 S2: Month on month, prices actually dipped by 0.3%, aided by cheaper fuel as global oil prices retreated below $100 a barrel.
+    zh: 與上月相比，物價其實小跌0.3%，原因是全球油價回落到每桶100美元以下，燃料變便宜。
+C1 P3 S1: Energy remains the principal culprit.
+    zh: 能源仍是罪魁禍首。
+C1 P3 S2: The category encompassing housing, water, electricity, gas and other fuels was up 10.2% year on year.
+    zh: 涵蓋住宅、水、電、天然氣及其他燃料的類別年增10.2%。
+C1 P3 S3: Diesel averaged €2.16 a litre, 42 cent dearer than a year ago, while home heating oil surged by almost 60%.
+    zh: 柴油平均每公升2.16歐元，比一年前貴42歐分，家用暖氣燃油則暴漲近60%。
+C1 P3 S4: Electricity cost 6.7% more than a year earlier, and gas 7.2% more.
+    zh: 電費比一年前貴6.7%，天然氣貴7.2%。
+C1 P4 S1: Accommodation costs also kept climbing, with private rents up 5.1% and mortgage interest up 11.1%.
+    zh: 居住成本也持續攀升，私人租金上漲5.1%，房貸利息上漲11.1%。
+C1 P4 S2: Stripping out energy and unprocessed food, underlying inflation stood at 3.3%.
+    zh: 剔除能源和未加工食品後，基本通膨率為3.3%。
+C1 P5 S1: Grocery shoppers enjoyed some respite, however: food prices rose by less than 1% over the year, and butter became 58 cent cheaper.
+    zh: 不過，買菜的民眾稍微喘了口氣：全年食物價格漲幅不到1%，奶油也便宜了58歐分。
+
+## level IELTS
+IELTS P1 S1: Inflation in Ireland declined marginally in November; nevertheless, households remain under substantial pressure from elevated energy and housing costs, according to the Central Statistics Office (CSO).
+    zh: 根據中央統計局（CSO），愛爾蘭11月通膨略為下降；儘管如此，家庭仍因偏高的能源和住房成本而承受龐大壓力。
+IELTS P2 S1: The Consumer Price Index increased by 4.2% in the twelve months to November, compared with 4.3% in October.
+    zh: 截至11月的十二個月內，消費者物價指數上漲4.2%，10月則為4.3%。
+IELTS P2 S2: On a monthly basis, prices fell by 0.3%, largely attributable to lower fuel costs as global oil prices declined below $100 a barrel.
+    zh: 以月計算，物價下跌0.3%，主要可歸因於全球油價跌破每桶100美元，使燃料成本降低。
+IELTS P3 S1: Energy remains the predominant source of inflationary pressure.
+    zh: 能源仍是通膨壓力的主要來源。
+IELTS P3 S2: Costs in the category comprising housing, water, electricity, gas and other fuels were 10.2% higher than a year earlier.
+    zh: 包含住宅、水、電、天然氣及其他燃料的類別，費用比一年前高10.2%。
+IELTS P3 S3: Diesel averaged €2.16 per litre, an increase of 42 cent, while the price of home heating oil rose by almost 60%.
+    zh: 柴油平均每公升2.16歐元，上漲42歐分，家用暖氣燃油價格則上漲近60%。
+IELTS P3 S4: Electricity and gas prices rose by 6.7% and 7.2% respectively.
+    zh: 電價和天然氣價格分別上漲6.7%和7.2%。
+IELTS P4 S1: Housing costs also continued to rise, with private rents increasing by 5.1% and mortgage interest by 11.1%.
+    zh: 住房成本也持續上升，私人租金上漲5.1%，房貸利息上漲11.1%。
+IELTS P4 S2: Excluding energy and unprocessed food, the underlying rate of inflation was 3.3%.
+    zh: 排除能源和未加工食品後，基本通膨率為3.3%。
+IELTS P5 S1: Food prices, by contrast, increased by less than 1% over the year, and the average price of butter fell by 58 cent.
+    zh: 相較之下，食物價格全年漲幅不到1%，奶油平均價格還下降了58歐分。
+
+## reading questions (file reason/2026-12-11.json)
+Q1 [main]: What is the main idea of the passage?
+   A. Food prices are the main reason Irish inflation stayed above 4% in November.
+   B. Irish inflation rose sharply in November because oil passed $100 a barrel.
+   C. Mortgage interest has fallen, easing pressure on Irish households.
+   D. Irish inflation eased slightly to 4.2% in November, but energy and housing costs keep pressure on households.  <- answer
+   explanation: The CSO figures show inflation "declined marginally in November; nevertheless, households remain under substantial pressure from elevated energy and housing costs"; the index rose "4.2% in the twelve months to November, compared with 4.3% in October".
+Q2 [infer]: What can be inferred from the passage about the monthly fall in prices?
+   A. It was mainly caused by cheaper food such as butter.
+   B. It was largely driven by a drop in global oil prices feeding through to fuel costs.  <- answer
+   C. It means the annual inflation rate is now below 3%.
+   D. It shows that rents fell in November.
+   explanation: The passage says prices "fell by 0.3%, largely attributable to lower fuel costs as global oil prices declined below $100 a barrel".
+Q3 [purpose]: Why does the writer mention food and butter prices in the final paragraph?
+   A. To show that food is the main cause of high inflation
+   B. To argue that the CSO figures are unreliable
+   C. To provide a contrast with the much faster rise in energy and housing costs  <- answer
+   D. To predict that energy prices will soon fall as well
+   explanation: The paragraph begins "Food prices, by contrast, increased by less than 1% over the year", setting them against energy costs "10.2% higher" and rents up 5.1%.
+
+
+# 2026-12-11-3  (Ireland national)
+date: 2026-12-11 | rank: 3 | topic: 經濟 | main level: B2
+file: articles/2026-12-11-3.json
+
+## title
+EU Agrees Rules for a Digital Euro That Could Arrive in 2029
+
+## summaries
+- summaryEn: The EU agreed rules for a digital euro, which could start in 2029 and help Europe rely less on US payment firms.
+- summaryZh: 歐盟談妥數位歐元規則，最快2029年上路，減少依賴美國支付公司。
+- summaryJa: EUがデジタルユーロのルールで合意。2029年にも導入され、米国の決済企業への依存を減らす。
+- summaryKo: EU가 디지털 유로 규칙에 합의했다. 2029년 도입될 수 있으며 미국 결제 기업 의존을 줄이려는 것이다.
+- summaryEs: La UE acordó las normas del euro digital, que podría llegar en 2029 para depender menos de empresas de pago estadounidenses.
+- summaryHi: EU ने डिजिटल यूरो के नियमों पर सहमति दी; यह 2029 से आ सकता है और अमेरिकी भुगतान कंपनियों पर निर्भरता घटाएगा।
+
+## sources
+- The Journal: https://www.thejournal.ie/eu-digital-euro-deal-7253944-Dec2026/
+
+## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
+
+## level A2
+A2 P1 S1: The European Union has agreed on rules for a digital euro.
+    zh: 歐盟已經談妥數位歐元的規則。
+A2 P1 S2: People may be able to use it from 2029.
+    zh: 民眾可能從2029年起就能使用。
+A2 P2 S1: A digital euro is like cash, but it is on your phone or a card.
+    zh: 數位歐元就像現金，只是存在你的手機或卡片裡。
+A2 P2 S2: You can pay in shops, online or to friends.
+    zh: 你可以在商店、網路上付款，或轉給朋友。
+A2 P2 S3: It will be free to use.
+    zh: 使用是免費的。
+A2 P2 S4: Each person can probably keep about €3,000 in digital euros.
+    zh: 每個人大概可以存約3,000歐元的數位歐元。
+A2 P3 S1: The EU wants Europe to depend less on American payment companies like Visa and Mastercard.
+    zh: 歐盟希望歐洲減少依賴Visa和萬事達卡這類美國支付公司。
+A2 P3 S2: Irish minister Simon Harris called the deal historic.
+    zh: 愛爾蘭部長Simon Harris稱這項協議具有歷史意義。
+A2 P4 S1: People will still be able to use normal cash.
+    zh: 民眾仍然可以使用一般現金。
+A2 P4 S2: But some banks are worried.
+    zh: 但有些銀行很擔心。
+A2 P4 S3: They say the change will cost a lot of money.
+    zh: 他們說這項改變會花很多錢。
+
+## level B1
+B1 P1 S1: The European Union agreed on Thursday on the rules for a digital euro, a new kind of money that people could start using in 2029.
+    zh: 歐盟星期四就數位歐元的規則達成一致，這是一種民眾可能在2029年開始使用的新型貨幣。
+B1 P2 S1: A digital euro would have the same value as cash, but it would be kept in a digital wallet on a phone or card.
+    zh: 數位歐元的價值和現金相同，但會存放在手機或卡片上的數位錢包裡。
+B1 P2 S2: People could open a wallet with a bank or a public office, like a post office, and pay for free in shops, online or to other people.
+    zh: 民眾可以透過銀行或郵局之類的公家單位開設錢包，並在商店、網路上或與他人之間免費付款。
+B1 P2 S3: Each person would probably be able to hold about €3,000.
+    zh: 每個人大概可以持有約3,000歐元。
+B1 P3 S1: The EU wants to depend less on American companies such as Visa and Mastercard, which handle more than 60% of card payments in the euro area.
+    zh: 歐盟希望減少依賴Visa和萬事達卡等美國公司，它們處理了歐元區超過60%的刷卡付款。
+B1 P3 S2: Tánaiste and Minister for Finance Simon Harris called the deal "truly historic" and said people would still be able to use cash.
+    zh: 副總理兼財政部長Simon Harris稱這項協議「真正具有歷史意義」，並表示民眾仍可使用現金。
+B1 P4 S1: Officials say payments would be private, and an offline mode would work almost like cash.
+    zh: 官員說付款會保有隱私，而且離線模式的運作幾乎和現金一樣。
+B1 P5 S1: However, many banks are not happy.
+    zh: 不過，許多銀行並不滿意。
+B1 P5 S2: A European banking group says the change could cost banks €18 billion, and banks fear people may move money out of their accounts.
+    zh: 一個歐洲銀行業團體說，這項改變可能讓銀行花費180億歐元，銀行也擔心民眾會把錢從帳戶移走。
+
+## level B2
+B2 P1 S1: The European Union reached agreement on Thursday on the legal framework for a digital euro, paving the way for the new form of money to be in use from 2029.
+    zh: 歐盟星期四就數位歐元的法律框架達成協議，為這種新形式的貨幣從2029年起上路鋪路。
+B2 P2 S1: A digital euro would have the same value as cash but would be stored in a virtual wallet, opened through a bank or a public body such as a post office.
+    zh: 數位歐元的價值和現金相同，但會存放在虛擬錢包中，可透過銀行或郵局等公家機構開設。
+B2 P2 S2: Users could pay free of charge in shops, online or person to person, using a card, an app or a phone.
+    zh: 使用者可在商店、網路上或個人之間免費付款，使用卡片、應用程式或手機皆可。
+B2 P2 S3: The European Central Bank (ECB) plans to limit how much each person can hold, with a cap of around €3,000 under discussion.
+    zh: 歐洲中央銀行（ECB）計畫限制每人可持有的金額，目前討論的上限約為3,000歐元。
+B2 P3 S1: The EU wants to reduce its reliance on American payment giants such as Visa and Mastercard, which, according to the ECB, process more than 60% of card payments in the euro area.
+    zh: 歐盟希望減少對Visa和萬事達卡等美國支付巨頭的依賴；根據ECB，它們處理了歐元區超過60%的刷卡付款。
+B2 P3 S2: Tánaiste and Finance Minister Simon Harris described the deal as "truly historic", saying it would modernise the euro while protecting people's right to use cash.
+    zh: 副總理兼財政部長Simon Harris形容這項協議「真正具有歷史意義」，說它將讓歐元現代化，同時保障民眾使用現金的權利。
+B2 P4 S1: Officials insist that transactions would be private and that an offline mode would offer a similar level of confidentiality to cash.
+    zh: 官員堅稱交易將保有隱私，而離線模式能提供與現金相近程度的保密性。
+B2 P5 S1: Banks, however, remain sceptical.
+    zh: 然而，銀行仍抱持懷疑。
+B2 P5 S2: The European Banking Federation estimates that adapting their systems could cost €18 billion, and lenders fear customers could move deposits out of their accounts.
+    zh: 歐洲銀行業聯合會估計，調整系統可能要花180億歐元，放款機構也擔心客戶會把存款移出帳戶。
+
+## level C1
+C1 P1 S1: The European Union struck a deal on Thursday on the legal framework for a digital euro, clearing the way for an electronic counterpart to the single currency to be rolled out from 2029.
+    zh: 歐盟星期四就數位歐元的法律框架達成協議，為單一貨幣的電子版從2029年起推出掃除障礙。
+C1 P2 S1: A digital euro would be on a par with cash but held in a virtual wallet, opened through a bank or a public institution such as a post office.
+    zh: 數位歐元將與現金等值，但存放在虛擬錢包中，可透過銀行或郵局等公共機構開設。
+C1 P2 S2: Holders could pay free of charge in shops, online or to one another, via a card, an app or a phone.
+    zh: 持有人可在商店、網路上或彼此之間免費付款，透過卡片、應用程式或手機進行。
+C1 P2 S3: The European Central Bank (ECB) intends to cap individual holdings, with a ceiling of roughly €3,000 being mooted.
+    zh: 歐洲中央銀行（ECB）打算為個人持有量設限，目前提出的上限約為3,000歐元。
+C1 P3 S1: The initiative is designed to curb Europe's dependence on American payment behemoths such as Visa and Mastercard, which, according to the ECB, handle more than 60% of card transactions in the euro area.
+    zh: 這項計畫旨在抑制歐洲對Visa和萬事達卡等美國支付巨擘的依賴；根據ECB，它們處理了歐元區超過60%的刷卡交易。
+C1 P3 S2: Tánaiste and Finance Minister Simon Harris hailed the agreement as "truly historic", arguing it would modernise the single currency while safeguarding the right to use cash.
+    zh: 副總理兼財政部長Simon Harris盛讚這項協議「真正具有歷史意義」，認為它將使單一貨幣現代化，同時維護使用現金的權利。
+C1 P4 S1: Officials maintain that transactions would remain anonymous, and that an offline mode would afford a degree of confidentiality comparable to cash.
+    zh: 官員堅稱交易將保持匿名，而離線模式能提供與現金相當的保密程度。
+C1 P5 S1: Banks, though, remain unconvinced.
+    zh: 不過，銀行仍未被說服。
+C1 P5 S2: The European Banking Federation puts the cost of adapting their systems at €18 billion, and lenders fear a drain on deposits.
+    zh: 歐洲銀行業聯合會估計調整系統的成本為180億歐元，放款機構也擔心存款流失。
+
+## level IELTS
+IELTS P1 S1: The European Union reached an agreement on Thursday regarding the legal framework for a digital euro, thereby enabling the introduction of an electronic form of the currency from 2029.
+    zh: 歐盟星期四就數位歐元的法律框架達成協議，從而使電子形式的歐元能從2029年起推出。
+IELTS P2 S1: A digital euro would be equivalent in value to cash but would be held in a virtual wallet, which could be opened through a bank or a public institution such as a post office.
+    zh: 數位歐元的價值將等同於現金，但會存放在虛擬錢包中，可透過銀行或郵局等公共機構開設。
+IELTS P2 S2: Users would be able to make payments free of charge in shops, online or between individuals, by means of a card, an application or a phone.
+    zh: 使用者將能在商店、網路上或個人之間免費付款，方式包括卡片、應用程式或手機。
+IELTS P2 S3: The European Central Bank (ECB) intends to impose a limit on individual holdings, with a threshold of approximately €3,000 under consideration.
+    zh: 歐洲中央銀行（ECB）打算對個人持有量設定上限，目前考慮的門檻約為3,000歐元。
+IELTS P3 S1: The primary objective is to reduce Europe's reliance on American payment providers such as Visa and Mastercard, which, according to the ECB, process more than 60% of card payments in the euro area.
+    zh: 主要目標是減少歐洲對Visa和萬事達卡等美國支付業者的依賴；根據ECB，它們處理了歐元區超過60%的刷卡付款。
+IELTS P3 S2: Tánaiste and Minister for Finance Simon Harris described the agreement as "truly historic", contending that it would modernise the single currency while preserving the right to use cash.
+    zh: 副總理兼財政部長Simon Harris形容這項協議「真正具有歷史意義」，主張它將使單一貨幣現代化，同時保留使用現金的權利。
+IELTS P4 S1: Officials maintain that transactions would remain confidential and that an offline mode would provide a level of privacy comparable to that of cash.
+    zh: 官員堅稱交易將保持機密，而離線模式能提供與現金相當程度的隱私。
+IELTS P5 S1: Nevertheless, the banking sector remains sceptical.
+    zh: 儘管如此，銀行業仍抱持懷疑。
+IELTS P5 S2: The European Banking Federation estimates that adapting existing systems could cost €18 billion, and lenders are concerned about a substantial outflow of deposits.
+    zh: 歐洲銀行業聯合會估計，調整現有系統可能花費180億歐元，放款機構也擔心存款大量流出。
+
+## reading questions (file reason/2026-12-11.json)
+Q1 [main]: What is the main idea of the passage?
+   A. The EU has agreed a legal framework for a digital euro that could be introduced from 2029, though banks remain sceptical.  <- answer
+   B. The European Central Bank has replaced cash with a digital euro across the euro area.
+   C. Visa and Mastercard have agreed to process digital euro payments free of charge.
+   D. Ireland has decided to leave the single currency because of digital payment risks.
+   explanation: The passage reports that the EU "reached an agreement on Thursday regarding the legal framework for a digital euro, thereby enabling the introduction ... from 2029", and later that "the banking sector remains sceptical".
+Q2 [infer]: Why might banks be worried about "a substantial outflow of deposits"?
+   A. Because the digital euro will be more expensive to use than cash.
+   B. Because customers may move money from bank accounts into digital euro wallets.  <- answer
+   C. Because the ECB plans to close all bank branches in 2029.
+   D. Because Visa and Mastercard will stop accepting bank cards.
+   explanation: A digital euro "would be held in a virtual wallet" with holdings of up to "approximately €3,000", so money could leave bank deposits; the ECB's planned "limit on individual holdings" suggests this concern.
+Q3 [tone]: How does Simon Harris view the agreement?
+   A. Doubtful
+   B. Neutral
+   C. Hostile
+   D. Enthusiastic  <- answer
+   explanation: Harris "described the agreement as 'truly historic'", saying it would "modernise the single currency while preserving the right to use cash".
+
+
+# 2026-12-11-4  (Ireland national)
+date: 2026-12-11 | rank: 4 | topic: 住房 | main level: B2
+file: articles/2026-12-11-4.json
+
+## title
+Developers to Get Grants to Turn Empty Dublin Buildings Into Homes
+
+## summaries
+- summaryEn: A new Dublin company will pay developers up to 25% of the cost of turning empty city-centre buildings into homes.
+- summaryZh: 都柏林新公司將補助開發商最多25%工程費，把市中心空屋改建成住宅。
+- summaryJa: ダブリンの新会社が、市中心部の空き建物を住宅に改修する費用の最大25%を開発業者に補助する。
+- summaryKo: 더블린의 새 회사가 도심 빈 건물을 주택으로 바꾸는 비용의 최대 25%를 개발업자에게 지원한다.
+- summaryEs: Una nueva empresa de Dublín dará a promotores ayudas de hasta el 25% para convertir edificios vacíos del centro en viviendas.
+- summaryHi: डबलिन की नई कंपनी खाली इमारतों को घरों में बदलने की लागत का 25% तक अनुदान डेवलपर्स को देगी।
+
+## sources
+- The Irish Times: https://www.irishtimes.com/ireland/dublin/2026/12/10/developers-to-get-grants-covering-25-of-cost-of-converting-vacant-buildings-in-dublin/
+- RTÉ News: https://www.rte.ie/news/2026/1209/1602230-vacant-homes/
+
+## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
+
+## level A2
+A2 P1 S1: Dublin has many empty old buildings, and Ireland needs many more homes.
+    zh: 都柏林有許多空著的老建築，而愛爾蘭需要更多住宅。
+A2 P1 S2: A new plan wants to turn these buildings into homes.
+    zh: 一項新計畫想把這些建築變成住家。
+A2 P2 S1: A new company, the Dublin City Development Company, will start on 1 January.
+    zh: 一家新公司「都柏林市發展公司」將在1月1日開始運作。
+A2 P2 S2: The government is giving it €175 million.
+    zh: 政府撥給它1億7,500萬歐元。
+A2 P3 S1: The company will give grants to builders and other companies.
+    zh: 這家公司會補助建商和其他公司。
+A2 P3 S2: A grant can pay up to a quarter of the building costs.
+    zh: 一筆補助最多可支付四分之一的工程費。
+A2 P3 S3: The buildings must be in the city centre, mostly near O'Connell Street.
+    zh: 建築必須位於市中心，大多在奧康諾街附近。
+A2 P4 S1: After the work, the owners must rent out the homes for some time.
+    zh: 完工後，屋主必須把房子出租一段時間。
+A2 P4 S2: The company's boss, Robert Watt, says the old grants were too difficult to use.
+    zh: 公司負責人Robert Watt說，舊的補助太難申請使用。
+
+## level B1
+B1 P1 S1: Builders and property companies will be able to get grants to turn empty and run-down buildings in Dublin city centre into homes, the head of a new city company has said.
+    zh: 一家新的市政公司負責人表示，建商和房地產公司將可以獲得補助，把都柏林市中心空置和破舊的建築改建成住宅。
+B1 P2 S1: Robert Watt is the chief executive of the new Dublin City Development Company, which will start on 1 January with €175 million from the Government.
+    zh: Robert Watt是新成立的都柏林市發展公司執行長，該公司將於1月1日起運作，並獲得政府1億7,500萬歐元。
+B1 P2 S2: He says the grants will pay up to 25% of the building costs.
+    zh: 他說，補助最多可支付25%的工程費用。
+B1 P3 S1: The grants will only be for buildings in a special area of the city centre, mostly around O'Connell Street.
+    zh: 補助只適用於市中心某個特定區域的建築，大多位於奧康諾街周邊。
+B1 P3 S2: They will focus on old Georgian houses, many of which are now used as offices, and empty flats above shops.
+    zh: 重點會放在老舊的喬治亞式房屋（其中許多現在被當成辦公室）以及商店樓上的空公寓。
+B1 P3 S3: Owners who get a grant will have to rent out the homes for a period of time.
+    zh: 拿到補助的屋主必須把房子出租一段時間。
+B1 P4 S1: This is the first time that developers and companies, not only people who live in the building or small landlords, can get this kind of grant.
+    zh: 這是首次讓開發商和公司，而不只是自住者或小房東，能申請這類補助。
+B1 P4 S2: Watt says the grants that exist now have too many "strings attached".
+    zh: Watt說，現有的補助「附帶條件」太多。
+B1 P5 S1: There are about 70,000 long-term empty homes in Ireland, according to the Central Statistics Office.
+    zh: 根據中央統計局，愛爾蘭約有7萬間長期空置的住宅。
+
+## level B2
+B2 P1 S1: Property developers will be able to receive grants covering up to 25% of the cost of converting vacant and derelict buildings in Dublin city centre into housing, according to the head of a new regeneration company.
+    zh: 一家新的都市再開發公司負責人表示，房地產開發商將可獲得補助，最多支付把都柏林市中心空置及荒廢建築改建為住宅的25%費用。
+B2 P2 S1: Robert Watt, chief executive designate of the Dublin City Development Company, said the scheme would be run by the new body, which will be set up on 1 January with €175 million in Government funding.
+    zh: 都柏林市發展公司候任執行長Robert Watt表示，這項計畫將由這個新機構負責執行，該機構將於1月1日成立，並獲得政府1億7,500萬歐元資金。
+B2 P3 S1: The grants will only be available in the city's taskforce area, largely around O'Connell Street.
+    zh: 補助只適用於市內的專案小組區域，大致在奧康諾街周邊。
+B2 P3 S2: They will focus on bringing Georgian houses, many of which are used as offices, and empty flats over shops back into use as homes.
+    zh: 重點是讓喬治亞式房屋（其中許多被當作辦公室）和商店樓上的空公寓重新作為住宅使用。
+B2 P3 S3: Recipients will have to make the properties available to rent for a set period.
+    zh: 受補助者必須在一段固定期間內將房產出租。
+B2 P4 S1: For the first time, the grants will be open to developers and companies, not just owner-occupiers or individual landlords.
+    zh: 補助首次開放給開發商和公司，而不只是自住屋主或個人房東。
+B2 P4 S2: Watt said existing grants come with too many "strings attached".
+    zh: Watt說，現有補助的「附帶條件」太多。
+B2 P5 S1: According to the Central Statistics Office, about 70,000 homes across Ireland are long-term vacant.
+    zh: 根據中央統計局，全愛爾蘭約有7萬間住宅長期空置。
+
+## level C1
+C1 P1 S1: Property developers will be eligible for grants worth up to a quarter of the cost of converting vacant and derelict buildings in Dublin's city centre into homes, the head of a new regeneration body has announced.
+    zh: 一家新的再開發機構負責人宣布，房地產開發商將有資格獲得補助，金額最高可達把都柏林市中心空置及荒廢建築改建成住宅費用的四分之一。
+C1 P2 S1: Robert Watt, chief executive designate of the Dublin City Development Company, said the scheme would be administered by the new entity, which is to be incorporated on 1 January with €175 million in State funding.
+    zh: 都柏林市發展公司候任執行長Robert Watt表示，這項計畫將由這個新實體管理，該實體將於1月1日正式成立，並獲得1億7,500萬歐元的國家資金。
+C1 P3 S1: Eligibility will be confined to the city's taskforce area, centred on O'Connell Street.
+    zh: 申請資格僅限於以奧康諾街為中心的市內專案小組區域。
+C1 P3 S2: The focus will be on reviving Georgian houses, many of which have been repurposed as offices, and dormant flats above shops.
+    zh: 重點將放在重振喬治亞式房屋（其中許多已改作辦公室）以及商店樓上閒置的公寓。
+C1 P3 S3: Recipients will be obliged to let the properties for a stipulated period.
+    zh: 受補助者有義務在規定期間內出租這些房產。
+C1 P4 S1: Crucially, the grants will for the first time be open to developers and companies, rather than solely owner-occupiers or individual landlords.
+    zh: 關鍵在於，補助將首次開放給開發商和公司，而不僅限於自住屋主或個人房東。
+C1 P4 S2: Watt contended that existing grants carry too many "strings attached".
+    zh: Watt主張，現有補助「附帶條件」過多。
+C1 P5 S1: Some 70,000 dwellings nationwide are classed as long-term vacant, according to the Central Statistics Office.
+    zh: 根據中央統計局，全國約有7萬間住宅被列為長期空置。
+
+## level IELTS
+IELTS P1 S1: Property developers will be eligible to receive grants covering up to 25% of the cost of converting vacant and derelict buildings in Dublin city centre into residential accommodation, according to the head of a newly established regeneration company.
+    zh: 一家新成立的再開發公司負責人表示，房地產開發商將有資格獲得補助，最多支付把都柏林市中心空置及荒廢建築改建為住宅的25%費用。
+IELTS P2 S1: Robert Watt, chief executive designate of the Dublin City Development Company, stated that the scheme would be administered by the new organisation, which is scheduled to be incorporated on 1 January with €175 million in State funding.
+    zh: 都柏林市發展公司候任執行長Robert Watt表示，這項計畫將由這個新組織負責管理，該組織預定於1月1日正式成立，並獲得1億7,500萬歐元的國家資金。
+IELTS P3 S1: Eligibility will be restricted to the city's designated taskforce area, which is predominantly centred on O'Connell Street.
+    zh: 申請資格將限於市內指定的專案小組區域，該區主要以奧康諾街為中心。
+IELTS P3 S2: The initiative will prioritise the restoration of Georgian houses, a substantial proportion of which are currently used as offices, together with unoccupied flats above shops.
+    zh: 這項計畫將優先修復喬治亞式房屋（其中相當大比例目前被當作辦公室），以及商店樓上無人居住的公寓。
+IELTS P3 S3: Consequently, recipients will be required to make the properties available for rent for a specified period.
+    zh: 因此，受補助者必須在指定期間內將房產出租。
+IELTS P4 S1: Significantly, the grants will be accessible to developers and companies for the first time, rather than exclusively to owner-occupiers or individual landlords.
+    zh: 值得注意的是，補助將首次開放給開發商和公司，而不再只限於自住屋主或個人房東。
+IELTS P4 S2: Watt argued that existing grants are subject to too many "strings attached".
+    zh: Watt認為，現有補助受到太多「附帶條件」限制。
+IELTS P5 S1: According to the Central Statistics Office, approximately 70,000 dwellings nationwide are classified as long-term vacant.
+    zh: 根據中央統計局，全國約有7萬間住宅被歸類為長期空置。
+
+## reading questions (file reason/2026-12-11.json)
+Q1 [main]: What is the main idea of the passage?
+   A. Dublin City Council will buy and demolish derelict buildings near O'Connell Street.
+   B. A new Dublin company will offer developers grants of up to 25% to convert empty city-centre buildings into homes.  <- answer
+   C. Owner-occupiers will no longer be able to receive any housing grants.
+   D. The CSO has found that 70,000 homes in Dublin city centre are empty.
+   explanation: Developers "will be eligible to receive grants covering up to 25% of the cost of converting vacant and derelict buildings in Dublin city centre into residential accommodation", run by "the Dublin City Development Company".
+Q2 [infer]: What does Watt's comment about "strings attached" suggest?
+   A. Existing grants come with so many conditions that they discourage people from using them.  <- answer
+   B. Existing grants are too large and waste State money.
+   C. The new grants will have no conditions at all.
+   D. Developers have refused to restore Georgian houses.
+   explanation: Watt "argued that existing grants are subject to too many 'strings attached'", implying the conditions deter take-up; the new scheme still requires recipients to rent the properties "for a specified period", so option C is wrong.
+Q3 [purpose]: Why does the writer include the CSO figure in the final paragraph?
+   A. To show that the scheme has already solved the housing shortage
+   B. To criticise Robert Watt's leadership
+   C. To indicate the wider scale of vacancy that schemes like this aim to address  <- answer
+   D. To explain how the €175 million will be spent
+   explanation: The closing line notes "approximately 70,000 dwellings nationwide are classified as long-term vacant", placing the Dublin scheme in the context of a large national problem.
+
 
 # 2026-12-11-tw-1  (region TW)
 date: 2026-12-11 | rank: 1 | topic: 環境 | main level: B2
