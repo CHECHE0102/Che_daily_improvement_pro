@@ -29,8 +29,8 @@ A2 P1 S2: The HSE runs Ireland's public health service.
     zh: HSE負責經營愛爾蘭的公共醫療服務。
 A2 P2 S1: Helen McEntee spoke in the Dáil on Thursday.
     zh: Helen McEntee星期四在眾議院發言。
-A2 P2 S2: She said sharing a patient's medical details is a crime.
-    zh: 她說，分享病人的醫療細節是犯罪。
+A2 P2 S2: She said sharing a patient's medical details without permission is a crime.
+    zh: 她說，未經同意對外提供病人的醫療資料是犯罪。
 A2 P3 S1: The patient is a friend of the Health Minister, Jennifer Carroll MacNeill.
     zh: 這位病人是衛生部長Jennifer Carroll MacNeill的朋友。
 A2 P3 S2: The friend has serious cancer.
@@ -55,8 +55,8 @@ B1 P2 S1: Helen McEntee, the Minister for Foreign Affairs and Defence, spoke on 
     zh: 外交及國防部長Helen McEntee於星期四發言。
 B1 P2 S2: She was answering a question from Paul Lawless, a TD for the Aontú party.
     zh: 她當時在回答Aontú黨國會議員Paul Lawless的提問。
-B1 P2 S3: She said that sharing a person's medical information in this way was "not wrong, it is a crime".
-    zh: 她說，用這種方式分享一個人的醫療資訊「不只是錯誤，而是犯罪」。
+B1 P2 S3: She said that sharing a person's medical information in this way was a crime.
+    zh: 她說，用這種方式分享一個人的醫療資訊是犯罪。
 B1 P3 S1: The patient is a friend of the Health Minister, Jennifer Carroll MacNeill, who has known them for about 20 years.
     zh: 這位病人是衛生部長Jennifer Carroll MacNeill認識約20年的朋友。
 B1 P3 S2: The friend has stage-four cancer.
@@ -91,8 +91,8 @@ B2 P1 S1: A senior manager in the HSE leaked a patient's confidential medical in
     zh: 部長Helen McEntee在眾議院表示，HSE一名高層主管將一位病人的機密醫療資訊洩漏給媒體。
 B2 P2 S1: Speaking during Leaders' Questions on Thursday, McEntee, the Minister for Foreign Affairs and Defence, was responding to Aontú TD Paul Lawless.
     zh: 星期四在領袖質詢時間發言時，外交及國防部長McEntee是在回應Aontú黨議員Paul Lawless。
-B2 P2 S2: She said that releasing a person's most private information was "not wrong, it is a crime".
-    zh: 她說，公開一個人最私密的資訊「不只是錯誤，而是犯罪」。
+B2 P2 S2: She said that releasing a person's most private information constituted a crime.
+    zh: 她說，公開一個人最私密的資訊構成犯罪。
 B2 P3 S1: The patient is a long-standing friend of Health Minister Jennifer Carroll MacNeill and is being treated for stage-four cancer.
     zh: 這位病人是衛生部長Jennifer Carroll MacNeill的多年好友，正在接受第四期癌症治療。
 B2 P3 S2: Earlier in the week, Carroll MacNeill told the Dáil that her friend's details had been disclosed without consent, and she insisted she had not sought preferential treatment for anyone.
@@ -115,8 +115,8 @@ B2 P7 S1: The Taoiseach described any leak of patient data as extremely serious,
 ## level C1
 C1 P1 S1: A senior figure in HSE management passed a patient's confidential medical records to the media, Minister Helen McEntee has told the Dáil, in a striking escalation of the controversy engulfing the health service.
     zh: 部長Helen McEntee在眾議院表示，HSE管理層的一名高層人物將一位病人的機密病歷交給媒體，使籠罩醫療服務的爭議明顯升級。
-C1 P2 S1: Responding to Aontú TD Paul Lawless during Leaders' Questions on Thursday, the Minister for Foreign Affairs and Defence declared that divulging someone's most intimate information was "not wrong, it is a crime".
-    zh: 外交及國防部長星期四在領袖質詢時間回應Aontú黨議員Paul Lawless時宣稱，洩露一個人最私密的資訊「不只是錯誤，而是犯罪」。
+C1 P2 S1: Responding to Aontú TD Paul Lawless during Leaders' Questions on Thursday, the Minister for Foreign Affairs and Defence declared that divulging someone's most intimate information constituted a crime.
+    zh: 外交及國防部長星期四在領袖質詢時間回應Aontú黨議員Paul Lawless時宣稱，洩露一個人最私密的資訊構成犯罪。
 C1 P3 S1: The patient, a friend of Health Minister Jennifer Carroll MacNeill for some two decades, is undergoing treatment for stage-four cancer.
     zh: 這位病人是衛生部長Jennifer Carroll MacNeill約二十年的朋友，正在接受第四期癌症治療。
 C1 P3 S2: Carroll MacNeill had earlier told the Dáil that her friend's details were disclosed without consent, and she was adamant that she had never sought preferential treatment on anyone's behalf.
@@ -137,8 +137,8 @@ C1 P7 S1: The Taoiseach characterised any such leak as extremely serious, while 
 ## level IELTS
 IELTS P1 S1: A senior member of HSE management disclosed a patient's confidential medical data to the media, according to Minister Helen McEntee, who addressed the Dáil on Thursday.
     zh: 根據星期四在眾議院發言的部長Helen McEntee，HSE管理層的一名高層成員向媒體披露了一位病人的機密醫療資料。
-IELTS P2 S1: In response to a question from Aontú TD Paul Lawless, the Minister for Foreign Affairs and Defence asserted that the disclosure of an individual's most sensitive information was "not wrong, it is a crime".
-    zh: 在回應Aontú黨議員Paul Lawless的提問時，外交及國防部長斷言，披露個人最敏感的資訊「不只是錯誤，而是犯罪」。
+IELTS P2 S1: In response to a question from Aontú TD Paul Lawless, the Minister for Foreign Affairs and Defence asserted that the disclosure of an individual's most sensitive information constituted a crime.
+    zh: 在回應Aontú黨議員Paul Lawless的提問時，外交及國防部長斷言，披露個人最敏感的資訊構成犯罪。
 IELTS P3 S1: The patient in question, who has been a close friend of Health Minister Jennifer Carroll MacNeill for approximately twenty years, is currently receiving treatment for stage-four cancer.
     zh: 這位病人與衛生部長Jennifer Carroll MacNeill是將近二十年的好友，目前正在接受第四期癌症治療。
 IELTS P3 S2: Carroll MacNeill had previously informed the Dáil that these details were released without consent, and she maintained that she had at no point sought preferential treatment for any individual.
@@ -176,7 +176,7 @@ Q3 [tone]: How would you describe the tone of McEntee's comments as reported in 
    B. Mildly amused
    C. Cautiously supportive of the HSE manager
    D. Indifferent
-   explanation: McEntee said the disclosure was "not wrong, it is a crime" and "contended that it fundamentally undermines public trust in the health system" — clearly condemnatory language.
+   explanation: McEntee said the disclosure was a crime and "contended that it fundamentally undermines public trust in the health system" — clearly condemnatory language.
 
 
 # 2026-12-11-2  (Ireland national)
@@ -187,7 +187,7 @@ file: articles/2026-12-11-2.json
 Inflation Eases Slightly to 4.2%, but Energy and Rents Keep Prices High
 
 ## summaries
-- summaryEn: Prices rose 4.2% in a year to November, a little less than before, but energy and rent are still expensive.
+- summaryEn: Prices rose 4.2% in the year to November, a little less than before, but energy and rent are still expensive.
 - summaryZh: 11月通膨微降至4.2%，但能源和房租仍讓物價居高不下。
 - summaryJa: 11月のインフレ率は4.2%にわずかに低下したが、エネルギーと家賃で物価は高いまま。
 - summaryKo: 11월 물가상승률이 4.2%로 소폭 내렸지만 에너지와 임대료 때문에 물가는 여전히 높다.
@@ -223,8 +223,8 @@ A2 P3 S5: Electricity and gas also cost more than last year.
     zh: 電和天然氣也比去年貴。
 A2 P3 S6: Petrol and diesel got a little cheaper in November because the price of oil fell.
     zh: 因為油價下跌，汽油和柴油在11月變得便宜了一點。
-A2 P4 S1: Rents went up by 5.1%.
-    zh: 房租上漲了5.1%。
+A2 P4 S1: Private rents went up by 5.1% in a year.
+    zh: 私人租屋的租金一年內上漲了5.1%。
 A2 P4 S2: But food prices went up by less than 1%.
     zh: 但食物價格上漲不到1%。
 
@@ -340,7 +340,7 @@ Q3 [purpose]: Why does the writer mention food and butter prices in the final pa
    B. To argue that the CSO figures are unreliable
    C. To provide a contrast with the much faster rise in energy and housing costs  <- answer
    D. To predict that energy prices will soon fall as well
-   explanation: The paragraph begins "Food prices, by contrast, increased by less than 1% over the year", setting them against energy costs "10.2% higher" and rents up 5.1%.
+   explanation: The paragraph begins "Food prices, by contrast, increased by less than 1% over the year", setting them against the combined housing, water, electricity, gas and other fuels category, up 10.2%, and rents up 5.1%.
 
 
 # 2026-12-11-3  (Ireland national)
@@ -372,8 +372,8 @@ A2 P2 S1: A digital euro is like cash, but it is on your phone or a card.
     zh: 數位歐元就像現金，只是存在你的手機或卡片裡。
 A2 P2 S2: You can pay in shops, online or to friends.
     zh: 你可以在商店、網路上付款，或轉給朋友。
-A2 P2 S3: It will be free to use.
-    zh: 使用是免費的。
+A2 P2 S3: Basic use will be free for people.
+    zh: 基本使用對民眾是免費的。
 A2 P2 S4: Each person can probably keep about €3,000 in digital euros.
     zh: 每個人大概可以存約3,000歐元的數位歐元。
 A2 P3 S1: The EU wants Europe to depend less on American payment companies like Visa and Mastercard.
@@ -440,8 +440,8 @@ C1 P3 S1: The initiative is designed to curb Europe's dependence on American pay
     zh: 這項計畫旨在抑制歐洲對Visa和萬事達卡等美國支付巨擘的依賴；根據ECB，它們處理了歐元區超過60%的刷卡交易。
 C1 P3 S2: Tánaiste and Finance Minister Simon Harris hailed the agreement as "truly historic", arguing it would modernise the single currency while safeguarding the right to use cash.
     zh: 副總理兼財政部長Simon Harris盛讚這項協議「真正具有歷史意義」，認為它將使單一貨幣現代化，同時維護使用現金的權利。
-C1 P4 S1: Officials maintain that transactions would remain anonymous, and that an offline mode would afford a degree of confidentiality comparable to cash.
-    zh: 官員堅稱交易將保持匿名，而離線模式能提供與現金相當的保密程度。
+C1 P4 S1: Officials maintain that transactions would be subject to privacy safeguards, and that an offline mode would afford a degree of confidentiality comparable to cash.
+    zh: 官員堅稱交易將受到隱私保障，而離線模式能提供與現金相當的保密程度。
 C1 P5 S1: Banks, though, remain unconvinced.
     zh: 不過，銀行仍未被說服。
 C1 P5 S2: The European Banking Federation puts the cost of adapting their systems at €18 billion, and lenders fear a drain on deposits.
@@ -479,7 +479,7 @@ Q2 [infer]: Why might banks be worried about "a substantial outflow of deposits"
    B. Because customers may move money from bank accounts into digital euro wallets.  <- answer
    C. Because the ECB plans to close all bank branches in 2029.
    D. Because Visa and Mastercard will stop accepting bank cards.
-   explanation: A digital euro "would be held in a virtual wallet" with holdings of up to "approximately €3,000", so money could leave bank deposits; the ECB's planned "limit on individual holdings" suggests this concern.
+   explanation: A digital euro "would be held in a virtual wallet" with a proposed cap of "approximately €3,000", so money could leave bank deposits; the ECB's planned "limit on individual holdings" suggests this concern.
 Q3 [tone]: How does Simon Harris view the agreement?
    A. Doubtful
    B. Neutral
@@ -497,7 +497,7 @@ Developers to Get Grants to Turn Empty Dublin Buildings Into Homes
 
 ## summaries
 - summaryEn: A new Dublin company will pay developers up to 25% of the cost of turning empty city-centre buildings into homes.
-- summaryZh: 都柏林新公司將補助開發商最多25%工程費，把市中心空屋改建成住宅。
+- summaryZh: 都柏林新公司將補助開發商最多25%工程費，把市中心閒置建物改建成住宅。
 - summaryJa: ダブリンの新会社が、市中心部の空き建物を住宅に改修する費用の最大25%を開発業者に補助する。
 - summaryKo: 더블린의 새 회사가 도심 빈 건물을 주택으로 바꾸는 비용의 최대 25%를 개발업자에게 지원한다.
 - summaryEs: Una nueva empresa de Dublín dará a promotores ayudas de hasta el 25% para convertir edificios vacíos del centro en viviendas.
@@ -551,7 +551,7 @@ B1 P5 S1: There are about 70,000 long-term empty homes in Ireland, according to 
 
 ## level B2
 B2 P1 S1: Property developers will be able to receive grants covering up to 25% of the cost of converting vacant and derelict buildings in Dublin city centre into housing, according to the head of a new regeneration company.
-    zh: 一家新的都市再開發公司負責人表示，房地產開發商將可獲得補助，最多支付把都柏林市中心空置及荒廢建築改建為住宅的25%費用。
+    zh: 一家新的都市再開發公司負責人表示，房地產開發商將可獲得補助，最高可補助改建費用的25%，用於把都柏林市中心空置及荒廢的建物改建為住宅。
 B2 P2 S1: Robert Watt, chief executive designate of the Dublin City Development Company, said the scheme would be run by the new body, which will be set up on 1 January with €175 million in Government funding.
     zh: 都柏林市發展公司候任執行長Robert Watt表示，這項計畫將由這個新機構負責執行，該機構將於1月1日成立，並獲得政府1億7,500萬歐元資金。
 B2 P3 S1: The grants will only be available in the city's taskforce area, largely around O'Connell Street.
@@ -559,7 +559,7 @@ B2 P3 S1: The grants will only be available in the city's taskforce area, largel
 B2 P3 S2: They will focus on bringing Georgian houses, many of which are used as offices, and empty flats over shops back into use as homes.
     zh: 重點是讓喬治亞式房屋（其中許多被當作辦公室）和商店樓上的空公寓重新作為住宅使用。
 B2 P3 S3: Recipients will have to make the properties available to rent for a set period.
-    zh: 受補助者必須在一段固定期間內將房產出租。
+    zh: 受補助者必須在一段固定期間內將房產開放出租。
 B2 P4 S1: For the first time, the grants will be open to developers and companies, not just owner-occupiers or individual landlords.
     zh: 補助首次開放給開發商和公司，而不只是自住屋主或個人房東。
 B2 P4 S2: Watt said existing grants come with too many "strings attached".
@@ -595,7 +595,7 @@ IELTS P3 S1: Eligibility will be restricted to the city's designated taskforce a
 IELTS P3 S2: The initiative will prioritise the restoration of Georgian houses, a substantial proportion of which are currently used as offices, together with unoccupied flats above shops.
     zh: 這項計畫將優先修復喬治亞式房屋（其中相當大比例目前被當作辦公室），以及商店樓上無人居住的公寓。
 IELTS P3 S3: Consequently, recipients will be required to make the properties available for rent for a specified period.
-    zh: 因此，受補助者必須在指定期間內將房產出租。
+    zh: 因此，受補助者必須在指定期間內將房產開放出租。
 IELTS P4 S1: Significantly, the grants will be accessible to developers and companies for the first time, rather than exclusively to owner-occupiers or individual landlords.
     zh: 值得注意的是，補助將首次開放給開發商和公司，而不再只限於自住屋主或個人房東。
 IELTS P4 S2: Watt argued that existing grants are subject to too many "strings attached".
@@ -633,10 +633,10 @@ Taiwan's Cabinet Moves to Drop 'Nuclear-Free Homeland' Goal From Law
 
 ## summaries
 - summaryEn: Taiwan's Cabinet approved amendments to remove the 'nuclear-free homeland' goal from law and replace it with a net zero emissions target.
-- summaryZh: 政院通過修法刪除「非核家園」，改以淨零排放為目標
+- summaryZh: 政院通過修法草案，擬刪除「非核家園」，改以淨零排放為目標
 - summaryJa: 台湾行政院、法律から「非核家園」の目標を削除し、ネットゼロ排出を目標とする改正案を承認。
 - summaryKo: 대만 행정원, 법에서 '비핵 국가' 목표 삭제하고 탄소중립 목표로 대체하는 개정안 승인.
-- summaryEs: El Gobierno de Taiwán aprobó reformas para eliminar de la ley el objetivo de un «hogar sin energía nuclear» y sustituirlo por la meta de cero emisiones netas.
+- summaryEs: El Gobierno de Taiwán aprobó un proyecto de reforma para eliminar de la ley el objetivo de un «hogar sin energía nuclear» y sustituirlo por la meta de cero emisiones netas.
 - summaryHi: ताइवान की कैबिनेट ने कानून से 'परमाणु-मुक्त मातृभूमि' का लक्ष्य हटाने और उसकी जगह नेट ज़ीरो उत्सर्जन का लक्ष्य रखने वाले संशोधनों को मंज़ूरी दी।
 
 ## sources
@@ -759,8 +759,8 @@ IELTS P3 S2: Premier Cho Jung-tai urged the environment ministry to secure cross
     zh: 行政院長卓榮泰敦促環境部爭取跨黨派支持。
 IELTS P4 S1: Perhaps the most notable element is the replacement of fixed renewable energy targets with medium- and long-term plans.
     zh: 或許最值得注意的部分，是以中長期計畫取代固定的再生能源目標。
-IELTS P4 S2: Officials insisted that Taipower would handle nuclear waste in accordance with international practice, subject to scrutiny by the Nuclear Safety Commission.
-    zh: 官員堅稱，台電將依照國際做法處理核廢料，並接受核能安全委員會的審查。
+IELTS P4 S2: Officials said Taipower was studying ways to handle nuclear waste in line with international practice, subject to scrutiny by the Nuclear Safety Commission.
+    zh: 官員表示，台電正在研究符合國際做法的核廢料處理方案，並接受核能安全委員會的審查。
 IELTS P5 S1: Opponents, led by the National Nuclear Abolition Action Platform, maintained that the referendum concerned policy rather than statute and that the Cabinet had acted prematurely, without verifiable criteria for assessing risk.
     zh: 以全國廢核行動平台為首的反對者堅持，公投涉及的是政策而非法規，並認為行政院在沒有可驗證的風險評估標準下就倉促行事。
 IELTS P5 S2: The fate of the amendments now rests with the Legislative Yuan.
@@ -813,10 +813,10 @@ A2 P1 S1: Taiwan says 132 people have lost their "Taiwan status".
     zh: 台灣說有132人失去了他們的「台灣身分」。
 A2 P1 S2: These people got ID papers from China.
     zh: 這些人拿了中國的身分證件。
-A2 P2 S1: Taiwan's law says its people cannot have a Chinese ID card or a Chinese passport.
-    zh: 台灣的法律說，台灣人不能有中國身分證或中國護照。
-A2 P2 S2: If they get one, they can lose their Taiwan household registration.
-    zh: 如果他們拿了，就可能失去台灣的戶籍。
+A2 P2 S1: Taiwan's law says its people cannot register a household in China or get a Chinese passport.
+    zh: 台灣的法律說，台灣人不得在中國設戶籍或領用中國護照。
+A2 P2 S2: If they do, they can lose their Taiwan household registration.
+    zh: 如果他們這樣做，就可能失去台灣的戶籍。
 A2 P2 S3: They also lose many rights.
     zh: 他們也會失去很多權利。
 A2 P3 S1: A YouTuber made a video about this.
@@ -825,8 +825,8 @@ A2 P3 S2: He said some groups help people get Chinese ID cards.
     zh: 他說有些集團幫人辦中國身分證。
 A2 P3 S3: They promise easy bank loans in China.
     zh: 他們承諾在中國可以輕鬆拿到銀行貸款。
-A2 P3 S4: Later, people with big debts may be pushed to help China as spies.
-    zh: 之後，欠下大筆債務的人可能會被逼著當中國的間諜。
+A2 P3 S4: He said people with big debts may be pushed to help China as spies.
+    zh: 他說，欠下大筆債務的人可能會被逼著當中國的間諜。
 A2 P4 S1: Liang Wen-chieh works at the Mainland Affairs Council.
     zh: 梁文傑在大陸委員會工作。
 A2 P4 S2: He told people not to do this for a little money.
@@ -839,8 +839,8 @@ A2 P5 S1: Government offices are now looking into the groups.
 ## level B1
 B1 P1 S1: Taiwan's Mainland Affairs Council (MAC) said on Thursday that 132 people have lost their "Taiwan status" since the start of 2025 because they held Chinese identity documents.
     zh: 台灣大陸委員會（陸委會）星期四說，自2025年初以來，有132人因為持有中國身分證件而失去「台灣身分」。
-B1 P2 S1: Under Taiwan's law on cross-strait relations, Taiwanese people may not register as residents in China or hold Chinese passports.
-    zh: 根據台灣的兩岸關係法律，台灣人不得在中國登記為居民，也不得持有中國護照。
+B1 P2 S1: Under Taiwan's law on cross-strait relations, Taiwanese people may not register a household in China or hold Chinese passports.
+    zh: 根據台灣的兩岸關係法律，台灣人不得在中國設立戶籍，也不得持有中國護照。
 B1 P2 S2: People who break this rule usually lose their household registration in Taiwan, and with it their rights as citizens.
     zh: 違反這項規定的人通常會失去在台灣的戶籍，並因此失去公民權利。
 B1 P3 S1: The news came after a popular YouTuber, Pa Chiung, posted a video.
@@ -940,7 +940,7 @@ Heavy Rain Advisory Issued for Taiwan's North Coast
 
 ## summaries
 - summaryEn: ⚠️ Heavy rain advisory for Taiwan's north coast: downpours in Keelung and New Taipei, with more rain and cooler air from Monday.
-- summaryZh: ⚠️ 北海岸豪雨特報：基隆、新北防局部大雨
+- summaryZh: ⚠️ 北海岸大雨特報：基隆、新北防局部大雨
 - summaryJa: ⚠️ 台湾北海岸に大雨注意報。基隆・新北で局地的な強い雨、月曜から再び北東季節風で雨と冷え込み。
 - summaryKo: ⚠️ 대만 북부 해안 호우 주의보: 지룽·신베이 국지성 폭우, 월요일부터 다시 북동계절풍으로 비와 추위.
 - summaryEs: ⚠️ Aviso por lluvias intensas en la costa norte de Taiwán: chaparrones en Keelung y Nuevo Taipéi; más lluvia y frío desde el lunes.
@@ -954,13 +954,13 @@ Heavy Rain Advisory Issued for Taiwan's North Coast
 
 ## level A2
 A2 P1 S1: There is a heavy rain warning for Taiwan's north coast on Friday.
-    zh: 星期五，台灣北海岸有豪雨特報。
+    zh: 星期五，台灣北海岸有大雨特報。
 A2 P1 S2: The weather office says it is mostly for Keelung and New Taipei.
     zh: 氣象署說，主要是針對基隆和新北。
 A2 P2 S1: Strong winds from the northeast are bringing a lot of rain.
     zh: 來自東北方的強風帶來很多雨。
-A2 P2 S2: In some places, more than 80 millimetres of rain can fall in one day.
-    zh: 在一些地方，一天可能下超過80毫米的雨。
+A2 P2 S2: In some places, 80 millimetres or more of rain can fall in one day.
+    zh: 在一些地方，一天可能下80毫米或更多的雨。
 A2 P2 S3: Or 40 millimetres can fall in just one hour.
     zh: 或者一小時內就可能下40毫米。
 A2 P3 S1: It is cooler in the north and east on Friday and Saturday.
@@ -982,7 +982,7 @@ A2 P5 S3: Check the news before you travel.
 
 ## level B1
 B1 P1 S1: The Central Weather Administration (CWA) issued a heavy rain advisory for Taiwan's north coast on Friday morning.
-    zh: 中央氣象署星期五上午對台灣北海岸發布豪雨特報。
+    zh: 中央氣象署星期五上午對台灣北海岸發布大雨特報。
 B1 P1 S2: Keelung and New Taipei are the main areas affected.
     zh: 基隆和新北是主要受影響的地區。
 B1 P2 S1: Stronger northeasterly winds are bringing sudden downpours.
@@ -1004,7 +1004,7 @@ B1 P5 S1: People in Keelung and New Taipei should take care on wet roads, avoid 
 
 ## level B2
 B2 P1 S1: The Central Weather Administration (CWA) issued a heavy rain advisory for Taiwan's north coast late on Friday morning, warning of localised downpours as northeasterly winds strengthen.
-    zh: 中央氣象署星期五近中午時對台灣北海岸發布豪雨特報，警告隨著東北風增強，會有局部大雨。
+    zh: 中央氣象署星期五近中午時對台灣北海岸發布大雨特報，警告隨著東北風增強，會有局部大雨。
 B2 P1 S2: Keelung and New Taipei are the areas most at risk.
     zh: 基隆和新北是風險最高的地區。
 B2 P2 S1: Under the CWA's definition, heavy rain means 80 millimetres or more within 24 hours, or at least 40 millimetres in a single hour.
@@ -1024,7 +1024,7 @@ B2 P5 S1: Residents along the north coast should expect wet, slippery roads, kee
 
 ## level C1
 C1 P1 S1: Taiwan's Central Weather Administration (CWA) issued a heavy rain advisory for the north coast on Friday, cautioning that localised cloudbursts were likely as the northeasterly monsoon intensified.
-    zh: 台灣中央氣象署星期五對北海岸發布豪雨特報，提醒隨著東北季風增強，很可能出現局部豪大雨。
+    zh: 台灣中央氣象署星期五對北海岸發布大雨特報，提醒隨著東北季風增強，很可能出現局部豪大雨。
 C1 P1 S2: Keelung and New Taipei are expected to bear the brunt.
     zh: 預計基隆和新北將首當其衝。
 C1 P2 S1: The advisory is triggered when rainfall is forecast to reach at least 80 millimetres over 24 hours or 40 millimetres within a single hour.
@@ -1040,11 +1040,11 @@ C1 P4 S1: The respite will be short-lived, however.
 C1 P4 S2: Wu expects the northeasterly flow to strengthen again on Monday and Tuesday, bringing renewed rain and a drop in temperatures to the north, and he described a recurring cycle of surges arriving roughly every three days.
     zh: 吳德榮預計東北氣流星期一和星期二會再度增強，為北部再次帶來降雨和氣溫下降，他並形容這是大約每三天就出現一波的循環。
 C1 P5 S1: Residents of affected districts are advised to allow extra time for travel, steer clear of riverbanks and unstable slopes during intense downpours, and monitor the latest CWA bulletins.
-    zh: 受影響地區的居民被建議出門多預留時間，在大豪雨期間避開河岸和不穩定的山坡，並留意氣象署的最新公告。
+    zh: 受影響地區的居民被建議出門多預留時間，在強降雨期間避開河岸和不穩定的山坡，並留意氣象署的最新公告。
 
 ## level IELTS
 IELTS P1 S1: The Central Weather Administration (CWA) issued a heavy rain advisory for Taiwan's north coast on Friday, warning that intensifying northeasterly winds could unleash localised torrential downpours, with Keelung and New Taipei the most vulnerable areas.
-    zh: 中央氣象署星期五對台灣北海岸發布豪雨特報，警告增強的東北風可能引發局部豪大雨，其中基隆和新北是最容易受影響的地區。
+    zh: 中央氣象署星期五對台灣北海岸發布大雨特報，警告增強的東北風可能引發局部豪大雨，其中基隆和新北是最容易受影響的地區。
 IELTS P2 S1: The advisory threshold is met when rainfall is projected to reach at least 80 millimetres within 24 hours or 40 millimetres in a single hour.
     zh: 當預估雨量在24小時內至少達到80毫米，或單一小時內達40毫米時，就達到這項特報的門檻。
 IELTS P2 S2: While showers are set to linger across the north and east, much of the rest of the island can anticipate cloudy to sunny skies, punctuated by isolated showers in the central and southern mountains.

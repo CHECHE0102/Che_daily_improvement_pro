@@ -19,6 +19,6 @@ Paths are files on the main branch of GitHub repo CHECHE0102/Che_daily_improveme
 - 2026-12-11-tw-3 (region TW, 環境): Heavy Rain Advisory Issued for Taiwan's North Coast
   - review/2026-12-11/2026-12-11-tw-3.md
 
-## WORDS job: 211 new glossary entries today, in 2 part(s)
+## WORDS job: 209 new glossary entries today, in 2 part(s)
 - review/2026-12-11/words-new-1.md
 - review/2026-12-11/words-new-2.md

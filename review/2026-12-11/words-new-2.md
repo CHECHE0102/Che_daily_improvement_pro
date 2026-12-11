@@ -4,10 +4,9 @@ A line lists every article that uses this sense; a confirmed fix applies to all 
 format: article:key (one or more) | base | pos | lvl | en | zh | ja | ko | es | hi | ex | syn | ant | col
 In a report use article = the first article id of the line and where = "gloss:<key>.<field>".
 
-2026-12-11-tw-1:energy-intensive | energy-intensive | adj. | C1 | using a lot of energy | 高耗能的 | エネルギー集約型の | 에너지 집약적인 | de alto consumo energético | अधिक ऊर्जा खपत वाला | Steel making is an energy-intensive industry. | power-hungry, high-energy | energy-efficient | energy-intensive industry, energy-intensive process
 2026-12-11-tw-1:erase | erase | v. | B2 | to remove something completely | 抹去 | 消し去る | 지우다 | borrar | मिटाना | You cannot erase the past. | delete, remove, wipe out | add, keep | erase a memory, erase a record
 2026-12-11-tw-1:listening | listen | v. | A1 | paying attention to what people say | 聽取 | 聞くこと | 듣는 | escuchar | सुनना | The teacher is listening to the students. | hearing, paying attention | ignoring | listen to, listen carefully
-2026-12-11-tw-1:net | net | adj. | B2 | net zero: no extra gases added overall | 淨（淨零） | 正味の（ネット） | 순(넷) | neto | शुद्ध (नेट) | The city aims for net zero by 2050. | overall, final | gross | net zero, net emissions
+2026-12-11-tw-1:net | net | adj. | B2 | remaining after relevant amounts are subtracted (net zero: emissions are balanced by removals) | 淨（淨零） | 正味の（ネット） | 순(넷) | neto | शुद्ध (नेट) | The city aims for net zero by 2050. | overall, final | gross | net zero, net emissions
 2026-12-11-tw-1:norms | norm | n. | C1 | usual accepted standards | 規範 | 規範 | 규범 | normas | मानदंड | The plan follows global norms. | standards, rules, conventions |  | international norms, social norms
 2026-12-11-tw-1:phrase | phrase | n. | A2 | a short group of words | 詞語 | 語句 | 문구 | frase | वाक्यांश | That phrase is used a lot in politics. | expression, term, words |  | key phrase, use a phrase
 2026-12-11-tw-1:plants | plant | n. | B1 | factories that produce electricity | 電廠 | 発電所 | 발전소 | centrales | बिजलीघर | The old power plants will be checked. | power stations, stations, facilities |  | power plant, nuclear plant
@@ -18,7 +17,6 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-12-11-tw-1:replacement | replacement | n. | B2 | the act of putting something new in place of something else | 取代 | 置き換え | 대체 | sustitución | प्रतिस्थापन | The replacement of old pipes took a year. | substitution, swap, change |  | replacement of, direct replacement
 2026-12-11-tw-1:review | review | n. | B2 | a careful official look at something | 審查 | 審査 | 심사 | revisión | समीक्षा | The bill is now under review. | examination, check, study |  | under review, for review
 2026-12-11-tw-1:reviving | revive | v. | C1 | bringing something back into use | 恢復 | 復活させること | 부활시키는 | reactivar | पुनर्जीवित करना | The town is reviving its old market. | restoring, reinstating, bringing back | abandoning | revive the economy, revive nuclear power
-2026-12-11-tw-1:some 2026-12-11-tw-3:some | A1 | some |  | det. | 一些 | いくつかの | a number of; not all | algunos | कुछ |  |  |  | 
 2026-12-11-tw-1:step | step | n. | A2 | step by step: slowly, one stage at a time | 一步（step by step：逐步） | 一歩 | 단계 | paso | कदम | Learn the language step by step. | stage, phase, move |  | step by step, next step
 2026-12-11-tw-1:strip | strip | v. | B2 | to take something away from someone or something | 剝除 | 剥奪する | 박탈하다 | quitar | हटाना | The court can strip him of his title. | remove, take away, deprive | give, grant | strip of, strip away
 2026-12-11-tw-1:subject | subject | adj. | C1 | subject to: depending on something happening first | 須經（subject to） | 〜を条件として | ~을 조건으로 | sujeto a | अधीन | The deal is subject to approval. | dependent, conditional | independent | subject to review, subject to approval
