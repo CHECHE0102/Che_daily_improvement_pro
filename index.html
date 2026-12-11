@@ -94,6 +94,23 @@
   }catch(e){}
 })();
 </script>
+<script>
+/* Where a player first came from: promo links carry ?src=fb / yt / ig, otherwise we look at the referring site or the in-app browser.
+   Kept once per device (first visit wins) and copied into the save as game.src, so we can count which channel brings players in.
+   Runs right after the beta fresh start and before the game boots, so "before" means the device already had a save. */
+(function(){ try{
+  if(localStorage.getItem("che-pro-src")) return;
+  var A={facebook:"fb",fb:"fb",youtube:"yt",yt:"yt",instagram:"ig",ig:"ig",threads:"threads",xiaohongshu:"xhs",xhs:"xhs",whatsapp:"wa",wa:"wa"};
+  var q=new URLSearchParams(location.search), s=(q.get("src")||q.get("utm_source")||"").toLowerCase().replace(/[^a-z0-9_.-]/g,"").slice(0,24), how="link", ua=navigator.userAgent||"";
+  if(s) s=A[s]||s;
+  else { var h=""; try{ h=new URL(document.referrer).hostname.replace(/^www\./,""); }catch(e){}
+    if(h&&h!==location.hostname){ how="ref"; s=/(^|\.)(facebook\.com|fb\.com|fb\.me|messenger\.com)$/.test(h)?"fb":/(^|\.)(youtube\.com|youtu\.be)$/.test(h)?"yt":/(^|\.)instagram\.com$/.test(h)?"ig":/(^|\.)threads\.(net|com)$/.test(h)?"threads":/xiaohongshu|xhslink/.test(h)?"xhs":/(^|\.)google\./.test(h)?"google":h.slice(0,40); }
+    else if(/FBAN|FBAV|FB_IAB/.test(ua)){ s="fb"; how="app"; }
+    else if(/Instagram/.test(ua)){ s="ig"; how="app"; }
+    else { s=localStorage.getItem("che-daily-pro-v1")?"before":"direct"; how=""; } }
+  localStorage.setItem("che-pro-src",JSON.stringify({s:s, how:how, d:new Date().toISOString().slice(0,10)}));
+}catch(e){} })();
+</script>
 <meta name="description" content="Learn English from daily Irish news — 繁體中文 · English · हिन्दी · Español · 日本語 · 한국어. Earn gold from quizzes, buy elemental gear, fight Celtic monsters.">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -3989,7 +4006,9 @@ function migrateLv50(g){
   g.lvScale=LV_MAX; return g;
 }   // deep copy so no two saves share arrays or maps
 function game(){ return S.game || (S.game=newGame()); }
-function saveGame(){ if(S.game) S.game._t=Date.now(); lsSave(); cloudMark(null); }
+// copy the device's first-visit source (see the first <script>) into the save once, so it reaches the account
+function srcStamp(g){ if(!g||g.src) return; try{ const v=JSON.parse(localStorage.getItem("che-pro-src")||"null"); if(v&&v.s) g.src=v; }catch(e){} }
+function saveGame(){ if(S.game){ S.game._t=Date.now(); srcStamp(S.game); } lsSave(); cloudMark(null); }
 const EXP_CURVE={k:50,p:1.52};   // EXP needed for the next level = k × lv^p (tuned by simulation: a regular player ≈ 7 months, a very keen one ≈ 4.5)
 const expNeed=lv=>Math.round(EXP_CURVE.k*Math.pow(lv,EXP_CURVE.p));
 function stats(g=game()){
@@ -5092,7 +5111,7 @@ function devPanel(){
     <div class="dev-body">${body}</div>
     <button class="btn" data-act="devexit" style="background:var(--bad)">${T("devExit")}</button></section>`;
 }
-const APP_VERSION="2026.12.68";
+const APP_VERSION="2026.12.69";
 const SUPPORT_ON=false;   // 「贊助開發者」card: hidden until the official release (still shown in developer mode for preview)   // 年份.月份.版號 — bump the build number on every release, reset to 1 each new month
 function devFooter(){
   return `<div class="dev-foot"><button class="ver" data-act="devtap">${T("version")} ${APP_VERSION}</button><div class="muted sm-t copy-foot">© 2026 BinBin daily · All rights reserved</div>
