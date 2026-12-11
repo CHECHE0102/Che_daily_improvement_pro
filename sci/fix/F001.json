@@ -1,0 +1,83 @@
+{
+ "date": "2026-12-11",
+ "topic": "I'm boring vs I'm bored",
+ "kind": "english",
+ "chip": "別再說錯",
+ "music": "pzLofi",
+ "sources": [
+  "https://dictionary.cambridge.org/grammar/british-grammar/adjectives-ed-or-ing"
+ ],
+ "lines": [
+  {
+   "en": "Wait! Did you just say, I'm boring?",
+   "zh": "等等！你剛剛是不是說 <b>I'm boring</b>？",
+   "key": [
+    "boring"
+   ],
+   "art": "(t, L, H) => { const b = H.pop(t, H.wt(L, 'boring') - .5, .4), q = H.pop(t, 0, .4); return H.spot(1) + H.at(300, H.CY + 150, .8, H.person(t, {shirt:'var(--gorse)', long:false, mouth:'flat', wave:false})) + H.at(790, H.CY + 150, .8, H.person(t, {shirt:'var(--sky)', hair:'#7A4A2A', mouth:'o', wave:true})) + H.bubble(\"I'm boring.\", 330, H.CY - 330, b, 70) + H.at(820, H.CY - 300, q, `<circle r=\"80\" fill=\"var(--red)\"/>` + H.text('!', 0, 40, 120, '#fff')); }"
+  },
+  {
+   "en": "That means you are a boring person. Ouch!",
+   "zh": "這句的意思是：「我這個人很<b>無趣</b>」。好痛！",
+   "key": [
+    "boring",
+    "person"
+   ],
+   "art": "(t, L, H) => { const u = H.cl((t - H.wt(L, 'boring')) / .6, 0, 1), o = H.pop(t, H.wt(L, 'ouch') - .1, .4); return H.spot(1) + H.at(540, H.CY + 150, .8, H.person(t, {shirt:'var(--gorse)', long:false, mouth:'flat', wave:false})) + H.pill('boring = 無趣的人', H.C, H.CY - 320, H.pop(t, H.wt(L, 'boring') - .1), 72) + H.arrow(H.C, H.CY - 250, H.C, H.CY - 120, u) + H.hand('Ouch!', H.C + 320, H.CY + 80, 110 * o, 'var(--gorse)'); }"
+  },
+  {
+   "en": "If you have nothing to do, say, I'm bored.",
+   "zh": "沒事做、覺得無聊，要說 <b>I'm bored</b>。",
+   "key": [
+    "bored"
+   ],
+   "art": "(t, L, H) => { const b = H.pop(t, H.wt(L, 'bored') - .5, .4); return H.spot(1) + H.at(540, H.CY + 150, .8, H.person(t, {shirt:'var(--gorse)', long:false, mouth:'flat', wave:false})) + H.at(H.C + 330, H.CY - 80, 1, H.clock(t, .9, 1)) + H.zzz(t, H.C - 330, H.CY - 120) + H.bubble(\"I'm bored.\", H.C, H.CY - 340, b, 76) + H.tick(H.C + 330, H.CY - 340, H.pop(t, H.wt(L, 'bored') + .2)); }"
+  },
+  {
+   "en": "Words ending in E D are about how you feel.",
+   "zh": "<b>-ed</b> 結尾：說的是「你的感覺」。",
+   "key": [
+    "feel"
+   ],
+   "art": "(t, L, H) => { const a = H.pop(t, H.wt(L, 'ending') - .1), f = H.pop(t, H.wt(L, 'feel') - .2); return H.spot(1) + H.text('bor', H.C - 190, H.CY - 120, 190 * a, '#fff') + H.pill('ed', H.C + 150, H.CY - 130, a, 170) + H.at(H.C, H.CY + 230, f, H.heart(1.6, 'var(--red)')) + H.hand('how I feel', H.C, H.CY + 460, 90 * f, 'var(--gorse)'); }"
+  },
+  {
+   "en": "Words ending in I N G describe the thing itself.",
+   "zh": "<b>-ing</b> 結尾：說的是「那個東西本身」。",
+   "key": [
+    "thing"
+   ],
+   "art": "(t, L, H) => { const a = H.pop(t, H.wt(L, 'ending') - .1), f = H.pop(t, H.wt(L, 'thing') - .2); return H.spot(1) + H.text('bor', H.C - 290, H.CY - 120, 190 * a, '#fff') + H.pill('ing', H.C + 130, H.CY - 130, a, 170) + H.at(H.C - 60, H.CY + 250, f, `<rect x=\"-200\" y=\"-150\" width=\"400\" height=\"280\" rx=\"30\" fill=\"#33414A\"/><path d=\"M-40 -60 L60 -10 L-40 40Z\" fill=\"#fff\"/><rect x=\"-60\" y=\"130\" width=\"120\" height=\"40\" fill=\"#22303A\"/>`) + H.hand('the thing', H.C + 310, H.CY + 260, 80 * f, 'var(--gorse)'); }"
+  },
+  {
+   "en": "So the film is boring, and I am bored.",
+   "zh": "所以：電影很 <b>boring</b>，我覺得 <b>bored</b>。",
+   "key": [
+    "boring",
+    "bored"
+   ],
+   "art": "(t, L, H) => { const a = H.pop(t, H.wt(L, 'boring') - .1), b = H.pop(t, H.wt(L, 'bored') - .1); return H.spot(1) + H.at(300, H.CY + 60, 1, `<rect x=\"-200\" y=\"-150\" width=\"400\" height=\"280\" rx=\"30\" fill=\"#33414A\"/><path d=\"M-40 -60 L60 -10 L-40 40Z\" fill=\"#fff\"/><rect x=\"-60\" y=\"130\" width=\"120\" height=\"40\" fill=\"#22303A\"/>`) + H.pill('boring', 300, H.CY - 200, a, 80) + H.at(740, H.CY + 150, .8, H.person(t, {shirt:'var(--gorse)', long:false, mouth:'flat', wave:false})) + H.pill('bored', 740, H.CY - 290, b, 80) + H.zzz(t, 900, H.CY - 100); }"
+  },
+  {
+   "en": "It works the same for tired and tiring, excited and exciting.",
+   "zh": "<b>tired / tiring</b>、<b>excited / exciting</b> 也一樣。",
+   "key": [
+    "tired",
+    "excited"
+   ],
+   "art": "(t, L, H) => { const a = H.pop(t, H.wt(L, 'tired') - .1), b = H.pop(t, H.wt(L, 'tiring') - .1), c = H.pop(t, H.wt(L, 'excited') - .1), d = H.pop(t, H.wt(L, 'exciting') - .1); return H.spot(1) + H.pill('tired', 290, H.CY - 150, a, 76) + H.pill('tiring', 790, H.CY - 150, b, 76, '#fff') + H.pill('excited', 290, H.CY + 120, c, 76) + H.pill('exciting', 790, H.CY + 120, d, 76, '#fff') + H.hand('我的感覺', 290, H.CY + 330, 64 * c, 'var(--gorse)') + H.hand('那件事', 790, H.CY + 330, 64 * d, '#fff'); }"
+  },
+  {
+   "en": "Which pair do you mix up? Tell us in the comments!",
+   "zh": "你最常搞混哪一組？<b>留言</b>告訴我們！",
+   "key": [
+    "comments"
+   ],
+   "art": "(t, L, H) => { const b = H.pop(t, H.wt(L, 'comments') - .4); return H.spot(1) + H.at(540, H.CY + 150, .8, H.person(t, {shirt:'var(--gorse)', long:false, mouth:'smile', wave:true})) + H.bubble('bored? boring?', H.C, H.CY - 340, H.pop(t, .1), 66) + H.twinkles(t, 0, [[220, 760], [860, 820, .2], [250, 1300, .4]]) + H.at(H.C + 330, H.CY + 120, b, `<rect x=\"-90\" y=\"-70\" width=\"180\" height=\"130\" rx=\"36\" fill=\"var(--gorse)\"/><path d=\"M-30 55 L-60 105 L20 58Z\" fill=\"var(--gorse)\"/><circle cx=\"-40\" cy=\"-5\" r=\"12\" fill=\"var(--ink)\"/><circle cx=\"0\" cy=\"-5\" r=\"12\" fill=\"var(--ink)\"/><circle cx=\"40\" cy=\"-5\" r=\"12\" fill=\"var(--ink)\"/>`); }"
+  }
+ ],
+ "caption": "😱「我好無聊」說成 I'm boring？這句其實是在說「我這個人很無趣」！\n\n-ed 結尾說的是你的感覺，-ing 結尾說的是那個東西本身。所以電影是 boring，你是 bored。\n\n📌 今天學到：\nbored 覺得無聊\nboring 令人覺得無聊的\n\n你最常搞混哪一組？留言告訴我們 👇",
+ "yt_title": "「我好無聊」不是 I'm boring！一個字尾差很多 😱 #Shorts",
+ "hashtags": "#英文 #英文學習 #常見錯誤 #英文口說 #打工度假 #遊學 #LearnEnglish #BinBinDaily",
+ "time": "16:30"
+}

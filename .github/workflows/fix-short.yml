@@ -1,0 +1,66 @@
+name: 別再說錯 short (YouTube + FB Reels)
+# Contest series (thread "用 FB 和 YouTube 推廣 BinBin 一個月"): builds sci/fix/<ID>.json with the 冷知識 short builder
+# (tools/sci_short, spec format in its SPEC.md plus "date" + "time" = Dublin posting time) and queues it on the
+# `social` branch as a reel for YouTube + FB only. Links carry ?src=yt / ?src=fb so the game can count who came from where.
+# Runs on a push of sci/fix/<ID>.json to claude/project-thread-3rn7h1; social-post.yml does the posting.
+on:
+  push:
+    branches: ['claude/project-thread-3rn7h1']
+    paths: ['sci/fix/**']
+permissions:
+  contents: write
+concurrency:
+  group: fix-short
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Which spec
+        id: day
+        run: |
+          F=$(git diff --name-only HEAD~1 HEAD -- sci/fix | grep '\.json$' | tail -1)
+          [ -n "$F" ] || { echo "no spec changed"; echo "skip=1" >> $GITHUB_OUTPUT; exit 0; }
+          cp "$F" /tmp/spec.json; echo "key=$(basename "$F" .json)" >> $GITHUB_OUTPUT
+      - uses: actions/setup-python@v5
+        if: steps.day.outputs.skip != '1'
+        with:
+          python-version: '3.12'
+      - name: Tools
+        if: steps.day.outputs.skip != '1'
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-cjk >/dev/null
+          pip install -q "edge-tts>=7,<8"
+          mkdir -p /tmp/pw && cd /tmp/pw && npm init -y >/dev/null && npm i -s playwright@1.49.1 && npx playwright install --with-deps chromium >/dev/null
+      - name: Build
+        if: steps.day.outputs.skip != '1'
+        env:
+          NODE_PATH: /tmp/pw/node_modules
+        run: python tools/sci_short/build.py /tmp/spec.json out
+      - name: Queue on the social branch (YouTube + FB)
+        if: steps.day.outputs.skip != '1'
+        run: |
+          K=${{ steps.day.outputs.key }}
+          for a in 1 2 3 4; do
+            rm -rf social && git clone -q --depth 1 -b social "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" social
+            if grep -q "\"$K\"" social/schedule.json || grep -q "\"$K:" social/posted.json; then echo "already queued"; exit 0; fi
+            mkdir -p social/videos && cp out/video.mp4 social/videos/$K.mp4
+            python - <<PY
+          import json
+          p = "social/schedule.json"; s = json.load(open(p, encoding="utf-8")); m = json.load(open("out/meta.json", encoding="utf-8"))
+          spec = json.load(open("/tmp/spec.json", encoding="utf-8"))
+          link = "binbindaily.com"
+          yt = dict(m["yt"]); yt["description"] = yt["description"].replace(link, link + "/?src=yt")
+          s.append({"id": "$K", "when": spec["date"] + " " + spec.get("time", "11:00"), "type": "reel", "to": ["fb", "yt"],
+                    "media": ["videos/$K.mp4"], "caption": m["caption"].replace(link, link + "/?src=fb"), "yt": yt})
+          json.dump(s, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+          PY
+            cd social && git config user.name "CHECHE0102" && git config user.email "CHECHE0102@users.noreply.github.com"
+            git add -A && git commit -qm "Queue 別再說錯 short $K" && git push -q origin HEAD:social && { echo "queued $K"; exit 0; }
+            cd .. && sleep $((a * 15))
+          done
+          exit 1
