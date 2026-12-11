@@ -1,0 +1,81 @@
+{
+ "date": "2026-12-12",
+ "topic": "Why mince pies have no meat but mincemeat",
+ "kind": "holiday",
+ "chip": "聖誕冷知識",
+ "music": "pzCarol",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Mince_pie",
+  "https://www.rte.ie/lifestyle/food/2024/1223/1268396-the-unusual-history-of-mince-pies",
+  "https://www.countrylife.co.uk/articles/curious-questions-did-mince-pies-really-once-contain-meat-250600"
+ ],
+ "lines": [
+  {
+   "en": "Mince pies are sweet, so why is the filling called mincemeat?",
+   "zh": "百果餡餅是甜的，為什麼內餡叫 <b>mincemeat</b>（碎肉）？",
+   "key": [
+    "mincemeat"
+   ],
+   "art": "(t, L, H) => { const s = H.pop(t, 0, .5), q = H.pop(t, H.wt(L, 'mincemeat') - .1, .45), w = Math.sin(t * 3) * 6; return H.spot(s) + H.at(H.C, H.CY + 120, s * 1.3, `<g transform=\"rotate(${w * .3})\">` + `<path d=\"M-190 0 L-155 100 L155 100 L190 0 Z\" fill=\"#B9772F\"/><path d=\"M-150 25 L-130 100 M-90 30 L-80 100 M-30 32 L-28 100 M30 32 L28 100 M90 30 L80 100 M150 25 L130 100\" stroke=\"#9A5F22\" stroke-width=\"8\"/><ellipse rx=\"190\" ry=\"60\" fill=\"#E2A95C\"/><ellipse rx=\"150\" ry=\"44\" fill=\"#C98840\"/><path d=\"M0 -34 L14 -8 L50 -6 L22 10 L32 34 L0 20 L-32 34 L-22 10 L-50 -6 L-14 -8 Z\" fill=\"#F6D592\"/>` + `</g>`) + H.at(H.C + 330, H.CY - 230, q, `<circle r=\"85\" fill=\"#fff\"/>` + H.text('?', 0, 38, 120, 'var(--ink)')) + H.pill('mince + meat', H.C - 110, H.CY - 230, q, 70) + H.snow(t, 18, 5); }"
+  },
+  {
+   "en": "Today, mincemeat is just dried fruit, sugar and spices.",
+   "zh": "現在的 mincemeat 只有果乾、糖和<b>香料</b>。",
+   "key": [
+    "spices"
+   ],
+   "art": "(t, L, H) => { const f = [[-80,110,'#6B2D5C'],[-20,140,'#8A3B2A'],[50,105,'#6B2D5C'],[95,150,'#D98B2B'],[-95,160,'#D98B2B'],[10,60,'#8A3B2A'],[-50,30,'#D98B2B'],[80,40,'#6B2D5C']]; let s = ''; f.forEach((p, i) => { s += H.at(p[0], p[1], H.pop(t, H.wt(L, 'fruit') - .2 + i * .06, .3), `<circle r=\"26\" fill=\"${p[2]}\"/>`); }); const a = H.pop(t, H.wt(L, 'sugar') - .1), b = H.pop(t, H.wt(L, 'spices') - .1); return H.spot(1) + H.at(H.C, H.CY - 20, H.pop(t, 0, .4), `<rect x=\"-150\" y=\"-170\" width=\"300\" height=\"360\" rx=\"50\" fill=\"rgba(255,255,255,.18)\" stroke=\"#fff\" stroke-width=\"10\"/><rect x=\"-130\" y=\"-230\" width=\"260\" height=\"70\" rx=\"18\" fill=\"var(--red)\"/>` + s) + H.at(H.C - 300, H.CY + 330, a, `<rect x=\"-45\" y=\"-45\" width=\"90\" height=\"90\" rx=\"12\" fill=\"#fff\"/><rect x=\"10\" y=\"-90\" width=\"70\" height=\"70\" rx=\"10\" fill=\"#fff\" opacity=\".85\"/>`) + H.at(H.C + 300, H.CY + 330, b, `<path d=\"M-80 -20 L80 20 L60 50 L-70 20 Z\" fill=\"#8A5A2B\"/><path d=\"M0 -60 l12 24 26 -6 -12 24 22 14 -26 6 4 26 -26 -14 -26 14 4 -26 -26 -6 22 -14 -12 -24 26 6 Z\" fill=\"#A0522D\" transform=\"translate(0,-40) scale(.8)\"/>`) + H.pill('spices', H.C + 300, H.CY + 470, b, 58); }"
+  },
+  {
+   "en": "But hundreds of years ago, it really had meat inside!",
+   "zh": "但幾百年前，裡面真的有<b>肉</b>！",
+   "key": [
+    "meat"
+   ],
+   "art": "(t, L, H) => { const m = H.wt(L, 'meat'), u = H.ease(H.cl((t - m + .2) / .5, 0, 1)), sh = t > m - .2 ? Math.sin(t * 40) * 5 * Math.max(0, 1 - (t - m) * 2) : 0; return H.spot(1) + H.at(H.C + sh, H.CY + 260, 1.2, `<path d=\"M-190 0 L-155 100 L155 100 L190 0 Z\" fill=\"#B9772F\"/><path d=\"M-150 25 L-130 100 M-90 30 L-80 100 M-30 32 L-28 100 M30 32 L28 100 M90 30 L80 100 M150 25 L130 100\" stroke=\"#9A5F22\" stroke-width=\"8\"/><ellipse rx=\"190\" ry=\"60\" fill=\"#E2A95C\"/><ellipse rx=\"150\" ry=\"44\" fill=\"#C98840\"/><path d=\"M0 -34 L14 -8 L50 -6 L22 10 L32 34 L0 20 L-32 34 L-22 10 L-50 -6 L-14 -8 Z\" fill=\"#F6D592\"/>`) + H.at(H.C, H.CY + 160 - 330 * u, u * 1.3, `<path d=\"M-100 -40 C-40 -100 90 -80 110 -10 C125 50 20 90 -60 60 C-130 30 -140 -10 -100 -40 Z\" fill=\"#C0392B\"/><path d=\"M-70 -30 C-20 -70 70 -55 85 -5\" fill=\"none\" stroke=\"#F2C9B8\" stroke-width=\"14\" stroke-linecap=\"round\"/><circle cx=\"30\" cy=\"15\" r=\"22\" fill=\"#F7E6DA\"/>`) + H.twinkles(t, m, [[260, 700], [820, 760, .2], [300, 1250, .35]]) + H.hand('1300s', H.C - 300, H.CY - 340, 80 * H.fade(t, H.wt(L, 'hundreds') - .1, .4), 'var(--gorse)'); }"
+  },
+  {
+   "en": "To mince means to chop something into tiny pieces.",
+   "zh": "<b>mince</b> 的意思是「切碎、剁成小塊」。",
+   "key": [
+    "mince"
+   ],
+   "art": "(t, L, H) => { const c = H.cl((t - H.wt(L, 'chop')) / 1.6, 0, 1), r = t > H.wt(L, 'chop') - .2 ? -25 * Math.abs(Math.sin(t * 9)) : -25; let bits = ''; for (let i = 0; i < Math.floor(c * 12); i++) bits += `<rect x=\"${-240 + (i * 53) % 260 + (i % 3) * 30}\" y=\"${-20 + (i * 37) % 60}\" width=\"36\" height=\"30\" rx=\"8\" fill=\"#C0392B\"/>`; return H.spot(1) + H.at(H.C, H.CY + 200, 1, `<rect x=\"-330\" y=\"-60\" width=\"660\" height=\"170\" rx=\"40\" fill=\"#C98840\"/><rect x=\"-330\" y=\"-60\" width=\"660\" height=\"40\" rx=\"20\" fill=\"#E2A95C\"/>` + bits + (c < 1 ? H.g(`<path d=\"M-100 -40 C-40 -100 90 -80 110 -10 C125 50 20 90 -60 60 C-130 30 -140 -10 -100 -40 Z\" fill=\"#C0392B\"/><path d=\"M-70 -30 C-20 -70 70 -55 85 -5\" fill=\"none\" stroke=\"#F2C9B8\" stroke-width=\"14\" stroke-linecap=\"round\"/><circle cx=\"30\" cy=\"15\" r=\"22\" fill=\"#F7E6DA\"/>`, `translate(140,-70) scale(${.9 - c * .7})`) : '')) + H.at(H.C + 120, H.CY - 40, 1, `<g transform=\"rotate(${r} 220 0)\"><rect x=\"-220\" y=\"-40\" width=\"320\" height=\"80\" rx=\"10\" fill=\"#DDE6EA\"/><rect x=\"100\" y=\"-28\" width=\"190\" height=\"56\" rx=\"20\" fill=\"#3C2A1A\"/></g>`) + H.pill('mince = chop', H.C, H.CY - 300, H.pop(t, H.wt(L, 'mince') - .1), 80); }"
+  },
+  {
+   "en": "Cooks mixed minced beef or mutton with fruit and spices.",
+   "zh": "廚師會把剁碎的牛肉或<b>羊肉</b>，跟果乾和香料拌在一起。",
+   "key": [
+    "mutton"
+   ],
+   "art": "(t, L, H) => { const a = H.pop(t, H.wt(L, 'beef') - .1), b = H.pop(t, H.wt(L, 'mutton') - .1), c = H.pop(t, H.wt(L, 'fruit') - .1), d = H.fade(t, H.wt(L, 'spices'), .5), y = Math.sin(t * 4) * 8; return H.spot(1) + H.at(H.C - 250, H.CY - 230 + y, a * .8, `<path d=\"M-100 -40 C-40 -100 90 -80 110 -10 C125 50 20 90 -60 60 C-130 30 -140 -10 -100 -40 Z\" fill=\"#C0392B\"/><path d=\"M-70 -30 C-20 -70 70 -55 85 -5\" fill=\"none\" stroke=\"#F2C9B8\" stroke-width=\"14\" stroke-linecap=\"round\"/><circle cx=\"30\" cy=\"15\" r=\"22\" fill=\"#F7E6DA\"/>`) + H.text('beef', H.C - 250, H.CY - 80, 60 * a, '#fff') + H.at(H.C + 250, H.CY - 230 - y, b, `<circle cx=\"-50\" cy=\"0\" r=\"55\" fill=\"#fff\"/><circle cx=\"10\" cy=\"-25\" r=\"55\" fill=\"#fff\"/><circle cx=\"60\" cy=\"5\" r=\"55\" fill=\"#fff\"/><circle cx=\"0\" cy=\"30\" r=\"55\" fill=\"#fff\"/><rect x=\"-50\" y=\"60\" width=\"18\" height=\"55\" rx=\"8\" fill=\"#3C2A1A\"/><rect x=\"40\" y=\"60\" width=\"18\" height=\"55\" rx=\"8\" fill=\"#3C2A1A\"/><ellipse cx=\"-115\" cy=\"-10\" rx=\"38\" ry=\"48\" fill=\"#3C2A1A\"/><circle cx=\"-125\" cy=\"-20\" r=\"7\" fill=\"#fff\"/>`) + H.pill('mutton', H.C + 250, H.CY - 70, b, 60) + H.at(H.C, H.CY + 60, c, `<circle cx=\"-60\" r=\"30\" fill=\"#6B2D5C\"/><circle cx=\"0\" cy=\"-10\" r=\"30\" fill=\"#D98B2B\"/><circle cx=\"60\" r=\"30\" fill=\"#8A3B2A\"/>`) + H.arrow(H.C, H.CY + 120, H.C, H.CY + 240, d) + H.at(H.C, H.CY + 330, d, `<path d=\"M-190 0 L-155 100 L155 100 L190 0 Z\" fill=\"#B9772F\"/><path d=\"M-150 25 L-130 100 M-90 30 L-80 100 M-30 32 L-28 100 M30 32 L28 100 M90 30 L80 100 M150 25 L130 100\" stroke=\"#9A5F22\" stroke-width=\"8\"/><ellipse rx=\"190\" ry=\"60\" fill=\"#E2A95C\"/><ellipse rx=\"150\" ry=\"44\" fill=\"#C98840\"/><path d=\"M0 -34 L14 -8 L50 -6 L22 10 L32 34 L0 20 L-32 34 L-22 10 L-50 -6 L-14 -8 Z\" fill=\"#F6D592\"/>`); }"
+  },
+  {
+   "en": "Later, sugar got cheaper, and the meat slowly disappeared.",
+   "zh": "後來糖變<b>便宜</b>了，肉就慢慢不見了。",
+   "key": [
+    "cheaper"
+   ],
+   "art": "(t, L, H) => { const g = H.fade(t, H.wt(L, 'meat') - .1, 1.4); let cubes = ''; for (let i = 0; i < 6; i++) { const y = ((t * 380 + i * 170) % 900) - 300; cubes += `<rect x=\"${-260 + i * 100}\" y=\"${y}\" width=\"50\" height=\"50\" rx=\"8\" fill=\"#fff\" transform=\"rotate(${(t * 90 + i * 40) % 360} ${-235 + i * 100} ${y + 25})\"/>`; } return H.spot(1) + H.g(cubes, `translate(${H.C},${H.CY - 200})`, H.fade(t, H.wt(L, 'sugar') - .2, .4) * (1 - g * .6)) + H.at(H.C - 300, H.CY - 300, H.pop(t, H.wt(L, 'cheaper') - .1), `<circle r=\"80\" fill=\"var(--mint)\"/><path d=\"M0 -45 L0 40 M-35 5 L0 40 L35 5\" stroke=\"var(--ink)\" stroke-width=\"18\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>`) + H.at(H.C, H.CY + 300, 1.2, `<path d=\"M-190 0 L-155 100 L155 100 L190 0 Z\" fill=\"#B9772F\"/><path d=\"M-150 25 L-130 100 M-90 30 L-80 100 M-30 32 L-28 100 M30 32 L28 100 M90 30 L80 100 M150 25 L130 100\" stroke=\"#9A5F22\" stroke-width=\"8\"/><ellipse rx=\"190\" ry=\"60\" fill=\"#E2A95C\"/><ellipse rx=\"150\" ry=\"44\" fill=\"#C98840\"/><path d=\"M0 -34 L14 -8 L50 -6 L22 10 L32 34 L0 20 L-32 34 L-22 10 L-50 -6 L-14 -8 Z\" fill=\"#F6D592\"/>`) + H.at(H.C + 40 * g, H.CY + 140 - 120 * g, .9 * (1 - g), `<path d=\"M-100 -40 C-40 -100 90 -80 110 -10 C125 50 20 90 -60 60 C-130 30 -140 -10 -100 -40 Z\" fill=\"#C0392B\"/><path d=\"M-70 -30 C-20 -70 70 -55 85 -5\" fill=\"none\" stroke=\"#F2C9B8\" stroke-width=\"14\" stroke-linecap=\"round\"/><circle cx=\"30\" cy=\"15\" r=\"22\" fill=\"#F7E6DA\"/>`); }"
+  },
+  {
+   "en": "Only the old name mincemeat stayed behind!",
+   "zh": "只有 mincemeat 這個<b>老名字</b>留了下來！",
+   "key": [
+    "mincemeat"
+   ],
+   "art": "(t, L, H) => { const f = [[-80,110,'#6B2D5C'],[-20,140,'#8A3B2A'],[50,105,'#6B2D5C'],[95,150,'#D98B2B'],[-95,160,'#D98B2B'],[10,60,'#8A3B2A'],[-50,30,'#D98B2B'],[80,40,'#6B2D5C']]; let s = ''; f.forEach(p => { s += `<circle cx=\"${p[0]}\" cy=\"${p[1]}\" r=\"26\" fill=\"${p[2]}\"/>`; }); const l = H.pop(t, H.wt(L, 'mincemeat') - .1, .45), x = H.fade(t, H.wt(L, 'stayed'), .6); return H.spot(1) + H.at(H.C, H.CY + 40, 1.1, `<rect x=\"-150\" y=\"-170\" width=\"300\" height=\"360\" rx=\"50\" fill=\"rgba(255,255,255,.18)\" stroke=\"#fff\" stroke-width=\"10\"/><rect x=\"-130\" y=\"-230\" width=\"260\" height=\"70\" rx=\"18\" fill=\"var(--red)\"/>` + s + `<rect x=\"-190\" y=\"-70\" width=\"380\" height=\"110\" rx=\"20\" fill=\"var(--paper)\" transform=\"scale(${l})\"/>` + H.g(H.text('mince', -70, 15, 60, '#3C2A1A') + H.text('meat', 95, 15, 60, 'var(--red)'), '', l)) + H.cross(H.C + 105, H.CY + 25, 55, x * 1) + H.hand('no meat!', H.C + 230, H.CY - 290, 70 * x, 'var(--gorse)'); }"
+  },
+  {
+   "en": "So a mince pie is a sweet little piece of history!",
+   "zh": "所以一個小小的 mince pie，其實是一塊甜甜的<b>歷史</b>！",
+   "key": [
+    "history"
+   ],
+   "art": "(t, L, H) => { let s = ''; [[-260, 120, 0], [0, 40, .15], [260, 120, .3]].forEach(p => { s += H.at(H.C + p[0], H.CY + p[1] + Math.sin(t * 3 + p[0]) * 10, H.pop(t, p[2], .4) * .75, `<path d=\"M-190 0 L-155 100 L155 100 L190 0 Z\" fill=\"#B9772F\"/><path d=\"M-150 25 L-130 100 M-90 30 L-80 100 M-30 32 L-28 100 M30 32 L28 100 M90 30 L80 100 M150 25 L130 100\" stroke=\"#9A5F22\" stroke-width=\"8\"/><ellipse rx=\"190\" ry=\"60\" fill=\"#E2A95C\"/><ellipse rx=\"150\" ry=\"44\" fill=\"#C98840\"/><path d=\"M0 -34 L14 -8 L50 -6 L22 10 L32 34 L0 20 L-32 34 L-22 10 L-50 -6 L-14 -8 Z\" fill=\"#F6D592\"/>`); }); return H.spot(1) + H.at(H.C, H.CY + 205, 1, `<ellipse rx=\"420\" ry=\"40\" fill=\"#fff\" opacity=\".9\"/>`) + s + H.hand('history', H.C, H.CY - 260, 120 * H.fade(t, H.wt(L, 'history') - .1, .4), 'var(--gorse)') + H.twinkles(t, H.wt(L, 'history'), [[180, 650], [900, 700, .2], [200, 1400, .35], [880, 1420, .5]]) + H.snow(t, 20, 8); }"
+  }
+ ],
+ "caption": "🥧 聖誕節必吃的 mince pie，裡面明明是甜的，為什麼內餡叫 mincemeat（碎肉）？\n\n因為幾百年前，它真的有肉！中世紀的廚師把剁碎的牛肉或羊肉，跟果乾和香料拌在一起做成派。後來糖變便宜，派越來越甜，肉也慢慢消失，只剩下名字留了下來。\n\n📌 今天學到：\nmince 剁碎、切碎\nmincemeat 百果餡（以前是碎肉餡）\nmutton 羊肉",
+ "yt_title": "聖誕節的 mince pie 為什麼叫 mincemeat？以前真的有肉 🥧 #Shorts",
+ "hashtags": "#MincePie #Christmas #聖誕節 #英文單字 #英文學習 #冷知識 #LearnEnglish #BinBinDaily"
+}
