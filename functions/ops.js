@@ -61,9 +61,13 @@ export async function runStats(db, now = new Date()) {
     conqAll: users.filter(u => u.game && Object.keys(u.game.conq || {}).length >= 23).length,
   };
   // games: per-player counters + finished party / co-op rooms
-  const per = {}; const bump = (u, k, n) => { per[k] = per[k] || {}; per[k][u] = Math.max(per[k][u] || 0, n); };
+  // a player counts only after at least one finished game (n > 0)
+  const per = {}; const bump = (u, k, n) => { if (!(n > 0)) return; per[k] = per[k] || {}; per[k][u] = Math.max(per[k][u] || 0, n); };
+  // older saves: finished IELTS / TOEIC mock tests are the days that hold a band/score number.
+  // Opening the exam page creates an empty days:{} and starting a test writes "started", neither is a finished test.
+  const doneDays = x => Object.values((x && x.days) || {}).filter(v => typeof v === "number").length;
   users.forEach(u => { const g = u.game || {}; for (const [k, n] of Object.entries(g.plays || {})) bump(u.id, k, +n || 0);
-    if (g.ielts && g.ielts.days) bump(u.id, "ielts", Object.keys(g.ielts.days).length); if (g.battles) bump(u.id, "battle", +g.battles || 0); });
+    bump(u.id, "ielts", doneDays(g.ielts)); bump(u.id, "toeic", doneDays(g.toeic)); bump(u.id, "battle", +g.battles || 0); });
   let rooms = 0;
   try { const ps = await db.collection("parties").where("state", "==", "done").get(); const c = {};
     ps.forEach(d => { const x = d.data(); for (const u of Object.keys(x.players || {})) { const k = x.game + "|" + u; c[k] = (c[k] || 0) + 1; } });
