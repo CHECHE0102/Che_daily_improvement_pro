@@ -1,0 +1,195 @@
+{
+ "date": "2026-12-11",
+ "items": {
+  "2026-12-11": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "Health Minister Jennifer Carroll MacNeill lost a Dáil confidence vote after a patient's data was leaked.",
+     "A minister told the Dáil that a senior HSE manager leaked a patient's confidential medical data, prompting an HSE investigation amid a wider controversy.",
+     "The HSE dismissed its chief executive for leaking a patient's medical records to the media.",
+     "Aontú TD Paul Lawless admitted releasing a cancer patient's details to journalists."
+    ],
+    "a": 1,
+    "exp": "The passage opens by reporting that \"a senior member of HSE management disclosed a patient's confidential medical data to the media\" and then describes the HSE's response, calling it \"the latest episode in a substantial controversy\". Carroll MacNeill actually \"retained the confidence of the Dáil\"."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about why the leak attracted political attention?",
+    "opts": [
+     "The patient was a senior HSE manager seeking compensation.",
+     "The leak showed that the HSE had refused the patient treatment.",
+     "The patient's link to the Health Minister made the leak relevant to claims about preferential treatment.",
+     "The Data Protection Commission had already fined the HSE for the breach."
+    ],
+    "a": 2,
+    "exp": "The patient \"has been a close friend of Health Minister Jennifer Carroll MacNeill for approximately twenty years\", and she \"maintained that she had at no point sought preferential treatment for any individual\", implying the leak touched on such suspicions."
+   },
+   {
+    "type": "tone",
+    "q": "How would you describe the tone of McEntee's comments as reported in the passage?",
+    "opts": [
+     "Strongly condemnatory",
+     "Mildly amused",
+     "Cautiously supportive of the HSE manager",
+     "Indifferent"
+    ],
+    "a": 0,
+    "exp": "McEntee said the disclosure was \"not wrong, it is a crime\" and \"contended that it fundamentally undermines public trust in the health system\" — clearly condemnatory language."
+   }
+  ],
+  "2026-12-11-2": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "Food prices are the main reason Irish inflation stayed above 4% in November.",
+     "Irish inflation rose sharply in November because oil passed $100 a barrel.",
+     "Mortgage interest has fallen, easing pressure on Irish households.",
+     "Irish inflation eased slightly to 4.2% in November, but energy and housing costs keep pressure on households."
+    ],
+    "a": 3,
+    "exp": "The CSO figures show inflation \"declined marginally in November; nevertheless, households remain under substantial pressure from elevated energy and housing costs\"; the index rose \"4.2% in the twelve months to November, compared with 4.3% in October\"."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred from the passage about the monthly fall in prices?",
+    "opts": [
+     "It was mainly caused by cheaper food such as butter.",
+     "It was largely driven by a drop in global oil prices feeding through to fuel costs.",
+     "It means the annual inflation rate is now below 3%.",
+     "It shows that rents fell in November."
+    ],
+    "a": 1,
+    "exp": "The passage says prices \"fell by 0.3%, largely attributable to lower fuel costs as global oil prices declined below $100 a barrel\"."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer mention food and butter prices in the final paragraph?",
+    "opts": [
+     "To show that food is the main cause of high inflation",
+     "To argue that the CSO figures are unreliable",
+     "To provide a contrast with the much faster rise in energy and housing costs",
+     "To predict that energy prices will soon fall as well"
+    ],
+    "a": 2,
+    "exp": "The paragraph begins \"Food prices, by contrast, increased by less than 1% over the year\", setting them against energy costs \"10.2% higher\" and rents up 5.1%."
+   }
+  ],
+  "2026-12-11-3": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "The EU has agreed a legal framework for a digital euro that could be introduced from 2029, though banks remain sceptical.",
+     "The European Central Bank has replaced cash with a digital euro across the euro area.",
+     "Visa and Mastercard have agreed to process digital euro payments free of charge.",
+     "Ireland has decided to leave the single currency because of digital payment risks."
+    ],
+    "a": 0,
+    "exp": "The passage reports that the EU \"reached an agreement on Thursday regarding the legal framework for a digital euro, thereby enabling the introduction ... from 2029\", and later that \"the banking sector remains sceptical\"."
+   },
+   {
+    "type": "infer",
+    "q": "Why might banks be worried about \"a substantial outflow of deposits\"?",
+    "opts": [
+     "Because the digital euro will be more expensive to use than cash.",
+     "Because customers may move money from bank accounts into digital euro wallets.",
+     "Because the ECB plans to close all bank branches in 2029.",
+     "Because Visa and Mastercard will stop accepting bank cards."
+    ],
+    "a": 1,
+    "exp": "A digital euro \"would be held in a virtual wallet\" with holdings of up to \"approximately €3,000\", so money could leave bank deposits; the ECB's planned \"limit on individual holdings\" suggests this concern."
+   },
+   {
+    "type": "tone",
+    "q": "How does Simon Harris view the agreement?",
+    "opts": [
+     "Doubtful",
+     "Neutral",
+     "Hostile",
+     "Enthusiastic"
+    ],
+    "a": 3,
+    "exp": "Harris \"described the agreement as 'truly historic'\", saying it would \"modernise the single currency while preserving the right to use cash\"."
+   }
+  ],
+  "2026-12-11-4": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "Dublin City Council will buy and demolish derelict buildings near O'Connell Street.",
+     "A new Dublin company will offer developers grants of up to 25% to convert empty city-centre buildings into homes.",
+     "Owner-occupiers will no longer be able to receive any housing grants.",
+     "The CSO has found that 70,000 homes in Dublin city centre are empty."
+    ],
+    "a": 1,
+    "exp": "Developers \"will be eligible to receive grants covering up to 25% of the cost of converting vacant and derelict buildings in Dublin city centre into residential accommodation\", run by \"the Dublin City Development Company\"."
+   },
+   {
+    "type": "infer",
+    "q": "What does Watt's comment about \"strings attached\" suggest?",
+    "opts": [
+     "Existing grants come with so many conditions that they discourage people from using them.",
+     "Existing grants are too large and waste State money.",
+     "The new grants will have no conditions at all.",
+     "Developers have refused to restore Georgian houses."
+    ],
+    "a": 0,
+    "exp": "Watt \"argued that existing grants are subject to too many 'strings attached'\", implying the conditions deter take-up; the new scheme still requires recipients to rent the properties \"for a specified period\", so option C is wrong."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer include the CSO figure in the final paragraph?",
+    "opts": [
+     "To show that the scheme has already solved the housing shortage",
+     "To criticise Robert Watt's leadership",
+     "To indicate the wider scale of vacancy that schemes like this aim to address",
+     "To explain how the €175 million will be spent"
+    ],
+    "a": 2,
+    "exp": "The closing line notes \"approximately 70,000 dwellings nationwide are classified as long-term vacant\", placing the Dublin scheme in the context of a large national problem."
+   }
+  ],
+  "2026-12-11-world": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "Benjamin Netanyahu won a confidence vote and formed a new coalition with Ra'am.",
+     "Gadi Eisenkot was elected leader of the Yashar party after a military career.",
+     "Israel's parliament approved a minority government led by Gadi Eisenkot, ending Netanyahu's time as prime minister.",
+     "Israel has called a new general election after the Knesset failed to approve a government."
+    ],
+    "a": 2,
+    "exp": "The passage opens: \"Israel's parliament has approved a new government led by Gadi Eisenkot, thereby removing Benjamin Netanyahu from the office of prime minister.\""
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about the new government's future?",
+    "opts": [
+     "It may be vulnerable because it depends on parties and members outside the coalition.",
+     "It is certain to last a full term because it holds a large majority.",
+     "It will rely mainly on support from Netanyahu himself.",
+     "It has already been brought down by Ra'am."
+    ],
+    "a": 0,
+    "exp": "The coalition controls \"merely 54 of the 120 parliamentary seats, and its stability is consequently contingent upon external support\", while Netanyahu said he would try \"to bring down the new government\"."
+   },
+   {
+    "type": "tone",
+    "q": "How would you describe Netanyahu's reaction as reported in the passage?",
+    "opts": [
+     "Conciliatory",
+     "Resigned",
+     "Supportive",
+     "Defiant"
+    ],
+    "a": 3,
+    "exp": "Netanyahu \"asserted that he would endeavour to bring down the new government in the near future\", which shows defiance rather than acceptance."
+   }
+  ]
+ }
+}
