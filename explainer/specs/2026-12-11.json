@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-11",
+ "article": "2026-12-11-tw-1",
+ "region": "TW",
+ "hosts": ["ting", "javier"],
+ "title": "NUCLEAR IS BACK?",
+ "titleZh": "台灣要刪「非核家園」？",
+ "summaryZh": "政院通過修法草案，擬刪除「非核家園」，改以淨零排放為目標。",
+ "lines": [
+  {"who": "A", "scene": 0, "en": "Big news from Taiwan. The government wants to take the words nuclear-free homeland out of the law.",
+   "zh": "台灣大新聞：政府想把「非核家園」這幾個字從法律裡拿掉。", "key": ["nuclear-free", "homeland", "law"]},
+  {"who": "B", "scene": 1, "en": "Wait, so what is the new goal?", "zh": "等等，那新的目標是什麼？", "key": ["goal"]},
+  {"who": "A", "scene": 1, "en": "Net zero. Step by step, Taiwan will try to stop adding greenhouse gases to the air.",
+   "zh": "淨零排放。台灣會一步一步努力，不再往空氣裡增加溫室氣體。", "key": ["Net", "zero", "greenhouse"]},
+  {"who": "B", "scene": 2, "en": "Why change it now?", "zh": "為什麼現在要改？", "key": ["Why"]},
+  {"who": "A", "scene": 2, "en": "Last month, voters backed nuclear power in a referendum. And AI companies need more and more electricity.",
+   "zh": "上個月公投中，選民支持核電。而且AI產業需要越來越多電力。", "key": ["referendum", "electricity"]},
+  {"who": "B", "scene": 3, "en": "Is nuclear power safe, though?", "zh": "可是核電安全嗎？", "key": ["safe"]},
+  {"who": "A", "scene": 3, "en": "The plan adds three rules: plants must be safe, waste must be handled well, and the public must agree.",
+   "zh": "草案加了三條原則：電廠要安全、核廢料要妥善處理、還要有社會共識。", "key": ["three", "rules", "waste"]},
+  {"who": "A", "scene": 4, "en": "But an anti-nuclear group says clear safety standards are still missing.",
+   "zh": "但反核團體說，明確的安全標準還沒訂出來。", "key": ["anti-nuclear", "standards", "missing"]},
+  {"who": "B", "scene": 5, "en": "So what happens next?", "zh": "那接下來呢？", "key": ["next"]},
+  {"who": "A", "scene": 5, "en": "Now lawmakers in the Legislative Yuan will review the changes.",
+   "zh": "接下來由立法院的立委審查這些修改。", "key": ["lawmakers", "review"]}
+ ],
+ "scenes": [
+  {"t": "place", "flag": "🇹🇼", "name": "TAIWAN", "nameZh": "台灣", "at": "Taiwan"},
+  {"t": "versus", "left": {"icon": "cross", "label": "NUCLEAR-FREE"}, "right": {"icon": "leaf", "label": "NET ZERO"}, "at": "zero"},
+  {"t": "list", "items": [{"icon": "ballot", "text": "REFERENDUM: YES", "at": "referendum"}, {"icon": "bolt", "text": "AI NEEDS POWER", "at": "electricity"}], "at": "referendum"},
+  {"t": "list", "items": [{"icon": "check", "text": "SAFETY", "at": "safe"}, {"icon": "warning", "text": "WASTE HANDLED", "at": "waste"}, {"icon": "people", "text": "PUBLIC AGREES", "at": "agree"}], "at": "three"},
+  {"t": "icon", "icon": "question", "stamp": "?", "note": "反核團體：安全標準不明", "anim": "shake", "at": "missing"},
+  {"t": "icon", "icon": "government", "stamp": "REVIEW", "note": "送立法院審查", "anim": "pulse", "at": "review"}
+ ],
+ "vocab": [["nuclear power", "核能發電"], ["net zero", "淨零排放"], ["referendum", "公民投票"], ["lawmaker", "立法委員"]]
+}
