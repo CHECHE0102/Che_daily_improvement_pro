@@ -4,6 +4,7 @@ A line lists every article that uses this sense; a confirmed fix applies to all 
 format: article:key (one or more) | base | pos | lvl | en | zh | ja | ko | es | hi | ex | syn | ant | col
 In a report use article = the first article id of the line and where = "gloss:<key>.<field>".
 
+2026-12-12-tw-1:since | since | conj. | B1 | because | 由於；既然 | ～なので | ~이므로 | ya que | चूंकि | Since it was raining, we stayed home. | because, as, given that |  | 
 2026-12-12-tw-1:sixth-largest | sixth-largest | adj. | B1 | number six in size | 第六大的 | 6番目に大きい | 여섯 번째로 큰 | sexto mayor | छठा सबसे बड़ा | It is the sixth-largest city in the country. | sixth-biggest, sixth-greatest |  | sixth-largest fall, sixth-largest economy
 2026-12-12-tw-1:sixth-steepest | sixth-steepest | adj. | C1 | number six in how sharp a fall is | 第六陡峭的；第六大的 | 6番目に急な | 여섯 번째로 가파른 | sexta más pronunciada | छठा सबसे तेज़ | It was the sixth-steepest drop on record. | sixth-sharpest, sixth-biggest |  | sixth-steepest fall, sixth-steepest decline
 2026-12-12-tw-1:street | street | n. | A1 | part of Wall Street, the US stock market | 街（Wall Street：華爾街） | ストリート | 스트리트 | Street | स्ट्रीट |  |  |  | 
@@ -12,7 +13,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-12-12-tw-1:terms | term | n. | B2 | (in … terms) measured in a particular way | 方面；角度（in…terms：以…計） | 面（～の点で） | 측면 | términos | रूप में | In point terms, it was a big fall. | respects |  | in terms of, in real terms
 2026-12-12-tw-1:thin | thin | adj. | B2 | small in amount (thin trading: few buyers and sellers) | 清淡的；偏低的（成交量） | 薄い（商いが） | 적은; 얇은 | escaso | कम; पतला | Trading was thin before the holiday. | low, light, weak | heavy | thin trading, wear thin
 2026-12-12-tw-1:trade | trade | n. | B2 | buying and selling linked to one idea (the AI trade) | 交易；投資題材 | 取引；投資テーマ | 거래; 투자 테마 | operación | व्यापार; निवेश प्रवृत्ति | The AI trade made many investors rich. | investing, dealing |  | AI trade, the trade in
-2026-12-12-tw-1:turnover | turnover | n. | C1 | the total value of shares traded in a day | 成交金額 | 売買代金 | 거래대금 | volumen de negocio | कारोबार | Turnover rose to a record high. | trading value, volume |  | daily turnover, market turnover
+2026-12-12-tw-1:turnover | turnover | n. | C1 | the total value of shares traded in a day | 成交金額 | 売買代金 | 거래대금 | importe negociado | कारोबार | Turnover rose to a record high. | trading value, volume |  | daily turnover, market turnover
 2026-12-12-tw-1:up | up | adv. | A1 | toward a higher level | 向上；上漲 | 上へ | 위로 | arriba | ऊपर |  |  |  | 
 2026-12-12-tw-1:volume | volume | n. | B2 | the amount of shares bought and sold | 成交量 | 出来高 | 거래량 | volumen | मात्रा | Trading volume was low this week. | amount, quantity, turnover |  | trading volume, high volume
 2026-12-12-tw-1:weighed | weigh | v. | B2 | (weighed on) made something weaker or lower | 重壓；拖累（weigh on） | 重荷になった | 압박했다 | pesó | दबाव डाला | Worries about jobs weighed on spending. | pressed, burdened | lifted | weigh on, weigh heavily
@@ -31,7 +32,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-12-12-tw-2:check | check | v. | A1 | to find out if something is true | 調查；查核 | 調べる | 조사하다 | comprobar | जाँच करना | Police will check his story. | investigate, examine |  | check if, check whether
 2026-12-12-tw-2:chiu | Chiu | n. | PN | a family name (lawmaker Chiu Yi-ying) | 邱（姓） | 邱（チウ） | 추(邱) | Chiu | चिउ |  |  |  | 
 2026-12-12-tw-2:circles | circle | n. | B2 | groups of people with the same work or interest | 界；圈子 | 界；サークル | 계; 집단 | círculos | मंडल; जगत | She is well known in business circles. | groups, communities, worlds |  | business circles, arts circles
-2026-12-12-tw-2:collaborates | collaborate | v. | C1 | works together with someone, often with an enemy | 合作（多指與敵方勾結） | 協力する（敵と通じる） | 협력하다 | colabora | सहयोग करता है | He collaborates with a team in Japan. | cooperates, works with | opposes | collaborate with, collaborate on
+2026-12-12-tw-2:collaborates | collaborate | v. | C1 | works together with someone; in a political or wartime context, helps an enemy | 合作；（在敵對情境中）通敵 | 協力する（敵と通じる） | 협력하다 | colabora | सहयोग करता है | He collaborates with a team in Japan. | cooperates, works with | opposes | collaborate with, collaborate on
 2026-12-12-tw-2:community | community | n. | B1 | a group of people with the same job or interest | 界；圈 | 界；コミュニティ | 계; 공동체 | comunidad | समुदाय | The arts community was angry. | world, circle, sector |  | arts community, business community
 2026-12-12-tw-2:congresses | congress | n. | C1 | large formal meetings of members of an organisation | 代表大會 | 大会 | 대회 | congresos | सम्मेलन | The party holds congresses every five years. | conferences, assemblies, conventions |  | national congress, party congress
 2026-12-12-tw-2:creative | creative | adj. | B1 | connected with making art and new ideas | 創作的；有創意的 | 創作の | 창작의 | creativo | रचनात्मक | She works in the creative industries. | artistic, inventive | uncreative | creative industries, creative work
@@ -48,7 +49,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-12-12-tw-2:kenji | Kenji | n. | PN | a first name (singer Kenji Wu) | 克群（吳克群） | ケンジ（呉克群） | 켄지(우커췬) | Kenji | केंजी |  |  |  | 
 2026-12-12-tw-2:leadership | leadership | n. | B2 | the control or direction of a group | 領導 | 指導；リーダーシップ | 영도; 지도 | liderazgo | नेतृत्व | The party stressed its leadership over the arts. | control, guidance, direction |  | party leadership, strong leadership
 2026-12-12-tw-2:loyalty | loyalty | n. | B2 | strong support for a country or group | 忠誠 | 忠誠 | 충성 | lealtad | वफ़ादारी | Soldiers show loyalty to their country. | faithfulness, devotion | betrayal | political loyalty, loyalty to
-2026-12-12-tw-2:may | may | modal | A2 | (may not) are not allowed to | 可以（may not：不得） | ～してよい | ~해도 된다 | pueden | सकते | Visitors may not take photos. |  |  | may not, may be
+2026-12-12-tw-2:may | may | modal | A2 | (may not) are not allowed to | 可以（may not：不得） | ～してはいけない（may not） | ~하면 안 된다(may not) | no pueden (may not) | करने की अनुमति नहीं है (may not) | Visitors may not take photos. |  |  | may not, may be
 2026-12-12-tw-2:military | military | n. | B1 | a country's armed forces | 軍方 | 軍 | 군 | militares | सेना | The military controls the area. | army, armed forces | civilians | the military, military leaders
 2026-12-12-tw-2:mind | mind | n. | A2 | the part of you that thinks (keep in mind: remember) | 心上；腦中（keep in mind：記住） | 心 | 마음 | mente | मन | Keep the rules in mind. | thoughts, head |  | keep in mind, front of mind
 2026-12-12-tw-2:ming | Ming | n. | PN | part of a stage name (actor Ming Dao) | 明（明道） | ミン（明道） | 밍(明道) | Ming | मिंग |  |  |  | 
@@ -68,6 +69,6 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-12-12-tw-2:standing | standing | adj. | B2 | permanent (Standing Committee) | 常務的（Standing Committee） | 常務 | 상무 | Permanente | स्थायी | The standing committee meets weekly. | permanent, regular |  | standing committee, standing army
 2026-12-12-tw-2:stars | star | n. | A2 | famous people in films, music or TV | 明星 | スター | 스타들 | estrellas | सितारे | Film stars came to the city. | celebrities, famous people | unknowns | pop stars, film stars
 2026-12-12-tw-2:state-backed | state-backed | adj. | C1 | supported or controlled by the government | 官方支持的 | 国家が後ろ盾の | 국가가 지원하는 | respaldado por el Estado | राज्य-समर्थित | It is a state-backed company. | government-backed, official | independent | state-backed group, state-backed media
-2026-12-12-tw-2:take | take | v. | A1 | (take part) join; (take action) do something | 參加（take part）；採取（take action） | 参加する；取る | 참가하다; 취하다 | tomar | लेना | Many students take part in sport. |  |  | take part, take action
+2026-12-12-tw-2:take | take | v. | A1 | (take part) join; (take action) do something | 參加（take part）；採取（take action） | 参加する；取る | 참가하다; 취하다 | participar (take part); actuar (take action) | भाग लेना (take part); कार्रवाई करना (take action) | Many students take part in sport. |  |  | take part, take action
 2026-12-12-tw-2:win | win | v. | A2 | (win over) get someone's support | 贏得（win over：拉攏、爭取） | 取り込む | 끌어들이다 | ganarse | जीतना | They tried to win over young voters. | gain, attract | lose | win over, win support
 2026-12-12-tw-2:yi-ying | Yi-ying | n. | PN | a first name (lawmaker Chiu Yi-ying) | 議瑩（邱議瑩之名） | 議瑩（イーイン） | 이잉 | Yi-ying | यी-यिंग |  |  |  | 

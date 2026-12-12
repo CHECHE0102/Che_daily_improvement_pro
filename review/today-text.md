@@ -120,10 +120,10 @@ C1 P3 S1: Outpatients awaiting an initial consultation with a specialist constit
     zh: 等候專科醫生初次看診的門診病人是遠遠最大的群體，人數膨脹了12.3%，達到700,603人。
 C1 P3 S2: Of these, 124,091 have languished on the list for over a year, 52,532 of them for in excess of 18 months.
     zh: 其中124,091人已在名單上苦等超過一年，當中52,532人更等了超過18個月。
-C1 P3 S3: A further 8,877 children have been kept waiting for upwards of a year.
-    zh: 另有8,877名兒童已被迫等候一年以上。
-C1 P4 S1: The inpatient and day case list grew by 10.8% to 116,152, while demand for endoscopies, such as colonoscopies, soared by 30.3% to 44,999.
-    zh: 住院及日間治療名單增加10.8%至116,152人，而大腸鏡檢查等內視鏡檢查的需求則飆升30.3%，達到44,999人。
+C1 P3 S3: Some 8,877 children have been kept waiting for upwards of a year.
+    zh: 其中有8,877名兒童已被迫等候一年以上。
+C1 P4 S1: The inpatient and day case list grew by 10.8% to 116,152, while the waiting list for endoscopies, such as colonoscopies, soared by 30.3% to 44,999.
+    zh: 住院及日間治療名單增加10.8%至116,152人，而大腸鏡檢查等內視鏡檢查的等候名單則飆升30.3%，達到44,999人。
 C1 P5 S1: The sole encouraging trend concerned children, whose inpatient and day case list contracted by 24.1% to 6,230.
     zh: 唯一令人鼓舞的趨勢與兒童有關，他們的住院及日間治療名單縮減了24.1%，降至6,230人。
 C1 P6 S1: The Department of Health contended that escalating referrals and demand, which now outstrip pre-pandemic levels, had offset heightened activity in acute hospitals.
@@ -328,7 +328,7 @@ Cost of Asylum Appeals Soars as Record Numbers Pass Through the System
 
 ## summaries
 - summaryEn: Ireland is spending much more on asylum appeals, and payments to the people who decide them have almost quadrupled since 2023.
-- summaryZh: 愛爾蘭庇護上訴支出大增，支付給審理委員的費用自2023年以來幾乎翻四倍。
+- summaryZh: 愛爾蘭庇護上訴支出大增，支付給審理委員的費用自2023年以來增至原來的近四倍。
 - summaryJa: アイルランドで難民申請の不服審査の費用が急増し、審査員への報酬は2023年からほぼ4倍になった。
 - summaryKo: 아일랜드 난민 항소 비용이 급증해 심사위원 보수가 2023년보다 거의 4배가 됐다.
 - summaryEs: El gasto en apelaciones de asilo en Irlanda se ha disparado; los pagos a quienes deciden casi se han cuadruplicado desde 2023.
@@ -348,8 +348,8 @@ A2 P2 S1: In 2023, the appeals body spent €3.7 million.
     zh: 2023年，上訴機構花了370萬歐元。
 A2 P2 S2: In the first ten months of 2026, it spent €8.4 million.
     zh: 在2026年的前十個月，它花了840萬歐元。
-A2 P2 S3: Payments to the people who decide the cases grew almost four times.
-    zh: 支付給審理案件者的款項成長了將近四倍。
+A2 P2 S3: Payments to the people who decide the cases grew to almost four times the 2023 amount.
+    zh: 支付給審理案件者的款項增至2023年的將近四倍。
 A2 P3 S1: The cost went up because there are many more cases.
     zh: 費用上升是因為案件多了很多。
 A2 P3 S2: About nine in ten asylum claims are refused at first.
@@ -372,7 +372,7 @@ B1 P1 S2: The money goes to the International Protection Appeals Tribunal (Ipat)
     zh: 這筆錢流向國際保護上訴法庭（Ipat），該法庭審理首次申請遭拒的尋求庇護者的案件。
 B1 P2 S1: In 2023, Ipat spent €3.7 million, including €832,000 paid to the members who decide cases.
     zh: 2023年，Ipat花了370萬歐元，其中包括支付給審理案件委員的83萬2千歐元。
-B1 P2 S2: In the first ten months of 2026, it spent €8.4 million, and payments to members reached €3.1 million, almost four times more than in 2023.
+B1 P2 S2: In the first ten months of 2026, it spent €8.4 million, and payments to members reached €3.1 million, almost four times the 2023 figure.
     zh: 在2026年的前十個月，它花了840萬歐元，支付給委員的款項達到310萬歐元，幾乎是2023年的四倍。
 B1 P3 S1: The increase is because a record number of asylum seekers are going through the system.
     zh: 支出增加是因為經手的尋求庇護者人數創下新高。
@@ -387,7 +387,7 @@ B1 P4 S2: On average they agreed with asylum seekers in 28% of cases, but some r
 B1 P5 S1: Social Democrats TD Gary Gannon called the findings disturbing.
     zh: 社會民主黨國會議員Gary Gannon稱這些調查結果令人不安。
 B1 P5 S2: Minister Helen McEntee said Ipat is independent and has strong safeguards, and that people can also go to the High Court.
-    zh: 部長Helen McEntee表示，Ipat是獨立的，並有完善的保障措施，而且當事人也可以向高等法院提出。
+    zh: 部長Helen McEntee表示，Ipat是獨立的，並有完善的保障措施，而且當事人也可以向高等法院提起訴訟。
 
 ## level B2
 B2 P1 S1: Payments to the people who decide asylum appeals in Ireland have almost quadrupled since 2023, according to new figures for the International Protection Appeals Tribunal (Ipat).
@@ -427,10 +427,10 @@ C1 P3 S2: Roughly 90% of claims are rejected initially, and some three-quarters 
 C1 P4 S1: An Irish Times investigation also exposed stark disparities between members.
     zh: 《愛爾蘭時報》的一項調查也揭露了委員之間的明顯落差。
 C1 P4 S2: On average, they found in favour of applicants 28% of the time, yet last year some rejected every case, whereas others upheld more than 70% of appeals.
-    zh: 平均而言，他們有28%的時候作出有利於申請人的裁決，然而去年有些人駁回了每一件案子，另一些人則維持了超過70%的上訴。
+    zh: 平均而言，他們有28%的時候作出有利於申請人的裁決，然而去年有些人駁回了每一件案子，另一些人則判定超過70%的上訴成立。
 C1 P5 S1: Social Democrats TD Gary Gannon branded the findings disturbing.
     zh: 社會民主黨國會議員Gary Gannon痛批這些調查結果令人不安。
-C1 P5 S2: Minister Helen McEntee countered that the tribunal is statutorily independent, has robust safeguards and that its rulings can be contested in the High Court.
+C1 P5 S2: Minister Helen McEntee countered that the tribunal is statutorily independent, that it has robust safeguards and that its rulings can be contested in the High Court.
     zh: 部長Helen McEntee反駁說，該法庭在法律上是獨立的，擁有健全的保障措施，而且其裁決可以在高等法院受到挑戰。
 
 ## level IELTS
@@ -505,7 +505,7 @@ A2 P1 S2: An Austrian bank, BAWAG, wants to buy it for €1.6 billion.
 A2 P2 S1: Last month, the High Court did not approve the deal.
     zh: 上個月，高等法院沒有批准這筆交易。
 A2 P2 S2: The court said smaller shareholders did not get their own vote.
-    zh: 法院說，小股東沒有得到屬於自己的投票。
+    zh: 法院說，小股東沒有得到單獨投票的機會。
 A2 P3 S1: Now PTSB will appeal.
     zh: 現在PTSB將提出上訴。
 A2 P3 S2: It wants a decision before the end of April 2027.
@@ -575,7 +575,7 @@ C1 P3 S2: The lender will press for the earliest possible hearing before the Cou
 C1 P4 S1: The State retains a 57.5% stake in PTSB.
     zh: 國家仍持有PTSB 57.5%的股權。
 C1 P4 S2: Priced at €2.97 a share, the sale would net the Exchequer roughly €931 million and sever the State's final shareholding in an Irish bank dating from the financial crash.
-    zh: 以每股2.97歐元定價，這次出售將為國庫淨賺約9.31億歐元，並切斷國家自金融危機時期以來在愛爾蘭銀行中的最後持股。
+    zh: 以每股2.97歐元定價，這次出售將為國庫帶來約9.31億歐元，並結束國家自金融危機以來在一家愛爾蘭銀行的最後持股。
 C1 P5 S1: As a sweetener, BAWAG has consented to PTSB paying a one-off dividend of up to 6 cent per share, over and above the offer price, should the takeover proceed.
     zh: 作為額外誘因，BAWAG已同意若收購順利進行，PTSB可在收購價之外，另外發放每股最多6歐分的一次性股息。
 C1 P5 S2: PTSB insists that customers will be unaffected.
@@ -593,7 +593,7 @@ IELTS P3 S2: Consequently, the bank will seek the earliest possible hearing at t
 IELTS P4 S1: The State currently holds a 57.5% stake in PTSB.
     zh: 國家目前持有PTSB 57.5%的股權。
 IELTS P4 S2: At a price of €2.97 per share, the sale would generate approximately €931 million for the Exchequer and would bring to an end the State's final shareholding in an Irish bank acquired during the financial crash.
-    zh: 以每股2.97歐元的價格計算，這次出售將為國庫帶來約9.31億歐元，並結束國家在金融危機期間取得的愛爾蘭銀行最後持股。
+    zh: 以每股2.97歐元的價格計算，這次出售將為國庫帶來約9.31億歐元，並結束國家在金融危機期間取得、在一家愛爾蘭銀行的最後持股。
 IELTS P5 S1: In addition, BAWAG has agreed that PTSB may distribute a one-off dividend of up to 6 cent per share, over and above the offer price, contingent upon completion of the takeover.
     zh: 此外，BAWAG已同意PTSB可在收購價之外，發放每股最多6歐分的一次性股息，前提是收購完成。
 IELTS P5 S2: PTSB has stated that its operations and services remain unaffected.
@@ -696,8 +696,8 @@ B1 P4 S1: Not every share went down.
     zh: 並不是每支股票都下跌。
 B1 P4 S2: Some biotech companies rose, and one reached the daily limit of 10%.
     zh: 一些生技公司上漲，其中一家漲到10%的每日上限。
-B1 P5 S1: An analyst said the market could only recover if US tech shares bounce back and more people start trading in Taiwan.
-    zh: 一位分析師說，只有美國科技股反彈、台灣有更多人開始交易，市場才能回升。
+B1 P5 S1: An analyst said the market could only recover if US tech shares bounce back and trading volume in Taiwan increases.
+    zh: 一位分析師說，只有美國科技股反彈、台灣成交量增加，市場才能回升。
 B1 P5 S2: For now, investors will watch the market closely.
     zh: 目前，投資人會密切關注市場。
 
@@ -801,7 +801,7 @@ Premier Warns Taiwanese Stars After Beijing Congress Visit
 
 ## summaries
 - summaryEn: After 23 Taiwanese entertainers and writers attended congresses in Beijing, Premier Cho Jung-tai urged them to put Taiwan first; the MAC will investigate.
-- summaryZh: 23名藝人赴北京出席文聯作協大會，卓揆籲以台灣利益為先
+- summaryZh: 23名台灣藝文人士赴北京出席文聯作協大會，卓揆籲以台灣利益為先
 - summaryJa: 台湾の芸能人ら23人が北京の大会に出席。卓栄泰行政院長は台湾の利益を優先するよう求め、陸委会が調査へ。
 - summaryKo: 대만 연예인 등 23명이 베이징 대회 참석. 줘룽타이 행정원장은 대만 이익을 우선하라고 경고, 대륙위원회 조사 착수.
 - summaryEs: Tras la asistencia de 23 artistas taiwaneses a congresos en Pekín, el primer ministro Cho Jung-tai les pidió anteponer los intereses de Taiwán; el MAC investigará.
@@ -878,7 +878,7 @@ B2 P4 S1: The Mainland Affairs Council said both organisations are directly mana
     zh: 陸委會說，這兩個組織直接受中國共產黨、政府或軍方管理，台灣人被禁止加入。
 B2 P4 S2: It will investigate whether the participants broke the law governing cross-strait relations and take action if necessary.
     zh: 陸委會將調查參與者是否違反規範兩岸關係的法律，必要時將採取行動。
-B2 P5 S1: Meanwhile, Democratic Progressive Party lawmaker Chiu Yi-ying, who raised the issue, said she would propose a bill to strip the nationality of people who cooperate with Beijing to undermine Taiwan's national security.
+B2 P5 S1: Meanwhile, Democratic Progressive Party lawmaker Chiu Yi-ying, who raised the issue, said she would propose a bill to strip people of their nationality if they cooperate with Beijing to undermine Taiwan's national security.
     zh: 與此同時，提出此議題的民進黨立委邱議瑩說，她將提出法案，剝奪與北京合作破壞台灣國家安全者的國籍。
 
 ## level C1

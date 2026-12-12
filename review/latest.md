@@ -17,7 +17,7 @@ Paths are files on the main branch of GitHub repo CHECHE0102/Che_daily_improveme
 - 2026-12-12-tw-2 (region TW, 政治): Premier Warns Taiwanese Stars After Beijing Congress Visit
   - review/2026-12-12/2026-12-12-tw-2.md
 
-## WORDS job: 287 new glossary entries today, in 3 part(s)
+## WORDS job: 288 new glossary entries today, in 3 part(s)
 - review/2026-12-12/words-new-1.md
 - review/2026-12-12/words-new-2.md
 - review/2026-12-12/words-new-3.md
