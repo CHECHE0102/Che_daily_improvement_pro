@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-12",
+ "article": "2026-12-12",
+ "region": "IE",
+ "hosts": ["conor", "priya"],
+ "title": "WHY A MILLION WAITING?",
+ "titleZh": "為何百萬人在等看病？",
+ "summaryZh": "愛爾蘭醫院候診名單突破一百萬人，比去年多約11萬2千人，衛生部長壓力大增。",
+ "lines": [
+  {"who": "A", "scene": 0, "en": "More than one million people in Ireland are now on hospital waiting lists.",
+   "zh": "愛爾蘭現在有超過一百萬人在醫院候診名單上。", "key": ["one", "million", "waiting", "lists"]},
+  {"who": "B", "scene": 0, "en": "One million? Is that more than last year?",
+   "zh": "一百萬？比去年還多嗎？", "key": ["million", "last", "year"]},
+  {"who": "A", "scene": 1, "en": "Yes, about one hundred and twelve thousand more. That's a rise of almost twelve percent.",
+   "zh": "對，多了大約十一萬兩千人，增加了將近 12%。", "key": ["rise", "twelve", "percent"]},
+  {"who": "B", "scene": 2, "en": "Who is waiting the most?",
+   "zh": "誰等得最多？", "key": ["waiting", "most"]},
+  {"who": "A", "scene": 2, "en": "Outpatients waiting to see a specialist for the first time. Over one hundred and twenty thousand have waited more than a year.",
+   "zh": "是等著第一次看專科醫師的門診病人。其中超過十二萬人已經等了一年以上。", "key": ["Outpatients", "specialist", "year"]},
+  {"who": "B", "scene": 3, "en": "Why is it getting worse?",
+   "zh": "為什麼情況越來越糟？", "key": ["worse"]},
+  {"who": "A", "scene": 3, "en": "Hospitals are treating more patients, but even more people are being sent to specialists.",
+   "zh": "醫院治療的病人變多了，但被轉診去看專科的人更多。", "key": ["treating", "sent", "specialists"]},
+  {"who": "A", "scene": 4, "en": "Sinn Féin says the Government should hire more health staff and add beds faster.",
+   "zh": "新芬黨說，政府應該聘請更多醫護人員，並更快增加病床。", "key": ["hire", "staff", "beds"]},
+  {"who": "B", "scene": 5, "en": "So what happens next?",
+   "zh": "那接下來會怎樣？", "key": ["next"]},
+  {"who": "A", "scene": 5, "en": "The pressure is on the Health Minister, who survived a confidence vote just days ago.",
+   "zh": "壓力落在衛生部長身上，部長幾天前才剛在信任投票中過關。", "key": ["pressure", "confidence", "vote"]}
+ ],
+ "scenes": [
+  {"t": "number", "icon": "hospital", "value": "1,059,697", "label": "ON WAITING LISTS", "at": "million"},
+  {"t": "trend", "from": "947,629", "to": "1,059,697", "fromLabel": "NOV 2025", "toLabel": "NOV 2026 (+11.8%)", "dir": "up", "at": "twelve"},
+  {"t": "number", "icon": "clock", "value": "124,091", "label": "WAITED OVER A YEAR", "at": "year"},
+  {"t": "flow", "from": "people", "to": "hospital", "item": "person", "blocked": true, "label": "MORE REFERRALS", "stamp": "JAM!", "at": "sent"},
+  {"t": "list", "items": [{"icon": "people", "text": "HIRE MORE STAFF", "at": "staff"}, {"icon": "bed", "text": "MORE BEDS, FASTER", "at": "beds"}], "at": "hire"},
+  {"t": "icon", "icon": "ballot", "stamp": "91–75", "note": "部長挺過信任投票", "anim": "pulse", "at": "confidence"}
+ ],
+ "vocab": [["waiting list", "候診名單"], ["outpatient", "門診病人"], ["specialist", "專科醫師"], ["confidence vote", "信任投票"]]
+}
