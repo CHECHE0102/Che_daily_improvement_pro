@@ -1,0 +1,195 @@
+{
+ "date": "2026-12-12",
+ "items": {
+  "2026-12-12": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "Hospital waiting lists in Ireland have passed one million, although the Department of Health points to rising demand and some improvements.",
+     "The Health Minister lost a Dáil confidence vote because waiting lists grew by 11.8%.",
+     "Children's waiting lists have grown faster than any other category in Irish hospitals.",
+     "The NTPF has proposed removing recruitment restrictions to shorten waiting lists."
+    ],
+    "a": 0,
+    "exp": "The passage opens by stating that \"the number of people on hospital waiting lists in Ireland has exceeded one million\" and later gives the Department's view that activity \"had been offset by a growth in referrals and demand\". The Minister in fact \"survived a Dáil confidence vote by 91 votes to 75\"."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred from the Department of Health's response?",
+    "opts": [
+     "It accepts that hospitals have been treating fewer patients than before the pandemic.",
+     "It believes the lists are growing mainly because more patients are being referred, not because hospitals are doing less.",
+     "It plans to stop publishing waiting-list figures each month.",
+     "It denies that the total waiting list has exceeded one million."
+    ],
+    "a": 1,
+    "exp": "The Department \"maintained that increased hospital activity had been offset by a growth in referrals and demand\", implying hospitals are doing more work but demand is rising faster."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer mention the fall in the paediatric inpatient and day case list?",
+    "opts": [
+     "To show that the overall waiting list has actually decreased.",
+     "To explain why 8,877 children have waited more than a year.",
+     "To present a contrasting positive trend within otherwise worsening figures.",
+     "To criticise the Government for neglecting adult patients."
+    ],
+    "a": 2,
+    "exp": "The sentence begins \"Nevertheless, there was a notable improvement for children\", contrasting the 24.1% decline with the increases reported for other lists."
+   }
+  ],
+  "2026-12-12-2": [
+   {
+    "type": "main",
+    "q": "What is the main point of the passage?",
+    "opts": [
+     "Ryanair's own IT systems were hacked, exposing passengers' card details.",
+     "APEXX has permanently ended its contract with Ryanair after a security incident.",
+     "Data protection authorities have fined Ryanair over a breach affecting 500,000 passengers.",
+     "A breach at Ryanair's payment supplier APEXX exposed some personal details of about 500,000 passengers, but not payment information."
+    ],
+    "a": 3,
+    "exp": "The passage says the breach \"occurred within the systems of APEXX, a third-party payment service provider\" and affected \"names, contact details and booking reference numbers\", while \"no payment information had been affected\"."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about the situation at the time of writing?",
+    "opts": [
+     "The full extent of the breach was still not completely known.",
+     "Ryanair had found that the attack started inside its own systems.",
+     "APEXX had stopped all its services for every customer.",
+     "Passengers would need to rebook their flights."
+    ],
+    "a": 0,
+    "exp": "APEXX \"acknowledged that its investigation into the scope and impact of the breach remains ongoing\", so its full extent was not yet established."
+   },
+   {
+    "type": "tone",
+    "q": "Which best describes the tone of the passage?",
+    "opts": [
+     "Alarmed and critical of Ryanair",
+     "Factual and neutral, reporting each company's statements",
+     "Humorous and dismissive",
+     "Strongly supportive of APEXX"
+    ],
+    "a": 1,
+    "exp": "The writer reports claims with neutral verbs such as \"confirmed\", \"stated\", \"emphasised\" and \"asserted\" without adding personal judgement."
+   }
+  ],
+  "2026-12-12-3": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "Ipat has cleared its backlog of asylum appeals for the first time.",
+     "The Minister has announced a review of how Ipat members are paid.",
+     "Spending on Ireland's asylum appeals tribunal has risen sharply with record case numbers, and members' decisions vary considerably.",
+     "Most asylum appeals in Ireland are now decided in favour of applicants."
+    ],
+    "a": 2,
+    "exp": "The passage reports that \"fees paid to the adjudicators ... have almost quadrupled since 2023\" due to \"the record number of asylum seekers\" and that an investigation \"identified considerable variation between members\"."
+   },
+   {
+    "type": "infer",
+    "q": "What does the variation in members' decisions suggest?",
+    "opts": [
+     "All members apply the law in exactly the same way.",
+     "Most appeals are approved by every member.",
+     "Applicants are no longer allowed to go to the High Court.",
+     "The outcome of an appeal may depend partly on which member hears it."
+    ],
+    "a": 3,
+    "exp": "Some members \"rejected every appeal, whereas others ruled in favour of applicants in more than 70% of cases\", implying the result may depend on the adjudicator."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer include Minister Helen McEntee's statement?",
+    "opts": [
+     "To give the Government's response to the concerns raised about the findings.",
+     "To show that the Minister agreed the findings were disturbing.",
+     "To explain why fees per case range from €166 to €1,460.",
+     "To announce that Ipat will be abolished."
+    ],
+    "a": 0,
+    "exp": "It is introduced with \"In response\", after Gary Gannon called the findings \"disturbing\", and states that \"robust safeguards exist\"."
+   }
+  ],
+  "2026-12-12-4": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "BAWAG has withdrawn its offer to buy PTSB after a court ruling.",
+     "PTSB will appeal a High Court decision that blocked its €1.6 billion takeover by BAWAG, with BAWAG's support.",
+     "The State has sold its final stake in an Irish bank for €931 million.",
+     "PTSB shareholders voted to reject the BAWAG takeover."
+    ],
+    "a": 1,
+    "exp": "The passage opens: \"PTSB intends to appeal against the High Court's refusal to approve its €1.6 billion takeover\", and later says this is \"a decision which BAWAG supports\"."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about the timing of the appeal?",
+    "opts": [
+     "There is no time pressure because the deal has no deadline.",
+     "The appeal has already been heard and decided.",
+     "PTSB wants a quick hearing because the deal must be completed by a set date.",
+     "The Court of Appeal has refused to hear the case before 2028."
+    ],
+    "a": 2,
+    "exp": "The bank \"will seek the earliest possible hearing ... with a view to obtaining a judgment before the extended deadline of 30 April 2027\"."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer mention that the sale would end the State's final shareholding in an Irish bank from the financial crash?",
+    "opts": [
+     "To show why the High Court refused to approve the deal.",
+     "To criticise BAWAG for paying too little.",
+     "To explain why PTSB's services have been affected.",
+     "To highlight the wider public significance of the deal."
+    ],
+    "a": 3,
+    "exp": "Saying the sale \"would generate approximately €931 million for the Exchequer and would bring to an end the State's final shareholding\" shows its importance beyond the two companies."
+   }
+  ],
+  "2026-12-12-world": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "Russia and Ukraine have signed a permanent peace agreement in Abu Dhabi.",
+     "Zelenskyy rejected the proposed holiday ceasefires.",
+     "Putin has agreed to short holiday ceasefires in Ukraine, a prisoner exchange has been agreed, but the main disagreements remain.",
+     "Trump has cancelled talks between Moscow and Kyiv."
+    ],
+    "a": 2,
+    "exp": "The passage reports that Putin \"has agreed to two short holiday ceasefires\" and an \"exchange of 3,404 prisoners\", but \"the fundamental differences between Moscow and Kyiv remain unresolved\"."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred from Zelenskyy's response?",
+    "opts": [
+     "He is worried that fighting could start again after the pauses end.",
+     "He believes the war has already ended.",
+     "He wants the ceasefires to be cancelled.",
+     "He was the person who first proposed the ceasefires."
+    ],
+    "a": 0,
+    "exp": "He \"expressed the hope that hostilities would not resume thereafter\", suggesting concern that fighting may return."
+   },
+   {
+    "type": "tone",
+    "q": "How does the writer present the overall prospects for peace in the final sentence?",
+    "opts": [
+     "Enthusiastic, suggesting the war is about to end",
+     "Cautious, noting that the core disputes are still unresolved",
+     "Angry, blaming Ukraine for the conflict",
+     "Indifferent, saying the details do not matter"
+    ],
+    "a": 1,
+    "exp": "The final sentence begins \"Nevertheless\" and states that \"the fundamental differences between Moscow and Kyiv remain unresolved\", a cautious note after the positive news."
+   }
+  ]
+ }
+}
