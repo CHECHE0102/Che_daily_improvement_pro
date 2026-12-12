@@ -70,7 +70,7 @@
     "The fall started in the United States. Investors there sold technology shares because they are worried about Nvidia and the AI industry. Many Taiwanese companies make chips and parts for AI, so their shares also fell. Earlier this week, the US central bank also raised interest rates and said more rises could come.",
     "TSMC, the world's biggest chipmaker, lost 4.74%. MediaTek dropped 8.17% and Delta Electronics fell 8.61%. Smaller companies did even worse, with their index down 6.31%. Shares worth NT$576 billion changed hands that day.",
     "Not every share went down. Some biotech companies rose, and one reached the daily limit of 10%.",
-    "An analyst said the market could only recover if US tech shares bounce back and more people start trading in Taiwan. For now, investors will watch the market closely."
+    "An analyst said the market could only recover if US tech shares bounce back and trading volume in Taiwan increases. For now, investors will watch the market closely."
    ],
    "sentZh": [
     [
@@ -95,7 +95,7 @@
      "一些生技公司上漲，其中一家漲到10%的每日上限。"
     ],
     [
-     "一位分析師說，只有美國科技股反彈、台灣有更多人開始交易，市場才能回升。",
+     "一位分析師說，只有美國科技股反彈、台灣成交量增加，市場才能回升。",
      "目前，投資人會密切關注市場。"
     ]
    ]
@@ -739,8 +739,8 @@
   },
   "basis": {
    "zh": "基點（basis point：0.01%）",
-   "hi": "आधार",
-   "es": "básico",
+   "hi": "आधार अंक (basis point)",
+   "es": "punto básico (basis point)",
    "ja": "ベーシス（ベーシスポイント）",
    "ko": "베이시스(bp)",
    "en": "(basis point) one hundredth of one percent",
@@ -999,7 +999,7 @@
    "hi": "टूटना",
    "es": "ruptura",
    "ja": "割り込み",
-   "ko": "붕괴",
+   "ko": "하향 돌파",
    "en": "a fall below an important level",
    "pos": "n.",
    "base": "breach",
@@ -4393,9 +4393,9 @@
    }
   },
   "pharmaceuticals": {
-   "zh": "藥業；製藥公司",
+   "zh": "藥品；製藥（用於公司名稱時）",
    "hi": "फार्मास्युटिकल्स",
-   "es": "farmacéutica",
+   "es": "medicamentos; productos farmacéuticos",
    "ja": "ファーマシューティカルズ（製薬）",
    "ko": "제약",
    "en": "medicines, or the companies that make them (here part of a company name)",
@@ -6441,7 +6441,7 @@
    "ko": "그",
    "lvl": "A1",
    "pos": "art.",
-   "zh": "這個；那個"
+   "zh": "（定冠詞，指已知的人事物，通常不單獨翻譯）"
   },
   "their": {
    "base": "their",
@@ -6730,7 +6730,7 @@
   "turnover": {
    "zh": "成交金額",
    "hi": "कारोबार",
-   "es": "volumen de negocio",
+   "es": "importe negociado",
    "ja": "売買代金",
    "ko": "거래대금",
    "en": "the total value of shares traded in a day",
