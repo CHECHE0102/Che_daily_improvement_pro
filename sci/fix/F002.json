@@ -1,0 +1,82 @@
+{
+ "date": "2026-12-12",
+ "time": "16:00",
+ "topic": "What's the craic? (Irish English at work)",
+ "kind": "english",
+ "chip": "愛爾蘭職場英文",
+ "music": "pzReel",
+ "sources": [
+  "https://dictionary.cambridge.org/dictionary/english/craic",
+  "https://en.wikipedia.org/wiki/Craic",
+  "https://en.wikipedia.org/wiki/Hiberno-English"
+ ],
+ "lines": [
+  {
+   "en": "First day at work in Dublin. Your boss says, what's the craic?",
+   "zh": "上班第一天，老闆說：<b>What's the craic?</b>",
+   "key": [
+    "craic"
+   ],
+   "art": "(t, L, H) => { const q = H.pop(t, H.wt(L, 'boss'), .4); return H.spot(1) + H.at(290, H.CY + 150, 0.8, H.person(t, {shirt:'var(--pine)', hair:'#B5562B', long:false, mouth:'smile', wave:true})) + H.at(740, H.CY + 150, 0.8, H.person(t, {shirt:'var(--gorse)', long:false, mouth:'flat', wave:false})) + H.bubble(\"What's the craic?\", 400, H.CY - 330, 1, 64) + H.at(770, H.CY - 150, q, `<circle r=\"70\" fill=\"#fff\"/>` + H.text('?', 0, 34, 100, 'var(--ink)')); }"
+  },
+  {
+   "en": "You freeze. Crack? Is something broken?",
+   "zh": "你當場愣住：crack？什麼東西<b>裂了</b>嗎？",
+   "key": [
+    "crack"
+   ],
+   "art": "(t, L, H) => { const c = H.cl((t - H.wt(L, 'crack')) / .5, 0, 1), sh = Math.sin(t * 30) * 4 * Math.max(0, 1 - t); return H.spot(1) + H.at(540 + sh, H.CY + 150, 0.8, H.person(t, {shirt:'var(--gorse)', long:false, mouth:'o', wave:false})) + H.at(H.C + 300, H.CY - 250, H.pop(t, H.wt(L, 'crack') - .1), `<rect x=\"-110\" y=\"-130\" width=\"220\" height=\"260\" rx=\"24\" fill=\"#DCE7F5\"/>`) + (c > 0 ? `<path d=\"M${H.C + 250} ${H.CY - 380} l40 70 l-50 50 l60 60 l-40 ${70 * c}\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>` : '') + H.hand('crack?', H.C - 300, H.CY - 260, 100 * H.pop(t, H.wt(L, 'crack') - .1), 'var(--gorse)'); }"
+  },
+  {
+   "en": "Relax! Craic is an Irish word for fun, or news.",
+   "zh": "別緊張！<b>craic</b> 是愛爾蘭話的「好玩、新鮮事」。",
+   "key": [
+    "craic"
+   ],
+   "art": "(t, L, H) => { const a = H.pop(t, H.wt(L, 'craic') - .1), f = H.pop(t, H.wt(L, 'fun') - .1), n = H.pop(t, H.wt(L, 'news') - .1); return H.spot(1) + H.pill('craic', H.C, H.CY - 260, a, 150) + H.hand('/kræk/', H.C, H.CY - 110, 70 * a, '#fff') + H.pill('fun 好玩', H.C - 230, H.CY + 180, f, 70, '#fff') + H.pill('news 新鮮事', H.C + 220, H.CY + 180, n, 70, '#fff') + H.twinkles(t, H.wt(L, 'fun'), [[200, 760], [880, 800, .2], [540, 1400, .4]]); }"
+  },
+  {
+   "en": "So what's the craic just means, how are you?",
+   "zh": "所以這句只是在問：<b>你好嗎？最近怎樣？</b>",
+   "key": [
+    "craic"
+   ],
+   "art": "(t, L, H) => { const u = H.cl((t - H.wt(L, 'means')) / .5, 0, 1), b = H.pop(t, H.wt(L, 'how') - .1); return H.spot(1) + H.bubble(\"What's the craic?\", H.C, H.CY - 280, H.pop(t, 0, .3), 70) + H.arrow(H.C, H.CY - 150, H.C, H.CY + 20, u) + H.pill('= How are you?', H.C, H.CY + 180, b, 84) + H.tick(H.C + 360, H.CY + 330, H.pop(t, H.wt(L, 'you') + .1) * .8); }"
+  },
+  {
+   "en": "The easy answer is, not much. And you?",
+   "zh": "最簡單的回答：<b>Not much. And you?</b>",
+   "key": [
+    "much"
+   ],
+   "art": "(t, L, H) => { return H.spot(1) + H.at(290, H.CY + 150, 0.8, H.person(t, {shirt:'var(--pine)', hair:'#B5562B', long:false, mouth:'smile', wave:false})) + H.at(740, H.CY + 150, 0.8, H.person(t, {shirt:'var(--gorse)', long:false, mouth:'smile', wave:true})) + H.bubble('Not much. And you?', 620, H.CY - 330, H.pop(t, H.wt(L, 'not') - .2), 62); }"
+  },
+  {
+   "en": "Or just say, grand. In Ireland, grand means fine.",
+   "zh": "或是說 <b>Grand</b>，在愛爾蘭是「還不錯」。",
+   "key": [
+    "grand"
+   ],
+   "art": "(t, L, H) => { const g = H.pop(t, H.wt(L, 'grand') - .1), f = H.pop(t, H.wt(L, 'fine') - .1); return H.spot(1) + H.at(540, H.CY + 170, 0.8, H.person(t, {shirt:'var(--gorse)', long:false, mouth:'smile', wave:true})) + H.bubble('Grand!', H.C, H.CY - 340, g, 90) + H.pill('grand = fine 還不錯', H.C, H.CY - 180, f, 62); }"
+  },
+  {
+   "en": "And if a party was great craic, it was really fun.",
+   "zh": "如果說派對 <b>great craic</b>，意思是「超好玩」。",
+   "key": [
+    "craic"
+   ],
+   "art": "(t, L, H) => { const a = H.pop(t, H.wt(L, 'great') - .1); let s = ''; for (let i = 0; i < 14; i++) { const x = 150 + (i * 197) % 800, y = 620 + ((i * 131 + t * 160) % 800), c = ['var(--gorse)', 'var(--red)', 'var(--sky)', '#fff'][i % 4]; s += `<rect x=\"${x}\" y=\"${y}\" width=\"22\" height=\"34\" rx=\"6\" fill=\"${c}\" transform=\"rotate(${t * 120 + i * 40} ${x} ${y})\"/>`; } return H.spot(1) + s + H.at(330, H.CY + 190, 0.7, H.person(t, {shirt:'var(--pine)', hair:'#B5562B', long:false, mouth:'smile', wave:true})) + H.at(760, H.CY + 190, 0.7, H.person(t, {shirt:'var(--gorse)', long:false, mouth:'smile', wave:true})) + H.pill('great craic = 超好玩', H.C, H.CY - 300, a, 72); }"
+  },
+  {
+   "en": "Which Irish phrase confused you? Tell us in the comments!",
+   "zh": "你被哪句愛爾蘭英文<b>考倒</b>過？留言告訴我們！",
+   "key": [
+    "comments"
+   ],
+   "art": "(t, L, H) => { const b = H.pop(t, H.wt(L, 'comments') - .4); return H.spot(1) + H.at(540, H.CY + 150, 0.8, H.person(t, {shirt:'var(--gorse)', long:false, mouth:'smile', wave:true})) + H.bubble('Grand? Craic? Yoke?', H.C, H.CY - 340, H.pop(t, .1), 60) + H.at(H.C + 330, H.CY + 120, b, `<rect x=\"-90\" y=\"-70\" width=\"180\" height=\"130\" rx=\"36\" fill=\"var(--gorse)\"/><path d=\"M-30 55 L-60 105 L20 58Z\" fill=\"var(--gorse)\"/><circle cx=\"-40\" cy=\"-5\" r=\"12\" fill=\"var(--ink)\"/><circle cx=\"0\" cy=\"-5\" r=\"12\" fill=\"var(--ink)\"/><circle cx=\"40\" cy=\"-5\" r=\"12\" fill=\"var(--ink)\"/>`); }"
+  }
+ ],
+ "caption": "🍀 在愛爾蘭上班第一天，老闆問「What's the craic?」你會回嗎？\n\n不是什麼東西裂了！craic（唸起來像 crack）是愛爾蘭人的說法，意思是好玩的事、新鮮事。What's the craic? 其實就是「最近怎樣？」\n\n📌 今天學到：\nWhat's the craic? 最近怎樣？\nNot much. And you? 沒什麼，你呢？\ngrand 還不錯\ngreat craic 超好玩\n\n你被哪句愛爾蘭英文考倒過？留言告訴我們 👇",
+ "yt_title": "老闆問 What's the craic? 不是東西裂了！愛爾蘭上班必懂 🍀 #Shorts",
+ "hashtags": "#愛爾蘭 #愛爾蘭打工度假 #英文口說 #職場英文 #打工度假 #Ireland #LearnEnglish #BinBinDaily"
+}
