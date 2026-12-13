@@ -1,5 +1,592 @@
 # BinBin TEXT proofreading — 2026-12-13
-date: 2026-12-13 | 3 articles | read this WHOLE file, it is the complete job for today
+date: 2026-12-13 | 7 articles | read this WHOLE file, it is the complete job for today
+
+# 2026-12-13  (Ireland national)
+date: 2026-12-13 | rank: 1 | topic: 健康 | main level: B2
+file: articles/2026-12-13.json
+
+## title
+Hospitals Told to Prepare for a Flu Surge as Admissions Rise
+
+## summaries
+- summaryEn: The HSE has warned hospitals to get ready for a big rise in flu patients this winter.
+- summaryZh: 流感提早來襲，HSE警告醫院準備迎接住院人數激增。
+- summaryJa: HSEは病院に対し、この冬のインフルエンザ患者の急増に備えるよう警告した。
+- summaryKo: HSE는 병원들에 이번 겨울 독감 환자 급증에 대비하라고 경고했다.
+- summaryEs: El HSE ha advertido a los hospitales que se preparen para un fuerte aumento de pacientes con gripe este invierno.
+- summaryHi: HSE ने अस्पतालों को चेतावनी दी है कि इस सर्दी में फ्लू के मरीज़ों में भारी बढ़ोतरी के लिए तैयार रहें।
+
+## sources
+- TheJournal.ie: https://www.thejournal.ie/winter-flu-surge-ireland-7256353-Dec2026/
+
+## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
+
+## level A2
+A2 P1 S1: Flu has come early in Ireland this winter.
+    zh: 今年冬天，流感在愛爾蘭提早來襲。
+A2 P1 S2: Hospitals are told to get ready for many more sick people.
+    zh: 醫院被告知要準備迎接更多病人。
+A2 P2 S1: The health service, the HSE, sent a letter to hospitals.
+    zh: 衛生服務機構HSE寄了一封信給各家醫院。
+A2 P2 S2: It says 300 to 650 people with flu may go into hospital this week.
+    zh: 信中說，本週可能有300到650名流感患者住院。
+A2 P2 S3: In early January, there may be up to 1,000 a week.
+    zh: 到了一月初，每週可能多達1,000人。
+A2 P3 S1: A family doctor says many people now have coughs, colds and flu.
+    zh: 一位家庭醫生說，現在很多人咳嗽、感冒和得流感。
+A2 P3 S2: Many of the people in hospital are children under five.
+    zh: 住院的人當中有很多是五歲以下的兒童。
+A2 P3 S3: He says the flu vaccine is the best way to stay safe.
+    zh: 他說，打流感疫苗是保護自己最好的方法。
+A2 P4 S1: The Government says it is ready.
+    zh: 政府說它已經準備好了。
+A2 P4 S2: But some politicians say hospitals are already too full.
+    zh: 但一些政界人士說，醫院已經太擁擠了。
+A2 P4 S3: There are not enough nurses or beds.
+    zh: 護理師和病床都不夠。
+
+## level B1
+B1 P1 S1: Flu has arrived earlier than usual in Ireland this winter, and hospitals have been told to prepare for a big rise in patients.
+    zh: 今年冬天流感比往年更早來到愛爾蘭，醫院已被告知要為病人大幅增加做好準備。
+B1 P2 S1: In a letter to hospital groups, the HSE's chief clinical officer, Dr Colm Henry, warned that between 300 and 650 people could be in hospital with flu at the peak this week.
+    zh: HSE首席臨床長柯姆・亨利醫師在給各醫院集團的信中警告，本週高峰期可能有300到650人因流感住院。
+B1 P2 S2: The Irish Times also reported that there could be up to 1,000 flu admissions a week in early January.
+    zh: 《愛爾蘭時報》也報導，一月初每週流感住院人數可能多達1,000人。
+B1 P2 S3: That would be 25% more than last year.
+    zh: 這將比去年多出25%。
+B1 P3 S1: A doctor who leads on infection control for family doctors told RTÉ that more people are coming in with coughs, colds and flu symptoms.
+    zh: 一位負責家庭醫師感染控制工作的醫生告訴RTÉ，有越來越多人因咳嗽、感冒和流感症狀前來就診。
+B1 P3 S2: He said admissions are especially high among children up to the age of four.
+    zh: 他說，四歲以下兒童的住院人數特別高。
+B1 P3 S3: Flu comes every year, he explained, but this year it has come a little earlier.
+    zh: 他解釋說，流感每年都會來，但今年來得早了一點。
+B1 P4 S1: He said getting the flu vaccine is the best way to lower the risk of getting sick over Christmas.
+    zh: 他說，接種流感疫苗是降低聖誕期間生病風險的最佳方法。
+B1 P5 S1: Fine Gael TD Emer Higgins said the Government is prepared, because winter planning started earlier than last year.
+    zh: 愛爾蘭統一黨國會議員艾默・希金斯說，政府已經做好準備，因為冬季規劃比去年更早開始。
+B1 P5 S2: But Sinn Féin TD Darren O'Rourke said almost 3,000 nursing and midwifery jobs are empty and about one million people are on waiting lists.
+    zh: 但新芬黨國會議員達倫・歐魯克說，近3,000個護理和助產職位空缺，約有一百萬人在候診名單上。
+B1 P5 S3: He said Ireland has fewer hospital beds than other European countries.
+    zh: 他說，愛爾蘭的醫院病床比其他歐洲國家少。
+B1 P6 S1: The warning comes after weeks of trouble at the HSE, which has no permanent chief executive.
+    zh: 這項警告是在HSE經歷數週風波之後發出的，該機構目前沒有常任執行長。
+B1 P6 S2: This week, Health Minister Jennifer Carroll MacNeill won a vote of confidence in the Dáil by 91 votes to 75.
+    zh: 本週，衛生部長珍妮佛・卡羅爾・麥克尼爾在眾議院以91票對75票贏得信任投票。
+
+## level B2
+B2 P1 S1: Hospitals across Ireland have been warned to brace for a surge in flu admissions, as the virus has arrived earlier than usual this winter.
+    zh: 愛爾蘭各地醫院已被警告要為流感住院人數激增做好準備，因為今年冬天病毒比往年更早出現。
+B2 P2 S1: In a memo to hospital groups, the HSE's chief clinical officer, Dr Colm Henry, said flu admissions could peak this week at between 300 and 650 patients.
+    zh: HSE首席臨床長柯姆・亨利醫師在給各醫院集團的備忘錄中表示，流感住院人數可能在本週達到高峰，介於300到650人之間。
+B2 P2 S2: According to The Irish Times, the health service could be dealing with up to 1,000 flu admissions a week in early January, an increase of 25% on last year.
+    zh: 據《愛爾蘭時報》報導，到一月初，衛生服務體系每週可能要處理多達1,000名流感住院病人，比去年增加25%。
+B2 P3 S1: Speaking on RTÉ radio, the infection control lead at the Irish College of General Practitioners said more people were presenting with coughs, colds and flu symptoms.
+    zh: 愛爾蘭全科醫師學院的感染控制負責人在RTÉ電台上表示，有越來越多人出現咳嗽、感冒和流感症狀前來就醫。
+B2 P3 S2: Admissions were particularly high among children aged up to four, he added, and he stressed that vaccination remains the most effective way to reduce the risk of illness over the holidays.
+    zh: 他補充說，四歲以下兒童的住院人數特別高，並強調接種疫苗仍是降低假期生病風險最有效的方法。
+B2 P4 S1: Fine Gael TD Emer Higgins insisted the Government was prepared, noting that winter planning had begun earlier than last year and that vaccine programmes were continuing at pace.
+    zh: 愛爾蘭統一黨國會議員艾默・希金斯堅稱政府已有準備，並指出冬季規劃比去年更早展開，疫苗計畫也正快速推進。
+B2 P4 S2: However, Sinn Féin TD Darren O'Rourke pointed to almost 3,000 vacant nursing and midwifery posts, around one million people on waiting lists and record overcrowding.
+    zh: 然而，新芬黨國會議員達倫・歐魯克指出，近3,000個護理和助產職位空缺、約一百萬人在候診名單上，而且醫院擁擠程度創下紀錄。
+B2 P4 S3: He warned that, without more beds, the winter peak would add further pressure.
+    zh: 他警告，如果不增加病床，冬季高峰將帶來更大的壓力。
+B2 P5 S1: The warning follows weeks of controversy surrounding the HSE, which currently has no permanent chief executive.
+    zh: 這項警告是在HSE陷入數週爭議之後發出的，該機構目前沒有常任執行長。
+B2 P5 S2: Earlier this week, Health Minister Jennifer Carroll MacNeill survived a Dáil confidence vote by 91 votes to 75.
+    zh: 本週稍早，衛生部長珍妮佛・卡羅爾・麥克尼爾在眾議院的信任投票中以91票對75票過關。
+
+## level C1
+C1 P1 S1: Hospitals nationwide have been urged to steel themselves for a sharp escalation in flu admissions, with the virus taking hold earlier than is customary this winter.
+    zh: 全國醫院已被敦促要為流感住院人數急劇攀升做好心理準備，因為今年冬天病毒比往常更早蔓延開來。
+C1 P2 S1: In a memo circulated to hospital groups, the HSE's chief clinical officer, Dr Colm Henry, cautioned that flu admissions could peak this week at somewhere between 300 and 650 patients.
+    zh: HSE首席臨床長柯姆・亨利醫師在發給各醫院集團的備忘錄中提醒，流感住院人數可能在本週達到高峰，約在300到650人之間。
+C1 P2 S2: The Irish Times has reported that the health service could be grappling with as many as 1,000 flu admissions a week by early January, a 25% rise on last year's figure.
+    zh: 《愛爾蘭時報》報導，到一月初，衛生服務體系每週可能得應付多達1,000名流感住院病人，比去年的數字高出25%。
+C1 P3 S1: The infection control lead at the Irish College of General Practitioners told RTÉ radio that surgeries were seeing a growing number of patients with coughs, colds and flu-like symptoms.
+    zh: 愛爾蘭全科醫師學院的感染控制負責人告訴RTÉ電台，診所接診咳嗽、感冒及類流感症狀的病人越來越多。
+C1 P3 S2: Admissions, he noted, were disproportionately high among children aged four and under, and he reiterated that vaccination remains the most potent safeguard against illness over the festive period.
+    zh: 他指出，四歲及以下兒童的住院比例格外偏高，並重申接種疫苗仍是節慶期間預防生病最有力的保障。
+C1 P4 S1: Fine Gael TD Emer Higgins maintained that the Government was well prepared, citing an earlier start to winter planning and vaccine programmes that were proceeding apace.
+    zh: 愛爾蘭統一黨國會議員艾默・希金斯堅稱政府準備充分，並舉出冬季規劃提早啟動、疫苗計畫正迅速推進為例。
+C1 P4 S2: Sinn Féin TD Darren O'Rourke, by contrast, highlighted almost 3,000 unfilled nursing and midwifery posts, some one million people languishing on waiting lists and unprecedented overcrowding.
+    zh: 相較之下，新芬黨國會議員達倫・歐魯克強調，近3,000個護理和助產職位懸缺、約一百萬人在候診名單上苦等，而且醫院擁擠程度前所未有。
+C1 P4 S3: Without additional bed capacity, he argued, the winter peak would only compound the strain.
+    zh: 他認為，若不增加病床容量，冬季高峰只會讓壓力雪上加霜。
+C1 P5 S1: The warning comes against the backdrop of weeks of turmoil at the HSE, which is currently without a permanent chief executive.
+    zh: 這項警告的背景是HSE數週來的動盪，該機構目前沒有常任執行長。
+C1 P5 S2: Earlier this week, Health Minister Jennifer Carroll MacNeill weathered a Dáil motion of confidence, winning by 91 votes to 75.
+    zh: 本週稍早，衛生部長珍妮佛・卡羅爾・麥克尼爾挺過眾議院的信任動議，以91票對75票勝出。
+
+## level IELTS
+IELTS P1 S1: Hospitals throughout Ireland have been instructed to prepare for a substantial increase in influenza admissions, since the virus has emerged considerably earlier than in previous winters.
+    zh: 愛爾蘭各地醫院已被指示為流感住院人數大幅增加做好準備，因為今年病毒出現的時間比往年冬天早得多。
+IELTS P2 S1: In a memorandum to hospital groups, the HSE's chief clinical officer, Dr Colm Henry, indicated that admissions could reach a peak of between 300 and 650 patients this week.
+    zh: HSE首席臨床長柯姆・亨利醫師在給各醫院集團的備忘錄中指出，本週住院人數可能達到300到650人的高峰。
+IELTS P2 S2: Furthermore, The Irish Times reported that weekly admissions could rise to approximately 1,000 by early January, which would represent a 25% increase compared with last year.
+    zh: 此外，《愛爾蘭時報》報導，到一月初每週住院人數可能升至約1,000人，相當於比去年增加25%。
+IELTS P3 S1: The infection control lead at the Irish College of General Practitioners stated on RTÉ radio that a growing proportion of patients were presenting with respiratory symptoms.
+    zh: 愛爾蘭全科醫師學院的感染控制負責人在RTÉ電台上表示，出現呼吸道症狀前來就診的病人比例越來越高。
+IELTS P3 S2: Admissions were notably high among children aged four and under, and he emphasised that vaccination remains the most effective means of reducing the risk of illness during the holiday period.
+    zh: 他表示，四歲及以下兒童的住院人數尤其高，並強調接種疫苗仍是降低假期間生病風險最有效的方法。
+IELTS P4 S1: Fine Gael TD Emer Higgins contended that the Government was adequately prepared, given that winter planning had commenced earlier than in the previous year.
+    zh: 愛爾蘭統一黨國會議員艾默・希金斯主張政府已做好充分準備，因為冬季規劃比前一年更早展開。
+IELTS P4 S2: Nevertheless, Sinn Féin TD Darren O'Rourke drew attention to almost 3,000 vacant nursing and midwifery positions, approximately one million people on waiting lists and record levels of overcrowding.
+    zh: 然而，新芬黨國會議員達倫・歐魯克提請注意近3,000個護理和助產職位空缺、約一百萬人在候診名單上，以及創紀錄的擁擠程度。
+IELTS P4 S3: Consequently, he argued, the winter peak would place hospitals under even greater pressure unless bed capacity were expanded.
+    zh: 他因此認為，除非擴大病床容量，否則冬季高峰將使醫院承受更大的壓力。
+IELTS P5 S1: This warning is set against a backdrop of prolonged controversy at the HSE, which does not currently have a permanent chief executive.
+    zh: 這項警告的背景是HSE長期的爭議，該機構目前沒有常任執行長。
+IELTS P5 S2: Earlier this week, Health Minister Jennifer Carroll MacNeill retained the confidence of the Dáil by a margin of 91 votes to 75.
+    zh: 本週稍早，衛生部長珍妮佛・卡羅爾・麥克尼爾以91票對75票的差距保住眾議院的信任。
+
+## reading questions (file reason/2026-12-13.json)
+Q1 [main]: What is the main idea of the passage?
+   A. The HSE has confirmed that flu admissions this winter will be lower than last year.
+   B. Irish hospitals have been told to prepare for an early and growing flu surge, amid debate about whether the health system has enough capacity.  <- answer
+   C. The Health Minister lost a Dáil vote because of the HSE's handling of flu vaccines.
+   D. GPs are refusing to see patients with respiratory symptoms during the holiday period.
+   explanation: The passage opens by saying hospitals "have been instructed to prepare for a substantial increase in influenza admissions" and then presents both the Government's view that it "was adequately prepared" and Darren O'Rourke's warning about vacancies and overcrowding.
+Q2 [infer]: What can be inferred from Darren O'Rourke's comments?
+   A. He believes the flu vaccine is ineffective for young children.
+   B. He thinks winter planning should have started later than it did.
+   C. He doubts that current staffing and bed numbers are sufficient to cope with the winter peak.  <- answer
+   D. He supports the Government's claim that hospitals are fully prepared.
+   explanation: He "drew attention to almost 3,000 vacant nursing and midwifery positions" and "record levels of overcrowding", arguing the peak would add pressure "unless bed capacity were expanded" — implying current capacity is inadequate.
+Q3 [purpose]: Why does the writer mention that the HSE "does not currently have a permanent chief executive"?
+   A. To show that the warning comes at a time of instability in the health service's leadership.  <- answer
+   B. To explain why the flu virus emerged earlier than usual.
+   C. To suggest that Dr Colm Henry will soon be appointed chief executive.
+   D. To prove that the Dáil vote on the Health Minister was unnecessary.
+   explanation: The final paragraph says the warning "is set against a backdrop of prolonged controversy at the HSE, which does not currently have a permanent chief executive", providing context of instability rather than a cause of the flu.
+
+
+# 2026-12-13-2  (Ireland national)
+date: 2026-12-13 | rank: 2 | topic: 住房 | main level: B2
+file: articles/2026-12-13-2.json
+
+## title
+Street-by-Street Inspections Planned Before New Tax on Derelict Buildings
+
+## summaries
+- summaryEn: Inspectors will check streets across Ireland next year to find derelict buildings for a new 7% tax.
+- summaryZh: 政府明年將逐街檢查，找出要課徵新稅的廢棄建築。
+- summaryJa: 来年、新たな7%の税の対象となる荒廃した建物を探すため、アイルランド各地で通りごとの調査が行われる。
+- summaryKo: 내년에 새 7% 세금을 부과할 폐건물을 찾기 위해 아일랜드 전역에서 거리별 조사가 실시된다.
+- summaryEs: El próximo año se inspeccionarán las calles de Irlanda para encontrar edificios abandonados sujetos a un nuevo impuesto del 7 %.
+- summaryHi: अगले साल पूरे आयरलैंड में सड़क-दर-सड़क जाँच होगी ताकि जर्जर इमारतों पर नया 7% टैक्स लगाया जा सके।
+
+## sources
+- RTÉ News: https://www.rte.ie/news/2026/1213/1602725-inspections-derelict-property/
+
+## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
+
+## level A2
+A2 P1 S1: Ireland has many old, empty buildings that are falling down.
+    zh: 愛爾蘭有許多老舊、空置、快要倒塌的建築。
+A2 P1 S2: The Government wants to put a new tax on them.
+    zh: 政府想對這些建築課徵新稅。
+A2 P2 S1: Next year, inspectors will walk along streets in 107 towns and cities to find these buildings.
+    zh: 明年，檢查員將走訪107個城鎮的街道，找出這些建築。
+A2 P2 S2: They will look for broken roofs and windows covered with boards.
+    zh: 他們會尋找破損的屋頂和用木板封起來的窗戶。
+A2 P2 S3: In Dublin city alone, they will check about 450,000 buildings.
+    zh: 光是都柏林市，他們就要檢查約45萬棟建築。
+A2 P3 S1: Owners of these buildings will pay 7% of the value every year.
+    zh: 這些建築的屋主每年將支付建築價值的7%。
+A2 P3 S2: The first payments are due in June 2028.
+    zh: 第一筆款項在2028年6月到期。
+A2 P3 S3: Revenue, the tax office, will collect the money.
+    zh: 稅務機關Revenue將負責收款。
+A2 P4 S1: The Government says this will bring more homes.
+    zh: 政府說，這將帶來更多住房。
+A2 P4 S2: But one opposition politician says the plan comes too late.
+    zh: 但一位反對黨政治人物說，這個計畫來得太晚了。
+A2 P4 S3: He says the Government should have acted years ago.
+    zh: 他說，政府早在幾年前就應該採取行動。
+
+## level B1
+B1 P1 S1: Inspectors will walk street by street through towns and cities next year to find derelict buildings, as the Government prepares a new tax on them.
+    zh: 明年檢查員將逐街走訪各城鎮，找出廢棄建築，因為政府正準備對它們課徵新稅。
+B1 P2 S1: Finance Minister Simon Harris and Housing Minister James Browne are expected to tell Cabinet this week about the final plan.
+    zh: 財政部長賽門・哈里斯和住房部長詹姆斯・布朗預計本週向內閣報告最終方案。
+B1 P2 S2: At first, the tax will cover 107 towns and cities with more than 4,000 people, including Dublin, Cork, Limerick and Galway.
+    zh: 一開始，這項稅將涵蓋107個人口超過4,000人的城鎮，包括都柏林、科克、利默里克和高威。
+B1 P2 S3: In the second year, it will grow to 171 places.
+    zh: 第二年將擴大到171個地方。
+B1 P3 S1: Inspectors will look for clear signs, such as boarded-up windows and damaged or missing roofs.
+    zh: 檢查員會尋找明顯的跡象，例如用木板封住的窗戶，以及損壞或缺失的屋頂。
+B1 P3 S2: In the Dublin City Council area alone, about 450,000 properties will be checked.
+    zh: 光是都柏林市議會轄區，就有約45萬處房產要接受檢查。
+B1 P4 S1: Owners will pay 7% of the building's market value each year, and Revenue will collect the money.
+    zh: 屋主每年將支付建築市值的7%，並由稅務局負責收款。
+B1 P4 S2: Lists of derelict properties will be published in September 2027, and the first payments are due in June 2028.
+    zh: 廢棄房產名單將在2027年9月公布，第一筆稅款在2028年6月到期。
+B1 P5 S1: A Government source said the aim is to bring old buildings back into use and create more homes.
+    zh: 一位政府消息人士說，目的是讓舊建築重新使用，並創造更多住房。
+B1 P5 S2: However, Social Democrats TD Rory Hearne said the tax shows that governments have not treated dereliction as a priority.
+    zh: 然而，社會民主黨國會議員羅里・赫恩說，這項稅顯示歷屆政府都沒有把建築荒廢問題當作優先事項。
+
+## level B2
+B2 P1 S1: Sweeping street-by-street inspections to identify derelict buildings will take place across Ireland in the new year, as the Government prepares to introduce a new derelict property tax.
+    zh: 新的一年，愛爾蘭各地將展開全面的逐街檢查，以找出廢棄建築，因為政府正準備開徵新的廢棄房產稅。
+B2 P2 S1: Tánaiste and Finance Minister Simon Harris and Housing Minister James Browne are expected to update Cabinet this week on the final design of the tax.
+    zh: 副總理兼財政部長賽門・哈里斯與住房部長詹姆斯・布朗預計本週向內閣說明這項稅的最終設計。
+B2 P2 S2: It will initially apply in 107 towns and cities with populations of 4,000 or more, from Dublin and Cork to Drogheda and Sligo, before expanding to 171 in its second year.
+    zh: 這項稅最初將適用於107個人口4,000人以上的城鎮，從都柏林、科克到德羅赫達和斯萊戈，第二年再擴大到171個。
+B2 P3 S1: Inspectors will use objective criteria, such as boarded-up windows, damaged or missing roofs and signs of structural decay.
+    zh: 檢查員將採用客觀標準，例如用木板封住的窗戶、損壞或缺失的屋頂，以及結構衰敗的跡象。
+B2 P3 S2: Around 450,000 properties are due to be inspected in the Dublin City Council area alone.
+    zh: 光是都柏林市議會轄區，就預計有約45萬處房產要接受檢查。
+B2 P4 S1: The tax, collected by Revenue, will replace the Derelict Sites Levy and keep its rate of 7% of market value, although the old levy will remain in rural areas and smaller towns.
+    zh: 這項由稅務局徵收的稅將取代廢棄地塊徵費，並維持市值7%的稅率，不過舊的徵費在鄉村地區和較小城鎮仍會保留。
+B2 P4 S2: Preliminary registers are due in September 2027, with the first payments expected in June 2028.
+    zh: 初步登記名冊預計在2027年9月公布，第一筆稅款預計在2028年6月繳交。
+B2 P5 S1: A Government source said the measure was about bringing buildings back into use, delivering homes and reviving town centres, but Social Democrats TD Rory Hearne said it came too late.
+    zh: 一位政府消息人士說，這項措施是為了讓建築重新投入使用、提供住房並振興市鎮中心，但社會民主黨國會議員羅里・赫恩說，這來得太晚了。
+
+## level C1
+C1 P1 S1: A sweeping programme of street-by-street inspections aimed at pinpointing derelict buildings is set to be rolled out in the new year, paving the way for a new derelict property tax.
+    zh: 一項旨在找出廢棄建築的全面逐街檢查計畫將於新年推行，為新的廢棄房產稅鋪路。
+C1 P2 S1: Tánaiste and Finance Minister Simon Harris and Housing Minister James Browne are expected to brief Cabinet this week on the finalised blueprint.
+    zh: 副總理兼財政部長賽門・哈里斯與住房部長詹姆斯・布朗預計本週向內閣簡報定案的藍圖。
+C1 P2 S2: The tax will initially be confined to 107 towns and cities with populations of at least 4,000, encompassing everywhere from Dublin and Cork to Drogheda and Sligo, before being extended to 171 locations in its second year.
+    zh: 這項稅最初只限於107個人口至少4,000人的城鎮，從都柏林、科克到德羅赫達和斯萊戈都包含在內，第二年再擴大至171個地點。
+C1 P3 S1: Inspectors will apply objective yardsticks, including boarded-up windows, dilapidated or missing roofs and evident structural deterioration.
+    zh: 檢查員將採用客觀的衡量標準，包括用木板封住的窗戶、破敗或缺失的屋頂，以及明顯的結構劣化。
+C1 P3 S2: Some 450,000 properties are earmarked for inspection in the Dublin City Council area alone.
+    zh: 光是都柏林市議會轄區，就有約45萬處房產被列入檢查名單。
+C1 P4 S1: Administered by Revenue, the tax will supersede the Derelict Sites Levy while retaining its 7% charge on market value, although the existing levy will persist in rural areas and smaller towns.
+    zh: 這項稅由稅務局管理，將取代廢棄地塊徵費，同時保留按市值課徵7%的稅率，不過現行徵費在鄉村地區和較小城鎮仍將繼續存在。
+C1 P4 S2: Preliminary registers are slated for September 2027, with the first payments falling due in June 2028.
+    zh: 初步登記名冊預定於2027年9月公布，第一筆稅款將於2028年6月到期。
+C1 P5 S1: A Government source framed the measure as a means of revitalising town centres and returning buildings to use as homes, whereas Social Democrats TD Rory Hearne contended that it was belated proof that dereliction had never been a priority.
+    zh: 一位政府消息人士將這項措施定位為振興市鎮中心、讓建築重新作為住宅使用的手段；而社會民主黨國會議員羅里・赫恩則認為，這遲來的措施證明荒廢問題從未被列為優先事項。
+
+## level IELTS
+IELTS P1 S1: A comprehensive programme of street-by-street inspections designed to identify derelict buildings will be implemented in the new year, in preparation for the introduction of a new derelict property tax.
+    zh: 一項旨在找出廢棄建築的全面逐街檢查計畫將於新年實施，為開徵新的廢棄房產稅做準備。
+IELTS P2 S1: Tánaiste and Finance Minister Simon Harris and Housing Minister James Browne are expected to inform Cabinet this week of the tax's final design.
+    zh: 副總理兼財政部長賽門・哈里斯與住房部長詹姆斯・布朗預計本週向內閣報告這項稅的最終設計。
+IELTS P2 S2: Initially, it will apply to 107 towns and cities with a population of 4,000 or more, including Dublin, Cork, Drogheda and Sligo, and it will subsequently be extended to 171 locations in its second year.
+    zh: 最初它將適用於107個人口4,000人以上的城鎮，包括都柏林、科克、德羅赫達和斯萊戈，隨後在第二年擴大至171個地點。
+IELTS P3 S1: Inspectors will rely on objective criteria, such as boarded-up windows, damaged or absent roofs and visible structural deterioration.
+    zh: 檢查員將依據客觀標準，例如用木板封住的窗戶、損壞或缺失的屋頂，以及肉眼可見的結構劣化。
+IELTS P3 S2: Approximately 450,000 properties are scheduled for inspection within the Dublin City Council area alone.
+    zh: 光是都柏林市議會轄區內，就預定檢查約45萬處房產。
+IELTS P4 S1: The tax, which will be administered by Revenue, will replace the Derelict Sites Levy while maintaining its rate of 7% of market value; nevertheless, the existing levy will remain in force in rural areas and smaller towns.
+    zh: 這項由稅務局管理的稅將取代廢棄地塊徵費，同時維持市值7%的稅率；不過，現行徵費在鄉村地區和較小城鎮仍然有效。
+IELTS P4 S2: Preliminary registers are due to be published in September 2027, and the first payments will be required in June 2028.
+    zh: 初步登記名冊預定於2027年9月公布，第一筆稅款須於2028年6月繳交。
+IELTS P5 S1: According to a Government source, the measure is intended to bring buildings back into use, deliver homes and revitalise town centres; however, Social Democrats TD Rory Hearne maintained that it demonstrated successive governments' failure to prioritise dereliction.
+    zh: 據一位政府消息人士表示，這項措施旨在讓建築重新投入使用、提供住房並振興市鎮中心；然而，社會民主黨國會議員羅里・赫恩堅稱，這顯示歷屆政府未能優先處理荒廢問題。
+
+## reading questions (file reason/2026-12-13.json)
+Q1 [main]: What is the main idea of the passage?
+   A. The Derelict Sites Levy will be abolished everywhere in Ireland next year.
+   B. Dublin City Council has already inspected 450,000 derelict properties.
+   C. Rural areas will be the first to pay a new tax on empty buildings.
+   D. The Government is preparing a new derelict property tax for larger towns and cities, beginning with street-by-street inspections.  <- answer
+   explanation: The passage describes "a comprehensive programme of street-by-street inspections" carried out "in preparation for the introduction of a new derelict property tax", which will "initially... apply to 107 towns and cities with a population of 4,000 or more".
+Q2 [infer]: What can be inferred about property owners in small rural villages?
+   A. They will be the first to receive inspections in the new year.
+   B. They will continue to be covered by the existing levy rather than the new tax, at least at first.  <- answer
+   C. They will pay a higher rate than 7% of market value.
+   D. They will be exempt from any charge on derelict buildings.
+   explanation: The passage states that "the existing levy will remain in force in rural areas and smaller towns", while the new tax applies to towns "with a population of 4,000 or more".
+Q3 [tone]: What is Rory Hearne's attitude towards the measure?
+   A. Critical, viewing it as evidence of past governments' neglect of dereliction.  <- answer
+   B. Enthusiastic, seeing it as the solution to the housing crisis.
+   C. Indifferent, because it does not affect his constituency.
+   D. Confused about how the inspections will work.
+   explanation: He "maintained that it demonstrated successive governments' failure to prioritise dereliction", which is a critical view of past policy.
+
+
+# 2026-12-13-3  (Ireland national)
+date: 2026-12-13 | rank: 3 | topic: 政治 | main level: B2
+file: articles/2026-12-13-3.json
+
+## title
+Taoiseach Joins World Leaders at G20 Summit Hosted by Trump in Miami
+
+## summaries
+- summaryEn: Taoiseach Micheál Martin is in Miami for a G20 summit hosted by Donald Trump.
+- summaryZh: 總理馬丁赴邁阿密出席川普主辦的G20峰會，聚焦經濟與AI。
+- summaryJa: マーティン首相は、トランプ大統領が主催するG20首脳会議のためマイアミを訪れている。
+- summaryKo: 마틴 아일랜드 총리가 트럼프 대통령이 주최하는 G20 정상회의 참석차 마이애미를 방문했다.
+- summaryEs: El primer ministro irlandés, Micheál Martin, está en Miami para la cumbre del G20 organizada por Donald Trump.
+- summaryHi: ताओइसेच मीहॉल मार्टिन डोनाल्ड ट्रंप द्वारा आयोजित G20 शिखर सम्मेलन के लिए मियामी में हैं।
+
+## sources
+- TheJournal.ie: https://www.thejournal.ie/micheal-martin-g20-summit-miami-florida-preview-7252846-Dec2026/
+
+## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
+
+## level A2
+A2 P1 S1: Taoiseach Micheál Martin is in Miami, in the US.
+    zh: 愛爾蘭總理米霍爾・馬丁現在在美國邁阿密。
+A2 P1 S2: He is going to a big meeting of world leaders called the G20.
+    zh: 他要參加一場名為G20的世界領袖大型會議。
+A2 P2 S1: US President Donald Trump is the host.
+    zh: 美國總統唐納・川普是東道主。
+A2 P2 S2: The meeting is on Monday and Tuesday at Trump's golf resort near Miami.
+    zh: 會議在週一和週二於邁阿密附近川普的高爾夫度假村舉行。
+A2 P3 S1: Ireland is not a G20 member, but it is a guest for the second year.
+    zh: 愛爾蘭不是G20成員，但這是它第二年以來賓身分出席。
+A2 P3 S2: Mr Martin wants to talk about trade, jobs and new technology.
+    zh: 馬丁想談貿易、就業和新科技。
+A2 P4 S1: Leaders will talk about the economy, energy and artificial intelligence.
+    zh: 領袖們將討論經濟、能源和人工智慧。
+A2 P4 S2: Climate change is not on the list this year.
+    zh: 今年氣候變遷不在議程上。
+A2 P5 S1: On Sunday, Mr Martin will open Ireland's new office in Miami and meet Irish people there.
+    zh: 週日，馬丁將為愛爾蘭在邁阿密的新辦公室揭幕，並與當地的愛爾蘭人見面。
+
+## level B1
+B1 P1 S1: Taoiseach Micheál Martin has travelled to Miami for the G20 summit, a meeting of the world's biggest economies, which US President Donald Trump is hosting.
+    zh: 愛爾蘭總理米霍爾・馬丁已前往邁阿密出席G20峰會，這是全球最大經濟體的會議，由美國總統唐納・川普主辦。
+B1 P2 S1: The summit takes place on Monday and Tuesday at Trump National Doral, a golf resort near Miami, with a dinner for leaders at Mar-a-Lago in Palm Beach.
+    zh: 峰會於週一和週二在邁阿密附近的高爾夫度假村川普國家多拉爾舉行，並在棕櫚灘的海湖莊園為領袖們舉辦晚宴。
+B1 P2 S2: The G20 has 19 member countries, plus the European Union and the African Union.
+    zh: G20有19個成員國，加上歐盟和非洲聯盟。
+B1 P2 S3: The G20 countries make up about 85% of the world economy.
+    zh: G20國家約占全球經濟的85%。
+B1 P3 S1: Ireland is not a member, but Mr Martin has been invited as a guest for the second year in a row.
+    zh: 愛爾蘭不是成員國，但馬丁已連續第二年受邀以來賓身分出席。
+B1 P3 S2: He says the visit is about economic growth, trade, finance and innovation.
+    zh: 他說，這次訪問是為了經濟成長、貿易、金融和創新。
+B1 P4 S1: The main topics are growth, energy supplies and technology, especially artificial intelligence.
+    zh: 主要議題是經濟成長、能源供應和科技，尤其是人工智慧。
+B1 P4 S2: Climate change, which was discussed at earlier summits, is not on the agenda this year.
+    zh: 過去峰會曾討論的氣候變遷，今年不在議程上。
+B1 P5 S1: Before the summit, Mr Martin will open Ireland's new consulate offices in Miami and meet Irish businesses in the region.
+    zh: 峰會之前，馬丁將為愛爾蘭在邁阿密的新領事館辦公室揭幕，並與該地區的愛爾蘭企業會面。
+
+## level B2
+B2 P1 S1: Taoiseach Micheál Martin has arrived in Florida to attend the G20 summit of major economies, which is being hosted by US President Donald Trump.
+    zh: 愛爾蘭總理米霍爾・馬丁已抵達佛羅里達州，出席由美國總統唐納・川普主辦的主要經濟體G20峰會。
+B2 P2 S1: The two-day meeting begins on Monday at Trump National Doral, a golf resort on the edge of Miami, and leaders will also attend a dinner at Mar-a-Lago in Palm Beach.
+    zh: 為期兩天的會議週一在邁阿密邊緣的高爾夫度假村川普國家多拉爾開幕，領袖們也將出席在棕櫚灘海湖莊園的晚宴。
+B2 P2 S2: Together, G20 members account for around 85% of global GDP and two-thirds of the world's population.
+    zh: G20成員合計約占全球國內生產毛額的85%和世界人口的三分之二。
+B2 P3 S1: Although Ireland is not a member, Mr Martin is attending as an invited guest for the second consecutive year, alongside countries such as Spain, Poland, Singapore and Nigeria.
+    zh: 雖然愛爾蘭不是成員國，但馬丁連續第二年以受邀來賓身分出席，同行的還有西班牙、波蘭、新加坡和奈及利亞等國。
+B2 P3 S2: He has said Ireland's participation is about growth, trade, international finance and innovation.
+    zh: 他表示，愛爾蘭參與的目的在於成長、貿易、國際金融和創新。
+B2 P4 S1: The agenda focuses on deregulation, energy supplies and technology, particularly the governance of artificial intelligence, while climate change has been left off this year.
+    zh: 議程聚焦於放寬管制、能源供應和科技，特別是人工智慧的治理，而今年氣候變遷被排除在外。
+B2 P4 S2: The final declaration will not be legally binding, but it is seen as a sign of where major economies are heading.
+    zh: 最後宣言不具法律約束力，但被視為主要經濟體走向的指標。
+B2 P5 S1: On Sunday, Mr Martin is due to open Ireland's new Consulate General offices in Miami and host a roundtable with Irish companies in the region.
+    zh: 週日，馬丁預定為愛爾蘭在邁阿密的新總領事館辦公室揭幕，並與該地區的愛爾蘭企業舉行圓桌會議。
+
+## level C1
+C1 P1 S1: Taoiseach Micheál Martin has touched down in Florida for the G20 summit of leading economies, which US President Donald Trump is hosting at one of his own properties.
+    zh: 愛爾蘭總理米霍爾・馬丁已抵達佛羅里達州，出席主要經濟體的G20峰會，該峰會由美國總統唐納・川普在其自有物業之一主辦。
+C1 P2 S1: The two-day gathering opens on Monday at Trump National Doral, a golf resort on the fringes of Miami, with a leaders' dinner scheduled at Mar-a-Lago in Palm Beach.
+    zh: 為期兩天的聚會週一在邁阿密郊區的高爾夫度假村川普國家多拉爾開幕，領袖晚宴則安排在棕櫚灘的海湖莊園。
+C1 P2 S2: Collectively, G20 members account for roughly 85% of global GDP and two-thirds of humanity.
+    zh: G20成員合計約占全球國內生產毛額的85%及全人類的三分之二。
+C1 P3 S1: Though Ireland holds no seat in the bloc, Mr Martin is attending as an invited guest for the second year running, alongside the likes of Spain, Poland, Singapore and Nigeria.
+    zh: 雖然愛爾蘭並非該集團成員，但馬丁連續第二年以受邀來賓身分出席，同行的還有西班牙、波蘭、新加坡和奈及利亞等國。
+C1 P3 S2: He has framed Ireland's presence as a matter of growth, trade, international finance and innovation.
+    zh: 他將愛爾蘭的出席定位為攸關成長、貿易、國際金融與創新的事。
+C1 P4 S1: The agenda centres on deregulation, energy security and technology, notably the governance of artificial intelligence, whereas climate change, a staple of previous summits, has been conspicuously omitted.
+    zh: 議程以放寬管制、能源安全和科技為核心，尤其是人工智慧的治理；而過去峰會的固定議題氣候變遷，今年明顯被略去。
+C1 P4 S2: The closing declaration will carry no legal force, yet it is regarded as a barometer of the direction in which major economies are travelling.
+    zh: 閉幕宣言不具法律效力，但被視為主要經濟體走向的晴雨表。
+C1 P5 S1: Before the talks begin, Mr Martin is scheduled to inaugurate Ireland's new Consulate General offices in Miami and convene a roundtable with Irish firms operating in the region.
+    zh: 會談開始前，馬丁預定為愛爾蘭在邁阿密的新總領事館辦公室揭幕，並召集在該地區營運的愛爾蘭企業舉行圓桌會議。
+
+## level IELTS
+IELTS P1 S1: Taoiseach Micheál Martin has arrived in Florida to participate in the G20 summit of major economies, which is being hosted by US President Donald Trump.
+    zh: 愛爾蘭總理米霍爾・馬丁已抵達佛羅里達州，參加由美國總統唐納・川普主辦的主要經濟體G20峰會。
+IELTS P2 S1: The two-day summit commences on Monday at Trump National Doral, a golf resort on the outskirts of Miami, and a leaders' dinner will be held at Mar-a-Lago in Palm Beach.
+    zh: 為期兩天的峰會週一在邁阿密郊區的高爾夫度假村川普國家多拉爾開幕，領袖晚宴將在棕櫚灘的海湖莊園舉行。
+IELTS P2 S2: Collectively, the G20 members account for approximately 85% of global GDP and two-thirds of the world's population.
+    zh: G20成員合計約占全球國內生產毛額的85%及世界人口的三分之二。
+IELTS P3 S1: Although Ireland is not a member, Mr Martin is attending as an invited guest for the second consecutive year, together with countries such as Spain, Poland, Singapore and Nigeria.
+    zh: 雖然愛爾蘭不是成員國，但馬丁連續第二年以受邀來賓身分出席，與西班牙、波蘭、新加坡和奈及利亞等國一同與會。
+IELTS P3 S2: He has stated that Ireland's participation is primarily concerned with economic growth, trade, international finance and innovation.
+    zh: 他表示，愛爾蘭參與主要關注經濟成長、貿易、國際金融與創新。
+IELTS P4 S1: The agenda prioritises deregulation, energy supplies and technological innovation, in particular the regulation of artificial intelligence; conversely, climate change, which featured prominently at previous summits, has been excluded.
+    zh: 議程優先處理放寬管制、能源供應與科技創新，特別是人工智慧的監管；相反地，在過去峰會中占重要地位的氣候變遷則被排除在外。
+IELTS P4 S2: Although the final declaration is not legally binding, it is widely regarded as an indicator of the direction in which major economies are moving.
+    zh: 雖然最後宣言不具法律約束力，但普遍被視為主要經濟體發展方向的指標。
+IELTS P5 S1: Prior to the summit, Mr Martin is scheduled to open Ireland's new Consulate General offices in Miami and to host a roundtable discussion with Irish companies operating in the region.
+    zh: 峰會之前，馬丁預定為愛爾蘭在邁阿密的新總領事館辦公室揭幕，並與在該地區營運的愛爾蘭企業舉行圓桌討論。
+
+## reading questions (file reason/2026-12-13.json)
+Q1 [main]: What is the main idea of the passage?
+   A. Ireland has become a full member of the G20.
+   B. Climate change will be the main topic at this year's G20 summit.
+   C. Micheál Martin is attending a Trump-hosted G20 summit as a guest, with an agenda focused on deregulation, energy and technology.  <- answer
+   D. The G20 summit has been moved from Miami to Palm Beach.
+   explanation: The passage says Mr Martin "has arrived in Florida to participate in the G20 summit... hosted by US President Donald Trump", that "Ireland is not a member" and that "the agenda prioritises deregulation, energy supplies and technological innovation".
+Q2 [infer]: What can be inferred from the fact that Mr Martin is attending "for the second consecutive year"?
+   A. Ireland will automatically become a G20 member next year.
+   B. Ireland was also invited to last year's G20 summit.  <- answer
+   C. Mr Martin missed the previous summit.
+   D. Only European countries are invited as guests.
+   explanation: Attending "as an invited guest for the second consecutive year" means he also attended as a guest the year before. Guests also include "Singapore and Nigeria", so it is not only Europe.
+Q3 [purpose]: Why does the writer mention that climate change "featured prominently at previous summits"?
+   A. To explain why the summit is being held in Florida.
+   B. To argue that the final declaration will be legally binding.
+   C. To show that Ireland asked for climate change to be removed.
+   D. To highlight a shift in priorities at this year's summit compared with earlier ones.  <- answer
+   explanation: The writer contrasts this year's agenda with the past using "conversely, climate change, which featured prominently at previous summits, has been excluded", pointing to a change in priorities.
+
+
+# 2026-12-13-4  (Ireland national)
+date: 2026-12-13 | rank: 4 | topic: 經濟 | main level: B2
+file: articles/2026-12-13-4.json
+
+## title
+Northwest Councils Seek €6.5bn to Create 29,000 Jobs by 2045
+
+## summaries
+- summaryEn: Three northwest councils want €6.5bn of investment to create about 29,000 jobs by 2045.
+- summaryZh: 西北三郡提出65億歐元計畫，盼2045年前創造2.9萬個工作。
+- summaryJa: 北西部の3つの州議会が、2045年までに約2万9千人の雇用を生むため65億ユーロの投資を求めている。
+- summaryKo: 북서부 3개 카운티 의회가 2045년까지 일자리 약 2만9천 개를 만들기 위해 65억 유로 투자를 요청했다.
+- summaryEs: Tres consejos del noroeste piden 6.500 millones de euros de inversión para crear unos 29.000 empleos hasta 2045.
+- summaryHi: उत्तर-पश्चिम की तीन काउंसिलें 2045 तक लगभग 29,000 नौकरियाँ बनाने के लिए €6.5 अरब का निवेश चाहती हैं।
+
+## sources
+- The Irish Times: https://www.irishtimes.com/ireland/2026/12/11/taoiseach-to-unveil-65-billion-economic-plan-for-northwest/
+- RTÉ News: https://www.rte.ie/news/regional/2026/1211/1602541-local-investment/
+
+## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
+
+## level A2
+A2 P1 S1: Three counties in the northwest of Ireland have a new plan.
+    zh: 愛爾蘭西北部的三個郡有一個新計畫。
+A2 P1 S2: They are Donegal, Leitrim and Sligo.
+    zh: 它們是多尼戈爾、利特里姆和斯萊戈。
+A2 P1 S3: The plan is for the next 20 years.
+    zh: 這個計畫是針對未來20年。
+A2 P2 S1: The councils want €6.5 billion for their area.
+    zh: 這些郡議會希望為他們的地區爭取65億歐元。
+A2 P2 S2: They say the region has not got enough money for many years.
+    zh: 他們說，這個地區多年來一直沒有得到足夠的資金。
+A2 P3 S1: Most of the money, €4 billion, is for roads, energy, internet and water.
+    zh: 大部分的錢，也就是40億歐元，是用在道路、能源、網路和水上。
+A2 P3 S2: The rest is for businesses, training and new ideas.
+    zh: 其餘的用在企業、培訓和新點子上。
+A2 P3 S3: Roads like the A5 and the N17 will get better.
+    zh: 像A5和N17這樣的道路將得到改善。
+A2 P4 S1: The plan says it could create 29,000 jobs by 2045.
+    zh: 計畫說，到2045年可以創造2.9萬個工作。
+A2 P4 S2: The Taoiseach, Micheál Martin, launched the plan in Sligo on Friday.
+    zh: 愛爾蘭總理米霍爾・馬丁週五在斯萊戈發表了這項計畫。
+A2 P4 S3: One council boss says the region really needs investment.
+    zh: 一位郡議會負責人說，這個地區真的需要投資。
+
+## level B1
+B1 P1 S1: Three councils in the northwest, Donegal, Leitrim and Sligo, have asked for €6.5 billion of investment in their region over the next 20 years.
+    zh: 西北部的多尼戈爾、利特里姆和斯萊戈三個郡議會，要求在未來20年內為該地區投資65億歐元。
+B1 P2 S1: Taoiseach Micheál Martin launched their plan, called the North West Regional Economic Vision 2026–2045, in Sligo on Friday.
+    zh: 愛爾蘭總理米霍爾・馬丁週五在斯萊戈發表了他們名為「2026–2045西北區域經濟願景」的計畫。
+B1 P2 S2: It is the first time the three councils have worked together on one plan.
+    zh: 這是三個郡議會首次合作制定同一份計畫。
+B1 P3 S1: The plan asks for €4 billion for infrastructure, including €1.7 billion for transport, €1.1 billion for energy and €700 million for digital connections.
+    zh: 計畫要求40億歐元用於基礎建設，其中包括17億歐元用於交通、11億歐元用於能源，以及7億歐元用於數位連線。
+B1 P3 S2: The plan also asks for €500 million for water services.
+    zh: 計畫也要求5億歐元用於供水服務。
+B1 P3 S3: Another €2.5 billion would support businesses, skills and research.
+    zh: 另外25億歐元將用於支持企業、技能和研究。
+B1 P4 S1: The councils say the money could add €10.6 billion to the economy and support 29,000 full-time jobs by 2045.
+    zh: 這些郡議會說，這筆錢到2045年可為經濟增加106億歐元，並支撐2.9萬個全職工作。
+B1 P4 S2: Projects include road upgrades such as the A5 and the N17, and work at Killybegs harbour.
+    zh: 計畫項目包括A5和N17等道路升級，以及基利貝格斯港的工程。
+B1 P4 S3: Other growth areas include renewable energy, advanced manufacturing and tourism.
+    zh: 其他成長領域包括再生能源、先進製造業和觀光業。
+B1 P5 S1: John McLaughlin, the head of Donegal County Council, said the region needs investment after many years of being left behind.
+    zh: 多尼戈爾郡議會負責人約翰・麥克勞克林說，該地區多年來被拋在後面，需要投資。
+B1 P5 S2: He said people born in the region today should have a better future.
+    zh: 他說，今天在該地區出生的人應該擁有更好的未來。
+
+## level B2
+B2 P1 S1: Donegal, Leitrim and Sligo county councils have joined forces to ask the Government and private investors for €6.5 billion to boost jobs and infrastructure in the northwest.
+    zh: 多尼戈爾、利特里姆和斯萊戈三個郡議會聯手，向政府和私人投資者爭取65億歐元，以促進西北部的就業和基礎建設。
+B2 P2 S1: Taoiseach Micheál Martin launched the 20-year plan, the North West Regional Economic Vision 2026–2045, at The Model in Sligo on Friday.
+    zh: 愛爾蘭總理米霍爾・馬丁週五在斯萊戈的The Model藝術中心發表了這項為期20年的計畫「2026–2045西北區域經濟願景」。
+B2 P2 S2: The councils say it aims to address decades of underinvestment in the region.
+    zh: 郡議會表示，此計畫旨在解決該地區數十年來投資不足的問題。
+B2 P3 S1: It calls for €4 billion in infrastructure, including €1.7 billion for transport, €1.1 billion for energy, €700 million for digital connectivity and €500 million for water services.
+    zh: 計畫要求投入40億歐元於基礎建設，包括17億歐元用於交通、11億歐元用於能源、7億歐元用於數位連線，以及5億歐元用於供水服務。
+B2 P3 S2: A further €2.5 billion would go towards enterprise, skills, research and innovation.
+    zh: 另有25億歐元將用於企業、技能、研究和創新。
+B2 P4 S1: If delivered, the investment could generate €10.6 billion in economic output and support the equivalent of 29,000 full-time jobs by 2045.
+    zh: 若能落實，這項投資到2045年可創造106億歐元的經濟產值，並支撐相當於2.9萬個全職工作。
+B2 P4 S2: Key projects include the A5 corridor, the N17 Knock to Collooney upgrade and Killybegs harbour.
+    zh: 主要項目包括A5走廊、N17諾克至科盧尼路段升級，以及基利貝格斯港。
+B2 P4 S3: The plan also targets renewable energy, advanced manufacturing, digital technology and tourism.
+    zh: 計畫也鎖定再生能源、先進製造、數位科技和觀光業。
+B2 P5 S1: "We need investment," said John McLaughlin, chief executive of Donegal County Council.
+    zh: 「我們需要投資，」多尼戈爾郡議會執行長約翰・麥克勞克林說。
+B2 P5 S2: He said the goal is a very different future for people born in the region today.
+    zh: 他說，目標是讓今天在該地區出生的人擁有截然不同的未來。
+
+## level C1
+C1 P1 S1: Donegal, Leitrim and Sligo county councils have pooled their efforts to seek €6.5 billion from the State and private investors to galvanise employment and infrastructure across the northwest.
+    zh: 多尼戈爾、利特里姆和斯萊戈三個郡議會集結力量，向國家和私人投資者爭取65億歐元，以激發整個西北部的就業與基礎建設。
+C1 P2 S1: Taoiseach Micheál Martin unveiled the 20-year blueprint, the North West Regional Economic Vision 2026–2045, at The Model in Sligo on Friday.
+    zh: 愛爾蘭總理米霍爾・馬丁週五在斯萊戈的The Model藝術中心公布了這份為期20年的藍圖「2026–2045西北區域經濟願景」。
+C1 P2 S2: Its authors say it is intended to redress decades of chronic underinvestment in the region.
+    zh: 其撰寫者表示，此藍圖旨在矯正該地區數十年來長期投資不足的問題。
+C1 P3 S1: The document earmarks €4 billion for infrastructure, comprising €1.7 billion for transport, €1.1 billion for energy, €700 million for digital connectivity and €500 million for water services.
+    zh: 這份文件劃撥40億歐元用於基礎建設，包括17億歐元用於交通、11億歐元用於能源、7億歐元用於數位連線，以及5億歐元用於供水服務。
+C1 P3 S2: A further €2.5 billion would be channelled into enterprise, skills, research and innovation.
+    zh: 另有25億歐元將投入企業、技能、研究與創新。
+C1 P4 S1: Should the investment materialise, it could yield €10.6 billion in economic output and sustain the equivalent of 29,000 full-time jobs by 2045.
+    zh: 若投資得以實現，到2045年可產生106億歐元的經濟產值，並維持相當於2.9萬個全職工作。
+C1 P4 S2: Flagship projects include the A5 corridor, the N17 Knock to Collooney upgrade and Killybegs harbour.
+    zh: 旗艦項目包括A5走廊、N17諾克至科盧尼路段升級，以及基利貝格斯港。
+C1 P4 S3: It also singles out renewable energy, advanced manufacturing, digital technology and tourism as engines of growth.
+    zh: 它也將再生能源、先進製造、數位科技和觀光業列為成長引擎。
+C1 P5 S1: "We need investment," said John McLaughlin, chief executive of Donegal County Council, adding that the aim was a markedly different future for those born in the region today.
+    zh: 「我們需要投資，」多尼戈爾郡議會執行長約翰・麥克勞克林說，並補充目標是讓今天在該地區出生的人擁有截然不同的未來。
+
+## level IELTS
+IELTS P1 S1: Donegal, Leitrim and Sligo county councils have collaborated to request €6.5 billion from the Government and private investors in order to stimulate employment and infrastructure in the northwest.
+    zh: 多尼戈爾、利特里姆和斯萊戈三個郡議會合作，向政府和私人投資者申請65億歐元，以刺激西北部的就業和基礎建設。
+IELTS P2 S1: Taoiseach Micheál Martin launched the 20-year strategy, entitled the North West Regional Economic Vision 2026–2045, at The Model in Sligo on Friday.
+    zh: 愛爾蘭總理米霍爾・馬丁週五在斯萊戈的The Model藝術中心發表了這份為期20年、名為「2026–2045西北區域經濟願景」的策略。
+IELTS P2 S2: According to the councils, the strategy is designed to address decades of insufficient investment in the region.
+    zh: 據郡議會表示，此策略旨在解決該地區數十年來投資不足的問題。
+IELTS P3 S1: It allocates €4 billion to infrastructure, consisting of €1.7 billion for transport, €1.1 billion for energy, €700 million for digital connectivity and €500 million for water services.
+    zh: 它將40億歐元分配給基礎建設，包括17億歐元用於交通、11億歐元用於能源、7億歐元用於數位連線，以及5億歐元用於供水服務。
+IELTS P3 S2: An additional €2.5 billion would be devoted to enterprise, skills, research and innovation.
+    zh: 另有25億歐元將專門用於企業、技能、研究與創新。
+IELTS P4 S1: Provided that the investment is delivered, it could generate €10.6 billion in economic output and support the equivalent of 29,000 full-time jobs by 2045.
+    zh: 倘若投資得以落實，到2045年可創造106億歐元的經濟產值，並支撐相當於2.9萬個全職工作。
+IELTS P4 S2: Significant projects include the A5 corridor, the N17 Knock to Collooney upgrade and Killybegs harbour.
+    zh: 重要項目包括A5走廊、N17諾克至科盧尼路段升級，以及基利貝格斯港。
+IELTS P4 S3: Furthermore, it identifies renewable energy, advanced manufacturing, digital technology and tourism as key areas of growth.
+    zh: 此外，它將再生能源、先進製造、數位科技和觀光業列為主要成長領域。
+IELTS P5 S1: John McLaughlin, chief executive of Donegal County Council, emphasised that investment was essential, arguing that the strategy would provide a substantially different future for people born in the region today.
+    zh: 多尼戈爾郡議會執行長約翰・麥克勞克林強調投資至關重要，並認為這項策略將為今天在該地區出生的人帶來截然不同的未來。
+
+## reading questions (file reason/2026-12-13.json)
+Q1 [main]: What is the main idea of the passage?
+   A. Three northwest councils have launched a 20-year plan seeking €6.5 billion to boost jobs and infrastructure in the region.  <- answer
+   B. The Government has already approved €6.5 billion for the northwest.
+   C. Sligo has been chosen as the location of a new national harbour.
+   D. Donegal County Council plans to cut 29,000 jobs by 2045.
+   explanation: The passage explains that the councils "have collaborated to request €6.5 billion from the Government and private investors in order to stimulate employment and infrastructure" through a "20-year strategy".
+Q2 [infer]: What can be inferred about the projected €10.6 billion in economic output?
+   A. It has already been achieved in the region.
+   B. It depends on the requested investment actually being provided.  <- answer
+   C. It will come entirely from tourism.
+   D. It will be paid directly to the three councils.
+   explanation: The figure is conditional: "Provided that the investment is delivered, it could generate €10.6 billion in economic output".
+Q3 [tone]: How would you describe John McLaughlin's view of the strategy?
+   A. Sceptical, as he doubts the investment will make any difference.
+   B. Neutral, as he gives no opinion.
+   C. Strongly supportive, seeing the investment as essential for the region's future.  <- answer
+   D. Hostile, because Donegal was given the smallest share.
+   explanation: He "emphasised that investment was essential, arguing that the strategy would provide a substantially different future for people born in the region today".
+
 
 # 2026-12-13-tw-1  (region TW)
 date: 2026-12-13 | rank: 1 | topic: 科技 | main level: B2
