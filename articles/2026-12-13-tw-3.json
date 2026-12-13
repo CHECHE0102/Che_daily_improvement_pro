@@ -7,7 +7,7 @@
  "title": "Strong Wind Advisory for 13 Areas as Cold Monsoon Returns",
  "level": "B2",
  "summaryZh": "⚠️ 13縣市陸上強風特報，週一東北季風增強北部轉濕冷",
- "summaryHi": "⚠️ ताइवान के 13 इलाकों में तेज़ हवा की चेतावनी; सोमवार से उत्तर-पूर्वी मानसून मज़बूत, उत्तर में बारिश और तापमान लगभग 18–20°C।",
+ "summaryHi": "⚠️ ताइवान के 13 इलाकों में तेज़ हवा की चेतावनी; सोमवार से उत्तर-पूर्वी मानसून मज़बूत, उत्तर में बारिश और दिन का अधिकतम तापमान लगभग 18–20°C।",
  "summaryEs": "⚠️ Aviso por viento fuerte en 13 zonas de Taiwán; desde el lunes el monzón del noreste trae lluvia y frío al norte, con máximas de 18–20 °C.",
  "summaryJa": "⚠️ 台湾13県市に陸上強風注意報。月曜から北東季節風が強まり、北部は雨で最高気温18〜20度に。",
  "summaryKo": "⚠️ 대만 13개 지역에 육상 강풍 특보. 월요일부터 북동계절풍 강해져 북부는 비와 함께 낮 최고 18~20도.",
@@ -36,7 +36,7 @@
   "A2": {
    "paragraphs": [
     "Taiwan's weather office has a strong wind warning for Sunday. It covers 13 cities and counties, from New Taipei to Pingtung. Penghu, Taitung and Matsu are also on the list.",
-    "The wind can be very strong near the coast. Some gusts can reach level 8. Be careful on bikes and scooters. Stay away from trees and signs that can fall.",
+    "The wind can be very strong near the coast. Some gusts can reach level 8 or more. Be careful on bikes and scooters. Stay away from trees and signs that can fall.",
     "Sunday is still warm, about 27 to 30 degrees. But a front comes on Sunday night. Rain starts in the north.",
     "On Monday and Tuesday, it will be rainy and cool in the north and east. In the north, the highest temperature will only be about 18 to 20 degrees. Take an umbrella and a warm jacket. More cold air may come next Saturday."
    ],
@@ -48,7 +48,7 @@
     ],
     [
      "靠近海岸的風可能非常強。",
-     "部分陣風可能達到8級。",
+     "部分陣風可能達到8級或以上。",
      "騎腳踏車和機車時要小心。",
      "遠離可能倒下的樹木和招牌。"
     ],
@@ -914,8 +914,7 @@
    "lvl": "A1",
    "pos": "v.",
    "syn": [
-    "exist",
-    "become"
+    "exist"
    ],
    "zh": "是；被"
   },
@@ -1796,7 +1795,7 @@
    "en": "might; would be able to",
    "es": "podría",
    "ex": "The plan could save time.",
-   "hi": "सकता था",
+   "hi": "सकता है; सकता था",
    "ja": "〜かもしれない",
    "ko": "~할 수 있다",
    "lvl": "A1",
@@ -5133,7 +5132,7 @@
    "hi": "पैमाना",
    "es": "escala",
    "ja": "尺度",
-   "ko": "등급",
+   "ko": "척도",
    "en": "a set of levels used to measure something",
    "pos": "n.",
    "base": "scale",
@@ -6604,7 +6603,7 @@
   },
   "unsecured": {
    "zh": "未固定的",
-   "hi": "असुरक्षित",
+   "hi": "ठीक से न बाँधा गया; अपनी जगह पर मज़बूती से न लगा हुआ",
    "es": "no asegurado",
    "ja": "固定されていない",
    "ko": "고정되지 않은",
