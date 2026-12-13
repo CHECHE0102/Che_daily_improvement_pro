@@ -1,4 +1,4 @@
-# BinBin WORDS proofreading (240 new entries) — 2026-12-13
+# BinBin WORDS proofreading (241 new entries) — 2026-12-13
 date: 2026-12-13 | 7 articles | read this WHOLE file, it is the complete job for today
 
 Only word senses that are new today (same base + part of speech + zh meaning on an earlier day = already checked).
@@ -6,9 +6,10 @@ A line lists every article that uses this sense; a confirmed fix applies to all 
 format: article:key (one or more) | base | pos | lvl | en | zh | ja | ko | es | hi | ex | syn | ant | col
 In a report use article = the first article id of the line and where = "gloss:<key>.<field>".
 
+2026-12-13:according 2026-12-13-2:according 2026-12-13-4:according 2026-12-13-tw-2:according | according | prep. (according to) | B1 | as stated by (according to) | 根據（according to） | 〜によると（according to） | ~에 따르면 (according to) | según (according to) | के अनुसार (according to) | According to the report, prices fell last year. | as stated by, in line with |  | according to, according to a poll
 2026-12-13:apace | apace | adv. | C2 | quickly; at a fast speed | 快速地（proceed apace：迅速推進） | 急速に | 빠르게 | rápidamente | तेज़ी से | Work on the new bridge continues apace. | quickly, rapidly, swiftly | slowly | proceed apace, continue apace
 2026-12-13:circulated | circulate | v. | C1 | sent to a group of people | 分發；傳閱 | 配布された | 배포된 | distribuido | वितरित किया | The report was circulated to all staff. | distributed, sent round, shared | withheld | circulate a memo, widely circulated
-2026-12-13:colds | cold | n. | A2 | common illnesses with a runny nose | 感冒（複數） | 風邪 | 감기 | resfriados | ज़ुकाम | Children often catch colds in winter. | chills, flu |  | catch a cold, a bad cold
+2026-12-13:colds | cold | n. | A2 | common illnesses with a runny nose | 感冒（複數） | 風邪 | 감기 | resfriados | ज़ुकाम | Children often catch colds in winter. | common colds |  | catch a cold, a bad cold
 2026-12-13:comes | come | v. | A1 | happens or arrives | 出現；發生（comes after：在…之後發生） | 起こる；来る | 나오다; 일어나다 | llega; se produce | आता है | The news comes at a difficult time. | arrives, happens, follows | goes | comes after, comes against a backdrop
 2026-12-13:control | control | n. | B1 | the act of stopping something spreading | 控制（infection control：感染控制） | 管理；制御 | 관리; 통제 | control | नियंत्रण | Infection control is vital in hospitals. | management, prevention, regulation |  | infection control, under control
 2026-12-13:coughs | cough | n. | A2 | the act of pushing air out noisily | 咳嗽（複數） | せき | 기침 | toses | खाँसी | His coughs kept everyone awake. | hacks |  | a bad cough, coughs and colds
@@ -17,24 +18,24 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-12-13:dealing | deal | v. | B1 | handling a problem or task | 處理；應付（deal with） | 対処している | 처리하는 | lidiando | निपटना | She is dealing with a lot of emails today. | handling, coping, managing | ignoring | deal with a problem, deal with demand
 2026-12-13:drew | draw | v. | B1 | caused people to notice | 引起（drew attention to：提請注意） | 引いた | 끌었다 | llamó (la atención) | खींचा | The report drew attention to poor housing. | attracted, directed, pointed | ignored | draw attention to, draw criticism
 2026-12-13:emer | Emer | n. | PN | an Irish woman's first name | 艾默（愛爾蘭女子名） | エマー（人名） | 에머(이름) | Emer (nombre) | एमर (नाम) |  |  |  | 
-2026-12-13:flu | flu | n. | A2 | influenza, an illness like a bad cold | 流感 | インフルエンザ | 독감 | gripe | फ्लू | I stayed in bed for a week with flu. | influenza, virus |  | flu vaccine, flu season
+2026-12-13:flu | flu | n. | A2 | influenza, an illness like a bad cold | 流感 | インフルエンザ | 독감 | gripe | फ्लू | I stayed in bed for a week with flu. | influenza |  | flu vaccine, flu season
 2026-12-13:flu-like | flu-like | adj. | B2 | similar to the signs of flu | 類流感的 | インフルエンザのような | 독감 같은 | similar a la gripe | फ्लू जैसा | She had flu-like symptoms after the trip. | influenza-like |  | flu-like symptoms, flu-like illness
 2026-12-13:full | full | adj. | A1 | with no space left | 滿的；擁擠的 | いっぱいの | 꽉 찬 | lleno | भरा हुआ | The bus was too full to get on. | crowded, packed, busy | empty | too full, full to capacity
 2026-12-13:getting | get | v. | A1 | receiving or having | 接種；得到（getting the vaccine） | 受けること | 맞는 것 | recibir | लगवाना | Getting enough sleep helps you stay well. | receiving, having, taking |  | get a vaccine, get sick
 2026-12-13:go | go | v. | A1 | to move to a place | 去；進入（go into hospital：住院） | 行く | 가다 | ir | जाना | He had to go into hospital last night. | move, travel, enter | stay | go into hospital, go home
 2026-12-13:henry | Henry | n. | PN | a family name | 亨利（人名） | ヘンリー（人名） | 헨리(이름) | Henry (nombre) | हेनरी (नाम) |  |  |  | 
 2026-12-13:higgins | Higgins | n. | PN | a family name | 希金斯（姓氏） | ヒギンズ（姓） | 히긴스(성) | Higgins (apellido) | हिगिंस (उपनाम) |  |  |  | 
-2026-12-13:influenza | influenza | n. | C1 | the full medical name for flu | 流行性感冒 | インフルエンザ | 인플루엔자 | influenza; gripe | इन्फ्लूएंज़ा | Influenza spreads quickly in crowded places. | flu, virus |  | influenza virus, seasonal influenza
-2026-12-13:languishing | languish | v. | C2 | waiting for a long time in a bad situation | 苦等；受困 | 放置されて苦しむ | 방치되어 고생하는 | languideciendo; esperando | पड़े रहना; तरसना | Many cases are languishing in the courts. | waiting, suffering, stuck | thriving | languish on a waiting list, languish in prison
+2026-12-13:influenza | influenza | n. | C1 | the full medical name for flu | 流行性感冒 | インフルエンザ | 인플루엔자 | influenza; gripe | इन्फ्लूएंज़ा | Influenza spreads quickly in crowded places. | flu |  | influenza virus, seasonal influenza
+2026-12-13:languishing | languish | v. | C2 | waiting for a long time in a bad situation | 苦等；受困 | 放置されて苦しむ | 방치되어 고생하는 | languideciendo; esperando | बुरी स्थिति में लंबे समय तक पड़े रहना | Many cases are languishing in the courts. | waiting, suffering, stuck | thriving | languish on a waiting list, languish in prison
 2026-12-13:lead | lead | n. | B2 | the person in charge of an area of work | 負責人 | 責任者 | 책임자 | responsable | प्रमुख | She is the lead on the new project. | head, leader, chief | assistant | clinical lead, project lead
 2026-12-13:leads | lead | v. | B1 | is in charge of something | 負責；主導（lead on：負責某項工作） | 率いる；担当する | 이끌다; 담당하다 | dirige | का नेतृत्व करता है | She leads on safety at the factory. | heads, directs, manages | follows | lead on, lead a team
 2026-12-13:memo | memo | n. | B2 | a short official note sent inside an organisation | 備忘錄 | メモ；通達 | 메모; 공문 | memorando | मेमो; ज्ञापन | The manager sent a memo about holidays. | note, memorandum, message |  | send a memo, internal memo
-2026-12-13:midwifery | midwifery | n. | C1 | the work of helping women give birth | 助產 | 助産 | 조산 | partería | दाई का काम | She trained in midwifery in Cork. | obstetrics |  | nursing and midwifery, midwifery services
+2026-12-13:midwifery | midwifery | n. | C1 | the work of helping women give birth | 助產 | 助産 | 조산 | partería | दाई का काम | She trained in midwifery in Cork. | the practice of assisting in childbirth |  | nursing and midwifery, midwifery services
+2026-12-13:no 2026-12-13-3:no | no | interj. | A1 | a word for refusing; say no = refuse | 不（say no to：拒絕） | いいえ（say no：断る） | 아니요(say no: 거절하다) | no (decir que no) | नहीं (say no: मना करना) |  |  |  | 
 2026-12-13:o'rourke | O'Rourke | n. | PN | an Irish family name | 歐魯克（姓氏） | オルーク（姓） | 오루크(성) | O'Rourke (apellido) | ओ'रूर्क (उपनाम) |  |  |  | 
 2026-12-13:pace | pace | n. | B2 | speed | 速度（at pace：迅速地） | ペース | 속도 | ritmo | गति | The work is moving at pace. | speed, rate, tempo |  | at pace, a fast pace
 2026-12-13:place | place | v. | B1 | to put someone in a situation | 使處於（place under pressure：施加壓力） | 置く | 두다 | poner | डालना | The rules place a burden on small firms. | put, set | remove | place under pressure, place a strain on
 2026-12-13:presenting | present | v. | C1 | coming to a doctor with an illness | （帶著症狀）前來就診 | 受診する | 진료받으러 오는 | acudiendo (al médico) | इलाज के लिए आना | More patients are presenting with chest pain. | attending, coming in, appearing |  | present with symptoms, presenting at A&E
-2026-12-13:radio | radio | n. | A1 | sound programmes sent through the air | 廣播電台 | ラジオ | 라디오 | radio | रेडियो | I heard the interview on the radio. | broadcast, airwaves |  | on the radio, radio programme
 2026-12-13:respiratory | respiratory | adj. | C1 | to do with breathing | 呼吸（道）的 | 呼吸器の | 호흡기의 | respiratorio | श्वसन संबंधी | Smoking causes respiratory problems. | breathing, pulmonary |  | respiratory illness, respiratory symptoms
 2026-12-13:retained | retain | v. | C1 | kept something | 保住；維持 | 保った | 유지했다 | mantuvo | बरकरार रखा | The party retained its seat. | kept, held, maintained | lost | retain the confidence, retain control
 2026-12-13:seeing | see | v. | A1 | dealing with or meeting | 接診；遇到 | 診ている | 보고 있는 | atendiendo; viendo | देख रहे थे | Doctors are seeing more cases every day. | treating, receiving, meeting |  | see patients, seeing a rise
@@ -56,7 +57,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-12-13-2:dereliction | dereliction | n. | C2 | the state of being empty and falling down | （建築）荒廢 | 荒廃 | 황폐 | abandono; deterioro | जर्जरता; उपेक्षा | Dereliction is a problem in many towns. | neglect, decay, ruin | renovation | tackle dereliction, urban dereliction
 2026-12-13-2:deterioration | deterioration | n. | C1 | the process of becoming worse | 惡化；劣化 | 劣化；悪化 | 악화; 노후화 | deterioro | बिगड़ना | There was a deterioration in his health. | decline, decay, worsening | improvement | structural deterioration, rapid deterioration
 2026-12-13-2:down | down | adv. | A1 | towards the ground | （falling down：倒塌） | 下へ | 아래로 | abajo | नीचे | The old wall is falling down. | downward | up | fall down, break down
-2026-12-13-2:everywhere | everywhere | pron. | A2 | in all places | 每個地方 | あらゆる場所 | 모든 곳 | todas partes | हर जगह |  |  |  | 
+2026-12-13-2:everywhere | everywhere | adv. | A2 | in all places | 每個地方 | あらゆる場所 | 모든 곳 | todas partes | हर जगह |  |  |  | 
 2026-12-13-2:extended | extend | v. | B2 | made bigger to cover more | 擴大 | 拡大された | 확대된 | ampliado | विस्तारित किया | The service will be extended to more towns. | expanded, widened, broadened | reduced | be extended to, extended scheme
 2026-12-13-2:falling | fall | v. | A2 | becoming due | （falling due：到期） | 期限が来る | 만기가 되는 | venciendo | देय होना | The rent is falling due next week. | becoming, coming |  | fall due, falling due in
 2026-12-13-2:force | force | n. | B2 | the state of being in use as a rule | 有效（in force：仍然有效） | 効力 | 효력 | vigor | लागू | The old rules are still in force. | effect, operation |  | remain in force, come into force
@@ -71,7 +72,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-12-13-2:returning | return | v. | A2 | bringing back to an earlier state | 使恢復；交還 | 戻すこと | 되돌리는 것 | devolviendo | वापस लाना | Returning empty homes to use is the aim. | restoring, bringing back | abandoning | return to use, returning buildings
 2026-12-13-2:revenue | Revenue | n. | PN | Ireland's tax office | 稅務局（Revenue） | 歳入庁 | 국세청(레버뉴) | Hacienda (Revenue) | राजस्व विभाग |  |  |  | 
 2026-12-13-2:rory | Rory | n. | PN | a man's first name | 羅里（人名） | ローリー（人名） | 로리(이름) | Rory (nombre) | रोरी (नाम) |  |  |  | 
-2026-12-13-2:street-by-street | street-by-street | adj. | B2 | going along each street in turn | 逐街的 | 通りごとの | 거리별 | calle por calle | सड़क-दर-सड़क | Volunteers did a street-by-street count. | door-to-door, systematic |  | street-by-street inspections, street-by-street survey
+2026-12-13-2:street-by-street | street-by-street | adj. | B2 | going along each street in turn | 逐街的 | 通りごとの | 거리별 | calle por calle | सड़क-दर-सड़क | Volunteers did a street-by-street count. | one street at a time |  | street-by-street inspections, street-by-street survey
 2026-12-13-2:tax's | tax | n. | A2 | belonging to the tax | 這項稅的 | 税の | 세금의 | del impuesto | टैक्स का | The tax's main aim is to cut waste. | levy's, charge's |  | the tax's design, the tax's rate
 2026-12-13-2:update | update | v. | B1 | to give someone the latest news | 向…報告最新情況 | 最新情報を伝える | 최신 상황을 보고하다 | informar; actualizar | अपडेट देना | The manager will update staff on Friday. | brief, inform, tell |  | update Cabinet, update someone on
 2026-12-13-2:yardsticks | yardstick | n. | C2 | standards used to judge or measure | 衡量標準 | 尺度；基準 | 기준 | criterios | मानदंड | Exam results are one yardstick of success. | criteria, benchmarks, standards |  | objective yardsticks, a useful yardstick
@@ -106,7 +107,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-12-13-3:running | running | adv. | B2 | one after the other | 連續地（second year running） | 連続で | 연속으로 | seguidos | लगातार | She won the prize for the third year running. | in a row, consecutively |  | second year running, three days running
 2026-12-13-3:seat | seat | n. | B1 | a place as a member of a group | 席位（hold a seat：擁有席位） | 席；議席 | 의석; 자리 | asiento; puesto | सीट | Ireland won a seat on the council. | place, position, membership |  | hold a seat, seat at the table
 2026-12-13-3:sign | sign | n. | A2 | something that shows what is happening | 跡象；指標 | 兆し；目安 | 신호; 징후 | señal | संकेत | Rising rents are a sign of shortage. | indication, signal, pointer |  | a sign of, a clear sign
-2026-12-13-3:staple | staple | n. | C1 | a regular, basic part of something | 固定項目；主要部分 | 定番 | 단골 주제 | elemento habitual | मुख्य हिस्सा | Rice is a staple of the local diet. | mainstay, fixture, regular feature | rarity | a staple of, a staple item
+2026-12-13-3:staple | staple | n. | C1 | a regular, basic part of something | 固定項目；主要部分 | 定番 | 주된 것; 필수 식품 (식단에서) | elemento habitual | मुख्य हिस्सा | Rice is a staple of the local diet. | mainstay, fixture, regular feature | rarity | a staple of, a staple item
 2026-12-13-3:takes | take | v. | A1 | happens (in 'takes place') | （takes place：舉行） | 行われる | 열리다 | tiene lugar | होता है | The concert takes place on Friday. | occurs, happens |  | take place, takes place in
 2026-12-13-3:topics | topic | n. | A2 | subjects that people talk about | 議題；話題 | 議題 | 주제 | temas | विषय | We discussed many topics at the meeting. | subjects, issues, themes |  | main topics, discuss topics
 2026-12-13-3:travelling | travel | v. | A2 | moving in a certain direction | 發展；前進 | 進んでいる | 나아가는 | avanzando | आगे बढ़ रहे | Prices are travelling in one direction: up. | moving, heading, going | stopping | travelling in the same direction, travelling fast
@@ -121,7 +122,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-12-13-4:earmarks | earmark | v. | C2 | sets money aside for a purpose | 劃撥；指定用於 | 充てる | 배정하다 | destina | निर्धारित करता है | The plan earmarks €1bn for housing. | allocates, reserves, sets aside | diverts | earmark funds, earmarked for
 2026-12-13-4:engines | engine | n. | B1 | things that drive growth or change | 引擎；動力 | エンジン；原動力 | 엔진; 원동력 | motores | इंजन; प्रेरक शक्ति | Small firms are engines of the economy. | drivers, motors, sources | brakes | engines of growth, economic engine
 2026-12-13-4:entitled | entitled | adj. | C1 | having the title | 名為 | …と題された | …라는 제목의 | titulado | शीर्षक वाला | She wrote a book entitled 'Home'. | titled, called, named |  | a report entitled, entitled the
-2026-12-13-4:full-time | full-time | adj. | B1 | working the normal number of hours | 全職的 | フルタイムの | 정규직의 | a tiempo completo | पूर्णकालिक | She has a full-time job in a bank. | permanent, whole-time | part-time | full-time jobs, full-time work
+2026-12-13-4:full-time | full-time | adj. | B1 | working the normal number of hours | 全職的 | フルタイムの | 전일제의 | a tiempo completo | पूर्णकालिक | She has a full-time job in a bank. | whole-time | part-time | full-time jobs, full-time work
 2026-12-13-4:galvanise | galvanise | v. | C2 | to make something start or grow with energy | 激勵；激發 | 活性化する；奮起させる | 활성화하다 | impulsar | प्रेरित करना | The new factory could galvanise the town. | stimulate, spur, energise | discourage | galvanise support, galvanise growth
 2026-12-13-4:joined | join | v. | A2 | came together | 聯手（joined forces） | 合わせた | 합쳤다 | unieron | मिलाया | The two groups joined forces last year. | combined, united, teamed up | split | join forces, joined together
 2026-12-13-4:killybegs | Killybegs | n. | PN | a fishing port in Co Donegal | 基利貝格斯（地名） | キリーベッグス（地名） | 킬리베그스(지명) | Killybegs (lugar) | किलीबेग्स (स्थान) |  |  |  | 
@@ -133,14 +134,14 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-12-13-4:pooled | pool | v. | C1 | put together into one shared group | 集中；合併（資源） | 出し合った | 모았다 | juntaron | एकत्र किया | The families pooled their money to buy a bus. | combined, joined, merged | divided | pool resources, pool efforts
 2026-12-13-4:singles | single | v. | C1 | chooses one thing for special attention | （single out：特別挑出） | 選び出す | 골라내다 | destaca | चुनता है | The report singles out Dublin for praise. | picks out, highlights, selects | overlooks | single out, singled out for
 2026-12-13-4:targets | target | v. | B2 | aims at or focuses on | 鎖定；以…為目標 | 対象とする | 목표로 삼다 | se centra en | लक्ष्य बनाता है | The scheme targets young workers. | aims at, focuses on, addresses | ignores | target growth, targets sectors
-2026-12-13-4:vision | vision | n. | B2 | a plan or idea of the future | 願景 | ビジョン；構想 | 비전 | visión | दृष्टिकोण | The mayor shared her vision for the city. | plan, blueprint, outlook |  | economic vision, long-term vision
+2026-12-13-4:vision | vision | n. | B2 | a plan or idea of the future | 願景 | ビジョン；構想 | 비전 | visión | भविष्य की परिकल्पना | The mayor shared her vision for the city. | plan, blueprint, outlook |  | economic vision, long-term vision
 2026-12-13-4:worked | work | v. | A1 | did work | 合作（worked together） | 取り組んだ | 일했다 | trabajaron | काम किया | They worked together on the project. | cooperated, laboured |  | work together, worked on
-2026-12-13-tw-1:applications | application | n. | B1 | practical uses of technology | 應用 | 応用 | 응용 | aplicaciones | अनुप्रयोग | AI has many applications in medicine. | uses, programs |  | AI applications, practical applications
+2026-12-13-tw-1:applications | application | n. | B1 | practical uses of technology | 應用 | 応用 | 응용 | aplicaciones | अनुप्रयोग | AI has many applications in medicine. | uses, practical uses |  | AI applications, practical applications
 2026-12-13-tw-1:biomedicine | biomedicine | n. | C1 | medicine based on biology and science | 生物醫學 | 生物医学 | 생물의학 | biomedicina | जैव चिकित्सा | She studies biomedicine at university. | medical science, life sciences |  | biomedicine research
 2026-12-13-tw-1:booms | boom | v. | B2 | grows very quickly and successfully | 蓬勃發展 | 急成長する | 호황을 누리다 | prospera | तेज़ी से बढ़ता है | Tourism booms every summer on the island. | thrives, flourishes, surges | slumps | business booms
 2026-12-13-tw-1:called | call | v. | A1 | having a particular name | 叫做；稱為 | 〜と呼ばれる | ~라고 불리는 | llamado | कहा जाता है | The plan is called Smart Nation. | named, known as |  | be called
 2026-12-13-tw-1:decelerating | decelerate | v. | C2 | becoming slower | 減速中的 | 減速している | 둔화되는 | desacelerando | धीमा हो रहा | Economic growth is decelerating this year. | slowing, easing | accelerating | growth is decelerating
-2026-12-13-tw-1:digitising | digitise | v. | C1 | changing something into a digital form | 數位化 | デジタル化すること | 디지털화하는 | digitalizando | डिजिटल बनाना | The library is digitising its old maps. | computerising, automating |  | digitising records
+2026-12-13-tw-1:digitising | digitise | v. | C1 | changing something into a digital form | 數位化 | デジタル化すること | 디지털화하는 | digitalizando | डिजिटल बनाना | The library is digitising its old maps. | computerising |  | digitising records
 2026-12-13-tw-1:domestic | domestic | adj. | B1 | inside one country | 國內的；本土的 | 国内の | 국내의 | nacional | घरेलू | Domestic demand is growing fast. | national, local, home-grown | foreign | domestic market, domestic models
 2026-12-13-tw-1:dominance | dominance | n. | C1 | the power of being the strongest or most important | 主導地位 | 優位 | 우위 | dominio | प्रभुत्व | The company has strong dominance in the market. | control, supremacy, leadership | weakness | market dominance
 2026-12-13-tw-1:frontier | frontier | n. | C1 | the newest and most advanced area of knowledge | 前沿；尖端 | 最先端 | 최첨단 | vanguardia | अग्रणी क्षेत्र | Space is the next frontier of science. | cutting edge, forefront |  | frontier research, new frontier
@@ -158,7 +159,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-12-13-tw-1:post | post | v. | B2 | to report a business result | （公司）公布；創下（業績） | 計上する | 기록하다 | registrar | दर्ज करना | The firm posted a record profit. | report, record, announce |  | post a profit, post revenue
 2026-12-13-tw-1:power | power | n. | A2 | the ability to do work | 能力；力量（computing power） | 能力 | 능력 | potencia | शक्ति | The new computer has huge power. | capacity, strength, ability | weakness | computing power, combat power
 2026-12-13-tw-1:public-private | public-private | adj. | C1 | involving both government and private companies | 公私（合作）的 | 官民の | 민관의 | público-privado | सार्वजनिक-निजी | A public-private project built the new bridge. | joint, shared |  | public-private partnership
-2026-12-13-tw-1:robotics | robotics | n. | B2 | the science of making and using robots | 機器人學 | ロボット工学 | 로봇공학 | robótica | रोबोटिक्स | He wants to work in robotics. | automation, robot engineering |  | robotics industry
+2026-12-13-tw-1:robotics | robotics | n. | B2 | the science of making and using robots | 機器人學 | ロボット工学 | 로봇공학 | robótica | रोबोटिक्स | He wants to work in robotics. | robot engineering |  | robotics industry
 2026-12-13-tw-1:sales | sale | n. | A2 | the money a company gets from selling | 銷售額；營業額 | 売上 | 매출 | ventas | बिक्री | Sales rose by ten percent. | revenue, turnover | purchases | record sales, sales figures
 2026-12-13-tw-1:secure | secure | adj. | B1 | safe and reliable | 穩定的；可靠的 | 安定した | 안정적인 | seguro | सुरक्षित; स्थिर | The country needs a secure energy supply. | safe, stable, reliable | insecure | secure supply, secure future
 2026-12-13-tw-1:self-reliance | self-reliance | n. | C1 | the ability to depend on yourself | 自主；自立 | 自立 | 자립 | autosuficiencia | आत्मनिर्भरता | The country wants more self-reliance in energy. | independence, self-sufficiency | dependence | economic self-reliance
@@ -169,7 +170,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-12-13-tw-1:turbulence | turbulence | n. | C1 | a time of sudden changes and problems | 動盪 | 混乱 | 혼란 | turbulencia | उथल-पुथल | Market turbulence worried many investors. | instability, volatility, chaos | stability, calm | market turbulence, economic turbulence
 2026-12-13-tw-1:uncrewed | uncrewed | adj. | C1 | with no people on board | 無人的 | 無人の | 무인의 | no tripulado | मानवरहित | An uncrewed boat crossed the ocean. | unmanned, pilotless, driverless | crewed | uncrewed vehicle, uncrewed aircraft
 2026-12-13-tw-1:unrivalled | unrivalled | adj. | C2 | better than all others | 無可匹敵的 | 比類のない | 타의 추종을 불허하는 | sin igual | बेजोड़ | The island has unrivalled chip expertise. | unmatched, unequalled, unique | ordinary | unrivalled expertise, unrivalled position
-2026-12-13-tw-2:apparently | apparently | adv. | B1 | based on what seems true | 顯然；似乎 | どうやら | 보아하니 | al parecer | स्पष्ट रूप से | Apparently, the train was cancelled. | seemingly, evidently |  | apparently ready
+2026-12-13-tw-2:apparently | apparently | adv. | B1 | based on what seems true | 似乎；據說 | どうやら | 보아하니 | al parecer | लगता है कि; सुनने में आया है कि | Apparently, the train was cancelled. | seemingly, evidently |  | apparently ready
 2026-12-13-tw-2:bags | bag | n. | A1 | containers used to carry things | 袋子；行李 | かばん | 가방 | bolsas | बैग | She packed her bags for the trip. | suitcases, cases |  | pack bags, shopping bags
 2026-12-13-tw-2:batch | batch | n. | B2 | a group of things that arrive together | 一批 | 一団 | 한 묶음 | lote | खेप | The first batch of vaccines arrived today. | group, lot, set |  | first batch, new batch
 2026-12-13-tw-2:batches | batch | n. | B2 | groups of things that come together | 批次 | 便；回 | 묶음들 | lotes | खेपें | The goods were sent in three batches. | groups, lots, sets |  | in batches, small batches
@@ -182,7 +183,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-12-13-tw-2:f | F | n. | PN | a letter used in the name of fighter jets | F（戰機型號字母） | F（機種名の文字） | F(기종 문자) | F (letra del modelo) | F (विमान मॉडल अक्षर) |  |  |  | 
 2026-12-13-tw-2:feature | feature | n. | B1 | a typical part of something | 特徵；配備 | 特徴 | 특징 | característica | विशेषता | Large windows are a feature of the house. | characteristic, part, element |  | standard feature, key feature
 2026-12-13-tw-2:fighter | fighter | n. | B1 | a fast military plane used for fighting | 戰鬥機 | 戦闘機 | 전투기 | caza | लड़ाकू विमान | The fighter flew over the sea. | warplane, jet |  | fighter jet, fighter pilot
-2026-12-13-tw-2:force's | force | n. | B1 | belonging to a military force | （軍）部隊的 | 軍の | 군의 | de la fuerza | सेना का | The air force's planes are new. | army's, military's |  | air force
+2026-12-13-tw-2:force's | force | n. | B1 | belonging to a military force | （軍）部隊的 | 軍の | 군의 | de la fuerza | सेना का | The air force's planes are new. | military's |  | air force
 2026-12-13-tw-2:fort | Fort | n. | PN | part of the place name Fort Worth | 沃斯堡（地名的一部分） | フォート | 포트 | Fort | फोर्ट |  |  |  | 
 2026-12-13-tw-2:frustrating | frustrating | adj. | B1 | making you feel annoyed and upset | 令人沮喪的 | もどかしい | 답답한 | frustrante | निराशाजनक | The long wait was very frustrating. | annoying, disappointing, irritating | satisfying | frustrating delay, deeply frustrating
 2026-12-13-tw-2:gathering | gather | v. | B2 | gaining more of something | 加快（gather pace） | 増している | 얻고 있는 | cobrando | गति पकड़ना | The project is gathering pace. | gaining, building, picking up | losing | gather pace, gather momentum
@@ -201,7 +202,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-12-13-tw-2:sore | sore | adj. | B2 | causing annoyance or upset | 令人痛苦的（sore point：痛處） | 痛い | 아픈 | delicado | दुखती | The delay is a sore point for the army. | sensitive, painful, touchy |  | sore point, sore subject
 2026-12-13-tw-2:spotted | spot | v. | B1 | seen or noticed | 被看到 | 見つけられた | 발견된 | visto | देखा गया | The singer was spotted at the airport. | seen, noticed, sighted | missed | spotted at, spotted by
 2026-12-13-tw-2:stow | stow | v. | C1 | to put something away carefully | 存放 | 収納する | 보관하다 | guardar | रखना | Please stow your bag under the seat. | store, pack, put away | unpack | stow luggage, stow away
-2026-12-13-tw-2:supposed | supposed | adj. | B1 | expected or planned | 應該；原本預定 | はずの | ~하기로 되어 있는 | supuesto | माना गया | The bus was supposed to come at nine. | expected, meant, due |  | supposed to
+2026-12-13-tw-2:supposed | supposed | adj. | B1 | expected or planned | 應該；原本預定 | はずの | ~하기로 되어 있는 | supuesto | अपेक्षित; (करने का) तय था | The bus was supposed to come at nine. | expected, meant, due |  | supposed to
 2026-12-13-tw-2:testing | testing | n. | B1 | checking that something works | 試驗；測試 | 試験 | 시험 | pruebas | परीक्षण | The jet finished flight testing. | trials, checks, tests |  | flight testing
 2026-12-13-tw-2:texas | Texas | n. | PN | a large state in the south of the United States | 德州 | テキサス | 텍사스 | Texas | टेक्सास |  |  |  | 
 2026-12-13-tw-2:ting-yu | Ting-yu | n. | PN | part of the name Wang Ting-yu | 定宇 | 定宇 | 딩위 | Ting-yu | टिंग-यू |  |  |  | 
@@ -211,7 +212,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-12-13-tw-2:v | V | n. | PN | a letter in the name F-16V | V（型號字母） | V（型式の文字） | V(형식 문자) | V (letra del modelo) | V (मॉडल अक्षर) |  |  |  | 
 2026-12-13-tw-2:variant | variant | n. | C1 | a slightly different version of something | 型號；變體 | 派生型 | 변형 | variante | रूप | This is a new variant of the old plane. | version, model, type |  | new variant, two-seat variant
 2026-12-13-tw-2:verge | verge | n. | C1 | the point where something is about to happen | 邊緣；即將 | 寸前 | 직전 | borde | कगार | The company is on the verge of success. | edge, brink, point |  | on the verge of
-2026-12-13-tw-2:vs | V | n. | PN | plural of V in F-16Vs | V型（複數） | V型 | V형 | V | V मॉडल |  |  |  | 
+2026-12-13-tw-2:vs | V | n. | PN | the ending of F-16Vs: V marks the variant and s makes the whole name plural | V型（複數） | V型 | V형 | V | V मॉडल |  |  |  | 
 2026-12-13-tw-2:worth | Worth | n. | PN | part of the city name Fort Worth, Texas | 沃斯（Fort Worth 地名的一部分） | ワース | 워스 | Worth | वर्थ |  |  |  | 
 2026-12-13-tw-3:administers | administer | v. | C1 | manages or governs an area | 管轄 | 管轄する | 관할하다 | administra | प्रशासन करता है | The county administers several small islands. | governs, manages, runs |  | administer an area
 2026-12-13-tw-3:balconies 2026-12-13-tw-3:balcony | balcony | n. | B1 | platforms outside upstairs windows | 陽台 | バルコニー | 발코니 | balcones | बालकनियाँ | Plants on balconies can fall in strong wind. | terraces, verandas |  | on balconies
@@ -238,11 +239,11 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-12-13-tw-3:poorly | poorly | adv. | B1 | badly; not well | 差勁地；不牢地 | 不十分に | 부실하게 | mal | खराब ढंग से | The sign was poorly fixed to the wall. | badly, weakly, inadequately | well | poorly secured, poorly made
 2026-12-13-tw-3:rainy | rainy | adj. | A1 | with a lot of rain | 下雨的 | 雨の | 비 오는 | lluvioso | बरसाती | It was a cold and rainy day. | wet, showery | dry, sunny | rainy day, rainy season
 2026-12-13-tw-3:ride | ride | v. | A1 | to travel on a bike, scooter or horse | 騎 | 乗る | 타다 | montar | सवारी करना | I ride my scooter to work. | cycle, drive |  | ride a bike, ride a scooter
-2026-12-13-tw-3:scale | scale | n. | B1 | a set of levels used to measure something | 等級；量表 | 尺度 | 등급 | escala | पैमाना | The wind was level 7 on the scale. | range, measure, system |  | Beaufort scale, on a scale
+2026-12-13-tw-3:scale | scale | n. | B1 | a set of levels used to measure something | 等級；量表 | 尺度 | 척도 | escala | पैमाना | The wind was level 7 on the scale. | range, measure, system |  | Beaufort scale, on a scale
 2026-12-13-tw-3:scooters | scooter | n. | A2 | small motorbikes | 機車 | スクーター | 스쿠터 | motos | स्कूटर | Many scooters fill the streets of Taipei. | motorbikes, mopeds |  | ride scooters, electric scooters
 2026-12-13-tw-3:secure | secure | v. | B2 | to fix something firmly so it cannot move | 固定 | 固定する | 고정하다 | asegurar | कसकर बाँधना | Secure loose items before the storm. | fasten, fix, tie down | loosen | secure items, secure a door
 2026-12-13-tw-3:secured | secured | adj. | B2 | fixed firmly in place | 固定的 | 固定された | 고정된 | asegurado | सुरक्षित बंधा | Make sure your roof is well secured. | fixed, fastened, tied | loose | well secured, poorly secured
 2026-12-13-tw-3:signs | sign | n. | A1 | boards with words or pictures | 招牌；標誌 | 看板 | 간판 | letreros | साइनबोर्ड | Strong wind blew down two signs. | billboards, notices, boards |  | shop signs, road signs
 2026-12-13-tw-3:topple | topple | v. | C1 | to make something fall over | 吹倒；推倒 | 倒す | 넘어뜨리다 | derribar | गिरा देना | Strong winds can topple trees. | knock over, overturn, tip over | raise | topple trees, topple over
 2026-12-13-tw-3:tumble | tumble | v. | B2 | to fall quickly | 驟降 | 急落する | 급락하다 | caer | गिरना | Prices tumble after the holidays. | fall, drop, plunge | rise | temperatures tumble, prices tumble
-2026-12-13-tw-3:unsecured | unsecured | adj. | C1 | not fixed firmly in place | 未固定的 | 固定されていない | 고정되지 않은 | no asegurado | असुरक्षित | Unsecured objects can fly in a typhoon. | loose, unfastened | secured, fixed | unsecured objects
+2026-12-13-tw-3:unsecured | unsecured | adj. | C1 | not fixed firmly in place | 未固定的 | 固定されていない | 고정되지 않은 | no asegurado | ठीक से न बाँधा गया; अपनी जगह पर मज़बूती से न लगा हुआ | Unsecured objects can fly in a typhoon. | loose, unfastened | secured, fixed | unsecured objects

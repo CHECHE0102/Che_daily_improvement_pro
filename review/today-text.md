@@ -31,7 +31,7 @@ A2 P2 S1: The health service, the HSE, sent a letter to hospitals.
 A2 P2 S2: It says 300 to 650 people with flu may go into hospital this week.
     zh: 信中說，本週可能有300到650名流感患者住院。
 A2 P2 S3: In early January, there may be up to 1,000 a week.
-    zh: 到了一月初，每週可能多達1,000人。
+    zh: 到了一月初，每週可能有多達1,000名流感患者入院。
 A2 P3 S1: A family doctor says many people now have coughs, colds and flu.
     zh: 一位家庭醫生說，現在很多人咳嗽、感冒和得流感。
 A2 P3 S2: Many of the people in hospital are children under five.
@@ -57,7 +57,7 @@ B1 P2 S3: That would be 25% more than last year.
 B1 P3 S1: A doctor who leads on infection control for family doctors told RTÉ that more people are coming in with coughs, colds and flu symptoms.
     zh: 一位負責家庭醫師感染控制工作的醫生告訴RTÉ，有越來越多人因咳嗽、感冒和流感症狀前來就診。
 B1 P3 S2: He said admissions are especially high among children up to the age of four.
-    zh: 他說，四歲以下兒童的住院人數特別高。
+    zh: 他說，四歲及以下兒童的住院人數特別高。
 B1 P3 S3: Flu comes every year, he explained, but this year it has come a little earlier.
     zh: 他解釋說，流感每年都會來，但今年來得早了一點。
 B1 P4 S1: He said getting the flu vaccine is the best way to lower the risk of getting sick over Christmas.
@@ -83,7 +83,7 @@ B2 P2 S2: According to The Irish Times, the health service could be dealing with
 B2 P3 S1: Speaking on RTÉ radio, the infection control lead at the Irish College of General Practitioners said more people were presenting with coughs, colds and flu symptoms.
     zh: 愛爾蘭全科醫師學院的感染控制負責人在RTÉ電台上表示，有越來越多人出現咳嗽、感冒和流感症狀前來就醫。
 B2 P3 S2: Admissions were particularly high among children aged up to four, he added, and he stressed that vaccination remains the most effective way to reduce the risk of illness over the holidays.
-    zh: 他補充說，四歲以下兒童的住院人數特別高，並強調接種疫苗仍是降低假期生病風險最有效的方法。
+    zh: 他補充說，四歲及以下兒童的住院人數特別高，並強調接種疫苗仍是降低假期生病風險最有效的方法。
 B2 P4 S1: Fine Gael TD Emer Higgins insisted the Government was prepared, noting that winter planning had begun earlier than last year and that vaccine programmes were continuing at pace.
     zh: 愛爾蘭統一黨國會議員艾默・希金斯堅稱政府已有準備，並指出冬季規劃比去年更早展開，疫苗計畫也正快速推進。
 B2 P4 S2: However, Sinn Féin TD Darren O'Rourke pointed to almost 3,000 vacant nursing and midwifery posts, around one million people on waiting lists and record overcrowding.
@@ -209,8 +209,8 @@ B1 P1 S1: Inspectors will walk street by street through towns and cities next ye
     zh: 明年檢查員將逐街走訪各城鎮，找出廢棄建築，因為政府正準備對它們課徵新稅。
 B1 P2 S1: Finance Minister Simon Harris and Housing Minister James Browne are expected to tell Cabinet this week about the final plan.
     zh: 財政部長賽門・哈里斯和住房部長詹姆斯・布朗預計本週向內閣報告最終方案。
-B1 P2 S2: At first, the tax will cover 107 towns and cities with more than 4,000 people, including Dublin, Cork, Limerick and Galway.
-    zh: 一開始，這項稅將涵蓋107個人口超過4,000人的城鎮，包括都柏林、科克、利默里克和高威。
+B1 P2 S2: At first, the tax will cover 107 towns and cities with at least 4,000 people, including Dublin, Cork, Limerick and Galway.
+    zh: 一開始，這項稅將涵蓋107個人口至少4,000人的城鎮，包括都柏林、科克、利默里克和高威。
 B1 P2 S3: In the second year, it will grow to 171 places.
     zh: 第二年將擴大到171個地方。
 B1 P3 S1: Inspectors will look for clear signs, such as boarded-up windows and damaged or missing roofs.
@@ -278,7 +278,7 @@ IELTS P4 S1: The tax, which will be administered by Revenue, will replace the De
 IELTS P4 S2: Preliminary registers are due to be published in September 2027, and the first payments will be required in June 2028.
     zh: 初步登記名冊預定於2027年9月公布，第一筆稅款須於2028年6月繳交。
 IELTS P5 S1: According to a Government source, the measure is intended to bring buildings back into use, deliver homes and revitalise town centres; however, Social Democrats TD Rory Hearne maintained that it demonstrated successive governments' failure to prioritise dereliction.
-    zh: 據一位政府消息人士表示，這項措施旨在讓建築重新投入使用、提供住房並振興市鎮中心；然而，社會民主黨國會議員羅里・赫恩堅稱，這顯示歷屆政府未能優先處理荒廢問題。
+    zh: 一位政府消息人士表示，這項措施旨在讓建築重新投入使用、提供住房並振興市鎮中心；然而，社會民主黨國會議員羅里・赫恩堅稱，這顯示歷屆政府未能優先處理荒廢問題。
 
 ## reading questions (file reason/2026-12-13.json)
 Q1 [main]: What is the main idea of the passage?
@@ -306,7 +306,7 @@ date: 2026-12-13 | rank: 3 | topic: 政治 | main level: B2
 file: articles/2026-12-13-3.json
 
 ## title
-Taoiseach Joins World Leaders at G20 Summit Hosted by Trump in Miami
+Taoiseach Travels to Miami for G20 Summit Hosted by Trump
 
 ## summaries
 - summaryEn: Taoiseach Micheál Martin is in Miami for a G20 summit hosted by Donald Trump.
@@ -348,8 +348,8 @@ B1 P2 S1: The summit takes place on Monday and Tuesday at Trump National Doral, 
     zh: 峰會於週一和週二在邁阿密附近的高爾夫度假村川普國家多拉爾舉行，並在棕櫚灘的海湖莊園為領袖們舉辦晚宴。
 B1 P2 S2: The G20 has 19 member countries, plus the European Union and the African Union.
     zh: G20有19個成員國，加上歐盟和非洲聯盟。
-B1 P2 S3: The G20 countries make up about 85% of the world economy.
-    zh: G20國家約占全球經濟的85%。
+B1 P2 S3: The G20 members make up about 85% of the world economy.
+    zh: G20成員約占全球經濟的85%。
 B1 P3 S1: Ireland is not a member, but Mr Martin has been invited as a guest for the second year in a row.
     zh: 愛爾蘭不是成員國，但馬丁已連續第二年受邀以來賓身分出席。
 B1 P3 S2: He says the visit is about economic growth, trade, finance and innovation.
@@ -446,7 +446,7 @@ Northwest Councils Seek €6.5bn to Create 29,000 Jobs by 2045
 ## summaries
 - summaryEn: Three northwest councils want €6.5bn of investment to create about 29,000 jobs by 2045.
 - summaryZh: 西北三郡提出65億歐元計畫，盼2045年前創造2.9萬個工作。
-- summaryJa: 北西部の3つの州議会が、2045年までに約2万9千人の雇用を生むため65億ユーロの投資を求めている。
+- summaryJa: 北西部の3つのカウンティ議会が、2045年までに約2万9千人の雇用を生むため65億ユーロの投資を求めている。
 - summaryKo: 북서부 3개 카운티 의회가 2045년까지 일자리 약 2만9천 개를 만들기 위해 65억 유로 투자를 요청했다.
 - summaryEs: Tres consejos del noroeste piden 6.500 millones de euros de inversión para crear unos 29.000 empleos hasta 2045.
 - summaryHi: उत्तर-पश्चिम की तीन काउंसिलें 2045 तक लगभग 29,000 नौकरियाँ बनाने के लिए €6.5 अरब का निवेश चाहती हैं।
@@ -472,8 +472,8 @@ A2 P3 S1: Most of the money, €4 billion, is for roads, energy, internet and wa
     zh: 大部分的錢，也就是40億歐元，是用在道路、能源、網路和水上。
 A2 P3 S2: The rest is for businesses, training and new ideas.
     zh: 其餘的用在企業、培訓和新點子上。
-A2 P3 S3: Roads like the A5 and the N17 will get better.
-    zh: 像A5和N17這樣的道路將得到改善。
+A2 P3 S3: The plan also wants better roads, like the A5 and the N17.
+    zh: 計畫也希望改善道路，例如A5和N17。
 A2 P4 S1: The plan says it could create 29,000 jobs by 2045.
     zh: 計畫說，到2045年可以創造2.9萬個工作。
 A2 P4 S2: The Taoiseach, Micheál Martin, launched the plan in Sligo on Friday.
@@ -554,8 +554,8 @@ IELTS P2 S1: Taoiseach Micheál Martin launched the 20-year strategy, entitled t
     zh: 愛爾蘭總理米霍爾・馬丁週五在斯萊戈的The Model藝術中心發表了這份為期20年、名為「2026–2045西北區域經濟願景」的策略。
 IELTS P2 S2: According to the councils, the strategy is designed to address decades of insufficient investment in the region.
     zh: 據郡議會表示，此策略旨在解決該地區數十年來投資不足的問題。
-IELTS P3 S1: It allocates €4 billion to infrastructure, consisting of €1.7 billion for transport, €1.1 billion for energy, €700 million for digital connectivity and €500 million for water services.
-    zh: 它將40億歐元分配給基礎建設，包括17億歐元用於交通、11億歐元用於能源、7億歐元用於數位連線，以及5億歐元用於供水服務。
+IELTS P3 S1: It proposes €4 billion for infrastructure, consisting of €1.7 billion for transport, €1.1 billion for energy, €700 million for digital connectivity and €500 million for water services.
+    zh: 它建議投入40億歐元於基礎建設，包括17億歐元用於交通、11億歐元用於能源、7億歐元用於數位連線，以及5億歐元用於供水服務。
 IELTS P3 S2: An additional €2.5 billion would be devoted to enterprise, skills, research and innovation.
     zh: 另有25億歐元將專門用於企業、技能、研究與創新。
 IELTS P4 S1: Provided that the investment is delivered, it could generate €10.6 billion in economic output and support the equivalent of 29,000 full-time jobs by 2045.
@@ -620,8 +620,8 @@ A2 P1 S4: Taiwan already makes many of the best computer chips in the world.
     zh: 台灣已經製造許多世界上最好的電腦晶片。
 A2 P1 S5: Now it wants to use AI in everyday life too.
     zh: 現在它也想在日常生活中使用AI。
-A2 P2 S1: The government and companies will spend about 100 billion US dollars in ten years.
-    zh: 政府和企業將在十年內花大約一千億美元。
+A2 P2 S1: The government and companies want to bring in about 100 billion US dollars in ten years.
+    zh: 政府和企業希望在十年內吸引大約一千億美元的投資。
 A2 P2 S2: They will build very big computer centres for AI.
     zh: 他們將為AI建造非常大的電腦中心。
 A2 P2 S3: Small companies can use these computers too.
@@ -757,7 +757,7 @@ date: 2026-12-13 | rank: 2 | topic: 政治 | main level: B2
 file: articles/2026-12-13-tw-2.json
 
 ## title
-Six More F-16V Fighter Jets Set to Arrive in Taiwan
+Six More F-16V Fighter Jets Appear Set to Fly to Taiwan
 
 ## summaries
 - summaryEn: Six new F-16V fighter jets were spotted in Texas ready to fly to Taiwan, as long-delayed deliveries finally speed up.
@@ -793,8 +793,8 @@ A2 P3 S3: The first two came in October.
     zh: 最早的兩架在十月抵達。
 A2 P3 S4: Three more came in November.
     zh: 另外三架在十一月抵達。
-A2 P4 S1: After this trip, Taiwan will have eleven new jets.
-    zh: 這次之後，台灣將有十一架新戰機。
+A2 P4 S1: If all six come, Taiwan will have eleven new jets.
+    zh: 如果這六架都抵達，台灣將有十一架新戰機。
 A2 P4 S2: Wang said the jets are now coming faster.
     zh: 王定宇說，戰機現在交得比較快了。
 A2 P4 S3: This will make Taiwan's air force stronger.
@@ -926,7 +926,7 @@ Strong Wind Advisory for 13 Areas as Cold Monsoon Returns
 - summaryJa: ⚠️ 台湾13県市に陸上強風注意報。月曜から北東季節風が強まり、北部は雨で最高気温18〜20度に。
 - summaryKo: ⚠️ 대만 13개 지역에 육상 강풍 특보. 월요일부터 북동계절풍 강해져 북부는 비와 함께 낮 최고 18~20도.
 - summaryEs: ⚠️ Aviso por viento fuerte en 13 zonas de Taiwán; desde el lunes el monzón del noreste trae lluvia y frío al norte, con máximas de 18–20 °C.
-- summaryHi: ⚠️ ताइवान के 13 इलाकों में तेज़ हवा की चेतावनी; सोमवार से उत्तर-पूर्वी मानसून मज़बूत, उत्तर में बारिश और तापमान लगभग 18–20°C।
+- summaryHi: ⚠️ ताइवान के 13 इलाकों में तेज़ हवा की चेतावनी; सोमवार से उत्तर-पूर्वी मानसून मज़बूत, उत्तर में बारिश और दिन का अधिकतम तापमान लगभग 18–20°C।
 
 ## sources
 - FTV News: https://www.ftvnews.com.tw/news/detail/2026C13W0169
@@ -944,8 +944,8 @@ A2 P1 S3: Penghu, Taitung and Matsu are also on the list.
     zh: 澎湖、台東和馬祖也在名單上。
 A2 P2 S1: The wind can be very strong near the coast.
     zh: 靠近海岸的風可能非常強。
-A2 P2 S2: Some gusts can reach level 8.
-    zh: 部分陣風可能達到8級。
+A2 P2 S2: Some gusts can reach level 8 or more.
+    zh: 部分陣風可能達到8級或以上。
 A2 P2 S3: Be careful on bikes and scooters.
     zh: 騎腳踏車和機車時要小心。
 A2 P2 S4: Stay away from trees and signs that can fall.
