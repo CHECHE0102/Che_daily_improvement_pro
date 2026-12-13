@@ -731,6 +731,26 @@ IELTS P5 S1: Nevertheless, the plan arrives amid mixed signals.
 IELTS P5 S2: While the Hsinchu Science Park projects record revenue of 2.95 trillion Taiwan dollars next year, officials acknowledge that growth is decelerating, and recent stock market turbulence suggests investors are increasingly wary of an AI bubble.
     zh: 雖然新竹科學園區預估明年營收將創下2.95兆元新台幣的紀錄，但官員承認成長正在減速，而近期股市動盪也顯示投資人對AI泡沫越來越警惕。
 
+## reading questions (file reason/2026-12-13.json)
+Q1 [main]: Which statement best summarises the passage?
+   A. Taiwan plans to develop its own AI infrastructure and expand AI use beyond chip manufacturing.  <- answer
+   B. Taiwan plans to sell its semiconductor companies to foreign investors.
+   C. Taiwan has already completed all the research projects in its new plan.
+   D. Taiwan's AI policy focuses solely on building new semiconductor factories.
+   explanation: The first paragraph frames the plan as a move beyond component supply, and later paragraphs describe computing infrastructure, research and public services. The text mentions no sale (B), presents research as a priority (C), and covers much more than chip manufacturing (D).
+Q2 [infer]: What does the premier's reassurance suggest about smaller businesses?
+   A. They are expected to fund the programme without support.
+   B. They will have to stop using existing digital services.
+   C. The government wants them to be able to use the new computing capacity alongside large companies.  <- answer
+   D. They have already received exclusive access to the new infrastructure.
+   explanation: Cho says the capacity would not be monopolised by tech giants, and the previous paragraph mentions helping smaller businesses adopt AI. No sole funding duty (A), ban on existing services (B) or exclusive access (D) is stated.
+Q3 [purpose]: Why does the final paragraph refer to slowing growth and recent stock market turbulence?
+   A. To explain how the government arrived at the computing capacity target.
+   B. To contrast the plan's ambitions with uncertainty about the pace and durability of the AI boom.  <- answer
+   C. To show that the science park has abandoned its revenue forecast.
+   D. To argue that small businesses caused the slowdown.
+   explanation: The final paragraph puts projected record revenue alongside slower growth and concerns about an AI bubble. It does not derive the capacity target (A), withdraw the forecast (C) or blame smaller companies (D).
+
 
 # 2026-12-13-tw-2  (region TW)
 date: 2026-12-13 | rank: 2 | topic: 政治 | main level: B2
@@ -871,6 +891,26 @@ IELTS P4 S2: Defence officials, who report that 63 aircraft are now being built,
     zh: 國防官員表示目前有63架戰機正在製造中，並正與美方密切合作，加速移交已完成試飛的戰機。
 IELTS P5 S1: Ultimately, the episode underlines how heavily Taiwan's defence planning depends on the reliability of its American suppliers.
     zh: 說到底，這件事凸顯出台灣的國防規劃有多麼依賴美國供應商的可靠性。
+
+## reading questions (file reason/2026-12-13.json)
+Q1 [main]: Which statement best summarises the passage?
+   A. Taiwan has cancelled its order because it no longer expects a delivery.
+   B. All 66 aircraft have already been delivered.
+   C. Taiwan is expecting another batch under a delayed procurement programme.  <- answer
+   D. Taiwan has announced it will replace the entire order with locally manufactured aircraft.
+   explanation: The first paragraph describes a possible upcoming batch, and the third describes the order and delays. The article reports continued deliveries rather than a cancellation (A), says earlier deliveries totalled only five (B), and mentions no replacement order (D).
+Q2 [infer]: What can be inferred from the difference between the planned and actual start of deliveries?
+   A. The purchase timetable depended partly on the supplier's ability to finish manufacturing.  <- answer
+   B. Taiwan had always planned for deliveries to begin in October.
+   C. The first delivery fulfilled the entire purchase agreement.
+   D. The delay means that officials have stopped working with their American counterparts.
+   explanation: The third paragraph says deliveries were initially expected in 2023 but manufacturing delays pushed back the first arrival. October was later than planned (B), only two arrived initially (C), and officials continue working together (D).
+Q3 [purpose]: Why does the writer give the number of aircraft that arrived in the previous two batches?
+   A. To argue that Taiwan should cancel the purchase.
+   B. To claim that deliveries have always run on schedule.
+   C. To explain how the manufacturer set the price of each jet.
+   D. To give readers a comparison for assessing the expected size of the next batch.  <- answer
+   explanation: The passage describes two earlier arrivals followed by three and then notes that an expected batch of six would exceed both combined. The comparison gives no case for cancellation (A), does not erase the delay (B), and is not a price calculation (C).
 
 
 # 2026-12-13-tw-3  (region TW)
@@ -1014,3 +1054,23 @@ IELTS P4 S2: Daytime highs in the north could fall by roughly ten degrees to 18 
     zh: 北部白天高溫可能下降大約十度，降至18到20度。
 IELTS P4 S3: Looking further ahead, forecasters are tracking a considerably colder air mass that could drive northern minimum temperatures below 15 degrees by next weekend, although they stress that this outlook remains uncertain.
     zh: 再往後看，預報員正在追蹤一個明顯更冷的氣團，可能在下週末讓北部最低溫降到15度以下，不過他們強調這個展望仍不確定。
+
+## reading questions (file reason/2026-12-13.json)
+Q1 [main]: Which statement best summarises the passage?
+   A. Taiwan's wind advisory covers the whole island, and colder weather will arrive on Sunday morning.
+   B. A wind advisory covers 13 areas, with warm weather on Sunday expected to give way to a cooler and wetter pattern.  <- answer
+   C. The northeast monsoon is expected to weaken on Monday, leaving the north dry.
+   D. Forecasters have confirmed exactly how cold every region will be next weekend.
+   explanation: The opening gives the advisory coverage, and the last two paragraphs describe a warm Sunday followed by rain and lower northern temperatures. Coverage is limited (A), the monsoon is expected to strengthen (C), and next weekend's outlook remains uncertain (D).
+Q2 [infer]: What does the forecast suggest about Sunday's high temperatures?
+   A. They show that the strong winds will miss the areas under advisory.
+   B. They mean rain is unlikely anywhere after dark.
+   C. They are a reliable guide to daytime temperatures throughout the following week.
+   D. They do not rule out a marked drop in northern temperatures when the weather pattern changes.  <- answer
+   explanation: The passage puts Sunday's highs alongside a forecast front and lower northern highs from Monday. Warmth does not cancel the advisory (A); showers are forecast after dark in the north (B); and the expected temperature drop rules out extrapolating Sunday's warmth (C).
+Q3 [purpose]: Why does the writer mention an uncertain forecast for next weekend?
+   A. To distinguish a possible further cold spell from the nearer-term change already expected from Monday.  <- answer
+   B. To suggest that the current wind advisory has been withdrawn.
+   C. To claim that Sunday's warmth will continue through the weekend that follows.
+   D. To replace the forecast for Monday with a prediction about ferry schedules.
+   explanation: The final paragraph first describes the Monday change, then says forecasters are monitoring a potentially colder air mass. It says nothing about withdrawing the advisory (B), continuing Sunday's warmth (C), or forecasting ferry schedules (D).
