@@ -1,0 +1,195 @@
+{
+ "date": "2026-12-13",
+ "items": {
+  "2026-12-13": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "The HSE has confirmed that flu admissions this winter will be lower than last year.",
+     "Irish hospitals have been told to prepare for an early and growing flu surge, amid debate about whether the health system has enough capacity.",
+     "The Health Minister lost a Dáil vote because of the HSE's handling of flu vaccines.",
+     "GPs are refusing to see patients with respiratory symptoms during the holiday period."
+    ],
+    "a": 1,
+    "exp": "The passage opens by saying hospitals \"have been instructed to prepare for a substantial increase in influenza admissions\" and then presents both the Government's view that it \"was adequately prepared\" and Darren O'Rourke's warning about vacancies and overcrowding."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred from Darren O'Rourke's comments?",
+    "opts": [
+     "He believes the flu vaccine is ineffective for young children.",
+     "He thinks winter planning should have started later than it did.",
+     "He doubts that current staffing and bed numbers are sufficient to cope with the winter peak.",
+     "He supports the Government's claim that hospitals are fully prepared."
+    ],
+    "a": 2,
+    "exp": "He \"drew attention to almost 3,000 vacant nursing and midwifery positions\" and \"record levels of overcrowding\", arguing the peak would add pressure \"unless bed capacity were expanded\" — implying current capacity is inadequate."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer mention that the HSE \"does not currently have a permanent chief executive\"?",
+    "opts": [
+     "To show that the warning comes at a time of instability in the health service's leadership.",
+     "To explain why the flu virus emerged earlier than usual.",
+     "To suggest that Dr Colm Henry will soon be appointed chief executive.",
+     "To prove that the Dáil vote on the Health Minister was unnecessary."
+    ],
+    "a": 0,
+    "exp": "The final paragraph says the warning \"is set against a backdrop of prolonged controversy at the HSE, which does not currently have a permanent chief executive\", providing context of instability rather than a cause of the flu."
+   }
+  ],
+  "2026-12-13-2": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "The Derelict Sites Levy will be abolished everywhere in Ireland next year.",
+     "Dublin City Council has already inspected 450,000 derelict properties.",
+     "Rural areas will be the first to pay a new tax on empty buildings.",
+     "The Government is preparing a new derelict property tax for larger towns and cities, beginning with street-by-street inspections."
+    ],
+    "a": 3,
+    "exp": "The passage describes \"a comprehensive programme of street-by-street inspections\" carried out \"in preparation for the introduction of a new derelict property tax\", which will \"initially... apply to 107 towns and cities with a population of 4,000 or more\"."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about property owners in small rural villages?",
+    "opts": [
+     "They will be the first to receive inspections in the new year.",
+     "They will continue to be covered by the existing levy rather than the new tax, at least at first.",
+     "They will pay a higher rate than 7% of market value.",
+     "They will be exempt from any charge on derelict buildings."
+    ],
+    "a": 1,
+    "exp": "The passage states that \"the existing levy will remain in force in rural areas and smaller towns\", while the new tax applies to towns \"with a population of 4,000 or more\"."
+   },
+   {
+    "type": "tone",
+    "q": "What is Rory Hearne's attitude towards the measure?",
+    "opts": [
+     "Critical, viewing it as evidence of past governments' neglect of dereliction.",
+     "Enthusiastic, seeing it as the solution to the housing crisis.",
+     "Indifferent, because it does not affect his constituency.",
+     "Confused about how the inspections will work."
+    ],
+    "a": 0,
+    "exp": "He \"maintained that it demonstrated successive governments' failure to prioritise dereliction\", which is a critical view of past policy."
+   }
+  ],
+  "2026-12-13-3": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "Ireland has become a full member of the G20.",
+     "Climate change will be the main topic at this year's G20 summit.",
+     "Micheál Martin is attending a Trump-hosted G20 summit as a guest, with an agenda focused on deregulation, energy and technology.",
+     "The G20 summit has been moved from Miami to Palm Beach."
+    ],
+    "a": 2,
+    "exp": "The passage says Mr Martin \"has arrived in Florida to participate in the G20 summit... hosted by US President Donald Trump\", that \"Ireland is not a member\" and that \"the agenda prioritises deregulation, energy supplies and technological innovation\"."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred from the fact that Mr Martin is attending \"for the second consecutive year\"?",
+    "opts": [
+     "Ireland will automatically become a G20 member next year.",
+     "Ireland was also invited to last year's G20 summit.",
+     "Mr Martin missed the previous summit.",
+     "Only European countries are invited as guests."
+    ],
+    "a": 1,
+    "exp": "Attending \"as an invited guest for the second consecutive year\" means he also attended as a guest the year before. Guests also include \"Singapore and Nigeria\", so it is not only Europe."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer mention that climate change \"featured prominently at previous summits\"?",
+    "opts": [
+     "To explain why the summit is being held in Florida.",
+     "To argue that the final declaration will be legally binding.",
+     "To show that Ireland asked for climate change to be removed.",
+     "To highlight a shift in priorities at this year's summit compared with earlier ones."
+    ],
+    "a": 3,
+    "exp": "The writer contrasts this year's agenda with the past using \"conversely, climate change, which featured prominently at previous summits, has been excluded\", pointing to a change in priorities."
+   }
+  ],
+  "2026-12-13-4": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "Three northwest councils have launched a 20-year plan seeking €6.5 billion to boost jobs and infrastructure in the region.",
+     "The Government has already approved €6.5 billion for the northwest.",
+     "Sligo has been chosen as the location of a new national harbour.",
+     "Donegal County Council plans to cut 29,000 jobs by 2045."
+    ],
+    "a": 0,
+    "exp": "The passage explains that the councils \"have collaborated to request €6.5 billion from the Government and private investors in order to stimulate employment and infrastructure\" through a \"20-year strategy\"."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about the projected €10.6 billion in economic output?",
+    "opts": [
+     "It has already been achieved in the region.",
+     "It depends on the requested investment actually being provided.",
+     "It will come entirely from tourism.",
+     "It will be paid directly to the three councils."
+    ],
+    "a": 1,
+    "exp": "The figure is conditional: \"Provided that the investment is delivered, it could generate €10.6 billion in economic output\"."
+   },
+   {
+    "type": "tone",
+    "q": "How would you describe John McLaughlin's view of the strategy?",
+    "opts": [
+     "Sceptical, as he doubts the investment will make any difference.",
+     "Neutral, as he gives no opinion.",
+     "Strongly supportive, seeing the investment as essential for the region's future.",
+     "Hostile, because Donegal was given the smallest share."
+    ],
+    "a": 2,
+    "exp": "He \"emphasised that investment was essential, arguing that the strategy would provide a substantially different future for people born in the region today\"."
+   }
+  ],
+  "2026-12-13-world": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "Serbia's government has confirmed that sabotage caused a factory fire.",
+     "An earthquake of magnitude 2.8 destroyed a town near Belgrade.",
+     "Belgrade's water supply has been contaminated by a chemical leak.",
+     "Deadly explosions at an explosives factory near Belgrade forced a town's evacuation, and their cause is still unknown."
+    ],
+    "a": 3,
+    "exp": "The passage reports explosions \"resulting in at least 11 deaths\", says authorities \"ordered the evacuation of the entire town\", and states that \"the cause has not yet been determined\". The tremor was \"recorded\" as a result of the blasts, not an earthquake."
+   },
+   {
+    "type": "infer",
+    "q": "Why was the whole town of Baric most likely evacuated?",
+    "opts": [
+     "Because officials believed the danger from the plant had not yet passed.",
+     "Because the national mourning period required it.",
+     "Because sabotage had been proven.",
+     "Because residents had already left their damaged homes."
+    ],
+    "a": 0,
+    "exp": "Authorities acted \"since they feared further explosions and the potential spread of the fire to a second section of the plant containing explosive material\"."
+   },
+   {
+    "type": "tone",
+    "q": "What is the tone of acting President Aleksandar Cupic's message, as reported?",
+    "opts": [
+     "Accusatory, blaming foreign agents for the blasts.",
+     "Cautious, urging people to avoid speculation and promising only verified information.",
+     "Dismissive, suggesting the damage was minor.",
+     "Celebratory, praising the factory's safety record."
+    ],
+    "a": 1,
+    "exp": "Cupic \"urged the public to avoid speculation and undertook to publish only verified information\", which is a cautious, measured tone."
+   }
+  ]
+ }
+}
