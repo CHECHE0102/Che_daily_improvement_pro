@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-13",
+ "article": "2026-12-13-tw-1",
+ "region": "TW",
+ "hosts": ["jay", "giulia"],
+ "title": "WHY $100BN ON AI?",
+ "titleZh": "台灣為何砸千億美元拚AI？",
+ "summaryZh": "賴總統公布智慧國家行動方案，十年千億美元建AI算力，也要幫中小企業和醫療交通數位化。",
+ "lines": [
+  {"who": "A", "scene": 0, "en": "Taiwan has a huge plan to become a world centre for artificial intelligence.",
+   "zh": "台灣有個大計畫，要成為全球人工智慧的中心。", "key": ["world", "centre", "artificial", "intelligence"]},
+  {"who": "A", "scene": 1, "en": "It wants to bring in one hundred billion US dollars over ten years.",
+   "zh": "它希望在十年內引進一千億美元。", "key": ["hundred", "billion", "ten", "years"]},
+  {"who": "B", "scene": 1, "en": "One hundred billion? What is that money for?",
+   "zh": "一千億？那些錢要做什麼？", "key": ["money"]},
+  {"who": "A", "scene": 2, "en": "Computing power. At least two gigawatts of advanced computing for AI.",
+   "zh": "算力。至少兩吉瓦的先進AI運算能力。", "key": ["Computing", "power", "gigawatts"]},
+  {"who": "B", "scene": 3, "en": "Is it only for big tech companies?",
+   "zh": "只有大科技公司能用嗎？", "key": ["big", "tech", "companies"]},
+  {"who": "A", "scene": 3, "en": "No. Small businesses can use it too, and hospitals and transport will go digital.",
+   "zh": "不是。中小企業也能用，醫院和交通也會數位化。", "key": ["Small", "businesses", "digital"]},
+  {"who": "A", "scene": 4, "en": "Taiwan already makes hardware. Now it wants to sell AI software too.",
+   "zh": "台灣已經在做硬體，現在還想賣AI軟體。", "key": ["hardware", "software"]},
+  {"who": "B", "scene": 5, "en": "Is the chip business doing well?",
+   "zh": "晶片產業現在好嗎？", "key": ["chip", "business"]},
+  {"who": "A", "scene": 5, "en": "Yes. Hsinchu Science Park expects record sales of two point nine five trillion Taiwan dollars next year.",
+   "zh": "很好。新竹科學園區預估明年營收創新高，達2.95兆台幣。", "key": ["record", "sales", "trillion"]},
+  {"who": "A", "scene": 6, "en": "Building has started in Tainan. But officials warn growth will slow.",
+   "zh": "台南已經動工。但官員警告成長會放緩。", "key": ["growth", "slow"]}
+ ],
+ "scenes": [
+  {"t": "place", "flag": "🇹🇼", "name": "TAIWAN", "nameZh": "台灣", "at": "Taiwan"},
+  {"t": "number", "icon": "money", "value": "US$100bn", "label": "OVER TEN YEARS", "at": "hundred"},
+  {"t": "number", "icon": "bolt", "value": "2 GW", "label": "AI COMPUTING POWER", "at": "gigawatts"},
+  {"t": "list", "items": [
+    {"icon": "briefcase", "text": "SMALL BUSINESSES", "at": "businesses"},
+    {"icon": "hospital", "text": "HOSPITALS", "at": "hospitals"},
+    {"icon": "bus", "text": "TRANSPORT", "at": "transport"}
+  ], "at": "businesses"},
+  {"t": "versus", "left": {"icon": "factory", "label": "HARDWARE"}, "right": {"icon": "phone", "label": "AI SOFTWARE"}, "at": "software"},
+  {"t": "number", "icon": "chart", "value": "NT$2.95tn", "label": "RECORD SALES NEXT YEAR", "at": "record"},
+  {"t": "icon", "icon": "warning", "stamp": "SLOW?", "note": "成長可能放緩", "anim": "shake", "at": "slow"}
+ ],
+ "vocab": [["artificial intelligence", "人工智慧"], ["computing power", "算力、運算能力"], ["hardware", "硬體"], ["record", "創紀錄的"]]
+}
