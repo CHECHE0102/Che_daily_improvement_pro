@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-13",
+ "time": "16:00",
+ "topic": "borrow vs lend (Can you borrow me a pen?)",
+ "kind": "english",
+ "chip": "別再說錯",
+ "music": "pzLofi",
+ "sources": [
+  "https://dictionary.cambridge.org/grammar/british-grammar/lend-or-borrow"
+ ],
+ "lines": [
+  {
+   "en": "Can you borrow me a pen? Stop! That is wrong.",
+   "zh": "「borrow me a pen?」停！這句<b>錯了</b>。",
+   "key": [
+    "wrong"
+   ],
+   "art": "(t, L, H) => { const u = H.cl((t - H.wt(L, 'stop') + .1) / .5, 0, 1); return H.spot(1) + H.at(540, H.CY + 150, 0.8, H.person(t, {shirt:'var(--gorse)', long:false, mouth:'smile', wave:true})) + H.bubble('Can you borrow me a pen?', H.C, H.CY - 330, 1, 60) + H.cross(H.C, H.CY - 340, 110, u); }"
+  },
+  {
+   "en": "Borrow means you take something.",
+   "zh": "<b>borrow</b> 是「借進來」：你拿別人的東西。",
+   "key": [
+    "borrow"
+   ],
+   "art": "(t, L, H) => { const u = H.ease(H.cl((t - H.wt(L, 'take')) / .7, 0, 1)); return H.spot(1) + H.at(280, H.CY + 190, 0.7, H.person(t, {shirt:'var(--sky)', hair:'#7A4A2A', mouth:'smile', wave:false})) + H.at(800, H.CY + 190, 0.7, H.person(t, {shirt:'var(--gorse)', long:false, mouth:'smile', wave:false})) + H.at(H.lerp(410, 670, u), H.CY - 40, 1.1, `<g transform=\"rotate(-35)\"><rect x=\"-90\" y=\"-14\" width=\"150\" height=\"28\" rx=\"8\" fill=\"var(--red)\"/><path d=\"M60 -14 L100 0 L60 14Z\" fill=\"#F6D592\"/><rect x=\"-100\" y=\"-14\" width=\"24\" height=\"28\" rx=\"6\" fill=\"#fff\"/></g>`) + H.pill('borrow = take', H.C, H.CY - 320, H.pop(t, H.wt(L, 'borrow') - .1), 84) + H.arrow(380, H.CY - 150, 700, H.CY - 150, u); }"
+  },
+  {
+   "en": "Lend means you give something.",
+   "zh": "<b>lend</b> 是「借出去」：你把東西給別人。",
+   "key": [
+    "lend"
+   ],
+   "art": "(t, L, H) => { const u = H.ease(H.cl((t - H.wt(L, 'give')) / .7, 0, 1)); return H.spot(1) + H.at(280, H.CY + 190, 0.7, H.person(t, {shirt:'var(--gorse)', long:false, mouth:'smile', wave:false})) + H.at(800, H.CY + 190, 0.7, H.person(t, {shirt:'var(--sky)', hair:'#7A4A2A', mouth:'smile', wave:false})) + H.at(H.lerp(410, 670, u), H.CY - 40, 1.1, `<g transform=\"rotate(-35)\"><rect x=\"-90\" y=\"-14\" width=\"150\" height=\"28\" rx=\"8\" fill=\"var(--red)\"/><path d=\"M60 -14 L100 0 L60 14Z\" fill=\"#F6D592\"/><rect x=\"-100\" y=\"-14\" width=\"24\" height=\"28\" rx=\"6\" fill=\"#fff\"/></g>`) + H.pill('lend = give', H.C, H.CY - 320, H.pop(t, H.wt(L, 'lend') - .1), 84) + H.arrow(380, H.CY - 150, 700, H.CY - 150, u); }"
+  },
+  {
+   "en": "So say, can you lend me a pen?",
+   "zh": "所以要說：Can you <b>lend</b> me a pen?",
+   "key": [
+    "lend"
+   ],
+   "art": "(t, L, H) => { return H.spot(1) + H.at(540, H.CY + 150, 0.8, H.person(t, {shirt:'var(--gorse)', long:false, mouth:'smile', wave:true})) + H.bubble('Can you lend me a pen?', H.C, H.CY - 330, H.pop(t, H.wt(L, 'can') - .2), 62) + H.tick(H.C + 360, H.CY - 180, H.pop(t, H.wt(L, 'pen')) * .8); }"
+  },
+  {
+   "en": "Or, can I borrow a pen?",
+   "zh": "或是：Can I <b>borrow</b> a pen?",
+   "key": [
+    "borrow"
+   ],
+   "art": "(t, L, H) => { return H.spot(1) + H.at(540, H.CY + 150, 0.8, H.person(t, {shirt:'var(--gorse)', long:false, mouth:'smile', wave:true})) + H.bubble('Can I borrow a pen?', H.C, H.CY - 330, H.pop(t, H.wt(L, 'can') - .2), 66) + H.tick(H.C + 360, H.CY - 180, H.pop(t, H.wt(L, 'pen')) * .8); }"
+  },
+  {
+   "en": "Did you ever mix them up? Tell us in the comments!",
+   "zh": "你也搞混過嗎？<b>留言</b>告訴我們！",
+   "key": [
+    "comments"
+   ],
+   "art": "(t, L, H) => { const a = H.pop(t, .1), b = H.pop(t, .5); return H.spot(1) + H.pill('borrow = take', H.C, H.CY - 200, a, 90) + H.pill('lend = give', H.C, H.CY + 40, b, 90, '#fff') + H.twinkles(t, 0, [[220, 760], [860, 820, .2], [250, 1300, .4]]); }"
+  }
+ ],
+ "caption": "✋「Can you borrow me a pen?」這句其實是錯的！\n\nborrow 是借進來（你拿別人的），lend 是借出去（你給別人）。跟同事借東西，說 Can you lend me…? 或 Can I borrow…? 才對。\n\n📌 今天學到：\nborrow 借進來\nlend 借出去\n\n你也搞混過嗎？留言告訴我們 👇",
+ "yt_title": "「借我一支筆」不是 borrow me！borrow 和 lend 一次分清楚 ✋ #Shorts",
+ "hashtags": "#英文 #英文學習 #常見錯誤 #英文口說 #打工度假 #遊學 #LearnEnglish #BinBinDaily"
+}
