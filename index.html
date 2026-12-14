@@ -5,6 +5,21 @@
 <meta name="viewport" id="vpMeta" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>BinBin daily</title>
 <script>
+/* First visit: start in the visitor's own language instead of always Traditional Chinese. A promo link can force it with ?lang=es.
+   Any Chinese in the phone's language list wins (our main players), then the first language we support, otherwise English.
+   Devices that already have a save or a chosen language are left alone. */
+(function(){ try{
+  if(localStorage.getItem("che-pro-lang")||localStorage.getItem("che-daily-pro-v1")) return;
+  var OK=["zh","cn","en","hi","es","ja","ko"], q=(new URLSearchParams(location.search).get("lang")||"").toLowerCase(), pick=OK.indexOf(q)>=0?q:"";
+  if(!pick){ var ls=(navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||""]).map(function(x){ return String(x||"").toLowerCase(); });
+    var z=ls.filter(function(l){ return /^zh/.test(l); })[0];
+    if(z) pick=/hans|-cn|-sg|-my/.test(z)?"cn":"zh";
+    else { for(var i=0;i<ls.length&&!pick;i++){ var b=ls[i].slice(0,2); if(b!=="zh"&&OK.indexOf(b)>=0) pick=b; } }
+    if(!pick) pick="en"; }
+  localStorage.setItem("che-pro-lang",pick);
+}catch(e){} })();
+</script>
+<script>
 /* Moving house: the game now lives at binbindaily.com. Saved progress sits in localStorage, which belongs to one address,
    so the old address (github.io) packs it into the URL fragment (never sent to any server) and the new address unpacks it.
    The old address only moves players once the new one answers, so nobody is sent to a dead page. */
@@ -5111,7 +5126,7 @@ function devPanel(){
     <div class="dev-body">${body}</div>
     <button class="btn" data-act="devexit" style="background:var(--bad)">${T("devExit")}</button></section>`;
 }
-const APP_VERSION="2026.12.86";
+const APP_VERSION="2026.12.87";
 const SUPPORT_ON=false;   // 「贊助開發者」card: hidden until the official release (still shown in developer mode for preview)   // 年份.月份.版號 — bump the build number on every release, reset to 1 each new month
 function devFooter(){
   return `<div class="dev-foot"><button class="ver" data-act="devtap">${T("version")} ${APP_VERSION}</button><div class="muted sm-t copy-foot">© 2026 BinBin daily · All rights reserved</div>
@@ -9179,14 +9194,15 @@ function onbRender(){
   document.body.classList.add("onb-open");
   const st=S.onb.step, N=ONB_N, dots=`<div class="onb-dots">${Array.from({length:N},(_,i)=>`<i class="${i===st?"on":""}"></i>`).join("")}</div>`;
   let body="";
-  const bi=k=>`${STR.zh[k]}<span class="onb-en">${STR.en[k]}</span>`;   // first page: Chinese + English, before a language is chosen
+  const b2=k=>LANG==="en"?STR.en[k]:`${T(k)} · ${STR.en[k]}`;
+  const bi=k=>LANG==="en"?STR.en[k]:`${T(k)}<span class="onb-en">${STR.en[k]}</span>`;   // first page: the visitor's own language (picked from the phone on first visit) + English
   if(st===0) body=`<img src="assets/art/scene-welcome.webp" alt="" class="onb-art"><h2>${bi("onbHi")}</h2><p>${bi("onbHiSub")}</p>`;
   else if(st===1) body=`<img src="assets/art/scene-read.webp" alt="" class="onb-art sm"><h2>${T("onbLang")}</h2><div class="onb-opts">${LANGS.map(l=>`<button class="opt set-opt${l.k===langKey()?" right":""}" data-act="onblang" data-k="${l.k}" data-nosc><b>${l.label}</b></button>`).join("")}</div>`;
   else if(st===2) body=`<img src="assets/art/scene-study.webp" alt="" class="onb-art sm"><h2>${T("onbLevel")}</h2><p class="sm-t">${T("onbLevelSub")}</p><div class="onb-opts">${LEVELS.map(l=>`<button class="opt set-opt${l.k===LEVEL?" right":""}" data-act="onblvl" data-k="${l.k}"><b>${l.k==="IELTS"?"IELTS 7–8":l.k}</b><span class="optm">${T("lv"+l.k)}</span></button>`).join("")}</div>`;
   else if(st===3) body=onbRegHtml();
   else body=`<img src="assets/art/scene-party.webp" alt="" class="onb-art xs"><h2>${T("onbHow")}</h2><ol class="onb-steps"><li><b>📰</b><span>${T("onbHow1")}</span></li><li><b>✅</b><span>${T("onbHow2")}</span></li><li><b>🧠</b><span>${T("onbHow3")}</span></li><li><b>⚔️</b><span>${T("onbHow4f")}</span></li></ol>${statsAskHtml(false,true)}`;
-  const nav=st===0?`<button class="btn" data-act="onbnext">${STR.zh.onbNext} · ${STR.en.onbNext}</button>`:st<N-1?`<button class="btn" data-act="onbnext">${T("onbNext")}</button>`:`<button class="btn" data-act="onbstart">${T("onbStart")}</button><button class="btn ghost" data-act="onblvt">🧭 ${T("onbLvt")}</button><button class="btn ghost" data-act="onblook">${T("onbLook")}</button>`;
-  el.innerHTML=`<div class="onb-card">${st>0?`<button class="onb-back" data-act="onbback" aria-label="back">‹</button>`:""}<button class="onb-skip" data-act="onbskip">${st===0?`${STR.zh.onbSkip} · ${STR.en.onbSkip}`:T("onbSkip")}</button>${body}${dots}<div class="onb-nav">${nav}</div></div>`;
+  const nav=st===0?`<button class="btn" data-act="onbnext">${b2("onbNext")}</button>`:st<N-1?`<button class="btn" data-act="onbnext">${T("onbNext")}</button>`:`<button class="btn" data-act="onbstart">${T("onbStart")}</button><button class="btn ghost" data-act="onblvt">🧭 ${T("onbLvt")}</button><button class="btn ghost" data-act="onblook">${T("onbLook")}</button>`;
+  el.innerHTML=`<div class="onb-card">${st>0?`<button class="onb-back" data-act="onbback" aria-label="back">‹</button>`:""}<button class="onb-skip" data-act="onbskip">${st===0?b2("onbSkip"):T("onbSkip")}</button>${body}${dots}<div class="onb-nav">${nav}</div></div>`;
   scApply&&scApply();
 }
 /* new players: a speech bubble under the gear says that signing in lives in Settings (hidden once signed in or closed) */
