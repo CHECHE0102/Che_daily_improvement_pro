@@ -1,44 +1,93 @@
 {
  "id": "L022",
- "title": "說話不要太直接",
+ "lang": "en",
+ "title": {
+  "en": "Don't be too direct",
+  "zh": "說話不要太直接",
+  "es": "No seas demasiado directo",
+  "ja": "直接すぎない言い方",
+  "ko": "너무 직설적이지 않게 말하기",
+  "hi": "बहुत सीधे-सीधे मत बोलिए",
+  "pt": "Não seja direto demais"
+ },
  "subtitle": "I'd say・It might be worth・To be fair",
  "level": "B2–C1",
  "kind": "phrase",
  "date": "2026-11-03",
  "teacher": "declan",
  "voices": {
-  "T": "zh-TW-YunJheNeural",
-  "TE": "en-GB-RyanNeural",
+  "T": "en-US-BrianMultilingualNeural",
+  "TE": "en-US-BrianMultilingualNeural",
   "A": "en-IE-EmilyNeural",
   "B": "en-IE-ConnorNeural"
  },
  "prosody": {
   "T": [
-   "-4%",
-   "-14Hz"
+   "+0%",
+   "+0Hz"
   ],
   "TE": [
-   "-8%",
-   "-4Hz"
+   "+0%",
+   "+0Hz"
+  ],
+  "A": [
+   "-4%",
+   "+2Hz"
+  ],
+  "B": [
+   "-4%",
+   "+4Hz"
   ]
  },
  "slides": [
   {
    "type": "hook",
    "big": [
-    "英文說話",
-    "太直接",
-    "會得罪人嗎？"
+    {
+     "en": "In English, is being",
+     "zh": "英文說話",
+     "es": "En inglés, ser",
+     "ja": "英語で",
+     "ko": "영어로",
+     "hi": "अंग्रेज़ी में",
+     "pt": "Em inglês, ser"
+    },
+    "too direct",
+    {
+     "en": "rude?",
+     "zh": "會得罪人嗎？",
+     "es": "¿es de mala educación?",
+     "ja": "失礼になる？",
+     "ko": "무례할까요?",
+     "hi": "बुरा लगता है?",
+     "pt": "é falta de educação?"
+    }
    ],
    "emoji": "🎩",
    "lines": [
     {
      "v": "T",
-     "say": "英文說得太直接，有時候會讓人不舒服。"
+     "say": "If your English is too direct, it can sometimes upset people.",
+     "tr": {
+      "zh": "英文說得太直接，有時候會讓人不舒服。",
+      "es": "Si tu inglés es muy directo, a veces molesta.",
+      "ja": "英語が直接すぎると、相手を不快にさせることも。",
+      "ko": "영어가 너무 직설적이면 상대가 불편할 수 있어요.",
+      "hi": "अगर आपकी अंग्रेज़ी बहुत सीधी हो, तो लोगों को बुरा लग सकता है।",
+      "pt": "Se seu inglês for direto demais, pode incomodar."
+     }
     },
     {
      "v": "T",
-     "say": "今天學三個讓你說話更圓融的表達。"
+     "say": "Let's learn three ways to sound softer and more polite.",
+     "tr": {
+      "zh": "今天學三個讓你說話更圓融的表達。",
+      "es": "Aprendamos tres formas de sonar más suave.",
+      "ja": "柔らかく聞こえる表現を3つ学ぼう。",
+      "ko": "더 부드럽게 들리는 표현 세 가지를 배워요.",
+      "hi": "नरम और विनम्र लगने के तीन तरीके सीखते हैं।",
+      "pt": "Vamos aprender três jeitos de soar mais suave."
+     }
     }
    ]
   },
@@ -46,27 +95,65 @@
    "type": "phrase",
    "num": "1",
    "phrase": "I'd say…",
-   "meaning": "我覺得大概…",
+   "meaning": {
+    "en": "I think it's probably…",
+    "zh": "我覺得大概…",
+    "es": "yo diría que…",
+    "ja": "たぶん…だと思う",
+    "ko": "아마 …일 것 같아요",
+    "hi": "मेरे ख्याल से…",
+    "pt": "eu diria que…"
+   },
    "img": "scene-study",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第一個，I'd say，讓你的意見聽起來不那麼武斷。"
+     "say": "Number one: I'd say. It makes your opinion sound less strong.",
+     "tr": {
+      "zh": "第一個：I'd say，讓你的意見聽起來不那麼武斷。",
+      "es": "Número uno: I'd say. Hace que tu opinión suene menos tajante.",
+      "ja": "1つ目は I'd say。意見を言い切らずに柔らかくする。",
+      "ko": "첫 번째는 I'd say. 의견을 덜 단정적으로 들리게 해요.",
+      "hi": "पहला: I'd say. इससे आपकी राय कम सख़्त लगती है।",
+      "pt": "Número um: I'd say. Deixa sua opinião menos taxativa."
+     }
     },
     {
      "v": "A",
      "say": "How long will the repair take?",
-     "zh": "修理要多久？"
+     "tr": {
+      "zh": "修理要多久？",
+      "es": "¿Cuánto tardará la reparación?",
+      "ja": "修理はどのくらいかかりますか？",
+      "ko": "수리 얼마나 걸려요?",
+      "hi": "मरम्मत में कितना समय लगेगा?",
+      "pt": "Quanto tempo leva o conserto?"
+     }
     },
     {
      "v": "B",
      "say": "I'd say about two hours.",
-     "zh": "我覺得大概兩個小時。"
+     "tr": {
+      "zh": "我覺得大概兩個小時。",
+      "es": "Yo diría que unas dos horas.",
+      "ja": "たぶん2時間くらいかな。",
+      "ko": "한 두 시간쯤 걸릴 것 같아요.",
+      "hi": "मेरे ख्याल से लगभग दो घंटे।",
+      "pt": "Eu diria umas duas horas."
+     }
     },
     {
      "v": "T",
-     "say": "比直接說 two hours，更有彈性。"
+     "say": "It's more flexible than just saying two hours.",
+     "tr": {
+      "zh": "比直接說 two hours，更有彈性。",
+      "es": "Es más flexible que decir solo two hours.",
+      "ja": "ただ two hours と言うより柔軟。",
+      "ko": "그냥 two hours라고 하는 것보다 여유가 있어요.",
+      "hi": "सिर्फ़ two hours कहने से ज़्यादा लचीला है।",
+      "pt": "É mais flexível do que só dizer two hours."
+     }
     }
    ]
   },
@@ -74,27 +161,65 @@
    "type": "phrase",
    "num": "2",
    "phrase": "It might be worth…",
-   "meaning": "或許值得…",
+   "meaning": {
+    "en": "maybe it's a good idea to…",
+    "zh": "或許值得…",
+    "es": "quizá valga la pena…",
+    "ja": "…してみる価値があるかも",
+    "ko": "…해 보는 게 좋겠어요",
+    "hi": "शायद … करना अच्छा रहेगा",
+    "pt": "talvez valha a pena…"
+   },
    "img": "scene-bell",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第二個，It might be worth，用來委婉地給建議。"
+     "say": "Number two: it might be worth. Use it to give advice gently.",
+     "tr": {
+      "zh": "第二個：It might be worth，用來委婉地給建議。",
+      "es": "Número dos: it might be worth. Para dar consejos con suavidad.",
+      "ja": "2つ目は It might be worth。やんわりアドバイスするときに。",
+      "ko": "두 번째는 It might be worth. 부드럽게 조언할 때 써요.",
+      "hi": "दूसरा: it might be worth. नरमी से सलाह देने के लिए।",
+      "pt": "Número dois: it might be worth. Para dar conselho com jeito."
+     }
     },
     {
      "v": "A",
      "say": "The customer is still unhappy.",
-     "zh": "客人還是不滿意。"
+     "tr": {
+      "zh": "客人還是不滿意。",
+      "es": "El cliente sigue descontento.",
+      "ja": "お客さん、まだ不満そう。",
+      "ko": "손님이 아직 불만이에요.",
+      "hi": "ग्राहक अब भी नाखुश है।",
+      "pt": "O cliente continua insatisfeito."
+     }
     },
     {
      "v": "B",
      "say": "It might be worth offering a discount.",
-     "zh": "或許可以給個折扣。"
+     "tr": {
+      "zh": "或許可以給個折扣。",
+      "es": "Quizá valga la pena ofrecerle un descuento.",
+      "ja": "割引を提案してみてもいいかも。",
+      "ko": "할인을 해 주는 게 좋겠어요.",
+      "hi": "शायद डिस्काउंट देना अच्छा रहेगा।",
+      "pt": "Talvez valha a pena oferecer um desconto."
+     }
     },
     {
      "v": "T",
-     "say": "後面接動詞 ing，聽起來不像在命令別人。"
+     "say": "Put a verb with -ing after it. It doesn't sound like an order.",
+     "tr": {
+      "zh": "後面接動詞 ing，聽起來不像在命令別人。",
+      "es": "Después va un verbo con -ing. No suena a orden.",
+      "ja": "後ろは動詞の -ing。命令っぽく聞こえない。",
+      "ko": "뒤에 동사 -ing를 붙여요. 명령처럼 안 들려요.",
+      "hi": "इसके बाद -ing वाली क्रिया आती है। हुक्म जैसा नहीं लगता।",
+      "pt": "Depois vem um verbo com -ing. Não soa como ordem."
+     }
     }
    ]
   },
@@ -102,64 +227,173 @@
    "type": "phrase",
    "num": "3",
    "phrase": "To be fair…",
-   "meaning": "說句公道話",
+   "meaning": {
+    "en": "to be honest and fair",
+    "zh": "說句公道話",
+    "es": "para ser justos",
+    "ja": "公平に言えば",
+    "ko": "공정하게 말하면",
+    "hi": "सच कहें तो",
+    "pt": "para ser justo"
+   },
    "img": "scene-rest",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第三個，To be fair，愛爾蘭人超愛用，表示說句公道話。"
+     "say": "Number three: to be fair. Irish people love it. It means let's be fair.",
+     "tr": {
+      "zh": "第三個：To be fair，愛爾蘭人超愛用，表示說句公道話。",
+      "es": "Número tres: to be fair. A los irlandeses les encanta. Significa seamos justos.",
+      "ja": "3つ目は To be fair。アイルランド人の大好きな「公平に言えば」。",
+      "ko": "세 번째는 To be fair. 아일랜드 사람들이 정말 좋아해요. '공정하게 말하면'.",
+      "hi": "तीसरा: to be fair. आयरिश लोगों को बहुत पसंद। मतलब सच कहें तो।",
+      "pt": "Número três: to be fair. Os irlandeses adoram. Quer dizer sejamos justos."
+     }
     },
     {
      "v": "A",
      "say": "The new guy is so slow.",
-     "zh": "新來的那個好慢。"
+     "tr": {
+      "zh": "新來的那個好慢。",
+      "es": "El nuevo es lentísimo.",
+      "ja": "新人、すごく遅いね。",
+      "ko": "새로 온 사람 너무 느려.",
+      "hi": "नया लड़का बहुत धीमा है।",
+      "pt": "O novato é muito lento."
+     }
     },
     {
      "v": "B",
      "say": "To be fair, it's only his second day.",
-     "zh": "說句公道話，他才第二天上班。"
+     "tr": {
+      "zh": "說句公道話，他才第二天上班。",
+      "es": "Para ser justos, es solo su segundo día.",
+      "ja": "公平に言えば、まだ2日目だよ。",
+      "ko": "공정하게 말하면, 이제 이틀째야.",
+      "hi": "सच कहें तो, यह उसका दूसरा ही दिन है।",
+      "pt": "Para ser justo, é só o segundo dia dele."
+     }
     },
     {
      "v": "T",
-     "say": "用來幫別人說話，或補充另一個角度。"
+     "say": "Use it to defend someone, or to add another point of view.",
+     "tr": {
+      "zh": "用來幫別人說話，或補充另一個角度。",
+      "es": "Úsalo para defender a alguien o dar otro punto de vista.",
+      "ja": "誰かをかばったり、別の見方を足したりするときに。",
+      "ko": "누군가를 편들거나 다른 관점을 더할 때 써요.",
+      "hi": "किसी का बचाव करने या दूसरा नज़रिया देने के लिए।",
+      "pt": "Use para defender alguém ou dar outro ponto de vista."
+     }
     }
    ]
   },
   {
    "type": "quiz",
    "q": "It might be worth calling them.",
-   "ask": "同事這樣說，語氣是？",
+   "ask": {
+    "en": "How does your coworker sound?",
+    "zh": "同事這樣說，語氣是？",
+    "es": "¿Cómo suena tu compañera?",
+    "ja": "同僚の口調は？",
+    "ko": "동료의 말투는 어떨까요?",
+    "hi": "आपकी साथी का लहजा कैसा है?",
+    "pt": "Como sua colega soa?"
+   },
    "opts": [
-    "命令你打電話",
-    "委婉建議你打",
-    "說不用打"
+    {
+     "en": "Ordering you to call",
+     "zh": "命令你打電話",
+     "es": "Te ordena llamar",
+     "ja": "電話しろと命令",
+     "ko": "전화하라고 명령",
+     "hi": "आपको फ़ोन करने का हुक्म",
+     "pt": "Mandando você ligar"
+    },
+    {
+     "en": "Gently suggesting you call",
+     "zh": "委婉建議你打",
+     "es": "Te sugiere llamar con suavidad",
+     "ja": "やんわり電話を勧めている",
+     "ko": "부드럽게 전화를 권함",
+     "hi": "नरमी से फ़ोन करने की सलाह",
+     "pt": "Sugerindo com jeito que ligue"
+    },
+    {
+     "en": "Saying don't call",
+     "zh": "說不用打",
+     "es": "Dice que no llames",
+     "ja": "電話しなくていい",
+     "ko": "전화하지 말라",
+     "hi": "कह रही है फ़ोन मत करो",
+     "pt": "Dizendo para não ligar"
+    }
    ],
    "ans": 1,
    "lines": [
     {
      "v": "T",
-     "say": "小測驗！同事跟你說："
+     "say": "Quiz time! Your coworker says:",
+     "tr": {
+      "zh": "小測驗！同事跟你說：",
+      "es": "¡Hora del quiz! Tu compañera dice:",
+      "ja": "クイズ！同僚がこう言いました：",
+      "ko": "퀴즈! 동료가 이렇게 말해요:",
+      "hi": "क्विज़! आपकी साथी कहती है:",
+      "pt": "Hora do quiz! Sua colega diz:"
+     }
     },
     {
      "v": "A",
      "say": "It might be worth calling them.",
-     "zh": "？？？"
+     "tr": {
+      "zh": "？？？",
+      "es": "???",
+      "ja": "???",
+      "ko": "???",
+      "hi": "???",
+      "pt": "???"
+     }
     },
     {
      "v": "T",
-     "say": "語氣是什麼？A、B、還是 C？"
+     "say": "How does she sound? A, B, or C?",
+     "tr": {
+      "zh": "語氣是什麼？A、B 還是 C？",
+      "es": "¿Cómo suena? ¿A, B o C?",
+      "ja": "どんな口調？A、B、それとも C？",
+      "ko": "말투가 어떨까요? A, B, C?",
+      "hi": "लहजा कैसा है? A, B या C?",
+      "pt": "Como ela soa? A, B ou C?"
+     }
     },
     {
      "v": "T",
      "say": "",
-     "cap": "倒數⋯⋯",
+     "cap": {
+      "en": "Counting down…",
+      "zh": "倒數⋯⋯",
+      "es": "Cuenta atrás…",
+      "ja": "カウントダウン…",
+      "ko": "카운트다운…",
+      "hi": "उलटी गिनती…",
+      "pt": "Contagem regressiva…"
+     },
      "pause": 3,
      "countdown": true
     },
     {
      "v": "T",
-     "say": "答案是 B！It might be worth，是委婉的建議。",
+     "say": "It's B! It might be worth is a gentle suggestion.",
+     "tr": {
+      "zh": "答案是 B！It might be worth，是委婉的建議。",
+      "es": "¡Es la B! It might be worth es una sugerencia suave.",
+      "ja": "答えは B！It might be worth はやんわりした提案。",
+      "ko": "정답은 B! It might be worth는 부드러운 제안이에요.",
+      "hi": "जवाब है B! It might be worth एक नरम सलाह है।",
+      "pt": "É a B! It might be worth é uma sugestão gentil."
+     },
      "reveal": true
     }
    ]
@@ -170,25 +404,65 @@
    "items": [
     [
      "I'd say…",
-     "我覺得大概"
+     {
+      "en": "I think probably",
+      "zh": "我覺得大概",
+      "es": "yo diría",
+      "ja": "たぶん",
+      "ko": "아마",
+      "hi": "मेरे ख्याल से",
+      "pt": "eu diria"
+     }
     ],
     [
      "It might be worth…",
-     "或許值得"
+     {
+      "en": "maybe a good idea",
+      "zh": "或許值得",
+      "es": "quizá valga la pena",
+      "ja": "やる価値あり",
+      "ko": "해 보면 좋겠다",
+      "hi": "शायद अच्छा रहेगा",
+      "pt": "talvez valha a pena"
+     }
     ],
     [
      "To be fair…",
-     "說句公道話"
+     {
+      "en": "to be fair",
+      "zh": "說句公道話",
+      "es": "para ser justos",
+      "ja": "公平に言えば",
+      "ko": "공정하게 말하면",
+      "hi": "सच कहें तो",
+      "pt": "para ser justo"
+     }
     ]
    ],
    "lines": [
     {
      "v": "T",
-     "say": "今天學會了三個讓說話更圓融的表達！"
+     "say": "Today we learned three ways to sound softer!",
+     "tr": {
+      "zh": "今天學會了三個讓說話更圓融的表達！",
+      "es": "¡Hoy aprendimos tres formas de sonar más suave!",
+      "ja": "今日は柔らかく話す表現を3つ覚えたね！",
+      "ko": "오늘은 부드럽게 말하는 표현 세 가지를 배웠어요!",
+      "hi": "आज हमने नरमी से बोलने के तीन तरीके सीखे!",
+      "pt": "Hoje aprendemos três jeitos de soar mais suave!"
+     }
     },
     {
      "v": "T",
-     "say": "打開 BinBin，每天用一則新聞練英文。我們下次見！",
+     "say": "Practise with one news story a day in BinBin. See you next time!",
+     "tr": {
+      "zh": "打開 BinBin，每天用一則新聞練英文。下次見！",
+      "es": "Practica con una noticia al día en BinBin. ¡Hasta la próxima!",
+      "ja": "BinBin で毎日ニュース1本で練習しよう。またね！",
+      "ko": "BinBin에서 매일 뉴스 한 편으로 연습해요. 다음에 또 만나요!",
+      "hi": "BinBin में रोज़ एक खबर से अभ्यास करें। फिर मिलेंगे!",
+      "pt": "Pratique com uma notícia por dia no BinBin. Até a próxima!"
+     },
      "end": true
     }
    ]

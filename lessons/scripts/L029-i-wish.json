@@ -1,171 +1,453 @@
 {
  "id": "L029",
- "title": "I wish I had… 願望與遺憾",
+ "lang": "en",
+ "title": {
+  "en": "I wish I had… (wishes and regrets)",
+  "zh": "I wish I had… 願望與遺憾",
+  "es": "I wish I had… (deseos y arrepentimientos)",
+  "ja": "I wish I had…（願望と後悔）",
+  "ko": "I wish I had… (바람과 후회)",
+  "hi": "I wish I had… (इच्छा और पछतावा)",
+  "pt": "I wish I had… (desejos e arrependimentos)"
+ },
  "subtitle": "wish + 過去式・had p.p.・would",
  "level": "B2–C1",
  "kind": "grammar",
  "date": "2026-11-14",
  "teacher": "declan",
  "voices": {
-  "T": "zh-TW-YunJheNeural",
-  "TE": "en-GB-RyanNeural",
+  "T": "en-US-BrianMultilingualNeural",
+  "TE": "en-US-BrianMultilingualNeural",
   "A": "en-IE-EmilyNeural",
   "B": "en-IE-ConnorNeural"
  },
  "prosody": {
   "T": [
-   "-4%",
-   "-14Hz"
+   "+0%",
+   "+0Hz"
   ],
   "TE": [
-   "-8%",
-   "-4Hz"
+   "+0%",
+   "+0Hz"
+  ],
+  "A": [
+   "-4%",
+   "+2Hz"
+  ],
+  "B": [
+   "-4%",
+   "+4Hz"
   ]
  },
  "slides": [
   {
    "type": "hook",
    "big": [
-    "真希望我…",
+    {
+     "en": "If only I…",
+     "zh": "真希望我…",
+     "es": "Ojalá yo…",
+     "ja": "…だったらなあ",
+     "ko": "…라면 좋을 텐데",
+     "hi": "काश मैं…",
+     "pt": "Quem me dera…"
+    },
     "I wish",
-    "I had…"
+    {
+     "en": "I had…",
+     "zh": "I had…（我有…）",
+     "es": "I had… (yo tuviera…)",
+     "ja": "I had…（…があれば）",
+     "ko": "I had… (내가 …있다면)",
+     "hi": "I had… (मेरे पास… होता)",
+     "pt": "I had… (eu tivesse…)"
+    }
    ],
    "emoji": "🌠",
    "lines": [
     {
      "v": "T",
-     "say": "真希望我有更多時間！英文要怎麼說？"
+     "say": "I wish I had more time! How do you say that in English?",
+     "tr": {
+      "zh": "真希望我有更多時間！英文要怎麼說？",
+      "es": "¡Ojalá tuviera más tiempo! ¿Cómo se dice en inglés?",
+      "ja": "もっと時間があったらなあ！英語でどう言う？",
+      "ko": "시간이 더 있으면 좋겠어요! 영어로 어떻게 말할까요?",
+      "hi": "काश मेरे पास और समय होता! अंग्रेज़ी में कैसे कहें?",
+      "pt": "Quem me dera ter mais tempo! Como se diz em inglês?"
+     }
     },
     {
      "v": "T",
-     "say": "今天學 I wish 的三種用法。"
+     "say": "Today, three ways to use I wish.",
+     "tr": {
+      "zh": "今天學 I wish 的三種用法。",
+      "es": "Hoy, tres formas de usar I wish.",
+      "ja": "今日は I wish の使い方を3つ。",
+      "ko": "오늘은 I wish의 세 가지 쓰임.",
+      "hi": "आज I wish के तीन इस्तेमाल।",
+      "pt": "Hoje, três jeitos de usar I wish."
+     }
     }
    ]
   },
   {
    "type": "grammar",
    "img": "scene-study",
-   "kicker": "文法 1",
-   "head": "wish + 過去式",
+   "kicker": {
+    "en": "Grammar 1",
+    "zh": "文法 1",
+    "es": "Gramática 1",
+    "ja": "文法 1",
+    "ko": "문법 1",
+    "hi": "व्याकरण 1",
+    "pt": "Gramática 1"
+   },
+   "head": "wish + past",
    "points": [
-    "希望現在不一樣",
-    "I wish I lived closer."
+    {
+     "en": "wanting now to be different",
+     "zh": "希望現在不一樣",
+     "es": "querer que el presente sea distinto",
+     "ja": "今が違えばいいのに",
+     "ko": "지금이 달랐으면",
+     "hi": "काश अभी अलग होता",
+     "pt": "querer que o agora seja diferente"
+    },
+    {
+     "en": "I wish I lived closer.",
+     "zh": "I wish I lived closer. ＝ 真希望我住近一點。",
+     "es": "I wish I lived closer. = Ojalá viviera más cerca.",
+     "ja": "I wish I lived closer. ＝ もっと近くに住んでたらなあ。",
+     "ko": "I wish I lived closer. = 더 가까이 살면 좋겠어.",
+     "hi": "I wish I lived closer. = काश मैं पास रहता।",
+     "pt": "I wish I lived closer. = Queria morar mais perto."
+    }
    ],
    "lines": [
     {
      "v": "T",
-     "say": "第一個，希望現在不一樣，wish 後面用過去式。"
+     "say": "Number one: to wish now was different, use the past tense after wish.",
+     "tr": {
+      "zh": "第一個：希望現在不一樣，wish 後面用過去式。",
+      "es": "Número uno: para desear que el presente sea distinto, usa pasado después de wish.",
+      "ja": "1つ目：今が違えばと思うなら、wish の後は過去形。",
+      "ko": "첫째: 지금이 달랐으면 할 때, wish 뒤에 과거형.",
+      "hi": "पहला: अभी कुछ अलग चाहिए, तो wish के बाद past tense.",
+      "pt": "Número um: para desejar que o agora seja diferente, use o passado depois de wish."
+     }
     },
     {
      "v": "A",
      "say": "It takes me an hour to get to work.",
-     "zh": "我上班要花一個小時。"
+     "tr": {
+      "zh": "我上班要花一個小時。",
+      "es": "Tardo una hora en llegar al trabajo.",
+      "ja": "通勤に1時間かかるんだ。",
+      "ko": "출근하는 데 한 시간 걸려.",
+      "hi": "मुझे ऑफ़िस पहुँचने में एक घंटा लगता है।",
+      "pt": "Levo uma hora para chegar ao trabalho."
+     }
     },
     {
      "v": "B",
      "say": "I wish I lived closer to the office.",
-     "zh": "真希望我住得離公司近一點。"
+     "tr": {
+      "zh": "真希望我住得離公司近一點。",
+      "es": "Ojalá viviera más cerca de la oficina.",
+      "ja": "会社の近くに住んでたらなあ。",
+      "ko": "회사 가까이 살면 좋겠어.",
+      "hi": "काश मैं ऑफ़िस के पास रहता।",
+      "pt": "Queria morar mais perto do escritório."
+     }
     },
     {
      "v": "T",
-     "say": "事實是現在住很遠，所以用過去式 lived。"
+     "say": "The truth is you live far away now, so use the past tense, lived.",
+     "tr": {
+      "zh": "事實是現在住很遠，所以用過去式 lived。",
+      "es": "En realidad vives lejos, así que usa el pasado: lived.",
+      "ja": "実際は今遠くに住んでいるから、過去形 lived。",
+      "ko": "사실은 지금 멀리 사니까 과거형 lived.",
+      "hi": "असल में आप अभी दूर रहते हैं, इसलिए past tense: lived.",
+      "pt": "Na verdade você mora longe, então use o passado: lived."
+     }
     }
    ]
   },
   {
    "type": "grammar",
    "img": "scene-rest",
-   "kicker": "文法 2",
+   "kicker": {
+    "en": "Grammar 2",
+    "zh": "文法 2",
+    "es": "Gramática 2",
+    "ja": "文法 2",
+    "ko": "문법 2",
+    "hi": "व्याकरण 2",
+    "pt": "Gramática 2"
+   },
    "head": "wish + had p.p.",
    "points": [
-    "後悔過去的事",
-    "I wish I had gone with you."
+    {
+     "en": "regretting the past",
+     "zh": "後悔過去的事",
+     "es": "arrepentirse del pasado",
+     "ja": "過去の後悔",
+     "ko": "과거 후회",
+     "hi": "अतीत का पछतावा",
+     "pt": "arrepender-se do passado"
+    },
+    {
+     "en": "I wish I had gone with you.",
+     "zh": "I wish I had gone with you. ＝ 真希望我有跟你去。",
+     "es": "I wish I had gone with you. = Ojalá hubiera ido contigo.",
+     "ja": "I wish I had gone with you. ＝ 一緒に行けばよかった。",
+     "ko": "I wish I had gone with you. = 너랑 같이 갈걸.",
+     "hi": "I wish I had gone with you. = काश मैं तुम्हारे साथ गया होता।",
+     "pt": "I wish I had gone with you. = Queria ter ido com você."
+    }
    ],
    "lines": [
     {
      "v": "T",
-     "say": "第二個，後悔過去的事，wish 後面用 had 加過去分詞。"
+     "say": "Number two: to regret the past, use had plus the past participle after wish.",
+     "tr": {
+      "zh": "第二個：後悔過去的事，wish 後面用 had 加過去分詞。",
+      "es": "Número dos: para lamentar el pasado, usa had más el participio después de wish.",
+      "ja": "2つ目：過去を後悔するなら、wish の後は had ＋過去分詞。",
+      "ko": "둘째: 과거를 후회할 때, wish 뒤에 had + 과거분사.",
+      "hi": "दूसरा: अतीत पर पछतावा हो, तो wish के बाद had + past participle.",
+      "pt": "Número dois: para lamentar o passado, use had + particípio depois de wish."
+     }
     },
     {
      "v": "A",
      "say": "The concert was amazing last night!",
-     "zh": "昨晚的演唱會超棒的！"
+     "tr": {
+      "zh": "昨晚的演唱會超棒的！",
+      "es": "¡El concierto de anoche fue increíble!",
+      "ja": "昨日のライブ、最高だった！",
+      "ko": "어젯밤 콘서트 진짜 좋았어!",
+      "hi": "कल रात का कॉन्सर्ट कमाल था!",
+      "pt": "O show de ontem à noite foi incrível!"
+     }
     },
     {
      "v": "B",
      "say": "I wish I had gone with you.",
-     "zh": "真希望我有跟你去。"
+     "tr": {
+      "zh": "真希望我有跟你去。",
+      "es": "Ojalá hubiera ido contigo.",
+      "ja": "一緒に行けばよかった。",
+      "ko": "너랑 같이 갈걸.",
+      "hi": "काश मैं तुम्हारे साथ गया होता।",
+      "pt": "Queria ter ido com você."
+     }
     },
     {
      "v": "T",
-     "say": "事實是沒去，現在後悔了。"
+     "say": "The truth is you didn't go, and now you regret it.",
+     "tr": {
+      "zh": "事實是沒去，現在後悔了。",
+      "es": "En realidad no fuiste, y ahora te arrepientes.",
+      "ja": "実際は行かなくて、今後悔している。",
+      "ko": "사실은 안 가서 지금 후회하는 거예요.",
+      "hi": "असल में आप नहीं गए, और अब पछता रहे हैं।",
+      "pt": "Na verdade você não foi, e agora se arrepende."
+     }
     }
    ]
   },
   {
    "type": "grammar",
    "img": "scene-win",
-   "kicker": "文法 3",
+   "kicker": {
+    "en": "Grammar 3",
+    "zh": "文法 3",
+    "es": "Gramática 3",
+    "ja": "文法 3",
+    "ko": "문법 3",
+    "hi": "व्याकरण 3",
+    "pt": "Gramática 3"
+   },
    "head": "wish + would",
    "points": [
-    "希望別人改變",
-    "I wish he would clean up."
+    {
+     "en": "wanting someone else to change",
+     "zh": "希望別人改變",
+     "es": "querer que otro cambie",
+     "ja": "他人に変わってほしい",
+     "ko": "남이 바뀌었으면",
+     "hi": "चाहना कि कोई और बदले",
+     "pt": "querer que outra pessoa mude"
+    },
+    {
+     "en": "I wish he would clean up.",
+     "zh": "I wish he would clean up. ＝ 真希望他會收拾。",
+     "es": "I wish he would clean up. = Ojalá recogiera.",
+     "ja": "I wish he would clean up. ＝ 片付けてくれたらなあ。",
+     "ko": "I wish he would clean up. = 그가 좀 치웠으면.",
+     "hi": "I wish he would clean up. = काश वह सफ़ाई करता।",
+     "pt": "I wish he would clean up. = Queria que ele arrumasse."
+    }
    ],
    "lines": [
     {
      "v": "T",
-     "say": "第三個，希望別人改掉某個習慣，用 wish 加 would。"
+     "say": "Number three: to wish someone would change a habit, use wish plus would.",
+     "tr": {
+      "zh": "第三個：希望別人改掉某個習慣，用 wish 加 would。",
+      "es": "Número tres: para desear que alguien cambie un hábito, usa wish más would.",
+      "ja": "3つ目：誰かの習慣を変えてほしいなら wish ＋ would。",
+      "ko": "셋째: 누군가 습관을 바꿨으면 할 때 wish + would.",
+      "hi": "तीसरा: चाहते हैं कि कोई आदत बदले, तो wish + would.",
+      "pt": "Número três: para desejar que alguém mude um hábito, use wish + would."
+     }
     },
     {
      "v": "A",
      "say": "My flatmate never washes his dishes.",
-     "zh": "我室友從來不洗碗。"
+     "tr": {
+      "zh": "我室友從來不洗碗。",
+      "es": "Mi compañero de piso nunca friega sus platos.",
+      "ja": "ルームメイトが全然お皿を洗わないの。",
+      "ko": "내 룸메이트는 설거지를 절대 안 해.",
+      "hi": "मेरा फ़्लैटमेट कभी अपने बर्तन नहीं धोता।",
+      "pt": "Meu colega de casa nunca lava a louça."
+     }
     },
     {
      "v": "B",
      "say": "I wish he would clean up after himself.",
-     "zh": "真希望他會自己收拾。"
+     "tr": {
+      "zh": "真希望他會自己收拾。",
+      "es": "Ojalá recogiera lo que ensucia.",
+      "ja": "自分で片付けてくれたらなあ。",
+      "ko": "자기가 어지른 건 좀 치웠으면.",
+      "hi": "काश वह अपना फैलाया खुद समेटता।",
+      "pt": "Queria que ele arrumasse a própria bagunça."
+     }
     },
     {
      "v": "T",
-     "say": "帶點抱怨的語氣，很常用在室友身上！"
+     "say": "It sounds a bit like a complaint. Very common with flatmates!",
+     "tr": {
+      "zh": "帶點抱怨的語氣，很常用在室友身上！",
+      "es": "Suena un poco a queja. ¡Muy común con compañeros de piso!",
+      "ja": "ちょっと文句っぽい言い方。ルームメイトによく使う！",
+      "ko": "약간 불평하는 느낌. 룸메이트한테 많이 써요!",
+      "hi": "थोड़ा शिकायत जैसा लगता है। फ़्लैटमेट्स के साथ बहुत आम!",
+      "pt": "Soa meio como reclamação. Muito comum com colegas de casa!"
+     }
     }
    ]
   },
   {
    "type": "quiz",
    "q": "I wish I ___ to the party yesterday.",
-   "ask": "要填什麼？",
+   "ask": {
+    "en": "What goes in the blank?",
+    "zh": "要填什麼？",
+    "es": "¿Qué va en el hueco?",
+    "ja": "空欄に入るのは？",
+    "ko": "빈칸에 뭐가 들어갈까요?",
+    "hi": "खाली जगह में क्या आएगा?",
+    "pt": "O que vai no espaço?"
+   },
    "opts": [
-    "went",
-    "had gone",
-    "would go"
+    {
+     "en": "went",
+     "zh": "went",
+     "es": "went",
+     "ja": "went",
+     "ko": "went",
+     "hi": "went",
+     "pt": "went"
+    },
+    {
+     "en": "had gone",
+     "zh": "had gone",
+     "es": "had gone",
+     "ja": "had gone",
+     "ko": "had gone",
+     "hi": "had gone",
+     "pt": "had gone"
+    },
+    {
+     "en": "would go",
+     "zh": "would go",
+     "es": "would go",
+     "ja": "would go",
+     "ko": "would go",
+     "hi": "would go",
+     "pt": "would go"
+    }
    ],
    "ans": 1,
    "lines": [
     {
      "v": "T",
-     "say": "小測驗！想說：真希望我昨天有去派對。"
+     "say": "Quiz time! You want to say: I wish I'd gone to the party yesterday.",
+     "tr": {
+      "zh": "小測驗！想說：真希望我昨天有去派對。",
+      "es": "¡Hora del quiz! Quieres decir: ojalá hubiera ido a la fiesta ayer.",
+      "ja": "クイズ！「昨日パーティーに行けばよかった」と言いたい。",
+      "ko": "퀴즈! '어제 파티에 갈걸'이라고 하고 싶어요.",
+      "hi": "क्विज़! आप कहना चाहते हैं: काश मैं कल पार्टी में गया होता।",
+      "pt": "Hora do quiz! Você quer dizer: queria ter ido à festa ontem."
+     }
     },
     {
      "v": "A",
      "say": "I wish I blank to the party yesterday.",
-     "zh": "？？？"
+     "tr": {
+      "zh": "？？？",
+      "es": "???",
+      "ja": "???",
+      "ko": "???",
+      "hi": "???",
+      "pt": "???"
+     }
     },
     {
      "v": "T",
-     "say": "空格要填什麼？A、B、還是 C？"
+     "say": "What goes in the blank? A, B, or C?",
+     "tr": {
+      "zh": "空格要填什麼？A、B 還是 C？",
+      "es": "¿Qué va en el hueco? ¿A, B o C?",
+      "ja": "空欄に入るのは？A、B、それとも C？",
+      "ko": "빈칸에 뭐가 들어갈까요? A, B, C?",
+      "hi": "खाली जगह में क्या आएगा? A, B या C?",
+      "pt": "O que vai no espaço? A, B ou C?"
+     }
     },
     {
      "v": "T",
      "say": "",
-     "cap": "倒數⋯⋯",
+     "cap": {
+      "en": "Counting down…",
+      "zh": "倒數⋯⋯",
+      "es": "Cuenta atrás…",
+      "ja": "カウントダウン…",
+      "ko": "카운트다운…",
+      "hi": "उलटी गिनती…",
+      "pt": "Contagem regressiva…"
+     },
      "pause": 3,
      "countdown": true
     },
     {
      "v": "T",
-     "say": "答案是 B！後悔過去的事，用 had gone。",
+     "say": "It's B! To regret the past, use had gone.",
+     "tr": {
+      "zh": "答案是 B！後悔過去的事，用 had gone。",
+      "es": "¡Es la B! Para lamentar el pasado: had gone.",
+      "ja": "答えは B！過去の後悔は had gone。",
+      "ko": "정답은 B! 과거 후회는 had gone.",
+      "hi": "जवाब है B! अतीत के पछतावे के लिए had gone.",
+      "pt": "É a B! Para lamentar o passado: had gone."
+     },
      "reveal": true
     }
    ]
@@ -176,25 +458,65 @@
    "items": [
     [
      "I wish I lived…",
-     "希望現在不同"
+     {
+      "en": "wanting now to be different",
+      "zh": "希望現在不同",
+      "es": "querer otro presente",
+      "ja": "今が違えば",
+      "ko": "지금이 달랐으면",
+      "hi": "काश अभी अलग होता",
+      "pt": "querer outro presente"
+     }
     ],
     [
      "I wish I had gone",
-     "後悔過去"
+     {
+      "en": "regretting the past",
+      "zh": "後悔過去",
+      "es": "arrepentirse del pasado",
+      "ja": "過去の後悔",
+      "ko": "과거 후회",
+      "hi": "अतीत का पछतावा",
+      "pt": "arrepender-se do passado"
+     }
     ],
     [
      "I wish he would…",
-     "希望別人改變"
+     {
+      "en": "wanting someone to change",
+      "zh": "希望別人改變",
+      "es": "querer que otro cambie",
+      "ja": "他人に変わってほしい",
+      "ko": "남이 바뀌었으면",
+      "hi": "कोई और बदले",
+      "pt": "querer que alguém mude"
+     }
     ]
    ],
    "lines": [
     {
      "v": "T",
-     "say": "今天學會了 I wish 的三種用法！"
+     "say": "Today we learned three ways to use I wish!",
+     "tr": {
+      "zh": "今天學會了 I wish 的三種用法！",
+      "es": "¡Hoy aprendimos tres formas de usar I wish!",
+      "ja": "今日は I wish の使い方を3つ覚えたね！",
+      "ko": "오늘은 I wish의 세 가지 쓰임을 배웠어요!",
+      "hi": "आज हमने I wish के तीन इस्तेमाल सीखे!",
+      "pt": "Hoje aprendemos três jeitos de usar I wish!"
+     }
     },
     {
      "v": "T",
-     "say": "打開 BinBin，每天用一則新聞練英文。我們下次見！",
+     "say": "Practise with one news story a day in BinBin. See you next time!",
+     "tr": {
+      "zh": "打開 BinBin，每天用一則新聞練英文。下次見！",
+      "es": "Practica con una noticia al día en BinBin. ¡Hasta la próxima!",
+      "ja": "BinBin で毎日ニュース1本で練習しよう。またね！",
+      "ko": "BinBin에서 매일 뉴스 한 편으로 연습해요. 다음에 또 만나요!",
+      "hi": "BinBin में रोज़ एक खबर से अभ्यास करें। फिर मिलेंगे!",
+      "pt": "Pratique com uma notícia por dia no BinBin. Até a próxima!"
+     },
      "end": true
     }
    ]

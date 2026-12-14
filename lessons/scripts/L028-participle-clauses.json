@@ -1,171 +1,453 @@
 {
  "id": "L028",
- "title": "Having finished… 分詞構句",
+ "lang": "en",
+ "title": {
+  "en": "Having finished… (participle clauses)",
+  "zh": "Having finished… 分詞構句",
+  "es": "Having finished… (oraciones de participio)",
+  "ja": "Having finished…（分詞構文）",
+  "ko": "Having finished… (분사구문)",
+  "hi": "Having finished… (participle clauses)",
+  "pt": "Having finished… (orações com particípio)"
+ },
  "subtitle": "V-ing・Having p.p.・Not knowing",
  "level": "B2–C1",
  "kind": "grammar",
  "date": "2026-11-14",
  "teacher": "declan",
  "voices": {
-  "T": "zh-TW-YunJheNeural",
-  "TE": "en-GB-RyanNeural",
+  "T": "en-US-BrianMultilingualNeural",
+  "TE": "en-US-BrianMultilingualNeural",
   "A": "en-IE-EmilyNeural",
   "B": "en-IE-ConnorNeural"
  },
  "prosody": {
   "T": [
-   "-4%",
-   "-14Hz"
+   "+0%",
+   "+0Hz"
   ],
   "TE": [
-   "-8%",
-   "-4Hz"
+   "+0%",
+   "+0Hz"
+  ],
+  "A": [
+   "-4%",
+   "+2Hz"
+  ],
+  "B": [
+   "-4%",
+   "+4Hz"
   ]
  },
  "slides": [
   {
    "type": "hook",
    "big": [
-    "一句講兩件事",
+    {
+     "en": "Two ideas, one sentence",
+     "zh": "一句講兩件事",
+     "es": "Dos ideas, una frase",
+     "ja": "1文で2つのこと",
+     "ko": "한 문장에 두 가지",
+     "hi": "एक वाक्य में दो बातें",
+     "pt": "Duas ideias, uma frase"
+    },
     "Having",
-    "finished…"
+    {
+     "en": "finished…",
+     "zh": "finished…（做完…）",
+     "es": "finished… (terminado…)",
+     "ja": "finished…（終えて…）",
+     "ko": "finished… (끝내고…)",
+     "hi": "finished… (खत्म करके…)",
+     "pt": "finished… (terminado…)"
+    }
    ],
    "emoji": "✂️",
    "lines": [
     {
      "v": "T",
-     "say": "新聞常看到 Having finished 開頭的句子，是什麼意思？"
+     "say": "In the news, you often see sentences starting with Having finished. What does that mean?",
+     "tr": {
+      "zh": "新聞常看到 Having finished 開頭的句子，是什麼意思？",
+      "es": "En las noticias ves frases que empiezan con Having finished. ¿Qué significa?",
+      "ja": "ニュースで Having finished で始まる文をよく見る。どういう意味？",
+      "ko": "뉴스에서 Having finished로 시작하는 문장을 자주 봐요. 무슨 뜻일까요?",
+      "hi": "खबरों में अक्सर Having finished से शुरू होने वाले वाक्य दिखते हैं। मतलब क्या है?",
+      "pt": "Nas notícias você vê frases começando com Having finished. O que significa?"
+     }
     },
     {
      "v": "T",
-     "say": "今天學分詞構句，讓句子更精簡。"
+     "say": "Today, participle clauses. They make your sentences shorter.",
+     "tr": {
+      "zh": "今天學分詞構句，讓句子更精簡。",
+      "es": "Hoy, oraciones de participio. Hacen tus frases más cortas.",
+      "ja": "今日は分詞構文。文がもっと短くなるよ。",
+      "ko": "오늘은 분사구문. 문장이 더 짧아져요.",
+      "hi": "आज participle clauses. इनसे वाक्य छोटे हो जाते हैं।",
+      "pt": "Hoje, orações com particípio. Elas deixam as frases mais curtas."
+     }
     }
    ]
   },
   {
    "type": "grammar",
    "img": "scene-study",
-   "kicker": "文法 1",
-   "head": "V-ing, 主要子句",
+   "kicker": {
+    "en": "Grammar 1",
+    "zh": "文法 1",
+    "es": "Gramática 1",
+    "ja": "文法 1",
+    "ko": "문법 1",
+    "hi": "व्याकरण 1",
+    "pt": "Gramática 1"
+   },
+   "head": "V-ing, main clause",
    "points": [
-    "原因・同時發生",
-    "Feeling tired, I went home."
+    {
+     "en": "a reason, or at the same time",
+     "zh": "原因・同時發生",
+     "es": "una razón, o al mismo tiempo",
+     "ja": "理由・同時に起きること",
+     "ko": "이유, 또는 동시에",
+     "hi": "कारण, या एक साथ",
+     "pt": "um motivo, ou ao mesmo tempo"
+    },
+    {
+     "en": "Feeling tired, I went home.",
+     "zh": "Feeling tired, I went home. ＝ 覺得累，我就回家了。",
+     "es": "Feeling tired, I went home. = Como estaba cansado, me fui a casa.",
+     "ja": "Feeling tired, I went home. ＝ 疲れたので帰った。",
+     "ko": "Feeling tired, I went home. = 피곤해서 집에 갔어.",
+     "hi": "Feeling tired, I went home. = थका हुआ था, तो घर चला गया।",
+     "pt": "Feeling tired, I went home. = Cansado, fui para casa."
+    }
    ],
    "lines": [
     {
      "v": "T",
-     "say": "第一個，兩件事主詞一樣，前面可以改成 ing。"
+     "say": "Number one: when both parts have the same subject, the first part can become an ing form.",
+     "tr": {
+      "zh": "第一個：兩件事主詞一樣，前面可以改成 ing。",
+      "es": "Número uno: si las dos partes tienen el mismo sujeto, la primera puede ir en ing.",
+      "ja": "1つ目：主語が同じなら、前半を ing 形にできる。",
+      "ko": "첫째: 두 부분의 주어가 같으면 앞부분을 ing로 바꿀 수 있어요.",
+      "hi": "पहला: जब दोनों हिस्सों का कर्ता एक हो, तो पहला हिस्सा ing बन सकता है।",
+      "pt": "Número um: se as duas partes têm o mesmo sujeito, a primeira pode virar ing."
+     }
     },
     {
      "v": "A",
      "say": "Why did you leave the party early?",
-     "zh": "你為什麼提早離開派對？"
+     "tr": {
+      "zh": "你為什麼提早離開派對？",
+      "es": "¿Por qué te fuiste pronto de la fiesta?",
+      "ja": "なんでパーティーを早く帰ったの？",
+      "ko": "왜 파티에서 일찍 갔어?",
+      "hi": "तुम पार्टी से जल्दी क्यों चले गए?",
+      "pt": "Por que você saiu cedo da festa?"
+     }
     },
     {
      "v": "B",
      "say": "Feeling tired, I just went home.",
-     "zh": "因為覺得累，我就回家了。"
+     "tr": {
+      "zh": "因為覺得累，我就回家了。",
+      "es": "Como estaba cansado, me fui a casa.",
+      "ja": "疲れてたから、そのまま帰ったんだ。",
+      "ko": "피곤해서 그냥 집에 갔어.",
+      "hi": "थका हुआ था, तो बस घर चला गया।",
+      "pt": "Cansado, fui para casa."
+     }
     },
     {
      "v": "T",
-     "say": "Feeling tired，就是 Because I felt tired。"
+     "say": "Feeling tired means because I felt tired.",
+     "tr": {
+      "zh": "Feeling tired，就是 Because I felt tired。",
+      "es": "Feeling tired significa because I felt tired.",
+      "ja": "Feeling tired は Because I felt tired と同じ。",
+      "ko": "Feeling tired는 Because I felt tired라는 뜻이에요.",
+      "hi": "Feeling tired का मतलब है because I felt tired.",
+      "pt": "Feeling tired quer dizer because I felt tired."
+     }
     }
    ]
   },
   {
    "type": "grammar",
    "img": "scene-rest",
-   "kicker": "文法 2",
+   "kicker": {
+    "en": "Grammar 2",
+    "zh": "文法 2",
+    "es": "Gramática 2",
+    "ja": "文法 2",
+    "ko": "문법 2",
+    "hi": "व्याकरण 2",
+    "pt": "Gramática 2"
+   },
    "head": "Having + p.p.",
    "points": [
-    "先做完一件事",
-    "Having finished work, I went out."
+    {
+     "en": "one thing finished first",
+     "zh": "先做完一件事",
+     "es": "una cosa terminó antes",
+     "ja": "先に1つ終わった",
+     "ko": "한 가지를 먼저 끝냄",
+     "hi": "एक काम पहले पूरा हुआ",
+     "pt": "uma coisa terminou antes"
+    },
+    {
+     "en": "Having finished work, I went out.",
+     "zh": "Having finished work, I went out. ＝ 下班後我就出門了。",
+     "es": "Having finished work, I went out. = Después de terminar el trabajo, salí.",
+     "ja": "Having finished work, I went out. ＝ 仕事を終えて出かけた。",
+     "ko": "Having finished work, I went out. = 일을 끝내고 나갔어.",
+     "hi": "Having finished work, I went out. = काम खत्म करके मैं बाहर गया।",
+     "pt": "Having finished work, I went out. = Depois de terminar o trabalho, saí."
+    }
    ],
    "lines": [
     {
      "v": "T",
-     "say": "第二個，強調先做完一件事，用 Having 加過去分詞。"
+     "say": "Number two: to show one thing finished first, use having plus the past participle.",
+     "tr": {
+      "zh": "第二個：強調先做完一件事，用 Having 加過去分詞。",
+      "es": "Número dos: para decir que algo terminó antes, usa having más el participio.",
+      "ja": "2つ目：先に終わったことを示すなら having ＋過去分詞。",
+      "ko": "둘째: 한 가지가 먼저 끝났다면 having + 과거분사.",
+      "hi": "दूसरा: कोई काम पहले पूरा हुआ, तो having + past participle.",
+      "pt": "Número dois: para mostrar que algo terminou antes, use having + particípio."
+     }
     },
     {
      "v": "A",
      "say": "Did you see the match last night?",
-     "zh": "你昨晚有看比賽嗎？"
+     "tr": {
+      "zh": "你昨晚有看比賽嗎？",
+      "es": "¿Viste el partido anoche?",
+      "ja": "昨日の試合、見た？",
+      "ko": "어젯밤 경기 봤어?",
+      "hi": "कल रात मैच देखा?",
+      "pt": "Você viu o jogo ontem à noite?"
+     }
     },
     {
      "v": "B",
      "say": "Having finished work late, I missed it.",
-     "zh": "因為工作太晚結束，我錯過了。"
+     "tr": {
+      "zh": "因為工作太晚結束，我錯過了。",
+      "es": "Como terminé tarde de trabajar, me lo perdí.",
+      "ja": "仕事が遅く終わったから、見逃した。",
+      "ko": "일이 늦게 끝나서 못 봤어.",
+      "hi": "काम देर से खत्म हुआ, तो छूट गया।",
+      "pt": "Como terminei tarde o trabalho, perdi."
+     }
     },
     {
      "v": "T",
-     "say": "Having finished，表示這件事先完成了。"
+     "say": "Having finished shows this happened first.",
+     "tr": {
+      "zh": "Having finished，表示這件事先完成了。",
+      "es": "Having finished muestra que esto pasó primero.",
+      "ja": "Having finished は、それが先に終わったことを表す。",
+      "ko": "Having finished는 이게 먼저 일어났다는 뜻이에요.",
+      "hi": "Having finished दिखाता है कि यह पहले हुआ।",
+      "pt": "Having finished mostra que isso aconteceu primeiro."
+     }
     }
    ]
   },
   {
    "type": "grammar",
    "img": "scene-win",
-   "kicker": "文法 3",
+   "kicker": {
+    "en": "Grammar 3",
+    "zh": "文法 3",
+    "es": "Gramática 3",
+    "ja": "文法 3",
+    "ko": "문법 3",
+    "hi": "व्याकरण 3",
+    "pt": "Gramática 3"
+   },
    "head": "Not + V-ing",
    "points": [
-    "否定放最前面",
-    "Not knowing the area, I got lost."
+    {
+     "en": "not goes at the very front",
+     "zh": "否定放最前面",
+     "es": "el not va al principio",
+     "ja": "否定は一番前",
+     "ko": "not은 맨 앞에",
+     "hi": "not सबसे आगे",
+     "pt": "o not vai na frente"
+    },
+    {
+     "en": "Not knowing the area, I got lost.",
+     "zh": "Not knowing the area, I got lost. ＝ 不熟這一帶，我迷路了。",
+     "es": "Not knowing the area, I got lost. = Como no conocía la zona, me perdí.",
+     "ja": "Not knowing the area, I got lost. ＝ 土地勘がなくて迷った。",
+     "ko": "Not knowing the area, I got lost. = 동네를 몰라서 길을 잃었어.",
+     "hi": "Not knowing the area, I got lost. = इलाका पता नहीं था, तो रास्ता भूल गया।",
+     "pt": "Not knowing the area, I got lost. = Sem conhecer a área, me perdi."
+    }
    ],
    "lines": [
     {
      "v": "T",
-     "say": "第三個，否定的分詞構句，Not 要放最前面。"
+     "say": "Number three: for a negative clause, put not at the very front.",
+     "tr": {
+      "zh": "第三個：否定的分詞構句，Not 要放最前面。",
+      "es": "Número tres: en negativo, pon not al principio.",
+      "ja": "3つ目：否定のときは not を一番前に。",
+      "ko": "셋째: 부정일 때는 not을 맨 앞에 둬요.",
+      "hi": "तीसरा: नकारात्मक में not सबसे आगे रखें।",
+      "pt": "Número três: na negativa, coloque not bem na frente."
+     }
     },
     {
      "v": "A",
      "say": "How was your first day in Cork?",
-     "zh": "你在 Cork 第一天如何？"
+     "tr": {
+      "zh": "你在 Cork 第一天如何？",
+      "es": "¿Qué tal tu primer día en Cork?",
+      "ja": "Cork での初日はどうだった？",
+      "ko": "Cork에서 첫날 어땠어?",
+      "hi": "Cork में पहला दिन कैसा रहा?",
+      "pt": "Como foi seu primeiro dia em Cork?"
+     }
     },
     {
      "v": "B",
      "say": "Not knowing the area, I got lost twice.",
-     "zh": "因為不熟這一帶，我迷路兩次。"
+     "tr": {
+      "zh": "因為不熟這一帶，我迷路兩次。",
+      "es": "Como no conocía la zona, me perdí dos veces.",
+      "ja": "土地勘がなくて、2回迷った。",
+      "ko": "동네를 몰라서 두 번 길을 잃었어.",
+      "hi": "इलाका पता नहीं था, दो बार रास्ता भूल गया।",
+      "pt": "Sem conhecer a área, me perdi duas vezes."
+     }
     },
     {
      "v": "T",
-     "say": "不是 Knowing not，是 Not knowing。"
+     "say": "Say not knowing, never knowing not.",
+     "tr": {
+      "zh": "不是 Knowing not，是 Not knowing。",
+      "es": "Di not knowing, nunca knowing not.",
+      "ja": "Knowing not じゃなくて Not knowing。",
+      "ko": "Knowing not이 아니라 Not knowing.",
+      "hi": "Knowing not नहीं, Not knowing.",
+      "pt": "Diga not knowing, nunca knowing not."
+     }
     }
    ]
   },
   {
    "type": "quiz",
    "q": "___ the email, she called her boss.",
-   "ask": "要填什麼？",
+   "ask": {
+    "en": "What goes in the blank?",
+    "zh": "要填什麼？",
+    "es": "¿Qué va en el hueco?",
+    "ja": "空欄に入るのは？",
+    "ko": "빈칸에 뭐가 들어갈까요?",
+    "hi": "खाली जगह में क्या आएगा?",
+    "pt": "O que vai no espaço?"
+   },
    "opts": [
-    "Having read",
-    "Have read",
-    "Had reading"
+    {
+     "en": "Having read",
+     "zh": "Having read",
+     "es": "Having read",
+     "ja": "Having read",
+     "ko": "Having read",
+     "hi": "Having read",
+     "pt": "Having read"
+    },
+    {
+     "en": "Have read",
+     "zh": "Have read",
+     "es": "Have read",
+     "ja": "Have read",
+     "ko": "Have read",
+     "hi": "Have read",
+     "pt": "Have read"
+    },
+    {
+     "en": "Had reading",
+     "zh": "Had reading",
+     "es": "Had reading",
+     "ja": "Had reading",
+     "ko": "Had reading",
+     "hi": "Had reading",
+     "pt": "Had reading"
+    }
    ],
    "ans": 0,
    "lines": [
     {
      "v": "T",
-     "say": "小測驗！想說：讀完信之後，她打給老闆。"
+     "say": "Quiz time! You want to say: after reading the email, she called her boss.",
+     "tr": {
+      "zh": "小測驗！想說：讀完信之後，她打給老闆。",
+      "es": "¡Hora del quiz! Quieres decir: después de leer el email, llamó a su jefe.",
+      "ja": "クイズ！「メールを読んでから上司に電話した」と言いたい。",
+      "ko": "퀴즈! '이메일을 읽고 나서 상사에게 전화했다'라고 하고 싶어요.",
+      "hi": "क्विज़! आप कहना चाहते हैं: ईमेल पढ़ने के बाद उसने बॉस को फ़ोन किया।",
+      "pt": "Hora do quiz! Você quer dizer: depois de ler o email, ela ligou para o chefe."
+     }
     },
     {
      "v": "A",
      "say": "Blank the email, she called her boss.",
-     "zh": "？？？"
+     "tr": {
+      "zh": "？？？",
+      "es": "???",
+      "ja": "???",
+      "ko": "???",
+      "hi": "???",
+      "pt": "???"
+     }
     },
     {
      "v": "T",
-     "say": "空格要填什麼？A、B、還是 C？"
+     "say": "What goes in the blank? A, B, or C?",
+     "tr": {
+      "zh": "空格要填什麼？A、B 還是 C？",
+      "es": "¿Qué va en el hueco? ¿A, B o C?",
+      "ja": "空欄に入るのは？A、B、それとも C？",
+      "ko": "빈칸에 뭐가 들어갈까요? A, B, C?",
+      "hi": "खाली जगह में क्या आएगा? A, B या C?",
+      "pt": "O que vai no espaço? A, B ou C?"
+     }
     },
     {
      "v": "T",
      "say": "",
-     "cap": "倒數⋯⋯",
+     "cap": {
+      "en": "Counting down…",
+      "zh": "倒數⋯⋯",
+      "es": "Cuenta atrás…",
+      "ja": "カウントダウン…",
+      "ko": "카운트다운…",
+      "hi": "उलटी गिनती…",
+      "pt": "Contagem regressiva…"
+     },
      "pause": 3,
      "countdown": true
     },
     {
      "v": "T",
-     "say": "答案是 A！先讀完信，用 Having read。",
+     "say": "It's A! She read it first, so it's having read.",
+     "tr": {
+      "zh": "答案是 A！先讀完信，用 Having read。",
+      "es": "¡Es la A! Lo leyó primero, así que having read.",
+      "ja": "答えは A！先に読んだから Having read。",
+      "ko": "정답은 A! 먼저 읽었으니까 Having read.",
+      "hi": "जवाब है A! पहले पढ़ा, इसलिए having read.",
+      "pt": "É a A! Ela leu primeiro, então having read."
+     },
      "reveal": true
     }
    ]
@@ -176,25 +458,65 @@
    "items": [
     [
      "Feeling tired,…",
-     "因為・同時"
+     {
+      "en": "because / at the same time",
+      "zh": "因為・同時",
+      "es": "porque / a la vez",
+      "ja": "理由・同時",
+      "ko": "이유 / 동시에",
+      "hi": "क्योंकि / एक साथ",
+      "pt": "porque / ao mesmo tempo"
+     }
     ],
     [
      "Having finished,…",
-     "先做完…"
+     {
+      "en": "after finishing…",
+      "zh": "先做完…",
+      "es": "después de terminar…",
+      "ja": "…を終えて",
+      "ko": "…을 끝내고",
+      "hi": "… खत्म करके",
+      "pt": "depois de terminar…"
+     }
     ],
     [
      "Not knowing,…",
-     "因為不…"
+     {
+      "en": "because I didn't…",
+      "zh": "因為不…",
+      "es": "como no…",
+      "ja": "…しなかったので",
+      "ko": "…하지 않아서",
+      "hi": "क्योंकि नहीं…",
+      "pt": "como não…"
+     }
     ]
    ],
    "lines": [
     {
      "v": "T",
-     "say": "今天學會了分詞構句！"
+     "say": "Today we learned participle clauses!",
+     "tr": {
+      "zh": "今天學會了分詞構句！",
+      "es": "¡Hoy aprendimos las oraciones de participio!",
+      "ja": "今日は分詞構文を覚えたね！",
+      "ko": "오늘은 분사구문을 배웠어요!",
+      "hi": "आज हमने participle clauses सीखे!",
+      "pt": "Hoje aprendemos as orações com particípio!"
+     }
     },
     {
      "v": "T",
-     "say": "打開 BinBin，每天用一則新聞練英文。我們下次見！",
+     "say": "Practise with one news story a day in BinBin. See you next time!",
+     "tr": {
+      "zh": "打開 BinBin，每天用一則新聞練英文。下次見！",
+      "es": "Practica con una noticia al día en BinBin. ¡Hasta la próxima!",
+      "ja": "BinBin で毎日ニュース1本で練習しよう。またね！",
+      "ko": "BinBin에서 매일 뉴스 한 편으로 연습해요. 다음에 또 만나요!",
+      "hi": "BinBin में रोज़ एक खबर से अभ्यास करें। फिर मिलेंगे!",
+      "pt": "Pratique com uma notícia por dia no BinBin. Até a próxima!"
+     },
      "end": true
     }
    ]

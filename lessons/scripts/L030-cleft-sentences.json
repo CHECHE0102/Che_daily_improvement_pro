@@ -1,171 +1,453 @@
 {
  "id": "L030",
- "title": "What I need is… 強調句",
+ "lang": "en",
+ "title": {
+  "en": "What I need is… (cleft sentences)",
+  "zh": "What I need is… 強調句",
+  "es": "What I need is… (oraciones enfáticas)",
+  "ja": "What I need is…（強調構文）",
+  "ko": "What I need is… (강조 구문)",
+  "hi": "What I need is… (ज़ोर देने वाले वाक्य)",
+  "pt": "What I need is… (frases de ênfase)"
+ },
  "subtitle": "What…is・It was…who・The thing is",
  "level": "B2–C1",
  "kind": "grammar",
  "date": "2026-11-14",
  "teacher": "declan",
  "voices": {
-  "T": "zh-TW-YunJheNeural",
-  "TE": "en-GB-RyanNeural",
+  "T": "en-US-BrianMultilingualNeural",
+  "TE": "en-US-BrianMultilingualNeural",
   "A": "en-IE-EmilyNeural",
   "B": "en-IE-ConnorNeural"
  },
  "prosody": {
   "T": [
-   "-4%",
-   "-14Hz"
+   "+0%",
+   "+0Hz"
   ],
   "TE": [
-   "-8%",
-   "-4Hz"
+   "+0%",
+   "+0Hz"
+  ],
+  "A": [
+   "-4%",
+   "+2Hz"
+  ],
+  "B": [
+   "-4%",
+   "+4Hz"
   ]
  },
  "slides": [
   {
    "type": "hook",
    "big": [
-    "想強調重點？",
+    {
+     "en": "Want to stress the point?",
+     "zh": "想強調重點？",
+     "es": "¿Quieres destacar lo importante?",
+     "ja": "要点を強調したい？",
+     "ko": "요점을 강조하고 싶어요?",
+     "hi": "ज़रूरी बात पर ज़ोर देना है?",
+     "pt": "Quer destacar o principal?"
+    },
     "What I need",
-    "is…"
+    {
+     "en": "is…",
+     "zh": "is…（是…）",
+     "es": "is… (es…)",
+     "ja": "is…（は…だ）",
+     "ko": "is… (…이다)",
+     "hi": "is… (है…)",
+     "pt": "is… (é…)"
+    }
    ],
    "emoji": "🎯",
    "lines": [
     {
      "v": "T",
-     "say": "想強調重點，英文不是只能加 really。"
+     "say": "To stress a point in English, you don't only have to add really.",
+     "tr": {
+      "zh": "想強調重點，英文不是只能加 really。",
+      "es": "Para destacar algo en inglés, no solo puedes añadir really.",
+      "ja": "英語で強調するのは really だけじゃない。",
+      "ko": "영어로 강조할 때 really만 있는 게 아니에요.",
+      "hi": "अंग्रेज़ी में ज़ोर देने के लिए सिर्फ़ really नहीं है।",
+      "pt": "Para dar ênfase em inglês, não precisa só usar really."
+     }
     },
     {
      "v": "T",
-     "say": "今天學三種強調句，說話更有力。"
+     "say": "Today, three cleft sentences to sound stronger.",
+     "tr": {
+      "zh": "今天學三種強調句，說話更有力。",
+      "es": "Hoy, tres oraciones enfáticas para sonar con más fuerza.",
+      "ja": "今日は強調構文を3つ。もっと力強く話せる。",
+      "ko": "오늘은 강조 구문 세 가지로 더 힘 있게 말해요.",
+      "hi": "आज तीन ज़ोरदार वाक्य, ताकि बात दमदार लगे।",
+      "pt": "Hoje, três frases de ênfase para falar com mais força."
+     }
     }
    ]
   },
   {
    "type": "grammar",
    "img": "scene-study",
-   "kicker": "文法 1",
+   "kicker": {
+    "en": "Grammar 1",
+    "zh": "文法 1",
+    "es": "Gramática 1",
+    "ja": "文法 1",
+    "ko": "문법 1",
+    "hi": "व्याकरण 1",
+    "pt": "Gramática 1"
+   },
    "head": "What… is…",
    "points": [
-    "把重點放到最後",
-    "What I need is a cup of tea."
+    {
+     "en": "put the key part at the end",
+     "zh": "把重點放到最後",
+     "es": "lo importante, al final",
+     "ja": "要点を最後に",
+     "ko": "핵심을 끝에",
+     "hi": "ज़रूरी बात अंत में",
+     "pt": "o principal no final"
+    },
+    {
+     "en": "What I need is a cup of tea.",
+     "zh": "What I need is a cup of tea. ＝ 我需要的是一杯茶。",
+     "es": "What I need is a cup of tea. = Lo que necesito es un té.",
+     "ja": "What I need is a cup of tea. ＝ 欲しいのは紅茶一杯。",
+     "ko": "What I need is a cup of tea. = 내가 필요한 건 차 한 잔이야.",
+     "hi": "What I need is a cup of tea. = मुझे जो चाहिए वह है एक कप चाय।",
+     "pt": "What I need is a cup of tea. = O que eu preciso é de um chá."
+    }
    ],
    "lines": [
     {
      "v": "T",
-     "say": "第一個，用 What 開頭，把最想講的放到最後。"
+     "say": "Number one: start with what, and put what matters most at the end.",
+     "tr": {
+      "zh": "第一個：用 What 開頭，把最想講的放到最後。",
+      "es": "Número uno: empieza con what y deja lo más importante para el final.",
+      "ja": "1つ目：What で始めて、一番言いたいことを最後に。",
+      "ko": "첫째: What으로 시작하고 제일 중요한 걸 끝에.",
+      "hi": "पहला: what से शुरू करें, और सबसे ज़रूरी बात अंत में।",
+      "pt": "Número um: comece com what e deixe o mais importante no final."
+     }
     },
     {
      "v": "A",
      "say": "You've been working all day.",
-     "zh": "你工作一整天了。"
+     "tr": {
+      "zh": "你工作一整天了。",
+      "es": "Llevas todo el día trabajando.",
+      "ja": "一日中働いてるね。",
+      "ko": "하루 종일 일했네.",
+      "hi": "तुम पूरा दिन काम कर रहे हो।",
+      "pt": "Você trabalhou o dia todo."
+     }
     },
     {
      "v": "B",
      "say": "I know. What I need is a cup of tea.",
-     "zh": "我知道。我現在需要的是一杯茶。"
+     "tr": {
+      "zh": "我知道。我現在需要的是一杯茶。",
+      "es": "Ya. Lo que necesito es un té.",
+      "ja": "だよね。今欲しいのは紅茶一杯。",
+      "ko": "그러게. 지금 필요한 건 차 한 잔이야.",
+      "hi": "हाँ। मुझे जो चाहिए वह है एक कप चाय।",
+      "pt": "Pois é. O que eu preciso é de um chá."
+     }
     },
     {
      "v": "T",
-     "say": "比 I need a cup of tea 更有強調的感覺。"
+     "say": "It sounds stronger than just I need a cup of tea.",
+     "tr": {
+      "zh": "比 I need a cup of tea 更有強調的感覺。",
+      "es": "Suena más fuerte que solo I need a cup of tea.",
+      "ja": "I need a cup of tea より強調されて聞こえる。",
+      "ko": "I need a cup of tea보다 더 강조돼요.",
+      "hi": "यह सिर्फ़ I need a cup of tea से ज़्यादा ज़ोरदार है।",
+      "pt": "Soa mais forte que só I need a cup of tea."
+     }
     }
    ]
   },
   {
    "type": "grammar",
    "img": "scene-rest",
-   "kicker": "文法 2",
+   "kicker": {
+    "en": "Grammar 2",
+    "zh": "文法 2",
+    "es": "Gramática 2",
+    "ja": "文法 2",
+    "ko": "문법 2",
+    "hi": "व्याकरण 2",
+    "pt": "Gramática 2"
+   },
    "head": "It was… who / that…",
    "points": [
-    "強調是誰、是什麼",
-    "It was Sarah who found them."
+    {
+     "en": "stress who, or what",
+     "zh": "強調是誰、是什麼",
+     "es": "destacar quién o qué",
+     "ja": "誰か・何かを強調",
+     "ko": "누구, 무엇을 강조",
+     "hi": "कौन या क्या, उस पर ज़ोर",
+     "pt": "destacar quem ou o quê"
+    },
+    {
+     "en": "It was Sarah who found them.",
+     "zh": "It was Sarah who found them. ＝ 是 Sarah 找到的。",
+     "es": "It was Sarah who found them. = Fue Sarah quien las encontró.",
+     "ja": "It was Sarah who found them. ＝ 見つけたのは Sarah だよ。",
+     "ko": "It was Sarah who found them. = 찾은 건 Sarah야.",
+     "hi": "It was Sarah who found them. = उन्हें Sarah ने ढूँढा था।",
+     "pt": "It was Sarah who found them. = Foi a Sarah que achou."
+    }
    ],
    "lines": [
     {
      "v": "T",
-     "say": "第二個，強調是誰做的，用 It was 加 who 或 that。"
+     "say": "Number two: to stress who did it, use it was, plus who or that.",
+     "tr": {
+      "zh": "第二個：強調是誰做的，用 It was 加 who 或 that。",
+      "es": "Número dos: para destacar quién lo hizo, usa it was más who o that.",
+      "ja": "2つ目：誰がやったかを強調するなら It was ＋ who か that。",
+      "ko": "둘째: 누가 했는지 강조할 때 It was + who 또는 that.",
+      "hi": "दूसरा: किसने किया, उस पर ज़ोर के लिए it was + who या that.",
+      "pt": "Número dois: para destacar quem fez, use it was + who ou that."
+     }
     },
     {
      "v": "A",
      "say": "Thanks for finding my keys!",
-     "zh": "謝謝你找到我的鑰匙！"
+     "tr": {
+      "zh": "謝謝你找到我的鑰匙！",
+      "es": "¡Gracias por encontrar mis llaves!",
+      "ja": "鍵を見つけてくれてありがとう！",
+      "ko": "내 열쇠 찾아줘서 고마워!",
+      "hi": "मेरी चाबियाँ ढूँढने के लिए धन्यवाद!",
+      "pt": "Obrigado por achar minhas chaves!"
+     }
     },
     {
      "v": "B",
      "say": "Actually, it was Sarah who found them.",
-     "zh": "其實是 Sarah 找到的。"
+     "tr": {
+      "zh": "其實是 Sarah 找到的。",
+      "es": "En realidad, fue Sarah quien las encontró.",
+      "ja": "実は、見つけたのは Sarah なんだ。",
+      "ko": "사실 찾은 건 Sarah야.",
+      "hi": "असल में, उन्हें Sarah ने ढूँढा था।",
+      "pt": "Na verdade, foi a Sarah que achou."
+     }
     },
     {
      "v": "T",
-     "say": "重點是 Sarah，不是別人。"
+     "say": "The focus is Sarah, not anyone else.",
+     "tr": {
+      "zh": "重點是 Sarah，不是別人。",
+      "es": "Lo importante es Sarah, no otra persona.",
+      "ja": "ポイントは Sarah、他の人じゃない。",
+      "ko": "핵심은 Sarah, 다른 사람이 아니에요.",
+      "hi": "ज़ोर Sarah पर है, किसी और पर नहीं।",
+      "pt": "O foco é a Sarah, não outra pessoa."
+     }
     }
    ]
   },
   {
    "type": "grammar",
    "img": "scene-win",
-   "kicker": "文法 3",
+   "kicker": {
+    "en": "Grammar 3",
+    "zh": "文法 3",
+    "es": "Gramática 3",
+    "ja": "文法 3",
+    "ko": "문법 3",
+    "hi": "व्याकरण 3",
+    "pt": "Gramática 3"
+   },
    "head": "The thing is…",
    "points": [
-    "說出真正的問題",
-    "The thing is, I'm off that day."
+    {
+     "en": "say the real problem",
+     "zh": "說出真正的問題",
+     "es": "decir el problema real",
+     "ja": "本当の問題を言う",
+     "ko": "진짜 문제를 말하기",
+     "hi": "असली समस्या बताना",
+     "pt": "dizer o problema real"
+    },
+    {
+     "en": "The thing is, I'm off that day.",
+     "zh": "The thing is, I'm off that day. ＝ 問題是，我那天休假。",
+     "es": "The thing is, I'm off that day. = Lo que pasa es que ese día libro.",
+     "ja": "The thing is, I'm off that day. ＝ 実はその日休みなんだ。",
+     "ko": "The thing is, I'm off that day. = 문제는 그날 내가 쉬는 날이야.",
+     "hi": "The thing is, I'm off that day. = बात यह है कि उस दिन मेरी छुट्टी है।",
+     "pt": "The thing is, I'm off that day. = O problema é que estou de folga nesse dia."
+    }
    ],
    "lines": [
     {
      "v": "T",
-     "say": "第三個，要說出真正的問題，愛爾蘭人超愛用 The thing is。"
+     "say": "Number three: to say the real problem, Irish people love the thing is.",
+     "tr": {
+      "zh": "第三個：要說出真正的問題，愛爾蘭人超愛用 The thing is。",
+      "es": "Número tres: para decir el problema real, a los irlandeses les encanta the thing is.",
+      "ja": "3つ目：本当の問題を言うとき、アイルランド人は The thing is が大好き。",
+      "ko": "셋째: 진짜 문제를 말할 때 아일랜드 사람들은 The thing is를 정말 좋아해요.",
+      "hi": "तीसरा: असली समस्या बताने के लिए आयरिश लोगों को the thing is बहुत पसंद है।",
+      "pt": "Número três: para dizer o problema real, os irlandeses adoram the thing is."
+     }
     },
     {
      "v": "A",
      "say": "Can you come to the meeting on Friday?",
-     "zh": "你星期五可以來開會嗎？"
+     "tr": {
+      "zh": "你星期五可以來開會嗎？",
+      "es": "¿Puedes venir a la reunión del viernes?",
+      "ja": "金曜の会議、来られる？",
+      "ko": "금요일 회의에 올 수 있어?",
+      "hi": "क्या तुम शुक्रवार की मीटिंग में आ सकते हो?",
+      "pt": "Você pode vir à reunião de sexta?"
+     }
     },
     {
      "v": "B",
      "say": "The thing is, I'm off that day.",
-     "zh": "問題是，我那天休假。"
+     "tr": {
+      "zh": "問題是，我那天休假。",
+      "es": "Lo que pasa es que ese día libro.",
+      "ja": "実は、その日休みなんだ。",
+      "ko": "문제는 그날 내가 쉬는 날이야.",
+      "hi": "बात यह है कि उस दिन मेरी छुट्टी है।",
+      "pt": "O problema é que estou de folga nesse dia."
+     }
     },
     {
      "v": "T",
-     "say": "先說 The thing is，聽起來比較委婉。"
+     "say": "Starting with the thing is sounds softer.",
+     "tr": {
+      "zh": "先說 The thing is，聽起來比較委婉。",
+      "es": "Empezar con the thing is suena más suave.",
+      "ja": "先に The thing is と言うと柔らかく聞こえる。",
+      "ko": "The thing is로 시작하면 더 부드러워요.",
+      "hi": "The thing is से शुरू करना नरम लगता है।",
+      "pt": "Começar com the thing is soa mais suave."
+     }
     }
    ]
   },
   {
    "type": "quiz",
    "q": "___ I really want is more sleep.",
-   "ask": "要填什麼？",
+   "ask": {
+    "en": "What goes in the blank?",
+    "zh": "要填什麼？",
+    "es": "¿Qué va en el hueco?",
+    "ja": "空欄に入るのは？",
+    "ko": "빈칸에 뭐가 들어갈까요?",
+    "hi": "खाली जगह में क्या आएगा?",
+    "pt": "O que vai no espaço?"
+   },
    "opts": [
-    "That",
-    "What",
-    "It"
+    {
+     "en": "That",
+     "zh": "That",
+     "es": "That",
+     "ja": "That",
+     "ko": "That",
+     "hi": "That",
+     "pt": "That"
+    },
+    {
+     "en": "What",
+     "zh": "What",
+     "es": "What",
+     "ja": "What",
+     "ko": "What",
+     "hi": "What",
+     "pt": "What"
+    },
+    {
+     "en": "It",
+     "zh": "It",
+     "es": "It",
+     "ja": "It",
+     "ko": "It",
+     "hi": "It",
+     "pt": "It"
+    }
    ],
    "ans": 1,
    "lines": [
     {
      "v": "T",
-     "say": "小測驗！想說：我真正想要的是多睡一點。"
+     "say": "Quiz time! You want to say: what I really want is more sleep.",
+     "tr": {
+      "zh": "小測驗！想說：我真正想要的是多睡一點。",
+      "es": "¡Hora del quiz! Quieres decir: lo que de verdad quiero es dormir más.",
+      "ja": "クイズ！「本当に欲しいのはもっと睡眠」と言いたい。",
+      "ko": "퀴즈! '내가 정말 원하는 건 잠을 더 자는 거야'라고 하고 싶어요.",
+      "hi": "क्विज़! आप कहना चाहते हैं: मुझे सच में ज़्यादा नींद चाहिए।",
+      "pt": "Hora do quiz! Você quer dizer: o que eu quero mesmo é dormir mais."
+     }
     },
     {
      "v": "A",
      "say": "Blank I really want is more sleep.",
-     "zh": "？？？"
+     "tr": {
+      "zh": "？？？",
+      "es": "???",
+      "ja": "???",
+      "ko": "???",
+      "hi": "???",
+      "pt": "???"
+     }
     },
     {
      "v": "T",
-     "say": "空格要填什麼？A、B、還是 C？"
+     "say": "What goes in the blank? A, B, or C?",
+     "tr": {
+      "zh": "空格要填什麼？A、B 還是 C？",
+      "es": "¿Qué va en el hueco? ¿A, B o C?",
+      "ja": "空欄に入るのは？A、B、それとも C？",
+      "ko": "빈칸에 뭐가 들어갈까요? A, B, C?",
+      "hi": "खाली जगह में क्या आएगा? A, B या C?",
+      "pt": "O que vai no espaço? A, B ou C?"
+     }
     },
     {
      "v": "T",
      "say": "",
-     "cap": "倒數⋯⋯",
+     "cap": {
+      "en": "Counting down…",
+      "zh": "倒數⋯⋯",
+      "es": "Cuenta atrás…",
+      "ja": "カウントダウン…",
+      "ko": "카운트다운…",
+      "hi": "उलटी गिनती…",
+      "pt": "Contagem regressiva…"
+     },
      "pause": 3,
      "countdown": true
     },
     {
      "v": "T",
-     "say": "答案是 B！把重點放後面，用 What 開頭。",
+     "say": "It's B! To put the key part last, start with what.",
+     "tr": {
+      "zh": "答案是 B！把重點放後面，用 What 開頭。",
+      "es": "¡Es la B! Para dejar lo importante al final, empieza con what.",
+      "ja": "答えは B！要点を最後に置くなら What で始める。",
+      "ko": "정답은 B! 핵심을 뒤에 두려면 What으로 시작.",
+      "hi": "जवाब है B! ज़रूरी बात अंत में रखने के लिए what से शुरू करें।",
+      "pt": "É a B! Para deixar o principal no final, comece com what."
+     },
      "reveal": true
     }
    ]
@@ -176,25 +458,65 @@
    "items": [
     [
      "What I need is…",
-     "我需要的是…"
+     {
+      "en": "what I need is…",
+      "zh": "我需要的是…",
+      "es": "lo que necesito es…",
+      "ja": "必要なのは…",
+      "ko": "내가 필요한 건…",
+      "hi": "मुझे जो चाहिए…",
+      "pt": "o que eu preciso é…"
+     }
     ],
     [
      "It was… who…",
-     "就是…做的"
+     {
+      "en": "it was them who did it",
+      "zh": "就是…做的",
+      "es": "fue … quien lo hizo",
+      "ja": "…がやったんだ",
+      "ko": "…가 한 거야",
+      "hi": "… ने ही किया",
+      "pt": "foi … que fez"
+     }
     ],
     [
      "The thing is…",
-     "問題是…"
+     {
+      "en": "the real problem is…",
+      "zh": "問題是…",
+      "es": "lo que pasa es…",
+      "ja": "実は…",
+      "ko": "문제는…",
+      "hi": "बात यह है…",
+      "pt": "o problema é…"
+     }
     ]
    ],
    "lines": [
     {
      "v": "T",
-     "say": "今天學會了三種強調句！"
+     "say": "Today we learned three cleft sentences!",
+     "tr": {
+      "zh": "今天學會了三種強調句！",
+      "es": "¡Hoy aprendimos tres oraciones enfáticas!",
+      "ja": "今日は強調構文を3つ覚えたね！",
+      "ko": "오늘은 강조 구문 세 가지를 배웠어요!",
+      "hi": "आज हमने तीन ज़ोर वाले वाक्य सीखे!",
+      "pt": "Hoje aprendemos três frases de ênfase!"
+     }
     },
     {
      "v": "T",
-     "say": "打開 BinBin，每天用一則新聞練英文。我們下次見！",
+     "say": "Practise with one news story a day in BinBin. See you next time!",
+     "tr": {
+      "zh": "打開 BinBin，每天用一則新聞練英文。下次見！",
+      "es": "Practica con una noticia al día en BinBin. ¡Hasta la próxima!",
+      "ja": "BinBin で毎日ニュース1本で練習しよう。またね！",
+      "ko": "BinBin에서 매일 뉴스 한 편으로 연습해요. 다음에 또 만나요!",
+      "hi": "BinBin में रोज़ एक खबर से अभ्यास करें। फिर मिलेंगे!",
+      "pt": "Pratique com uma notícia por dia no BinBin. Até a próxima!"
+     },
      "end": true
     }
    ]
