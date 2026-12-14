@@ -40,6 +40,23 @@ Check a spec without building: `CHECK_ONLY=1 python3 tools/explainer/build.py sp
 - Facts only from the article. Explain the "why" / what it means for people; end with what happens next.
 - `vocab`: exactly 4 useful words or phrases from the script with short Chinese meanings.
 
+### No repeated topics (CheChe, 2026-12-14)
+Before picking today's story, list EVERY past spec on `claude/explainer-specs` (all dates, not only the last 7 days) with its
+title, titleZh and summaryZh:
+
+```sh
+for f in $(git ls-tree --name-only origin/claude/explainer-specs explainer/specs/); do
+  git show origin/claude/explainer-specs:$f | python3 -c "import json,sys;d=json.load(sys.stdin);print(d['date'],d['article'],d['title'],d['titleZh'],d['summaryZh'])"; done
+```
+
+Compare TOPICS, not article ids. A follow-up about the same policy, bill, dispute, strike, scandal or event that a past spec
+already explained (a new survey, reaction or number about the same bill) is a repeat: pick another important story instead.
+This rule is stricter than "avoid the last 3 days" and wins over it. 2026-12-14 wrongly repeated the 2026-12-09 citizenship
+5 → 8 years topic.
+Only exception: a major new turning point (the bill becomes law, the strike actually starts, the minister resigns) that is a top
+headline today, when the last spec on that topic is at least 14 days old. Then explain the new development and use a new title.
+When unsure, treat it as a repeat.
+
 ### Scenes (5–7 per video). `at` = a word in that scene's lines; the main thing stamps in when it is spoken
 | t | fields | use for |
 |---|---|---|
