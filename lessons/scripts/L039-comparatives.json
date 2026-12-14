@@ -1,161 +1,453 @@
 {
  "id": "L039",
- "title": "比較級與最高級",
+ "lang": "en",
+ "title": {
+  "en": "Comparatives and superlatives",
+  "zh": "比較級與最高級",
+  "es": "Comparativos y superlativos",
+  "ja": "比較級と最上級",
+  "ko": "비교급과 최상급",
+  "hi": "तुलनात्मक और सर्वोच्च रूप",
+  "pt": "Comparativos e superlativos"
+ },
  "subtitle": "smaller than・more expensive・the best",
  "level": "A2–B1",
  "kind": "grammar",
  "date": "2026-11-23",
  "teacher": "cian",
  "voices": {
-  "T": "zh-TW-YunJheNeural",
-  "TE": "en-IE-ConnorNeural",
+  "T": "en-US-AndrewMultilingualNeural",
+  "TE": "en-US-AndrewMultilingualNeural",
   "A": "en-IE-EmilyNeural",
   "B": "en-IE-ConnorNeural"
+ },
+ "prosody": {
+  "T": [
+   "+0%",
+   "+0Hz"
+  ],
+  "TE": [
+   "+0%",
+   "+0Hz"
+  ],
+  "A": [
+   "-4%",
+   "+2Hz"
+  ],
+  "B": [
+   "-4%",
+   "+4Hz"
+  ]
  },
  "slides": [
   {
    "type": "hook",
    "big": [
-    "Dublin 和 Cork",
-    "哪個比較好？",
-    "英文怎麼比？"
+    {
+     "en": "Dublin or Cork",
+     "zh": "Dublin 和 Cork",
+     "es": "Dublín o Cork",
+     "ja": "Dublin と Cork",
+     "ko": "Dublin과 Cork",
+     "hi": "Dublin या Cork",
+     "pt": "Dublin ou Cork"
+    },
+    "Which is better?",
+    {
+     "en": "How do you compare?",
+     "zh": "英文怎麼比？",
+     "es": "¿Cómo se compara?",
+     "ja": "英語でどう比べる？",
+     "ko": "영어로 어떻게 비교할까요?",
+     "hi": "अंग्रेज़ी में तुलना कैसे करें?",
+     "pt": "Como comparar?"
+    }
    ],
    "emoji": "⚖️",
    "lines": [
     {
      "v": "T",
-     "say": "想比較兩個城市、兩間房子，英文怎麼說？"
+     "say": "Want to compare two cities, or two houses? How do you say it in English?",
+     "tr": {
+      "zh": "想比較兩個城市、兩間房子，英文怎麼說？",
+      "es": "¿Quieres comparar dos ciudades o dos casas? ¿Cómo se dice en inglés?",
+      "ja": "2つの街や家を比べたい。英語でどう言う？",
+      "ko": "두 도시나 두 집을 비교하고 싶어요. 영어로 어떻게 말할까요?",
+      "hi": "दो शहरों या दो घरों की तुलना करनी है? अंग्रेज़ी में कैसे कहें?",
+      "pt": "Quer comparar duas cidades ou duas casas? Como se diz em inglês?"
+     }
     },
     {
      "v": "T",
-     "say": "一分鐘搞懂比較級和最高級！"
+     "say": "Comparatives and superlatives in one minute!",
+     "tr": {
+      "zh": "一分鐘搞懂比較級和最高級！",
+      "es": "¡Comparativos y superlativos en un minuto!",
+      "ja": "1分で比較級と最上級をマスター！",
+      "ko": "1분 만에 비교급과 최상급 정리!",
+      "hi": "एक मिनट में comparatives और superlatives!",
+      "pt": "Comparativos e superlativos em um minuto!"
+     }
     }
    ]
   },
   {
    "type": "grammar",
    "img": "scene-study",
-   "kicker": "文法 1",
-   "head": "短的字 + er + than",
+   "kicker": {
+    "en": "Grammar 1",
+    "zh": "文法 1",
+    "es": "Gramática 1",
+    "ja": "文法 1",
+    "ko": "문법 1",
+    "hi": "व्याकरण 1",
+    "pt": "Gramática 1"
+   },
+   "head": "short word + er + than",
    "points": [
-    "比較兩樣東西",
-    "Cork is smaller than Dublin."
+    {
+     "en": "comparing two things",
+     "zh": "比較兩樣東西",
+     "es": "comparar dos cosas",
+     "ja": "2つを比べる",
+     "ko": "두 가지 비교",
+     "hi": "दो चीज़ों की तुलना",
+     "pt": "comparar duas coisas"
+    },
+    {
+     "en": "Cork is smaller than Dublin.",
+     "zh": "Cork is smaller than Dublin. ＝ Cork 比 Dublin 小。",
+     "es": "Cork is smaller than Dublin. = Cork es más pequeña que Dublín.",
+     "ja": "Cork is smaller than Dublin. ＝ Cork は Dublin より小さい。",
+     "ko": "Cork is smaller than Dublin. = Cork는 Dublin보다 작아요.",
+     "hi": "Cork is smaller than Dublin. = Cork, Dublin से छोटा है।",
+     "pt": "Cork is smaller than Dublin. = Cork é menor que Dublin."
+    }
    ],
    "lines": [
     {
      "v": "T",
-     "say": "第一個，短的形容詞加 er，後面接 than。"
+     "say": "Number one: add er to short adjectives, then use than.",
+     "tr": {
+      "zh": "第一個，短的形容詞加 er，後面接 than。",
+      "es": "Número uno: añade er a los adjetivos cortos y luego than.",
+      "ja": "1つ目：短い形容詞に er をつけて、後ろに than。",
+      "ko": "첫째: 짧은 형용사에 er를 붙이고 뒤에 than.",
+      "hi": "पहला: छोटे विशेषणों में er जोड़ें, फिर than.",
+      "pt": "Número um: acrescente er aos adjetivos curtos e depois than."
+     }
     },
     {
      "v": "A",
      "say": "Is Cork like Dublin?",
-     "zh": "Cork 跟 Dublin 像嗎？"
+     "tr": {
+      "zh": "Cork 跟 Dublin 像嗎？",
+      "es": "¿Cork se parece a Dublín?",
+      "ja": "Cork って Dublin に似てる？",
+      "ko": "Cork는 Dublin이랑 비슷해?",
+      "hi": "क्या Cork, Dublin जैसा है?",
+      "pt": "Cork é parecida com Dublin?"
+     }
     },
     {
      "v": "B",
      "say": "It's smaller and quieter than Dublin.",
-     "zh": "它比 Dublin 小，也比較安靜。"
+     "tr": {
+      "zh": "它比 Dublin 小，也比較安靜。",
+      "es": "Es más pequeña y más tranquila que Dublín.",
+      "ja": "Dublin より小さくて静かだよ。",
+      "ko": "Dublin보다 작고 조용해.",
+      "hi": "यह Dublin से छोटा और शांत है।",
+      "pt": "É menor e mais tranquila que Dublin."
+     }
     },
     {
      "v": "T",
-     "say": "small 變 smaller，quiet 變 quieter。"
+     "say": "Small becomes smaller, quiet becomes quieter.",
+     "tr": {
+      "zh": "small 變 smaller，quiet 變 quieter。",
+      "es": "Small pasa a smaller, quiet a quieter.",
+      "ja": "small は smaller、quiet は quieter。",
+      "ko": "small은 smaller, quiet는 quieter.",
+      "hi": "Small बनता है smaller, quiet बनता है quieter.",
+      "pt": "Small vira smaller, quiet vira quieter."
+     }
     }
    ]
   },
   {
    "type": "grammar",
    "img": "scene-rest",
-   "kicker": "文法 2",
-   "head": "more + 長的字",
+   "kicker": {
+    "en": "Grammar 2",
+    "zh": "文法 2",
+    "es": "Gramática 2",
+    "ja": "文法 2",
+    "ko": "문법 2",
+    "hi": "व्याकरण 2",
+    "pt": "Gramática 2"
+   },
+   "head": "more + long word",
    "points": [
-    "兩個音節以上用 more",
-    "more expensive・more relaxed"
+    {
+     "en": "two syllables or more: use more",
+     "zh": "兩個音節以上用 more",
+     "es": "dos sílabas o más: usa more",
+     "ja": "2音節以上は more",
+     "ko": "2음절 이상은 more",
+     "hi": "दो या ज़्यादा syllable: more",
+     "pt": "duas sílabas ou mais: use more"
+    },
+    {
+     "en": "more expensive・more relaxed",
+     "zh": "more expensive・more relaxed",
+     "es": "more expensive・more relaxed",
+     "ja": "more expensive・more relaxed",
+     "ko": "more expensive・more relaxed",
+     "hi": "more expensive・more relaxed",
+     "pt": "more expensive・more relaxed"
+    }
    ],
    "lines": [
     {
      "v": "T",
-     "say": "第二個，長的形容詞不加 er，前面放 more。"
+     "say": "Number two: long adjectives don't take er. Put more in front.",
+     "tr": {
+      "zh": "第二個，長的形容詞不加 er，前面放 more。",
+      "es": "Número dos: los adjetivos largos no llevan er. Pon more delante.",
+      "ja": "2つ目：長い形容詞は er をつけず、前に more。",
+      "ko": "둘째: 긴 형용사는 er 대신 앞에 more.",
+      "hi": "दूसरा: लंबे विशेषणों में er नहीं लगता। आगे more लगाएँ।",
+      "pt": "Número dois: adjetivos longos não levam er. Coloque more na frente."
+     }
     },
     {
      "v": "A",
      "say": "Why did you move out of the city?",
-     "zh": "你為什麼搬出市區？"
+     "tr": {
+      "zh": "你為什麼搬出市區？",
+      "es": "¿Por qué te mudaste fuera de la ciudad?",
+      "ja": "どうして街の中心から引っ越したの？",
+      "ko": "왜 시내에서 이사 나갔어?",
+      "hi": "तुम शहर से बाहर क्यों चले गए?",
+      "pt": "Por que você se mudou da cidade?"
+     }
     },
     {
      "v": "B",
      "say": "Rent is more expensive there.",
-     "zh": "那裡房租比較貴。"
+     "tr": {
+      "zh": "那裡房租比較貴。",
+      "es": "Allí el alquiler es más caro.",
+      "ja": "あっちは家賃が高いんだ。",
+      "ko": "거기는 월세가 더 비싸.",
+      "hi": "वहाँ किराया ज़्यादा महँगा है।",
+      "pt": "Lá o aluguel é mais caro."
+     }
     },
     {
      "v": "T",
-     "say": "expensive 太長了，所以說 more expensive。"
+     "say": "Expensive is too long, so we say more expensive.",
+     "tr": {
+      "zh": "expensive 太長了，所以說 more expensive。",
+      "es": "Expensive es muy largo, así que decimos more expensive.",
+      "ja": "expensive は長いから more expensive。",
+      "ko": "expensive는 길어서 more expensive라고 해요.",
+      "hi": "Expensive बहुत लंबा है, इसलिए more expensive.",
+      "pt": "Expensive é longo demais, então dizemos more expensive."
+     }
     }
    ]
   },
   {
    "type": "grammar",
    "img": "scene-win",
-   "kicker": "文法 3",
+   "kicker": {
+    "en": "Grammar 3",
+    "zh": "文法 3",
+    "es": "Gramática 3",
+    "ja": "文法 3",
+    "ko": "문법 3",
+    "hi": "व्याकरण 3",
+    "pt": "Gramática 3"
+   },
    "head": "the + est / the most",
    "points": [
-    "三個以上，最…",
-    "the best・the friendliest"
+    {
+     "en": "three or more: the most…",
+     "zh": "三個以上，最…",
+     "es": "tres o más: el más…",
+     "ja": "3つ以上で「一番…」",
+     "ko": "셋 이상: 가장…",
+     "hi": "तीन या ज़्यादा: सबसे…",
+     "pt": "três ou mais: o mais…"
+    },
+    {
+     "en": "the best・the friendliest",
+     "zh": "the best・the friendliest",
+     "es": "the best・the friendliest",
+     "ja": "the best・the friendliest",
+     "ko": "the best・the friendliest",
+     "hi": "the best・the friendliest",
+     "pt": "the best・the friendliest"
+    }
    ],
    "lines": [
     {
      "v": "T",
-     "say": "第三個，三個以上比較，說最什麼，用 the。"
+     "say": "Number three: comparing three or more, to say the most, use the.",
+     "tr": {
+      "zh": "第三個，三個以上比較，說最什麼，用 the。",
+      "es": "Número tres: con tres o más, para decir el más, usa the.",
+      "ja": "3つ目：3つ以上で「一番」と言うなら the。",
+      "ko": "셋째: 셋 이상 비교해서 '가장'이라고 할 땐 the.",
+      "hi": "तीसरा: तीन या ज़्यादा में सबसे कहना हो, तो the.",
+      "pt": "Número três: comparando três ou mais, para dizer o mais, use the."
+     }
     },
     {
      "v": "A",
      "say": "What's the best thing about Ireland?",
-     "zh": "愛爾蘭最棒的是什麼？"
+     "tr": {
+      "zh": "愛爾蘭最棒的是什麼？",
+      "es": "¿Qué es lo mejor de Irlanda?",
+      "ja": "アイルランドの一番いいところは？",
+      "ko": "아일랜드의 제일 좋은 점은 뭐야?",
+      "hi": "आयरलैंड की सबसे अच्छी बात क्या है?",
+      "pt": "Qual é a melhor coisa da Irlanda?"
+     }
     },
     {
      "v": "B",
      "say": "The people. They're the friendliest!",
-     "zh": "人，他們最友善了！"
+     "tr": {
+      "zh": "人，他們最友善了！",
+      "es": "La gente. ¡Son los más simpáticos!",
+      "ja": "人だよ。一番フレンドリー！",
+      "ko": "사람들. 제일 친절해!",
+      "hi": "लोग। वे सबसे मिलनसार हैं!",
+      "pt": "As pessoas. São as mais simpáticas!"
+     }
     },
     {
      "v": "T",
-     "say": "注意 good 變 better、best，是不規則的。"
+     "say": "Careful: good becomes better and best. It's irregular.",
+     "tr": {
+      "zh": "注意 good 變 better、best，是不規則的。",
+      "es": "Ojo: good pasa a better y best. Es irregular.",
+      "ja": "注意：good は better、best。不規則だよ。",
+      "ko": "주의: good은 better, best. 불규칙이에요.",
+      "hi": "ध्यान दें: good बनता है better और best. यह अनियमित है।",
+      "pt": "Atenção: good vira better e best. É irregular."
+     }
     }
    ]
   },
   {
    "type": "quiz",
    "q": "Dublin is ___ than Galway.",
-   "ask": "想說「Dublin 比 Galway 大」，要填？",
+   "ask": {
+    "en": "What goes in the blank?",
+    "zh": "想說「Dublin 比 Galway 大」，要填？",
+    "es": "¿Qué va en el hueco?",
+    "ja": "空欄に入るのは？",
+    "ko": "빈칸에 뭐가 들어갈까요?",
+    "hi": "खाली जगह में क्या आएगा?",
+    "pt": "O que vai no espaço?"
+   },
    "opts": [
-    "more big",
-    "bigger",
-    "biggest"
+    {
+     "en": "more big",
+     "zh": "more big",
+     "es": "more big",
+     "ja": "more big",
+     "ko": "more big",
+     "hi": "more big",
+     "pt": "more big"
+    },
+    {
+     "en": "bigger",
+     "zh": "bigger",
+     "es": "bigger",
+     "ja": "bigger",
+     "ko": "bigger",
+     "hi": "bigger",
+     "pt": "bigger"
+    },
+    {
+     "en": "biggest",
+     "zh": "biggest",
+     "es": "biggest",
+     "ja": "biggest",
+     "ko": "biggest",
+     "hi": "biggest",
+     "pt": "biggest"
+    }
    ],
    "ans": 1,
    "lines": [
     {
      "v": "T",
-     "say": "小測驗！想說：Dublin 比 Galway 大。"
+     "say": "Quiz time! You want to say: Dublin is bigger than Galway.",
+     "tr": {
+      "zh": "小測驗！想說：Dublin 比 Galway 大。",
+      "es": "¡Hora del quiz! Quieres decir: Dublín es más grande que Galway.",
+      "ja": "クイズ！「Dublin は Galway より大きい」と言いたい。",
+      "ko": "퀴즈! 'Dublin은 Galway보다 커요'라고 하고 싶어요.",
+      "hi": "क्विज़! आप कहना चाहते हैं: Dublin, Galway से बड़ा है।",
+      "pt": "Hora do quiz! Você quer dizer: Dublin é maior que Galway."
+     }
     },
     {
      "v": "A",
      "say": "Dublin is blank than Galway.",
-     "zh": "？？？"
+     "tr": {
+      "zh": "？？？",
+      "es": "???",
+      "ja": "???",
+      "ko": "???",
+      "hi": "???",
+      "pt": "???"
+     }
     },
     {
      "v": "T",
-     "say": "空格要填什麼？A、B、還是 C？"
+     "say": "What goes in the blank? A, B, or C?",
+     "tr": {
+      "zh": "空格要填什麼？A、B 還是 C？",
+      "es": "¿Qué va en el hueco? ¿A, B o C?",
+      "ja": "空欄に入るのは？A、B、それとも C？",
+      "ko": "빈칸에 뭐가 들어갈까요? A, B, C?",
+      "hi": "खाली जगह में क्या आएगा? A, B या C?",
+      "pt": "O que vai no espaço? A, B ou C?"
+     }
     },
     {
      "v": "T",
      "say": "",
-     "cap": "倒數⋯⋯",
+     "cap": {
+      "en": "Counting down…",
+      "zh": "倒數⋯⋯",
+      "es": "Cuenta atrás…",
+      "ja": "カウントダウン…",
+      "ko": "카운트다운…",
+      "hi": "उलटी गिनती…",
+      "pt": "Contagem regressiva…"
+     },
      "pause": 3,
      "countdown": true
     },
     {
      "v": "T",
-     "say": "答案是 B！big 是短字，變 bigger，g 要多一個。",
+     "say": "It's B! Big is short, so it's bigger, with an extra g.",
+     "tr": {
+      "zh": "答案是 B！big 是短字，變 bigger，g 要多一個。",
+      "es": "¡Es la B! Big es corto: bigger, con una g de más.",
+      "ja": "答えは B！big は短いから bigger、g を1つ足す。",
+      "ko": "정답은 B! big은 짧으니까 bigger, g를 하나 더.",
+      "hi": "जवाब है B! Big छोटा है, इसलिए bigger, एक g और।",
+      "pt": "É a B! Big é curto: bigger, com um g a mais."
+     },
      "reveal": true
     }
    ]
@@ -166,25 +458,65 @@
    "items": [
     [
      "smaller than",
-     "短字 + er"
+     {
+      "en": "short word + er",
+      "zh": "短字 + er",
+      "es": "palabra corta + er",
+      "ja": "短い語 + er",
+      "ko": "짧은 단어 + er",
+      "hi": "छोटा शब्द + er",
+      "pt": "palavra curta + er"
+     }
     ],
     [
      "more expensive",
-     "長字 + more"
+     {
+      "en": "long word + more",
+      "zh": "長字 + more",
+      "es": "palabra larga + more",
+      "ja": "長い語 + more",
+      "ko": "긴 단어 + more",
+      "hi": "लंबा शब्द + more",
+      "pt": "palavra longa + more"
+     }
     ],
     [
      "the best",
-     "最…"
+     {
+      "en": "the most…",
+      "zh": "最…",
+      "es": "el más…",
+      "ja": "一番…",
+      "ko": "가장…",
+      "hi": "सबसे…",
+      "pt": "o mais…"
+     }
     ]
    ],
    "lines": [
     {
      "v": "T",
-     "say": "今天學會了用英文比較東西！"
+     "say": "Today we learned how to compare things in English!",
+     "tr": {
+      "zh": "今天學會了用英文比較東西！",
+      "es": "¡Hoy aprendimos a comparar cosas en inglés!",
+      "ja": "今日は英語で比べる方法を覚えたね！",
+      "ko": "오늘은 영어로 비교하는 법을 배웠어요!",
+      "hi": "आज हमने अंग्रेज़ी में तुलना करना सीखा!",
+      "pt": "Hoje aprendemos a comparar coisas em inglês!"
+     }
     },
     {
      "v": "T",
-     "say": "打開 BinBin，每天用一則新聞練英文。我們下次見！",
+     "say": "Practise with one news story a day in BinBin. See you next time!",
+     "tr": {
+      "zh": "打開 BinBin，每天用一則新聞練英文。下次見！",
+      "es": "Practica con una noticia al día en BinBin. ¡Hasta la próxima!",
+      "ja": "BinBin で毎日ニュース1本で練習しよう。またね！",
+      "ko": "BinBin에서 매일 뉴스 한 편으로 연습해요. 다음에 또 만나요!",
+      "hi": "BinBin में रोज़ एक खबर से अभ्यास करें। फिर मिलेंगे!",
+      "pt": "Pratique com uma notícia por dia no BinBin. Até a próxima!"
+     },
      "end": true
     }
    ]

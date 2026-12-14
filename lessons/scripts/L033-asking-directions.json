@@ -1,34 +1,93 @@
 {
  "id": "L033",
- "title": "問路必學三句",
+ "lang": "en",
+ "title": {
+  "en": "Three lines for asking directions",
+  "zh": "問路必學三句",
+  "es": "Tres frases para preguntar el camino",
+  "ja": "道を聞く3つのフレーズ",
+  "ko": "길 물을 때 꼭 필요한 세 문장",
+  "hi": "रास्ता पूछने के तीन वाक्य",
+  "pt": "Três frases para pedir direções"
+ },
  "subtitle": "How do I get to・Is it far・on your left",
  "level": "A2",
  "kind": "phrase",
  "date": "2026-11-23",
  "teacher": "cian",
  "voices": {
-  "T": "zh-TW-YunJheNeural",
-  "TE": "en-IE-ConnorNeural",
+  "T": "en-US-AndrewMultilingualNeural",
+  "TE": "en-US-AndrewMultilingualNeural",
   "A": "en-IE-EmilyNeural",
   "B": "en-IE-ConnorNeural"
+ },
+ "prosody": {
+  "T": [
+   "+0%",
+   "+0Hz"
+  ],
+  "TE": [
+   "+0%",
+   "+0Hz"
+  ],
+  "A": [
+   "-4%",
+   "+2Hz"
+  ],
+  "B": [
+   "-4%",
+   "+4Hz"
+  ]
  },
  "slides": [
   {
    "type": "hook",
    "big": [
-    "手機沒電了",
-    "找不到路",
-    "要怎麼問？"
+    {
+     "en": "Phone's dead",
+     "zh": "手機沒電了",
+     "es": "Sin batería",
+     "ja": "スマホの電池切れ",
+     "ko": "휴대폰 배터리가 없어요",
+     "hi": "फ़ोन बंद हो गया",
+     "pt": "Celular sem bateria"
+    },
+    "Can't find the way",
+    {
+     "en": "How do you ask?",
+     "zh": "要怎麼問？",
+     "es": "¿Cómo preguntas?",
+     "ja": "どう聞く？",
+     "ko": "어떻게 물어볼까요?",
+     "hi": "कैसे पूछें?",
+     "pt": "Como perguntar?"
+    }
    ],
    "emoji": "🗺️",
    "lines": [
     {
      "v": "T",
-     "say": "手機沒電、地圖打不開，只好開口問路人？"
+     "say": "Phone's dead and the map won't open, so you have to ask someone?",
+     "tr": {
+      "zh": "手機沒電、地圖打不開，只好開口問路人？",
+      "es": "¿Sin batería y sin mapa, y tienes que preguntar a alguien?",
+      "ja": "スマホの電池が切れて地図も開けない。人に聞くしかない？",
+      "ko": "배터리도 없고 지도도 안 열려서 사람한테 물어봐야 해요?",
+      "hi": "फ़ोन बंद, मैप नहीं खुल रहा, तो किसी से पूछना पड़ेगा?",
+      "pt": "Celular sem bateria, mapa não abre, e você precisa perguntar a alguém?"
+     }
     },
     {
      "v": "T",
-     "say": "今天教你問路最好用的三句英文！"
+     "say": "Today, the three best lines for asking directions!",
+     "tr": {
+      "zh": "今天教你問路最好用的三句英文！",
+      "es": "¡Hoy, las tres mejores frases para preguntar el camino!",
+      "ja": "今日は道を聞くのに最高の3つのフレーズ！",
+      "ko": "오늘은 길 물을 때 최고의 세 문장!",
+      "hi": "आज, रास्ता पूछने के तीन सबसे अच्छे वाक्य!",
+      "pt": "Hoje, as três melhores frases para pedir direções!"
+     }
     }
    ]
   },
@@ -36,27 +95,65 @@
    "type": "phrase",
    "num": "1",
    "phrase": "How do I get to…?",
-   "meaning": "我要怎麼去…？",
+   "meaning": {
+    "en": "how do I get to…?",
+    "zh": "我要怎麼去…？",
+    "es": "¿cómo llego a…?",
+    "ja": "…へはどう行けばいい？",
+    "ko": "…에 어떻게 가요?",
+    "hi": "… कैसे पहुँचूँ?",
+    "pt": "como chego a…?"
+   },
    "img": "scene-bell",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第一個，問怎麼去某個地方，就說 How do I get to。"
+     "say": "Number one: to ask how to get somewhere, say how do I get to.",
+     "tr": {
+      "zh": "第一個，問怎麼去某個地方，就說 How do I get to。",
+      "es": "Número uno: para preguntar cómo llegar a un sitio, di how do I get to.",
+      "ja": "1つ目：どこかへの行き方は How do I get to。",
+      "ko": "첫 번째: 어디에 어떻게 가는지 물을 땐 How do I get to.",
+      "hi": "पहला: कहीं पहुँचने का रास्ता पूछना हो, तो how do I get to.",
+      "pt": "Número um: para perguntar como chegar a um lugar, diga how do I get to."
+     }
     },
     {
      "v": "A",
      "say": "Sorry, how do I get to the station?",
-     "zh": "不好意思，請問車站怎麼走？"
+     "tr": {
+      "zh": "不好意思，請問車站怎麼走？",
+      "es": "Perdona, ¿cómo llego a la estación?",
+      "ja": "すみません、駅へはどう行けばいいですか？",
+      "ko": "실례지만, 역에 어떻게 가요?",
+      "hi": "माफ़ कीजिए, स्टेशन कैसे पहुँचूँ?",
+      "pt": "Desculpa, como chego à estação?"
+     }
     },
     {
      "v": "B",
      "say": "Go straight down this road.",
-     "zh": "沿著這條路直走。"
+     "tr": {
+      "zh": "沿著這條路直走。",
+      "es": "Sigue recto por esta calle.",
+      "ja": "この道をまっすぐ行って。",
+      "ko": "이 길로 쭉 가세요.",
+      "hi": "इसी सड़क पर सीधे जाइए।",
+      "pt": "Siga reto por esta rua."
+     }
     },
     {
      "v": "T",
-     "say": "愛爾蘭人問路常用 Sorry 開頭，就像 Excuse me。"
+     "say": "Irish people often start with sorry, just like excuse me.",
+     "tr": {
+      "zh": "愛爾蘭人問路常用 Sorry 開頭，就像 Excuse me。",
+      "es": "Los irlandeses suelen empezar con sorry, como excuse me.",
+      "ja": "アイルランド人は Sorry で始めることが多い。Excuse me と同じ。",
+      "ko": "아일랜드 사람들은 Sorry로 시작해요. Excuse me처럼요.",
+      "hi": "आयरिश लोग अक्सर sorry से शुरू करते हैं, excuse me की तरह।",
+      "pt": "Os irlandeses costumam começar com sorry, como excuse me."
+     }
     }
    ]
   },
@@ -64,27 +161,65 @@
    "type": "phrase",
    "num": "2",
    "phrase": "Is it far?",
-   "meaning": "遠嗎？",
+   "meaning": {
+    "en": "is it a long way?",
+    "zh": "遠嗎？",
+    "es": "¿está lejos?",
+    "ja": "遠い？",
+    "ko": "멀어요?",
+    "hi": "दूर है?",
+    "pt": "é longe?"
+   },
    "img": "scene-study",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第二個，問一下要走多久。"
+     "say": "Number two: ask how long it takes.",
+     "tr": {
+      "zh": "第二個，問一下要走多久。",
+      "es": "Número dos: pregunta cuánto se tarda.",
+      "ja": "2つ目：どのくらいかかるか聞こう。",
+      "ko": "두 번째: 얼마나 걸리는지 물어봐요.",
+      "hi": "दूसरा: पूछें कि कितना समय लगेगा।",
+      "pt": "Número dois: pergunte quanto tempo leva."
+     }
     },
     {
      "v": "A",
      "say": "Is it far from here?",
-     "zh": "離這裡遠嗎？"
+     "tr": {
+      "zh": "離這裡遠嗎？",
+      "es": "¿Está lejos de aquí?",
+      "ja": "ここから遠いですか？",
+      "ko": "여기서 멀어요?",
+      "hi": "यहाँ से दूर है?",
+      "pt": "É longe daqui?"
+     }
     },
     {
      "v": "B",
      "say": "Not at all. About five minutes' walk.",
-     "zh": "不會，走路大概五分鐘。"
+     "tr": {
+      "zh": "不會，走路大概五分鐘。",
+      "es": "Qué va. Unos cinco minutos andando.",
+      "ja": "全然。歩いて5分くらい。",
+      "ko": "아니요. 걸어서 5분쯤이에요.",
+      "hi": "बिल्कुल नहीं। पैदल पाँच मिनट।",
+      "pt": "Nada. Uns cinco minutos a pé."
+     }
     },
     {
      "v": "T",
-     "say": "five minutes' walk，就是走路五分鐘。"
+     "say": "Five minutes' walk means five minutes on foot.",
+     "tr": {
+      "zh": "five minutes' walk，就是走路五分鐘。",
+      "es": "Five minutes' walk es cinco minutos a pie.",
+      "ja": "five minutes' walk は歩いて5分。",
+      "ko": "five minutes' walk는 걸어서 5분.",
+      "hi": "Five minutes' walk मतलब पैदल पाँच मिनट।",
+      "pt": "Five minutes' walk é cinco minutos a pé."
+     }
     }
    ]
   },
@@ -92,64 +227,173 @@
    "type": "phrase",
    "num": "3",
    "phrase": "on your left",
-   "meaning": "在你左手邊",
+   "meaning": {
+    "en": "it's on your left side",
+    "zh": "在你左手邊",
+    "es": "a tu izquierda",
+    "ja": "左手にある",
+    "ko": "왼쪽에 있어요",
+    "hi": "आपके बाईं ओर",
+    "pt": "à sua esquerda"
+   },
    "img": "scene-win",
    "scene": "scene-party",
    "lines": [
     {
      "v": "T",
-     "say": "第三個，聽懂最後在哪一邊。"
+     "say": "Number three: understand which side it's on at the end.",
+     "tr": {
+      "zh": "第三個，聽懂最後在哪一邊。",
+      "es": "Número tres: entiende a qué lado está al final.",
+      "ja": "3つ目：最後にどっち側か聞き取ろう。",
+      "ko": "세 번째: 마지막에 어느 쪽인지 알아들어요.",
+      "hi": "तीसरा: समझें कि आख़िर में किस तरफ़ है।",
+      "pt": "Número três: entenda de que lado fica no final."
+     }
     },
     {
      "v": "A",
      "say": "Take the second right. It's on your left.",
-     "zh": "第二個路口右轉，就在你左手邊。"
+     "tr": {
+      "zh": "第二個路口右轉，就在你左手邊。",
+      "es": "Coge la segunda a la derecha. Está a tu izquierda.",
+      "ja": "2つ目の角を右。左手にあるよ。",
+      "ko": "두 번째 길에서 오른쪽이에요. 왼쪽에 있어요.",
+      "hi": "दूसरा दायाँ मोड़ लीजिए। आपके बाईं ओर है।",
+      "pt": "Pegue a segunda à direita. Fica à sua esquerda."
+     }
     },
     {
      "v": "B",
      "say": "Brilliant, thanks a million!",
-     "zh": "太好了，非常感謝！"
+     "tr": {
+      "zh": "太好了，非常感謝！",
+      "es": "¡Genial, mil gracias!",
+      "ja": "よかった、本当にありがとう！",
+      "ko": "좋아요, 정말 고마워요!",
+      "hi": "बढ़िया, बहुत-बहुत धन्यवाद!",
+      "pt": "Ótimo, muito obrigado!"
+     }
     },
     {
      "v": "T",
-     "say": "thanks a million，是愛爾蘭人說非常感謝。"
+     "say": "Thanks a million is how Irish people say thank you so much.",
+     "tr": {
+      "zh": "thanks a million，是愛爾蘭人說非常感謝。",
+      "es": "Thanks a million es como los irlandeses dicen muchísimas gracias.",
+      "ja": "thanks a million はアイルランド人の「本当にありがとう」。",
+      "ko": "thanks a million은 아일랜드식 '정말 고마워요'.",
+      "hi": "Thanks a million आयरिश लोगों का बहुत-बहुत धन्यवाद है।",
+      "pt": "Thanks a million é como os irlandeses dizem muito obrigado."
+     }
     }
    ]
   },
   {
    "type": "quiz",
    "q": "Take the second right.",
-   "ask": "路人這樣說，意思是？",
+   "ask": {
+    "en": "Someone tells you this. What does it mean?",
+    "zh": "路人這樣說，意思是？",
+    "es": "Alguien te dice esto. ¿Qué significa?",
+    "ja": "通行人にこう言われた。意味は？",
+    "ko": "행인이 이렇게 말해요. 무슨 뜻일까요?",
+    "hi": "कोई आपसे यह कहता है। मतलब क्या है?",
+    "pt": "Alguém te diz isso. O que significa?"
+   },
    "opts": [
-    "第二個路口右轉",
-    "右邊第二間店",
-    "往右走兩分鐘"
+    {
+     "en": "Turn right at the second street",
+     "zh": "第二個路口右轉",
+     "es": "Gira a la derecha en la segunda calle",
+     "ja": "2つ目の角を右に",
+     "ko": "두 번째 길에서 우회전",
+     "hi": "दूसरी गली पर दाएँ मुड़ें",
+     "pt": "Vire à direita na segunda rua"
+    },
+    {
+     "en": "The second shop on the right",
+     "zh": "右邊第二間店",
+     "es": "La segunda tienda a la derecha",
+     "ja": "右側の2軒目の店",
+     "ko": "오른쪽 두 번째 가게",
+     "hi": "दाईं ओर दूसरी दुकान",
+     "pt": "A segunda loja à direita"
+    },
+    {
+     "en": "Walk right for two minutes",
+     "zh": "往右走兩分鐘",
+     "es": "Camina a la derecha dos minutos",
+     "ja": "右へ2分歩く",
+     "ko": "오른쪽으로 2분 걷기",
+     "hi": "दाईं ओर दो मिनट चलें",
+     "pt": "Ande para a direita dois minutos"
+    }
    ],
    "ans": 0,
    "lines": [
     {
      "v": "T",
-     "say": "小測驗！路人跟你說："
+     "say": "Quiz time! Someone tells you:",
+     "tr": {
+      "zh": "小測驗！路人跟你說：",
+      "es": "¡Hora del quiz! Alguien te dice:",
+      "ja": "クイズ！通行人に言われた：",
+      "ko": "퀴즈! 행인이 말해요:",
+      "hi": "क्विज़! कोई आपसे कहता है:",
+      "pt": "Hora do quiz! Alguém te diz:"
+     }
     },
     {
      "v": "A",
      "say": "Take the second right.",
-     "zh": "？？？"
+     "tr": {
+      "zh": "？？？",
+      "es": "???",
+      "ja": "???",
+      "ko": "???",
+      "hi": "???",
+      "pt": "???"
+     }
     },
     {
      "v": "T",
-     "say": "意思是什麼？A、B、還是 C？"
+     "say": "What does it mean? A, B, or C?",
+     "tr": {
+      "zh": "意思是什麼？A、B 還是 C？",
+      "es": "¿Qué significa? ¿A, B o C?",
+      "ja": "意味は？A、B、それとも C？",
+      "ko": "무슨 뜻일까요? A, B, C?",
+      "hi": "मतलब क्या है? A, B या C?",
+      "pt": "O que significa? A, B ou C?"
+     }
     },
     {
      "v": "T",
      "say": "",
-     "cap": "倒數⋯⋯",
+     "cap": {
+      "en": "Counting down…",
+      "zh": "倒數⋯⋯",
+      "es": "Cuenta atrás…",
+      "ja": "カウントダウン…",
+      "ko": "카운트다운…",
+      "hi": "उलटी गिनती…",
+      "pt": "Contagem regressiva…"
+     },
      "pause": 3,
      "countdown": true
     },
     {
      "v": "T",
-     "say": "答案是 A！take the second right，第二個路口右轉。",
+     "say": "It's A! Take the second right means turn right at the second street.",
+     "tr": {
+      "zh": "答案是 A！take the second right，第二個路口右轉。",
+      "es": "¡Es la A! Take the second right: gira a la derecha en la segunda calle.",
+      "ja": "答えは A！take the second right は2つ目の角を右。",
+      "ko": "정답은 A! take the second right는 두 번째 길에서 우회전.",
+      "hi": "जवाब है A! Take the second right मतलब दूसरी गली पर दाएँ मुड़ें।",
+      "pt": "É a A! Take the second right é virar à direita na segunda rua."
+     },
      "reveal": true
     }
    ]
@@ -160,25 +404,65 @@
    "items": [
     [
      "How do I get to…?",
-     "怎麼去…"
+     {
+      "en": "how do I get to…",
+      "zh": "怎麼去…",
+      "es": "cómo llego a…",
+      "ja": "…への行き方",
+      "ko": "…에 어떻게 가요",
+      "hi": "… कैसे पहुँचूँ",
+      "pt": "como chego a…"
+     }
     ],
     [
      "Is it far?",
-     "遠嗎"
+     {
+      "en": "is it a long way?",
+      "zh": "遠嗎",
+      "es": "¿está lejos?",
+      "ja": "遠い？",
+      "ko": "멀어요?",
+      "hi": "दूर है?",
+      "pt": "é longe?"
+     }
     ],
     [
      "on your left",
-     "在左手邊"
+     {
+      "en": "on your left side",
+      "zh": "在左手邊",
+      "es": "a tu izquierda",
+      "ja": "左手に",
+      "ko": "왼쪽에",
+      "hi": "बाईं ओर",
+      "pt": "à esquerda"
+     }
     ]
    ],
    "lines": [
     {
      "v": "T",
-     "say": "今天學會了三句問路英文，迷路也不怕了！"
+     "say": "Today we learned three lines for asking directions. Now getting lost is no problem!",
+     "tr": {
+      "zh": "今天學會了三句問路英文，迷路也不怕了！",
+      "es": "Hoy aprendimos tres frases para preguntar el camino. ¡Perderse ya no es problema!",
+      "ja": "今日は道を聞くフレーズを3つ覚えたね。もう迷っても大丈夫！",
+      "ko": "오늘은 길 묻는 세 문장을 배웠어요. 이제 길 잃어도 괜찮아요!",
+      "hi": "आज हमने रास्ता पूछने के तीन वाक्य सीखे। अब खो जाना कोई बात नहीं!",
+      "pt": "Hoje aprendemos três frases para pedir direções. Agora se perder não é problema!"
+     }
     },
     {
      "v": "T",
-     "say": "打開 BinBin，每天用一則新聞練英文。我們下次見！",
+     "say": "Practise with one news story a day in BinBin. See you next time!",
+     "tr": {
+      "zh": "打開 BinBin，每天用一則新聞練英文。下次見！",
+      "es": "Practica con una noticia al día en BinBin. ¡Hasta la próxima!",
+      "ja": "BinBin で毎日ニュース1本で練習しよう。またね！",
+      "ko": "BinBin에서 매일 뉴스 한 편으로 연습해요. 다음에 또 만나요!",
+      "hi": "BinBin में रोज़ एक खबर से अभ्यास करें। फिर मिलेंगे!",
+      "pt": "Pratique com uma notícia por dia no BinBin. Até a próxima!"
+     },
      "end": true
     }
    ]

@@ -1,161 +1,453 @@
 {
  "id": "L038",
- "title": "in、on、at 時間介系詞",
+ "lang": "en",
+ "title": {
+  "en": "in, on, at for time",
+  "zh": "in、on、at 時間介系詞",
+  "es": "in, on, at para el tiempo",
+  "ja": "時間の in・on・at",
+  "ko": "시간 전치사 in, on, at",
+  "hi": "समय के लिए in, on, at",
+  "pt": "in, on, at para tempo"
+ },
  "subtitle": "幾點・星期幾・月份年份",
  "level": "A2",
  "kind": "grammar",
  "date": "2026-11-23",
  "teacher": "cian",
  "voices": {
-  "T": "zh-TW-YunJheNeural",
-  "TE": "en-IE-ConnorNeural",
+  "T": "en-US-AndrewMultilingualNeural",
+  "TE": "en-US-AndrewMultilingualNeural",
   "A": "en-IE-EmilyNeural",
   "B": "en-IE-ConnorNeural"
+ },
+ "prosody": {
+  "T": [
+   "+0%",
+   "+0Hz"
+  ],
+  "TE": [
+   "+0%",
+   "+0Hz"
+  ],
+  "A": [
+   "-4%",
+   "+2Hz"
+  ],
+  "B": [
+   "-4%",
+   "+4Hz"
+  ]
  },
  "slides": [
   {
    "type": "hook",
    "big": [
-    "at Monday？",
-    "on Monday？",
-    "in Monday？"
+    {
+     "en": "at Monday?",
+     "zh": "at Monday？",
+     "es": "at Monday?",
+     "ja": "at Monday？",
+     "ko": "at Monday?",
+     "hi": "at Monday?",
+     "pt": "at Monday?"
+    },
+    "on Monday?",
+    {
+     "en": "in Monday?",
+     "zh": "in Monday？",
+     "es": "in Monday?",
+     "ja": "in Monday？",
+     "ko": "in Monday?",
+     "hi": "in Monday?",
+     "pt": "in Monday?"
+    }
    ],
    "emoji": "⏰",
    "lines": [
     {
      "v": "T",
-     "say": "約在星期一見面，介系詞到底用哪個？"
+     "say": "Meeting on Monday? Which preposition do you use?",
+     "tr": {
+      "zh": "約在星期一見面，介系詞到底用哪個？",
+      "es": "¿Quedáis el lunes? ¿Qué preposición se usa?",
+      "ja": "月曜日に会う。前置詞はどれ？",
+      "ko": "월요일에 만나요. 전치사는 뭘 쓸까요?",
+      "hi": "सोमवार को मिलना है? कौन सा preposition लगेगा?",
+      "pt": "Vão se ver na segunda? Qual preposição usar?"
+     }
     },
     {
      "v": "T",
-     "say": "一分鐘搞懂時間的 in、on、at！"
+     "say": "In, on and at for time, in one minute!",
+     "tr": {
+      "zh": "一分鐘搞懂時間的 in、on、at！",
+      "es": "¡In, on y at para el tiempo, en un minuto!",
+      "ja": "1分で時間の in・on・at をマスター！",
+      "ko": "1분 만에 시간의 in, on, at 정리!",
+      "hi": "एक मिनट में समय के in, on और at!",
+      "pt": "In, on e at para tempo, em um minuto!"
+     }
     }
    ]
   },
   {
    "type": "grammar",
    "img": "scene-study",
-   "kicker": "文法 1",
-   "head": "at + 幾點",
+   "kicker": {
+    "en": "Grammar 1",
+    "zh": "文法 1",
+    "es": "Gramática 1",
+    "ja": "文法 1",
+    "ko": "문법 1",
+    "hi": "व्याकरण 1",
+    "pt": "Gramática 1"
+   },
+   "head": "at + clock time",
    "points": [
-    "精準的時間點",
-    "at seven・at night"
+    {
+     "en": "an exact point in time",
+     "zh": "精準的時間點",
+     "es": "un momento exacto",
+     "ja": "ピンポイントの時刻",
+     "ko": "정확한 시각",
+     "hi": "एकदम सही समय",
+     "pt": "um momento exato"
+    },
+    {
+     "en": "at seven・at night",
+     "zh": "at seven・at night",
+     "es": "at seven・at night",
+     "ja": "at seven・at night",
+     "ko": "at seven・at night",
+     "hi": "at seven・at night",
+     "pt": "at seven・at night"
+    }
    ],
    "lines": [
     {
      "v": "T",
-     "say": "第一個，幾點幾分，用 at。"
+     "say": "Number one: for clock times, use at.",
+     "tr": {
+      "zh": "第一個，幾點幾分，用 at。",
+      "es": "Número uno: para la hora del reloj, usa at.",
+      "ja": "1つ目：時刻には at。",
+      "ko": "첫째: 몇 시 몇 분에는 at.",
+      "hi": "पहला: घड़ी के समय के लिए at.",
+      "pt": "Número um: para horários, use at."
+     }
     },
     {
      "v": "A",
      "say": "What time does your shift start?",
-     "zh": "你的班幾點開始？"
+     "tr": {
+      "zh": "你的班幾點開始？",
+      "es": "¿A qué hora empieza tu turno?",
+      "ja": "シフトは何時から？",
+      "ko": "근무 몇 시에 시작해?",
+      "hi": "तुम्हारी शिफ़्ट कितने बजे शुरू होती है?",
+      "pt": "Que horas começa seu turno?"
+     }
     },
     {
      "v": "B",
      "say": "At seven, so I'm up at six.",
-     "zh": "七點，所以我六點就要起床。"
+     "tr": {
+      "zh": "七點，所以我六點就要起床。",
+      "es": "A las siete, así que me levanto a las seis.",
+      "ja": "7時。だから6時起き。",
+      "ko": "일곱 시. 그래서 여섯 시에 일어나.",
+      "hi": "सात बजे, इसलिए छह बजे उठता हूँ।",
+      "pt": "Às sete, então acordo às seis."
+     }
     },
     {
      "v": "T",
-     "say": "還有 at night，愛爾蘭也說 at the weekend。"
+     "say": "There's also at night, and in Ireland they say at the weekend.",
+     "tr": {
+      "zh": "還有 at night，愛爾蘭也說 at the weekend。",
+      "es": "También at night, y en Irlanda dicen at the weekend.",
+      "ja": "at night もあるし、アイルランドでは at the weekend とも言う。",
+      "ko": "at night도 있고, 아일랜드에선 at the weekend라고도 해요.",
+      "hi": "At night भी है, और आयरलैंड में at the weekend कहते हैं।",
+      "pt": "Também tem at night, e na Irlanda se diz at the weekend."
+     }
     }
    ]
   },
   {
    "type": "grammar",
    "img": "scene-rest",
-   "kicker": "文法 2",
-   "head": "on + 星期・日期",
+   "kicker": {
+    "en": "Grammar 2",
+    "zh": "文法 2",
+    "es": "Gramática 2",
+    "ja": "文法 2",
+    "ko": "문법 2",
+    "hi": "व्याकरण 2",
+    "pt": "Gramática 2"
+   },
+   "head": "on + days / dates",
    "points": [
-    "星期幾、特定日期",
-    "on Monday・on 17th March"
+    {
+     "en": "days of the week, exact dates",
+     "zh": "星期幾、特定日期",
+     "es": "días de la semana, fechas",
+     "ja": "曜日・日付",
+     "ko": "요일, 특정 날짜",
+     "hi": "हफ़्ते के दिन, तारीख़ें",
+     "pt": "dias da semana, datas"
+    },
+    {
+     "en": "on Monday・on 17th March",
+     "zh": "on Monday・on 17th March",
+     "es": "on Monday・on 17th March",
+     "ja": "on Monday・on 17th March",
+     "ko": "on Monday・on 17th March",
+     "hi": "on Monday・on 17th March",
+     "pt": "on Monday・on 17th March"
+    }
    ],
    "lines": [
     {
      "v": "T",
-     "say": "第二個，星期幾、幾月幾號，用 on。"
+     "say": "Number two: for days of the week and dates, use on.",
+     "tr": {
+      "zh": "第二個，星期幾、幾月幾號，用 on。",
+      "es": "Número dos: para días de la semana y fechas, usa on.",
+      "ja": "2つ目：曜日や日付には on。",
+      "ko": "둘째: 요일과 날짜에는 on.",
+      "hi": "दूसरा: हफ़्ते के दिन और तारीख़ के लिए on.",
+      "pt": "Número dois: para dias da semana e datas, use on."
+     }
     },
     {
      "v": "A",
      "say": "When's your day off?",
-     "zh": "你哪天休假？"
+     "tr": {
+      "zh": "你哪天休假？",
+      "es": "¿Cuándo libras?",
+      "ja": "休みはいつ？",
+      "ko": "쉬는 날이 언제야?",
+      "hi": "तुम्हारी छुट्टी कब है?",
+      "pt": "Quando é sua folga?"
+     }
     },
     {
      "v": "B",
      "say": "On Monday, thank God.",
-     "zh": "星期一，謝天謝地。"
+     "tr": {
+      "zh": "星期一，謝天謝地。",
+      "es": "El lunes, gracias a Dios.",
+      "ja": "月曜日。助かる。",
+      "ko": "월요일, 다행이야.",
+      "hi": "सोमवार को, शुक्र है।",
+      "pt": "Na segunda, graças a Deus."
+     }
     },
     {
      "v": "T",
-     "say": "日期也一樣，on Paddy's Day，on my birthday。"
+     "say": "Dates work the same way: on Paddy's Day, on my birthday.",
+     "tr": {
+      "zh": "日期也一樣，on Paddy's Day，on my birthday。",
+      "es": "Las fechas igual: on Paddy's Day, on my birthday.",
+      "ja": "日付も同じ。on Paddy's Day、on my birthday。",
+      "ko": "날짜도 똑같아요. on Paddy's Day, on my birthday.",
+      "hi": "तारीख़ें भी ऐसे ही: on Paddy's Day, on my birthday.",
+      "pt": "Datas funcionam igual: on Paddy's Day, on my birthday."
+     }
     }
    ]
   },
   {
    "type": "grammar",
    "img": "scene-win",
-   "kicker": "文法 3",
-   "head": "in + 月份・年份・季節",
+   "kicker": {
+    "en": "Grammar 3",
+    "zh": "文法 3",
+    "es": "Gramática 3",
+    "ja": "文法 3",
+    "ko": "문법 3",
+    "hi": "व्याकरण 3",
+    "pt": "Gramática 3"
+   },
+   "head": "in + months / years / seasons",
    "points": [
-    "比較長的一段時間",
-    "in March・in 2026・in summer"
+    {
+     "en": "a longer stretch of time",
+     "zh": "比較長的一段時間",
+     "es": "un periodo más largo",
+     "ja": "もっと長い期間",
+     "ko": "더 긴 기간",
+     "hi": "लंबा समय",
+     "pt": "um período mais longo"
+    },
+    {
+     "en": "in March・in 2026・in summer",
+     "zh": "in March・in 2026・in summer",
+     "es": "in March・in 2026・in summer",
+     "ja": "in March・in 2026・in summer",
+     "ko": "in March・in 2026・in summer",
+     "hi": "in March・in 2026・in summer",
+     "pt": "in March・in 2026・in summer"
+    }
    ],
    "lines": [
     {
      "v": "T",
-     "say": "第三個，月份、年份、季節，用 in。"
+     "say": "Number three: for months, years and seasons, use in.",
+     "tr": {
+      "zh": "第三個，月份、年份、季節，用 in。",
+      "es": "Número tres: para meses, años y estaciones, usa in.",
+      "ja": "3つ目：月・年・季節には in。",
+      "ko": "셋째: 월, 연도, 계절에는 in.",
+      "hi": "तीसरा: महीने, साल और मौसम के लिए in.",
+      "pt": "Número três: para meses, anos e estações, use in."
+     }
     },
     {
      "v": "A",
      "say": "When did you arrive in Ireland?",
-     "zh": "你什麼時候來愛爾蘭的？"
+     "tr": {
+      "zh": "你什麼時候來愛爾蘭的？",
+      "es": "¿Cuándo llegaste a Irlanda?",
+      "ja": "いつアイルランドに来たの？",
+      "ko": "아일랜드에 언제 왔어?",
+      "hi": "तुम आयरलैंड कब आए?",
+      "pt": "Quando você chegou à Irlanda?"
+     }
     },
     {
      "v": "B",
      "say": "In March. It was freezing!",
-     "zh": "三月，冷死了！"
+     "tr": {
+      "zh": "三月，冷死了！",
+      "es": "En marzo. ¡Hacía un frío que pelaba!",
+      "ja": "3月。凍えるほど寒かった！",
+      "ko": "3월에. 얼어 죽는 줄 알았어!",
+      "hi": "मार्च में। कड़ाके की ठंड थी!",
+      "pt": "Em março. Estava um gelo!"
+     }
     },
     {
      "v": "T",
-     "say": "還有 in the morning，in the evening。"
+     "say": "Also in the morning, and in the evening.",
+     "tr": {
+      "zh": "還有 in the morning，in the evening。",
+      "es": "También in the morning e in the evening.",
+      "ja": "in the morning、in the evening もそう。",
+      "ko": "in the morning, in the evening도 있어요.",
+      "hi": "In the morning और in the evening भी।",
+      "pt": "Também in the morning e in the evening."
+     }
     }
    ]
   },
   {
    "type": "quiz",
    "q": "My birthday is ___ Friday.",
-   "ask": "想說「我的生日在星期五」，要填？",
+   "ask": {
+    "en": "What goes in the blank?",
+    "zh": "想說「我的生日在星期五」，要填？",
+    "es": "¿Qué va en el hueco?",
+    "ja": "空欄に入るのは？",
+    "ko": "빈칸에 뭐가 들어갈까요?",
+    "hi": "खाली जगह में क्या आएगा?",
+    "pt": "O que vai no espaço?"
+   },
    "opts": [
-    "in",
-    "at",
-    "on"
+    {
+     "en": "in",
+     "zh": "in",
+     "es": "in",
+     "ja": "in",
+     "ko": "in",
+     "hi": "in",
+     "pt": "in"
+    },
+    {
+     "en": "at",
+     "zh": "at",
+     "es": "at",
+     "ja": "at",
+     "ko": "at",
+     "hi": "at",
+     "pt": "at"
+    },
+    {
+     "en": "on",
+     "zh": "on",
+     "es": "on",
+     "ja": "on",
+     "ko": "on",
+     "hi": "on",
+     "pt": "on"
+    }
    ],
    "ans": 2,
    "lines": [
     {
      "v": "T",
-     "say": "小測驗！想說：我的生日在星期五。"
+     "say": "Quiz time! You want to say: my birthday is on Friday.",
+     "tr": {
+      "zh": "小測驗！想說：我的生日在星期五。",
+      "es": "¡Hora del quiz! Quieres decir: mi cumpleaños es el viernes.",
+      "ja": "クイズ！「誕生日は金曜日」と言いたい。",
+      "ko": "퀴즈! '내 생일은 금요일이야'라고 하고 싶어요.",
+      "hi": "क्विज़! आप कहना चाहते हैं: मेरा जन्मदिन शुक्रवार को है।",
+      "pt": "Hora do quiz! Você quer dizer: meu aniversário é na sexta."
+     }
     },
     {
      "v": "A",
      "say": "My birthday is blank Friday.",
-     "zh": "？？？"
+     "tr": {
+      "zh": "？？？",
+      "es": "???",
+      "ja": "???",
+      "ko": "???",
+      "hi": "???",
+      "pt": "???"
+     }
     },
     {
      "v": "T",
-     "say": "空格要填什麼？A、B、還是 C？"
+     "say": "What goes in the blank? A, B, or C?",
+     "tr": {
+      "zh": "空格要填什麼？A、B 還是 C？",
+      "es": "¿Qué va en el hueco? ¿A, B o C?",
+      "ja": "空欄に入るのは？A、B、それとも C？",
+      "ko": "빈칸에 뭐가 들어갈까요? A, B, C?",
+      "hi": "खाली जगह में क्या आएगा? A, B या C?",
+      "pt": "O que vai no espaço? A, B ou C?"
+     }
     },
     {
      "v": "T",
      "say": "",
-     "cap": "倒數⋯⋯",
+     "cap": {
+      "en": "Counting down…",
+      "zh": "倒數⋯⋯",
+      "es": "Cuenta atrás…",
+      "ja": "カウントダウン…",
+      "ko": "카운트다운…",
+      "hi": "उलटी गिनती…",
+      "pt": "Contagem regressiva…"
+     },
      "pause": 3,
      "countdown": true
     },
     {
      "v": "T",
-     "say": "答案是 C！星期幾用 on。",
+     "say": "It's C! For days of the week, use on.",
+     "tr": {
+      "zh": "答案是 C！星期幾用 on。",
+      "es": "¡Es la C! Para los días de la semana, on.",
+      "ja": "答えは C！曜日は on。",
+      "ko": "정답은 C! 요일에는 on.",
+      "hi": "जवाब है C! हफ़्ते के दिनों के लिए on.",
+      "pt": "É a C! Para dias da semana, on."
+     },
      "reveal": true
     }
    ]
@@ -166,25 +458,65 @@
    "items": [
     [
      "at",
-     "幾點・at night"
+     {
+      "en": "clock times / at night",
+      "zh": "幾點・at night",
+      "es": "horas / at night",
+      "ja": "時刻・at night",
+      "ko": "시각 / at night",
+      "hi": "घड़ी का समय / at night",
+      "pt": "horários / at night"
+     }
     ],
     [
      "on",
-     "星期・日期"
+     {
+      "en": "days and dates",
+      "zh": "星期・日期",
+      "es": "días y fechas",
+      "ja": "曜日・日付",
+      "ko": "요일 / 날짜",
+      "hi": "दिन और तारीख़",
+      "pt": "dias e datas"
+     }
     ],
     [
      "in",
-     "月・年・季節"
+     {
+      "en": "months, years, seasons",
+      "zh": "月・年・季節",
+      "es": "meses, años, estaciones",
+      "ja": "月・年・季節",
+      "ko": "월 / 연도 / 계절",
+      "hi": "महीने, साल, मौसम",
+      "pt": "meses, anos, estações"
+     }
     ]
    ],
    "lines": [
     {
      "v": "T",
-     "say": "今天學會了時間的 in、on、at！"
+     "say": "Today we learned in, on and at for time!",
+     "tr": {
+      "zh": "今天學會了時間的 in、on、at！",
+      "es": "¡Hoy aprendimos in, on y at para el tiempo!",
+      "ja": "今日は時間の in・on・at を覚えたね！",
+      "ko": "오늘은 시간의 in, on, at을 배웠어요!",
+      "hi": "आज हमने समय के in, on और at सीखे!",
+      "pt": "Hoje aprendemos in, on e at para tempo!"
+     }
     },
     {
      "v": "T",
-     "say": "打開 BinBin，每天用一則新聞練英文。我們下次見！",
+     "say": "Practise with one news story a day in BinBin. See you next time!",
+     "tr": {
+      "zh": "打開 BinBin，每天用一則新聞練英文。下次見！",
+      "es": "Practica con una noticia al día en BinBin. ¡Hasta la próxima!",
+      "ja": "BinBin で毎日ニュース1本で練習しよう。またね！",
+      "ko": "BinBin에서 매일 뉴스 한 편으로 연습해요. 다음에 또 만나요!",
+      "hi": "BinBin में रोज़ एक खबर से अभ्यास करें। फिर मिलेंगे!",
+      "pt": "Pratique com uma notícia por dia no BinBin. Até a próxima!"
+     },
      "end": true
     }
    ]
