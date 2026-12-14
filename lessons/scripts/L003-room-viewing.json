@@ -1,33 +1,93 @@
 {
  "id": "L003",
- "title": "看房必問三句話",
+ "lang": "en",
+ "title": {
+  "en": "Three questions for a room viewing",
+  "zh": "看房必問三句話",
+  "es": "Tres preguntas al ver un piso",
+  "ja": "内見で聞くべき3つの質問",
+  "ko": "방 보러 갈 때 꼭 물을 3가지",
+  "hi": "कमरा देखते समय तीन सवाल",
+  "pt": "Três perguntas ao ver um quarto"
+ },
  "subtitle": "bills included・deposit・notice",
  "level": "A2–B1",
  "kind": "phrase",
  "date": "2026-11-01",
+ "teacher": "cian",
  "voices": {
-  "T": "zh-TW-YunJheNeural",
-  "TE": "en-IE-ConnorNeural",
+  "T": "en-US-AndrewMultilingualNeural",
+  "TE": "en-US-AndrewMultilingualNeural",
   "A": "en-IE-EmilyNeural",
   "B": "en-IE-ConnorNeural"
+ },
+ "prosody": {
+  "T": [
+   "+0%",
+   "+0Hz"
+  ],
+  "TE": [
+   "+0%",
+   "+0Hz"
+  ],
+  "A": [
+   "-4%",
+   "+2Hz"
+  ],
+  "B": [
+   "-4%",
+   "+4Hz"
+  ]
  },
  "slides": [
   {
    "type": "hook",
    "big": [
-    "在愛爾蘭找房",
+    {
+     "en": "Looking for a room in Ireland?",
+     "zh": "在愛爾蘭找房",
+     "es": "¿Buscas habitación en Irlanda?",
+     "ja": "アイルランドで部屋探し？",
+     "ko": "아일랜드에서 방 구하기?",
+     "hi": "आयरलैंड में कमरा ढूँढ रहे हैं?",
+     "pt": "Procurando quarto na Irlanda?"
+    },
     "看房時",
-    "一定要問這三句！"
+    {
+     "en": "Ask these three questions!",
+     "zh": "一定要問這三句！",
+     "es": "¡Haz estas tres preguntas!",
+     "ja": "この3つを聞こう！",
+     "ko": "이 세 가지를 물어보세요!",
+     "hi": "ये तीन सवाल ज़रूर पूछें!",
+     "pt": "Faça estas três perguntas!"
+    }
    ],
    "emoji": "🏠",
    "lines": [
     {
      "v": "T",
-     "say": "在愛爾蘭找房子超難，好不容易約到看房，要問什麼？"
+     "say": "Finding a room in Ireland is hard. So what do you ask at a viewing?",
+     "tr": {
+      "zh": "在愛爾蘭找房子超難。看房時要問什麼呢？",
+      "es": "Encontrar habitación en Irlanda es difícil. ¿Qué preguntas al verla?",
+      "ja": "アイルランドの部屋探しは大変。内見では何を聞く？",
+      "ko": "아일랜드에서 방 구하기는 어려워요. 방을 볼 때 뭘 물어볼까요?",
+      "hi": "आयरलैंड में कमरा ढूँढना मुश्किल है। देखते समय क्या पूछें?",
+      "pt": "Achar quarto na Irlanda é difícil. O que perguntar na visita?"
+     }
     },
     {
      "v": "T",
-     "say": "這三句問清楚，才不會被多收錢！"
+     "say": "Ask these three, so you don't pay more than you should!",
+     "tr": {
+      "zh": "問清楚這三句，才不會被多收錢！",
+      "es": "¡Pregunta estas tres cosas para no pagar de más!",
+      "ja": "この3つを聞けば、余計に払わずにすむよ！",
+      "ko": "이 세 가지를 물어보면 돈을 더 내지 않아요!",
+      "hi": "ये तीन सवाल पूछें, ताकि ज़्यादा पैसे न देने पड़ें!",
+      "pt": "Pergunte estas três coisas para não pagar a mais!"
+     }
     }
    ]
   },
@@ -35,27 +95,65 @@
    "type": "phrase",
    "num": "1",
    "phrase": "bills included",
-   "meaning": "含水電網路費",
+   "meaning": {
+    "en": "electricity, gas and internet are in the rent",
+    "zh": "含水電網路費",
+    "es": "luz, gas e internet incluidos",
+    "ja": "光熱費・ネット代込み",
+    "ko": "공과금 포함",
+    "hi": "बिजली, गैस, इंटरनेट किराए में शामिल",
+    "pt": "contas incluídas no aluguel"
+   },
    "img": "scene-rest",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第一個，bills，指的是水電、瓦斯、網路這些帳單。"
+     "say": "Number one: bills. That means electricity, gas and internet.",
+     "tr": {
+      "zh": "第一個：bills，指的是電費、瓦斯、網路這些帳單。",
+      "es": "Número uno: bills. Son la luz, el gas e internet.",
+      "ja": "1つ目は bills。電気・ガス・ネットの料金のこと。",
+      "ko": "첫 번째는 bills. 전기, 가스, 인터넷 요금이에요.",
+      "hi": "पहला: bills. यानी बिजली, गैस और इंटरनेट के बिल।",
+      "pt": "Número um: bills. São as contas de luz, gás e internet."
+     }
     },
     {
      "v": "A",
      "say": "Are the bills included in the rent?",
-     "zh": "房租有包含水電費嗎？"
+     "tr": {
+      "zh": "房租有包含水電費嗎？",
+      "es": "¿Las facturas están incluidas en el alquiler?",
+      "ja": "家賃に光熱費は含まれていますか？",
+      "ko": "월세에 공과금이 포함돼 있나요?",
+      "hi": "क्या बिल किराए में शामिल हैं?",
+      "pt": "As contas estão incluídas no aluguel?"
+     }
     },
     {
      "v": "B",
      "say": "The rent is 800 a month, bills on top.",
-     "zh": "房租一個月 800，水電另外算。"
+     "tr": {
+      "zh": "房租一個月 800，水電另外算。",
+      "es": "Son 800 al mes, las facturas aparte.",
+      "ja": "家賃は月800、光熱費は別です。",
+      "ko": "월 800이고, 공과금은 따로예요.",
+      "hi": "किराया 800 महीना है, बिल अलग से।",
+      "pt": "São 800 por mês, contas à parte."
+     }
     },
     {
      "v": "T",
-     "say": "bills on top，就是帳單要另外付喔！"
+     "say": "Bills on top means you pay the bills too!",
+     "tr": {
+      "zh": "bills on top，就是帳單要另外付！",
+      "es": "Bills on top significa que pagas las facturas aparte.",
+      "ja": "bills on top は「光熱費は別払い」という意味！",
+      "ko": "bills on top은 공과금을 따로 낸다는 뜻이에요!",
+      "hi": "Bills on top मतलब बिल अलग से देने होंगे!",
+      "pt": "Bills on top quer dizer que as contas são à parte!"
+     }
     }
    ]
   },
@@ -63,27 +161,65 @@
    "type": "phrase",
    "num": "2",
    "phrase": "deposit",
-   "meaning": "押金",
+   "meaning": {
+    "en": "money you pay first and get back later",
+    "zh": "押金",
+    "es": "fianza",
+    "ja": "敷金・保証金",
+    "ko": "보증금",
+    "hi": "सिक्योरिटी डिपॉज़िट",
+    "pt": "caução"
+   },
    "img": "scene-study",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第二個，deposit，押金。"
+     "say": "Number two: deposit. You pay it first and get it back later.",
+     "tr": {
+      "zh": "第二個：deposit，押金。先付，之後會退還。",
+      "es": "Número dos: deposit, la fianza. La pagas antes y te la devuelven después.",
+      "ja": "2つ目は deposit、保証金。先に払って、後で返ってくる。",
+      "ko": "두 번째는 deposit, 보증금. 먼저 내고 나중에 돌려받아요.",
+      "hi": "दूसरा: deposit. पहले देते हैं, बाद में वापस मिलता है।",
+      "pt": "Número dois: deposit, a caução. Você paga antes e recebe de volta depois."
+     }
     },
     {
      "v": "A",
      "say": "How much is the deposit?",
-     "zh": "押金要多少？"
+     "tr": {
+      "zh": "押金要多少？",
+      "es": "¿Cuánto es la fianza?",
+      "ja": "保証金はいくらですか？",
+      "ko": "보증금은 얼마예요?",
+      "hi": "डिपॉज़िट कितना है?",
+      "pt": "Quanto é a caução?"
+     }
     },
     {
      "v": "B",
      "say": "It's one month's rent, and you get it back when you leave.",
-     "zh": "一個月房租，搬走時會退還。"
+     "tr": {
+      "zh": "一個月房租，搬走時會退還。",
+      "es": "Un mes de alquiler, y te la devuelven al irte.",
+      "ja": "家賃1か月分で、退去時に返します。",
+      "ko": "한 달 치 월세고, 나갈 때 돌려줘요.",
+      "hi": "एक महीने का किराया, और जाते समय वापस मिलेगा।",
+      "pt": "Um mês de aluguel, e você recebe de volta quando sair."
+     }
     },
     {
      "v": "T",
-     "say": "記得問清楚，搬走時怎麼退押金。"
+     "say": "Ask how you get your deposit back when you leave.",
+     "tr": {
+      "zh": "記得問清楚，搬走時怎麼退押金。",
+      "es": "Pregunta cómo te devuelven la fianza al irte.",
+      "ja": "退去時に保証金がどう返るか聞いておこう。",
+      "ko": "나갈 때 보증금을 어떻게 돌려받는지 물어보세요.",
+      "hi": "पूछें कि जाते समय डिपॉज़िट कैसे वापस मिलेगा।",
+      "pt": "Pergunte como recebe a caução de volta ao sair."
+     }
     }
    ]
   },
@@ -91,64 +227,173 @@
    "type": "phrase",
    "num": "3",
    "phrase": "give notice",
-   "meaning": "提前通知要搬走",
+   "meaning": {
+    "en": "tell the landlord early that you're leaving",
+    "zh": "提前通知要搬走",
+    "es": "avisar con antelación que te vas",
+    "ja": "退去を前もって伝える",
+    "ko": "이사 나간다고 미리 알리기",
+    "hi": "पहले से बताना कि आप जा रहे हैं",
+    "pt": "avisar com antecedência que vai sair"
+   },
    "img": "scene-bell",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第三個，give notice，提前通知房東要搬走。"
+     "say": "Number three: give notice. Tell the landlord early that you're leaving.",
+     "tr": {
+      "zh": "第三個：give notice，提前通知房東你要搬走。",
+      "es": "Número tres: give notice. Avisas al casero con tiempo de que te vas.",
+      "ja": "3つ目は give notice。大家さんに早めに退去を伝えること。",
+      "ko": "세 번째는 give notice. 집주인에게 나간다고 미리 알리는 거예요.",
+      "hi": "तीसरा: give notice. मकान मालिक को पहले से बताना कि आप जा रहे हैं।",
+      "pt": "Número três: give notice. Avise o proprietário com antecedência que vai sair."
+     }
     },
     {
      "v": "A",
      "say": "How much notice do I need to give?",
-     "zh": "我要提前多久通知？"
+     "tr": {
+      "zh": "我要提前多久通知？",
+      "es": "¿Con cuánta antelación tengo que avisar?",
+      "ja": "何週間前に知らせればいいですか？",
+      "ko": "얼마나 미리 알려야 하나요?",
+      "hi": "मुझे कितने दिन पहले बताना होगा?",
+      "pt": "Com quanta antecedência preciso avisar?"
+     }
     },
     {
      "v": "B",
      "say": "Four weeks' notice, please.",
-     "zh": "請提前四週通知。"
+     "tr": {
+      "zh": "請提前四週通知。",
+      "es": "Con cuatro semanas, por favor.",
+      "ja": "4週間前にお願いします。",
+      "ko": "4주 전에 알려 주세요.",
+      "hi": "चार हफ़्ते पहले, कृपया।",
+      "pt": "Quatro semanas, por favor."
+     }
     },
     {
      "v": "T",
-     "say": "沒提前通知，押金可能就拿不回來了！"
+     "say": "No notice? You might not get your deposit back!",
+     "tr": {
+      "zh": "沒提前通知，押金可能就拿不回來了！",
+      "es": "Si no avisas, ¡quizá no recuperes la fianza!",
+      "ja": "連絡しないと、保証金が戻らないかも！",
+      "ko": "미리 안 알리면 보증금을 못 받을 수도 있어요!",
+      "hi": "पहले नहीं बताया? तो डिपॉज़िट वापस नहीं मिल सकता!",
+      "pt": "Sem aviso? Talvez não receba a caução de volta!"
+     }
     }
    ]
   },
   {
    "type": "quiz",
    "q": "It's 750 a month, bills on top.",
-   "ask": "房東這樣說，意思是？",
+   "ask": {
+    "en": "What does the landlord mean?",
+    "zh": "房東這樣說，意思是？",
+    "es": "¿Qué quiere decir el casero?",
+    "ja": "大家さんの意味は？",
+    "ko": "집주인의 말은 무슨 뜻일까요?",
+    "hi": "मकान मालिक का क्या मतलब है?",
+    "pt": "O que o proprietário quer dizer?"
+   },
    "opts": [
-    "房租 750，含所有帳單",
-    "房租 750，帳單另外付",
-    "房租 750，免押金"
+    {
+     "en": "750 a month, all bills included",
+     "zh": "房租 750，含所有帳單",
+     "es": "750 al mes, todo incluido",
+     "ja": "月750、光熱費すべて込み",
+     "ko": "월 750, 공과금 전부 포함",
+     "hi": "750 महीना, सारे बिल शामिल",
+     "pt": "750 por mês, tudo incluído"
+    },
+    {
+     "en": "750 a month, you pay the bills too",
+     "zh": "房租 750，帳單另外付",
+     "es": "750 al mes, las facturas aparte",
+     "ja": "月750、光熱費は別",
+     "ko": "월 750, 공과금은 따로",
+     "hi": "750 महीना, बिल अलग से",
+     "pt": "750 por mês, contas à parte"
+    },
+    {
+     "en": "750 a month, no deposit",
+     "zh": "房租 750，免押金",
+     "es": "750 al mes, sin fianza",
+     "ja": "月750、保証金なし",
+     "ko": "월 750, 보증금 없음",
+     "hi": "750 महीना, कोई डिपॉज़िट नहीं",
+     "pt": "750 por mês, sem caução"
+    }
    ],
    "ans": 1,
    "lines": [
     {
      "v": "T",
-     "say": "小測驗！房東跟你說："
+     "say": "Quiz time! The landlord tells you:",
+     "tr": {
+      "zh": "小測驗！房東跟你說：",
+      "es": "¡Hora del quiz! El casero te dice:",
+      "ja": "クイズ！大家さんがこう言いました：",
+      "ko": "퀴즈! 집주인이 이렇게 말해요:",
+      "hi": "क्विज़! मकान मालिक कहता है:",
+      "pt": "Hora do quiz! O proprietário diz:"
+     }
     },
     {
      "v": "B",
      "say": "It's 750 a month, bills on top.",
-     "zh": "？？？"
+     "tr": {
+      "zh": "？？？",
+      "es": "???",
+      "ja": "???",
+      "ko": "???",
+      "hi": "???",
+      "pt": "???"
+     }
     },
     {
      "v": "T",
-     "say": "是什麼意思？A、B、還是 C？"
+     "say": "What does it mean? A, B, or C?",
+     "tr": {
+      "zh": "是什麼意思？A、B 還是 C？",
+      "es": "¿Qué significa? ¿A, B o C?",
+      "ja": "どういう意味？A、B、それとも C？",
+      "ko": "무슨 뜻일까요? A, B, C?",
+      "hi": "इसका मतलब क्या है? A, B या C?",
+      "pt": "O que quer dizer? A, B ou C?"
+     }
     },
     {
      "v": "T",
      "say": "",
-     "cap": "倒數⋯⋯",
+     "cap": {
+      "en": "Counting down…",
+      "zh": "倒數⋯⋯",
+      "es": "Cuenta atrás…",
+      "ja": "カウントダウン…",
+      "ko": "카운트다운…",
+      "hi": "उलटी गिनती…",
+      "pt": "Contagem regressiva…"
+     },
      "pause": 3,
      "countdown": true
     },
     {
      "v": "T",
-     "say": "答案是 B！bills on top，帳單要另外付。",
+     "say": "It's B! Bills on top means you pay the bills too.",
+     "tr": {
+      "zh": "答案是 B！bills on top，帳單要另外付。",
+      "es": "¡Es la B! Bills on top: las facturas se pagan aparte.",
+      "ja": "答えは B！bills on top は光熱費別払い。",
+      "ko": "정답은 B! bills on top은 공과금 별도예요.",
+      "hi": "जवाब है B! bills on top मतलब बिल अलग से।",
+      "pt": "É a B! Bills on top: as contas são à parte."
+     },
      "reveal": true
     }
    ]
@@ -159,25 +404,65 @@
    "items": [
     [
      "bills",
-     "水電網路帳單"
+     {
+      "en": "electricity, gas, internet",
+      "zh": "水電網路帳單",
+      "es": "luz, gas, internet",
+      "ja": "光熱費・ネット代",
+      "ko": "공과금",
+      "hi": "बिजली, गैस, इंटरनेट",
+      "pt": "contas da casa"
+     }
     ],
     [
      "deposit",
-     "押金"
+     {
+      "en": "money you get back later",
+      "zh": "押金",
+      "es": "fianza",
+      "ja": "保証金",
+      "ko": "보증금",
+      "hi": "डिपॉज़िट",
+      "pt": "caução"
+     }
     ],
     [
      "give notice",
-     "提前通知搬走"
+     {
+      "en": "say early that you're leaving",
+      "zh": "提前通知搬走",
+      "es": "avisar antes de irte",
+      "ja": "退去の事前連絡",
+      "ko": "이사 미리 알리기",
+      "hi": "जाने से पहले बताना",
+      "pt": "avisar antes de sair"
+     }
     ]
    ],
    "lines": [
     {
      "v": "T",
-     "say": "今天學會了：bills、deposit、give notice！看房更安心。"
+     "say": "Today we learned bills, deposit and give notice. Happy room hunting!",
+     "tr": {
+      "zh": "今天學會了：bills、deposit、give notice！看房更安心。",
+      "es": "Hoy aprendimos bills, deposit y give notice. ¡Suerte buscando piso!",
+      "ja": "今日は bills、deposit、give notice を覚えたね。部屋探し頑張って！",
+      "ko": "오늘은 bills, deposit, give notice를 배웠어요. 방 구하기 화이팅!",
+      "hi": "आज सीखा: bills, deposit और give notice. कमरा ढूँढने के लिए शुभकामनाएँ!",
+      "pt": "Hoje aprendemos bills, deposit e give notice. Boa sorte na busca!"
+     }
     },
     {
      "v": "T",
-     "say": "打開 BinBin，每天用一則新聞練英文。我們下次見！",
+     "say": "Practise with one news story a day in BinBin. See you next time!",
+     "tr": {
+      "zh": "打開 BinBin，每天用一則新聞練英文。下次見！",
+      "es": "Practica con una noticia al día en BinBin. ¡Hasta la próxima!",
+      "ja": "BinBin で毎日ニュース1本で練習しよう。またね！",
+      "ko": "BinBin에서 매일 뉴스 한 편으로 연습해요. 다음에 또 만나요!",
+      "hi": "BinBin में रोज़ एक खबर से अभ्यास करें। फिर मिलेंगे!",
+      "pt": "Pratique com uma notícia por dia no BinBin. Até a próxima!"
+     },
      "end": true
     }
    ]

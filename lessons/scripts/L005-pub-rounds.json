@@ -1,33 +1,93 @@
 {
  "id": "L005",
- "title": "Pub 裡的請客文化",
+ "lang": "en",
+ "title": {
+  "en": "Buying rounds in the pub",
+  "zh": "Pub 裡的請客文化",
+  "es": "Pagar rondas en el pub",
+  "ja": "パブの「おごり合い」文化",
+  "ko": "펍에서 돌아가며 사기",
+  "hi": "पब में बारी-बारी से ड्रिंक खरीदना",
+  "pt": "Pagar rodadas no pub"
+ },
  "subtitle": "what are you having・my round・same again",
  "level": "A2–B1",
  "kind": "phrase",
  "date": "2026-11-01",
+ "teacher": "cian",
  "voices": {
-  "T": "zh-TW-YunJheNeural",
-  "TE": "en-IE-ConnorNeural",
+  "T": "en-US-AndrewMultilingualNeural",
+  "TE": "en-US-AndrewMultilingualNeural",
   "A": "en-IE-EmilyNeural",
   "B": "en-IE-ConnorNeural"
+ },
+ "prosody": {
+  "T": [
+   "+0%",
+   "+0Hz"
+  ],
+  "TE": [
+   "+0%",
+   "+0Hz"
+  ],
+  "A": [
+   "-4%",
+   "+2Hz"
+  ],
+  "B": [
+   "-4%",
+   "+4Hz"
+  ]
  },
  "slides": [
   {
    "type": "hook",
    "big": [
-    "和同事去 pub",
+    {
+     "en": "At the pub with coworkers",
+     "zh": "和同事去 pub",
+     "es": "En el pub con compañeros",
+     "ja": "同僚とパブへ",
+     "ko": "동료들과 펍에서",
+     "hi": "साथियों के साथ पब में",
+     "pt": "No pub com colegas"
+    },
     "It's my round",
-    "是什麼意思？"
+    {
+     "en": "What does it mean?",
+     "zh": "是什麼意思？",
+     "es": "¿Qué significa?",
+     "ja": "どういう意味？",
+     "ko": "무슨 뜻일까요?",
+     "hi": "इसका मतलब क्या है?",
+     "pt": "O que quer dizer?"
+    }
    ],
    "emoji": "🍻",
    "lines": [
     {
      "v": "T",
-     "say": "跟愛爾蘭同事去 pub，有一個很重要的文化：輪流請客！"
+     "say": "At an Irish pub, there's one big rule: people take turns buying drinks!",
+     "tr": {
+      "zh": "跟愛爾蘭同事去 pub，有個重要文化：輪流請客！",
+      "es": "En un pub irlandés hay una gran regla: ¡se invita por turnos!",
+      "ja": "アイルランドのパブには大事なルールがある。順番におごること！",
+      "ko": "아일랜드 펍에는 큰 규칙이 있어요. 돌아가면서 술을 사는 거예요!",
+      "hi": "आयरिश पब में एक बड़ा नियम है: बारी-बारी से सबके लिए ड्रिंक खरीदना!",
+      "pt": "No pub irlandês há uma regra: cada um paga uma rodada!"
+     }
     },
     {
      "v": "T",
-     "say": "聽懂這三句，你就是 pub 裡的自己人！"
+     "say": "Learn these three and you'll fit right in!",
+     "tr": {
+      "zh": "聽懂這三句，你就是 pub 裡的自己人！",
+      "es": "¡Aprende estas tres y encajarás perfecto!",
+      "ja": "この3つを覚えれば、すぐ仲間入り！",
+      "ko": "이 세 가지만 알면 바로 어울릴 수 있어요!",
+      "hi": "ये तीन सीख लें, आप सबके साथ घुल-मिल जाएँगे!",
+      "pt": "Aprenda estas três e vai se enturmar!"
+     }
     }
    ]
   },
@@ -35,27 +95,65 @@
    "type": "phrase",
    "num": "1",
    "phrase": "What are you having?",
-   "meaning": "你要喝什麼？",
+   "meaning": {
+    "en": "What would you like to drink?",
+    "zh": "你要喝什麼？",
+    "es": "¿Qué vas a tomar?",
+    "ja": "何飲む？",
+    "ko": "뭐 마실래?",
+    "hi": "क्या पियोगे?",
+    "pt": "O que vai beber?"
+   },
    "img": "scene-party",
    "scene": "scene-party",
    "lines": [
     {
      "v": "T",
-     "say": "第一個，What are you having？你要喝什麼？"
+     "say": "Number one: What are you having? It means what do you want to drink?",
+     "tr": {
+      "zh": "第一個：What are you having? 你要喝什麼？",
+      "es": "Número uno: What are you having? Significa ¿qué quieres tomar?",
+      "ja": "1つ目は What are you having?「何飲む？」",
+      "ko": "첫 번째는 What are you having? '뭐 마실래?'예요.",
+      "hi": "पहला: What are you having? मतलब क्या पीना चाहोगे?",
+      "pt": "Número um: What are you having? Quer dizer o que quer beber?"
+     }
     },
     {
      "v": "B",
      "say": "What are you having?",
-     "zh": "你要喝什麼？"
+     "tr": {
+      "zh": "你要喝什麼？",
+      "es": "¿Qué vas a tomar?",
+      "ja": "何飲む？",
+      "ko": "뭐 마실래?",
+      "hi": "क्या पियोगी?",
+      "pt": "O que vai beber?"
+     }
     },
     {
      "v": "A",
      "say": "I'll have a pint of cider, please.",
-     "zh": "我要一品脫蘋果酒，謝謝。"
+     "tr": {
+      "zh": "我要一品脫蘋果酒，謝謝。",
+      "es": "Una pinta de sidra, por favor.",
+      "ja": "サイダー（りんご酒）を1パイント、お願い。",
+      "ko": "사과주 한 파인트 주세요.",
+      "hi": "एक पाइंट साइडर, प्लीज़।",
+      "pt": "Uma caneca de sidra, por favor."
+     }
     },
     {
      "v": "T",
-     "say": "pint 是一品脫，大約一大杯，pub 最常見的份量。"
+     "say": "A pint is a big glass. It's the usual size in a pub.",
+     "tr": {
+      "zh": "pint 是一品脫，大約一大杯，是 pub 最常見的份量。",
+      "es": "Una pint es un vaso grande. Es lo normal en un pub.",
+      "ja": "pint は大きいグラス1杯。パブの定番サイズ。",
+      "ko": "pint는 큰 잔 한 잔. 펍에서 가장 흔한 양이에요.",
+      "hi": "Pint एक बड़ा गिलास है। पब में यही आम साइज़ है।",
+      "pt": "Pint é um copo grande. É o tamanho comum no pub."
+     }
     }
    ]
   },
@@ -63,27 +161,65 @@
    "type": "phrase",
    "num": "2",
    "phrase": "my round",
-   "meaning": "這輪我請",
+   "meaning": {
+    "en": "I'm buying drinks for everyone this time",
+    "zh": "這輪我請",
+    "es": "esta ronda la pago yo",
+    "ja": "今回は私のおごり",
+    "ko": "이번엔 내가 살게",
+    "hi": "इस बार मैं सबके लिए खरीदूँगा",
+    "pt": "essa rodada é minha"
+   },
    "img": "scene-win",
    "scene": "scene-party",
    "lines": [
     {
      "v": "T",
-     "say": "第二個，round，一輪。大家輪流幫整桌買一輪飲料。"
+     "say": "Number two: a round. One person buys drinks for the whole group.",
+     "tr": {
+      "zh": "第二個：round，一輪。一個人幫整桌買一輪飲料。",
+      "es": "Número dos: a round, una ronda. Una persona paga para todo el grupo.",
+      "ja": "2つ目は round。一人がみんなの分を買うこと。",
+      "ko": "두 번째는 round. 한 사람이 모두의 술을 한 번 사는 거예요.",
+      "hi": "दूसरा: round. एक इंसान पूरे ग्रुप के लिए ड्रिंक खरीदता है।",
+      "pt": "Número dois: a round, a rodada. Uma pessoa paga para o grupo todo."
+     }
     },
     {
      "v": "A",
      "say": "It's my round. Same for everyone?",
-     "zh": "這輪我請，大家都一樣嗎？"
+     "tr": {
+      "zh": "這輪我請，大家都一樣嗎？",
+      "es": "Esta ronda la pago yo. ¿Lo mismo para todos?",
+      "ja": "今回は私のおごり。みんな同じでいい？",
+      "ko": "이번엔 내가 살게. 다들 같은 걸로?",
+      "hi": "इस बार मेरी बारी। सबके लिए वही?",
+      "pt": "Essa rodada é minha. O mesmo para todos?"
+     }
     },
     {
      "v": "B",
      "say": "Ah, you're very good. Thanks a million.",
-     "zh": "哎呀你人真好，超感謝。"
+     "tr": {
+      "zh": "哎呀你人真好，超感謝。",
+      "es": "Ay, qué amable. Mil gracias.",
+      "ja": "おお、優しいね。本当にありがとう。",
+      "ko": "와, 고마워. 정말 고마워.",
+      "hi": "अरे, तुम बहुत अच्छी हो। बहुत-बहुत शुक्रिया।",
+      "pt": "Ah, que gentil. Muito obrigado."
+     }
     },
     {
      "v": "T",
-     "say": "別人請過你，下一輪記得換你請喔！"
+     "say": "If someone buys you a drink, buy the next round!",
+     "tr": {
+      "zh": "別人請過你，下一輪記得換你請！",
+      "es": "Si alguien te invita, ¡paga tú la siguiente ronda!",
+      "ja": "おごってもらったら、次はあなたの番！",
+      "ko": "누가 사 줬으면 다음 번엔 내가 사요!",
+      "hi": "किसी ने आपको ड्रिंक दिलाई? अगला राउंड आपका!",
+      "pt": "Se alguém te pagou, pague a próxima rodada!"
+     }
     }
    ]
   },
@@ -91,64 +227,173 @@
    "type": "phrase",
    "num": "3",
    "phrase": "Same again?",
-   "meaning": "再來一樣的？",
+   "meaning": {
+    "en": "The same drink again?",
+    "zh": "再來一樣的？",
+    "es": "¿Otra de lo mismo?",
+    "ja": "同じのをもう一杯？",
+    "ko": "같은 걸로 한 잔 더?",
+    "hi": "फिर से वही?",
+    "pt": "Mais uma igual?"
+   },
    "img": "scene-party",
    "scene": "scene-party",
    "lines": [
     {
      "v": "T",
-     "say": "第三個，Same again？再來一杯一樣的嗎？"
+     "say": "Number three: Same again? It means the same drink one more time?",
+     "tr": {
+      "zh": "第三個：Same again? 再來一杯一樣的嗎？",
+      "es": "Número tres: Same again? ¿Otra igual?",
+      "ja": "3つ目は Same again?「同じのをもう一杯？」",
+      "ko": "세 번째는 Same again? '같은 걸로 한 잔 더?'예요.",
+      "hi": "तीसरा: Same again? मतलब वही ड्रिंक फिर से?",
+      "pt": "Número três: Same again? Mais uma da mesma?"
+     }
     },
     {
      "v": "B",
      "say": "Same again, everyone?",
-     "zh": "大家再來一樣的嗎？"
+     "tr": {
+      "zh": "大家再來一樣的嗎？",
+      "es": "¿Otra igual para todos?",
+      "ja": "みんな、同じのをもう一杯？",
+      "ko": "다들 같은 걸로 한 잔 더?",
+      "hi": "सबके लिए फिर से वही?",
+      "pt": "Mais uma igual pra todo mundo?"
+     }
     },
     {
      "v": "A",
      "say": "Not for me, I'm driving. Just a water.",
-     "zh": "我不用，我要開車，給我水就好。"
+     "tr": {
+      "zh": "我不用，我要開車，給我水就好。",
+      "es": "Para mí no, que conduzco. Solo agua.",
+      "ja": "私はいいや、運転するから。お水だけで。",
+      "ko": "난 괜찮아, 운전해야 해. 물만 줘.",
+      "hi": "मेरे लिए नहीं, मुझे गाड़ी चलानी है। बस पानी।",
+      "pt": "Pra mim não, estou dirigindo. Só uma água."
+     }
     },
     {
      "v": "T",
-     "say": "不想喝就直接說，愛爾蘭人完全不會介意。"
+     "say": "Don't want a drink? Just say so. Irish people don't mind at all.",
+     "tr": {
+      "zh": "不想喝就直接說，愛爾蘭人完全不會介意。",
+      "es": "¿No quieres beber? Dilo y ya. A los irlandeses no les importa.",
+      "ja": "飲みたくなければそう言えばOK。全然気にされないよ。",
+      "ko": "마시기 싫으면 그냥 말해요. 아일랜드 사람들은 전혀 신경 안 써요.",
+      "hi": "नहीं पीना? बस कह दें। आयरिश लोग बुरा नहीं मानते।",
+      "pt": "Não quer beber? É só dizer. Os irlandeses não ligam."
+     }
     }
    ]
   },
   {
    "type": "quiz",
    "q": "It's your round!",
-   "ask": "朋友這樣說，你該怎麼做？",
+   "ask": {
+    "en": "What should you do?",
+    "zh": "朋友這樣說，你該怎麼做？",
+    "es": "¿Qué deberías hacer?",
+    "ja": "どうすればいい？",
+    "ko": "어떻게 해야 할까요?",
+    "hi": "आपको क्या करना चाहिए?",
+    "pt": "O que você deve fazer?"
+   },
    "opts": [
-    "換你去幫大家買飲料",
-    "換你唱歌",
-    "換你先回家"
+    {
+     "en": "Buy drinks for everyone",
+     "zh": "換你去幫大家買飲料",
+     "es": "Pagar bebidas para todos",
+     "ja": "みんなの飲み物を買う",
+     "ko": "모두의 술을 산다",
+     "hi": "सबके लिए ड्रिंक खरीदें",
+     "pt": "Pagar bebidas para todos"
+    },
+    {
+     "en": "Sing a song",
+     "zh": "換你唱歌",
+     "es": "Cantar una canción",
+     "ja": "歌を歌う",
+     "ko": "노래를 부른다",
+     "hi": "गाना गाएँ",
+     "pt": "Cantar uma música"
+    },
+    {
+     "en": "Go home first",
+     "zh": "換你先回家",
+     "es": "Irte a casa primero",
+     "ja": "先に帰る",
+     "ko": "먼저 집에 간다",
+     "hi": "पहले घर जाएँ",
+     "pt": "Ir pra casa primeiro"
+    }
    ],
    "ans": 0,
    "lines": [
     {
      "v": "T",
-     "say": "小測驗！朋友笑著跟你說："
+     "say": "Quiz time! Your friend smiles and says:",
+     "tr": {
+      "zh": "小測驗！朋友笑著跟你說：",
+      "es": "¡Hora del quiz! Tu amigo sonríe y dice:",
+      "ja": "クイズ！友達が笑って言いました：",
+      "ko": "퀴즈! 친구가 웃으며 말해요:",
+      "hi": "क्विज़! दोस्त मुस्कुराकर कहता है:",
+      "pt": "Hora do quiz! Seu amigo sorri e diz:"
+     }
     },
     {
      "v": "B",
      "say": "It's your round!",
-     "zh": "？？？"
+     "tr": {
+      "zh": "？？？",
+      "es": "???",
+      "ja": "???",
+      "ko": "???",
+      "hi": "???",
+      "pt": "???"
+     }
     },
     {
      "v": "T",
-     "say": "你該做什麼？A、B、還是 C？"
+     "say": "What should you do? A, B, or C?",
+     "tr": {
+      "zh": "你該做什麼？A、B 還是 C？",
+      "es": "¿Qué haces? ¿A, B o C?",
+      "ja": "どうする？A、B、それとも C？",
+      "ko": "어떻게 할까요? A, B, C?",
+      "hi": "क्या करेंगे? A, B या C?",
+      "pt": "O que fazer? A, B ou C?"
+     }
     },
     {
      "v": "T",
      "say": "",
-     "cap": "倒數⋯⋯",
+     "cap": {
+      "en": "Counting down…",
+      "zh": "倒數⋯⋯",
+      "es": "Cuenta atrás…",
+      "ja": "カウントダウン…",
+      "ko": "카운트다운…",
+      "hi": "उलटी गिनती…",
+      "pt": "Contagem regressiva…"
+     },
      "pause": 3,
      "countdown": true
     },
     {
      "v": "T",
-     "say": "答案是 A！換你請大家喝一輪啦！",
+     "say": "It's A! Your turn to buy everyone a drink!",
+     "tr": {
+      "zh": "答案是 A！換你請大家喝一輪啦！",
+      "es": "¡Es la A! ¡Te toca invitar a todos!",
+      "ja": "答えは A！みんなにおごる番だよ！",
+      "ko": "정답은 A! 이번엔 네가 살 차례!",
+      "hi": "जवाब है A! अब सबके लिए ड्रिंक खरीदने की आपकी बारी!",
+      "pt": "É a A! Sua vez de pagar pra todo mundo!"
+     },
      "reveal": true
     }
    ]
@@ -159,25 +404,65 @@
    "items": [
     [
      "What are you having?",
-     "你要喝什麼？"
+     {
+      "en": "What would you like?",
+      "zh": "你要喝什麼？",
+      "es": "¿Qué tomas?",
+      "ja": "何飲む？",
+      "ko": "뭐 마실래?",
+      "hi": "क्या पियोगे?",
+      "pt": "O que vai beber?"
+     }
     ],
     [
      "my round",
-     "這輪我請"
+     {
+      "en": "I'm buying this time",
+      "zh": "這輪我請",
+      "es": "esta la pago yo",
+      "ja": "今回はおごり",
+      "ko": "이번엔 내가",
+      "hi": "इस बार मेरी तरफ़ से",
+      "pt": "essa é minha"
+     }
     ],
     [
      "Same again?",
-     "再來一樣的？"
+     {
+      "en": "The same drink again?",
+      "zh": "再來一樣的？",
+      "es": "¿Otra igual?",
+      "ja": "同じのをもう一杯？",
+      "ko": "같은 걸로 또?",
+      "hi": "फिर से वही?",
+      "pt": "Mais uma igual?"
+     }
     ]
    ],
    "lines": [
     {
      "v": "T",
-     "say": "今天學會了 pub 三句話，下次聚會就派上用場！"
+     "say": "Now you know three pub phrases. Use them next time!",
+     "tr": {
+      "zh": "今天學會了 pub 三句話，下次聚會就派上用場！",
+      "es": "Ya sabes tres frases de pub. ¡Úsalas la próxima vez!",
+      "ja": "パブの3フレーズ、次の飲み会で使ってみて！",
+      "ko": "펍 표현 세 가지 배웠어요. 다음에 써 봐요!",
+      "hi": "अब आप पब के तीन वाक्य जानते हैं। अगली बार इस्तेमाल करें!",
+      "pt": "Agora você sabe três frases de pub. Use na próxima!"
+     }
     },
     {
      "v": "T",
-     "say": "打開 BinBin，每天用一則新聞練英文。我們下次見！",
+     "say": "Practise with one news story a day in BinBin. See you next time!",
+     "tr": {
+      "zh": "打開 BinBin，每天用一則新聞練英文。下次見！",
+      "es": "Practica con una noticia al día en BinBin. ¡Hasta la próxima!",
+      "ja": "BinBin で毎日ニュース1本で練習しよう。またね！",
+      "ko": "BinBin에서 매일 뉴스 한 편으로 연습해요. 다음에 또 만나요!",
+      "hi": "BinBin में रोज़ एक खबर से अभ्यास करें। फिर मिलेंगे!",
+      "pt": "Pratique com uma notícia por dia no BinBin. Até a próxima!"
+     },
      "end": true
     }
    ]
