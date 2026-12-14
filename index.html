@@ -5127,7 +5127,7 @@ function devPanel(){
     <div class="dev-body">${body}</div>
     <button class="btn" data-act="devexit" style="background:var(--bad)">${T("devExit")}</button></section>`;
 }
-const APP_VERSION="2026.12.92";
+const APP_VERSION="2026.12.93";
 const SUPPORT_ON=false;   // 「贊助開發者」card: hidden until the official release (still shown in developer mode for preview)   // 年份.月份.版號 — bump the build number on every release, reset to 1 each new month
 function devFooter(){
   return `<div class="dev-foot"><button class="ver" data-act="devtap">${T("version")} ${APP_VERSION}</button><div class="muted sm-t copy-foot">© 2026 BinBin daily · All rights reserved</div>
@@ -10276,7 +10276,7 @@ async function lsnOpen(id){
   try{ LSN.au.muted=true; const p=LSN.au.play(); if(p&&p.catch) p.catch(()=>{}); }catch(e){}   // unlock audio inside the tap (iOS)
   lsnClose(true);
   const ov=document.createElement("div"); ov.id="lsnOv"; ov.className="lsn-ov";
-  ov.innerHTML=`<div class="lsn-top"><button class="lsn-x" data-lsn="close" aria-label="${T("lsnClose")}">✕</button><b>${esc(lsnTxt(meta.title))}</b><span></span></div>
+  ov.innerHTML=`<div class="lsn-top"><button class="lsn-x" data-lsn="close" aria-label="${T("lsnClose")}">✕</button><b>${esc(lsnTxt(meta.title))}</b><button class="lsn-x lsn-bgm" data-lsn="bgm" aria-label="music" aria-pressed="${!lsnBgmOff()}">${lsnBgmOff()?"🔇":"🎵"}</button></div>
     <div class="lsn-box"><div class="lsn-fit"><iframe class="lsn-frame" title="${esc(lsnTxt(meta.title))}"></iframe></div><div class="lsn-cover"><p class="muted">${T("loading")}</p></div></div>
     <div class="lsn-ctl"><button data-lsn="prev" aria-label="prev">⏮</button><button data-lsn="play" class="lsn-pp" aria-label="play">▶</button><button data-lsn="rate" class="lsn-rate" aria-label="speed">${lsnRate()}x</button></div>`;
   document.body.append(ov); document.body.classList.add("lsn-lock");
@@ -10331,8 +10331,12 @@ function lsnNext(){ if(!LSN.on||!LSN.lesson) return; if(LSN.k+1>=LSN.lines.lengt
 function lsnPick(i){ if(!LSN.on||!LSN.lesson) return; const x=LSN.lines[LSN.k]; if(!x) return; const s=LSN.lesson.slides[x.si]; if(!s.lines[x.li].countdown||LSN.picked!=null) return;
   LSN.picked=i; if(LSN.quizOk==null) LSN.quizOk=i===s.ans; lsnNext(); }
 function lsnPlayBtn(){ const b=LSN.ov&&LSN.ov.querySelector(".lsn-pp"); if(b) b.textContent=LSN.playing?"⏸":"▶"; }
+// background music on/off while a lesson is open (CheChe 2026-12-14): soft music by default, 🔇 turns it off; remembered on this device
+function lsnBgmOff(){ try{ return localStorage.getItem("che-lsn-bgm")==="0"; }catch(e){ return false; } }
 function lsnClick(e){ const b=e.target.closest("[data-lsn]"); if(!b) return; const a=b.dataset.lsn;
   if(a==="close") return lsnClose();
+  if(a==="bgm"){ const off=!lsnBgmOff(); try{ localStorage.setItem("che-lsn-bgm",off?"0":"1"); }catch(e){} b.textContent=off?"🔇":"🎵"; b.setAttribute("aria-pressed",String(!off));
+    if(typeof SND!=="undefined"&&SND.ctx) musicForView(); return; }
   if(a==="rate"){ const r=LSN_RATES[(LSN_RATES.indexOf(lsnRate())+1)%LSN_RATES.length]; try{ localStorage.setItem("che-lsn-rate",String(r)); }catch(e){} b.textContent=r+"x";
     if(LSN.lesson&&LSN.playing) lsnShow(LSN.k,true); return; }   // restart the current line at the new speed
   if(!LSN.lesson) return;
@@ -11006,8 +11010,9 @@ function musicPlay(name){
   SND.track=name; SND.step=0; SND.next=SND.ctx.currentTime+0.1;
   const g=SND.mus.gain, now=SND.ctx.currentTime; g.cancelScheduledValues(now); g.setValueAtTime(0.0001,now); g.exponentialRampToValueAtTime(musicLevel(), now+1.2);
   SND.timer=setInterval(musicSchedule, 80); musicSchedule(); }
-function musicForView(){ musicPlay(S.view==="battle"?"battle":(plzTrack()||"town")); musicDuck(!!(READ.on&&!READ.paused)||!!(window.LS&&(LS.playing||LS.wait))||examOn()||plzRadioOn()); }
-const musicLevel=()=>SND.duck?0.0001:(SND.track==="battle"?0.14:0.16);
+function musicForView(){ musicPlay(S.view==="battle"?"battle":(plzTrack()||"town")); musicDuck(!!(READ.on&&!READ.paused)||!!(window.LS&&(LS.playing||LS.wait))||(S.view==="ielts"||S.view==="toeic")||plzRadioOn()||!!(LSN.on&&lsnBgmOff())); musicRelevel(); }
+function musicRelevel(){ if(!SND.ctx||!SND.track||SND.duck) return; const g=SND.mus.gain, now=SND.ctx.currentTime, L=musicLevel(); if(Math.abs(g.value-L)<0.005) return; g.cancelScheduledValues(now); g.setValueAtTime(Math.max(g.value,0.0001),now); g.exponentialRampToValueAtTime(L,now+0.6); }
+const musicLevel=()=>SND.duck?0.0001:LSN.on?0.05:(SND.track==="battle"?0.14:0.16);   // lessons: soft, under the teacher's voice
 function musicDuck(on){ if(SND.duck===on) return; SND.duck=on; if(!SND.ctx||!SND.track) return;
   const g=SND.mus.gain, now=SND.ctx.currentTime; g.cancelScheduledValues(now); g.setValueAtTime(Math.max(g.value,0.0001),now); g.exponentialRampToValueAtTime(musicLevel(), now+(on?0.35:1.5)); if(on) g.setValueAtTime(0, now+0.4); }
 /* ---- effects ---- */
