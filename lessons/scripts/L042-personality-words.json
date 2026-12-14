@@ -1,44 +1,93 @@
 {
  "id": "L042",
- "title": "星座個性怎麼說？",
+ "lang": "en",
+ "title": {
+  "en": "How to describe personality",
+  "zh": "星座個性怎麼說？",
+  "es": "Cómo describir la personalidad",
+  "ja": "性格の言い方",
+  "ko": "성격 표현하기",
+  "hi": "व्यक्तित्व कैसे बताएँ",
+  "pt": "Como descrever a personalidade"
+ },
  "subtitle": "stubborn・outgoing・down-to-earth",
  "level": "B1",
  "kind": "phrase",
  "date": "2026-12-07",
  "teacher": "aoife",
  "voices": {
-  "T": "zh-TW-HsiaoChenNeural",
-  "TE": "en-IE-EmilyNeural",
+  "T": "en-US-AvaMultilingualNeural",
+  "TE": "en-US-AvaMultilingualNeural",
   "A": "en-IE-EmilyNeural",
   "B": "en-IE-ConnorNeural"
  },
  "prosody": {
   "T": [
-   "+4%",
+   "+0%",
    "+0Hz"
   ],
   "TE": [
-   "-6%",
+   "+0%",
+   "+0Hz"
+  ],
+  "A": [
+   "-4%",
    "+2Hz"
+  ],
+  "B": [
+   "-4%",
+   "+4Hz"
   ]
  },
  "slides": [
   {
    "type": "hook",
    "big": [
-    "金牛座很固執？",
+    {
+     "en": "Taurus is stubborn?",
+     "zh": "金牛座很固執？",
+     "es": "¿Tauro es terco?",
+     "ja": "牡牛座は頑固？",
+     "ko": "황소자리는 고집이 세?",
+     "hi": "वृषभ ज़िद्दी होते हैं?",
+     "pt": "Touro é teimoso?"
+    },
     "stubborn",
-    "還有哪些？"
+    {
+     "en": "What else?",
+     "zh": "還有哪些？",
+     "es": "¿Qué más?",
+     "ja": "他には？",
+     "ko": "또 뭐가 있을까요?",
+     "hi": "और क्या?",
+     "pt": "O que mais?"
+    }
    ],
    "emoji": "🐂",
    "lines": [
     {
      "v": "T",
-     "say": "聊星座，一定會聊到個性！"
+     "say": "Talk about star signs, and you'll end up talking about personality!",
+     "tr": {
+      "zh": "聊星座，一定會聊到個性！",
+      "es": "¡Si hablas de signos, acabas hablando de personalidad!",
+      "ja": "星座の話をすると、必ず性格の話になる！",
+      "ko": "별자리 얘기하면 꼭 성격 얘기가 나와요!",
+      "hi": "राशियों की बात करो, तो व्यक्तित्व की बात ज़रूर आती है!",
+      "pt": "Falar de signo sempre vira papo de personalidade!"
+     }
     },
     {
      "v": "T",
-     "say": "今天學三個形容個性的英文。"
+     "say": "Today, three words for describing personality.",
+     "tr": {
+      "zh": "今天學三個形容個性的英文。",
+      "es": "Hoy, tres palabras para describir la personalidad.",
+      "ja": "今日は性格を表す3つの言葉。",
+      "ko": "오늘은 성격을 표현하는 단어 세 개.",
+      "hi": "आज, व्यक्तित्व बताने के तीन शब्द।",
+      "pt": "Hoje, três palavras para descrever personalidade."
+     }
     }
    ]
   },
@@ -46,27 +95,65 @@
    "type": "phrase",
    "num": "1",
    "phrase": "stubborn",
-   "meaning": "固執、很拗",
+   "meaning": {
+    "en": "won't change their mind",
+    "zh": "固執、很拗",
+    "es": "terco, cabezota",
+    "ja": "頑固",
+    "ko": "고집이 센",
+    "hi": "ज़िद्दी",
+    "pt": "teimoso"
+   },
    "img": "scene-study",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第一個，stubborn，固執、很拗。"
+     "say": "Number one: stubborn. Someone who won't change their mind.",
+     "tr": {
+      "zh": "第一個，stubborn，固執、很拗。",
+      "es": "Número uno: stubborn. Alguien que no cambia de idea.",
+      "ja": "1つ目：stubborn。頑固な人。",
+      "ko": "첫 번째: stubborn. 고집이 센 사람.",
+      "hi": "पहला: stubborn. जो अपना मन नहीं बदलता।",
+      "pt": "Número um: stubborn. Alguém que não muda de ideia."
+     }
     },
     {
      "v": "A",
      "say": "He won't change his mind. So stubborn!",
-     "zh": "他就是不改主意，超固執！"
+     "tr": {
+      "zh": "他就是不改主意，超固執！",
+      "es": "No cambia de opinión. ¡Qué terco!",
+      "ja": "全然考えを変えない。頑固すぎ！",
+      "ko": "절대 생각을 안 바꿔. 진짜 고집 세!",
+      "hi": "वह अपना मन नहीं बदलता। बहुत ज़िद्दी!",
+      "pt": "Ele não muda de ideia. Que teimoso!"
+     }
     },
     {
      "v": "B",
      "say": "Well, he is a Taurus.",
-     "zh": "嗯，他是金牛座嘛。"
+     "tr": {
+      "zh": "嗯，他是金牛座嘛。",
+      "es": "Bueno, es Tauro.",
+      "ja": "まあ、牡牛座だからね。",
+      "ko": "뭐, 황소자리잖아.",
+      "hi": "खैर, वह वृषभ है।",
+      "pt": "Bom, ele é de Touro."
+     }
     },
     {
      "v": "T",
-     "say": "Taurus 是金牛座，常被開玩笑說 stubborn。"
+     "say": "Taurus is the bull, and people joke that Taurus is stubborn.",
+     "tr": {
+      "zh": "Taurus 是金牛座，常被開玩笑說 stubborn。",
+      "es": "Taurus es Tauro, y se bromea con que es terco.",
+      "ja": "Taurus は牡牛座。よく頑固だとからかわれる。",
+      "ko": "Taurus는 황소자리, 고집 세다고 자주 놀림 받아요.",
+      "hi": "Taurus वृषभ है, और लोग मज़ाक करते हैं कि वृषभ ज़िद्दी होते हैं।",
+      "pt": "Taurus é Touro, e brincam que Touro é teimoso."
+     }
     }
    ]
   },
@@ -74,27 +161,65 @@
    "type": "phrase",
    "num": "2",
    "phrase": "outgoing",
-   "meaning": "外向、很好聊",
+   "meaning": {
+    "en": "friendly and easy to talk to",
+    "zh": "外向、很好聊",
+    "es": "extrovertido, fácil de hablar",
+    "ja": "社交的で話しやすい",
+    "ko": "외향적이고 말 붙이기 쉬운",
+    "hi": "मिलनसार, आसानी से बात करने वाला",
+    "pt": "extrovertido, fácil de conversar"
+   },
    "img": "scene-party",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第二個，outgoing，外向、很好聊。"
+     "say": "Number two: outgoing. Friendly and easy to talk to.",
+     "tr": {
+      "zh": "第二個，outgoing，外向、很好聊。",
+      "es": "Número dos: outgoing. Simpático y fácil de hablar.",
+      "ja": "2つ目：outgoing。社交的で話しやすい。",
+      "ko": "두 번째: outgoing. 외향적이고 말 붙이기 쉬운.",
+      "hi": "दूसरा: outgoing. मिलनसार और बात करने में आसान।",
+      "pt": "Número dois: outgoing. Simpático e fácil de conversar."
+     }
     },
     {
      "v": "A",
      "say": "She chats to everyone at parties.",
-     "zh": "她在派對上跟每個人聊天。"
+     "tr": {
+      "zh": "她在派對上跟每個人聊天。",
+      "es": "En las fiestas habla con todo el mundo.",
+      "ja": "パーティーでみんなと話してる。",
+      "ko": "파티에서 모든 사람이랑 얘기해.",
+      "hi": "पार्टियों में वह सबसे बात करती है।",
+      "pt": "Nas festas ela conversa com todo mundo."
+     }
     },
     {
      "v": "B",
      "say": "Yeah, she's really outgoing.",
-     "zh": "對啊，她真的很外向。"
+     "tr": {
+      "zh": "對啊，她真的很外向。",
+      "es": "Sí, es muy extrovertida.",
+      "ja": "うん、本当に社交的だよね。",
+      "ko": "응, 진짜 외향적이야.",
+      "hi": "हाँ, वह सच में बहुत मिलनसार है।",
+      "pt": "É, ela é bem extrovertida."
+     }
     },
     {
      "v": "T",
-     "say": "相反可以說 shy 害羞，或 a bit quiet 比較安靜。"
+     "say": "The opposite is shy, or a bit quiet.",
+     "tr": {
+      "zh": "相反可以說 shy 害羞，或 a bit quiet 比較安靜。",
+      "es": "Lo contrario es shy, o a bit quiet.",
+      "ja": "反対は shy、または a bit quiet。",
+      "ko": "반대는 shy, 또는 a bit quiet.",
+      "hi": "उल्टा है shy, या a bit quiet.",
+      "pt": "O contrário é shy, ou a bit quiet."
+     }
     }
    ]
   },
@@ -102,64 +227,173 @@
    "type": "phrase",
    "num": "3",
    "phrase": "down-to-earth",
-   "meaning": "實在、不做作",
+   "meaning": {
+    "en": "real, not fake",
+    "zh": "實在、不做作",
+    "es": "sencillo, natural",
+    "ja": "気取らない",
+    "ko": "소탈한",
+    "hi": "सीधा-सादा",
+    "pt": "pé no chão"
+   },
    "img": "scene-welcome",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第三個，down-to-earth，實在、不做作。"
+     "say": "Number three: down-to-earth. Real, and not fake at all.",
+     "tr": {
+      "zh": "第三個，down-to-earth，實在、不做作。",
+      "es": "Número tres: down-to-earth. Sencillo y nada falso.",
+      "ja": "3つ目：down-to-earth。気取らない人。",
+      "ko": "세 번째: down-to-earth. 소탈하고 꾸밈없는.",
+      "hi": "तीसरा: down-to-earth. सीधा-सादा, बिल्कुल बनावटी नहीं।",
+      "pt": "Número três: down-to-earth. Simples e nada falso."
+     }
     },
     {
      "v": "A",
      "say": "I thought he'd be posh, but he's lovely.",
-     "zh": "我以為他很跩，結果人超好。"
+     "tr": {
+      "zh": "我以為他很跩，結果人超好。",
+      "es": "Pensaba que sería un pijo, pero es un encanto.",
+      "ja": "お高くとまってると思ったけど、すごくいい人。",
+      "ko": "잘난 척할 줄 알았는데 정말 착해.",
+      "hi": "मुझे लगा वह घमंडी होगा, पर वह बहुत प्यारा है।",
+      "pt": "Achei que ele seria metido, mas é um amor."
+     }
     },
     {
      "v": "B",
      "say": "Yeah, he's very down-to-earth.",
-     "zh": "對，他很實在、不做作。"
+     "tr": {
+      "zh": "對，他很實在、不做作。",
+      "es": "Sí, es muy sencillo.",
+      "ja": "うん、すごく気取らない人だよ。",
+      "ko": "응, 엄청 소탈해.",
+      "hi": "हाँ, वह बहुत सीधा-सादा है।",
+      "pt": "É, ele é bem pé no chão."
+     }
     },
     {
      "v": "T",
-     "say": "這是稱讚人的好話，很適合用在朋友身上。"
+     "say": "It's a nice compliment, perfect for your friends.",
+     "tr": {
+      "zh": "這是稱讚人的好話，很適合用在朋友身上。",
+      "es": "Es un buen cumplido, perfecto para tus amigos.",
+      "ja": "褒め言葉だから、友達にぴったり。",
+      "ko": "칭찬하는 말이라 친구한테 쓰기 딱 좋아요.",
+      "hi": "यह अच्छी तारीफ़ है, दोस्तों के लिए बढ़िया।",
+      "pt": "É um ótimo elogio, perfeito para os amigos."
+     }
     }
    ]
   },
   {
    "type": "quiz",
    "q": "She's very outgoing.",
-   "ask": "她是怎樣的人？",
+   "ask": {
+    "en": "What is she like?",
+    "zh": "她是怎樣的人？",
+    "es": "¿Cómo es ella?",
+    "ja": "彼女はどんな人？",
+    "ko": "그녀는 어떤 사람일까요?",
+    "hi": "वह कैसी है?",
+    "pt": "Como ela é?"
+   },
    "opts": [
-    "很外向",
-    "很害羞",
-    "很固執"
+    {
+     "en": "very outgoing",
+     "zh": "很外向",
+     "es": "muy extrovertida",
+     "ja": "とても社交的",
+     "ko": "아주 외향적",
+     "hi": "बहुत मिलनसार",
+     "pt": "bem extrovertida"
+    },
+    {
+     "en": "very shy",
+     "zh": "很害羞",
+     "es": "muy tímida",
+     "ja": "とても内気",
+     "ko": "아주 수줍음",
+     "hi": "बहुत शर्मीली",
+     "pt": "bem tímida"
+    },
+    {
+     "en": "very stubborn",
+     "zh": "很固執",
+     "es": "muy terca",
+     "ja": "とても頑固",
+     "ko": "아주 고집 셈",
+     "hi": "बहुत ज़िद्दी",
+     "pt": "bem teimosa"
+    }
    ],
    "ans": 0,
    "lines": [
     {
      "v": "T",
-     "say": "小測驗！朋友這樣說："
+     "say": "Quiz time! Your friend says:",
+     "tr": {
+      "zh": "小測驗！朋友這樣說：",
+      "es": "¡Hora del quiz! Tu amigo dice:",
+      "ja": "クイズ！友達がこう言った：",
+      "ko": "퀴즈! 친구가 이렇게 말해요:",
+      "hi": "क्विज़! दोस्त कहता है:",
+      "pt": "Hora do quiz! Seu amigo diz:"
+     }
     },
     {
      "v": "A",
      "say": "She's very outgoing.",
-     "zh": "？？？"
+     "tr": {
+      "zh": "？？？",
+      "es": "???",
+      "ja": "???",
+      "ko": "???",
+      "hi": "???",
+      "pt": "???"
+     }
     },
     {
      "v": "T",
-     "say": "她是怎樣的人？A、B、還是 C？"
+     "say": "What is she like? A, B, or C?",
+     "tr": {
+      "zh": "她是怎樣的人？A、B、還是 C？",
+      "es": "¿Cómo es ella? ¿A, B o C?",
+      "ja": "彼女はどんな人？A、B、それとも C？",
+      "ko": "그녀는 어떤 사람일까요? A, B, C?",
+      "hi": "वह कैसी है? A, B या C?",
+      "pt": "Como ela é? A, B ou C?"
+     }
     },
     {
      "v": "T",
      "say": "",
-     "cap": "倒數⋯⋯",
+     "cap": {
+      "en": "Counting down…",
+      "zh": "倒數⋯⋯",
+      "es": "Cuenta atrás…",
+      "ja": "カウントダウン…",
+      "ko": "카운트다운…",
+      "hi": "उलटी गिनती…",
+      "pt": "Contagem regressiva…"
+     },
      "pause": 3,
      "countdown": true
     },
     {
      "v": "T",
-     "say": "答案是 A！outgoing，就是很外向、很好聊。",
+     "say": "It's A! Outgoing means friendly and easy to talk to.",
+     "tr": {
+      "zh": "答案是 A！outgoing，就是很外向、很好聊。",
+      "es": "¡Es la A! Outgoing: simpática y fácil de hablar.",
+      "ja": "答えは A！outgoing は社交的で話しやすい。",
+      "ko": "정답은 A! outgoing은 외향적이고 말 붙이기 쉬운.",
+      "hi": "जवाब है A! Outgoing मतलब मिलनसार और बात करने में आसान।",
+      "pt": "É a A! Outgoing: simpática e fácil de conversar."
+     },
      "reveal": true
     }
    ]
@@ -170,25 +404,65 @@
    "items": [
     [
      "stubborn",
-     "固執、很拗"
+     {
+      "en": "won't change their mind",
+      "zh": "固執、很拗",
+      "es": "terco",
+      "ja": "頑固",
+      "ko": "고집이 센",
+      "hi": "ज़िद्दी",
+      "pt": "teimoso"
+     }
     ],
     [
      "outgoing",
-     "外向、很好聊"
+     {
+      "en": "friendly, easy to talk to",
+      "zh": "外向、很好聊",
+      "es": "extrovertido",
+      "ja": "社交的",
+      "ko": "외향적",
+      "hi": "मिलनसार",
+      "pt": "extrovertido"
+     }
     ],
     [
      "down-to-earth",
-     "實在、不做作"
+     {
+      "en": "real, not fake",
+      "zh": "實在、不做作",
+      "es": "sencillo",
+      "ja": "気取らない",
+      "ko": "소탈한",
+      "hi": "सीधा-सादा",
+      "pt": "pé no chão"
+     }
     ]
    ],
    "lines": [
     {
      "v": "T",
-     "say": "今天學會了三個形容個性的英文！"
+     "say": "Today we learned three personality words!",
+     "tr": {
+      "zh": "今天學會了三個形容個性的英文！",
+      "es": "¡Hoy aprendimos tres palabras de personalidad!",
+      "ja": "今日は性格を表す言葉を3つ覚えたね！",
+      "ko": "오늘은 성격 단어 세 개를 배웠어요!",
+      "hi": "आज हमने व्यक्तित्व के तीन शब्द सीखे!",
+      "pt": "Hoje aprendemos três palavras de personalidade!"
+     }
     },
     {
      "v": "T",
-     "say": "打開 BinBin，每天用一則新聞練英文。我們下次見！",
+     "say": "Practise with one news story a day in BinBin. See you next time!",
+     "tr": {
+      "zh": "打開 BinBin，每天用一則新聞練英文。下次見！",
+      "es": "Practica con una noticia al día en BinBin. ¡Hasta la próxima!",
+      "ja": "BinBin で毎日ニュース1本で練習しよう。またね！",
+      "ko": "BinBin에서 매일 뉴스 한 편으로 연습해요. 다음에 또 만나요!",
+      "hi": "BinBin में रोज़ एक खबर से अभ्यास करें। फिर मिलेंगे!",
+      "pt": "Pratique com uma notícia por dia no BinBin. Até a próxima!"
+     },
      "end": true
     }
    ]

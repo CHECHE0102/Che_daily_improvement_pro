@@ -1,1076 +1,1234 @@
-# BinBin TEXT proofreading — 2026-12-13
-date: 2026-12-13 | 7 articles | read this WHOLE file, it is the complete job for today
+# BinBin TEXT proofreading — 2026-12-14
+date: 2026-12-14 | 7 articles | read this WHOLE file, it is the complete job for today
 
-# 2026-12-13  (Ireland national)
-date: 2026-12-13 | rank: 1 | topic: 健康 | main level: B2
-file: articles/2026-12-13.json
+# 2026-12-14  (Ireland national)
+date: 2026-12-14 | rank: 1 | topic: 政治 | main level: B2
+file: articles/2026-12-14.json
 
 ## title
-Hospitals Told to Prepare for a Flu Surge as Admissions Rise
+Israel to Reopen Its Embassy in Dublin, and the Government Welcomes the Move
 
 ## summaries
-- summaryEn: The HSE has warned hospitals to get ready for a big rise in flu patients this winter.
-- summaryZh: 流感提早來襲，HSE警告醫院準備迎接住院人數激增。
-- summaryJa: HSEは病院に対し、この冬のインフルエンザ患者の急増に備えるよう警告した。
-- summaryKo: HSE는 병원들에 이번 겨울 독감 환자 급증에 대비하라고 경고했다.
-- summaryEs: El HSE ha advertido a los hospitales que se preparen para un fuerte aumento de pacientes con gripe este invierno.
-- summaryHi: HSE ने अस्पतालों को चेतावनी दी है कि इस सर्दी में फ्लू के मरीज़ों में भारी बढ़ोतरी के लिए तैयार रहें।
+- summaryEn: Israel's new foreign minister says Israel will reopen its embassy in Dublin, and the Irish Government welcomes the move.
+- summaryZh: 以色列新外長宣布重開駐都柏林大使館，愛爾蘭政府表示歡迎。
+- summaryJa: イスラエルの新外相がダブリンの大使館再開を発表し、アイルランド政府はこれを歓迎した。
+- summaryKo: 이스라엘 새 외무장관이 더블린 대사관 재개를 발표했고, 아일랜드 정부는 이를 환영했다.
+- summaryEs: El nuevo ministro de Exteriores de Israel anunció que reabrirá la embajada en Dublín, y el Gobierno irlandés celebró la decisión.
+- summaryHi: इज़राइल के नए विदेश मंत्री ने डबलिन में दूतावास फिर से खोलने की घोषणा की, और आयरिश सरकार ने इसका स्वागत किया।
 
 ## sources
-- TheJournal.ie: https://www.thejournal.ie/winter-flu-surge-ireland-7256353-Dec2026/
+- The Irish Times: https://www.irishtimes.com/politics/2026/12/13/israels-new-foreign-minister-announces-that-he-will-reopen-embassy-in-dublin/
+- Irish Examiner: https://www.irishexaminer.com/news/politics/arid-41949892.html
 
 ## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
 
 ## level A2
-A2 P1 S1: Flu has come early in Ireland this winter.
-    zh: 今年冬天，流感在愛爾蘭提早來襲。
-A2 P1 S2: Hospitals are told to get ready for many more sick people.
-    zh: 醫院被告知要準備迎接更多病人。
-A2 P2 S1: The health service, the HSE, sent a letter to hospitals.
-    zh: 衛生服務機構HSE寄了一封信給各家醫院。
-A2 P2 S2: It says 300 to 650 people with flu may go into hospital this week.
-    zh: 信中說，本週可能有300到650名流感患者住院。
-A2 P2 S3: In early January, there may be up to 1,000 a week.
-    zh: 到了一月初，每週可能有多達1,000名流感患者入院。
-A2 P3 S1: A family doctor says many people now have coughs, colds and flu.
-    zh: 一位家庭醫生說，現在很多人咳嗽、感冒和得流感。
-A2 P3 S2: Many of the people in hospital are children under five.
-    zh: 住院的人當中有很多是五歲以下的兒童。
-A2 P3 S3: He says the flu vaccine is the best way to stay safe.
-    zh: 他說，打流感疫苗是保護自己最好的方法。
-A2 P4 S1: The Government says it is ready.
-    zh: 政府說它已經準備好了。
-A2 P4 S2: But some politicians say hospitals are already too full.
-    zh: 但一些政界人士說，醫院已經太擁擠了。
-A2 P4 S3: There are not enough nurses or beds.
-    zh: 護理師和病床都不夠。
+A2 P1 S1: Israel will open its embassy in Dublin again.
+    zh: 以色列將再次開放它在都柏林的大使館。
+A2 P1 S2: Israel's new foreign minister, Yair Lapid, said this on Sunday.
+    zh: 以色列新任外交部長拉皮德在星期日這樣說。
+A2 P1 S3: He was a prime minister in the past.
+    zh: 他過去曾是總理。
+A2 P2 S1: Israel closed the embassy in December 2024.
+    zh: 以色列在2024年12月關閉了這個大使館。
+A2 P2 S2: The old Israeli government was angry with Ireland.
+    zh: 以色列的舊政府當時對愛爾蘭很生氣。
+A2 P2 S3: Ireland said that Palestine is a country.
+    zh: 愛爾蘭說巴勒斯坦是一個國家。
+A2 P2 S4: Ireland also helped a case at a world court.
+    zh: 愛爾蘭也支持了國際法院的一個案子。
+A2 P2 S5: The case says Israel did very bad things in Gaza.
+    zh: 這個案子說以色列在加薩做了非常壞的事。
+A2 P2 S6: Israel says this is not true.
+    zh: 以色列說這不是真的。
+A2 P3 S1: Lapid says it is better to talk about problems.
+    zh: 拉皮德說，把問題談開比較好。
+A2 P3 S2: He thinks some things Ireland says about Israel are wrong.
+    zh: 他認為愛爾蘭說的一些關於以色列的話是錯的。
+A2 P3 S3: That is why Israel wants to come back.
+    zh: 這就是以色列想回來的原因。
+A2 P4 S1: The Taoiseach, Micheál Martin, said this is good news.
+    zh: 愛爾蘭總理馬丁說這是好消息。
+A2 P4 S2: Foreign Affairs Minister Helen McEntee called it a good step.
+    zh: 外交部長麥肯蒂說這是好的一步。
+A2 P4 S3: She said Ireland is ready to talk with the new government in Israel.
+    zh: 她說愛爾蘭準備好和以色列新政府對話。
+A2 P5 S1: Also on Sunday, Ireland gave €10 million more to a UN group.
+    zh: 同樣在星期日，愛爾蘭又多給了聯合國一個組織一千萬歐元。
+A2 P5 S2: This group helps Palestinian people who lost their homes.
+    zh: 這個組織幫助失去家園的巴勒斯坦人。
 
 ## level B1
-B1 P1 S1: Flu has arrived earlier than usual in Ireland this winter, and hospitals have been told to prepare for a big rise in patients.
-    zh: 今年冬天流感比往年更早來到愛爾蘭，醫院已被告知要為病人大幅增加做好準備。
-B1 P2 S1: In a letter to hospital groups, the HSE's chief clinical officer, Dr Colm Henry, warned that between 300 and 650 people could be in hospital with flu at the peak this week.
-    zh: HSE首席臨床長柯姆・亨利醫師在給各醫院集團的信中警告，本週高峰期可能有300到650人因流感住院。
-B1 P2 S2: The Irish Times also reported that there could be up to 1,000 flu admissions a week in early January.
-    zh: 《愛爾蘭時報》也報導，一月初每週流感住院人數可能多達1,000人。
-B1 P2 S3: That would be 25% more than last year.
-    zh: 這將比去年多出25%。
-B1 P3 S1: A doctor who leads on infection control for family doctors told RTÉ that more people are coming in with coughs, colds and flu symptoms.
-    zh: 一位負責家庭醫師感染控制工作的醫生告訴RTÉ，有越來越多人因咳嗽、感冒和流感症狀前來就診。
-B1 P3 S2: He said admissions are especially high among children up to the age of four.
-    zh: 他說，四歲及以下兒童的住院人數特別高。
-B1 P3 S3: Flu comes every year, he explained, but this year it has come a little earlier.
-    zh: 他解釋說，流感每年都會來，但今年來得早了一點。
-B1 P4 S1: He said getting the flu vaccine is the best way to lower the risk of getting sick over Christmas.
-    zh: 他說，接種流感疫苗是降低聖誕期間生病風險的最佳方法。
-B1 P5 S1: Fine Gael TD Emer Higgins said the Government is prepared, because winter planning started earlier than last year.
-    zh: 愛爾蘭統一黨國會議員艾默・希金斯說，政府已經做好準備，因為冬季規劃比去年更早開始。
-B1 P5 S2: But Sinn Féin TD Darren O'Rourke said almost 3,000 nursing and midwifery jobs are empty and about one million people are on waiting lists.
-    zh: 但新芬黨國會議員達倫・歐魯克說，近3,000個護理和助產職位空缺，約有一百萬人在候診名單上。
-B1 P5 S3: He said Ireland has fewer hospital beds than other European countries.
-    zh: 他說，愛爾蘭的醫院病床比其他歐洲國家少。
-B1 P6 S1: The warning comes after weeks of trouble at the HSE, which has no permanent chief executive.
-    zh: 這項警告是在HSE經歷數週風波之後發出的，該機構目前沒有常任執行長。
-B1 P6 S2: This week, Health Minister Jennifer Carroll MacNeill won a vote of confidence in the Dáil by 91 votes to 75.
-    zh: 本週，衛生部長珍妮佛・卡羅爾・麥克尼爾在眾議院以91票對75票贏得信任投票。
+B1 P1 S1: Israel will reopen its embassy in Dublin, its new foreign minister has said.
+    zh: 以色列新任外交部長表示，以色列將重新開放駐都柏林大使館。
+B1 P1 S2: Yair Lapid, a former prime minister, made the announcement on Sunday in his first big speech in the job.
+    zh: 曾任總理的拉皮德在星期日上任後的第一場重要演說中宣布了這項消息。
+B1 P1 S3: He said Israel would tell Ireland that same day that it wants to open the embassy again.
+    zh: 他說以色列當天就會告訴愛爾蘭，表示想再次開放大使館。
+B1 P1 S4: He also said Israel's ambassador will go back to Madrid, in Spain.
+    zh: 他也說以色列大使將回到西班牙的馬德里。
+B1 P2 S1: The last Israeli government, led by Benjamin Netanyahu, closed the embassy in Dublin in December 2024.
+    zh: 由納坦雅胡領導的上一屆以色列政府在2024年12月關閉了駐都柏林大使館。
+B1 P2 S2: It said the Irish government had an "extreme anti-Israel policy".
+    zh: 它說愛爾蘭政府採取「極端反以色列的政策」。
+B1 P2 S3: Israel was unhappy that Ireland recognised a Palestinian state in 2024.
+    zh: 以色列對愛爾蘭在2024年承認巴勒斯坦國感到不滿。
+B1 P2 S4: It was also angry that Ireland supported a case by South Africa at the International Court of Justice accusing Israel of genocide in Gaza.
+    zh: 以色列也對愛爾蘭支持南非在國際法院提出的案子感到憤怒，該案指控以色列在加薩犯下種族滅絕罪。
+B1 P2 S5: Israel denies this.
+    zh: 以色列否認這項指控。
+B1 P2 S6: Ireland kept its own embassy in Tel Aviv open.
+    zh: 愛爾蘭則讓自己在特拉維夫的大使館繼續開著。
+B1 P3 S1: Lapid said "all boycott policies end today".
+    zh: 拉皮德說「所有抵制政策今天結束」。
+B1 P3 S2: He said it is better to solve problems than to boycott them.
+    zh: 他說解決問題比抵制問題更好。
+B1 P3 S3: He also said some things the Irish and Spanish governments say about Israel are "outright lies", and that this is exactly why Israel is coming back.
+    zh: 他也說愛爾蘭和西班牙政府對以色列說的一些話是「徹頭徹尾的謊言」，而這正是以色列要回來的原因。
+B1 P3 S4: In September, he called the closures a "huge mistake".
+    zh: 他在九月時曾說關閉大使館是「巨大的錯誤」。
+B1 P4 S1: Taoiseach Micheál Martin welcomed the decision.
+    zh: 愛爾蘭總理馬丁對這項決定表示歡迎。
+B1 P4 S2: Speaking in Florida before the G20 summit, he said he felt the embassy had "never closed".
+    zh: 他在G20峰會前於佛羅里達表示，他覺得大使館「從未真正關閉」。
+B1 P4 S3: He added that it is very important for countries to keep talking.
+    zh: 他補充說，各國持續對話非常重要。
+B1 P5 S1: Foreign Affairs Minister Helen McEntee called the news a positive step.
+    zh: 外交部長麥肯蒂說這個消息是正面的一步。
+B1 P5 S2: She said Ireland was sorry about the old government's decision to close the embassy.
+    zh: 她說愛爾蘭對舊政府關閉大使館的決定感到遺憾。
+B1 P5 S3: She said the new government in Israel is a chance to take a different path, and that Ireland is ready to work with it.
+    zh: 她說以色列的新政府是走另一條路的機會，而愛爾蘭準備好與它合作。
+B1 P6 S1: Lapid said relations with the Palestinians are "not a zero-sum game".
+    zh: 拉皮德說，與巴勒斯坦人的關係「不是零和遊戲」。
+B1 P6 S2: He promised careful progress, step by step, and said his government would try to make life better in the West Bank and follow US President Trump's 20-point plan for Gaza.
+    zh: 他承諾會一步一步謹慎地推進，並說他的政府會努力改善約旦河西岸的生活，並遵循美國總統川普的20點加薩計畫。
+B1 P6 S3: The new Prime Minister, Gadi Eisenkot, said he wants to improve how Israel is seen in the world, especially in Europe.
+    zh: 新任總理艾森科特說，他想改善世界對以色列的看法，尤其是在歐洲。
+B1 P7 S1: Also on Sunday, the Taoiseach announced an extra €10 million for UNRWA, the UN agency that helps Palestinian refugees.
+    zh: 同樣在星期日，愛爾蘭總理宣布額外撥款一千萬歐元給幫助巴勒斯坦難民的聯合國機構UNRWA。
 
 ## level B2
-B2 P1 S1: Hospitals across Ireland have been warned to brace for a surge in flu admissions, as the virus has arrived earlier than usual this winter.
-    zh: 愛爾蘭各地醫院已被警告要為流感住院人數激增做好準備，因為今年冬天病毒比往年更早出現。
-B2 P2 S1: In a memo to hospital groups, the HSE's chief clinical officer, Dr Colm Henry, said flu admissions could peak this week at between 300 and 650 patients.
-    zh: HSE首席臨床長柯姆・亨利醫師在給各醫院集團的備忘錄中表示，流感住院人數可能在本週達到高峰，介於300到650人之間。
-B2 P2 S2: According to The Irish Times, the health service could be dealing with up to 1,000 flu admissions a week in early January, an increase of 25% on last year.
-    zh: 據《愛爾蘭時報》報導，到一月初，衛生服務體系每週可能要處理多達1,000名流感住院病人，比去年增加25%。
-B2 P3 S1: Speaking on RTÉ radio, the infection control lead at the Irish College of General Practitioners said more people were presenting with coughs, colds and flu symptoms.
-    zh: 愛爾蘭全科醫師學院的感染控制負責人在RTÉ電台上表示，有越來越多人出現咳嗽、感冒和流感症狀前來就醫。
-B2 P3 S2: Admissions were particularly high among children aged up to four, he added, and he stressed that vaccination remains the most effective way to reduce the risk of illness over the holidays.
-    zh: 他補充說，四歲及以下兒童的住院人數特別高，並強調接種疫苗仍是降低假期生病風險最有效的方法。
-B2 P4 S1: Fine Gael TD Emer Higgins insisted the Government was prepared, noting that winter planning had begun earlier than last year and that vaccine programmes were continuing at pace.
-    zh: 愛爾蘭統一黨國會議員艾默・希金斯堅稱政府已有準備，並指出冬季規劃比去年更早展開，疫苗計畫也正快速推進。
-B2 P4 S2: However, Sinn Féin TD Darren O'Rourke pointed to almost 3,000 vacant nursing and midwifery posts, around one million people on waiting lists and record overcrowding.
-    zh: 然而，新芬黨國會議員達倫・歐魯克指出，近3,000個護理和助產職位空缺、約一百萬人在候診名單上，而且醫院擁擠程度創下紀錄。
-B2 P4 S3: He warned that, without more beds, the winter peak would add further pressure.
-    zh: 他警告，如果不增加病床，冬季高峰將帶來更大的壓力。
-B2 P5 S1: The warning follows weeks of controversy surrounding the HSE, which currently has no permanent chief executive.
-    zh: 這項警告是在HSE陷入數週爭議之後發出的，該機構目前沒有常任執行長。
-B2 P5 S2: Earlier this week, Health Minister Jennifer Carroll MacNeill survived a Dáil confidence vote by 91 votes to 75.
-    zh: 本週稍早，衛生部長珍妮佛・卡羅爾・麥克尼爾在眾議院的信任投票中以91票對75票過關。
+B2 P1 S1: Israel's new foreign minister, Yair Lapid, has announced that Israel will reopen its embassy in Dublin, two years after it was closed.
+    zh: 以色列新任外交部長拉皮德宣布，以色列將重新開放駐都柏林大使館，距離它關閉已有兩年。
+B2 P1 S2: Speaking on Sunday at a handover ceremony, in his first major address since taking office under new Prime Minister Gadi Eisenkot, the former prime minister said Israel would inform Ireland that day of its wish to reopen the mission.
+    zh: 這位前總理星期日在交接典禮上發表了他在新總理艾森科特領導下上任以來的第一次重要演說，表示以色列當天就會通知愛爾蘭希望重開使館。
+B2 P1 S3: He added that Israel's ambassador would also return to Madrid.
+    zh: 他還說以色列大使也會回到馬德里。
+B2 P2 S1: The previous government, led by Benjamin Netanyahu with Gideon Sa'ar as foreign minister, closed the Dublin embassy in December 2024, citing what it called the Irish government's "extreme anti-Israel policy".
+    zh: 由納坦雅胡領導、薩爾擔任外交部長的上一屆政府在2024年12月關閉了駐都柏林大使館，理由是它所說的愛爾蘭政府「極端反以色列的政策」。
+B2 P2 S2: Israel pointed to Ireland's recognition of a Palestinian state and its support for South Africa's case at the International Court of Justice accusing Israel of genocide in Gaza.
+    zh: 以色列指出愛爾蘭承認巴勒斯坦國，並支持南非在國際法院提出的案件，該案指控以色列在加薩犯下種族滅絕罪。
+B2 P2 S3: Israel denies the accusation.
+    zh: 以色列否認這項指控。
+B2 P2 S4: Israel had earlier recalled its ambassador, while Ireland kept its embassy in Tel Aviv open.
+    zh: 以色列先前已召回大使，而愛爾蘭則讓駐特拉維夫大使館繼續運作。
+B2 P3 S1: "All boycott policies end today," Lapid said, arguing that it is better to solve problems than to boycott them.
+    zh: 「所有抵制政策今天結束，」拉皮德說，並主張解決問題比抵制更好。
+B2 P3 S2: He described some statements by the Irish and Spanish governments about Israel as "outrageous" and others as "outright lies", saying that was exactly why Israel was returning.
+    zh: 他形容愛爾蘭和西班牙政府對以色列的一些言論「令人憤慨」，另一些則是「徹頭徹尾的謊言」，並說這正是以色列回來的原因。
+B2 P3 S3: In September, he had called the closures a "huge mistake".
+    zh: 他在九月時曾稱關閉使館是「巨大的錯誤」。
+B2 P4 S1: Taoiseach Micheál Martin, speaking in Florida ahead of the G20 summit, welcomed the decision.
+    zh: 愛爾蘭總理馬丁在G20峰會前於佛羅里達表示歡迎這項決定。
+B2 P4 S2: He said his sense was that the embassy had "never closed" and stressed that diplomatic channels are very important.
+    zh: 他說他的感覺是大使館「從未關閉」，並強調外交管道非常重要。
+B2 P5 S1: Foreign Affairs Minister Helen McEntee called the move a positive step and said Ireland had regretted the previous government's decision.
+    zh: 外交部長麥肯蒂稱此舉是正面的一步，並說愛爾蘭對上一屆政府的決定感到遺憾。
+B2 P5 S2: She said the new Israeli government offered an opportunity to "pursue a different path", adding that dialogue and engagement were urgently needed and that Ireland was ready to engage constructively.
+    zh: 她說以色列新政府提供了「走另一條路」的機會，並補充說迫切需要對話與交流，愛爾蘭已準備好建設性地參與。
+B2 P6 S1: Lapid said relations with the Palestinians were "not a zero-sum game" and promised cautious, step-by-step progress.
+    zh: 拉皮德說與巴勒斯坦人的關係「不是零和遊戲」，並承諾謹慎、循序漸進地推進。
+B2 P6 S2: He said his government would work to improve the situation in the West Bank and implement US President Trump's 20-point plan for Gaza, describing the suffering there as a "human tragedy".
+    zh: 他說他的政府會努力改善約旦河西岸的情勢，並落實美國總統川普的20點加薩計畫，同時把當地人民的苦難形容為「人道悲劇」。
+B2 P6 S3: Eisenkot told the Knesset his government would restore Israel's international standing, particularly among European democracies.
+    zh: 艾森科特告訴以色列國會，他的政府將恢復以色列的國際地位，特別是在歐洲民主國家之間。
+B2 P7 S1: Separately, the Taoiseach announced an additional €10 million in Irish funding for UNRWA, the UN agency for Palestinian refugees.
+    zh: 另外，愛爾蘭總理宣布再撥出一千萬歐元給巴勒斯坦難民的聯合國機構UNRWA。
 
 ## level C1
-C1 P1 S1: Hospitals nationwide have been urged to steel themselves for a sharp escalation in flu admissions, with the virus taking hold earlier than is customary this winter.
-    zh: 全國醫院已被敦促要為流感住院人數急劇攀升做好心理準備，因為今年冬天病毒比往常更早蔓延開來。
-C1 P2 S1: In a memo circulated to hospital groups, the HSE's chief clinical officer, Dr Colm Henry, cautioned that flu admissions could peak this week at somewhere between 300 and 650 patients.
-    zh: HSE首席臨床長柯姆・亨利醫師在發給各醫院集團的備忘錄中提醒，流感住院人數可能在本週達到高峰，約在300到650人之間。
-C1 P2 S2: The Irish Times has reported that the health service could be grappling with as many as 1,000 flu admissions a week by early January, a 25% rise on last year's figure.
-    zh: 《愛爾蘭時報》報導，到一月初，衛生服務體系每週可能得應付多達1,000名流感住院病人，比去年的數字高出25%。
-C1 P3 S1: The infection control lead at the Irish College of General Practitioners told RTÉ radio that surgeries were seeing a growing number of patients with coughs, colds and flu-like symptoms.
-    zh: 愛爾蘭全科醫師學院的感染控制負責人告訴RTÉ電台，診所接診咳嗽、感冒及類流感症狀的病人越來越多。
-C1 P3 S2: Admissions, he noted, were disproportionately high among children aged four and under, and he reiterated that vaccination remains the most potent safeguard against illness over the festive period.
-    zh: 他指出，四歲及以下兒童的住院比例格外偏高，並重申接種疫苗仍是節慶期間預防生病最有力的保障。
-C1 P4 S1: Fine Gael TD Emer Higgins maintained that the Government was well prepared, citing an earlier start to winter planning and vaccine programmes that were proceeding apace.
-    zh: 愛爾蘭統一黨國會議員艾默・希金斯堅稱政府準備充分，並舉出冬季規劃提早啟動、疫苗計畫正迅速推進為例。
-C1 P4 S2: Sinn Féin TD Darren O'Rourke, by contrast, highlighted almost 3,000 unfilled nursing and midwifery posts, some one million people languishing on waiting lists and unprecedented overcrowding.
-    zh: 相較之下，新芬黨國會議員達倫・歐魯克強調，近3,000個護理和助產職位懸缺、約一百萬人在候診名單上苦等，而且醫院擁擠程度前所未有。
-C1 P4 S3: Without additional bed capacity, he argued, the winter peak would only compound the strain.
-    zh: 他認為，若不增加病床容量，冬季高峰只會讓壓力雪上加霜。
-C1 P5 S1: The warning comes against the backdrop of weeks of turmoil at the HSE, which is currently without a permanent chief executive.
-    zh: 這項警告的背景是HSE數週來的動盪，該機構目前沒有常任執行長。
-C1 P5 S2: Earlier this week, Health Minister Jennifer Carroll MacNeill weathered a Dáil motion of confidence, winning by 91 votes to 75.
-    zh: 本週稍早，衛生部長珍妮佛・卡羅爾・麥克尼爾挺過眾議院的信任動議，以91票對75票勝出。
+C1 P1 S1: Israel is to reopen its embassy in Dublin, its newly appointed foreign minister has declared.
+    zh: 以色列新任命的外交部長宣布，以色列將重開駐都柏林大使館。
+C1 P1 S2: Yair Lapid, a former prime minister, made the pledge on Sunday at a handover ceremony, in his inaugural major address under Prime Minister Gadi Eisenkot.
+    zh: 曾任總理的拉皮德星期日在交接典禮上作出這項承諾，那是他在總理艾森科特領導下的首次重要演說。
+C1 P1 S3: He said Ireland would be notified that very day of Israel's intention to reopen the mission, and that Israel's ambassador would likewise return to Madrid.
+    zh: 他說愛爾蘭當天就會收到以色列有意重開使館的通知，而以色列大使也同樣會返回馬德里。
+C1 P2 S1: The embassy was shut in December 2024 by the Netanyahu government, in which Gideon Sa'ar was foreign minister, citing what it termed the Irish government's "extreme anti-Israel policy".
+    zh: 這個大使館於2024年12月由納坦雅胡政府關閉，當時薩爾擔任外交部長，政府所持理由是它所稱的愛爾蘭政府「極端反以色列的政策」。
+C1 P2 S2: Israel took issue with Ireland's recognition of a Palestinian state and its backing for South Africa's case at the International Court of Justice alleging genocide in Gaza, an allegation Israel rejects.
+    zh: 以色列不滿愛爾蘭承認巴勒斯坦國，也不滿它支持南非在國際法院指控以色列在加薩犯下種族滅絕的案件，而以色列駁斥這項指控。
+C1 P2 S3: Israel had previously recalled its ambassador, although Ireland kept its own embassy in Tel Aviv open.
+    zh: 以色列先前已召回大使，不過愛爾蘭仍讓自己駐特拉維夫的大使館繼續開放。
+C1 P3 S1: Declaring that "all boycott policies end today", Lapid argued that problems are better solved than boycotted.
+    zh: 拉皮德宣稱「所有抵制政策今天結束」，並主張問題與其抵制不如解決。
+C1 P3 S2: He was blunt in his assessment of Dublin and Madrid, branding some of their remarks about Israel "outrageous" and others "outright lies", and insisting that this was precisely why Israel was coming back.
+    zh: 他對都柏林和馬德里的評價毫不客氣，把兩國對以色列的部分言論稱為「令人憤慨」，另一些稱為「徹頭徹尾的謊言」，並堅稱這正是以色列要回來的原因。
+C1 P3 S3: In September, he had denounced the closures as a "huge mistake".
+    zh: 他在九月時曾譴責關閉使館是「巨大的錯誤」。
+C1 P4 S1: The Taoiseach, Micheál Martin, who was in Florida ahead of the G20 summit, welcomed the announcement, remarking that his sense was that the embassy had "never closed" and underlining the importance of diplomatic channels.
+    zh: 正在佛羅里達準備出席G20峰會的愛爾蘭總理馬丁歡迎這項宣布，表示他的感覺是大使館「從未關閉」，並強調外交管道的重要性。
+C1 P5 S1: Foreign Affairs Minister Helen McEntee hailed a positive step, saying Ireland had regretted the decision to close the embassy.
+    zh: 外交部長麥肯蒂稱讚這是正面的一步，並說愛爾蘭對關閉使館的決定感到遺憾。
+C1 P5 S2: The new Israeli government, she said, presented an opportunity to "pursue a different path"; dialogue and engagement were urgently required, and Ireland hoped to see genuine determination and early progress.
+    zh: 她說以色列新政府帶來了「走另一條路」的機會；對話與交流迫在眉睫，愛爾蘭希望看到真正的決心和早日的進展。
+C1 P5 S3: She added that Ireland stood ready to engage constructively.
+    zh: 她補充說，愛爾蘭已準備好建設性地參與。
+C1 P6 S1: Lapid characterised relations with the Palestinians as "not a zero-sum game", pledging cautious, incremental progress, efforts to improve conditions in the West Bank and the implementation of US President Trump's 20-point plan for Gaza, where he acknowledged a "human tragedy".
+    zh: 拉皮德把與巴勒斯坦人的關係形容為「不是零和遊戲」，承諾謹慎、逐步地推進，努力改善約旦河西岸的狀況，並落實美國總統川普的20點加薩計畫，他也承認加薩正發生「人道悲劇」。
+C1 P6 S2: Eisenkot told the Knesset that his administration would restore Israel's international standing, notably among European democracies.
+    zh: 艾森科特告訴以色列國會，他的政府將恢復以色列的國際地位，尤其是在歐洲民主國家之間。
+C1 P7 S1: Separately, the Taoiseach unveiled an additional €10 million in Irish funding for UNRWA, the UN agency for Palestinian refugees, saying every effort was needed to alleviate Palestinian suffering.
+    zh: 另外，愛爾蘭總理公布再撥一千萬歐元給巴勒斯坦難民的聯合國機構UNRWA，並說必須盡一切努力減輕巴勒斯坦人的苦難。
 
 ## level IELTS
-IELTS P1 S1: Hospitals throughout Ireland have been instructed to prepare for a substantial increase in influenza admissions, since the virus has emerged considerably earlier than in previous winters.
-    zh: 愛爾蘭各地醫院已被指示為流感住院人數大幅增加做好準備，因為今年病毒出現的時間比往年冬天早得多。
-IELTS P2 S1: In a memorandum to hospital groups, the HSE's chief clinical officer, Dr Colm Henry, indicated that admissions could reach a peak of between 300 and 650 patients this week.
-    zh: HSE首席臨床長柯姆・亨利醫師在給各醫院集團的備忘錄中指出，本週住院人數可能達到300到650人的高峰。
-IELTS P2 S2: Furthermore, The Irish Times reported that weekly admissions could rise to approximately 1,000 by early January, which would represent a 25% increase compared with last year.
-    zh: 此外，《愛爾蘭時報》報導，到一月初每週住院人數可能升至約1,000人，相當於比去年增加25%。
-IELTS P3 S1: The infection control lead at the Irish College of General Practitioners stated on RTÉ radio that a growing proportion of patients were presenting with respiratory symptoms.
-    zh: 愛爾蘭全科醫師學院的感染控制負責人在RTÉ電台上表示，出現呼吸道症狀前來就診的病人比例越來越高。
-IELTS P3 S2: Admissions were notably high among children aged four and under, and he emphasised that vaccination remains the most effective means of reducing the risk of illness during the holiday period.
-    zh: 他表示，四歲及以下兒童的住院人數尤其高，並強調接種疫苗仍是降低假期間生病風險最有效的方法。
-IELTS P4 S1: Fine Gael TD Emer Higgins contended that the Government was adequately prepared, given that winter planning had commenced earlier than in the previous year.
-    zh: 愛爾蘭統一黨國會議員艾默・希金斯主張政府已做好充分準備，因為冬季規劃比前一年更早展開。
-IELTS P4 S2: Nevertheless, Sinn Féin TD Darren O'Rourke drew attention to almost 3,000 vacant nursing and midwifery positions, approximately one million people on waiting lists and record levels of overcrowding.
-    zh: 然而，新芬黨國會議員達倫・歐魯克提請注意近3,000個護理和助產職位空缺、約一百萬人在候診名單上，以及創紀錄的擁擠程度。
-IELTS P4 S3: Consequently, he argued, the winter peak would place hospitals under even greater pressure unless bed capacity were expanded.
-    zh: 他因此認為，除非擴大病床容量，否則冬季高峰將使醫院承受更大的壓力。
-IELTS P5 S1: This warning is set against a backdrop of prolonged controversy at the HSE, which does not currently have a permanent chief executive.
-    zh: 這項警告的背景是HSE長期的爭議，該機構目前沒有常任執行長。
-IELTS P5 S2: Earlier this week, Health Minister Jennifer Carroll MacNeill retained the confidence of the Dáil by a margin of 91 votes to 75.
-    zh: 本週稍早，衛生部長珍妮佛・卡羅爾・麥克尼爾以91票對75票的差距保住眾議院的信任。
+IELTS P1 S1: Israel's newly appointed foreign minister, Yair Lapid, has announced that his country will reopen its embassy in Dublin, thereby reversing a decision taken two years ago.
+    zh: 以色列新任命的外交部長拉皮德宣布，以色列將重開駐都柏林大使館，從而推翻兩年前所做的決定。
+IELTS P1 S2: Speaking on Sunday at a handover ceremony, in his first substantial address under Prime Minister Gadi Eisenkot, Lapid stated that Ireland would be formally informed that day of Israel's intention.
+    zh: 拉皮德星期日在交接典禮上，於總理艾森科特領導下發表首次重要演說，表示以色列當天就會正式通知愛爾蘭其意向。
+IELTS P1 S3: He further indicated that Israel's ambassador would return to Madrid.
+    zh: 他進一步表示，以色列大使將返回馬德里。
+IELTS P2 S1: The embassy was closed in December 2024 by the government of Benjamin Netanyahu, in which Gideon Sa'ar served as foreign minister, citing what it described as the Irish government's "extreme anti-Israel policy".
+    zh: 這個大使館於2024年12月由納坦雅胡政府關閉，當時薩爾擔任外交部長，理由是該政府所說的愛爾蘭政府「極端反以色列的政策」。
+IELTS P2 S2: Israel objected to Ireland's recognition of a Palestinian state and its support for South Africa's case at the International Court of Justice accusing Israel of genocide in Gaza, a charge Israel denies.
+    zh: 以色列反對愛爾蘭承認巴勒斯坦國，也反對它支持南非在國際法院的案件，該案指控以色列在加薩犯下種族滅絕，而以色列否認這項指控。
+IELTS P2 S3: Israel had previously recalled its ambassador; nevertheless, Ireland maintained its own embassy in Tel Aviv.
+    zh: 以色列先前已召回大使；儘管如此，愛爾蘭仍維持其駐特拉維夫的大使館。
+IELTS P3 S1: Lapid asserted that "all boycott policies end today", contending that resolving problems is preferable to boycotting them.
+    zh: 拉皮德斷言「所有抵制政策今天結束」，主張解決問題比抵制問題更可取。
+IELTS P3 S2: Nevertheless, he characterised certain statements by the Irish and Spanish governments as "outrageous" and others as "outright lies", maintaining that this was precisely the reason for Israel's return.
+    zh: 儘管如此，他把愛爾蘭和西班牙政府的某些言論形容為「令人憤慨」，另一些則是「徹頭徹尾的謊言」，並堅稱這正是以色列回歸的原因。
+IELTS P4 S1: Taoiseach Micheál Martin, speaking in Florida prior to the G20 summit, welcomed the decision, observing that, in his view, the embassy had "never closed" and emphasising the significance of diplomatic channels.
+    zh: 愛爾蘭總理馬丁在G20峰會前於佛羅里達表示歡迎這項決定，並指出在他看來大使館「從未關閉」，同時強調外交管道的重要性。
+IELTS P5 S1: Foreign Affairs Minister Helen McEntee described the development as a positive step and stated that Ireland had regretted the original closure.
+    zh: 外交部長麥肯蒂把這項發展形容為正面的一步，並表示愛爾蘭當初對關閉使館感到遺憾。
+IELTS P5 S2: She argued that the new Israeli government constitutes an opportunity to "pursue a different path", that dialogue and engagement are urgently required, and that Ireland wishes to see genuine determination and early progress.
+    zh: 她主張以色列新政府構成了「走另一條路」的機會，對話與交流是迫切需要的，而愛爾蘭希望看到真正的決心和早日的進展。
+IELTS P5 S3: Consequently, she said, Ireland is prepared to engage constructively.
+    zh: 她說，因此愛爾蘭已準備好建設性地參與。
+IELTS P6 S1: Regarding the Palestinians, Lapid maintained that relations are "not a zero-sum game" and committed to cautious, incremental progress, including efforts to improve the situation in the West Bank and to implement US President Trump's 20-point plan for Gaza.
+    zh: 關於巴勒斯坦人，拉皮德堅稱雙方關係「不是零和遊戲」，並承諾謹慎、逐步地推進，包括努力改善約旦河西岸的情勢及落實美國總統川普的20點加薩計畫。
+IELTS P6 S2: Eisenkot, meanwhile, informed the Knesset that his government would restore Israel's international standing, particularly among European democracies.
+    zh: 與此同時，艾森科特告知以色列國會，他的政府將恢復以色列的國際地位，特別是在歐洲民主國家之間。
+IELTS P7 S1: In a separate announcement, the Taoiseach allocated an additional €10 million in Irish funding to UNRWA, the UN agency for Palestinian refugees, stating that every effort is necessary to alleviate Palestinian suffering.
+    zh: 在另一項宣布中，愛爾蘭總理向巴勒斯坦難民的聯合國機構UNRWA額外撥款一千萬歐元，並表示必須盡一切努力減輕巴勒斯坦人的苦難。
 
-## reading questions (file reason/2026-12-13.json)
+## reading questions (file reason/2026-12-14.json)
 Q1 [main]: What is the main idea of the passage?
-   A. The HSE has confirmed that flu admissions this winter will be lower than last year.
-   B. Irish hospitals have been told to prepare for an early and growing flu surge, amid debate about whether the health system has enough capacity.  <- answer
-   C. The Health Minister lost a Dáil vote because of the HSE's handling of flu vaccines.
-   D. GPs are refusing to see patients with respiratory symptoms during the holiday period.
-   explanation: The passage opens by saying hospitals "have been instructed to prepare for a substantial increase in influenza admissions" and then presents both the Government's view that it "was adequately prepared" and Darren O'Rourke's warning about vacancies and overcrowding.
-Q2 [infer]: What can be inferred from Darren O'Rourke's comments?
-   A. He believes the flu vaccine is ineffective for young children.
-   B. He thinks winter planning should have started later than it did.
-   C. He doubts that current staffing and bed numbers are sufficient to cope with the winter peak.  <- answer
-   D. He supports the Government's claim that hospitals are fully prepared.
-   explanation: He "drew attention to almost 3,000 vacant nursing and midwifery positions" and "record levels of overcrowding", arguing the peak would add pressure "unless bed capacity were expanded" — implying current capacity is inadequate.
-Q3 [purpose]: Why does the writer mention that the HSE "does not currently have a permanent chief executive"?
-   A. To show that the warning comes at a time of instability in the health service's leadership.  <- answer
-   B. To explain why the flu virus emerged earlier than usual.
-   C. To suggest that Dr Colm Henry will soon be appointed chief executive.
-   D. To prove that the Dáil vote on the Health Minister was unnecessary.
-   explanation: The final paragraph says the warning "is set against a backdrop of prolonged controversy at the HSE, which does not currently have a permanent chief executive", providing context of instability rather than a cause of the flu.
+   A. Israel has announced it will reopen its Dublin embassy, a move the Irish Government welcomed while both sides signalled lingering differences.  <- answer
+   B. Ireland has decided to close its embassy in Tel Aviv in response to Israel's criticism.
+   C. Israel's new government has formally recognised a Palestinian state at the request of Ireland and Spain.
+   D. The Taoiseach has withdrawn Ireland's support for South Africa's case at the International Court of Justice.
+   explanation: The passage opens with Lapid announcing that Israel "will reopen its embassy in Dublin, thereby reversing a decision taken two years ago", then reports that Micheál Martin "welcomed the decision" while Lapid still called some Irish statements "outrageous".
+Q2 [infer]: What can be inferred from Micheál Martin's remark that the embassy had "never closed"?
+   A. He believes Israel's embassy building in Dublin was never physically shut.
+   B. He is criticising Israel for misleading the Irish public about the closure.
+   C. He wants to stress that diplomatic contact between the two countries continued despite the formal closure.  <- answer
+   D. He regards the reopening as unnecessary and will not cooperate with it.
+   explanation: Martin made the remark while "emphasising the significance of diplomatic channels", and the passage notes that "Ireland maintained its own embassy in Tel Aviv", suggesting he means communication never fully stopped.
+Q3 [tone]: How would you describe Lapid's attitude towards Ireland as presented in the passage?
+   A. Wholly apologetic, admitting that Israel was wrong to close the embassy.
+   B. Indifferent, showing little interest in relations with Ireland.
+   C. Openly hostile, refusing any further engagement with Dublin.
+   D. Conciliatory but still critical, favouring dialogue while rejecting some Irish statements.  <- answer
+   explanation: Lapid said "all boycott policies end today" and that resolving problems is preferable to boycotting them, yet he called certain Irish statements "outrageous" and "outright lies".
 
 
-# 2026-12-13-2  (Ireland national)
-date: 2026-12-13 | rank: 2 | topic: 住房 | main level: B2
-file: articles/2026-12-13-2.json
+# 2026-12-14-2  (Ireland national)
+date: 2026-12-14 | rank: 2 | topic: 社會 | main level: B2
+file: articles/2026-12-14-2.json
 
 ## title
-Street-by-Street Inspections Planned Before New Tax on Derelict Buildings
+Many Migrants Say Tougher Citizenship Rules Could Make Them Leave Ireland
 
 ## summaries
-- summaryEn: Inspectors will check streets across Ireland next year to find derelict buildings for a new 7% tax.
-- summaryZh: 政府明年將逐街檢查，找出要課徵新稅的廢棄建築。
-- summaryJa: 来年、新たな7%の税の対象となる荒廃した建物を探すため、アイルランド各地で通りごとの調査が行われる。
-- summaryKo: 내년에 새 7% 세금을 부과할 폐건물을 찾기 위해 아일랜드 전역에서 거리별 조사가 실시된다.
-- summaryEs: El próximo año se inspeccionarán las calles de Irlanda para encontrar edificios abandonados sujetos a un nuevo impuesto del 7 %.
-- summaryHi: अगले साल पूरे आयरलैंड में सड़क-दर-सड़क जाँच होगी ताकि जर्जर इमारतों पर नया 7% टैक्स लगाया जा सके।
+- summaryEn: A survey says more than half of the migrants surveyed might think about leaving Ireland if citizenship rules get stricter.
+- summaryZh: 調查顯示，若入籍規定收緊，過半受訪移民可能考慮離開愛爾蘭。
+- summaryJa: 調査によると、国籍取得の規則が厳しくなれば、調査に回答した移民の半数以上がアイルランドを離れることを考えるかもしれない。
+- summaryKo: 설문조사에 따르면 시민권 규정이 강화되면 응답한 이주민의 절반 이상이 아일랜드를 떠나는 것을 고려할 수 있다.
+- summaryEs: Según una encuesta, más de la mitad de los migrantes encuestados podría pensar en irse de Irlanda si se endurecen las reglas de ciudadanía.
+- summaryHi: एक सर्वे के अनुसार, अगर नागरिकता के नियम सख़्त हुए तो सर्वे में शामिल आधे से ज़्यादा प्रवासी आयरलैंड छोड़ने पर विचार कर सकते हैं।
 
 ## sources
-- RTÉ News: https://www.rte.ie/news/2026/1213/1602725-inspections-derelict-property/
+- RTÉ News: https://www.rte.ie/news/2026/1214/1602780-migrant-citizenship-survey/
 
 ## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
 
 ## level A2
-A2 P1 S1: Ireland has many old, empty buildings that are falling down.
-    zh: 愛爾蘭有許多老舊、空置、快要倒塌的建築。
-A2 P1 S2: The Government wants to put a new tax on them.
-    zh: 政府想對這些建築課徵新稅。
-A2 P2 S1: Next year, inspectors will walk along streets in 107 towns and cities to find these buildings.
-    zh: 明年，檢查員將走訪107個城鎮的街道，找出這些建築。
-A2 P2 S2: They will look for broken roofs and windows covered with boards.
-    zh: 他們會尋找破損的屋頂和用木板封起來的窗戶。
-A2 P2 S3: In Dublin city alone, they will check about 450,000 buildings.
-    zh: 光是都柏林市，他們就要檢查約45萬棟建築。
-A2 P3 S1: Owners of these buildings will pay 7% of the value every year.
-    zh: 這些建築的屋主每年將支付建築價值的7%。
-A2 P3 S2: The first payments are due in June 2028.
-    zh: 第一筆款項在2028年6月到期。
-A2 P3 S3: Revenue, the tax office, will collect the money.
-    zh: 稅務機關Revenue將負責收款。
-A2 P4 S1: The Government says this will bring more homes.
-    zh: 政府說，這將帶來更多住房。
-A2 P4 S2: But one opposition politician says the plan comes too late.
-    zh: 但一位反對黨政治人物說，這個計畫來得太晚了。
-A2 P4 S3: He says the Government should have acted years ago.
-    zh: 他說，政府早在幾年前就應該採取行動。
+A2 P1 S1: Many people from other countries live and work in Ireland.
+    zh: 許多來自其他國家的人在愛爾蘭生活和工作。
+A2 P1 S2: Some of them want to become Irish citizens.
+    zh: 他們當中有些人想成為愛爾蘭公民。
+A2 P1 S3: This is called naturalisation.
+    zh: 這叫做「歸化」。
+A2 P1 S4: Now the Government wants to make the rules harder.
+    zh: 現在政府想讓規定變得更嚴格。
+A2 P2 S1: Today, people must live in Ireland for five years before they can ask.
+    zh: 目前，人們必須在愛爾蘭住滿五年才能申請。
+A2 P2 S2: The new plan says eight years.
+    zh: 新計畫規定要八年。
+A2 P2 S3: People will also need to pass a language test (in English, Irish or Irish Sign Language) and a test about Ireland.
+    zh: 人們還需要通過語言考試（英語、愛爾蘭語或愛爾蘭手語）和一項關於愛爾蘭的考試。
+A2 P2 S4: They must show they have enough money, too.
+    zh: 他們也必須證明自己有足夠的錢。
+A2 P3 S1: A group called Migrant Rights Centre Ireland asked 1,058 migrants about the plan.
+    zh: 一個名為「愛爾蘭移民權利中心」的團體就這項計畫詢問了1,058名移民。
+A2 P3 S2: More than half said they would think about moving to another country if the plan becomes law.
+    zh: 超過一半的人說，如果計畫成為法律，他們會考慮搬到其他國家。
+A2 P3 S3: For health and care workers, the number was 63%.
+    zh: 在醫療和照護工作者中，這個比例是63%。
+A2 P4 S1: The group's director, Neil Bruton, says the Government is moving too fast.
+    zh: 該團體的主任尼爾・布魯頓說，政府行動太快了。
+A2 P4 S2: He wants it to study the effects first.
+    zh: 他希望政府先研究這些改變會帶來的影響。
+A2 P4 S3: The Government says the changes will make citizenship mean more.
+    zh: 政府說，這些改變會讓公民身分更有意義。
 
 ## level B1
-B1 P1 S1: Inspectors will walk street by street through towns and cities next year to find derelict buildings, as the Government prepares a new tax on them.
-    zh: 明年檢查員將逐街走訪各城鎮，找出廢棄建築，因為政府正準備對它們課徵新稅。
-B1 P2 S1: Finance Minister Simon Harris and Housing Minister James Browne are expected to tell Cabinet this week about the final plan.
-    zh: 財政部長賽門・哈里斯和住房部長詹姆斯・布朗預計本週向內閣報告最終方案。
-B1 P2 S2: At first, the tax will cover 107 towns and cities with at least 4,000 people, including Dublin, Cork, Limerick and Galway.
-    zh: 一開始，這項稅將涵蓋107個人口至少4,000人的城鎮，包括都柏林、科克、利默里克和高威。
-B1 P2 S3: In the second year, it will grow to 171 places.
-    zh: 第二年將擴大到171個地方。
-B1 P3 S1: Inspectors will look for clear signs, such as boarded-up windows and damaged or missing roofs.
-    zh: 檢查員會尋找明顯的跡象，例如用木板封住的窗戶，以及損壞或缺失的屋頂。
-B1 P3 S2: In the Dublin City Council area alone, about 450,000 properties will be checked.
-    zh: 光是都柏林市議會轄區，就有約45萬處房產要接受檢查。
-B1 P4 S1: Owners will pay 7% of the building's market value each year, and Revenue will collect the money.
-    zh: 屋主每年將支付建築市值的7%，並由稅務局負責收款。
-B1 P4 S2: Lists of derelict properties will be published in September 2027, and the first payments are due in June 2028.
-    zh: 廢棄房產名單將在2027年9月公布，第一筆稅款在2028年6月到期。
-B1 P5 S1: A Government source said the aim is to bring old buildings back into use and create more homes.
-    zh: 一位政府消息人士說，目的是讓舊建築重新使用，並創造更多住房。
-B1 P5 S2: However, Social Democrats TD Rory Hearne said the tax shows that governments have not treated dereliction as a priority.
-    zh: 然而，社會民主黨國會議員羅里・赫恩說，這項稅顯示歷屆政府都沒有把建築荒廢問題當作優先事項。
+B1 P1 S1: Many migrants in Ireland say they could leave the country if the Government makes it harder to become an Irish citizen, according to a new survey.
+    zh: 一項新調查顯示，許多在愛爾蘭的移民表示，如果政府讓取得愛爾蘭公民身分變得更困難，他們可能會離開這個國家。
+B1 P2 S1: Becoming a citizen of a new country is called naturalisation.
+    zh: 成為一個新國家的公民叫做「歸化」。
+B1 P2 S2: The Government has approved a new bill, the Irish Nationality and Citizenship (Amendment) Bill 2026.
+    zh: 政府已批准一項新法案，即《2026年愛爾蘭國籍與公民身分（修正）法案》。
+B1 P2 S3: Under the plan, most people would need to live in Ireland for eight years before they can apply, instead of five years now.
+    zh: 根據這項計畫，大多數人需要在愛爾蘭住滿八年才能申請，而不是現在的五年。
+B1 P2 S4: They would also have to pass a language test (in English, Irish or Irish Sign Language) and a test about how Irish society works, show that they can support themselves, and have no debts to the State.
+    zh: 他們還必須通過語言考試（英語、愛爾蘭語或愛爾蘭手語），以及一項關於愛爾蘭社會如何運作的考試，證明自己能養活自己，並且沒有積欠國家債務。
+B1 P3 S1: Migrant Rights Centre Ireland (MRCI) asked 1,058 migrants about the plan online.
+    zh: 愛爾蘭移民權利中心（MRCI）在網路上就這項計畫詢問了1,058名移民。
+B1 P3 S2: 56% said they would probably think about moving to another country if the changes become law.
+    zh: 56%的人說，如果這些改變成為法律，他們可能會考慮搬到其他國家。
+B1 P3 S3: Among health and social care workers, the figure was 63%.
+    zh: 在醫療和社會照護工作者中，這個數字是63%。
+B1 P3 S4: 77% said the new rules would have made them less likely to choose Ireland in the first place.
+    zh: 77%的人說，如果當初就有這些新規定，他們選擇愛爾蘭的可能性會比較低。
+B1 P4 S1: MRCI director Neil Bruton called the decision to go ahead "reckless".
+    zh: MRCI主任尼爾・布魯頓稱繼續推進的決定是「魯莽的」。
+B1 P4 S2: He asked why the plan was so urgent and said the Government should first publish a study of its likely effects.
+    zh: 他質問這項計畫為何如此緊急，並說政府應該先公布一份關於其可能影響的研究。
+B1 P4 S3: Some people also worry that there is no protection for people who already live in Ireland under the five-year rule.
+    zh: 也有人擔心，對於已經在五年規定下住在愛爾蘭的人，並沒有任何保障。
+B1 P5 S1: The Government says the changes will make Irish citizenship stronger and more valuable.
+    zh: 政府表示，這些改變會讓愛爾蘭公民身分更有分量、更有價值。
 
 ## level B2
-B2 P1 S1: Sweeping street-by-street inspections to identify derelict buildings will take place across Ireland in the new year, as the Government prepares to introduce a new derelict property tax.
-    zh: 新的一年，愛爾蘭各地將展開全面的逐街檢查，以找出廢棄建築，因為政府正準備開徵新的廢棄房產稅。
-B2 P2 S1: Tánaiste and Finance Minister Simon Harris and Housing Minister James Browne are expected to update Cabinet this week on the final design of the tax.
-    zh: 副總理兼財政部長賽門・哈里斯與住房部長詹姆斯・布朗預計本週向內閣說明這項稅的最終設計。
-B2 P2 S2: It will initially apply in 107 towns and cities with populations of 4,000 or more, from Dublin and Cork to Drogheda and Sligo, before expanding to 171 in its second year.
-    zh: 這項稅最初將適用於107個人口4,000人以上的城鎮，從都柏林、科克到德羅赫達和斯萊戈，第二年再擴大到171個。
-B2 P3 S1: Inspectors will use objective criteria, such as boarded-up windows, damaged or missing roofs and signs of structural decay.
-    zh: 檢查員將採用客觀標準，例如用木板封住的窗戶、損壞或缺失的屋頂，以及結構衰敗的跡象。
-B2 P3 S2: Around 450,000 properties are due to be inspected in the Dublin City Council area alone.
-    zh: 光是都柏林市議會轄區，就預計有約45萬處房產要接受檢查。
-B2 P4 S1: The tax, collected by Revenue, will replace the Derelict Sites Levy and keep its rate of 7% of market value, although the old levy will remain in rural areas and smaller towns.
-    zh: 這項由稅務局徵收的稅將取代廢棄地塊徵費，並維持市值7%的稅率，不過舊的徵費在鄉村地區和較小城鎮仍會保留。
-B2 P4 S2: Preliminary registers are due in September 2027, with the first payments expected in June 2028.
-    zh: 初步登記名冊預計在2027年9月公布，第一筆稅款預計在2028年6月繳交。
-B2 P5 S1: A Government source said the measure was about bringing buildings back into use, delivering homes and reviving town centres, but Social Democrats TD Rory Hearne said it came too late.
-    zh: 一位政府消息人士說，這項措施是為了讓建築重新投入使用、提供住房並振興市鎮中心，但社會民主黨國會議員羅里・赫恩說，這來得太晚了。
+B2 P1 S1: More than half of the migrants who took part in a new survey say they would be likely to consider leaving Ireland if the Government's plans to tighten citizenship rules become law.
+    zh: 在一項新調查中，超過一半的受訪移民表示，如果政府收緊公民身分規定的計畫成為法律，他們很可能會考慮離開愛爾蘭。
+B2 P2 S1: The Government has approved the Irish Nationality and Citizenship (Amendment) Bill 2026, which would raise the standard residence requirement for naturalisation from five years to eight.
+    zh: 政府已批准《2026年愛爾蘭國籍與公民身分（修正）法案》，該法案將把歸化的標準居住年限從五年提高到八年。
+B2 P2 S2: Applicants would also face a language test in English, Irish or Irish Sign Language, an Irish civics test and financial conditions, while people with debts to the State would be barred.
+    zh: 申請人還將面臨英語、愛爾蘭語或愛爾蘭手語的語言考試、愛爾蘭公民知識考試及財務條件，而積欠國家債務的人將被排除在外。
+B2 P2 S3: Many details would be set later by the minister.
+    zh: 許多細節將由部長日後訂定。
+B2 P2 S4: Cabinet approved the bill before the Oireachtas Justice Committee had finished examining it.
+    zh: 內閣在國會司法委員會完成審查之前就批准了這項法案。
+B2 P3 S1: The online survey of 1,058 migrants was carried out by Migrant Rights Centre Ireland (MRCI).
+    zh: 這項針對1,058名移民的線上調查由愛爾蘭移民權利中心（MRCI）進行。
+B2 P3 S2: It found that 56% would likely consider moving to another country if the changes are passed, rising to 63% among health and social care workers.
+    zh: 調查發現，如果這些改變獲得通過，56%的人可能會考慮搬到其他國家，在醫療和社會照護工作者中，這一比例升至63%。
+B2 P3 S3: Some 77% said the new rules would have made them less likely to choose Ireland in the first place.
+    zh: 約77%的人表示，如果當初就有這些新規定，他們選擇愛爾蘭的可能性會較低。
+B2 P4 S1: MRCI director Neil Bruton described the decision to press ahead as "reckless" and questioned the urgency.
+    zh: MRCI主任尼爾・布魯頓形容堅持推進的決定「魯莽」，並質疑其緊迫性。
+B2 P4 S2: He argued that the Government should publish an impact assessment before the bill goes to the Dáil, noting that nobody would build a road without one.
+    zh: 他主張政府應在法案送交眾議院之前公布影響評估，並指出沒有人會在沒有評估的情況下修建道路。
+B2 P4 S3: Concerns have also been raised that there is no "grandfather clause" to protect people already living here under the five-year rule.
+    zh: 也有人擔心，法案中沒有「祖父條款」來保護已經在五年規定下住在這裡的人。
+B2 P5 S1: The Government says the changes will strengthen the meaning and value of Irish citizenship.
+    zh: 政府表示，這些改變將強化愛爾蘭公民身分的意義與價值。
 
 ## level C1
-C1 P1 S1: A sweeping programme of street-by-street inspections aimed at pinpointing derelict buildings is set to be rolled out in the new year, paving the way for a new derelict property tax.
-    zh: 一項旨在找出廢棄建築的全面逐街檢查計畫將於新年推行，為新的廢棄房產稅鋪路。
-C1 P2 S1: Tánaiste and Finance Minister Simon Harris and Housing Minister James Browne are expected to brief Cabinet this week on the finalised blueprint.
-    zh: 副總理兼財政部長賽門・哈里斯與住房部長詹姆斯・布朗預計本週向內閣簡報定案的藍圖。
-C1 P2 S2: The tax will initially be confined to 107 towns and cities with populations of at least 4,000, encompassing everywhere from Dublin and Cork to Drogheda and Sligo, before being extended to 171 locations in its second year.
-    zh: 這項稅最初只限於107個人口至少4,000人的城鎮，從都柏林、科克到德羅赫達和斯萊戈都包含在內，第二年再擴大至171個地點。
-C1 P3 S1: Inspectors will apply objective yardsticks, including boarded-up windows, dilapidated or missing roofs and evident structural deterioration.
-    zh: 檢查員將採用客觀的衡量標準，包括用木板封住的窗戶、破敗或缺失的屋頂，以及明顯的結構劣化。
-C1 P3 S2: Some 450,000 properties are earmarked for inspection in the Dublin City Council area alone.
-    zh: 光是都柏林市議會轄區，就有約45萬處房產被列入檢查名單。
-C1 P4 S1: Administered by Revenue, the tax will supersede the Derelict Sites Levy while retaining its 7% charge on market value, although the existing levy will persist in rural areas and smaller towns.
-    zh: 這項稅由稅務局管理，將取代廢棄地塊徵費，同時保留按市值課徵7%的稅率，不過現行徵費在鄉村地區和較小城鎮仍將繼續存在。
-C1 P4 S2: Preliminary registers are slated for September 2027, with the first payments falling due in June 2028.
-    zh: 初步登記名冊預定於2027年9月公布，第一筆稅款將於2028年6月到期。
-C1 P5 S1: A Government source framed the measure as a means of revitalising town centres and returning buildings to use as homes, whereas Social Democrats TD Rory Hearne contended that it was belated proof that dereliction had never been a priority.
-    zh: 一位政府消息人士將這項措施定位為振興市鎮中心、讓建築重新作為住宅使用的手段；而社會民主黨國會議員羅里・赫恩則認為，這遲來的措施證明荒廢問題從未被列為優先事項。
+C1 P1 S1: A majority of migrants surveyed by an advocacy group say they would be inclined to contemplate leaving Ireland should the Government's tougher citizenship rules be enacted.
+    zh: 一個倡議團體調查的多數移民表示，若政府更嚴格的公民身分規定立法通過，他們傾向考慮離開愛爾蘭。
+C1 P2 S1: Ministers have signed off on the Irish Nationality and Citizenship (Amendment) Bill 2026, which would extend the standard residence requirement for naturalisation from five to eight years.
+    zh: 部長們已批准《2026年愛爾蘭國籍與公民身分（修正）法案》，該法案將把歸化的標準居住年限從五年延長至八年。
+C1 P2 S2: It would also introduce a language test in English, Irish or Irish Sign Language, an Irish civics test and self-sufficiency conditions, and bar those with debts to the State, with many specifics left to ministerial regulations.
+    zh: 法案還將引入英語、愛爾蘭語或愛爾蘭手語的語言考試、愛爾蘭公民知識考試及自給自足條件，並排除積欠國家債務者，許多具體細節則留待部長規章訂定。
+C1 P2 S3: Notably, Cabinet gave its approval before the Oireachtas Justice Committee had concluded its pre-legislative scrutiny.
+    zh: 值得注意的是，內閣在國會司法委員會完成立法前審查之前就已批准。
+C1 P3 S1: In an online poll of 1,058 migrants, Migrant Rights Centre Ireland (MRCI) found that 56% would probably weigh up relocating elsewhere if the measures become law, a figure that climbs to 63% among health and social care workers.
+    zh: 愛爾蘭移民權利中心（MRCI）在一項針對1,058名移民的線上民調中發現，如果這些措施成為法律，56%的人可能會權衡遷往他處，而在醫療和社會照護工作者中，這一數字攀升至63%。
+C1 P3 S2: Some 77% said the rules would have deterred them from choosing Ireland at the outset.
+    zh: 約77%的人表示，這些規定若在當初就存在，會使他們打消選擇愛爾蘭的念頭。
+C1 P4 S1: MRCI director Neil Bruton branded the decision to forge ahead "reckless", queried the urgency and urged the Government to publish an impact assessment before the bill reaches the Dáil, remarking that no road would be built without one.
+    zh: MRCI主任尼爾・布魯頓指強行推進的決定「魯莽」，質疑其緊迫性，並敦促政府在法案提交眾議院之前公布影響評估，他指出沒有人會在沒有評估的情況下修路。
+C1 P4 S2: Critics have also highlighted the absence of a "grandfather clause" shielding existing residents, although the committee recommended transitional protections.
+    zh: 批評者也指出，法案缺少保護現有居民的「祖父條款」，儘管委員會曾建議設立過渡保障。
+C1 P5 S1: For its part, the Government maintains that the reforms will bolster the meaning and value of citizenship.
+    zh: 政府則堅稱，這些改革將鞏固公民身分的意義與價值。
 
 ## level IELTS
-IELTS P1 S1: A comprehensive programme of street-by-street inspections designed to identify derelict buildings will be implemented in the new year, in preparation for the introduction of a new derelict property tax.
-    zh: 一項旨在找出廢棄建築的全面逐街檢查計畫將於新年實施，為開徵新的廢棄房產稅做準備。
-IELTS P2 S1: Tánaiste and Finance Minister Simon Harris and Housing Minister James Browne are expected to inform Cabinet this week of the tax's final design.
-    zh: 副總理兼財政部長賽門・哈里斯與住房部長詹姆斯・布朗預計本週向內閣報告這項稅的最終設計。
-IELTS P2 S2: Initially, it will apply to 107 towns and cities with a population of 4,000 or more, including Dublin, Cork, Drogheda and Sligo, and it will subsequently be extended to 171 locations in its second year.
-    zh: 最初它將適用於107個人口4,000人以上的城鎮，包括都柏林、科克、德羅赫達和斯萊戈，隨後在第二年擴大至171個地點。
-IELTS P3 S1: Inspectors will rely on objective criteria, such as boarded-up windows, damaged or absent roofs and visible structural deterioration.
-    zh: 檢查員將依據客觀標準，例如用木板封住的窗戶、損壞或缺失的屋頂，以及肉眼可見的結構劣化。
-IELTS P3 S2: Approximately 450,000 properties are scheduled for inspection within the Dublin City Council area alone.
-    zh: 光是都柏林市議會轄區內，就預定檢查約45萬處房產。
-IELTS P4 S1: The tax, which will be administered by Revenue, will replace the Derelict Sites Levy while maintaining its rate of 7% of market value; nevertheless, the existing levy will remain in force in rural areas and smaller towns.
-    zh: 這項由稅務局管理的稅將取代廢棄地塊徵費，同時維持市值7%的稅率；不過，現行徵費在鄉村地區和較小城鎮仍然有效。
-IELTS P4 S2: Preliminary registers are due to be published in September 2027, and the first payments will be required in June 2028.
-    zh: 初步登記名冊預定於2027年9月公布，第一筆稅款須於2028年6月繳交。
-IELTS P5 S1: According to a Government source, the measure is intended to bring buildings back into use, deliver homes and revitalise town centres; however, Social Democrats TD Rory Hearne maintained that it demonstrated successive governments' failure to prioritise dereliction.
-    zh: 一位政府消息人士表示，這項措施旨在讓建築重新投入使用、提供住房並振興市鎮中心；然而，社會民主黨國會議員羅里・赫恩堅稱，這顯示歷屆政府未能優先處理荒廢問題。
+IELTS P1 S1: A substantial proportion of migrants living in Ireland have indicated that they would consider relocating to another country if proposed changes to citizenship rules are enacted, according to a recent survey.
+    zh: 根據最近一項調查，相當大比例居住在愛爾蘭的移民表示，若擬議的公民身分規定修改立法通過，他們會考慮遷往其他國家。
+IELTS P2 S1: The Government has approved the Irish Nationality and Citizenship (Amendment) Bill 2026, under which the standard residence requirement for naturalisation would be extended from five to eight years.
+    zh: 政府已批准《2026年愛爾蘭國籍與公民身分（修正）法案》，根據該法案，歸化的標準居住年限將從五年延長至八年。
+IELTS P2 S2: Furthermore, applicants would be required to pass a language test in English, Irish or Irish Sign Language and an Irish civics test, to satisfy self-sufficiency criteria and to have no outstanding debts to the State.
+    zh: 此外，申請人將須通過英語、愛爾蘭語或愛爾蘭手語的語言考試和愛爾蘭公民知識考試，符合自給自足標準，且不得有積欠國家的未清償債務。
+IELTS P2 S3: Significantly, Cabinet granted approval prior to the completion of pre-legislative scrutiny by the Oireachtas Justice Committee.
+    zh: 值得注意的是，內閣在國會司法委員會完成立法前審查之前就批准了該法案。
+IELTS P3 S1: The survey, conducted online by Migrant Rights Centre Ireland (MRCI) among 1,058 respondents, found that 56% would be likely to consider relocating should the legislation be passed, a proportion that rose to 63% among health and social care workers.
+    zh: 這項由愛爾蘭移民權利中心（MRCI）在線上對1,058名受訪者進行的調查發現，若該立法獲得通過，56%的人可能會考慮遷居，而在醫療和社會照護工作者中，這一比例升至63%。
+IELTS P3 S2: Moreover, 77% stated that the revised criteria would have made them less inclined to choose Ireland initially.
+    zh: 此外，77%的人表示，修訂後的標準會使他們當初較不願意選擇愛爾蘭。
+IELTS P4 S1: MRCI director Neil Bruton characterised the decision to proceed as "reckless", questioned its urgency and contended that an impact assessment ought to be published before the bill reaches the Dáil, observing that no road would be constructed without one.
+    zh: MRCI主任尼爾・布魯頓將繼續推進的決定形容為「魯莽」，質疑其緊迫性，並主張在法案送交眾議院之前應公布影響評估，他指出沒有任何道路會在沒有評估的情況下興建。
+IELTS P4 S2: Concerns have additionally been expressed regarding the absence of a "grandfather clause" for existing residents, notwithstanding the committee's recommendation of transitional protections.
+    zh: 此外，也有人對缺乏保障現有居民的「祖父條款」表示擔憂，儘管委員會曾建議提供過渡保障。
+IELTS P5 S1: For its part, the Government maintains that the reforms will strengthen both the meaning and the value of Irish citizenship.
+    zh: 政府則堅稱，這些改革將強化愛爾蘭公民身分的意義與價值。
 
-## reading questions (file reason/2026-12-13.json)
+## reading questions (file reason/2026-12-14.json)
 Q1 [main]: What is the main idea of the passage?
-   A. The Derelict Sites Levy will be abolished everywhere in Ireland next year.
-   B. Dublin City Council has already inspected 450,000 derelict properties.
-   C. Rural areas will be the first to pay a new tax on empty buildings.
-   D. The Government is preparing a new derelict property tax for larger towns and cities, beginning with street-by-street inspections.  <- answer
-   explanation: The passage describes "a comprehensive programme of street-by-street inspections" carried out "in preparation for the introduction of a new derelict property tax", which will "initially... apply to 107 towns and cities with a population of 4,000 or more".
-Q2 [infer]: What can be inferred about property owners in small rural villages?
-   A. They will be the first to receive inspections in the new year.
-   B. They will continue to be covered by the existing levy rather than the new tax, at least at first.  <- answer
-   C. They will pay a higher rate than 7% of market value.
-   D. They will be exempt from any charge on derelict buildings.
-   explanation: The passage states that "the existing levy will remain in force in rural areas and smaller towns", while the new tax applies to towns "with a population of 4,000 or more".
-Q3 [tone]: What is Rory Hearne's attitude towards the measure?
-   A. Critical, viewing it as evidence of past governments' neglect of dereliction.  <- answer
-   B. Enthusiastic, seeing it as the solution to the housing crisis.
-   C. Indifferent, because it does not affect his constituency.
-   D. Confused about how the inspections will work.
-   explanation: He "maintained that it demonstrated successive governments' failure to prioritise dereliction", which is a critical view of past policy.
+   A. The Government has dropped its plans to change citizenship rules after a survey of migrants.
+   B. A survey suggests that many migrants would consider leaving Ireland if stricter citizenship rules approved by Cabinet become law.  <- answer
+   C. Most migrants in Ireland support the new English language and civics tests.
+   D. The Oireachtas Justice Committee has rejected the Citizenship (Amendment) Bill 2026.
+   explanation: The passage states that migrants "would consider relocating to another country if proposed changes to citizenship rules are enacted", with the survey finding that "56% would be likely to consider relocating".
+Q2 [infer]: What can be inferred from the higher figure of 63% among health and social care workers?
+   A. The new rules could affect sectors that already depend heavily on migrant staff.  <- answer
+   B. Health and social care workers are exempt from the proposed language test.
+   C. Most health workers in Ireland have already left the country.
+   D. The Government designed the bill specifically to reduce the number of health workers.
+   explanation: The passage reports that the proportion considering relocation "rose to 63% among health and social care workers", implying a possible particular impact on that workforce.
+Q3 [purpose]: Why does Neil Bruton mention that "no road would be constructed without" an impact assessment?
+   A. To argue that the Government should invest more money in roads.
+   B. To praise the Government for its careful planning of public projects.
+   C. To suggest that the citizenship bill deserves at least as much scrutiny as a routine infrastructure project.  <- answer
+   D. To explain why the survey was conducted online.
+   explanation: Bruton "contended that an impact assessment ought to be published before the bill reaches the Dáil, observing that no road would be constructed without one" — a comparison highlighting what he sees as missing scrutiny.
 
 
-# 2026-12-13-3  (Ireland national)
-date: 2026-12-13 | rank: 3 | topic: 政治 | main level: B2
-file: articles/2026-12-13-3.json
+# 2026-12-14-3  (Ireland national)
+date: 2026-12-14 | rank: 3 | topic: 經濟 | main level: B2
+file: articles/2026-12-14-3.json
 
 ## title
-Taoiseach Travels to Miami for G20 Summit Hosted by Trump
+Ireland Pays Child Benefit for More Than 5,800 Children Living Abroad
 
 ## summaries
-- summaryEn: Taoiseach Micheál Martin is in Miami for a G20 summit hosted by Donald Trump.
-- summaryZh: 總理馬丁赴邁阿密出席川普主辦的G20峰會，聚焦經濟與AI。
-- summaryJa: マーティン首相は、トランプ大統領が主催するG20首脳会議のためマイアミを訪れている。
-- summaryKo: 마틴 아일랜드 총리가 트럼프 대통령이 주최하는 G20 정상회의 참석차 마이애미를 방문했다.
-- summaryEs: El primer ministro irlandés, Micheál Martin, está en Miami para la cumbre del G20 organizada por Donald Trump.
-- summaryHi: ताओइसेच मीहॉल मार्टिन डोनाल्ड ट्रंप द्वारा आयोजित G20 शिखर सम्मेलन के लिए मियामी में हैं।
+- summaryEn: Under EU rules, Ireland pays child benefit for 5,851 children who live in other countries.
+- summaryZh: 愛爾蘭依歐盟規定，為5,851名住在國外的孩子支付兒童津貼。
+- summaryJa: アイルランドはEUの規則に基づき、海外に住む5,851人の子どもに児童手当を支払っている。
+- summaryKo: 아일랜드는 EU 규정에 따라 해외에 사는 아이 5,851명에게 아동수당을 지급한다.
+- summaryEs: Según las normas de la UE, Irlanda paga la prestación por hijos a 5.851 niños que viven en el extranjero.
+- summaryHi: EU नियमों के तहत आयरलैंड विदेश में रहने वाले 5,851 बच्चों के लिए बाल भत्ता देता है।
 
 ## sources
-- TheJournal.ie: https://www.thejournal.ie/micheal-martin-g20-summit-miami-florida-preview-7252846-Dec2026/
+- The Irish Times: https://www.irishtimes.com/ireland/
 
 ## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
 
 ## level A2
-A2 P1 S1: Taoiseach Micheál Martin is in Miami, in the US.
-    zh: 愛爾蘭總理米霍爾・馬丁現在在美國邁阿密。
-A2 P1 S2: He is going to a big meeting of world leaders called the G20.
-    zh: 他要參加一場名為G20的世界領袖大型會議。
-A2 P2 S1: US President Donald Trump is the host.
-    zh: 美國總統唐納・川普是東道主。
-A2 P2 S2: The meeting is on Monday and Tuesday at Trump's golf resort near Miami.
-    zh: 會議在週一和週二於邁阿密附近川普的高爾夫度假村舉行。
-A2 P3 S1: Ireland is not a G20 member, but it is a guest for the second year.
-    zh: 愛爾蘭不是G20成員，但這是它第二年以來賓身分出席。
-A2 P3 S2: Mr Martin wants to talk about trade, jobs and new technology.
-    zh: 馬丁想談貿易、就業和新科技。
-A2 P4 S1: Leaders will talk about the economy, energy and artificial intelligence.
-    zh: 領袖們將討論經濟、能源和人工智慧。
-A2 P4 S2: Climate change is not on the list this year.
-    zh: 今年氣候變遷不在議程上。
-A2 P5 S1: On Sunday, Mr Martin will open Ireland's new office in Miami and meet Irish people there.
-    zh: 週日，馬丁將為愛爾蘭在邁阿密的新辦公室揭幕，並與當地的愛爾蘭人見面。
+A2 P1 S1: Ireland pays child benefit for 5,851 children who live in other countries.
+    zh: 愛爾蘭為 5,851 名住在其他國家的孩子支付兒童津貼。
+A2 P1 S2: The Department of Social Protection gave these numbers to The Irish Times.
+    zh: 社會保障部把這些數字提供給《愛爾蘭時報》。
+A2 P1 S3: The numbers are from the end of June 2026.
+    zh: 這些數字是 2026 年 6 月底的。
+A2 P1 S4: At the end of 2025, the number was 5,836.
+    zh: 2025 年底時，這個數字是 5,836。
+A2 P2 S1: Child benefit is €140 for each child every month.
+    zh: 兒童津貼是每個孩子每月 140 歐元。
+A2 P2 S2: The money goes to 3,175 people.
+    zh: 這筆錢發給 3,175 人。
+A2 P2 S3: Some families have more than one child.
+    zh: 有些家庭不只一個孩子。
+A2 P3 S1: The children live in 27 countries.
+    zh: 這些孩子住在 27 個國家。
+A2 P3 S2: Nearly half of them live in the UK.
+    zh: 其中將近一半住在英國。
+A2 P3 S3: Many others live in Romania and Poland.
+    zh: 還有許多住在羅馬尼亞和波蘭。
+A2 P4 S1: Why does Ireland pay?
+    zh: 愛爾蘭為什麼要付錢？
+A2 P4 S2: EU rules allow it in some cases.
+    zh: 歐盟規定在某些情況下允許這麼做。
+A2 P4 S3: Usually, the country where the parent works must pay.
+    zh: 通常，父母工作所在的國家必須支付。
+A2 P4 S4: Some parents live in another country but work in Ireland.
+    zh: 有些家長住在其他國家，但在愛爾蘭工作。
+A2 P4 S5: In 2025, Ireland said no to 705 claims.
+    zh: 2025 年，愛爾蘭拒絕了 705 件申請。
+A2 P5 S1: In total, Ireland pays child benefit for nearly 1.27 million children.
+    zh: 整體而言，愛爾蘭為將近 127 萬名孩子支付兒童津貼。
+A2 P5 S2: So the children in other countries are a very small group.
+    zh: 所以住在其他國家的孩子只是很小的一群。
 
 ## level B1
-B1 P1 S1: Taoiseach Micheál Martin has travelled to Miami for the G20 summit, a meeting of the world's biggest economies, which US President Donald Trump is hosting.
-    zh: 愛爾蘭總理米霍爾・馬丁已前往邁阿密出席G20峰會，這是全球最大經濟體的會議，由美國總統唐納・川普主辦。
-B1 P2 S1: The summit takes place on Monday and Tuesday at Trump National Doral, a golf resort near Miami, with a dinner for leaders at Mar-a-Lago in Palm Beach.
-    zh: 峰會於週一和週二在邁阿密附近的高爾夫度假村川普國家多拉爾舉行，並在棕櫚灘的海湖莊園為領袖們舉辦晚宴。
-B1 P2 S2: The G20 has 19 member countries, plus the European Union and the African Union.
-    zh: G20有19個成員國，加上歐盟和非洲聯盟。
-B1 P2 S3: The G20 members make up about 85% of the world economy.
-    zh: G20成員約占全球經濟的85%。
-B1 P3 S1: Ireland is not a member, but Mr Martin has been invited as a guest for the second year in a row.
-    zh: 愛爾蘭不是成員國，但馬丁已連續第二年受邀以來賓身分出席。
-B1 P3 S2: He says the visit is about economic growth, trade, finance and innovation.
-    zh: 他說，這次訪問是為了經濟成長、貿易、金融和創新。
-B1 P4 S1: The main topics are growth, energy supplies and technology, especially artificial intelligence.
-    zh: 主要議題是經濟成長、能源供應和科技，尤其是人工智慧。
-B1 P4 S2: Climate change, which was discussed at earlier summits, is not on the agenda this year.
-    zh: 過去峰會曾討論的氣候變遷，今年不在議程上。
-B1 P5 S1: Before the summit, Mr Martin will open Ireland's new consulate offices in Miami and meet Irish businesses in the region.
-    zh: 峰會之前，馬丁將為愛爾蘭在邁阿密的新領事館辦公室揭幕，並與該地區的愛爾蘭企業會面。
+B1 P1 S1: Ireland is paying child benefit for more than 5,800 children who live in other countries, new figures show.
+    zh: 新數據顯示，愛爾蘭正為 5,800 多名住在其他國家的孩子支付兒童津貼。
+B1 P1 S2: The Department of Social Protection gave the figures to The Irish Times.
+    zh: 社會保障部把這些數據提供給《愛爾蘭時報》。
+B1 P1 S3: At the end of June 2026, the State was making 5,851 monthly payments for children living outside Ireland, a small rise from 5,836 at the end of 2025.
+    zh: 2026 年 6 月底，國家每月為住在愛爾蘭境外的孩子支付 5,851 筆款項，比 2025 年底的 5,836 筆略有增加。
+B1 P2 S1: Child benefit is €140 per child each month.
+    zh: 兒童津貼是每個孩子每月 140 歐元。
+B1 P2 S2: The payments go to 3,175 people, because some families have more than one child.
+    zh: 這些款項發給 3,175 人，因為有些家庭不只一個孩子。
+B1 P2 S3: The children live in 27 different countries.
+    zh: 這些孩子住在 27 個不同的國家。
+B1 P2 S4: The UK has 2,749 payments, nearly half of the total, followed by Romania with nearly 1,200 and Poland with 968.
+    zh: 英國有 2,749 筆，將近總數的一半，其次是羅馬尼亞將近 1,200 筆，波蘭 968 筆。
+B1 P3 S1: Ireland pays because of EU rules.
+    zh: 愛爾蘭支付是因為歐盟的規定。
+B1 P3 S2: Under these rules, child benefit is a family benefit, and a family can sometimes get it for a child who lives in another EU or EEA country.
+    zh: 根據這些規定，兒童津貼屬於家庭福利，家庭有時可以為住在另一個歐盟或歐洲經濟區國家的孩子領取。
+B1 P3 S3: Usually, the country where the parent works is responsible.
+    zh: 通常由父母工作所在的國家負責。
+B1 P3 S4: Some parents live in another country but work in Ireland, and each case is checked separately.
+    zh: 有些家長住在其他國家，但在愛爾蘭工作，而且每個案例都會分別審查。
+B1 P3 S5: If another country is responsible and pays more, Ireland usually does not pay.
+    zh: 如果另一個國家負責且支付較多，愛爾蘭通常不會支付。
+B1 P4 S1: Not every claim is accepted.
+    zh: 並非每件申請都會通過。
+B1 P4 S2: In 2025, 705 claims were refused, and 171 more were refused in the first six months of 2026.
+    zh: 2025 年有 705 件申請被拒，2026 年前六個月又有 171 件被拒。
+B1 P4 S3: The Department says people were usually refused because they did not meet the conditions or another country was responsible.
+    zh: 社會保障部表示，被拒的原因通常是不符合條件，或由另一個國家負責。
+B1 P5 S1: Overall, child benefit was paid for nearly 1.27 million children at the end of September 2026, so the children abroad are less than 0.5% of the total.
+    zh: 整體而言，2026 年 9 月底共為將近 127 萬名孩子支付兒童津貼，因此住在國外的孩子不到總數的 0.5%。
 
 ## level B2
-B2 P1 S1: Taoiseach Micheál Martin has arrived in Florida to attend the G20 summit of major economies, which is being hosted by US President Donald Trump.
-    zh: 愛爾蘭總理米霍爾・馬丁已抵達佛羅里達州，出席由美國總統唐納・川普主辦的主要經濟體G20峰會。
-B2 P2 S1: The two-day meeting begins on Monday at Trump National Doral, a golf resort on the edge of Miami, and leaders will also attend a dinner at Mar-a-Lago in Palm Beach.
-    zh: 為期兩天的會議週一在邁阿密邊緣的高爾夫度假村川普國家多拉爾開幕，領袖們也將出席在棕櫚灘海湖莊園的晚宴。
-B2 P2 S2: Together, G20 members account for around 85% of global GDP and two-thirds of the world's population.
-    zh: G20成員合計約占全球國內生產毛額的85%和世界人口的三分之二。
-B2 P3 S1: Although Ireland is not a member, Mr Martin is attending as an invited guest for the second consecutive year, alongside countries such as Spain, Poland, Singapore and Nigeria.
-    zh: 雖然愛爾蘭不是成員國，但馬丁連續第二年以受邀來賓身分出席，同行的還有西班牙、波蘭、新加坡和奈及利亞等國。
-B2 P3 S2: He has said Ireland's participation is about growth, trade, international finance and innovation.
-    zh: 他表示，愛爾蘭參與的目的在於成長、貿易、國際金融和創新。
-B2 P4 S1: The agenda focuses on deregulation, energy supplies and technology, particularly the governance of artificial intelligence, while climate change has been left off this year.
-    zh: 議程聚焦於放寬管制、能源供應和科技，特別是人工智慧的治理，而今年氣候變遷被排除在外。
-B2 P4 S2: The final declaration will not be legally binding, but it is seen as a sign of where major economies are heading.
-    zh: 最後宣言不具法律約束力，但被視為主要經濟體走向的指標。
-B2 P5 S1: On Sunday, Mr Martin is due to open Ireland's new Consulate General offices in Miami and host a roundtable with Irish companies in the region.
-    zh: 週日，馬丁預定為愛爾蘭在邁阿密的新總領事館辦公室揭幕，並與該地區的愛爾蘭企業舉行圓桌會議。
+B2 P1 S1: Ireland is paying child benefit for more than 5,800 children who live abroad, according to figures released to The Irish Times by the Department of Social Protection.
+    zh: 根據社會保障部提供給《愛爾蘭時報》的數據，愛爾蘭正為 5,800 多名住在國外的孩子支付兒童津貼。
+B2 P1 S2: At the end of June 2026, the State was making 5,851 monthly payments for children in 27 other countries, up slightly from 5,836 at the end of 2025.
+    zh: 2026 年 6 月底，國家每月為住在其他 27 個國家的孩子支付 5,851 筆款項，比 2025 年底的 5,836 筆略增。
+B2 P2 S1: Child benefit is worth €140 per child per month, and the payments go to 3,175 recipients, as some families have more than one child abroad.
+    zh: 兒童津貼為每個孩子每月 140 歐元，款項發給 3,175 名領取者，因為有些家庭有不只一個孩子在國外。
+B2 P2 S2: The UK accounts for 2,749 payments, nearly half of the total.
+    zh: 英國佔 2,749 筆，將近總數的一半。
+B2 P2 S3: Romania has almost 1,200 and Poland 968, followed by Lithuania, Spain, Slovakia, Latvia, the Czech Republic and Portugal.
+    zh: 羅馬尼亞將近 1,200 筆，波蘭 968 筆，其次是立陶宛、西班牙、斯洛伐克、拉脫維亞、捷克和葡萄牙。
+B2 P3 S1: The payments are made under EU rules, which treat child benefit as a family benefit.
+    zh: 這些款項是依據歐盟規定支付的，該規定把兒童津貼視為家庭福利。
+B2 P3 S2: In some cases, a family can receive it for a child living in another EU or EEA country, although the country where the parent works is usually responsible.
+    zh: 在某些情況下，家庭可為住在另一個歐盟或歐洲經濟區國家的孩子領取津貼，不過通常由父母工作所在的國家負責。
+B2 P3 S3: The parent must meet the eligibility rules, which can be met by working in Ireland, and each case is assessed individually.
+    zh: 家長必須符合請領條件（在愛爾蘭工作也可能符合），且每個案例都會個別評估。
+B2 P3 S4: If another country has responsibility and pays a higher family benefit, the Irish claim is generally not paid.
+    zh: 如果另一個國家負有責任並支付較高的家庭福利，愛爾蘭的申請一般不予支付。
+B2 P4 S1: A total of 705 claims under the EU rules were refused in 2025, along with 81 in the first three months of 2026 and 90 between April and June.
+    zh: 2025 年共有 705 件依歐盟規定提出的申請被拒，2026 年前三個月有 81 件，4 月至 6 月有 90 件。
+B2 P4 S2: According to the Department, refusals usually happen because applicants did not meet the conditions or another member state had primary responsibility.
+    zh: 社會保障部表示，被拒通常是因為申請人不符合條件，或另一個成員國負有主要責任。
+B2 P5 S1: Children abroad make up a very small share of the overall scheme.
+    zh: 住在國外的孩子只佔整個計畫中很小的比例。
+B2 P5 S2: At the end of September 2026, child benefit was paid to 683,296 people for nearly 1.27 million children.
+    zh: 2026 年 9 月底，共有 683,296 人領取兒童津貼，涵蓋將近 127 萬名孩子。
 
 ## level C1
-C1 P1 S1: Taoiseach Micheál Martin has touched down in Florida for the G20 summit of leading economies, which US President Donald Trump is hosting at one of his own properties.
-    zh: 愛爾蘭總理米霍爾・馬丁已抵達佛羅里達州，出席主要經濟體的G20峰會，該峰會由美國總統唐納・川普在其自有物業之一主辦。
-C1 P2 S1: The two-day gathering opens on Monday at Trump National Doral, a golf resort on the fringes of Miami, with a leaders' dinner scheduled at Mar-a-Lago in Palm Beach.
-    zh: 為期兩天的聚會週一在邁阿密郊區的高爾夫度假村川普國家多拉爾開幕，領袖晚宴則安排在棕櫚灘的海湖莊園。
-C1 P2 S2: Collectively, G20 members account for roughly 85% of global GDP and two-thirds of humanity.
-    zh: G20成員合計約占全球國內生產毛額的85%及全人類的三分之二。
-C1 P3 S1: Though Ireland holds no seat in the bloc, Mr Martin is attending as an invited guest for the second year running, alongside the likes of Spain, Poland, Singapore and Nigeria.
-    zh: 雖然愛爾蘭並非該集團成員，但馬丁連續第二年以受邀來賓身分出席，同行的還有西班牙、波蘭、新加坡和奈及利亞等國。
-C1 P3 S2: He has framed Ireland's presence as a matter of growth, trade, international finance and innovation.
-    zh: 他將愛爾蘭的出席定位為攸關成長、貿易、國際金融與創新的事。
-C1 P4 S1: The agenda centres on deregulation, energy security and technology, notably the governance of artificial intelligence, whereas climate change, a staple of previous summits, has been conspicuously omitted.
-    zh: 議程以放寬管制、能源安全和科技為核心，尤其是人工智慧的治理；而過去峰會的固定議題氣候變遷，今年明顯被略去。
-C1 P4 S2: The closing declaration will carry no legal force, yet it is regarded as a barometer of the direction in which major economies are travelling.
-    zh: 閉幕宣言不具法律效力，但被視為主要經濟體走向的晴雨表。
-C1 P5 S1: Before the talks begin, Mr Martin is scheduled to inaugurate Ireland's new Consulate General offices in Miami and convene a roundtable with Irish firms operating in the region.
-    zh: 會談開始前，馬丁預定為愛爾蘭在邁阿密的新總領事館辦公室揭幕，並召集在該地區營運的愛爾蘭企業舉行圓桌會議。
+C1 P1 S1: The State is currently paying child benefit in respect of more than 5,800 children residing outside Ireland, figures released to The Irish Times by the Department of Social Protection reveal.
+    zh: 社會保障部提供給《愛爾蘭時報》的數據顯示，國家目前為 5,800 多名居住在愛爾蘭境外的孩子支付兒童津貼。
+C1 P1 S2: By the end of June 2026, 5,851 monthly payments were being made for children in 27 other countries, a marginal increase on the 5,836 recorded at the close of 2025.
+    zh: 截至 2026 年 6 月底，每月為其他 27 個國家的孩子支付 5,851 筆款項，比 2025 年底記錄的 5,836 筆微幅增加。
+C1 P2 S1: Worth €140 per child each month, the payments are channelled to 3,175 recipients, since a number of families have more than one child abroad.
+    zh: 這些每名孩子每月價值 140 歐元的款項發放給 3,175 名領取者，因為部分家庭有不只一個孩子在國外。
+C1 P2 S2: The UK accounts for 2,749 payments, or almost half, while Romania and Poland trail with nearly 1,200 and 968 respectively.
+    zh: 英國佔 2,749 筆，即將近一半，羅馬尼亞和波蘭則分別以將近 1,200 筆和 968 筆居次。
+C1 P3 S1: The arrangement stems from EU rules, under which child benefit is classified as a family benefit.
+    zh: 這項安排源於歐盟規定，根據規定，兒童津貼被歸類為家庭福利。
+C1 P3 S2: A family may, in certain circumstances, be entitled to it for a child living elsewhere in the EU or EEA, although responsibility ordinarily rests with the country where the parent is employed.
+    zh: 在某些情況下，家庭可為居住在歐盟或歐洲經濟區其他地方的孩子領取津貼，不過責任通常落在父母受僱所在的國家。
+C1 P3 S3: Claimants must satisfy the eligibility rules, which take account of cross-border employment, and every case is scrutinised on its own merits.
+    zh: 申請人必須符合請領條件，跨境工作的情況也會納入考量，每個案例都會依其個別情況仔細審查。
+C1 P3 S4: Where another country bears responsibility and pays a more generous family benefit, the Irish claim is generally not paid.
+    zh: 若另一個國家負有責任且支付更優厚的家庭福利，愛爾蘭的申請一般不予支付。
+C1 P4 S1: Eligibility is far from automatic.
+    zh: 申請資格絕非自動取得。
+C1 P4 S2: Some 705 claims under the EU rules were turned down in 2025, followed by 81 in the first quarter of 2026 and 90 in the second.
+    zh: 2025 年約有 705 件依歐盟規定提出的申請遭拒，2026 年第一季有 81 件，第二季有 90 件。
+C1 P4 S3: The Department attributes most refusals to applicants failing to meet the conditions or to another member state holding primary responsibility.
+    zh: 社會保障部將大多數拒絕歸因於申請人不符合條件，或另一個成員國負有主要責任。
+C1 P5 S1: Viewed in context, the figures are modest: at the end of September 2026, child benefit was paid to 683,296 people in respect of nearly 1.27 million children.
+    zh: 放在整體脈絡中看，這些數字並不大：2026 年 9 月底，共有 683,296 人為將近 127 萬名孩子領取兒童津貼。
 
 ## level IELTS
-IELTS P1 S1: Taoiseach Micheál Martin has arrived in Florida to participate in the G20 summit of major economies, which is being hosted by US President Donald Trump.
-    zh: 愛爾蘭總理米霍爾・馬丁已抵達佛羅里達州，參加由美國總統唐納・川普主辦的主要經濟體G20峰會。
-IELTS P2 S1: The two-day summit commences on Monday at Trump National Doral, a golf resort on the outskirts of Miami, and a leaders' dinner will be held at Mar-a-Lago in Palm Beach.
-    zh: 為期兩天的峰會週一在邁阿密郊區的高爾夫度假村川普國家多拉爾開幕，領袖晚宴將在棕櫚灘的海湖莊園舉行。
-IELTS P2 S2: Collectively, the G20 members account for approximately 85% of global GDP and two-thirds of the world's population.
-    zh: G20成員合計約占全球國內生產毛額的85%及世界人口的三分之二。
-IELTS P3 S1: Although Ireland is not a member, Mr Martin is attending as an invited guest for the second consecutive year, together with countries such as Spain, Poland, Singapore and Nigeria.
-    zh: 雖然愛爾蘭不是成員國，但馬丁連續第二年以受邀來賓身分出席，與西班牙、波蘭、新加坡和奈及利亞等國一同與會。
-IELTS P3 S2: He has stated that Ireland's participation is primarily concerned with economic growth, trade, international finance and innovation.
-    zh: 他表示，愛爾蘭參與主要關注經濟成長、貿易、國際金融與創新。
-IELTS P4 S1: The agenda prioritises deregulation, energy supplies and technological innovation, in particular the regulation of artificial intelligence; conversely, climate change, which featured prominently at previous summits, has been excluded.
-    zh: 議程優先處理放寬管制、能源供應與科技創新，特別是人工智慧的監管；相反地，在過去峰會中占重要地位的氣候變遷則被排除在外。
-IELTS P4 S2: Although the final declaration is not legally binding, it is widely regarded as an indicator of the direction in which major economies are moving.
-    zh: 雖然最後宣言不具法律約束力，但普遍被視為主要經濟體發展方向的指標。
-IELTS P5 S1: Prior to the summit, Mr Martin is scheduled to open Ireland's new Consulate General offices in Miami and to host a roundtable discussion with Irish companies operating in the region.
-    zh: 峰會之前，馬丁預定為愛爾蘭在邁阿密的新總領事館辦公室揭幕，並與在該地區營運的愛爾蘭企業舉行圓桌討論。
+IELTS P1 S1: According to figures released to The Irish Times by the Department of Social Protection, the State is currently providing child benefit for more than 5,800 children who reside outside Ireland.
+    zh: 根據社會保障部提供給《愛爾蘭時報》的數據，國家目前為 5,800 多名居住在愛爾蘭境外的孩子提供兒童津貼。
+IELTS P1 S2: At the end of June 2026, 5,851 monthly payments were being made in respect of children in 27 other countries, representing a marginal rise from 5,836 at the end of 2025.
+    zh: 2026 年 6 月底，每月為其他 27 個國家的孩子支付 5,851 筆款項，比 2025 年底的 5,836 筆微幅上升。
+IELTS P2 S1: Child benefit amounts to €140 per child per month, and the payments are distributed to 3,175 recipients, as a proportion of families have more than one eligible child.
+    zh: 兒童津貼為每名孩子每月 140 歐元，款項分配給 3,175 名領取者，因為部分家庭有不只一名符合資格的孩子。
+IELTS P2 S2: The UK accounts for 2,749 payments, which constitutes nearly half of the total, whereas Romania and Poland account for approximately 1,200 and 968 respectively.
+    zh: 英國佔 2,749 筆，構成將近總數的一半，而羅馬尼亞和波蘭則分別約佔 1,200 筆和 968 筆。
+IELTS P3 S1: These payments are a consequence of EU regulations, which categorise child benefit as a family benefit.
+    zh: 這些款項源自歐盟法規，法規將兒童津貼歸類為家庭福利。
+IELTS P3 S2: Consequently, a family may be entitled to it for a child living in another EU or EEA country, although the country of the parent's employment typically bears primary responsibility.
+    zh: 因此，家庭可為住在另一個歐盟或歐洲經濟區國家的孩子享有這項津貼，不過通常由父母就業所在國承擔主要責任。
+IELTS P3 S3: Payment is contingent upon the applicable eligibility rules, including cross-border coordination, and each application is assessed individually.
+    zh: 能否領取取決於適用的請領條件及跨境協調規則，每份申請都會個別評估。
+IELTS P3 S4: Nevertheless, where another state is responsible and provides a higher family benefit, the Irish claim is generally not paid.
+    zh: 然而，若另一個國家負有責任並提供較高的家庭福利，愛爾蘭的申請一般不予支付。
+IELTS P4 S1: Furthermore, approval is by no means guaranteed: 705 claims were refused in 2025, with a further 81 and 90 refused in the first and second quarters of 2026.
+    zh: 此外，申請絕非一定獲准：2025 年有 705 件申請遭拒，2026 年第一季和第二季又分別有 81 件和 90 件被拒。
+IELTS P4 S2: The Department maintains that refusals predominantly occur because claimants fail to satisfy the conditions or because another member state holds primary responsibility.
+    zh: 社會保障部表示，被拒主要是因為申請人未能符合條件，或另一個成員國負有主要責任。
+IELTS P5 S1: Ultimately, these children constitute a negligible proportion of the overall scheme, which covered nearly 1.27 million children at the end of September 2026.
+    zh: 歸根結底，這些孩子在整個計畫中只佔微不足道的比例；該計畫在 2026 年 9 月底涵蓋將近 127 萬名孩子。
 
-## reading questions (file reason/2026-12-13.json)
+## reading questions (file reason/2026-12-14.json)
 Q1 [main]: What is the main idea of the passage?
-   A. Ireland has become a full member of the G20.
-   B. Climate change will be the main topic at this year's G20 summit.
-   C. Micheál Martin is attending a Trump-hosted G20 summit as a guest, with an agenda focused on deregulation, energy and technology.  <- answer
-   D. The G20 summit has been moved from Miami to Palm Beach.
-   explanation: The passage says Mr Martin "has arrived in Florida to participate in the G20 summit... hosted by US President Donald Trump", that "Ireland is not a member" and that "the agenda prioritises deregulation, energy supplies and technological innovation".
-Q2 [infer]: What can be inferred from the fact that Mr Martin is attending "for the second consecutive year"?
-   A. Ireland will automatically become a G20 member next year.
-   B. Ireland was also invited to last year's G20 summit.  <- answer
-   C. Mr Martin missed the previous summit.
-   D. Only European countries are invited as guests.
-   explanation: Attending "as an invited guest for the second consecutive year" means he also attended as a guest the year before. Guests also include "Singapore and Nigeria", so it is not only Europe.
-Q3 [purpose]: Why does the writer mention that climate change "featured prominently at previous summits"?
-   A. To explain why the summit is being held in Florida.
-   B. To argue that the final declaration will be legally binding.
-   C. To show that Ireland asked for climate change to be removed.
-   D. To highlight a shift in priorities at this year's summit compared with earlier ones.  <- answer
-   explanation: The writer contrasts this year's agenda with the past using "conversely, climate change, which featured prominently at previous summits, has been excluded", pointing to a change in priorities.
+   A. Ireland plans to stop paying child benefit for children living outside the country.
+   B. Child benefit fraud by families abroad has risen sharply since 2025.
+   C. The UK has asked Ireland to pay higher family benefits to Irish citizens living there.
+   D. Ireland pays child benefit for over 5,800 children abroad under EU rules, a small and closely conditioned part of the overall scheme.  <- answer
+   explanation: The passage says the State is "providing child benefit for more than 5,800 children who reside outside Ireland", explains these payments "are a consequence of EU regulations", and concludes they are "a negligible proportion of the overall scheme".
+Q2 [infer]: What can be inferred about whether these overseas payments are automatic?
+   A. Applications are assessed individually, and claims that do not meet the rules can be refused.  <- answer
+   B. The Department stopped accepting new applications in 2026.
+   C. The payment rate was cut, discouraging new claims.
+   D. Most families abroad moved back to Ireland during 2026.
+   explanation: The passage says that "each application is assessed individually" and that claims are refused when applicants "did not meet the conditions or another member state had primary responsibility", so the payments are not automatic.
+Q3 [tone]: What is the overall tone of the passage?
+   A. Alarmed, warning that the scheme is being widely abused.
+   B. Neutral and informative, presenting figures and explaining the rules behind them.  <- answer
+   C. Sarcastic, mocking the Department of Social Protection.
+   D. Enthusiastic, urging more families abroad to apply.
+   explanation: The passage relies on figures "released to The Irish Times by the Department" and explains the EU rules without judgement, ending that these children are "a negligible proportion of the overall scheme".
 
 
-# 2026-12-13-4  (Ireland national)
-date: 2026-12-13 | rank: 4 | topic: 經濟 | main level: B2
-file: articles/2026-12-13-4.json
+# 2026-12-14-4  (Ireland national)
+date: 2026-12-14 | rank: 4 | topic: 科技 | main level: B2
+file: articles/2026-12-14-4.json
 
 ## title
-Northwest Councils Seek €6.5bn to Create 29,000 Jobs by 2045
+Cyberattack Disrupts Trinity College Systems as Exams Go Ahead on Paper
 
 ## summaries
-- summaryEn: Three northwest councils want €6.5bn of investment to create about 29,000 jobs by 2045.
-- summaryZh: 西北三郡提出65億歐元計畫，盼2045年前創造2.9萬個工作。
-- summaryJa: 北西部の3つのカウンティ議会が、2045年までに約2万9千人の雇用を生むため65億ユーロの投資を求めている。
-- summaryKo: 북서부 3개 카운티 의회가 2045년까지 일자리 약 2만9천 개를 만들기 위해 65억 유로 투자를 요청했다.
-- summaryEs: Tres consejos del noroeste piden 6.500 millones de euros de inversión para crear unos 29.000 empleos hasta 2045.
-- summaryHi: उत्तर-पश्चिम की तीन काउंसिलें 2045 तक लगभग 29,000 नौकरियाँ बनाने के लिए €6.5 अरब का निवेश चाहती हैं।
+- summaryEn: A cyberattack took some Trinity College Dublin systems offline, but exams go ahead, with computer exams moved to paper.
+- summaryZh: 都柏林聖三一學院遭網路攻擊，考試照常但電腦考改紙本。
+- summaryJa: サイバー攻撃でトリニティ・カレッジ・ダブリンの一部システムが停止したが、試験は予定通り行われ、コンピューター試験は紙に切り替わる。
+- summaryKo: 사이버 공격으로 트리니티 칼리지 더블린의 일부 시스템이 중단됐지만, 시험은 예정대로 치러지며 컴퓨터 시험은 종이 시험으로 바뀐다.
+- summaryEs: Un ciberataque dejó sin conexión algunos sistemas del Trinity College Dublin, pero los exámenes siguen y los de ordenador pasan a papel.
+- summaryHi: साइबर हमले से ट्रिनिटी कॉलेज डबलिन के कुछ सिस्टम बंद हुए, पर परीक्षाएँ होंगी और कंप्यूटर परीक्षाएँ कागज़ पर होंगी।
 
 ## sources
-- The Irish Times: https://www.irishtimes.com/ireland/2026/12/11/taoiseach-to-unveil-65-billion-economic-plan-for-northwest/
-- RTÉ News: https://www.rte.ie/news/regional/2026/1211/1602541-local-investment/
+- Irish Examiner: https://www.irishexaminer.com/news/arid-41950003.html
+- The Irish Times: https://www.irishtimes.com/ireland/
 
 ## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
 
 ## level A2
-A2 P1 S1: Three counties in the northwest of Ireland have a new plan.
-    zh: 愛爾蘭西北部的三個郡有一個新計畫。
-A2 P1 S2: They are Donegal, Leitrim and Sligo.
-    zh: 它們是多尼戈爾、利特里姆和斯萊戈。
-A2 P1 S3: The plan is for the next 20 years.
-    zh: 這個計畫是針對未來20年。
-A2 P2 S1: The councils want €6.5 billion for their area.
-    zh: 這些郡議會希望為他們的地區爭取65億歐元。
-A2 P2 S2: They say the region has not got enough money for many years.
-    zh: 他們說，這個地區多年來一直沒有得到足夠的資金。
-A2 P3 S1: Most of the money, €4 billion, is for roads, energy, internet and water.
-    zh: 大部分的錢，也就是40億歐元，是用在道路、能源、網路和水上。
-A2 P3 S2: The rest is for businesses, training and new ideas.
-    zh: 其餘的用在企業、培訓和新點子上。
-A2 P3 S3: The plan also wants better roads, like the A5 and the N17.
-    zh: 計畫也希望改善道路，例如A5和N17。
-A2 P4 S1: The plan says it could create 29,000 jobs by 2045.
-    zh: 計畫說，到2045年可以創造2.9萬個工作。
-A2 P4 S2: The Taoiseach, Micheál Martin, launched the plan in Sligo on Friday.
-    zh: 愛爾蘭總理米霍爾・馬丁週五在斯萊戈發表了這項計畫。
-A2 P4 S3: One council boss says the region really needs investment.
-    zh: 一位郡議會負責人說，這個地區真的需要投資。
+A2 P1 S1: Trinity College Dublin had a cyberattack on Sunday.
+    zh: 都柏林聖三一學院週日遭到網路攻擊。
+A2 P1 S2: A cyberattack is when people attack computers through the internet.
+    zh: 網路攻擊是指有人透過網路攻擊電腦。
+A2 P1 S3: The college turned off some computer systems to keep them safe.
+    zh: 學院關閉了一些電腦系統，以確保它們安全。
+A2 P1 S4: So these systems were offline, which means they were not on the internet.
+    zh: 所以這些系統處於離線狀態，也就是沒有連上網路。
+A2 P2 S1: The college website, staff email, staff wifi and Zoom stopped working.
+    zh: 學院網站、職員電子郵件、職員無線網路和 Zoom 都停止運作。
+A2 P2 S2: Some students could not see their exam times.
+    zh: 有些學生無法查看考試時間。
+A2 P2 S3: Now most of these services are working again.
+    zh: 現在這些服務大部分已恢復運作。
+A2 P3 S1: But the internet cables on campus still do not work.
+    zh: 但校園內的網路線仍然無法使用。
+A2 P3 S2: Staff must bring their own laptops to work.
+    zh: 職員必須自備筆電上班。
+A2 P4 S1: The college says there is "no evidence" that anyone took any data.
+    zh: 學院表示，「沒有證據」顯示有人拿走任何資料。
+A2 P4 S2: Exams will still happen.
+    zh: 考試仍會照常舉行。
+A2 P4 S3: But some exams on computers will now be on paper.
+    zh: 但部分電腦考試現在會改成紙本。
+A2 P5 S1: The college says many universities and colleges have had attacks like this.
+    zh: 學院表示，許多大學和學院都遭遇過類似的攻擊。
+A2 P5 S2: In Ireland, study after secondary school is called third-level education.
+    zh: 在愛爾蘭，中學之後的學習稱為第三級教育。
+A2 P5 S3: Teams are working carefully to fix everything.
+    zh: 各團隊正在小心地修復一切。
 
 ## level B1
-B1 P1 S1: Three councils in the northwest, Donegal, Leitrim and Sligo, have asked for €6.5 billion of investment in their region over the next 20 years.
-    zh: 西北部的多尼戈爾、利特里姆和斯萊戈三個郡議會，要求在未來20年內為該地區投資65億歐元。
-B1 P2 S1: Taoiseach Micheál Martin launched their plan, called the North West Regional Economic Vision 2026–2045, in Sligo on Friday.
-    zh: 愛爾蘭總理米霍爾・馬丁週五在斯萊戈發表了他們名為「2026–2045西北區域經濟願景」的計畫。
-B1 P2 S2: It is the first time the three councils have worked together on one plan.
-    zh: 這是三個郡議會首次合作制定同一份計畫。
-B1 P3 S1: The plan asks for €4 billion for infrastructure, including €1.7 billion for transport, €1.1 billion for energy and €700 million for digital connections.
-    zh: 計畫要求40億歐元用於基礎建設，其中包括17億歐元用於交通、11億歐元用於能源，以及7億歐元用於數位連線。
-B1 P3 S2: The plan also asks for €500 million for water services.
-    zh: 計畫也要求5億歐元用於供水服務。
-B1 P3 S3: Another €2.5 billion would support businesses, skills and research.
-    zh: 另外25億歐元將用於支持企業、技能和研究。
-B1 P4 S1: The councils say the money could add €10.6 billion to the economy and support 29,000 full-time jobs by 2045.
-    zh: 這些郡議會說，這筆錢到2045年可為經濟增加106億歐元，並支撐2.9萬個全職工作。
-B1 P4 S2: Projects include road upgrades such as the A5 and the N17, and work at Killybegs harbour.
-    zh: 計畫項目包括A5和N17等道路升級，以及基利貝格斯港的工程。
-B1 P4 S3: Other growth areas include renewable energy, advanced manufacturing and tourism.
-    zh: 其他成長領域包括再生能源、先進製造業和觀光業。
-B1 P5 S1: John McLaughlin, the head of Donegal County Council, said the region needs investment after many years of being left behind.
-    zh: 多尼戈爾郡議會負責人約翰・麥克勞克林說，該地區多年來被拋在後面，需要投資。
-B1 P5 S2: He said people born in the region today should have a better future.
-    zh: 他說，今天在該地區出生的人應該擁有更好的未來。
+B1 P1 S1: Trinity College Dublin has been hit by a cyberattack, which is a deliberate attack on computer systems or networks.
+    zh: 都柏林聖三一學院遭到網路攻擊，也就是蓄意針對電腦系統或網路發動的攻擊。
+B1 P1 S2: The college, which calls it a "cybersecurity incident", said on Sunday that it had taken some systems offline to protect them.
+    zh: 學院稱之為「資安事件」，並於週日表示已將部分系統離線以保護它們。
+B1 P2 S1: The problem affected the college's main website, staff email, staff wifi and the university's Zoom service.
+    zh: 這個問題影響了學院的主網站、職員電子郵件、職員無線網路以及大學的 Zoom 服務。
+B1 P2 S2: Some students who were trying to check exam timetables and other information could not reach them.
+    zh: 一些想查看考試時間表和其他資訊的學生無法連上。
+B1 P2 S3: Most of these services are now working again, and the college says the incident is mostly under control.
+    zh: 這些服務大多已恢復運作，學院表示事件已大致受到控制。
+B1 P3 S1: However, wired internet connections on campus are still not available.
+    zh: 不過，校園內的有線網路連線仍無法使用。
+B1 P3 S2: Staff have been told to bring their own laptops.
+    zh: 職員已被告知要自備筆電。
+B1 P4 S1: A spokesperson said there is "no evidence" that any data has been stolen or shown to other people.
+    zh: 一名發言人表示，「沒有證據」顯示任何資料遭竊或被外人看到。
+B1 P4 S2: Exams will go ahead as planned.
+    zh: 考試將按計畫進行。
+B1 P4 S3: But computer-based exams are being moved to paper, and this affects a number of students.
+    zh: 但電腦考試將改為紙本，這會影響部分學生。
+B1 P5 S1: The college said the attack is part of a wave of cyberattacks on third-level institutions, meaning universities and colleges.
+    zh: 學院表示，這次攻擊是針對第三級教育機構（即大學和學院）的一波網路攻擊之一。
+B1 P5 S2: It said such incidents are "not unique to Trinity".
+    zh: 學院說，這類事件「並非聖三一獨有」。
+B1 P5 S3: Teams are working carefully to bring back normal services.
+    zh: 各團隊正小心地恢復正常服務。
 
 ## level B2
-B2 P1 S1: Donegal, Leitrim and Sligo county councils have joined forces to ask the Government and private investors for €6.5 billion to boost jobs and infrastructure in the northwest.
-    zh: 多尼戈爾、利特里姆和斯萊戈三個郡議會聯手，向政府和私人投資者爭取65億歐元，以促進西北部的就業和基礎建設。
-B2 P2 S1: Taoiseach Micheál Martin launched the 20-year plan, the North West Regional Economic Vision 2026–2045, at The Model in Sligo on Friday.
-    zh: 愛爾蘭總理米霍爾・馬丁週五在斯萊戈的The Model藝術中心發表了這項為期20年的計畫「2026–2045西北區域經濟願景」。
-B2 P2 S2: The councils say it aims to address decades of underinvestment in the region.
-    zh: 郡議會表示，此計畫旨在解決該地區數十年來投資不足的問題。
-B2 P3 S1: It calls for €4 billion in infrastructure, including €1.7 billion for transport, €1.1 billion for energy, €700 million for digital connectivity and €500 million for water services.
-    zh: 計畫要求投入40億歐元於基礎建設，包括17億歐元用於交通、11億歐元用於能源、7億歐元用於數位連線，以及5億歐元用於供水服務。
-B2 P3 S2: A further €2.5 billion would go towards enterprise, skills, research and innovation.
-    zh: 另有25億歐元將用於企業、技能、研究和創新。
-B2 P4 S1: If delivered, the investment could generate €10.6 billion in economic output and support the equivalent of 29,000 full-time jobs by 2045.
-    zh: 若能落實，這項投資到2045年可創造106億歐元的經濟產值，並支撐相當於2.9萬個全職工作。
-B2 P4 S2: Key projects include the A5 corridor, the N17 Knock to Collooney upgrade and Killybegs harbour.
-    zh: 主要項目包括A5走廊、N17諾克至科盧尼路段升級，以及基利貝格斯港。
-B2 P4 S3: The plan also targets renewable energy, advanced manufacturing, digital technology and tourism.
-    zh: 計畫也鎖定再生能源、先進製造、數位科技和觀光業。
-B2 P5 S1: "We need investment," said John McLaughlin, chief executive of Donegal County Council.
-    zh: 「我們需要投資，」多尼戈爾郡議會執行長約翰・麥克勞克林說。
-B2 P5 S2: He said the goal is a very different future for people born in the region today.
-    zh: 他說，目標是讓今天在該地區出生的人擁有截然不同的未來。
+B2 P1 S1: Trinity College Dublin has been targeted in a cyberattack, forcing the university to take a number of its systems offline as a precaution.
+    zh: 都柏林聖三一學院成為網路攻擊的目標，迫使大學預防性地將多個系統離線。
+B2 P1 S2: The college, which described the event as a "cybersecurity incident", confirmed the disruption on Sunday.
+    zh: 學院將此事描述為「資安事件」，並於週日證實了這次中斷。
+B2 P2 S1: The attack disrupted the college's main website, staff email, staff wifi and its Zoom service.
+    zh: 這次攻擊使學院主網站、職員電子郵件、職員無線網路及其 Zoom 服務中斷。
+B2 P2 S2: Some students attempting to access exam timetables and other information were affected.
+    zh: 部分試圖查看考試時間表和其他資訊的學生受到影響。
+B2 P2 S3: These services have now largely been restored, and the incident is described as largely contained.
+    zh: 這些服務現已大致恢復，事件據稱也已大致受控。
+B2 P3 S1: Wired internet connections on campus remain unavailable, however, and staff have been told to bring their own laptops.
+    zh: 不過，校園內的有線網路連線仍無法使用，職員已被告知自備筆電。
+B2 P4 S1: A spokesperson said there was "no evidence" that any data had been compromised.
+    zh: 一名發言人表示，「沒有證據」顯示任何資料遭到外洩。
+B2 P4 S2: Exams will proceed as scheduled, although computer-based exams are being switched to paper, a change that affects a number of students.
+    zh: 考試將如期進行，但電腦考試將改為紙本，此變更影響部分學生。
+B2 P5 S1: According to the college, the incident forms part of a wave of external cyberattacks on third-level institutions, and such incidents are "not unique to Trinity".
+    zh: 學院表示，這起事件屬於針對第三級教育機構的一波外部網路攻擊，而這類事件「並非聖三一獨有」。
+B2 P5 S2: Teams are working to restore normal services in a careful and controlled way.
+    zh: 各團隊正以謹慎、有序的方式恢復正常服務。
 
 ## level C1
-C1 P1 S1: Donegal, Leitrim and Sligo county councils have pooled their efforts to seek €6.5 billion from the State and private investors to galvanise employment and infrastructure across the northwest.
-    zh: 多尼戈爾、利特里姆和斯萊戈三個郡議會集結力量，向國家和私人投資者爭取65億歐元，以激發整個西北部的就業與基礎建設。
-C1 P2 S1: Taoiseach Micheál Martin unveiled the 20-year blueprint, the North West Regional Economic Vision 2026–2045, at The Model in Sligo on Friday.
-    zh: 愛爾蘭總理米霍爾・馬丁週五在斯萊戈的The Model藝術中心公布了這份為期20年的藍圖「2026–2045西北區域經濟願景」。
-C1 P2 S2: Its authors say it is intended to redress decades of chronic underinvestment in the region.
-    zh: 其撰寫者表示，此藍圖旨在矯正該地區數十年來長期投資不足的問題。
-C1 P3 S1: The document earmarks €4 billion for infrastructure, comprising €1.7 billion for transport, €1.1 billion for energy, €700 million for digital connectivity and €500 million for water services.
-    zh: 這份文件劃撥40億歐元用於基礎建設，包括17億歐元用於交通、11億歐元用於能源、7億歐元用於數位連線，以及5億歐元用於供水服務。
-C1 P3 S2: A further €2.5 billion would be channelled into enterprise, skills, research and innovation.
-    zh: 另有25億歐元將投入企業、技能、研究與創新。
-C1 P4 S1: Should the investment materialise, it could yield €10.6 billion in economic output and sustain the equivalent of 29,000 full-time jobs by 2045.
-    zh: 若投資得以實現，到2045年可產生106億歐元的經濟產值，並維持相當於2.9萬個全職工作。
-C1 P4 S2: Flagship projects include the A5 corridor, the N17 Knock to Collooney upgrade and Killybegs harbour.
-    zh: 旗艦項目包括A5走廊、N17諾克至科盧尼路段升級，以及基利貝格斯港。
-C1 P4 S3: It also singles out renewable energy, advanced manufacturing, digital technology and tourism as engines of growth.
-    zh: 它也將再生能源、先進製造、數位科技和觀光業列為成長引擎。
-C1 P5 S1: "We need investment," said John McLaughlin, chief executive of Donegal County Council, adding that the aim was a markedly different future for those born in the region today.
-    zh: 「我們需要投資，」多尼戈爾郡議會執行長約翰・麥克勞克林說，並補充目標是讓今天在該地區出生的人擁有截然不同的未來。
+C1 P1 S1: Trinity College Dublin has fallen victim to a cyberattack, prompting the university to pull several systems offline as a precautionary measure.
+    zh: 都柏林聖三一學院遭受網路攻擊，促使大學作為預防措施將數個系統撤下離線。
+C1 P1 S2: The college, which has characterised the episode as a "cybersecurity incident", confirmed the disruption on Sunday.
+    zh: 學院將此事定性為「資安事件」，並於週日證實了服務中斷。
+C1 P2 S1: The college's main website, staff email, staff wifi and the university's Zoom platform were all disrupted, while some students seeking exam timetables and other information found themselves unable to access them.
+    zh: 學院主網站、職員電子郵件、職員無線網路及大學的 Zoom 平台全數中斷，部分查詢考試時間表和其他資訊的學生也發現自己無法存取。
+C1 P2 S2: These services have since been largely restored, and the incident is said to be largely contained.
+    zh: 這些服務此後已大致恢復，事件據稱已大致受到控制。
+C1 P3 S1: Wired internet connections across the campus, however, remain out of action, and staff have been instructed to bring their own laptops.
+    zh: 不過，整個校園的有線網路連線仍無法運作，職員已被指示自備筆電。
+C1 P4 S1: A spokesperson stated that there was "no evidence" that any data had been compromised.
+    zh: 一名發言人表示，「沒有證據」顯示任何資料遭到外洩。
+C1 P4 S2: Examinations will go ahead as planned, although computer-based papers are being converted to a pen-and-paper format, a shift that affects a number of students.
+    zh: 考試將按計畫進行，但電腦考卷正改為紙筆形式，此一轉變影響部分學生。
+C1 P5 S1: The college framed the incident as part of a broader wave of external cyberattacks targeting third-level institutions, stressing that such episodes are "not unique to Trinity".
+    zh: 學院將此事件定位為一波更廣泛、針對第三級教育機構的外部網路攻擊的一部分，並強調這類事件「並非聖三一獨有」。
+C1 P5 S2: Teams are working methodically to bring services back to normal.
+    zh: 各團隊正有條不紊地讓服務恢復正常。
 
 ## level IELTS
-IELTS P1 S1: Donegal, Leitrim and Sligo county councils have collaborated to request €6.5 billion from the Government and private investors in order to stimulate employment and infrastructure in the northwest.
-    zh: 多尼戈爾、利特里姆和斯萊戈三個郡議會合作，向政府和私人投資者申請65億歐元，以刺激西北部的就業和基礎建設。
-IELTS P2 S1: Taoiseach Micheál Martin launched the 20-year strategy, entitled the North West Regional Economic Vision 2026–2045, at The Model in Sligo on Friday.
-    zh: 愛爾蘭總理米霍爾・馬丁週五在斯萊戈的The Model藝術中心發表了這份為期20年、名為「2026–2045西北區域經濟願景」的策略。
-IELTS P2 S2: According to the councils, the strategy is designed to address decades of insufficient investment in the region.
-    zh: 據郡議會表示，此策略旨在解決該地區數十年來投資不足的問題。
-IELTS P3 S1: It proposes €4 billion for infrastructure, consisting of €1.7 billion for transport, €1.1 billion for energy, €700 million for digital connectivity and €500 million for water services.
-    zh: 它建議投入40億歐元於基礎建設，包括17億歐元用於交通、11億歐元用於能源、7億歐元用於數位連線，以及5億歐元用於供水服務。
-IELTS P3 S2: An additional €2.5 billion would be devoted to enterprise, skills, research and innovation.
-    zh: 另有25億歐元將專門用於企業、技能、研究與創新。
-IELTS P4 S1: Provided that the investment is delivered, it could generate €10.6 billion in economic output and support the equivalent of 29,000 full-time jobs by 2045.
-    zh: 倘若投資得以落實，到2045年可創造106億歐元的經濟產值，並支撐相當於2.9萬個全職工作。
-IELTS P4 S2: Significant projects include the A5 corridor, the N17 Knock to Collooney upgrade and Killybegs harbour.
-    zh: 重要項目包括A5走廊、N17諾克至科盧尼路段升級，以及基利貝格斯港。
-IELTS P4 S3: Furthermore, it identifies renewable energy, advanced manufacturing, digital technology and tourism as key areas of growth.
-    zh: 此外，它將再生能源、先進製造、數位科技和觀光業列為主要成長領域。
-IELTS P5 S1: John McLaughlin, chief executive of Donegal County Council, emphasised that investment was essential, arguing that the strategy would provide a substantially different future for people born in the region today.
-    zh: 多尼戈爾郡議會執行長約翰・麥克勞克林強調投資至關重要，並認為這項策略將為今天在該地區出生的人帶來截然不同的未來。
+IELTS P1 S1: Trinity College Dublin has been subjected to a cyberattack, which consequently compelled the institution to take a number of its systems offline as a precautionary measure.
+    zh: 都柏林聖三一學院遭受網路攻擊，因此該校不得不作為預防措施將部分系統離線。
+IELTS P1 S2: The college, which has referred to the matter as a "cybersecurity incident", confirmed the disruption on Sunday.
+    zh: 學院將此事稱為「資安事件」，並於週日證實了服務中斷。
+IELTS P2 S1: The disruption affected the college's principal website, staff email, staff wifi and the university's Zoom platform, and a proportion of students attempting to access examination timetables and other information were adversely affected.
+    zh: 這次中斷影響了學院的主要網站、職員電子郵件、職員無線網路及大學的 Zoom 平台，部分試圖查詢考試時間表和其他資訊的學生也受到不利影響。
+IELTS P2 S2: Nevertheless, these services have now been substantially restored, and the incident is reported to be largely contained.
+    zh: 儘管如此，這些服務現已大幅恢復，據報事件已大致受到控制。
+IELTS P3 S1: Wired internet connections on campus, however, remain unavailable, and staff have been instructed to bring their own laptops.
+    zh: 不過，校園內的有線網路連線仍無法使用，職員已被指示自備筆電。
+IELTS P4 S1: A spokesperson stated that there was "no evidence" of any data having been compromised.
+    zh: 一名發言人表示，「沒有證據」顯示有任何資料遭到外洩。
+IELTS P4 S2: Examinations will proceed as scheduled; however, computer-based assessments are being transferred to paper, a modification which affects a number of students.
+    zh: 考試將如期進行；不過，電腦評量正改為紙本，此一調整影響部分學生。
+IELTS P5 S1: The college maintained that the incident constitutes part of a wider wave of external cyberattacks on third-level institutions, emphasising that such occurrences are "not unique to Trinity".
+    zh: 學院堅稱，此事件是針對第三級教育機構的一波更大規模外部網路攻擊的一部分，並強調這類事件「並非聖三一獨有」。
+IELTS P5 S2: Teams are endeavouring to restore normal services in a meticulous and controlled manner.
+    zh: 各團隊正努力以一絲不苟且有序的方式恢復正常服務。
 
-## reading questions (file reason/2026-12-13.json)
+## reading questions (file reason/2026-12-14.json)
 Q1 [main]: What is the main idea of the passage?
-   A. Three northwest councils have launched a 20-year plan seeking €6.5 billion to boost jobs and infrastructure in the region.  <- answer
-   B. The Government has already approved €6.5 billion for the northwest.
-   C. Sligo has been chosen as the location of a new national harbour.
-   D. Donegal County Council plans to cut 29,000 jobs by 2045.
-   explanation: The passage explains that the councils "have collaborated to request €6.5 billion from the Government and private investors in order to stimulate employment and infrastructure" through a "20-year strategy".
-Q2 [infer]: What can be inferred about the projected €10.6 billion in economic output?
-   A. It has already been achieved in the region.
-   B. It depends on the requested investment actually being provided.  <- answer
-   C. It will come entirely from tourism.
-   D. It will be paid directly to the three councils.
-   explanation: The figure is conditional: "Provided that the investment is delivered, it could generate €10.6 billion in economic output".
-Q3 [tone]: How would you describe John McLaughlin's view of the strategy?
-   A. Sceptical, as he doubts the investment will make any difference.
-   B. Neutral, as he gives no opinion.
-   C. Strongly supportive, seeing the investment as essential for the region's future.  <- answer
-   D. Hostile, because Donegal was given the smallest share.
-   explanation: He "emphasised that investment was essential, arguing that the strategy would provide a substantially different future for people born in the region today".
+   A. Trinity College has cancelled its exams because hackers stole student data.
+   B. A cyberattack forced Trinity College to take systems offline, but most services are back and exams are going ahead.  <- answer
+   C. Trinity College has introduced paper exams to save money.
+   D. Staff at Trinity College caused a cybersecurity incident by using their own laptops.
+   explanation: Trinity was "compelled... to take a number of its systems offline"; services "have now been substantially restored" and "Examinations will proceed as scheduled".
+Q2 [infer]: What can be inferred from the college's statement that such attacks are "not unique to Trinity"?
+   A. Trinity admits that its security was weaker than at other universities.
+   B. Trinity has identified the specific group responsible for the attack.
+   C. Other third-level institutions may also be facing similar attacks.  <- answer
+   D. The attack was carried out by Trinity students.
+   explanation: The college said the incident is "part of a wider wave of external cyberattacks on third-level institutions", implying other colleges are also targets.
+Q3 [purpose]: Why does the passage mention that computer-based assessments are being transferred to paper?
+   A. To criticise students for relying too much on technology.
+   B. To argue that paper exams are more reliable than computer ones.
+   C. To show that the college is planning to abandon digital assessment permanently.
+   D. To show how the college is adapting so that exams can continue despite the disruption.  <- answer
+   explanation: Right after stating "Examinations will proceed as scheduled", the passage explains that "computer-based assessments are being transferred to paper", showing the workaround that lets exams go ahead.
 
 
-# 2026-12-13-tw-1  (region TW)
-date: 2026-12-13 | rank: 1 | topic: 科技 | main level: B2
-file: articles/2026-12-13-tw-1.json
+# 2026-12-14-tw-1  (region TW)
+date: 2026-12-14 | rank: 1 | topic: 經濟 | main level: B2
+file: articles/2026-12-14-tw-1.json
 
 ## title
-Taiwan Plans US$100 Billion Push to Become an AI Nation
+Vice Premier Says US Tariff Deal Protects Taiwan's Chip Lead
 
 ## summaries
-- summaryEn: President Lai unveiled the Taiwan Smart Nation Action Plan: US$100 billion over ten years for at least 2 gigawatts of AI computing power.
-- summaryZh: 賴總統公布智慧國家行動方案，十年千億美元建AI算力
-- summaryJa: 頼総統が「台湾スマート国家行動計画」を発表。10年で1000億ドルを集め、少なくとも2ギガワットのAI計算基盤を整備。
-- summaryKo: 라이칭더 총통, '대만 스마트 국가 행동계획' 발표. 10년간 1천억 달러로 최소 2기가와트 AI 컴퓨팅 인프라 구축.
-- summaryEs: El presidente Lai presentó el Plan de Acción Nación Inteligente: 100.000 millones de dólares en diez años para crear al menos 2 gigavatios de computación para IA.
-- summaryHi: राष्ट्रपति लाई ने 'ताइवान स्मार्ट नेशन एक्शन प्लान' घोषित किया: 10 साल में 100 अरब डॉलर से कम से कम 2 गीगावॉट AI कंप्यूटिंग क्षमता बनेगी।
+- summaryEn: Vice Premier Cheng Li-chiun says the US tariff deal averted a crisis: duties are capped at 15%, and over 80% of TSMC's advanced capacity will stay in Taiwan.
+- summaryZh: 鄭麗君：台美關稅協議化解危機，台積電先進產能八成留台
+- summaryJa: 鄭麗君行政院副院長は、対米関税合意が危機を回避したと強調。関税は最大15%で、TSMCの先端生産能力の8割超は台湾に残るという。
+- summaryKo: 정리쥔 행정원 부원장은 대미 관세 합의가 위기를 막았다고 밝혔다. 관세 상한은 15%이며 TSMC 첨단 생산능력의 80% 이상은 대만에 남는다.
+- summaryEs: La viceprimera ministra Cheng Li-chiun dice que el acuerdo arancelario con EE. UU. evitó una crisis: aranceles de hasta el 15% y más del 80% de la capacidad avanzada de TSMC seguirá en Taiwán.
+- summaryHi: उप-प्रधानमंत्री चेंग ली-चुन ने कहा कि अमेरिका के साथ टैरिफ़ समझौते ने संकट टाला: शुल्क अधिकतम 15% है और TSMC की 80% से ज़्यादा उन्नत क्षमता ताइवान में ही रहेगी।
 
 ## sources
-- Taipei Times: https://www.taipeitimes.com/News/taiwan/archives/2026/12/12/2003869334
-- Taipei Times: https://www.taipeitimes.com/News/taiwan/archives/2026/12/13/2003869377
+- Taipei Times: https://www.taipeitimes.com/News/front/archives/2026/12/14/2003869416
 
 ## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
 
 ## level A2
-A2 P1 S1: President Lai Ching-te has a big new plan for AI.
-    zh: 賴清德總統有一個關於AI的大型新計畫。
-A2 P1 S2: He talked about it on Friday in Tainan.
-    zh: 他星期五在台南談到這個計畫。
-A2 P1 S3: It is called the Taiwan Smart Nation Action Plan.
-    zh: 它叫做「台灣智慧國家行動方案」。
-A2 P1 S4: Taiwan already makes many of the best computer chips in the world.
-    zh: 台灣已經製造許多世界上最好的電腦晶片。
-A2 P1 S5: Now it wants to use AI in everyday life too.
-    zh: 現在它也想在日常生活中使用AI。
-A2 P2 S1: The government and companies want to bring in about 100 billion US dollars in ten years.
-    zh: 政府和企業希望在十年內吸引大約一千億美元的投資。
-A2 P2 S2: They will build very big computer centres for AI.
-    zh: 他們將為AI建造非常大的電腦中心。
-A2 P2 S3: Small companies can use these computers too.
-    zh: 小公司也可以使用這些電腦。
-A2 P3 S1: The plan will help hospitals, buses, trains and farms use AI.
-    zh: 這個計畫將幫助醫院、公車、火車和農場使用AI。
-A2 P3 S2: Taiwan will also work on robots, drones and space technology.
-    zh: 台灣也將發展機器人、無人機和太空科技。
-A2 P4 S1: Companies in the Hsinchu Science Park are doing very well this year.
-    zh: 新竹科學園區的公司今年表現非常好。
-A2 P4 S2: Their sales may reach a new high next year.
-    zh: 它們的營業額明年可能創下新高。
-A2 P4 S3: Premier Cho Jung-tai says AI should help everyone, not only big companies.
-    zh: 行政院長卓榮泰說，AI應該幫助每一個人，而不只是大公司。
+A2 P1 S1: Taiwan's Vice Premier Cheng Li-chiun talked about a trade deal with the United States.
+    zh: 台灣行政院副院長鄭麗君談到與美國的一項貿易協議。
+A2 P1 S2: She spoke to the Liberty Times newspaper on Friday.
+    zh: 她星期五接受了《自由時報》的訪問。
+A2 P1 S3: She said the deal helped Taiwan stop a big problem.
+    zh: 她說這項協議幫助台灣避免了一個大問題。
+A2 P2 S1: Under the deal, the US will put a tax of no more than 15 percent on most goods from Taiwan.
+    zh: 根據這項協議，美國對大部分台灣商品課徵的稅不會超過百分之十五。
+A2 P2 S2: This tax is called a tariff.
+    zh: 這種稅叫做關稅。
+A2 P2 S3: American companies plan to buy about 400 billion US dollars of Taiwanese goods by 2028.
+    zh: 美國公司計畫在2028年前購買大約四千億美元的台灣商品。
+A2 P3 S1: The chip company TSMC is building more factories in Arizona.
+    zh: 晶片公司台積電正在亞利桑那州建造更多工廠。
+A2 P3 S2: It now plans to spend 265 billion dollars in the US.
+    zh: 它現在計畫在美國投入兩千六百五十億美元。
+A2 P3 S3: But Cheng said most of its best chip factories will stay in Taiwan.
+    zh: 但是鄭麗君說，它大部分最好的晶片工廠會留在台灣。
+A2 P4 S1: Taiwan made chips worth 6.5 trillion Taiwan dollars last year.
+    zh: 台灣去年生產了價值六兆五千億新台幣的晶片。
+A2 P4 S2: This year, the number may be more than 9 trillion.
+    zh: 今年，這個數字可能超過九兆。
 
 ## level B1
-B1 P1 S1: President Lai Ching-te has announced a new national plan to make Taiwan a world centre for artificial intelligence.
-    zh: 賴清德總統宣布了一項新的國家計畫，要讓台灣成為世界的人工智慧中心。
-B1 P1 S2: He introduced the Taiwan Smart Nation Action Plan on Friday at the start of building work on a new innovation centre in Tainan.
-    zh: 他星期五在台南一座新創新中心的動工典禮上介紹了「台灣智慧國家行動方案」。
-B1 P2 S1: The biggest part of the plan is about computing power.
-    zh: 這個計畫最大的部分是關於運算能力。
-B1 P2 S2: Over the next ten years, the government hopes to work with private companies to bring in 100 billion US dollars.
-    zh: 未來十年，政府希望與民間企業合作，吸引一千億美元的投資。
-B1 P2 S3: The money will build at least two gigawatts of advanced computing for AI, which is a very large amount.
-    zh: 這筆錢將建造至少兩吉瓦的先進AI運算設施，這是非常大的規模。
-B1 P3 S1: The plan also supports new technologies such as robots, drones, quantum computers, space and medicine.
-    zh: 這個計畫也支持新科技，例如機器人、無人機、量子電腦、太空和醫學。
-B1 P3 S2: In addition, it will help small and medium-sized businesses start using AI.
-    zh: 此外，它也將幫助中小企業開始使用AI。
-B1 P3 S3: Hospitals, transport and public services will become more digital.
-    zh: 醫院、交通和公共服務將變得更數位化。
-B1 P4 S1: On Saturday, Premier Cho Jung-tai explained that both large and small companies will be able to use the new computers.
-    zh: 星期六，行政院長卓榮泰解釋說，大公司和小公司都能使用新的電腦設施。
-B1 P4 S2: He said Taiwan wants to move beyond making hardware and also offer AI software and services.
-    zh: 他說台灣希望不只製造硬體，也要提供AI軟體和服務。
-B1 P5 S1: Meanwhile, the Hsinchu Science Park, home to TSMC, expects record sales of 2.95 trillion Taiwan dollars next year.
-    zh: 同時，台積電所在的新竹科學園區預計明年營業額將創下2.95兆元新台幣的紀錄。
-B1 P5 S2: That would be about eight percent more than this year.
-    zh: 這將比今年多約百分之八。
+B1 P1 S1: Vice Premier Cheng Li-chiun says Taiwan's new tariff deal with the United States helped the country avoid a crisis.
+    zh: 行政院副院長鄭麗君說，台灣與美國的新關稅協議幫助國家避免了一場危機。
+B1 P1 S2: In an interview with the Liberty Times on Friday, she said the deal also made Taiwan more important in global supply chains.
+    zh: 她星期五接受《自由時報》訪問時說，這項協議也讓台灣在全球供應鏈中變得更重要。
+B1 P2 S1: After a US investigation last month, Taiwan's tariff rate was set at a maximum of 15 percent, and different tariffs will not be added on top of each other.
+    zh: 在美國上個月的一項調查之後，台灣的關稅稅率被定為最高百分之十五，而且不同的關稅不會互相疊加。
+B1 P2 S2: Under the agreement, American companies are expected to buy about US$400 billion of Taiwanese goods between last year and 2028.
+    zh: 根據這項協議，美國公司預計從去年到2028年將購買大約四千億美元的台灣商品。
+B1 P3 S1: Taiwan has also promised about US$250 billion of investment by its companies in the US, plus up to US$250 billion more in credit guarantees.
+    zh: 台灣也承諾由其企業在美國投資大約兩千五百億美元，另外還有最多兩千五百億美元的信用保證。
+B1 P3 S2: TSMC, the world's biggest chipmaker, started building its fifth factory in Arizona on December 4.
+    zh: 全球最大的晶片製造商台積電，在12月4日開始興建它在亞利桑那州的第五座工廠。
+B1 P3 S3: Its total US plans have grown from US$65 billion to US$265 billion.
+    zh: 它在美國的總計畫已經從六百五十億美元增加到兩千六百五十億美元。
+B1 P4 S1: Some people worry that Taiwan will lose its chip industry.
+    zh: 有些人擔心台灣會失去它的晶片產業。
+B1 P4 S2: Cheng disagreed.
+    zh: 鄭麗君不同意。
+B1 P4 S3: She said TSMC plans 13 advanced factories in Taiwan, and more than 80 percent of its most advanced production will stay at home until 2030.
+    zh: 她說台積電計畫在台灣設立13座先進工廠，而且到2030年為止，它八成以上最先進的產能都會留在國內。
+B1 P5 S1: The industry is growing fast.
+    zh: 這個產業成長得很快。
+B1 P5 S2: Taiwan's chip production was worth NT$6.5 trillion last year and is expected to pass NT$9 trillion this year.
+    zh: 台灣去年的晶片產值是新台幣六兆五千億元，今年預計會超過九兆元。
 
 ## level B2
-B2 P1 S1: President Lai Ching-te has unveiled an ambitious national strategy designed to turn Taiwan into a global hub for artificial intelligence.
-    zh: 賴清德總統公布了一項雄心勃勃的國家戰略，旨在讓台灣成為全球人工智慧樞紐。
-B2 P1 S2: He launched the Taiwan Smart Nation Action Plan on Friday at a groundbreaking ceremony for a new innovation hub in Tainan's Shalun area.
-    zh: 他星期五在台南沙崙一座新創新中心的動土典禮上啟動了「台灣智慧國家行動方案」。
-B2 P2 S1: The plan rests on three pillars.
-    zh: 這個計畫建立在三大支柱上。
-B2 P2 S2: The first is what the government calls sovereign AI infrastructure.
-    zh: 第一是政府所說的主權AI基礎設施。
-B2 P2 S3: Through partnerships between the public and private sectors, Taiwan aims to attract 100 billion US dollars over the next decade and build at least two gigawatts of advanced computing capacity.
-    zh: 透過公私部門合作，台灣的目標是在未來十年吸引一千億美元，並建立至少兩吉瓦的先進運算能力。
-B2 P3 S1: The second pillar focuses on core technologies, including uncrewed vehicles, robotics, quantum technology, space and biomedicine.
-    zh: 第二個支柱聚焦於核心技術，包括無人載具、機器人、量子科技、太空和生物醫學。
-B2 P3 S2: The third aims to transform industry by helping small and medium-sized enterprises adopt AI and by digitising healthcare, transport and public services.
-    zh: 第三個支柱則是透過協助中小企業導入AI，以及推動醫療、交通和公共服務數位化，來促進產業轉型。
-B2 P4 S1: Speaking a day later, Premier Cho Jung-tai said the new computing capacity would be shared by major tech firms and smaller businesses alike.
-    zh: 隔天，行政院長卓榮泰表示，新的運算能力將由大型科技公司和小型企業共同使用。
-B2 P4 S2: He added that Taiwan wants to move beyond hardware manufacturing into AI software and services used in daily life.
-    zh: 他補充說，台灣希望從硬體製造進一步走向日常生活中使用的AI軟體和服務。
-B2 P5 S1: The announcement comes as the chip industry booms.
-    zh: 這項宣布正值晶片產業蓬勃發展之際。
-B2 P5 S2: The Hsinchu Science Park expects its companies to earn a record 2.95 trillion Taiwan dollars next year, although officials warned that growth will slow and that global AI spending remains uncertain.
-    zh: 新竹科學園區預計園區企業明年營業額將創下2.95兆元新台幣的紀錄，不過官員警告，成長將會放緩，而全球AI支出仍不確定。
+B2 P1 S1: Taiwan's tariff agreement with the United States has spared the country a crisis and strengthened its place in global supply chains, according to Vice Premier Cheng Li-chiun.
+    zh: 根據行政院副院長鄭麗君的說法，台灣與美國的關稅協議讓國家免於一場危機，並強化了台灣在全球供應鏈中的地位。
+B2 P1 S2: She made the comments in an interview with the Liberty Times published over the weekend.
+    zh: 她是在週末刊出的《自由時報》專訪中發表這些談話的。
+B2 P2 S1: The results of a US Section 301 investigation, announced late last month, capped Taiwan's tariff rate at 15 percent with no stacking of duties.
+    zh: 美國上個月底公布的301條款調查結果，將台灣的關稅稅率上限定為百分之十五，且不疊加關稅。
+B2 P2 S2: A memorandum of understanding commits Taiwanese firms to about US$250 billion of planned investment in the US, backed by up to a further US$250 billion in financing and credit guarantees.
+    zh: 一份合作備忘錄讓台灣企業承諾在美國進行約兩千五百億美元的規劃投資，並另有最高兩千五百億美元的融資與信用保證作為後盾。
+B2 P2 S3: American companies, meanwhile, are expected to buy roughly US$400 billion of Taiwanese goods from last year through 2028.
+    zh: 同時，美國企業預計從去年到2028年將購買約四千億美元的台灣商品。
+B2 P3 S1: TSMC is central to the deal.
+    zh: 台積電是這項協議的核心。
+B2 P3 S2: The chipmaker broke ground on its fifth Arizona plant on December 4, and its US commitment now totals US$265 billion, up from an original US$65 billion.
+    zh: 這家晶片製造商在12月4日為它在亞利桑那州的第五座廠動土，它在美國的承諾投資目前總計兩千六百五十億美元，高於原本的六百五十億美元。
+B2 P3 S3: New US plants will receive tariff-free import quotas worth 2.5 times their planned capacity during construction, falling to 1.5 times once they are completed.
+    zh: 新的美國工廠在興建期間將獲得相當於規劃產能2.5倍的免關稅進口配額，完工後則降為1.5倍。
+B2 P4 S1: Cheng rejected fears that Taiwan's chip industry is being hollowed out.
+    zh: 鄭麗君駁斥了台灣晶片產業正被掏空的擔憂。
+B2 P4 S2: TSMC has 13 advanced process and packaging facilities planned at home, she said, and more than 80 percent of its advanced capacity will remain in Taiwan through 2030.
+    zh: 她說，台積電在國內規劃了13座先進製程與封裝廠，而且到2030年為止，八成以上的先進產能將留在台灣。
+B2 P4 S3: Separate US tariffs on semiconductors under Section 232 have yet to be finalized.
+    zh: 美國依據232條款另外對半導體課徵的關稅則尚未定案。
+B2 P5 S1: Taiwan's semiconductor output reached NT$6.5 trillion last year, up from about NT$4.3 trillion in 2023, and is forecast to exceed NT$9 trillion this year.
+    zh: 台灣半導體產值去年達到新台幣六兆五千億元，高於2023年的約四兆三千億元，今年預估將超過九兆元。
 
 ## level C1
-C1 P1 S1: Taiwan has set out its most ambitious technology agenda in years, as President Lai Ching-te unveiled the Taiwan Smart Nation Action Plan at a groundbreaking ceremony in Tainan on Friday.
-    zh: 台灣提出了多年來最具雄心的科技藍圖，賴清德總統星期五在台南的動土典禮上公布了「台灣智慧國家行動方案」。
-C1 P1 S2: The strategy seeks to extend the island's dominance in chip manufacturing into the wider world of intelligent systems and everyday AI applications.
-    zh: 這項戰略試圖把台灣在晶片製造上的主導地位，延伸到更廣泛的智慧系統和日常AI應用領域。
-C1 P2 S1: At its heart is a commitment to sovereign AI infrastructure.
-    zh: 其核心是對主權AI基礎設施的承諾。
-C1 P2 S2: Public-private partnerships are expected to mobilise 100 billion US dollars over ten years, funding at least two gigawatts of advanced computing alongside domestic AI models, data governance, energy supply and cybersecurity.
-    zh: 公私合作預計將在十年內動員一千億美元，資助至少兩吉瓦的先進運算設施，以及本土AI模型、資料治理、能源供應和資安。
-C1 P3 S1: A second pillar channels research into frontier fields such as robotics, uncrewed vehicles, quantum technology, space and biomedicine, with the stated goal of greater technological self-reliance.
-    zh: 第二個支柱將研究投入機器人、無人載具、量子科技、太空和生物醫學等前沿領域，明確目標是提高科技自主能力。
-C1 P3 S2: The third targets industrial transformation, encouraging small and medium-sized enterprises to integrate AI and digitising healthcare, transport and public administration.
-    zh: 第三個支柱著眼於產業轉型，鼓勵中小企業整合AI，並推動醫療、交通和公共行政數位化。
-C1 P4 S1: Premier Cho Jung-tai stressed on Saturday that the computing capacity would not be reserved for tech giants.
-    zh: 行政院長卓榮泰星期六強調，這些運算能力不會只留給科技巨頭。
-C1 P4 S2: Smaller firms, he said, would also gain access, as Taiwan tries to shift from building the hardware behind AI to supplying the software and services that people actually use.
-    zh: 他說，小型企業也能使用，因為台灣正試圖從打造AI背後的硬體，轉向提供人們實際使用的軟體和服務。
-C1 P5 S1: The timing reflects both confidence and caution.
-    zh: 這個時機同時反映出信心與謹慎。
-C1 P5 S2: Firms in the Hsinchu Science Park are forecast to post record revenue of 2.95 trillion Taiwan dollars next year, yet park officials concede that growth is slowing and that the outlook for global AI investment is far from certain.
-    zh: 新竹科學園區企業預計明年營收將創下2.95兆元新台幣的紀錄，但園區官員也承認成長正在放緩，全球AI投資前景也遠非確定。
+C1 P1 S1: Vice Premier Cheng Li-chiun has mounted a robust defence of Taiwan's tariff settlement with Washington, arguing in a Liberty Times interview that it averted a crisis and cemented the island's standing in global supply chains.
+    zh: 行政院副院長鄭麗君強力為台灣與華府的關稅協議辯護，她在《自由時報》專訪中主張，這項協議避免了一場危機，並鞏固了台灣在全球供應鏈中的地位。
+C1 P2 S1: The results of a US Section 301 investigation, announced late last month, capped tariffs on Taiwanese goods at 15 percent and ruled out stacking.
+    zh: 美國上個月底公布的301條款調查結果，將台灣商品的關稅上限定為百分之十五，並排除疊加。
+C1 P2 S2: The accompanying memorandum of understanding pairs US$250 billion in corporate investment pledges with a further US$250 billion ceiling for financing and credit guarantees.
+    zh: 隨附的合作備忘錄將兩千五百億美元的企業投資承諾，與另外兩千五百億美元的融資及信用保證上限搭配在一起。
+C1 P2 S3: American firms, meanwhile, are projected to purchase around US$400 billion of Taiwanese products between last year and 2028.
+    zh: 同時，預計美國企業從去年到2028年將採購約四千億美元的台灣產品。
+C1 P3 S1: TSMC sits at the heart of the arrangement.
+    zh: 台積電位於這項安排的核心。
+C1 P3 S2: Having broken ground on its fifth Arizona fab on December 4, the chipmaker has lifted its US commitment to US$265 billion, roughly four times its initial pledge.
+    zh: 這家晶片製造商在12月4日為亞利桑那州第五座晶圓廠動土後，已將在美承諾投資提高到兩千六百五十億美元，大約是最初承諾的四倍。
+C1 P3 S3: Its American plants will enjoy tariff-free quotas equal to 2.5 times planned capacity during construction, tapering to 1.5 times on completion.
+    zh: 它的美國工廠在興建期間將享有相當於規劃產能2.5倍的免關稅配額，完工後逐步降為1.5倍。
+C1 P4 S1: Critics fear an exodus of Taiwan's most prized industry, but Cheng was dismissive.
+    zh: 批評者擔心台灣最珍貴的產業會大舉外移，但鄭麗君不以為然。
+C1 P4 S2: With 13 advanced process and packaging sites in the pipeline at home, she said, more than 80 percent of TSMC's leading-edge capacity will stay in Taiwan through 2030.
+    zh: 她說，國內有13座先進製程與封裝廠正在籌備中，到2030年為止，台積電八成以上的尖端產能都會留在台灣。
+C1 P4 S3: Sector-specific Section 232 chip tariffs, however, remain unresolved.
+    zh: 不過，針對特定產業的232條款晶片關稅仍未解決。
+C1 P5 S1: For now, the numbers favour her optimism: semiconductor output is expected to top NT$9 trillion this year, more than double the 2023 figure.
+    zh: 目前的數字支持她的樂觀看法：今年半導體產值預計將突破新台幣九兆元，是2023年數字的兩倍以上。
 
 ## level IELTS
-IELTS P1 S1: In a move that could reshape its economy for a generation, Taiwan has unveiled a sweeping blueprint to become a leading AI nation.
-    zh: 台灣公布了一份全面的藍圖，要成為領先的AI國家，這一舉措可能重塑其未來一代的經濟。
-IELTS P1 S2: President Lai Ching-te launched the Taiwan Smart Nation Action Plan on Friday in Tainan, arguing that the island must leverage its unrivalled semiconductor expertise to develop intelligent systems rather than merely supply components.
-    zh: 賴清德總統星期五在台南啟動「台灣智慧國家行動方案」，主張台灣必須運用其無可匹敵的半導體專長來發展智慧系統，而不只是供應零組件。
-IELTS P2 S1: The centrepiece is sovereign AI infrastructure.
-    zh: 其核心是主權AI基礎設施。
-IELTS P2 S2: Over the coming decade, public-private partnerships are intended to attract 100 billion US dollars and establish a minimum of two gigawatts of advanced computing, underpinned by domestic models, robust data governance, a secure energy supply and stronger cybersecurity.
-    zh: 未來十年，公私合作預計將吸引一千億美元，並建立至少兩吉瓦的先進運算能力，並以本土模型、健全的資料治理、穩定的能源供應和更強的資安作為支撐。
-IELTS P3 S1: Beyond infrastructure, the plan prioritises frontier research in robotics, uncrewed vehicles, quantum technology, space and biomedicine, explicitly aiming to reduce dependence on foreign know-how.
-    zh: 除了基礎設施，這個計畫也優先推動機器人、無人載具、量子科技、太空和生物醫學的前沿研究，明確以減少對外國技術的依賴為目標。
-IELTS P3 S2: Its final strand concerns industrial transformation: helping smaller enterprises adopt AI and digitising healthcare, transport and public services.
-    zh: 最後一部分關於產業轉型：協助較小企業導入AI，並推動醫療、交通和公共服務的數位化。
-IELTS P4 S1: Premier Cho Jung-tai sought to reassure smaller businesses that the new capacity would not be monopolised by tech giants.
-    zh: 行政院長卓榮泰試圖讓小型企業放心，新的運算能力不會被科技巨頭壟斷。
-IELTS P4 S2: Crucially, he framed the strategy as a pivot from manufacturing hardware towards providing the AI-driven services that ordinary citizens rely on.
-    zh: 關鍵的是，他把這項戰略定位為一次轉向，從製造硬體轉向提供一般民眾依賴的AI服務。
-IELTS P5 S1: Nevertheless, the plan arrives amid mixed signals.
-    zh: 然而，這個計畫出現在訊號分歧之際。
-IELTS P5 S2: While the Hsinchu Science Park projects record revenue of 2.95 trillion Taiwan dollars next year, officials acknowledge that growth is decelerating, and recent stock market turbulence suggests investors are increasingly wary of an AI bubble.
-    zh: 雖然新竹科學園區預估明年營收將創下2.95兆元新台幣的紀錄，但官員承認成長正在減速，而近期股市動盪也顯示投資人對AI泡沫越來越警惕。
+IELTS P1 S1: Taiwan's tariff agreement with the United States has been portrayed by Vice Premier Cheng Li-chiun as a pragmatic compromise that prevented a crisis and reinforced the island's significance within global supply chains.
+    zh: 行政院副院長鄭麗君將台灣與美國的關稅協議描述為一項務實的妥協，既避免了危機，也強化了台灣在全球供應鏈中的重要性。
+IELTS P1 S2: Speaking to the Liberty Times, she sought to reassure a public anxious about the deal's long-term consequences.
+    zh: 她在接受《自由時報》訪問時，試圖讓擔憂協議長期後果的民眾安心。
+IELTS P2 S1: Under the terms established after a US Section 301 investigation, Taiwanese exports face a tariff ceiling of 15 percent, without additional duties being stacked on top.
+    zh: 根據美國301條款調查後確立的條件，台灣出口品面臨百分之十五的關稅上限，且不會再疊加其他關稅。
+IELTS P2 S2: In exchange, Taiwan has committed to substantial outbound investment: US$250 billion in planned corporate spending, supplemented by up to US$250 billion in credit guarantees.
+    zh: 作為交換，台灣承諾進行大量對外投資：兩千五百億美元的企業規劃支出，再加上最多兩千五百億美元的信用保證。
+IELTS P2 S3: American buyers, meanwhile, are expected to procure approximately US$400 billion of Taiwanese goods by 2028.
+    zh: 同時，美國買家預計在2028年前採購約四千億美元的台灣商品。
+IELTS P3 S1: The semiconductor giant TSMC is the cornerstone of this arrangement.
+    zh: 半導體巨擘台積電是這項安排的基石。
+IELTS P3 S2: Following the groundbreaking of its fifth Arizona facility on December 4, its cumulative US commitment has risen to US$265 billion, a dramatic increase from the original US$65 billion.
+    zh: 在12月4日為亞利桑那州第五座廠舉行動土典禮後，它在美國的累計承諾投資已升至兩千六百五十億美元，比原本的六百五十億美元大幅增加。
+IELTS P4 S1: Nevertheless, concerns that Taiwan is gradually relinquishing its technological advantage persist.
+    zh: 然而，外界對台灣正逐漸放棄其技術優勢的擔憂依然存在。
+IELTS P4 S2: Cheng countered that TSMC intends to build 13 advanced facilities domestically and that over 80 percent of its most sophisticated capacity will remain in Taiwan through 2030.
+    zh: 鄭麗君反駁說，台積電打算在國內興建13座先進廠，而且到2030年為止，它八成以上最精密的產能將留在台灣。
+IELTS P4 S3: Whether this balance can be sustained may depend on forthcoming Section 232 tariffs on chips, which are still undecided.
+    zh: 這種平衡能否維持，可能取決於即將公布、目前仍未定案的232條款晶片關稅。
+IELTS P5 S1: Domestic production figures appear encouraging, with output projected to surpass NT$9 trillion this year, compared with NT$6.5 trillion last year.
+    zh: 國內的生產數據看起來令人鼓舞，今年產值預計將超過新台幣九兆元，而去年是六兆五千億元。
 
-## reading questions (file reason/2026-12-13.json)
+## reading questions (file reason/2026-12-14.json)
 Q1 [main]: Which statement best summarises the passage?
-   A. Taiwan plans to develop its own AI infrastructure and expand AI use beyond chip manufacturing.  <- answer
-   B. Taiwan plans to sell its semiconductor companies to foreign investors.
-   C. Taiwan has already completed all the research projects in its new plan.
-   D. Taiwan's AI policy focuses solely on building new semiconductor factories.
-   explanation: The first paragraph frames the plan as a move beyond component supply, and later paragraphs describe computing infrastructure, research and public services. The text mentions no sale (B), presents research as a priority (C), and covers much more than chip manufacturing (D).
-Q2 [infer]: What does the premier's reassurance suggest about smaller businesses?
-   A. They are expected to fund the programme without support.
-   B. They will have to stop using existing digital services.
-   C. The government wants them to be able to use the new computing capacity alongside large companies.  <- answer
-   D. They have already received exclusive access to the new infrastructure.
-   explanation: Cho says the capacity would not be monopolised by tech giants, and the previous paragraph mentions helping smaller businesses adopt AI. No sole funding duty (A), ban on existing services (B) or exclusive access (D) is stated.
-Q3 [purpose]: Why does the final paragraph refer to slowing growth and recent stock market turbulence?
-   A. To explain how the government arrived at the computing capacity target.
-   B. To contrast the plan's ambitions with uncertainty about the pace and durability of the AI boom.  <- answer
-   C. To show that the science park has abandoned its revenue forecast.
-   D. To argue that small businesses caused the slowdown.
-   explanation: The final paragraph puts projected record revenue alongside slower growth and concerns about an AI bubble. It does not derive the capacity target (A), withdraw the forecast (C) or blame smaller companies (D).
+   A. The vice premier defends the US tariff agreement while addressing concerns about Taiwan's semiconductor industry.  <- answer
+   B. Taiwan has announced that it will end semiconductor investment in the United States.
+   C. The United States has already decided its separate tariffs on chips.
+   D. The vice premier says the agreement will move all advanced chipmaking outside Taiwan.
+   explanation: Cheng presents the tariff agreement as a compromise and points to planned domestic investment. US investment is continuing (B), separate chip tariffs are undecided (C), and Cheng expects most advanced capacity to remain in Taiwan (D).
+Q2 [infer]: What does the passage suggest about Taiwan's future position in advanced chipmaking?
+   A. It is guaranteed by the tariff agreement alone.
+   B. It depends entirely on closing factories in Arizona.
+   C. The government expects domestic investment to help preserve it, but separate US chip tariffs remain a source of uncertainty.  <- answer
+   D. The increase in domestic output removes the need to monitor US trade policy.
+   explanation: The fourth paragraph sets domestic investment plans alongside uncertainty over separate Section 232 tariffs. It offers no guarantee (A), does not propose closing US factories (B), and treats US policy as relevant (D).
+Q3 [purpose]: Why does the writer compare TSMC's original and current US commitments?
+   A. To show that Taiwan's domestic chip output has fallen.
+   B. To illustrate how substantially TSMC's planned US investment has grown.  <- answer
+   C. To explain how the US tariff ceiling was calculated.
+   D. To prove that all of TSMC's advanced production will move abroad.
+   explanation: The third paragraph contrasts the US$65 billion original commitment with US$265 billion. That comparison is about investment, not domestic output (A), tariff calculations (C), or the location of all future production (D).
 
 
-# 2026-12-13-tw-2  (region TW)
-date: 2026-12-13 | rank: 2 | topic: 政治 | main level: B2
-file: articles/2026-12-13-tw-2.json
+# 2026-12-14-tw-2  (region TW)
+date: 2026-12-14 | rank: 2 | topic: 健康 | main level: B2
+file: articles/2026-12-14-tw-2.json
 
 ## title
-Six More F-16V Fighter Jets Appear Set to Fly to Taiwan
+Taiwan Sets Timeline for Mandatory Nurse-to-Patient Ratios
 
 ## summaries
-- summaryEn: Six new F-16V fighter jets were spotted in Texas ready to fly to Taiwan, as long-delayed deliveries finally speed up.
-- summaryZh: 六架F-16V新戰機將交機，交付速度加快
-- summaryJa: 新型F-16V戦闘機6機が米テキサスで出発準備。遅れていた台湾への引き渡しが加速。
-- summaryKo: 신형 F-16V 전투기 6대가 미국 텍사스에서 출발 준비. 지연됐던 대만 인도가 빨라지고 있다.
-- summaryEs: Seis nuevos cazas F-16V, vistos en Texas listos para volar, llegarán pronto a Taiwán; las entregas, muy retrasadas, se aceleran.
-- summaryHi: अमेरिका के टेक्सास में छह नए F-16V लड़ाकू विमान ताइवान के लिए उड़ान भरने को तैयार दिखे; देर से चल रही डिलीवरी अब तेज़ हो रही है।
+- summaryEn: The health ministry has set dates for mandatory nurse-to-patient ratios: medical centres from May 2027 and other hospitals in 2028. Nurses wanted faster action.
+- summaryZh: 衛福部公布三班護病比時程，醫學中心2027年5月先上路
+- summaryJa: 衛生福利部が3交代制の看護師対患者比率の実施日程を発表。医学センターは2027年5月から、他の病院は2028年から。
+- summaryKo: 위생복리부가 3교대 간호사 대 환자 비율 시행 일정을 발표했다. 의학센터는 2027년 5월부터, 나머지 병원은 2028년부터 적용된다.
+- summaryEs: El Ministerio de Salud fija el calendario de las ratios enfermero-paciente: desde mayo de 2027 en los grandes centros médicos y en 2028 en los demás hospitales.
+- summaryHi: स्वास्थ्य मंत्रालय ने नर्स-मरीज़ अनुपात के नियमों की समय-सारिणी घोषित की: बड़े मेडिकल सेंटरों में मई 2027 से और बाकी अस्पतालों में 2028 से।
 
 ## sources
-- Taipei Times: https://www.taipeitimes.com/News/front/archives/2026/12/13/2003869366
+- Focus Taiwan: https://focustaiwan.tw/society/202612130009
+- Focus Taiwan: https://focustaiwan.tw/society/202612130002
 
 ## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
 
 ## level A2
-A2 P1 S1: Taiwan will soon get six new fighter jets from the United States.
-    zh: 台灣很快將從美國得到六架新的戰鬥機。
-A2 P1 S2: The planes are F-16Vs.
-    zh: 這些飛機是F-16V。
-A2 P1 S3: A lawmaker, Wang Ting-yu, shared the news on social media.
-    zh: 立法委員王定宇在社群媒體上分享了這個消息。
-A2 P2 S1: He said people saw the six jets at an air base in Texas.
-    zh: 他說有人在德州的一個空軍基地看到這六架戰機。
-A2 P2 S2: The pilots' bags were already on the planes.
-    zh: 飛行員的行李已經放在飛機上了。
-A2 P2 S3: This means the jets are ready to fly to Taiwan.
-    zh: 這表示這些戰機已經準備好飛往台灣。
-A2 P3 S1: Taiwan bought 66 of these jets.
-    zh: 台灣買了66架這種戰機。
-A2 P3 S2: They were supposed to arrive from 2023, but they were late.
-    zh: 它們原本應該從2023年開始交機，但延誤了。
-A2 P3 S3: The first two came in October.
-    zh: 最早的兩架在十月抵達。
-A2 P3 S4: Three more came in November.
-    zh: 另外三架在十一月抵達。
-A2 P4 S1: If all six come, Taiwan will have eleven new jets.
-    zh: 如果這六架都抵達，台灣將有十一架新戰機。
-A2 P4 S2: Wang said the jets are now coming faster.
-    zh: 王定宇說，戰機現在交得比較快了。
-A2 P4 S3: This will make Taiwan's air force stronger.
-    zh: 這將讓台灣的空軍更強大。
+A2 P1 S1: Nurses in Taiwan often look after too many patients.
+    zh: 台灣的護理師常常要照顧太多病人。
+A2 P1 S2: Now the Ministry of Health and Welfare has new rules.
+    zh: 現在衛生福利部有了新規定。
+A2 P1 S3: They say how many patients one nurse can have on each shift.
+    zh: 規定說明每一班一位護理師可以照顧多少病人。
+A2 P2 S1: In the biggest hospitals, one nurse can care for six patients in the day, nine in the evening and eleven at night.
+    zh: 在最大的醫院裡，一位護理師白天可以照顧六位病人，傍晚九位，晚上十一位。
+A2 P2 S2: Smaller hospitals can have a few more patients for each nurse.
+    zh: 比較小的醫院，每位護理師可以多照顧幾位病人。
+A2 P3 S1: The rules start in the biggest hospitals on May 1, 2027.
+    zh: 這些規定在2027年5月1日從最大的醫院開始實施。
+A2 P3 S2: Other hospitals will follow in 2028.
+    zh: 其他醫院將在2028年跟進。
+A2 P3 S3: The government is also giving money for nurse training and better pay.
+    zh: 政府也撥出經費用於護理師培訓和提高薪水。
+A2 P4 S1: A nurses' union is not happy.
+    zh: 一個護理師工會不滿意。
+A2 P4 S2: It wanted the rules to start sooner.
+    zh: 它希望規定更早開始。
+A2 P4 S3: Some small hospitals say they cannot find enough nurses.
+    zh: 有些小醫院說它們找不到足夠的護理師。
+A2 P4 S4: They may have to close some beds.
+    zh: 它們可能必須關閉一些病床。
 
 ## level B1
-B1 P1 S1: Six new F-16V fighter jets for Taiwan look ready to leave the United States, according to a Taiwanese lawmaker.
-    zh: 根據一位台灣立委的說法，六架要給台灣的新F-16V戰鬥機看起來已準備好離開美國。
-B1 P1 S2: Wang Ting-yu, from the ruling Democratic Progressive Party, said on social media that the jets were seen at a military base in Fort Worth, Texas.
-    zh: 執政的民進黨立委王定宇在社群媒體上說，這些戰機在德州沃斯堡的一個軍事基地被看到。
-B1 P2 S1: The planes had special travel pods attached, which carry the pilots' luggage on long flights.
-    zh: 這些飛機掛上了特別的行李莢艙，用來在長途飛行時裝載飛行員的行李。
-B1 P2 S2: Five of them have one seat, and one has two seats.
-    zh: 其中五架是單座，一架是雙座。
-B1 P2 S3: It would be the first two-seat jet of this new type to reach Taiwan.
-    zh: 這將是第一架抵達台灣的這種新型雙座戰機。
-B1 P3 S1: Taiwan ordered 66 of the jets and set aside about 247 billion Taiwan dollars for them.
-    zh: 台灣訂購了66架這種戰機，並為此編列了約2,470億元新台幣。
-B1 P3 S2: Deliveries were meant to begin in 2023 and finish this year, but there have been long delays.
-    zh: 交機原本預計2023年開始、今年完成，但已經延誤很久。
-B1 P4 S1: The first two jets landed in Taitung in October, and three more arrived in November.
-    zh: 最早的兩架戰機十月降落在台東，另外三架在十一月抵達。
-B1 P4 S2: If all six come, this group will be bigger than the first two groups together.
-    zh: 如果六架都來，這一批將比前兩批加起來還多。
-B1 P4 S3: Wang said this shows the deliveries are speeding up.
-    zh: 王定宇說，這顯示交機正在加快。
-B1 P4 S4: The defence ministry says it is working closely with the United States to bring the planes over sooner.
-    zh: 國防部表示，正與美國密切合作，讓飛機早點送來。
+B1 P1 S1: Taiwan's Ministry of Health and Welfare has announced when new nurse-to-patient ratio rules will begin.
+    zh: 台灣衛生福利部宣布了新的護病比規定何時開始實施。
+B1 P1 S2: The rules set the highest number of patients one nurse can care for during the day, evening and night shifts.
+    zh: 這些規定訂出一位護理師在白班、小夜班和大夜班可以照顧的病人數上限。
+B1 P2 S1: At medical centres, the largest hospitals, one nurse may look after six patients during the day, nine in the evening and 11 at night.
+    zh: 在醫學中心，也就是最大的醫院，一位護理師白天可照顧六位病人，傍晚九位，夜間11位。
+B1 P2 S2: Regional and district hospitals are allowed slightly higher numbers.
+    zh: 區域醫院和地區醫院可以有稍微高一點的人數。
+B1 P3 S1: Medical centres must follow the rules from May 1, 2027.
+    zh: 醫學中心必須從2027年5月1日起遵守這些規定。
+B1 P3 S2: Regional hospitals will start on January 1, 2028, and district hospitals and hospitals in Hualien, Taitung, the outlying islands and Indigenous areas on May 1, 2028.
+    zh: 區域醫院將在2028年1月1日開始，而地區醫院以及花蓮、台東、離島和原住民地區的醫院則在2028年5月1日開始。
+B1 P3 S3: Hospitals that break the rules can be punished.
+    zh: 違反規定的醫院可能會受到處罰。
+B1 P4 S1: The government is spending NT$27.5 billion over four years on nurse training, pay and working conditions.
+    zh: 政府在四年內投入新台幣275億元，用於護理師培訓、薪資和工作環境。
+B1 P4 S2: About 201,700 licensed nurses are now working in Taiwan.
+    zh: 台灣目前約有20萬1700名持照護理人員在職。
+B1 P5 S1: However, the head of a nurses' union said she was disappointed because front-line nurses had wanted all the rules to take effect next year.
+    zh: 然而，一個護理師工會的負責人說她很失望，因為第一線護理師原本希望所有規定明年就生效。
+B1 P5 S2: A hospital group warned that some small hospitals may have to close beds.
+    zh: 一個醫院團體警告，有些小醫院可能必須關閉病床。
 
 ## level B2
-B2 P1 S1: Taiwan's long-delayed fighter jet programme appears to be gathering pace, after a lawmaker revealed that six new F-16V aircraft are preparing to fly to the island.
-    zh: 一位立委透露，六架新的F-16V戰機正準備飛往台灣，這顯示延宕已久的戰機計畫似乎正在加速。
-B2 P1 S2: Democratic Progressive Party legislator Wang Ting-yu posted on social media that the jets had been spotted at a military base in Fort Worth, Texas.
-    zh: 民進黨立委王定宇在社群媒體上發文說，這些戰機在德州沃斯堡的一個軍事基地被看到。
-B2 P2 S1: The aircraft were fitted with travel pods used to carry pilots' belongings on long ferry flights, a clear sign that departure is near.
-    zh: 這些飛機掛載了長途轉場飛行時用來裝載飛行員隨身物品的行李莢艙，明顯表示即將出發。
-B2 P2 S2: Wang even published their serial numbers.
-    zh: 王定宇甚至公布了它們的序號。
-B2 P2 S3: The group includes five single-seat jets and one two-seat model, which would be the first of its kind delivered to Taiwan.
-    zh: 這批包括五架單座機和一架雙座機，這架雙座機將是第一架交付台灣的同型機。
-B2 P3 S1: Taiwan agreed to buy 66 of the advanced jets under a special budget of 247.23 billion Taiwan dollars.
-    zh: 台灣以2,472.3億元新台幣的特別預算同意購買66架這種先進戰機。
-B2 P3 S2: Deliveries were originally scheduled to start in 2023 and be completed this year, but production problems pushed the timetable back.
-    zh: 交機原本預定2023年開始、今年完成，但生產問題讓時程延後。
-B2 P4 S1: So far, only five jets have arrived: two in October and three in November.
-    zh: 到目前為止只有五架抵達：十月兩架，十一月三架。
-B2 P4 S2: If all six land as planned, this third batch would be larger than the first two combined.
-    zh: 如果六架都如期降落，這第三批將比前兩批加起來還多。
-B2 P4 S3: Wang said faster deliveries would strengthen the air force's combat power.
-    zh: 王定宇說，加快交機將強化空軍的戰力。
-B2 P4 S4: The defence ministry has said dozens more jets are already on the production line.
-    zh: 國防部曾表示，還有數十架戰機已經在生產線上。
+B2 P1 S1: Taiwan's Ministry of Health and Welfare has set out a staged timeline for legally binding nurse-to-patient ratios, a long-standing demand of nurses who say heavy workloads are driving people out of the profession.
+    zh: 台灣衛生福利部公布了具法律約束力的護病比分階段時間表，這是護理師長期以來的訴求，他們表示沉重的工作量正把人們逼離這個職業。
+B2 P1 S2: The changes were issued on Friday as amendments to the standards for medical institutions.
+    zh: 這些變更已於星期五以醫療機構設置標準修正案的形式發布。
+B2 P2 S1: The ratios differ by shift and type of hospital.
+    zh: 護病比依班別和醫院類型而有所不同。
+B2 P2 S2: At medical centres, one nurse may care for no more than six patients during the day, nine in the evening and 11 overnight, while regional and district hospitals are allowed somewhat higher limits.
+    zh: 在醫學中心，一位護理師白天最多照顧六位病人，小夜班九位，大夜班11位，而區域醫院和地區醫院的上限則稍高一些。
+B2 P3 S1: Medical centres must comply from May 1, 2027, followed by regional hospitals on January 1, 2028.
+    zh: 醫學中心必須從2027年5月1日起遵守規定，接著是區域醫院於2028年1月1日開始。
+B2 P3 S2: District hospitals, along with facilities in Hualien, Taitung, outlying islands and Indigenous areas, have until May 1, 2028.
+    zh: 地區醫院以及花蓮、台東、離島和原住民地區的醫療機構，則可延到2028年5月1日。
+B2 P3 S3: Amendments to the Medical Care Act passed in May introduced penalties for hospitals that fail to comply.
+    zh: 今年5月通過的《醫療法》修正案，已對未遵守規定的醫院訂出罰則。
+B2 P4 S1: Tsay Shwu-Feng, who heads the ministry's nursing department, said the gradual approach reflects differences in staffing between regions.
+    zh: 衛福部護理及健康照護司司長蔡淑鳳表示，漸進的做法反映了各地區人力的差異。
+B2 P4 S2: Compliance has already improved sharply, with about 89 percent of medical centres meeting the targets in October, up from 36 percent in March 2024.
+    zh: 達成率已經大幅改善，10月時約有百分之89的醫學中心達標，高於2024年3月的百分之36。
+B2 P5 S1: Reactions were mixed.
+    zh: 各方反應不一。
+B2 P5 S2: Chen Li-chin of the Taiwan Union of Nurses Association said she was disappointed that the rules would not apply everywhere next year, while community hospitals warned that some may need to close beds.
+    zh: 台灣護理產業工會的陳麗琴表示，她對規定明年無法全面實施感到失望，而社區醫院則警告，有些醫院可能需要關閉病床。
 
 ## level C1
-C1 P1 S1: After years of frustrating delays, Taiwan's flagship fighter jet purchase finally seems to be picking up momentum.
-    zh: 經過多年令人沮喪的延誤，台灣的旗艦戰機採購案似乎終於開始加速。
-C1 P1 S2: Democratic Progressive Party legislator Wang Ting-yu disclosed on social media that six newly built F-16V jets had been sighted at a military base in Fort Worth, Texas, apparently poised to depart for the island.
-    zh: 民進黨立委王定宇在社群媒體上披露，六架新造的F-16V戰機在德州沃斯堡的一個軍事基地被目擊，顯然已準備飛往台灣。
-C1 P2 S1: Crucially, the aircraft were carrying travel pods for pilots' luggage, a standard feature of long-distance ferry flights.
-    zh: 關鍵的是，這些飛機掛載了裝飛行員行李的莢艙，這是長途轉場飛行的標準配備。
-C1 P2 S2: Wang went as far as releasing their serial numbers, revealing five single-seat jets and one two-seat variant that would be the first of its type to enter Taiwanese service.
-    zh: 王定宇甚至公布了它們的序號，顯示其中有五架單座機和一架雙座型，那將是第一架加入台灣服役的同型機。
-C1 P3 S1: The programme has become something of a sore point.
-    zh: 這項計畫已經成了一個痛處。
-C1 P3 S2: Taiwan committed 247.23 billion Taiwan dollars to buy 66 jets, with deliveries originally expected between 2023 and this year.
-    zh: 台灣投入2,472.3億元新台幣購買66架戰機，原本預期在2023年至今年之間交機。
-C1 P3 S3: Instead, production setbacks meant the first two aircraft only touched down in Taitung in October, followed by three in November.
-    zh: 然而生產上的挫折使得最早的兩架直到十月才降落台東，接著十一月又來了三架。
-C1 P4 S1: Should this latest group arrive intact, it would outnumber the first two batches combined.
-    zh: 如果最新這一批順利抵達，數量將超過前兩批的總和。
-C1 P4 S2: Wang argued that the accelerating pace would bolster the air force's combat readiness at a time of sustained Chinese military pressure.
-    zh: 王定宇認為，在中國持續施加軍事壓力之際，加快的交機速度將提升空軍的戰備。
-C1 P4 S3: The defence ministry, which says 63 aircraft are on the production line, is pressing Washington to hand over completed jets more quickly.
-    zh: 國防部表示有63架戰機在生產線上，並正敦促華府更快交付已完成的戰機。
+C1 P1 S1: After years of protest over punishing workloads, Taiwan's nurses finally have a firm timetable for mandatory staffing ratios.
+    zh: 在多年抗議繁重工作量之後，台灣的護理師終於有了強制人力比例的明確時間表。
+C1 P1 S2: The Ministry of Health and Welfare on Friday issued amendments to the standards governing medical institutions, phasing in caps on how many patients each nurse may be assigned.
+    zh: 衛生福利部星期五發布醫療機構設置標準的修正案，分階段實施每位護理師可分配病人數的上限。
+C1 P2 S1: The limits vary by shift and by tier of hospital.
+    zh: 上限依班別和醫院層級而異。
+C1 P2 S2: Medical centres will be held to one nurse for every six patients by day, nine in the evening and 11 overnight, with regional and district hospitals granted progressively looser ceilings.
+    zh: 醫學中心必須遵守白班一比六、小夜班一比九、大夜班一比十一的比例，區域醫院和地區醫院的上限則逐級放寬。
+C1 P3 S1: Medical centres must comply from May 1, 2027, regional hospitals from January 1, 2028, and district hospitals, together with those in Hualien, Taitung, the outlying islands and Indigenous areas, from May 1, 2028.
+    zh: 醫學中心必須從2027年5月1日起遵守，區域醫院從2028年1月1日起，地區醫院以及花蓮、台東、離島和原住民地區的醫院則從2028年5月1日起。
+C1 P3 S2: Penalties for non-compliance were written into the Medical Care Act in May, and a four-year NT$27.5 billion package is funding training, pay and better working conditions.
+    zh: 未遵守的罰則已於5月寫入《醫療法》，而一項為期四年、新台幣275億元的方案正資助培訓、薪資與更好的工作環境。
+C1 P4 S1: Officials point to rapid progress: compliance at medical centres has climbed from 36 percent in March 2024 to roughly 89 percent.
+    zh: 官員指出進展迅速：醫學中心的達成率已從2024年3月的百分之36攀升到約百分之89。
+C1 P4 S2: Yet the timetable has pleased few.
+    zh: 然而這份時間表讓很少人滿意。
+C1 P4 S3: The Taiwan Union of Nurses Association voiced disappointment that front-line demands for nationwide implementation next year went unheeded.
+    zh: 台灣護理產業工會對第一線要求明年全國實施的訴求未被採納表示失望。
+C1 P5 S1: Community hospitals, for their part, warn that chronic recruitment problems could force them to close beds or turn patients away.
+    zh: 社區醫院則警告，長期的招募困難可能迫使它們關閉病床或拒收病人。
 
 ## level IELTS
-IELTS P1 S1: For Taiwan's air force, a long-awaited upgrade may finally be gaining real momentum.
-    zh: 對台灣空軍來說，期待已久的升級或許終於真正有了進展。
-IELTS P1 S2: Legislator Wang Ting-yu of the governing Democratic Progressive Party revealed on social media that six brand-new F-16V jets had been photographed at a base in Fort Worth, Texas, seemingly on the verge of departure.
-    zh: 執政的民進黨立委王定宇在社群媒體上透露，六架全新的F-16V戰機在德州沃斯堡的一座基地被拍到，似乎即將出發。
-IELTS P2 S1: The evidence was compelling: the aircraft carried the travel pods that pilots use to stow luggage on long ferry flights.
-    zh: 證據很有說服力：這些飛機掛載了飛行員在長途轉場飛行中用來存放行李的莢艙。
-IELTS P2 S2: Wang also published the serial numbers, which indicate five single-seat jets and a two-seat trainer variant, the first of its kind destined for Taiwan.
-    zh: 王定宇也公布了序號，顯示有五架單座機和一架雙座教練型，這是第一架要送往台灣的同型機。
-IELTS P3 S1: The purchase has been dogged by setbacks.
-    zh: 這項採購一直受到挫折困擾。
-IELTS P3 S2: Taiwan earmarked 247.23 billion Taiwan dollars for 66 jets, anticipating deliveries from 2023, yet manufacturing delays meant the first pair did not land in Taitung until October.
-    zh: 台灣為66架戰機編列了2,472.3億元新台幣，預期從2023年開始交機，但製造延誤使最早的兩架直到十月才降落台東。
-IELTS P3 S3: A further three followed in November.
-    zh: 十一月又來了三架。
-IELTS P4 S1: If the six arrive as expected, this single batch will exceed the previous two combined, a development Wang said would considerably enhance combat capability.
-    zh: 如果六架如期抵達，這一批的數量就將超過前兩批的總和，王定宇說這將大幅提升戰力。
-IELTS P4 S2: Defence officials, who report that 63 aircraft are now being built, are working closely with their American counterparts to expedite the transfer of jets that have completed flight testing.
-    zh: 國防官員表示目前有63架戰機正在製造中，並正與美方密切合作，加速移交已完成試飛的戰機。
-IELTS P5 S1: Ultimately, the episode underlines how heavily Taiwan's defence planning depends on the reliability of its American suppliers.
-    zh: 說到底，這件事凸顯出台灣的國防規劃有多麼依賴美國供應商的可靠性。
+IELTS P1 S1: Taiwan has taken a significant step towards addressing chronic understaffing in its hospitals.
+    zh: 台灣在解決醫院長期人力不足的問題上邁出了重要的一步。
+IELTS P1 S2: The Ministry of Health and Welfare has announced a phased schedule for mandatory nurse-to-patient ratios, which campaigners have long argued are essential for both patient safety and staff retention.
+    zh: 衛生福利部公布了強制護病比的分階段時程，倡議者長期以來主張，這對病人安全和留住人才都至關重要。
+IELTS P2 S1: The regulations distinguish between shifts and categories of hospital.
+    zh: 這些規定區分了不同班別和醫院類別。
+IELTS P2 S2: In medical centres, a single nurse will be responsible for a maximum of six patients during the day, nine in the evening and 11 at night, whereas regional and district hospitals will be permitted somewhat higher ratios.
+    zh: 在醫學中心，一位護理師白天最多負責六位病人，傍晚九位，夜間11位，而區域醫院和地區醫院則可採用稍高的比例。
+IELTS P3 S1: Implementation will be gradual.
+    zh: 實施將是漸進的。
+IELTS P3 S2: Medical centres must comply from May 1, 2027, regional hospitals from the beginning of 2028 and district hospitals, as well as those in remote and Indigenous areas, from May 1, 2028.
+    zh: 醫學中心必須從2027年5月1日起遵守，區域醫院從2028年初起，地區醫院以及偏遠和原住民地區的醫院則從2028年5月1日起。
+IELTS P3 S3: Hospitals that fail to meet the standards will face penalties.
+    zh: 未達標準的醫院將面臨處罰。
+IELTS P4 S1: According to the ministry, a staged approach is necessary because staffing levels vary considerably across regions.
+    zh: 根據衛福部的說法，由於各地區的人力水準差異很大，分階段的做法是必要的。
+IELTS P4 S2: It also highlights encouraging progress, with compliance among medical centres rising from 36 percent to approximately 89 percent since early 2024.
+    zh: 衛福部也強調了令人鼓舞的進展，醫學中心的達成率自2024年初以來已從百分之36上升到約百分之89。
+IELTS P5 S1: Nevertheless, the announcement has satisfied neither side entirely.
+    zh: 然而，這項宣布並未讓任何一方完全滿意。
+IELTS P5 S2: Nurses' representatives had hoped for nationwide implementation next year, whereas smaller hospitals fear that recruitment difficulties could compel them to reduce the number of beds available.
+    zh: 護理師代表原本希望明年全國實施，而較小的醫院則擔心招募困難可能迫使它們減少可用病床數。
 
-## reading questions (file reason/2026-12-13.json)
+## reading questions (file reason/2026-12-14.json)
 Q1 [main]: Which statement best summarises the passage?
-   A. Taiwan has cancelled its order because it no longer expects a delivery.
-   B. All 66 aircraft have already been delivered.
-   C. Taiwan is expecting another batch under a delayed procurement programme.  <- answer
-   D. Taiwan has announced it will replace the entire order with locally manufactured aircraft.
-   explanation: The first paragraph describes a possible upcoming batch, and the third describes the order and delays. The article reports continued deliveries rather than a cancellation (A), says earlier deliveries totalled only five (B), and mentions no replacement order (D).
-Q2 [infer]: What can be inferred from the difference between the planned and actual start of deliveries?
-   A. The purchase timetable depended partly on the supplier's ability to finish manufacturing.  <- answer
-   B. Taiwan had always planned for deliveries to begin in October.
-   C. The first delivery fulfilled the entire purchase agreement.
-   D. The delay means that officials have stopped working with their American counterparts.
-   explanation: The third paragraph says deliveries were initially expected in 2023 but manufacturing delays pushed back the first arrival. October was later than planned (B), only two arrived initially (C), and officials continue working together (D).
-Q3 [purpose]: Why does the writer give the number of aircraft that arrived in the previous two batches?
-   A. To argue that Taiwan should cancel the purchase.
-   B. To claim that deliveries have always run on schedule.
-   C. To explain how the manufacturer set the price of each jet.
-   D. To give readers a comparison for assessing the expected size of the next batch.  <- answer
-   explanation: The passage describes two earlier arrivals followed by three and then notes that an expected batch of six would exceed both combined. The comparison gives no case for cancellation (A), does not erase the delay (B), and is not a price calculation (C).
+   A. Taiwan will apply the same nurse-to-patient limit in every hospital and on every shift.
+   B. Taiwan has dropped staff-to-patient rules over concerns about hospital beds.
+   C. Taiwan's health ministry says no hospital will face penalties under the new rules.
+   D. Taiwan plans to introduce mandatory nurse-to-patient ratios in stages, amid concerns about staffing and capacity.  <- answer
+   explanation: The opening announces a phased schedule, the middle outlines different requirements, and the final paragraph describes competing concerns. Limits vary by shift and hospital (A), the plan has not been dropped (B), and noncompliance will attract penalties (C).
+Q2 [infer]: Why might district hospitals welcome more time to comply?
+   A. It could give them more time to recruit the nurses needed to keep beds available.  <- answer
+   B. It will exempt them from the requirements permanently.
+   C. They already have higher compliance rates than medical centres.
+   D. It will let them apply the same limit on every shift.
+   explanation: The last paragraph says smaller hospitals fear recruitment difficulties could force them to cut bed numbers. The timetable still covers district hospitals (B), the cited compliance figures concern medical centres (C), and the rules distinguish between shifts (D).
+Q3 [purpose]: Why does the writer include the change in compliance among medical centres?
+   A. To calculate how many beds district hospitals will lose.
+   B. To show that meeting the standards has become more common in medical centres.  <- answer
+   C. To argue that every hospital has already met the rules.
+   D. To explain why the ministry no longer plans penalties.
+   explanation: The ministry cites a rise from 36 percent to about 89 percent as evidence of progress in medical centres. The figures do not predict district hospitals' bed numbers (A), prove universal compliance (C), or remove penalties (D).
 
 
-# 2026-12-13-tw-3  (region TW)
-date: 2026-12-13 | rank: 3 | topic: 環境 | main level: B2
-file: articles/2026-12-13-tw-3.json
+# 2026-12-14-tw-3  (region TW)
+date: 2026-12-14 | rank: 3 | topic: 環境 | main level: B2
+file: articles/2026-12-14-tw-3.json
 
 ## title
-Strong Wind Advisory for 13 Areas as Cold Monsoon Returns
+Strong Wind Advisory for 14 Areas as Monsoon Brings Chilly Rain
 
 ## summaries
-- summaryEn: ⚠️ Strong wind advisory for 13 parts of Taiwan; from Monday the northeast monsoon brings rain and cooler air to the north, with highs of 18–20°C.
-- summaryZh: ⚠️ 13縣市陸上強風特報，週一東北季風增強北部轉濕冷
-- summaryJa: ⚠️ 台湾13県市に陸上強風注意報。月曜から北東季節風が強まり、北部は雨で最高気温18〜20度に。
-- summaryKo: ⚠️ 대만 13개 지역에 육상 강풍 특보. 월요일부터 북동계절풍 강해져 북부는 비와 함께 낮 최고 18~20도.
-- summaryEs: ⚠️ Aviso por viento fuerte en 13 zonas de Taiwán; desde el lunes el monzón del noreste trae lluvia y frío al norte, con máximas de 18–20 °C.
-- summaryHi: ⚠️ ताइवान के 13 इलाकों में तेज़ हवा की चेतावनी; सोमवार से उत्तर-पूर्वी मानसून मज़बूत, उत्तर में बारिश और दिन का अधिकतम तापमान लगभग 18–20°C।
+- summaryEn: ⚠️ Strong wind advisory for 14 cities and counties until 11 pm Monday; the north turns wet and chilly, and a stronger cold front arrives on Saturday.
+- summaryZh: ⚠️ 14縣市陸上強風特報，北部轉濕涼，週六更強冷鋒南下
+- summaryJa: ⚠️ 14県市に陸上強風特報（月曜23時まで）。北部は雨で肌寒く、土曜にはより強い寒冷前線が到来。
+- summaryKo: ⚠️ 14개 현·시에 육상 강풍 특보(월요일 밤 11시까지). 북부는 비와 쌀쌀한 날씨, 토요일 더 강한 한랭전선 도착.
+- summaryEs: ⚠️ Aviso por viento fuerte en 14 ciudades y condados hasta las 23:00 del lunes; el norte, fresco y lluvioso, y un frente frío más fuerte llega el sábado.
+- summaryHi: ⚠️ 14 शहरों और काउंटियों के लिए तेज़ हवा की चेतावनी (सोमवार रात 11 बजे तक); उत्तर में ठंडी बारिश, शनिवार को और तेज़ ठंडा मोर्चा आएगा।
 
 ## sources
-- FTV News: https://www.ftvnews.com.tw/news/detail/2026C13W0169
-- NOWnews: https://www.nownews.com/news/6900415
-- Taipei Times: https://www.taipeitimes.com/News/taiwan/archives/2026/12/13/2003869385
+- Taipei Times: https://www.taipeitimes.com/News/taiwan/archives/2026/12/14/2003869447
+- CTi News: https://ctinews.com/news/items/1vWRbw4PWJ
+- Yam News (CNA): https://n.yam.com/Article/20261213556478
+- Mirror Media: https://mirrormedia.mg/story/20261214edi009
 
 ## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
 
 ## level A2
-A2 P1 S1: Taiwan's weather office has a strong wind warning for Sunday.
-    zh: 台灣的氣象署星期日發布了強風特報。
-A2 P1 S2: It covers 13 cities and counties, from New Taipei to Pingtung.
-    zh: 範圍涵蓋13個縣市，從新北到屏東。
-A2 P1 S3: Penghu, Taitung and Matsu are also on the list.
-    zh: 澎湖、台東和馬祖也在名單上。
-A2 P2 S1: The wind can be very strong near the coast.
-    zh: 靠近海岸的風可能非常強。
-A2 P2 S2: Some gusts can reach level 8 or more.
-    zh: 部分陣風可能達到8級或以上。
-A2 P2 S3: Be careful on bikes and scooters.
-    zh: 騎腳踏車和機車時要小心。
-A2 P2 S4: Stay away from trees and signs that can fall.
-    zh: 遠離可能倒下的樹木和招牌。
-A2 P3 S1: Sunday is still warm, about 27 to 30 degrees.
-    zh: 星期日仍然溫暖，大約27到30度。
-A2 P3 S2: But a front comes on Sunday night.
-    zh: 但是鋒面在星期日晚上來到。
-A2 P3 S3: Rain starts in the north.
-    zh: 北部開始下雨。
-A2 P4 S1: On Monday and Tuesday, it will be rainy and cool in the north and east.
-    zh: 星期一和星期二，北部和東部會下雨又涼。
-A2 P4 S2: In the north, the highest temperature will only be about 18 to 20 degrees.
-    zh: 北部的最高溫只有大約18到20度。
-A2 P4 S3: Take an umbrella and a warm jacket.
-    zh: 帶一把傘和一件保暖外套。
-A2 P4 S4: More cold air may come next Saturday.
-    zh: 下星期六可能會有更多冷空氣來。
+A2 P1 S1: There is a strong wind warning for 14 cities and counties in Taiwan on Monday.
+    zh: 星期一台灣有14個縣市發布強風特報。
+A2 P1 S2: The Central Weather Administration says winds will be very strong, especially near the sea and on the small islands.
+    zh: 中央氣象署說風會非常強，特別是在海邊和小島上。
+A2 P2 S1: The places include New Taipei, Taoyuan, Taichung, Tainan, Pingtung, Taitung, Penghu and Matsu.
+    zh: 這些地方包括新北、桃園、台中、台南、屏東、台東、澎湖和馬祖。
+A2 P2 S2: The warning lasts until 11 pm on Monday.
+    zh: 這個特報持續到星期一晚上11點。
+A2 P3 S1: In the north, it will be cool and wet.
+    zh: 北部會又涼又濕。
+A2 P3 S2: The highest temperature will be only 20 to 22 degrees.
+    zh: 最高溫只有20到22度。
+A2 P3 S3: There will be some rain in the north and east.
+    zh: 北部和東部會下一些雨。
+A2 P4 S1: Ride your scooter slowly, and be careful on bridges.
+    zh: 騎機車要慢，在橋上要小心。
+A2 P4 S2: Put away things on your balcony.
+    zh: 把陽台上的東西收好。
+A2 P4 S3: Do not stand under trees or old signs.
+    zh: 不要站在樹下或老舊招牌下。
+A2 P5 S1: Another, stronger cold front will come on Saturday.
+    zh: 星期六會有另一道更強的冷鋒到來。
+A2 P5 S2: It may be only 14 degrees in the north on Sunday morning.
+    zh: 星期日早上北部可能只有14度。
 
 ## level B1
-B1 P1 S1: Taiwan's Central Weather Administration has issued a strong wind advisory for 13 cities and counties on Sunday.
-    zh: 台灣中央氣象署星期日對13個縣市發布了陸上強風特報。
-B1 P1 S2: They are New Taipei, Taoyuan, Hsinchu City and County, Miaoli, Taichung, Changhua, Yunlin, Chiayi County, Tainan, Pingtung, Taitung, Penghu and Lienchiang, which includes Matsu.
-    zh: 包括新北、桃園、新竹市和新竹縣、苗栗、台中、彰化、雲林、嘉義縣、台南、屏東、台東、澎湖和包含馬祖的連江。
-B1 P2 S1: Winds in these areas may reach level 6 on the Beaufort scale, with gusts of level 8 or more.
-    zh: 這些地區的風力可能達到蒲福風級6級，陣風達8級以上。
-B1 P2 S2: This is strong enough to blow over scooters and loose objects.
-    zh: 這樣的強風足以吹倒機車和沒有固定的物品。
-B1 P2 S3: People should ride carefully, keep away from trees and signs, and check ferry times before travelling to the outer islands.
-    zh: 民眾應小心騎車、遠離樹木和招牌，前往離島前也要先確認船班時間。
-B1 P3 S1: Sunday itself will be warm, with highs of 27 to 30 degrees.
-    zh: 星期日本身會很溫暖，高溫27到30度。
-B1 P3 S2: However, a weather front will arrive in the evening and bring rain to northern Taiwan at night.
-    zh: 不過，鋒面將在傍晚到來，夜間為台灣北部帶來雨水。
-B1 P4 S1: From Monday, the northeast monsoon will get stronger.
-    zh: 從星期一開始，東北季風將增強。
-B1 P4 S2: It will rain all day in the north and east, and daytime temperatures in the north will drop to about 18 to 20 degrees.
-    zh: 北部和東部將整天下雨，北部白天氣溫將降到大約18到20度。
-B1 P4 S3: Rain will continue on Tuesday.
-    zh: 星期二還會持續下雨。
-B1 P4 S4: Forecasters also say colder air could arrive next Saturday, with lows in the north possibly below 15 degrees.
-    zh: 預報員也說，下星期六可能有更冷的空氣到來，北部低溫可能低於15度。
+B1 P1 S1: Taiwan's Central Weather Administration has issued a land strong wind advisory for 14 cities and counties.
+    zh: 台灣中央氣象署對14個縣市發布了陸上強風特報。
+B1 P1 S2: It lasts until 11 pm on Monday.
+    zh: 特報持續到星期一晚上11點。
+B1 P1 S3: Average winds may reach level 6, with gusts of level 8 or more, especially on the coast and the outlying islands.
+    zh: 平均風力可能達到6級，陣風達8級以上，特別是在沿海和離島。
+B1 P2 S1: The areas are New Taipei, Taoyuan, Hsinchu City and County, Miaoli, Taichung, Changhua, Yunlin, Chiayi County, Tainan, Pingtung, Taitung, Penghu and Lienchiang, also known as Matsu.
+    zh: 這些地區是新北、桃園、新竹市和新竹縣、苗栗、台中、彰化、雲林、嘉義縣、台南、屏東、台東、澎湖和連江，也就是馬祖。
+B1 P3 S1: The northeast monsoon is getting stronger after a front passed.
+    zh: 鋒面通過後，東北季風正在增強。
+B1 P3 S2: Northern Taiwan will be cool and damp on Monday, with highs of only 20 to 22 degrees, while the south will still reach 27 to 30 degrees.
+    zh: 台灣北部星期一會又涼又潮濕，高溫只有20到22度，而南部仍會達到27到30度。
+B1 P3 S3: Short showers are likely in the north, the east and Hengchun.
+    zh: 北部、東部和恆春可能會有短暫陣雨。
+B1 P4 S1: Drivers and scooter riders should slow down on bridges and coastal roads.
+    zh: 駕駛人和機車騎士在橋上和沿海道路應該減速。
+B1 P4 S2: People should tie down things on balconies and keep away from trees, tin sheds and poles.
+    zh: 民眾應該固定陽台上的物品，並遠離樹木、鐵皮屋和電線桿。
+B1 P4 S3: Waves will also be high at sea, so stay away from the shore.
+    zh: 海上的浪也會很高，所以要遠離海邊。
+B1 P5 S1: Wednesday should be the driest day.
+    zh: 星期三應該是最乾的一天。
+B1 P5 S2: However, a stronger cold front will arrive on Saturday afternoon, and northern temperatures may drop to about 14 degrees by Sunday morning.
+    zh: 不過，星期六下午會有更強的冷鋒到來，到星期日早上北部氣溫可能降到大約14度。
 
 ## level B2
-B2 P1 S1: Taiwan's Central Weather Administration has issued a land strong wind advisory covering 13 cities and counties on Sunday, as northeasterly winds sweep along the west coast and the outer islands.
-    zh: 台灣中央氣象署星期日對13個縣市發布陸上強風特報，因為東北風正吹襲西部沿海和離島。
-B2 P1 S2: The affected areas stretch from New Taipei and Taoyuan down to Tainan and Pingtung, and also include Taitung, Penghu and Lienchiang, which covers the Matsu islands.
-    zh: 受影響的地區從新北和桃園一直延伸到台南和屏東，也包括台東、澎湖以及涵蓋馬祖列島的連江。
-B2 P2 S1: Average winds may reach level 6 on the Beaufort scale, with gusts of level 8 or above.
-    zh: 平均風力可能達到蒲福風級6級，陣風達8級以上。
-B2 P2 S2: Scooter riders and drivers should slow down, especially on bridges and coastal roads.
-    zh: 機車騎士和駕駛應該減速，特別是在橋上和沿海道路。
-B2 P2 S3: Residents are advised to secure items on balconies, avoid standing under trees or billboards, and check ferry and flight schedules if they are heading to the outer islands.
-    zh: 建議民眾固定陽台上的物品，避免站在樹下或廣告看板下，前往離島前也要確認船班和航班時刻。
-B2 P3 S1: Although Sunday will remain unusually warm, with highs of 27 to 30 degrees, a front is expected to reach the north in the evening.
-    zh: 雖然星期日仍將異常溫暖，高溫27到30度，但鋒面預計在傍晚抵達北部。
-B2 P3 S2: Scattered rain will begin overnight, so anyone out late should carry rain gear.
-    zh: 夜間將開始出現零星降雨，所以晚歸的人應攜帶雨具。
-B2 P4 S1: On Monday, the northeast monsoon will strengthen sharply.
-    zh: 星期一，東北季風將明顯增強。
-B2 P4 S2: Rain is forecast all day in the north, the east and Hengchun, while daytime highs in northern Taiwan will tumble to around 18 to 20 degrees.
-    zh: 預報北部、東部和恆春將整天下雨，而台灣北部白天高溫將驟降到18到20度左右。
-B2 P4 S3: Wet weather will linger on Tuesday before easing midweek.
-    zh: 潮濕的天氣將持續到星期二，然後在週中緩和。
-B2 P4 S4: Forecasters warn that an even stronger cold air mass could arrive next Saturday.
-    zh: 預報員警告，下星期六可能有更強的冷氣團到來。
+B2 P1 S1: The Central Weather Administration has placed 14 cities and counties under a land strong wind advisory, valid until 11 pm on Monday, as the northeast monsoon strengthens behind a passing front.
+    zh: 隨著鋒面通過後東北季風增強，中央氣象署對14個縣市發布陸上強風特報，有效至星期一晚上11點。
+B2 P1 S2: Average winds may reach level 6 on the Beaufort scale, with gusts of level 8 or higher, particularly along exposed coasts and on outlying islands.
+    zh: 平均風力可能達到蒲福風級6級，陣風達8級以上，特別是在空曠的海岸和離島。
+B2 P2 S1: The advisory covers New Taipei, Taoyuan, Hsinchu City and County, Miaoli, Taichung, Changhua, Yunlin, Chiayi County, Tainan, Pingtung, Taitung, including Lanyu and Green Island, as well as Penghu and Matsu.
+    zh: 特報範圍包括新北、桃園、新竹市和新竹縣、苗栗、台中、彰化、雲林、嘉義縣、台南、屏東、台東（包括蘭嶼和綠島），以及澎湖和馬祖。
+B2 P3 S1: Northern Taiwan will turn damp and chilly on Monday, with daytime highs of just 20 to 22 degrees, compared with 27 to 30 degrees in the south.
+    zh: 台灣北部星期一將轉為潮濕寒冷，白天高溫只有20到22度，而南部則是27到30度。
+B2 P3 S2: Brief showers are expected in the north, the east and the Hengchun Peninsula.
+    zh: 北部、東部和恆春半島預計會有短暫陣雨。
+B2 P3 S3: At sea, winds will stay strong on Tuesday, with waves of three to five metres.
+    zh: 海上的風在星期二仍會很強，浪高三到五公尺。
+B2 P4 S1: Officials advise motorists and scooter riders to slow down on bridges, elevated roads and coastal routes, where sudden crosswinds are common.
+    zh: 官方建議汽車駕駛和機車騎士在橋梁、高架道路和沿海路線減速，因為那裡常有突然的側風。
+B2 P4 S2: Residents should secure plants and other items on balconies and avoid tin sheds, trees and utility poles, while anyone travelling to the outlying islands should check for delays.
+    zh: 民眾應固定陽台上的盆栽和其他物品，避開鐵皮屋、樹木和電線桿，前往離島的人也應確認是否有延誤。
+B2 P5 S1: Conditions will ease on Wednesday, but a second, stronger cold front is due on Saturday afternoon, which could push northern lows down to around 14 degrees by Sunday.
+    zh: 星期三天氣將會緩和，但第二道更強的冷鋒預計星期六下午到來，可能讓北部低溫在星期日前降到14度左右。
 
 ## level C1
-C1 P1 S1: A land strong wind advisory is in force across 13 Taiwanese cities and counties on Sunday, the Central Weather Administration said, as robust northeasterly winds batter the west coast and outlying islands.
-    zh: 中央氣象署表示，星期日台灣13個縣市都在陸上強風特報範圍內，強勁的東北風正吹襲西部沿海和離島。
-C1 P1 S2: The warning stretches from New Taipei and Taoyuan in the north to Tainan and Pingtung in the south, and also covers Taitung, Penghu and Lienchiang, home to the Matsu islands.
-    zh: 這項特報從北部的新北和桃園延伸到南部的台南和屏東，也涵蓋台東、澎湖以及馬祖列島所在的連江。
-C1 P2 S1: Sustained winds could hit level 6 on the Beaufort scale, with gusts reaching level 8 or higher, enough to topple scooters and send unsecured objects flying.
-    zh: 持續風力可能達到蒲福風級6級，陣風達8級或更高，足以吹倒機車，讓沒有固定的物品飛起來。
-C1 P2 S2: Motorists are urged to reduce speed on bridges and exposed coastal roads, while residents should fasten down anything loose on balconies and steer clear of trees and billboards.
-    zh: 當局呼籲駕駛人在橋上和空曠的沿海道路減速，民眾也應固定陽台上鬆動的物品，並遠離樹木和廣告看板。
-C1 P2 S3: Travellers bound for the outlying islands should confirm ferry and flight arrangements in advance.
-    zh: 前往離島的旅客應事先確認船班和航班安排。
-C1 P3 S1: Ironically, Sunday itself will feel more like early autumn, with highs of 27 to 30 degrees.
-    zh: 諷刺的是，星期日本身感覺更像初秋，高溫達27到30度。
-C1 P3 S2: That will change abruptly once a front sweeps into the north after dark, bringing scattered showers overnight.
-    zh: 不過一旦鋒面在入夜後掃入北部，帶來夜間零星陣雨，天氣就會突然轉變。
-C1 P4 S1: From Monday, a strengthening northeast monsoon is set to deliver persistent rain to the north, the east and Hengchun, with northern daytime highs plunging to around 18 to 20 degrees.
-    zh: 從星期一開始，增強的東北季風將為北部、東部和恆春帶來持續降雨，北部白天高溫將驟降到18到20度左右。
-C1 P4 S2: Conditions should improve from midweek, but forecasters are monitoring a potentially much colder air mass that could push northern lows below 15 degrees by next Saturday.
-    zh: 週中之後天氣應會好轉，但預報員正在監測一個可能冷得多的氣團，下星期六可能讓北部低溫降到15度以下。
+C1 P1 S1: A land strong wind advisory is in force across 14 cities and counties, the Central Weather Administration said, as a reinvigorated northeast monsoon sweeps in behind a passing front.
+    zh: 中央氣象署表示，隨著鋒面通過後重新增強的東北季風吹襲，14個縣市已發布陸上強風特報。
+C1 P1 S2: Sustained winds may hit level 6 on the Beaufort scale, with gusts of level 8 or above, the brunt falling on exposed coastlines and outlying islands.
+    zh: 持續風力可能達到蒲福風級6級，陣風8級以上，首當其衝的是空曠的海岸線和離島。
+C1 P1 S3: The advisory runs until 11 pm on Monday.
+    zh: 特報持續到星期一晚上11點。
+C1 P2 S1: Affected areas stretch from New Taipei and Taoyuan down the west coast to Tainan and Pingtung, and include Taitung, Penghu and Matsu.
+    zh: 受影響地區從新北和桃園沿著西海岸一路延伸到台南和屏東，也包括台東、澎湖和馬祖。
+C1 P3 S1: The north faces a raw, damp Monday, with highs capped at 20 to 22 degrees, while the south basks in up to 30 degrees.
+    zh: 北部星期一將濕冷刺骨，高溫只有20到22度，而南部則沐浴在高達30度的溫暖中。
+C1 P3 S2: Intermittent showers will dampen the north, the east and the Hengchun Peninsula, and seas will remain rough into Tuesday, with swells of three to five metres.
+    zh: 間歇性陣雨將打濕北部、東部和恆春半島，海面到星期二仍會波濤洶湧，湧浪達三到五公尺。
+C1 P4 S1: Forecasters urge road users to ease off on bridges and coastal highways, where sudden crosswinds can unsettle scooters.
+    zh: 預報員呼籲用路人在橋梁和沿海公路放慢速度，因為那裡突然的側風可能讓機車不穩。
+C1 P4 S2: Residents are advised to tie down balcony items and steer clear of trees, tin sheds and utility poles, and travellers bound for the outlying islands should check for disruption.
+    zh: 建議民眾固定陽台物品，遠離樹木、鐵皮屋和電線桿，前往離島的旅客也應確認交通是否受影響。
+C1 P5 S1: Midweek should bring a brief lull before a second, more potent cold front arrives on Saturday afternoon, potentially dragging northern temperatures down to 14 degrees by Sunday morning.
+    zh: 週中天氣應會短暫平靜，之後第二道更強勁的冷鋒將在星期六下午到來，可能在星期日早上前把北部氣溫拉低到14度。
 
 ## level IELTS
-IELTS P1 S1: Taiwan's Central Weather Administration has placed 13 cities and counties under a land strong wind advisory on Sunday, as powerful northeasterly winds lash the western seaboard and the outlying islands.
-    zh: 台灣中央氣象署星期日對13個縣市發布陸上強風特報，強勁的東北風正吹襲西部沿海和離島。
-IELTS P1 S2: The advisory extends from New Taipei and Taoyuan to Tainan and Pingtung, and encompasses Taitung, Penghu and Lienchiang County, which administers the Matsu islands.
-    zh: 這項特報從新北和桃園延伸到台南和屏東，並涵蓋台東、澎湖以及管轄馬祖列島的連江縣。
-IELTS P2 S1: Sustained winds may reach level 6 on the Beaufort scale, with gusts of level 8 or more, which are strong enough to destabilise scooters and dislodge poorly secured structures.
-    zh: 持續風力可能達到蒲福風級6級，陣風達8級以上，強度足以讓機車不穩，並吹落固定不牢的結構物。
-IELTS P2 S2: Authorities typically advise motorists to reduce speed on bridges and exposed coastal routes, and residents to secure balcony items and keep their distance from trees and billboards.
-    zh: 當局通常建議駕駛人在橋上和空曠的沿海路段減速，也建議民眾固定陽台物品，並與樹木和廣告看板保持距離。
-IELTS P2 S3: Anyone heading to the outlying islands should verify ferry and flight schedules beforehand.
-    zh: 任何要前往離島的人都應事先確認船班和航班時刻。
-IELTS P3 S1: Paradoxically, the warning coincides with unseasonably warm conditions, as Sunday highs are expected to reach 27 to 30 degrees.
-    zh: 矛盾的是，這項特報正好遇上不合季節的溫暖天氣，星期日高溫預計達到27到30度。
-IELTS P3 S2: However, a front is forecast to sweep across the north after nightfall, triggering scattered showers.
-    zh: 然而，預報鋒面將在入夜後掃過北部，引發零星陣雨。
-IELTS P4 S1: The more significant shift begins on Monday, when an intensifying northeast monsoon is expected to bring prolonged rain to the north, the east and Hengchun.
-    zh: 更明顯的轉變從星期一開始，屆時增強的東北季風預計會為北部、東部和恆春帶來長時間降雨。
-IELTS P4 S2: Daytime highs in the north could fall by roughly ten degrees to 18 to 20 degrees.
-    zh: 北部白天高溫可能下降大約十度，降至18到20度。
-IELTS P4 S3: Looking further ahead, forecasters are tracking a considerably colder air mass that could drive northern minimum temperatures below 15 degrees by next weekend, although they stress that this outlook remains uncertain.
-    zh: 再往後看，預報員正在追蹤一個明顯更冷的氣團，可能在下週末讓北部最低溫降到15度以下，不過他們強調這個展望仍不確定。
+IELTS P1 S1: Taiwan's Central Weather Administration has issued a land strong wind advisory for 14 cities and counties, effective until 11 pm on Monday.
+    zh: 台灣中央氣象署對14個縣市發布陸上強風特報，有效至星期一晚上11點。
+IELTS P1 S2: The warning reflects the intensification of the northeast monsoon following the passage of a frontal system, with average winds potentially reaching level 6 and gusts of level 8 or higher.
+    zh: 這項特報反映了鋒面系統通過後東北季風的增強，平均風力可能達到6級，陣風達8級或以上。
+IELTS P2 S1: The affected regions are concentrated along the western coastline, from New Taipei to Pingtung, together with Taitung and the offshore islands of Penghu and Matsu, where exposure to the wind is greatest.
+    zh: 受影響地區集中在西部海岸線，從新北到屏東，以及台東和澎湖、馬祖等離島，這些地方受風最強。
+IELTS P3 S1: Temperatures will vary considerably across the island.
+    zh: 全島各地的氣溫將有相當大的差異。
+IELTS P3 S2: While northern areas are forecast to remain damp and cool, with maximum temperatures of only 20 to 22 degrees, southern regions may still experience highs of approximately 30 degrees.
+    zh: 北部地區預計仍將潮濕涼爽，最高溫只有20到22度，而南部地區仍可能出現約30度的高溫。
+IELTS P3 S3: Marine conditions are also expected to deteriorate, with waves of up to five metres on Tuesday.
+    zh: 海上狀況預計也會惡化，星期二浪高可達五公尺。
+IELTS P4 S1: The authorities have recommended a number of precautions.
+    zh: 當局建議了一些預防措施。
+IELTS P4 S2: Motorists are advised to reduce their speed on bridges and coastal roads, residents should secure loose objects, and the public is urged to avoid standing near trees, temporary structures or utility poles.
+    zh: 建議駕駛人在橋梁和沿海道路降低車速，民眾應固定鬆動的物品，並呼籲大眾避免站在樹木、臨時建物或電線桿附近。
+IELTS P5 S1: Although a temporary improvement is anticipated by Wednesday, a considerably stronger cold front is predicted to arrive on Saturday, potentially lowering northern temperatures to around 14 degrees.
+    zh: 雖然預計星期三前天氣會暫時好轉，但一道強得多的冷鋒預計將在星期六到來，可能使北部氣溫降至14度左右。
 
-## reading questions (file reason/2026-12-13.json)
+## reading questions (file reason/2026-12-14.json)
 Q1 [main]: Which statement best summarises the passage?
-   A. Taiwan's wind advisory covers the whole island, and colder weather will arrive on Sunday morning.
-   B. A wind advisory covers 13 areas, with warm weather on Sunday expected to give way to a cooler and wetter pattern.  <- answer
-   C. The northeast monsoon is expected to weaken on Monday, leaving the north dry.
-   D. Forecasters have confirmed exactly how cold every region will be next weekend.
-   explanation: The opening gives the advisory coverage, and the last two paragraphs describe a warm Sunday followed by rain and lower northern temperatures. Coverage is limited (A), the monsoon is expected to strengthen (C), and next weekend's outlook remains uncertain (D).
-Q2 [infer]: What does the forecast suggest about Sunday's high temperatures?
-   A. They show that the strong winds will miss the areas under advisory.
-   B. They mean rain is unlikely anywhere after dark.
-   C. They are a reliable guide to daytime temperatures throughout the following week.
-   D. They do not rule out a marked drop in northern temperatures when the weather pattern changes.  <- answer
-   explanation: The passage puts Sunday's highs alongside a forecast front and lower northern highs from Monday. Warmth does not cancel the advisory (A); showers are forecast after dark in the north (B); and the expected temperature drop rules out extrapolating Sunday's warmth (C).
-Q3 [purpose]: Why does the writer mention an uncertain forecast for next weekend?
-   A. To distinguish a possible further cold spell from the nearer-term change already expected from Monday.  <- answer
-   B. To suggest that the current wind advisory has been withdrawn.
-   C. To claim that Sunday's warmth will continue through the weekend that follows.
-   D. To replace the forecast for Monday with a prediction about ferry schedules.
-   explanation: The final paragraph first describes the Monday change, then says forecasters are monitoring a potentially colder air mass. It says nothing about withdrawing the advisory (B), continuing Sunday's warmth (C), or forecasting ferry schedules (D).
+   A. Taiwan will experience the same conditions everywhere until Saturday.
+   B. A stronger northeast monsoon has brought a wind advisory, with weather conditions varying across Taiwan and another cold spell possible.  <- answer
+   C. The wind advisory is only about waves at sea.
+   D. Wednesday's forecast shows that the current wind advisory has already ended.
+   explanation: The opening describes a land advisory and the following paragraphs report regional contrasts and later forecasts. The north and south differ (A), the warning concerns land (C), and an expected Wednesday improvement does not say the advisory has already ended (D).
+Q2 [infer]: What can readers infer from the expected improvement by Wednesday?
+   A. It guarantees that conditions will stay mild through Saturday.
+   B. It means southern highs will immediately fall to 14 degrees.
+   C. It means the monsoon will no longer affect any part of Taiwan.
+   D. It may be short-lived because a stronger front could arrive on Saturday.  <- answer
+   explanation: The final paragraph contrasts a temporary improvement with a stronger front expected on Saturday. That makes a lasting warm spell doubtful (A), the 14-degree projection concerns the north (B), and no end to all monsoon effects is stated (C).
+Q3 [purpose]: Why does the writer compare forecast temperatures in northern and southern Taiwan?
+   A. To show that conditions can differ considerably across the island under the same weather pattern.  <- answer
+   B. To identify where the five-metre waves were measured.
+   C. To suggest that the advisory covers only the warmest counties.
+   D. To establish the exact time at which Saturday's front will arrive.
+   explanation: The third paragraph contrasts a cooler, wetter north with warmer southern highs. It separately discusses forecast waves (B), does not restrict the warning to the warmest counties (C), and does not provide an exact time for Saturday's front (D).

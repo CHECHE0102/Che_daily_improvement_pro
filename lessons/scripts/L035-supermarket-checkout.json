@@ -1,34 +1,93 @@
 {
  "id": "L035",
- "title": "超市結帳三句話",
+ "lang": "en",
+ "title": {
+  "en": "Three lines at the supermarket checkout",
+  "zh": "超市結帳三句話",
+  "es": "Tres frases en la caja del súper",
+  "ja": "スーパーのレジで使う3つのフレーズ",
+  "ko": "마트 계산대에서 쓰는 세 문장",
+  "hi": "सुपरमार्केट चेकआउट के तीन वाक्य",
+  "pt": "Três frases no caixa do mercado"
+ },
  "subtitle": "Do you need a bag・tap・receipt",
  "level": "A2",
  "kind": "phrase",
  "date": "2026-11-23",
  "teacher": "cian",
  "voices": {
-  "T": "zh-TW-YunJheNeural",
-  "TE": "en-IE-ConnorNeural",
+  "T": "en-US-AndrewMultilingualNeural",
+  "TE": "en-US-AndrewMultilingualNeural",
   "A": "en-IE-EmilyNeural",
   "B": "en-IE-ConnorNeural"
+ },
+ "prosody": {
+  "T": [
+   "+0%",
+   "+0Hz"
+  ],
+  "TE": [
+   "+0%",
+   "+0Hz"
+  ],
+  "A": [
+   "-4%",
+   "+2Hz"
+  ],
+  "B": [
+   "-4%",
+   "+4Hz"
+  ]
  },
  "slides": [
   {
    "type": "hook",
    "big": [
-    "超市結帳",
-    "店員講好快",
-    "聽不懂怎麼辦？"
+    {
+     "en": "At the checkout",
+     "zh": "超市結帳",
+     "es": "En la caja",
+     "ja": "スーパーのレジで",
+     "ko": "마트 계산대에서",
+     "hi": "चेकआउट पर",
+     "pt": "No caixa"
+    },
+    "The cashier talks so fast",
+    {
+     "en": "Didn't catch it?",
+     "zh": "聽不懂怎麼辦？",
+     "es": "¿No lo entendiste?",
+     "ja": "聞き取れなかったら？",
+     "ko": "못 알아들었어요?",
+     "hi": "समझ नहीं आया?",
+     "pt": "Não entendeu?"
+    }
    ],
    "emoji": "🛒",
    "lines": [
     {
      "v": "T",
-     "say": "在超市結帳，店員一直問問題，聽不懂好緊張？"
+     "say": "At the supermarket checkout, the cashier keeps asking questions and you can't follow?",
+     "tr": {
+      "zh": "在超市結帳，店員一直問問題，聽不懂好緊張？",
+      "es": "En la caja del súper, la cajera no para de preguntar y no la entiendes?",
+      "ja": "スーパーのレジで店員さんが次々質問してきて、聞き取れずに焦る？",
+      "ko": "마트 계산대에서 직원이 계속 물어보는데 못 알아들어서 긴장돼요?",
+      "hi": "सुपरमार्केट चेकआउट पर कैशियर सवाल पूछता रहता है और आप समझ नहीं पाते?",
+      "pt": "No caixa do mercado, o atendente faz várias perguntas e você não entende?"
+     }
     },
     {
      "v": "T",
-     "say": "今天教你結帳最常聽到的三句英文！"
+     "say": "Today, the three lines you'll hear most at the checkout!",
+     "tr": {
+      "zh": "今天教你結帳最常聽到的三句英文！",
+      "es": "¡Hoy, las tres frases que más oirás en la caja!",
+      "ja": "今日はレジで一番よく聞く3つのフレーズ！",
+      "ko": "오늘은 계산대에서 제일 많이 듣는 세 문장!",
+      "hi": "आज, चेकआउट पर सबसे ज़्यादा सुने जाने वाले तीन वाक्य!",
+      "pt": "Hoje, as três frases que você mais vai ouvir no caixa!"
+     }
     }
    ]
   },
@@ -36,27 +95,65 @@
    "type": "phrase",
    "num": "1",
    "phrase": "Do you need a bag?",
-   "meaning": "需要袋子嗎？",
+   "meaning": {
+    "en": "would you like a bag?",
+    "zh": "需要袋子嗎？",
+    "es": "¿quieres bolsa?",
+    "ja": "袋はいりますか？",
+    "ko": "봉투 필요하세요?",
+    "hi": "बैग चाहिए?",
+    "pt": "precisa de sacola?"
+   },
    "img": "scene-bell",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第一個，愛爾蘭大家習慣自己帶袋子，店員常會問。"
+     "say": "Number one: in Ireland people bring their own bags, so the cashier often asks.",
+     "tr": {
+      "zh": "第一個，愛爾蘭大家習慣自己帶袋子，店員常會問。",
+      "es": "Número uno: en Irlanda la gente lleva su bolsa, así que te lo preguntan mucho.",
+      "ja": "1つ目：アイルランドではマイバッグが普通だから、よく聞かれる。",
+      "ko": "첫 번째: 아일랜드에선 다들 장바구니를 가져와서 직원이 자주 물어요.",
+      "hi": "पहला: आयरलैंड में लोग अपना बैग लाते हैं, इसलिए कैशियर अक्सर पूछता है।",
+      "pt": "Número um: na Irlanda as pessoas levam a própria sacola, então o caixa sempre pergunta."
+     }
     },
     {
      "v": "A",
      "say": "Do you need a bag?",
-     "zh": "需要袋子嗎？"
+     "tr": {
+      "zh": "需要袋子嗎？",
+      "es": "¿Necesitas bolsa?",
+      "ja": "袋はいりますか？",
+      "ko": "봉투 필요하세요?",
+      "hi": "बैग चाहिए?",
+      "pt": "Precisa de sacola?"
+     }
     },
     {
      "v": "B",
      "say": "No, I'm grand, thanks.",
-     "zh": "不用，謝謝。"
+     "tr": {
+      "zh": "不用，謝謝。",
+      "es": "No, así estoy bien, gracias.",
+      "ja": "いえ、大丈夫です。ありがとう。",
+      "ko": "아니요, 괜찮아요. 고마워요.",
+      "hi": "नहीं, ठीक है, धन्यवाद।",
+      "pt": "Não, tudo certo, obrigado."
+     }
     },
     {
      "v": "T",
-     "say": "I'm grand 在這裡就是不用了，沒關係。"
+     "say": "Here, I'm grand means no thanks, I'm fine.",
+     "tr": {
+      "zh": "I'm grand 在這裡就是不用了，沒關係。",
+      "es": "Aquí I'm grand significa no, gracias, estoy bien.",
+      "ja": "ここの I'm grand は「いりません、大丈夫」。",
+      "ko": "여기서 I'm grand는 '괜찮아요, 필요 없어요'.",
+      "hi": "यहाँ I'm grand का मतलब है नहीं धन्यवाद, ठीक हूँ।",
+      "pt": "Aqui I'm grand quer dizer não, obrigado, estou bem."
+     }
     }
    ]
   },
@@ -64,27 +161,65 @@
    "type": "phrase",
    "num": "2",
    "phrase": "Can I just tap?",
-   "meaning": "可以直接感應付款嗎？",
+   "meaning": {
+    "en": "can I pay contactless?",
+    "zh": "可以直接感應付款嗎？",
+    "es": "¿puedo pagar sin contacto?",
+    "ja": "タッチ決済でいい？",
+    "ko": "카드 찍어도 돼요?",
+    "hi": "क्या कॉन्टैक्टलेस पे कर सकता हूँ?",
+    "pt": "posso pagar por aproximação?"
+   },
    "img": "scene-study",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第二個，付錢的時候最常用。"
+     "say": "Number two: you'll use this one most when you pay.",
+     "tr": {
+      "zh": "第二個，付錢的時候最常用。",
+      "es": "Número dos: la usarás mucho al pagar.",
+      "ja": "2つ目：支払いのときに一番使う。",
+      "ko": "두 번째: 계산할 때 제일 많이 써요.",
+      "hi": "दूसरा: पैसे देते समय यह सबसे ज़्यादा काम आएगा।",
+      "pt": "Número dois: você vai usar muito na hora de pagar."
+     }
     },
     {
      "v": "A",
      "say": "Card or cash?",
-     "zh": "刷卡還是現金？"
+     "tr": {
+      "zh": "刷卡還是現金？",
+      "es": "¿Tarjeta o efectivo?",
+      "ja": "カードですか、現金ですか？",
+      "ko": "카드요, 현금이요?",
+      "hi": "कार्ड या कैश?",
+      "pt": "Cartão ou dinheiro?"
+     }
     },
     {
      "v": "B",
      "say": "Card. Can I just tap?",
-     "zh": "刷卡，我可以直接感應嗎？"
+     "tr": {
+      "zh": "刷卡，我可以直接感應嗎？",
+      "es": "Tarjeta. ¿Puedo pagar sin contacto?",
+      "ja": "カードで。タッチでいいですか？",
+      "ko": "카드요. 그냥 찍어도 돼요?",
+      "hi": "कार्ड। क्या टैप कर सकता हूँ?",
+      "pt": "Cartão. Posso pagar por aproximação?"
+     }
     },
     {
      "v": "T",
-     "say": "tap 就是用卡或手機感應付款，愛爾蘭超普遍。"
+     "say": "Tap means paying by touching your card or phone. It's everywhere in Ireland.",
+     "tr": {
+      "zh": "tap 就是用卡或手機感應付款，愛爾蘭超普遍。",
+      "es": "Tap es pagar acercando la tarjeta o el móvil. En Irlanda está en todas partes.",
+      "ja": "tap はカードやスマホでタッチ決済すること。アイルランドでは超普通。",
+      "ko": "tap은 카드나 휴대폰을 대서 결제하는 거예요. 아일랜드에선 어디서나 써요.",
+      "hi": "Tap मतलब कार्ड या फ़ोन छुआकर पेमेंट। आयरलैंड में हर जगह है।",
+      "pt": "Tap é pagar encostando o cartão ou o celular. Na Irlanda está em todo lugar."
+     }
     }
    ]
   },
@@ -92,64 +227,173 @@
    "type": "phrase",
    "num": "3",
    "phrase": "receipt",
-   "meaning": "收據",
+   "meaning": {
+    "en": "a receipt",
+    "zh": "收據",
+    "es": "el ticket",
+    "ja": "レシート",
+    "ko": "영수증",
+    "hi": "रसीद",
+    "pt": "o recibo"
+   },
    "img": "scene-win",
    "scene": "scene-party",
    "lines": [
     {
      "v": "T",
-     "say": "第三個，最後店員會問你要不要收據。"
+     "say": "Number three: at the end, the cashier asks if you want the receipt.",
+     "tr": {
+      "zh": "第三個，最後店員會問你要不要收據。",
+      "es": "Número tres: al final te preguntan si quieres el ticket.",
+      "ja": "3つ目：最後にレシートがいるか聞かれる。",
+      "ko": "세 번째: 마지막에 영수증 필요하냐고 물어요.",
+      "hi": "तीसरा: आख़िर में कैशियर पूछता है कि रसीद चाहिए या नहीं।",
+      "pt": "Número três: no final o caixa pergunta se você quer o recibo."
+     }
     },
     {
      "v": "A",
      "say": "Do you want the receipt?",
-     "zh": "收據要嗎？"
+     "tr": {
+      "zh": "收據要嗎？",
+      "es": "¿Quieres el ticket?",
+      "ja": "レシートはいりますか？",
+      "ko": "영수증 드릴까요?",
+      "hi": "रसीद चाहिए?",
+      "pt": "Quer o recibo?"
+     }
     },
     {
      "v": "B",
      "say": "No, you're grand. Thanks!",
-     "zh": "不用了，謝謝！"
+     "tr": {
+      "zh": "不用了，謝謝！",
+      "es": "No hace falta. ¡Gracias!",
+      "ja": "大丈夫です。ありがとう！",
+      "ko": "괜찮아요. 고마워요!",
+      "hi": "ज़रूरत नहीं। धन्यवाद!",
+      "pt": "Não precisa. Obrigado!"
+     }
     },
     {
      "v": "T",
-     "say": "receipt 的 p 不發音，唸起來像 re-seat。"
+     "say": "The p in receipt is silent. It sounds like re-seat.",
+     "tr": {
+      "zh": "receipt 的 p 不發音，唸起來像 re-seat。",
+      "es": "La p de receipt no suena. Se dice como re-seat.",
+      "ja": "receipt の p は発音しない。re-seat みたいに読む。",
+      "ko": "receipt의 p는 소리 안 나요. re-seat처럼 읽어요.",
+      "hi": "Receipt में p नहीं बोलते। यह re-seat जैसा लगता है।",
+      "pt": "O p de receipt é mudo. Soa como re-seat."
+     }
     }
    ]
   },
   {
    "type": "quiz",
    "q": "Do you need a bag?",
-   "ask": "店員問你這句，意思是？",
+   "ask": {
+    "en": "The cashier asks you this. What does it mean?",
+    "zh": "店員問你這句，意思是？",
+    "es": "La cajera te pregunta esto. ¿Qué significa?",
+    "ja": "店員さんにこう聞かれた。意味は？",
+    "ko": "직원이 이렇게 물어요. 무슨 뜻일까요?",
+    "hi": "कैशियर यह पूछता है। मतलब क्या है?",
+    "pt": "O caixa pergunta isso. O que significa?"
+   },
    "opts": [
-    "要不要會員卡？",
-    "需要袋子嗎？",
-    "要不要收據？"
+    {
+     "en": "Do you have a loyalty card?",
+     "zh": "要不要會員卡？",
+     "es": "¿Tienes tarjeta de cliente?",
+     "ja": "ポイントカードはありますか？",
+     "ko": "멤버십 카드 있으세요?",
+     "hi": "लॉयल्टी कार्ड है?",
+     "pt": "Tem cartão fidelidade?"
+    },
+    {
+     "en": "Would you like a bag?",
+     "zh": "需要袋子嗎？",
+     "es": "¿Quieres bolsa?",
+     "ja": "袋はいりますか？",
+     "ko": "봉투 필요하세요?",
+     "hi": "बैग चाहिए?",
+     "pt": "Precisa de sacola?"
+    },
+    {
+     "en": "Do you want the receipt?",
+     "zh": "要不要收據？",
+     "es": "¿Quieres el ticket?",
+     "ja": "レシートはいりますか？",
+     "ko": "영수증 드릴까요?",
+     "hi": "रसीद चाहिए?",
+     "pt": "Quer o recibo?"
+    }
    ],
    "ans": 1,
    "lines": [
     {
      "v": "T",
-     "say": "小測驗！結帳的時候店員問你："
+     "say": "Quiz time! At the checkout, the cashier asks you:",
+     "tr": {
+      "zh": "小測驗！結帳的時候店員問你：",
+      "es": "¡Hora del quiz! En la caja te preguntan:",
+      "ja": "クイズ！レジで店員さんに聞かれた：",
+      "ko": "퀴즈! 계산할 때 직원이 물어요:",
+      "hi": "क्विज़! चेकआउट पर कैशियर पूछता है:",
+      "pt": "Hora do quiz! No caixa, o atendente pergunta:"
+     }
     },
     {
      "v": "A",
      "say": "Do you need a bag?",
-     "zh": "？？？"
+     "tr": {
+      "zh": "？？？",
+      "es": "???",
+      "ja": "???",
+      "ko": "???",
+      "hi": "???",
+      "pt": "???"
+     }
     },
     {
      "v": "T",
-     "say": "意思是什麼？A、B、還是 C？"
+     "say": "What does it mean? A, B, or C?",
+     "tr": {
+      "zh": "意思是什麼？A、B 還是 C？",
+      "es": "¿Qué significa? ¿A, B o C?",
+      "ja": "意味は？A、B、それとも C？",
+      "ko": "무슨 뜻일까요? A, B, C?",
+      "hi": "मतलब क्या है? A, B या C?",
+      "pt": "O que significa? A, B ou C?"
+     }
     },
     {
      "v": "T",
      "say": "",
-     "cap": "倒數⋯⋯",
+     "cap": {
+      "en": "Counting down…",
+      "zh": "倒數⋯⋯",
+      "es": "Cuenta atrás…",
+      "ja": "カウントダウン…",
+      "ko": "카운트다운…",
+      "hi": "उलटी गिनती…",
+      "pt": "Contagem regressiva…"
+     },
      "pause": 3,
      "countdown": true
     },
     {
      "v": "T",
-     "say": "答案是 B！bag 是袋子，問你需不需要袋子。",
+     "say": "It's B! They're asking if you need a bag.",
+     "tr": {
+      "zh": "答案是 B！bag 是袋子，問你需不需要袋子。",
+      "es": "¡Es la B! Te preguntan si necesitas bolsa.",
+      "ja": "答えは B！袋がいるか聞いている。",
+      "ko": "정답은 B! 봉투가 필요한지 묻는 거예요.",
+      "hi": "जवाब है B! वे पूछ रहे हैं कि बैग चाहिए या नहीं।",
+      "pt": "É a B! Estão perguntando se você precisa de sacola."
+     },
      "reveal": true
     }
    ]
@@ -160,25 +404,65 @@
    "items": [
     [
      "Do you need a bag?",
-     "需要袋子嗎"
+     {
+      "en": "need a bag?",
+      "zh": "需要袋子嗎",
+      "es": "¿bolsa?",
+      "ja": "袋いる？",
+      "ko": "봉투 필요해요?",
+      "hi": "बैग चाहिए?",
+      "pt": "precisa de sacola?"
+     }
     ],
     [
      "Can I just tap?",
-     "可以感應嗎"
+     {
+      "en": "pay by tapping?",
+      "zh": "可以感應嗎",
+      "es": "¿pago sin contacto?",
+      "ja": "タッチでいい？",
+      "ko": "찍어도 돼요?",
+      "hi": "टैप कर सकते हैं?",
+      "pt": "posso aproximar?"
+     }
     ],
     [
      "receipt",
-     "收據（p 不發音）"
+     {
+      "en": "receipt (silent p)",
+      "zh": "收據（p 不發音）",
+      "es": "ticket (la p no suena)",
+      "ja": "レシート（p は読まない）",
+      "ko": "영수증 (p 묵음)",
+      "hi": "रसीद (p नहीं बोलते)",
+      "pt": "recibo (p mudo)"
+     }
     ]
    ],
    "lines": [
     {
      "v": "T",
-     "say": "今天學會了三句結帳英文，下次結帳不慌張！"
+     "say": "Today we learned three checkout lines. No more panic at the till!",
+     "tr": {
+      "zh": "今天學會了三句結帳英文，下次結帳不慌張！",
+      "es": "Hoy aprendimos tres frases para la caja. ¡Se acabaron los nervios!",
+      "ja": "今日はレジのフレーズを3つ覚えたね。もうレジで焦らない！",
+      "ko": "오늘은 계산대 문장 세 개를 배웠어요. 이제 계산할 때 당황하지 않아요!",
+      "hi": "आज हमने चेकआउट के तीन वाक्य सीखे। अब काउंटर पर घबराहट नहीं!",
+      "pt": "Hoje aprendemos três frases para o caixa. Chega de nervoso!"
+     }
     },
     {
      "v": "T",
-     "say": "打開 BinBin，每天用一則新聞練英文。我們下次見！",
+     "say": "Practise with one news story a day in BinBin. See you next time!",
+     "tr": {
+      "zh": "打開 BinBin，每天用一則新聞練英文。下次見！",
+      "es": "Practica con una noticia al día en BinBin. ¡Hasta la próxima!",
+      "ja": "BinBin で毎日ニュース1本で練習しよう。またね！",
+      "ko": "BinBin에서 매일 뉴스 한 편으로 연습해요. 다음에 또 만나요!",
+      "hi": "BinBin में रोज़ एक खबर से अभ्यास करें। फिर मिलेंगे!",
+      "pt": "Pratique com uma notícia por dia no BinBin. Até a próxima!"
+     },
      "end": true
     }
    ]

@@ -1,171 +1,453 @@
 {
  "id": "L019",
- "title": "Do you know where…? 間接問句",
+ "lang": "en",
+ "title": {
+  "en": "Do you know where…? (indirect questions)",
+  "zh": "Do you know where…? 間接問句",
+  "es": "Do you know where…? (preguntas indirectas)",
+  "ja": "Do you know where…?（間接疑問文）",
+  "ko": "Do you know where…? (간접 의문문)",
+  "hi": "Do you know where…? (indirect questions)",
+  "pt": "Do you know where…? (perguntas indiretas)"
+ },
  "subtitle": "語序・Could you tell me・if",
  "level": "B1–B2",
  "kind": "grammar",
  "date": "2026-11-14",
  "teacher": "aoife",
  "voices": {
-  "T": "zh-TW-HsiaoChenNeural",
-  "TE": "en-IE-EmilyNeural",
+  "T": "en-US-AvaMultilingualNeural",
+  "TE": "en-US-AvaMultilingualNeural",
   "A": "en-IE-EmilyNeural",
   "B": "en-IE-ConnorNeural"
  },
  "prosody": {
   "T": [
-   "+4%",
+   "+0%",
    "+0Hz"
   ],
   "TE": [
-   "-6%",
+   "+0%",
+   "+0Hz"
+  ],
+  "A": [
+   "-4%",
    "+2Hz"
+  ],
+  "B": [
+   "-4%",
+   "+4Hz"
   ]
  },
  "slides": [
   {
    "type": "hook",
    "big": [
-    "問路更有禮貌",
+    {
+     "en": "Ask for directions politely",
+     "zh": "問路更有禮貌",
+     "es": "Pregunta el camino con educación",
+     "ja": "丁寧に道を聞こう",
+     "ko": "정중하게 길 묻기",
+     "hi": "विनम्रता से रास्ता पूछें",
+     "pt": "Peça direções com educação"
+    },
     "Do you know",
-    "where it is?"
+    {
+     "en": "where it is?",
+     "zh": "where it is?（在哪裡？）",
+     "es": "where it is? (¿dónde está?)",
+     "ja": "where it is?（どこにある？）",
+     "ko": "where it is? (어디 있어요?)",
+     "hi": "where it is? (कहाँ है?)",
+     "pt": "where it is? (onde fica?)"
+    }
    ],
    "emoji": "🧭",
    "lines": [
     {
      "v": "T",
-     "say": "問路時直接說 Where is，有點太直接。"
+     "say": "Asking where is when you need directions can sound a bit too direct.",
+     "tr": {
+      "zh": "問路時直接說 Where is，有點太直接。",
+      "es": "Al pedir direcciones, decir where is puede sonar demasiado directo.",
+      "ja": "道を聞くとき Where is だけだと、ちょっと直接すぎる。",
+      "ko": "길을 물을 때 Where is만 쓰면 좀 직설적이에요.",
+      "hi": "रास्ता पूछते समय सिर्फ़ where is थोड़ा रूखा लग सकता है।",
+      "pt": "Ao pedir direções, só where is pode soar direto demais."
+     }
     },
     {
      "v": "T",
-     "say": "今天學更有禮貌的間接問句！"
+     "say": "Today, polite indirect questions!",
+     "tr": {
+      "zh": "今天學更有禮貌的間接問句！",
+      "es": "¡Hoy, preguntas indirectas más educadas!",
+      "ja": "今日は丁寧な間接疑問文！",
+      "ko": "오늘은 더 정중한 간접 의문문!",
+      "hi": "आज विनम्र indirect questions!",
+      "pt": "Hoje, perguntas indiretas mais educadas!"
+     }
     }
    ]
   },
   {
    "type": "grammar",
    "img": "scene-study",
-   "kicker": "文法 1",
+   "kicker": {
+    "en": "Grammar 1",
+    "zh": "文法 1",
+    "es": "Gramática 1",
+    "ja": "文法 1",
+    "ko": "문법 1",
+    "hi": "व्याकरण 1",
+    "pt": "Gramática 1"
+   },
    "head": "Do you know where…",
    "points": [
-    "主詞放在動詞前面",
-    "Do you know where the station is?"
+    {
+     "en": "the subject comes before the verb",
+     "zh": "主詞放在動詞前面",
+     "es": "el sujeto va antes del verbo",
+     "ja": "主語を動詞の前に",
+     "ko": "주어가 동사 앞에 와요",
+     "hi": "कर्ता क्रिया से पहले आता है",
+     "pt": "o sujeito vem antes do verbo"
+    },
+    {
+     "en": "Do you know where the station is?",
+     "zh": "Do you know where the station is? ＝ 你知道車站在哪裡嗎？",
+     "es": "Do you know where the station is? = ¿Sabes dónde está la estación?",
+     "ja": "Do you know where the station is? ＝ 駅がどこか知ってる？",
+     "ko": "Do you know where the station is? = 역이 어디 있는지 알아요?",
+     "hi": "Do you know where the station is? = क्या आप जानते हैं स्टेशन कहाँ है?",
+     "pt": "Do you know where the station is? = Você sabe onde fica a estação?"
+    }
    ],
    "lines": [
     {
      "v": "T",
-     "say": "第一個，Do you know 後面接問句，語序要變回直述句。"
+     "say": "First: after do you know, the question goes back to normal word order.",
+     "tr": {
+      "zh": "第一個：Do you know 後面接問句，語序要變回直述句。",
+      "es": "Primero: después de do you know, la pregunta vuelve al orden normal.",
+      "ja": "1つ目：Do you know の後ろは、普通の文の語順に戻る。",
+      "ko": "첫째: Do you know 뒤에서는 평서문 어순으로 돌아가요.",
+      "hi": "पहला: do you know के बाद सवाल सामान्य क्रम में आता है।",
+      "pt": "Primeiro: depois de do you know, a pergunta volta à ordem normal."
+     }
     },
     {
      "v": "A",
      "say": "Excuse me, do you know where the station is?",
-     "zh": "不好意思，你知道車站在哪裡嗎？"
+     "tr": {
+      "zh": "不好意思，你知道車站在哪裡嗎？",
+      "es": "Perdone, ¿sabe dónde está la estación?",
+      "ja": "すみません、駅がどこかご存じですか？",
+      "ko": "실례합니다, 역이 어디 있는지 아세요?",
+      "hi": "माफ़ कीजिए, क्या आप जानते हैं स्टेशन कहाँ है?",
+      "pt": "Com licença, sabe onde fica a estação?"
+     }
     },
     {
      "v": "B",
      "say": "Sure, it's just around the corner.",
-     "zh": "知道，就在轉角。"
+     "tr": {
+      "zh": "知道，就在轉角。",
+      "es": "Claro, está a la vuelta de la esquina.",
+      "ja": "ええ、すぐそこの角ですよ。",
+      "ko": "네, 바로 모퉁이 돌면 있어요.",
+      "hi": "हाँ, बस मोड़ के पास है।",
+      "pt": "Claro, fica logo ali na esquina."
+     }
     },
     {
      "v": "T",
-     "say": "注意！是 the station is，主詞在前面。"
+     "say": "Careful! It's the station is. The subject comes first.",
+     "tr": {
+      "zh": "注意！是 the station is，主詞在前面。",
+      "es": "¡Ojo! Es the station is: primero el sujeto.",
+      "ja": "注意！the station is で、主語が先。",
+      "ko": "주의! the station is, 주어가 먼저예요.",
+      "hi": "ध्यान दें! the station is, कर्ता पहले।",
+      "pt": "Atenção! É the station is: o sujeito vem primeiro."
+     }
     }
    ]
   },
   {
    "type": "grammar",
    "img": "scene-rest",
-   "kicker": "文法 2",
+   "kicker": {
+    "en": "Grammar 2",
+    "zh": "文法 2",
+    "es": "Gramática 2",
+    "ja": "文法 2",
+    "ko": "문법 2",
+    "hi": "व्याकरण 2",
+    "pt": "Gramática 2"
+   },
    "head": "Could you tell me…?",
    "points": [
-    "更客氣的開頭",
-    "Could you tell me what time it opens?"
+    {
+     "en": "a more polite start",
+     "zh": "更客氣的開頭",
+     "es": "un comienzo más educado",
+     "ja": "もっと丁寧な始め方",
+     "ko": "더 정중한 시작",
+     "hi": "और विनम्र शुरुआत",
+     "pt": "um começo mais educado"
+    },
+    {
+     "en": "Could you tell me what time it opens?",
+     "zh": "Could you tell me what time it opens? ＝ 可以告訴我幾點開門嗎？",
+     "es": "Could you tell me what time it opens? = ¿Podría decirme a qué hora abre?",
+     "ja": "Could you tell me what time it opens? ＝ 何時に開くか教えてもらえますか？",
+     "ko": "Could you tell me what time it opens? = 몇 시에 여는지 알려 주실래요?",
+     "hi": "Could you tell me what time it opens? = क्या बता सकते हैं यह कितने बजे खुलता है?",
+     "pt": "Could you tell me what time it opens? = Pode me dizer que horas abre?"
+    }
    ],
    "lines": [
     {
      "v": "T",
-     "say": "第二個，想更客氣，可以說 Could you tell me。"
+     "say": "Second: to be even more polite, say could you tell me.",
+     "tr": {
+      "zh": "第二個：想更客氣，可以說 Could you tell me。",
+      "es": "Segundo: para ser aún más educado, di could you tell me.",
+      "ja": "2つ目：もっと丁寧にするなら Could you tell me。",
+      "ko": "둘째: 더 정중하게 하려면 Could you tell me.",
+      "hi": "दूसरा: और भी विनम्र होने के लिए could you tell me.",
+      "pt": "Segundo: para ser ainda mais educado, diga could you tell me."
+     }
     },
     {
      "v": "A",
      "say": "Could you tell me what time it opens?",
-     "zh": "可以告訴我幾點開門嗎？"
+     "tr": {
+      "zh": "可以告訴我幾點開門嗎？",
+      "es": "¿Podría decirme a qué hora abre?",
+      "ja": "何時に開くか教えてもらえますか？",
+      "ko": "몇 시에 여는지 알려 주실래요?",
+      "hi": "क्या आप बता सकते हैं यह कितने बजे खुलता है?",
+      "pt": "Pode me dizer que horas abre?"
+     }
     },
     {
      "v": "B",
      "say": "It opens at nine.",
-     "zh": "九點開門。"
+     "tr": {
+      "zh": "九點開門。",
+      "es": "Abre a las nueve.",
+      "ja": "9時に開きます。",
+      "ko": "9시에 열어요.",
+      "hi": "यह नौ बजे खुलता है।",
+      "pt": "Abre às nove."
+     }
     },
     {
      "v": "T",
-     "say": "what time it opens，一樣是主詞在前。"
+     "say": "What time it opens. Again, the subject comes first.",
+     "tr": {
+      "zh": "what time it opens，一樣是主詞在前。",
+      "es": "What time it opens: otra vez, primero el sujeto.",
+      "ja": "what time it opens も主語が先。",
+      "ko": "what time it opens도 주어가 먼저예요.",
+      "hi": "What time it opens: फिर से कर्ता पहले।",
+      "pt": "What time it opens: de novo, o sujeito primeiro."
+     }
     }
    ]
   },
   {
    "type": "grammar",
    "img": "scene-win",
-   "kicker": "文法 3",
+   "kicker": {
+    "en": "Grammar 3",
+    "zh": "文法 3",
+    "es": "Gramática 3",
+    "ja": "文法 3",
+    "ko": "문법 3",
+    "hi": "व्याकरण 3",
+    "pt": "Gramática 3"
+   },
    "head": "if / whether",
    "points": [
-    "問「是不是」",
-    "Do you know if it goes to town?"
+    {
+     "en": "ask yes or no",
+     "zh": "問「是不是」",
+     "es": "preguntar sí o no",
+     "ja": "「〜かどうか」を聞く",
+     "ko": "'…인지 아닌지' 묻기",
+     "hi": "हाँ या ना पूछना",
+     "pt": "perguntar sim ou não"
+    },
+    {
+     "en": "Do you know if it goes to town?",
+     "zh": "Do you know if it goes to town? ＝ 你知道它有沒有到市區嗎？",
+     "es": "Do you know if it goes to town? = ¿Sabes si va al centro?",
+     "ja": "Do you know if it goes to town? ＝ 街に行くか知ってる？",
+     "ko": "Do you know if it goes to town? = 시내 가는지 알아요?",
+     "hi": "Do you know if it goes to town? = क्या पता है यह शहर जाती है?",
+     "pt": "Do you know if it goes to town? = Sabe se vai ao centro?"
+    }
    ],
    "lines": [
     {
      "v": "T",
-     "say": "第三個，問是不是，沒有疑問詞，就用 if 或 whether。"
+     "say": "Third: for a yes or no question with no question word, use if or whether.",
+     "tr": {
+      "zh": "第三個：問是不是，沒有疑問詞，就用 if 或 whether。",
+      "es": "Tercero: para preguntas de sí o no, sin palabra interrogativa, usa if o whether.",
+      "ja": "3つ目：疑問詞のない「はい・いいえ」の質問は if か whether。",
+      "ko": "셋째: 의문사 없는 예/아니요 질문은 if나 whether.",
+      "hi": "तीसरा: बिना प्रश्नवाचक शब्द के हाँ-ना सवाल के लिए if या whether.",
+      "pt": "Terceiro: para sim ou não sem palavra interrogativa, use if ou whether."
+     }
     },
     {
      "v": "A",
      "say": "Do you know if this bus goes to town?",
-     "zh": "你知道這班公車有沒有到市區嗎？"
+     "tr": {
+      "zh": "你知道這班公車有沒有到市區嗎？",
+      "es": "¿Sabe si este bus va al centro?",
+      "ja": "このバスが街に行くか知ってますか？",
+      "ko": "이 버스 시내 가는지 아세요?",
+      "hi": "क्या आप जानते हैं यह बस शहर जाती है?",
+      "pt": "Sabe se esse ônibus vai ao centro?"
+     }
     },
     {
      "v": "B",
      "say": "Yeah, it does. Hop on.",
-     "zh": "有喔，上車吧。"
+     "tr": {
+      "zh": "有喔，上車吧。",
+      "es": "Sí, va. Suba.",
+      "ja": "ええ、行きますよ。どうぞ。",
+      "ko": "네, 가요. 타세요.",
+      "hi": "हाँ, जाती है। चढ़ जाइए।",
+      "pt": "Vai, sim. Pode subir."
+     }
     },
     {
      "v": "T",
-     "say": "Does this bus go，變成 if this bus goes。"
+     "say": "Does this bus go becomes if this bus goes.",
+     "tr": {
+      "zh": "Does this bus go，變成 if this bus goes。",
+      "es": "Does this bus go se convierte en if this bus goes.",
+      "ja": "Does this bus go が if this bus goes になる。",
+      "ko": "Does this bus go가 if this bus goes로 바뀌어요.",
+      "hi": "Does this bus go बन जाता है if this bus goes.",
+      "pt": "Does this bus go vira if this bus goes."
+     }
     }
    ]
   },
   {
    "type": "quiz",
    "q": "Do you know where ___?",
-   "ask": "要填什麼？",
+   "ask": {
+    "en": "What goes in the blank?",
+    "zh": "要填什麼？",
+    "es": "¿Qué va en el hueco?",
+    "ja": "空欄に入るのは？",
+    "ko": "빈칸에 뭐가 들어갈까요?",
+    "hi": "खाली जगह में क्या आएगा?",
+    "pt": "O que vai no espaço?"
+   },
    "opts": [
-    "is the toilet",
-    "the toilet is",
-    "does the toilet"
+    {
+     "en": "is the toilet",
+     "zh": "is the toilet",
+     "es": "is the toilet",
+     "ja": "is the toilet",
+     "ko": "is the toilet",
+     "hi": "is the toilet",
+     "pt": "is the toilet"
+    },
+    {
+     "en": "the toilet is",
+     "zh": "the toilet is",
+     "es": "the toilet is",
+     "ja": "the toilet is",
+     "ko": "the toilet is",
+     "hi": "the toilet is",
+     "pt": "the toilet is"
+    },
+    {
+     "en": "does the toilet",
+     "zh": "does the toilet",
+     "es": "does the toilet",
+     "ja": "does the toilet",
+     "ko": "does the toilet",
+     "hi": "does the toilet",
+     "pt": "does the toilet"
+    }
    ],
    "ans": 1,
    "lines": [
     {
      "v": "T",
-     "say": "小測驗！想有禮貌地問：你知道廁所在哪裡嗎？"
+     "say": "Quiz time! You want to ask politely: do you know where the toilet is?",
+     "tr": {
+      "zh": "小測驗！想有禮貌地問：你知道廁所在哪裡嗎？",
+      "es": "¡Hora del quiz! Quieres preguntar con educación dónde está el baño.",
+      "ja": "クイズ！丁寧に「トイレがどこか知ってる？」と聞きたい。",
+      "ko": "퀴즈! 정중하게 화장실이 어딘지 묻고 싶어요.",
+      "hi": "क्विज़! आप विनम्रता से पूछना चाहते हैं: टॉयलेट कहाँ है?",
+      "pt": "Hora do quiz! Você quer perguntar com educação onde fica o banheiro."
+     }
     },
     {
      "v": "A",
      "say": "Do you know where blank?",
-     "zh": "？？？"
+     "tr": {
+      "zh": "？？？",
+      "es": "???",
+      "ja": "???",
+      "ko": "???",
+      "hi": "???",
+      "pt": "???"
+     }
     },
     {
      "v": "T",
-     "say": "空格要填什麼？A、B、還是 C？"
+     "say": "What goes in the blank? A, B, or C?",
+     "tr": {
+      "zh": "空格要填什麼？A、B 還是 C？",
+      "es": "¿Qué va en el hueco? ¿A, B o C?",
+      "ja": "空欄に入るのは？A、B、それとも C？",
+      "ko": "빈칸에 뭐가 들어갈까요? A, B, C?",
+      "hi": "खाली जगह में क्या आएगा? A, B या C?",
+      "pt": "O que vai no espaço? A, B ou C?"
+     }
     },
     {
      "v": "T",
      "say": "",
-     "cap": "倒數⋯⋯",
+     "cap": {
+      "en": "Counting down…",
+      "zh": "倒數⋯⋯",
+      "es": "Cuenta atrás…",
+      "ja": "カウントダウン…",
+      "ko": "카운트다운…",
+      "hi": "उलटी गिनती…",
+      "pt": "Contagem regressiva…"
+     },
      "pause": 3,
      "countdown": true
     },
     {
      "v": "T",
-     "say": "答案是 B！間接問句，主詞放在動詞前面。",
+     "say": "It's B! In an indirect question, the subject comes before the verb.",
+     "tr": {
+      "zh": "答案是 B！間接問句，主詞放在動詞前面。",
+      "es": "¡Es la B! En la pregunta indirecta, el sujeto va antes del verbo.",
+      "ja": "答えは B！間接疑問文では主語が動詞の前。",
+      "ko": "정답은 B! 간접 의문문은 주어가 동사 앞.",
+      "hi": "जवाब है B! indirect question में कर्ता क्रिया से पहले।",
+      "pt": "É a B! Na pergunta indireta, o sujeito vem antes do verbo."
+     },
      "reveal": true
     }
    ]
@@ -176,25 +458,65 @@
    "items": [
     [
      "Do you know where…",
-     "你知道…在哪"
+     {
+      "en": "do you know where… is",
+      "zh": "你知道…在哪",
+      "es": "¿sabes dónde está…?",
+      "ja": "…どこか知ってる？",
+      "ko": "…어디 있는지 알아요?",
+      "hi": "पता है … कहाँ है?",
+      "pt": "sabe onde fica…?"
+     }
     ],
     [
      "Could you tell me…",
-     "可以告訴我…"
+     {
+      "en": "please tell me…",
+      "zh": "可以告訴我…",
+      "es": "¿podría decirme…?",
+      "ja": "教えてもらえますか…",
+      "ko": "알려 주실래요…",
+      "hi": "क्या बता सकते हैं…",
+      "pt": "pode me dizer…?"
+     }
     ],
     [
      "if / whether",
-     "是不是"
+     {
+      "en": "yes or no",
+      "zh": "是不是",
+      "es": "sí o no",
+      "ja": "〜かどうか",
+      "ko": "…인지 아닌지",
+      "hi": "हाँ या ना",
+      "pt": "sim ou não"
+     }
     ]
    ],
    "lines": [
     {
      "v": "T",
-     "say": "今天學會了間接問句！"
+     "say": "Today we learned indirect questions!",
+     "tr": {
+      "zh": "今天學會了間接問句！",
+      "es": "¡Hoy aprendimos las preguntas indirectas!",
+      "ja": "今日は間接疑問文を覚えたね！",
+      "ko": "오늘은 간접 의문문을 배웠어요!",
+      "hi": "आज हमने indirect questions सीखे!",
+      "pt": "Hoje aprendemos perguntas indiretas!"
+     }
     },
     {
      "v": "T",
-     "say": "打開 BinBin，每天用一則新聞練英文。我們下次見！",
+     "say": "Practise with one news story a day in BinBin. See you next time!",
+     "tr": {
+      "zh": "打開 BinBin，每天用一則新聞練英文。下次見！",
+      "es": "Practica con una noticia al día en BinBin. ¡Hasta la próxima!",
+      "ja": "BinBin で毎日ニュース1本で練習しよう。またね！",
+      "ko": "BinBin에서 매일 뉴스 한 편으로 연습해요. 다음에 또 만나요!",
+      "hi": "BinBin में रोज़ एक खबर से अभ्यास करें। फिर मिलेंगे!",
+      "pt": "Pratique com uma notícia por dia no BinBin. Até a próxima!"
+     },
      "end": true
     }
    ]

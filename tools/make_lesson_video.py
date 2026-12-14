@@ -44,10 +44,21 @@ def segments(say):
     return [(k if re.search(r"[\w\u4e00-\u9fff]", t) else "P", t) for k, t in out if t.strip()]
 
 
-async def voice_line(ln, voices, base, prosody=None):
+def respell(text, speak):
+    """Swap words the TTS voice mispronounces for a spelling it says right (lesson "speak": {"craic": "crack"})."""
+    for word, sound in (speak or {}).items():
+        text = re.sub(r"\b" + re.escape(word) + r"\b", sound, text, flags=re.I)
+    return text
+
+
+async def voice_line(ln, voices, base, prosody=None, english=False, speak=None):
     """Voice one line; teacher lines switch to a native English voice for English words.
+    english=True (lesson taught in English, "lang": "en"): the whole teacher line is one English clip in voice T.
+    speak: {word: sound-alike spelling} only changes what the voice reads; captions keep the real word
+    (karaoke tokens are mapped back to the real word).
     Returns (float32 clip, word boundaries [offset, dur, text])."""
-    segs = segments(ln["say"]) if ln["v"] == "T" else [(ln["v"], ln["say"])]
+    back = {v.lower(): k for k, v in (speak or {}).items()}
+    segs = segments(ln["say"]) if ln["v"] == "T" and not english else [(ln["v"], ln["say"])]
     pro = dict(PROSODY, **{k: tuple(v) for k, v in (prosody or {}).items()})   # a teacher can tune rate / pitch per lesson
     clip, bounds, gap = [], [], np.zeros(int(SEG_GAP * SR), np.float32)
     t = 0.0
@@ -59,12 +70,12 @@ async def voice_line(ln, voices, base, prosody=None):
         tag = hashlib.sha1(f"{voices[k]}|{pro[k]}|{text}".encode()).hexdigest()[:8]
         mp3 = f"{base}-{j}-{tag}.mp3"
         if not os.path.exists(mp3 + ".json"):
-            await tts(text, voices[k], *pro[k], mp3)
+            await tts(respell(text, speak), voices[k], *pro[k], mp3)
         c, cut = trim(decode(mp3))
         if j and segs[j - 1][0] not in (k, "P"):
             clip.append(gap); t += SEG_GAP
         for off, d, tok in json.load(open(mp3 + ".json", encoding="utf-8")):
-            bounds.append([t + off - cut, d, tok])
+            bounds.append([t + off - cut, d, back.get(tok.lower(), tok)])
         clip.append(c); t += len(c) / SR
     return (np.concatenate(clip) if clip else np.zeros(0, np.float32)), bounds
 
@@ -180,9 +191,9 @@ async def main():
         bounds, clip = [], np.zeros(0, np.float32)
         if ln["say"] and not ln.get("pause"):
             if fake:
-                clip = np.zeros(int(len(ln["say"]) * (0.065 if ln["v"] != "T" else 0.18) * SR), np.float32)
+                clip = np.zeros(int(len(ln["say"]) * (0.065 if ln["v"] != "T" or lesson.get("lang") == "en" else 0.18) * SR), np.float32)
             else:
-                clip, bounds = await voice_line(ln, lesson["voices"], os.path.join(work, f"a{i:03d}"), lesson.get("prosody"))
+                clip, bounds = await voice_line(ln, lesson["voices"], os.path.join(work, f"a{i:03d}"), lesson.get("prosody"), lesson.get("lang") == "en", lesson.get("speak"))
         speech = len(clip) / SR
         lead = LEAD if first and i > 0 else 0.15
         dur = lead + (speech + GAP if speech else float(ln.get("pause", 1)))

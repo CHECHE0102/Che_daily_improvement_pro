@@ -1,171 +1,453 @@
 {
  "id": "L025",
- "title": "Never have I… 倒裝句",
+ "lang": "en",
+ "title": {
+  "en": "Never have I… (inversion)",
+  "zh": "Never have I… 倒裝句",
+  "es": "Never have I… (inversión)",
+  "ja": "Never have I…（倒置）",
+  "ko": "Never have I… (도치)",
+  "hi": "Never have I… (inversion)",
+  "pt": "Never have I… (inversão)"
+ },
  "subtitle": "Not only・Never have I・Hardly had",
  "level": "C1",
  "kind": "grammar",
  "date": "2026-11-03",
  "teacher": "declan",
  "voices": {
-  "T": "zh-TW-YunJheNeural",
-  "TE": "en-GB-RyanNeural",
+  "T": "en-US-BrianMultilingualNeural",
+  "TE": "en-US-BrianMultilingualNeural",
   "A": "en-IE-EmilyNeural",
   "B": "en-IE-ConnorNeural"
  },
  "prosody": {
   "T": [
-   "-4%",
-   "-14Hz"
+   "+0%",
+   "+0Hz"
   ],
   "TE": [
-   "-8%",
-   "-4Hz"
+   "+0%",
+   "+0Hz"
+  ],
+  "A": [
+   "-4%",
+   "+2Hz"
+  ],
+  "B": [
+   "-4%",
+   "+4Hz"
   ]
  },
  "slides": [
   {
    "type": "hook",
    "big": [
-    "Never have I",
+    {
+     "en": "Never have I",
+     "zh": "Never have I",
+     "es": "Never have I",
+     "ja": "Never have I",
+     "ko": "Never have I",
+     "hi": "Never have I",
+     "pt": "Never have I"
+    },
     "seen",
-    "so much rain!"
+    {
+     "en": "so much rain!",
+     "zh": "so much rain!（這麼多雨！）",
+     "es": "so much rain! (¡tanta lluvia!)",
+     "ja": "so much rain!（こんなに雨！）",
+     "ko": "so much rain! (이렇게 많은 비!)",
+     "hi": "so much rain! (इतनी बारिश!)",
+     "pt": "so much rain! (tanta chuva!)"
+    }
    ],
    "emoji": "🌀",
    "lines": [
     {
      "v": "T",
-     "say": "Never have I seen 這種句子，為什麼主詞跑到後面？"
+     "say": "Never have I seen. Why does the subject come after the verb here?",
+     "tr": {
+      "zh": "Never have I seen 這種句子，為什麼主詞跑到後面？",
+      "es": "Never have I seen. ¿Por qué el sujeto va detrás aquí?",
+      "ja": "Never have I seen。なぜ主語が後ろに来るの？",
+      "ko": "Never have I seen. 왜 주어가 뒤로 갔을까요?",
+      "hi": "Never have I seen. यहाँ कर्ता बाद में क्यों है?",
+      "pt": "Never have I seen. Por que o sujeito vem depois?"
+     }
     },
     {
      "v": "T",
-     "say": "今天學倒裝句，讓英文聽起來更有力。"
+     "say": "Today, inversion. It makes your English sound stronger.",
+     "tr": {
+      "zh": "今天學倒裝句，讓英文聽起來更有力。",
+      "es": "Hoy, la inversión. Hace que tu inglés suene con más fuerza.",
+      "ja": "今日は倒置。英語に迫力が出る。",
+      "ko": "오늘은 도치. 영어가 더 힘 있게 들려요.",
+      "hi": "आज inversion. इससे अंग्रेज़ी ज़्यादा असरदार लगती है।",
+      "pt": "Hoje, inversão. Deixa seu inglês mais forte."
+     }
     }
    ]
   },
   {
    "type": "grammar",
    "img": "scene-study",
-   "kicker": "文法 1",
+   "kicker": {
+    "en": "Grammar 1",
+    "zh": "文法 1",
+    "es": "Gramática 1",
+    "ja": "文法 1",
+    "ko": "문법 1",
+    "hi": "व्याकरण 1",
+    "pt": "Gramática 1"
+   },
    "head": "Never have I + p.p.",
    "points": [
-    "強調「從來沒有」",
-    "Never have I seen so much rain."
+    {
+     "en": "a strong way to say never",
+     "zh": "強調「從來沒有」",
+     "es": "resalta el «nunca»",
+     "ja": "「一度もない」を強調",
+     "ko": "'한 번도 없다'를 강조",
+     "hi": "\"कभी नहीं\" पर ज़ोर",
+     "pt": "destaca o «nunca»"
+    },
+    {
+     "en": "Never have I seen so much rain.",
+     "zh": "Never have I seen so much rain. ＝ 我從沒看過這麼多雨。",
+     "es": "Never have I seen so much rain. = Nunca he visto tanta lluvia.",
+     "ja": "Never have I seen so much rain. ＝ こんな大雨は見たことがない。",
+     "ko": "Never have I seen so much rain. = 이렇게 많은 비는 처음 봐.",
+     "hi": "Never have I seen so much rain. = इतनी बारिश कभी नहीं देखी।",
+     "pt": "Never have I seen so much rain. = Nunca vi tanta chuva."
+    }
    ],
    "lines": [
     {
      "v": "T",
-     "say": "第一個，否定詞放句首，助動詞就要跑到主詞前面。"
+     "say": "First: when a negative word comes first, the helping verb moves before the subject.",
+     "tr": {
+      "zh": "第一個：否定詞放句首，助動詞就要跑到主詞前面。",
+      "es": "Primero: si una palabra negativa va al principio, el auxiliar pasa delante del sujeto.",
+      "ja": "1つ目：否定語が文頭に来ると、助動詞が主語の前に出る。",
+      "ko": "첫째: 부정어가 문장 맨 앞에 오면 조동사가 주어 앞으로 가요.",
+      "hi": "पहला: नकारात्मक शब्द शुरू में हो, तो सहायक क्रिया कर्ता से पहले आती है।",
+      "pt": "Primeiro: quando uma palavra negativa vem primeiro, o auxiliar vai antes do sujeito."
+     }
     },
     {
      "v": "A",
      "say": "Never have I seen so much rain!",
-     "zh": "我從來沒看過這麼多雨！"
+     "tr": {
+      "zh": "我從來沒看過這麼多雨！",
+      "es": "¡Nunca he visto tanta lluvia!",
+      "ja": "こんな大雨、見たことない！",
+      "ko": "이렇게 많은 비는 처음 봐!",
+      "hi": "मैंने इतनी बारिश कभी नहीं देखी!",
+      "pt": "Nunca vi tanta chuva!"
+     }
     },
     {
      "v": "B",
      "say": "Welcome to Ireland!",
-     "zh": "歡迎來到愛爾蘭！"
+     "tr": {
+      "zh": "歡迎來到愛爾蘭！",
+      "es": "¡Bienvenida a Irlanda!",
+      "ja": "アイルランドへようこそ！",
+      "ko": "아일랜드에 온 걸 환영해!",
+      "hi": "आयरलैंड में स्वागत है!",
+      "pt": "Bem-vinda à Irlanda!"
+     }
     },
     {
      "v": "T",
-     "say": "比 I have never seen 更有戲劇效果。"
+     "say": "It's more dramatic than I have never seen.",
+     "tr": {
+      "zh": "比 I have never seen 更有戲劇效果。",
+      "es": "Es más dramático que I have never seen.",
+      "ja": "I have never seen より劇的。",
+      "ko": "I have never seen보다 더 극적이에요.",
+      "hi": "यह I have never seen से ज़्यादा नाटकीय है।",
+      "pt": "É mais dramático que I have never seen."
+     }
     }
    ]
   },
   {
    "type": "grammar",
    "img": "scene-rest",
-   "kicker": "文法 2",
+   "kicker": {
+    "en": "Grammar 2",
+    "zh": "文法 2",
+    "es": "Gramática 2",
+    "ja": "文法 2",
+    "ko": "문법 2",
+    "hi": "व्याकरण 2",
+    "pt": "Gramática 2"
+   },
    "head": "Not only… but also",
    "points": [
-    "Not only is it cheap, but it's also close.",
-    "not only 放句首要倒裝"
+    {
+     "en": "Not only is it cheap, but it's also close.",
+     "zh": "Not only is it cheap, but it's also close. ＝ 不但便宜，而且很近。",
+     "es": "Not only is it cheap, but it's also close. = No solo es barato, sino que está cerca.",
+     "ja": "Not only is it cheap, but it's also close. ＝ 安いだけでなく近い。",
+     "ko": "Not only is it cheap, but it's also close. = 싸기도 하고 가깝기도 해.",
+     "hi": "Not only is it cheap, but it's also close. = न सिर्फ़ सस्ता है, बल्कि पास भी है।",
+     "pt": "Not only is it cheap, but it's also close. = Não só é barato, como é perto."
+    },
+    {
+     "en": "not only at the start → invert",
+     "zh": "not only 放句首要倒裝",
+     "es": "not only al principio → inversión",
+     "ja": "not only が文頭 → 倒置",
+     "ko": "not only이 맨 앞 → 도치",
+     "hi": "not only शुरू में → inversion",
+     "pt": "not only no início → inversão"
+    }
    ],
    "lines": [
     {
      "v": "T",
-     "say": "第二個，Not only 放句首，後面也要倒裝。"
+     "say": "Second: when not only comes first, you also invert.",
+     "tr": {
+      "zh": "第二個：Not only 放句首，後面也要倒裝。",
+      "es": "Segundo: si not only va al principio, también hay inversión.",
+      "ja": "2つ目：Not only が文頭でも倒置する。",
+      "ko": "둘째: Not only가 맨 앞에 와도 도치해요.",
+      "hi": "दूसरा: not only शुरू में हो, तब भी inversion.",
+      "pt": "Segundo: quando not only vem primeiro, também inverte."
+     }
     },
     {
      "v": "A",
      "say": "Not only is the flat cheap, but it's also close to work.",
-     "zh": "這間公寓不但便宜，離公司也很近。"
+     "tr": {
+      "zh": "這間公寓不但便宜，離公司也很近。",
+      "es": "No solo el piso es barato, sino que está cerca del trabajo.",
+      "ja": "このアパート、安いだけじゃなく職場にも近いの。",
+      "ko": "이 집은 싸기도 하고 회사에서도 가까워.",
+      "hi": "यह फ़्लैट न सिर्फ़ सस्ता है, बल्कि ऑफ़िस के पास भी है।",
+      "pt": "O apartamento não só é barato, como é perto do trabalho."
+     }
     },
     {
      "v": "B",
      "say": "Take it before someone else does!",
-     "zh": "趁別人還沒搶走，快租下來！"
+     "tr": {
+      "zh": "趁別人還沒搶走，快租下來！",
+      "es": "¡Cógelo antes de que se lo quede otro!",
+      "ja": "誰かに取られる前に決めちゃいなよ！",
+      "ko": "다른 사람이 채 가기 전에 잡아!",
+      "hi": "कोई और ले ले, उससे पहले ले लो!",
+      "pt": "Pega antes que outra pessoa pegue!"
+     }
     },
     {
      "v": "T",
-     "say": "is the flat，be 動詞跑到主詞前面了。"
+     "say": "Is the flat. The verb be moves before the subject.",
+     "tr": {
+      "zh": "is the flat，be 動詞跑到主詞前面了。",
+      "es": "Is the flat: el verbo be va delante del sujeto.",
+      "ja": "is the flat、be 動詞が主語の前に。",
+      "ko": "is the flat, be동사가 주어 앞으로 갔어요.",
+      "hi": "Is the flat: be क्रिया कर्ता से पहले आ गई।",
+      "pt": "Is the flat: o verbo be vem antes do sujeito."
+     }
     }
    ]
   },
   {
    "type": "grammar",
    "img": "scene-win",
-   "kicker": "文法 3",
+   "kicker": {
+    "en": "Grammar 3",
+    "zh": "文法 3",
+    "es": "Gramática 3",
+    "ja": "文法 3",
+    "ko": "문법 3",
+    "hi": "व्याकरण 3",
+    "pt": "Gramática 3"
+   },
    "head": "Hardly had… when",
    "points": [
-    "一…就…",
-    "Hardly had I arrived when it rained."
+    {
+     "en": "as soon as… then…",
+     "zh": "一…就…",
+     "es": "apenas… cuando…",
+     "ja": "…するやいなや",
+     "ko": "…하자마자",
+     "hi": "जैसे ही… तभी…",
+     "pt": "mal… e já…"
+    },
+    {
+     "en": "Hardly had I arrived when it rained.",
+     "zh": "Hardly had I arrived when it rained. ＝ 我一到就下雨了。",
+     "es": "Hardly had I arrived when it rained. = Apenas llegué, se puso a llover.",
+     "ja": "Hardly had I arrived when it rained. ＝ 着いたとたん雨が降った。",
+     "ko": "Hardly had I arrived when it rained. = 도착하자마자 비가 왔어.",
+     "hi": "Hardly had I arrived when it rained. = मैं पहुँचा ही था कि बारिश हो गई।",
+     "pt": "Hardly had I arrived when it rained. = Mal cheguei e começou a chover."
+    }
    ],
    "lines": [
     {
      "v": "T",
-     "say": "第三個，Hardly had 加 when，表示才剛…就…。"
+     "say": "Third: hardly had plus when means just after one thing, another happened.",
+     "tr": {
+      "zh": "第三個：Hardly had 加 when，表示才剛…就…。",
+      "es": "Tercero: hardly had más when: justo después de algo, pasó otra cosa.",
+      "ja": "3つ目：Hardly had ＋ when で「…したとたん」。",
+      "ko": "셋째: Hardly had + when은 '…하자마자'.",
+      "hi": "तीसरा: hardly had + when मतलब एक काम होते ही दूसरा हो गया।",
+      "pt": "Terceiro: hardly had + when: logo depois de algo, outra coisa aconteceu."
+     }
     },
     {
      "v": "A",
      "say": "Hardly had I sat down when my phone rang.",
-     "zh": "我才剛坐下，手機就響了。"
+     "tr": {
+      "zh": "我才剛坐下，手機就響了。",
+      "es": "Apenas me senté, me sonó el móvil.",
+      "ja": "座ったとたん、スマホが鳴った。",
+      "ko": "앉자마자 전화가 울렸어.",
+      "hi": "मैं बैठा ही था कि फ़ोन बज गया।",
+      "pt": "Mal sentei e o celular tocou."
+     }
     },
     {
      "v": "B",
      "say": "Typical!",
-     "zh": "總是這樣！"
+     "tr": {
+      "zh": "總是這樣！",
+      "es": "¡Típico!",
+      "ja": "よくあるよね！",
+      "ko": "꼭 그렇더라!",
+      "hi": "हमेशा यही होता है!",
+      "pt": "Típico!"
+     }
     },
     {
      "v": "T",
-     "say": "寫作或演講時用，會讓你的英文更高級。"
+     "say": "Use it in writing or speeches. Your English will sound more advanced.",
+     "tr": {
+      "zh": "寫作或演講時用，會讓你的英文更高級。",
+      "es": "Úsalo al escribir o en discursos. Tu inglés sonará más avanzado.",
+      "ja": "作文やスピーチで使うと、英語がワンランク上に。",
+      "ko": "글쓰기나 연설에서 쓰면 영어가 더 고급스러워져요.",
+      "hi": "लेखन या भाषण में इस्तेमाल करें। अंग्रेज़ी ज़्यादा उन्नत लगेगी।",
+      "pt": "Use na escrita ou em discursos. Seu inglês vai soar mais avançado."
+     }
     }
    ]
   },
   {
    "type": "quiz",
    "q": "Never ___ such a long queue.",
-   "ask": "要填什麼？",
+   "ask": {
+    "en": "What goes in the blank?",
+    "zh": "要填什麼？",
+    "es": "¿Qué va en el hueco?",
+    "ja": "空欄に入るのは？",
+    "ko": "빈칸에 뭐가 들어갈까요?",
+    "hi": "खाली जगह में क्या आएगा?",
+    "pt": "O que vai no espaço?"
+   },
    "opts": [
-    "I have seen",
-    "have I seen",
-    "I seen"
+    {
+     "en": "I have seen",
+     "zh": "I have seen",
+     "es": "I have seen",
+     "ja": "I have seen",
+     "ko": "I have seen",
+     "hi": "I have seen",
+     "pt": "I have seen"
+    },
+    {
+     "en": "have I seen",
+     "zh": "have I seen",
+     "es": "have I seen",
+     "ja": "have I seen",
+     "ko": "have I seen",
+     "hi": "have I seen",
+     "pt": "have I seen"
+    },
+    {
+     "en": "I seen",
+     "zh": "I seen",
+     "es": "I seen",
+     "ja": "I seen",
+     "ko": "I seen",
+     "hi": "I seen",
+     "pt": "I seen"
+    }
    ],
    "ans": 1,
    "lines": [
     {
      "v": "T",
-     "say": "小測驗！想說：我從沒看過這麼長的隊伍。"
+     "say": "Quiz time! You want to say: I've never seen such a long queue.",
+     "tr": {
+      "zh": "小測驗！想說：我從沒看過這麼長的隊伍。",
+      "es": "¡Hora del quiz! Quieres decir: nunca he visto una cola tan larga.",
+      "ja": "クイズ！「こんな長い行列は見たことがない」と言いたい。",
+      "ko": "퀴즈! '이렇게 긴 줄은 처음 봐'라고 하고 싶어요.",
+      "hi": "क्विज़! आप कहना चाहते हैं: इतनी लंबी लाइन कभी नहीं देखी।",
+      "pt": "Hora do quiz! Você quer dizer: nunca vi uma fila tão longa."
+     }
     },
     {
      "v": "A",
      "say": "Never blank such a long queue.",
-     "zh": "？？？"
+     "tr": {
+      "zh": "？？？",
+      "es": "???",
+      "ja": "???",
+      "ko": "???",
+      "hi": "???",
+      "pt": "???"
+     }
     },
     {
      "v": "T",
-     "say": "空格要填什麼？A、B、還是 C？"
+     "say": "What goes in the blank? A, B, or C?",
+     "tr": {
+      "zh": "空格要填什麼？A、B 還是 C？",
+      "es": "¿Qué va en el hueco? ¿A, B o C?",
+      "ja": "空欄に入るのは？A、B、それとも C？",
+      "ko": "빈칸에 뭐가 들어갈까요? A, B, C?",
+      "hi": "खाली जगह में क्या आएगा? A, B या C?",
+      "pt": "O que vai no espaço? A, B ou C?"
+     }
     },
     {
      "v": "T",
      "say": "",
-     "cap": "倒數⋯⋯",
+     "cap": {
+      "en": "Counting down…",
+      "zh": "倒數⋯⋯",
+      "es": "Cuenta atrás…",
+      "ja": "カウントダウン…",
+      "ko": "카운트다운…",
+      "hi": "उलटी गिनती…",
+      "pt": "Contagem regressiva…"
+     },
      "pause": 3,
      "countdown": true
     },
     {
      "v": "T",
-     "say": "答案是 B！Never 放句首要倒裝：have I seen。",
+     "say": "It's B! With never first, we invert: have I seen.",
+     "tr": {
+      "zh": "答案是 B！Never 放句首要倒裝：have I seen。",
+      "es": "¡Es la B! Never al principio: inversión, have I seen.",
+      "ja": "答えは B！Never が文頭なので倒置：have I seen。",
+      "ko": "정답은 B! Never가 앞이니 도치: have I seen.",
+      "hi": "जवाब है B! never शुरू में, तो inversion: have I seen.",
+      "pt": "É a B! Never no início: inversão, have I seen."
+     },
      "reveal": true
     }
    ]
@@ -176,25 +458,65 @@
    "items": [
     [
      "Never have I…",
-     "從來沒有"
+     {
+      "en": "never, said strongly",
+      "zh": "從來沒有",
+      "es": "nunca, con fuerza",
+      "ja": "一度もない",
+      "ko": "한 번도 없음",
+      "hi": "कभी नहीं",
+      "pt": "nunca, com ênfase"
+     }
     ],
     [
      "Not only… but also",
-     "不但…而且"
+     {
+      "en": "not just… but also",
+      "zh": "不但…而且",
+      "es": "no solo… sino también",
+      "ja": "…だけでなく",
+      "ko": "…뿐만 아니라",
+      "hi": "न सिर्फ़… बल्कि",
+      "pt": "não só… mas também"
+     }
     ],
     [
      "Hardly had… when",
-     "一…就…"
+     {
+      "en": "as soon as… then",
+      "zh": "一…就…",
+      "es": "apenas… cuando",
+      "ja": "…するやいなや",
+      "ko": "…하자마자",
+      "hi": "जैसे ही…",
+      "pt": "mal… e"
+     }
     ]
    ],
    "lines": [
     {
      "v": "T",
-     "say": "今天學會了三種倒裝句！"
+     "say": "Today we learned three kinds of inversion!",
+     "tr": {
+      "zh": "今天學會了三種倒裝句！",
+      "es": "¡Hoy aprendimos tres tipos de inversión!",
+      "ja": "今日は3種類の倒置を覚えたね！",
+      "ko": "오늘은 세 가지 도치를 배웠어요!",
+      "hi": "आज हमने तीन तरह के inversion सीखे!",
+      "pt": "Hoje aprendemos três tipos de inversão!"
+     }
     },
     {
      "v": "T",
-     "say": "打開 BinBin，每天用一則新聞練英文。我們下次見！",
+     "say": "Practise with one news story a day in BinBin. See you next time!",
+     "tr": {
+      "zh": "打開 BinBin，每天用一則新聞練英文。下次見！",
+      "es": "Practica con una noticia al día en BinBin. ¡Hasta la próxima!",
+      "ja": "BinBin で毎日ニュース1本で練習しよう。またね！",
+      "ko": "BinBin에서 매일 뉴스 한 편으로 연습해요. 다음에 또 만나요!",
+      "hi": "BinBin में रोज़ एक खबर से अभ्यास करें। फिर मिलेंगे!",
+      "pt": "Pratique com uma notícia por dia no BinBin. Até a próxima!"
+     },
      "end": true
     }
    ]

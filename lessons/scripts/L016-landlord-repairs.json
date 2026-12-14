@@ -1,44 +1,93 @@
 {
  "id": "L016",
- "title": "跟房東報修",
+ "lang": "en",
+ "title": {
+  "en": "Asking the landlord for repairs",
+  "zh": "跟房東報修",
+  "es": "Pedir reparaciones al casero",
+  "ja": "大家さんに修理を頼む",
+  "ko": "집주인에게 수리 요청하기",
+  "hi": "मकान मालिक से मरम्मत करवाना",
+  "pt": "Pedindo reparos ao proprietário"
+ },
  "subtitle": "is playing up・get someone out・keep me posted",
  "level": "B1–B2",
  "kind": "phrase",
  "date": "2026-11-14",
  "teacher": "aoife",
  "voices": {
-  "T": "zh-TW-HsiaoChenNeural",
-  "TE": "en-IE-EmilyNeural",
+  "T": "en-US-AvaMultilingualNeural",
+  "TE": "en-US-AvaMultilingualNeural",
   "A": "en-IE-EmilyNeural",
   "B": "en-IE-ConnorNeural"
  },
  "prosody": {
   "T": [
-   "+4%",
+   "+0%",
    "+0Hz"
   ],
   "TE": [
-   "-6%",
+   "+0%",
+   "+0Hz"
+  ],
+  "A": [
+   "-4%",
    "+2Hz"
+  ],
+  "B": [
+   "-4%",
+   "+4Hz"
   ]
  },
  "slides": [
   {
    "type": "hook",
    "big": [
-    "熱水器壞了",
+    {
+     "en": "The water heater broke",
+     "zh": "熱水器壞了",
+     "es": "Se rompió el calentador",
+     "ja": "給湯器が壊れた",
+     "ko": "온수기가 고장 났어요",
+     "hi": "गीज़र खराब हो गया",
+     "pt": "O aquecedor quebrou"
+    },
     "playing up",
-    "怎麼跟房東說？"
+    {
+     "en": "What do you tell the landlord?",
+     "zh": "怎麼跟房東說？",
+     "es": "¿Qué le dices al casero?",
+     "ja": "大家さんに何て言う？",
+     "ko": "집주인에게 뭐라고 할까요?",
+     "hi": "मकान मालिक से क्या कहें?",
+     "pt": "O que dizer ao proprietário?"
+    }
    ],
    "emoji": "🔧",
    "lines": [
     {
      "v": "T",
-     "say": "家裡熱水器壞了，要怎麼跟房東說？"
+     "say": "The hot water isn't working. What do you tell your landlord?",
+     "tr": {
+      "zh": "家裡熱水器壞了，要怎麼跟房東說？",
+      "es": "No hay agua caliente. ¿Qué le dices al casero?",
+      "ja": "お湯が出ない。大家さんに何て言う？",
+      "ko": "온수가 안 나와요. 집주인에게 뭐라고 할까요?",
+      "hi": "गर्म पानी नहीं आ रहा। मकान मालिक से क्या कहें?",
+      "pt": "Não tem água quente. O que dizer ao proprietário?"
+     }
     },
     {
      "v": "T",
-     "say": "今天學三句報修必學英文！"
+     "say": "Let's learn three phrases for asking for repairs!",
+     "tr": {
+      "zh": "今天學三句報修必學英文！",
+      "es": "¡Tres frases para pedir reparaciones!",
+      "ja": "修理を頼む英語を3つ学ぼう！",
+      "ko": "수리 요청할 때 쓰는 표현 세 가지!",
+      "hi": "मरम्मत के लिए तीन ज़रूरी वाक्य!",
+      "pt": "Três frases para pedir reparos!"
+     }
     }
    ]
   },
@@ -46,27 +95,65 @@
    "type": "phrase",
    "num": "1",
    "phrase": "is playing up",
-   "meaning": "怪怪的・不太正常",
+   "meaning": {
+    "en": "not working properly",
+    "zh": "怪怪的・不太正常",
+    "es": "no funciona bien",
+    "ja": "調子が悪い",
+    "ko": "말썽이에요",
+    "hi": "ठीक से काम नहीं कर रहा",
+    "pt": "não está funcionando direito"
+   },
    "img": "scene-bell",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第一個，is playing up，東西怪怪的、不太正常。"
+     "say": "Number one: is playing up. It means it's not working properly.",
+     "tr": {
+      "zh": "第一個：is playing up，東西怪怪的、不太正常。",
+      "es": "Número uno: is playing up. Significa que no funciona bien.",
+      "ja": "1つ目は is playing up。調子が悪いという意味。",
+      "ko": "첫 번째는 is playing up. 제대로 작동하지 않는다는 뜻이에요.",
+      "hi": "पहला: is playing up. मतलब ठीक से काम नहीं कर रहा।",
+      "pt": "Número um: is playing up. Quer dizer que não está funcionando direito."
+     }
     },
     {
      "v": "A",
      "say": "Hi, the shower is playing up again.",
-     "zh": "嗨，淋浴又怪怪的了。"
+     "tr": {
+      "zh": "嗨，淋浴又怪怪的了。",
+      "es": "Hola, la ducha vuelve a fallar.",
+      "ja": "もしもし、シャワーの調子がまた悪いんです。",
+      "ko": "안녕하세요, 샤워기가 또 말썽이에요.",
+      "hi": "नमस्ते, शॉवर फिर से ठीक से काम नहीं कर रहा।",
+      "pt": "Oi, o chuveiro está com problema de novo."
+     }
     },
     {
      "v": "B",
      "say": "Oh no, is there no hot water?",
-     "zh": "糟糕，沒有熱水嗎？"
+     "tr": {
+      "zh": "糟糕，沒有熱水嗎？",
+      "es": "Vaya, ¿no hay agua caliente?",
+      "ja": "あら、お湯が出ないの？",
+      "ko": "이런, 온수가 안 나와요?",
+      "hi": "अरे, गर्म पानी नहीं है?",
+      "pt": "Ah, não, não tem água quente?"
+     }
     },
     {
      "v": "T",
-     "say": "電腦、手機、熱水器怪怪的，都能說 playing up。"
+     "say": "A laptop, a phone, a heater. They can all be playing up.",
+     "tr": {
+      "zh": "電腦、手機、熱水器怪怪的，都能說 playing up。",
+      "es": "Un portátil, un móvil, un calentador: todo puede estar playing up.",
+      "ja": "パソコンもスマホも給湯器も、調子が悪ければ playing up。",
+      "ko": "노트북, 휴대폰, 온수기 모두 playing up 할 수 있어요.",
+      "hi": "लैपटॉप, फ़ोन, हीटर, सब playing up कर सकते हैं।",
+      "pt": "Notebook, celular, aquecedor: tudo pode estar playing up."
+     }
     }
    ]
   },
@@ -74,27 +161,65 @@
    "type": "phrase",
    "num": "2",
    "phrase": "get someone out",
-   "meaning": "請人來看・派人來修",
+   "meaning": {
+    "en": "send someone to fix it",
+    "zh": "請人來看・派人來修",
+    "es": "mandar a alguien a arreglarlo",
+    "ja": "修理の人を呼ぶ",
+    "ko": "수리 기사를 부르다",
+    "hi": "किसी को ठीक करने भेजना",
+    "pt": "mandar alguém consertar"
+   },
    "img": "scene-read",
    "scene": "scene-rest",
    "lines": [
     {
      "v": "T",
-     "say": "第二個，get someone out，請人到家裡來修。"
+     "say": "Number two: get someone out. It means ask someone to come and fix it.",
+     "tr": {
+      "zh": "第二個：get someone out，請人到家裡來修。",
+      "es": "Número dos: get someone out. Que venga alguien a arreglarlo.",
+      "ja": "2つ目は get someone out。家に修理の人を呼ぶこと。",
+      "ko": "두 번째는 get someone out. 사람을 불러 고치게 하는 거예요.",
+      "hi": "दूसरा: get someone out. किसी को घर बुलाकर ठीक करवाना।",
+      "pt": "Número dois: get someone out. Chamar alguém para consertar."
+     }
     },
     {
      "v": "A",
      "say": "Could you get someone out to look at it?",
-     "zh": "可以請人來看一下嗎？"
+     "tr": {
+      "zh": "可以請人來看一下嗎？",
+      "es": "¿Podría mandar a alguien a mirarlo?",
+      "ja": "誰か見に来てもらえますか？",
+      "ko": "사람 좀 불러서 봐 줄 수 있어요?",
+      "hi": "क्या आप किसी को देखने भेज सकते हैं?",
+      "pt": "Pode mandar alguém dar uma olhada?"
+     }
     },
     {
      "v": "B",
      "say": "Sure, I'll ring a plumber today.",
-     "zh": "好，我今天打給水電工。"
+     "tr": {
+      "zh": "好，我今天打給水電工。",
+      "es": "Claro, hoy llamo a un fontanero.",
+      "ja": "もちろん、今日配管工に電話するよ。",
+      "ko": "그럼요, 오늘 배관공한테 전화할게요.",
+      "hi": "ज़रूर, मैं आज प्लंबर को फ़ोन करता हूँ।",
+      "pt": "Claro, hoje ligo para um encanador."
+     }
     },
     {
      "v": "T",
-     "say": "這裡的 out，是請人出門到你家來。"
+     "say": "Here, out means someone comes out to your home.",
+     "tr": {
+      "zh": "這裡的 out，是請人出門到你家來。",
+      "es": "Aquí, out significa que alguien viene a tu casa.",
+      "ja": "ここの out は、人が家まで来てくれること。",
+      "ko": "여기서 out은 누군가 집으로 와 준다는 뜻이에요.",
+      "hi": "यहाँ out मतलब कोई आपके घर आएगा।",
+      "pt": "Aqui, out quer dizer que alguém vem até sua casa."
+     }
     }
    ]
   },
@@ -102,64 +227,173 @@
    "type": "phrase",
    "num": "3",
    "phrase": "keep me posted",
-   "meaning": "有消息再跟我說",
+   "meaning": {
+    "en": "tell me any news",
+    "zh": "有消息再跟我說",
+    "es": "mantenme informado",
+    "ja": "進展があったら教えて",
+    "ko": "소식 있으면 알려 줘요",
+    "hi": "मुझे खबर देते रहना",
+    "pt": "me mantenha informado"
+   },
    "img": "scene-win",
    "scene": "scene-party",
    "lines": [
     {
      "v": "T",
-     "say": "第三個，keep me posted，有進度要告訴我。"
+     "say": "Number three: keep me posted. It means tell me when there's news.",
+     "tr": {
+      "zh": "第三個：keep me posted，有進度要告訴我。",
+      "es": "Número tres: keep me posted. Avísame cuando haya novedades.",
+      "ja": "3つ目は keep me posted。進展があったら教えて。",
+      "ko": "세 번째는 keep me posted. 소식 있으면 알려 달라는 뜻이에요.",
+      "hi": "तीसरा: keep me posted. मतलब कोई खबर हो तो बताना।",
+      "pt": "Número três: keep me posted. Me avise quando tiver novidade."
+     }
     },
     {
      "v": "A",
      "say": "He can come on Thursday morning.",
-     "zh": "他星期四早上可以來。"
+     "tr": {
+      "zh": "他星期四早上可以來。",
+      "es": "Puede venir el jueves por la mañana.",
+      "ja": "木曜の朝に来られるそうです。",
+      "ko": "목요일 아침에 올 수 있대요.",
+      "hi": "वह गुरुवार सुबह आ सकता है।",
+      "pt": "Ele pode vir na quinta de manhã."
+     }
     },
     {
      "v": "B",
      "say": "Great, thanks. Keep me posted.",
-     "zh": "太好了，謝謝。有消息再跟我說。"
+     "tr": {
+      "zh": "太好了，謝謝。有消息再跟我說。",
+      "es": "Genial, gracias. Mantenme informado.",
+      "ja": "よかった、ありがとう。進展があったら教えて。",
+      "ko": "좋아요, 고마워요. 계속 알려 주세요.",
+      "hi": "बढ़िया, धन्यवाद। मुझे बताते रहना।",
+      "pt": "Ótimo, obrigada. Me mantenha informada."
+     }
     },
     {
      "v": "T",
-     "say": "上班、租房都好用，比 tell me 更自然。"
+     "say": "Great at work and with landlords. More natural than tell me.",
+     "tr": {
+      "zh": "上班、租房都好用，比 tell me 更自然。",
+      "es": "Sirve en el trabajo y con caseros. Más natural que tell me.",
+      "ja": "仕事でも部屋のことでも使える。tell me より自然。",
+      "ko": "직장에서도 집주인한테도 좋아요. tell me보다 자연스러워요.",
+      "hi": "काम पर और मकान मालिक के साथ बढ़िया। tell me से ज़्यादा स्वाभाविक।",
+      "pt": "Serve no trabalho e com proprietários. Mais natural que tell me."
+     }
     }
    ]
   },
   {
    "type": "quiz",
    "q": "The heating is ___ again.",
-   "ask": "要填什麼？",
+   "ask": {
+    "en": "What goes in the blank?",
+    "zh": "要填什麼？",
+    "es": "¿Qué va en el hueco?",
+    "ja": "空欄に入るのは？",
+    "ko": "빈칸에 뭐가 들어갈까요?",
+    "hi": "खाली जगह में क्या आएगा?",
+    "pt": "O que vai no espaço?"
+   },
    "opts": [
-    "playing up",
-    "playing out",
-    "getting up"
+    {
+     "en": "playing up",
+     "zh": "playing up",
+     "es": "playing up",
+     "ja": "playing up",
+     "ko": "playing up",
+     "hi": "playing up",
+     "pt": "playing up"
+    },
+    {
+     "en": "playing out",
+     "zh": "playing out",
+     "es": "playing out",
+     "ja": "playing out",
+     "ko": "playing out",
+     "hi": "playing out",
+     "pt": "playing out"
+    },
+    {
+     "en": "getting up",
+     "zh": "getting up",
+     "es": "getting up",
+     "ja": "getting up",
+     "ko": "getting up",
+     "hi": "getting up",
+     "pt": "getting up"
+    }
    ],
    "ans": 0,
    "lines": [
     {
      "v": "T",
-     "say": "小測驗！想說：暖氣又怪怪的了。"
+     "say": "Quiz time! You want to say: the heating isn't working properly again.",
+     "tr": {
+      "zh": "小測驗！想說：暖氣又怪怪的了。",
+      "es": "¡Hora del quiz! Quieres decir: la calefacción vuelve a fallar.",
+      "ja": "クイズ！「暖房がまた調子悪い」と言いたい。",
+      "ko": "퀴즈! '난방이 또 말썽이야'라고 하고 싶어요.",
+      "hi": "क्विज़! आप कहना चाहते हैं: हीटिंग फिर से ठीक नहीं चल रही।",
+      "pt": "Hora do quiz! Você quer dizer: o aquecimento está com problema de novo."
+     }
     },
     {
      "v": "A",
      "say": "The heating is blank again.",
-     "zh": "？？？"
+     "tr": {
+      "zh": "？？？",
+      "es": "???",
+      "ja": "???",
+      "ko": "???",
+      "hi": "???",
+      "pt": "???"
+     }
     },
     {
      "v": "T",
-     "say": "空格要填什麼？A、B、還是 C？"
+     "say": "What goes in the blank? A, B, or C?",
+     "tr": {
+      "zh": "空格要填什麼？A、B 還是 C？",
+      "es": "¿Qué va en el hueco? ¿A, B o C?",
+      "ja": "空欄に入るのは？A、B、それとも C？",
+      "ko": "빈칸에 뭐가 들어갈까요? A, B, C?",
+      "hi": "खाली जगह में क्या आएगा? A, B या C?",
+      "pt": "O que vai no espaço? A, B ou C?"
+     }
     },
     {
      "v": "T",
      "say": "",
-     "cap": "倒數⋯⋯",
+     "cap": {
+      "en": "Counting down…",
+      "zh": "倒數⋯⋯",
+      "es": "Cuenta atrás…",
+      "ja": "カウントダウン…",
+      "ko": "카운트다운…",
+      "hi": "उलटी गिनती…",
+      "pt": "Contagem regressiva…"
+     },
      "pause": 3,
      "countdown": true
     },
     {
      "v": "T",
-     "say": "答案是 A！東西怪怪的，就是 playing up。",
+     "say": "It's A! When something isn't working properly, it's playing up.",
+     "tr": {
+      "zh": "答案是 A！東西怪怪的，就是 playing up。",
+      "es": "¡Es la A! Si algo falla, está playing up.",
+      "ja": "答えは A！調子が悪いなら playing up。",
+      "ko": "정답은 A! 말썽이면 playing up.",
+      "hi": "जवाब है A! कुछ ठीक न चले, तो playing up.",
+      "pt": "É a A! Se algo não funciona direito, está playing up."
+     },
      "reveal": true
     }
    ]
@@ -170,25 +404,65 @@
    "items": [
     [
      "playing up",
-     "怪怪的"
+     {
+      "en": "not working well",
+      "zh": "怪怪的",
+      "es": "falla",
+      "ja": "調子が悪い",
+      "ko": "말썽",
+      "hi": "ठीक नहीं चल रहा",
+      "pt": "com problema"
+     }
     ],
     [
      "get someone out",
-     "請人來修"
+     {
+      "en": "send someone to fix it",
+      "zh": "請人來修",
+      "es": "que venga alguien",
+      "ja": "修理を呼ぶ",
+      "ko": "수리 부르기",
+      "hi": "मरम्मत करवाना",
+      "pt": "chamar conserto"
+     }
     ],
     [
      "keep me posted",
-     "有消息跟我說"
+     {
+      "en": "tell me any news",
+      "zh": "有消息跟我說",
+      "es": "avísame",
+      "ja": "進展を教えて",
+      "ko": "소식 알려 줘",
+      "hi": "खबर देते रहना",
+      "pt": "me avise"
+     }
     ]
    ],
    "lines": [
     {
      "v": "T",
-     "say": "今天學會了三句報修英文！"
+     "say": "Today we learned three phrases for repairs!",
+     "tr": {
+      "zh": "今天學會了三句報修英文！",
+      "es": "¡Hoy aprendimos tres frases para reparaciones!",
+      "ja": "今日は修理を頼む英語を3つ覚えたね！",
+      "ko": "오늘은 수리 요청 표현 세 가지를 배웠어요!",
+      "hi": "आज हमने मरम्मत के तीन वाक्य सीखे!",
+      "pt": "Hoje aprendemos três frases para reparos!"
+     }
     },
     {
      "v": "T",
-     "say": "打開 BinBin，每天用一則新聞練英文。我們下次見！",
+     "say": "Practise with one news story a day in BinBin. See you next time!",
+     "tr": {
+      "zh": "打開 BinBin，每天用一則新聞練英文。下次見！",
+      "es": "Practica con una noticia al día en BinBin. ¡Hasta la próxima!",
+      "ja": "BinBin で毎日ニュース1本で練習しよう。またね！",
+      "ko": "BinBin에서 매일 뉴스 한 편으로 연습해요. 다음에 또 만나요!",
+      "hi": "BinBin में रोज़ एक खबर से अभ्यास करें। फिर मिलेंगे!",
+      "pt": "Pratique com uma notícia por dia no BinBin. Até a próxima!"
+     },
      "end": true
     }
    ]

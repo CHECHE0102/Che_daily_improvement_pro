@@ -1,44 +1,93 @@
 {
  "id": "L049",
- "title": "壓力好大怎麼說",
+ "lang": "en",
+ "title": {
+  "en": "How to talk about stress",
+  "zh": "壓力好大怎麼說",
+  "es": "Cómo hablar del estrés",
+  "ja": "ストレスの言い方",
+  "ko": "스트레스 표현하기",
+  "hi": "तनाव के बारे में कैसे बात करें",
+  "pt": "Como falar de estresse"
+ },
  "subtitle": "stressed out・burnt out・take a breather",
  "level": "B1",
  "kind": "phrase",
  "date": "2026-12-07",
  "teacher": "aoife",
  "voices": {
-  "T": "zh-TW-HsiaoChenNeural",
-  "TE": "en-IE-EmilyNeural",
+  "T": "en-US-AvaMultilingualNeural",
+  "TE": "en-US-AvaMultilingualNeural",
   "A": "en-IE-EmilyNeural",
   "B": "en-IE-ConnorNeural"
  },
  "prosody": {
   "T": [
-   "+4%",
+   "+0%",
    "+0Hz"
   ],
   "TE": [
-   "-6%",
+   "+0%",
+   "+0Hz"
+  ],
+  "A": [
+   "-4%",
    "+2Hz"
+  ],
+  "B": [
+   "-4%",
+   "+4Hz"
   ]
  },
  "slides": [
   {
    "type": "hook",
    "big": [
-    "壓力好大",
+    {
+     "en": "So much stress",
+     "zh": "壓力好大",
+     "es": "Tanto estrés",
+     "ja": "ストレスがすごい",
+     "ko": "스트레스가 너무 많아",
+     "hi": "बहुत तनाव",
+     "pt": "Tanto estresse"
+    },
     "Burnt out",
-    "怎麼說？"
+    {
+     "en": "How do you say it?",
+     "zh": "怎麼說？",
+     "es": "¿Cómo se dice?",
+     "ja": "どう言う？",
+     "ko": "어떻게 말할까요?",
+     "hi": "कैसे कहें?",
+     "pt": "Como se diz?"
+    }
    ],
    "emoji": "😮‍💨",
    "lines": [
     {
      "v": "T",
-     "say": "打工、上課、找房子，壓力好大？"
+     "say": "Work, classes, house hunting. Feeling the pressure?",
+     "tr": {
+      "zh": "打工、上課、找房子，壓力好大？",
+      "es": "Trabajo, clases, buscar piso. ¿Mucha presión?",
+      "ja": "バイト、授業、家探し。プレッシャーがすごい？",
+      "ko": "일, 수업, 집 구하기. 스트레스 많아요?",
+      "hi": "काम, क्लास, घर ढूँढना। दबाव महसूस हो रहा है?",
+      "pt": "Trabalho, aulas, procurar casa. Muita pressão?"
+     }
     },
     {
      "v": "T",
-     "say": "今天學三句聊壓力的英文，也要記得照顧自己。"
+     "say": "Today, three lines about stress. And remember to look after yourself.",
+     "tr": {
+      "zh": "今天學三句聊壓力的英文，也要記得照顧自己。",
+      "es": "Hoy, tres frases sobre el estrés. Y acuérdate de cuidarte.",
+      "ja": "今日はストレスについての3つのフレーズ。自分を大切にね。",
+      "ko": "오늘은 스트레스에 관한 세 문장. 자기 자신도 꼭 챙겨요.",
+      "hi": "आज, तनाव पर तीन वाक्य। और अपना ध्यान रखना याद रखें।",
+      "pt": "Hoje, três frases sobre estresse. E lembre de se cuidar."
+     }
     }
    ]
   },
@@ -46,27 +95,65 @@
    "type": "phrase",
    "num": "1",
    "phrase": "stressed out",
-   "meaning": "壓力很大",
+   "meaning": {
+    "en": "very stressed and tense",
+    "zh": "壓力很大",
+    "es": "muy estresado",
+    "ja": "すごくストレスがたまっている",
+    "ko": "스트레스가 심한",
+    "hi": "बहुत तनाव में",
+    "pt": "muito estressado"
+   },
    "img": "scene-study",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第一個，stressed out，壓力很大、很緊繃。"
+     "say": "Number one: stressed out. Very stressed and tense.",
+     "tr": {
+      "zh": "第一個，stressed out，壓力很大、很緊繃。",
+      "es": "Número uno: stressed out. Muy estresado y tenso.",
+      "ja": "1つ目：stressed out。ストレスでピリピリ。",
+      "ko": "첫 번째: stressed out. 스트레스가 심하고 긴장된 상태.",
+      "hi": "पहला: stressed out. बहुत तनाव और खिंचाव में।",
+      "pt": "Número um: stressed out. Muito estressado e tenso."
+     }
     },
     {
      "v": "A",
      "say": "Exams next week. I'm so stressed out.",
-     "zh": "下週考試，我壓力超大。"
+     "tr": {
+      "zh": "下週考試，我壓力超大。",
+      "es": "Exámenes la semana que viene. Estoy superestresado.",
+      "ja": "来週テストなんだ。めちゃくちゃストレス。",
+      "ko": "다음 주 시험이야. 스트레스 엄청 받아.",
+      "hi": "अगले हफ़्ते परीक्षा है। मैं बहुत तनाव में हूँ।",
+      "pt": "Provas semana que vem. Estou muito estressado."
+     }
     },
     {
      "v": "B",
      "say": "You'll be grand, you've studied loads.",
-     "zh": "你沒問題的，你讀很多了。"
+     "tr": {
+      "zh": "你沒問題的，你讀很多了。",
+      "es": "Te irá bien, has estudiado un montón.",
+      "ja": "大丈夫だよ、たくさん勉強したじゃん。",
+      "ko": "괜찮을 거야, 공부 많이 했잖아.",
+      "hi": "तुम ठीक रहोगे, तुमने बहुत पढ़ाई की है।",
+      "pt": "Vai dar tudo certo, você estudou muito."
+     }
     },
     {
      "v": "T",
-     "say": "grand 是愛爾蘭的「沒問題」，第一課學過喔！"
+     "say": "Grand is Irish for no problem. We learned it in lesson one!",
+     "tr": {
+      "zh": "grand 是愛爾蘭的「沒問題」，第一課學過喔！",
+      "es": "Grand es el sin problema irlandés. ¡Lo vimos en la lección uno!",
+      "ja": "grand はアイルランドの「大丈夫」。第1課で習ったね！",
+      "ko": "grand는 아일랜드식 '괜찮아'. 1과에서 배웠죠!",
+      "hi": "Grand आयरिश में कोई बात नहीं। पहले पाठ में सीखा था!",
+      "pt": "Grand é o sem problema irlandês. Vimos na lição um!"
+     }
     }
    ]
   },
@@ -74,27 +161,65 @@
    "type": "phrase",
    "num": "2",
    "phrase": "burnt out",
-   "meaning": "累垮、身心俱疲",
+   "meaning": {
+    "en": "completely worn out",
+    "zh": "累垮、身心俱疲",
+    "es": "quemado",
+    "ja": "燃え尽きた",
+    "ko": "번아웃된",
+    "hi": "पूरी तरह थक-हार गया",
+    "pt": "esgotado"
+   },
    "img": "scene-rest",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第二個，burnt out，像燒光一樣，身心俱疲。"
+     "say": "Number two: burnt out. Like a fire that's gone out, you're worn out in body and mind.",
+     "tr": {
+      "zh": "第二個，burnt out，像燒光一樣，身心俱疲。",
+      "es": "Número dos: burnt out. Como un fuego apagado, agotado de cuerpo y mente.",
+      "ja": "2つ目：burnt out。燃え尽きたように心も体もヘトヘト。",
+      "ko": "두 번째: burnt out. 다 타 버린 것처럼 몸도 마음도 지친 상태.",
+      "hi": "दूसरा: burnt out. बुझी आग की तरह, तन-मन से थक गए।",
+      "pt": "Número dois: burnt out. Como fogo apagado, esgotado de corpo e mente."
+     }
     },
     {
      "v": "A",
      "say": "Six shifts in a row? You'll burn out.",
-     "zh": "連上六天班？你會累垮的。"
+     "tr": {
+      "zh": "連上六天班？你會累垮的。",
+      "es": "¿Seis turnos seguidos? Vas a acabar quemado.",
+      "ja": "6連勤？燃え尽きちゃうよ。",
+      "ko": "6일 연속 근무? 번아웃 올 거야.",
+      "hi": "लगातार छह शिफ़्ट? तुम थक-हार जाओगे।",
+      "pt": "Seis turnos seguidos? Você vai se esgotar."
+     }
     },
     {
      "v": "B",
      "say": "I know, I'm already burnt out.",
-     "zh": "我知道，我已經累垮了。"
+     "tr": {
+      "zh": "我知道，我已經累垮了。",
+      "es": "Ya, ya estoy quemado.",
+      "ja": "分かってる、もう燃え尽きてる。",
+      "ko": "알아, 이미 번아웃이야.",
+      "hi": "पता है, मैं पहले ही थक-हार गया हूँ।",
+      "pt": "Eu sei, já estou esgotado."
+     }
     },
     {
      "v": "T",
-     "say": "長時間太累就會 burn out，要記得休息。"
+     "say": "Too tired for too long and you burn out. Remember to rest.",
+     "tr": {
+      "zh": "長時間太累就會 burn out，要記得休息。",
+      "es": "Demasiado cansancio durante mucho tiempo y te quemas. Descansa.",
+      "ja": "長い間疲れすぎると burn out。休むのを忘れずに。",
+      "ko": "오래 너무 지치면 burn out. 꼭 쉬어요.",
+      "hi": "बहुत देर तक बहुत थके रहे तो burn out. आराम करना याद रखें।",
+      "pt": "Cansaço demais por muito tempo e você se esgota. Lembre de descansar."
+     }
     }
    ]
   },
@@ -102,64 +227,173 @@
    "type": "phrase",
    "num": "3",
    "phrase": "take a breather",
-   "meaning": "喘口氣",
+   "meaning": {
+    "en": "take a short break",
+    "zh": "喘口氣",
+    "es": "tomarse un respiro",
+    "ja": "ひと息つく",
+    "ko": "잠깐 숨 돌리기",
+    "hi": "थोड़ा दम लेना",
+    "pt": "dar uma pausa"
+   },
    "img": "scene-welcome",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第三個，take a breather，停下來喘口氣。"
+     "say": "Number three: take a breather. Stop and catch your breath.",
+     "tr": {
+      "zh": "第三個，take a breather，停下來喘口氣。",
+      "es": "Número tres: take a breather. Para y recupera el aliento.",
+      "ja": "3つ目：take a breather。手を止めてひと息。",
+      "ko": "세 번째: take a breather. 멈추고 숨 돌리기.",
+      "hi": "तीसरा: take a breather. रुककर साँस लें।",
+      "pt": "Número três: take a breather. Pare e respire."
+     }
     },
     {
      "v": "A",
      "say": "Let's take a breather and get a coffee.",
-     "zh": "我們休息一下，去喝杯咖啡。"
+     "tr": {
+      "zh": "我們休息一下，去喝杯咖啡。",
+      "es": "Tomémonos un respiro y vamos a por un café.",
+      "ja": "ひと息ついて、コーヒー飲みに行こう。",
+      "ko": "잠깐 쉬고 커피 마시러 가자.",
+      "hi": "थोड़ा रुकते हैं और कॉफ़ी लेते हैं।",
+      "pt": "Vamos dar uma pausa e tomar um café."
+     }
     },
     {
      "v": "B",
      "say": "Good idea, I need it.",
-     "zh": "好主意，我很需要。"
+     "tr": {
+      "zh": "好主意，我很需要。",
+      "es": "Buena idea, lo necesito.",
+      "ja": "いいね、必要だった。",
+      "ko": "좋아, 딱 필요했어.",
+      "hi": "अच्छा विचार, मुझे इसकी ज़रूरत है।",
+      "pt": "Boa ideia, estou precisando."
+     }
     },
     {
      "v": "T",
-     "say": "breather 就是喘口氣的短暫休息。"
+     "say": "A breather is a short break to catch your breath.",
+     "tr": {
+      "zh": "breather 就是喘口氣的短暫休息。",
+      "es": "A breather es una pausa corta para respirar.",
+      "ja": "breather はひと息つく短い休憩。",
+      "ko": "breather는 숨 돌리는 짧은 휴식이에요.",
+      "hi": "Breather मतलब साँस लेने के लिए छोटा ब्रेक।",
+      "pt": "Breather é uma pausa curta para respirar."
+     }
     }
    ]
   },
   {
    "type": "quiz",
    "q": "I'm burnt out.",
-   "ask": "這是什麼意思？",
+   "ask": {
+    "en": "What does it mean?",
+    "zh": "這是什麼意思？",
+    "es": "¿Qué significa?",
+    "ja": "どういう意味？",
+    "ko": "무슨 뜻일까요?",
+    "hi": "मतलब क्या है?",
+    "pt": "O que significa?"
+   },
    "opts": [
-    "我被燙傷了",
-    "我很興奮",
-    "我累垮了"
+    {
+     "en": "I got burned",
+     "zh": "我被燙傷了",
+     "es": "Me he quemado",
+     "ja": "やけどした",
+     "ko": "화상 입었어",
+     "hi": "मैं जल गया",
+     "pt": "Me queimei"
+    },
+    {
+     "en": "I'm really excited",
+     "zh": "我很興奮",
+     "es": "Estoy emocionado",
+     "ja": "すごくワクワクしてる",
+     "ko": "엄청 신나",
+     "hi": "मैं बहुत उत्साहित हूँ",
+     "pt": "Estou empolgado"
+    },
+    {
+     "en": "I'm completely worn out",
+     "zh": "我累垮了",
+     "es": "Estoy quemado",
+     "ja": "燃え尽きた",
+     "ko": "번아웃됐어",
+     "hi": "मैं थक-हार गया",
+     "pt": "Estou esgotado"
+    }
    ],
    "ans": 2,
    "lines": [
     {
      "v": "T",
-     "say": "小測驗！朋友這樣說："
+     "say": "Quiz time! Your friend says:",
+     "tr": {
+      "zh": "小測驗！朋友這樣說：",
+      "es": "¡Hora del quiz! Tu amigo dice:",
+      "ja": "クイズ！友達がこう言った：",
+      "ko": "퀴즈! 친구가 이렇게 말해요:",
+      "hi": "क्विज़! दोस्त कहता है:",
+      "pt": "Hora do quiz! Seu amigo diz:"
+     }
     },
     {
      "v": "A",
      "say": "I'm burnt out.",
-     "zh": "？？？"
+     "tr": {
+      "zh": "？？？",
+      "es": "???",
+      "ja": "???",
+      "ko": "???",
+      "hi": "???",
+      "pt": "???"
+     }
     },
     {
      "v": "T",
-     "say": "這是什麼意思？A、B、還是 C？"
+     "say": "What does it mean? A, B, or C?",
+     "tr": {
+      "zh": "這是什麼意思？A、B、還是 C？",
+      "es": "¿Qué significa? ¿A, B o C?",
+      "ja": "どういう意味？A、B、それとも C？",
+      "ko": "무슨 뜻일까요? A, B, C?",
+      "hi": "मतलब क्या है? A, B या C?",
+      "pt": "O que significa? A, B ou C?"
+     }
     },
     {
      "v": "T",
      "say": "",
-     "cap": "倒數⋯⋯",
+     "cap": {
+      "en": "Counting down…",
+      "zh": "倒數⋯⋯",
+      "es": "Cuenta atrás…",
+      "ja": "カウントダウン…",
+      "ko": "카운트다운…",
+      "hi": "उलटी गिनती…",
+      "pt": "Contagem regressiva…"
+     },
      "pause": 3,
      "countdown": true
     },
     {
      "v": "T",
-     "say": "答案是 C！burnt out，就是累垮、身心俱疲。",
+     "say": "It's C! Burnt out means completely worn out, in body and mind.",
+     "tr": {
+      "zh": "答案是 C！burnt out，就是累垮、身心俱疲。",
+      "es": "¡Es la C! Burnt out: agotado de cuerpo y mente.",
+      "ja": "答えは C！burnt out は心も体もヘトヘト。",
+      "ko": "정답은 C! burnt out은 몸도 마음도 지친 상태.",
+      "hi": "जवाब है C! Burnt out मतलब तन-मन से थक-हार जाना।",
+      "pt": "É a C! Burnt out: esgotado de corpo e mente."
+     },
      "reveal": true
     }
    ]
@@ -170,25 +404,65 @@
    "items": [
     [
      "stressed out",
-     "壓力很大"
+     {
+      "en": "very stressed",
+      "zh": "壓力很大",
+      "es": "muy estresado",
+      "ja": "ストレス大",
+      "ko": "스트레스 심함",
+      "hi": "बहुत तनाव",
+      "pt": "muito estressado"
+     }
     ],
     [
      "burnt out",
-     "累垮、身心俱疲"
+     {
+      "en": "completely worn out",
+      "zh": "累垮、身心俱疲",
+      "es": "quemado",
+      "ja": "燃え尽き",
+      "ko": "번아웃",
+      "hi": "थक-हार गया",
+      "pt": "esgotado"
+     }
     ],
     [
      "take a breather",
-     "喘口氣"
+     {
+      "en": "take a short break",
+      "zh": "喘口氣",
+      "es": "tomarse un respiro",
+      "ja": "ひと息",
+      "ko": "숨 돌리기",
+      "hi": "दम लेना",
+      "pt": "dar uma pausa"
+     }
     ]
    ],
    "lines": [
     {
      "v": "T",
-     "say": "今天學會了三句聊壓力的英文！"
+     "say": "Today we learned three lines about stress!",
+     "tr": {
+      "zh": "今天學會了三句聊壓力的英文！",
+      "es": "¡Hoy aprendimos tres frases sobre el estrés!",
+      "ja": "今日はストレスのフレーズを3つ覚えたね！",
+      "ko": "오늘은 스트레스에 관한 세 문장을 배웠어요!",
+      "hi": "आज हमने तनाव पर तीन वाक्य सीखे!",
+      "pt": "Hoje aprendemos três frases sobre estresse!"
+     }
     },
     {
      "v": "T",
-     "say": "打開 BinBin，每天用一則新聞練英文。我們下次見！",
+     "say": "Practise with one news story a day in BinBin. See you next time!",
+     "tr": {
+      "zh": "打開 BinBin，每天用一則新聞練英文。下次見！",
+      "es": "Practica con una noticia al día en BinBin. ¡Hasta la próxima!",
+      "ja": "BinBin で毎日ニュース1本で練習しよう。またね！",
+      "ko": "BinBin에서 매일 뉴스 한 편으로 연습해요. 다음에 또 만나요!",
+      "hi": "BinBin में रोज़ एक खबर से अभ्यास करें। फिर मिलेंगे!",
+      "pt": "Pratique com uma notícia por dia no BinBin. Até a próxima!"
+     },
      "end": true
     }
    ]

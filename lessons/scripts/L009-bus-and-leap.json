@@ -1,33 +1,93 @@
 {
  "id": "L009",
- "title": "搭公車必學三句",
+ "lang": "en",
+ "title": {
+  "en": "Taking the bus",
+  "zh": "搭公車必學三句",
+  "es": "Tomar el autobús",
+  "ja": "バスに乗るときの3フレーズ",
+  "ko": "버스 탈 때 표현 3가지",
+  "hi": "बस में सफ़र",
+  "pt": "Pegando ônibus"
+ },
  "subtitle": "top up・Does this bus go to・Cheers",
  "level": "A2",
  "kind": "phrase",
  "date": "2026-11-02",
+ "teacher": "cian",
  "voices": {
-  "T": "zh-TW-YunJheNeural",
-  "TE": "en-IE-ConnorNeural",
+  "T": "en-US-AndrewMultilingualNeural",
+  "TE": "en-US-AndrewMultilingualNeural",
   "A": "en-IE-EmilyNeural",
   "B": "en-IE-ConnorNeural"
+ },
+ "prosody": {
+  "T": [
+   "+0%",
+   "+0Hz"
+  ],
+  "TE": [
+   "+0%",
+   "+0Hz"
+  ],
+  "A": [
+   "-4%",
+   "+2Hz"
+  ],
+  "B": [
+   "-4%",
+   "+4Hz"
+  ]
  },
  "slides": [
   {
    "type": "hook",
    "big": [
-    "第一次搭公車",
+    {
+     "en": "First time on the bus",
+     "zh": "第一次搭公車",
+     "es": "Primera vez en el bus",
+     "ja": "初めてのバス",
+     "ko": "처음 타는 버스",
+     "hi": "पहली बार बस में",
+     "pt": "Primeira vez no ônibus"
+    },
     "Leap card",
-    "要怎麼用？"
+    {
+     "en": "How does it work?",
+     "zh": "要怎麼用？",
+     "es": "¿Cómo funciona?",
+     "ja": "どう使う？",
+     "ko": "어떻게 써요?",
+     "hi": "कैसे इस्तेमाल करें?",
+     "pt": "Como funciona?"
+    }
    ],
    "emoji": "🚌",
    "lines": [
     {
      "v": "T",
-     "say": "第一次在愛爾蘭搭公車，不知道要怎麼開口？"
+     "say": "Your first bus in Ireland. What do you say?",
+     "tr": {
+      "zh": "第一次在愛爾蘭搭公車，不知道要怎麼開口？",
+      "es": "Tu primer autobús en Irlanda. ¿Qué dices?",
+      "ja": "アイルランドで初めてのバス。何て言う？",
+      "ko": "아일랜드에서 처음 버스를 타요. 뭐라고 할까요?",
+      "hi": "आयरलैंड में पहली बार बस। क्या कहें?",
+      "pt": "Seu primeiro ônibus na Irlanda. O que dizer?"
+     }
     },
     {
      "v": "T",
-     "say": "今天教你搭公車最常用的三句英文！"
+     "say": "Here are three phrases for the bus!",
+     "tr": {
+      "zh": "今天教你搭公車最常用的三句英文！",
+      "es": "¡Tres frases para el autobús!",
+      "ja": "バスでよく使う英語を3つ！",
+      "ko": "버스에서 자주 쓰는 표현 세 가지!",
+      "hi": "बस के लिए तीन वाक्य!",
+      "pt": "Três frases para o ônibus!"
+     }
     }
    ]
   },
@@ -35,27 +95,65 @@
    "type": "phrase",
    "num": "1",
    "phrase": "top up",
-   "meaning": "加值・儲值",
+   "meaning": {
+    "en": "add money to a card",
+    "zh": "加值・儲值",
+    "es": "recargar",
+    "ja": "チャージする",
+    "ko": "충전하다",
+    "hi": "कार्ड रिचार्ज करना",
+    "pt": "recarregar"
+   },
    "img": "scene-bell",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第一個，top up，加值。Leap card 沒錢了就要加值。"
+     "say": "Number one: top up. When your Leap card is empty, you top it up.",
+     "tr": {
+      "zh": "第一個：top up，加值。Leap card 沒錢了就要加值。",
+      "es": "Número uno: top up, recargar. Cuando la Leap card está vacía, la recargas.",
+      "ja": "1つ目は top up、チャージ。Leap card の残高がなくなったらチャージ。",
+      "ko": "첫 번째는 top up, 충전. Leap card 잔액이 없으면 충전해요.",
+      "hi": "पहला: top up. Leap card खाली हो जाए तो रिचार्ज करें।",
+      "pt": "Número um: top up, recarregar. Quando o Leap card acaba, você recarrega."
+     }
     },
     {
      "v": "A",
      "say": "Can I top up my Leap card here?",
-     "zh": "我可以在這裡幫 Leap card 加值嗎？"
+     "tr": {
+      "zh": "我可以在這裡幫 Leap card 加值嗎？",
+      "es": "¿Puedo recargar aquí mi Leap card?",
+      "ja": "ここで Leap card にチャージできますか？",
+      "ko": "여기서 Leap card 충전할 수 있어요?",
+      "hi": "क्या मैं यहाँ Leap card रिचार्ज कर सकती हूँ?",
+      "pt": "Posso recarregar meu Leap card aqui?"
+     }
     },
     {
      "v": "B",
      "say": "You can, yeah. How much?",
-     "zh": "可以啊，要加多少？"
+     "tr": {
+      "zh": "可以啊，要加多少？",
+      "es": "Sí, claro. ¿Cuánto?",
+      "ja": "できますよ。いくらにしますか？",
+      "ko": "네, 돼요. 얼마요?",
+      "hi": "हाँ, कर सकती हैं। कितना?",
+      "pt": "Pode, sim. Quanto?"
+     }
     },
     {
      "v": "T",
-     "say": "手機加值也一樣說 top up 喔。"
+     "say": "For your phone, you also say top up.",
+     "tr": {
+      "zh": "手機加值也一樣說 top up。",
+      "es": "Para el móvil también se dice top up.",
+      "ja": "スマホのチャージも top up。",
+      "ko": "휴대폰 충전도 top up이라고 해요.",
+      "hi": "फ़ोन रिचार्ज के लिए भी top up कहते हैं।",
+      "pt": "Para o celular também se diz top up."
+     }
     }
    ]
   },
@@ -63,27 +161,65 @@
    "type": "phrase",
    "num": "2",
    "phrase": "Does this bus go to…?",
-   "meaning": "這班車有到…嗎？",
+   "meaning": {
+    "en": "Does this bus stop at…?",
+    "zh": "這班車有到…嗎？",
+    "es": "¿Este bus va a…?",
+    "ja": "このバスは…に行きますか？",
+    "ko": "이 버스 …에 가요?",
+    "hi": "क्या यह बस … जाती है?",
+    "pt": "Esse ônibus vai para…?"
+   },
    "img": "scene-study",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第二個，上車前先問司機這班車有沒有到。"
+     "say": "Number two: before you get on, ask the driver where the bus goes.",
+     "tr": {
+      "zh": "第二個：上車前先問司機這班車有沒有到。",
+      "es": "Número dos: antes de subir, pregunta al conductor adónde va.",
+      "ja": "2つ目：乗る前に運転手に行き先を聞こう。",
+      "ko": "두 번째: 타기 전에 기사님께 어디 가는지 물어봐요.",
+      "hi": "दूसरा: चढ़ने से पहले ड्राइवर से पूछें कि बस कहाँ जाती है।",
+      "pt": "Número dois: antes de subir, pergunte ao motorista para onde vai."
+     }
     },
     {
      "v": "A",
      "say": "Does this bus go to the city centre?",
-     "zh": "這班車有到市中心嗎？"
+     "tr": {
+      "zh": "這班車有到市中心嗎？",
+      "es": "¿Este bus va al centro?",
+      "ja": "このバスは市内中心部に行きますか？",
+      "ko": "이 버스 시내 가요?",
+      "hi": "क्या यह बस सिटी सेंटर जाती है?",
+      "pt": "Esse ônibus vai ao centro?"
+     }
     },
     {
      "v": "B",
      "say": "It does. Hop on.",
-     "zh": "有喔，上來吧。"
+     "tr": {
+      "zh": "有喔，上來吧。",
+      "es": "Sí. Sube.",
+      "ja": "行きますよ。どうぞ。",
+      "ko": "가요. 타세요.",
+      "hi": "हाँ। चढ़ जाइए।",
+      "pt": "Vai, sim. Pode subir."
+     }
     },
     {
      "v": "T",
-     "say": "Hop on 就是上車吧，司機很常說。"
+     "say": "Hop on means get on. Drivers say it a lot.",
+     "tr": {
+      "zh": "Hop on 就是上車吧，司機很常說。",
+      "es": "Hop on significa sube. Los conductores lo dicen mucho.",
+      "ja": "Hop on は「乗って」。運転手がよく言う。",
+      "ko": "Hop on은 '타세요'. 기사님들이 자주 말해요.",
+      "hi": "Hop on मतलब चढ़ जाइए। ड्राइवर अक्सर कहते हैं।",
+      "pt": "Hop on quer dizer suba. Os motoristas dizem muito."
+     }
     }
    ]
   },
@@ -91,64 +227,173 @@
    "type": "phrase",
    "num": "3",
    "phrase": "Cheers",
-   "meaning": "謝啦",
+   "meaning": {
+    "en": "thanks",
+    "zh": "謝啦",
+    "es": "gracias",
+    "ja": "ありがとう",
+    "ko": "고마워요",
+    "hi": "शुक्रिया",
+    "pt": "valeu"
+   },
    "img": "scene-win",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第三個，下車的時候，愛爾蘭人會跟司機說 Cheers。"
+     "say": "Number three: when you get off, Irish people say Cheers to the driver.",
+     "tr": {
+      "zh": "第三個：下車時，愛爾蘭人會跟司機說 Cheers。",
+      "es": "Número tres: al bajar, los irlandeses le dicen Cheers al conductor.",
+      "ja": "3つ目：降りるとき、アイルランド人は運転手に Cheers と言う。",
+      "ko": "세 번째: 내릴 때 아일랜드 사람들은 기사님께 Cheers라고 해요.",
+      "hi": "तीसरा: उतरते समय आयरिश लोग ड्राइवर से Cheers कहते हैं।",
+      "pt": "Número três: ao descer, os irlandeses dizem Cheers ao motorista."
+     }
     },
     {
      "v": "A",
      "say": "This is my stop. Cheers!",
-     "zh": "我到站了，謝啦！"
+     "tr": {
+      "zh": "我到站了，謝啦！",
+      "es": "Esta es mi parada. ¡Gracias!",
+      "ja": "ここで降ります。ありがとう！",
+      "ko": "저 여기서 내려요. 고마워요!",
+      "hi": "यह मेरा स्टॉप है। शुक्रिया!",
+      "pt": "Meu ponto. Valeu!"
+     }
     },
     {
      "v": "B",
      "say": "No bother. Mind yourself.",
-     "zh": "不客氣，路上小心。"
+     "tr": {
+      "zh": "不客氣，路上小心。",
+      "es": "No hay de qué. Cuídate.",
+      "ja": "どういたしまして。気をつけて。",
+      "ko": "별말씀을요. 조심히 가요.",
+      "hi": "कोई बात नहीं। अपना ख्याल रखना।",
+      "pt": "De nada. Se cuida."
+     }
     },
     {
      "v": "T",
-     "say": "Cheers 就是謝啦，Mind yourself 是保重。"
+     "say": "Cheers means thanks. Mind yourself means take care.",
+     "tr": {
+      "zh": "Cheers 就是謝啦，Mind yourself 是保重。",
+      "es": "Cheers es gracias. Mind yourself es cuídate.",
+      "ja": "Cheers は「ありがとう」、Mind yourself は「気をつけて」。",
+      "ko": "Cheers는 '고마워요', Mind yourself는 '조심해요'.",
+      "hi": "Cheers मतलब शुक्रिया। Mind yourself मतलब ख्याल रखना।",
+      "pt": "Cheers é valeu. Mind yourself é se cuida."
+     }
     }
    ]
   },
   {
    "type": "quiz",
    "q": "Hop on.",
-   "ask": "司機這樣說，意思是？",
+   "ask": {
+    "en": "What does the driver mean?",
+    "zh": "司機這樣說，意思是？",
+    "es": "¿Qué quiere decir el conductor?",
+    "ja": "運転手の意味は？",
+    "ko": "기사님 말은 무슨 뜻일까요?",
+    "hi": "ड्राइवर का क्या मतलब है?",
+    "pt": "O que o motorista quer dizer?"
+   },
    "opts": [
-    "請下車",
-    "上車吧",
-    "等下一班"
+    {
+     "en": "Please get off",
+     "zh": "請下車",
+     "es": "Bájate, por favor",
+     "ja": "降りてください",
+     "ko": "내리세요",
+     "hi": "कृपया उतर जाइए",
+     "pt": "Desça, por favor"
+    },
+    {
+     "en": "Get on",
+     "zh": "上車吧",
+     "es": "Sube",
+     "ja": "乗ってください",
+     "ko": "타세요",
+     "hi": "चढ़ जाइए",
+     "pt": "Pode subir"
+    },
+    {
+     "en": "Wait for the next bus",
+     "zh": "等下一班",
+     "es": "Espera el siguiente",
+     "ja": "次のバスを待って",
+     "ko": "다음 버스 기다리세요",
+     "hi": "अगली बस का इंतज़ार करें",
+     "pt": "Espere o próximo"
+    }
    ],
    "ans": 1,
    "lines": [
     {
      "v": "T",
-     "say": "小測驗！你問司機有沒有到市中心，他說："
+     "say": "Quiz time! You ask the driver about the city centre. He says:",
+     "tr": {
+      "zh": "小測驗！你問司機有沒有到市中心，他說：",
+      "es": "¡Hora del quiz! Preguntas si va al centro. El conductor dice:",
+      "ja": "クイズ！市内中心部に行くか聞くと、運転手は：",
+      "ko": "퀴즈! 시내 가냐고 물으니 기사님이 말해요:",
+      "hi": "क्विज़! आप पूछते हैं सिटी सेंटर जाती है? ड्राइवर कहता है:",
+      "pt": "Hora do quiz! Você pergunta se vai ao centro. Ele diz:"
+     }
     },
     {
      "v": "A",
      "say": "It does. Hop on.",
-     "zh": "？？？"
+     "tr": {
+      "zh": "？？？",
+      "es": "???",
+      "ja": "???",
+      "ko": "???",
+      "hi": "???",
+      "pt": "???"
+     }
     },
     {
      "v": "T",
-     "say": "Hop on 是什麼意思？A、B、還是 C？"
+     "say": "What does hop on mean? A, B, or C?",
+     "tr": {
+      "zh": "Hop on 是什麼意思？A、B 還是 C？",
+      "es": "¿Qué significa hop on? ¿A, B o C?",
+      "ja": "hop on の意味は？A、B、それとも C？",
+      "ko": "hop on은 무슨 뜻? A, B, C?",
+      "hi": "Hop on का क्या मतलब है? A, B या C?",
+      "pt": "O que é hop on? A, B ou C?"
+     }
     },
     {
      "v": "T",
      "say": "",
-     "cap": "倒數⋯⋯",
+     "cap": {
+      "en": "Counting down…",
+      "zh": "倒數⋯⋯",
+      "es": "Cuenta atrás…",
+      "ja": "カウントダウン…",
+      "ko": "카운트다운…",
+      "hi": "उलटी गिनती…",
+      "pt": "Contagem regressiva…"
+     },
      "pause": 3,
      "countdown": true
     },
     {
      "v": "T",
-     "say": "答案是 B！Hop on，就是上車吧！",
+     "say": "It's B! Hop on means get on the bus!",
+     "tr": {
+      "zh": "答案是 B！Hop on，就是上車吧！",
+      "es": "¡Es la B! Hop on: ¡sube al bus!",
+      "ja": "答えは B！hop on は「乗って」！",
+      "ko": "정답은 B! hop on은 '타세요'!",
+      "hi": "जवाब है B! hop on मतलब बस में चढ़ जाइए!",
+      "pt": "É a B! Hop on: suba no ônibus!"
+     },
      "reveal": true
     }
    ]
@@ -159,29 +404,68 @@
    "items": [
     [
      "top up",
-     "加值"
+     {
+      "en": "add money",
+      "zh": "加值",
+      "es": "recargar",
+      "ja": "チャージ",
+      "ko": "충전",
+      "hi": "रिचार्ज",
+      "pt": "recarregar"
+     }
     ],
     [
      "Does this bus go to…?",
-     "有到…嗎？"
+     {
+      "en": "Does it stop at…?",
+      "zh": "有到…嗎？",
+      "es": "¿Va a…?",
+      "ja": "…に行く？",
+      "ko": "…에 가요?",
+      "hi": "… जाती है?",
+      "pt": "Vai para…?"
+     }
     ],
     [
      "Cheers",
-     "謝啦"
+     {
+      "en": "thanks",
+      "zh": "謝啦",
+      "es": "gracias",
+      "ja": "ありがとう",
+      "ko": "고마워요",
+      "hi": "शुक्रिया",
+      "pt": "valeu"
+     }
     ]
    ],
    "lines": [
     {
      "v": "T",
-     "say": "今天學會了：top up、Does this bus go to、Cheers！"
+     "say": "Today we learned top up, does this bus go to, and cheers!",
+     "tr": {
+      "zh": "今天學會了：top up、Does this bus go to、Cheers！",
+      "es": "¡Hoy aprendimos top up, does this bus go to y cheers!",
+      "ja": "今日は top up、Does this bus go to、Cheers を覚えたね！",
+      "ko": "오늘은 top up, Does this bus go to, Cheers를 배웠어요!",
+      "hi": "आज सीखा: top up, does this bus go to और cheers!",
+      "pt": "Hoje aprendemos top up, does this bus go to e cheers!"
+     }
     },
     {
      "v": "T",
-     "say": "打開 BinBin，每天用一則新聞練英文。我們下次見！",
+     "say": "Practise with one news story a day in BinBin. See you next time!",
+     "tr": {
+      "zh": "打開 BinBin，每天用一則新聞練英文。下次見！",
+      "es": "Practica con una noticia al día en BinBin. ¡Hasta la próxima!",
+      "ja": "BinBin で毎日ニュース1本で練習しよう。またね！",
+      "ko": "BinBin에서 매일 뉴스 한 편으로 연습해요. 다음에 또 만나요!",
+      "hi": "BinBin में रोज़ एक खबर से अभ्यास करें। फिर मिलेंगे!",
+      "pt": "Pratique com uma notícia por dia no BinBin. Até a próxima!"
+     },
      "end": true
     }
    ]
   }
- ],
- "teacher": "cian"
+ ]
 }

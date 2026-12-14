@@ -1,44 +1,93 @@
 {
  "id": "L047",
- "title": "開始運動吧！",
+ "lang": "en",
+ "title": {
+  "en": "Let's get moving!",
+  "zh": "開始運動吧！",
+  "es": "¡A moverse!",
+  "ja": "運動を始めよう！",
+  "ko": "운동 시작해요!",
+  "hi": "चलो, कसरत शुरू करें!",
+  "pt": "Bora se mexer!"
+ },
  "subtitle": "work out・get in shape・I'm wrecked",
  "level": "B1",
  "kind": "phrase",
  "date": "2026-12-07",
  "teacher": "aoife",
  "voices": {
-  "T": "zh-TW-HsiaoChenNeural",
-  "TE": "en-IE-EmilyNeural",
+  "T": "en-US-AvaMultilingualNeural",
+  "TE": "en-US-AvaMultilingualNeural",
   "A": "en-IE-EmilyNeural",
   "B": "en-IE-ConnorNeural"
  },
  "prosody": {
   "T": [
-   "+4%",
+   "+0%",
    "+0Hz"
   ],
   "TE": [
-   "-6%",
+   "+0%",
+   "+0Hz"
+  ],
+  "A": [
+   "-4%",
    "+2Hz"
+  ],
+  "B": [
+   "-4%",
+   "+4Hz"
   ]
  },
  "slides": [
   {
    "type": "hook",
    "big": [
-    "新年新希望",
+    {
+     "en": "New Year's resolution",
+     "zh": "新年新希望",
+     "es": "Propósito de Año Nuevo",
+     "ja": "新年の目標",
+     "ko": "새해 결심",
+     "hi": "नए साल का संकल्प",
+     "pt": "Meta de Ano Novo"
+    },
     "Get in shape",
-    "英文怎麼說？"
+    {
+     "en": "How do you say it?",
+     "zh": "英文怎麼說？",
+     "es": "¿Cómo se dice?",
+     "ja": "英語でどう言う？",
+     "ko": "영어로 어떻게 말할까요?",
+     "hi": "कैसे कहें?",
+     "pt": "Como se diz?"
+    }
    ],
    "emoji": "💪",
    "lines": [
     {
      "v": "T",
-     "say": "新年快到了，你也想開始運動嗎？"
+     "say": "The New Year is nearly here. Do you want to start exercising too?",
+     "tr": {
+      "zh": "新年快到了，你也想開始運動嗎？",
+      "es": "Ya casi es Año Nuevo. ¿Tú también quieres empezar a hacer ejercicio?",
+      "ja": "もうすぐ新年。あなたも運動を始めたい？",
+      "ko": "곧 새해예요. 당신도 운동 시작하고 싶어요?",
+      "hi": "नया साल आने वाला है। आप भी कसरत शुरू करना चाहते हैं?",
+      "pt": "O Ano Novo está chegando. Você também quer começar a se exercitar?"
+     }
     },
     {
      "v": "T",
-     "say": "今天學三句運動健身的英文！"
+     "say": "Today, three lines about fitness!",
+     "tr": {
+      "zh": "今天學三句運動健身的英文！",
+      "es": "¡Hoy, tres frases sobre el ejercicio!",
+      "ja": "今日はフィットネスの3つのフレーズ！",
+      "ko": "오늘은 운동 관련 세 문장!",
+      "hi": "आज, फ़िटनेस पर तीन वाक्य!",
+      "pt": "Hoje, três frases sobre exercício!"
+     }
     }
    ]
   },
@@ -46,27 +95,65 @@
    "type": "phrase",
    "num": "1",
    "phrase": "work out",
-   "meaning": "健身、運動",
+   "meaning": {
+    "en": "exercise, train",
+    "zh": "健身、運動",
+    "es": "hacer ejercicio",
+    "ja": "運動する・筋トレする",
+    "ko": "운동하다",
+    "hi": "कसरत करना",
+    "pt": "malhar, treinar"
+   },
    "img": "scene-win",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第一個，work out，去健身、運動。"
+     "say": "Number one: work out. It means to exercise, or go to the gym.",
+     "tr": {
+      "zh": "第一個，work out，去健身、運動。",
+      "es": "Número uno: work out. Hacer ejercicio o ir al gimnasio.",
+      "ja": "1つ目：work out。運動する、ジムに行く。",
+      "ko": "첫 번째: work out. 운동하다, 헬스 가다.",
+      "hi": "पहला: work out. कसरत करना, या जिम जाना।",
+      "pt": "Número um: work out. Fazer exercício, ou ir à academia."
+     }
     },
     {
      "v": "A",
      "say": "Do you work out?",
-     "zh": "你有在健身嗎？"
+     "tr": {
+      "zh": "你有在健身嗎？",
+      "es": "¿Haces ejercicio?",
+      "ja": "運動してる？",
+      "ko": "운동해?",
+      "hi": "तुम कसरत करते हो?",
+      "pt": "Você malha?"
+     }
     },
     {
      "v": "B",
      "say": "Yeah, I go to the gym three times a week.",
-     "zh": "有啊，一週去健身房三次。"
+     "tr": {
+      "zh": "有啊，一週去健身房三次。",
+      "es": "Sí, voy al gimnasio tres veces por semana.",
+      "ja": "うん、週3回ジムに行ってる。",
+      "ko": "응, 일주일에 세 번 헬스장 가.",
+      "hi": "हाँ, हफ़्ते में तीन बार जिम जाता हूँ।",
+      "pt": "Sim, vou à academia três vezes por semana."
+     }
     },
     {
      "v": "T",
-     "say": "名詞是 a workout，例如 a quick workout。"
+     "say": "The noun is a workout, like a quick workout.",
+     "tr": {
+      "zh": "名詞是 a workout，例如 a quick workout。",
+      "es": "El sustantivo es a workout, como a quick workout.",
+      "ja": "名詞は a workout。例えば a quick workout。",
+      "ko": "명사는 a workout, 예를 들어 a quick workout.",
+      "hi": "संज्ञा है a workout, जैसे a quick workout.",
+      "pt": "O substantivo é a workout, como a quick workout."
+     }
     }
    ]
   },
@@ -74,27 +161,65 @@
    "type": "phrase",
    "num": "2",
    "phrase": "get in shape",
-   "meaning": "把身體練好",
+   "meaning": {
+    "en": "get fit and healthy",
+    "zh": "把身體練好",
+    "es": "ponerse en forma",
+    "ja": "体を鍛える",
+    "ko": "몸을 만들다",
+    "hi": "फ़िट होना",
+    "pt": "entrar em forma"
+   },
    "img": "scene-study",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第二個，get in shape，把身體練好、變健康。"
+     "say": "Number two: get in shape. Get fit and healthy.",
+     "tr": {
+      "zh": "第二個，get in shape，把身體練好、變健康。",
+      "es": "Número dos: get in shape. Ponerse en forma.",
+      "ja": "2つ目：get in shape。体を鍛えて健康に。",
+      "ko": "두 번째: get in shape. 몸을 만들고 건강해지기.",
+      "hi": "दूसरा: get in shape. फ़िट और सेहतमंद होना।",
+      "pt": "Número dois: get in shape. Entrar em forma."
+     }
     },
     {
      "v": "A",
      "say": "Why are you walking to work now?",
-     "zh": "你為什麼現在走路上班？"
+     "tr": {
+      "zh": "你為什麼現在走路上班？",
+      "es": "¿Por qué ahora vas andando al trabajo?",
+      "ja": "どうして最近歩いて通勤してるの？",
+      "ko": "왜 요즘 걸어서 출근해?",
+      "hi": "तुम अब पैदल ऑफ़िस क्यों जाते हो?",
+      "pt": "Por que agora você vai a pé para o trabalho?"
+     }
     },
     {
      "v": "B",
      "say": "I'm trying to get in shape.",
-     "zh": "我想把身體練好。"
+     "tr": {
+      "zh": "我想把身體練好。",
+      "es": "Intento ponerme en forma.",
+      "ja": "体を鍛えようと思って。",
+      "ko": "몸 좀 만들려고.",
+      "hi": "मैं फ़िट होने की कोशिश कर रहा हूँ।",
+      "pt": "Estou tentando entrar em forma."
+     }
     },
     {
      "v": "T",
-     "say": "相反是 out of shape，體能變差、身材走樣。"
+     "say": "The opposite is out of shape: not fit anymore.",
+     "tr": {
+      "zh": "相反是 out of shape，體能變差、身材走樣。",
+      "es": "Lo contrario es out of shape: estar en baja forma.",
+      "ja": "反対は out of shape。体力が落ちた状態。",
+      "ko": "반대는 out of shape, 체력이 떨어진 상태.",
+      "hi": "उल्टा है out of shape: फ़िट नहीं रहे।",
+      "pt": "O contrário é out of shape: fora de forma."
+     }
     }
    ]
   },
@@ -102,64 +227,173 @@
    "type": "phrase",
    "num": "3",
    "phrase": "I'm wrecked",
-   "meaning": "累爆了",
+   "meaning": {
+    "en": "very, very tired",
+    "zh": "累爆了",
+    "es": "reventado",
+    "ja": "もうクタクタ",
+    "ko": "완전 녹초",
+    "hi": "बहुत ज़्यादा थका",
+    "pt": "acabado"
+   },
    "img": "scene-rest",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第三個，I'm wrecked，愛爾蘭人說累到不行。"
+     "say": "Number three: I'm wrecked. That's Irish for I'm so tired.",
+     "tr": {
+      "zh": "第三個，I'm wrecked，愛爾蘭人說累到不行。",
+      "es": "Número tres: I'm wrecked. Así dicen los irlandeses estoy reventado.",
+      "ja": "3つ目：I'm wrecked。アイルランド流の「もうクタクタ」。",
+      "ko": "세 번째: I'm wrecked. 아일랜드식 '완전 녹초야'.",
+      "hi": "तीसरा: I'm wrecked. आयरिश में मतलब बहुत थका हूँ।",
+      "pt": "Número três: I'm wrecked. É o jeito irlandês de dizer estou acabado."
+     }
     },
     {
      "v": "A",
      "say": "How was your first spin class?",
-     "zh": "第一次飛輪課怎麼樣？"
+     "tr": {
+      "zh": "第一次飛輪課怎麼樣？",
+      "es": "¿Qué tal tu primera clase de spinning?",
+      "ja": "初めてのスピンクラス、どうだった？",
+      "ko": "첫 스피닝 수업 어땠어?",
+      "hi": "तुम्हारी पहली स्पिन क्लास कैसी रही?",
+      "pt": "Como foi sua primeira aula de spinning?"
+     }
     },
     {
      "v": "B",
      "say": "Brilliant, but I'm wrecked now.",
-     "zh": "超棒，但我現在累爆了。"
+     "tr": {
+      "zh": "超棒，但我現在累爆了。",
+      "es": "Genial, pero ahora estoy reventado.",
+      "ja": "最高。でも今クタクタ。",
+      "ko": "최고였어, 근데 지금 완전 녹초야.",
+      "hi": "बढ़िया, पर अब मैं बहुत थक गया हूँ।",
+      "pt": "Ótima, mas agora estou acabado."
+     }
     },
     {
      "v": "T",
-     "say": "wrecked 本來是「毀壞」，愛爾蘭口語就是超累。"
+     "say": "Wrecked really means destroyed, but in Irish slang it means super tired.",
+     "tr": {
+      "zh": "wrecked 本來是「毀壞」，愛爾蘭口語就是超累。",
+      "es": "Wrecked significa destrozado, pero en jerga irlandesa es muy cansado.",
+      "ja": "wrecked は本来「壊れた」、アイルランドの口語では「超疲れた」。",
+      "ko": "wrecked는 원래 '망가진', 아일랜드 말로는 '엄청 피곤한'.",
+      "hi": "Wrecked का असली मतलब तबाह, पर आयरिश बोलचाल में बहुत थका।",
+      "pt": "Wrecked quer dizer destruído, mas na gíria irlandesa é muito cansado."
+     }
     }
    ]
   },
   {
    "type": "quiz",
    "q": "I'm wrecked after the gym.",
-   "ask": "他是什麼意思？",
+   "ask": {
+    "en": "What does he mean?",
+    "zh": "他是什麼意思？",
+    "es": "¿Qué quiere decir?",
+    "ja": "どういう意味？",
+    "ko": "무슨 뜻일까요?",
+    "hi": "उसका मतलब क्या है?",
+    "pt": "O que ele quer dizer?"
+   },
    "opts": [
-    "他受傷了",
-    "他累爆了",
-    "他把健身房弄壞了"
+    {
+     "en": "He got hurt",
+     "zh": "他受傷了",
+     "es": "Se hizo daño",
+     "ja": "けがをした",
+     "ko": "다쳤어",
+     "hi": "उसे चोट लगी",
+     "pt": "Ele se machucou"
+    },
+    {
+     "en": "He's very, very tired",
+     "zh": "他累爆了",
+     "es": "Está reventado",
+     "ja": "クタクタ",
+     "ko": "완전 녹초야",
+     "hi": "वह बहुत थका है",
+     "pt": "Ele está acabado"
+    },
+    {
+     "en": "He broke the gym",
+     "zh": "他把健身房弄壞了",
+     "es": "Rompió el gimnasio",
+     "ja": "ジムを壊した",
+     "ko": "헬스장을 망가뜨렸어",
+     "hi": "उसने जिम तोड़ दिया",
+     "pt": "Ele quebrou a academia"
+    }
    ],
    "ans": 1,
    "lines": [
     {
      "v": "T",
-     "say": "小測驗！朋友這樣說："
+     "say": "Quiz time! Your friend says:",
+     "tr": {
+      "zh": "小測驗！朋友這樣說：",
+      "es": "¡Hora del quiz! Tu amigo dice:",
+      "ja": "クイズ！友達がこう言った：",
+      "ko": "퀴즈! 친구가 이렇게 말해요:",
+      "hi": "क्विज़! दोस्त कहता है:",
+      "pt": "Hora do quiz! Seu amigo diz:"
+     }
     },
     {
      "v": "A",
      "say": "I'm wrecked after the gym.",
-     "zh": "？？？"
+     "tr": {
+      "zh": "？？？",
+      "es": "???",
+      "ja": "???",
+      "ko": "???",
+      "hi": "???",
+      "pt": "???"
+     }
     },
     {
      "v": "T",
-     "say": "他是什麼意思？A、B、還是 C？"
+     "say": "What does he mean? A, B, or C?",
+     "tr": {
+      "zh": "他是什麼意思？A、B、還是 C？",
+      "es": "¿Qué quiere decir? ¿A, B o C?",
+      "ja": "どういう意味？A、B、それとも C？",
+      "ko": "무슨 뜻일까요? A, B, C?",
+      "hi": "उसका मतलब क्या है? A, B या C?",
+      "pt": "O que ele quer dizer? A, B ou C?"
+     }
     },
     {
      "v": "T",
      "say": "",
-     "cap": "倒數⋯⋯",
+     "cap": {
+      "en": "Counting down…",
+      "zh": "倒數⋯⋯",
+      "es": "Cuenta atrás…",
+      "ja": "カウントダウン…",
+      "ko": "카운트다운…",
+      "hi": "उलटी गिनती…",
+      "pt": "Contagem regressiva…"
+     },
      "pause": 3,
      "countdown": true
     },
     {
      "v": "T",
-     "say": "答案是 B！I'm wrecked，就是累爆了。",
+     "say": "It's B! I'm wrecked means I'm completely worn out.",
+     "tr": {
+      "zh": "答案是 B！I'm wrecked，就是累爆了。",
+      "es": "¡Es la B! I'm wrecked: estoy reventado.",
+      "ja": "答えは B！I'm wrecked は「もうクタクタ」。",
+      "ko": "정답은 B! I'm wrecked는 완전 녹초라는 뜻.",
+      "hi": "जवाब है B! I'm wrecked मतलब बिल्कुल थक गया।",
+      "pt": "É a B! I'm wrecked: estou acabado."
+     },
      "reveal": true
     }
    ]
@@ -170,25 +404,65 @@
    "items": [
     [
      "work out",
-     "健身、運動"
+     {
+      "en": "exercise, train",
+      "zh": "健身、運動",
+      "es": "hacer ejercicio",
+      "ja": "運動する",
+      "ko": "운동하다",
+      "hi": "कसरत",
+      "pt": "malhar"
+     }
     ],
     [
      "get in shape",
-     "把身體練好"
+     {
+      "en": "get fit",
+      "zh": "把身體練好",
+      "es": "ponerse en forma",
+      "ja": "体を鍛える",
+      "ko": "몸 만들기",
+      "hi": "फ़िट होना",
+      "pt": "entrar em forma"
+     }
     ],
     [
      "I'm wrecked",
-     "累爆了"
+     {
+      "en": "very, very tired",
+      "zh": "累爆了",
+      "es": "reventado",
+      "ja": "クタクタ",
+      "ko": "완전 녹초",
+      "hi": "बहुत थका",
+      "pt": "acabado"
+     }
     ]
    ],
    "lines": [
     {
      "v": "T",
-     "say": "今天學會了三句運動健身的英文！"
+     "say": "Today we learned three lines about fitness!",
+     "tr": {
+      "zh": "今天學會了三句運動健身的英文！",
+      "es": "¡Hoy aprendimos tres frases sobre ejercicio!",
+      "ja": "今日はフィットネスのフレーズを3つ覚えたね！",
+      "ko": "오늘은 운동 관련 세 문장을 배웠어요!",
+      "hi": "आज हमने फ़िटनेस पर तीन वाक्य सीखे!",
+      "pt": "Hoje aprendemos três frases sobre exercício!"
+     }
     },
     {
      "v": "T",
-     "say": "打開 BinBin，每天用一則新聞練英文。我們下次見！",
+     "say": "Practise with one news story a day in BinBin. See you next time!",
+     "tr": {
+      "zh": "打開 BinBin，每天用一則新聞練英文。下次見！",
+      "es": "Practica con una noticia al día en BinBin. ¡Hasta la próxima!",
+      "ja": "BinBin で毎日ニュース1本で練習しよう。またね！",
+      "ko": "BinBin에서 매일 뉴스 한 편으로 연습해요. 다음에 또 만나요!",
+      "hi": "BinBin में रोज़ एक खबर से अभ्यास करें। फिर मिलेंगे!",
+      "pt": "Pratique com uma notícia por dia no BinBin. Até a próxima!"
+     },
      "end": true
     }
    ]

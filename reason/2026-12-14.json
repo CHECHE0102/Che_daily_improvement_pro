@@ -1,0 +1,309 @@
+{
+  "date": "2026-12-14",
+  "items": {
+    "2026-12-14": [
+      {
+        "type": "main",
+        "q": "What is the main idea of the passage?",
+        "opts": [
+          "Israel has announced it will reopen its Dublin embassy, a move the Irish Government welcomed while both sides signalled lingering differences.",
+          "Ireland has decided to close its embassy in Tel Aviv in response to Israel's criticism.",
+          "Israel's new government has formally recognised a Palestinian state at the request of Ireland and Spain.",
+          "The Taoiseach has withdrawn Ireland's support for South Africa's case at the International Court of Justice."
+        ],
+        "a": 0,
+        "exp": "The passage opens with Lapid announcing that Israel \"will reopen its embassy in Dublin, thereby reversing a decision taken two years ago\", then reports that Micheál Martin \"welcomed the decision\" while Lapid still called some Irish statements \"outrageous\"."
+      },
+      {
+        "type": "infer",
+        "q": "What can be inferred from Micheál Martin's remark that the embassy had \"never closed\"?",
+        "opts": [
+          "He believes Israel's embassy building in Dublin was never physically shut.",
+          "He is criticising Israel for misleading the Irish public about the closure.",
+          "He wants to stress that diplomatic contact between the two countries continued despite the formal closure.",
+          "He regards the reopening as unnecessary and will not cooperate with it."
+        ],
+        "a": 2,
+        "exp": "Martin made the remark while \"emphasising the significance of diplomatic channels\", and the passage notes that \"Ireland maintained its own embassy in Tel Aviv\", suggesting he means communication never fully stopped."
+      },
+      {
+        "type": "tone",
+        "q": "How would you describe Lapid's attitude towards Ireland as presented in the passage?",
+        "opts": [
+          "Wholly apologetic, admitting that Israel was wrong to close the embassy.",
+          "Indifferent, showing little interest in relations with Ireland.",
+          "Openly hostile, refusing any further engagement with Dublin.",
+          "Conciliatory but still critical, favouring dialogue while rejecting some Irish statements."
+        ],
+        "a": 3,
+        "exp": "Lapid said \"all boycott policies end today\" and that resolving problems is preferable to boycotting them, yet he called certain Irish statements \"outrageous\" and \"outright lies\"."
+      }
+    ],
+    "2026-12-14-2": [
+      {
+        "type": "main",
+        "q": "What is the main idea of the passage?",
+        "opts": [
+          "The Government has dropped its plans to change citizenship rules after a survey of migrants.",
+          "A survey suggests that many migrants would consider leaving Ireland if stricter citizenship rules approved by Cabinet become law.",
+          "Most migrants in Ireland support the new English language and civics tests.",
+          "The Oireachtas Justice Committee has rejected the Citizenship (Amendment) Bill 2026."
+        ],
+        "a": 1,
+        "exp": "The passage states that migrants \"would consider relocating to another country if proposed changes to citizenship rules are enacted\", with the survey finding that \"56% would be likely to consider relocating\"."
+      },
+      {
+        "type": "infer",
+        "q": "What can be inferred from the higher figure of 63% among health and social care workers?",
+        "opts": [
+          "The new rules could affect sectors that already depend heavily on migrant staff.",
+          "Health and social care workers are exempt from the proposed language test.",
+          "Most health workers in Ireland have already left the country.",
+          "The Government designed the bill specifically to reduce the number of health workers."
+        ],
+        "a": 0,
+        "exp": "The passage reports that the proportion considering relocation \"rose to 63% among health and social care workers\", implying a possible particular impact on that workforce."
+      },
+      {
+        "type": "purpose",
+        "q": "Why does Neil Bruton mention that \"no road would be constructed without\" an impact assessment?",
+        "opts": [
+          "To argue that the Government should invest more money in roads.",
+          "To praise the Government for its careful planning of public projects.",
+          "To suggest that the citizenship bill deserves at least as much scrutiny as a routine infrastructure project.",
+          "To explain why the survey was conducted online."
+        ],
+        "a": 2,
+        "exp": "Bruton \"contended that an impact assessment ought to be published before the bill reaches the Dáil, observing that no road would be constructed without one\" — a comparison highlighting what he sees as missing scrutiny."
+      }
+    ],
+    "2026-12-14-3": [
+      {
+        "type": "main",
+        "q": "What is the main idea of the passage?",
+        "opts": [
+          "Ireland plans to stop paying child benefit for children living outside the country.",
+          "Child benefit fraud by families abroad has risen sharply since 2025.",
+          "The UK has asked Ireland to pay higher family benefits to Irish citizens living there.",
+          "Ireland pays child benefit for over 5,800 children abroad under EU rules, a small and closely conditioned part of the overall scheme."
+        ],
+        "a": 3,
+        "exp": "The passage says the State is \"providing child benefit for more than 5,800 children who reside outside Ireland\", explains these payments \"are a consequence of EU regulations\", and concludes they are \"a negligible proportion of the overall scheme\"."
+      },
+      {
+        "type": "infer",
+        "q": "What can be inferred about whether these overseas payments are automatic?",
+        "opts": [
+          "Applications are assessed individually, and claims that do not meet the rules can be refused.",
+          "The Department stopped accepting new applications in 2026.",
+          "The payment rate was cut, discouraging new claims.",
+          "Most families abroad moved back to Ireland during 2026."
+        ],
+        "a": 0,
+        "exp": "The passage says that \"each application is assessed individually\" and that claims are refused when applicants \"did not meet the conditions or another member state had primary responsibility\", so the payments are not automatic."
+      },
+      {
+        "type": "tone",
+        "q": "What is the overall tone of the passage?",
+        "opts": [
+          "Alarmed, warning that the scheme is being widely abused.",
+          "Neutral and informative, presenting figures and explaining the rules behind them.",
+          "Sarcastic, mocking the Department of Social Protection.",
+          "Enthusiastic, urging more families abroad to apply."
+        ],
+        "a": 1,
+        "exp": "The passage relies on figures \"released to The Irish Times by the Department\" and explains the EU rules without judgement, ending that these children are \"a negligible proportion of the overall scheme\"."
+      }
+    ],
+    "2026-12-14-4": [
+      {
+        "type": "main",
+        "q": "What is the main idea of the passage?",
+        "opts": [
+          "Trinity College has cancelled its exams because hackers stole student data.",
+          "A cyberattack forced Trinity College to take systems offline, but most services are back and exams are going ahead.",
+          "Trinity College has introduced paper exams to save money.",
+          "Staff at Trinity College caused a cybersecurity incident by using their own laptops."
+        ],
+        "a": 1,
+        "exp": "Trinity was \"compelled... to take a number of its systems offline\"; services \"have now been substantially restored\" and \"Examinations will proceed as scheduled\"."
+      },
+      {
+        "type": "infer",
+        "q": "What can be inferred from the college's statement that such attacks are \"not unique to Trinity\"?",
+        "opts": [
+          "Trinity admits that its security was weaker than at other universities.",
+          "Trinity has identified the specific group responsible for the attack.",
+          "Other third-level institutions may also be facing similar attacks.",
+          "The attack was carried out by Trinity students."
+        ],
+        "a": 2,
+        "exp": "The college said the incident is \"part of a wider wave of external cyberattacks on third-level institutions\", implying other colleges are also targets."
+      },
+      {
+        "type": "purpose",
+        "q": "Why does the passage mention that computer-based assessments are being transferred to paper?",
+        "opts": [
+          "To criticise students for relying too much on technology.",
+          "To argue that paper exams are more reliable than computer ones.",
+          "To show that the college is planning to abandon digital assessment permanently.",
+          "To show how the college is adapting so that exams can continue despite the disruption."
+        ],
+        "a": 3,
+        "exp": "Right after stating \"Examinations will proceed as scheduled\", the passage explains that \"computer-based assessments are being transferred to paper\", showing the workaround that lets exams go ahead."
+      }
+    ],
+    "2026-12-14-world": [
+      {
+        "type": "main",
+        "q": "What is the main idea of the passage?",
+        "opts": [
+          "Canada and India have concluded talks on a broad free trade deal, marking a recovery in relations after a serious diplomatic rift.",
+          "Canada and India have signed a free trade agreement that takes effect immediately.",
+          "India has expelled Canadian diplomats over a uranium supply dispute.",
+          "The G20 summit in Miami has approved a new trade agreement for all members."
+        ],
+        "a": 0,
+        "exp": "The passage says the two countries \"have concluded negotiations on a comprehensive free trade agreement\" and that this \"comes merely two years after relations deteriorated so severely that each country expelled the other's diplomats\"."
+      },
+      {
+        "type": "infer",
+        "q": "What can be inferred from both countries' wish to \"diminish their dependence on the United States\"?",
+        "opts": [
+          "They plan to stop all trade with the United States.",
+          "The United States helped negotiate the agreement.",
+          "They view relying heavily on a single trading partner as a risk.",
+          "The United States has already imposed sanctions on both countries."
+        ],
+        "a": 2,
+        "exp": "The passage states that \"Both nations have indicated that they seek to diversify their trade and thereby diminish their dependence on the United States\", implying concern about over-reliance on one partner."
+      },
+      {
+        "type": "purpose",
+        "q": "Why does the passage mention Anita Anand's reference to \"guardrails\"?",
+        "opts": [
+          "To show that Canada has rejected India's offer of defence cooperation.",
+          "To explain the technical details of tariff reductions.",
+          "To announce that the agreement has been formally signed.",
+          "To indicate that Canada remains cautious despite the improved relationship."
+        ],
+        "a": 3,
+        "exp": "Coming right after the account of past allegations about \"killings and intimidation on Canadian soil\", Anand's emphasis that the agreements \"are subject to 'guardrails'\" signals continued caution."
+      }
+    ],
+    "2026-12-14-tw-1": [
+      {
+        "type": "main",
+        "q": "Which statement best summarises the passage?",
+        "opts": [
+          "The vice premier defends the US tariff agreement while addressing concerns about Taiwan's semiconductor industry.",
+          "Taiwan has announced that it will end semiconductor investment in the United States.",
+          "The United States has already decided its separate tariffs on chips.",
+          "The vice premier says the agreement will move all advanced chipmaking outside Taiwan."
+        ],
+        "a": 0,
+        "exp": "Cheng presents the tariff agreement as a compromise and points to planned domestic investment. US investment is continuing (B), separate chip tariffs are undecided (C), and Cheng expects most advanced capacity to remain in Taiwan (D)."
+      },
+      {
+        "type": "infer",
+        "q": "What does the passage suggest about Taiwan's future position in advanced chipmaking?",
+        "opts": [
+          "It is guaranteed by the tariff agreement alone.",
+          "It depends entirely on closing factories in Arizona.",
+          "The government expects domestic investment to help preserve it, but separate US chip tariffs remain a source of uncertainty.",
+          "The increase in domestic output removes the need to monitor US trade policy."
+        ],
+        "a": 2,
+        "exp": "The fourth paragraph sets domestic investment plans alongside uncertainty over separate Section 232 tariffs. It offers no guarantee (A), does not propose closing US factories (B), and treats US policy as relevant (D)."
+      },
+      {
+        "type": "purpose",
+        "q": "Why does the writer compare TSMC's original and current US commitments?",
+        "opts": [
+          "To show that Taiwan's domestic chip output has fallen.",
+          "To illustrate how substantially TSMC's planned US investment has grown.",
+          "To explain how the US tariff ceiling was calculated.",
+          "To prove that all of TSMC's advanced production will move abroad."
+        ],
+        "a": 1,
+        "exp": "The third paragraph contrasts the US$65 billion original commitment with US$265 billion. That comparison is about investment, not domestic output (A), tariff calculations (C), or the location of all future production (D)."
+      }
+    ],
+    "2026-12-14-tw-2": [
+      {
+        "type": "main",
+        "q": "Which statement best summarises the passage?",
+        "opts": [
+          "Taiwan will apply the same nurse-to-patient limit in every hospital and on every shift.",
+          "Taiwan has dropped staff-to-patient rules over concerns about hospital beds.",
+          "Taiwan's health ministry says no hospital will face penalties under the new rules.",
+          "Taiwan plans to introduce mandatory nurse-to-patient ratios in stages, amid concerns about staffing and capacity."
+        ],
+        "a": 3,
+        "exp": "The opening announces a phased schedule, the middle outlines different requirements, and the final paragraph describes competing concerns. Limits vary by shift and hospital (A), the plan has not been dropped (B), and noncompliance will attract penalties (C)."
+      },
+      {
+        "type": "infer",
+        "q": "Why might district hospitals welcome more time to comply?",
+        "opts": [
+          "It could give them more time to recruit the nurses needed to keep beds available.",
+          "It will exempt them from the requirements permanently.",
+          "They already have higher compliance rates than medical centres.",
+          "It will let them apply the same limit on every shift."
+        ],
+        "a": 0,
+        "exp": "The last paragraph says smaller hospitals fear recruitment difficulties could force them to cut bed numbers. The timetable still covers district hospitals (B), the cited compliance figures concern medical centres (C), and the rules distinguish between shifts (D)."
+      },
+      {
+        "type": "purpose",
+        "q": "Why does the writer include the change in compliance among medical centres?",
+        "opts": [
+          "To calculate how many beds district hospitals will lose.",
+          "To show that meeting the standards has become more common in medical centres.",
+          "To argue that every hospital has already met the rules.",
+          "To explain why the ministry no longer plans penalties."
+        ],
+        "a": 1,
+        "exp": "The ministry cites a rise from 36 percent to about 89 percent as evidence of progress in medical centres. The figures do not predict district hospitals' bed numbers (A), prove universal compliance (C), or remove penalties (D)."
+      }
+    ],
+    "2026-12-14-tw-3": [
+      {
+        "type": "main",
+        "q": "Which statement best summarises the passage?",
+        "opts": [
+          "Taiwan will experience the same conditions everywhere until Saturday.",
+          "A stronger northeast monsoon has brought a wind advisory, with weather conditions varying across Taiwan and another cold spell possible.",
+          "The wind advisory is only about waves at sea.",
+          "Wednesday's forecast shows that the current wind advisory has already ended."
+        ],
+        "a": 1,
+        "exp": "The opening describes a land advisory and the following paragraphs report regional contrasts and later forecasts. The north and south differ (A), the warning concerns land (C), and an expected Wednesday improvement does not say the advisory has already ended (D)."
+      },
+      {
+        "type": "infer",
+        "q": "What can readers infer from the expected improvement by Wednesday?",
+        "opts": [
+          "It guarantees that conditions will stay mild through Saturday.",
+          "It means southern highs will immediately fall to 14 degrees.",
+          "It means the monsoon will no longer affect any part of Taiwan.",
+          "It may be short-lived because a stronger front could arrive on Saturday."
+        ],
+        "a": 3,
+        "exp": "The final paragraph contrasts a temporary improvement with a stronger front expected on Saturday. That makes a lasting warm spell doubtful (A), the 14-degree projection concerns the north (B), and no end to all monsoon effects is stated (C)."
+      },
+      {
+        "type": "purpose",
+        "q": "Why does the writer compare forecast temperatures in northern and southern Taiwan?",
+        "opts": [
+          "To show that conditions can differ considerably across the island under the same weather pattern.",
+          "To identify where the five-metre waves were measured.",
+          "To suggest that the advisory covers only the warmest counties.",
+          "To establish the exact time at which Saturday's front will arrive."
+        ],
+        "a": 0,
+        "exp": "The third paragraph contrasts a cooler, wetter north with warmer southern highs. It separately discusses forecast waves (B), does not restrict the warning to the warmest counties (C), and does not provide an exact time for Saturday's front (D)."
+      }
+    ]
+  }
+}

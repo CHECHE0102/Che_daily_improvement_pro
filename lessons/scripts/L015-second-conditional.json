@@ -1,171 +1,453 @@
 {
  "id": "L015",
- "title": "If I had… 假設語氣",
+ "lang": "en",
+ "title": {
+  "en": "If I had… (second conditional)",
+  "zh": "If I had… 假設語氣",
+  "es": "If I had… (segundo condicional)",
+  "ja": "If I had…（仮定法過去）",
+  "ko": "If I had… (가정법 과거)",
+  "hi": "If I had… (second conditional)",
+  "pt": "If I had… (segunda condicional)"
+ },
  "subtitle": "第二條件句・would・were",
  "level": "B1–B2",
  "kind": "grammar",
  "date": "2026-11-03",
  "teacher": "aoife",
  "voices": {
-  "T": "zh-TW-HsiaoChenNeural",
-  "TE": "en-IE-EmilyNeural",
+  "T": "en-US-AvaMultilingualNeural",
+  "TE": "en-US-AvaMultilingualNeural",
   "A": "en-IE-EmilyNeural",
   "B": "en-IE-ConnorNeural"
  },
  "prosody": {
   "T": [
-   "+4%",
+   "+0%",
    "+0Hz"
   ],
   "TE": [
-   "-6%",
+   "+0%",
+   "+0Hz"
+  ],
+  "A": [
+   "-4%",
    "+2Hz"
+  ],
+  "B": [
+   "-4%",
+   "+4Hz"
   ]
  },
  "slides": [
   {
    "type": "hook",
    "big": [
-    "如果我中樂透",
+    {
+     "en": "If I won the lottery",
+     "zh": "如果我中樂透",
+     "es": "Si me tocara la lotería",
+     "ja": "宝くじが当たったら",
+     "ko": "복권에 당첨되면",
+     "hi": "अगर लॉटरी लग जाए",
+     "pt": "Se eu ganhasse na loteria"
+    },
     "If I won",
-    "the Lotto…"
+    {
+     "en": "the Lotto…",
+     "zh": "the Lotto…（樂透…）",
+     "es": "the Lotto… (la lotería…)",
+     "ja": "the Lotto…（宝くじ…）",
+     "ko": "the Lotto… (복권…)",
+     "hi": "the Lotto… (लॉटरी…)",
+     "pt": "the Lotto… (a loteria…)"
+    }
    ],
    "emoji": "💭",
    "lines": [
     {
      "v": "T",
-     "say": "如果中了樂透，你會做什麼？英文要怎麼說？"
+     "say": "If you won the lottery, what would you do? How do you say it in English?",
+     "tr": {
+      "zh": "如果中了樂透，你會做什麼？英文要怎麼說？",
+      "es": "Si ganaras la lotería, ¿qué harías? ¿Cómo se dice en inglés?",
+      "ja": "宝くじが当たったら何する？英語でどう言う？",
+      "ko": "복권에 당첨되면 뭘 할래요? 영어로 어떻게 말할까요?",
+      "hi": "लॉटरी लग जाए तो क्या करेंगे? अंग्रेज़ी में कैसे कहें?",
+      "pt": "Se ganhasse na loteria, o que faria? Como dizer em inglês?"
+     }
     },
     {
      "v": "T",
-     "say": "今天學第二條件句，聊不太可能的假設！"
+     "say": "Today, the second conditional, for things that probably won't happen!",
+     "tr": {
+      "zh": "今天學第二條件句，聊不太可能的假設！",
+      "es": "Hoy, el segundo condicional: ¡para cosas poco probables!",
+      "ja": "今日は仮定法過去。ありえなさそうな話に使う！",
+      "ko": "오늘은 가정법 과거, 일어날 것 같지 않은 일에 써요!",
+      "hi": "आज second conditional, उन बातों के लिए जो शायद न हों!",
+      "pt": "Hoje, a segunda condicional: para coisas pouco prováveis!"
+     }
     }
    ]
   },
   {
    "type": "grammar",
    "img": "scene-study",
-   "kicker": "文法 1",
-   "head": "If + 過去式, would + 原形",
+   "kicker": {
+    "en": "Grammar 1",
+    "zh": "文法 1",
+    "es": "Gramática 1",
+    "ja": "文法 1",
+    "ko": "문법 1",
+    "hi": "व्याकरण 1",
+    "pt": "Gramática 1"
+   },
+   "head": "If + past, would + verb",
    "points": [
-    "現在或未來不太可能的事",
-    "If I won the Lotto, I'd travel."
+    {
+     "en": "unlikely now or in the future",
+     "zh": "現在或未來不太可能的事",
+     "es": "poco probable ahora o en el futuro",
+     "ja": "今や未来にありそうにないこと",
+     "ko": "지금이나 미래에 일어날 것 같지 않은 일",
+     "hi": "अभी या आगे होने की संभावना कम",
+     "pt": "pouco provável agora ou no futuro"
+    },
+    {
+     "en": "If I won the Lotto, I'd travel.",
+     "zh": "If I won the Lotto, I'd travel. ＝ 如果我中樂透，我會去旅行。",
+     "es": "If I won the Lotto, I'd travel. = Si ganara la lotería, viajaría.",
+     "ja": "If I won the Lotto, I'd travel. ＝ 宝くじが当たったら旅行する。",
+     "ko": "If I won the Lotto, I'd travel. = 복권 되면 여행할 거야.",
+     "hi": "If I won the Lotto, I'd travel. = लॉटरी लगे तो घूमूँगा।",
+     "pt": "If I won the Lotto, I'd travel. = Se ganhasse na loteria, viajaria."
+    }
    ],
    "lines": [
     {
      "v": "T",
-     "say": "第一個，不太可能的假設，If 後面用過去式。"
+     "say": "First: for an unlikely idea, use the past tense after if.",
+     "tr": {
+      "zh": "第一個：不太可能的假設，If 後面用過去式。",
+      "es": "Primero: para algo poco probable, usa el pasado después de if.",
+      "ja": "1つ目：ありえなさそうな仮定は、if の後を過去形に。",
+      "ko": "첫째: 일어나기 힘든 가정은 if 뒤에 과거형.",
+      "hi": "पहला: कम संभावना वाली बात के लिए if के बाद past tense.",
+      "pt": "Primeiro: para algo improvável, use o passado depois de if."
+     }
     },
     {
      "v": "A",
      "say": "What would you do if you won the Lotto?",
-     "zh": "如果你中樂透，你會做什麼？"
+     "tr": {
+      "zh": "如果你中樂透，你會做什麼？",
+      "es": "¿Qué harías si te tocara la lotería?",
+      "ja": "宝くじが当たったら何する？",
+      "ko": "복권 당첨되면 뭐 할 거야?",
+      "hi": "अगर तुम्हारी लॉटरी लग जाए तो क्या करोगी?",
+      "pt": "O que você faria se ganhasse na loteria?"
+     }
     },
     {
      "v": "B",
      "say": "If I won the Lotto, I'd travel the world.",
-     "zh": "如果我中樂透，我會環遊世界。"
+     "tr": {
+      "zh": "如果我中樂透，我會環遊世界。",
+      "es": "Si me tocara la lotería, viajaría por el mundo.",
+      "ja": "宝くじが当たったら世界一周するよ。",
+      "ko": "복권 당첨되면 세계 여행할 거야.",
+      "hi": "अगर मेरी लॉटरी लगे, तो मैं दुनिया घूमूँगा।",
+      "pt": "Se eu ganhasse, viajaria pelo mundo."
+     }
     },
     {
      "v": "T",
-     "say": "I'd 就是 I would 的縮寫。"
+     "say": "I'd is short for I would.",
+     "tr": {
+      "zh": "I'd 就是 I would 的縮寫。",
+      "es": "I'd es la forma corta de I would.",
+      "ja": "I'd は I would の短縮形。",
+      "ko": "I'd는 I would의 줄임말이에요.",
+      "hi": "I'd, I would का छोटा रूप है।",
+      "pt": "I'd é a forma curta de I would."
+     }
     }
    ]
   },
   {
    "type": "grammar",
    "img": "scene-rest",
-   "kicker": "文法 2",
+   "kicker": {
+    "en": "Grammar 2",
+    "zh": "文法 2",
+    "es": "Gramática 2",
+    "ja": "文法 2",
+    "ko": "문법 2",
+    "hi": "व्याकरण 2",
+    "pt": "Gramática 2"
+   },
    "head": "If I were you…",
    "points": [
-    "給建議的固定說法",
-    "If I were you, I'd ask the manager."
+    {
+     "en": "a fixed way to give advice",
+     "zh": "給建議的固定說法",
+     "es": "forma fija para dar consejos",
+     "ja": "アドバイスの決まり文句",
+     "ko": "조언할 때 쓰는 고정 표현",
+     "hi": "सलाह देने का तय तरीका",
+     "pt": "jeito fixo de dar conselho"
+    },
+    {
+     "en": "If I were you, I'd ask the manager.",
+     "zh": "If I were you, I'd ask the manager. ＝ 如果我是你，我會問主管。",
+     "es": "If I were you, I'd ask the manager. = Yo que tú, preguntaría al encargado.",
+     "ja": "If I were you, I'd ask the manager. ＝ 私なら店長に聞く。",
+     "ko": "If I were you, I'd ask the manager. = 나라면 매니저한테 물어볼 거야.",
+     "hi": "If I were you, I'd ask the manager. = मैं होता तो मैनेजर से पूछता।",
+     "pt": "If I were you, I'd ask the manager. = No seu lugar, eu perguntaria ao gerente."
+    }
    ],
    "lines": [
     {
      "v": "T",
-     "say": "第二個，給別人建議時，常說 If I were you。"
+     "say": "Second: to give advice, people often say if I were you.",
+     "tr": {
+      "zh": "第二個：給別人建議時，常說 If I were you。",
+      "es": "Segundo: para aconsejar, se dice mucho if I were you.",
+      "ja": "2つ目：アドバイスするときは If I were you がよく使われる。",
+      "ko": "둘째: 조언할 땐 If I were you를 자주 써요.",
+      "hi": "दूसरा: सलाह देते समय अक्सर if I were you कहते हैं।",
+      "pt": "Segundo: para dar conselho, é comum dizer if I were you."
+     }
     },
     {
      "v": "A",
      "say": "My landlord won't fix the heating.",
-     "zh": "我房東不修暖氣。"
+     "tr": {
+      "zh": "我房東不修暖氣。",
+      "es": "Mi casero no arregla la calefacción.",
+      "ja": "大家さんが暖房を直してくれないの。",
+      "ko": "집주인이 난방을 안 고쳐 줘.",
+      "hi": "मेरा मकान मालिक हीटिंग ठीक नहीं कर रहा।",
+      "pt": "Meu proprietário não conserta o aquecimento."
+     }
     },
     {
      "v": "B",
      "say": "If I were you, I'd email him today.",
-     "zh": "如果我是你，我今天就寄信給他。"
+     "tr": {
+      "zh": "如果我是你，我今天就寄信給他。",
+      "es": "Yo que tú, le escribiría un email hoy.",
+      "ja": "私なら今日メールするよ。",
+      "ko": "나라면 오늘 이메일 보낼 거야.",
+      "hi": "मैं तुम्हारी जगह होता तो आज ईमेल करता।",
+      "pt": "No seu lugar, eu mandaria um email hoje."
+     }
     },
     {
      "v": "T",
-     "say": "注意！這裡用 were，不是 was。"
+     "say": "Careful! We use were here, not was.",
+     "tr": {
+      "zh": "注意！這裡用 were，不是 was。",
+      "es": "¡Ojo! Aquí se usa were, no was.",
+      "ja": "注意！ここは was じゃなく were。",
+      "ko": "주의! 여기선 was가 아니라 were예요.",
+      "hi": "ध्यान दें! यहाँ were आता है, was नहीं।",
+      "pt": "Atenção! Aqui usamos were, não was."
+     }
     }
    ]
   },
   {
    "type": "grammar",
    "img": "scene-win",
-   "kicker": "文法 3",
-   "head": "第一 vs 第二條件句",
+   "kicker": {
+    "en": "Grammar 3",
+    "zh": "文法 3",
+    "es": "Gramática 3",
+    "ja": "文法 3",
+    "ko": "문법 3",
+    "hi": "व्याकरण 3",
+    "pt": "Gramática 3"
+   },
+   "head": "First vs second conditional",
    "points": [
-    "可能發生：If it rains, I'll stay in.",
-    "不太可能：If I had a car, I'd drive."
+    {
+     "en": "Likely: If it rains, I'll stay in.",
+     "zh": "可能發生：If it rains, I'll stay in.",
+     "es": "Probable: If it rains, I'll stay in.",
+     "ja": "ありえる：If it rains, I'll stay in.",
+     "ko": "가능성 있음: If it rains, I'll stay in.",
+     "hi": "संभव: If it rains, I'll stay in.",
+     "pt": "Provável: If it rains, I'll stay in."
+    },
+    {
+     "en": "Unlikely: If I had a car, I'd drive.",
+     "zh": "不太可能：If I had a car, I'd drive.",
+     "es": "Poco probable: If I had a car, I'd drive.",
+     "ja": "ありえない：If I had a car, I'd drive.",
+     "ko": "가능성 낮음: If I had a car, I'd drive.",
+     "hi": "कम संभव: If I had a car, I'd drive.",
+     "pt": "Improvável: If I had a car, I'd drive."
+    }
    ],
    "lines": [
     {
      "v": "T",
-     "say": "第三個，有可能發生的事，就用 will，不用 would。"
+     "say": "Third: if it could really happen, use will, not would.",
+     "tr": {
+      "zh": "第三個：有可能發生的事，就用 will，不用 would。",
+      "es": "Tercero: si puede pasar de verdad, usa will, no would.",
+      "ja": "3つ目：本当に起こりそうなら would じゃなく will。",
+      "ko": "셋째: 정말 일어날 수 있는 일이면 would 말고 will.",
+      "hi": "तीसरा: अगर सच में हो सकता है, तो would नहीं will.",
+      "pt": "Terceiro: se pode mesmo acontecer, use will, não would."
+     }
     },
     {
      "v": "A",
      "say": "If it rains tomorrow, I'll stay in.",
-     "zh": "如果明天下雨，我就待在家。"
+     "tr": {
+      "zh": "如果明天下雨，我就待在家。",
+      "es": "Si mañana llueve, me quedo en casa.",
+      "ja": "明日雨なら家にいるよ。",
+      "ko": "내일 비 오면 집에 있을래.",
+      "hi": "अगर कल बारिश हुई, तो मैं घर पर रहूँगी।",
+      "pt": "Se chover amanhã, vou ficar em casa."
+     }
     },
     {
      "v": "B",
      "say": "If I had a car, I'd drive to Galway.",
-     "zh": "如果我有車，我就開去 Galway。"
+     "tr": {
+      "zh": "如果我有車，我就開去 Galway。",
+      "es": "Si tuviera coche, iría a Galway.",
+      "ja": "車があったら Galway まで運転するのに。",
+      "ko": "차가 있으면 Galway까지 운전해서 갈 텐데.",
+      "hi": "अगर मेरे पास कार होती, तो Galway जाता।",
+      "pt": "Se eu tivesse carro, iria até Galway."
+     }
     },
     {
      "v": "T",
-     "say": "差別在於：你覺得這件事有多可能發生。"
+     "say": "The difference is how likely you think it is.",
+     "tr": {
+      "zh": "差別在於：你覺得這件事有多可能發生。",
+      "es": "La diferencia es lo probable que crees que es.",
+      "ja": "違いは、それがどれくらい起こりそうかだけ。",
+      "ko": "차이는 그 일이 얼마나 일어날 것 같은지예요.",
+      "hi": "फ़र्क बस इतना है कि आपको यह कितना संभव लगता है।",
+      "pt": "A diferença é o quanto você acha provável."
+     }
     }
    ]
   },
   {
    "type": "quiz",
    "q": "If I ___ you, I'd take the job.",
-   "ask": "要填什麼？",
+   "ask": {
+    "en": "What goes in the blank?",
+    "zh": "要填什麼？",
+    "es": "¿Qué va en el hueco?",
+    "ja": "空欄に入るのは？",
+    "ko": "빈칸에 뭐가 들어갈까요?",
+    "hi": "खाली जगह में क्या आएगा?",
+    "pt": "O que vai no espaço?"
+   },
    "opts": [
-    "am",
-    "were",
-    "will be"
+    {
+     "en": "am",
+     "zh": "am",
+     "es": "am",
+     "ja": "am",
+     "ko": "am",
+     "hi": "am",
+     "pt": "am"
+    },
+    {
+     "en": "were",
+     "zh": "were",
+     "es": "were",
+     "ja": "were",
+     "ko": "were",
+     "hi": "were",
+     "pt": "were"
+    },
+    {
+     "en": "will be",
+     "zh": "will be",
+     "es": "will be",
+     "ja": "will be",
+     "ko": "will be",
+     "hi": "will be",
+     "pt": "will be"
+    }
    ],
    "ans": 1,
    "lines": [
     {
      "v": "T",
-     "say": "小測驗！想說：如果我是你，我會接這份工作。"
+     "say": "Quiz time! You want to say: if I were you, I'd take the job.",
+     "tr": {
+      "zh": "小測驗！想說：如果我是你，我會接這份工作。",
+      "es": "¡Hora del quiz! Quieres decir: yo que tú, aceptaría el trabajo.",
+      "ja": "クイズ！「私なら、その仕事を受ける」と言いたい。",
+      "ko": "퀴즈! '나라면 그 일 받을 거야'라고 하고 싶어요.",
+      "hi": "क्विज़! आप कहना चाहते हैं: मैं होता तो यह नौकरी ले लेता।",
+      "pt": "Hora do quiz! Você quer dizer: no seu lugar, eu aceitaria o emprego."
+     }
     },
     {
      "v": "A",
      "say": "If I blank you, I'd take the job.",
-     "zh": "？？？"
+     "tr": {
+      "zh": "？？？",
+      "es": "???",
+      "ja": "???",
+      "ko": "???",
+      "hi": "???",
+      "pt": "???"
+     }
     },
     {
      "v": "T",
-     "say": "空格要填什麼？A、B、還是 C？"
+     "say": "What goes in the blank? A, B, or C?",
+     "tr": {
+      "zh": "空格要填什麼？A、B 還是 C？",
+      "es": "¿Qué va en el hueco? ¿A, B o C?",
+      "ja": "空欄に入るのは？A、B、それとも C？",
+      "ko": "빈칸에 뭐가 들어갈까요? A, B, C?",
+      "hi": "खाली जगह में क्या आएगा? A, B या C?",
+      "pt": "O que vai no espaço? A, B ou C?"
+     }
     },
     {
      "v": "T",
      "say": "",
-     "cap": "倒數⋯⋯",
+     "cap": {
+      "en": "Counting down…",
+      "zh": "倒數⋯⋯",
+      "es": "Cuenta atrás…",
+      "ja": "カウントダウン…",
+      "ko": "카운트다운…",
+      "hi": "उलटी गिनती…",
+      "pt": "Contagem regressiva…"
+     },
      "pause": 3,
      "countdown": true
     },
     {
      "v": "T",
-     "say": "答案是 B！If I were you，固定用 were。",
+     "say": "It's B! If I were you always uses were.",
+     "tr": {
+      "zh": "答案是 B！If I were you，固定用 were。",
+      "es": "¡Es la B! If I were you siempre lleva were.",
+      "ja": "答えは B！If I were you はいつも were。",
+      "ko": "정답은 B! If I were you는 항상 were.",
+      "hi": "जवाब है B! If I were you में हमेशा were.",
+      "pt": "É a B! If I were you sempre usa were."
+     },
      "reveal": true
     }
    ]
@@ -175,26 +457,66 @@
    "img": "scene-win",
    "items": [
     [
-     "If + 過去式",
-     "不太可能的假設"
+     "If + past",
+     {
+      "en": "an unlikely idea",
+      "zh": "不太可能的假設",
+      "es": "algo poco probable",
+      "ja": "ありえない仮定",
+      "ko": "일어나기 힘든 가정",
+      "hi": "कम संभावना वाली बात",
+      "pt": "algo improvável"
+     }
     ],
     [
      "If I were you",
-     "給建議"
+     {
+      "en": "giving advice",
+      "zh": "給建議",
+      "es": "dar consejos",
+      "ja": "アドバイス",
+      "ko": "조언하기",
+      "hi": "सलाह देना",
+      "pt": "dar conselho"
+     }
     ],
     [
      "will / would",
-     "看可能性"
+     {
+      "en": "depends how likely",
+      "zh": "看可能性",
+      "es": "según lo probable",
+      "ja": "可能性しだい",
+      "ko": "가능성에 따라",
+      "hi": "संभावना के हिसाब से",
+      "pt": "depende do provável"
+     }
     ]
    ],
    "lines": [
     {
      "v": "T",
-     "say": "今天學會了第二條件句！"
+     "say": "Today we learned the second conditional!",
+     "tr": {
+      "zh": "今天學會了第二條件句！",
+      "es": "¡Hoy aprendimos el segundo condicional!",
+      "ja": "今日は仮定法過去を覚えたね！",
+      "ko": "오늘은 가정법 과거를 배웠어요!",
+      "hi": "आज हमने second conditional सीखा!",
+      "pt": "Hoje aprendemos a segunda condicional!"
+     }
     },
     {
      "v": "T",
-     "say": "打開 BinBin，每天用一則新聞練英文。我們下次見！",
+     "say": "Practise with one news story a day in BinBin. See you next time!",
+     "tr": {
+      "zh": "打開 BinBin，每天用一則新聞練英文。下次見！",
+      "es": "Practica con una noticia al día en BinBin. ¡Hasta la próxima!",
+      "ja": "BinBin で毎日ニュース1本で練習しよう。またね！",
+      "ko": "BinBin에서 매일 뉴스 한 편으로 연습해요. 다음에 또 만나요!",
+      "hi": "BinBin में रोज़ एक खबर से अभ्यास करें। फिर मिलेंगे!",
+      "pt": "Pratique com uma notícia por dia no BinBin. Até a próxima!"
+     },
      "end": true
     }
    ]
