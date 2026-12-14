@@ -73,7 +73,7 @@ B1 P2 S2: It said the Irish government had an "extreme anti-Israel policy".
     zh: 它說愛爾蘭政府採取「極端反以色列的政策」。
 B1 P2 S3: Israel was unhappy that Ireland recognised a Palestinian state in 2024.
     zh: 以色列對愛爾蘭在2024年承認巴勒斯坦國感到不滿。
-B1 P2 S4: It was also angry that Ireland supported a case by South Africa at the International Court of Justice, which accuses Israel of genocide in Gaza.
+B1 P2 S4: It was also angry that Ireland supported a case by South Africa at the International Court of Justice accusing Israel of genocide in Gaza.
     zh: 以色列也對愛爾蘭支持南非在國際法院提出的案子感到憤怒，該案指控以色列在加薩犯下種族滅絕罪。
 B1 P2 S5: Israel denies this.
     zh: 以色列否認這項指控。
@@ -117,7 +117,7 @@ B2 P1 S3: He added that Israel's ambassador would also return to Madrid.
     zh: 他還說以色列大使也會回到馬德里。
 B2 P2 S1: The previous government, led by Benjamin Netanyahu with Gideon Sa'ar as foreign minister, closed the Dublin embassy in December 2024, citing what it called the Irish government's "extreme anti-Israel policy".
     zh: 由納坦雅胡領導、薩爾擔任外交部長的上一屆政府在2024年12月關閉了駐都柏林大使館，理由是它所說的愛爾蘭政府「極端反以色列的政策」。
-B2 P2 S2: Israel pointed to Ireland's recognition of a Palestinian state and its support for South Africa's case at the International Court of Justice, which accuses Israel of genocide in Gaza.
+B2 P2 S2: Israel pointed to Ireland's recognition of a Palestinian state and its support for South Africa's case at the International Court of Justice accusing Israel of genocide in Gaza.
     zh: 以色列指出愛爾蘭承認巴勒斯坦國，並支持南非在國際法院提出的案件，該案指控以色列在加薩犯下種族滅絕罪。
 B2 P2 S3: Israel denies the accusation.
     zh: 以色列否認這項指控。
@@ -189,7 +189,7 @@ IELTS P1 S3: He further indicated that Israel's ambassador would return to Madri
     zh: 他進一步表示，以色列大使將返回馬德里。
 IELTS P2 S1: The embassy was closed in December 2024 by the government of Benjamin Netanyahu, in which Gideon Sa'ar served as foreign minister, citing what it described as the Irish government's "extreme anti-Israel policy".
     zh: 這個大使館於2024年12月由納坦雅胡政府關閉，當時薩爾擔任外交部長，理由是該政府所說的愛爾蘭政府「極端反以色列的政策」。
-IELTS P2 S2: Israel objected to Ireland's recognition of a Palestinian state and its support for South Africa's case at the International Court of Justice, which accuses Israel of genocide in Gaza, a charge Israel denies.
+IELTS P2 S2: Israel objected to Ireland's recognition of a Palestinian state and its support for South Africa's case at the International Court of Justice accusing Israel of genocide in Gaza, a charge Israel denies.
     zh: 以色列反對愛爾蘭承認巴勒斯坦國，也反對它支持南非在國際法院的案件，該案指控以色列在加薩犯下種族滅絕，而以色列否認這項指控。
 IELTS P2 S3: Israel had previously recalled its ambassador; nevertheless, Ireland maintained its own embassy in Tel Aviv.
     zh: 以色列先前已召回大使；儘管如此，愛爾蘭仍維持其駐特拉維夫的大使館。
@@ -241,12 +241,12 @@ file: articles/2026-12-14-2.json
 Many Migrants Say Tougher Citizenship Rules Could Make Them Leave Ireland
 
 ## summaries
-- summaryEn: A survey says more than half of migrants might think about leaving Ireland if citizenship rules get stricter.
-- summaryZh: 調查顯示，若入籍規定收緊，過半移民可能考慮離開愛爾蘭。
-- summaryJa: 調査によると、国籍取得の規則が厳しくなれば、移民の半数以上がアイルランドを離れることを考えるかもしれない。
-- summaryKo: 설문조사에 따르면 시민권 규정이 강화되면 이주민의 절반 이상이 아일랜드를 떠나는 것을 고려할 수 있다.
-- summaryEs: Según una encuesta, más de la mitad de los migrantes podría pensar en irse de Irlanda si se endurecen las reglas de ciudadanía.
-- summaryHi: एक सर्वे के अनुसार, अगर नागरिकता के नियम सख़्त हुए तो आधे से ज़्यादा प्रवासी आयरलैंड छोड़ने पर विचार कर सकते हैं।
+- summaryEn: A survey says more than half of the migrants surveyed might think about leaving Ireland if citizenship rules get stricter.
+- summaryZh: 調查顯示，若入籍規定收緊，過半受訪移民可能考慮離開愛爾蘭。
+- summaryJa: 調査によると、国籍取得の規則が厳しくなれば、調査に回答した移民の半数以上がアイルランドを離れることを考えるかもしれない。
+- summaryKo: 설문조사에 따르면 시민권 규정이 강화되면 응답한 이주민의 절반 이상이 아일랜드를 떠나는 것을 고려할 수 있다.
+- summaryEs: Según una encuesta, más de la mitad de los migrantes encuestados podría pensar en irse de Irlanda si se endurecen las reglas de ciudadanía.
+- summaryHi: एक सर्वे के अनुसार, अगर नागरिकता के नियम सख़्त हुए तो सर्वे में शामिल आधे से ज़्यादा प्रवासी आयरलैंड छोड़ने पर विचार कर सकते हैं।
 
 ## sources
 - RTÉ News: https://www.rte.ie/news/2026/1214/1602780-migrant-citizenship-survey/
@@ -266,8 +266,8 @@ A2 P2 S1: Today, people must live in Ireland for five years before they can ask.
     zh: 目前，人們必須在愛爾蘭住滿五年才能申請。
 A2 P2 S2: The new plan says eight years.
     zh: 新計畫規定要八年。
-A2 P2 S3: People will also need to pass an English test and a test about Ireland.
-    zh: 人們還需要通過英語考試和一項關於愛爾蘭的考試。
+A2 P2 S3: People will also need to pass a language test (in English, Irish or Irish Sign Language) and a test about Ireland.
+    zh: 人們還需要通過語言考試（英語、愛爾蘭語或愛爾蘭手語）和一項關於愛爾蘭的考試。
 A2 P2 S4: They must show they have enough money, too.
     zh: 他們也必須證明自己有足夠的錢。
 A2 P3 S1: A group called Migrant Rights Centre Ireland asked 1,058 migrants about the plan.
@@ -288,12 +288,12 @@ B1 P1 S1: Many migrants in Ireland say they could leave the country if the Gover
     zh: 一項新調查顯示，許多在愛爾蘭的移民表示，如果政府讓取得愛爾蘭公民身分變得更困難，他們可能會離開這個國家。
 B1 P2 S1: Becoming a citizen of a new country is called naturalisation.
     zh: 成為一個新國家的公民叫做「歸化」。
-B1 P2 S2: The Government has approved a new law, the Irish Nationality and Citizenship (Amendment) Bill 2026.
-    zh: 政府已批准一項新法律，即《2026年愛爾蘭國籍與公民身分（修正）法案》。
+B1 P2 S2: The Government has approved a new bill, the Irish Nationality and Citizenship (Amendment) Bill 2026.
+    zh: 政府已批准一項新法案，即《2026年愛爾蘭國籍與公民身分（修正）法案》。
 B1 P2 S3: Under the plan, most people would need to live in Ireland for eight years before they can apply, instead of five years now.
     zh: 根據這項計畫，大多數人需要在愛爾蘭住滿八年才能申請，而不是現在的五年。
-B1 P2 S4: They would also have to pass an English test and a test about how Irish society works, show that they can support themselves, and have no debts to the State.
-    zh: 他們還必須通過英語考試，以及一項關於愛爾蘭社會如何運作的考試，證明自己能養活自己，並且沒有積欠國家債務。
+B1 P2 S4: They would also have to pass a language test (in English, Irish or Irish Sign Language) and a test about how Irish society works, show that they can support themselves, and have no debts to the State.
+    zh: 他們還必須通過語言考試（英語、愛爾蘭語或愛爾蘭手語），以及一項關於愛爾蘭社會如何運作的考試，證明自己能養活自己，並且沒有積欠國家債務。
 B1 P3 S1: Migrant Rights Centre Ireland (MRCI) asked 1,058 migrants about the plan online.
     zh: 愛爾蘭移民權利中心（MRCI）在網路上就這項計畫詢問了1,058名移民。
 B1 P3 S2: 56% said they would probably think about moving to another country if the changes become law.
@@ -316,8 +316,8 @@ B2 P1 S1: More than half of the migrants who took part in a new survey say they 
     zh: 在一項新調查中，超過一半的受訪移民表示，如果政府收緊公民身分規定的計畫成為法律，他們很可能會考慮離開愛爾蘭。
 B2 P2 S1: The Government has approved the Irish Nationality and Citizenship (Amendment) Bill 2026, which would raise the standard residence requirement for naturalisation from five years to eight.
     zh: 政府已批准《2026年愛爾蘭國籍與公民身分（修正）法案》，該法案將把歸化的標準居住年限從五年提高到八年。
-B2 P2 S2: Applicants would also face a mandatory English language test, an Irish civics test and financial conditions, while people with debts to the State would be barred.
-    zh: 申請人還將面臨強制性的英語語言考試、愛爾蘭公民知識考試及財務條件，而積欠國家債務的人將被排除在外。
+B2 P2 S2: Applicants would also face a language test in English, Irish or Irish Sign Language, an Irish civics test and financial conditions, while people with debts to the State would be barred.
+    zh: 申請人還將面臨英語、愛爾蘭語或愛爾蘭手語的語言考試、愛爾蘭公民知識考試及財務條件，而積欠國家債務的人將被排除在外。
 B2 P2 S3: Many details would be set later by the minister.
     zh: 許多細節將由部長日後訂定。
 B2 P2 S4: Cabinet approved the bill before the Oireachtas Justice Committee had finished examining it.
@@ -342,8 +342,8 @@ C1 P1 S1: A majority of migrants surveyed by an advocacy group say they would be
     zh: 一個倡議團體調查的多數移民表示，若政府更嚴格的公民身分規定立法通過，他們傾向考慮離開愛爾蘭。
 C1 P2 S1: Ministers have signed off on the Irish Nationality and Citizenship (Amendment) Bill 2026, which would extend the standard residence requirement for naturalisation from five to eight years.
     zh: 部長們已批准《2026年愛爾蘭國籍與公民身分（修正）法案》，該法案將把歸化的標準居住年限從五年延長至八年。
-C1 P2 S2: It would also introduce a compulsory English language test, an Irish civics test and self-sufficiency conditions, and bar those with debts to the State, with many specifics left to ministerial regulations.
-    zh: 法案還將引入強制性的英語語言考試、愛爾蘭公民知識考試及自給自足條件，並排除積欠國家債務者，許多具體細節則留待部長規章訂定。
+C1 P2 S2: It would also introduce a language test in English, Irish or Irish Sign Language, an Irish civics test and self-sufficiency conditions, and bar those with debts to the State, with many specifics left to ministerial regulations.
+    zh: 法案還將引入英語、愛爾蘭語或愛爾蘭手語的語言考試、愛爾蘭公民知識考試及自給自足條件，並排除積欠國家債務者，許多具體細節則留待部長規章訂定。
 C1 P2 S3: Notably, Cabinet gave its approval before the Oireachtas Justice Committee had concluded its pre-legislative scrutiny.
     zh: 值得注意的是，內閣在國會司法委員會完成立法前審查之前就已批准。
 C1 P3 S1: In an online poll of 1,058 migrants, Migrant Rights Centre Ireland (MRCI) found that 56% would probably weigh up relocating elsewhere if the measures become law, a figure that climbs to 63% among health and social care workers.
@@ -362,8 +362,8 @@ IELTS P1 S1: A substantial proportion of migrants living in Ireland have indicat
     zh: 根據最近一項調查，相當大比例居住在愛爾蘭的移民表示，若擬議的公民身分規定修改立法通過，他們會考慮遷往其他國家。
 IELTS P2 S1: The Government has approved the Irish Nationality and Citizenship (Amendment) Bill 2026, under which the standard residence requirement for naturalisation would be extended from five to eight years.
     zh: 政府已批准《2026年愛爾蘭國籍與公民身分（修正）法案》，根據該法案，歸化的標準居住年限將從五年延長至八年。
-IELTS P2 S2: Furthermore, applicants would be required to pass a mandatory English language test and an Irish civics test, to satisfy self-sufficiency criteria and to have no outstanding debts to the State.
-    zh: 此外，申請人將須通過強制性的英語語言考試和愛爾蘭公民知識考試，符合自給自足標準，且不得有積欠國家的未清償債務。
+IELTS P2 S2: Furthermore, applicants would be required to pass a language test in English, Irish or Irish Sign Language and an Irish civics test, to satisfy self-sufficiency criteria and to have no outstanding debts to the State.
+    zh: 此外，申請人將須通過英語、愛爾蘭語或愛爾蘭手語的語言考試和愛爾蘭公民知識考試，符合自給自足標準，且不得有積欠國家的未清償債務。
 IELTS P2 S3: Significantly, Cabinet granted approval prior to the completion of pre-legislative scrutiny by the Oireachtas Justice Committee.
     zh: 值得注意的是，內閣在國會司法委員會完成立法前審查之前就批准了該法案。
 IELTS P3 S1: The survey, conducted online by Migrant Rights Centre Ireland (MRCI) among 1,058 respondents, found that 56% would be likely to consider relocating should the legislation be passed, a proportion that rose to 63% among health and social care workers.
@@ -386,7 +386,7 @@ Q1 [main]: What is the main idea of the passage?
    explanation: The passage states that migrants "would consider relocating to another country if proposed changes to citizenship rules are enacted", with the survey finding that "56% would be likely to consider relocating".
 Q2 [infer]: What can be inferred from the higher figure of 63% among health and social care workers?
    A. The new rules could affect sectors that already depend heavily on migrant staff.  <- answer
-   B. Health and social care workers are exempt from the proposed English test.
+   B. Health and social care workers are exempt from the proposed language test.
    C. Most health workers in Ireland have already left the country.
    D. The Government designed the bill specifically to reduce the number of health workers.
    explanation: The passage reports that the proportion considering relocation "rose to 63% among health and social care workers", implying a possible particular impact on that workforce.
@@ -445,8 +445,8 @@ A2 P4 S2: EU rules allow it in some cases.
     zh: 歐盟規定在某些情況下允許這麼做。
 A2 P4 S3: Usually, the country where the parent works must pay.
     zh: 通常，父母工作所在的國家必須支付。
-A2 P4 S4: The parent must live in Ireland.
-    zh: 父母必須住在愛爾蘭。
+A2 P4 S4: Some parents live in another country but work in Ireland.
+    zh: 有些家長住在其他國家，但在愛爾蘭工作。
 A2 P4 S5: In 2025, Ireland said no to 705 claims.
     zh: 2025 年，愛爾蘭拒絕了 705 件申請。
 A2 P5 S1: In total, Ireland pays child benefit for nearly 1.27 million children.
@@ -475,8 +475,8 @@ B1 P3 S2: Under these rules, child benefit is a family benefit, and a family can
     zh: 根據這些規定，兒童津貼屬於家庭福利，家庭有時可以為住在另一個歐盟或歐洲經濟區國家的孩子領取。
 B1 P3 S3: Usually, the country where the parent works is responsible.
     zh: 通常由父母工作所在的國家負責。
-B1 P3 S4: The parent must normally live in Ireland, and each case is checked separately.
-    zh: 父母通常必須住在愛爾蘭，而且每個案例都會分別審查。
+B1 P3 S4: Some parents live in another country but work in Ireland, and each case is checked separately.
+    zh: 有些家長住在其他國家，但在愛爾蘭工作，而且每個案例都會分別審查。
 B1 P3 S5: If another country is responsible and pays more, Ireland usually does not pay.
     zh: 如果另一個國家負責且支付較多，愛爾蘭通常不會支付。
 B1 P4 S1: Not every claim is accepted.
@@ -503,8 +503,8 @@ B2 P3 S1: The payments are made under EU rules, which treat child benefit as a f
     zh: 這些款項是依據歐盟規定支付的，該規定把兒童津貼視為家庭福利。
 B2 P3 S2: In some cases, a family can receive it for a child living in another EU or EEA country, although the country where the parent works is usually responsible.
     zh: 在某些情況下，家庭可為住在另一個歐盟或歐洲經濟區國家的孩子領取津貼，不過通常由父母工作所在的國家負責。
-B2 P3 S3: The parent must be habitually resident in Ireland, and each case is assessed individually.
-    zh: 父母必須慣常居住在愛爾蘭，且每個案例都會個別評估。
+B2 P3 S3: The parent must meet the eligibility rules, which can be met by working in Ireland, and each case is assessed individually.
+    zh: 家長必須符合請領條件（在愛爾蘭工作也可能符合），且每個案例都會個別評估。
 B2 P3 S4: If another country has responsibility and pays a higher family benefit, the Irish claim is generally not paid.
     zh: 如果另一個國家負有責任並支付較高的家庭福利，愛爾蘭的申請一般不予支付。
 B2 P4 S1: A total of 705 claims under the EU rules were refused in 2025, along with 81 in the first three months of 2026 and 90 between April and June.
@@ -529,8 +529,8 @@ C1 P3 S1: The arrangement stems from EU rules, under which child benefit is clas
     zh: 這項安排源於歐盟規定，根據規定，兒童津貼被歸類為家庭福利。
 C1 P3 S2: A family may, in certain circumstances, be entitled to it for a child living elsewhere in the EU or EEA, although responsibility ordinarily rests with the country where the parent is employed.
     zh: 在某些情況下，家庭可為居住在歐盟或歐洲經濟區其他地方的孩子領取津貼，不過責任通常落在父母受僱所在的國家。
-C1 P3 S3: Claimants must be habitually resident in Ireland, and every case is scrutinised on its own merits.
-    zh: 申請人必須慣常居住在愛爾蘭，每個案例都會依其個別情況仔細審查。
+C1 P3 S3: Claimants must satisfy the eligibility rules, which take account of cross-border employment, and every case is scrutinised on its own merits.
+    zh: 申請人必須符合請領條件，跨境工作的情況也會納入考量，每個案例都會依其個別情況仔細審查。
 C1 P3 S4: Where another country bears responsibility and pays a more generous family benefit, the Irish claim is generally not paid.
     zh: 若另一個國家負有責任且支付更優厚的家庭福利，愛爾蘭的申請一般不予支付。
 C1 P4 S1: Eligibility is far from automatic.
@@ -555,8 +555,8 @@ IELTS P3 S1: These payments are a consequence of EU regulations, which categoris
     zh: 這些款項源自歐盟法規，法規將兒童津貼歸類為家庭福利。
 IELTS P3 S2: Consequently, a family may be entitled to it for a child living in another EU or EEA country, although the country of the parent's employment typically bears primary responsibility.
     zh: 因此，家庭可為住在另一個歐盟或歐洲經濟區國家的孩子享有這項津貼，不過通常由父母就業所在國承擔主要責任。
-IELTS P3 S3: Payment is contingent upon the parent being habitually resident in Ireland, and each application is assessed individually.
-    zh: 支付的前提是父母慣常居住在愛爾蘭，每份申請都會個別評估。
+IELTS P3 S3: Payment is contingent upon the applicable eligibility rules, including cross-border coordination, and each application is assessed individually.
+    zh: 能否領取取決於適用的請領條件及跨境協調規則，每份申請都會個別評估。
 IELTS P3 S4: Nevertheless, where another state is responsible and provides a higher family benefit, the Irish claim is generally not paid.
     zh: 然而，若另一個國家負有責任並提供較高的家庭福利，愛爾蘭的申請一般不予支付。
 IELTS P4 S1: Furthermore, approval is by no means guaranteed: 705 claims were refused in 2025, with a further 81 and 90 refused in the first and second quarters of 2026.
@@ -573,12 +573,12 @@ Q1 [main]: What is the main idea of the passage?
    C. The UK has asked Ireland to pay higher family benefits to Irish citizens living there.
    D. Ireland pays child benefit for over 5,800 children abroad under EU rules, a small and closely conditioned part of the overall scheme.  <- answer
    explanation: The passage says the State is "providing child benefit for more than 5,800 children who reside outside Ireland", explains these payments "are a consequence of EU regulations", and concludes they are "a negligible proportion of the overall scheme".
-Q2 [infer]: What can be inferred about why the number of these payments changed only slightly?
-   A. Applications are assessed individually and many are refused, which limits growth in the number of payments.  <- answer
+Q2 [infer]: What can be inferred about whether these overseas payments are automatic?
+   A. Applications are assessed individually, and claims that do not meet the rules can be refused.  <- answer
    B. The Department stopped accepting new applications in 2026.
    C. The payment rate was cut, discouraging new claims.
    D. Most families abroad moved back to Ireland during 2026.
-   explanation: Payments rose only "from 5,836 at the end of 2025" to 5,851, while "each application is assessed individually" and "705 claims were refused in 2025", indicating that strict conditions restrain the total.
+   explanation: The passage says that "each application is assessed individually" and that claims are refused when applicants "did not meet the conditions or another member state had primary responsibility", so the payments are not automatic.
 Q3 [tone]: What is the overall tone of the passage?
    A. Alarmed, warning that the scheme is being widely abused.
    B. Neutral and informative, presenting figures and explaining the rules behind them.  <- answer
@@ -641,8 +641,8 @@ A2 P5 S3: Teams are working carefully to fix everything.
     zh: 各團隊正在小心地修復一切。
 
 ## level B1
-B1 P1 S1: Trinity College Dublin has been hit by a cyberattack, which is an attack on computer systems by people outside an organisation.
-    zh: 都柏林聖三一學院遭到網路攻擊，也就是組織外部的人對電腦系統發動的攻擊。
+B1 P1 S1: Trinity College Dublin has been hit by a cyberattack, which is a deliberate attack on computer systems or networks.
+    zh: 都柏林聖三一學院遭到網路攻擊，也就是蓄意針對電腦系統或網路發動的攻擊。
 B1 P1 S2: The college, which calls it a "cybersecurity incident", said on Sunday that it had taken some systems offline to protect them.
     zh: 學院稱之為「資安事件」，並於週日表示已將部分系統離線以保護它們。
 B1 P2 S1: The problem affected the college's main website, staff email, staff wifi and the university's Zoom service.
@@ -828,8 +828,8 @@ B2 P1 S2: She made the comments in an interview with the Liberty Times published
     zh: 她是在週末刊出的《自由時報》專訪中發表這些談話的。
 B2 P2 S1: The results of a US Section 301 investigation, announced late last month, capped Taiwan's tariff rate at 15 percent with no stacking of duties.
     zh: 美國上個月底公布的301條款調查結果，將台灣的關稅稅率上限定為百分之十五，且不疊加關稅。
-B2 P2 S2: A memorandum of understanding commits Taiwanese firms to about US$250 billion of planned investment in the US, backed by a further US$250 billion in financing and credit guarantees.
-    zh: 一份合作備忘錄讓台灣企業承諾在美國進行約兩千五百億美元的規劃投資，並另有兩千五百億美元的融資與信用保證作為後盾。
+B2 P2 S2: A memorandum of understanding commits Taiwanese firms to about US$250 billion of planned investment in the US, backed by up to a further US$250 billion in financing and credit guarantees.
+    zh: 一份合作備忘錄讓台灣企業承諾在美國進行約兩千五百億美元的規劃投資，並另有最高兩千五百億美元的融資與信用保證作為後盾。
 B2 P2 S3: American companies, meanwhile, are expected to buy roughly US$400 billion of Taiwanese goods from last year through 2028.
     zh: 同時，美國企業預計從去年到2028年將購買約四千億美元的台灣商品。
 B2 P3 S1: TSMC is central to the deal.
@@ -850,9 +850,9 @@ B2 P5 S1: Taiwan's semiconductor output reached NT$6.5 trillion last year, up fr
 ## level C1
 C1 P1 S1: Vice Premier Cheng Li-chiun has mounted a robust defence of Taiwan's tariff settlement with Washington, arguing in a Liberty Times interview that it averted a crisis and cemented the island's standing in global supply chains.
     zh: 行政院副院長鄭麗君強力為台灣與華府的關稅協議辯護，她在《自由時報》專訪中主張，這項協議避免了一場危機，並鞏固了台灣在全球供應鏈中的地位。
-C1 P2 S1: The deal follows a US Section 301 investigation that, late last month, capped tariffs on Taiwanese goods at 15 percent and ruled out stacking.
-    zh: 這項協議是在美國301條款調查之後達成的，該調查上個月底將台灣商品的關稅上限定為百分之十五，並排除疊加。
-C1 P2 S2: Its accompanying memorandum of understanding pairs US$250 billion in corporate investment pledges with a further US$250 billion ceiling for financing and credit guarantees.
+C1 P2 S1: The results of a US Section 301 investigation, announced late last month, capped tariffs on Taiwanese goods at 15 percent and ruled out stacking.
+    zh: 美國上個月底公布的301條款調查結果，將台灣商品的關稅上限定為百分之十五，並排除疊加。
+C1 P2 S2: The accompanying memorandum of understanding pairs US$250 billion in corporate investment pledges with a further US$250 billion ceiling for financing and credit guarantees.
     zh: 隨附的合作備忘錄將兩千五百億美元的企業投資承諾，與另外兩千五百億美元的融資及信用保證上限搭配在一起。
 C1 P2 S3: American firms, meanwhile, are projected to purchase around US$400 billion of Taiwanese products between last year and 2028.
     zh: 同時，預計美國企業從去年到2028年將採購約四千億美元的台灣產品。
@@ -980,8 +980,8 @@ B1 P3 S3: Hospitals that break the rules can be punished.
     zh: 違反規定的醫院可能會受到處罰。
 B1 P4 S1: The government is spending NT$27.5 billion over four years on nurse training, pay and working conditions.
     zh: 政府在四年內投入新台幣275億元，用於護理師培訓、薪資和工作環境。
-B1 P4 S2: Taiwan now has about 201,700 licensed nurses.
-    zh: 台灣目前約有20萬1700名有執照的護理人員。
+B1 P4 S2: About 201,700 licensed nurses are now working in Taiwan.
+    zh: 台灣目前約有20萬1700名持照護理人員在職。
 B1 P5 S1: However, the head of a nurses' union said she was disappointed because front-line nurses had wanted all the rules to take effect next year.
     zh: 然而，一個護理師工會的負責人說她很失望，因為第一線護理師原本希望所有規定明年就生效。
 B1 P5 S2: A hospital group warned that some small hospitals may have to close beds.
@@ -1196,8 +1196,8 @@ C1 P5 S1: Midweek should bring a brief lull before a second, more potent cold fr
 ## level IELTS
 IELTS P1 S1: Taiwan's Central Weather Administration has issued a land strong wind advisory for 14 cities and counties, effective until 11 pm on Monday.
     zh: 台灣中央氣象署對14個縣市發布陸上強風特報，有效至星期一晚上11點。
-IELTS P1 S2: The warning reflects the intensification of the northeast monsoon following the passage of a frontal system, with average winds potentially reaching level 6 and gusts exceeding level 8.
-    zh: 這項特報反映了鋒面系統通過後東北季風的增強，平均風力可能達到6級，陣風超過8級。
+IELTS P1 S2: The warning reflects the intensification of the northeast monsoon following the passage of a frontal system, with average winds potentially reaching level 6 and gusts of level 8 or higher.
+    zh: 這項特報反映了鋒面系統通過後東北季風的增強，平均風力可能達到6級，陣風達8級或以上。
 IELTS P2 S1: The affected regions are concentrated along the western coastline, from New Taipei to Pingtung, together with Taitung and the offshore islands of Penghu and Matsu, where exposure to the wind is greatest.
     zh: 受影響地區集中在西部海岸線，從新北到屏東，以及台東和澎湖、馬祖等離島，這些地方受風最強。
 IELTS P3 S1: Temperatures will vary considerably across the island.

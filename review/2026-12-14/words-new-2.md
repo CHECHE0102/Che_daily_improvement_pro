@@ -20,7 +20,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-12-14:termed | term | v. | C1 | called; named | 稱作 | 称した | 칭했다 | calificó | कहा | He termed it a success. | called, labelled, described |  | termed it, so termed
 2026-12-14:things | thing | n. | A1 | matters, words or actions | 事情；話 | こと | 것들 | cosas | बातें | He said some kind things. | matters, words, remarks |  | some things, bad things
 2026-12-14:to | to | prep. | A1 | towards; for | 到；為了；給 | 〜へ | ~에게 | a; para | को |  |  |  | 
-2026-12-14:took | take | v. | A1 | here: took issue = disagreed | （took issue with：反對） | 取った | 취했다 | tomó | लिया | They took issue with the cost. | had, made, raised |  | took issue with, took part
+2026-12-14:took | take | v. | A1 | here: took issue = disagreed | （took issue with：反對） | 異議を唱えた（took issue with） | 이의를 제기했다 (took issue with) | discrepó (took issue with) | आपत्ति जताई (took issue with) | They took issue with the cost. | had, made, raised |  | took issue with, took part
 2026-12-14:true | true | adj. | A1 | correct; real | 真的 | 本当の | 사실인 | verdad | सच | Is the story true? | correct, right, accurate | false | not true, come true
 2026-12-14:try | try | v. | A1 | make an effort | 努力；嘗試 | 努める | 노력하다 | intentar | कोशिश करना | I will try to help. | attempt, aim, work | give up | try to, try hard
 2026-12-14:under | under | prep. | A1 | led by | 在…之下；在…領導下 | 〜の下で | ~아래에서 | bajo | के अधीन |  |  |  | 
@@ -36,7 +36,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-12-14:work | work | v. | A1 | make an effort; cooperate | 努力；合作 | 取り組む | 일하다; 협력하다 | trabajar | काम करना | We will work with you. | cooperate, strive, labour | rest | work with, work to
 2026-12-14:wrong | wrong | adj. | A1 | not correct | 錯誤的 | 間違った | 틀린 | equivocado | गलत | Your answer is wrong. | incorrect, false, mistaken | right, correct | wrong about, go wrong
 2026-12-14:yair | Yair | n. | PN | first name of Lapid | 亞伊爾（拉皮德的名） | ヤイル | 야이르 | Yair | याइर |  |  |  | 
-2026-12-14:zero-sum | zero-sum | adj. | C1 | where one side wins only if the other loses | 零和的 | ゼロサムの | 제로섬의 | de suma cero | शून्य-योग | Trade is not a zero-sum game. | win-lose, all-or-nothing | win-win | zero-sum game, zero-sum thinking
+2026-12-14:zero-sum | zero-sum | adj. | C1 | where one side wins only if the other loses | 零和的 | ゼロサムの | 제로섬의 | de suma cero | शून्य-योग | Trade is not a zero-sum game. | win-lose | win-win | zero-sum game, zero-sum thinking
 2026-12-14-2:absence | absence | n. | B2 | the state of not being there | 缺少；沒有 | 欠如 | 부재 | ausencia | अभाव | The absence of rain hurt the farms. | lack, want, nonexistence | presence | the absence of, in the absence of
 2026-12-14-2:according | according | prep. | B1 | as said by (according to) | 根據（according to） | 〜によると | ~에 따르면 | según (according to) | के अनुसार |  |  |  | 
 2026-12-14-2:ahead | ahead | adv. | B1 | forward; continuing with a plan | 向前（press/go/forge ahead：繼續推進） | 前へ（推し進める） | 앞으로 | adelante | आगे | The team went ahead with the match. | forward, onward | back | go ahead, press ahead
@@ -61,7 +61,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-12-14-2:director | director | n. | A2 | the person who runs an organisation | 主任；負責人 | 代表；所長 | 대표 | director | निदेशक | The director spoke to the press. | head, manager, chief |  | executive director, director of
 2026-12-14-2:dáil | Dáil | n. | PN | the main house of Ireland's parliament | 愛爾蘭眾議院 | ドイル（アイルランド下院） | 아일랜드 하원 | Dáil (cámara baja irlandesa) | डेल (आयरिश संसद का सदन) |  |  |  | 
 2026-12-14-2:effects | effect | n. | B1 | results or changes caused by something | 影響；效果 | 影響 | 영향 | efectos | प्रभाव | The effects of the storm were serious. | results, impacts, consequences | causes | side effects, effects of
-2026-12-14-2:elsewhere | elsewhere | adv. | B2 | in or to another place | 到別處 | 他の場所へ | 다른 곳으로 | a otro lugar | कहीं और | They moved elsewhere for work. | somewhere else, abroad | here | move elsewhere, look elsewhere
+2026-12-14-2:elsewhere | elsewhere | adv. | B2 | in or to another place | 到別處 | 他の場所へ | 다른 곳으로 | a otro lugar | कहीं और | They moved elsewhere for work. | somewhere else | here | move elsewhere, look elsewhere
 2026-12-14-2:enacted | enact | v. | C1 | made into law | 立法通過；頒布 | 制定された | 제정된 | promulgado | अधिनियमित | The law was enacted in 2020. | passed, adopted, legislated | repealed | be enacted, enact legislation
 2026-12-14-2:english | English | adj. | PN | of the English language | 英語的 | 英語の | 영어의 | de inglés | अंग्रेज़ी |  |  |  | 
 2026-12-14-2:examining | examine | v. | B1 | looking at something carefully | 審查 | 審査すること | 검토하는 것 | examinar | जाँचना | Experts are examining the data. | reviewing, studying, inspecting | ignoring | examining the bill, examine closely
@@ -72,7 +72,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-12-14-2:goes | go | v. | A1 | moves to the next place | 送交；進入 | 回される | 넘어가다 | pasa a | जाता है | The plan goes to the council next week. | moves, passes, proceeds |  | goes to, goes ahead
 2026-12-14-2:grandfather | grandfather | n. | C1 | in 'grandfather clause': a rule protecting people already in a system | 祖父（grandfather clause：保障既有者的條款） | 祖父（grandfather clause：既得権条項） | 할아버지 (grandfather clause: 기득권 보호 조항) | abuelo (grandfather clause: cláusula de derechos adquiridos) | दादा (grandfather clause: पुराने लोगों की सुरक्षा का नियम) | My grandfather lives in Galway. | grandparent, forefather |  | grandfather clause, great-grandfather
 2026-12-14-2:harder | hard | adj. | A1 | more difficult | 更難的 | より難しい | 더 어려운 | más difícil | अधिक कठिन | The test is harder this year. | tougher, more difficult | easier | make it harder, much harder
-2026-12-14-2:has | have | v. | A1 | used for present perfect tense | 已經（現在完成式助動詞） | 〜した | ~했다 | ha | है | He has approved the plan. | possesses, holds |  | has approved, has been
+2026-12-14-2:has | have | v. | A1 | used for present perfect tense | 已經（現在完成式助動詞） | 〜した | ~했다 | ha | है | He has approved the plan. |  |  | has approved, has been
 2026-12-14-2:health 2026-12-14-tw-2:health | health | n. | A2 | medical care and being well | 健康；醫療 | 保健；医療 | 보건 | salud | स्वास्थ्य | She works in health care. | healthcare, medicine, wellbeing | illness | health workers, health and social care
 2026-12-14-2:impact | impact | n. | B2 | a strong effect | 影響（impact assessment：影響評估） | 影響 | 영향 | impacto | प्रभाव | The impact of the rules is unclear. | effect, influence, consequence |  | impact assessment, have an impact
 2026-12-14-2:introduce | introduce | v. | B1 | to start using a new rule | 引入；推行 | 導入する | 도입하다 | introducir | लागू करना | The school will introduce a new uniform. | bring in, launch, establish | abolish | introduce a test, introduce rules
@@ -87,13 +87,13 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-12-14-2:moving | move | v. | A1 | going to live somewhere else; going | 搬遷；行動 | 引っ越すこと；進むこと | 이사하는 것; 움직이는 | mudarse; avanzar | जाना | We are moving to Galway. | relocating, going, proceeding | staying | moving to, moving too fast
 2026-12-14-2:mrci | MRCI | n. | PN | short name of Migrant Rights Centre Ireland | 愛爾蘭移民權利中心（簡稱） | MRCI（団体略称） | MRCI (단체 약칭) | MRCI | एमआरसीआई |  |  |  | 
 2026-12-14-2:nationality | Nationality | n. | PN | part of the bill's name; belonging to a country | 國籍（法案名稱） | 国籍 | 국적 | Nacionalidad | राष्ट्रीयता |  |  |  | 
-2026-12-14-2:naturalisation | naturalisation | n. | C1 | becoming a citizen of a new country | 歸化（取得新國籍） | 帰化 | 귀화 | naturalización | देशीयकरण (नई नागरिकता पाना) | Her naturalisation took two years. | nationalisation, gaining citizenship, integration |  | apply for naturalisation, naturalisation process
+2026-12-14-2:naturalisation | naturalisation | n. | C1 | becoming a citizen of a new country | 歸化（取得新國籍） | 帰化 | 귀화 | naturalización | नागरिकता प्राप्ति | Her naturalisation took two years. | gaining citizenship, acquisition of citizenship |  | apply for naturalisation, naturalisation process
 2026-12-14-2:neil | Neil | n. | PN | a man's first name | 尼爾（人名） | ニール | 닐 | Neil | नील |  |  |  | 
-2026-12-14-2:off 2026-12-14-tw-3:off | off | adv. | B2 | part of 'sign off on' (approve) | （sign off on：批准） | 承認する（sign off on） | 승인하다 (sign off on) | aprobar (sign off on) | मंज़ूरी देना (sign off on) | The boss signed off on the budget. | through, finally |  | sign off on, sign off
+2026-12-14-2:off 2026-12-14-tw-3:off | off | adv. | B2 | part of 'sign off on' (approve) | （sign off on：批准） | 承認する（sign off on） | 승인하다 (sign off on) | aprobar (sign off on) | मंज़ूरी देना (sign off on) | The boss signed off on the budget. | approve, authorise |  | sign off on, sign off
 2026-12-14-2:on | on | prep. | A1 | about; at | 關於；在…上 | 〜について | ~에 대해 | sobre; en | पर |  |  |  | 
 2026-12-14-2:one | one | pron. | A1 | a single thing already named | 一個（指影響評估） | それ（一つ） | 하나 | uno | एक |  |  |  | 
 2026-12-14-2:online | online | adv. | A2 | using the internet | 在網路上 | オンラインで | 온라인으로 | en línea | ऑनलाइन | I pay my bills online. | on the internet, digitally | offline | online survey, apply online
-2026-12-14-2:out 2026-12-14-tw-1:out 2026-12-14-tw-2:out | out | adv. | A2 | part of 'carry out' (do) | （carry out：進行） | 実施する（carry out） | 실시하다 (carry out) | a cabo (carry out) | पूरा करना (carry out) | They carried out the plan. | through, completely |  | carry out, find out
+2026-12-14-2:out 2026-12-14-tw-1:out 2026-12-14-tw-2:out | out | adv. | A2 | part of 'carry out' (do) | （carry out：進行） | 実施する（carry out） | 실시하다 (carry out) | a cabo (carry out) | पूरा करना (carry out) | They carried out the plan. | perform, execute |  | carry out, find out
 2026-12-14-2:outset | outset | n. | C1 | the start of something | 開始；起初 | 当初 | 처음 | principio | शुरुआत | We knew the risks from the outset. | start, beginning, onset | end | at the outset, from the outset
 2026-12-14-2:outstanding | outstanding | adj. | C1 | not yet paid | 未償還的 | 未払いの | 미지급된 | pendiente | बकाया | She has outstanding bills. | unpaid, owing, due | paid | outstanding debts, outstanding payments
 2026-12-14-2:part 2026-12-14-tw-2:part | part | n. | A1 | a share or role in something | 部分（take part：參加；for its part：就其而言） | 部分；側 | 부분; 측 | parte | हिस्सा | She took part in the race. | role, share, side |  | take part, for its part

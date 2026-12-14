@@ -4,7 +4,6 @@ A line lists every article that uses this sense; a confirmed fix applies to all 
 format: article:key (one or more) | base | pos | lvl | en | zh | ja | ko | es | hi | ex | syn | ant | col
 In a report use article = the first article id of the line and where = "gloss:<key>.<field>".
 
-2026-12-14-4:contained | contain | v. | B2 | kept under control; stopped from spreading | (事件)被控制住 | 封じ込められた | 억제된 | contenido | नियंत्रित | Firefighters contained the fire quickly. | controlled, limited, stopped | spread | largely contained, fully contained
 2026-12-14-4:control | control | n. | B1 | power to manage something | 控制 | 制御 | 통제 | control | नियंत्रण | The fire is under control now. | command, charge, management |  | under control, lose control
 2026-12-14-4:controlled | controlled | adj. | B2 | done in a planned, careful way | 有控制的；有序的 | 管理された | 통제된 | controlado | नियंत्रित | They made a controlled return to work. | managed, orderly, steady | chaotic | controlled way, controlled manner
 2026-12-14-4:converted | convert | v. | B2 | changed into another form | 轉換 | 変換された | 전환된 | convertidos | बदला गया | The old bank was converted into a café. | changed, switched, turned |  | converted to, converted into
@@ -12,7 +11,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-12-14-4:cybersecurity | cybersecurity | n. | B2 | protecting computers from online attacks | 資訊安全 | サイバーセキュリティ | 사이버 보안 | ciberseguridad | साइबर सुरक्षा | She studies cybersecurity at university. | online security, IT security, data protection |  | cybersecurity incident, cybersecurity team
 2026-12-14-4:disrupted | disrupt | v. | B2 | stopped from working normally | 擾亂；中斷 | 混乱させた；中断させた | 방해했다; 중단시켰다 | interrumpió | बाधित किया | Snow disrupted train services. | interrupted, upset, broke |  | disrupted services, badly disrupted
 2026-12-14-4:disruption 2026-12-14-tw-3:disruption | disruption | n. | B2 | a problem stopping normal work | 中斷；混亂 | 混乱；中断 | 혼란; 중단 | interrupción | व्यवधान | The strike caused disruption to buses. | interruption, disturbance, trouble | order | cause disruption, major disruption
-2026-12-14-4:do 2026-12-14-tw-3:do | do | v. | A1 | helper verb used with "not" | (助動詞，用於否定) | (助動詞) | (조동사) | (verbo auxiliar) | (सहायक क्रिया) | I do not like coffee. | perform, carry out |  | do not, do work
+2026-12-14-4:do 2026-12-14-tw-3:do | do | v. | A1 | helper verb used with "not" | (助動詞，用於否定) | (助動詞) | (조동사) | (verbo auxiliar) | (सहायक क्रिया) | I do not like coffee. |  |  | do not, do work
 2026-12-14-4:endeavouring | endeavour | v. | C1 | trying hard | 努力 | 努めている | 애쓰고 있는 | esforzándose | प्रयास करते हुए | We are endeavouring to reply quickly. | trying, striving, working hard | giving up | endeavour to, endeavouring to improve
 2026-12-14-4:fallen | fall | v. | A2 | fall victim to: be hurt by | fall victim to：成為受害者 | fall victim to：被害に遭う | fall victim to: 피해자가 되다 | fall victim to: ser víctima de | शिकार हुआ | Many shops have fallen victim to thieves. | become, turned |  | fall victim to, fallen ill
 2026-12-14-4:format | format | n. | B2 | the way something is set out | 形式 | 形式 | 형식 | formato | प्रारूप | The test is in a new format. | form, style, layout |  | paper format, digital format
@@ -35,8 +34,8 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-12-14-4:mostly | mostly | adv. | A2 | mainly; almost completely | 大部分地 | 大部分は | 대부분 | en su mayoría | ज़्यादातर | The sky is mostly clear today. | mainly, largely, chiefly | partly | mostly fine, mostly under control
 2026-12-14-4:normal | normal | adj. | A2 | usual; ordinary | 正常的 | 通常の | 정상적인 | normal | सामान्य | Life is back to normal. | usual, regular, ordinary | unusual | normal services, back to normal
 2026-12-14-4:occurrences | occurrence | n. | C1 | things that happen | 發生的事件 | 出来事 | 발생한 일들 | sucesos | घटनाएँ | Floods are rare occurrences here. | events, incidents, episodes |  | such occurrences, common occurrences
-2026-12-14-4:off | off | adv. | A1 | turn off: stop working | turn off：關掉 | turn off：切る | turn off: 끄다 | turn off: apagar | बंद | Turn off the lights, please. | down, out | on | turn off, switch off
-2026-12-14-4:out | out | adv. | A1 | out of action: not working | out of action：故障 | 外へ | 밖으로 | fuera | बाहर | The power is out tonight. | away, outside | in | out of action, out of order
+2026-12-14-4:off | off | adv. | A1 | turn off: stop working | turn off：關掉 | turn off：切る | turn off: 끄다 | turn off: apagar | बंद | Turn off the lights, please. | switch off | on | turn off, switch off
+2026-12-14-4:out | out | adv. | A1 | out of action: not working | out of action：故障 | （out of action）故障して；（停電で）電気が消えて | 밖으로 | fuera | बाहर | The power is out tonight. | away, outside | in | out of action, out of order
 2026-12-14-4:paper | paper | n. | A1 | written on paper, not a computer | 紙本 | 紙 | 종이 | papel | कागज़ | Write your answers on paper. | print, hard copy | screen | on paper, moved to paper
 2026-12-14-4:papers | paper | n. | A2 | exams; tests | 試卷 | 試験問題 | 시험지 | exámenes | प्रश्नपत्र | The papers will be marked next week. | exams, tests, assessments |  | exam papers, sit papers
 2026-12-14-4:pen-and-paper | pen-and-paper | adj. | B2 | written by hand, not on computer | 紙筆的 | 紙と鉛筆の | 지필 방식의 | en papel | कलम-काग़ज़ वाला | We did a pen-and-paper test. | handwritten, paper-based, written | computer-based | pen-and-paper exam, pen-and-paper format
@@ -114,3 +113,4 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-12-14-tw-1:stacked | stack | v. | B2 | put on top of each other | 疊加 | 積み重ねられた | 쌓인 | apilado; acumulado | ढेर लगाया | The boxes were stacked by the door. | piled, layered, added | separated | stacked on top, stack up
 2026-12-14-tw-1:strengthened | strengthen | v. | B2 | made stronger | 強化 | 強化した | 강화했다 | fortaleció | मज़बूत किया | The deal strengthened ties between the two countries. | reinforced, boosted, bolstered | weakened | strengthen ties, strengthen a position
 2026-12-14-tw-1:tariff-free | tariff-free | adj. | B2 | without import tax | 免關稅的 | 関税なしの | 무관세의 | libre de aranceles | शुल्क-मुक्त | Some goods enter the country tariff-free. | duty-free, tax-free | taxed | tariff-free quota, tariff-free access
+2026-12-14-tw-1:the 2026-12-14-tw-2:the 2026-12-14-tw-3:the | the | art. | A1 | a specific thing | （定冠詞，指特定的人事物，通常不單獨翻譯） | その | 그 | el; la | (निश्चित उपपद; सामान्यतः अलग से अनुवाद नहीं होता) |  |  |  | 
