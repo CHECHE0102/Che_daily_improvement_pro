@@ -1,44 +1,93 @@
 {
  "id": "L050",
- "title": "愛爾蘭人的好運迷信",
+ "lang": "en",
+ "title": {
+  "en": "Irish good-luck superstitions",
+  "zh": "愛爾蘭人的好運迷信",
+  "es": "Supersticiones irlandesas de la suerte",
+  "ja": "アイルランドの幸運のジンクス",
+  "ko": "아일랜드의 행운 미신",
+  "hi": "आयरिश शुभ-अशुभ मान्यताएँ",
+  "pt": "Superstições irlandesas de sorte"
+ },
  "subtitle": "touch wood・fingers crossed・one for sorrow",
  "level": "B1",
  "kind": "phrase",
  "date": "2026-12-07",
  "teacher": "aoife",
  "voices": {
-  "T": "zh-TW-HsiaoChenNeural",
-  "TE": "en-IE-EmilyNeural",
+  "T": "en-US-AvaMultilingualNeural",
+  "TE": "en-US-AvaMultilingualNeural",
   "A": "en-IE-EmilyNeural",
   "B": "en-IE-ConnorNeural"
  },
  "prosody": {
   "T": [
-   "+4%",
+   "+0%",
    "+0Hz"
   ],
   "TE": [
-   "-6%",
+   "+0%",
+   "+0Hz"
+  ],
+  "A": [
+   "-4%",
    "+2Hz"
+  ],
+  "B": [
+   "-4%",
+   "+4Hz"
   ]
  },
  "slides": [
   {
    "type": "hook",
    "big": [
-    "看到喜鵲",
+    {
+     "en": "See a magpie",
+     "zh": "看到喜鵲",
+     "es": "Ves una urraca",
+     "ja": "カササギを見たら",
+     "ko": "까치를 보면",
+     "hi": "मैगपाई दिखा",
+     "pt": "Viu uma pega"
+    },
     "One for sorrow",
-    "是什麼意思？"
+    {
+     "en": "What does it mean?",
+     "zh": "是什麼意思？",
+     "es": "¿Qué significa?",
+     "ja": "どういう意味？",
+     "ko": "무슨 뜻일까요?",
+     "hi": "मतलब क्या है?",
+     "pt": "O que significa?"
+    }
    ],
    "emoji": "🐦",
    "lines": [
     {
      "v": "T",
-     "say": "愛爾蘭人看到喜鵲，會跟牠打招呼！"
+     "say": "When Irish people see a magpie, they say hello to it!",
+     "tr": {
+      "zh": "愛爾蘭人看到喜鵲，會跟牠打招呼！",
+      "es": "¡Cuando los irlandeses ven una urraca, la saludan!",
+      "ja": "アイルランド人はカササギを見ると挨拶する！",
+      "ko": "아일랜드 사람들은 까치를 보면 인사해요!",
+      "hi": "आयरिश लोग मैगपाई देखते हैं तो उसे नमस्ते कहते हैं!",
+      "pt": "Quando os irlandeses veem uma pega, cumprimentam!"
+     }
     },
     {
      "v": "T",
-     "say": "今天學三句跟好運有關的英文。"
+     "say": "Today, three lines about good luck.",
+     "tr": {
+      "zh": "今天學三句跟好運有關的英文。",
+      "es": "Hoy, tres frases sobre la buena suerte.",
+      "ja": "今日は幸運にまつわる3つのフレーズ。",
+      "ko": "오늘은 행운에 관한 세 문장.",
+      "hi": "आज, अच्छी किस्मत पर तीन वाक्य।",
+      "pt": "Hoje, três frases sobre boa sorte."
+     }
     }
    ]
   },
@@ -46,27 +95,65 @@
    "type": "phrase",
    "num": "1",
    "phrase": "touch wood",
-   "meaning": "摸木頭保平安",
+   "meaning": {
+    "en": "touch wood so luck stays",
+    "zh": "摸木頭保平安",
+    "es": "tocar madera",
+    "ja": "木に触って縁起担ぎ",
+    "ko": "부정 안 타게 나무 만지기",
+    "hi": "लकड़ी छूकर शुभ रखना",
+    "pt": "bater na madeira"
+   },
    "img": "scene-welcome",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第一個，touch wood，說了好事就摸木頭，怕破功。"
+     "say": "Number one: touch wood. After you say something good, touch wood so you don't jinx it.",
+     "tr": {
+      "zh": "第一個，touch wood，說了好事就摸木頭，怕破功。",
+      "es": "Número uno: touch wood. Al decir algo bueno, tocas madera para no gafarlo.",
+      "ja": "1つ目：touch wood。いいことを言ったら木に触って縁起を担ぐ。",
+      "ko": "첫 번째: touch wood. 좋은 말을 한 뒤 부정 타지 않게 나무를 만져요.",
+      "hi": "पहला: touch wood. कुछ अच्छा कहने के बाद लकड़ी छूते हैं, ताकि नज़र न लगे।",
+      "pt": "Número um: touch wood. Depois de falar algo bom, bata na madeira para não dar azar."
+     }
     },
     {
      "v": "A",
      "say": "I haven't been sick all year.",
-     "zh": "我今年都沒生病。"
+     "tr": {
+      "zh": "我今年都沒生病。",
+      "es": "No me he puesto malo en todo el año.",
+      "ja": "今年は一度も病気してない。",
+      "ko": "올해 한 번도 안 아팠어.",
+      "hi": "मैं पूरे साल बीमार नहीं हुआ।",
+      "pt": "Não fiquei doente o ano todo."
+     }
     },
     {
      "v": "B",
      "say": "Touch wood!",
-     "zh": "摸摸木頭，保佑！"
+     "tr": {
+      "zh": "摸摸木頭，保佑！",
+      "es": "¡Toca madera!",
+      "ja": "木に触って、縁起担ぎ！",
+      "ko": "나무 만져, 부정 타지 않게!",
+      "hi": "लकड़ी छुओ!",
+      "pt": "Bate na madeira!"
+     }
     },
     {
      "v": "T",
-     "say": "美國人說 knock on wood，意思一樣。"
+     "say": "Americans say knock on wood. It means the same.",
+     "tr": {
+      "zh": "美國人說 knock on wood，意思一樣。",
+      "es": "En EE. UU. dicen knock on wood. Significa lo mismo.",
+      "ja": "アメリカ人は knock on wood。意味は同じ。",
+      "ko": "미국에선 knock on wood. 뜻은 같아요.",
+      "hi": "अमेरिकी कहते हैं knock on wood. मतलब वही।",
+      "pt": "Nos EUA dizem knock on wood. Quer dizer o mesmo."
+     }
     }
    ]
   },
@@ -74,27 +161,65 @@
    "type": "phrase",
    "num": "2",
    "phrase": "fingers crossed",
-   "meaning": "祈求好運",
+   "meaning": {
+    "en": "hoping for good luck",
+    "zh": "祈求好運",
+    "es": "cruzar los dedos",
+    "ja": "幸運を祈る",
+    "ko": "행운을 빌다",
+    "hi": "अच्छी किस्मत की दुआ",
+    "pt": "torcer"
+   },
    "img": "scene-quiz",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第二個，fingers crossed，手指交叉，祈求好運。"
+     "say": "Number two: fingers crossed. Cross your fingers and hope for good luck.",
+     "tr": {
+      "zh": "第二個，fingers crossed，手指交叉，祈求好運。",
+      "es": "Número dos: fingers crossed. Cruza los dedos y desea suerte.",
+      "ja": "2つ目：fingers crossed。指を交差させて幸運を祈る。",
+      "ko": "두 번째: fingers crossed. 손가락을 꼬고 행운을 빌어요.",
+      "hi": "दूसरा: fingers crossed. उँगलियाँ क्रॉस करके किस्मत की दुआ।",
+      "pt": "Número dois: fingers crossed. Cruze os dedos e torça."
+     }
     },
     {
      "v": "A",
      "say": "I've a job interview tomorrow.",
-     "zh": "我明天有面試。"
+     "tr": {
+      "zh": "我明天有面試。",
+      "es": "Mañana tengo una entrevista de trabajo.",
+      "ja": "明日、面接なんだ。",
+      "ko": "내일 면접 있어.",
+      "hi": "कल मेरा जॉब इंटरव्यू है।",
+      "pt": "Amanhã tenho entrevista de emprego."
+     }
     },
     {
      "v": "B",
      "say": "Fingers crossed for you!",
-     "zh": "祝你好運！"
+     "tr": {
+      "zh": "祝你好運！",
+      "es": "¡Cruzo los dedos por ti!",
+      "ja": "うまくいくよう祈ってる！",
+      "ko": "행운을 빌게!",
+      "hi": "तुम्हारे लिए दुआ है!",
+      "pt": "Estou torcendo por você!"
+     }
     },
     {
      "v": "T",
-     "say": "說的時候，可以把食指和中指交叉。"
+     "say": "When you say it, you can cross your first and middle fingers.",
+     "tr": {
+      "zh": "說的時候，可以把食指和中指交叉。",
+      "es": "Al decirlo, puedes cruzar el índice y el corazón.",
+      "ja": "言うときは人差し指と中指を交差させてもいい。",
+      "ko": "말할 때 검지와 중지를 꼬아도 돼요.",
+      "hi": "कहते समय तर्जनी और बीच की उँगली क्रॉस कर सकते हैं।",
+      "pt": "Ao dizer, você pode cruzar o indicador e o dedo médio."
+     }
     }
    ]
   },
@@ -102,64 +227,173 @@
    "type": "phrase",
    "num": "3",
    "phrase": "one for sorrow",
-   "meaning": "一隻喜鵲＝不吉利",
+   "meaning": {
+    "en": "one magpie means bad luck",
+    "zh": "一隻喜鵲＝不吉利",
+    "es": "una urraca trae mala suerte",
+    "ja": "カササギ1羽は不吉",
+    "ko": "까치 한 마리는 불길",
+    "hi": "एक मैगपाई मतलब बदकिस्मती",
+    "pt": "uma pega dá azar"
+   },
    "img": "scene-bell",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第三個，愛爾蘭童謠：one for sorrow, two for joy。"
+     "say": "Number three: an Irish rhyme. One for sorrow, two for joy.",
+     "tr": {
+      "zh": "第三個，愛爾蘭童謠：one for sorrow, two for joy。",
+      "es": "Número tres: una rima irlandesa. One for sorrow, two for joy.",
+      "ja": "3つ目：アイルランドの童謡 one for sorrow, two for joy。",
+      "ko": "세 번째: 아일랜드 동요 one for sorrow, two for joy.",
+      "hi": "तीसरा: एक आयरिश तुकबंदी: one for sorrow, two for joy.",
+      "pt": "Número três: uma rima irlandesa. One for sorrow, two for joy."
+     }
     },
     {
      "v": "A",
      "say": "Look, a magpie! One for sorrow.",
-     "zh": "你看，一隻喜鵲！代表悲傷。"
+     "tr": {
+      "zh": "你看，一隻喜鵲！代表悲傷。",
+      "es": "¡Mira, una urraca! Una es tristeza.",
+      "ja": "見て、カササギ！1羽は悲しみ。",
+      "ko": "봐, 까치야! 한 마리는 슬픔이래.",
+      "hi": "देखो, एक मैगपाई! एक मतलब दुख।",
+      "pt": "Olha, uma pega! Uma é tristeza."
+     }
     },
     {
      "v": "B",
      "say": "Quick, say 'Morning, Mr Magpie'!",
-     "zh": "快，跟喜鵲先生說早安！"
+     "tr": {
+      "zh": "快，跟喜鵲先生說早安！",
+      "es": "¡Rápido, di Buenos días, señor Urraca!",
+      "ja": "早く、カササギさんにおはようって言って！",
+      "ko": "빨리, 까치 씨한테 좋은 아침이라고 해!",
+      "hi": "जल्दी, कहो सुप्रभात, मिस्टर मैगपाई!",
+      "pt": "Rápido, diga bom dia, senhor Pega!"
+     }
     },
     {
      "v": "T",
-     "say": "看到一隻喜鵲，愛爾蘭人會跟牠問好來化解。"
+     "say": "When Irish people see one magpie, they greet it to cancel the bad luck.",
+     "tr": {
+      "zh": "看到一隻喜鵲，愛爾蘭人會跟牠問好來化解。",
+      "es": "Cuando ven una sola urraca, los irlandeses la saludan para quitar la mala suerte.",
+      "ja": "カササギが1羽だと、アイルランド人は挨拶して不運を払う。",
+      "ko": "까치 한 마리를 보면 아일랜드 사람들은 인사해서 불운을 막아요.",
+      "hi": "एक मैगपाई दिखे, तो आयरिश लोग नमस्ते कहकर बदकिस्मती टालते हैं।",
+      "pt": "Quando veem uma pega sozinha, os irlandeses cumprimentam para afastar o azar."
+     }
     }
    ]
   },
   {
    "type": "quiz",
    "q": "Fingers crossed!",
-   "ask": "朋友這樣說，是什麼意思？",
+   "ask": {
+    "en": "Your friend says this. What does it mean?",
+    "zh": "朋友這樣說，是什麼意思？",
+    "es": "Tu amigo dice esto. ¿Qué significa?",
+    "ja": "友達がこう言った。意味は？",
+    "ko": "친구가 이렇게 말해요. 무슨 뜻일까요?",
+    "hi": "दोस्त यह कहता है। मतलब क्या है?",
+    "pt": "Seu amigo diz isso. O que significa?"
+   },
    "opts": [
-    "手指受傷了",
-    "祝你好運",
-    "我不相信"
+    {
+     "en": "I hurt my fingers",
+     "zh": "手指受傷了",
+     "es": "Me hice daño en los dedos",
+     "ja": "指をけがした",
+     "ko": "손가락 다쳤어",
+     "hi": "उँगलियों में चोट लगी",
+     "pt": "Machuquei os dedos"
+    },
+    {
+     "en": "Good luck to you",
+     "zh": "祝你好運",
+     "es": "Te deseo suerte",
+     "ja": "幸運を祈ってる",
+     "ko": "행운을 빌어",
+     "hi": "शुभकामनाएँ",
+     "pt": "Boa sorte para você"
+    },
+    {
+     "en": "I don't believe it",
+     "zh": "我不相信",
+     "es": "No me lo creo",
+     "ja": "信じない",
+     "ko": "안 믿어",
+     "hi": "मैं नहीं मानता",
+     "pt": "Não acredito"
+    }
    ],
    "ans": 1,
    "lines": [
     {
      "v": "T",
-     "say": "小測驗！朋友這樣說："
+     "say": "Quiz time! Your friend says:",
+     "tr": {
+      "zh": "小測驗！朋友這樣說：",
+      "es": "¡Hora del quiz! Tu amigo dice:",
+      "ja": "クイズ！友達がこう言った：",
+      "ko": "퀴즈! 친구가 이렇게 말해요:",
+      "hi": "क्विज़! दोस्त कहता है:",
+      "pt": "Hora do quiz! Seu amigo diz:"
+     }
     },
     {
      "v": "A",
      "say": "Fingers crossed!",
-     "zh": "？？？"
+     "tr": {
+      "zh": "？？？",
+      "es": "???",
+      "ja": "???",
+      "ko": "???",
+      "hi": "???",
+      "pt": "???"
+     }
     },
     {
      "v": "T",
-     "say": "朋友這樣說，是什麼意思？A、B、還是 C？"
+     "say": "What does your friend mean? A, B, or C?",
+     "tr": {
+      "zh": "朋友這樣說，是什麼意思？A、B、還是 C？",
+      "es": "¿Qué quiere decir? ¿A, B o C?",
+      "ja": "どういう意味？A、B、それとも C？",
+      "ko": "무슨 뜻일까요? A, B, C?",
+      "hi": "दोस्त का मतलब क्या है? A, B या C?",
+      "pt": "O que ele quer dizer? A, B ou C?"
+     }
     },
     {
      "v": "T",
      "say": "",
-     "cap": "倒數⋯⋯",
+     "cap": {
+      "en": "Counting down…",
+      "zh": "倒數⋯⋯",
+      "es": "Cuenta atrás…",
+      "ja": "カウントダウン…",
+      "ko": "카운트다운…",
+      "hi": "उलटी गिनती…",
+      "pt": "Contagem regressiva…"
+     },
      "pause": 3,
      "countdown": true
     },
     {
      "v": "T",
-     "say": "答案是 B！fingers crossed，就是祝你好運。",
+     "say": "It's B! Fingers crossed means good luck to you.",
+     "tr": {
+      "zh": "答案是 B！fingers crossed，就是祝你好運。",
+      "es": "¡Es la B! Fingers crossed: te deseo suerte.",
+      "ja": "答えは B！fingers crossed は「幸運を祈る」。",
+      "ko": "정답은 B! fingers crossed는 행운을 빈다는 뜻.",
+      "hi": "जवाब है B! Fingers crossed मतलब शुभकामनाएँ।",
+      "pt": "É a B! Fingers crossed: boa sorte para você."
+     },
      "reveal": true
     }
    ]
@@ -170,25 +404,65 @@
    "items": [
     [
      "touch wood",
-     "摸木頭保平安"
+     {
+      "en": "touch wood for luck",
+      "zh": "摸木頭保平安",
+      "es": "tocar madera",
+      "ja": "縁起担ぎ",
+      "ko": "부정 타지 않게",
+      "hi": "लकड़ी छूना",
+      "pt": "bater na madeira"
+     }
     ],
     [
      "fingers crossed",
-     "祈求好運"
+     {
+      "en": "hoping for luck",
+      "zh": "祈求好運",
+      "es": "cruzar los dedos",
+      "ja": "幸運を祈る",
+      "ko": "행운을 빌다",
+      "hi": "किस्मत की दुआ",
+      "pt": "torcer"
+     }
     ],
     [
      "one for sorrow",
-     "一隻喜鵲＝不吉利"
+     {
+      "en": "one magpie, bad luck",
+      "zh": "一隻喜鵲＝不吉利",
+      "es": "una urraca, mala suerte",
+      "ja": "カササギ1羽は不吉",
+      "ko": "까치 한 마리는 불길",
+      "hi": "एक मैगपाई, बदकिस्मती",
+      "pt": "uma pega, azar"
+     }
     ]
    ],
    "lines": [
     {
      "v": "T",
-     "say": "今天學會了三句跟好運有關的英文！"
+     "say": "Today we learned three lines about good luck!",
+     "tr": {
+      "zh": "今天學會了三句跟好運有關的英文！",
+      "es": "¡Hoy aprendimos tres frases sobre la buena suerte!",
+      "ja": "今日は幸運のフレーズを3つ覚えたね！",
+      "ko": "오늘은 행운에 관한 세 문장을 배웠어요!",
+      "hi": "आज हमने अच्छी किस्मत पर तीन वाक्य सीखे!",
+      "pt": "Hoje aprendemos três frases sobre boa sorte!"
+     }
     },
     {
      "v": "T",
-     "say": "打開 BinBin，每天用一則新聞練英文。我們下次見！",
+     "say": "Practise with one news story a day in BinBin. See you next time!",
+     "tr": {
+      "zh": "打開 BinBin，每天用一則新聞練英文。下次見！",
+      "es": "Practica con una noticia al día en BinBin. ¡Hasta la próxima!",
+      "ja": "BinBin で毎日ニュース1本で練習しよう。またね！",
+      "ko": "BinBin에서 매일 뉴스 한 편으로 연습해요. 다음에 또 만나요!",
+      "hi": "BinBin में रोज़ एक खबर से अभ्यास करें। फिर मिलेंगे!",
+      "pt": "Pratique com uma notícia por dia no BinBin. Até a próxima!"
+     },
      "end": true
     }
    ]

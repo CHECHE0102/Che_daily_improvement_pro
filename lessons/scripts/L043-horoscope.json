@@ -1,44 +1,93 @@
 {
  "id": "L043",
- "title": "今天運勢如何？",
+ "lang": "en",
+ "title": {
+  "en": "What's your horoscope today?",
+  "zh": "今天運勢如何？",
+  "es": "¿Qué dice tu horóscopo hoy?",
+  "ja": "今日の運勢は？",
+  "ko": "오늘 운세는 어때요?",
+  "hi": "आज का राशिफल क्या है?",
+  "pt": "Como está seu horóscopo hoje?"
+ },
  "subtitle": "horoscope・Mercury retrograde・I don't buy it",
  "level": "B1",
  "kind": "phrase",
  "date": "2026-12-07",
  "teacher": "aoife",
  "voices": {
-  "T": "zh-TW-HsiaoChenNeural",
-  "TE": "en-IE-EmilyNeural",
+  "T": "en-US-AvaMultilingualNeural",
+  "TE": "en-US-AvaMultilingualNeural",
   "A": "en-IE-EmilyNeural",
   "B": "en-IE-ConnorNeural"
  },
  "prosody": {
   "T": [
-   "+4%",
+   "+0%",
    "+0Hz"
   ],
   "TE": [
-   "-6%",
+   "+0%",
+   "+0Hz"
+  ],
+  "A": [
+   "-4%",
    "+2Hz"
+  ],
+  "B": [
+   "-4%",
+   "+4Hz"
   ]
  },
  "slides": [
   {
    "type": "hook",
    "big": [
-    "今天的運勢",
+    {
+     "en": "Today's stars",
+     "zh": "今天的運勢",
+     "es": "Los astros de hoy",
+     "ja": "今日の運勢",
+     "ko": "오늘의 운세",
+     "hi": "आज का भाग्य",
+     "pt": "Os astros de hoje"
+    },
     "Horoscope",
-    "英文怎麼說？"
+    {
+     "en": "How do you say it?",
+     "zh": "英文怎麼說？",
+     "es": "¿Cómo se dice?",
+     "ja": "英語でどう言う？",
+     "ko": "영어로 어떻게 말할까요?",
+     "hi": "कैसे कहें?",
+     "pt": "Como se diz?"
+    }
    ],
    "emoji": "🔮",
    "lines": [
     {
      "v": "T",
-     "say": "你會看每天的星座運勢嗎？"
+     "say": "Do you read your horoscope every day?",
+     "tr": {
+      "zh": "你會看每天的星座運勢嗎？",
+      "es": "¿Lees tu horóscopo cada día?",
+      "ja": "毎日星座占いを見る？",
+      "ko": "매일 별자리 운세 봐요?",
+      "hi": "क्या आप रोज़ राशिफल पढ़ते हैं?",
+      "pt": "Você lê seu horóscopo todo dia?"
+     }
     },
     {
      "v": "T",
-     "say": "今天學三句跟運勢有關的英文！"
+     "say": "Today, three lines about horoscopes!",
+     "tr": {
+      "zh": "今天學三句跟運勢有關的英文！",
+      "es": "¡Hoy, tres frases sobre el horóscopo!",
+      "ja": "今日は運勢に関する3つのフレーズ！",
+      "ko": "오늘은 운세 관련 세 문장!",
+      "hi": "आज, राशिफल से जुड़े तीन वाक्य!",
+      "pt": "Hoje, três frases sobre horóscopo!"
+     }
     }
    ]
   },
@@ -46,27 +95,65 @@
    "type": "phrase",
    "num": "1",
    "phrase": "horoscope",
-   "meaning": "星座運勢",
+   "meaning": {
+    "en": "what the stars say for you",
+    "zh": "星座運勢",
+    "es": "horóscopo",
+    "ja": "星占い",
+    "ko": "별자리 운세",
+    "hi": "राशिफल",
+    "pt": "horóscopo"
+   },
    "img": "scene-read",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第一個，horoscope，就是星座運勢。"
+     "say": "Number one: horoscope. What the stars say about your day.",
+     "tr": {
+      "zh": "第一個，horoscope，就是星座運勢。",
+      "es": "Número uno: horoscope. Lo que dicen los astros de tu día.",
+      "ja": "1つ目：horoscope。星占いのこと。",
+      "ko": "첫 번째: horoscope. 별자리 운세예요.",
+      "hi": "पहला: horoscope. सितारे आपके दिन के बारे में क्या कहते हैं।",
+      "pt": "Número um: horoscope. O que os astros dizem do seu dia."
+     }
     },
     {
      "v": "A",
      "say": "My horoscope says I'll meet someone new.",
-     "zh": "我的運勢說我會認識新朋友。"
+     "tr": {
+      "zh": "我的運勢說我會認識新朋友。",
+      "es": "Mi horóscopo dice que conoceré a alguien nuevo.",
+      "ja": "星占いに新しい出会いがあるって。",
+      "ko": "운세에 새로운 사람을 만난대.",
+      "hi": "मेरा राशिफल कहता है कि मैं किसी नए से मिलूँगा।",
+      "pt": "Meu horóscopo diz que vou conhecer alguém novo."
+     }
     },
     {
      "v": "B",
      "say": "Ooh, maybe at work today!",
-     "zh": "喔～說不定今天在公司！"
+     "tr": {
+      "zh": "喔～說不定今天在公司！",
+      "es": "¡Uy, a lo mejor hoy en el trabajo!",
+      "ja": "おっ、今日職場でかもね！",
+      "ko": "오, 오늘 회사에서일지도!",
+      "hi": "ओह, शायद आज ऑफ़िस में!",
+      "pt": "Opa, talvez hoje no trabalho!"
+     }
     },
     {
      "v": "T",
-     "say": "my horoscope says 後面直接接運勢內容。"
+     "say": "After my horoscope says, just add what it predicts.",
+     "tr": {
+      "zh": "my horoscope says 後面直接接運勢內容。",
+      "es": "Después de my horoscope says, añade lo que predice.",
+      "ja": "my horoscope says の後に占いの内容を続ける。",
+      "ko": "my horoscope says 뒤에 운세 내용을 바로 붙여요.",
+      "hi": "My horoscope says के बाद सीधे भविष्यवाणी जोड़ें।",
+      "pt": "Depois de my horoscope says, coloque a previsão."
+     }
     }
    ]
   },
@@ -74,27 +161,65 @@
    "type": "phrase",
    "num": "2",
    "phrase": "Mercury is in retrograde",
-   "meaning": "水逆",
+   "meaning": {
+    "en": "everything's going wrong",
+    "zh": "水逆",
+    "es": "todo sale mal",
+    "ja": "水星逆行",
+    "ko": "수성 역행",
+    "hi": "सब उल्टा हो रहा है",
+    "pt": "Mercúrio retrógrado"
+   },
    "img": "scene-rest",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第二個，水逆！英文是 Mercury is in retrograde。"
+     "say": "Number two: when everything goes wrong, say Mercury is in retrograde.",
+     "tr": {
+      "zh": "第二個，水逆！英文是 Mercury is in retrograde。",
+      "es": "Número dos: cuando todo sale mal, di Mercury is in retrograde.",
+      "ja": "2つ目：水星逆行は Mercury is in retrograde。",
+      "ko": "두 번째: 수성 역행은 Mercury is in retrograde.",
+      "hi": "दूसरा: जब सब गड़बड़ हो, तो कहें Mercury is in retrograde.",
+      "pt": "Número dois: quando tudo dá errado, diga Mercury is in retrograde."
+     }
     },
     {
      "v": "A",
      "say": "My laptop crashed again today.",
-     "zh": "我的筆電今天又當機了。"
+     "tr": {
+      "zh": "我的筆電今天又當機了。",
+      "es": "Hoy se me ha vuelto a colgar el portátil.",
+      "ja": "今日またパソコンがフリーズした。",
+      "ko": "오늘 노트북이 또 먹통됐어.",
+      "hi": "आज फिर मेरा लैपटॉप क्रैश हो गया।",
+      "pt": "Meu notebook travou de novo hoje."
+     }
     },
     {
      "v": "B",
      "say": "Mercury must be in retrograde!",
-     "zh": "一定是水逆！"
+     "tr": {
+      "zh": "一定是水逆！",
+      "es": "¡Seguro que Mercurio está retrógrado!",
+      "ja": "きっと水星逆行だよ！",
+      "ko": "분명 수성 역행 때문이야!",
+      "hi": "ज़रूर बुध वक्री है!",
+      "pt": "Com certeza é Mercúrio retrógrado!"
+     }
     },
     {
      "v": "T",
-     "say": "倒楣的時候怪水逆，英文母語者也會這樣開玩笑。"
+     "say": "Native speakers joke like this too, blaming Mercury when things go wrong.",
+     "tr": {
+      "zh": "倒楣的時候怪水逆，英文母語者也會這樣開玩笑。",
+      "es": "Los nativos también bromean así, culpando a Mercurio.",
+      "ja": "運が悪いと水星逆行のせいにする冗談、英語でも言う。",
+      "ko": "일이 꼬이면 수성 역행 탓하는 농담, 원어민도 해요.",
+      "hi": "मूल वक्ता भी ऐसा मज़ाक करते हैं, बुध को दोष देकर।",
+      "pt": "Os nativos também brincam assim, culpando Mercúrio."
+     }
     }
    ]
   },
@@ -102,64 +227,173 @@
    "type": "phrase",
    "num": "3",
    "phrase": "I don't buy it",
-   "meaning": "我才不信",
+   "meaning": {
+    "en": "I don't believe it",
+    "zh": "我才不信",
+    "es": "no me lo creo",
+    "ja": "信じないね",
+    "ko": "난 안 믿어",
+    "hi": "मैं नहीं मानता",
+    "pt": "não acredito"
+   },
    "img": "scene-quiz",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第三個，I don't buy it，不是不買，是「我不信」。"
+     "say": "Number three: I don't buy it. It's not about shopping. It means I don't believe it.",
+     "tr": {
+      "zh": "第三個，I don't buy it，不是不買，是「我不信」。",
+      "es": "Número tres: I don't buy it. No es de compras. Significa no me lo creo.",
+      "ja": "3つ目：I don't buy it。買わないじゃなくて「信じない」。",
+      "ko": "세 번째: I don't buy it. 안 산다가 아니라 '안 믿어'.",
+      "hi": "तीसरा: I don't buy it. खरीदना नहीं, मतलब मैं नहीं मानता।",
+      "pt": "Número três: I don't buy it. Não é sobre compras. Quer dizer não acredito."
+     }
     },
     {
      "v": "A",
      "say": "The stars say it's my lucky week.",
-     "zh": "星星說這週是我的幸運週。"
+     "tr": {
+      "zh": "星星說這週是我的幸運週。",
+      "es": "Los astros dicen que es mi semana de suerte.",
+      "ja": "星によると今週はラッキーウィークだって。",
+      "ko": "별자리가 이번 주는 행운의 주래.",
+      "hi": "सितारे कहते हैं यह मेरा लकी हफ़्ता है।",
+      "pt": "Os astros dizem que é minha semana de sorte."
+     }
     },
     {
      "v": "B",
      "say": "Ah, I don't buy it.",
-     "zh": "哎，我才不信。"
+     "tr": {
+      "zh": "哎，我才不信。",
+      "es": "Ah, yo no me lo creo.",
+      "ja": "えー、信じないね。",
+      "ko": "아, 난 안 믿어.",
+      "hi": "अरे, मैं नहीं मानता।",
+      "pt": "Ah, não acredito nisso."
+     }
     },
     {
      "v": "T",
-     "say": "buy 在這裡是相信，也可以說 I don't buy that。"
+     "say": "Here buy means believe. You can also say I don't buy that.",
+     "tr": {
+      "zh": "buy 在這裡是相信，也可以說 I don't buy that。",
+      "es": "Aquí buy es creer. También puedes decir I don't buy that.",
+      "ja": "ここの buy は「信じる」。I don't buy that とも言える。",
+      "ko": "여기서 buy는 믿다. I don't buy that이라고도 해요.",
+      "hi": "यहाँ buy का मतलब मानना है। I don't buy that भी कह सकते हैं।",
+      "pt": "Aqui buy é acreditar. Também dá para dizer I don't buy that."
+     }
     }
    ]
   },
   {
    "type": "quiz",
    "q": "I don't buy it.",
-   "ask": "朋友這樣說，是什麼意思？",
+   "ask": {
+    "en": "Your friend says this. What does it mean?",
+    "zh": "朋友這樣說，是什麼意思？",
+    "es": "Tu amigo dice esto. ¿Qué significa?",
+    "ja": "友達がこう言った。意味は？",
+    "ko": "친구가 이렇게 말해요. 무슨 뜻일까요?",
+    "hi": "दोस्त यह कहता है। मतलब क्या है?",
+    "pt": "Seu amigo diz isso. O que significa?"
+   },
    "opts": [
-    "我不想買",
-    "我買不起",
-    "我不相信"
+    {
+     "en": "I don't want to buy it",
+     "zh": "我不想買",
+     "es": "No quiero comprarlo",
+     "ja": "買いたくない",
+     "ko": "사고 싶지 않아",
+     "hi": "मैं इसे खरीदना नहीं चाहता",
+     "pt": "Não quero comprar"
+    },
+    {
+     "en": "I can't afford it",
+     "zh": "我買不起",
+     "es": "No me lo puedo permitir",
+     "ja": "買えない",
+     "ko": "살 돈이 없어",
+     "hi": "मेरे पास पैसे नहीं",
+     "pt": "Não tenho dinheiro"
+    },
+    {
+     "en": "I don't believe it",
+     "zh": "我不相信",
+     "es": "No me lo creo",
+     "ja": "信じない",
+     "ko": "안 믿어",
+     "hi": "मैं नहीं मानता",
+     "pt": "Não acredito"
+    }
    ],
    "ans": 2,
    "lines": [
     {
      "v": "T",
-     "say": "小測驗！朋友這樣說："
+     "say": "Quiz time! Your friend says:",
+     "tr": {
+      "zh": "小測驗！朋友這樣說：",
+      "es": "¡Hora del quiz! Tu amigo dice:",
+      "ja": "クイズ！友達がこう言った：",
+      "ko": "퀴즈! 친구가 이렇게 말해요:",
+      "hi": "क्विज़! दोस्त कहता है:",
+      "pt": "Hora do quiz! Seu amigo diz:"
+     }
     },
     {
      "v": "A",
      "say": "I don't buy it.",
-     "zh": "？？？"
+     "tr": {
+      "zh": "？？？",
+      "es": "???",
+      "ja": "???",
+      "ko": "???",
+      "hi": "???",
+      "pt": "???"
+     }
     },
     {
      "v": "T",
-     "say": "朋友這樣說，是什麼意思？A、B、還是 C？"
+     "say": "What does your friend mean? A, B, or C?",
+     "tr": {
+      "zh": "朋友這樣說，是什麼意思？A、B、還是 C？",
+      "es": "¿Qué quiere decir? ¿A, B o C?",
+      "ja": "どういう意味？A、B、それとも C？",
+      "ko": "무슨 뜻일까요? A, B, C?",
+      "hi": "दोस्त का मतलब क्या है? A, B या C?",
+      "pt": "O que ele quer dizer? A, B ou C?"
+     }
     },
     {
      "v": "T",
      "say": "",
-     "cap": "倒數⋯⋯",
+     "cap": {
+      "en": "Counting down…",
+      "zh": "倒數⋯⋯",
+      "es": "Cuenta atrás…",
+      "ja": "カウントダウン…",
+      "ko": "카운트다운…",
+      "hi": "उलटी गिनती…",
+      "pt": "Contagem regressiva…"
+     },
      "pause": 3,
      "countdown": true
     },
     {
      "v": "T",
-     "say": "答案是 C！I don't buy it，就是「我不相信」。",
+     "say": "It's C! I don't buy it means I don't believe it.",
+     "tr": {
+      "zh": "答案是 C！I don't buy it，就是「我不相信」。",
+      "es": "¡Es la C! I don't buy it: no me lo creo.",
+      "ja": "答えは C！I don't buy it は「信じない」。",
+      "ko": "정답은 C! I don't buy it은 '안 믿어'.",
+      "hi": "जवाब है C! I don't buy it मतलब मैं नहीं मानता।",
+      "pt": "É a C! I don't buy it: não acredito."
+     },
      "reveal": true
     }
    ]
@@ -170,25 +404,65 @@
    "items": [
     [
      "horoscope",
-     "星座運勢"
+     {
+      "en": "what the stars say",
+      "zh": "星座運勢",
+      "es": "horóscopo",
+      "ja": "星占い",
+      "ko": "별자리 운세",
+      "hi": "राशिफल",
+      "pt": "horóscopo"
+     }
     ],
     [
      "Mercury is in retrograde",
-     "水逆"
+     {
+      "en": "everything's going wrong",
+      "zh": "水逆",
+      "es": "todo sale mal",
+      "ja": "水星逆行",
+      "ko": "수성 역행",
+      "hi": "सब उल्टा",
+      "pt": "Mercúrio retrógrado"
+     }
     ],
     [
      "I don't buy it",
-     "我才不信"
+     {
+      "en": "I don't believe it",
+      "zh": "我才不信",
+      "es": "no me lo creo",
+      "ja": "信じない",
+      "ko": "안 믿어",
+      "hi": "नहीं मानता",
+      "pt": "não acredito"
+     }
     ]
    ],
    "lines": [
     {
      "v": "T",
-     "say": "今天學會了三句聊運勢的英文！"
+     "say": "Today we learned three lines about horoscopes!",
+     "tr": {
+      "zh": "今天學會了三句聊運勢的英文！",
+      "es": "¡Hoy aprendimos tres frases sobre el horóscopo!",
+      "ja": "今日は運勢のフレーズを3つ覚えたね！",
+      "ko": "오늘은 운세 얘기하는 세 문장을 배웠어요!",
+      "hi": "आज हमने राशिफल पर तीन वाक्य सीखे!",
+      "pt": "Hoje aprendemos três frases sobre horóscopo!"
+     }
     },
     {
      "v": "T",
-     "say": "打開 BinBin，每天用一則新聞練英文。我們下次見！",
+     "say": "Practise with one news story a day in BinBin. See you next time!",
+     "tr": {
+      "zh": "打開 BinBin，每天用一則新聞練英文。下次見！",
+      "es": "Practica con una noticia al día en BinBin. ¡Hasta la próxima!",
+      "ja": "BinBin で毎日ニュース1本で練習しよう。またね！",
+      "ko": "BinBin에서 매일 뉴스 한 편으로 연습해요. 다음에 또 만나요!",
+      "hi": "BinBin में रोज़ एक खबर से अभ्यास करें। फिर मिलेंगे!",
+      "pt": "Pratique com uma notícia por dia no BinBin. Até a próxima!"
+     },
      "end": true
     }
    ]

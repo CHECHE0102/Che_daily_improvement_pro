@@ -1,44 +1,93 @@
 {
  "id": "L045",
- "title": "你是夜貓子嗎？",
+ "lang": "en",
+ "title": {
+  "en": "Are you a night owl?",
+  "zh": "你是夜貓子嗎？",
+  "es": "¿Eres noctámbulo?",
+  "ja": "夜型人間？",
+  "ko": "올빼미형이에요?",
+  "hi": "क्या आप रात के उल्लू हैं?",
+  "pt": "Você é uma coruja?"
+ },
  "subtitle": "night owl・early bird・tossed and turned",
  "level": "B1",
  "kind": "phrase",
  "date": "2026-12-07",
  "teacher": "aoife",
  "voices": {
-  "T": "zh-TW-HsiaoChenNeural",
-  "TE": "en-IE-EmilyNeural",
+  "T": "en-US-AvaMultilingualNeural",
+  "TE": "en-US-AvaMultilingualNeural",
   "A": "en-IE-EmilyNeural",
   "B": "en-IE-ConnorNeural"
  },
  "prosody": {
   "T": [
-   "+4%",
+   "+0%",
    "+0Hz"
   ],
   "TE": [
-   "-6%",
+   "+0%",
+   "+0Hz"
+  ],
+  "A": [
+   "-4%",
    "+2Hz"
+  ],
+  "B": [
+   "-4%",
+   "+4Hz"
   ]
  },
  "slides": [
   {
    "type": "hook",
    "big": [
-    "你是",
+    {
+     "en": "Are you a",
+     "zh": "你是",
+     "es": "¿Eres un",
+     "ja": "あなたは",
+     "ko": "당신은",
+     "hi": "क्या आप",
+     "pt": "Você é"
+    },
     "Night owl",
-    "還是早鳥？"
+    {
+     "en": "or an early bird?",
+     "zh": "還是早鳥？",
+     "es": "o madrugador?",
+     "ja": "それとも朝型？",
+     "ko": "아니면 아침형?",
+     "hi": "या जल्दी उठने वाले?",
+     "pt": "ou madrugador?"
+    }
    ],
    "emoji": "🦉",
    "lines": [
     {
      "v": "T",
-     "say": "健康的第一步，先從睡好開始！"
+     "say": "The first step to good health is sleeping well!",
+     "tr": {
+      "zh": "健康的第一步，先從睡好開始！",
+      "es": "¡El primer paso para la salud es dormir bien!",
+      "ja": "健康の第一歩はよく眠ること！",
+      "ko": "건강의 첫걸음은 잘 자는 거예요!",
+      "hi": "अच्छी सेहत का पहला कदम है अच्छी नींद!",
+      "pt": "O primeiro passo para a saúde é dormir bem!"
+     }
     },
     {
      "v": "T",
-     "say": "今天學三句聊睡眠的英文。"
+     "say": "Today, three lines about sleep.",
+     "tr": {
+      "zh": "今天學三句聊睡眠的英文。",
+      "es": "Hoy, tres frases sobre el sueño.",
+      "ja": "今日は睡眠についての3つのフレーズ。",
+      "ko": "오늘은 잠에 관한 세 문장.",
+      "hi": "आज, नींद पर तीन वाक्य।",
+      "pt": "Hoje, três frases sobre sono."
+     }
     }
    ]
   },
@@ -46,27 +95,65 @@
    "type": "phrase",
    "num": "1",
    "phrase": "a night owl",
-   "meaning": "夜貓子",
+   "meaning": {
+    "en": "someone who stays up late",
+    "zh": "夜貓子",
+    "es": "noctámbulo",
+    "ja": "夜型人間",
+    "ko": "올빼미형",
+    "hi": "देर रात तक जागने वाला",
+    "pt": "coruja, quem dorme tarde"
+   },
    "img": "scene-rest",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第一個，a night owl，夜貓子，像貓頭鷹晚上才精神。"
+     "say": "Number one: a night owl. Someone who stays up late, like an owl awake at night.",
+     "tr": {
+      "zh": "第一個，a night owl，夜貓子，像貓頭鷹晚上才精神。",
+      "es": "Número uno: a night owl. Alguien que trasnocha, como un búho.",
+      "ja": "1つ目：a night owl。夜に元気なフクロウみたいな夜型人間。",
+      "ko": "첫 번째: a night owl. 밤에 쌩쌩한 올빼미처럼 늦게 자는 사람.",
+      "hi": "पहला: a night owl. जो देर तक जागता है, रात के उल्लू जैसा।",
+      "pt": "Número um: a night owl. Quem fica acordado até tarde, como uma coruja."
+     }
     },
     {
      "v": "A",
      "say": "You're still up at two again?",
-     "zh": "你又兩點還沒睡？"
+     "tr": {
+      "zh": "你又兩點還沒睡？",
+      "es": "¿Otra vez despierto a las dos?",
+      "ja": "また2時まで起きてるの？",
+      "ko": "또 두 시까지 안 잤어?",
+      "hi": "फिर से दो बजे तक जाग रहे हो?",
+      "pt": "Acordado às duas de novo?"
+     }
     },
     {
      "v": "B",
      "say": "I'm a total night owl.",
-     "zh": "我根本是夜貓子。"
+     "tr": {
+      "zh": "我根本是夜貓子。",
+      "es": "Soy un noctámbulo total.",
+      "ja": "完全に夜型なんだ。",
+      "ko": "난 완전 올빼미형이야.",
+      "hi": "मैं पूरा रात का उल्लू हूँ।",
+      "pt": "Sou coruja total."
+     }
     },
     {
      "v": "T",
-     "say": "total 是「徹底的」，用來加強語氣。"
+     "say": "Total means completely. It makes it stronger.",
+     "tr": {
+      "zh": "total 是「徹底的」，用來加強語氣。",
+      "es": "Total significa completamente. Lo hace más fuerte.",
+      "ja": "total は「完全に」。意味を強める。",
+      "ko": "total은 '완전히'. 말을 강조해요.",
+      "hi": "Total मतलब पूरी तरह। यह बात को ज़ोरदार बनाता है।",
+      "pt": "Total quer dizer completamente. Deixa mais forte."
+     }
     }
    ]
   },
@@ -74,27 +161,65 @@
    "type": "phrase",
    "num": "2",
    "phrase": "an early bird",
-   "meaning": "早起的人",
+   "meaning": {
+    "en": "someone who gets up early",
+    "zh": "早起的人",
+    "es": "madrugador",
+    "ja": "朝型人間",
+    "ko": "아침형 인간",
+    "hi": "जल्दी उठने वाला",
+    "pt": "madrugador"
+   },
    "img": "scene-welcome",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第二個，an early bird，很早起的人。"
+     "say": "Number two: an early bird. Someone who gets up very early.",
+     "tr": {
+      "zh": "第二個，an early bird，很早起的人。",
+      "es": "Número dos: an early bird. Alguien que madruga mucho.",
+      "ja": "2つ目：an early bird。早起きの人。",
+      "ko": "두 번째: an early bird. 아주 일찍 일어나는 사람.",
+      "hi": "दूसरा: an early bird. जो बहुत जल्दी उठता है।",
+      "pt": "Número dois: an early bird. Quem acorda bem cedo."
+     }
     },
     {
      "v": "A",
      "say": "I go for a run at six every day.",
-     "zh": "我每天六點去跑步。"
+     "tr": {
+      "zh": "我每天六點去跑步。",
+      "es": "Salgo a correr a las seis todos los días.",
+      "ja": "毎日6時に走りに行くよ。",
+      "ko": "나는 매일 여섯 시에 달리기해.",
+      "hi": "मैं रोज़ छह बजे दौड़ने जाता हूँ।",
+      "pt": "Eu corro às seis todo dia."
+     }
     },
     {
      "v": "B",
      "say": "Wow, you're a real early bird.",
-     "zh": "哇，你真的很早起。"
+     "tr": {
+      "zh": "哇，你真的很早起。",
+      "es": "Vaya, eres muy madrugador.",
+      "ja": "わあ、本当に朝型だね。",
+      "ko": "와, 진짜 아침형이구나.",
+      "hi": "वाह, तुम सच में जल्दी उठने वाले हो।",
+      "pt": "Nossa, você é bem madrugador."
+     }
     },
     {
      "v": "T",
-     "say": "諺語 the early bird catches the worm，早起的鳥兒有蟲吃。"
+     "say": "There's a saying: the early bird catches the worm.",
+     "tr": {
+      "zh": "諺語 the early bird catches the worm，早起的鳥兒有蟲吃。",
+      "es": "Hay un dicho: the early bird catches the worm.",
+      "ja": "ことわざ the early bird catches the worm、早起きは三文の徳。",
+      "ko": "속담 the early bird catches the worm, 일찍 일어나는 새가 벌레를 잡는다.",
+      "hi": "एक कहावत है: the early bird catches the worm.",
+      "pt": "Tem um ditado: the early bird catches the worm."
+     }
     }
    ]
   },
@@ -102,64 +227,173 @@
    "type": "phrase",
    "num": "3",
    "phrase": "I tossed and turned",
-   "meaning": "翻來覆去睡不著",
+   "meaning": {
+    "en": "couldn't get to sleep",
+    "zh": "翻來覆去睡不著",
+    "es": "no pegué ojo",
+    "ja": "寝返りばかりで眠れなかった",
+    "ko": "뒤척이며 못 잤어",
+    "hi": "करवटें बदलता रहा",
+    "pt": "fiquei virando na cama"
+   },
    "img": "scene-bell",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第三個，tossed and turned，翻來覆去睡不著。"
+     "say": "Number three: tossed and turned. You kept moving and couldn't sleep.",
+     "tr": {
+      "zh": "第三個，tossed and turned，翻來覆去睡不著。",
+      "es": "Número tres: tossed and turned. Dar vueltas sin poder dormir.",
+      "ja": "3つ目：tossed and turned。寝返りばかりで眠れない。",
+      "ko": "세 번째: tossed and turned. 뒤척이며 잠을 못 잤어요.",
+      "hi": "तीसरा: tossed and turned. करवटें बदलते रहे, नींद नहीं आई।",
+      "pt": "Número três: tossed and turned. Ficou virando e não dormiu."
+     }
     },
     {
      "v": "A",
      "say": "You look tired. Bad night?",
-     "zh": "你看起來好累，沒睡好？"
+     "tr": {
+      "zh": "你看起來好累，沒睡好？",
+      "es": "Pareces cansado. ¿Mala noche?",
+      "ja": "疲れてるね。よく眠れなかった？",
+      "ko": "피곤해 보여. 잠 못 잤어?",
+      "hi": "थके लग रहे हो। रात खराब गई?",
+      "pt": "Você parece cansado. Noite ruim?"
+     }
     },
     {
      "v": "B",
      "say": "I tossed and turned all night.",
-     "zh": "我整晚翻來覆去。"
+     "tr": {
+      "zh": "我整晚翻來覆去。",
+      "es": "Me pasé toda la noche dando vueltas.",
+      "ja": "一晩中寝返りばかりだった。",
+      "ko": "밤새 뒤척였어.",
+      "hi": "पूरी रात करवटें बदलता रहा।",
+      "pt": "Passei a noite toda virando na cama."
+     }
     },
     {
      "v": "T",
-     "say": "整晚沒睡也可以說 I didn't sleep a wink。"
+     "say": "For no sleep at all, you can say I didn't sleep a wink.",
+     "tr": {
+      "zh": "整晚沒睡也可以說 I didn't sleep a wink。",
+      "es": "Si no dormiste nada, di I didn't sleep a wink.",
+      "ja": "一睡もできなかったら I didn't sleep a wink。",
+      "ko": "한숨도 못 잤으면 I didn't sleep a wink.",
+      "hi": "बिल्कुल नहीं सोए, तो कहें I didn't sleep a wink.",
+      "pt": "Se não dormiu nada, diga I didn't sleep a wink."
+     }
     }
    ]
   },
   {
    "type": "quiz",
    "q": "I'm a night owl.",
-   "ask": "這個人怎麼樣？",
+   "ask": {
+    "en": "What is this person like?",
+    "zh": "這個人怎麼樣？",
+    "es": "¿Cómo es esta persona?",
+    "ja": "この人はどんな人？",
+    "ko": "이 사람은 어떤 사람일까요?",
+    "hi": "यह इंसान कैसा है?",
+    "pt": "Como é essa pessoa?"
+   },
    "opts": [
-    "很晚睡",
-    "很早起",
-    "很怕鳥"
+    {
+     "en": "goes to bed late",
+     "zh": "很晚睡",
+     "es": "se acuesta tarde",
+     "ja": "寝るのが遅い",
+     "ko": "늦게 자",
+     "hi": "देर से सोता है",
+     "pt": "dorme tarde"
+    },
+    {
+     "en": "gets up early",
+     "zh": "很早起",
+     "es": "madruga",
+     "ja": "早起き",
+     "ko": "일찍 일어나",
+     "hi": "जल्दी उठता है",
+     "pt": "acorda cedo"
+    },
+    {
+     "en": "is scared of birds",
+     "zh": "很怕鳥",
+     "es": "le dan miedo los pájaros",
+     "ja": "鳥が怖い",
+     "ko": "새를 무서워해",
+     "hi": "पक्षियों से डरता है",
+     "pt": "tem medo de pássaros"
+    }
    ],
    "ans": 0,
    "lines": [
     {
      "v": "T",
-     "say": "小測驗！朋友這樣說："
+     "say": "Quiz time! Your friend says:",
+     "tr": {
+      "zh": "小測驗！朋友這樣說：",
+      "es": "¡Hora del quiz! Tu amigo dice:",
+      "ja": "クイズ！友達がこう言った：",
+      "ko": "퀴즈! 친구가 이렇게 말해요:",
+      "hi": "क्विज़! दोस्त कहता है:",
+      "pt": "Hora do quiz! Seu amigo diz:"
+     }
     },
     {
      "v": "A",
      "say": "I'm a night owl.",
-     "zh": "？？？"
+     "tr": {
+      "zh": "？？？",
+      "es": "???",
+      "ja": "???",
+      "ko": "???",
+      "hi": "???",
+      "pt": "???"
+     }
     },
     {
      "v": "T",
-     "say": "這個人怎麼樣？A、B、還是 C？"
+     "say": "What is this person like? A, B, or C?",
+     "tr": {
+      "zh": "這個人怎麼樣？A、B、還是 C？",
+      "es": "¿Cómo es esta persona? ¿A, B o C?",
+      "ja": "この人はどんな人？A、B、それとも C？",
+      "ko": "어떤 사람일까요? A, B, C?",
+      "hi": "यह इंसान कैसा है? A, B या C?",
+      "pt": "Como é essa pessoa? A, B ou C?"
+     }
     },
     {
      "v": "T",
      "say": "",
-     "cap": "倒數⋯⋯",
+     "cap": {
+      "en": "Counting down…",
+      "zh": "倒數⋯⋯",
+      "es": "Cuenta atrás…",
+      "ja": "カウントダウン…",
+      "ko": "카운트다운…",
+      "hi": "उलटी गिनती…",
+      "pt": "Contagem regressiva…"
+     },
      "pause": 3,
      "countdown": true
     },
     {
      "v": "T",
-     "say": "答案是 A！night owl，就是很晚睡的夜貓子。",
+     "say": "It's A! A night owl goes to bed very late.",
+     "tr": {
+      "zh": "答案是 A！night owl，就是很晚睡的夜貓子。",
+      "es": "¡Es la A! Un night owl se acuesta muy tarde.",
+      "ja": "答えは A！night owl は夜更かしの夜型人間。",
+      "ko": "정답은 A! night owl은 아주 늦게 자는 사람.",
+      "hi": "जवाब है A! Night owl बहुत देर से सोता है।",
+      "pt": "É a A! Night owl dorme bem tarde."
+     },
      "reveal": true
     }
    ]
@@ -170,25 +404,65 @@
    "items": [
     [
      "a night owl",
-     "夜貓子"
+     {
+      "en": "stays up late",
+      "zh": "夜貓子",
+      "es": "noctámbulo",
+      "ja": "夜型",
+      "ko": "올빼미형",
+      "hi": "देर तक जागने वाला",
+      "pt": "coruja"
+     }
     ],
     [
      "an early bird",
-     "早起的人"
+     {
+      "en": "gets up early",
+      "zh": "早起的人",
+      "es": "madrugador",
+      "ja": "朝型",
+      "ko": "아침형",
+      "hi": "जल्दी उठने वाला",
+      "pt": "madrugador"
+     }
     ],
     [
      "I tossed and turned",
-     "翻來覆去睡不著"
+     {
+      "en": "couldn't get to sleep",
+      "zh": "翻來覆去睡不著",
+      "es": "no pegué ojo",
+      "ja": "眠れなかった",
+      "ko": "뒤척이며 못 잠",
+      "hi": "नींद नहीं आई",
+      "pt": "não consegui dormir"
+     }
     ]
    ],
    "lines": [
     {
      "v": "T",
-     "say": "今天學會了三句聊睡眠的英文！"
+     "say": "Today we learned three lines about sleep!",
+     "tr": {
+      "zh": "今天學會了三句聊睡眠的英文！",
+      "es": "¡Hoy aprendimos tres frases sobre el sueño!",
+      "ja": "今日は睡眠のフレーズを3つ覚えたね！",
+      "ko": "오늘은 잠에 관한 세 문장을 배웠어요!",
+      "hi": "आज हमने नींद पर तीन वाक्य सीखे!",
+      "pt": "Hoje aprendemos três frases sobre sono!"
+     }
     },
     {
      "v": "T",
-     "say": "打開 BinBin，每天用一則新聞練英文。我們下次見！",
+     "say": "Practise with one news story a day in BinBin. See you next time!",
+     "tr": {
+      "zh": "打開 BinBin，每天用一則新聞練英文。下次見！",
+      "es": "Practica con una noticia al día en BinBin. ¡Hasta la próxima!",
+      "ja": "BinBin で毎日ニュース1本で練習しよう。またね！",
+      "ko": "BinBin에서 매일 뉴스 한 편으로 연습해요. 다음에 또 만나요!",
+      "hi": "BinBin में रोज़ एक खबर से अभ्यास करें। फिर मिलेंगे!",
+      "pt": "Pratique com uma notícia por dia no BinBin. Até a próxima!"
+     },
      "end": true
     }
    ]

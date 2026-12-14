@@ -1,44 +1,93 @@
 {
  "id": "L048",
- "title": "想吃健康一點",
+ "lang": "en",
+ "title": {
+  "en": "Eating a bit healthier",
+  "zh": "想吃健康一點",
+  "es": "Comer un poco más sano",
+  "ja": "ちょっと健康的に食べたい",
+  "ko": "조금 더 건강하게 먹기",
+  "hi": "थोड़ा सेहतमंद खाना",
+  "pt": "Comer um pouco melhor"
+ },
  "subtitle": "cut down on・sweet tooth・a takeaway",
  "level": "B1",
  "kind": "phrase",
  "date": "2026-12-07",
  "teacher": "aoife",
  "voices": {
-  "T": "zh-TW-HsiaoChenNeural",
-  "TE": "en-IE-EmilyNeural",
+  "T": "en-US-AvaMultilingualNeural",
+  "TE": "en-US-AvaMultilingualNeural",
   "A": "en-IE-EmilyNeural",
   "B": "en-IE-ConnorNeural"
  },
  "prosody": {
   "T": [
-   "+4%",
+   "+0%",
    "+0Hz"
   ],
   "TE": [
-   "-6%",
+   "+0%",
+   "+0Hz"
+  ],
+  "A": [
+   "-4%",
    "+2Hz"
+  ],
+  "B": [
+   "-4%",
+   "+4Hz"
   ]
  },
  "slides": [
   {
    "type": "hook",
    "big": [
-    "少吃垃圾食物",
+    {
+     "en": "Less junk food",
+     "zh": "少吃垃圾食物",
+     "es": "Menos comida basura",
+     "ja": "ジャンクフードを減らす",
+     "ko": "정크푸드 줄이기",
+     "hi": "कम जंक फ़ूड",
+     "pt": "Menos junk food"
+    },
     "Cut down",
-    "英文怎麼說？"
+    {
+     "en": "How do you say it?",
+     "zh": "英文怎麼說？",
+     "es": "¿Cómo se dice?",
+     "ja": "英語でどう言う？",
+     "ko": "영어로 어떻게 말할까요?",
+     "hi": "कैसे कहें?",
+     "pt": "Como se diz?"
+    }
    ],
    "emoji": "🥗",
    "lines": [
     {
      "v": "T",
-     "say": "想吃健康一點，卻每次都破功？"
+     "say": "You want to eat healthier, but you always give in?",
+     "tr": {
+      "zh": "想吃健康一點，卻每次都破功？",
+      "es": "¿Quieres comer más sano, pero siempre caes?",
+      "ja": "健康的に食べたいのに、いつも挫折する？",
+      "ko": "건강하게 먹고 싶은데 매번 무너져요?",
+      "hi": "सेहतमंद खाना चाहते हैं, पर हर बार हार जाते हैं?",
+      "pt": "Quer comer melhor, mas sempre cai em tentação?"
+     }
     },
     {
      "v": "T",
-     "say": "今天學三句聊飲食的英文！"
+     "say": "Today, three lines about food and eating!",
+     "tr": {
+      "zh": "今天學三句聊飲食的英文！",
+      "es": "¡Hoy, tres frases sobre la comida!",
+      "ja": "今日は食事についての3つのフレーズ！",
+      "ko": "오늘은 식습관에 관한 세 문장!",
+      "hi": "आज, खाने-पीने पर तीन वाक्य!",
+      "pt": "Hoje, três frases sobre alimentação!"
+     }
     }
    ]
   },
@@ -46,27 +95,65 @@
    "type": "phrase",
    "num": "1",
    "phrase": "cut down on",
-   "meaning": "減少吃",
+   "meaning": {
+    "en": "eat less of",
+    "zh": "減少吃",
+    "es": "comer menos",
+    "ja": "…を減らす",
+    "ko": "덜 먹다",
+    "hi": "कम खाना",
+    "pt": "comer menos"
+   },
    "img": "scene-study",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第一個，cut down on，減少吃某樣東西。"
+     "say": "Number one: cut down on. It means eat less of something.",
+     "tr": {
+      "zh": "第一個，cut down on，減少吃某樣東西。",
+      "es": "Número uno: cut down on. Comer menos de algo.",
+      "ja": "1つ目：cut down on。何かを食べる量を減らす。",
+      "ko": "첫 번째: cut down on. 뭔가를 덜 먹는 거예요.",
+      "hi": "पहला: cut down on. किसी चीज़ को कम खाना।",
+      "pt": "Número um: cut down on. Comer menos de alguma coisa."
+     }
     },
     {
      "v": "A",
      "say": "No crisps for you today?",
-     "zh": "今天不吃洋芋片？"
+     "tr": {
+      "zh": "今天不吃洋芋片？",
+      "es": "¿Hoy no hay patatas fritas?",
+      "ja": "今日はポテチなし？",
+      "ko": "오늘은 감자칩 안 먹어?",
+      "hi": "आज चिप्स नहीं?",
+      "pt": "Hoje sem batatinha?"
+     }
     },
     {
      "v": "B",
      "say": "I'm cutting down on junk food.",
-     "zh": "我在少吃垃圾食物。"
+     "tr": {
+      "zh": "我在少吃垃圾食物。",
+      "es": "Estoy comiendo menos comida basura.",
+      "ja": "ジャンクフードを減らしてるの。",
+      "ko": "정크푸드 줄이는 중이야.",
+      "hi": "मैं जंक फ़ूड कम कर रहा हूँ।",
+      "pt": "Estou diminuindo a junk food."
+     }
     },
     {
      "v": "T",
-     "say": "完全不吃是 cut out，比 cut down 更徹底。"
+     "say": "To stop completely, say cut out. It's stronger than cut down.",
+     "tr": {
+      "zh": "完全不吃是 cut out，比 cut down 更徹底。",
+      "es": "Para dejarlo del todo, di cut out. Es más fuerte que cut down.",
+      "ja": "完全にやめるなら cut out。cut down より徹底的。",
+      "ko": "완전히 끊으면 cut out. cut down보다 강해요.",
+      "hi": "पूरी तरह छोड़ना हो, तो cut out. यह cut down से ज़्यादा है।",
+      "pt": "Para parar de vez, diga cut out. É mais forte que cut down."
+     }
     }
    ]
   },
@@ -74,27 +161,65 @@
    "type": "phrase",
    "num": "2",
    "phrase": "have a sweet tooth",
-   "meaning": "愛吃甜食",
+   "meaning": {
+    "en": "love sweet things",
+    "zh": "愛吃甜食",
+    "es": "ser goloso",
+    "ja": "甘いものが大好き",
+    "ko": "단 걸 좋아하다",
+    "hi": "मीठे के शौकीन",
+    "pt": "ser formiguinha"
+   },
    "img": "scene-party",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第二個，have a sweet tooth，愛吃甜食。"
+     "say": "Number two: have a sweet tooth. You love sweet things.",
+     "tr": {
+      "zh": "第二個，have a sweet tooth，愛吃甜食。",
+      "es": "Número dos: have a sweet tooth. Te encanta el dulce.",
+      "ja": "2つ目：have a sweet tooth。甘いものが大好き。",
+      "ko": "두 번째: have a sweet tooth. 단 걸 정말 좋아해요.",
+      "hi": "दूसरा: have a sweet tooth. मीठा बहुत पसंद है।",
+      "pt": "Número dois: have a sweet tooth. Você ama doce."
+     }
     },
     {
      "v": "A",
      "say": "Another slice of cake? Really?",
-     "zh": "又一塊蛋糕？真的假的？"
+     "tr": {
+      "zh": "又一塊蛋糕？真的假的？",
+      "es": "¿Otro trozo de tarta? ¿En serio?",
+      "ja": "またケーキ？本気？",
+      "ko": "케이크 또 먹어? 진짜?",
+      "hi": "केक का एक और टुकड़ा? सच में?",
+      "pt": "Mais um pedaço de bolo? Sério?"
+     }
     },
     {
      "v": "B",
      "say": "What can I say? I've a sweet tooth.",
-     "zh": "沒辦法，我就是愛吃甜的。"
+     "tr": {
+      "zh": "沒辦法，我就是愛吃甜的。",
+      "es": "¿Qué quieres que te diga? Soy muy goloso.",
+      "ja": "しょうがないよ、甘いものに目がないの。",
+      "ko": "어쩔 수 없어, 난 단 게 너무 좋아.",
+      "hi": "क्या करूँ? मुझे मीठा बहुत पसंद है।",
+      "pt": "Fazer o quê? Sou formiguinha."
+     }
     },
     {
      "v": "T",
-     "say": "不是甜的牙齒喔，是天生愛吃甜食的人！"
+     "say": "It's not a sweet tooth in your mouth! It's someone who loves sweets.",
+     "tr": {
+      "zh": "不是甜的牙齒喔，是天生愛吃甜食的人！",
+      "es": "¡No es un diente dulce! Es alguien a quien le encanta el dulce.",
+      "ja": "甘い歯じゃないよ、甘いもの好きな人のこと！",
+      "ko": "달콤한 이가 아니라 단 걸 좋아하는 사람이에요!",
+      "hi": "मीठा दाँत नहीं! मतलब मीठे का शौकीन।",
+      "pt": "Não é um dente doce! É quem adora doce."
+     }
     }
    ]
   },
@@ -102,64 +227,173 @@
    "type": "phrase",
    "num": "3",
    "phrase": "a takeaway",
-   "meaning": "外帶、外送餐",
+   "meaning": {
+    "en": "food to take home, or delivered",
+    "zh": "外帶、外送餐",
+    "es": "comida para llevar",
+    "ja": "テイクアウト・デリバリー",
+    "ko": "포장, 배달 음식",
+    "hi": "टेकअवे खाना",
+    "pt": "comida para viagem ou delivery"
+   },
    "img": "scene-rest",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第三個，a takeaway，愛爾蘭說外帶或外送的餐。"
+     "say": "Number three: a takeaway. In Ireland, that's food you take home or get delivered.",
+     "tr": {
+      "zh": "第三個，a takeaway，愛爾蘭說外帶或外送的餐。",
+      "es": "Número tres: a takeaway. En Irlanda es comida para llevar o a domicilio.",
+      "ja": "3つ目：a takeaway。アイルランドではテイクアウトやデリバリーの食事。",
+      "ko": "세 번째: a takeaway. 아일랜드에선 포장이나 배달 음식.",
+      "hi": "तीसरा: a takeaway. आयरलैंड में घर ले जाने या मँगाने वाला खाना।",
+      "pt": "Número três: a takeaway. Na Irlanda é comida para viagem ou delivery."
+     }
     },
     {
      "v": "A",
      "say": "I'm too tired to cook tonight.",
-     "zh": "今晚累到不想煮。"
+     "tr": {
+      "zh": "今晚累到不想煮。",
+      "es": "Esta noche estoy demasiado cansado para cocinar.",
+      "ja": "今夜は疲れて料理したくない。",
+      "ko": "오늘 밤은 너무 피곤해서 요리 못 하겠어.",
+      "hi": "आज रात खाना बनाने के लिए बहुत थका हूँ।",
+      "pt": "Hoje estou cansado demais para cozinhar."
+     }
     },
     {
      "v": "B",
      "say": "Will we get a takeaway?",
-     "zh": "那我們叫外送？"
+     "tr": {
+      "zh": "那我們叫外送？",
+      "es": "¿Pedimos comida a domicilio?",
+      "ja": "じゃあデリバリーにする？",
+      "ko": "그럼 배달시킬까?",
+      "hi": "तो खाना मँगवाएँ?",
+      "pt": "Vamos pedir delivery?"
+     }
     },
     {
      "v": "T",
-     "say": "美國說 takeout，愛爾蘭和英國說 takeaway。"
+     "say": "Americans say takeout. In Ireland and the UK, it's takeaway.",
+     "tr": {
+      "zh": "美國說 takeout，愛爾蘭和英國說 takeaway。",
+      "es": "En EE. UU. dicen takeout. En Irlanda y Reino Unido, takeaway.",
+      "ja": "アメリカは takeout、アイルランドとイギリスは takeaway。",
+      "ko": "미국은 takeout, 아일랜드와 영국은 takeaway.",
+      "hi": "अमेरिका में takeout, आयरलैंड और ब्रिटेन में takeaway.",
+      "pt": "Nos EUA é takeout. Na Irlanda e no Reino Unido, takeaway."
+     }
     }
    ]
   },
   {
    "type": "quiz",
    "q": "I've a sweet tooth.",
-   "ask": "她是什麼意思？",
+   "ask": {
+    "en": "What does she mean?",
+    "zh": "她是什麼意思？",
+    "es": "¿Qué quiere decir?",
+    "ja": "どういう意味？",
+    "ko": "무슨 뜻일까요?",
+    "hi": "उसका मतलब क्या है?",
+    "pt": "O que ela quer dizer?"
+   },
    "opts": [
-    "她牙齒痛",
-    "她愛吃甜食",
-    "她牙齒很白"
+    {
+     "en": "She has a toothache",
+     "zh": "她牙齒痛",
+     "es": "Le duele una muela",
+     "ja": "歯が痛い",
+     "ko": "이가 아파",
+     "hi": "उसके दाँत में दर्द है",
+     "pt": "Ela está com dor de dente"
+    },
+    {
+     "en": "She loves sweet things",
+     "zh": "她愛吃甜食",
+     "es": "Es muy golosa",
+     "ja": "甘いものが大好き",
+     "ko": "단 걸 좋아해",
+     "hi": "उसे मीठा पसंद है",
+     "pt": "Ela adora doce"
+    },
+    {
+     "en": "Her teeth are very white",
+     "zh": "她牙齒很白",
+     "es": "Tiene los dientes muy blancos",
+     "ja": "歯がとても白い",
+     "ko": "이가 엄청 하얘",
+     "hi": "उसके दाँत बहुत सफ़ेद हैं",
+     "pt": "Os dentes dela são bem brancos"
+    }
    ],
    "ans": 1,
    "lines": [
     {
      "v": "T",
-     "say": "小測驗！朋友這樣說："
+     "say": "Quiz time! Your friend says:",
+     "tr": {
+      "zh": "小測驗！朋友這樣說：",
+      "es": "¡Hora del quiz! Tu amigo dice:",
+      "ja": "クイズ！友達がこう言った：",
+      "ko": "퀴즈! 친구가 이렇게 말해요:",
+      "hi": "क्विज़! दोस्त कहता है:",
+      "pt": "Hora do quiz! Seu amigo diz:"
+     }
     },
     {
      "v": "A",
      "say": "I've a sweet tooth.",
-     "zh": "？？？"
+     "tr": {
+      "zh": "？？？",
+      "es": "???",
+      "ja": "???",
+      "ko": "???",
+      "hi": "???",
+      "pt": "???"
+     }
     },
     {
      "v": "T",
-     "say": "她是什麼意思？A、B、還是 C？"
+     "say": "What does she mean? A, B, or C?",
+     "tr": {
+      "zh": "她是什麼意思？A、B、還是 C？",
+      "es": "¿Qué quiere decir? ¿A, B o C?",
+      "ja": "どういう意味？A、B、それとも C？",
+      "ko": "무슨 뜻일까요? A, B, C?",
+      "hi": "उसका मतलब क्या है? A, B या C?",
+      "pt": "O que ela quer dizer? A, B ou C?"
+     }
     },
     {
      "v": "T",
      "say": "",
-     "cap": "倒數⋯⋯",
+     "cap": {
+      "en": "Counting down…",
+      "zh": "倒數⋯⋯",
+      "es": "Cuenta atrás…",
+      "ja": "カウントダウン…",
+      "ko": "카운트다운…",
+      "hi": "उलटी गिनती…",
+      "pt": "Contagem regressiva…"
+     },
      "pause": 3,
      "countdown": true
     },
     {
      "v": "T",
-     "say": "答案是 B！have a sweet tooth，就是愛吃甜食。",
+     "say": "It's B! Have a sweet tooth means you love sweet things.",
+     "tr": {
+      "zh": "答案是 B！have a sweet tooth，就是愛吃甜食。",
+      "es": "¡Es la B! Have a sweet tooth: ser muy goloso.",
+      "ja": "答えは B！have a sweet tooth は甘いもの好き。",
+      "ko": "정답은 B! have a sweet tooth는 단 걸 좋아한다는 뜻.",
+      "hi": "जवाब है B! Have a sweet tooth मतलब मीठे के शौकीन।",
+      "pt": "É a B! Have a sweet tooth: adorar doce."
+     },
      "reveal": true
     }
    ]
@@ -170,25 +404,65 @@
    "items": [
     [
      "cut down on",
-     "減少吃"
+     {
+      "en": "eat less of",
+      "zh": "減少吃",
+      "es": "comer menos",
+      "ja": "減らす",
+      "ko": "덜 먹기",
+      "hi": "कम खाना",
+      "pt": "comer menos"
+     }
     ],
     [
      "have a sweet tooth",
-     "愛吃甜食"
+     {
+      "en": "love sweet things",
+      "zh": "愛吃甜食",
+      "es": "ser goloso",
+      "ja": "甘党",
+      "ko": "단 걸 좋아함",
+      "hi": "मीठे के शौकीन",
+      "pt": "adorar doce"
+     }
     ],
     [
      "a takeaway",
-     "外帶、外送餐"
+     {
+      "en": "food to take home",
+      "zh": "外帶、外送餐",
+      "es": "comida para llevar",
+      "ja": "テイクアウト",
+      "ko": "포장 음식",
+      "hi": "टेकअवे",
+      "pt": "comida para viagem"
+     }
     ]
    ],
    "lines": [
     {
      "v": "T",
-     "say": "今天學會了三句聊飲食的英文！"
+     "say": "Today we learned three lines about food!",
+     "tr": {
+      "zh": "今天學會了三句聊飲食的英文！",
+      "es": "¡Hoy aprendimos tres frases sobre comida!",
+      "ja": "今日は食事のフレーズを3つ覚えたね！",
+      "ko": "오늘은 식습관 세 문장을 배웠어요!",
+      "hi": "आज हमने खाने पर तीन वाक्य सीखे!",
+      "pt": "Hoje aprendemos três frases sobre comida!"
+     }
     },
     {
      "v": "T",
-     "say": "打開 BinBin，每天用一則新聞練英文。我們下次見！",
+     "say": "Practise with one news story a day in BinBin. See you next time!",
+     "tr": {
+      "zh": "打開 BinBin，每天用一則新聞練英文。下次見！",
+      "es": "Practica con una noticia al día en BinBin. ¡Hasta la próxima!",
+      "ja": "BinBin で毎日ニュース1本で練習しよう。またね！",
+      "ko": "BinBin에서 매일 뉴스 한 편으로 연습해요. 다음에 또 만나요!",
+      "hi": "BinBin में रोज़ एक खबर से अभ्यास करें। फिर मिलेंगे!",
+      "pt": "Pratique com uma notícia por dia no BinBin. Até a próxima!"
+     },
      "end": true
     }
    ]

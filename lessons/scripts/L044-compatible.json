@@ -1,44 +1,93 @@
 {
  "id": "L044",
- "title": "你們合不合？",
+ "lang": "en",
+ "title": {
+  "en": "Are you two compatible?",
+  "zh": "你們合不合？",
+  "es": "¿Sois compatibles?",
+  "ja": "2人の相性は？",
+  "ko": "둘이 잘 맞아요?",
+  "hi": "क्या तुम दोनों की जोड़ी जमती है?",
+  "pt": "Vocês combinam?"
+ },
  "subtitle": "compatible・we clicked・opposites attract",
  "level": "B1",
  "kind": "phrase",
  "date": "2026-12-07",
  "teacher": "aoife",
  "voices": {
-  "T": "zh-TW-HsiaoChenNeural",
-  "TE": "en-IE-EmilyNeural",
+  "T": "en-US-AvaMultilingualNeural",
+  "TE": "en-US-AvaMultilingualNeural",
   "A": "en-IE-EmilyNeural",
   "B": "en-IE-ConnorNeural"
  },
  "prosody": {
   "T": [
-   "+4%",
+   "+0%",
    "+0Hz"
   ],
   "TE": [
-   "-6%",
+   "+0%",
+   "+0Hz"
+  ],
+  "A": [
+   "-4%",
    "+2Hz"
+  ],
+  "B": [
+   "-4%",
+   "+4Hz"
   ]
  },
  "slides": [
   {
    "type": "hook",
    "big": [
-    "你們兩個",
+    {
+     "en": "You two",
+     "zh": "你們兩個",
+     "es": "Vosotros dos",
+     "ja": "2人は",
+     "ko": "너희 둘",
+     "hi": "तुम दोनों",
+     "pt": "Vocês dois"
+    },
     "Compatible",
-    "合不合？"
+    {
+     "en": "Good match?",
+     "zh": "合不合？",
+     "es": "¿Pegáis?",
+     "ja": "相性いい？",
+     "ko": "잘 맞아?",
+     "hi": "जमती है?",
+     "pt": "Combinam?"
+    }
    ],
    "emoji": "💞",
    "lines": [
     {
      "v": "T",
-     "say": "朋友總愛問：你們兩個星座合不合？"
+     "say": "Friends always ask: are your two star signs compatible?",
+     "tr": {
+      "zh": "朋友總愛問：你們兩個星座合不合？",
+      "es": "Los amigos siempre preguntan: ¿vuestros signos son compatibles?",
+      "ja": "友達がいつも聞く：2人の星座の相性は？",
+      "ko": "친구들이 꼭 물어봐요: 둘의 별자리 잘 맞아?",
+      "hi": "दोस्त हमेशा पूछते हैं: तुम दोनों की राशियाँ मिलती हैं?",
+      "pt": "Os amigos sempre perguntam: os signos de vocês combinam?"
+     }
     },
     {
      "v": "T",
-     "say": "今天學三句聊「合不合」的英文！"
+     "say": "Today, three lines about getting along!",
+     "tr": {
+      "zh": "今天學三句聊「合不合」的英文！",
+      "es": "¡Hoy, tres frases sobre llevarse bien!",
+      "ja": "今日は相性について話す3つのフレーズ！",
+      "ko": "오늘은 잘 맞는지 얘기하는 세 문장!",
+      "hi": "आज, आपस में जमने पर तीन वाक्य!",
+      "pt": "Hoje, três frases sobre se dar bem!"
+     }
     }
    ]
   },
@@ -46,27 +95,65 @@
    "type": "phrase",
    "num": "1",
    "phrase": "compatible",
-   "meaning": "合得來",
+   "meaning": {
+    "en": "get along well",
+    "zh": "合得來",
+    "es": "llevarse bien",
+    "ja": "相性がいい",
+    "ko": "잘 맞는",
+    "hi": "अच्छी बनती है",
+    "pt": "se dar bem"
+   },
    "img": "scene-party",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第一個，compatible，合得來、很配。"
+     "say": "Number one: compatible. You get along well and suit each other.",
+     "tr": {
+      "zh": "第一個，compatible，合得來、很配。",
+      "es": "Número uno: compatible. Os lleváis bien y pegáis.",
+      "ja": "1つ目：compatible。相性がよくてお似合い。",
+      "ko": "첫 번째: compatible. 잘 맞고 잘 어울려요.",
+      "hi": "पहला: compatible. अच्छी बनती है, जोड़ी जमती है।",
+      "pt": "Número um: compatible. Vocês se dão bem e combinam."
+     }
     },
     {
      "v": "A",
      "say": "Are Leos and Libras compatible?",
-     "zh": "獅子座跟天秤座合嗎？"
+     "tr": {
+      "zh": "獅子座跟天秤座合嗎？",
+      "es": "¿Leo y Libra son compatibles?",
+      "ja": "獅子座と天秤座って相性いい？",
+      "ko": "사자자리랑 천칭자리 잘 맞아?",
+      "hi": "क्या सिंह और तुला की बनती है?",
+      "pt": "Leão e Libra combinam?"
+     }
     },
     {
      "v": "B",
      "say": "Apparently they're a great match.",
-     "zh": "聽說超配的。"
+     "tr": {
+      "zh": "聽說超配的。",
+      "es": "Por lo visto, hacen muy buena pareja.",
+      "ja": "すごくお似合いらしいよ。",
+      "ko": "엄청 잘 맞는대.",
+      "hi": "लगता है उनकी जोड़ी बहुत बढ़िया है।",
+      "pt": "Parece que formam um ótimo par."
+     }
     },
     {
      "v": "T",
-     "say": "a great match 也是「很配」，可以一起記。"
+     "say": "A great match also means very well suited. Learn them together.",
+     "tr": {
+      "zh": "a great match 也是「很配」，可以一起記。",
+      "es": "A great match también significa que pegan mucho. Apréndelas juntas.",
+      "ja": "a great match も「お似合い」。一緒に覚えよう。",
+      "ko": "a great match도 '잘 어울린다'. 같이 외워요.",
+      "hi": "A great match का मतलब भी बढ़िया जोड़ी। साथ में याद करें।",
+      "pt": "A great match também é combinar muito. Aprenda junto."
+     }
     }
    ]
   },
@@ -74,27 +161,65 @@
    "type": "phrase",
    "num": "2",
    "phrase": "We clicked",
-   "meaning": "一見面就很合",
+   "meaning": {
+    "en": "got on well right away",
+    "zh": "一見面就很合",
+    "es": "conectar al instante",
+    "ja": "すぐ意気投合した",
+    "ko": "바로 통했다",
+    "hi": "तुरंत बन गई",
+    "pt": "se deram bem de cara"
+   },
    "img": "scene-win",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第二個，we clicked，一見面就很合拍。"
+     "say": "Number two: we clicked. You got on well right away.",
+     "tr": {
+      "zh": "第二個，we clicked，一見面就很合拍。",
+      "es": "Número dos: we clicked. Conectasteis al instante.",
+      "ja": "2つ目：we clicked。会ってすぐ意気投合。",
+      "ko": "두 번째: we clicked. 만나자마자 잘 통했어요.",
+      "hi": "दूसरा: we clicked. मिलते ही बन गई।",
+      "pt": "Número dois: we clicked. Vocês se deram bem de cara."
+     }
     },
     {
      "v": "A",
      "say": "How did you two become friends?",
-     "zh": "你們兩個怎麼變朋友的？"
+     "tr": {
+      "zh": "你們兩個怎麼變朋友的？",
+      "es": "¿Cómo os hicisteis amigos?",
+      "ja": "2人はどうやって友達になったの？",
+      "ko": "너희 둘 어떻게 친해졌어?",
+      "hi": "तुम दोनों दोस्त कैसे बने?",
+      "pt": "Como vocês viraram amigos?"
+     }
     },
     {
      "v": "B",
      "say": "We just clicked on the first day.",
-     "zh": "第一天就超合拍。"
+     "tr": {
+      "zh": "第一天就超合拍。",
+      "es": "Conectamos desde el primer día.",
+      "ja": "初日からすぐ意気投合したんだ。",
+      "ko": "첫날부터 그냥 잘 통했어.",
+      "hi": "पहले ही दिन से बन गई।",
+      "pt": "A gente se deu bem logo no primeiro dia."
+     }
     },
     {
      "v": "T",
-     "say": "click 就像拼圖喀一聲對上，很形象吧！"
+     "say": "Click is like two puzzle pieces snapping together. Easy to picture!",
+     "tr": {
+      "zh": "click 就像拼圖喀一聲對上，很形象吧！",
+      "es": "Click es como dos piezas de puzle que encajan. ¡Muy visual!",
+      "ja": "click はパズルがカチッとはまる感じ。イメージしやすい！",
+      "ko": "click은 퍼즐이 딱 맞는 느낌. 상상이 되죠!",
+      "hi": "Click जैसे पहेली के दो टुकड़े फ़िट हो जाएँ। आसान है ना!",
+      "pt": "Click é como duas peças de quebra-cabeça se encaixando. Fácil de imaginar!"
+     }
     }
    ]
   },
@@ -102,64 +227,173 @@
    "type": "phrase",
    "num": "3",
    "phrase": "opposites attract",
-   "meaning": "個性相反更相吸",
+   "meaning": {
+    "en": "different types like each other",
+    "zh": "個性相反更相吸",
+    "es": "los opuestos se atraen",
+    "ja": "正反対だから惹かれ合う",
+    "ko": "반대끼리 끌린다",
+    "hi": "उल्टे स्वभाव आकर्षित करते हैं",
+    "pt": "os opostos se atraem"
+   },
    "img": "scene-welcome",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第三個，opposites attract，個性相反反而相吸。"
+     "say": "Number three: opposites attract. Very different people are drawn to each other.",
+     "tr": {
+      "zh": "第三個，opposites attract，個性相反反而相吸。",
+      "es": "Número tres: opposites attract. Los muy distintos se atraen.",
+      "ja": "3つ目：opposites attract。正反対の2人が惹かれ合う。",
+      "ko": "세 번째: opposites attract. 정반대인 사람끼리 끌려요.",
+      "hi": "तीसरा: opposites attract. बहुत अलग लोग एक-दूसरे की ओर खिंचते हैं।",
+      "pt": "Número três: opposites attract. Pessoas bem diferentes se atraem."
+     }
     },
     {
      "v": "A",
      "say": "She's so loud and he's so quiet.",
-     "zh": "她超吵，他超安靜。"
+     "tr": {
+      "zh": "她超吵，他超安靜。",
+      "es": "Ella es muy ruidosa y él muy callado.",
+      "ja": "彼女はすごくにぎやかで、彼はすごく静か。",
+      "ko": "그녀는 엄청 시끄럽고 그는 엄청 조용해.",
+      "hi": "वह बहुत बोलती है और वह बहुत चुप रहता है।",
+      "pt": "Ela é tão barulhenta e ele tão quieto."
+     }
     },
     {
      "v": "B",
      "say": "Well, opposites attract!",
-     "zh": "嘛，相反才會相吸！"
+     "tr": {
+      "zh": "嘛，相反才會相吸！",
+      "es": "¡Bueno, los opuestos se atraen!",
+      "ja": "まあ、正反対だから惹かれ合うんだよ！",
+      "ko": "뭐, 반대끼리 끌리는 거지!",
+      "hi": "खैर, उल्टे स्वभाव आकर्षित करते हैं!",
+      "pt": "Ué, os opostos se atraem!"
+     }
     },
     {
      "v": "T",
-     "say": "個性差很多卻很合的一對，就用這句。"
+     "say": "Use this for a couple who are very different but great together.",
+     "tr": {
+      "zh": "個性差很多卻很合的一對，就用這句。",
+      "es": "Úsala para una pareja muy distinta que se lleva genial.",
+      "ja": "性格は全然違うのに仲がいいカップルに使う。",
+      "ko": "성격은 완전 다른데 잘 지내는 커플에게 써요.",
+      "hi": "ऐसे जोड़े के लिए जो बहुत अलग हैं पर साथ में बढ़िया हैं।",
+      "pt": "Use para um casal bem diferente que combina muito."
+     }
     }
    ]
   },
   {
    "type": "quiz",
    "q": "We just clicked.",
-   "ask": "這是什麼意思？",
+   "ask": {
+    "en": "What does it mean?",
+    "zh": "這是什麼意思？",
+    "es": "¿Qué significa?",
+    "ja": "どういう意味？",
+    "ko": "무슨 뜻일까요?",
+    "hi": "मतलब क्या है?",
+    "pt": "O que significa?"
+   },
    "opts": [
-    "我們吵架了",
-    "我們很合拍",
-    "我們按了按鈕"
+    {
+     "en": "We had a fight",
+     "zh": "我們吵架了",
+     "es": "Nos peleamos",
+     "ja": "ケンカした",
+     "ko": "우리 싸웠어",
+     "hi": "हमारा झगड़ा हुआ",
+     "pt": "A gente brigou"
+    },
+    {
+     "en": "We got on well right away",
+     "zh": "我們很合拍",
+     "es": "Conectamos al instante",
+     "ja": "すぐ意気投合した",
+     "ko": "바로 잘 통했어",
+     "hi": "हमारी तुरंत बन गई",
+     "pt": "A gente se deu bem de cara"
+    },
+    {
+     "en": "We pressed a button",
+     "zh": "我們按了按鈕",
+     "es": "Pulsamos un botón",
+     "ja": "ボタンを押した",
+     "ko": "버튼을 눌렀어",
+     "hi": "हमने बटन दबाया",
+     "pt": "A gente apertou um botão"
+    }
    ],
    "ans": 1,
    "lines": [
     {
      "v": "T",
-     "say": "小測驗！朋友這樣說："
+     "say": "Quiz time! Your friend says:",
+     "tr": {
+      "zh": "小測驗！朋友這樣說：",
+      "es": "¡Hora del quiz! Tu amigo dice:",
+      "ja": "クイズ！友達がこう言った：",
+      "ko": "퀴즈! 친구가 이렇게 말해요:",
+      "hi": "क्विज़! दोस्त कहता है:",
+      "pt": "Hora do quiz! Seu amigo diz:"
+     }
     },
     {
      "v": "A",
      "say": "We just clicked.",
-     "zh": "？？？"
+     "tr": {
+      "zh": "？？？",
+      "es": "???",
+      "ja": "???",
+      "ko": "???",
+      "hi": "???",
+      "pt": "???"
+     }
     },
     {
      "v": "T",
-     "say": "這是什麼意思？A、B、還是 C？"
+     "say": "What does it mean? A, B, or C?",
+     "tr": {
+      "zh": "這是什麼意思？A、B、還是 C？",
+      "es": "¿Qué significa? ¿A, B o C?",
+      "ja": "どういう意味？A、B、それとも C？",
+      "ko": "무슨 뜻일까요? A, B, C?",
+      "hi": "मतलब क्या है? A, B या C?",
+      "pt": "O que significa? A, B ou C?"
+     }
     },
     {
      "v": "T",
      "say": "",
-     "cap": "倒數⋯⋯",
+     "cap": {
+      "en": "Counting down…",
+      "zh": "倒數⋯⋯",
+      "es": "Cuenta atrás…",
+      "ja": "カウントダウン…",
+      "ko": "카운트다운…",
+      "hi": "उलटी गिनती…",
+      "pt": "Contagem regressiva…"
+     },
      "pause": 3,
      "countdown": true
     },
     {
      "v": "T",
-     "say": "答案是 B！we clicked，就是一見面就很合拍。",
+     "say": "It's B! We clicked means we got on well right away.",
+     "tr": {
+      "zh": "答案是 B！we clicked，就是一見面就很合拍。",
+      "es": "¡Es la B! We clicked: conectamos al instante.",
+      "ja": "答えは B！we clicked は会ってすぐ意気投合。",
+      "ko": "정답은 B! we clicked는 만나자마자 잘 통했다는 뜻.",
+      "hi": "जवाब है B! We clicked मतलब तुरंत बन गई।",
+      "pt": "É a B! We clicked: a gente se deu bem de cara."
+     },
      "reveal": true
     }
    ]
@@ -170,25 +404,65 @@
    "items": [
     [
      "compatible",
-     "合得來"
+     {
+      "en": "get along well",
+      "zh": "合得來",
+      "es": "llevarse bien",
+      "ja": "相性がいい",
+      "ko": "잘 맞는",
+      "hi": "अच्छी बनती है",
+      "pt": "se dar bem"
+     }
     ],
     [
      "We clicked",
-     "一見面就很合"
+     {
+      "en": "got on right away",
+      "zh": "一見面就很合",
+      "es": "conectar al instante",
+      "ja": "すぐ意気投合",
+      "ko": "바로 통함",
+      "hi": "तुरंत बनी",
+      "pt": "se deram bem de cara"
+     }
     ],
     [
      "opposites attract",
-     "個性相反更相吸"
+     {
+      "en": "different types attract",
+      "zh": "個性相反更相吸",
+      "es": "los opuestos se atraen",
+      "ja": "正反対は惹かれ合う",
+      "ko": "반대끼리 끌림",
+      "hi": "उल्टे आकर्षित",
+      "pt": "os opostos se atraem"
+     }
     ]
    ],
    "lines": [
     {
      "v": "T",
-     "say": "今天學會了三句聊「合不合」的英文！"
+     "say": "Today we learned three lines about getting along!",
+     "tr": {
+      "zh": "今天學會了三句聊「合不合」的英文！",
+      "es": "¡Hoy aprendimos tres frases sobre llevarse bien!",
+      "ja": "今日は相性のフレーズを3つ覚えたね！",
+      "ko": "오늘은 잘 맞는지 얘기하는 세 문장을 배웠어요!",
+      "hi": "आज हमने आपस में जमने पर तीन वाक्य सीखे!",
+      "pt": "Hoje aprendemos três frases sobre se dar bem!"
+     }
     },
     {
      "v": "T",
-     "say": "打開 BinBin，每天用一則新聞練英文。我們下次見！",
+     "say": "Practise with one news story a day in BinBin. See you next time!",
+     "tr": {
+      "zh": "打開 BinBin，每天用一則新聞練英文。下次見！",
+      "es": "Practica con una noticia al día en BinBin. ¡Hasta la próxima!",
+      "ja": "BinBin で毎日ニュース1本で練習しよう。またね！",
+      "ko": "BinBin에서 매일 뉴스 한 편으로 연습해요. 다음에 또 만나요!",
+      "hi": "BinBin में रोज़ एक खबर से अभ्यास करें। फिर मिलेंगे!",
+      "pt": "Pratique com uma notícia por dia no BinBin. Até a próxima!"
+     },
      "end": true
     }
    ]
