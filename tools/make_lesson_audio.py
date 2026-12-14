@@ -20,7 +20,7 @@ async def build(path):
     out = os.path.join(ROOT, "lessons", "audio", lesson["id"])
     idx_path = os.path.join(out, "index.json")
     entry = {"id": lesson["id"], "file": os.path.basename(path), "title": lesson["title"], "subtitle": lesson.get("subtitle", ""),
-             "level": lesson.get("level", ""), "date": lesson.get("date", ""), "youtube": lesson.get("youtube", ""), "kind": lesson.get("kind", "phrase")}
+             "level": lesson.get("level", ""), "lang": lesson.get("lang", "zh"), "date": lesson.get("date", ""), "youtube": lesson.get("youtube", ""), "kind": lesson.get("kind", "phrase")}
     if os.path.exists(idx_path) and json.load(open(idx_path)).get("v") == h:
         print("unchanged", lesson["id"])
         return entry
@@ -31,7 +31,7 @@ async def build(path):
     for s in lesson["slides"]:
         for ln in s["lines"]:
             if ln["say"] and not ln.get("pause"):
-                clip, bounds = await voice_line(ln, lesson["voices"], os.path.join(work, f"a{n:03d}"), lesson.get("prosody"))
+                clip, bounds = await voice_line(ln, lesson["voices"], os.path.join(work, f"a{n:03d}"), lesson.get("prosody"), lesson.get("lang") == "en")
                 mp3 = os.path.join(out, f"{n}.mp3")
                 subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-",
                                 "-c:a", "libmp3lame", "-b:a", "48k", mp3], input=clip.astype("float32").tobytes(), check=True)

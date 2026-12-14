@@ -1,0 +1,544 @@
+{
+ "id": "E001",
+ "lang": "en",
+ "title": {
+  "en": "Irish words you hear every day",
+  "zh": "愛爾蘭人的口頭禪",
+  "es": "Palabras irlandesas de cada día",
+  "ja": "アイルランド人の口ぐせ",
+  "ko": "아일랜드 사람들의 입버릇",
+  "hi": "रोज़ सुनाई देने वाले आयरिश शब्द",
+  "pt": "Palavras irlandesas do dia a dia"
+ },
+ "subtitle": "grand・craic・sound",
+ "level": "A2–B1",
+ "kind": "phrase",
+ "date": "2026-12-14",
+ "teacher": "cian",
+ "voices": {
+  "T": "en-IE-ConnorNeural",
+  "TE": "en-IE-ConnorNeural",
+  "A": "en-IE-EmilyNeural",
+  "B": "en-IE-ConnorNeural"
+ },
+ "prosody": {
+  "T": [
+   "-14%",
+   "-8Hz"
+  ],
+  "TE": [
+   "-14%",
+   "-8Hz"
+  ],
+  "A": [
+   "-10%",
+   "+0Hz"
+  ],
+  "B": [
+   "-10%",
+   "+4Hz"
+  ]
+ },
+ "slides": [
+  {
+   "type": "hook",
+   "big": [
+    "In Ireland,",
+    "grand",
+    {
+     "en": "doesn't mean big?!",
+     "zh": "不是「宏偉」？！",
+     "es": "¿no significa «grandioso»?",
+     "ja": "「壮大」じゃない？！",
+     "ko": "'웅장한'이 아니라고?!",
+     "hi": "मतलब 'भव्य' नहीं?!",
+     "pt": "não quer dizer «grandioso»?!"
+    }
+   ],
+   "emoji": "🤔",
+   "lines": [
+    {
+     "v": "T",
+     "say": "Did you know? In Ireland, grand doesn't mean big or fancy!",
+     "tr": {
+      "zh": "你知道嗎？在愛爾蘭，grand 不是「宏偉」的意思！",
+      "es": "¿Sabías que en Irlanda grand no significa «grandioso»?",
+      "ja": "知ってた？アイルランドでは grand は「壮大」という意味じゃないよ！",
+      "ko": "알고 있었나요? 아일랜드에서 grand는 '웅장한'이라는 뜻이 아니에요!",
+      "hi": "क्या आप जानते हैं? आयरलैंड में grand का मतलब 'भव्य' नहीं है!",
+      "pt": "Sabia? Na Irlanda, grand não quer dizer «grandioso»!"
+     }
+    },
+    {
+     "v": "T",
+     "say": "Let's learn three words Irish people say every day.",
+     "tr": {
+      "zh": "一起學三個愛爾蘭人每天都在說的字。",
+      "es": "Aprendamos tres palabras que los irlandeses dicen cada día.",
+      "ja": "アイルランド人が毎日使う言葉を3つ学ぼう。",
+      "ko": "아일랜드 사람들이 매일 쓰는 단어 세 개를 배워 봐요.",
+      "hi": "चलिए, आयरिश लोगों के रोज़ के तीन शब्द सीखते हैं।",
+      "pt": "Vamos aprender três palavras que os irlandeses dizem todo dia."
+     }
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "num": "1",
+   "phrase": "grand",
+   "meaning": {
+    "en": "OK・fine・no problem",
+    "zh": "沒問題・還可以・沒關係",
+    "es": "vale・bien・no pasa nada",
+    "ja": "大丈夫・まあまあ・気にしないで",
+    "ko": "괜찮아・그럭저럭・문제없어",
+    "hi": "ठीक है・चलेगा・कोई बात नहीं",
+    "pt": "ok・tudo bem・sem problema"
+   },
+   "img": "scene-rest",
+   "scene": "scene-welcome",
+   "lines": [
+    {
+     "v": "T",
+     "say": "Number one: grand. In Ireland, it means OK or fine.",
+     "tr": {
+      "zh": "第一個：grand。在愛爾蘭，它就是 OK、還好的意思。",
+      "es": "Número uno: grand. En Irlanda significa «vale» o «bien».",
+      "ja": "1つ目は grand。アイルランドでは「OK」「大丈夫」という意味。",
+      "ko": "첫 번째는 grand. 아일랜드에서는 'OK', '괜찮아'라는 뜻이에요.",
+      "hi": "पहला शब्द: grand. आयरलैंड में इसका मतलब है OK या ठीक है।",
+      "pt": "Número um: grand. Na Irlanda, quer dizer «ok» ou «tudo bem»."
+     }
+    },
+    {
+     "v": "A",
+     "say": "Sorry, I'm a bit late.",
+     "tr": {
+      "zh": "抱歉，我有點遲到了。",
+      "es": "Perdón, llego un poco tarde.",
+      "ja": "ごめん、ちょっと遅れちゃった。",
+      "ko": "미안, 좀 늦었어.",
+      "hi": "माफ़ करना, मुझे थोड़ी देर हो गई।",
+      "pt": "Desculpa, me atrasei um pouco."
+     }
+    },
+    {
+     "v": "B",
+     "say": "Ah, you're grand. Don't worry about it.",
+     "tr": {
+      "zh": "啊，沒事啦，別在意。",
+      "es": "Ah, no pasa nada. No te preocupes.",
+      "ja": "ああ、大丈夫だよ。気にしないで。",
+      "ko": "아, 괜찮아. 신경 쓰지 마.",
+      "hi": "अरे, कोई बात नहीं। चिंता मत करो।",
+      "pt": "Ah, tudo bem. Não se preocupa."
+     }
+    },
+    {
+     "v": "T",
+     "say": "Careful! If the food was grand, it was just OK.",
+     "tr": {
+      "zh": "注意！如果有人說食物 grand，通常只是還可以。",
+      "es": "¡Ojo! Si la comida estuvo grand, solo estuvo «normal».",
+      "ja": "注意！料理が grand なら、「まあまあ」という意味。",
+      "ko": "주의! 음식이 grand였다면 그냥 '그럭저럭'이라는 뜻이에요.",
+      "hi": "ध्यान दें! अगर खाना grand था, तो वह बस ठीक-ठाक था।",
+      "pt": "Cuidado! Se a comida estava grand, estava só «ok»."
+     }
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "num": "2",
+   "phrase": "craic",
+   "pron": {
+    "en": "sounds like “crack”",
+    "zh": "唸作 crack",
+    "es": "se pronuncia «crack»",
+    "ja": "「クラック」と読む",
+    "ko": "'크랙'처럼 읽어요",
+    "hi": "उच्चारण “crack” जैसा",
+    "pt": "pronuncia-se «crack»"
+   },
+   "meaning": {
+    "en": "fun・good times・news",
+    "zh": "樂趣・好玩的氣氛・近況",
+    "es": "diversión・buen rollo・novedades",
+    "ja": "楽しさ・盛り上がり・近況",
+    "ko": "재미・즐거운 분위기・근황",
+    "hi": "मज़ा・मस्ती・हाल-चाल",
+    "pt": "diversão・clima bom・novidades"
+   },
+   "img": "scene-party",
+   "scene": "scene-party",
+   "lines": [
+    {
+     "v": "T",
+     "say": "Number two: craic. It sounds like crack. It means fun, or news.",
+     "tr": {
+      "zh": "第二個：craic，唸起來像 crack，意思是樂趣或近況。",
+      "es": "Número dos: craic. Suena como crack. Significa diversión o novedades.",
+      "ja": "2つ目は craic。crack と同じ発音で、「楽しさ」や「近況」という意味。",
+      "ko": "두 번째는 craic. crack처럼 읽고, '재미' 또는 '근황'이라는 뜻이에요.",
+      "hi": "दूसरा शब्द: craic. यह crack जैसा बोला जाता है। मतलब: मज़ा या हाल-चाल।",
+      "pt": "Número dois: craic. Soa como crack. Quer dizer diversão ou novidades."
+     }
+    },
+    {
+     "v": "B",
+     "say": "Hey! What's the craic?",
+     "tr": {
+      "zh": "嘿！最近怎樣？",
+      "es": "¡Ey! ¿Qué tal todo?",
+      "ja": "やあ！最近どう？",
+      "ko": "야! 요즘 어때?",
+      "hi": "अरे! क्या हाल है?",
+      "pt": "E aí! Quais são as novidades?"
+     }
+    },
+    {
+     "v": "A",
+     "say": "Not much. How are you?",
+     "tr": {
+      "zh": "沒什麼特別的，你呢？",
+      "es": "Nada especial. ¿Y tú?",
+      "ja": "特に何も。そっちは？",
+      "ko": "별일 없어. 너는?",
+      "hi": "कुछ खास नहीं। तुम कैसे हो?",
+      "pt": "Nada de mais. E você?"
+     }
+    },
+    {
+     "v": "T",
+     "say": "What's the craic? It means: how are things?",
+     "tr": {
+      "zh": "What's the craic? 就是：最近怎樣？",
+      "es": "What's the craic? Significa: ¿qué tal todo?",
+      "ja": "What's the craic? は「最近どう？」という意味。",
+      "ko": "What's the craic?는 '요즘 어때?'라는 뜻이에요.",
+      "hi": "What's the craic? का मतलब है: क्या हाल है?",
+      "pt": "What's the craic? Quer dizer: como vão as coisas?"
+     }
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "num": "3",
+   "phrase": "sound",
+   "meaning": {
+    "en": "OK・thanks・a nice person",
+    "zh": "好喔・謝啦・人很好",
+    "es": "vale・gracias・buena gente",
+    "ja": "了解・ありがとう・いい人",
+    "ko": "좋아・고마워・좋은 사람",
+    "hi": "ठीक है・शुक्रिया・अच्छा इंसान",
+    "pt": "beleza・valeu・gente boa"
+   },
+   "img": "hero-m-win",
+   "scene": "scene-win",
+   "lines": [
+    {
+     "v": "T",
+     "say": "Number three: sound. It means OK, thanks, or a nice person.",
+     "tr": {
+      "zh": "第三個：sound。可以是好喔、謝啦，也可以說一個人很好。",
+      "es": "Número tres: sound. Significa vale, gracias o buena gente.",
+      "ja": "3つ目は sound。「了解」「ありがとう」、または「いい人」という意味。",
+      "ko": "세 번째는 sound. '좋아', '고마워', 또는 '좋은 사람'이라는 뜻이에요.",
+      "hi": "तीसरा शब्द: sound. मतलब: ठीक है, शुक्रिया, या अच्छा इंसान।",
+      "pt": "Número três: sound. Quer dizer beleza, valeu ou gente boa."
+     }
+    },
+    {
+     "v": "A",
+     "say": "I'll send you the rota tonight.",
+     "tr": {
+      "zh": "我今晚把排班表傳給你。",
+      "es": "Esta noche te mando el horario de turnos.",
+      "ja": "今夜シフト表を送るね。",
+      "ko": "오늘 밤에 근무표 보내 줄게.",
+      "hi": "मैं आज रात तुम्हें शिफ्ट का शेड्यूल भेज दूँगी।",
+      "pt": "Hoje à noite te mando a escala."
+     }
+    },
+    {
+     "v": "B",
+     "say": "Sound, thanks a million.",
+     "tr": {
+      "zh": "好喔，超感謝！",
+      "es": "Vale, ¡mil gracias!",
+      "ja": "了解、本当にありがとう！",
+      "ko": "좋아, 정말 고마워!",
+      "hi": "ठीक है, बहुत-बहुत शुक्रिया!",
+      "pt": "Beleza, muito obrigado!"
+     }
+    },
+    {
+     "v": "T",
+     "say": "A rota is your work timetable. You'll hear it at work!",
+     "tr": {
+      "zh": "rota 是排班表，打工時一定會聽到！",
+      "es": "Un rota es tu horario de turnos. ¡Lo oirás en el trabajo!",
+      "ja": "rota は「シフト表」。仕事で必ず聞くよ！",
+      "ko": "rota는 '근무표'예요. 일할 때 꼭 듣게 될 거예요!",
+      "hi": "rota यानी काम की शिफ्ट का शेड्यूल। काम पर ज़रूर सुनेंगे!",
+      "pt": "Rota é a escala de trabalho. Você vai ouvir no trabalho!"
+     }
+    }
+   ]
+  },
+  {
+   "type": "grammar",
+   "img": "scene-study",
+   "kicker": {
+    "en": "Bonus: say no politely",
+    "zh": "加碼：禮貌拒絕",
+    "es": "Extra: decir que no con educación",
+    "ja": "おまけ：やんわり断る",
+    "ko": "보너스: 정중하게 거절하기",
+    "hi": "बोनस: विनम्रता से मना करना",
+    "pt": "Bônus: recusar com educação"
+   },
+   "head": "I'm grand, thanks.",
+   "points": [
+    {
+     "en": "I'm grand = I'm fine",
+     "zh": "I'm grand ＝ 我很好",
+     "es": "I'm grand = estoy bien",
+     "ja": "I'm grand ＝ 元気だよ",
+     "ko": "I'm grand = 잘 지내",
+     "hi": "I'm grand = मैं ठीक हूँ",
+     "pt": "I'm grand = estou bem"
+    },
+    {
+     "en": "I'm grand, thanks = No, thank you",
+     "zh": "I'm grand, thanks ＝ 不用了，謝謝",
+     "es": "I'm grand, thanks = no, gracias",
+     "ja": "I'm grand, thanks ＝ 結構です",
+     "ko": "I'm grand, thanks = 괜찮아요, 고마워요",
+     "hi": "I'm grand, thanks = नहीं, शुक्रिया",
+     "pt": "I'm grand, thanks = não, obrigado"
+    }
+   ],
+   "lines": [
+    {
+     "v": "T",
+     "say": "One more! Someone offers you food, but you don't want it.",
+     "tr": {
+      "zh": "加碼一個！別人請你吃東西，但你不想要。",
+      "es": "¡Una más! Alguien te ofrece comida, pero no quieres.",
+      "ja": "もう1つ！食べ物をすすめられたけど、いらないとき。",
+      "ko": "하나 더! 누가 음식을 권하는데 먹고 싶지 않을 때.",
+      "hi": "एक और! कोई आपको खाना ऑफ़र करे, पर आप न चाहें।",
+      "pt": "Mais uma! Alguém te oferece comida, mas você não quer."
+     }
+    },
+    {
+     "v": "A",
+     "say": "Would you like another cup of tea?",
+     "tr": {
+      "zh": "要不要再來一杯茶？",
+      "es": "¿Quieres otra taza de té?",
+      "ja": "お茶をもう一杯どう？",
+      "ko": "차 한 잔 더 마실래?",
+      "hi": "एक कप चाय और लोगे?",
+      "pt": "Quer mais uma xícara de chá?"
+     }
+    },
+    {
+     "v": "B",
+     "say": "I'm grand, thanks.",
+     "tr": {
+      "zh": "不用了，謝謝。",
+      "es": "Estoy bien, gracias.",
+      "ja": "大丈夫、ありがとう。",
+      "ko": "괜찮아, 고마워.",
+      "hi": "नहीं, शुक्रिया।",
+      "pt": "Tô bem, obrigado."
+     }
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "q": "The craic was mighty last night.",
+   "ask": {
+    "en": "What does your coworker mean?",
+    "zh": "同事這樣說，意思是？",
+    "es": "¿Qué quiere decir tu compañero?",
+    "ja": "同僚の言いたいことは？",
+    "ko": "동료의 말은 무슨 뜻일까요?",
+    "hi": "आपके सहकर्मी का क्या मतलब है?",
+    "pt": "O que seu colega quer dizer?"
+   },
+   "opts": [
+    {
+     "en": "Last night was bad",
+     "zh": "昨晚很糟",
+     "es": "Anoche fue malo",
+     "ja": "昨夜は最悪だった",
+     "ko": "어젯밤은 별로였다",
+     "hi": "कल रात बुरी थी",
+     "pt": "Ontem à noite foi ruim"
+    },
+    {
+     "en": "Last night was great fun",
+     "zh": "昨晚超好玩",
+     "es": "Anoche fue muy divertido",
+     "ja": "昨夜はすごく楽しかった",
+     "ko": "어젯밤은 정말 재밌었다",
+     "hi": "कल रात बहुत मज़ा आया",
+     "pt": "Ontem à noite foi muito divertido"
+    },
+    {
+     "en": "Something broke last night",
+     "zh": "昨晚有東西壞了",
+     "es": "Anoche se rompió algo",
+     "ja": "昨夜何かが壊れた",
+     "ko": "어젯밤에 뭔가 고장 났다",
+     "hi": "कल रात कुछ टूट गया",
+     "pt": "Algo quebrou ontem à noite"
+    }
+   ],
+   "ans": 1,
+   "lines": [
+    {
+     "v": "T",
+     "say": "Quiz time! Your coworker says:",
+     "tr": {
+      "zh": "小測驗！同事跟你說：",
+      "es": "¡Hora del quiz! Tu compañero dice:",
+      "ja": "クイズ！同僚がこう言いました：",
+      "ko": "퀴즈! 동료가 이렇게 말해요:",
+      "hi": "क्विज़! आपका सहकर्मी कहता है:",
+      "pt": "Hora do quiz! Seu colega diz:"
+     }
+    },
+    {
+     "v": "A",
+     "say": "The craic was mighty last night.",
+     "tr": {
+      "zh": "？？？",
+      "es": "¿¿¿???",
+      "ja": "？？？",
+      "ko": "???",
+      "hi": "???",
+      "pt": "???"
+     }
+    },
+    {
+     "v": "T",
+     "say": "What does it mean? A, B, or C?",
+     "tr": {
+      "zh": "是什麼意思？A、B 還是 C？",
+      "es": "¿Qué significa? ¿A, B o C?",
+      "ja": "どういう意味？A、B、それとも C？",
+      "ko": "무슨 뜻일까요? A, B, C?",
+      "hi": "इसका मतलब क्या है? A, B या C?",
+      "pt": "O que quer dizer? A, B ou C?"
+     }
+    },
+    {
+     "v": "T",
+     "say": "",
+     "cap": {
+      "en": "Counting down…",
+      "zh": "倒數⋯⋯",
+      "es": "Cuenta atrás…",
+      "ja": "カウントダウン…",
+      "ko": "카운트다운…",
+      "hi": "उलटी गिनती…",
+      "pt": "Contagem regressiva…"
+     },
+     "pause": 3,
+     "countdown": true
+    },
+    {
+     "v": "T",
+     "say": "It's B! Mighty means great. Last night was great fun!",
+     "tr": {
+      "zh": "答案是 B！mighty 是超棒，就是：昨晚超好玩！",
+      "es": "¡Es la B! Mighty significa genial: ¡anoche fue muy divertido!",
+      "ja": "答えは B！mighty は「最高」。昨夜はすごく楽しかった！",
+      "ko": "정답은 B! mighty는 '최고'라는 뜻. 어젯밤 정말 재밌었다는 말이에요!",
+      "hi": "जवाब है B! mighty मतलब ज़बरदस्त। कल रात बहुत मज़ा आया!",
+      "pt": "É a B! Mighty quer dizer ótimo: ontem foi muito divertido!"
+     },
+     "reveal": true
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "img": "scene-win",
+   "items": [
+    [
+     "grand",
+     {
+      "en": "OK・fine",
+      "zh": "沒問題・還可以",
+      "es": "vale・bien",
+      "ja": "大丈夫・まあまあ",
+      "ko": "괜찮아・그럭저럭",
+      "hi": "ठीक है・चलेगा",
+      "pt": "ok・tudo bem"
+     }
+    ],
+    [
+     "craic",
+     {
+      "en": "fun・news",
+      "zh": "樂趣・近況",
+      "es": "diversión・novedades",
+      "ja": "楽しさ・近況",
+      "ko": "재미・근황",
+      "hi": "मज़ा・हाल-चाल",
+      "pt": "diversão・novidades"
+     }
+    ],
+    [
+     "sound",
+     {
+      "en": "OK・thanks",
+      "zh": "好喔・謝啦",
+      "es": "vale・gracias",
+      "ja": "了解・ありがとう",
+      "ko": "좋아・고마워",
+      "hi": "ठीक है・शुक्रिया",
+      "pt": "beleza・valeu"
+     }
+    ]
+   ],
+   "lines": [
+    {
+     "v": "T",
+     "say": "Today we learned grand, craic and sound!",
+     "tr": {
+      "zh": "今天學會了：grand、craic、sound！",
+      "es": "¡Hoy aprendimos grand, craic y sound!",
+      "ja": "今日は grand、craic、sound を覚えたね！",
+      "ko": "오늘은 grand, craic, sound를 배웠어요!",
+      "hi": "आज हमने सीखा: grand, craic और sound!",
+      "pt": "Hoje aprendemos grand, craic e sound!"
+     }
+    },
+    {
+     "v": "T",
+     "say": "Practise with one news story a day in BinBin. See you next time!",
+     "tr": {
+      "zh": "打開 BinBin，每天用一則新聞練英文。下次見！",
+      "es": "Practica con una noticia al día en BinBin. ¡Hasta la próxima!",
+      "ja": "BinBin で毎日ニュース1本で練習しよう。またね！",
+      "ko": "BinBin에서 매일 뉴스 한 편으로 연습해요. 다음에 또 만나요!",
+      "hi": "BinBin में रोज़ एक खबर से अभ्यास करें। फिर मिलेंगे!",
+      "pt": "Pratique com uma notícia por dia no BinBin. Até a próxima!"
+     },
+     "end": true
+    }
+   ]
+  }
+ ]
+}

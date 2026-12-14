@@ -662,7 +662,7 @@ select.search{appearance:auto;-webkit-appearance:menulist}.reg-note{font-size:13
 .ie-lobby{display:flex;flex-direction:column;gap:12px}
 .lsn-row{display:flex;align-items:center;gap:12px;text-align:left;width:100%;cursor:pointer;font:inherit;color:inherit}
 .lsn-id{font-weight:800;font-size:12px;background:var(--gold,#f0be45);color:#1d2a26;border-radius:999px;padding:3px 9px}
-.lsn-t{flex:1;display:flex;flex-direction:column;gap:2px}.lsn-t small{font-size:12px}
+.lsn-t{flex:1;display:flex;flex-direction:column;gap:2px}.lsn-t small{font-size:12px}.lsn-en{font-style:normal;font-weight:800;color:#1c6a55}
 .lsn-ok{font-style:normal;color:#1F9E74;font-weight:900;font-size:18px}.lsn-gold{font-style:normal;font-weight:800;font-size:13px;color:#a87a00}
 .lsn-yt{align-self:flex-start;margin:-4px 0 4px 6px;font-size:13px;font-weight:700;color:#c4302b!important;text-decoration:none!important}.lsn-end .lsn-yt{align-self:center;margin:4px 0 0}
 .lsn-art{width:72px;height:72px;border-radius:50%;object-fit:cover;background:#dcebe5}
@@ -5111,7 +5111,7 @@ function devPanel(){
     <div class="dev-body">${body}</div>
     <button class="btn" data-act="devexit" style="background:var(--bad)">${T("devExit")}</button></section>`;
 }
-const APP_VERSION="2026.12.85";
+const APP_VERSION="2026.12.86";
 const SUPPORT_ON=false;   // 「贊助開發者」card: hidden until the official release (still shown in developer mode for preview)   // 年份.月份.版號 — bump the build number on every release, reset to 1 each new month
 function devFooter(){
   return `<div class="dev-foot"><button class="ver" data-act="devtap">${T("version")} ${APP_VERSION}</button><div class="muted sm-t copy-foot">© 2026 BinBin daily · All rights reserved</div>
@@ -10244,11 +10244,13 @@ function lsnLobby(){
   const done=game().lessons||{}, kind=S.lsnKind==="grammar"?"grammar":"phrase";
   const seg=`<div class="seg lsn-seg" role="group">${[["phrase","📝 "+T("lsnPhrase")],["grammar","📐 "+T("lsnGrammar")]].map(([k,l])=>`<button data-act="lsnkind" data-k="${k}" aria-pressed="${kind===k}">${l}</button>`).join("")}</div>`;
   const rows=LSN_INDEX.filter(l=>(l.kind||"phrase")===kind).map(l=>{ const d=done[l.id];
-    return `<button class="card lsn-row" data-act="lsnopen" data-k="${esc(l.id)}"><span class="lsn-id">${esc(l.id)}</span><span class="lsn-t"><b>${esc(l.title)}</b><small class="muted">${esc(l.subtitle||"")}${l.level?` · ${esc(l.level)}`:""}</small></span><span class="lsn-st">${d?`<i class="lsn-ok">✓</i>`:`<i class="lsn-gold">+${LSN_GOLD+LSN_QUIZ_GOLD}🪙</i>`}</span></button>${lsnYt(l)?`<a class="lsn-yt" href="${esc(lsnYt(l))}" target="_blank" rel="noopener">▶ ${T("lsnYT")}</a>`:""}`; }).join("");
+    return `<button class="card lsn-row" data-act="lsnopen" data-k="${esc(l.id)}"><span class="lsn-id">${esc(l.id)}</span><span class="lsn-t"><b>${esc(lsnTxt(l.title))}</b><small class="muted">${l.lang==="en"?`<i class="lsn-en">🇬🇧 ${T("lsnEnTag")}</i> `:""}${esc(l.subtitle||"")}${l.level?` · ${esc(l.level)}`:""}</small></span><span class="lsn-st">${d?`<i class="lsn-ok">✓</i>`:`<i class="lsn-gold">+${LSN_GOLD+LSN_QUIZ_GOLD}🪙</i>`}</span></button>${lsnYt(l)?`<a class="lsn-yt" href="${esc(lsnYt(l))}" target="_blank" rel="noopener">▶ ${T("lsnYT")}</a>`:""}`; }).join("");
   return `<section class="card ie-hero"><div class="ie-hero-top"><div><h3>📚 ${T("lsnTitle")}</h3><p class="muted sm-t" style="margin:4px 0 0">${T("lsnSub",{g:LSN_GOLD,q:LSN_QUIZ_GOLD})}</p></div><img src="assets/art/scene-study.webp" alt="" class="lsn-art"></div></section>
     ${seg}${rows||`<section class="card"><p class="muted">${T("lsnNone")}</p></section>`}`;
 }
 // only real YouTube links are shown (the lesson script's "youtube" field)
+// text of an English-taught lesson may be {en, zh, es, ja, ko, hi, pt}: pick the player's language (Simplified Chinese via toSC)
+function lsnTxt(x){ const t=x&&typeof x==="object"?(x[LANG]||x.en||x.zh||""):String(x==null?"":x); return SC&&typeof toSC==="function"?toSC(t):t; }
 function lsnYt(l){ const u=l&&l.youtube||""; return /^https:\/\/(www\.|m\.)?(youtube\.com|youtu\.be)\//.test(u)?u:""; }
 function lsnScript(src){ return new Promise((res,rej)=>{ if(window.LessonRender) return res(); const s=document.createElement("script"); s.src=src; s.onload=res; s.onerror=rej; document.head.append(s); }); }
 async function lsnOpen(id){
@@ -10257,8 +10259,8 @@ async function lsnOpen(id){
   try{ LSN.au.muted=true; const p=LSN.au.play(); if(p&&p.catch) p.catch(()=>{}); }catch(e){}   // unlock audio inside the tap (iOS)
   lsnClose(true);
   const ov=document.createElement("div"); ov.id="lsnOv"; ov.className="lsn-ov";
-  ov.innerHTML=`<div class="lsn-top"><button class="lsn-x" data-lsn="close" aria-label="${T("lsnClose")}">✕</button><b>${esc(meta.title)}</b><span></span></div>
-    <div class="lsn-box"><div class="lsn-fit"><iframe class="lsn-frame" title="${esc(meta.title)}"></iframe></div><div class="lsn-cover"><p class="muted">${T("loading")}</p></div></div>
+  ov.innerHTML=`<div class="lsn-top"><button class="lsn-x" data-lsn="close" aria-label="${T("lsnClose")}">✕</button><b>${esc(lsnTxt(meta.title))}</b><span></span></div>
+    <div class="lsn-box"><div class="lsn-fit"><iframe class="lsn-frame" title="${esc(lsnTxt(meta.title))}"></iframe></div><div class="lsn-cover"><p class="muted">${T("loading")}</p></div></div>
     <div class="lsn-ctl"><button data-lsn="prev" aria-label="prev">⏮</button><button data-lsn="play" class="lsn-pp" aria-label="play">▶</button></div>`;
   document.body.append(ov); document.body.classList.add("lsn-lock");
   Object.assign(LSN,{on:true,id,ov,k:0,playing:false,picked:null,quizOk:null,timers:[]}); vpApply();
@@ -10270,7 +10272,7 @@ async function lsnOpen(id){
     if(!LSN.on||LSN.id!==id||LSN.ov!==ov) return;
     LSN.lesson=lesson; LSN.lines=[]; let n=0, t=0;
     lesson.slides.forEach((s,si)=>s.lines.forEach((ln,li)=>{ const a=aud.lines[String(n)];
-      const speech=a?a.d:(ln.say&&!ln.pause?Math.max(1.2,[...ln.say].length*(ln.v==="T"?0.2:0.07)):0);
+      const speech=a?a.d:(ln.say&&!ln.pause?Math.max(1.2,[...ln.say].length*(ln.v==="T"&&lesson.lang!=="en"?0.2:0.07)):0);
       const first=li===0, lead=first&&n>0?LessonRender.LEAD_IN:0.15, dur=lead+(speech?speech+LSN_GAP:(ln.pause||1));
       LSN.lines.push({si,li,n,first,lead,speech,dur,t0:t,ts:0,bounds:a?a.b:[],file:a?`lessons/audio/${id}/${a.f}`:null}); n++; t+=dur; }));
     let st=0; LSN.lines.forEach(x=>{ if(x.first) st=x.t0; x.ts=x.t0-st; x.p0=x.t0/t; x.p1=(x.t0+x.dur)/t; });
@@ -10296,7 +10298,7 @@ function lsnShow(k,play){
   const ln=LSN.lesson.slides[x.si].lines[x.li];
   if(ln.countdown) LSN.picked=null;
   const info={idx:k,first:x.first,lead:x.lead,speech:x.speech,bounds:x.bounds,dur:x.dur,t0:x.t0,ts:x.ts,p0:x.p0,p1:x.p1,prevV:k?LSN.lesson.slides[LSN.lines[k-1].si].lines[LSN.lines[k-1].li].v:null};
-  const f=LessonRender.frame(LSN.lesson,x.si,x.li,info,{art:"assets/art/",interactive:true,picked:LSN.picked,askCap:T("lsnTap"),cta:"🎉 "+T("lsnDoneCta")});
+  const f=LessonRender.frame(LSN.lesson,x.si,x.li,info,{art:"assets/art/",interactive:true,picked:LSN.picked,askCap:T("lsnTap"),cta:"🎉 "+T("lsnDoneCta"),lang:LANG,tx:SC&&typeof toSC==="function"?toSC:null});
   const doc=LSN.ov.querySelector("iframe").contentDocument; doc.body.innerHTML=f.html;
   if(!play){ doc.getAnimations().forEach(a=>a.pause()); return; }
   if(ln.countdown) return;                          // wait for the learner to tap an answer
@@ -13638,6 +13640,12 @@ Object.assign(STR.es,{"invWinT": "¡Buena victoria! Trae a un amigo", "invWinSub
 Object.assign(STR.ja,{"invWinT": "ナイス勝利！友だちを誘おう", "invWinSub": "友だちがあなたのコードで参加して{d}日連続で遊ぶと、あなたに{a}、友だちに{b}スタイルコイン。"});
 Object.assign(STR.ko,{"invWinT": "멋진 승리! 친구를 초대하세요", "invWinSub": "친구가 내 코드로 가입해 {d}일 연속 플레이하면 나는 스타일 코인 {a}개, 친구는 {b}개."});
 Object.assign(STR.hi,{"invWinT": "शानदार जीत! दोस्त को बुलाएँ", "invWinSub": "दोस्त आपके कोड से जुड़े और लगातार {d} दिन खेले: आपको {a} स्टाइल कॉइन, दोस्त को {b}."});
+Object.assign(STR.zh,{"lsnEnTag": "英文教學・多國字幕"});
+Object.assign(STR.en,{"lsnEnTag": "Taught in English"});
+Object.assign(STR.hi,{"lsnEnTag": "अंग्रेज़ी में + सबटाइटल"});
+Object.assign(STR.es,{"lsnEnTag": "En inglés + subtítulos"});
+Object.assign(STR.ja,{"lsnEnTag": "英語で授業・字幕つき"});
+Object.assign(STR.ko,{"lsnEnTag": "영어 수업 · 자막"});
 Object.assign(STR.zh,{"legalT": "關於、條款與退款", "legalSub": "營運者資訊、彩虹寶庫商品與價格、付款與退款政策、使用條款和隱私權政策。", "legalOpen": "查看", "vtLegal": "購買即表示你同意道具立即交付，並了解交付後不再適用 14 天撤回權。沒收到道具或重複扣款一定退款。", "vtLegalLink": "付款與退款政策"});
 Object.assign(STR.zh,{"grLooksNote":"你在字典查過單字的次數（同一個字再查也算）。","grWordsNote":"讀過的文章裡出現的單字，加上你查過的字，每個字只算一次。"});
 Object.assign(STR.zh,{"backOvw":"回總覽","tabOvw":"總覽","ovwToDict":"打開字典（{n} 個單字）"});
