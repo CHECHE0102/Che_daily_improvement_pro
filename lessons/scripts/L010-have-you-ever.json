@@ -1,160 +1,453 @@
 {
  "id": "L010",
- "title": "Have you ever…? 現在完成式",
+ "lang": "en",
+ "title": {
+  "en": "Have you ever…? Talking about experiences",
+  "zh": "Have you ever…? 現在完成式",
+  "es": "Have you ever…? Hablar de experiencias",
+  "ja": "Have you ever…? 経験を話す",
+  "ko": "Have you ever…? 경험 말하기",
+  "hi": "Have you ever…? अनुभव की बात",
+  "pt": "Have you ever…? Falando de experiências"
+ },
  "subtitle": "經驗・ever・never",
  "level": "B1",
  "kind": "grammar",
  "date": "2026-11-02",
+ "teacher": "cian",
  "voices": {
-  "T": "zh-TW-YunJheNeural",
-  "TE": "en-IE-ConnorNeural",
+  "T": "en-US-AndrewMultilingualNeural",
+  "TE": "en-US-AndrewMultilingualNeural",
   "A": "en-IE-EmilyNeural",
   "B": "en-IE-ConnorNeural"
+ },
+ "prosody": {
+  "T": [
+   "+0%",
+   "+0Hz"
+  ],
+  "TE": [
+   "+0%",
+   "+0Hz"
+  ],
+  "A": [
+   "-4%",
+   "+2Hz"
+  ],
+  "B": [
+   "-4%",
+   "+4Hz"
+  ]
  },
  "slides": [
   {
    "type": "hook",
    "big": [
-    "Have you ever",
+    {
+     "en": "Have you ever",
+     "zh": "Have you ever",
+     "es": "Have you ever",
+     "ja": "Have you ever",
+     "ko": "Have you ever",
+     "hi": "Have you ever",
+     "pt": "Have you ever"
+    },
     "been to Galway?",
-    "要怎麼回答？"
+    {
+     "en": "How do you answer?",
+     "zh": "要怎麼回答？",
+     "es": "¿Cómo respondes?",
+     "ja": "どう答える？",
+     "ko": "어떻게 대답할까요?",
+     "hi": "कैसे जवाब दें?",
+     "pt": "Como responder?"
+    }
    ],
    "emoji": "🤔",
    "lines": [
     {
      "v": "T",
-     "say": "同事問你 Have you ever been to Galway，要怎麼回答？"
+     "say": "A coworker asks: have you ever been to Galway? How do you answer?",
+     "tr": {
+      "zh": "同事問你 Have you ever been to Galway，要怎麼回答？",
+      "es": "Un compañero pregunta: have you ever been to Galway? ¿Cómo respondes?",
+      "ja": "同僚に Have you ever been to Galway? と聞かれたら？",
+      "ko": "동료가 Have you ever been to Galway? 하고 물으면?",
+      "hi": "साथी पूछता है: have you ever been to Galway? क्या कहेंगे?",
+      "pt": "Um colega pergunta: have you ever been to Galway? Como responder?"
+     }
     },
     {
      "v": "T",
-     "say": "一分鐘搞懂，用現在完成式聊經驗！"
+     "say": "In one minute, learn to talk about your experiences!",
+     "tr": {
+      "zh": "一分鐘搞懂，用現在完成式聊經驗！",
+      "es": "¡En un minuto, aprende a hablar de tus experiencias!",
+      "ja": "1分で、現在完了で経験を話そう！",
+      "ko": "1분 만에 경험 말하는 법을 배워요!",
+      "hi": "एक मिनट में अपने अनुभव बताना सीखें!",
+      "pt": "Em um minuto, aprenda a falar das suas experiências!"
+     }
     }
    ]
   },
   {
    "type": "grammar",
    "img": "scene-study",
-   "kicker": "文法 1",
+   "kicker": {
+    "en": "Grammar 1",
+    "zh": "文法 1",
+    "es": "Gramática 1",
+    "ja": "文法 1",
+    "ko": "문법 1",
+    "hi": "व्याकरण 1",
+    "pt": "Gramática 1"
+   },
    "head": "Have you ever + p.p.?",
    "points": [
-    "問「你有沒有…過」",
-    "Have you ever tried a full Irish?"
+    {
+     "en": "Ask: did you ever do it?",
+     "zh": "問「你有沒有…過」",
+     "es": "Preguntar: ¿alguna vez lo has hecho?",
+     "ja": "「…したことある？」と聞く",
+     "ko": "'…해 본 적 있어?' 묻기",
+     "hi": "पूछना: क्या कभी किया है?",
+     "pt": "Perguntar: você já fez isso?"
+    },
+    {
+     "en": "Have you ever tried a full Irish?",
+     "zh": "Have you ever tried a full Irish?",
+     "es": "Have you ever tried a full Irish?",
+     "ja": "Have you ever tried a full Irish?",
+     "ko": "Have you ever tried a full Irish?",
+     "hi": "Have you ever tried a full Irish?",
+     "pt": "Have you ever tried a full Irish?"
+    }
    ],
    "lines": [
     {
      "v": "T",
-     "say": "第一個，問人家有沒有做過什麼，就用 Have you ever。"
+     "say": "First: to ask if someone has done something, use have you ever.",
+     "tr": {
+      "zh": "第一個：問人家有沒有做過什麼，就用 Have you ever。",
+      "es": "Primero: para preguntar si alguien ha hecho algo, usa have you ever.",
+      "ja": "1つ目：「…したことある？」は Have you ever。",
+      "ko": "첫째: 해 본 적 있는지 물을 땐 Have you ever.",
+      "hi": "पहला: किसी से पूछना कि क्या कभी किया है, तो have you ever.",
+      "pt": "Primeiro: para perguntar se alguém já fez algo, use have you ever."
+     }
     },
     {
      "v": "A",
      "say": "Have you ever tried a full Irish?",
-     "zh": "你吃過愛爾蘭全套早餐嗎？"
+     "tr": {
+      "zh": "你吃過愛爾蘭全套早餐嗎？",
+      "es": "¿Alguna vez has probado un desayuno irlandés completo?",
+      "ja": "アイリッシュ・ブレックファスト食べたことある？",
+      "ko": "아일랜드식 풀 브렉퍼스트 먹어 봤어?",
+      "hi": "क्या तुमने कभी पूरा आयरिश नाश्ता खाया है?",
+      "pt": "Você já comeu um café da manhã irlandês completo?"
+     }
     },
     {
      "v": "B",
      "say": "I have! It was massive.",
-     "zh": "吃過！份量超大。"
+     "tr": {
+      "zh": "吃過！份量超大。",
+      "es": "¡Sí! Era enorme.",
+      "ja": "あるよ！すごい量だった。",
+      "ko": "먹어 봤지! 양이 엄청 많았어.",
+      "hi": "हाँ! बहुत बड़ा था।",
+      "pt": "Já! Era enorme."
+     }
     },
     {
      "v": "T",
-     "say": "後面要接過去分詞，像 tried、been、seen。"
+     "say": "After it, use the past participle, like tried, been or seen.",
+     "tr": {
+      "zh": "後面要接過去分詞，像 tried、been、seen。",
+      "es": "Después va el participio: tried, been, seen.",
+      "ja": "後ろは過去分詞。tried、been、seen など。",
+      "ko": "뒤에는 과거분사: tried, been, seen.",
+      "hi": "इसके बाद past participle आता है: tried, been, seen.",
+      "pt": "Depois vem o particípio: tried, been, seen."
+     }
     }
    ]
   },
   {
    "type": "grammar",
    "img": "scene-rest",
-   "kicker": "文法 2",
+   "kicker": {
+    "en": "Grammar 2",
+    "zh": "文法 2",
+    "es": "Gramática 2",
+    "ja": "文法 2",
+    "ko": "문법 2",
+    "hi": "व्याकरण 2",
+    "pt": "Gramática 2"
+   },
    "head": "I've never + p.p.",
    "points": [
-    "「我從來沒有…過」",
-    "I've never seen snow here."
+    {
+     "en": "I have not done it, at any time",
+     "zh": "「我從來沒有…過」",
+     "es": "«Nunca lo he hecho»",
+     "ja": "「一度も…したことがない」",
+     "ko": "'한 번도 … 해 본 적 없어'",
+     "hi": "\"मैंने कभी नहीं किया\"",
+     "pt": "«Nunca fiz isso»"
+    },
+    {
+     "en": "I've never seen snow here.",
+     "zh": "I've never seen snow here.",
+     "es": "I've never seen snow here.",
+     "ja": "I've never seen snow here.",
+     "ko": "I've never seen snow here.",
+     "hi": "I've never seen snow here.",
+     "pt": "I've never seen snow here."
+    }
    ],
    "lines": [
     {
      "v": "T",
-     "say": "第二個，從來沒做過，就說 I've never。"
+     "say": "Second: if you have never done it, say I've never.",
+     "tr": {
+      "zh": "第二個：從來沒做過，就說 I've never。",
+      "es": "Segundo: si nunca lo has hecho, di I've never.",
+      "ja": "2つ目：一度もないなら I've never。",
+      "ko": "둘째: 한 번도 안 해 봤으면 I've never.",
+      "hi": "दूसरा: कभी नहीं किया, तो कहें I've never.",
+      "pt": "Segundo: se nunca fez, diga I've never."
+     }
     },
     {
      "v": "A",
      "say": "Have you ever been to Galway?",
-     "zh": "你去過 Galway 嗎？"
+     "tr": {
+      "zh": "你去過 Galway 嗎？",
+      "es": "¿Has estado alguna vez en Galway?",
+      "ja": "Galway に行ったことある？",
+      "ko": "Galway 가 봤어?",
+      "hi": "क्या तुम कभी Galway गए हो?",
+      "pt": "Você já foi a Galway?"
+     }
     },
     {
      "v": "B",
      "say": "No, I've never been, but I'd love to go.",
-     "zh": "沒有，我從來沒去過，但很想去。"
+     "tr": {
+      "zh": "沒有，我從來沒去過，但很想去。",
+      "es": "No, nunca he ido, pero me encantaría.",
+      "ja": "ないんだ、一度も。でもすごく行きたい。",
+      "ko": "아니, 한 번도 안 가 봤어. 근데 정말 가고 싶어.",
+      "hi": "नहीं, कभी नहीं गया, पर जाना चाहूँगा।",
+      "pt": "Não, nunca fui, mas adoraria ir."
+     }
     },
     {
      "v": "T",
-     "say": "去過某個地方，要用 been，不是 gone 喔。"
+     "say": "For places, use been, not gone.",
+     "tr": {
+      "zh": "去過某個地方，要用 been，不是 gone。",
+      "es": "Para lugares, usa been, no gone.",
+      "ja": "場所に行ったことは gone じゃなく been。",
+      "ko": "장소는 gone 말고 been을 써요.",
+      "hi": "जगहों के लिए been कहें, gone नहीं।",
+      "pt": "Para lugares, use been, não gone."
+     }
     }
    ]
   },
   {
    "type": "grammar",
    "img": "scene-win",
-   "kicker": "文法 3",
-   "head": "說了時間就用過去式",
+   "kicker": {
+    "en": "Grammar 3",
+    "zh": "文法 3",
+    "es": "Gramática 3",
+    "ja": "文法 3",
+    "ko": "문법 3",
+    "hi": "व्याकरण 3",
+    "pt": "Gramática 3"
+   },
+   "head": "Say when? Use the past simple",
    "points": [
-    "I went last summer.",
-    "有 last、ago、yesterday → 過去式"
+    {
+     "en": "I went last summer.",
+     "zh": "I went last summer. ＝ 我去年夏天去的。",
+     "es": "I went last summer. = Fui el verano pasado.",
+     "ja": "I went last summer. ＝ 去年の夏に行った。",
+     "ko": "I went last summer. = 작년 여름에 갔어.",
+     "hi": "I went last summer. = मैं पिछली गर्मियों में गया।",
+     "pt": "I went last summer. = Fui no verão passado."
+    },
+    {
+     "en": "last, ago, yesterday → past simple",
+     "zh": "有 last、ago、yesterday → 過去式",
+     "es": "last, ago, yesterday → pasado simple",
+     "ja": "last・ago・yesterday → 過去形",
+     "ko": "last, ago, yesterday → 과거형",
+     "hi": "last, ago, yesterday → past simple",
+     "pt": "last, ago, yesterday → passado simples"
+    }
    ],
    "lines": [
     {
      "v": "T",
-     "say": "第三個，說出明確的時間，就要改用過去式。"
+     "say": "Third: if you say when it happened, use the past simple.",
+     "tr": {
+      "zh": "第三個：說出明確的時間，就要改用過去式。",
+      "es": "Tercero: si dices cuándo pasó, usa el pasado simple.",
+      "ja": "3つ目：いつかを言うなら過去形。",
+      "ko": "셋째: 언제인지 말하면 과거형을 써요.",
+      "hi": "तीसरा: अगर बताएँ कि कब हुआ, तो past simple.",
+      "pt": "Terceiro: se disser quando foi, use o passado simples."
+     }
     },
     {
      "v": "A",
      "say": "When did you go to Galway?",
-     "zh": "你什麼時候去 Galway 的？"
+     "tr": {
+      "zh": "你什麼時候去 Galway 的？",
+      "es": "¿Cuándo fuiste a Galway?",
+      "ja": "いつ Galway に行ったの？",
+      "ko": "Galway 언제 갔어?",
+      "hi": "तुम Galway कब गई थीं?",
+      "pt": "Quando você foi a Galway?"
+     }
     },
     {
      "v": "B",
      "say": "I went last summer.",
-     "zh": "我去年夏天去的。"
+     "tr": {
+      "zh": "我去年夏天去的。",
+      "es": "Fui el verano pasado.",
+      "ja": "去年の夏に行ったよ。",
+      "ko": "작년 여름에 갔어.",
+      "hi": "मैं पिछली गर्मियों में गया।",
+      "pt": "Fui no verão passado."
+     }
     },
     {
      "v": "T",
-     "say": "有 last、ago、yesterday，就用過去式。"
+     "say": "With last, ago or yesterday, use the past simple.",
+     "tr": {
+      "zh": "有 last、ago、yesterday，就用過去式。",
+      "es": "Con last, ago o yesterday, usa el pasado simple.",
+      "ja": "last・ago・yesterday があれば過去形。",
+      "ko": "last, ago, yesterday가 있으면 과거형.",
+      "hi": "last, ago या yesterday हो तो past simple.",
+      "pt": "Com last, ago ou yesterday, use o passado simples."
+     }
     }
    ]
   },
   {
    "type": "quiz",
    "q": "I ___ to Cork last weekend.",
-   "ask": "想說「我上週末去了 Cork」，要填？",
+   "ask": {
+    "en": "To say \"I went to Cork last weekend\", fill in:",
+    "zh": "想說「我上週末去了 Cork」，要填？",
+    "es": "Para decir «fui a Cork el fin de semana pasado», ¿qué pones?",
+    "ja": "「先週末 Cork に行った」と言うには？",
+    "ko": "'지난 주말에 Cork에 갔어'라고 하려면?",
+    "hi": "\"मैं पिछले वीकेंड Cork गया\" कहने के लिए क्या भरें?",
+    "pt": "Para dizer «fui a Cork no fim de semana passado», o que vai no espaço?"
+   },
    "opts": [
-    "have been",
-    "went",
-    "have gone"
+    {
+     "en": "have been",
+     "zh": "have been",
+     "es": "have been",
+     "ja": "have been",
+     "ko": "have been",
+     "hi": "have been",
+     "pt": "have been"
+    },
+    {
+     "en": "went",
+     "zh": "went",
+     "es": "went",
+     "ja": "went",
+     "ko": "went",
+     "hi": "went",
+     "pt": "went"
+    },
+    {
+     "en": "have gone",
+     "zh": "have gone",
+     "es": "have gone",
+     "ja": "have gone",
+     "ko": "have gone",
+     "hi": "have gone",
+     "pt": "have gone"
+    }
    ],
    "ans": 1,
    "lines": [
     {
      "v": "T",
-     "say": "小測驗！想說：我上週末去了 Cork。"
+     "say": "Quiz time! You want to say: I went to Cork last weekend.",
+     "tr": {
+      "zh": "小測驗！想說：我上週末去了 Cork。",
+      "es": "¡Hora del quiz! Quieres decir: fui a Cork el fin de semana pasado.",
+      "ja": "クイズ！「先週末 Cork に行った」と言いたい。",
+      "ko": "퀴즈! '지난 주말에 Cork에 갔어'라고 말하고 싶어요.",
+      "hi": "क्विज़! आप कहना चाहते हैं: मैं पिछले वीकेंड Cork गया।",
+      "pt": "Hora do quiz! Você quer dizer: fui a Cork no fim de semana passado."
+     }
     },
     {
      "v": "A",
      "say": "I blank to Cork last weekend.",
-     "zh": "？？？"
+     "tr": {
+      "zh": "？？？",
+      "es": "???",
+      "ja": "???",
+      "ko": "???",
+      "hi": "???",
+      "pt": "???"
+     }
     },
     {
      "v": "T",
-     "say": "空格要填什麼？A、B、還是 C？"
+     "say": "What goes in the blank? A, B, or C?",
+     "tr": {
+      "zh": "空格要填什麼？A、B 還是 C？",
+      "es": "¿Qué va en el hueco? ¿A, B o C?",
+      "ja": "空欄に入るのは？A、B、それとも C？",
+      "ko": "빈칸에 뭐가 들어갈까요? A, B, C?",
+      "hi": "खाली जगह में क्या आएगा? A, B या C?",
+      "pt": "O que vai no espaço? A, B ou C?"
+     }
     },
     {
      "v": "T",
      "say": "",
-     "cap": "倒數⋯⋯",
+     "cap": {
+      "en": "Counting down…",
+      "zh": "倒數⋯⋯",
+      "es": "Cuenta atrás…",
+      "ja": "カウントダウン…",
+      "ko": "카운트다운…",
+      "hi": "उलटी गिनती…",
+      "pt": "Contagem regressiva…"
+     },
      "pause": 3,
      "countdown": true
     },
     {
      "v": "T",
-     "say": "答案是 B！有 last weekend，要用過去式 went。",
+     "say": "It's B! Last weekend tells us when, so we use went.",
+     "tr": {
+      "zh": "答案是 B！有 last weekend，要用過去式 went。",
+      "es": "¡Es la B! Last weekend dice cuándo, así que usamos went.",
+      "ja": "答えは B！last weekend があるから過去形 went。",
+      "ko": "정답은 B! last weekend가 있으니 went.",
+      "hi": "जवाब है B! last weekend बताता है कब, तो went.",
+      "pt": "É a B! Last weekend diz quando, então usamos went."
+     },
      "reveal": true
     }
    ]
@@ -165,25 +458,65 @@
    "items": [
     [
      "Have you ever…?",
-     "有沒有…過"
+     {
+      "en": "Did you ever…?",
+      "zh": "有沒有…過",
+      "es": "¿Alguna vez…?",
+      "ja": "…したことある？",
+      "ko": "…해 본 적 있어?",
+      "hi": "क्या कभी…?",
+      "pt": "Você já…?"
+     }
     ],
     [
      "I've never…",
-     "從來沒…過"
+     {
+      "en": "I have not, at any time",
+      "zh": "從來沒…過",
+      "es": "nunca he…",
+      "ja": "一度も…ない",
+      "ko": "한 번도 … 안 했어",
+      "hi": "कभी नहीं…",
+      "pt": "nunca…"
+     }
     ],
     [
      "last / ago",
-     "用過去式"
+     {
+      "en": "use the past simple",
+      "zh": "用過去式",
+      "es": "pasado simple",
+      "ja": "過去形を使う",
+      "ko": "과거형",
+      "hi": "past simple",
+      "pt": "passado simples"
+     }
     ]
    ],
    "lines": [
     {
      "v": "T",
-     "say": "今天學會了用現在完成式聊經驗！"
+     "say": "Now you can talk about your experiences!",
+     "tr": {
+      "zh": "今天學會了用現在完成式聊經驗！",
+      "es": "¡Ya puedes hablar de tus experiencias!",
+      "ja": "これで経験の話ができるね！",
+      "ko": "이제 경험을 말할 수 있어요!",
+      "hi": "अब आप अपने अनुभव बता सकते हैं!",
+      "pt": "Agora você pode falar das suas experiências!"
+     }
     },
     {
      "v": "T",
-     "say": "打開 BinBin，每天用一則新聞練英文。我們下次見！",
+     "say": "Practise with one news story a day in BinBin. See you next time!",
+     "tr": {
+      "zh": "打開 BinBin，每天用一則新聞練英文。下次見！",
+      "es": "Practica con una noticia al día en BinBin. ¡Hasta la próxima!",
+      "ja": "BinBin で毎日ニュース1本で練習しよう。またね！",
+      "ko": "BinBin에서 매일 뉴스 한 편으로 연습해요. 다음에 또 만나요!",
+      "hi": "BinBin में रोज़ एक खबर से अभ्यास करें। फिर मिलेंगे!",
+      "pt": "Pratique com uma notícia por dia no BinBin. Até a próxima!"
+     },
      "end": true
     }
    ]

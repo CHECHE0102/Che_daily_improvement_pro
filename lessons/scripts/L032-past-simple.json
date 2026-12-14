@@ -1,161 +1,453 @@
 {
  "id": "L032",
- "title": "昨天做了什麼？過去式",
+ "lang": "en",
+ "title": {
+  "en": "What did you do yesterday? (past simple)",
+  "zh": "昨天做了什麼？過去式",
+  "es": "¿Qué hiciste ayer? (pasado simple)",
+  "ja": "昨日何した？（過去形）",
+  "ko": "어제 뭐 했어? (과거형)",
+  "hi": "कल क्या किया? (past simple)",
+  "pt": "O que você fez ontem? (passado simples)"
+ },
  "subtitle": "-ed・went・didn't",
  "level": "A2",
  "kind": "grammar",
  "date": "2026-11-23",
  "teacher": "cian",
  "voices": {
-  "T": "zh-TW-YunJheNeural",
-  "TE": "en-IE-ConnorNeural",
+  "T": "en-US-AndrewMultilingualNeural",
+  "TE": "en-US-AndrewMultilingualNeural",
   "A": "en-IE-EmilyNeural",
   "B": "en-IE-ConnorNeural"
+ },
+ "prosody": {
+  "T": [
+   "+0%",
+   "+0Hz"
+  ],
+  "TE": [
+   "+0%",
+   "+0Hz"
+  ],
+  "A": [
+   "-4%",
+   "+2Hz"
+  ],
+  "B": [
+   "-4%",
+   "+4Hz"
+  ]
  },
  "slides": [
   {
    "type": "hook",
    "big": [
-    "同事問你",
+    {
+     "en": "A coworker asks you",
+     "zh": "同事問你",
+     "es": "Un compañero te pregunta",
+     "ja": "同僚に聞かれた",
+     "ko": "동료가 물어요",
+     "hi": "साथी पूछता है",
+     "pt": "Um colega pergunta"
+    },
     "What did you do yesterday?",
-    "要怎麼回答？"
+    {
+     "en": "How do you answer?",
+     "zh": "要怎麼回答？",
+     "es": "¿Cómo respondes?",
+     "ja": "どう答える？",
+     "ko": "어떻게 대답할까요?",
+     "hi": "कैसे जवाब दें?",
+     "pt": "Como responder?"
+    }
    ],
    "emoji": "🗓️",
    "lines": [
     {
      "v": "T",
-     "say": "同事問你昨天做了什麼，動詞要怎麼變？"
+     "say": "A coworker asks what you did yesterday. How do your verbs change?",
+     "tr": {
+      "zh": "同事問你昨天做了什麼，動詞要怎麼變？",
+      "es": "Un compañero te pregunta qué hiciste ayer. ¿Cómo cambian los verbos?",
+      "ja": "同僚に昨日何をしたか聞かれた。動詞はどう変わる？",
+      "ko": "동료가 어제 뭐 했냐고 물어요. 동사는 어떻게 바뀔까요?",
+      "hi": "साथी पूछता है कि कल क्या किया। क्रिया कैसे बदलती है?",
+      "pt": "Um colega pergunta o que você fez ontem. Como os verbos mudam?"
+     }
     },
     {
      "v": "T",
-     "say": "一分鐘搞懂過去式！"
+     "say": "The past simple in one minute!",
+     "tr": {
+      "zh": "一分鐘搞懂過去式！",
+      "es": "¡El pasado simple en un minuto!",
+      "ja": "1分で過去形をマスター！",
+      "ko": "1분 만에 과거형 정리!",
+      "hi": "एक मिनट में past simple!",
+      "pt": "O passado simples em um minuto!"
+     }
     }
    ]
   },
   {
    "type": "grammar",
    "img": "scene-study",
-   "kicker": "文法 1",
-   "head": "規則動詞 + ed",
+   "kicker": {
+    "en": "Grammar 1",
+    "zh": "文法 1",
+    "es": "Gramática 1",
+    "ja": "文法 1",
+    "ko": "문법 1",
+    "hi": "व्याकरण 1",
+    "pt": "Gramática 1"
+   },
+   "head": "regular verbs + ed",
    "points": [
-    "過去發生的事，動詞加 ed",
-    "I worked late last night."
+    {
+     "en": "for the past, add ed to the verb",
+     "zh": "過去發生的事，動詞加 ed",
+     "es": "para el pasado, añade ed al verbo",
+     "ja": "過去のことは動詞に ed",
+     "ko": "과거 일은 동사에 ed",
+     "hi": "अतीत के लिए क्रिया में ed जोड़ें",
+     "pt": "para o passado, acrescente ed ao verbo"
+    },
+    {
+     "en": "I worked late last night.",
+     "zh": "I worked late last night. ＝ 我昨晚工作到很晚。",
+     "es": "I worked late last night. = Anoche trabajé hasta tarde.",
+     "ja": "I worked late last night. ＝ 昨夜は遅くまで働いた。",
+     "ko": "I worked late last night. = 어젯밤 늦게까지 일했어.",
+     "hi": "I worked late last night. = कल रात मैंने देर तक काम किया।",
+     "pt": "I worked late last night. = Trabalhei até tarde ontem à noite."
+    }
    ],
    "lines": [
     {
      "v": "T",
-     "say": "第一個，大部分動詞說過去的事，加 ed 就好。"
+     "say": "Number one: for most verbs, just add ed to talk about the past.",
+     "tr": {
+      "zh": "第一個，大部分動詞說過去的事，加 ed 就好。",
+      "es": "Número uno: con la mayoría de verbos, solo añade ed para hablar del pasado.",
+      "ja": "1つ目：ほとんどの動詞は ed をつけるだけで過去になる。",
+      "ko": "첫째: 대부분의 동사는 ed만 붙이면 과거가 돼요.",
+      "hi": "पहला: ज़्यादातर क्रियाओं में अतीत के लिए बस ed जोड़ें।",
+      "pt": "Número um: na maioria dos verbos, é só acrescentar ed para falar do passado."
+     }
     },
     {
      "v": "A",
      "say": "You look wrecked. What happened?",
-     "zh": "你看起來累壞了，怎麼了？"
+     "tr": {
+      "zh": "你看起來累壞了，怎麼了？",
+      "es": "Pareces reventado. ¿Qué ha pasado?",
+      "ja": "クタクタだね。どうしたの？",
+      "ko": "완전 지쳐 보여. 무슨 일이야?",
+      "hi": "तुम बहुत थके लग रहे हो। क्या हुआ?",
+      "pt": "Você parece acabado. O que aconteceu?"
+     }
     },
     {
      "v": "B",
      "say": "I worked late last night.",
-     "zh": "我昨晚工作到很晚。"
+     "tr": {
+      "zh": "我昨晚工作到很晚。",
+      "es": "Anoche trabajé hasta tarde.",
+      "ja": "昨夜は遅くまで働いたんだ。",
+      "ko": "어젯밤 늦게까지 일했어.",
+      "hi": "कल रात देर तक काम किया।",
+      "pt": "Trabalhei até tarde ontem à noite."
+     }
     },
     {
      "v": "T",
-     "say": "work 變 worked，watch 變 watched。wrecked 是累壞了。"
+     "say": "Work becomes worked, watch becomes watched. And wrecked means very tired.",
+     "tr": {
+      "zh": "work 變 worked，watch 變 watched。wrecked 是累壞了。",
+      "es": "Work pasa a worked, watch a watched. Y wrecked es muy cansado.",
+      "ja": "work は worked、watch は watched。wrecked は「くたくた」。",
+      "ko": "work는 worked, watch는 watched. wrecked는 완전 지쳤다는 뜻.",
+      "hi": "Work बनता है worked, watch बनता है watched. और wrecked मतलब बहुत थका।",
+      "pt": "Work vira worked, watch vira watched. E wrecked é muito cansado."
+     }
     }
    ]
   },
   {
    "type": "grammar",
    "img": "scene-rest",
-   "kicker": "文法 2",
-   "head": "不規則動詞",
+   "kicker": {
+    "en": "Grammar 2",
+    "zh": "文法 2",
+    "es": "Gramática 2",
+    "ja": "文法 2",
+    "ko": "문법 2",
+    "hi": "व्याकरण 2",
+    "pt": "Gramática 2"
+   },
+   "head": "irregular verbs",
    "points": [
-    "最常用的要背起來",
-    "go → went・get → got・have → had"
+    {
+     "en": "learn the most common ones by heart",
+     "zh": "最常用的要背起來",
+     "es": "apréndete los más comunes",
+     "ja": "よく使うものは暗記",
+     "ko": "자주 쓰는 건 외우기",
+     "hi": "सबसे आम वाले याद करें",
+     "pt": "decore os mais comuns"
+    },
+    {
+     "en": "go → went・get → got・have → had",
+     "zh": "go → went・get → got・have → had",
+     "es": "go → went・get → got・have → had",
+     "ja": "go → went・get → got・have → had",
+     "ko": "go → went・get → got・have → had",
+     "hi": "go → went・get → got・have → had",
+     "pt": "go → went・get → got・have → had"
+    }
    ],
    "lines": [
     {
      "v": "T",
-     "say": "第二個，最常用的動詞偏偏不規則，要背起來。"
+     "say": "Number two: the most common verbs are irregular, so learn them by heart.",
+     "tr": {
+      "zh": "第二個，最常用的動詞偏偏不規則，要背起來。",
+      "es": "Número dos: los verbos más comunes son irregulares, así que apréndelos de memoria.",
+      "ja": "2つ目：よく使う動詞に限って不規則。覚えよう。",
+      "ko": "둘째: 제일 자주 쓰는 동사가 하필 불규칙이라 외워야 해요.",
+      "hi": "दूसरा: सबसे आम क्रियाएँ अनियमित हैं, इन्हें याद कर लें।",
+      "pt": "Número dois: os verbos mais comuns são irregulares, então decore."
+     }
     },
     {
      "v": "A",
      "say": "Did you have a good weekend?",
-     "zh": "你週末過得好嗎？"
+     "tr": {
+      "zh": "你週末過得好嗎？",
+      "es": "¿Qué tal el fin de semana?",
+      "ja": "週末はどうだった？",
+      "ko": "주말 잘 보냈어?",
+      "hi": "वीकेंड अच्छा रहा?",
+      "pt": "Foi bom o fim de semana?"
+     }
     },
     {
      "v": "B",
      "say": "I did! I went to Howth with friends.",
-     "zh": "很好！我跟朋友去了 Howth。"
+     "tr": {
+      "zh": "很好！我跟朋友去了 Howth。",
+      "es": "¡Genial! Fui a Howth con unos amigos.",
+      "ja": "最高！友達と Howth に行ったよ。",
+      "ko": "응! 친구들이랑 Howth에 갔어.",
+      "hi": "बढ़िया! दोस्तों के साथ Howth गया।",
+      "pt": "Foi! Fui a Howth com uns amigos."
+     }
     },
     {
      "v": "T",
-     "say": "went、got、had、saw，這幾個最常用，一定要熟。"
+     "say": "Went, got, had, saw. These are the most common, so know them well.",
+     "tr": {
+      "zh": "went、got、had、saw，這幾個最常用，一定要熟。",
+      "es": "Went, got, had, saw. Son los más comunes: apréndetelos bien.",
+      "ja": "went、got、had、saw。一番よく使うからしっかり覚えて。",
+      "ko": "went, got, had, saw. 제일 많이 쓰니까 꼭 익혀요.",
+      "hi": "Went, got, had, saw. ये सबसे आम हैं, अच्छे से याद रखें।",
+      "pt": "Went, got, had, saw. São os mais comuns, então saiba bem."
+     }
     }
    ]
   },
   {
    "type": "grammar",
    "img": "scene-win",
-   "kicker": "文法 3",
+   "kicker": {
+    "en": "Grammar 3",
+    "zh": "文法 3",
+    "es": "Gramática 3",
+    "ja": "文法 3",
+    "ko": "문법 3",
+    "hi": "व्याकरण 3",
+    "pt": "Gramática 3"
+   },
    "head": "didn't / Did you…?",
    "points": [
-    "否定和問句用 did，動詞變回原形",
-    "I didn't go. ・Did you go?"
+    {
+     "en": "negatives and questions use did, and the verb goes back to its base form",
+     "zh": "否定和問句用 did，動詞變回原形",
+     "es": "negaciones y preguntas usan did, y el verbo vuelve a su forma base",
+     "ja": "否定と疑問は did、動詞は原形に戻る",
+     "ko": "부정문과 의문문은 did, 동사는 원형으로",
+     "hi": "नकार और सवाल में did, और क्रिया मूल रूप में",
+     "pt": "negativas e perguntas usam did, e o verbo volta à forma base"
+    },
+    {
+     "en": "I didn't go. ・Did you go?",
+     "zh": "I didn't go. ・Did you go?",
+     "es": "I didn't go. ・Did you go?",
+     "ja": "I didn't go. ・Did you go?",
+     "ko": "I didn't go. ・Did you go?",
+     "hi": "I didn't go. ・Did you go?",
+     "pt": "I didn't go. ・Did you go?"
+    }
    ],
    "lines": [
     {
      "v": "T",
-     "say": "第三個，說沒有做，或問別人有沒有做，用 did。"
+     "say": "Number three: to say you didn't do something, or ask if someone did, use did.",
+     "tr": {
+      "zh": "第三個，說沒有做，或問別人有沒有做，用 did。",
+      "es": "Número tres: para decir que no hiciste algo, o preguntar si alguien lo hizo, usa did.",
+      "ja": "3つ目：「しなかった」や「した？」には did を使う。",
+      "ko": "셋째: 안 했다고 하거나 했냐고 물을 때 did를 써요.",
+      "hi": "तीसरा: कुछ नहीं किया, या किसी से पूछना कि किया क्या, तो did.",
+      "pt": "Número três: para dizer que não fez algo, ou perguntar se alguém fez, use did."
+     }
     },
     {
      "v": "A",
      "say": "Did you see the match on Saturday?",
-     "zh": "你週六有看比賽嗎？"
+     "tr": {
+      "zh": "你週六有看比賽嗎？",
+      "es": "¿Viste el partido el sábado?",
+      "ja": "土曜の試合、見た？",
+      "ko": "토요일 경기 봤어?",
+      "hi": "शनिवार का मैच देखा?",
+      "pt": "Você viu o jogo no sábado?"
+     }
     },
     {
      "v": "B",
      "say": "No, I didn't. I was working.",
-     "zh": "沒有，我在上班。"
+     "tr": {
+      "zh": "沒有，我在上班。",
+      "es": "No, estaba trabajando.",
+      "ja": "ううん、仕事だった。",
+      "ko": "아니, 일하고 있었어.",
+      "hi": "नहीं, मैं काम कर रहा था।",
+      "pt": "Não, eu estava trabalhando."
+     }
     },
     {
      "v": "T",
-     "say": "有 did 的時候，後面的動詞要變回原形喔。"
+     "say": "When there's did, the verb after it goes back to its base form.",
+     "tr": {
+      "zh": "有 did 的時候，後面的動詞要變回原形喔。",
+      "es": "Cuando hay did, el verbo de después vuelve a su forma base.",
+      "ja": "did があるときは、後ろの動詞は原形に戻るよ。",
+      "ko": "did가 있으면 뒤의 동사는 원형으로 돌아가요.",
+      "hi": "जब did हो, तो उसके बाद की क्रिया मूल रूप में आती है।",
+      "pt": "Quando tem did, o verbo depois volta à forma base."
+     }
     }
    ]
   },
   {
    "type": "quiz",
    "q": "I didn't ___ to work yesterday.",
-   "ask": "想說「我昨天沒去上班」，要填？",
+   "ask": {
+    "en": "What goes in the blank?",
+    "zh": "想說「我昨天沒去上班」，要填？",
+    "es": "¿Qué va en el hueco?",
+    "ja": "空欄に入るのは？",
+    "ko": "빈칸에 뭐가 들어갈까요?",
+    "hi": "खाली जगह में क्या आएगा?",
+    "pt": "O que vai no espaço?"
+   },
    "opts": [
-    "went",
-    "go",
-    "goes"
+    {
+     "en": "went",
+     "zh": "went",
+     "es": "went",
+     "ja": "went",
+     "ko": "went",
+     "hi": "went",
+     "pt": "went"
+    },
+    {
+     "en": "go",
+     "zh": "go",
+     "es": "go",
+     "ja": "go",
+     "ko": "go",
+     "hi": "go",
+     "pt": "go"
+    },
+    {
+     "en": "goes",
+     "zh": "goes",
+     "es": "goes",
+     "ja": "goes",
+     "ko": "goes",
+     "hi": "goes",
+     "pt": "goes"
+    }
    ],
    "ans": 1,
    "lines": [
     {
      "v": "T",
-     "say": "小測驗！想說：我昨天沒去上班。"
+     "say": "Quiz time! You want to say: I didn't go to work yesterday.",
+     "tr": {
+      "zh": "小測驗！想說：我昨天沒去上班。",
+      "es": "¡Hora del quiz! Quieres decir: ayer no fui a trabajar.",
+      "ja": "クイズ！「昨日は仕事に行かなかった」と言いたい。",
+      "ko": "퀴즈! '어제 출근 안 했어'라고 하고 싶어요.",
+      "hi": "क्विज़! आप कहना चाहते हैं: मैं कल काम पर नहीं गया।",
+      "pt": "Hora do quiz! Você quer dizer: ontem eu não fui trabalhar."
+     }
     },
     {
      "v": "A",
      "say": "I didn't blank to work yesterday.",
-     "zh": "？？？"
+     "tr": {
+      "zh": "？？？",
+      "es": "???",
+      "ja": "???",
+      "ko": "???",
+      "hi": "???",
+      "pt": "???"
+     }
     },
     {
      "v": "T",
-     "say": "空格要填什麼？A、B、還是 C？"
+     "say": "What goes in the blank? A, B, or C?",
+     "tr": {
+      "zh": "空格要填什麼？A、B 還是 C？",
+      "es": "¿Qué va en el hueco? ¿A, B o C?",
+      "ja": "空欄に入るのは？A、B、それとも C？",
+      "ko": "빈칸에 뭐가 들어갈까요? A, B, C?",
+      "hi": "खाली जगह में क्या आएगा? A, B या C?",
+      "pt": "O que vai no espaço? A, B ou C?"
+     }
     },
     {
      "v": "T",
      "say": "",
-     "cap": "倒數⋯⋯",
+     "cap": {
+      "en": "Counting down…",
+      "zh": "倒數⋯⋯",
+      "es": "Cuenta atrás…",
+      "ja": "カウントダウン…",
+      "ko": "카운트다운…",
+      "hi": "उलटी गिनती…",
+      "pt": "Contagem regressiva…"
+     },
      "pause": 3,
      "countdown": true
     },
     {
      "v": "T",
-     "say": "答案是 B！有 didn't，後面用原形 go。",
+     "say": "It's B! After didn't, use the base form, go.",
+     "tr": {
+      "zh": "答案是 B！有 didn't，後面用原形 go。",
+      "es": "¡Es la B! Después de didn't, la forma base: go.",
+      "ja": "答えは B！didn't の後は原形 go。",
+      "ko": "정답은 B! didn't 뒤에는 원형 go.",
+      "hi": "जवाब है B! didn't के बाद मूल रूप: go.",
+      "pt": "É a B! Depois de didn't, a forma base: go."
+     },
      "reveal": true
     }
    ]
@@ -166,25 +458,65 @@
    "items": [
     [
      "worked / watched",
-     "規則：加 ed"
+     {
+      "en": "regular: add ed",
+      "zh": "規則：加 ed",
+      "es": "regular: añade ed",
+      "ja": "規則：ed をつける",
+      "ko": "규칙: ed 붙이기",
+      "hi": "नियमित: ed जोड़ें",
+      "pt": "regular: acrescente ed"
+     }
     ],
     [
      "went / got / had",
-     "不規則要背"
+     {
+      "en": "irregular: learn them",
+      "zh": "不規則要背",
+      "es": "irregulares: apréndelos",
+      "ja": "不規則は暗記",
+      "ko": "불규칙: 외우기",
+      "hi": "अनियमित: याद करें",
+      "pt": "irregulares: decore"
+     }
     ],
     [
-     "didn't + 原形",
-     "否定和問句"
+     "didn't + base verb",
+     {
+      "en": "negatives and questions",
+      "zh": "否定和問句",
+      "es": "negaciones y preguntas",
+      "ja": "否定と疑問",
+      "ko": "부정문과 의문문",
+      "hi": "नकार और सवाल",
+      "pt": "negativas e perguntas"
+     }
     ]
    ],
    "lines": [
     {
      "v": "T",
-     "say": "今天學會了用過去式聊昨天做了什麼！"
+     "say": "Today we learned to use the past simple to talk about yesterday!",
+     "tr": {
+      "zh": "今天學會了用過去式聊昨天做了什麼！",
+      "es": "¡Hoy aprendimos a usar el pasado simple para hablar de ayer!",
+      "ja": "今日は過去形で昨日のことを話せるようになったね！",
+      "ko": "오늘은 과거형으로 어제 일을 말하는 법을 배웠어요!",
+      "hi": "आज हमने कल की बात करने के लिए past simple सीखा!",
+      "pt": "Hoje aprendemos a usar o passado simples para falar de ontem!"
+     }
     },
     {
      "v": "T",
-     "say": "打開 BinBin，每天用一則新聞練英文。我們下次見！",
+     "say": "Practise with one news story a day in BinBin. See you next time!",
+     "tr": {
+      "zh": "打開 BinBin，每天用一則新聞練英文。下次見！",
+      "es": "Practica con una noticia al día en BinBin. ¡Hasta la próxima!",
+      "ja": "BinBin で毎日ニュース1本で練習しよう。またね！",
+      "ko": "BinBin에서 매일 뉴스 한 편으로 연습해요. 다음에 또 만나요!",
+      "hi": "BinBin में रोज़ एक खबर से अभ्यास करें। फिर मिलेंगे!",
+      "pt": "Pratique com uma notícia por dia no BinBin. Até a próxima!"
+     },
      "end": true
     }
    ]

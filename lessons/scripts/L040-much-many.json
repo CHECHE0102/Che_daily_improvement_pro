@@ -1,161 +1,453 @@
 {
  "id": "L040",
- "title": "much、many、a lot of",
+ "lang": "en",
+ "title": {
+  "en": "much, many and a lot of",
+  "zh": "much、many、a lot of",
+  "es": "much, many y a lot of",
+  "ja": "much・many・a lot of",
+  "ko": "much, many, a lot of",
+  "hi": "much, many और a lot of",
+  "pt": "much, many e a lot of"
+ },
  "subtitle": "可數・不可數・都可以",
  "level": "A2",
  "kind": "grammar",
  "date": "2026-11-23",
  "teacher": "cian",
  "voices": {
-  "T": "zh-TW-YunJheNeural",
-  "TE": "en-IE-ConnorNeural",
+  "T": "en-US-AndrewMultilingualNeural",
+  "TE": "en-US-AndrewMultilingualNeural",
   "A": "en-IE-EmilyNeural",
   "B": "en-IE-ConnorNeural"
+ },
+ "prosody": {
+  "T": [
+   "+0%",
+   "+0Hz"
+  ],
+  "TE": [
+   "+0%",
+   "+0Hz"
+  ],
+  "A": [
+   "-4%",
+   "+2Hz"
+  ],
+  "B": [
+   "-4%",
+   "+4Hz"
+  ]
  },
  "slides": [
   {
    "type": "hook",
    "big": [
-    "How much？",
-    "How many？",
-    "差在哪？"
+    {
+     "en": "How much?",
+     "zh": "How much？",
+     "es": "How much?",
+     "ja": "How much？",
+     "ko": "How much?",
+     "hi": "How much?",
+     "pt": "How much?"
+    },
+    "How many?",
+    {
+     "en": "What's the difference?",
+     "zh": "差在哪？",
+     "es": "¿Cuál es la diferencia?",
+     "ja": "何が違う？",
+     "ko": "뭐가 달라요?",
+     "hi": "फ़र्क क्या है?",
+     "pt": "Qual é a diferença?"
+    }
    ],
    "emoji": "🍞",
    "lines": [
     {
      "v": "T",
-     "say": "How much 和 How many，到底什麼時候用哪個？"
+     "say": "How much and how many. When do you use which?",
+     "tr": {
+      "zh": "How much 和 How many，到底什麼時候用哪個？",
+      "es": "How much y how many. ¿Cuándo se usa cada uno?",
+      "ja": "How much と How many、いつどっちを使う？",
+      "ko": "How much랑 How many, 언제 뭘 쓸까요?",
+      "hi": "How much और how many. कब कौन सा?",
+      "pt": "How much e how many. Quando usar cada um?"
+     }
     },
     {
      "v": "T",
-     "say": "一分鐘搞懂 much、many、a lot of！"
+     "say": "Much, many and a lot of in one minute!",
+     "tr": {
+      "zh": "一分鐘搞懂 much、many、a lot of！",
+      "es": "¡Much, many y a lot of en un minuto!",
+      "ja": "1分で much・many・a lot of をマスター！",
+      "ko": "1분 만에 much, many, a lot of 정리!",
+      "hi": "एक मिनट में much, many और a lot of!",
+      "pt": "Much, many e a lot of em um minuto!"
+     }
     }
    ]
   },
   {
    "type": "grammar",
    "img": "scene-study",
-   "kicker": "文法 1",
-   "head": "many + 可數名詞",
+   "kicker": {
+    "en": "Grammar 1",
+    "zh": "文法 1",
+    "es": "Gramática 1",
+    "ja": "文法 1",
+    "ko": "문법 1",
+    "hi": "व्याकरण 1",
+    "pt": "Gramática 1"
+   },
+   "head": "many + countable nouns",
    "points": [
-    "可以一個一個數的",
-    "How many people?・not many"
+    {
+     "en": "things you can count one by one",
+     "zh": "可以一個一個數的",
+     "es": "cosas que se cuentan una a una",
+     "ja": "1つずつ数えられるもの",
+     "ko": "하나씩 셀 수 있는 것",
+     "hi": "जो एक-एक करके गिन सकें",
+     "pt": "coisas que dá para contar uma a uma"
+    },
+    {
+     "en": "How many people?・not many",
+     "zh": "How many people?・not many",
+     "es": "How many people?・not many",
+     "ja": "How many people?・not many",
+     "ko": "How many people?・not many",
+     "hi": "How many people?・not many",
+     "pt": "How many people?・not many"
+    }
    ],
    "lines": [
     {
      "v": "T",
-     "say": "第一個，可以一個一個數的東西，用 many。"
+     "say": "Number one: for things you can count one by one, use many.",
+     "tr": {
+      "zh": "第一個，可以一個一個數的東西，用 many。",
+      "es": "Número uno: para cosas que se cuentan una a una, usa many.",
+      "ja": "1つ目：1つずつ数えられるものには many。",
+      "ko": "첫째: 하나씩 셀 수 있는 것에는 many.",
+      "hi": "पहला: जो चीज़ें एक-एक करके गिन सकें, उनके लिए many.",
+      "pt": "Número um: para coisas que dá para contar uma a uma, use many."
+     }
     },
     {
      "v": "A",
      "say": "How many people are coming?",
-     "zh": "有幾個人要來？"
+     "tr": {
+      "zh": "有幾個人要來？",
+      "es": "¿Cuántas personas vienen?",
+      "ja": "何人来るの？",
+      "ko": "몇 명 와?",
+      "hi": "कितने लोग आ रहे हैं?",
+      "pt": "Quantas pessoas vêm?"
+     }
     },
     {
      "v": "B",
      "say": "Not many. Maybe five.",
-     "zh": "不多，大概五個。"
+     "tr": {
+      "zh": "不多，大概五個。",
+      "es": "No muchas. Unas cinco.",
+      "ja": "そんなに多くない。5人くらい。",
+      "ko": "많지 않아. 다섯 명쯤.",
+      "hi": "ज़्यादा नहीं। शायद पाँच।",
+      "pt": "Não muitas. Umas cinco."
+     }
     },
     {
      "v": "T",
-     "say": "人、杯子、蘋果，可以數，就用 many。"
+     "say": "People, cups, apples. If you can count them, use many.",
+     "tr": {
+      "zh": "人、杯子、蘋果，可以數，就用 many。",
+      "es": "Personas, tazas, manzanas. Si se pueden contar, many.",
+      "ja": "人、カップ、りんご。数えられるなら many。",
+      "ko": "사람, 컵, 사과. 셀 수 있으면 many.",
+      "hi": "लोग, कप, सेब। गिन सकते हैं, तो many.",
+      "pt": "Pessoas, xícaras, maçãs. Se dá para contar, many."
+     }
     }
    ]
   },
   {
    "type": "grammar",
    "img": "scene-rest",
-   "kicker": "文法 2",
-   "head": "much + 不可數名詞",
+   "kicker": {
+    "en": "Grammar 2",
+    "zh": "文法 2",
+    "es": "Gramática 2",
+    "ja": "文法 2",
+    "ko": "문법 2",
+    "hi": "व्याकरण 2",
+    "pt": "Gramática 2"
+   },
+   "head": "much + uncountable nouns",
    "points": [
-    "不能一個一個數的",
-    "How much milk?・not much time"
+    {
+     "en": "things you can't count one by one",
+     "zh": "不能一個一個數的",
+     "es": "cosas que no se cuentan una a una",
+     "ja": "1つずつ数えられないもの",
+     "ko": "하나씩 셀 수 없는 것",
+     "hi": "जो एक-एक करके न गिन सकें",
+     "pt": "coisas que não dá para contar uma a uma"
+    },
+    {
+     "en": "How much milk?・not much time",
+     "zh": "How much milk?・not much time",
+     "es": "How much milk?・not much time",
+     "ja": "How much milk?・not much time",
+     "ko": "How much milk?・not much time",
+     "hi": "How much milk?・not much time",
+     "pt": "How much milk?・not much time"
+    }
    ],
    "lines": [
     {
      "v": "T",
-     "say": "第二個，不能一個一個數的東西，用 much。"
+     "say": "Number two: for things you can't count one by one, use much.",
+     "tr": {
+      "zh": "第二個，不能一個一個數的東西，用 much。",
+      "es": "Número dos: para cosas que no se cuentan una a una, usa much.",
+      "ja": "2つ目：1つずつ数えられないものには much。",
+      "ko": "둘째: 하나씩 셀 수 없는 것에는 much.",
+      "hi": "दूसरा: जो एक-एक करके न गिन सकें, उनके लिए much.",
+      "pt": "Número dois: para coisas que não dá para contar uma a uma, use much."
+     }
     },
     {
      "v": "A",
      "say": "How much milk do you want?",
-     "zh": "你要多少牛奶？"
+     "tr": {
+      "zh": "你要多少牛奶？",
+      "es": "¿Cuánta leche quieres?",
+      "ja": "牛乳はどのくらい？",
+      "ko": "우유 얼마나 줄까?",
+      "hi": "कितना दूध चाहिए?",
+      "pt": "Quanto leite você quer?"
+     }
     },
     {
      "v": "B",
      "say": "Just a little, thanks.",
-     "zh": "一點點就好，謝謝。"
+     "tr": {
+      "zh": "一點點就好，謝謝。",
+      "es": "Solo un poco, gracias.",
+      "ja": "ちょっとだけ、ありがとう。",
+      "ko": "조금만, 고마워.",
+      "hi": "बस थोड़ा सा, धन्यवाद।",
+      "pt": "Só um pouquinho, obrigado."
+     }
     },
     {
      "v": "T",
-     "say": "牛奶、時間、錢，不能一個一個數，用 much。"
+     "say": "Milk, time, money. You can't count them one by one, so use much.",
+     "tr": {
+      "zh": "牛奶、時間、錢，不能一個一個數，用 much。",
+      "es": "Leche, tiempo, dinero. No se cuentan uno a uno: much.",
+      "ja": "牛乳、時間、お金。1つずつ数えられないから much。",
+      "ko": "우유, 시간, 돈. 하나씩 셀 수 없으니까 much.",
+      "hi": "दूध, समय, पैसा। एक-एक करके नहीं गिन सकते, तो much.",
+      "pt": "Leite, tempo, dinheiro. Não dá para contar um a um, então much."
+     }
     }
    ]
   },
   {
    "type": "grammar",
    "img": "scene-win",
-   "kicker": "文法 3",
-   "head": "a lot of：都可以用",
+   "kicker": {
+    "en": "Grammar 3",
+    "zh": "文法 3",
+    "es": "Gramática 3",
+    "ja": "文法 3",
+    "ko": "문법 3",
+    "hi": "व्याकरण 3",
+    "pt": "Gramática 3"
+   },
+   "head": "a lot of: works for both",
    "points": [
-    "可數不可數都能用，最口語",
-    "a lot of people・a lot of rain"
+    {
+     "en": "works for both, and sounds the most natural",
+     "zh": "可數不可數都能用，最口語",
+     "es": "sirve para los dos y es lo más natural",
+     "ja": "どちらにも使えて一番自然",
+     "ko": "둘 다 쓸 수 있고 제일 자연스러움",
+     "hi": "दोनों के लिए, और सबसे स्वाभाविक",
+     "pt": "serve para os dois e é o mais natural"
+    },
+    {
+     "en": "a lot of people・a lot of rain",
+     "zh": "a lot of people・a lot of rain",
+     "es": "a lot of people・a lot of rain",
+     "ja": "a lot of people・a lot of rain",
+     "ko": "a lot of people・a lot of rain",
+     "hi": "a lot of people・a lot of rain",
+     "pt": "a lot of people・a lot of rain"
+    }
    ],
    "lines": [
     {
      "v": "T",
-     "say": "第三個，不確定的時候，說 a lot of 最保險。"
+     "say": "Number three: when you're not sure, a lot of is the safest choice.",
+     "tr": {
+      "zh": "第三個，不確定的時候，說 a lot of 最保險。",
+      "es": "Número tres: si no estás seguro, a lot of es lo más seguro.",
+      "ja": "3つ目：迷ったら a lot of が一番安全。",
+      "ko": "셋째: 헷갈리면 a lot of가 제일 안전해요.",
+      "hi": "तीसरा: पक्का न हो, तो a lot of सबसे सुरक्षित है।",
+      "pt": "Número três: na dúvida, a lot of é a opção mais segura."
+     }
     },
     {
      "v": "A",
      "say": "Was it busy today?",
-     "zh": "今天很忙嗎？"
+     "tr": {
+      "zh": "今天很忙嗎？",
+      "es": "¿Hubo mucho lío hoy?",
+      "ja": "今日は忙しかった？",
+      "ko": "오늘 바빴어?",
+      "hi": "आज बहुत भीड़ थी?",
+      "pt": "Estava movimentado hoje?"
+     }
     },
     {
      "v": "B",
      "say": "Yeah, we had a lot of customers!",
-     "zh": "對啊，今天好多客人！"
+     "tr": {
+      "zh": "對啊，今天好多客人！",
+      "es": "Sí, ¡tuvimos un montón de clientes!",
+      "ja": "うん、お客さんがすごく多かった！",
+      "ko": "응, 손님이 엄청 많았어!",
+      "hi": "हाँ, बहुत सारे ग्राहक आए!",
+      "pt": "Sim, tivemos muitos clientes!"
+     }
     },
     {
      "v": "T",
-     "say": "肯定句裡，口語最常說 a lot of。"
+     "say": "In positive sentences, a lot of is what people say most.",
+     "tr": {
+      "zh": "肯定句裡，口語最常說 a lot of。",
+      "es": "En frases afirmativas, lo que más se dice es a lot of.",
+      "ja": "肯定文では、会話だと a lot of が一番よく使われる。",
+      "ko": "긍정문에서는 a lot of를 제일 많이 말해요.",
+      "hi": "सकारात्मक वाक्यों में लोग सबसे ज़्यादा a lot of कहते हैं।",
+      "pt": "Em frases afirmativas, o mais comum é a lot of."
+     }
     }
    ]
   },
   {
    "type": "quiz",
    "q": "How ___ water do you drink a day?",
-   "ask": "問「你一天喝多少水」，要填？",
+   "ask": {
+    "en": "What goes in the blank?",
+    "zh": "問「你一天喝多少水」，要填？",
+    "es": "¿Qué va en el hueco?",
+    "ja": "空欄に入るのは？",
+    "ko": "빈칸에 뭐가 들어갈까요?",
+    "hi": "खाली जगह में क्या आएगा?",
+    "pt": "O que vai no espaço?"
+   },
    "opts": [
-    "many",
-    "much",
-    "lot"
+    {
+     "en": "many",
+     "zh": "many",
+     "es": "many",
+     "ja": "many",
+     "ko": "many",
+     "hi": "many",
+     "pt": "many"
+    },
+    {
+     "en": "much",
+     "zh": "much",
+     "es": "much",
+     "ja": "much",
+     "ko": "much",
+     "hi": "much",
+     "pt": "much"
+    },
+    {
+     "en": "lot",
+     "zh": "lot",
+     "es": "lot",
+     "ja": "lot",
+     "ko": "lot",
+     "hi": "lot",
+     "pt": "lot"
+    }
    ],
    "ans": 1,
    "lines": [
     {
      "v": "T",
-     "say": "小測驗！想問：你一天喝多少水？"
+     "say": "Quiz time! You want to ask: how much water do you drink a day?",
+     "tr": {
+      "zh": "小測驗！想問：你一天喝多少水？",
+      "es": "¡Hora del quiz! Quieres preguntar: ¿cuánta agua bebes al día?",
+      "ja": "クイズ！「1日にどのくらい水を飲む？」と聞きたい。",
+      "ko": "퀴즈! '하루에 물 얼마나 마셔?'라고 묻고 싶어요.",
+      "hi": "क्विज़! आप पूछना चाहते हैं: दिन में कितना पानी पीते हो?",
+      "pt": "Hora do quiz! Você quer perguntar: quanta água você bebe por dia?"
+     }
     },
     {
      "v": "A",
      "say": "How blank water do you drink a day?",
-     "zh": "？？？"
+     "tr": {
+      "zh": "？？？",
+      "es": "???",
+      "ja": "???",
+      "ko": "???",
+      "hi": "???",
+      "pt": "???"
+     }
     },
     {
      "v": "T",
-     "say": "空格要填什麼？A、B、還是 C？"
+     "say": "What goes in the blank? A, B, or C?",
+     "tr": {
+      "zh": "空格要填什麼？A、B 還是 C？",
+      "es": "¿Qué va en el hueco? ¿A, B o C?",
+      "ja": "空欄に入るのは？A、B、それとも C？",
+      "ko": "빈칸에 뭐가 들어갈까요? A, B, C?",
+      "hi": "खाली जगह में क्या आएगा? A, B या C?",
+      "pt": "O que vai no espaço? A, B ou C?"
+     }
     },
     {
      "v": "T",
      "say": "",
-     "cap": "倒數⋯⋯",
+     "cap": {
+      "en": "Counting down…",
+      "zh": "倒數⋯⋯",
+      "es": "Cuenta atrás…",
+      "ja": "カウントダウン…",
+      "ko": "카운트다운…",
+      "hi": "उलटी गिनती…",
+      "pt": "Contagem regressiva…"
+     },
      "pause": 3,
      "countdown": true
     },
     {
      "v": "T",
-     "say": "答案是 B！水不能一個一個數，用 much。",
+     "say": "It's B! You can't count water one by one, so it's much.",
+     "tr": {
+      "zh": "答案是 B！水不能一個一個數，用 much。",
+      "es": "¡Es la B! El agua no se cuenta una a una: much.",
+      "ja": "答えは B！水は1つずつ数えられないから much。",
+      "ko": "정답은 B! 물은 하나씩 셀 수 없으니까 much.",
+      "hi": "जवाब है B! पानी एक-एक करके नहीं गिनते, इसलिए much.",
+      "pt": "É a B! Água não dá para contar uma a uma, então much."
+     },
      "reveal": true
     }
    ]
@@ -166,25 +458,65 @@
    "items": [
     [
      "many",
-     "可數"
+     {
+      "en": "countable",
+      "zh": "可數",
+      "es": "contable",
+      "ja": "数えられる",
+      "ko": "셀 수 있음",
+      "hi": "गिनने योग्य",
+      "pt": "contável"
+     }
     ],
     [
      "much",
-     "不可數"
+     {
+      "en": "uncountable",
+      "zh": "不可數",
+      "es": "incontable",
+      "ja": "数えられない",
+      "ko": "셀 수 없음",
+      "hi": "न गिनने योग्य",
+      "pt": "incontável"
+     }
     ],
     [
      "a lot of",
-     "都可以"
+     {
+      "en": "works for both",
+      "zh": "都可以",
+      "es": "sirve para los dos",
+      "ja": "どちらも OK",
+      "ko": "둘 다 가능",
+      "hi": "दोनों के लिए",
+      "pt": "serve para os dois"
+     }
     ]
    ],
    "lines": [
     {
      "v": "T",
-     "say": "今天學會了 much、many 和 a lot of！"
+     "say": "Today we learned much, many and a lot of!",
+     "tr": {
+      "zh": "今天學會了 much、many 和 a lot of！",
+      "es": "¡Hoy aprendimos much, many y a lot of!",
+      "ja": "今日は much・many・a lot of を覚えたね！",
+      "ko": "오늘은 much, many, a lot of를 배웠어요!",
+      "hi": "आज हमने much, many और a lot of सीखे!",
+      "pt": "Hoje aprendemos much, many e a lot of!"
+     }
     },
     {
      "v": "T",
-     "say": "打開 BinBin，每天用一則新聞練英文。我們下次見！",
+     "say": "Practise with one news story a day in BinBin. See you next time!",
+     "tr": {
+      "zh": "打開 BinBin，每天用一則新聞練英文。下次見！",
+      "es": "Practica con una noticia al día en BinBin. ¡Hasta la próxima!",
+      "ja": "BinBin で毎日ニュース1本で練習しよう。またね！",
+      "ko": "BinBin에서 매일 뉴스 한 편으로 연습해요. 다음에 또 만나요!",
+      "hi": "BinBin में रोज़ एक खबर से अभ्यास करें। फिर मिलेंगे!",
+      "pt": "Pratique com uma notícia por dia no BinBin. Até a próxima!"
+     },
      "end": true
     }
    ]

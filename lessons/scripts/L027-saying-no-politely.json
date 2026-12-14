@@ -1,44 +1,93 @@
 {
  "id": "L027",
- "title": "委婉拒絕不失禮",
+ "lang": "en",
+ "title": {
+  "en": "Saying no politely",
+  "zh": "委婉拒絕不失禮",
+  "es": "Decir que no con educación",
+  "ja": "失礼にならない断り方",
+  "ko": "정중하게 거절하기",
+  "hi": "विनम्रता से मना करना",
+  "pt": "Dizendo não com educação"
+ },
  "subtitle": "I'll have to pass・rain check・not really into",
  "level": "B2–C1",
  "kind": "phrase",
  "date": "2026-11-14",
  "teacher": "declan",
  "voices": {
-  "T": "zh-TW-YunJheNeural",
-  "TE": "en-GB-RyanNeural",
+  "T": "en-US-BrianMultilingualNeural",
+  "TE": "en-US-BrianMultilingualNeural",
   "A": "en-IE-EmilyNeural",
   "B": "en-IE-ConnorNeural"
  },
  "prosody": {
   "T": [
-   "-4%",
-   "-14Hz"
+   "+0%",
+   "+0Hz"
   ],
   "TE": [
-   "-8%",
-   "-4Hz"
+   "+0%",
+   "+0Hz"
+  ],
+  "A": [
+   "-4%",
+   "+2Hz"
+  ],
+  "B": [
+   "-4%",
+   "+4Hz"
   ]
  },
  "slides": [
   {
    "type": "hook",
    "big": [
-    "不想去又不好意思？",
+    {
+     "en": "Don't want to go, but feel bad?",
+     "zh": "不想去又不好意思？",
+     "es": "¿No quieres ir pero te sabe mal?",
+     "ja": "行きたくないけど気まずい？",
+     "ko": "가기 싫은데 미안해요?",
+     "hi": "जाना नहीं, पर बुरा लग रहा?",
+     "pt": "Não quer ir, mas fica sem graça?"
+    },
     "rain check",
-    "是什麼？"
+    {
+     "en": "What is it?",
+     "zh": "是什麼？",
+     "es": "¿Qué es?",
+     "ja": "って何？",
+     "ko": "그게 뭐예요?",
+     "hi": "यह क्या है?",
+     "pt": "O que é?"
+    }
    ],
    "emoji": "🙅",
    "lines": [
     {
      "v": "T",
-     "say": "同事約你，但你不想去，要怎麼拒絕才不失禮？"
+     "say": "A coworker invites you, but you don't want to go. How do you say no politely?",
+     "tr": {
+      "zh": "同事約你，但你不想去，要怎麼拒絕才不失禮？",
+      "es": "Un compañero te invita, pero no quieres ir. ¿Cómo dices que no con educación?",
+      "ja": "同僚に誘われたけど行きたくない。失礼なく断るには？",
+      "ko": "동료가 초대했는데 가기 싫어요. 어떻게 정중하게 거절할까요?",
+      "hi": "साथी बुलाता है, पर आप नहीं जाना चाहते। विनम्रता से मना कैसे करें?",
+      "pt": "Um colega te convida, mas você não quer ir. Como recusar com educação?"
+     }
     },
     {
      "v": "T",
-     "say": "今天學三個委婉拒絕的說法。"
+     "say": "Let's learn three gentle ways to say no.",
+     "tr": {
+      "zh": "今天學三個委婉拒絕的說法。",
+      "es": "Aprendamos tres formas suaves de decir que no.",
+      "ja": "やんわり断る言い方を3つ学ぼう。",
+      "ko": "부드럽게 거절하는 표현 세 가지를 배워요.",
+      "hi": "मना करने के तीन नरम तरीके सीखते हैं।",
+      "pt": "Vamos aprender três jeitos suaves de dizer não."
+     }
     }
    ]
   },
@@ -46,27 +95,65 @@
    "type": "phrase",
    "num": "1",
    "phrase": "I'll have to pass",
-   "meaning": "這次就不了",
+   "meaning": {
+    "en": "not this time",
+    "zh": "這次就不了",
+    "es": "esta vez no",
+    "ja": "今回はやめておく",
+    "ko": "이번엔 패스",
+    "hi": "इस बार नहीं",
+    "pt": "dessa vez não"
+   },
    "img": "scene-bell",
    "scene": "scene-party",
    "lines": [
     {
      "v": "T",
-     "say": "第一個，I'll have to pass，這次我就不參加了。"
+     "say": "Number one: I'll have to pass. It means I won't join this time.",
+     "tr": {
+      "zh": "第一個：I'll have to pass，這次我就不參加了。",
+      "es": "Número uno: I'll have to pass. Esta vez no me apunto.",
+      "ja": "1つ目は I'll have to pass。今回は参加しない。",
+      "ko": "첫 번째는 I'll have to pass. 이번엔 안 갈게요.",
+      "hi": "पहला: I'll have to pass. इस बार मैं नहीं आऊँगा।",
+      "pt": "Número um: I'll have to pass. Dessa vez eu não vou."
+     }
     },
     {
      "v": "A",
      "say": "We're off to the pub after work. Coming?",
-     "zh": "下班我們要去酒吧，要來嗎？"
+     "tr": {
+      "zh": "下班我們要去酒吧，要來嗎？",
+      "es": "Vamos al pub después del trabajo. ¿Te vienes?",
+      "ja": "仕事の後、パブに行くんだ。来る？",
+      "ko": "퇴근하고 펍 갈 건데, 올래?",
+      "hi": "काम के बाद हम पब जा रहे हैं। चलोगे?",
+      "pt": "Vamos ao pub depois do trabalho. Vem?"
+     }
     },
     {
      "v": "B",
      "say": "I'll have to pass tonight, I'm wrecked.",
-     "zh": "今晚我就不了，我累壞了。"
+     "tr": {
+      "zh": "今晚我就不了，我累壞了。",
+      "es": "Esta noche paso, estoy reventado.",
+      "ja": "今夜はやめとく、もうクタクタ。",
+      "ko": "오늘 밤은 패스할게, 완전 녹초야.",
+      "hi": "आज रात नहीं, मैं बहुत थका हूँ।",
+      "pt": "Hoje eu passo, estou acabado."
+     }
     },
     {
      "v": "T",
-     "say": "wrecked 是愛爾蘭人說超累的口語。"
+     "say": "Wrecked is Irish slang for very tired.",
+     "tr": {
+      "zh": "wrecked 是愛爾蘭人說超累的口語。",
+      "es": "Wrecked es jerga irlandesa para muy cansado.",
+      "ja": "wrecked はアイルランドの口語で「くたくた」。",
+      "ko": "wrecked는 아일랜드 말로 '완전 피곤한'.",
+      "hi": "Wrecked आयरिश बोलचाल में बहुत थका हुआ।",
+      "pt": "Wrecked é gíria irlandesa para muito cansado."
+     }
     }
    ]
   },
@@ -74,27 +161,65 @@
    "type": "phrase",
    "num": "2",
    "phrase": "take a rain check",
-   "meaning": "改天再約",
+   "meaning": {
+    "en": "let's do it another day",
+    "zh": "改天再約",
+    "es": "dejarlo para otro día",
+    "ja": "また今度にする",
+    "ko": "다음에 하자",
+    "hi": "किसी और दिन",
+    "pt": "fica para outro dia"
+   },
    "img": "scene-read",
    "scene": "scene-rest",
    "lines": [
     {
      "v": "T",
-     "say": "第二個，take a rain check，這次不行，改天再約。"
+     "say": "Number two: take a rain check. Not this time, but let's do it another day.",
+     "tr": {
+      "zh": "第二個：take a rain check，這次不行，改天再約。",
+      "es": "Número dos: take a rain check. Hoy no, pero otro día sí.",
+      "ja": "2つ目は take a rain check。今回は無理、また今度。",
+      "ko": "두 번째는 take a rain check. 이번엔 안 되지만 다음에 해요.",
+      "hi": "दूसरा: take a rain check. इस बार नहीं, किसी और दिन।",
+      "pt": "Número dois: take a rain check. Agora não, mas outro dia sim."
+     }
     },
     {
      "v": "A",
      "say": "Fancy a coffee this afternoon?",
-     "zh": "下午要喝杯咖啡嗎？"
+     "tr": {
+      "zh": "下午要喝杯咖啡嗎？",
+      "es": "¿Te apetece un café esta tarde?",
+      "ja": "午後、コーヒーでもどう？",
+      "ko": "오후에 커피 한잔할래?",
+      "hi": "आज दोपहर कॉफ़ी पिएँ?",
+      "pt": "Topa um café hoje à tarde?"
+     }
     },
     {
      "v": "B",
      "say": "Can I take a rain check? I'm swamped.",
-     "zh": "可以改天嗎？我忙翻了。"
+     "tr": {
+      "zh": "可以改天嗎？我忙翻了。",
+      "es": "¿Lo dejamos para otro día? Estoy hasta arriba.",
+      "ja": "また今度でいい？今めちゃくちゃ忙しくて。",
+      "ko": "다음에 해도 될까? 일이 너무 밀렸어.",
+      "hi": "किसी और दिन? मैं बहुत व्यस्त हूँ।",
+      "pt": "Pode ficar para outro dia? Estou atolado."
+     }
     },
     {
      "v": "T",
-     "say": "說 rain check，對方知道你不是不想去。"
+     "say": "Say rain check, and they know you do want to go another time.",
+     "tr": {
+      "zh": "說 rain check，對方知道你不是不想去。",
+      "es": "Con rain check, saben que sí quieres ir en otro momento.",
+      "ja": "rain check と言えば、行きたくないわけじゃないと伝わる。",
+      "ko": "rain check라고 하면 가기 싫은 게 아니라는 걸 알아요.",
+      "hi": "Rain check कहें, तो उन्हें पता चलता है कि आप बाद में आना चाहते हैं।",
+      "pt": "Dizendo rain check, eles sabem que você quer ir outra vez."
+     }
     }
    ]
   },
@@ -102,64 +227,173 @@
    "type": "phrase",
    "num": "3",
    "phrase": "I'm not really into",
-   "meaning": "我不太喜歡…",
+   "meaning": {
+    "en": "I don't really like…",
+    "zh": "我不太喜歡…",
+    "es": "no me va mucho…",
+    "ja": "…はあまり好きじゃない",
+    "ko": "…은 별로예요",
+    "hi": "मुझे … ज़्यादा पसंद नहीं",
+    "pt": "não curto muito…"
+   },
    "img": "scene-win",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第三個，not really into，對這個不太有興趣。"
+     "say": "Number three: not really into. It means you're not very interested in it.",
+     "tr": {
+      "zh": "第三個：not really into，對這個不太有興趣。",
+      "es": "Número tres: not really into. No te interesa mucho.",
+      "ja": "3つ目は not really into。あまり興味がないこと。",
+      "ko": "세 번째는 not really into. 별로 관심이 없다는 뜻이에요.",
+      "hi": "तीसरा: not really into. मतलब इसमें ज़्यादा रुचि नहीं।",
+      "pt": "Número três: not really into. Não tem muito interesse."
+     }
     },
     {
      "v": "A",
      "say": "Do you want to come hiking on Sunday?",
-     "zh": "星期天要一起去健行嗎？"
+     "tr": {
+      "zh": "星期天要一起去健行嗎？",
+      "es": "¿Quieres venir de senderismo el domingo?",
+      "ja": "日曜にハイキング行かない？",
+      "ko": "일요일에 등산 갈래?",
+      "hi": "रविवार को हाइकिंग चलोगे?",
+      "pt": "Quer fazer trilha no domingo?"
+     }
     },
     {
      "v": "B",
      "say": "Thanks, but I'm not really into hiking.",
-     "zh": "謝謝，不過我不太喜歡健行。"
+     "tr": {
+      "zh": "謝謝，不過我不太喜歡健行。",
+      "es": "Gracias, pero el senderismo no me va mucho.",
+      "ja": "ありがとう、でもハイキングはあまり好きじゃなくて。",
+      "ko": "고마워, 근데 등산은 별로야.",
+      "hi": "धन्यवाद, पर मुझे हाइकिंग ज़्यादा पसंद नहीं।",
+      "pt": "Obrigado, mas não curto muito trilha."
+     }
     },
     {
      "v": "T",
-     "say": "前面加上 Thanks, but，聽起來就很客氣。"
+     "say": "Start with thanks, but, and you'll sound very polite.",
+     "tr": {
+      "zh": "前面加上 Thanks, but，聽起來就很客氣。",
+      "es": "Empieza con thanks, but y sonarás muy educado.",
+      "ja": "前に Thanks, but をつけると、とても丁寧。",
+      "ko": "앞에 Thanks, but을 붙이면 아주 정중해요.",
+      "hi": "शुरुआत thanks, but से करें, बहुत विनम्र लगेगा।",
+      "pt": "Comece com thanks, but e vai soar bem educado."
+     }
     }
    ]
   },
   {
    "type": "quiz",
    "q": "Can I take a ___ check?",
-   "ask": "要填什麼？",
+   "ask": {
+    "en": "What goes in the blank?",
+    "zh": "要填什麼？",
+    "es": "¿Qué va en el hueco?",
+    "ja": "空欄に入るのは？",
+    "ko": "빈칸에 뭐가 들어갈까요?",
+    "hi": "खाली जगह में क्या आएगा?",
+    "pt": "O que vai no espaço?"
+   },
    "opts": [
-    "sun",
-    "rain",
-    "snow"
+    {
+     "en": "sun",
+     "zh": "sun",
+     "es": "sun",
+     "ja": "sun",
+     "ko": "sun",
+     "hi": "sun",
+     "pt": "sun"
+    },
+    {
+     "en": "rain",
+     "zh": "rain",
+     "es": "rain",
+     "ja": "rain",
+     "ko": "rain",
+     "hi": "rain",
+     "pt": "rain"
+    },
+    {
+     "en": "snow",
+     "zh": "snow",
+     "es": "snow",
+     "ja": "snow",
+     "ko": "snow",
+     "hi": "snow",
+     "pt": "snow"
+    }
    ],
    "ans": 1,
    "lines": [
     {
      "v": "T",
-     "say": "小測驗！想說：可以改天再約嗎？"
+     "say": "Quiz time! You want to say: can we do it another day?",
+     "tr": {
+      "zh": "小測驗！想說：可以改天再約嗎？",
+      "es": "¡Hora del quiz! Quieres decir: ¿lo dejamos para otro día?",
+      "ja": "クイズ！「また今度にしてもいい？」と言いたい。",
+      "ko": "퀴즈! '다음에 해도 될까?'라고 하고 싶어요.",
+      "hi": "क्विज़! आप कहना चाहते हैं: किसी और दिन करें?",
+      "pt": "Hora do quiz! Você quer dizer: pode ficar para outro dia?"
+     }
     },
     {
      "v": "A",
      "say": "Can I take a blank check?",
-     "zh": "？？？"
+     "tr": {
+      "zh": "？？？",
+      "es": "???",
+      "ja": "???",
+      "ko": "???",
+      "hi": "???",
+      "pt": "???"
+     }
     },
     {
      "v": "T",
-     "say": "空格要填什麼？A、B、還是 C？"
+     "say": "What goes in the blank? A, B, or C?",
+     "tr": {
+      "zh": "空格要填什麼？A、B 還是 C？",
+      "es": "¿Qué va en el hueco? ¿A, B o C?",
+      "ja": "空欄に入るのは？A、B、それとも C？",
+      "ko": "빈칸에 뭐가 들어갈까요? A, B, C?",
+      "hi": "खाली जगह में क्या आएगा? A, B या C?",
+      "pt": "O que vai no espaço? A, B ou C?"
+     }
     },
     {
      "v": "T",
      "say": "",
-     "cap": "倒數⋯⋯",
+     "cap": {
+      "en": "Counting down…",
+      "zh": "倒數⋯⋯",
+      "es": "Cuenta atrás…",
+      "ja": "カウントダウン…",
+      "ko": "카운트다운…",
+      "hi": "उलटी गिनती…",
+      "pt": "Contagem regressiva…"
+     },
      "pause": 3,
      "countdown": true
     },
     {
      "v": "T",
-     "say": "答案是 B！改天再約，就是 rain check。",
+     "say": "It's B! Another day is a rain check.",
+     "tr": {
+      "zh": "答案是 B！改天再約，就是 rain check。",
+      "es": "¡Es la B! Otro día es un rain check.",
+      "ja": "答えは B！また今度は rain check。",
+      "ko": "정답은 B! 다음에 하자는 rain check.",
+      "hi": "जवाब है B! किसी और दिन, यानी rain check.",
+      "pt": "É a B! Outro dia é rain check."
+     },
      "reveal": true
     }
    ]
@@ -170,25 +404,65 @@
    "items": [
     [
      "I'll have to pass",
-     "這次就不了"
+     {
+      "en": "not this time",
+      "zh": "這次就不了",
+      "es": "esta vez no",
+      "ja": "今回はパス",
+      "ko": "이번엔 패스",
+      "hi": "इस बार नहीं",
+      "pt": "dessa vez não"
+     }
     ],
     [
      "take a rain check",
-     "改天再約"
+     {
+      "en": "another day",
+      "zh": "改天再約",
+      "es": "otro día",
+      "ja": "また今度",
+      "ko": "다음에",
+      "hi": "किसी और दिन",
+      "pt": "outro dia"
+     }
     ],
     [
      "not really into",
-     "不太喜歡"
+     {
+      "en": "don't really like",
+      "zh": "不太喜歡",
+      "es": "no me va",
+      "ja": "あまり好きじゃない",
+      "ko": "별로",
+      "hi": "ज़्यादा पसंद नहीं",
+      "pt": "não curto"
+     }
     ]
    ],
    "lines": [
     {
      "v": "T",
-     "say": "今天學會了三種委婉拒絕！"
+     "say": "Today we learned three polite ways to say no!",
+     "tr": {
+      "zh": "今天學會了三種委婉拒絕！",
+      "es": "¡Hoy aprendimos tres formas educadas de decir que no!",
+      "ja": "今日はやんわり断る方法を3つ覚えたね！",
+      "ko": "오늘은 정중한 거절 세 가지를 배웠어요!",
+      "hi": "आज हमने विनम्रता से मना करने के तीन तरीके सीखे!",
+      "pt": "Hoje aprendemos três jeitos educados de dizer não!"
+     }
     },
     {
      "v": "T",
-     "say": "打開 BinBin，每天用一則新聞練英文。我們下次見！",
+     "say": "Practise with one news story a day in BinBin. See you next time!",
+     "tr": {
+      "zh": "打開 BinBin，每天用一則新聞練英文。下次見！",
+      "es": "Practica con una noticia al día en BinBin. ¡Hasta la próxima!",
+      "ja": "BinBin で毎日ニュース1本で練習しよう。またね！",
+      "ko": "BinBin에서 매일 뉴스 한 편으로 연습해요. 다음에 또 만나요!",
+      "hi": "BinBin में रोज़ एक खबर से अभ्यास करें। फिर मिलेंगे!",
+      "pt": "Pratique com uma notícia por dia no BinBin. Até a próxima!"
+     },
      "end": true
     }
    ]

@@ -1,44 +1,93 @@
 {
  "id": "L024",
- "title": "談條件不吃虧",
+ "lang": "en",
+ "title": {
+  "en": "Negotiating without losing out",
+  "zh": "談條件不吃虧",
+  "es": "Negociar sin salir perdiendo",
+  "ja": "損しない交渉術",
+  "ko": "손해 안 보는 협상",
+  "hi": "बिना नुकसान के मोलभाव",
+  "pt": "Negociando sem sair perdendo"
+ },
  "subtitle": "a bit steep・any flexibility・meet halfway",
  "level": "B2–C1",
  "kind": "phrase",
  "date": "2026-11-03",
  "teacher": "declan",
  "voices": {
-  "T": "zh-TW-YunJheNeural",
-  "TE": "en-GB-RyanNeural",
+  "T": "en-US-BrianMultilingualNeural",
+  "TE": "en-US-BrianMultilingualNeural",
   "A": "en-IE-EmilyNeural",
   "B": "en-IE-ConnorNeural"
  },
  "prosody": {
   "T": [
-   "-4%",
-   "-14Hz"
+   "+0%",
+   "+0Hz"
   ],
   "TE": [
-   "-8%",
-   "-4Hz"
+   "+0%",
+   "+0Hz"
+  ],
+  "A": [
+   "-4%",
+   "+2Hz"
+  ],
+  "B": [
+   "-4%",
+   "+4Hz"
   ]
  },
  "slides": [
   {
    "type": "hook",
    "big": [
-    "房租太貴？",
+    {
+     "en": "Rent too high?",
+     "zh": "房租太貴？",
+     "es": "¿Alquiler muy caro?",
+     "ja": "家賃が高すぎる？",
+     "ko": "월세가 너무 비싸요?",
+     "hi": "किराया बहुत ज़्यादा?",
+     "pt": "Aluguel caro demais?"
+    },
     "Is there any",
-    "flexibility?"
+    {
+     "en": "flexibility?",
+     "zh": "flexibility?（有彈性嗎？）",
+     "es": "flexibility? (¿margen?)",
+     "ja": "flexibility?（融通は？）",
+     "ko": "flexibility? (조정 가능?)",
+     "hi": "flexibility? (कोई गुंजाइश?)",
+     "pt": "flexibility? (flexibilidade?)"
+    }
    ],
    "emoji": "🤝",
    "lines": [
     {
      "v": "T",
-     "say": "房租或薪水想談一談，卻不知道怎麼開口？"
+     "say": "You want to discuss your rent or pay, but you don't know how to start.",
+     "tr": {
+      "zh": "房租或薪水想談一談，卻不知道怎麼開口？",
+      "es": "Quieres negociar el alquiler o el sueldo, pero no sabes cómo empezar.",
+      "ja": "家賃や給料を交渉したいけど、どう切り出す？",
+      "ko": "월세나 월급을 협상하고 싶은데 어떻게 말을 꺼낼까요?",
+      "hi": "किराए या तनख्वाह पर बात करनी है, पर शुरू कैसे करें?",
+      "pt": "Você quer negociar o aluguel ou o salário, mas não sabe como começar."
+     }
     },
     {
      "v": "T",
-     "say": "今天學三個談條件不失禮的說法。"
+     "say": "Let's learn three polite ways to negotiate.",
+     "tr": {
+      "zh": "今天學三個談條件不失禮的說法。",
+      "es": "Aprendamos tres formas educadas de negociar.",
+      "ja": "失礼にならない交渉の言い方を3つ学ぼう。",
+      "ko": "무례하지 않게 협상하는 표현 세 가지를 배워요.",
+      "hi": "मोलभाव के तीन विनम्र तरीके सीखते हैं।",
+      "pt": "Vamos aprender três jeitos educados de negociar."
+     }
     }
    ]
   },
@@ -46,27 +95,65 @@
    "type": "phrase",
    "num": "1",
    "phrase": "That's a bit steep",
-   "meaning": "有點貴",
+   "meaning": {
+    "en": "a little expensive",
+    "zh": "有點貴",
+    "es": "un poco caro",
+    "ja": "ちょっと高い",
+    "ko": "좀 비싸요",
+    "hi": "थोड़ा महँगा",
+    "pt": "um pouco caro"
+   },
    "img": "scene-bell",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第一個，That's a bit steep，委婉地說價格有點高。"
+     "say": "Number one: that's a bit steep. A gentle way to say the price is high.",
+     "tr": {
+      "zh": "第一個：That's a bit steep，委婉地說價格有點高。",
+      "es": "Número uno: that's a bit steep. Una forma suave de decir que es caro.",
+      "ja": "1つ目は That's a bit steep。値段が高いとやんわり言う。",
+      "ko": "첫 번째는 That's a bit steep. 가격이 비싸다고 부드럽게 말해요.",
+      "hi": "पहला: that's a bit steep. नरमी से कहना कि कीमत ज़्यादा है।",
+      "pt": "Número um: that's a bit steep. Um jeito suave de dizer que está caro."
+     }
     },
     {
      "v": "A",
      "say": "The rent is fourteen hundred a month.",
-     "zh": "房租一個月一千四。"
+     "tr": {
+      "zh": "房租一個月一千四。",
+      "es": "El alquiler es de mil cuatrocientos al mes.",
+      "ja": "家賃は月1400です。",
+      "ko": "월세는 한 달에 1400이에요.",
+      "hi": "किराया चौदह सौ महीना है।",
+      "pt": "O aluguel é mil e quatrocentos por mês."
+     }
     },
     {
      "v": "B",
      "say": "Hmm, that's a bit steep for one room.",
-     "zh": "嗯，一個房間這樣有點貴。"
+     "tr": {
+      "zh": "嗯，一個房間這樣有點貴。",
+      "es": "Mmm, es un poco caro para una habitación.",
+      "ja": "うーん、一部屋にしてはちょっと高いですね。",
+      "ko": "음, 방 하나에 좀 비싸네요.",
+      "hi": "हम्म, एक कमरे के लिए थोड़ा महँगा है।",
+      "pt": "Hmm, é um pouco caro para um quarto."
+     }
     },
     {
      "v": "T",
-     "say": "steep 原本是陡峭，用在價格就是太高。"
+     "say": "Steep usually means a hill is hard to climb. For prices, it means too high.",
+     "tr": {
+      "zh": "steep 原本是陡峭，用在價格就是太高。",
+      "es": "Steep significa empinado. Con precios, significa demasiado alto.",
+      "ja": "steep は本来「急な坂」。値段に使うと「高すぎる」。",
+      "ko": "steep은 원래 '가파른'. 가격에 쓰면 '너무 비싼'.",
+      "hi": "Steep का मतलब खड़ी ढलान। कीमत के लिए, बहुत ज़्यादा।",
+      "pt": "Steep quer dizer íngreme. Para preços, caro demais."
+     }
     }
    ]
   },
@@ -74,27 +161,65 @@
    "type": "phrase",
    "num": "2",
    "phrase": "Is there any flexibility on…?",
-   "meaning": "…有彈性嗎？",
+   "meaning": {
+    "en": "Can it change a little?",
+    "zh": "…有彈性嗎？",
+    "es": "¿hay margen en…?",
+    "ja": "…に融通はききますか？",
+    "ko": "…조정 가능해요?",
+    "hi": "… में कोई गुंजाइश है?",
+    "pt": "tem flexibilidade em…?"
+   },
    "img": "scene-study",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第二個，Is there any flexibility，問條件能不能調整。"
+     "say": "Number two: is there any flexibility. You ask if the terms can change.",
+     "tr": {
+      "zh": "第二個：Is there any flexibility，問條件能不能調整。",
+      "es": "Número dos: is there any flexibility. Preguntas si se puede ajustar algo.",
+      "ja": "2つ目は Is there any flexibility。条件を変えられるか聞く。",
+      "ko": "두 번째는 Is there any flexibility. 조건을 조정할 수 있는지 물어요.",
+      "hi": "दूसरा: is there any flexibility. पूछना कि शर्तें बदल सकती हैं या नहीं।",
+      "pt": "Número dois: is there any flexibility. Perguntar se dá para ajustar."
+     }
     },
     {
      "v": "A",
      "say": "Is there any flexibility on the start date?",
-     "zh": "開始日期有彈性嗎？"
+     "tr": {
+      "zh": "開始日期有彈性嗎？",
+      "es": "¿Hay margen con la fecha de inicio?",
+      "ja": "開始日に融通はききますか？",
+      "ko": "시작 날짜 조정 가능해요?",
+      "hi": "क्या शुरुआत की तारीख में कोई गुंजाइश है?",
+      "pt": "Tem flexibilidade na data de início?"
+     }
     },
     {
      "v": "B",
      "say": "We could push it back a week.",
-     "zh": "我們可以延後一週。"
+     "tr": {
+      "zh": "我們可以延後一週。",
+      "es": "Podríamos retrasarla una semana.",
+      "ja": "1週間遅らせることはできます。",
+      "ko": "일주일 미룰 수 있어요.",
+      "hi": "हम इसे एक हफ़्ता आगे कर सकते हैं।",
+      "pt": "Podemos adiar uma semana."
+     }
     },
     {
      "v": "T",
-     "say": "on 後面接你想談的東西：價格、時間、薪水。"
+     "say": "After on, say what you want to discuss: price, time or pay.",
+     "tr": {
+      "zh": "on 後面接你想談的東西：價格、時間、薪水。",
+      "es": "Después de on, lo que quieres negociar: precio, fechas, sueldo.",
+      "ja": "on の後に交渉したいもの：値段、時間、給料。",
+      "ko": "on 뒤에 협상할 것: 가격, 시간, 월급.",
+      "hi": "on के बाद वह चीज़ जिस पर बात करनी है: कीमत, समय, तनख्वाह।",
+      "pt": "Depois de on, o que quer negociar: preço, prazo, salário."
+     }
     }
    ]
   },
@@ -102,64 +227,173 @@
    "type": "phrase",
    "num": "3",
    "phrase": "meet halfway",
-   "meaning": "各退一步",
+   "meaning": {
+    "en": "both sides give a little",
+    "zh": "各退一步",
+    "es": "ceder los dos",
+    "ja": "お互いに歩み寄る",
+    "ko": "서로 한발씩 양보",
+    "hi": "दोनों थोड़ा झुकें",
+    "pt": "cada um ceder um pouco"
+   },
    "img": "scene-win",
    "scene": "scene-party",
    "lines": [
     {
      "v": "T",
-     "say": "第三個，meet halfway，雙方各退一步。"
+     "say": "Number three: meet halfway. Both sides give a little.",
+     "tr": {
+      "zh": "第三個：meet halfway，雙方各退一步。",
+      "es": "Número tres: meet halfway. Los dos ceden un poco.",
+      "ja": "3つ目は meet halfway。お互いに歩み寄ること。",
+      "ko": "세 번째는 meet halfway. 서로 한발씩 양보하는 거예요.",
+      "hi": "तीसरा: meet halfway. दोनों तरफ़ से थोड़ा झुकना।",
+      "pt": "Número três: meet halfway. Os dois cedem um pouco."
+     }
     },
     {
      "v": "A",
      "say": "Could we meet halfway on the deposit?",
-     "zh": "押金我們能各退一步嗎？"
+     "tr": {
+      "zh": "押金我們能各退一步嗎？",
+      "es": "¿Podríamos llegar a un punto medio con la fianza?",
+      "ja": "保証金、お互い歩み寄れませんか？",
+      "ko": "보증금은 서로 조금씩 양보할까요?",
+      "hi": "क्या डिपॉज़िट पर बीच का रास्ता निकाल सकते हैं?",
+      "pt": "Podemos chegar a um meio-termo na caução?"
+     }
     },
     {
      "v": "B",
      "say": "Fair enough. Let's say one month instead of two.",
-     "zh": "好吧，那就收一個月，不收兩個月。"
+     "tr": {
+      "zh": "好吧，那就收一個月，不收兩個月。",
+      "es": "Me parece justo. Digamos un mes en vez de dos.",
+      "ja": "まあいいでしょう。2か月じゃなく1か月にしましょう。",
+      "ko": "좋아요. 두 달 말고 한 달로 하죠.",
+      "hi": "ठीक है। दो की जगह एक महीना रख लेते हैं।",
+      "pt": "Justo. Digamos um mês em vez de dois."
+     }
     },
     {
      "v": "T",
-     "say": "Fair enough，就是好吧、合理，很常用。"
+     "say": "Fair enough means OK, that's reasonable. People say it a lot.",
+     "tr": {
+      "zh": "Fair enough，就是好吧、合理，很常用。",
+      "es": "Fair enough significa vale, es razonable. Se dice mucho.",
+      "ja": "Fair enough は「まあ妥当だね」。よく使う。",
+      "ko": "Fair enough는 '그래, 합리적이네'. 자주 써요.",
+      "hi": "Fair enough मतलब ठीक है, वाजिब है। बहुत कहा जाता है।",
+      "pt": "Fair enough quer dizer ok, é justo. Usa-se muito."
+     }
     }
    ]
   },
   {
    "type": "quiz",
    "q": "Could we meet halfway?",
-   "ask": "對方這樣說，意思是？",
+   "ask": {
+    "en": "What does the landlord mean?",
+    "zh": "對方這樣說，意思是？",
+    "es": "¿Qué quiere decir el casero?",
+    "ja": "相手の意味は？",
+    "ko": "상대의 말은 무슨 뜻일까요?",
+    "hi": "मकान मालिक का क्या मतलब है?",
+    "pt": "O que o proprietário quer dizer?"
+   },
    "opts": [
-    "約在中間見面",
-    "各退一步",
-    "一半的人會來"
+    {
+     "en": "Let's meet in the middle of town",
+     "zh": "約在中間見面",
+     "es": "Quedemos a mitad de camino",
+     "ja": "途中で会おう",
+     "ko": "중간 지점에서 만나자",
+     "hi": "बीच रास्ते में मिलते हैं",
+     "pt": "Vamos nos encontrar no meio do caminho"
+    },
+    {
+     "en": "Let's both give a little",
+     "zh": "各退一步",
+     "es": "Cedamos los dos",
+     "ja": "お互い歩み寄ろう",
+     "ko": "서로 양보하자",
+     "hi": "दोनों थोड़ा झुकें",
+     "pt": "Vamos ceder os dois"
+    },
+    {
+     "en": "Half the people will come",
+     "zh": "一半的人會來",
+     "es": "Vendrá la mitad de la gente",
+     "ja": "半分の人が来る",
+     "ko": "절반이 올 거야",
+     "hi": "आधे लोग आएँगे",
+     "pt": "Metade das pessoas vem"
+    }
    ],
    "ans": 1,
    "lines": [
     {
      "v": "T",
-     "say": "小測驗！房東跟你說："
+     "say": "Quiz time! The landlord says:",
+     "tr": {
+      "zh": "小測驗！房東跟你說：",
+      "es": "¡Hora del quiz! El casero dice:",
+      "ja": "クイズ！大家さんがこう言いました：",
+      "ko": "퀴즈! 집주인이 이렇게 말해요:",
+      "hi": "क्विज़! मकान मालिक कहता है:",
+      "pt": "Hora do quiz! O proprietário diz:"
+     }
     },
     {
      "v": "A",
      "say": "Could we meet halfway?",
-     "zh": "？？？"
+     "tr": {
+      "zh": "？？？",
+      "es": "???",
+      "ja": "???",
+      "ko": "???",
+      "hi": "???",
+      "pt": "???"
+     }
     },
     {
      "v": "T",
-     "say": "是什麼意思？A、B、還是 C？"
+     "say": "What does it mean? A, B, or C?",
+     "tr": {
+      "zh": "是什麼意思？A、B 還是 C？",
+      "es": "¿Qué significa? ¿A, B o C?",
+      "ja": "どういう意味？A、B、それとも C？",
+      "ko": "무슨 뜻일까요? A, B, C?",
+      "hi": "इसका मतलब क्या है? A, B या C?",
+      "pt": "O que quer dizer? A, B ou C?"
+     }
     },
     {
      "v": "T",
      "say": "",
-     "cap": "倒數⋯⋯",
+     "cap": {
+      "en": "Counting down…",
+      "zh": "倒數⋯⋯",
+      "es": "Cuenta atrás…",
+      "ja": "カウントダウン…",
+      "ko": "카운트다운…",
+      "hi": "उलटी गिनती…",
+      "pt": "Contagem regressiva…"
+     },
      "pause": 3,
      "countdown": true
     },
     {
      "v": "T",
-     "say": "答案是 B！meet halfway，就是雙方各退一步。",
+     "say": "It's B! Meet halfway means both sides give a little.",
+     "tr": {
+      "zh": "答案是 B！meet halfway，就是雙方各退一步。",
+      "es": "¡Es la B! Meet halfway: ceder los dos un poco.",
+      "ja": "答えは B！meet halfway はお互いに歩み寄ること。",
+      "ko": "정답은 B! meet halfway는 서로 양보하는 거예요.",
+      "hi": "जवाब है B! meet halfway मतलब दोनों थोड़ा झुकें।",
+      "pt": "É a B! Meet halfway: os dois cedem um pouco."
+     },
      "reveal": true
     }
    ]
@@ -170,25 +404,65 @@
    "items": [
     [
      "a bit steep",
-     "有點貴"
+     {
+      "en": "a little expensive",
+      "zh": "有點貴",
+      "es": "algo caro",
+      "ja": "ちょっと高い",
+      "ko": "좀 비쌈",
+      "hi": "थोड़ा महँगा",
+      "pt": "meio caro"
+     }
     ],
     [
      "any flexibility on…?",
-     "有彈性嗎"
+     {
+      "en": "can it change?",
+      "zh": "有彈性嗎",
+      "es": "¿hay margen?",
+      "ja": "融通は？",
+      "ko": "조정 가능?",
+      "hi": "गुंजाइश?",
+      "pt": "dá para ajustar?"
+     }
     ],
     [
      "meet halfway",
-     "各退一步"
+     {
+      "en": "both give a little",
+      "zh": "各退一步",
+      "es": "ceder los dos",
+      "ja": "歩み寄る",
+      "ko": "서로 양보",
+      "hi": "दोनों झुकें",
+      "pt": "ceder os dois"
+     }
     ]
    ],
    "lines": [
     {
      "v": "T",
-     "say": "今天學會了三個談條件的說法！"
+     "say": "Today we learned three ways to negotiate!",
+     "tr": {
+      "zh": "今天學會了三個談條件的說法！",
+      "es": "¡Hoy aprendimos tres formas de negociar!",
+      "ja": "今日は交渉の言い方を3つ覚えたね！",
+      "ko": "오늘은 협상 표현 세 가지를 배웠어요!",
+      "hi": "आज हमने मोलभाव के तीन तरीके सीखे!",
+      "pt": "Hoje aprendemos três jeitos de negociar!"
+     }
     },
     {
      "v": "T",
-     "say": "打開 BinBin，每天用一則新聞練英文。我們下次見！",
+     "say": "Practise with one news story a day in BinBin. See you next time!",
+     "tr": {
+      "zh": "打開 BinBin，每天用一則新聞練英文。下次見！",
+      "es": "Practica con una noticia al día en BinBin. ¡Hasta la próxima!",
+      "ja": "BinBin で毎日ニュース1本で練習しよう。またね！",
+      "ko": "BinBin에서 매일 뉴스 한 편으로 연습해요. 다음에 또 만나요!",
+      "hi": "BinBin में रोज़ एक खबर से अभ्यास करें। फिर मिलेंगे!",
+      "pt": "Pratique com uma notícia por dia no BinBin. Até a próxima!"
+     },
      "end": true
     }
    ]

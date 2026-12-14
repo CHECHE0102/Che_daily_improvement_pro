@@ -1,161 +1,453 @@
 {
  "id": "L034",
- "title": "I work 還是 I'm working？",
+ "lang": "en",
+ "title": {
+  "en": "I work or I'm working?",
+  "zh": "I work 還是 I'm working？",
+  "es": "¿I work o I'm working?",
+  "ja": "I work？それとも I'm working？",
+  "ko": "I work야, I'm working이야?",
+  "hi": "I work या I'm working?",
+  "pt": "I work ou I'm working?"
+ },
  "subtitle": "平常・正在做・這陣子",
  "level": "A2–B1",
  "kind": "grammar",
  "date": "2026-11-23",
  "teacher": "cian",
  "voices": {
-  "T": "zh-TW-YunJheNeural",
-  "TE": "en-IE-ConnorNeural",
+  "T": "en-US-AndrewMultilingualNeural",
+  "TE": "en-US-AndrewMultilingualNeural",
   "A": "en-IE-EmilyNeural",
   "B": "en-IE-ConnorNeural"
+ },
+ "prosody": {
+  "T": [
+   "+0%",
+   "+0Hz"
+  ],
+  "TE": [
+   "+0%",
+   "+0Hz"
+  ],
+  "A": [
+   "-4%",
+   "+2Hz"
+  ],
+  "B": [
+   "-4%",
+   "+4Hz"
+  ]
  },
  "slides": [
   {
    "type": "hook",
    "big": [
-    "I work",
-    "還是",
-    "I'm working？"
+    {
+     "en": "I work",
+     "zh": "I work",
+     "es": "I work",
+     "ja": "I work",
+     "ko": "I work",
+     "hi": "I work",
+     "pt": "I work"
+    },
+    "or",
+    {
+     "en": "I'm working?",
+     "zh": "I'm working？",
+     "es": "I'm working?",
+     "ja": "I'm working？",
+     "ko": "I'm working?",
+     "hi": "I'm working?",
+     "pt": "I'm working?"
+    }
    ],
    "emoji": "🤯",
    "lines": [
     {
      "v": "T",
-     "say": "I work 和 I'm working，到底差在哪？"
+     "say": "I work and I'm working. What's the difference?",
+     "tr": {
+      "zh": "I work 和 I'm working，到底差在哪？",
+      "es": "I work y I'm working. ¿Cuál es la diferencia?",
+      "ja": "I work と I'm working、何が違う？",
+      "ko": "I work랑 I'm working, 뭐가 다를까요?",
+      "hi": "I work और I'm working. फ़र्क क्या है?",
+      "pt": "I work e I'm working. Qual é a diferença?"
+     }
     },
     {
      "v": "T",
-     "say": "一分鐘幫你分清楚！"
+     "say": "Let's sort it out in one minute!",
+     "tr": {
+      "zh": "一分鐘幫你分清楚！",
+      "es": "¡Lo aclaramos en un minuto!",
+      "ja": "1分でスッキリ整理！",
+      "ko": "1분 만에 정리해요!",
+      "hi": "एक मिनट में समझ लेते हैं!",
+      "pt": "Vamos esclarecer em um minuto!"
+     }
     }
    ]
   },
   {
    "type": "grammar",
    "img": "scene-study",
-   "kicker": "文法 1",
-   "head": "現在簡單式：平常・習慣",
+   "kicker": {
+    "en": "Grammar 1",
+    "zh": "文法 1",
+    "es": "Gramática 1",
+    "ja": "文法 1",
+    "ko": "문법 1",
+    "hi": "व्याकरण 1",
+    "pt": "Gramática 1"
+   },
+   "head": "present simple: habits",
    "points": [
-    "每天、平常都這樣",
-    "I work in a café."
+    {
+     "en": "every day, as a rule",
+     "zh": "每天、平常都這樣",
+     "es": "cada día, normalmente",
+     "ja": "毎日・いつもそう",
+     "ko": "매일, 평소에",
+     "hi": "हर दिन, आमतौर पर",
+     "pt": "todo dia, normalmente"
+    },
+    {
+     "en": "I work in a café.",
+     "zh": "I work in a café. ＝ 我在咖啡店工作。",
+     "es": "I work in a café. = Trabajo en una cafetería.",
+     "ja": "I work in a café. ＝ カフェで働いている。",
+     "ko": "I work in a café. = 카페에서 일해요.",
+     "hi": "I work in a café. = मैं एक कैफ़े में काम करता हूँ।",
+     "pt": "I work in a café. = Trabalho num café."
+    }
    ],
    "lines": [
     {
      "v": "T",
-     "say": "第一個，平常、每天都這樣的事，用現在簡單式。"
+     "say": "Number one: for things you usually or always do, use the present simple.",
+     "tr": {
+      "zh": "第一個，平常、每天都這樣的事，用現在簡單式。",
+      "es": "Número uno: para lo que haces normalmente o siempre, usa el presente simple.",
+      "ja": "1つ目：いつも・毎日のことは現在形。",
+      "ko": "첫째: 평소에, 매일 하는 일은 현재형.",
+      "hi": "पहला: जो आप आमतौर पर या हमेशा करते हैं, उसके लिए present simple.",
+      "pt": "Número um: para o que você faz normalmente ou sempre, use o presente simples."
+     }
     },
     {
      "v": "A",
      "say": "Where do you work?",
-     "zh": "你在哪裡工作？"
+     "tr": {
+      "zh": "你在哪裡工作？",
+      "es": "¿Dónde trabajas?",
+      "ja": "どこで働いてるの？",
+      "ko": "어디서 일해?",
+      "hi": "तुम कहाँ काम करते हो?",
+      "pt": "Onde você trabalha?"
+     }
     },
     {
      "v": "B",
      "say": "I work in a café on Main Street.",
-     "zh": "我在大街上的咖啡店工作。"
+     "tr": {
+      "zh": "我在大街上的咖啡店工作。",
+      "es": "Trabajo en una cafetería de Main Street.",
+      "ja": "Main Street のカフェで働いてるよ。",
+      "ko": "Main Street에 있는 카페에서 일해.",
+      "hi": "मैं Main Street के एक कैफ़े में काम करता हूँ।",
+      "pt": "Trabalho num café na Main Street."
+     }
     },
     {
      "v": "T",
-     "say": "always、every day、usually，都是平常的事。"
+     "say": "Always, every day, usually. These are all for normal routines.",
+     "tr": {
+      "zh": "always、every day、usually，都是平常的事。",
+      "es": "Always, every day, usually: todo eso es rutina.",
+      "ja": "always、every day、usually は全部いつものこと。",
+      "ko": "always, every day, usually 다 평소 일이에요.",
+      "hi": "Always, every day, usually: ये सब रोज़ की बातें हैं।",
+      "pt": "Always, every day, usually: tudo isso é rotina."
+     }
     }
    ]
   },
   {
    "type": "grammar",
    "img": "scene-rest",
-   "kicker": "文法 2",
-   "head": "現在進行式：正在做",
+   "kicker": {
+    "en": "Grammar 2",
+    "zh": "文法 2",
+    "es": "Gramática 2",
+    "ja": "文法 2",
+    "ko": "문법 2",
+    "hi": "व्याकरण 2",
+    "pt": "Gramática 2"
+   },
+   "head": "present continuous: right now",
    "points": [
-    "說話這一刻正在做",
-    "I'm working right now."
+    {
+     "en": "happening as you speak",
+     "zh": "說話這一刻正在做",
+     "es": "pasando mientras hablas",
+     "ja": "話している今まさに",
+     "ko": "말하는 지금 하고 있음",
+     "hi": "बोलते समय हो रहा है",
+     "pt": "acontecendo enquanto você fala"
+    },
+    {
+     "en": "I'm working right now.",
+     "zh": "I'm working right now. ＝ 我現在在上班。",
+     "es": "I'm working right now. = Ahora mismo estoy trabajando.",
+     "ja": "I'm working right now. ＝ 今仕事中。",
+     "ko": "I'm working right now. = 지금 일하는 중이야.",
+     "hi": "I'm working right now. = मैं अभी काम कर रहा हूँ।",
+     "pt": "I'm working right now. = Estou trabalhando agora."
+    }
    ],
    "lines": [
     {
      "v": "T",
-     "say": "第二個，說話這一刻正在做，用 be 加 ing。"
+     "say": "Number two: for what's happening right as you speak, use be plus ing.",
+     "tr": {
+      "zh": "第二個，說話這一刻正在做，用 be 加 ing。",
+      "es": "Número dos: para lo que pasa mientras hablas, usa be más ing.",
+      "ja": "2つ目：話している今していることは be ＋ ing。",
+      "ko": "둘째: 말하는 지금 하고 있는 일은 be + ing.",
+      "hi": "दूसरा: जो बोलते समय हो रहा है, उसके लिए be + ing.",
+      "pt": "Número dois: para o que acontece enquanto você fala, use be + ing."
+     }
     },
     {
      "v": "A",
      "say": "Are you free for a quick call?",
-     "zh": "你有空講一下電話嗎？"
+     "tr": {
+      "zh": "你有空講一下電話嗎？",
+      "es": "¿Tienes un momento para una llamada?",
+      "ja": "ちょっと電話できる？",
+      "ko": "잠깐 통화할 수 있어?",
+      "hi": "एक छोटी कॉल के लिए फ़्री हो?",
+      "pt": "Tem um minutinho para uma ligação?"
+     }
     },
     {
      "v": "B",
      "say": "Sorry, I'm working right now.",
-     "zh": "抱歉，我現在在上班。"
+     "tr": {
+      "zh": "抱歉，我現在在上班。",
+      "es": "Lo siento, ahora mismo estoy trabajando.",
+      "ja": "ごめん、今仕事中なんだ。",
+      "ko": "미안, 지금 일하는 중이야.",
+      "hi": "माफ़ करना, मैं अभी काम कर रहा हूँ।",
+      "pt": "Desculpa, estou trabalhando agora."
+     }
     },
     {
      "v": "T",
-     "say": "right now、at the moment，就用進行式。"
+     "say": "With right now or at the moment, use the continuous.",
+     "tr": {
+      "zh": "right now、at the moment，就用進行式。",
+      "es": "Con right now o at the moment, usa el continuo.",
+      "ja": "right now や at the moment なら進行形。",
+      "ko": "right now, at the moment가 있으면 진행형.",
+      "hi": "Right now या at the moment के साथ continuous.",
+      "pt": "Com right now ou at the moment, use o contínuo."
+     }
     }
    ]
   },
   {
    "type": "grammar",
    "img": "scene-win",
-   "kicker": "文法 3",
-   "head": "進行式：這陣子暫時",
+   "kicker": {
+    "en": "Grammar 3",
+    "zh": "文法 3",
+    "es": "Gramática 3",
+    "ja": "文法 3",
+    "ko": "문법 3",
+    "hi": "व्याकरण 3",
+    "pt": "Gramática 3"
+   },
+   "head": "continuous: just for now",
    "points": [
-    "最近這段時間，不是永遠",
-    "I'm staying with friends."
+    {
+     "en": "for a while, not forever",
+     "zh": "最近這段時間，不是永遠",
+     "es": "por un tiempo, no para siempre",
+     "ja": "最近の一時的なこと",
+     "ko": "요즘 잠시, 영원히 아님",
+     "hi": "कुछ समय के लिए, हमेशा नहीं",
+     "pt": "por um tempo, não para sempre"
+    },
+    {
+     "en": "I'm staying with friends.",
+     "zh": "I'm staying with friends. ＝ 我暫時住朋友家。",
+     "es": "I'm staying with friends. = Me estoy quedando con amigos.",
+     "ja": "I'm staying with friends. ＝ 今は友達の家にいる。",
+     "ko": "I'm staying with friends. = 지금은 친구 집에 있어.",
+     "hi": "I'm staying with friends. = मैं अभी दोस्तों के साथ रह रहा हूँ।",
+     "pt": "I'm staying with friends. = Estou ficando na casa de amigos."
+    }
    ],
    "lines": [
     {
      "v": "T",
-     "say": "第三個，最近暫時的狀況，也用進行式。"
+     "say": "Number three: for something temporary these days, use the continuous too.",
+     "tr": {
+      "zh": "第三個，最近暫時的狀況，也用進行式。",
+      "es": "Número tres: para algo temporal estos días, también usa el continuo.",
+      "ja": "3つ目：最近の一時的なことも進行形。",
+      "ko": "셋째: 요즘 잠시 그런 상황도 진행형.",
+      "hi": "तीसरा: इन दिनों की अस्थायी बात के लिए भी continuous.",
+      "pt": "Número três: para algo temporário nestes dias, use o contínuo também."
+     }
     },
     {
      "v": "A",
      "say": "Where are you living these days?",
-     "zh": "你最近住哪裡？"
+     "tr": {
+      "zh": "你最近住哪裡？",
+      "es": "¿Dónde vives estos días?",
+      "ja": "最近どこに住んでるの？",
+      "ko": "요즘 어디 살아?",
+      "hi": "आजकल कहाँ रह रहे हो?",
+      "pt": "Onde você está morando agora?"
+     }
     },
     {
      "v": "B",
      "say": "I'm staying with friends for now.",
-     "zh": "我暫時住朋友家。"
+     "tr": {
+      "zh": "我暫時住朋友家。",
+      "es": "De momento me quedo con unos amigos.",
+      "ja": "今は友達の家にいるんだ。",
+      "ko": "당분간 친구 집에 있어.",
+      "hi": "फ़िलहाल दोस्तों के साथ रह रहा हूँ।",
+      "pt": "Por enquanto estou na casa de amigos."
+     }
     },
     {
      "v": "T",
-     "say": "for now、these days，都表示暫時這樣。"
+     "say": "For now and these days both mean it's only for a while.",
+     "tr": {
+      "zh": "for now、these days，都表示暫時這樣。",
+      "es": "For now y these days significan que es solo por un tiempo.",
+      "ja": "for now や these days は「今のところ」の意味。",
+      "ko": "for now, these days는 잠시 그렇다는 뜻이에요.",
+      "hi": "For now और these days दोनों का मतलब है कुछ समय के लिए।",
+      "pt": "For now e these days querem dizer que é só por um tempo."
+     }
     }
    ]
   },
   {
    "type": "quiz",
    "q": "Shh! The baby ___.",
-   "ask": "想說「噓！寶寶正在睡覺」，要填？",
+   "ask": {
+    "en": "What goes in the blank?",
+    "zh": "想說「噓！寶寶正在睡覺」，要填？",
+    "es": "¿Qué va en el hueco?",
+    "ja": "空欄に入るのは？",
+    "ko": "빈칸에 뭐가 들어갈까요?",
+    "hi": "खाली जगह में क्या आएगा?",
+    "pt": "O que vai no espaço?"
+   },
    "opts": [
-    "sleeps",
-    "is sleeping",
-    "sleep"
+    {
+     "en": "sleeps",
+     "zh": "sleeps",
+     "es": "sleeps",
+     "ja": "sleeps",
+     "ko": "sleeps",
+     "hi": "sleeps",
+     "pt": "sleeps"
+    },
+    {
+     "en": "is sleeping",
+     "zh": "is sleeping",
+     "es": "is sleeping",
+     "ja": "is sleeping",
+     "ko": "is sleeping",
+     "hi": "is sleeping",
+     "pt": "is sleeping"
+    },
+    {
+     "en": "sleep",
+     "zh": "sleep",
+     "es": "sleep",
+     "ja": "sleep",
+     "ko": "sleep",
+     "hi": "sleep",
+     "pt": "sleep"
+    }
    ],
    "ans": 1,
    "lines": [
     {
      "v": "T",
-     "say": "小測驗！想說：噓！寶寶正在睡覺。"
+     "say": "Quiz time! You want to say: shh, the baby is sleeping.",
+     "tr": {
+      "zh": "小測驗！想說：噓！寶寶正在睡覺。",
+      "es": "¡Hora del quiz! Quieres decir: shh, el bebé está durmiendo.",
+      "ja": "クイズ！「シーッ！赤ちゃんが寝てる」と言いたい。",
+      "ko": "퀴즈! '쉿! 아기가 자고 있어'라고 하고 싶어요.",
+      "hi": "क्विज़! आप कहना चाहते हैं: श्श, बच्चा सो रहा है।",
+      "pt": "Hora do quiz! Você quer dizer: psiu, o bebê está dormindo."
+     }
     },
     {
      "v": "A",
      "say": "Shh! The baby blank.",
-     "zh": "？？？"
+     "tr": {
+      "zh": "？？？",
+      "es": "???",
+      "ja": "???",
+      "ko": "???",
+      "hi": "???",
+      "pt": "???"
+     }
     },
     {
      "v": "T",
-     "say": "空格要填什麼？A、B、還是 C？"
+     "say": "What goes in the blank? A, B, or C?",
+     "tr": {
+      "zh": "空格要填什麼？A、B 還是 C？",
+      "es": "¿Qué va en el hueco? ¿A, B o C?",
+      "ja": "空欄に入るのは？A、B、それとも C？",
+      "ko": "빈칸에 뭐가 들어갈까요? A, B, C?",
+      "hi": "खाली जगह में क्या आएगा? A, B या C?",
+      "pt": "O que vai no espaço? A, B ou C?"
+     }
     },
     {
      "v": "T",
      "say": "",
-     "cap": "倒數⋯⋯",
+     "cap": {
+      "en": "Counting down…",
+      "zh": "倒數⋯⋯",
+      "es": "Cuenta atrás…",
+      "ja": "カウントダウン…",
+      "ko": "카운트다운…",
+      "hi": "उलटी गिनती…",
+      "pt": "Contagem regressiva…"
+     },
      "pause": 3,
      "countdown": true
     },
     {
      "v": "T",
-     "say": "答案是 B！這一刻正在睡，用 is sleeping。",
+     "say": "It's B! It's happening right now, so it's is sleeping.",
+     "tr": {
+      "zh": "答案是 B！這一刻正在睡，用 is sleeping。",
+      "es": "¡Es la B! Pasa ahora mismo, así que is sleeping.",
+      "ja": "答えは B！今まさに寝ているから is sleeping。",
+      "ko": "정답은 B! 지금 자는 중이니까 is sleeping.",
+      "hi": "जवाब है B! अभी हो रहा है, इसलिए is sleeping.",
+      "pt": "É a B! Está acontecendo agora, então is sleeping."
+     },
      "reveal": true
     }
    ]
@@ -166,25 +458,65 @@
    "items": [
     [
      "I work…",
-     "平常・習慣"
+     {
+      "en": "usually / habits",
+      "zh": "平常・習慣",
+      "es": "normalmente / hábitos",
+      "ja": "いつも・習慣",
+      "ko": "평소 / 습관",
+      "hi": "आमतौर पर / आदतें",
+      "pt": "normalmente / hábitos"
+     }
     ],
     [
      "I'm working now",
-     "正在做"
+     {
+      "en": "happening now",
+      "zh": "正在做",
+      "es": "pasando ahora",
+      "ja": "今している",
+      "ko": "지금 하는 중",
+      "hi": "अभी हो रहा",
+      "pt": "acontecendo agora"
+     }
     ],
     [
      "I'm staying… for now",
-     "這陣子暫時"
+     {
+      "en": "just for now",
+      "zh": "這陣子暫時",
+      "es": "de momento",
+      "ja": "今のところ",
+      "ko": "당분간",
+      "hi": "फ़िलहाल",
+      "pt": "por enquanto"
+     }
     ]
    ],
    "lines": [
     {
      "v": "T",
-     "say": "今天學會了分清楚 I work 和 I'm working！"
+     "say": "Today we learned the difference between I work and I'm working!",
+     "tr": {
+      "zh": "今天學會了分清楚 I work 和 I'm working！",
+      "es": "¡Hoy aprendimos la diferencia entre I work y I'm working!",
+      "ja": "今日は I work と I'm working の違いが分かったね！",
+      "ko": "오늘은 I work와 I'm working의 차이를 배웠어요!",
+      "hi": "आज हमने I work और I'm working का फ़र्क सीखा!",
+      "pt": "Hoje aprendemos a diferença entre I work e I'm working!"
+     }
     },
     {
      "v": "T",
-     "say": "打開 BinBin，每天用一則新聞練英文。我們下次見！",
+     "say": "Practise with one news story a day in BinBin. See you next time!",
+     "tr": {
+      "zh": "打開 BinBin，每天用一則新聞練英文。下次見！",
+      "es": "Practica con una noticia al día en BinBin. ¡Hasta la próxima!",
+      "ja": "BinBin で毎日ニュース1本で練習しよう。またね！",
+      "ko": "BinBin에서 매일 뉴스 한 편으로 연습해요. 다음에 또 만나요!",
+      "hi": "BinBin में रोज़ एक खबर से अभ्यास करें। फिर मिलेंगे!",
+      "pt": "Pratique com uma notícia por dia no BinBin. Até a próxima!"
+     },
      "end": true
     }
    ]

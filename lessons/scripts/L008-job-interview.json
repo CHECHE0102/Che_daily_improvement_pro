@@ -1,33 +1,93 @@
 {
  "id": "L008",
- "title": "打工面試三句話",
+ "lang": "en",
+ "title": {
+  "en": "Three phrases for a job interview",
+  "zh": "打工面試三句話",
+  "es": "Tres frases para una entrevista",
+  "ja": "バイト面接の3フレーズ",
+  "ko": "알바 면접 표현 3가지",
+  "hi": "नौकरी के इंटरव्यू के तीन वाक्य",
+  "pt": "Três frases para entrevista de emprego"
+ },
  "subtitle": "available・experience・quick learner",
  "level": "A2–B1",
  "kind": "phrase",
  "date": "2026-11-02",
+ "teacher": "cian",
  "voices": {
-  "T": "zh-TW-YunJheNeural",
-  "TE": "en-IE-ConnorNeural",
+  "T": "en-US-AndrewMultilingualNeural",
+  "TE": "en-US-AndrewMultilingualNeural",
   "A": "en-IE-EmilyNeural",
   "B": "en-IE-ConnorNeural"
+ },
+ "prosody": {
+  "T": [
+   "+0%",
+   "+0Hz"
+  ],
+  "TE": [
+   "+0%",
+   "+0Hz"
+  ],
+  "A": [
+   "-4%",
+   "+2Hz"
+  ],
+  "B": [
+   "-4%",
+   "+4Hz"
+  ]
  },
  "slides": [
   {
    "type": "hook",
    "big": [
-    "打工面試",
+    {
+     "en": "Job interview",
+     "zh": "打工面試",
+     "es": "Entrevista de trabajo",
+     "ja": "バイトの面接",
+     "ko": "알바 면접",
+     "hi": "नौकरी का इंटरव्यू",
+     "pt": "Entrevista de emprego"
+    },
     "Tell me about yourself",
-    "要怎麼回答？"
+    {
+     "en": "How do you answer?",
+     "zh": "要怎麼回答？",
+     "es": "¿Cómo respondes?",
+     "ja": "どう答える？",
+     "ko": "어떻게 대답할까요?",
+     "hi": "कैसे जवाब दें?",
+     "pt": "Como responder?"
+    }
    ],
    "emoji": "💼",
    "lines": [
     {
      "v": "T",
-     "say": "找到打工機會，面試卻不知道怎麼介紹自己？"
+     "say": "You got a job interview! But how do you talk about yourself?",
+     "tr": {
+      "zh": "找到打工機會，面試卻不知道怎麼介紹自己？",
+      "es": "¡Tienes una entrevista! Pero, ¿cómo hablas de ti?",
+      "ja": "面接が決まった！でも自己紹介はどうする？",
+      "ko": "면접이 잡혔어요! 그런데 자기소개는 어떻게 하죠?",
+      "hi": "इंटरव्यू मिल गया! पर अपने बारे में कैसे बताएँ?",
+      "pt": "Você conseguiu uma entrevista! Mas como falar de você?"
+     }
     },
     {
      "v": "T",
-     "say": "今天教你面試最好用的三句英文！"
+     "say": "Here are three great phrases for interviews!",
+     "tr": {
+      "zh": "今天教你面試最好用的三句英文！",
+      "es": "¡Tres frases geniales para entrevistas!",
+      "ja": "面接で使える英語を3つ教えるよ！",
+      "ko": "면접에 딱 좋은 표현 세 가지!",
+      "hi": "इंटरव्यू के लिए तीन बढ़िया वाक्य!",
+      "pt": "Três frases ótimas para entrevistas!"
+     }
     }
    ]
   },
@@ -35,27 +95,65 @@
    "type": "phrase",
    "num": "1",
    "phrase": "I'm available",
-   "meaning": "我可以上班的時間",
+   "meaning": {
+    "en": "the times I can work",
+    "zh": "我可以上班的時間",
+    "es": "cuándo puedo trabajar",
+    "ja": "働ける時間",
+    "ko": "일할 수 있는 시간",
+    "hi": "मैं कब काम कर सकता हूँ",
+    "pt": "quando posso trabalhar"
+   },
    "img": "scene-bell",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第一個，老闆一定會問你什麼時候可以上班。"
+     "say": "Number one: the boss will ask when you can work.",
+     "tr": {
+      "zh": "第一個：老闆一定會問你什麼時候可以上班。",
+      "es": "Número uno: el jefe te preguntará cuándo puedes trabajar.",
+      "ja": "1つ目：店長は必ずいつ働けるか聞くよ。",
+      "ko": "첫 번째: 사장님이 언제 일할 수 있는지 꼭 물어봐요.",
+      "hi": "पहला: बॉस ज़रूर पूछेगा कि आप कब काम कर सकते हैं।",
+      "pt": "Número um: o chefe vai perguntar quando você pode trabalhar."
+     }
     },
     {
      "v": "A",
      "say": "When are you available to work?",
-     "zh": "你什麼時候可以上班？"
+     "tr": {
+      "zh": "你什麼時候可以上班？",
+      "es": "¿Cuándo puedes trabajar?",
+      "ja": "いつ働けますか？",
+      "ko": "언제 일할 수 있어요?",
+      "hi": "आप कब काम कर सकते हैं?",
+      "pt": "Quando você pode trabalhar?"
+     }
     },
     {
      "v": "B",
      "say": "I'm available weekends and most evenings.",
-     "zh": "我週末和大部分晚上都可以。"
+     "tr": {
+      "zh": "我週末和大部分晚上都可以。",
+      "es": "Puedo los fines de semana y casi todas las tardes.",
+      "ja": "週末とほとんどの夜は大丈夫です。",
+      "ko": "주말이랑 저녁 대부분 가능해요.",
+      "hi": "मैं वीकेंड और ज़्यादातर शामों को काम कर सकता हूँ।",
+      "pt": "Posso nos fins de semana e na maioria das noites."
+     }
     },
     {
      "v": "T",
-     "say": "available 就是有空、可以上班。"
+     "say": "Available means you are free to work.",
+     "tr": {
+      "zh": "available 就是有空、可以上班。",
+      "es": "Available significa que estás libre para trabajar.",
+      "ja": "available は「働ける・空いている」。",
+      "ko": "available은 일할 수 있다, 시간이 된다는 뜻이에요.",
+      "hi": "Available मतलब आप काम के लिए खाली हैं।",
+      "pt": "Available quer dizer que você está livre para trabalhar."
+     }
     }
    ]
   },
@@ -63,27 +161,65 @@
    "type": "phrase",
    "num": "2",
    "phrase": "experience",
-   "meaning": "經驗",
+   "meaning": {
+    "en": "things you have done before",
+    "zh": "經驗",
+    "es": "experiencia",
+    "ja": "経験",
+    "ko": "경험",
+    "hi": "अनुभव",
+    "pt": "experiência"
+   },
    "img": "scene-study",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第二個，experience，經驗。沒經驗也不用怕！"
+     "say": "Number two: experience. No experience? Don't worry!",
+     "tr": {
+      "zh": "第二個：experience，經驗。沒經驗也不用怕！",
+      "es": "Número dos: experience, la experiencia. ¿Sin experiencia? ¡Tranquilo!",
+      "ja": "2つ目は experience、経験。なくても大丈夫！",
+      "ko": "두 번째는 experience, 경험. 경험이 없어도 괜찮아요!",
+      "hi": "दूसरा: experience, अनुभव। अनुभव नहीं? कोई बात नहीं!",
+      "pt": "Número dois: experience, experiência. Sem experiência? Calma!"
+     }
     },
     {
      "v": "A",
      "say": "Do you have any experience in a café?",
-     "zh": "你有咖啡店的經驗嗎？"
+     "tr": {
+      "zh": "你有咖啡店的經驗嗎？",
+      "es": "¿Tienes experiencia en cafeterías?",
+      "ja": "カフェで働いた経験はありますか？",
+      "ko": "카페 경험 있어요?",
+      "hi": "क्या आपको कैफ़े का अनुभव है?",
+      "pt": "Você tem experiência em café?"
+     }
     },
     {
      "v": "B",
      "say": "Not here, but I worked in a café back home.",
-     "zh": "這裡沒有，但我在家鄉的咖啡店做過。"
+     "tr": {
+      "zh": "這裡沒有，但我在家鄉的咖啡店做過。",
+      "es": "Aquí no, pero trabajé en un café en mi país.",
+      "ja": "ここではないけど、地元のカフェで働いていました。",
+      "ko": "여기선 없지만 고향에서 카페 일 했어요.",
+      "hi": "यहाँ नहीं, पर अपने देश में कैफ़े में काम किया है।",
+      "pt": "Aqui não, mas trabalhei num café no meu país."
+     }
     },
     {
      "v": "T",
-     "say": "back home 就是在我的家鄉，很好用。"
+     "say": "Back home means in my home country. Very useful!",
+     "tr": {
+      "zh": "back home 就是在我的家鄉，很好用。",
+      "es": "Back home significa en mi país. ¡Muy útil!",
+      "ja": "back home は「地元で・母国で」。とても便利！",
+      "ko": "back home은 '고향에서'라는 뜻. 아주 유용해요!",
+      "hi": "Back home मतलब मेरे अपने देश में। बहुत काम का!",
+      "pt": "Back home quer dizer no meu país. Muito útil!"
+     }
     }
    ]
   },
@@ -91,64 +227,173 @@
    "type": "phrase",
    "num": "3",
    "phrase": "a quick learner",
-   "meaning": "學東西很快",
+   "meaning": {
+    "en": "I learn things fast",
+    "zh": "學東西很快",
+    "es": "aprendo rápido",
+    "ja": "覚えが早い",
+    "ko": "빨리 배워요",
+    "hi": "मैं जल्दी सीखता हूँ",
+    "pt": "aprendo rápido"
+   },
    "img": "scene-win",
    "scene": "scene-party",
    "lines": [
     {
      "v": "T",
-     "say": "第三個，沒經驗的時候，就強調你學得很快。"
+     "say": "Number three: no experience? Say you learn fast.",
+     "tr": {
+      "zh": "第三個：沒經驗的時候，就強調你學得很快。",
+      "es": "Número tres: ¿sin experiencia? Di que aprendes rápido.",
+      "ja": "3つ目：経験がないなら、覚えが早いとアピール。",
+      "ko": "세 번째: 경험이 없으면 빨리 배운다고 강조해요.",
+      "hi": "तीसरा: अनुभव नहीं? कहें कि आप जल्दी सीखते हैं।",
+      "pt": "Número três: sem experiência? Diga que aprende rápido."
+     }
     },
     {
      "v": "A",
      "say": "We're quite busy at lunchtime.",
-     "zh": "我們中午很忙喔。"
+     "tr": {
+      "zh": "我們中午很忙喔。",
+      "es": "A la hora de comer estamos bastante liados.",
+      "ja": "お昼はかなり忙しいですよ。",
+      "ko": "점심엔 꽤 바빠요.",
+      "hi": "दोपहर में हम काफ़ी व्यस्त रहते हैं।",
+      "pt": "Na hora do almoço fica bem corrido."
+     }
     },
     {
      "v": "B",
      "say": "That's grand. I'm a quick learner.",
-     "zh": "沒問題，我學東西很快。"
+     "tr": {
+      "zh": "沒問題，我學東西很快。",
+      "es": "Sin problema. Aprendo rápido.",
+      "ja": "大丈夫です。覚えは早いです。",
+      "ko": "괜찮아요. 저 빨리 배워요.",
+      "hi": "कोई बात नहीं। मैं जल्दी सीखता हूँ।",
+      "pt": "Tudo bem. Eu aprendo rápido."
+     }
     },
     {
      "v": "T",
-     "say": "a quick learner，學得很快，老闆最愛聽！"
+     "say": "A quick learner! Bosses love to hear that.",
+     "tr": {
+      "zh": "a quick learner，學得很快，老闆最愛聽！",
+      "es": "¡A quick learner! A los jefes les encanta oírlo.",
+      "ja": "a quick learner！店長が大好きな言葉。",
+      "ko": "a quick learner! 사장님이 제일 좋아하는 말이에요.",
+      "hi": "A quick learner! बॉस को यह सुनना बहुत पसंद है।",
+      "pt": "A quick learner! Os chefes adoram ouvir isso."
+     }
     }
    ]
   },
   {
    "type": "quiz",
    "q": "I'm available weekends.",
-   "ask": "這句話的意思是？",
+   "ask": {
+    "en": "What does it mean?",
+    "zh": "這句話的意思是？",
+    "es": "¿Qué significa?",
+    "ja": "どういう意味？",
+    "ko": "무슨 뜻일까요?",
+    "hi": "इसका मतलब क्या है?",
+    "pt": "O que quer dizer?"
+   },
    "opts": [
-    "我週末很忙",
-    "我週末可以上班",
-    "我週末要放假"
+    {
+     "en": "I'm busy at weekends",
+     "zh": "我週末很忙",
+     "es": "Estoy ocupado los fines de semana",
+     "ja": "週末は忙しい",
+     "ko": "주말엔 바빠요",
+     "hi": "मैं वीकेंड पर व्यस्त हूँ",
+     "pt": "Estou ocupado nos fins de semana"
+    },
+    {
+     "en": "I can work at weekends",
+     "zh": "我週末可以上班",
+     "es": "Puedo trabajar los fines de semana",
+     "ja": "週末は働ける",
+     "ko": "주말에 일할 수 있어요",
+     "hi": "मैं वीकेंड पर काम कर सकता हूँ",
+     "pt": "Posso trabalhar nos fins de semana"
+    },
+    {
+     "en": "I'm off at weekends",
+     "zh": "我週末要放假",
+     "es": "Libro los fines de semana",
+     "ja": "週末は休み",
+     "ko": "주말엔 쉬어요",
+     "hi": "वीकेंड पर मेरी छुट्टी है",
+     "pt": "Folgo nos fins de semana"
+    }
    ],
    "ans": 1,
    "lines": [
     {
      "v": "T",
-     "say": "小測驗！面試的時候你說："
+     "say": "Quiz time! At the interview you say:",
+     "tr": {
+      "zh": "小測驗！面試的時候你說：",
+      "es": "¡Hora del quiz! En la entrevista dices:",
+      "ja": "クイズ！面接でこう言います：",
+      "ko": "퀴즈! 면접에서 이렇게 말해요:",
+      "hi": "क्विज़! इंटरव्यू में आप कहते हैं:",
+      "pt": "Hora do quiz! Na entrevista você diz:"
+     }
     },
     {
      "v": "A",
      "say": "I'm available weekends.",
-     "zh": "？？？"
+     "tr": {
+      "zh": "？？？",
+      "es": "???",
+      "ja": "???",
+      "ko": "???",
+      "hi": "???",
+      "pt": "???"
+     }
     },
     {
      "v": "T",
-     "say": "老闆聽到的意思是？A、B、還是 C？"
+     "say": "What does the boss hear? A, B, or C?",
+     "tr": {
+      "zh": "老闆聽到的意思是？A、B 還是 C？",
+      "es": "¿Qué entiende el jefe? ¿A, B o C?",
+      "ja": "店長はどう受け取る？A、B、それとも C？",
+      "ko": "사장님은 어떻게 이해할까요? A, B, C?",
+      "hi": "बॉस क्या समझेगा? A, B या C?",
+      "pt": "O que o chefe entende? A, B ou C?"
+     }
     },
     {
      "v": "T",
      "say": "",
-     "cap": "倒數⋯⋯",
+     "cap": {
+      "en": "Counting down…",
+      "zh": "倒數⋯⋯",
+      "es": "Cuenta atrás…",
+      "ja": "カウントダウン…",
+      "ko": "카운트다운…",
+      "hi": "उलटी गिनती…",
+      "pt": "Contagem regressiva…"
+     },
      "pause": 3,
      "countdown": true
     },
     {
      "v": "T",
-     "say": "答案是 B！available，就是週末可以上班。",
+     "say": "It's B! Available means you can work at weekends.",
+     "tr": {
+      "zh": "答案是 B！available，就是週末可以上班。",
+      "es": "¡Es la B! Available: puedes trabajar los fines de semana.",
+      "ja": "答えは B！available は「週末働ける」。",
+      "ko": "정답은 B! available은 주말에 일할 수 있다는 뜻.",
+      "hi": "जवाब है B! available मतलब वीकेंड पर काम कर सकते हैं।",
+      "pt": "É a B! Available: você pode trabalhar nos fins de semana."
+     },
      "reveal": true
     }
    ]
@@ -159,25 +404,65 @@
    "items": [
     [
      "I'm available",
-     "可以上班的時間"
+     {
+      "en": "times I can work",
+      "zh": "可以上班的時間",
+      "es": "cuándo puedo trabajar",
+      "ja": "働ける時間",
+      "ko": "일할 수 있는 시간",
+      "hi": "काम का समय",
+      "pt": "quando posso trabalhar"
+     }
     ],
     [
      "experience",
-     "經驗"
+     {
+      "en": "what you did before",
+      "zh": "經驗",
+      "es": "experiencia",
+      "ja": "経験",
+      "ko": "경험",
+      "hi": "अनुभव",
+      "pt": "experiência"
+     }
     ],
     [
      "a quick learner",
-     "學得很快"
+     {
+      "en": "learns fast",
+      "zh": "學得很快",
+      "es": "aprende rápido",
+      "ja": "覚えが早い",
+      "ko": "빨리 배움",
+      "hi": "जल्दी सीखना",
+      "pt": "aprende rápido"
+     }
     ]
    ],
    "lines": [
     {
      "v": "T",
-     "say": "今天學會了三句面試英文，下次面試就不緊張了！"
+     "say": "Three interview phrases. Now you can relax at your next interview!",
+     "tr": {
+      "zh": "今天學會了三句面試英文，下次面試就不緊張了！",
+      "es": "Tres frases para entrevistas. ¡Ahora irás tranquilo!",
+      "ja": "面接の3フレーズ、もう緊張しないね！",
+      "ko": "면접 표현 세 가지! 다음 면접은 떨지 않을 거예요!",
+      "hi": "इंटरव्यू के तीन वाक्य। अब अगली बार घबराहट नहीं!",
+      "pt": "Três frases de entrevista. Agora vai tranquilo!"
+     }
     },
     {
      "v": "T",
-     "say": "打開 BinBin，每天用一則新聞練英文。我們下次見！",
+     "say": "Practise with one news story a day in BinBin. See you next time!",
+     "tr": {
+      "zh": "打開 BinBin，每天用一則新聞練英文。下次見！",
+      "es": "Practica con una noticia al día en BinBin. ¡Hasta la próxima!",
+      "ja": "BinBin で毎日ニュース1本で練習しよう。またね！",
+      "ko": "BinBin에서 매일 뉴스 한 편으로 연습해요. 다음에 또 만나요!",
+      "hi": "BinBin में रोज़ एक खबर से अभ्यास करें। फिर मिलेंगे!",
+      "pt": "Pratique com uma notícia por dia no BinBin. Até a próxima!"
+     },
      "end": true
     }
    ]

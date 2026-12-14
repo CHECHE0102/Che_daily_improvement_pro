@@ -1,33 +1,93 @@
 {
  "id": "L002",
- "title": "打工必備：請病假",
+ "lang": "en",
+ "title": {
+  "en": "Calling in sick at work",
+  "zh": "打工必備：請病假",
+  "es": "En el trabajo: pedir baja por enfermedad",
+  "ja": "バイト必須：病欠の連絡",
+  "ko": "알바 필수: 병가 내기",
+  "hi": "काम पर बीमारी की छुट्टी लेना",
+  "pt": "No trabalho: avisar que está doente"
+ },
  "subtitle": "call in sick・swap shifts・cover",
  "level": "A2–B1",
  "kind": "phrase",
  "date": "2026-11-01",
+ "teacher": "cian",
  "voices": {
-  "T": "zh-TW-YunJheNeural",
-  "TE": "en-IE-ConnorNeural",
+  "T": "en-US-AndrewMultilingualNeural",
+  "TE": "en-US-AndrewMultilingualNeural",
   "A": "en-IE-EmilyNeural",
   "B": "en-IE-ConnorNeural"
+ },
+ "prosody": {
+  "T": [
+   "+0%",
+   "+0Hz"
+  ],
+  "TE": [
+   "+0%",
+   "+0Hz"
+  ],
+  "A": [
+   "-4%",
+   "+2Hz"
+  ],
+  "B": [
+   "-4%",
+   "+4Hz"
+  ]
  },
  "slides": [
   {
    "type": "hook",
    "big": [
-    "身體不舒服",
+    {
+     "en": "Feeling sick?",
+     "zh": "身體不舒服",
+     "es": "¿Te encuentras mal?",
+     "ja": "体調が悪い？",
+     "ko": "몸이 안 좋아요?",
+     "hi": "तबीयत खराब है?",
+     "pt": "Passando mal?"
+    },
     "call in sick",
-    "要怎麼跟主管說？"
+    {
+     "en": "What do you tell your boss?",
+     "zh": "要怎麼跟主管說？",
+     "es": "¿Qué le dices a tu jefe?",
+     "ja": "上司に何て言う？",
+     "ko": "상사에게 뭐라고 할까요?",
+     "hi": "बॉस से क्या कहें?",
+     "pt": "O que dizer ao chefe?"
+    }
    ],
    "emoji": "🤒",
    "lines": [
     {
      "v": "T",
-     "say": "打工的時候突然生病，不知道怎麼跟主管請假？"
+     "say": "You're sick and you have work. What do you say to your boss?",
+     "tr": {
+      "zh": "你生病了，可是要上班。要怎麼跟主管說？",
+      "es": "Estás enfermo y tienes que trabajar. ¿Qué le dices a tu jefe?",
+      "ja": "体調が悪いのに仕事がある。上司に何て言う？",
+      "ko": "아픈데 출근해야 해요. 상사에게 뭐라고 할까요?",
+      "hi": "आप बीमार हैं और काम पर जाना है। बॉस से क्या कहेंगे?",
+      "pt": "Você está doente e tem trabalho. O que diz ao chefe?"
+     }
     },
     {
      "v": "T",
-     "say": "今天教你三句打工一定用得到的英文！"
+     "say": "Here are three phrases every part-time worker needs!",
+     "tr": {
+      "zh": "今天教你三句打工一定用得到的英文！",
+      "es": "¡Tres frases que todo trabajador necesita!",
+      "ja": "バイトで必ず使う英語を3つ教えるよ！",
+      "ko": "알바할 때 꼭 필요한 영어 세 가지!",
+      "hi": "हर पार्ट-टाइम कर्मचारी के लिए तीन ज़रूरी वाक्य!",
+      "pt": "Três frases que todo trabalhador precisa!"
+     }
     }
    ]
   },
@@ -35,27 +95,65 @@
    "type": "phrase",
    "num": "1",
    "phrase": "call in sick",
-   "meaning": "打電話請病假",
+   "meaning": {
+    "en": "call your boss to say you're sick",
+    "zh": "打電話請病假",
+    "es": "avisar que estás enfermo",
+    "ja": "電話で病欠を伝える",
+    "ko": "전화로 병가 내기",
+    "hi": "फ़ोन करके बीमारी की छुट्टी लेना",
+    "pt": "avisar que está doente"
+   },
    "img": "scene-bell",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第一個，call in sick，就是打電話或傳訊息請病假。"
+     "say": "Number one: call in sick. You call or text to say you're sick.",
+     "tr": {
+      "zh": "第一個：call in sick，打電話或傳訊息請病假。",
+      "es": "Número uno: call in sick. Llamas o escribes para decir que estás enfermo.",
+      "ja": "1つ目は call in sick。電話かメッセージで病欠を伝えること。",
+      "ko": "첫 번째는 call in sick. 전화나 문자로 아프다고 알리는 거예요.",
+      "hi": "पहला: call in sick. फ़ोन या मैसेज करके बताना कि आप बीमार हैं।",
+      "pt": "Número um: call in sick. Você liga ou manda mensagem dizendo que está doente."
+     }
     },
     {
      "v": "A",
      "say": "Hi, it's Emily. I'm calling in sick today.",
-     "zh": "嗨，我是 Emily，我今天要請病假。"
+     "tr": {
+      "zh": "嗨，我是 Emily，我今天要請病假。",
+      "es": "Hola, soy Emily. Hoy no puedo ir, estoy enferma.",
+      "ja": "もしもし、Emily です。今日は病欠します。",
+      "ko": "안녕하세요, Emily예요. 오늘 아파서 못 나가요.",
+      "hi": "हाय, मैं Emily हूँ। आज मैं बीमार हूँ, नहीं आ पाऊँगी।",
+      "pt": "Oi, é a Emily. Hoje não vou, estou doente."
+     }
     },
     {
      "v": "B",
      "say": "No bother. Feel better soon.",
-     "zh": "沒問題，早日康復喔。"
+     "tr": {
+      "zh": "沒問題，早日康復喔。",
+      "es": "No pasa nada. Que te mejores.",
+      "ja": "大丈夫だよ。お大事に。",
+      "ko": "괜찮아요. 빨리 나아요.",
+      "hi": "कोई बात नहीं। जल्दी ठीक हो जाओ।",
+      "pt": "Sem problema. Melhoras!"
+     }
     },
     {
      "v": "T",
-     "say": "No bother 是愛爾蘭人常說的：沒問題、不麻煩。"
+     "say": "No bother is very Irish. It means no problem.",
+     "tr": {
+      "zh": "No bother 是很愛爾蘭的說法：沒問題。",
+      "es": "No bother es muy irlandés. Significa «no hay problema».",
+      "ja": "No bother はとてもアイルランドらしい言い方。「問題ないよ」。",
+      "ko": "No bother는 아주 아일랜드식 표현이에요. '문제없어'라는 뜻.",
+      "hi": "No bother बहुत आयरिश है। मतलब: कोई दिक्कत नहीं।",
+      "pt": "No bother é bem irlandês. Quer dizer «sem problema»."
+     }
     }
    ]
   },
@@ -63,27 +161,65 @@
    "type": "phrase",
    "num": "2",
    "phrase": "swap shifts",
-   "meaning": "換班",
+   "meaning": {
+    "en": "swap shifts",
+    "zh": "換班",
+    "es": "cambiar turnos",
+    "ja": "シフトを交換する",
+    "ko": "근무 바꾸기",
+    "hi": "शिफ्ट बदलना",
+    "pt": "trocar de turno"
+   },
    "img": "scene-study",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第二個，swap shifts，跟同事換班。"
+     "say": "Number two: swap shifts. You change shifts with a coworker.",
+     "tr": {
+      "zh": "第二個：swap shifts，跟同事換班。",
+      "es": "Número dos: swap shifts. Cambias el turno con un compañero.",
+      "ja": "2つ目は swap shifts。同僚とシフトを交換すること。",
+      "ko": "두 번째는 swap shifts. 동료와 근무를 바꾸는 거예요.",
+      "hi": "दूसरा: swap shifts. किसी साथी से शिफ्ट बदलना।",
+      "pt": "Número dois: swap shifts. Você troca de turno com um colega."
+     }
     },
     {
      "v": "A",
      "say": "Would you swap shifts with me on Saturday?",
-     "zh": "你週六可以跟我換班嗎？"
+     "tr": {
+      "zh": "你週六可以跟我換班嗎？",
+      "es": "¿Me cambias el turno del sábado?",
+      "ja": "土曜日、シフト代わってくれない？",
+      "ko": "토요일에 나랑 근무 바꿔 줄래?",
+      "hi": "क्या तुम शनिवार को मुझसे शिफ्ट बदलोगे?",
+      "pt": "Você troca de turno comigo no sábado?"
+     }
     },
     {
      "v": "B",
      "say": "Yeah, sure. I'll take your Saturday.",
-     "zh": "好啊，你週六的班我來上。"
+     "tr": {
+      "zh": "好啊，你週六的班我來上。",
+      "es": "Sí, claro. Yo hago tu sábado.",
+      "ja": "いいよ。土曜は僕が入るね。",
+      "ko": "응, 좋아. 토요일은 내가 할게.",
+      "hi": "हाँ, ठीक है। तुम्हारा शनिवार मैं ले लूँगा।",
+      "pt": "Claro. Eu fico com o seu sábado."
+     }
     },
     {
      "v": "T",
-     "say": "記得要先問同事，再跟主管說一聲喔。"
+     "say": "Ask your coworker first, then tell your manager.",
+     "tr": {
+      "zh": "記得先問同事，再跟主管說一聲。",
+      "es": "Pregunta primero a tu compañero y luego avisa al encargado.",
+      "ja": "まず同僚に聞いて、それから店長に伝えよう。",
+      "ko": "먼저 동료에게 묻고, 그다음 매니저에게 말해요.",
+      "hi": "पहले साथी से पूछें, फिर मैनेजर को बताएँ।",
+      "pt": "Pergunte primeiro ao colega e depois avise o gerente."
+     }
     }
    ]
   },
@@ -91,64 +227,173 @@
    "type": "phrase",
    "num": "3",
    "phrase": "cover for",
-   "meaning": "幫某人代班",
+   "meaning": {
+    "en": "do someone's shift for them",
+    "zh": "幫某人代班",
+    "es": "cubrir a alguien",
+    "ja": "代わりに出勤する",
+    "ko": "대신 근무해 주기",
+    "hi": "किसी की जगह काम करना",
+    "pt": "cobrir alguém"
+   },
    "img": "scene-win",
    "scene": "scene-party",
    "lines": [
     {
      "v": "T",
-     "say": "第三個，cover for someone，幫某人代班。"
+     "say": "Number three: cover for someone. You do their shift for them.",
+     "tr": {
+      "zh": "第三個：cover for someone，幫某人代班。",
+      "es": "Número tres: cover for someone. Haces su turno por él.",
+      "ja": "3つ目は cover for someone。誰かの代わりに出勤すること。",
+      "ko": "세 번째는 cover for someone. 누군가 대신 근무하는 거예요.",
+      "hi": "तीसरा: cover for someone. किसी की जगह उसकी शिफ्ट करना।",
+      "pt": "Número três: cover for someone. Você faz o turno de outra pessoa."
+     }
     },
     {
      "v": "B",
      "say": "Can anyone cover for me tomorrow?",
-     "zh": "明天有人可以幫我代班嗎？"
+     "tr": {
+      "zh": "明天有人可以幫我代班嗎？",
+      "es": "¿Alguien me puede cubrir mañana?",
+      "ja": "明日、誰か代わってくれる？",
+      "ko": "내일 누가 대신 일해 줄 수 있어?",
+      "hi": "कल कोई मेरी जगह काम कर सकता है?",
+      "pt": "Alguém pode me cobrir amanhã?"
+     }
     },
     {
      "v": "A",
      "say": "I can cover for you. You owe me one!",
-     "zh": "我可以幫你，你欠我一次喔！"
+     "tr": {
+      "zh": "我可以幫你，你欠我一次喔！",
+      "es": "Yo te cubro. ¡Me debes una!",
+      "ja": "私が代わるよ。貸しひとつね！",
+      "ko": "내가 대신해 줄게. 너 나한테 하나 빚진 거야!",
+      "hi": "मैं कर दूँगी। तुम पर एक एहसान रहा!",
+      "pt": "Eu te cubro. Você me deve uma!"
+     }
     },
     {
      "v": "T",
-     "say": "You owe me one，就是：你欠我一個人情。"
+     "say": "You owe me one means: now you need to help me back!",
+     "tr": {
+      "zh": "You owe me one 就是：你欠我一個人情！",
+      "es": "You owe me one significa: ¡ahora me debes un favor!",
+      "ja": "You owe me one は「貸しひとつね」という意味！",
+      "ko": "You owe me one은 '나한테 신세 졌어!'라는 뜻이에요!",
+      "hi": "You owe me one का मतलब: अब तुम पर मेरा एहसान है!",
+      "pt": "You owe me one quer dizer: agora você me deve um favor!"
+     }
     }
    ]
   },
   {
    "type": "quiz",
    "q": "Can you cover for me on Friday?",
-   "ask": "同事這樣問，意思是？",
+   "ask": {
+    "en": "What does your coworker want?",
+    "zh": "同事這樣問，意思是？",
+    "es": "¿Qué quiere tu compañero?",
+    "ja": "同僚は何をしてほしい？",
+    "ko": "동료가 원하는 건?",
+    "hi": "आपका साथी क्या चाहता है?",
+    "pt": "O que seu colega quer?"
+   },
    "opts": [
-    "你週五可以幫我代班嗎？",
-    "你週五可以請我吃飯嗎？",
-    "你週五可以幫我買東西嗎？"
+    {
+     "en": "Can you work my Friday shift?",
+     "zh": "你週五可以幫我代班嗎？",
+     "es": "¿Puedes hacer mi turno del viernes?",
+     "ja": "金曜のシフト代わってくれる？",
+     "ko": "금요일 근무 대신해 줄래?",
+     "hi": "क्या तुम मेरी शुक्रवार की शिफ्ट करोगे?",
+     "pt": "Pode fazer meu turno de sexta?"
+    },
+    {
+     "en": "Can you buy me dinner on Friday?",
+     "zh": "你週五可以請我吃飯嗎？",
+     "es": "¿Me invitas a cenar el viernes?",
+     "ja": "金曜にご飯おごってくれる？",
+     "ko": "금요일에 저녁 사 줄래?",
+     "hi": "क्या तुम शुक्रवार को मुझे खाना खिलाओगे?",
+     "pt": "Você me paga um jantar na sexta?"
+    },
+    {
+     "en": "Can you go shopping for me on Friday?",
+     "zh": "你週五可以幫我買東西嗎？",
+     "es": "¿Puedes hacerme la compra el viernes?",
+     "ja": "金曜に買い物してきてくれる？",
+     "ko": "금요일에 장 좀 봐 줄래?",
+     "hi": "क्या तुम शुक्रवार को मेरे लिए खरीदारी करोगे?",
+     "pt": "Pode fazer compras pra mim na sexta?"
+    }
    ],
    "ans": 0,
    "lines": [
     {
      "v": "T",
-     "say": "小測驗！同事傳訊息給你："
+     "say": "Quiz time! Your coworker sends you a message:",
+     "tr": {
+      "zh": "小測驗！同事傳訊息給你：",
+      "es": "¡Hora del quiz! Tu compañero te escribe:",
+      "ja": "クイズ！同僚からメッセージ：",
+      "ko": "퀴즈! 동료가 메시지를 보냈어요:",
+      "hi": "क्विज़! आपके साथी का मैसेज आया:",
+      "pt": "Hora do quiz! Seu colega manda uma mensagem:"
+     }
     },
     {
      "v": "B",
      "say": "Can you cover for me on Friday?",
-     "zh": "？？？"
+     "tr": {
+      "zh": "？？？",
+      "es": "???",
+      "ja": "???",
+      "ko": "???",
+      "hi": "???",
+      "pt": "???"
+     }
     },
     {
      "v": "T",
-     "say": "他想問什麼？A、B、還是 C？"
+     "say": "What does he want? A, B, or C?",
+     "tr": {
+      "zh": "他想問什麼？A、B 還是 C？",
+      "es": "¿Qué quiere? ¿A, B o C?",
+      "ja": "何を頼んでいる？A、B、それとも C？",
+      "ko": "뭘 원할까요? A, B, C?",
+      "hi": "वह क्या चाहता है? A, B या C?",
+      "pt": "O que ele quer? A, B ou C?"
+     }
     },
     {
      "v": "T",
      "say": "",
-     "cap": "倒數⋯⋯",
+     "cap": {
+      "en": "Counting down…",
+      "zh": "倒數⋯⋯",
+      "es": "Cuenta atrás…",
+      "ja": "カウントダウン…",
+      "ko": "카운트다운…",
+      "hi": "उलटी गिनती…",
+      "pt": "Contagem regressiva…"
+     },
      "pause": 3,
      "countdown": true
     },
     {
      "v": "T",
-     "say": "答案是 A！cover for me，就是幫我代班。",
+     "say": "It's A! Cover for me means do my shift.",
+     "tr": {
+      "zh": "答案是 A！cover for me 就是幫我代班。",
+      "es": "¡Es la A! Cover for me significa «haz mi turno».",
+      "ja": "答えは A！cover for me は「代わりに出て」。",
+      "ko": "정답은 A! cover for me는 '내 근무 대신해 줘'예요.",
+      "hi": "जवाब है A! cover for me मतलब मेरी शिफ्ट कर दो।",
+      "pt": "É a A! Cover for me quer dizer «faça meu turno»."
+     },
      "reveal": true
     }
    ]
@@ -159,25 +404,65 @@
    "items": [
     [
      "call in sick",
-     "請病假"
+     {
+      "en": "phone in sick",
+      "zh": "請病假",
+      "es": "avisar que estás enfermo",
+      "ja": "病欠する",
+      "ko": "병가 내기",
+      "hi": "बीमारी की छुट्टी",
+      "pt": "avisar que está doente"
+     }
     ],
     [
      "swap shifts",
-     "換班"
+     {
+      "en": "change shifts",
+      "zh": "換班",
+      "es": "cambiar turnos",
+      "ja": "シフト交換",
+      "ko": "근무 바꾸기",
+      "hi": "शिफ्ट बदलना",
+      "pt": "trocar turno"
+     }
     ],
     [
      "cover for",
-     "幫人代班"
+     {
+      "en": "do someone's shift",
+      "zh": "幫人代班",
+      "es": "cubrir a alguien",
+      "ja": "代わりに出勤",
+      "ko": "대신 근무",
+      "hi": "किसी की जगह काम",
+      "pt": "cobrir alguém"
+     }
     ]
    ],
    "lines": [
     {
      "v": "T",
-     "say": "今天學會了：call in sick、swap shifts、cover for！"
+     "say": "Today we learned call in sick, swap shifts and cover for!",
+     "tr": {
+      "zh": "今天學會了：call in sick、swap shifts、cover for！",
+      "es": "¡Hoy aprendimos call in sick, swap shifts y cover for!",
+      "ja": "今日は call in sick、swap shifts、cover for を覚えたね！",
+      "ko": "오늘은 call in sick, swap shifts, cover for를 배웠어요!",
+      "hi": "आज हमने सीखा: call in sick, swap shifts और cover for!",
+      "pt": "Hoje aprendemos call in sick, swap shifts e cover for!"
+     }
     },
     {
      "v": "T",
-     "say": "打開 BinBin，每天用一則新聞練英文。我們下次見！",
+     "say": "Practise with one news story a day in BinBin. See you next time!",
+     "tr": {
+      "zh": "打開 BinBin，每天用一則新聞練英文。下次見！",
+      "es": "Practica con una noticia al día en BinBin. ¡Hasta la próxima!",
+      "ja": "BinBin で毎日ニュース1本で練習しよう。またね！",
+      "ko": "BinBin에서 매일 뉴스 한 편으로 연습해요. 다음에 또 만나요!",
+      "hi": "BinBin में रोज़ एक खबर से अभ्यास करें। फिर मिलेंगे!",
+      "pt": "Pratique com uma notícia por dia no BinBin. Até a próxima!"
+     },
      "end": true
     }
    ]

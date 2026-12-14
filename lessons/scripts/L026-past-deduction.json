@@ -1,171 +1,453 @@
 {
  "id": "L026",
- "title": "He must have… 推測過去",
+ "lang": "en",
+ "title": {
+  "en": "He must have… (guessing about the past)",
+  "zh": "He must have… 推測過去",
+  "es": "He must have… (suponer el pasado)",
+  "ja": "He must have…（過去の推量）",
+  "ko": "He must have… (과거 추측)",
+  "hi": "He must have… (अतीत का अंदाज़ा)",
+  "pt": "He must have… (deduzindo o passado)"
+ },
  "subtitle": "must have・might have・can't have",
  "level": "B2–C1",
  "kind": "grammar",
  "date": "2026-11-14",
  "teacher": "declan",
  "voices": {
-  "T": "zh-TW-YunJheNeural",
-  "TE": "en-GB-RyanNeural",
+  "T": "en-US-BrianMultilingualNeural",
+  "TE": "en-US-BrianMultilingualNeural",
   "A": "en-IE-EmilyNeural",
   "B": "en-IE-ConnorNeural"
  },
  "prosody": {
   "T": [
-   "-4%",
-   "-14Hz"
+   "+0%",
+   "+0Hz"
   ],
   "TE": [
-   "-8%",
-   "-4Hz"
+   "+0%",
+   "+0Hz"
+  ],
+  "A": [
+   "-4%",
+   "+2Hz"
+  ],
+  "B": [
+   "-4%",
+   "+4Hz"
   ]
  },
  "slides": [
   {
    "type": "hook",
    "big": [
-    "他一定是…",
+    {
+     "en": "He surely…",
+     "zh": "他一定是…",
+     "es": "Seguro que él…",
+     "ja": "きっと彼は…",
+     "ko": "그는 분명…",
+     "hi": "ज़रूर उसने…",
+     "pt": "Com certeza ele…"
+    },
     "must have",
-    "forgotten"
+    {
+     "en": "forgotten",
+     "zh": "forgotten（忘了）",
+     "es": "forgotten (se olvidó)",
+     "ja": "forgotten（忘れた）",
+     "ko": "forgotten (잊어버렸다)",
+     "hi": "forgotten (भूल गया)",
+     "pt": "forgotten (esqueceu)"
+    }
    ],
    "emoji": "🔍",
    "lines": [
     {
      "v": "T",
-     "say": "朋友遲到又不回訊息，一定是忘了！英文怎麼說？"
+     "say": "Your friend is late and isn't answering. He must have forgotten! How do you say it?",
+     "tr": {
+      "zh": "朋友遲到又不回訊息，一定是忘了！英文怎麼說？",
+      "es": "Tu amigo llega tarde y no contesta. ¡Seguro que se olvidó! ¿Cómo se dice?",
+      "ja": "友達が遅刻して返信もない。きっと忘れたんだ！英語では？",
+      "ko": "친구가 늦고 답장도 없어요. 분명 잊어버린 거예요! 영어로는?",
+      "hi": "दोस्त देर से है और जवाब नहीं दे रहा। ज़रूर भूल गया! कैसे कहें?",
+      "pt": "Seu amigo está atrasado e não responde. Deve ter esquecido! Como dizer?"
+     }
     },
     {
      "v": "T",
-     "say": "今天學怎麼推測過去發生的事。"
+     "say": "Today, how to guess what happened in the past.",
+     "tr": {
+      "zh": "今天學怎麼推測過去發生的事。",
+      "es": "Hoy, cómo suponer lo que pasó.",
+      "ja": "今日は過去に起きたことの推量を学ぼう。",
+      "ko": "오늘은 과거에 일어난 일을 추측하는 법을 배워요.",
+      "hi": "आज सीखते हैं कि अतीत में क्या हुआ, इसका अंदाज़ा कैसे लगाएँ।",
+      "pt": "Hoje, como deduzir o que aconteceu."
+     }
     }
    ]
   },
   {
    "type": "grammar",
    "img": "scene-study",
-   "kicker": "文法 1",
+   "kicker": {
+    "en": "Grammar 1",
+    "zh": "文法 1",
+    "es": "Gramática 1",
+    "ja": "文法 1",
+    "ko": "문법 1",
+    "hi": "व्याकरण 1",
+    "pt": "Gramática 1"
+   },
    "head": "must have + p.p.",
    "points": [
-    "很確定：一定是…了",
-    "He must have missed the bus."
+    {
+     "en": "very sure: it surely happened",
+     "zh": "很確定：一定是…了",
+     "es": "muy seguro: seguro que pasó",
+     "ja": "確信：きっと…した",
+     "ko": "확실: 분명 …했다",
+     "hi": "पक्का: ज़रूर हुआ",
+     "pt": "muito certo: com certeza aconteceu"
+    },
+    {
+     "en": "He must have missed the bus.",
+     "zh": "He must have missed the bus. ＝ 他一定是錯過公車了。",
+     "es": "He must have missed the bus. = Seguro que perdió el bus.",
+     "ja": "He must have missed the bus. ＝ きっとバスに乗り遅れたんだ。",
+     "ko": "He must have missed the bus. = 분명 버스를 놓쳤을 거야.",
+     "hi": "He must have missed the bus. = ज़रूर उसकी बस छूट गई।",
+     "pt": "He must have missed the bus. = Ele deve ter perdido o ônibus."
+    }
    ],
    "lines": [
     {
      "v": "T",
-     "say": "第一個，很有把握的推測，用 must have 加過去分詞。"
+     "say": "First: when you're very sure, use must have plus the past participle.",
+     "tr": {
+      "zh": "第一個：很有把握的推測，用 must have 加過去分詞。",
+      "es": "Primero: si estás muy seguro, usa must have más el participio.",
+      "ja": "1つ目：自信のある推量は must have ＋過去分詞。",
+      "ko": "첫째: 확신이 있으면 must have + 과거분사.",
+      "hi": "पहला: जब बहुत पक्का हो, तो must have + past participle.",
+      "pt": "Primeiro: quando tem muita certeza, use must have + particípio."
+     }
     },
     {
      "v": "A",
      "say": "Tom still isn't here.",
-     "zh": "Tom 還沒到。"
+     "tr": {
+      "zh": "Tom 還沒到。",
+      "es": "Tom todavía no ha llegado.",
+      "ja": "Tom、まだ来てないね。",
+      "ko": "Tom 아직 안 왔어.",
+      "hi": "Tom अभी तक नहीं आया।",
+      "pt": "O Tom ainda não chegou."
+     }
     },
     {
      "v": "B",
      "say": "He must have missed the bus.",
-     "zh": "他一定是錯過公車了。"
+     "tr": {
+      "zh": "他一定是錯過公車了。",
+      "es": "Seguro que perdió el bus.",
+      "ja": "きっとバスに乗り遅れたんだよ。",
+      "ko": "분명 버스를 놓쳤을 거야.",
+      "hi": "ज़रूर उसकी बस छूट गई होगी।",
+      "pt": "Ele deve ter perdido o ônibus."
+     }
     },
     {
      "v": "T",
-     "say": "九成確定，但沒有親眼看到。"
+     "say": "About ninety percent sure, but you didn't see it happen.",
+     "tr": {
+      "zh": "九成確定，但沒有親眼看到。",
+      "es": "Seguro al noventa por ciento, pero no lo viste.",
+      "ja": "9割確信、でも実際には見ていない。",
+      "ko": "90퍼센트 확신하지만 직접 보진 않았어요.",
+      "hi": "लगभग नब्बे प्रतिशत पक्का, पर आपने देखा नहीं।",
+      "pt": "Uns noventa por cento de certeza, mas você não viu."
+     }
     }
    ]
   },
   {
    "type": "grammar",
    "img": "scene-rest",
-   "kicker": "文法 2",
+   "kicker": {
+    "en": "Grammar 2",
+    "zh": "文法 2",
+    "es": "Gramática 2",
+    "ja": "文法 2",
+    "ko": "문법 2",
+    "hi": "व्याकरण 2",
+    "pt": "Gramática 2"
+   },
    "head": "might have + p.p.",
    "points": [
-    "不太確定：可能…了",
-    "She might have left early."
+    {
+     "en": "not sure: maybe it happened",
+     "zh": "不太確定：可能…了",
+     "es": "no seguro: quizá pasó",
+     "ja": "あまり確信なし：…したかも",
+     "ko": "불확실: …했을지도",
+     "hi": "पक्का नहीं: शायद हुआ",
+     "pt": "sem certeza: talvez tenha acontecido"
+    },
+    {
+     "en": "She might have left early.",
+     "zh": "She might have left early. ＝ 她可能提早走了。",
+     "es": "She might have left early. = Puede que se fuera antes.",
+     "ja": "She might have left early. ＝ 早く帰ったのかも。",
+     "ko": "She might have left early. = 일찍 갔을지도 몰라.",
+     "hi": "She might have left early. = शायद वह जल्दी चली गई।",
+     "pt": "She might have left early. = Ela pode ter saído cedo."
+    }
    ],
    "lines": [
     {
      "v": "T",
-     "say": "第二個，只是猜測，用 might have 或 could have。"
+     "say": "Second: if it's just a guess, use might have or could have.",
+     "tr": {
+      "zh": "第二個：只是猜測，用 might have 或 could have。",
+      "es": "Segundo: si solo es una suposición, usa might have o could have.",
+      "ja": "2つ目：ただの推測なら might have か could have。",
+      "ko": "둘째: 그냥 추측이면 might have나 could have.",
+      "hi": "दूसरा: अगर सिर्फ़ अंदाज़ा है, तो might have या could have.",
+      "pt": "Segundo: se é só um palpite, use might have ou could have."
+     }
     },
     {
      "v": "A",
      "say": "Her desk is empty.",
-     "zh": "她的位子是空的。"
+     "tr": {
+      "zh": "她的位子是空的。",
+      "es": "Su mesa está vacía.",
+      "ja": "彼女の席、空いてるね。",
+      "ko": "그 사람 자리가 비었어.",
+      "hi": "उसकी डेस्क खाली है।",
+      "pt": "A mesa dela está vazia."
+     }
     },
     {
      "v": "B",
      "say": "She might have left early.",
-     "zh": "她可能提早走了。"
+     "tr": {
+      "zh": "她可能提早走了。",
+      "es": "Puede que se fuera antes.",
+      "ja": "早く帰ったのかもね。",
+      "ko": "일찍 갔을지도 몰라.",
+      "hi": "शायद वह जल्दी चली गई।",
+      "pt": "Ela pode ter saído mais cedo."
+     }
     },
     {
      "v": "T",
-     "say": "might have 大概五成，語氣比 must 弱很多。"
+     "say": "Might have is about fifty percent. It's much weaker than must.",
+     "tr": {
+      "zh": "might have 大概五成，語氣比 must 弱很多。",
+      "es": "Might have es como un cincuenta por ciento. Mucho más débil que must.",
+      "ja": "might have は5割くらい。must よりずっと弱い。",
+      "ko": "might have는 50퍼센트 정도. must보다 훨씬 약해요.",
+      "hi": "Might have लगभग पचास प्रतिशत। must से बहुत कमज़ोर।",
+      "pt": "Might have é uns cinquenta por cento. Bem mais fraco que must."
+     }
     }
    ]
   },
   {
    "type": "grammar",
    "img": "scene-win",
-   "kicker": "文法 3",
+   "kicker": {
+    "en": "Grammar 3",
+    "zh": "文法 3",
+    "es": "Gramática 3",
+    "ja": "文法 3",
+    "ko": "문법 3",
+    "hi": "व्याकरण 3",
+    "pt": "Gramática 3"
+   },
    "head": "can't have + p.p.",
    "points": [
-    "很確定：不可能…",
-    "You can't have finished already!"
+    {
+     "en": "very sure: it can't be true",
+     "zh": "很確定：不可能…",
+     "es": "muy seguro: imposible",
+     "ja": "確信：…したはずがない",
+     "ko": "확실: …했을 리 없다",
+     "hi": "पक्का: हो ही नहीं सकता",
+     "pt": "muito certo: impossível"
+    },
+    {
+     "en": "You can't have finished already!",
+     "zh": "You can't have finished already! ＝ 你不可能已經做完了！",
+     "es": "You can't have finished already! = ¡No puede ser que ya hayas terminado!",
+     "ja": "You can't have finished already! ＝ もう終わったはずがない！",
+     "ko": "You can't have finished already! = 벌써 끝냈을 리가 없어!",
+     "hi": "You can't have finished already! = तुमने इतनी जल्दी खत्म कर ही नहीं सकते!",
+     "pt": "You can't have finished already! = Você não pode ter terminado já!"
+    }
    ],
    "lines": [
     {
      "v": "T",
-     "say": "第三個，覺得不可能，用 can't have。"
+     "say": "Third: when you think it's impossible, use can't have.",
+     "tr": {
+      "zh": "第三個：覺得不可能，用 can't have。",
+      "es": "Tercero: si crees que es imposible, usa can't have.",
+      "ja": "3つ目：ありえないと思ったら can't have。",
+      "ko": "셋째: 불가능하다고 생각되면 can't have.",
+      "hi": "तीसरा: जब लगे कि असंभव है, तो can't have.",
+      "pt": "Terceiro: quando acha impossível, use can't have."
+     }
     },
     {
      "v": "A",
      "say": "I've finished the whole report.",
-     "zh": "整份報告我寫完了。"
+     "tr": {
+      "zh": "整份報告我寫完了。",
+      "es": "He terminado el informe entero.",
+      "ja": "レポート、全部終わったよ。",
+      "ko": "보고서 다 끝냈어.",
+      "hi": "मैंने पूरी रिपोर्ट खत्म कर ली।",
+      "pt": "Terminei o relatório inteiro."
+     }
     },
     {
      "v": "B",
      "say": "You can't have finished already!",
-     "zh": "你不可能已經寫完了吧！"
+     "tr": {
+      "zh": "你不可能已經寫完了吧！",
+      "es": "¡No puede ser que ya hayas terminado!",
+      "ja": "もう終わったなんてありえない！",
+      "ko": "벌써 끝냈을 리가 없어!",
+      "hi": "तुमने इतनी जल्दी खत्म कर ही नहीं सकते!",
+      "pt": "Não é possível que você já terminou!"
+     }
     },
     {
      "v": "T",
-     "say": "很多人會說成 mustn't have，這是錯的喔。"
+     "say": "Many people say mustn't have. That's wrong!",
+     "tr": {
+      "zh": "很多人會說成 mustn't have，這是錯的喔。",
+      "es": "Mucha gente dice mustn't have. ¡Eso está mal!",
+      "ja": "mustn't have と言う人が多いけど、それは間違い！",
+      "ko": "mustn't have라고 하는 사람이 많은데, 틀린 거예요!",
+      "hi": "बहुत लोग mustn't have कहते हैं। वह गलत है!",
+      "pt": "Muita gente diz mustn't have. Isso está errado!"
+     }
     }
    ]
   },
   {
    "type": "quiz",
    "q": "The lights are off. They ___ gone home.",
-   "ask": "要填什麼？",
+   "ask": {
+    "en": "What goes in the blank?",
+    "zh": "要填什麼？",
+    "es": "¿Qué va en el hueco?",
+    "ja": "空欄に入るのは？",
+    "ko": "빈칸에 뭐가 들어갈까요?",
+    "hi": "खाली जगह में क्या आएगा?",
+    "pt": "O que vai no espaço?"
+   },
    "opts": [
-    "must have",
-    "can't have",
-    "mustn't"
+    {
+     "en": "must have",
+     "zh": "must have",
+     "es": "must have",
+     "ja": "must have",
+     "ko": "must have",
+     "hi": "must have",
+     "pt": "must have"
+    },
+    {
+     "en": "can't have",
+     "zh": "can't have",
+     "es": "can't have",
+     "ja": "can't have",
+     "ko": "can't have",
+     "hi": "can't have",
+     "pt": "can't have"
+    },
+    {
+     "en": "mustn't",
+     "zh": "mustn't",
+     "es": "mustn't",
+     "ja": "mustn't",
+     "ko": "mustn't",
+     "hi": "mustn't",
+     "pt": "mustn't"
+    }
    ],
    "ans": 0,
    "lines": [
     {
      "v": "T",
-     "say": "小測驗！燈都關了，想說：他們一定回家了。"
+     "say": "Quiz time! The lights are all off. You want to say: they surely went home.",
+     "tr": {
+      "zh": "小測驗！燈都關了，想說：他們一定回家了。",
+      "es": "¡Hora del quiz! Las luces están apagadas. Quieres decir: seguro que se fueron a casa.",
+      "ja": "クイズ！電気が全部消えている。「きっと帰ったんだ」と言いたい。",
+      "ko": "퀴즈! 불이 다 꺼졌어요. '분명 집에 갔을 거야'라고 하고 싶어요.",
+      "hi": "क्विज़! सारी लाइटें बंद हैं। आप कहना चाहते हैं: वे ज़रूर घर चले गए।",
+      "pt": "Hora do quiz! As luzes estão apagadas. Você quer dizer: com certeza foram para casa."
+     }
     },
     {
      "v": "A",
      "say": "The lights are off. They blank gone home.",
-     "zh": "？？？"
+     "tr": {
+      "zh": "？？？",
+      "es": "???",
+      "ja": "???",
+      "ko": "???",
+      "hi": "???",
+      "pt": "???"
+     }
     },
     {
      "v": "T",
-     "say": "空格要填什麼？A、B、還是 C？"
+     "say": "What goes in the blank? A, B, or C?",
+     "tr": {
+      "zh": "空格要填什麼？A、B 還是 C？",
+      "es": "¿Qué va en el hueco? ¿A, B o C?",
+      "ja": "空欄に入るのは？A、B、それとも C？",
+      "ko": "빈칸에 뭐가 들어갈까요? A, B, C?",
+      "hi": "खाली जगह में क्या आएगा? A, B या C?",
+      "pt": "O que vai no espaço? A, B ou C?"
+     }
     },
     {
      "v": "T",
      "say": "",
-     "cap": "倒數⋯⋯",
+     "cap": {
+      "en": "Counting down…",
+      "zh": "倒數⋯⋯",
+      "es": "Cuenta atrás…",
+      "ja": "カウントダウン…",
+      "ko": "카운트다운…",
+      "hi": "उलटी गिनती…",
+      "pt": "Contagem regressiva…"
+     },
      "pause": 3,
      "countdown": true
     },
     {
      "v": "T",
-     "say": "答案是 A！很確定的推測，用 must have。",
+     "say": "It's A! For a very sure guess, use must have.",
+     "tr": {
+      "zh": "答案是 A！很確定的推測，用 must have。",
+      "es": "¡Es la A! Para una suposición segura: must have.",
+      "ja": "答えは A！確信のある推量は must have。",
+      "ko": "정답은 A! 확실한 추측은 must have.",
+      "hi": "जवाब है A! पक्के अंदाज़े के लिए must have.",
+      "pt": "É a A! Para um palpite certeiro: must have."
+     },
      "reveal": true
     }
    ]
@@ -176,25 +458,65 @@
    "items": [
     [
      "must have",
-     "一定是…了"
+     {
+      "en": "it surely happened",
+      "zh": "一定是…了",
+      "es": "seguro que pasó",
+      "ja": "きっと…した",
+      "ko": "분명 …했다",
+      "hi": "ज़रूर हुआ",
+      "pt": "com certeza aconteceu"
+     }
     ],
     [
      "might have",
-     "可能…了"
+     {
+      "en": "maybe it happened",
+      "zh": "可能…了",
+      "es": "quizá pasó",
+      "ja": "…したかも",
+      "ko": "…했을지도",
+      "hi": "शायद हुआ",
+      "pt": "talvez tenha acontecido"
+     }
     ],
     [
      "can't have",
-     "不可能…"
+     {
+      "en": "it can't be true",
+      "zh": "不可能…",
+      "es": "imposible",
+      "ja": "…したはずがない",
+      "ko": "…했을 리 없다",
+      "hi": "हो ही नहीं सकता",
+      "pt": "impossível"
+     }
     ]
    ],
    "lines": [
     {
      "v": "T",
-     "say": "今天學會了怎麼推測過去！"
+     "say": "Today we learned how to guess about the past!",
+     "tr": {
+      "zh": "今天學會了怎麼推測過去！",
+      "es": "¡Hoy aprendimos a suponer sobre el pasado!",
+      "ja": "今日は過去の推量を覚えたね！",
+      "ko": "오늘은 과거 추측하는 법을 배웠어요!",
+      "hi": "आज हमने अतीत का अंदाज़ा लगाना सीखा!",
+      "pt": "Hoje aprendemos a deduzir o passado!"
+     }
     },
     {
      "v": "T",
-     "say": "打開 BinBin，每天用一則新聞練英文。我們下次見！",
+     "say": "Practise with one news story a day in BinBin. See you next time!",
+     "tr": {
+      "zh": "打開 BinBin，每天用一則新聞練英文。下次見！",
+      "es": "Practica con una noticia al día en BinBin. ¡Hasta la próxima!",
+      "ja": "BinBin で毎日ニュース1本で練習しよう。またね！",
+      "ko": "BinBin에서 매일 뉴스 한 편으로 연습해요. 다음에 또 만나요!",
+      "hi": "BinBin में रोज़ एक खबर से अभ्यास करें। फिर मिलेंगे!",
+      "pt": "Pratique com uma notícia por dia no BinBin. Até a próxima!"
+     },
      "end": true
     }
    ]

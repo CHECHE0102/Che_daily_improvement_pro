@@ -1,161 +1,453 @@
 {
  "id": "L036",
- "title": "can、could、should 怎麼用",
+ "lang": "en",
+ "title": {
+  "en": "How to use can, could and should",
+  "zh": "can、could、should 怎麼用",
+  "es": "Cómo usar can, could y should",
+  "ja": "can・could・should の使い方",
+  "ko": "can, could, should 쓰는 법",
+  "hi": "can, could, should कैसे इस्तेमाल करें",
+  "pt": "Como usar can, could e should"
+ },
  "subtitle": "會・客氣請求・建議",
  "level": "A2–B1",
  "kind": "grammar",
  "date": "2026-11-23",
  "teacher": "cian",
  "voices": {
-  "T": "zh-TW-YunJheNeural",
-  "TE": "en-IE-ConnorNeural",
+  "T": "en-US-AndrewMultilingualNeural",
+  "TE": "en-US-AndrewMultilingualNeural",
   "A": "en-IE-EmilyNeural",
   "B": "en-IE-ConnorNeural"
+ },
+ "prosody": {
+  "T": [
+   "+0%",
+   "+0Hz"
+  ],
+  "TE": [
+   "+0%",
+   "+0Hz"
+  ],
+  "A": [
+   "-4%",
+   "+2Hz"
+  ],
+  "B": [
+   "-4%",
+   "+4Hz"
+  ]
  },
  "slides": [
   {
    "type": "hook",
    "big": [
-    "Can you…?",
+    {
+     "en": "Can you…?",
+     "zh": "Can you…?",
+     "es": "Can you…?",
+     "ja": "Can you…?",
+     "ko": "Can you…?",
+     "hi": "Can you…?",
+     "pt": "Can you…?"
+    },
     "Could you…?",
-    "哪個比較客氣？"
+    {
+     "en": "Which is more polite?",
+     "zh": "哪個比較客氣？",
+     "es": "¿Cuál es más educada?",
+     "ja": "どっちが丁寧？",
+     "ko": "어느 쪽이 더 공손해요?",
+     "hi": "कौन ज़्यादा विनम्र है?",
+     "pt": "Qual é mais educado?"
+    }
    ],
    "emoji": "🙋",
    "lines": [
     {
      "v": "T",
-     "say": "Can you 和 Could you，哪個比較有禮貌？"
+     "say": "Can you, or could you? Which one is more polite?",
+     "tr": {
+      "zh": "Can you 和 Could you，哪個比較有禮貌？",
+      "es": "¿Can you o could you? ¿Cuál es más educada?",
+      "ja": "Can you と Could you、どっちが丁寧？",
+      "ko": "Can you랑 Could you, 어느 쪽이 더 공손할까요?",
+      "hi": "Can you या could you? कौन ज़्यादा विनम्र है?",
+      "pt": "Can you ou could you? Qual é mais educado?"
+     }
     },
     {
      "v": "T",
-     "say": "一分鐘搞懂 can、could、should！"
+     "say": "Can, could and should in one minute!",
+     "tr": {
+      "zh": "一分鐘搞懂 can、could、should！",
+      "es": "¡Can, could y should en un minuto!",
+      "ja": "1分で can・could・should をマスター！",
+      "ko": "1분 만에 can, could, should 정리!",
+      "hi": "एक मिनट में can, could और should!",
+      "pt": "Can, could e should em um minuto!"
+     }
     }
    ]
   },
   {
    "type": "grammar",
    "img": "scene-study",
-   "kicker": "文法 1",
-   "head": "can：會・可以",
+   "kicker": {
+    "en": "Grammar 1",
+    "zh": "文法 1",
+    "es": "Gramática 1",
+    "ja": "文法 1",
+    "ko": "문법 1",
+    "hi": "व्याकरण 1",
+    "pt": "Gramática 1"
+   },
+   "head": "can: able to / allowed",
    "points": [
-    "能力或允許",
-    "I can work weekends."
+    {
+     "en": "ability, or permission",
+     "zh": "能力或允許",
+     "es": "capacidad o permiso",
+     "ja": "能力や許可",
+     "ko": "능력 또는 허락",
+     "hi": "क्षमता या अनुमति",
+     "pt": "capacidade ou permissão"
+    },
+    {
+     "en": "I can work weekends.",
+     "zh": "I can work weekends. ＝ 我週末可以上班。",
+     "es": "I can work weekends. = Puedo trabajar los fines de semana.",
+     "ja": "I can work weekends. ＝ 週末も働けます。",
+     "ko": "I can work weekends. = 주말에 일할 수 있어요.",
+     "hi": "I can work weekends. = मैं वीकेंड पर काम कर सकता हूँ।",
+     "pt": "I can work weekends. = Posso trabalhar nos fins de semana."
+    }
    ],
    "lines": [
     {
      "v": "T",
-     "say": "第一個，can 加原形動詞，表示會、可以。"
+     "say": "Number one: can plus the base verb means able to, or allowed to.",
+     "tr": {
+      "zh": "第一個，can 加原形動詞，表示會、可以。",
+      "es": "Número uno: can más el verbo base significa poder o saber hacer.",
+      "ja": "1つ目：can ＋原形で「できる・してもいい」。",
+      "ko": "첫째: can + 동사원형은 할 수 있다, 해도 된다.",
+      "hi": "पहला: can + मूल क्रिया मतलब कर सकना, या अनुमति।",
+      "pt": "Número um: can + verbo base quer dizer conseguir ou poder."
+     }
     },
     {
      "v": "A",
      "say": "Can you drive?",
-     "zh": "你會開車嗎？"
+     "tr": {
+      "zh": "你會開車嗎？",
+      "es": "¿Sabes conducir?",
+      "ja": "運転できる？",
+      "ko": "운전할 줄 알아?",
+      "hi": "तुम गाड़ी चला सकते हो?",
+      "pt": "Você sabe dirigir?"
+     }
     },
     {
      "v": "B",
      "say": "I can, but not on the left yet!",
-     "zh": "會，但還不敢靠左開！"
+     "tr": {
+      "zh": "會，但還不敢靠左開！",
+      "es": "Sí, ¡pero todavía no por la izquierda!",
+      "ja": "できるけど、左側通行はまだ無理！",
+      "ko": "할 줄 알아, 근데 아직 좌측통행은 무리야!",
+      "hi": "हाँ, पर अभी बाईं तरफ़ नहीं!",
+      "pt": "Sei, mas pela esquerda ainda não!"
+     }
     },
     {
      "v": "T",
-     "say": "can 後面的動詞，永遠用原形。"
+     "say": "The verb after can is always in its base form.",
+     "tr": {
+      "zh": "can 後面的動詞，永遠用原形。",
+      "es": "El verbo después de can siempre va en forma base.",
+      "ja": "can の後ろの動詞はいつも原形。",
+      "ko": "can 뒤의 동사는 항상 원형이에요.",
+      "hi": "Can के बाद क्रिया हमेशा मूल रूप में।",
+      "pt": "O verbo depois de can sempre fica na forma base."
+     }
     }
    ]
   },
   {
    "type": "grammar",
    "img": "scene-rest",
-   "kicker": "文法 2",
-   "head": "Could you…?：客氣請求",
+   "kicker": {
+    "en": "Grammar 2",
+    "zh": "文法 2",
+    "es": "Gramática 2",
+    "ja": "文法 2",
+    "ko": "문법 2",
+    "hi": "व्याकरण 2",
+    "pt": "Gramática 2"
+   },
+   "head": "Could you…?: polite requests",
    "points": [
-    "比 Can you 更有禮貌",
-    "Could you say that again?"
+    {
+     "en": "more polite than can you",
+     "zh": "比 Can you 更有禮貌",
+     "es": "más educado que can you",
+     "ja": "Can you より丁寧",
+     "ko": "Can you보다 더 공손",
+     "hi": "can you से ज़्यादा विनम्र",
+     "pt": "mais educado que can you"
+    },
+    {
+     "en": "Could you say that again?",
+     "zh": "Could you say that again? ＝ 可以再說一次嗎？",
+     "es": "Could you say that again? = ¿Podrías repetirlo?",
+     "ja": "Could you say that again? ＝ もう一度言ってもらえますか？",
+     "ko": "Could you say that again? = 다시 한번 말해 주시겠어요?",
+     "hi": "Could you say that again? = क्या आप दोबारा कह सकते हैं?",
+     "pt": "Could you say that again? = Você poderia repetir?"
+    }
    ],
    "lines": [
     {
      "v": "T",
-     "say": "第二個，請別人幫忙，用 Could you 更客氣。"
+     "say": "Number two: when you ask for help, could you is more polite.",
+     "tr": {
+      "zh": "第二個，請別人幫忙，用 Could you 更客氣。",
+      "es": "Número dos: para pedir ayuda, could you es más educado.",
+      "ja": "2つ目：人に頼むときは Could you のほうが丁寧。",
+      "ko": "둘째: 부탁할 때는 Could you가 더 공손해요.",
+      "hi": "दूसरा: मदद माँगते समय could you ज़्यादा विनम्र है।",
+      "pt": "Número dois: para pedir ajuda, could you é mais educado."
+     }
     },
     {
      "v": "A",
      "say": "Could you say that again, please?",
-     "zh": "可以請你再說一次嗎？"
+     "tr": {
+      "zh": "可以請你再說一次嗎？",
+      "es": "¿Podría repetirlo, por favor?",
+      "ja": "もう一度言ってもらえますか？",
+      "ko": "다시 한번 말씀해 주시겠어요?",
+      "hi": "क्या आप दोबारा बता सकते हैं, प्लीज़?",
+      "pt": "Poderia repetir, por favor?"
+     }
     },
     {
      "v": "B",
      "say": "Of course. Platform two.",
-     "zh": "當然，第二月台。"
+     "tr": {
+      "zh": "當然，第二月台。",
+      "es": "Claro. Andén dos.",
+      "ja": "もちろん。2番線です。",
+      "ko": "물론이죠. 2번 승강장이요.",
+      "hi": "ज़रूर। प्लेटफ़ॉर्म दो।",
+      "pt": "Claro. Plataforma dois."
+     }
     },
     {
      "v": "T",
-     "say": "聽不懂的時候，這句超好用，記起來！"
+     "say": "When you don't understand, this line is super useful. Remember it!",
+     "tr": {
+      "zh": "聽不懂的時候，這句超好用，記起來！",
+      "es": "Cuando no entiendes, esta frase es buenísima. ¡Apúntatela!",
+      "ja": "聞き取れないとき、すごく便利。覚えておこう！",
+      "ko": "못 알아들었을 때 정말 유용해요. 기억해 두세요!",
+      "hi": "जब समझ न आए, यह वाक्य बहुत काम का है। याद रखिए!",
+      "pt": "Quando não entender, essa frase é ótima. Guarde!"
+     }
     }
    ]
   },
   {
    "type": "grammar",
    "img": "scene-win",
-   "kicker": "文法 3",
-   "head": "should：建議",
+   "kicker": {
+    "en": "Grammar 3",
+    "zh": "文法 3",
+    "es": "Gramática 3",
+    "ja": "文法 3",
+    "ko": "문법 3",
+    "hi": "व्याकरण 3",
+    "pt": "Gramática 3"
+   },
+   "head": "should: advice",
    "points": [
-    "你應該・我建議",
-    "You should try the chowder."
+    {
+     "en": "you should / I suggest",
+     "zh": "你應該・我建議",
+     "es": "deberías / te recomiendo",
+     "ja": "…したほうがいい",
+     "ko": "…하는 게 좋아",
+     "hi": "आपको चाहिए / मेरी सलाह",
+     "pt": "você deveria / eu sugiro"
+    },
+    {
+     "en": "You should try the chowder.",
+     "zh": "You should try the chowder. ＝ 你應該試試巧達湯。",
+     "es": "You should try the chowder. = Deberías probar la chowder.",
+     "ja": "You should try the chowder. ＝ チャウダーを食べてみて。",
+     "ko": "You should try the chowder. = 차우더 꼭 먹어 봐.",
+     "hi": "You should try the chowder. = तुम्हें चाउडर ज़रूर चखना चाहिए।",
+     "pt": "You should try the chowder. = Você deveria provar o chowder."
+    }
    ],
    "lines": [
     {
      "v": "T",
-     "say": "第三個，給別人建議，用 should。"
+     "say": "Number three: to give someone advice, use should.",
+     "tr": {
+      "zh": "第三個，給別人建議，用 should。",
+      "es": "Número tres: para dar un consejo, usa should.",
+      "ja": "3つ目：アドバイスするなら should。",
+      "ko": "셋째: 조언할 땐 should.",
+      "hi": "तीसरा: किसी को सलाह देनी हो, तो should.",
+      "pt": "Número três: para dar um conselho, use should."
+     }
     },
     {
      "v": "A",
      "say": "Any tips for Galway?",
-     "zh": "去 Galway 有什麼建議？"
+     "tr": {
+      "zh": "去 Galway 有什麼建議？",
+      "es": "¿Algún consejo para Galway?",
+      "ja": "Galway でおすすめある？",
+      "ko": "Galway 가는데 추천 있어?",
+      "hi": "Galway के लिए कोई टिप?",
+      "pt": "Alguma dica para Galway?"
+     }
     },
     {
      "v": "B",
      "say": "You should try the seafood chowder.",
-     "zh": "你應該試試海鮮巧達湯。"
+     "tr": {
+      "zh": "你應該試試海鮮巧達湯。",
+      "es": "Deberías probar la sopa de marisco.",
+      "ja": "シーフードチャウダーを食べてみて。",
+      "ko": "해산물 차우더 꼭 먹어 봐.",
+      "hi": "तुम्हें सीफ़ूड चाउडर ज़रूर चखना चाहिए।",
+      "pt": "Você deveria provar o chowder de frutos do mar."
+     }
     },
     {
      "v": "T",
-     "say": "should 是建議，語氣不會太強硬。"
+     "say": "Should gives advice, and it doesn't sound too strong.",
+     "tr": {
+      "zh": "should 是建議，語氣不會太強硬。",
+      "es": "Should da un consejo y no suena demasiado fuerte.",
+      "ja": "should はアドバイス。強すぎない言い方。",
+      "ko": "should는 조언이라 말투가 너무 세지 않아요.",
+      "hi": "Should सलाह है, और बहुत सख़्त नहीं लगता।",
+      "pt": "Should dá um conselho e não soa forte demais."
+     }
     }
    ]
   },
   {
    "type": "quiz",
    "q": "___ you open the window, please?",
-   "ask": "想客氣地請人開窗，要填？",
+   "ask": {
+    "en": "What goes in the blank?",
+    "zh": "想客氣地請人開窗，要填？",
+    "es": "¿Qué va en el hueco?",
+    "ja": "空欄に入るのは？",
+    "ko": "빈칸에 뭐가 들어갈까요?",
+    "hi": "खाली जगह में क्या आएगा?",
+    "pt": "O que vai no espaço?"
+   },
    "opts": [
-    "Should",
-    "Could",
-    "Must"
+    {
+     "en": "Should",
+     "zh": "Should",
+     "es": "Should",
+     "ja": "Should",
+     "ko": "Should",
+     "hi": "Should",
+     "pt": "Should"
+    },
+    {
+     "en": "Could",
+     "zh": "Could",
+     "es": "Could",
+     "ja": "Could",
+     "ko": "Could",
+     "hi": "Could",
+     "pt": "Could"
+    },
+    {
+     "en": "Must",
+     "zh": "Must",
+     "es": "Must",
+     "ja": "Must",
+     "ko": "Must",
+     "hi": "Must",
+     "pt": "Must"
+    }
    ],
    "ans": 1,
    "lines": [
     {
      "v": "T",
-     "say": "小測驗！想客氣地請別人開窗。"
+     "say": "Quiz time! You want to politely ask someone to open the window.",
+     "tr": {
+      "zh": "小測驗！想客氣地請別人開窗。",
+      "es": "¡Hora del quiz! Quieres pedir con educación que abran la ventana.",
+      "ja": "クイズ！丁寧に窓を開けてもらいたい。",
+      "ko": "퀴즈! 공손하게 창문을 열어 달라고 하고 싶어요.",
+      "hi": "क्विज़! आप विनम्रता से खिड़की खोलने को कहना चाहते हैं।",
+      "pt": "Hora do quiz! Você quer pedir com educação para abrir a janela."
+     }
     },
     {
      "v": "A",
      "say": "Blank you open the window, please?",
-     "zh": "？？？"
+     "tr": {
+      "zh": "？？？",
+      "es": "???",
+      "ja": "???",
+      "ko": "???",
+      "hi": "???",
+      "pt": "???"
+     }
     },
     {
      "v": "T",
-     "say": "空格要填什麼？A、B、還是 C？"
+     "say": "What goes in the blank? A, B, or C?",
+     "tr": {
+      "zh": "空格要填什麼？A、B 還是 C？",
+      "es": "¿Qué va en el hueco? ¿A, B o C?",
+      "ja": "空欄に入るのは？A、B、それとも C？",
+      "ko": "빈칸에 뭐가 들어갈까요? A, B, C?",
+      "hi": "खाली जगह में क्या आएगा? A, B या C?",
+      "pt": "O que vai no espaço? A, B ou C?"
+     }
     },
     {
      "v": "T",
      "say": "",
-     "cap": "倒數⋯⋯",
+     "cap": {
+      "en": "Counting down…",
+      "zh": "倒數⋯⋯",
+      "es": "Cuenta atrás…",
+      "ja": "カウントダウン…",
+      "ko": "카운트다운…",
+      "hi": "उलटी गिनती…",
+      "pt": "Contagem regressiva…"
+     },
      "pause": 3,
      "countdown": true
     },
     {
      "v": "T",
-     "say": "答案是 B！客氣請別人幫忙，用 Could you。",
+     "say": "It's B! To politely ask for help, use could you.",
+     "tr": {
+      "zh": "答案是 B！客氣請別人幫忙，用 Could you。",
+      "es": "¡Es la B! Para pedir ayuda con educación: could you.",
+      "ja": "答えは B！丁寧に頼むなら Could you。",
+      "ko": "정답은 B! 공손한 부탁은 Could you.",
+      "hi": "जवाब है B! विनम्रता से मदद माँगने के लिए could you.",
+      "pt": "É a B! Para pedir ajuda com educação: could you."
+     },
      "reveal": true
     }
    ]
@@ -166,25 +458,65 @@
    "items": [
     [
      "can",
-     "會・可以"
+     {
+      "en": "able to / allowed to",
+      "zh": "會・可以",
+      "es": "poder / saber",
+      "ja": "できる・してもいい",
+      "ko": "할 수 있다 / 해도 된다",
+      "hi": "कर सकना / अनुमति",
+      "pt": "conseguir / poder"
+     }
     ],
     [
      "Could you…?",
-     "客氣請求"
+     {
+      "en": "polite requests",
+      "zh": "客氣請求",
+      "es": "peticiones educadas",
+      "ja": "丁寧な依頼",
+      "ko": "공손한 부탁",
+      "hi": "विनम्र अनुरोध",
+      "pt": "pedidos educados"
+     }
     ],
     [
      "should",
-     "建議"
+     {
+      "en": "advice",
+      "zh": "建議",
+      "es": "consejo",
+      "ja": "アドバイス",
+      "ko": "조언",
+      "hi": "सलाह",
+      "pt": "conselho"
+     }
     ]
    ],
    "lines": [
     {
      "v": "T",
-     "say": "今天學會了 can、could、should 三種用法！"
+     "say": "Today we learned three ways to use can, could and should!",
+     "tr": {
+      "zh": "今天學會了 can、could、should 三種用法！",
+      "es": "¡Hoy aprendimos a usar can, could y should!",
+      "ja": "今日は can・could・should の使い方を覚えたね！",
+      "ko": "오늘은 can, could, should 쓰는 법을 배웠어요!",
+      "hi": "आज हमने can, could और should का इस्तेमाल सीखा!",
+      "pt": "Hoje aprendemos a usar can, could e should!"
+     }
     },
     {
      "v": "T",
-     "say": "打開 BinBin，每天用一則新聞練英文。我們下次見！",
+     "say": "Practise with one news story a day in BinBin. See you next time!",
+     "tr": {
+      "zh": "打開 BinBin，每天用一則新聞練英文。下次見！",
+      "es": "Practica con una noticia al día en BinBin. ¡Hasta la próxima!",
+      "ja": "BinBin で毎日ニュース1本で練習しよう。またね！",
+      "ko": "BinBin에서 매일 뉴스 한 편으로 연습해요. 다음에 또 만나요!",
+      "hi": "BinBin में रोज़ एक खबर से अभ्यास करें। फिर मिलेंगे!",
+      "pt": "Pratique com uma notícia por dia no BinBin. Até a próxima!"
+     },
      "end": true
     }
    ]

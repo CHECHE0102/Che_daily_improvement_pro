@@ -1,44 +1,93 @@
 {
  "id": "L041",
- "title": "你是什麼星座？",
+ "lang": "en",
+ "title": {
+  "en": "What's your star sign?",
+  "zh": "你是什麼星座？",
+  "es": "¿De qué signo eres?",
+  "ja": "星座は何？",
+  "ko": "별자리가 뭐예요?",
+  "hi": "आपकी राशि क्या है?",
+  "pt": "Qual é o seu signo?"
+ },
  "subtitle": "star sign・I'm a Leo・Typical Leo!",
  "level": "B1",
  "kind": "phrase",
  "date": "2026-12-07",
  "teacher": "aoife",
  "voices": {
-  "T": "zh-TW-HsiaoChenNeural",
-  "TE": "en-IE-EmilyNeural",
+  "T": "en-US-AvaMultilingualNeural",
+  "TE": "en-US-AvaMultilingualNeural",
   "A": "en-IE-EmilyNeural",
   "B": "en-IE-ConnorNeural"
  },
  "prosody": {
   "T": [
-   "+4%",
+   "+0%",
    "+0Hz"
   ],
   "TE": [
-   "-6%",
+   "+0%",
+   "+0Hz"
+  ],
+  "A": [
+   "-4%",
    "+2Hz"
+  ],
+  "B": [
+   "-4%",
+   "+4Hz"
   ]
  },
  "slides": [
   {
    "type": "hook",
    "big": [
-    "聊天被問",
+    {
+     "en": "Someone asks you",
+     "zh": "聊天被問",
+     "es": "Te preguntan",
+     "ja": "会話で聞かれた",
+     "ko": "대화 중에 질문",
+     "hi": "कोई पूछता है",
+     "pt": "Alguém pergunta"
+    },
     "Star sign",
-    "怎麼回答？"
+    {
+     "en": "How do you answer?",
+     "zh": "怎麼回答？",
+     "es": "¿Cómo respondes?",
+     "ja": "どう答える？",
+     "ko": "어떻게 대답할까요?",
+     "hi": "कैसे जवाब दें?",
+     "pt": "Como responder?"
+    }
    ],
    "emoji": "♌",
    "lines": [
     {
      "v": "T",
-     "say": "在愛爾蘭交朋友，很常被問到星座喔！"
+     "say": "When you make friends in Ireland, people often ask about your star sign!",
+     "tr": {
+      "zh": "在愛爾蘭交朋友，很常被問到星座喔！",
+      "es": "Cuando haces amigos en Irlanda, te preguntan mucho por tu signo.",
+      "ja": "アイルランドで友達を作ると、よく星座を聞かれるよ！",
+      "ko": "아일랜드에서 친구를 사귀면 별자리를 자주 물어봐요!",
+      "hi": "आयरलैंड में दोस्त बनाते समय अक्सर राशि पूछी जाती है!",
+      "pt": "Fazendo amigos na Irlanda, perguntam muito o seu signo!"
+     }
     },
     {
      "v": "T",
-     "say": "今天學三句聊星座的英文！"
+     "say": "Today, three lines for chatting about star signs!",
+     "tr": {
+      "zh": "今天學三句聊星座的英文！",
+      "es": "¡Hoy, tres frases para hablar de signos!",
+      "ja": "今日は星座トークの3つのフレーズ！",
+      "ko": "오늘은 별자리 얘기할 때 쓰는 세 문장!",
+      "hi": "आज, राशियों पर बात करने के तीन वाक्य!",
+      "pt": "Hoje, três frases para falar de signos!"
+     }
     }
    ]
   },
@@ -46,27 +95,65 @@
    "type": "phrase",
    "num": "1",
    "phrase": "What's your star sign?",
-   "meaning": "你是什麼星座？",
+   "meaning": {
+    "en": "what's your zodiac sign?",
+    "zh": "你是什麼星座？",
+    "es": "¿de qué signo eres?",
+    "ja": "星座は何？",
+    "ko": "별자리가 뭐예요?",
+    "hi": "आपकी राशि क्या है?",
+    "pt": "qual é o seu signo?"
+   },
    "img": "scene-party",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第一句，What's your star sign? 問對方星座。"
+     "say": "Line one: What's your star sign? It asks about their sign.",
+     "tr": {
+      "zh": "第一句，What's your star sign? 問對方星座。",
+      "es": "Frase uno: What's your star sign? Pregunta el signo.",
+      "ja": "1つ目：What's your star sign? 相手の星座を聞く。",
+      "ko": "첫 번째: What's your star sign? 상대의 별자리를 물어요.",
+      "hi": "पहला: What's your star sign? इससे राशि पूछते हैं।",
+      "pt": "Frase um: What's your star sign? Pergunta o signo."
+     }
     },
     {
      "v": "A",
      "say": "So, what's your star sign?",
-     "zh": "所以你是什麼星座？"
+     "tr": {
+      "zh": "所以你是什麼星座？",
+      "es": "Bueno, ¿y tú de qué signo eres?",
+      "ja": "で、星座は何？",
+      "ko": "그래서 너 별자리가 뭐야?",
+      "hi": "तो, तुम्हारी राशि क्या है?",
+      "pt": "E aí, qual é o seu signo?"
+     }
     },
     {
      "v": "B",
      "say": "Not sure. My birthday's in March.",
-     "zh": "不確定耶，我生日在三月。"
+     "tr": {
+      "zh": "不確定耶，我生日在三月。",
+      "es": "No estoy seguro. Mi cumple es en marzo.",
+      "ja": "よく分からない。誕生日は3月だよ。",
+      "ko": "잘 모르겠어. 생일은 3월이야.",
+      "hi": "पक्का नहीं पता। मेरा जन्मदिन मार्च में है।",
+      "pt": "Não sei bem. Meu aniversário é em março."
+     }
     },
     {
      "v": "T",
-     "say": "星座英文是 star sign，也可以只說 sign。"
+     "say": "Star sign, or just sign. Both work.",
+     "tr": {
+      "zh": "星座英文是 star sign，也可以只說 sign。",
+      "es": "Star sign, o solo sign. Las dos valen.",
+      "ja": "星座は star sign、sign だけでも OK。",
+      "ko": "star sign이라고 하거나 그냥 sign이라고 해도 돼요.",
+      "hi": "Star sign या सिर्फ़ sign, दोनों चलते हैं।",
+      "pt": "Star sign, ou só sign. Os dois valem."
+     }
     }
    ]
   },
@@ -74,27 +161,65 @@
    "type": "phrase",
    "num": "2",
    "phrase": "I'm a Leo",
-   "meaning": "我是獅子座",
+   "meaning": {
+    "en": "my sign is Leo",
+    "zh": "我是獅子座",
+    "es": "soy Leo",
+    "ja": "獅子座です",
+    "ko": "사자자리예요",
+    "hi": "मैं सिंह राशि का हूँ",
+    "pt": "sou de Leão"
+   },
    "img": "scene-win",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第二句，說自己的星座：I'm a Leo，前面要加 a。"
+     "say": "Line two: say your own sign. I'm a Leo. Don't forget the a.",
+     "tr": {
+      "zh": "第二句，說自己的星座：I'm a Leo，前面要加 a。",
+      "es": "Frase dos: di tu signo. I'm a Leo. No olvides la a.",
+      "ja": "2つ目：自分の星座は I'm a Leo。a を忘れずに。",
+      "ko": "두 번째: 내 별자리는 I'm a Leo. a를 꼭 붙여요.",
+      "hi": "दूसरा: अपनी राशि बताइए। I'm a Leo. a मत भूलिए।",
+      "pt": "Frase dois: diga o seu signo. I'm a Leo. Não esqueça o a."
+     }
     },
     {
      "v": "A",
      "say": "I'm a Leo, born in August.",
-     "zh": "我是獅子座，八月生的。"
+     "tr": {
+      "zh": "我是獅子座，八月生的。",
+      "es": "Soy Leo, nací en agosto.",
+      "ja": "獅子座、8月生まれ。",
+      "ko": "난 사자자리야, 8월생.",
+      "hi": "मैं सिंह राशि का हूँ, अगस्त में पैदा हुआ।",
+      "pt": "Sou de Leão, nasci em agosto."
+     }
     },
     {
      "v": "B",
      "say": "Ah, that explains a lot!",
-     "zh": "啊，難怪！"
+     "tr": {
+      "zh": "啊，難怪！",
+      "es": "¡Ah, eso lo explica todo!",
+      "ja": "ああ、なるほどね！",
+      "ko": "아, 그래서 그렇구나!",
+      "hi": "अच्छा, तभी!",
+      "pt": "Ah, isso explica muita coisa!"
+     }
     },
     {
      "v": "T",
-     "say": "牡羊座 Aries 是母音開頭，要說 I'm an Aries。"
+     "say": "Aries starts with a vowel, so say I'm an Aries.",
+     "tr": {
+      "zh": "牡羊座 Aries 是母音開頭，要說 I'm an Aries。",
+      "es": "Aries empieza por vocal, así que se dice I'm an Aries.",
+      "ja": "牡羊座 Aries は母音で始まるから I'm an Aries。",
+      "ko": "양자리 Aries는 모음으로 시작하니까 I'm an Aries.",
+      "hi": "Aries स्वर से शुरू होता है, इसलिए I'm an Aries.",
+      "pt": "Aries começa com vogal, então diga I'm an Aries."
+     }
     }
    ]
   },
@@ -102,64 +227,173 @@
    "type": "phrase",
    "num": "3",
    "phrase": "Typical Leo!",
-   "meaning": "果然是獅子座！",
+   "meaning": {
+    "en": "so very Leo!",
+    "zh": "果然是獅子座！",
+    "es": "¡muy de Leo!",
+    "ja": "さすが獅子座！",
+    "ko": "역시 사자자리!",
+    "hi": "बिल्कुल सिंह राशि वाले!",
+    "pt": "bem coisa de leonino!"
+   },
    "img": "scene-quiz",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第三句，Typical Leo! 意思是「果然是獅子座」。"
+     "say": "Line three: Typical Leo! It means: that's so Leo of you!",
+     "tr": {
+      "zh": "第三句，Typical Leo! 意思是「果然是獅子座」。",
+      "es": "Frase tres: Typical Leo! Significa: ¡muy de Leo!",
+      "ja": "3つ目：Typical Leo! は「さすが獅子座！」。",
+      "ko": "세 번째: Typical Leo! '역시 사자자리!'라는 뜻.",
+      "hi": "तीसरा: Typical Leo! मतलब: बिल्कुल सिंह राशि वाले!",
+      "pt": "Frase três: Typical Leo! Quer dizer: bem coisa de leonino!"
+     }
     },
     {
      "v": "A",
      "say": "I love being the centre of attention.",
-     "zh": "我超愛當大家的焦點。"
+     "tr": {
+      "zh": "我超愛當大家的焦點。",
+      "es": "Me encanta ser el centro de atención.",
+      "ja": "注目の的になるのが大好き。",
+      "ko": "나는 관심 받는 게 너무 좋아.",
+      "hi": "मुझे सबके ध्यान का केंद्र बनना बहुत पसंद है।",
+      "pt": "Eu adoro ser o centro das atenções."
+     }
     },
     {
      "v": "B",
      "say": "Typical Leo!",
-     "zh": "果然是獅子座！"
+     "tr": {
+      "zh": "果然是獅子座！",
+      "es": "¡Típico de Leo!",
+      "ja": "さすが獅子座！",
+      "ko": "역시 사자자리!",
+      "hi": "बिल्कुल सिंह राशि वाले!",
+      "pt": "Típico de leonino!"
+     }
     },
     {
      "v": "T",
-     "say": "typical 加星座，就是開玩笑說很符合星座個性。"
+     "say": "Typical plus a sign is a joke: you're just like your sign.",
+     "tr": {
+      "zh": "typical 加星座，就是開玩笑說很符合星座個性。",
+      "es": "Typical más un signo es una broma: eres igual que tu signo.",
+      "ja": "typical ＋星座は「まさに星座通り」という冗談。",
+      "ko": "typical + 별자리는 별자리 성격 그대로라고 놀리는 말.",
+      "hi": "Typical + राशि मज़ाक है: तुम बिल्कुल अपनी राशि जैसे हो।",
+      "pt": "Typical + signo é uma brincadeira: você é igualzinho ao seu signo."
+     }
     }
    ]
   },
   {
    "type": "quiz",
    "q": "Typical Scorpio!",
-   "ask": "朋友這樣說，是什麼意思？",
+   "ask": {
+    "en": "Your friend says this. What does it mean?",
+    "zh": "朋友這樣說，是什麼意思？",
+    "es": "Tu amigo dice esto. ¿Qué significa?",
+    "ja": "友達がこう言った。意味は？",
+    "ko": "친구가 이렇게 말해요. 무슨 뜻일까요?",
+    "hi": "दोस्त यह कहता है। मतलब क्या है?",
+    "pt": "Seu amigo diz isso. O que significa?"
+   },
    "opts": [
-    "天蠍座很普通",
-    "果然是天蠍座",
-    "你不是天蠍座"
+    {
+     "en": "Scorpios are boring",
+     "zh": "天蠍座很普通",
+     "es": "Escorpio es aburrido",
+     "ja": "蠍座は普通だね",
+     "ko": "전갈자리는 평범해",
+     "hi": "वृश्चिक राशि बोरिंग है",
+     "pt": "Escorpião é sem graça"
+    },
+    {
+     "en": "So very Scorpio!",
+     "zh": "果然是天蠍座",
+     "es": "¡Muy de Escorpio!",
+     "ja": "さすが蠍座！",
+     "ko": "역시 전갈자리!",
+     "hi": "बिल्कुल वृश्चिक राशि वाले!",
+     "pt": "Bem coisa de escorpiano!"
+    },
+    {
+     "en": "You're not a Scorpio",
+     "zh": "你不是天蠍座",
+     "es": "No eres Escorpio",
+     "ja": "蠍座じゃないね",
+     "ko": "너 전갈자리 아니야",
+     "hi": "तुम वृश्चिक नहीं हो",
+     "pt": "Você não é de Escorpião"
+    }
    ],
    "ans": 1,
    "lines": [
     {
      "v": "T",
-     "say": "小測驗！朋友這樣說："
+     "say": "Quiz time! Your friend says:",
+     "tr": {
+      "zh": "小測驗！朋友這樣說：",
+      "es": "¡Hora del quiz! Tu amigo dice:",
+      "ja": "クイズ！友達がこう言った：",
+      "ko": "퀴즈! 친구가 이렇게 말해요:",
+      "hi": "क्विज़! दोस्त कहता है:",
+      "pt": "Hora do quiz! Seu amigo diz:"
+     }
     },
     {
      "v": "A",
      "say": "Typical Scorpio!",
-     "zh": "？？？"
+     "tr": {
+      "zh": "？？？",
+      "es": "???",
+      "ja": "???",
+      "ko": "???",
+      "hi": "???",
+      "pt": "???"
+     }
     },
     {
      "v": "T",
-     "say": "朋友這樣說，是什麼意思？A、B、還是 C？"
+     "say": "What does your friend mean? A, B, or C?",
+     "tr": {
+      "zh": "朋友這樣說，是什麼意思？A、B、還是 C？",
+      "es": "¿Qué quiere decir? ¿A, B o C?",
+      "ja": "どういう意味？A、B、それとも C？",
+      "ko": "무슨 뜻일까요? A, B, C?",
+      "hi": "दोस्त का मतलब क्या है? A, B या C?",
+      "pt": "O que ele quer dizer? A, B ou C?"
+     }
     },
     {
      "v": "T",
      "say": "",
-     "cap": "倒數⋯⋯",
+     "cap": {
+      "en": "Counting down…",
+      "zh": "倒數⋯⋯",
+      "es": "Cuenta atrás…",
+      "ja": "カウントダウン…",
+      "ko": "카운트다운…",
+      "hi": "उलटी गिनती…",
+      "pt": "Contagem regressiva…"
+     },
      "pause": 3,
      "countdown": true
     },
     {
      "v": "T",
-     "say": "答案是 B！Typical Scorpio，就是「果然是天蠍座」。",
+     "say": "It's B! Typical Scorpio means: so very Scorpio!",
+     "tr": {
+      "zh": "答案是 B！Typical Scorpio，就是「果然是天蠍座」。",
+      "es": "¡Es la B! Typical Scorpio: ¡muy de Escorpio!",
+      "ja": "答えは B！Typical Scorpio は「さすが蠍座！」。",
+      "ko": "정답은 B! Typical Scorpio는 '역시 전갈자리!'.",
+      "hi": "जवाब है B! Typical Scorpio मतलब: बिल्कुल वृश्चिक वाले!",
+      "pt": "É a B! Typical Scorpio: bem coisa de escorpiano!"
+     },
      "reveal": true
     }
    ]
@@ -170,25 +404,65 @@
    "items": [
     [
      "What's your star sign?",
-     "你是什麼星座？"
+     {
+      "en": "what's your sign?",
+      "zh": "你是什麼星座？",
+      "es": "¿de qué signo eres?",
+      "ja": "星座は何？",
+      "ko": "별자리가 뭐예요?",
+      "hi": "राशि क्या है?",
+      "pt": "qual é o seu signo?"
+     }
     ],
     [
      "I'm a Leo",
-     "我是獅子座"
+     {
+      "en": "my sign is Leo",
+      "zh": "我是獅子座",
+      "es": "soy Leo",
+      "ja": "獅子座です",
+      "ko": "사자자리예요",
+      "hi": "मैं सिंह राशि",
+      "pt": "sou de Leão"
+     }
     ],
     [
      "Typical Leo!",
-     "果然是獅子座！"
+     {
+      "en": "so very Leo!",
+      "zh": "果然是獅子座！",
+      "es": "¡muy de Leo!",
+      "ja": "さすが獅子座！",
+      "ko": "역시 사자자리!",
+      "hi": "बिल्कुल सिंह वाले!",
+      "pt": "bem leonino!"
+     }
     ]
    ],
    "lines": [
     {
      "v": "T",
-     "say": "今天學會了三句聊星座的英文！"
+     "say": "Today we learned three lines about star signs!",
+     "tr": {
+      "zh": "今天學會了三句聊星座的英文！",
+      "es": "¡Hoy aprendimos tres frases sobre signos!",
+      "ja": "今日は星座トークのフレーズを3つ覚えたね！",
+      "ko": "오늘은 별자리 얘기하는 세 문장을 배웠어요!",
+      "hi": "आज हमने राशियों पर तीन वाक्य सीखे!",
+      "pt": "Hoje aprendemos três frases sobre signos!"
+     }
     },
     {
      "v": "T",
-     "say": "打開 BinBin，每天用一則新聞練英文。我們下次見！",
+     "say": "Practise with one news story a day in BinBin. See you next time!",
+     "tr": {
+      "zh": "打開 BinBin，每天用一則新聞練英文。下次見！",
+      "es": "Practica con una noticia al día en BinBin. ¡Hasta la próxima!",
+      "ja": "BinBin で毎日ニュース1本で練習しよう。またね！",
+      "ko": "BinBin에서 매일 뉴스 한 편으로 연습해요. 다음에 또 만나요!",
+      "hi": "BinBin में रोज़ एक खबर से अभ्यास करें। फिर मिलेंगे!",
+      "pt": "Pratique com uma notícia por dia no BinBin. Até a próxima!"
+     },
      "end": true
     }
    ]

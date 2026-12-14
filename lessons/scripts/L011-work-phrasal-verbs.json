@@ -1,44 +1,93 @@
 {
  "id": "L011",
- "title": "打工必學片語動詞",
+ "lang": "en",
+ "title": {
+  "en": "Phrasal verbs for work",
+  "zh": "打工必學片語動詞",
+  "es": "Phrasal verbs para el trabajo",
+  "ja": "仕事で使う句動詞",
+  "ko": "일할 때 쓰는 구동사",
+  "hi": "काम के फ़्रेज़ल वर्ब",
+  "pt": "Phrasal verbs para o trabalho"
+ },
  "subtitle": "run out of・sort out・fill in for",
  "level": "B1–B2",
  "kind": "phrase",
  "date": "2026-11-03",
  "teacher": "aoife",
  "voices": {
-  "T": "zh-TW-HsiaoChenNeural",
-  "TE": "en-IE-EmilyNeural",
+  "T": "en-US-AvaMultilingualNeural",
+  "TE": "en-US-AvaMultilingualNeural",
   "A": "en-IE-EmilyNeural",
   "B": "en-IE-ConnorNeural"
  },
  "prosody": {
   "T": [
-   "+4%",
+   "+0%",
    "+0Hz"
   ],
   "TE": [
-   "-6%",
+   "+0%",
+   "+0Hz"
+  ],
+  "A": [
+   "-4%",
    "+2Hz"
+  ],
+  "B": [
+   "-4%",
+   "+4Hz"
   ]
  },
  "slides": [
   {
    "type": "hook",
    "big": [
-    "上班聽到",
+    {
+     "en": "At work you hear",
+     "zh": "上班聽到",
+     "es": "En el trabajo oyes",
+     "ja": "仕事中に聞く",
+     "ko": "직장에서 들어요",
+     "hi": "काम पर सुनते हैं",
+     "pt": "No trabalho você ouve"
+    },
     "sort it out",
-    "是要分類嗎？"
+    {
+     "en": "Put it in groups?",
+     "zh": "是要分類嗎？",
+     "es": "¿Clasificarlo?",
+     "ja": "分類するの？",
+     "ko": "분류하라는 거예요?",
+     "hi": "छाँटना है?",
+     "pt": "Separar em grupos?"
+    }
    ],
    "emoji": "🧩",
    "lines": [
     {
      "v": "T",
-     "say": "主管叫你 sort it out，是要你把東西分類嗎？"
+     "say": "Your manager says sort it out. Do you put things into groups?",
+     "tr": {
+      "zh": "主管叫你 sort it out，是要你把東西分類嗎？",
+      "es": "Tu jefe dice sort it out. ¿Tienes que clasificar cosas?",
+      "ja": "店長に sort it out と言われた。分類するの？",
+      "ko": "매니저가 sort it out이래요. 물건을 분류하라는 걸까요?",
+      "hi": "मैनेजर कहता है sort it out. क्या चीज़ें छाँटनी हैं?",
+      "pt": "Seu gerente diz sort it out. É para separar as coisas?"
+     }
     },
     {
      "v": "T",
-     "say": "今天學三個上班天天聽到的片語動詞！"
+     "say": "Let's learn three phrasal verbs you hear at work every day!",
+     "tr": {
+      "zh": "今天學三個上班天天聽到的片語動詞！",
+      "es": "¡Tres phrasal verbs que oyes cada día en el trabajo!",
+      "ja": "仕事で毎日聞く句動詞を3つ学ぼう！",
+      "ko": "직장에서 매일 듣는 구동사 세 개를 배워요!",
+      "hi": "काम पर रोज़ सुने जाने वाले तीन फ़्रेज़ल वर्ब!",
+      "pt": "Três phrasal verbs que você ouve todo dia no trabalho!"
+     }
     }
    ]
   },
@@ -46,27 +95,65 @@
    "type": "phrase",
    "num": "1",
    "phrase": "run out of",
-   "meaning": "用完・沒有了",
+   "meaning": {
+    "en": "have none left",
+    "zh": "用完・沒有了",
+    "es": "quedarse sin",
+    "ja": "切らす・なくなる",
+    "ko": "다 떨어지다",
+    "hi": "ख़त्म हो जाना",
+    "pt": "ficar sem"
+   },
    "img": "scene-bell",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第一個，run out of，就是某樣東西用完了。"
+     "say": "Number one: run out of. It means you have none left.",
+     "tr": {
+      "zh": "第一個：run out of，就是某樣東西用完了。",
+      "es": "Número uno: run out of. Significa que ya no te queda.",
+      "ja": "1つ目は run out of。何かがなくなること。",
+      "ko": "첫 번째는 run out of. 다 떨어졌다는 뜻이에요.",
+      "hi": "पहला: run out of. मतलब कुछ बचा नहीं।",
+      "pt": "Número um: run out of. Quer dizer que acabou."
+     }
     },
     {
      "v": "A",
      "say": "We've run out of oat milk again.",
-     "zh": "燕麥奶又用完了。"
+     "tr": {
+      "zh": "燕麥奶又用完了。",
+      "es": "Se nos ha vuelto a acabar la leche de avena.",
+      "ja": "オーツミルク、また切れちゃった。",
+      "ko": "귀리 우유 또 떨어졌어.",
+      "hi": "ओट मिल्क फिर से ख़त्म हो गया।",
+      "pt": "Acabou o leite de aveia de novo."
+     }
     },
     {
      "v": "B",
      "say": "I'll grab some from the storeroom.",
-     "zh": "我去倉庫拿一些。"
+     "tr": {
+      "zh": "我去倉庫拿一些。",
+      "es": "Voy a por más al almacén.",
+      "ja": "倉庫から取ってくるね。",
+      "ko": "창고에서 좀 가져올게.",
+      "hi": "मैं स्टोररूम से ले आता हूँ।",
+      "pt": "Vou pegar mais no estoque."
+     }
     },
     {
      "v": "T",
-     "say": "咖啡店最常聽到！後面直接接用完的東西。"
+     "say": "You hear it all the time in cafés! Put the thing right after it.",
+     "tr": {
+      "zh": "咖啡店最常聽到！後面直接接用完的東西。",
+      "es": "¡En las cafeterías se oye todo el rato! Después va lo que se acabó.",
+      "ja": "カフェで一番よく聞く！後ろになくなった物を置く。",
+      "ko": "카페에서 정말 자주 들어요! 뒤에 떨어진 물건을 붙여요.",
+      "hi": "कैफ़े में हर समय सुनेंगे! इसके बाद ख़त्म हुई चीज़ आती है।",
+      "pt": "Em cafés você ouve toda hora! Depois vem o que acabou."
+     }
     }
    ]
   },
@@ -74,27 +161,65 @@
    "type": "phrase",
    "num": "2",
    "phrase": "sort out",
-   "meaning": "處理・搞定",
+   "meaning": {
+    "en": "fix a problem",
+    "zh": "處理・搞定",
+    "es": "solucionar",
+    "ja": "解決する・片づける",
+    "ko": "해결하다",
+    "hi": "सुलझाना",
+    "pt": "resolver"
+   },
    "img": "scene-study",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第二個，sort out，不是分類，是把問題處理好。"
+     "say": "Number two: sort out. Not putting things in groups. It means fix a problem.",
+     "tr": {
+      "zh": "第二個：sort out，不是分類，是把問題處理好。",
+      "es": "Número dos: sort out. No es clasificar. Es solucionar un problema.",
+      "ja": "2つ目は sort out。分類じゃなく、問題を解決すること。",
+      "ko": "두 번째는 sort out. 분류가 아니라 문제를 해결하는 거예요.",
+      "hi": "दूसरा: sort out. छाँटना नहीं, बल्कि समस्या सुलझाना।",
+      "pt": "Número dois: sort out. Não é separar. É resolver um problema."
+     }
     },
     {
      "v": "A",
      "say": "The card machine isn't working.",
-     "zh": "刷卡機壞了。"
+     "tr": {
+      "zh": "刷卡機壞了。",
+      "es": "El datáfono no funciona.",
+      "ja": "カード決済の機械が動かない。",
+      "ko": "카드 단말기가 안 돼.",
+      "hi": "कार्ड मशीन काम नहीं कर रही।",
+      "pt": "A maquininha não está funcionando."
+     }
     },
     {
      "v": "B",
      "say": "Don't worry, I'll sort it out.",
-     "zh": "別擔心，我來處理。"
+     "tr": {
+      "zh": "別擔心，我來處理。",
+      "es": "Tranquila, yo lo soluciono.",
+      "ja": "大丈夫、私がなんとかする。",
+      "ko": "걱정 마, 내가 해결할게.",
+      "hi": "चिंता मत करो, मैं ठीक कर दूँगा।",
+      "pt": "Calma, eu resolvo."
+     }
     },
     {
      "v": "T",
-     "say": "I'll sort it out，我來搞定，超實用！"
+     "say": "I'll sort it out means I'll fix it. Super useful!",
+     "tr": {
+      "zh": "I'll sort it out，我來搞定，超實用！",
+      "es": "I'll sort it out: yo me encargo. ¡Superútil!",
+      "ja": "I'll sort it out は「私がやっておく」。超便利！",
+      "ko": "I'll sort it out은 '내가 해결할게'. 아주 유용해요!",
+      "hi": "I'll sort it out मतलब मैं संभाल लूँगा। बहुत काम का!",
+      "pt": "I'll sort it out: deixa comigo. Superútil!"
+     }
     }
    ]
   },
@@ -102,64 +227,173 @@
    "type": "phrase",
    "num": "3",
    "phrase": "fill in for",
-   "meaning": "幫某人代班・代替",
+   "meaning": {
+    "en": "do someone's job for a short time",
+    "zh": "幫某人代班・代替",
+    "es": "sustituir a alguien",
+    "ja": "代わりを務める",
+    "ko": "대신 일하다",
+    "hi": "किसी की जगह काम करना",
+    "pt": "substituir alguém"
+   },
    "img": "scene-win",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第三個，fill in for，暫時代替某人的工作。"
+     "say": "Number three: fill in for. You do someone's job for a short time.",
+     "tr": {
+      "zh": "第三個：fill in for，暫時代替某人的工作。",
+      "es": "Número tres: fill in for. Haces el trabajo de alguien por un tiempo.",
+      "ja": "3つ目は fill in for。一時的に誰かの代わりをすること。",
+      "ko": "세 번째는 fill in for. 잠깐 다른 사람 일을 대신하는 거예요.",
+      "hi": "तीसरा: fill in for. कुछ समय के लिए किसी का काम करना।",
+      "pt": "Número três: fill in for. Fazer o trabalho de alguém por um tempo."
+     }
     },
     {
      "v": "A",
      "say": "Could you fill in for Sarah tomorrow?",
-     "zh": "你明天可以幫 Sarah 代班嗎？"
+     "tr": {
+      "zh": "你明天可以幫 Sarah 代班嗎？",
+      "es": "¿Podrías sustituir a Sarah mañana?",
+      "ja": "明日 Sarah の代わりに入れる？",
+      "ko": "내일 Sarah 대신 일해 줄 수 있어?",
+      "hi": "क्या तुम कल Sarah की जगह काम कर सकते हो?",
+      "pt": "Você pode substituir a Sarah amanhã?"
+     }
     },
     {
      "v": "B",
      "say": "Sure, what time does her shift start?",
-     "zh": "好啊，她幾點的班？"
+     "tr": {
+      "zh": "好啊，她幾點的班？",
+      "es": "Claro, ¿a qué hora empieza su turno?",
+      "ja": "いいよ、彼女のシフトは何時から？",
+      "ko": "그래, 그 사람 근무 몇 시에 시작해?",
+      "hi": "ज़रूर, उसकी शिफ्ट कितने बजे शुरू होती है?",
+      "pt": "Claro, que horas começa o turno dela?"
+     }
     },
     {
      "v": "T",
-     "say": "跟 cover for 很像，都是代班的意思。"
+     "say": "It's very like cover for. Both mean doing someone's shift.",
+     "tr": {
+      "zh": "跟 cover for 很像，都是代班的意思。",
+      "es": "Es muy parecido a cover for: hacer el turno de otro.",
+      "ja": "cover for とよく似ていて、どちらも代わりに出ること。",
+      "ko": "cover for와 비슷해요. 둘 다 대신 근무한다는 뜻.",
+      "hi": "यह cover for जैसा ही है। दोनों का मतलब किसी की शिफ्ट करना।",
+      "pt": "É bem parecido com cover for: fazer o turno de outra pessoa."
+     }
     }
    ]
   },
   {
    "type": "quiz",
    "q": "We've run out of cups.",
-   "ask": "同事這樣說，你該做什麼？",
+   "ask": {
+    "en": "What should you do?",
+    "zh": "同事這樣說，你該做什麼？",
+    "es": "¿Qué deberías hacer?",
+    "ja": "どうすればいい？",
+    "ko": "어떻게 해야 할까요?",
+    "hi": "आपको क्या करना चाहिए?",
+    "pt": "O que você deve fazer?"
+   },
    "opts": [
-    "去補杯子",
-    "去洗杯子",
-    "把杯子收起來"
+    {
+     "en": "Get more cups",
+     "zh": "去補杯子",
+     "es": "Traer más vasos",
+     "ja": "カップを補充する",
+     "ko": "컵을 채워 놓는다",
+     "hi": "और कप लाएँ",
+     "pt": "Repor os copos"
+    },
+    {
+     "en": "Wash the cups",
+     "zh": "去洗杯子",
+     "es": "Lavar los vasos",
+     "ja": "カップを洗う",
+     "ko": "컵을 씻는다",
+     "hi": "कप धोएँ",
+     "pt": "Lavar os copos"
+    },
+    {
+     "en": "Put the cups away",
+     "zh": "把杯子收起來",
+     "es": "Guardar los vasos",
+     "ja": "カップを片づける",
+     "ko": "컵을 치운다",
+     "hi": "कप रख दें",
+     "pt": "Guardar os copos"
+    }
    ],
    "ans": 0,
    "lines": [
     {
      "v": "T",
-     "say": "小測驗！同事跟你說："
+     "say": "Quiz time! Your coworker says:",
+     "tr": {
+      "zh": "小測驗！同事跟你說：",
+      "es": "¡Hora del quiz! Tu compañera dice:",
+      "ja": "クイズ！同僚がこう言いました：",
+      "ko": "퀴즈! 동료가 이렇게 말해요:",
+      "hi": "क्विज़! आपकी साथी कहती है:",
+      "pt": "Hora do quiz! Sua colega diz:"
+     }
     },
     {
      "v": "A",
      "say": "We've run out of cups.",
-     "zh": "？？？"
+     "tr": {
+      "zh": "？？？",
+      "es": "???",
+      "ja": "???",
+      "ko": "???",
+      "hi": "???",
+      "pt": "???"
+     }
     },
     {
      "v": "T",
-     "say": "你該做什麼？A、B、還是 C？"
+     "say": "What should you do? A, B, or C?",
+     "tr": {
+      "zh": "你該做什麼？A、B 還是 C？",
+      "es": "¿Qué haces? ¿A, B o C?",
+      "ja": "どうする？A、B、それとも C？",
+      "ko": "어떻게 할까요? A, B, C?",
+      "hi": "क्या करेंगे? A, B या C?",
+      "pt": "O que fazer? A, B ou C?"
+     }
     },
     {
      "v": "T",
      "say": "",
-     "cap": "倒數⋯⋯",
+     "cap": {
+      "en": "Counting down…",
+      "zh": "倒數⋯⋯",
+      "es": "Cuenta atrás…",
+      "ja": "カウントダウン…",
+      "ko": "카운트다운…",
+      "hi": "उलटी गिनती…",
+      "pt": "Contagem regressiva…"
+     },
      "pause": 3,
      "countdown": true
     },
     {
      "v": "T",
-     "say": "答案是 A！run out of，杯子用完了，快去補貨！",
+     "say": "It's A! There are no cups left, so go and get more!",
+     "tr": {
+      "zh": "答案是 A！杯子用完了，快去補貨！",
+      "es": "¡Es la A! No quedan vasos, ¡ve a por más!",
+      "ja": "答えは A！カップがないから補充して！",
+      "ko": "정답은 A! 컵이 떨어졌으니 채워 놔요!",
+      "hi": "जवाब है A! कप ख़त्म हो गए, और ले आइए!",
+      "pt": "É a A! Acabaram os copos, vá buscar mais!"
+     },
      "reveal": true
     }
    ]
@@ -170,25 +404,65 @@
    "items": [
     [
      "run out of",
-     "用完"
+     {
+      "en": "have none left",
+      "zh": "用完",
+      "es": "quedarse sin",
+      "ja": "切らす",
+      "ko": "다 떨어지다",
+      "hi": "ख़त्म होना",
+      "pt": "ficar sem"
+     }
     ],
     [
      "sort out",
-     "處理好"
+     {
+      "en": "fix a problem",
+      "zh": "處理好",
+      "es": "solucionar",
+      "ja": "解決する",
+      "ko": "해결하다",
+      "hi": "सुलझाना",
+      "pt": "resolver"
+     }
     ],
     [
      "fill in for",
-     "代班"
+     {
+      "en": "do someone's job",
+      "zh": "代班",
+      "es": "sustituir",
+      "ja": "代わりを務める",
+      "ko": "대신 일하다",
+      "hi": "किसी की जगह काम",
+      "pt": "substituir"
+     }
     ]
    ],
    "lines": [
     {
      "v": "T",
-     "say": "今天學會了三個上班必備的片語動詞！"
+     "say": "Today we learned three phrasal verbs for work!",
+     "tr": {
+      "zh": "今天學會了三個上班必備的片語動詞！",
+      "es": "¡Hoy aprendimos tres phrasal verbs para el trabajo!",
+      "ja": "今日は仕事の句動詞を3つ覚えたね！",
+      "ko": "오늘은 일할 때 쓰는 구동사 세 개를 배웠어요!",
+      "hi": "आज हमने काम के तीन फ़्रेज़ल वर्ब सीखे!",
+      "pt": "Hoje aprendemos três phrasal verbs para o trabalho!"
+     }
     },
     {
      "v": "T",
-     "say": "打開 BinBin，每天用一則新聞練英文。我們下次見！",
+     "say": "Practise with one news story a day in BinBin. See you next time!",
+     "tr": {
+      "zh": "打開 BinBin，每天用一則新聞練英文。下次見！",
+      "es": "Practica con una noticia al día en BinBin. ¡Hasta la próxima!",
+      "ja": "BinBin で毎日ニュース1本で練習しよう。またね！",
+      "ko": "BinBin에서 매일 뉴스 한 편으로 연습해요. 다음에 또 만나요!",
+      "hi": "BinBin में रोज़ एक खबर से अभ्यास करें। फिर मिलेंगे!",
+      "pt": "Pratique com uma notícia por dia no BinBin. Até a próxima!"
+     },
      "end": true
     }
    ]

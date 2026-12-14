@@ -42,6 +42,17 @@ Slide types (see `L001-irish-phrases.json` for a full example)
 `img` / `scene` are names in `assets/art/` without `.webp` (e.g. `scene-party`, `scene-study`, `scene-rest`, `scene-win`, `scene-welcome`, `scene-read`, `scene-quiz`, `scene-bell`).
 Top-level fields: `id`, `title`, `subtitle`, `level`, `kind` (`phrase` or `grammar`: which 小教室 tab it goes in), `date` (YYYY-MM-DD), `voices` (copy from L001), optional `youtube` (added later by hand).
 
+## Lessons taught in English (`"lang": "en"`, since 2026-12-14)
+
+For players of every language (CheChe 2026-12-14): the teacher speaks slow, simple English (whole line voiced by `voices.T`,
+an English voice), and every line shows a translation under the English caption in the player's language. Example: `E001-irish-phrases-en.json`.
+- Every line has `"tr": {"zh", "es", "ja", "ko", "hi", "pt"}` (Traditional Chinese; Simplified is converted in the app; English players see no translation).
+- On-screen texts (`title`, `meaning`, `pron`, `kicker`, `points`, `ask`, quiz `opts`, recap meanings, countdown `cap`, hook `big` lines)
+  may be a plain string (shown as is) or `{en, zh, es, ja, ko, hi, pt}`.
+- Teacher lines: max ~12 words, A2-level words; set a slow `prosody.T` (about `-14%`). The quiz/recap labels and end button come from `UI` in lesson-render.js.
+- The mp4 renders with Traditional Chinese translations.
+- A word the voice says wrong: top-level `"speak": {"craic": "crack"}` changes only what the voice reads; captions keep the real word.
+
 ## Teachers (one teacher per 10 lessons)
 
 Set `"teacher"` and copy that teacher's `voices` and `prosody` into the script. Each teacher sounds different.

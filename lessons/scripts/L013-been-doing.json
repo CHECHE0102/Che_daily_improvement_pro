@@ -1,171 +1,453 @@
 {
  "id": "L013",
- "title": "I've been working… 現在完成進行式",
+ "lang": "en",
+ "title": {
+  "en": "I've been working… (present perfect continuous)",
+  "zh": "I've been working… 現在完成進行式",
+  "es": "I've been working… (presente perfecto continuo)",
+  "ja": "I've been working…（現在完了進行形）",
+  "ko": "I've been working… (현재완료진행)",
+  "hi": "I've been working… (present perfect continuous)",
+  "pt": "I've been working… (present perfect continuous)"
+ },
  "subtitle": "for・since・一直在做",
  "level": "B1–B2",
  "kind": "grammar",
  "date": "2026-11-03",
  "teacher": "aoife",
  "voices": {
-  "T": "zh-TW-HsiaoChenNeural",
-  "TE": "en-IE-EmilyNeural",
+  "T": "en-US-AvaMultilingualNeural",
+  "TE": "en-US-AvaMultilingualNeural",
   "A": "en-IE-EmilyNeural",
   "B": "en-IE-ConnorNeural"
  },
  "prosody": {
   "T": [
-   "+4%",
+   "+0%",
    "+0Hz"
   ],
   "TE": [
-   "-6%",
+   "+0%",
+   "+0Hz"
+  ],
+  "A": [
+   "-4%",
    "+2Hz"
+  ],
+  "B": [
+   "-4%",
+   "+4Hz"
   ]
  },
  "slides": [
   {
    "type": "hook",
    "big": [
-    "你在這裡多久了？",
+    {
+     "en": "How long have you been here?",
+     "zh": "你在這裡多久了？",
+     "es": "¿Cuánto tiempo llevas aquí?",
+     "ja": "ここに来てどれくらい？",
+     "ko": "여기 온 지 얼마나 됐어요?",
+     "hi": "आप यहाँ कब से हैं?",
+     "pt": "Há quanto tempo você está aqui?"
+    },
     "I've been",
-    "working here…"
+    {
+     "en": "working here…",
+     "zh": "working here…（在這裡工作…）",
+     "es": "working here… (trabajando aquí…)",
+     "ja": "working here…（ここで働いて…）",
+     "ko": "working here… (여기서 일한 지…)",
+     "hi": "working here… (यहाँ काम करते हुए…)",
+     "pt": "working here… (trabalhando aqui…)"
+    }
    ],
    "emoji": "⏳",
    "lines": [
     {
      "v": "T",
-     "say": "別人問你在這裡工作多久，要怎麼說？"
+     "say": "Someone asks how long you've worked here. What do you say?",
+     "tr": {
+      "zh": "別人問你在這裡工作多久了，要怎麼說？",
+      "es": "Alguien pregunta cuánto llevas trabajando aquí. ¿Qué dices?",
+      "ja": "ここで働いてどれくらいか聞かれたら？",
+      "ko": "여기서 일한 지 얼마나 됐냐고 물으면 뭐라고 할까요?",
+      "hi": "कोई पूछे यहाँ कब से काम कर रहे हो, तो क्या कहें?",
+      "pt": "Alguém pergunta há quanto tempo você trabalha aqui. O que dizer?"
+     }
     },
     {
      "v": "T",
-     "say": "今天搞懂現在完成進行式！"
+     "say": "Today let's get the present perfect continuous!",
+     "tr": {
+      "zh": "今天搞懂現在完成進行式！",
+      "es": "¡Hoy entendemos el presente perfecto continuo!",
+      "ja": "今日は現在完了進行形をマスターしよう！",
+      "ko": "오늘은 현재완료진행형을 정복해요!",
+      "hi": "आज present perfect continuous समझते हैं!",
+      "pt": "Hoje vamos entender o present perfect continuous!"
+     }
     }
    ]
   },
   {
    "type": "grammar",
    "img": "scene-study",
-   "kicker": "文法 1",
+   "kicker": {
+    "en": "Grammar 1",
+    "zh": "文法 1",
+    "es": "Gramática 1",
+    "ja": "文法 1",
+    "ko": "문법 1",
+    "hi": "व्याकरण 1",
+    "pt": "Gramática 1"
+   },
    "head": "have been + V-ing",
    "points": [
-    "從過去一直做到現在",
-    "I've been working here for a year."
+    {
+     "en": "from the past until now",
+     "zh": "從過去一直做到現在",
+     "es": "desde el pasado hasta ahora",
+     "ja": "過去から今までずっと",
+     "ko": "과거부터 지금까지 계속",
+     "hi": "अतीत से अब तक लगातार",
+     "pt": "do passado até agora"
+    },
+    {
+     "en": "I've been working here for a year.",
+     "zh": "I've been working here for a year. ＝ 我在這裡工作一年了。",
+     "es": "I've been working here for a year. = Llevo un año trabajando aquí.",
+     "ja": "I've been working here for a year. ＝ ここで1年働いている。",
+     "ko": "I've been working here for a year. = 여기서 1년째 일하고 있어요.",
+     "hi": "I've been working here for a year. = मैं यहाँ एक साल से काम कर रहा हूँ।",
+     "pt": "I've been working here for a year. = Trabalho aqui há um ano."
+    }
    ],
    "lines": [
     {
      "v": "T",
-     "say": "第一個，從以前一直做到現在，就用 have been 加 ing。"
+     "say": "First: from the past until now, use have been plus -ing.",
+     "tr": {
+      "zh": "第一個：從以前一直做到現在，就用 have been 加 ing。",
+      "es": "Primero: desde el pasado hasta ahora, usa have been más -ing.",
+      "ja": "1つ目：前から今までずっとなら have been ＋ -ing。",
+      "ko": "첫째: 예전부터 지금까지면 have been + -ing.",
+      "hi": "पहला: अतीत से अब तक के लिए have been + -ing.",
+      "pt": "Primeiro: do passado até agora, use have been + -ing."
+     }
     },
     {
      "v": "A",
      "say": "How long have you been working here?",
-     "zh": "你在這裡工作多久了？"
+     "tr": {
+      "zh": "你在這裡工作多久了？",
+      "es": "¿Cuánto tiempo llevas trabajando aquí?",
+      "ja": "ここで働いてどのくらい？",
+      "ko": "여기서 일한 지 얼마나 됐어?",
+      "hi": "तुम यहाँ कब से काम कर रही हो?",
+      "pt": "Há quanto tempo você trabalha aqui?"
+     }
     },
     {
      "v": "B",
      "say": "I've been working here for a year.",
-     "zh": "我在這裡工作一年了。"
+     "tr": {
+      "zh": "我在這裡工作一年了。",
+      "es": "Llevo un año trabajando aquí.",
+      "ja": "ここで1年働いてるよ。",
+      "ko": "여기서 일한 지 1년 됐어.",
+      "hi": "मैं यहाँ एक साल से काम कर रहा हूँ।",
+      "pt": "Trabalho aqui há um ano."
+     }
     },
     {
      "v": "T",
-     "say": "強調一直持續，到現在還在做。"
+     "say": "It shows the action is still going on now.",
+     "tr": {
+      "zh": "強調一直持續，到現在還在做。",
+      "es": "Muestra que sigue pasando ahora.",
+      "ja": "今も続いていることを強調する。",
+      "ko": "지금도 계속하고 있다는 걸 강조해요.",
+      "hi": "यह दिखाता है कि काम अभी भी चल रहा है।",
+      "pt": "Mostra que ainda está acontecendo."
+     }
     }
    ]
   },
   {
    "type": "grammar",
    "img": "scene-rest",
-   "kicker": "文法 2",
-   "head": "for 和 since",
+   "kicker": {
+    "en": "Grammar 2",
+    "zh": "文法 2",
+    "es": "Gramática 2",
+    "ja": "文法 2",
+    "ko": "문법 2",
+    "hi": "व्याकरण 2",
+    "pt": "Gramática 2"
+   },
+   "head": "for and since",
    "points": [
-    "for + 一段時間：for two months",
-    "since + 起點：since March"
+    {
+     "en": "for + how long: for two months",
+     "zh": "for + 一段時間：for two months",
+     "es": "for + duración: for two months",
+     "ja": "for ＋期間：for two months",
+     "ko": "for + 기간: for two months",
+     "hi": "for + अवधि: for two months",
+     "pt": "for + duração: for two months"
+    },
+    {
+     "en": "since + the start: since March",
+     "zh": "since + 起點：since March",
+     "es": "since + inicio: since March",
+     "ja": "since ＋起点：since March",
+     "ko": "since + 시작점: since March",
+     "hi": "since + शुरुआत: since March",
+     "pt": "since + início: since March"
+    }
    ],
    "lines": [
     {
      "v": "T",
-     "say": "第二個，for 接一段時間，since 接開始的時間點。"
+     "say": "Second: for goes with how long. Since goes with when it started.",
+     "tr": {
+      "zh": "第二個：for 接一段時間，since 接開始的時間點。",
+      "es": "Segundo: for va con cuánto tiempo. Since, con cuándo empezó.",
+      "ja": "2つ目：for は期間、since は始まった時点。",
+      "ko": "둘째: for는 기간, since는 시작한 때.",
+      "hi": "दूसरा: for के साथ अवधि, since के साथ शुरुआत का समय।",
+      "pt": "Segundo: for vai com a duração. Since, com quando começou."
+     }
     },
     {
      "v": "A",
      "say": "I've been living in Dublin since March.",
-     "zh": "我從三月就住在都柏林。"
+     "tr": {
+      "zh": "我從三月就住在都柏林。",
+      "es": "Vivo en Dublín desde marzo.",
+      "ja": "3月からダブリンに住んでるの。",
+      "ko": "3월부터 더블린에 살고 있어.",
+      "hi": "मैं मार्च से डबलिन में रह रही हूँ।",
+      "pt": "Moro em Dublin desde março."
+     }
     },
     {
      "v": "B",
      "say": "And I've been here for two months.",
-     "zh": "我在這裡兩個月了。"
+     "tr": {
+      "zh": "我在這裡兩個月了。",
+      "es": "Y yo llevo aquí dos meses.",
+      "ja": "僕はここに来て2か月。",
+      "ko": "난 여기 온 지 두 달 됐어.",
+      "hi": "और मैं यहाँ दो महीने से हूँ।",
+      "pt": "E eu estou aqui há dois meses."
+     }
     },
     {
      "v": "T",
-     "say": "since March，從三月開始；for two months，兩個月。"
+     "say": "Since March means from March. For two months means two months long.",
+     "tr": {
+      "zh": "since March 是從三月開始；for two months 是兩個月。",
+      "es": "Since March: desde marzo. For two months: durante dos meses.",
+      "ja": "since March は3月から、for two months は2か月間。",
+      "ko": "since March는 3월부터, for two months는 두 달 동안.",
+      "hi": "Since March मतलब मार्च से। For two months मतलब दो महीने से।",
+      "pt": "Since March: desde março. For two months: há dois meses."
+     }
     }
    ]
   },
   {
    "type": "grammar",
    "img": "scene-win",
-   "kicker": "文法 3",
-   "head": "剛做完的痕跡",
+   "kicker": {
+    "en": "Grammar 3",
+    "zh": "文法 3",
+    "es": "Gramática 3",
+    "ja": "文法 3",
+    "ko": "문법 3",
+    "hi": "व्याकरण 3",
+    "pt": "Gramática 3"
+   },
+   "head": "You can see what I've been doing",
    "points": [
-    "You look tired!",
-    "I've been running."
+    {
+     "en": "You look tired!",
+     "zh": "You look tired! ＝ 你看起來好累！",
+     "es": "You look tired! = ¡Pareces cansado!",
+     "ja": "You look tired! ＝ 疲れてるね！",
+     "ko": "You look tired! = 피곤해 보여!",
+     "hi": "You look tired! = तुम थके लग रहे हो!",
+     "pt": "You look tired! = Você parece cansado!"
+    },
+    {
+     "en": "I've been running.",
+     "zh": "I've been running. ＝ 我剛剛在跑步。",
+     "es": "I've been running. = He estado corriendo.",
+     "ja": "I've been running. ＝ 走ってたんだ。",
+     "ko": "I've been running. = 달리고 왔어.",
+     "hi": "I've been running. = मैं दौड़ रहा था।",
+     "pt": "I've been running. = Eu estava correndo."
+    }
    ],
    "lines": [
     {
      "v": "T",
-     "say": "第三個，看到剛剛做事留下的痕跡，也能用它。"
+     "say": "Third: you can also use it when you can see signs of what you were doing.",
+     "tr": {
+      "zh": "第三個：看到剛剛做事留下的痕跡，也能用它。",
+      "es": "Tercero: también sirve cuando se notan las señales de lo que hacías.",
+      "ja": "3つ目：さっきまでしていたことの跡が見えるときにも使える。",
+      "ko": "셋째: 방금 한 일의 흔적이 보일 때도 써요.",
+      "hi": "तीसरा: जब अभी-अभी किए काम के निशान दिखें, तब भी।",
+      "pt": "Terceiro: também serve quando dá para ver sinais do que você fazia."
+     }
     },
     {
      "v": "A",
      "say": "You're all wet! What happened?",
-     "zh": "你全身濕透了！怎麼了？"
+     "tr": {
+      "zh": "你全身濕透了！怎麼了？",
+      "es": "¡Estás empapada! ¿Qué ha pasado?",
+      "ja": "びしょ濡れじゃん！どうしたの？",
+      "ko": "완전 젖었네! 무슨 일이야?",
+      "hi": "तुम पूरी भीग गई हो! क्या हुआ?",
+      "pt": "Você está encharcada! O que aconteceu?"
+     }
     },
     {
      "v": "B",
      "say": "I've been walking in the rain.",
-     "zh": "我剛剛一直在雨中走路。"
+     "tr": {
+      "zh": "我剛剛一直在雨中走路。",
+      "es": "He estado caminando bajo la lluvia.",
+      "ja": "ずっと雨の中を歩いてたの。",
+      "ko": "빗속을 걸어왔어.",
+      "hi": "मैं बारिश में चल रहा था।",
+      "pt": "Eu estava andando na chuva."
+     }
     },
     {
      "v": "T",
-     "say": "在愛爾蘭，這句你一定用得到！"
+     "say": "In Ireland, you'll need this one for sure!",
+     "tr": {
+      "zh": "在愛爾蘭，這句你一定用得到！",
+      "es": "¡En Irlanda seguro que la usarás!",
+      "ja": "アイルランドでは絶対使うよ！",
+      "ko": "아일랜드에선 이 문장 꼭 쓰게 될 거예요!",
+      "hi": "आयरलैंड में यह वाक्य ज़रूर काम आएगा!",
+      "pt": "Na Irlanda, você com certeza vai usar essa!"
+     }
     }
    ]
   },
   {
    "type": "quiz",
    "q": "I've been learning English ___ 2024.",
-   "ask": "要填 for 還是 since？",
+   "ask": {
+    "en": "for or since?",
+    "zh": "要填 for 還是 since？",
+    "es": "¿for o since?",
+    "ja": "for と since、どっち？",
+    "ko": "for일까요, since일까요?",
+    "hi": "for या since?",
+    "pt": "for ou since?"
+   },
    "opts": [
-    "for",
-    "since",
-    "from"
+    {
+     "en": "for",
+     "zh": "for",
+     "es": "for",
+     "ja": "for",
+     "ko": "for",
+     "hi": "for",
+     "pt": "for"
+    },
+    {
+     "en": "since",
+     "zh": "since",
+     "es": "since",
+     "ja": "since",
+     "ko": "since",
+     "hi": "since",
+     "pt": "since"
+    },
+    {
+     "en": "from",
+     "zh": "from",
+     "es": "from",
+     "ja": "from",
+     "ko": "from",
+     "hi": "from",
+     "pt": "from"
+    }
    ],
    "ans": 1,
    "lines": [
     {
      "v": "T",
-     "say": "小測驗！想說：我從 2024 年開始學英文。"
+     "say": "Quiz time! You want to say: I started learning English in 2024.",
+     "tr": {
+      "zh": "小測驗！想說：我從 2024 年開始學英文。",
+      "es": "¡Hora del quiz! Quieres decir: estudio inglés desde 2024.",
+      "ja": "クイズ！「2024年から英語を勉強している」と言いたい。",
+      "ko": "퀴즈! '2024년부터 영어를 배우고 있어'라고 하고 싶어요.",
+      "hi": "क्विज़! आप कहना चाहते हैं: मैं 2024 से अंग्रेज़ी सीख रहा हूँ।",
+      "pt": "Hora do quiz! Você quer dizer: estudo inglês desde 2024."
+     }
     },
     {
      "v": "A",
      "say": "I've been learning English blank 2024.",
-     "zh": "？？？"
+     "tr": {
+      "zh": "？？？",
+      "es": "???",
+      "ja": "???",
+      "ko": "???",
+      "hi": "???",
+      "pt": "???"
+     }
     },
     {
      "v": "T",
-     "say": "空格要填什麼？A、B、還是 C？"
+     "say": "What goes in the blank? A, B, or C?",
+     "tr": {
+      "zh": "空格要填什麼？A、B 還是 C？",
+      "es": "¿Qué va en el hueco? ¿A, B o C?",
+      "ja": "空欄に入るのは？A、B、それとも C？",
+      "ko": "빈칸에 뭐가 들어갈까요? A, B, C?",
+      "hi": "खाली जगह में क्या आएगा? A, B या C?",
+      "pt": "O que vai no espaço? A, B ou C?"
+     }
     },
     {
      "v": "T",
      "say": "",
-     "cap": "倒數⋯⋯",
+     "cap": {
+      "en": "Counting down…",
+      "zh": "倒數⋯⋯",
+      "es": "Cuenta atrás…",
+      "ja": "カウントダウン…",
+      "ko": "카운트다운…",
+      "hi": "उलटी गिनती…",
+      "pt": "Contagem regressiva…"
+     },
      "pause": 3,
      "countdown": true
     },
     {
      "v": "T",
-     "say": "答案是 B！2024 是開始的時間點，要用 since。",
+     "say": "It's B! 2024 is when it started, so we use since.",
+     "tr": {
+      "zh": "答案是 B！2024 是開始的時間點，要用 since。",
+      "es": "¡Es la B! 2024 es cuándo empezó, así que usamos since.",
+      "ja": "答えは B！2024 は始まった時点だから since。",
+      "ko": "정답은 B! 2024는 시작한 때라서 since.",
+      "hi": "जवाब है B! 2024 शुरुआत का समय है, तो since.",
+      "pt": "É a B! 2024 é quando começou, então usamos since."
+     },
      "reveal": true
     }
    ]
@@ -176,25 +458,65 @@
    "items": [
     [
      "have been + V-ing",
-     "一直在做"
+     {
+      "en": "doing it until now",
+      "zh": "一直在做",
+      "es": "haciéndolo hasta ahora",
+      "ja": "ずっとしている",
+      "ko": "계속 하는 중",
+      "hi": "अब तक करते रहना",
+      "pt": "fazendo até agora"
+     }
     ],
     [
      "for",
-     "一段時間"
+     {
+      "en": "how long",
+      "zh": "一段時間",
+      "es": "cuánto tiempo",
+      "ja": "期間",
+      "ko": "기간",
+      "hi": "कितनी देर",
+      "pt": "quanto tempo"
+     }
     ],
     [
      "since",
-     "從某時開始"
+     {
+      "en": "from a start time",
+      "zh": "從某時開始",
+      "es": "desde cuándo",
+      "ja": "ある時点から",
+      "ko": "…부터",
+      "hi": "किसी समय से",
+      "pt": "desde quando"
+     }
     ]
    ],
    "lines": [
     {
      "v": "T",
-     "say": "今天學會了現在完成進行式！"
+     "say": "Today we learned the present perfect continuous!",
+     "tr": {
+      "zh": "今天學會了現在完成進行式！",
+      "es": "¡Hoy aprendimos el presente perfecto continuo!",
+      "ja": "今日は現在完了進行形を覚えたね！",
+      "ko": "오늘은 현재완료진행형을 배웠어요!",
+      "hi": "आज हमने present perfect continuous सीखा!",
+      "pt": "Hoje aprendemos o present perfect continuous!"
+     }
     },
     {
      "v": "T",
-     "say": "打開 BinBin，每天用一則新聞練英文。我們下次見！",
+     "say": "Practise with one news story a day in BinBin. See you next time!",
+     "tr": {
+      "zh": "打開 BinBin，每天用一則新聞練英文。下次見！",
+      "es": "Practica con una noticia al día en BinBin. ¡Hasta la próxima!",
+      "ja": "BinBin で毎日ニュース1本で練習しよう。またね！",
+      "ko": "BinBin에서 매일 뉴스 한 편으로 연습해요. 다음에 또 만나요!",
+      "hi": "BinBin में रोज़ एक खबर से अभ्यास करें। फिर मिलेंगे!",
+      "pt": "Pratique com uma notícia por dia no BinBin. Até a próxima!"
+     },
      "end": true
     }
    ]
