@@ -1093,6 +1093,50 @@ header.mast{align-items:center}
 @media (min-height:640px){.onb{align-items:center}}
 body.onb-open{overflow:hidden}
 .onb-card{position:relative;width:100%;max-width:420px;max-height:calc(100dvh - 32px);overflow:auto;background:var(--paper);border-radius:22px;padding:28px 20px 18px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;animation:up .35s ease-out}
+/* first minute: a real-life line beats a monster (new players, before the tour) */
+.fm{position:fixed;inset:0;z-index:61;background:var(--paper);display:flex;justify-content:center;overflow:auto}
+.fm-card{width:100%;max-width:440px;min-height:100dvh;display:flex;flex-direction:column;gap:12px;padding:max(12px,env(safe-area-inset-top)) 16px max(16px,env(safe-area-inset-bottom))}
+.fm-top{display:flex;align-items:center;gap:8px;justify-content:space-between}
+.fm-top b{font-size:17px;color:var(--ink)}
+.fm-langs{display:flex;gap:5px;flex-wrap:wrap;margin-top:-4px}
+.fm-langs::-webkit-scrollbar{display:none}
+.fm-langs button{flex:none;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:4px 9px;font:inherit;font-size:12px;color:var(--muted)}
+.fm-langs button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.fm-skip{border:0;background:none;font:inherit;font-size:13px;color:var(--muted);padding:4px 2px;flex:none}
+.fm-arena{position:relative;height:200px;border-radius:20px;background:radial-gradient(ellipse at 50% 85%,#cfe3c6 0 38%,transparent 39%),linear-gradient(#e6f1ee,#f4f7f2);overflow:hidden;flex:none}
+.fm-mon{position:absolute;left:50%;bottom:14px;width:150px;height:150px;object-fit:contain;transform:translateX(-50%);animation:fmIdle 2.4s ease-in-out infinite}
+@keyframes fmIdle{50%{transform:translateX(-50%) translateY(-6px)}}
+.fm-hp{position:absolute;top:10px;left:12px;font-size:18px;letter-spacing:2px}
+.fm-step{position:absolute;top:12px;right:14px;font-size:12px;color:var(--muted);background:var(--card);border-radius:999px;padding:2px 9px}
+.fm-arena.hit .fm-mon{animation:fmHit .5s ease-out}
+@keyframes fmHit{0%{transform:translateX(-50%)}20%{transform:translateX(-44%) rotate(6deg);filter:brightness(2.4)}45%{transform:translateX(-55%) rotate(-4deg);filter:none}100%{transform:translateX(-50%)}}
+.fm-arena.hit::after{content:"";position:absolute;left:30%;top:28%;width:42%;height:10px;border-radius:9px;background:linear-gradient(90deg,transparent,#fff,#ffd34d,transparent);transform:rotate(-28deg) scaleX(0);animation:fmSlash .35s ease-out forwards}
+@keyframes fmSlash{60%{transform:rotate(-28deg) scaleX(1);opacity:1}100%{transform:rotate(-28deg) scaleX(1.1);opacity:0}}
+.fm-arena.miss .fm-mon{animation:fmLunge .5s ease-out}
+@keyframes fmLunge{40%{transform:translateX(-50%) scale(1.22) translateY(10px)}100%{transform:translateX(-50%)}}
+.fm-arena.miss{animation:fmShake .4s .15s}
+@keyframes fmShake{25%{transform:translateX(-7px);box-shadow:inset 0 0 0 4px #e05a4f}75%{transform:translateX(6px)}}
+.fm-arena.ko .fm-mon{animation:fmKo .9s ease-in forwards}
+@keyframes fmKo{30%{transform:translateX(-50%) rotate(-12deg);filter:brightness(2)}100%{transform:translateX(-50%) translateY(40px) rotate(70deg);opacity:0}}
+.fm-dmg{position:absolute;left:58%;top:30%;font-weight:800;font-size:26px;color:#e05a4f;animation:fmDmg .8s ease-out forwards}
+@keyframes fmDmg{to{transform:translateY(-36px);opacity:0}}
+.fm-scene{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 14px}
+.fm-place{font-size:14px;color:var(--muted)}
+.fm-quote{font-size:22px;font-weight:800;margin:6px 0 2px;color:var(--ink)}
+.fm-ask{font-size:14px;color:var(--muted)}
+.fm-opts{display:flex;flex-direction:column;gap:8px}
+.fm-opts button{text-align:left;border:1.5px solid var(--line);background:var(--card);border-radius:14px;padding:13px 14px;font:inherit;font-size:16px;color:var(--ink)}
+.fm-opts button:active{transform:scale(.98)}
+.fm-opts button.ok{border-color:var(--accent);background:#e7f3ee}
+.fm-opts button.bad{border-color:#e05a4f;background:#fbeceb}
+.fm-exp{border-radius:14px;padding:12px 14px;background:#fff8e3;font-size:15px;line-height:1.55}
+.fm-exp b.fm-r{color:var(--accent)} .fm-exp b.fm-w{color:#c2453b}
+.fm-btns{display:flex;flex-direction:column;gap:8px;margin-top:auto}
+.fm-save{border:1px dashed var(--accent);border-radius:14px;padding:12px 14px;display:flex;flex-direction:column;gap:8px}
+.fm-save p{margin:0;font-size:13px;color:var(--muted)}
+.fm-end{text-align:center;padding:10px 0}
+.fm-end h2{margin:6px 0}
+#fmLive{position:fixed;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .onb-card h2{font-size:22px;margin:4px 0 0}.onb-card p{margin:0;color:var(--muted);line-height:1.6}
 .onb-dog{width:150px;height:auto;margin-top:6px}.onb-ic{font-size:44px;line-height:1}
 .onb-reg{display:flex;flex-direction:column;gap:8px;width:100%;margin-top:2px}.onb-reg select{width:100%;margin:0}.onb-rgot{width:100%;text-align:left;margin-top:4px}.onb-rgot>b{display:block;font-size:14px;margin:2px 2px 0}.onb-rgot .onb-steps li{padding:8px 10px;font-size:14px}.onb-rnote{margin:2px 0 0;line-height:1.45}
@@ -5127,7 +5171,7 @@ function devPanel(){
     <div class="dev-body">${body}</div>
     <button class="btn" data-act="devexit" style="background:var(--bad)">${T("devExit")}</button></section>`;
 }
-const APP_VERSION="2026.12.94";
+const APP_VERSION="2026.12.95";
 const SUPPORT_ON=false;   // 「贊助開發者」card: hidden until the official release (still shown in developer mode for preview)   // 年份.月份.版號 — bump the build number on every release, reset to 1 each new month
 function devFooter(){
   return `<div class="dev-foot"><button class="ver" data-act="devtap">${T("version")} ${APP_VERSION}</button><div class="muted sm-t copy-foot">© 2026 BinBin daily · All rights reserved</div>
@@ -9139,11 +9183,69 @@ Object.assign(STR.ko,{tabPlay:"함께 놀기", playSub:"친구와 함께 놀아�
 /* ================= onboarding (first launch) ================= */
 const ONB_KEY="che-pro-onb";
 // 5 pages: welcome · language · level · news region · how to play. The funnel on the server counts page 4 as "finished intro", so the last page still reports 4.
+/* FIRST MINUTE (new players, before the tour): a real situation in Ireland, pick the line you would say,
+   a right answer hits the monster, then a short explanation. Main button = one more; sign-in is only
+   offered after the 2nd answer, as "save your progress", and never blocks. ?fm=1 shows it again (preview). */
+const FM_KEY="che-pro-fm", FM_MON="assets/art/wild-fox-fire.webp";
+const FM_Q=[
+ {q:"Are you grand?", ok:1, o:["Yes, I'm a grand.","Yeah, I'm grand, thanks.","No, I'm not very big."],
+  place:{zh:"🚏 都柏林公車站，旁邊的人問你：",en:"🚏 At a Dublin bus stop, someone asks you:",es:"🚏 En una parada de autobús de Dublín, alguien te pregunta:",ja:"🚏 ダブリンのバス停で、隣の人に聞かれた：",ko:"🚏 더블린 버스 정류장에서 옆 사람이 묻습니다:",hi:"🚏 डबलिन के बस स्टॉप पर कोई आपसे पूछता है:"},
+  exp:{zh:"愛爾蘭人說 <b>grand</b> 是「還好、沒事」，不是「偉大」。Are you grand? 就是「你還好嗎？」",en:"In Ireland <b>grand</b> means fine or OK, not great or big. Are you grand? = Are you OK?",es:"En Irlanda <b>grand</b> significa «bien», no «grande». Are you grand? = ¿Estás bien?",ja:"アイルランドで <b>grand</b> は「大丈夫・まあまあ」の意味。Are you grand? は「大丈夫？」です。",ko:"아일랜드에서 <b>grand</b>는 '괜찮아'라는 뜻이에요. Are you grand? = 괜찮아요?",hi:"आयरलैंड में <b>grand</b> का मतलब है ठीक-ठाक। Are you grand? = आप ठीक हैं?"}},
+ {q:"What can I get you?", ok:2, o:["You can get me.","I get you a coffee.","Can I get a flat white, please?"],
+  place:{zh:"☕ 咖啡店，店員問你：",en:"☕ At a café, the barista asks you:",es:"☕ En una cafetería, el barista te pregunta:",ja:"☕ カフェで、店員に聞かれた：",ko:"☕ 카페에서 직원이 묻습니다:",hi:"☕ कैफ़े में बरिस्ता आपसे पूछता है:"},
+  exp:{zh:"What can I get you? 是「要點什麼？」。點餐說 <b>Can I get…, please?</b> 自然又有禮貌。",en:"What can I get you? = What would you like? To order, <b>Can I get…, please?</b> sounds natural and polite.",es:"What can I get you? = ¿Qué te pongo? Para pedir, <b>Can I get…, please?</b> es natural y educado.",ja:"What can I get you? は「ご注文は？」。注文は <b>Can I get…, please?</b> が自然で丁寧。",ko:"What can I get you? = 뭐 드릴까요? 주문할 땐 <b>Can I get…, please?</b>가 자연스럽고 공손해요.",hi:"What can I get you? = आपको क्या चाहिए? ऑर्डर के लिए <b>Can I get…, please?</b> सहज और विनम्र है।"}},
+ {q:"It's in the press.", ok:0, o:["Thanks, I'll check the cupboard.","Which newspaper?","Is it on the news?"],
+  place:{zh:"🏠 你問室友杯子放哪，室友說：",en:"🏠 You ask your housemate where the mugs are:",es:"🏠 Preguntas a tu compañero de piso dónde están las tazas:",ja:"🏠 ルームメイトにマグの場所を聞いたら：",ko:"🏠 룸메이트에게 머그컵이 어디 있는지 물으니:",hi:"🏠 आप रूममेट से पूछते हैं कि मग कहाँ हैं:"},
+  exp:{zh:"在愛爾蘭，<b>press</b> 是「櫥櫃」不是報紙。It's in the press. 就是「在櫥櫃裡」。",en:"In Ireland a <b>press</b> is a cupboard, not a newspaper. It's in the press = It's in the cupboard.",es:"En Irlanda <b>press</b> es un armario, no un periódico. It's in the press = Está en el armario.",ja:"アイルランドで <b>press</b> は「戸棚」。新聞ではありません。It's in the press = 戸棚の中だよ。",ko:"아일랜드에서 <b>press</b>는 신문이 아니라 '찬장'이에요. It's in the press = 찬장에 있어.",hi:"आयरलैंड में <b>press</b> का मतलब अलमारी है, अख़बार नहीं। It's in the press = अलमारी में है।"}}
+];
+const fmL=o=>o[LANG]||o.en;
+function fmForced(){ try{ return new URLSearchParams(location.search).get("fm")==="1"; }catch(e){ return false; } }
+function fmWant(){ try{ return !localStorage.getItem(FM_KEY); }catch(e){ return false; } }
+function fmStart(tour=true){ S.fm={i:0, hp:FM_Q.length, pick:null, bad:[], fx:"", tour}; const im=new Image(); im.src=FM_MON; fmRender(); }
+function fmDone(){ const tour=S.fm&&S.fm.tour; try{ localStorage.setItem(FM_KEY,"1"); }catch(e){} S.fm=null; fmRender(); if(tour){ S.onb={step:0}; onbPreload(); onbRender(); } else render(); }
+function fmRender(){
+  let el=document.getElementById("fm");
+  if(!S.fm){ if(el) el.remove(); const lr=document.getElementById("fmLive"); if(lr) lr.remove(); return; }
+  if(!el){ el=document.createElement("div"); el.id="fm"; el.className="fm"; el.setAttribute("role","dialog"); el.setAttribute("aria-modal","true"); document.body.append(el); }
+  const F=S.fm, N=FM_Q.length, end=F.i>=N, Q=FM_Q[Math.min(F.i,N-1)];
+  const langs=`<div class="fm-langs">${LANGS.map(l=>`<button data-act="fmlang" data-k="${l.k}" class="${l.k===langKey()?"on":""}" data-nosc>${l.short}</button>`).join("")}</div>`;
+  const hearts="❤️".repeat(F.hp)+"🤍".repeat(N-F.hp);
+  const arena=`<div class="fm-arena ${F.fx}"><span class="fm-hp">${hearts}</span>${end?"":`<span class="fm-step">${T("fmStep",{n:F.i+1,t:N})}</span>`}<img class="fm-mon" src="${FM_MON}" alt="">${F.fx==="hit"?`<span class="fm-dmg">-1</span>`:""}</div>`;
+  let body;
+  if(end){ const won=F.hp===0;
+    body=`<div class="fm-end"><div style="font-size:40px">${won?"🏆":"💨"}</div><h2>${T(won?"fmWin":"fmFlee")}</h2><p class="muted">${T("fmEndSub")}</p></div><div class="fm-btns"><button class="btn" data-act="fmgo">${T("fmGo")}</button></div>`;
+  } else {
+    const right=F.pick!==null&&F.pick===Q.ok, ans=right;
+    const opts=`<div class="fm-opts">${Q.o.map((t,k)=>`<button data-act="fmpick" data-k="${k}" class="${ans&&k===Q.ok?"ok":F.bad.includes(k)?"bad":""}" ${ans||F.bad.includes(k)?"disabled":""} data-nosc>${ans&&k===Q.ok?"✓ ":F.bad.includes(k)?"✗ ":""}${esc(t)}</button>`).join("")}</div>`;
+    const exp=ans?`<div class="fm-exp"><b class="fm-r">${T("fmRight")}</b><br>${fmL(Q.exp)}</div>`:F.bad.length?`<div class="fm-exp"><b class="fm-w">${T("fmWrong")}</b> ${T("fmAgain")}</div>`:"";
+    const save=ans&&F.i===1&&!CLOUD.user&&CLOUD.fb&&!SANDBOX()?`<div class="fm-save"><b>💾 ${T("fmSaveT")}</b><p>${T("fmSaveSub")}</p><button class="btn ghost gbtn" data-act="fmsignin">${G_SVG}<span>${T("signIn")}</span></button></div>`:"";
+    const btns=ans?`<div class="fm-btns"><button class="btn" data-act="fmnext">${T(F.i===N-1?"fmLast":"fmMore")}</button><button class="btn ghost" data-act="fmshare">${T("fmShare")}</button>${save}</div>`:"";
+    body=`<div class="fm-scene"><div class="fm-place">${fmL(Q.place)}</div><div class="fm-quote" data-nosc>“${esc(Q.q)}”</div><div class="fm-ask">${T("fmAsk")}</div></div>${opts}${exp}${btns}`;
+  }
+  const live=S.fm.pick!==null&&!end?T("fmRight"):F.bad.length&&!end?T("fmWrong")+" "+T("fmAgain"):"";
+  el.innerHTML=`<div class="fm-card"><div class="fm-top"><b>${T("fmTitle")}</b><button class="fm-skip" data-act="fmskip">${T("onbSkip")}</button></div>${langs}${arena}${body}</div>`;
+  let lr=document.getElementById("fmLive"); if(!lr){ lr=document.createElement("div"); lr.id="fmLive"; lr.className="sr-only"; lr.setAttribute("aria-live","polite"); document.body.append(lr); }
+  if(lr.textContent!==live) lr.textContent=live.replace(/<[^>]+>/g,"");
+  if(typeof scApply==="function"&&SC) scApply();
+}
+async function fmShare(){
+  const url="https://binbindaily.com/", text=T("fmShareTxt");
+  try{ if(navigator.share){ await navigator.share({title:"BinBin",text,url}); return; } }catch(e){ return; }
+  try{ await navigator.clipboard.writeText(text+" "+url); toast(T("fmCopied")); }catch(e){}
+}
+document.addEventListener("click",e=>{ const t=e.target.closest("#fm [data-act]"); if(!t||!S.fm) return; const a=t.dataset.act, F=S.fm; e.stopPropagation(); e.preventDefault();
+  if(a==="fmlang"){ setLang(t.dataset.k); return fmRender(); }
+  if(a==="fmpick"){ if(F.pick!==null) return; const k=+t.dataset.k, ok=k===FM_Q[F.i].ok; if(ok){ F.pick=k; F.hp=Math.max(0,F.hp-1); } else if(!F.bad.includes(k)) F.bad.push(k); F.fx=ok?"hit":"miss"; fmRender(); const fx=F.fx, at=F.i; setTimeout(()=>{ if(S.fm===F&&F.fx===fx&&F.i===at){ F.fx=""; const ar=document.querySelector("#fm .fm-arena"); if(ar) ar.className="fm-arena"; } },700); return; }
+  if(a==="fmnext"){ F.i++; F.pick=null; F.bad=[]; F.fx=F.i>=FM_Q.length&&F.hp===0?"ko":""; fmRender(); window.scrollTo(0,0); const c=document.getElementById("fm"); if(c) c.scrollTop=0; return; }
+  if(a==="fmshare") return fmShare();
+  if(a==="fmsignin") return cloudSignIn();
+  if(a==="fmgo"||a==="fmskip") return fmDone();
+},true);
 const ONB_N=5, onbO=st=>st>=ONB_N-1?4:st;
 function onbMaybe(){
   let done=null; try{ done=localStorage.getItem(ONB_KEY); }catch(e){}
   const g=S.game, fresh=!S.words.size&&!S.days.size&&(!g||((g.lv||1)<=1&&!g.exp));
-  if(!done&&fresh){ S.onb={step:0}; onbPreload(); onbRender(); }
+  if(!done&&fresh){ if(fmWant()) return fmStart(); S.onb={step:0}; onbPreload(); onbRender(); }
   else if(!done){ try{ localStorage.setItem(ONB_KEY,"old"); }catch(e){} }
 }
 // fetch and decode every picture of the tour up front, so each page shows its picture together with its text
@@ -12632,7 +12734,7 @@ function loginStrip(){ const L=loginSt(), b=streakBest(), t=streakTier(), nx=nex
 function loginPop(force){
   if(SRV_OFF==null){ if(S.lgSync) return; S.lgSync=1; srvSync().then(ok=>{ S.lgSync=0; if(ok) loginPop(force); else if(force) toast(T("lgNoNet")); }); return; }
   const t=loginDay(), L=loginSt();
-  if(!force){ if(PLANS_ON||S.lgShown===t||(L.last&&L.last>=t)||S.onb||!S.ready.personal||!CLOUD.ready||(CLOUD.user&&CLOUD.status!=="ok")||S.view!=="today"||document.getElementById("onb")||document.getElementById("buyAsk")) return;
+  if(!force){ if(PLANS_ON||S.lgShown===t||(L.last&&L.last>=t)||S.onb||!S.ready.personal||!CLOUD.ready||(CLOUD.user&&CLOUD.status!=="ok")||S.view!=="today"||document.getElementById("onb")||S.fm||document.getElementById("buyAsk")) return;
     let onb=null; try{ onb=localStorage.getItem(ONB_KEY); }catch(e){} if(!onb) return; }
   S.lgShown=t; const note=loginSettle()||(L.note&&L.note.d===t?L.note:null);
   let el=document.getElementById("lgPop"); if(el) el.remove(); el=document.createElement("div"); el.id="lgPop";
@@ -13674,6 +13776,18 @@ Object.assign(STR.hi,{"lsnEnTag": "अंग्रेज़ी में + स�
 Object.assign(STR.es,{"lsnEnTag": "En inglés + subtítulos"});
 Object.assign(STR.ja,{"lsnEnTag": "英語で授業・字幕つき"});
 Object.assign(STR.ko,{"lsnEnTag": "영어 수업 · 자막"});
+Object.assign(STR.zh,{"fmTitle": "先打一隻怪！", "fmStep": "第 {n} / {t} 題", "fmAsk": "你會怎麼回？", "fmRight": "✔ 答對了，你出手攻擊！", "fmWrong": "✘ 差一點，怪物反擊了！", "fmAns": "正確說法：", "fmMore": "再玩一題 ▶", "fmLast": "最後一擊 ▶", "fmShare": "分享給朋友", "fmShareTxt": "我剛用生活英文打倒一隻怪，你也來試試：", "fmCopied": "連結已複製", "fmSaveT": "儲存進度", "fmSaveSub": "登入後，你的進度和之後打倒的怪物都會留著，換手機也不會不見。不登入也可以繼續玩。", "fmWin": "你打倒牠了！", "fmFlee": "牠跑掉了，明天再來！", "fmEndSub": "每天都有新的生活英文、新聞和新的怪物。接下來帶你看看怎麼玩。", "fmGo": "繼續"});
+Object.assign(STR.en,{"fmTitle": "Beat your first monster!", "fmStep": "{n} / {t}", "fmAsk": "What would you say?", "fmRight": "✔ Right! You strike!", "fmWrong": "✘ Close! The monster hits back!", "fmAns": "Say:", "fmMore": "One more ▶", "fmLast": "Final blow ▶", "fmShare": "Share with a friend", "fmShareTxt": "I just beat a monster with everyday English. Try it:", "fmCopied": "Link copied", "fmSaveT": "Save your progress", "fmSaveSub": "Sign in to keep your progress and every monster you beat, even on a new phone. You can keep playing without it.", "fmWin": "You beat it!", "fmFlee": "It ran away. Come back tomorrow!", "fmEndSub": "Every day brings new everyday English, news and monsters. Here's a quick look at how to play.", "fmGo": "Continue"});
+Object.assign(STR.es,{"fmTitle": "¡Vence a tu primer monstruo!", "fmStep": "{n} / {t}", "fmAsk": "¿Qué dirías?", "fmRight": "✔ ¡Bien! ¡Atacas!", "fmWrong": "✘ ¡Casi! ¡El monstruo contraataca!", "fmAns": "Se dice:", "fmMore": "Otra más ▶", "fmLast": "Golpe final ▶", "fmShare": "Compartir con un amigo", "fmShareTxt": "Acabo de vencer a un monstruo con inglés del día a día. Pruébalo:", "fmCopied": "Enlace copiado", "fmSaveT": "Guarda tu progreso", "fmSaveSub": "Inicia sesión para guardar tu progreso y los monstruos que venzas, incluso en otro móvil. Puedes seguir jugando sin hacerlo.", "fmWin": "¡Lo venciste!", "fmFlee": "Se escapó. ¡Vuelve mañana!", "fmEndSub": "Cada día hay inglés del día a día, noticias y monstruos nuevos. Te enseñamos cómo se juega.", "fmGo": "Continuar"});
+Object.assign(STR.ja,{"fmTitle": "最初のモンスターを倒そう！", "fmStep": "{n} / {t}", "fmAsk": "なんて答える？", "fmRight": "✔ 正解！攻撃だ！", "fmWrong": "✘ おしい！モンスターの反撃！", "fmAns": "正しくは：", "fmMore": "もう1問 ▶", "fmLast": "とどめの一撃 ▶", "fmShare": "友だちにシェア", "fmShareTxt": "日常英語でモンスターを倒したよ。やってみて：", "fmCopied": "リンクをコピーしました", "fmSaveT": "進み具合を保存", "fmSaveSub": "ログインすると進み具合と倒したモンスターが残り、スマホを替えても消えません。ログインしなくても続けられます。", "fmWin": "倒した！", "fmFlee": "逃げられた…また明日！", "fmEndSub": "毎日、新しい日常英語・ニュース・モンスターが登場。遊び方を紹介します。", "fmGo": "つづける"});
+Object.assign(STR.ko,{"fmTitle": "첫 몬스터를 물리쳐요!", "fmStep": "{n} / {t}", "fmAsk": "뭐라고 답할까요?", "fmRight": "✔ 정답! 공격!", "fmWrong": "✘ 아깝다! 몬스터의 반격!", "fmAns": "이렇게 말해요:", "fmMore": "한 문제 더 ▶", "fmLast": "마지막 일격 ▶", "fmShare": "친구에게 공유", "fmShareTxt": "생활 영어로 몬스터를 물리쳤어요. 해 보세요:", "fmCopied": "링크를 복사했어요", "fmSaveT": "진행 저장", "fmSaveSub": "로그인하면 진행 상황과 물리친 몬스터가 남고, 폰을 바꿔도 사라지지 않아요. 로그인 없이도 계속할 수 있어요.", "fmWin": "물리쳤어요!", "fmFlee": "도망갔어요. 내일 또 와요!", "fmEndSub": "매일 새로운 생활 영어, 뉴스, 몬스터가 나와요. 노는 방법을 보여 줄게요.", "fmGo": "계속"});
+Object.assign(STR.hi,{"fmTitle": "अपना पहला मॉन्स्टर हराइए!", "fmStep": "{n} / {t}", "fmAsk": "आप क्या कहेंगे?", "fmRight": "✔ सही! आपका वार!", "fmWrong": "✘ लगभग! मॉन्स्टर ने पलटवार किया!", "fmAns": "ऐसे कहें:", "fmMore": "एक और ▶", "fmLast": "आख़िरी वार ▶", "fmShare": "दोस्त को भेजें", "fmShareTxt": "मैंने रोज़ की अंग्रेज़ी से एक मॉन्स्टर हराया। आप भी आज़माइए:", "fmCopied": "लिंक कॉपी हो गया", "fmSaveT": "प्रगति सेव करें", "fmSaveSub": "साइन इन करें ताकि आपकी प्रगति और हराए मॉन्स्टर नए फ़ोन पर भी रहें। बिना साइन इन के भी खेल सकते हैं।", "fmWin": "आपने हरा दिया!", "fmFlee": "वह भाग गया। कल फिर आइए!", "fmEndSub": "हर दिन नई रोज़ की अंग्रेज़ी, ख़बरें और मॉन्स्टर। चलिए देखते हैं कैसे खेलें।", "fmGo": "आगे"});
+Object.assign(STR.zh,{"fmAgain":"再選一次。"});
+Object.assign(STR.en,{"fmAgain":"Try again."});
+Object.assign(STR.es,{"fmAgain":"Prueba otra vez."});
+Object.assign(STR.ja,{"fmAgain":"もう一度選んで。"});
+Object.assign(STR.ko,{"fmAgain":"다시 골라 봐요."});
+Object.assign(STR.hi,{"fmAgain":"फिर से चुनिए।"});
 Object.assign(STR.zh,{"legalT": "關於、條款與退款", "legalSub": "營運者資訊、彩虹寶庫商品與價格、付款與退款政策、使用條款和隱私權政策。", "legalOpen": "查看", "vtLegal": "購買即表示你同意道具立即交付，並了解交付後不再適用 14 天撤回權。沒收到道具或重複扣款一定退款。", "vtLegalLink": "付款與退款政策"});
 Object.assign(STR.zh,{"grLooksNote":"你在字典查過單字的次數（同一個字再查也算）。","grWordsNote":"讀過的文章裡出現的單字，加上你查過的字，每個字只算一次。"});
 Object.assign(STR.zh,{"backOvw":"回總覽","tabOvw":"總覽","ovwToDict":"打開字典（{n} 個單字）"});
@@ -13835,6 +13949,7 @@ render();
   S.ready.personal=true; render();
   if(SANDBOX()){ if(!DEV.onbDone){ S.onb={step:0}; onbPreload(); onbRender(); } }
   else { onbMaybe(); cloudInit(); }
+  if(!SANDBOX()&&!S.fm&&!S.onb&&fmForced()) fmStart(false);   // ?fm=1: replay only, the tour is not forced afterwards
   BOOT.step("app");
   if(SANDBOX()) BOOT.step("cloud");
   try{ await loadArticles(); } finally { BOOT.step("news"); }
