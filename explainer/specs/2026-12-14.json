@@ -1,0 +1,43 @@
+{
+ "date": "2026-12-14",
+ "article": "2026-12-14-2",
+ "region": "IE",
+ "hosts": ["niamh", "arjun"],
+ "title": "HARDER TO BE IRISH?",
+ "titleZh": "入籍愛爾蘭要變難？",
+ "summaryZh": "政府要把入籍居住年限從五年拉長到八年，調查顯示56%受訪移民可能考慮離開愛爾蘭。",
+ "lines": [
+  {"who": "A", "scene": 0, "en": "Ireland's Government wants to make citizenship much harder to get.",
+   "zh": "愛爾蘭政府想讓公民身分變得更難取得。", "key": ["citizenship", "harder"]},
+  {"who": "B", "scene": 0, "en": "Harder? What's changing?",
+   "zh": "更難？改了什麼？", "key": ["changing"]},
+  {"who": "A", "scene": 1, "en": "People would need to live here for eight years, not five, before they can apply.",
+   "zh": "大家要在這裡住滿八年、而不是五年，才能申請。", "key": ["eight", "years", "five"]},
+  {"who": "A", "scene": 2, "en": "They would also face a language test, a civics test and money conditions.",
+   "zh": "還要通過語言考試、公民知識考試，並符合財務條件。", "key": ["language", "civics", "money"]},
+  {"who": "B", "scene": 3, "en": "So how do migrants feel about it?",
+   "zh": "那移民們怎麼看？", "key": ["migrants", "feel"]},
+  {"who": "A", "scene": 3, "en": "In a survey of over a thousand migrants, fifty-six percent said they would probably think about leaving.",
+   "zh": "一項訪問了一千多名移民的調查中，56% 的人說他們可能會考慮離開。", "key": ["survey", "percent", "leaving"]},
+  {"who": "A", "scene": 4, "en": "Among health and care workers, it's sixty-three percent.",
+   "zh": "在醫療和照護工作者當中，比例是 63%。", "key": ["health", "care", "workers"]},
+  {"who": "B", "scene": 5, "en": "But why is the Government doing this?",
+   "zh": "那政府為什麼要這樣做？", "key": ["why", "Government"]},
+  {"who": "A", "scene": 5, "en": "It says the changes will make Irish citizenship mean more. A migrant group calls the plan reckless.",
+   "zh": "政府說這些改變會讓愛爾蘭公民身分更有意義；但一個移民團體說這計畫很魯莽。", "key": ["mean", "more", "reckless"]},
+  {"who": "B", "scene": 6, "en": "So what happens next?",
+   "zh": "那接下來呢？", "key": ["next"]},
+  {"who": "A", "scene": 6, "en": "The bill now heads to the Dáil. The group wants an impact report first.",
+   "zh": "法案接下來會送到眾議院。這個團體希望政府先公布影響評估。", "key": ["bill", "impact", "report"]}
+ ],
+ "scenes": [
+  {"t": "icon", "icon": "law", "stamp": "?", "note": "入籍規定要收緊", "anim": "pulse", "at": "citizenship"},
+  {"t": "trend", "from": "5", "to": "8", "fromLabel": "YEARS NOW", "toLabel": "YEARS UNDER NEW BILL", "dir": "up", "at": "eight"},
+  {"t": "list", "items": [{"icon": "school", "text": "LANGUAGE TEST", "at": "language"}, {"icon": "ballot", "text": "CIVICS TEST", "at": "civics"}, {"icon": "euro", "text": "MONEY CONDITIONS", "at": "money"}], "at": "language"},
+  {"t": "number", "icon": "people", "value": "56%", "label": "MIGHT LEAVE IRELAND", "at": "percent"},
+  {"t": "compare", "items": [{"label": "ALL MIGRANTS", "value": 56, "text": "56%"}, {"label": "HEALTH & CARE", "value": 63, "text": "63%"}], "highlight": 1, "at": "health"},
+  {"t": "versus", "left": {"icon": "government", "label": "MEANS MORE"}, "right": {"icon": "people", "label": "RECKLESS"}, "at": "reckless"},
+  {"t": "timeline", "points": [{"when": "DONE", "text": "CABINET OK", "at": "bill"}, {"when": "NEXT", "text": "TO THE DÁIL", "at": "heads"}, {"when": "ASK", "text": "IMPACT REPORT?", "at": "impact"}], "at": "next"}
+ ],
+ "vocab": [["citizenship", "公民身分"], ["civics test", "公民知識考試"], ["survey", "調查"], ["reckless", "魯莽的"]]
+}
