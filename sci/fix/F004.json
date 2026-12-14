@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-14",
+ "time": "16:00",
+ "topic": "I very like it (very cannot modify a verb)",
+ "kind": "english",
+ "chip": "別再說錯",
+ "music": "pzLofi",
+ "sources": [
+  "https://dictionary.cambridge.org/grammar/british-grammar/very"
+ ],
+ "lines": [
+  {
+   "en": "I very like it? Stop! That is wrong.",
+   "zh": "「I very like it」停！這句<b>錯了</b>。",
+   "key": [
+    "wrong"
+   ],
+   "art": "(t, L, H) => { const u = H.cl((t - H.wt(L, 'stop') + .1) / .5, 0, 1); return H.spot(1) + H.at(540, H.CY + 150, 0.8, H.person(t, {shirt:'var(--sky)', hair:'#7A4A2A', mouth:'smile', wave:true})) + H.bubble('I very like it!', H.C, H.CY - 330, 1, 72) + H.cross(H.C, H.CY - 340, 110, u); }"
+  },
+  {
+   "en": "Very goes with words like good or happy.",
+   "zh": "<b>very</b> 只能放在形容詞前面，像 very good。",
+   "key": [
+    "very"
+   ],
+   "art": "(t, L, H) => { return H.spot(1) + H.pill('very good', H.C, H.CY - 260, H.pop(t, H.wt(L, 'good') - .15), 96) + H.pill('very happy', H.C, H.CY - 20, H.pop(t, H.wt(L, 'happy') - .15), 96, '#fff') + H.tick(H.C + 330, H.CY + 110, H.pop(t, H.wt(L, 'happy') + .2) * .8); }"
+  },
+  {
+   "en": "It can not go with a verb like like.",
+   "zh": "它不能直接放在<b>動詞</b>前面。",
+   "key": [
+    "verb"
+   ],
+   "art": "(t, L, H) => { const u = H.cl((t - H.wt(L, 'verb')) / .5, 0, 1); return H.spot(1) + H.pill('very like', H.C, H.CY - 140, H.pop(t, .1), 110) + H.cross(H.C, H.CY - 140, 120, u); }"
+  },
+  {
+   "en": "So say, I really like it.",
+   "zh": "所以要說：I <b>really</b> like it.",
+   "key": [
+    "really"
+   ],
+   "art": "(t, L, H) => { return H.spot(1) + H.at(540, H.CY + 150, 0.8, H.person(t, {shirt:'var(--sky)', hair:'#7A4A2A', mouth:'smile', wave:true})) + H.bubble('I really like it!', H.C, H.CY - 330, H.pop(t, H.wt(L, 'really') - .3), 68) + H.tick(H.C + 360, H.CY - 180, H.pop(t, H.wt(L, 'it')) * .8); }"
+  },
+  {
+   "en": "Or, I like it very much.",
+   "zh": "或是：I like it <b>very much</b>.",
+   "key": [
+    "much"
+   ],
+   "art": "(t, L, H) => { return H.spot(1) + H.at(540, H.CY + 150, 0.8, H.person(t, {shirt:'var(--sky)', hair:'#7A4A2A', mouth:'smile', wave:true})) + H.bubble('I like it very much!', H.C, H.CY - 330, H.pop(t, H.wt(L, 'like') - .3), 60) + H.tick(H.C + 360, H.CY - 180, H.pop(t, H.wt(L, 'much')) * .8); }"
+  },
+  {
+   "en": "Did you ever say it wrong? Tell us in the comments!",
+   "zh": "你也說錯過嗎？<b>留言</b>告訴我們！",
+   "key": [
+    "comments"
+   ],
+   "art": "(t, L, H) => { const a = H.pop(t, .1), b = H.pop(t, .5); return H.spot(1) + H.pill('I really like it', H.C, H.CY - 200, a, 84) + H.pill('I like it very much', H.C, H.CY + 40, b, 76, '#fff') + H.twinkles(t, 0, [[220, 760], [860, 820, .2], [250, 1300, .4]]); }"
+  }
+ ],
+ "caption": "✋「我很喜歡」說成 I very like it？這句其實是錯的！\n\nvery 只能放在形容詞或副詞前面（very good、very happy），不能直接放在動詞前面。想說「很喜歡」，要說 I really like it，或 I like it very much。\n\n📌 今天學到：\nI really like it. 我很喜歡\nI like it very much. 我非常喜歡\n\n你也說錯過嗎？留言告訴我們 👇",
+ "yt_title": "「我很喜歡」不是 I very like！一個字就改對 😱 #Shorts",
+ "hashtags": "#英文 #英文學習 #常見錯誤 #英文口說 #打工度假 #遊學 #LearnEnglish #BinBinDaily"
+}
