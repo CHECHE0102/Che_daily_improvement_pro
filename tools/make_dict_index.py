@@ -54,15 +54,15 @@ def main():
     except Exception as e:
         print("hunt-gloss.json skipped:", e)
     # Portuguese came later (2026-12): older article glosses have no "pt", so borrow the game-word meaning
-    # when it is the same sense (same Spanish meaning), otherwise the app shows the English line.
+    # when it is the same sense (same Spanish or Chinese meaning), otherwise the app shows the English line.
     ptm = {}
     for fn in ("meanings.json", "hunt-gloss.json"):
         try:
             for w, a in json.load(open(os.path.join(ROOT, "games", fn), encoding="utf-8")).items():
-                if len(a) > 6 and a[6]: ptm.setdefault(norm(w), (a[2], a[6]))
+                if len(a) > 6 and a[6]: ptm.setdefault(norm(w), (a[2], a[0], a[6]))
         except Exception: pass
     for b, v in out.items():
-        if not v[8] and b in ptm and ptm[b][0] == v[5]: v[8] = ptm[b][1]
+        if not v[8] and b in ptm and (ptm[b][0] == v[5] or ptm[b][1] == v[2]): v[8] = ptm[b][2]
     forms = dict(sorted((k, v) for k, v in forms.items() if k not in out and v in out))
     os.makedirs(os.path.join(ROOT, "assets", "dict"), exist_ok=True)
     for i, l in enumerate(LANGS):        # one file per app language: only that language's meaning + English

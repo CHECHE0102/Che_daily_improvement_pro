@@ -10,7 +10,7 @@
    Devices that already have a save or a chosen language are left alone. */
 (function(){ try{
   if(localStorage.getItem("che-pro-lang")||localStorage.getItem("che-daily-pro-v1")) return;
-  var OK=["zh","cn","en","hi","es","ja","ko"], q=(new URLSearchParams(location.search).get("lang")||"").toLowerCase(), pick=OK.indexOf(q)>=0?q:"";
+  var OK=["zh","cn","en","hi","es","ja","ko","pt"], q=(new URLSearchParams(location.search).get("lang")||"").toLowerCase(), pick=OK.indexOf(q)>=0?q:"";
   if(!pick){ var ls=(navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||""]).map(function(x){ return String(x||"").toLowerCase(); });
     var z=ls.filter(function(l){ return /^zh/.test(l); })[0];
     if(z) pick=/hans|-cn|-sg|-my/.test(z)?"cn":"zh";
@@ -5130,7 +5130,7 @@ function devPanel(){
     <div class="dev-body">${body}</div>
     <button class="btn" data-act="devexit" style="background:var(--bad)">${T("devExit")}</button></section>`;
 }
-const APP_VERSION="2026.12.86";
+const APP_VERSION="2026.12.87";
 const SUPPORT_ON=false;   // 「贊助開發者」card: hidden until the official release (still shown in developer mode for preview)   // 年份.月份.版號 — bump the build number on every release, reset to 1 each new month
 function devFooter(){
   return `<div class="dev-foot"><button class="ver" data-act="devtap">${T("version")} ${APP_VERSION}</button><div class="muted sm-t copy-foot">© 2026 BinBin daily · All rights reserved</div>
