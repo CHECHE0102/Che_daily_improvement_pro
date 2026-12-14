@@ -167,7 +167,7 @@
   },
   "IELTS": {
    "paragraphs": [
-    "Taiwan's Central Weather Administration has issued a land strong wind advisory for 14 cities and counties, effective until 11 pm on Monday. The warning reflects the intensification of the northeast monsoon following the passage of a frontal system, with average winds potentially reaching level 6 and gusts exceeding level 8.",
+    "Taiwan's Central Weather Administration has issued a land strong wind advisory for 14 cities and counties, effective until 11 pm on Monday. The warning reflects the intensification of the northeast monsoon following the passage of a frontal system, with average winds potentially reaching level 6 and gusts of level 8 or higher.",
     "The affected regions are concentrated along the western coastline, from New Taipei to Pingtung, together with Taitung and the offshore islands of Penghu and Matsu, where exposure to the wind is greatest.",
     "Temperatures will vary considerably across the island. While northern areas are forecast to remain damp and cool, with maximum temperatures of only 20 to 22 degrees, southern regions may still experience highs of approximately 30 degrees. Marine conditions are also expected to deteriorate, with waves of up to five metres on Tuesday.",
     "The authorities have recommended a number of precautions. Motorists are advised to reduce their speed on bridges and coastal roads, residents should secure loose objects, and the public is urged to avoid standing near trees, temporary structures or utility poles.",
@@ -176,7 +176,7 @@
    "sentZh": [
     [
      "台灣中央氣象署對14個縣市發布陸上強風特報，有效至星期一晚上11點。",
-     "這項特報反映了鋒面系統通過後東北季風的增強，平均風力可能達到6級，陣風超過8級。"
+     "這項特報反映了鋒面系統通過後東北季風的增強，平均風力可能達到6級，陣風達8級或以上。"
     ],
     [
      "受影響地區集中在西部海岸線，從新北到屏東，以及台東和澎湖、馬祖等離島，這些地方受風最強。"
@@ -2125,10 +2125,7 @@
    "lvl": "A1",
    "pos": "v.",
    "pt": "(verbo auxiliar)",
-   "syn": [
-    "perform",
-    "carry out"
-   ],
+   "syn": [],
    "zh": "(助動詞，用於否定)"
   },
   "down": {
@@ -2926,11 +2923,7 @@
    "lvl": "A1",
    "pos": "v.",
    "pt": "têm; já",
-   "syn": [
-    "hold",
-    "possess",
-    "own"
-   ],
+   "syn": [],
    "zh": "有；已經（助動詞）"
   },
   "hengchun": {
@@ -4243,8 +4236,8 @@
    "pos": "adv.",
    "pt": "aprovar (sign off on)",
    "syn": [
-    "through",
-    "finally"
+    "approve",
+    "authorise"
    ],
    "zh": "（sign off on：批准）"
   },
@@ -6507,13 +6500,13 @@
    "base": "the",
    "en": "a specific thing",
    "es": "el; la",
-   "hi": "वह",
+   "hi": "(निश्चित उपपद; सामान्यतः अलग से अनुवाद नहीं होता)",
    "ja": "その",
    "ko": "그",
    "lvl": "A1",
    "pos": "art.",
    "pt": "o; a",
-   "zh": "這；那（定冠詞）"
+   "zh": "（定冠詞，指特定的人事物，通常不單獨翻譯）"
   },
   "their": {
    "base": "their",
@@ -7272,8 +7265,7 @@
    "pt": "(futuro)",
    "syn": [
     "shall",
-    "is going to",
-    "intends to"
+    "is going to"
    ],
    "zh": "將會"
   },

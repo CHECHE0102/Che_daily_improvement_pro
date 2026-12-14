@@ -57,7 +57,7 @@
         "q": "What can be inferred from the higher figure of 63% among health and social care workers?",
         "opts": [
           "The new rules could affect sectors that already depend heavily on migrant staff.",
-          "Health and social care workers are exempt from the proposed English test.",
+          "Health and social care workers are exempt from the proposed language test.",
           "Most health workers in Ireland have already left the country.",
           "The Government designed the bill specifically to reduce the number of health workers."
         ],
@@ -92,15 +92,15 @@
       },
       {
         "type": "infer",
-        "q": "What can be inferred about why the number of these payments changed only slightly?",
+        "q": "What can be inferred about whether these overseas payments are automatic?",
         "opts": [
-          "Applications are assessed individually and many are refused, which limits growth in the number of payments.",
+          "Applications are assessed individually, and claims that do not meet the rules can be refused.",
           "The Department stopped accepting new applications in 2026.",
           "The payment rate was cut, discouraging new claims.",
           "Most families abroad moved back to Ireland during 2026."
         ],
         "a": 0,
-        "exp": "Payments rose only \"from 5,836 at the end of 2025\" to 5,851, while \"each application is assessed individually\" and \"705 claims were refused in 2025\", indicating that strict conditions restrain the total."
+        "exp": "The passage says that \"each application is assessed individually\" and that claims are refused when applicants \"did not meet the conditions or another member state had primary responsibility\", so the payments are not automatic."
       },
       {
         "type": "tone",
