@@ -51,6 +51,7 @@ an English voice), and every line shows a translation under the English caption 
   may be a plain string (shown as is) or `{en, zh, es, ja, ko, hi, pt}`.
 - Teacher lines: max ~12 words, A2-level words; set a slow `prosody.T` (about `-14%`). The quiz/recap labels and end button come from `UI` in lesson-render.js.
 - The mp4 renders with Traditional Chinese translations.
+- A word the voice says wrong: top-level `"speak": {"craic": "crack"}` changes only what the voice reads; captions keep the real word.
 
 ## Teachers (one teacher per 10 lessons)
 
