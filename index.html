@@ -9199,9 +9199,10 @@ const FM_Q=[
   exp:{zh:"在愛爾蘭，<b>press</b> 是「櫥櫃」不是報紙。It's in the press. 就是「在櫥櫃裡」。",en:"In Ireland a <b>press</b> is a cupboard, not a newspaper. It's in the press = It's in the cupboard.",es:"En Irlanda <b>press</b> es un armario, no un periódico. It's in the press = Está en el armario.",ja:"アイルランドで <b>press</b> は「戸棚」。新聞ではありません。It's in the press = 戸棚の中だよ。",ko:"아일랜드에서 <b>press</b>는 신문이 아니라 '찬장'이에요. It's in the press = 찬장에 있어.",hi:"आयरलैंड में <b>press</b> का मतलब अलमारी है, अख़बार नहीं। It's in the press = अलमारी में है।"}}
 ];
 const fmL=o=>o[LANG]||o.en;
-function fmWant(){ try{ if(new URLSearchParams(location.search).get("fm")==="1") return true; return !localStorage.getItem(FM_KEY); }catch(e){ return false; } }
-function fmStart(){ S.fm={i:0, hp:FM_Q.length, pick:null, bad:[], fx:""}; const im=new Image(); im.src=FM_MON; fmRender(); }
-function fmDone(){ try{ localStorage.setItem(FM_KEY,"1"); }catch(e){} S.fm=null; fmRender(); S.onb={step:0}; onbPreload(); onbRender(); }
+function fmForced(){ try{ return new URLSearchParams(location.search).get("fm")==="1"; }catch(e){ return false; } }
+function fmWant(){ try{ return !localStorage.getItem(FM_KEY); }catch(e){ return false; } }
+function fmStart(tour=true){ S.fm={i:0, hp:FM_Q.length, pick:null, bad:[], fx:"", tour}; const im=new Image(); im.src=FM_MON; fmRender(); }
+function fmDone(){ const tour=S.fm&&S.fm.tour; try{ localStorage.setItem(FM_KEY,"1"); }catch(e){} S.fm=null; fmRender(); if(tour){ S.onb={step:0}; onbPreload(); onbRender(); } else render(); }
 function fmRender(){
   let el=document.getElementById("fm");
   if(!S.fm){ if(el) el.remove(); const lr=document.getElementById("fmLive"); if(lr) lr.remove(); return; }
@@ -12733,7 +12734,7 @@ function loginStrip(){ const L=loginSt(), b=streakBest(), t=streakTier(), nx=nex
 function loginPop(force){
   if(SRV_OFF==null){ if(S.lgSync) return; S.lgSync=1; srvSync().then(ok=>{ S.lgSync=0; if(ok) loginPop(force); else if(force) toast(T("lgNoNet")); }); return; }
   const t=loginDay(), L=loginSt();
-  if(!force){ if(PLANS_ON||S.lgShown===t||(L.last&&L.last>=t)||S.onb||!S.ready.personal||!CLOUD.ready||(CLOUD.user&&CLOUD.status!=="ok")||S.view!=="today"||document.getElementById("onb")||document.getElementById("buyAsk")) return;
+  if(!force){ if(PLANS_ON||S.lgShown===t||(L.last&&L.last>=t)||S.onb||!S.ready.personal||!CLOUD.ready||(CLOUD.user&&CLOUD.status!=="ok")||S.view!=="today"||document.getElementById("onb")||S.fm||document.getElementById("buyAsk")) return;
     let onb=null; try{ onb=localStorage.getItem(ONB_KEY); }catch(e){} if(!onb) return; }
   S.lgShown=t; const note=loginSettle()||(L.note&&L.note.d===t?L.note:null);
   let el=document.getElementById("lgPop"); if(el) el.remove(); el=document.createElement("div"); el.id="lgPop";
@@ -13947,8 +13948,8 @@ render();
   const o=lsLoad(); for(const [k,v] of Object.entries(o)){ if(v.type==="word") S.words.set(k,v); else if(v.type==="day") S.days.set(k,v); else if(v.type==="game") S.game=newGame(v); }
   S.ready.personal=true; render();
   if(SANDBOX()){ if(!DEV.onbDone){ S.onb={step:0}; onbPreload(); onbRender(); } }
-  if(!SANDBOX()&&!S.fm&&!S.onb&&(()=>{ try{ return new URLSearchParams(location.search).get("fm")==="1"; }catch(e){ return false; } })()) fmStart();
   else { onbMaybe(); cloudInit(); }
+  if(!SANDBOX()&&!S.fm&&!S.onb&&fmForced()) fmStart(false);   // ?fm=1: replay only, the tour is not forced afterwards
   BOOT.step("app");
   if(SANDBOX()) BOOT.step("cloud");
   try{ await loadArticles(); } finally { BOOT.step("news"); }
