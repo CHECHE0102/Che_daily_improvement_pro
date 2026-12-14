@@ -895,6 +895,26 @@ IELTS P4 S3: Whether this balance can be sustained may depend on forthcoming Sec
 IELTS P5 S1: Domestic production figures appear encouraging, with output projected to surpass NT$9 trillion this year, compared with NT$6.5 trillion last year.
     zh: 國內的生產數據看起來令人鼓舞，今年產值預計將超過新台幣九兆元，而去年是六兆五千億元。
 
+## reading questions (file reason/2026-12-14.json)
+Q1 [main]: Which statement best summarises the passage?
+   A. The vice premier defends the US tariff agreement while addressing concerns about Taiwan's semiconductor industry.  <- answer
+   B. Taiwan has announced that it will end semiconductor investment in the United States.
+   C. The United States has already decided its separate tariffs on chips.
+   D. The vice premier says the agreement will move all advanced chipmaking outside Taiwan.
+   explanation: Cheng presents the tariff agreement as a compromise and points to planned domestic investment. US investment is continuing (B), separate chip tariffs are undecided (C), and Cheng expects most advanced capacity to remain in Taiwan (D).
+Q2 [infer]: What does the passage suggest about Taiwan's future position in advanced chipmaking?
+   A. It is guaranteed by the tariff agreement alone.
+   B. It depends entirely on closing factories in Arizona.
+   C. The government expects domestic investment to help preserve it, but separate US chip tariffs remain a source of uncertainty.  <- answer
+   D. The increase in domestic output removes the need to monitor US trade policy.
+   explanation: The fourth paragraph sets domestic investment plans alongside uncertainty over separate Section 232 tariffs. It offers no guarantee (A), does not propose closing US factories (B), and treats US policy as relevant (D).
+Q3 [purpose]: Why does the writer compare TSMC's original and current US commitments?
+   A. To show that Taiwan's domestic chip output has fallen.
+   B. To illustrate how substantially TSMC's planned US investment has grown.  <- answer
+   C. To explain how the US tariff ceiling was calculated.
+   D. To prove that all of TSMC's advanced production will move abroad.
+   explanation: The third paragraph contrasts the US$65 billion original commitment with US$265 billion. That comparison is about investment, not domestic output (A), tariff calculations (C), or the location of all future production (D).
+
 
 # 2026-12-14-tw-2  (region TW)
 date: 2026-12-14 | rank: 2 | topic: 健康 | main level: B2
@@ -1037,6 +1057,26 @@ IELTS P5 S1: Nevertheless, the announcement has satisfied neither side entirely.
 IELTS P5 S2: Nurses' representatives had hoped for nationwide implementation next year, whereas smaller hospitals fear that recruitment difficulties could compel them to reduce the number of beds available.
     zh: 護理師代表原本希望明年全國實施，而較小的醫院則擔心招募困難可能迫使它們減少可用病床數。
 
+## reading questions (file reason/2026-12-14.json)
+Q1 [main]: Which statement best summarises the passage?
+   A. Taiwan will apply the same nurse-to-patient limit in every hospital and on every shift.
+   B. Taiwan has dropped staff-to-patient rules over concerns about hospital beds.
+   C. Taiwan's health ministry says no hospital will face penalties under the new rules.
+   D. Taiwan plans to introduce mandatory nurse-to-patient ratios in stages, amid concerns about staffing and capacity.  <- answer
+   explanation: The opening announces a phased schedule, the middle outlines different requirements, and the final paragraph describes competing concerns. Limits vary by shift and hospital (A), the plan has not been dropped (B), and noncompliance will attract penalties (C).
+Q2 [infer]: Why might district hospitals welcome more time to comply?
+   A. It could give them more time to recruit the nurses needed to keep beds available.  <- answer
+   B. It will exempt them from the requirements permanently.
+   C. They already have higher compliance rates than medical centres.
+   D. It will let them apply the same limit on every shift.
+   explanation: The last paragraph says smaller hospitals fear recruitment difficulties could force them to cut bed numbers. The timetable still covers district hospitals (B), the cited compliance figures concern medical centres (C), and the rules distinguish between shifts (D).
+Q3 [purpose]: Why does the writer include the change in compliance among medical centres?
+   A. To calculate how many beds district hospitals will lose.
+   B. To show that meeting the standards has become more common in medical centres.  <- answer
+   C. To argue that every hospital has already met the rules.
+   D. To explain why the ministry no longer plans penalties.
+   explanation: The ministry cites a rise from 36 percent to about 89 percent as evidence of progress in medical centres. The figures do not predict district hospitals' bed numbers (A), prove universal compliance (C), or remove penalties (D).
+
 
 # 2026-12-14-tw-3  (region TW)
 date: 2026-12-14 | rank: 3 | topic: 環境 | main level: B2
@@ -1172,3 +1212,23 @@ IELTS P4 S2: Motorists are advised to reduce their speed on bridges and coastal 
     zh: 建議駕駛人在橋梁和沿海道路降低車速，民眾應固定鬆動的物品，並呼籲大眾避免站在樹木、臨時建物或電線桿附近。
 IELTS P5 S1: Although a temporary improvement is anticipated by Wednesday, a considerably stronger cold front is predicted to arrive on Saturday, potentially lowering northern temperatures to around 14 degrees.
     zh: 雖然預計星期三前天氣會暫時好轉，但一道強得多的冷鋒預計將在星期六到來，可能使北部氣溫降至14度左右。
+
+## reading questions (file reason/2026-12-14.json)
+Q1 [main]: Which statement best summarises the passage?
+   A. Taiwan will experience the same conditions everywhere until Saturday.
+   B. A stronger northeast monsoon has brought a wind advisory, with weather conditions varying across Taiwan and another cold spell possible.  <- answer
+   C. The wind advisory is only about waves at sea.
+   D. Wednesday's forecast shows that the current wind advisory has already ended.
+   explanation: The opening describes a land advisory and the following paragraphs report regional contrasts and later forecasts. The north and south differ (A), the warning concerns land (C), and an expected Wednesday improvement does not say the advisory has already ended (D).
+Q2 [infer]: What can readers infer from the expected improvement by Wednesday?
+   A. It guarantees that conditions will stay mild through Saturday.
+   B. It means southern highs will immediately fall to 14 degrees.
+   C. It means the monsoon will no longer affect any part of Taiwan.
+   D. It may be short-lived because a stronger front could arrive on Saturday.  <- answer
+   explanation: The final paragraph contrasts a temporary improvement with a stronger front expected on Saturday. That makes a lasting warm spell doubtful (A), the 14-degree projection concerns the north (B), and no end to all monsoon effects is stated (C).
+Q3 [purpose]: Why does the writer compare forecast temperatures in northern and southern Taiwan?
+   A. To show that conditions can differ considerably across the island under the same weather pattern.  <- answer
+   B. To identify where the five-metre waves were measured.
+   C. To suggest that the advisory covers only the warmest counties.
+   D. To establish the exact time at which Saturday's front will arrive.
+   explanation: The third paragraph contrasts a cooler, wetter north with warmer southern highs. It separately discusses forecast waves (B), does not restrict the warning to the warmest counties (C), and does not provide an exact time for Saturday's front (D).
