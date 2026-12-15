@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-15",
+ "article": "2026-12-15",
+ "region": "IE",
+ "hosts": ["conor", "aisyah"],
+ "title": "WHY PAY 15% MORE?",
+ "titleZh": "車票為什麼要漲15%？",
+ "summaryZh": "愛爾蘭公車、火車和輕軌成人票價一月起平均上漲15%，同時明年將推出140項新增或改善的大眾運輸服務。",
+ "lines": [
+  {"who": "A", "scene": 0, "en": "From January, bus, train and Luas fares will rise by fifteen percent on average.",
+   "zh": "從一月起，公車、火車和輕軌票價平均會上漲 15%。", "key": ["fifteen", "percent", "average"]},
+  {"who": "B", "scene": 0, "en": "Fifteen percent? Why?",
+   "zh": "15%？為什麼？", "key": ["Fifteen", "percent"]},
+  {"who": "A", "scene": 1, "en": "It's the first rise in about eight years, and the money goes into better services.",
+   "zh": "這是大約八年來第一次漲價，而這些錢會拿來改善服務。", "key": ["first", "eight", "years"]},
+  {"who": "B", "scene": 2, "en": "What kind of services?",
+   "zh": "什麼樣的服務？", "key": ["services"]},
+  {"who": "A", "scene": 2, "en": "A hundred and forty new or improved routes next year, about ninety of them in rural areas.",
+   "zh": "明年會有 140 條新增或改善的路線，其中大約 90 條在鄉村地區。", "key": ["forty", "improved", "rural"]},
+  {"who": "A", "scene": 3, "en": "Dublin gets twenty-seven services, and some places will get buses for the first time.",
+   "zh": "都柏林會多 27 項服務，有些地方更是第一次有公車。", "key": ["Dublin", "first", "time"]},
+  {"who": "B", "scene": 4, "en": "Is everyone happy?",
+   "zh": "大家都滿意嗎？", "key": ["happy"]},
+  {"who": "A", "scene": 4, "en": "No. Critics say higher fares could push people back into their cars.",
+   "zh": "沒有。批評者說，票價變貴可能會把大家逼回去開車。", "key": ["Critics", "cars"]},
+  {"who": "B", "scene": 5, "en": "So what happens next?",
+   "zh": "那接下來呢？", "key": ["next"]},
+  {"who": "A", "scene": 5, "en": "Adult fares rise in January, but some fares for children and young adults will fall.",
+   "zh": "成人票價一月上漲，但部分兒童和年輕人的票價會降低。", "key": ["Adult", "children", "fall"]}
+ ],
+ "scenes": [
+  {"t": "number", "icon": "bus", "value": "+15%", "label": "AVERAGE FARE RISE", "at": "fifteen"},
+  {"t": "icon", "icon": "calendar", "stamp": "8 YRS", "note": "八年來首次漲價", "anim": "pulse", "at": "eight"},
+  {"t": "number", "icon": "train", "value": "140", "label": "NEW OR BETTER SERVICES", "at": "forty"},
+  {"t": "list", "items": [{"icon": "building", "text": "27 IN DUBLIN", "at": "Dublin"}, {"icon": "star", "text": "FIRST-EVER BUSES", "at": "first"}], "at": "Dublin"},
+  {"t": "versus", "left": {"icon": "bus", "label": "BETTER SERVICES"}, "right": {"icon": "car", "label": "BACK TO CARS"}, "at": "cars"},
+  {"t": "timeline", "points": [{"when": "JAN", "text": "ADULTS +15%", "at": "January"}, {"when": "JAN", "text": "SOME KIDS PAY LESS", "at": "children"}], "at": "next"}
+ ],
+ "vocab": [["on average", "平均"], ["improved", "改善的"], ["rural areas", "鄉村地區"], ["critics", "批評者"]]
+}
