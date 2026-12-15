@@ -6,11 +6,11 @@
  "topic": "政治",
  "title": "Taiwan to Spend NT$32 Billion on Attack and Surveillance Drones",
  "level": "B2",
- "summaryZh": "國防部編列321.9億採購2,299套無人機，八成為攻擊型",
+ "summaryZh": "國防部編列321.9億採購2,299套無人機，逾八成預算用於攻擊型無人機",
  "summaryHi": "ताइवान का रक्षा मंत्रालय 32.19 अरब NT डॉलर (97.4 करोड़ अमेरिकी डॉलर) में 2,299 ड्रोन सेट खरीदेगा; 80% से ज़्यादा बजट हमलावर ड्रोन पर है और चीनी कंपनियाँ बाहर हैं।",
  "summaryEs": "El Ministerio de Defensa de Taiwán destinará NT$32.190 millones (US$974 millones) a 2.299 equipos de drones; más del 80% es para drones de ataque y se excluye a empresas chinas.",
- "summaryJa": "台湾国防部は321.9億台湾ドル（9.74億米ドル）で2,299セットのドローンを調達。8割超が攻撃型で、中国系企業は入札から除外される。",
- "summaryKo": "대만 국방부가 321.9억 대만달러(9.74억 달러)로 드론 2,299세트를 조달한다. 80% 이상이 공격용이며 중국계 기업은 입찰에서 배제된다.",
+ "summaryJa": "台湾国防部は321.9億台湾ドル（9.74億米ドル）で2,299セットのドローンを調達。予算の8割超が攻撃型に充てられ、中国系企業は入札から除外される。",
+ "summaryKo": "대만 국방부가 321.9억 대만달러(9.74억 달러)로 드론 2,299세트를 조달한다. 예산의 80% 넘게 공격용에 배정되며 중국계 기업은 입찰에서 배제된다.",
  "summaryPt": "O Ministério da Defesa de Taiwan vai gastar NT$32,19 bilhões (US$974 milhões) em 2.299 conjuntos de drones; mais de 80% vão para drones de ataque, e empresas chinesas estão excluídas.",
  "summaryEn": "Taiwan's defense ministry will spend NT$32.19 billion (US$974 million) on 2,299 drone sets; over 80% goes to attack drones, and Chinese firms are barred.",
  "sources": [
@@ -130,7 +130,7 @@
    "sentZh": [
     [
      "台灣正大舉押注無人化作戰。",
-     "根據週一公布的採購公告，國防部已編列新台幣321.9億元（約9.74億美元）用於五類無人機系統，預計1月15日開標。"
+     "根據週一公布的採購公告，國防部已編列新台幣321.9億元（約9.74億美元）用於五類無人機系統，預計1月15日開放投標。"
     ],
     [
      "在所採購的2,299套中，有四類明確屬於攻擊性：第一人稱視角無人機、彈藥運載機，以及中程與小型單向攻擊無人機。",
@@ -391,7 +391,7 @@
    "en": "the main bodies of aircraft, without engines",
    "syn": [
     "aircraft bodies",
-    "fuselages"
+    "aircraft structures"
    ],
    "ant": [],
    "ex": "The factory builds about ten airframes every month.",
@@ -2835,7 +2835,7 @@
    "col": [
     "send something flying"
    ],
-   "pt": "voador"
+   "pt": "voando"
   },
   "follows": {
    "ant": [
@@ -3962,7 +3962,7 @@
     "the military",
     "military leaders"
    ],
-   "pt": "militar"
+   "pt": "Forças Armadas"
   },
   "million": {
    "base": "million",
@@ -4094,7 +4094,7 @@
    "ja": "さらに",
    "ko": "더",
    "lvl": "A1",
-   "pos": "adv.",
+   "pos": "det.",
    "pt": "mais",
    "syn": [
     "extra",
@@ -5297,7 +5297,7 @@
     "procurement"
    ],
    "zh": "購買",
-   "pt": "comprar"
+   "pt": "compra; aquisição"
   },
   "quantities": {
    "ant": [],
