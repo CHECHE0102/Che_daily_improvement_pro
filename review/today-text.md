@@ -911,6 +911,26 @@ IELTS P4 S2: The current purchase draws on a supplementary budget, passed on Nov
 IELTS P5 S1: Political friction persists, however: during an initial review of the 2027 defense budget, opposition legislators froze around NT$21.58 billion and referred 40 contested proposals to cross-party negotiation.
     zh: 然而政治摩擦仍在：在2027年度國防預算初審中，在野黨立委凍結約新台幣215.8億元，並將40項有爭議的提案交付朝野協商。
 
+## reading questions (file reason/2026-12-15.json)
+Q1 [main]: Which statement best summarises the passage?
+   A. Taiwan has cancelled its procurement programme after a budget review.
+   B. Taiwan has announced a procurement programme, while other defence spending remains subject to political debate.  <- answer
+   C. The legislature has approved every proposal in the 2027 defence budget.
+   D. The passage describes a programme funded entirely by private companies.
+   explanation: The opening announces a procurement programme, and the final paragraph describes a freeze and further negotiations. The plan was announced rather than cancelled (A), some proposals remain disputed (C), and the passage identifies a public budget as the source of funds (D).
+Q2 [infer]: What does the passage suggest about the relationship between the current purchase and future spending?
+   A. The current purchase settles all spending decisions for the next decade.
+   B. No further budget scrutiny will be required.
+   C. Parliament has permanently prohibited any further purchases.
+   D. The current purchase may not be the last, and future spending can still face political scrutiny.  <- answer
+   explanation: The fourth paragraph anticipates continuing expenditure, and the final paragraph describes legislative review. Neither a decade-long settlement (A), an end to scrutiny (B), nor a permanent ban (C) is stated.
+Q3 [purpose]: Why does the writer mention the legislative review in the final paragraph?
+   A. To show that the procurement announcement sits alongside continuing disputes over defence spending.  <- answer
+   B. To explain how government accounts are audited each year.
+   C. To give the date on which the current programme was cancelled.
+   D. To compare the procurement costs of Taiwan and another country.
+   explanation: The final paragraph contrasts the announced programme with contested spending that was frozen or referred for talks. It does not discuss audits (B), a cancellation (C), or another country's costs (D).
+
 
 # 2026-12-15-tw-2  (region TW)
 date: 2026-12-15 | rank: 2 | topic: 經濟 | main level: B2
@@ -1045,3 +1065,23 @@ IELTS P5 S1: For ordinary households, a weaker currency raises the cost of impor
     zh: 對一般家庭而言，貨幣走弱會提高進口商品、出國旅遊和海外留學的成本。
 IELTS P5 S2: All eyes are therefore on Thursday's central bank meeting, where policymakers must decide whether to intervene more actively to stabilize the market.
     zh: 因此各界都關注週四的央行會議，決策者必須決定是否更積極地進場干預以穩定市場。
+
+## reading questions (file reason/2026-12-15.json)
+Q1 [main]: Which statement best summarises the passage?
+   A. The Taiwan dollar has strengthened because foreign investors are buying local technology shares.
+   B. Taiwan's central bank says US interest rates are the only cause of currency weakness.
+   C. The Taiwan dollar has weakened as foreign investors sell shares and move money out, increasing costs for households.  <- answer
+   D. The passage chiefly explains how Taiwan calculates its stock index.
+   explanation: The first two paragraphs link depreciation to investor outflows, and the last highlights household costs. Investors have been selling (A), the central bank rejects the interest-rate explanation (B), and index calculation is not the subject (D).
+Q2 [infer]: What does the weaker correlation with the US dollar index suggest?
+   A. Local investment flows may now matter more for the exchange rate than broad US dollar trends.  <- answer
+   B. The Taiwan dollar is now fixed at a set rate against the US dollar.
+   C. The US dollar index has stopped changing.
+   D. Foreign investors have ceased trading Taiwanese shares.
+   explanation: The third paragraph links the weaker correlation to the growing role of investment flows. It does not describe a fixed rate (B), a stationary US index (C), or an end to Taiwanese equity trading (D).
+Q3 [purpose]: Why does the writer mention imports, foreign travel and overseas education?
+   A. To list the sectors that caused foreign investors to sell their shares.
+   B. To explain how Bloomberg computes the 90-day correlation.
+   C. To predict which policy the central bank will adopt on Thursday.
+   D. To illustrate how a weaker currency can affect ordinary households.  <- answer
+   explanation: The final paragraph uses these costs to show the practical impact of depreciation. It separately discusses causes (A), gives no calculation method (B), and leaves the policy decision open (C).
