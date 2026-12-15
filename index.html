@@ -3332,7 +3332,7 @@ function postSignCard(Q){ if(CLOUD.user||!CLOUD.fb||SANDBOX()) return ""; const 
     <div class="acct-btns"><button class="btn gbtn" data-act="signin">${G_SVG}<span>${T("signIn")}</span></button><button class="btn ghost em-btn" data-act="signinem">✉️ <span>${T("emSignIn")}</span></button></div>${emInAppNote()}</div></section>`; }
 /* open Quest; a new player with no character yet gets the character card brought into view with a "pick to start your first battle" line */
 function ffPickGo(){ const g=game(); S.advTab="go"; S.ffPick=!g.gender&&!(g.battles||0); setTab("adv");
-  if(S.ffPick) requestAnimationFrame(()=>{ const c=document.querySelector(".gen-card"); if(c){ c.scrollIntoView({block:"center",behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"}); const o=c.querySelector(".gen-opt"); if(o) o.focus({preventScroll:true}); } }); }
+  if(S.ffPick) requestAnimationFrame(()=>{ if(!S.ffPick||S.view!=="adv") return; const c=document.querySelector(".gen-card.ff-pick"); if(c){ c.scrollIntoView({block:"center",behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"}); const o=c.querySelector(".gen-opt"); if(o) o.focus({preventScroll:true}); } }); }
 function ffGo(){ const lk=featLock("adv"); if(lk) return toast("🔒 "+lockMsg(lk)); const g=game(); g.story=g.story||{}; if(!g.story.u1) g.story.u1=today(); saveGame(); S.quiz=null; ffPickGo();
   if(g.gender&&g.story.intro&&!(g.battles||0)) startBattle(FF_MON,{first:true}); }
 /* 讀懂題: art.gist = {a: right option, q:{lang:text}, o:{lang:[4 options]}, ev:{level: the sentence that answers it}} */
