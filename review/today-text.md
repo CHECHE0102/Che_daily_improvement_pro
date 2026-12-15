@@ -9,7 +9,7 @@ file: articles/2026-12-15.json
 Bus and Train Fares to Rise in January as 140 New or Improved Services Are Planned
 
 ## summaries
-- summaryEn: Ireland will get 140 new or better public transport services next year, but adult fares will rise by 15% in January.
+- summaryEn: Ireland will get 140 new or better public transport services next year, but adult fares will rise by an average of 15% in January.
 - summaryZh: 愛爾蘭明年將推出140項新增或改善的大眾運輸服務，但成人票價一月起平均上漲15%。
 - summaryJa: アイルランドでは来年140の新規・改善された公共交通サービスが始まるが、1月から大人の運賃が平均15%上がる。
 - summaryKo: 아일랜드는 내년에 140개의 새롭거나 개선된 대중교통 서비스를 도입하지만, 1월부터 성인 요금이 평균 15% 오른다.
@@ -72,7 +72,7 @@ B1 P2 S2: There will be 70 changes to Local Link, the rural bus service.
 B1 P2 S3: Minister of State Jerry Buttimer said about 90 of the routes are in rural areas.
     zh: 國務部長傑瑞·巴蒂默說，大約90條路線位於鄉村地區。
 B1 P2 S4: There will also be 27 services in Dublin city, 20 between towns and cities, 8 rail line improvements, 7 in Cork city and 3 in Galway city.
-    zh: 另外還有都柏林市區27項、城鎮之間20項、鐵路線改善8項、科克市區7項，以及高威市區3項服務。
+    zh: 另外還有都柏林市區27項、城鎮與城市之間20項、鐵路線改善8項、科克市區7項，以及高威市區3項服務。
 B1 P3 S1: In Dublin, new BusConnects routes will start, including a busy route called the D-Spine.
     zh: 在都柏林，新的BusConnects路線將啟用，其中包括一條名為D-Spine的高班次路線。
 B1 P3 S2: There will be more space on commuter trains into Dublin from the north, west and south-west, and on the Luas Red Line.
@@ -100,7 +100,7 @@ B1 P5 S3: He also said fares were cut by 20% a few years ago, so they will still
 B1 P5 S4: He added that Irish fares are cheap compared with other European countries.
     zh: 他補充說，和其他歐洲國家相比，愛爾蘭的票價算便宜。
 B1 P5 S5: NTA chief executive Anne Shaw said some communities with no public transport will now have it.
-    zh: 國家交通局執行長安妮·蕭說，一些原本沒有大眾運輸的社區現在將會有。
+    zh: 國家交通局執行長安妮·蕭說，一些原本沒有大眾運輸的社區將首次有大眾運輸服務。
 B1 P6 S1: Not everyone is happy.
     zh: 並不是每個人都滿意。
 B1 P6 S2: Aidan Farrelly of the Social Democrats said the improvements were small and not very impressive.
@@ -144,7 +144,7 @@ B2 P7 S1: However, Social Democrats transport spokesman Aidan Farrelly described
 B2 P7 S2: He warned that higher fares risk pushing people back into their cars, worsening congestion and making climate targets harder to achieve.
     zh: 他警告，較高的票價可能讓人們重新開車，使交通壅塞惡化，也讓氣候目標更難達成。
 B2 P7 S3: He also argued that passengers struggling with the cost of living would pay more without any fix for overcrowding and poor reliability.
-    zh: 他也主張，正為生活開銷所苦的乘客將付出更多，卻無法解決擁擠和不可靠的問題。
+    zh: 他也主張，正為生活開銷所苦的乘客將付出更多，但服務過度擁擠、班次不可靠的問題仍未解決。
 
 ## level C1
 C1 P1 S1: Ireland's public transport network is set for a substantial expansion next year, with the National Transport Authority (NTA) unveiling plans for 140 new or enhanced bus, rail and Luas services.
@@ -196,7 +196,7 @@ IELTS P3 S1: In Dublin, the high-frequency D-Spine and additional BusConnects ro
 IELTS P3 S2: In Cork, work is scheduled to begin on a redesigned city bus network, while the route connecting Kinsale, Cork Airport and the city will be improved.
     zh: 在科克，重新設計的市區公車路網預定開始建置，連接金塞爾、科克機場和市區的路線也將改善。
 IELTS P4 S1: These services form part of approximately €1 billion in public transport expenditure next year, which is funded by a combination of fares and Exchequer support.
-    zh: 這些服務是明年約10億歐元大眾運輸支出的一部分，經費來自票價收入和國庫補助的結合。
+    zh: 這些服務是明年約10億歐元大眾運輸支出的一部分，經費由票價收入與國庫補助共同支應。
 IELTS P4 S2: Nevertheless, adult fares on State-subsidised services will increase by an average of 15% from January, the first such rise in approximately eight years.
     zh: 儘管如此，從一月起，政府補助服務的成人票價將平均上漲15%，是大約八年來首次漲價。
 IELTS P4 S3: Certain fares for children and young adults will, however, be reduced, and free travel will be maintained.
@@ -222,7 +222,7 @@ Q1 [main]: What is the main idea of the passage?
    B. A plan for 140 new or improved public transport services in 2027 has been announced alongside an average 15% rise in adult fares, which the minister defends and the opposition criticises.  <- answer
    C. The NTA has cancelled several rural Local Link routes in order to pay for new Dublin city services.
    D. Cork's new city bus network has been completed and will open to passengers in January.
-   explanation: The passage opens with plans "to introduce 140 new or enhanced bus, rail and Luas services throughout Ireland in 2027", then notes that "adult fares on State-subsidised services will increase by an average of 15% from January", which the minister "defended" and Aidan Farrelly "characterised ... as piecemeal".
+   explanation: The passage opens with plans "to introduce 140 new or enhanced bus, rail and Luas services throughout Ireland in 2027", then notes that "adult fares on State-subsidised services will increase by an average of 15% from January", with the minister defending the fare increase, while Farrelly criticised it and described the service improvements as piecemeal.
 Q2 [infer]: What can be inferred about adult fares after the January increase?
    A. They will be higher than at any time in the past decade.
    B. They will be higher than fares in most other European countries.
@@ -230,7 +230,7 @@ Q2 [infer]: What can be inferred about adult fares after the January increase?
    D. They will be the same as fares for children and young adults.
    explanation: The minister said "fares had been reduced by 20% in the early 2020s; consequently, the rise would not even restore them to their level of three or four years ago" — so adult fares will remain below that earlier level.
 Q3 [purpose]: Why does the writer include Aidan Farrelly's comments in the final paragraph?
-   A. To present an opposing view that the fare rise could worsen congestion and climate goals.  <- answer
+   A. To present an opposing view that the fare rise could worsen congestion and harm climate goals.  <- answer
    B. To explain how the NTA will measure punctuality and reliability.
    C. To show that all political parties support the new transport plan.
    D. To give further details about the routes planned for Cork and Galway.
@@ -279,7 +279,7 @@ A2 P2 S5: Much of the new demand comes from artificial intelligence.
 A2 P3 S1: Electricity for homes in Ireland is some of the most expensive in Europe.
     zh: 愛爾蘭家庭用電的價格是全歐洲最貴的之一。
 A2 P3 S2: A Government spokeswoman said families should not pay the bill for the grid.
-    zh: 一位政府女發言人說，家庭不應該替電網買單。
+    zh: 一位政府女發言人說，家庭不應承擔資料中心造成的額外電網成本。
 A2 P4 S1: The CRU is now looking again at the grid charges.
     zh: CRU現在正在重新檢視電網收費。
 A2 P4 S2: An expert says nobody has checked them in more than 20 years.
@@ -359,7 +359,7 @@ C1 P2 S1: While acknowledging the vital role data centres play, the minister sta
 C1 P2 S2: His intervention feeds into the CRU's review of network tariffs, which fund the upkeep and upgrading of the grid and which, according to Paul Deane of University College Cork, had gone unexamined for more than two decades.
     zh: 他的表態將納入CRU對電網收費的檢討；這些收費用於電網的維護與升級，而根據科克大學保羅・迪恩的說法，它們已經二十多年未經審視。
 C1 P3 S1: Data centres accounted for roughly 23% of metered electricity in 2025, up from 5% a decade earlier, with much of the surge linked to artificial intelligence, while Irish households endure some of the steepest power prices in Europe.
-    zh: 2025年，資料中心約占計量用電的23%，十年前僅為5%，其中大部分的激增與人工智慧有關，而愛爾蘭家庭則承受著歐洲數一數二高昂的電價。
+    zh: 2025年，資料中心約占計量用電的23%，十年前僅為5%，這波用電增幅很大一部分與人工智慧有關，而愛爾蘭家庭則承受著歐洲數一數二高昂的電價。
 C1 P3 S2: A Government spokeswoman said growth must not come at the expense of ordinary households.
     zh: 一位政府女發言人說，經濟成長絕不能以犧牲一般家庭為代價。
 C1 P4 S1: The CRU said it was committed to apportioning costs fairly and transparently, noting that network charges for large users had soared by 175% between 2020 and 2025, compared with 31% for households.
@@ -422,7 +422,7 @@ Councils Get an Extra €60m to Buy Land for New Homes
 ## summaries
 - summaryEn: Ireland is giving councils €60 million more to buy land for new homes.
 - summaryZh: 愛爾蘭追加六千萬歐元，協助各地議會購地興建住宅。
-- summaryJa: アイルランド政府は、住宅用地の購入のため地方議会に6000万ユーロを追加する。
+- summaryJa: アイルランド政府は、住宅用地を購入できるよう、地方自治体に6000万ユーロを追加で交付する。
 - summaryKo: 아일랜드 정부가 주택 부지 매입을 위해 지방의회에 6천만 유로를 추가로 지원한다.
 - summaryEs: Irlanda da 60 millones de euros más a los ayuntamientos para comprar terrenos para viviendas.
 - summaryHi: आयरलैंड काउंसिलों को नए घरों के लिए ज़मीन खरीदने हेतु 6 करोड़ यूरो और दे रहा है।
@@ -448,8 +448,8 @@ A2 P2 S3: Councils and housing groups use it to buy land.
     zh: 議會和住房團體用它來購買土地。
 A2 P2 S4: Then they build social and affordable homes on it.
     zh: 接著他們在土地上興建社會住宅和平價住宅。
-A2 P2 S5: So far, the fund has paid for land for about 3,000 homes.
-    zh: 到目前為止，這個基金已為約三千戶住宅的土地付款。
+A2 P2 S5: So far, land for about 3,000 homes has been bought or approved for purchase.
+    zh: 到目前為止，可蓋約三千戶住宅的土地已經買下或獲准購買。
 A2 P3 S1: There is a new rule.
     zh: 有一項新規定。
 A2 P3 S2: A council must start building on its land first.
@@ -463,7 +463,7 @@ A2 P3 S5: Ireland does not have enough homes.
 A2 P4 S1: Some other rules are changing too.
     zh: 其他一些規定也在改變。
 A2 P4 S2: Councils can now buy land that is not ready for homes yet.
-    zh: 議會現在可以購買還不適合蓋房子的土地。
+    zh: 議會現在可以購買尚未具備興建住宅條件的土地。
 A2 P4 S3: They can also sell parts of the land to small builders.
     zh: 他們也可以把部分土地賣給小型建商。
 A2 P4 S4: The government wants the fund to grow to at least €500 million.
@@ -482,8 +482,8 @@ B1 P2 S2: The Housing Agency runs it.
     zh: 基金由住房署負責管理。
 B1 P2 S3: Every council will get a share to help it reach its housing targets.
     zh: 每個議會都會分到一份，幫助它達成住房目標。
-B1 P2 S4: So far, the fund has paid for land for about 3,000 homes on 69 sites.
-    zh: 到目前為止，這個基金已在69個地點為約三千戶住宅的土地付款。
+B1 P2 S4: So far, land for about 3,000 homes on 69 sites has been bought or approved for purchase.
+    zh: 到目前為止，透過這項基金，69處可興建約三千戶住宅的用地已買下或獲准購買。
 B1 P3 S1: There is also a new condition.
     zh: 另外還有一項新條件。
 B1 P3 S2: When a council has spent its money, it cannot get more until it starts building on the land it bought.
@@ -495,7 +495,7 @@ B1 P3 S4: Browne said people are tired of seeing empty sites while the country i
 B1 P4 S1: Some rules are changing too.
     zh: 一些規定也在改變。
 B1 P4 S2: Councils can now buy land that is not yet zoned for housing or does not have water and roads, if this will be fixed in a reasonable time.
-    zh: 議會現在可以購買尚未劃為住宅用地、或沒有水電道路的土地，只要這些問題能在合理時間內解決。
+    zh: 議會現在可以購買尚未劃為住宅用地、或缺乏供水或道路的土地，只要這些問題能在合理時間內解決。
 B1 P4 S3: They can also sell parts of the land to small builders, and buy land at auction.
     zh: 他們也可以把部分土地賣給小型建商，並透過拍賣購買土地。
 B1 P4 S4: The fund started in 2022 with €125 million, and the government wants it to reach at least €500 million.
@@ -505,13 +505,13 @@ B1 P4 S4: The fund started in 2022 with €125 million, and the government wants
 B2 P1 S1: Local authorities in Ireland are to receive an additional €60 million to purchase land for housing, Minister for Housing James Browne announced on Monday.
     zh: 住房部長詹姆斯・布朗星期一宣布，愛爾蘭各地方政府將額外獲得六千萬歐元，用於購買住宅用地。
 B2 P1 S2: The money will be added to the Land Acquisition Fund, on top of the €239 million already committed.
-    zh: 這筆錢將加入「土地收購基金」，另外加上已承諾的兩億三千九百萬歐元。
+    zh: 「土地收購基金」原已獲承諾投入兩億三千九百萬歐元，這筆錢將另行加入。
 B2 P2 S1: The fund, which is managed by the Housing Agency, provides councils and approved housing bodies with money to buy sites and build up land banks for social and affordable homes.
     zh: 這個由住房署管理的基金，提供議會和經核准的住房機構資金，用來購買土地並建立土地儲備，以興建社會住宅和平價住宅。
 B2 P2 S2: Every local authority will receive a share to help it meet its targets.
     zh: 每個地方政府都會分到一份，協助其達成目標。
-B2 P2 S3: To date, the fund has paid for land for around 3,000 homes across 69 sites.
-    zh: 迄今為止，該基金已為69個地點、約三千戶住宅的土地付款。
+B2 P2 S3: To date, 69 sites for around 3,000 homes have been acquired or approved for purchase under the fund.
+    zh: 迄今為止，透過這項基金，69處可興建約三千戶住宅的用地已購入或獲准購買。
 B2 P3 S1: Under a new condition, a council that has used up its allocation will not receive further funding until it has started building on the sites it already bought.
     zh: 根據一項新條件，用完分配額度的議會，必須先在已購入的土地上開始興建，才能獲得更多資金。
 B2 P3 S2: The measure is intended to prevent councils from holding land without developing it.
@@ -538,8 +538,8 @@ C1 P2 S1: Administered by the Housing Agency, the fund equips councils and appro
     zh: 這個由住房署管理的基金，讓議會和經核准的住房機構有能力購買土地並建立土地儲備，用於社會住宅和平價住宅。
 C1 P2 S2: Each local authority will be allocated a share to assist it in meeting its targets.
     zh: 每個地方政府都會分配到一份，以協助其達成目標。
-C1 P2 S3: Thus far, the scheme has financed land for roughly 3,000 homes on 69 sites.
-    zh: 迄今為止，該計畫已為69個地點、約三千戶住宅的土地提供資金。
+C1 P2 S3: Thus far, 69 sites for roughly 3,000 homes have been acquired or approved for acquisition under the scheme.
+    zh: 迄今為止，透過該計畫，69處可興建約三千戶住宅的用地已購入或獲准購買。
 C1 P3 S1: Crucially, a new stipulation means that once a council has exhausted its allocation, it will be ineligible for further funding until it has activated the sites acquired with its initial tranche.
     zh: 關鍵在於，一項新規定意味著議會一旦用盡分配額度，就必須先讓第一批資金所購入的土地動工，才有資格獲得更多資金。
 C1 P3 S2: The provision is designed to deter authorities from sitting on land without building.
@@ -565,7 +565,7 @@ IELTS P2 S1: The fund, which is administered by the Housing Agency, provides cou
 IELTS P2 S2: Every local authority will receive a proportion of the funding to facilitate the achievement of its targets.
     zh: 每個地方政府都將獲得一部分資金，以協助其達成目標。
 IELTS P2 S3: To date, land for approximately 3,000 homes on 69 sites has been purchased or approved for purchase.
-    zh: 迄今為止，69個地點、約三千戶住宅的土地已經購入或獲准購買。
+    zh: 迄今為止，可興建約三千戶住宅的69處用地已經購入或獲准購買。
 IELTS P3 S1: Significantly, further funding will be contingent upon councils activating the sites acquired with their initial allocation.
     zh: 值得注意的是，議會必須讓第一筆分配款所購入的土地動工，才能獲得更多資金。
 IELTS P3 S2: Consequently, authorities will be unable to accumulate land indefinitely without commencing construction.
@@ -611,7 +611,7 @@ Taoiseach Admits Young People Are Not Feeling Ireland's Economic Success
 
 ## summaries
 - summaryEn: Ireland's prime minister says young people do not feel the country's economic success, and housing is the main problem.
-- summaryZh: 愛爾蘭總理承認年輕人感受不到經濟成功，住房是首要問題
+- summaryZh: 愛爾蘭總理承認年輕人感受不到經濟成長帶來的好處，住房是首要問題。
 - summaryJa: アイルランド首相は、若者が経済的成功を実感していないと認め、住宅が最大の課題だと述べた。
 - summaryKo: 아일랜드 총리는 젊은이들이 경제적 성공을 체감하지 못한다고 인정하며 주택이 최대 과제라고 말했다.
 - summaryEs: El primer ministro irlandés admite que los jóvenes no notan el éxito económico del país y que la vivienda es el gran problema.
@@ -626,7 +626,7 @@ Taoiseach Admits Young People Are Not Feeling Ireland's Economic Success
 A2 P1 S1: Micheál Martin is the Taoiseach, or Irish prime minister.
     zh: 米哈爾．馬丁是愛爾蘭總理。
 A2 P1 S2: On Monday, he spoke on a British podcast called The Rest is Politics.
-    zh: 週一，他上了一個名為《政治其餘之事》的英國播客節目。
+    zh: 週一，他上了一個名為《The Rest Is Politics》的英國播客節目。
 A2 P1 S3: He said young people in Ireland do not feel the country's economic success.
     zh: 他說，愛爾蘭的年輕人感受不到國家的經濟成功。
 A2 P1 S4: Big numbers about growth do not make them happy.
@@ -645,8 +645,8 @@ A2 P3 S2: He hopes Ireland will finish about 40,000 homes this year.
     zh: 他希望愛爾蘭今年能完成約四萬戶住宅。
 A2 P3 S3: The aim is 50,000 homes a year.
     zh: 目標是每年五萬戶。
-A2 P3 S4: The State helps pay for about 80% of new homes.
-    zh: 政府協助支付約八成新住宅的費用。
+A2 P3 S4: About 80% of new homes get some help from the State.
+    zh: 約八成新住宅都獲得政府的某種支援。
 A2 P4 S1: He also talked about US President Donald Trump.
     zh: 他也談到了美國總統唐納．川普。
 A2 P4 S2: He said he does not agree with Trump on many things.
@@ -654,7 +654,7 @@ A2 P4 S2: He said he does not agree with Trump on many things.
 A2 P4 S3: But jobs from US companies are important for Ireland.
     zh: 但美國企業帶來的工作對愛爾蘭很重要。
 A2 P4 S4: On a united Ireland, he wants slow and peaceful change.
-    zh: 關於愛爾蘭統一，他希望是緩慢而和平的改變。
+    zh: 關於愛爾蘭統一，他希望循序漸進、以和平方式推動改變。
 
 ## level B1
 B1 P1 S1: Taoiseach Micheál Martin, the Irish prime minister, has admitted that young people in Ireland are not feeling the country's economic success.
@@ -749,7 +749,7 @@ IELTS P3 S1: Martin identified housing as the fundamental problem and his princi
     zh: 馬丁認為住房是根本問題，也是他的首要任務。
 IELTS P3 S2: He anticipates the completion of approximately 40,000 homes this year, with an annual target of 50,000.
     zh: 他預期今年將完成約四萬戶住宅，年度目標為五萬戶。
-IELTS P3 S3: Although Ireland constructs homes at roughly double the European average rate, housing nevertheless remains the predominant concern, and private builders are contingent upon State support for around 80% of new homes.
+IELTS P3 S3: Although Ireland constructs homes at roughly double the European average rate, housing nevertheless remains the predominant concern, and around 80% of new homes receive State support, on which private builders are dependent.
     zh: 雖然愛爾蘭的建屋速度約為歐洲平均的兩倍，住房仍是最主要的問題，而約八成新住宅都仰賴國家補助，私人建商也因此依賴這些支持。
 IELTS P4 S1: Martin further observed that many people hold a grudging respect for US President Donald Trump, stemming from a perception that Ireland had become excessively politically correct.
     zh: 馬丁進一步指出，許多人對美國總統唐納．川普懷有一種勉強的敬意，源自於覺得愛爾蘭已變得過度政治正確。
@@ -788,9 +788,9 @@ Taiwan to Spend NT$32 Billion on Attack and Surveillance Drones
 
 ## summaries
 - summaryEn: Taiwan's defense ministry will spend NT$32.19 billion (US$974 million) on 2,299 drone sets; over 80% goes to attack drones, and Chinese firms are barred.
-- summaryZh: 國防部編列321.9億採購2,299套無人機，八成為攻擊型
-- summaryJa: 台湾国防部は321.9億台湾ドル（9.74億米ドル）で2,299セットのドローンを調達。8割超が攻撃型で、中国系企業は入札から除外される。
-- summaryKo: 대만 국방부가 321.9억 대만달러(9.74억 달러)로 드론 2,299세트를 조달한다. 80% 이상이 공격용이며 중국계 기업은 입찰에서 배제된다.
+- summaryZh: 國防部編列321.9億採購2,299套無人機，逾八成預算用於攻擊型無人機
+- summaryJa: 台湾国防部は321.9億台湾ドル（9.74億米ドル）で2,299セットのドローンを調達。予算の8割超が攻撃型に充てられ、中国系企業は入札から除外される。
+- summaryKo: 대만 국방부가 321.9억 대만달러(9.74억 달러)로 드론 2,299세트를 조달한다. 예산의 80% 넘게 공격용에 배정되며 중국계 기업은 입찰에서 배제된다.
 - summaryEs: El Ministerio de Defensa de Taiwán destinará NT$32.190 millones (US$974 millones) a 2.299 equipos de drones; más del 80% es para drones de ataque y se excluye a empresas chinas.
 - summaryHi: ताइवान का रक्षा मंत्रालय 32.19 अरब NT डॉलर (97.4 करोड़ अमेरिकी डॉलर) में 2,299 ड्रोन सेट खरीदेगा; 80% से ज़्यादा बजट हमलावर ड्रोन पर है और चीनी कंपनियाँ बाहर हैं।
 
@@ -873,7 +873,7 @@ B2 P5 S1: Meanwhile, lawmakers have finished an initial review of the 2027 defen
 C1 P1 S1: Taiwan is placing a substantial bet on uncrewed warfare.
     zh: 台灣正大舉押注無人化作戰。
 C1 P1 S2: The Ministry of National Defense has earmarked NT$32.19 billion (roughly US$974 million) for five categories of drone systems, with bidding scheduled to open on January 15, according to procurement notices released on Monday.
-    zh: 根據週一公布的採購公告，國防部已編列新台幣321.9億元（約9.74億美元）用於五類無人機系統，預計1月15日開標。
+    zh: 根據週一公布的採購公告，國防部已編列新台幣321.9億元（約9.74億美元）用於五類無人機系統，預計1月15日開放投標。
 C1 P2 S1: Of the 2,299 sets being sought, four categories are explicitly offensive: first-person-view drones, munition carriers, and medium-range and small one-way attack drones.
     zh: 在所採購的2,299套中，有四類明確屬於攻擊性：第一人稱視角無人機、彈藥運載機，以及中程與小型單向攻擊無人機。
 C1 P2 S2: Together they absorb around NT$26.1 billion, more than four-fifths of the outlay, while 710 coastal surveillance sets account for the remainder.
@@ -945,7 +945,7 @@ Taiwan Dollar Becomes Asia's Weakest Currency as Investors Pull Out
 - summaryJa: 外国人投資家が台湾株から過去最高の3兆台湾ドル超を引き揚げ、台湾ドルは1ドル＝33台湾ドル台に下落し今四半期アジア最弱の通貨に。中央銀行は木曜に政策決定。
 - summaryKo: 외국인 투자자들이 올해 대만 증시에서 사상 최대인 3조 대만달러 이상을 빼내면서 대만달러가 달러당 33을 넘어 이번 분기 아시아 최약세 통화가 됐다. 중앙은행은 목요일 결정을 내린다.
 - summaryEs: Los inversores extranjeros retiraron un récord de más de NT$3 billones de las acciones taiwanesas; el dólar taiwanés superó los 33 por dólar y es la moneda más débil de Asia este trimestre. El banco central decide el jueves.
-- summaryHi: विदेशी निवेशकों ने इस साल ताइवानी शेयरों से रिकॉर्ड 3 ट्रिलियन NT डॉलर से ज़्यादा निकाले; NT डॉलर 33 प्रति अमेरिकी डॉलर से नीचे गिरकर इस तिमाही एशिया की सबसे कमज़ोर मुद्रा बना। केंद्रीय बैंक गुरुवार को फ़ैसला करेगा।
+- summaryHi: विदेशी निवेशकों ने इस साल ताइवानी शेयरों से रिकॉर्ड 3 ट्रिलियन NT डॉलर से ज़्यादा निकाले; एक अमेरिकी डॉलर के लिए 33 से ज़्यादा NT डॉलर देने पड़े, और ताइवानी डॉलर इस तिमाही एशिया की सबसे कमज़ोर मुद्रा बन गया। केंद्रीय बैंक गुरुवार को फ़ैसला करेगा।
 
 ## sources
 - Taipei Times (Bloomberg): https://www.taipeitimes.com/News/biz/archives/2026/12/15/2003869462
