@@ -35,7 +35,8 @@ const STR={
   pickHero:"選一位隱藏角色當英雄（每場派一次，免費試用）",startBtn:"開始守城",rotate:"手機直拿畫面會自動轉橫。",best:"最佳紀錄：第 {n} 波",
   win:"🏆 守住城門了！",lose:"💥 城門被攻破",reached:"撐到第 {n} 波",stat:"答題 {a}・答對 {r}（{p}%）・最難答到 {l}・打倒 {k} 隻",
   rwd:"獎勵：💰 +{g}・經驗 +{e}",rwdNone:"今天的小遊戲獎勵次數用完了（每天 {n} 場），一樣可以練習",lvUp:"升級！",
-  missT:"答錯的字（{n}）",allRight:"全部答對！",again:"再玩一次",exit:"離開",quitQ:"要離開這一局嗎？",quitYes:"離開",quitNo:"繼續玩",noHero:"更新到有隱藏角色的版本後就能選英雄"},
+  missT:"答錯的字（{n}）",allRight:"全部答對！",again:"再玩一次",exit:"離開",quitQ:"要離開這一局嗎？",quitYes:"離開",quitNo:"繼續玩",noHero:"更新到有隱藏角色的版本後就能選英雄",
+  sAtk:"攻擊",sRng:"射程",sAoe:"範圍",sGrow:"成長",n_aoife:"單體，轉職 3 次後最強",n_oisin:"打一群，攻擊偏低",n_scathach:"一開始就很痛，只能轉職 1 次",n_fionn:"每招都剋屬性，但攻擊普通、不能轉職"},
  en:{wave:"Wave {n}/10",bolt:"⚡ Bolt {n}",go:"Fight ▶",qTitle:"📝 Quiz before the wave: answers earn 💰",loading:"Loading heroes…",
   el_metal:"Metal",el_wood:"Wood",el_water:"Water",el_fire:"Fire",el_earth:"Earth",
   j_sword:"Squire|Swordsman|Knight|Sword Saint",j_hammer:"Recruit|Warrior|Berserker|War God",j_trident:"Cadet|Lancer|Dragoon|Spear Saint",j_staff:"Apprentice|Mage|Sorcerer|Archmage",j_bow:"Novice Archer|Archer|Ranger|Sharpshooter",
@@ -59,7 +60,8 @@ const STR={
   pickHero:"Pick a hidden character as your hero (one free trial per game)",startBtn:"Defend the fort",rotate:"Holding the phone upright turns the map sideways.",best:"Best: wave {n}",
   win:"🏆 The gate held!",lose:"💥 The gate fell",reached:"Reached wave {n}",stat:"{a} questions · {r} correct ({p}%) · hardest {l} · {k} defeated",
   rwd:"Reward: 💰 +{g} · EXP +{e}",rwdNone:"Today's mini-game rewards are used up ({n} a day). Practice still counts.",lvUp:"Level up!",
-  missT:"Missed words ({n})",allRight:"All correct!",again:"Play again",exit:"Exit",quitQ:"Leave this game?",quitYes:"Leave",quitNo:"Keep playing",noHero:"Hidden-character heroes arrive with the next update"}
+  missT:"Missed words ({n})",allRight:"All correct!",again:"Play again",exit:"Exit",quitQ:"Leave this game?",quitYes:"Leave",quitNo:"Keep playing",noHero:"Hidden-character heroes arrive with the next update",
+  sAtk:"ATK",sRng:"Range",sAoe:"Area",sGrow:"Growth",n_aoife:"Single target, strongest after 3 upgrades",n_oisin:"Hits groups, low attack",n_scathach:"Hard-hitting from the start, only 1 upgrade",n_fionn:"Always uses the winning element, but average attack and no upgrades"}
 };
 const t=(k,v)=>{ let s=(STR[LANG]&&STR[LANG][k])||STR.en[k]||k; if(v) s=s.replace(/\{(\w+)\}/g,(m,x)=>v[x]!==undefined?v[x]:m); return BR.lang==="cn"?TR(s):s; };
 const jobs=k=>t("j_"+k).split("|");
@@ -79,10 +81,11 @@ const KINDS={  // dps = damage per second at rank 0; the per-attack hit is dps �
 const KORDER=["sword","bow","staff","trident","hammer"];
 const UP_COST=[0,1,1.4,1.9], DPS_MUL=[1,1.6,2.4,3.5];
 const HEROES_ALL={
-  aoife:   {name:"Aoife",   r:"S-",ranks:4,dps:30,range:210,aoe:0},
-  oisin:   {name:"Oisín",   r:"S", ranks:3,dps:30,range:200,aoe:75},
-  scathach:{name:"Scáthach",r:"S+",ranks:2,dps:48,range:150,aoe:55},
-  fionn:   {name:"Fionn",   r:"O", ranks:1,dps:70,range:220,aoe:70},
+  // balance: rarer = stronger at the start but fewer upgrades; Fionn always hits with the counter element (×1.5) but cannot upgrade
+  aoife:   {name:"Aoife",   r:"S-",ranks:4,dps:28,range:210,aoe:0},
+  oisin:   {name:"Oisín",   r:"S", ranks:3,dps:22,range:190,aoe:75},
+  scathach:{name:"Scáthach",r:"S+",ranks:2,dps:40,range:150,aoe:55},
+  fionn:   {name:"Fionn",   r:"O", ranks:1,dps:26,range:200,aoe:50},
 };
 const HEROES=Object.fromEntries(Object.entries(HEROES_ALL).filter(([id])=>HC_BY&&HC_BY[id]&&HC_RW));
 const HERO_UP=[0,160,260,380];
@@ -401,12 +404,15 @@ $("quit").addEventListener("pointerdown",e=>{ e.stopPropagation(); if(!G||G.over
   s.querySelector("#qn").addEventListener("pointerdown",ev=>{ ev.stopPropagation(); s.remove(); G.paused=was; }); });
 function banner(s){ const b=$("banner"); b.textContent=s; b.classList.remove("show"); void b.offsetWidth; b.classList.add("show"); }
 /* ================= screens ================= */
+const bar=n=>"●".repeat(n)+"○".repeat(5-n);
+function heroStats(id){ const H=HEROES[id], atk=Math.max(1,Math.min(5,Math.round(H.dps/9))), rng=Math.max(1,Math.min(5,Math.round((H.range-110)/25))), area=H.aoe?Math.max(2,Math.min(5,Math.round(H.aoe/15))):1, grow=H.ranks+1;
+  return `<span class="hst"><i>${t("sAtk")}</i>${bar(atk)}<i>${t("sRng")}</i>${bar(rng)}<i>${t("sAoe")}</i>${bar(area)}<i>${t("sGrow")}</i>${bar(Math.min(5,grow))}</span><em class="hnote">${t("n_"+id)}</em>`; }
 function showStart(){
   const s=document.createElement("div"); s.className="scr"; const best=BR.best();
   s.innerHTML=`<div class="card"><h1>${t("title")}</h1>
    <ul><li>${t("how1",{n:TUNE.boltEvery})}</li><li>${t("how2")}</li><li>${t("how3")}</li><li>${t("how4")}</li></ul>
    ${HERO?`<p style="font-weight:800;margin-top:8px">${t("pickHero")}</p>
-   <div class="heroes">${Object.entries(HEROES).map(([id,H])=>`<button data-h="${id}" class="${id===HERO?"on":""}"><img src="${A}${BR.heroPic(id)}" alt="">${H.name}・${H.r}<small>${t("t_"+id)}</small></button>`).join("")}</div>`:`<p class="muted" style="font-size:13px">${t("noHero")}</p>`}
+   <div class="heroes">${Object.entries(HEROES).map(([id,H])=>`<button data-h="${id}" class="${id===HERO?"on":""}"><img src="${A}${BR.heroPic(id)}" alt="">${H.name}・${H.r}<small>${t("t_"+id)}</small>${heroStats(id)}</button>`).join("")}</div>`:`<p class="muted" style="font-size:13px">${t("noHero")}</p>`}
    <button class="big" id="startBtn">${t("startBtn")}</button>
    <p style="font-size:12px;color:#777;text-align:center;margin-top:6px">${best?t("best",{n:best})+"・":""}${t("rotate")}</p></div>`;
   stage.appendChild(s);
