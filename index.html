@@ -3330,8 +3330,10 @@ function postSignCard(Q){ if(CLOUD.user||!CLOUD.fb||SANDBOX()) return ""; const 
   const left=BETA_ON&&BETA.at?Math.max(0,betaShow()-BETA.n):0;
   return `<section class="card post-sign"><div class="beta-ic">${left?betaSvg(48):"☁️"}</div><div><b>${left?T("psBetaT",{n:left}):T("psSaveT")}</b><p class="muted sm-t">${T("psSub")}</p>
     <div class="acct-btns"><button class="btn gbtn" data-act="signin">${G_SVG}<span>${T("signIn")}</span></button><button class="btn ghost em-btn" data-act="signinem">✉️ <span>${T("emSignIn")}</span></button></div>${emInAppNote()}</div></section>`; }
-function ffGo(){ const lk=featLock("adv"); if(lk) return toast("🔒 "+lockMsg(lk)); const g=game(); g.story=g.story||{}; if(!g.story.u1) g.story.u1=today(); saveGame(); S.quiz=null; S.advTab="go"; S.ffPick=!g.gender; setTab("adv");
-  if(S.ffPick) requestAnimationFrame(()=>{ const c=document.querySelector(".gen-card"); if(c) c.scrollIntoView({block:"center",behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"}); });
+/* open Quest; a new player with no character yet gets the character card brought into view with a "pick to start your first battle" line */
+function ffPickGo(){ const g=game(); S.advTab="go"; S.ffPick=!g.gender&&!(g.battles||0); setTab("adv");
+  if(S.ffPick) requestAnimationFrame(()=>{ const c=document.querySelector(".gen-card"); if(c) c.scrollIntoView({block:"center",behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"}); }); }
+function ffGo(){ const lk=featLock("adv"); if(lk) return toast("🔒 "+lockMsg(lk)); const g=game(); g.story=g.story||{}; if(!g.story.u1) g.story.u1=today(); saveGame(); S.quiz=null; ffPickGo();
   if(g.gender&&g.story.intro&&!(g.battles||0)) startBattle(FF_MON,{first:true}); }
 /* 讀懂題: art.gist = {a: right option, q:{lang:text}, o:{lang:[4 options]}, ev:{level: the sentence that answers it}} */
 const gTxt=o=>o&&(o[LANG]||o.en||o.zh)||"";
@@ -9793,7 +9795,7 @@ function storyDone(go){ const g=game(); g.story=g.story||{}; const k=S.story.k, 
   saveGame(); S.story=null; storyRender();
   if(k==="intro2"||(k==="intro"&&!short)) setTimeout(()=>a2Maybe(),600);   // day-1 tutorial is over: teach "add to home screen"
   if(short&&!(g.battles||0)){ S.advTab="go"; S.tab="adv"; return startBattle(FF_MON,{first:true}); }
-  if(go&&k==="u1"){ S.advTab="go"; return setTab("adv"); } if(go&&k==="d5"){ S.advTab="style"; return setTab("adv"); }
+  if(go&&k==="u1") return ffPickGo(); if(go&&k==="d5"){ S.advTab="style"; return setTab("adv"); }
   render(); }
 document.addEventListener("click",e=>{ const t=e.target.closest("#story [data-st]"); if(!t||!S.story) return; e.stopPropagation(); const a=t.dataset.st;
   if(a==="nick"){ const inp=document.getElementById("stNick"), n=((inp&&inp.value)||"").trim().replace(/\s+/g," "); S.story.draft=n;
