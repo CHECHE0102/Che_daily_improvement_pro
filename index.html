@@ -2007,6 +2007,141 @@ body.dark .ad-c-op{color:#F07AA0}body.dark .ad-c-sz{color:#F5A55A}body.dark .ad-
 .reg-ask{margin-top:8px;padding:10px;border-radius:10px;border:1.5px solid var(--accent);font-size:14px;display:flex;flex-direction:column;gap:8px}
 .reg-ask .row{gap:8px}
 select.search:disabled{opacity:.55}
+.hc-card{display:flex;flex-direction:column;gap:8px}.hc-head{display:flex;flex-direction:column;gap:2px}.hc-now{margin:0;color:var(--accent,#1F6B5A);font-weight:700}
+.hc-list{display:flex;flex-direction:column;gap:8px}.hc-it{display:grid;grid-template-columns:92px 1fr;gap:10px;align-items:center;padding:8px;border-radius:14px;background:color-mix(in srgb,var(--paper,#fff) 88%,var(--hcc) 12%);border:2px solid color-mix(in srgb,var(--hcc) 45%,transparent)}
+.hc-it.on{box-shadow:0 0 0 3px var(--hcc),0 0 18px color-mix(in srgb,var(--hcc) 60%,transparent)}
+.hc-rO{--hcc:#E8B93A}.hc-rSp{--hcc:#A879F0}.hc-rS{--hcc:#E0A43A}.hc-rSm{--hcc:#5FA8E8}
+.hc-fig{position:relative;width:92px;height:112px}.hc-fig .hc-svg{width:100%;height:100%}.hc-rar{position:absolute;left:-4px;top:-4px;min-width:30px;padding:2px 6px;border-radius:9px;font-weight:900;font-size:14px;text-align:center;color:#fff;background:var(--hcc);border:2px solid #1B2421}
+.hc-rO .hc-rar{background:linear-gradient(135deg,#fff 0,#FFE07A 35%,#E8B93A 60%,#fff 100%);color:#1B2421;animation:hcShine 2.4s linear infinite;background-size:200% 200%}@keyframes hcShine{to{background-position:200% 0}}
+.hc-lock .hc-fig{opacity:.8}.hc-info{display:flex;flex-direction:column;gap:4px;min-width:0}.hc-info b{font-size:17px}
+.hc-grid{display:grid;grid-template-columns:repeat(var(--n),18px);gap:3px}.hc-grid i{width:18px;height:18px;border-radius:4px;background:color-mix(in srgb,var(--ink,#1B2421) 10%,transparent);border:1.5px dashed color-mix(in srgb,var(--ink,#1B2421) 30%,transparent)}.hc-grid i.on{background:var(--hcc);border:1.5px solid #1B2421}
+.hc-st{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:13px;font-weight:700}.hc-ranks{display:flex;flex-wrap:wrap;gap:4px}.hc-ranks span{font-size:12px;padding:2px 7px;border-radius:8px;background:color-mix(in srgb,var(--ink,#1B2421) 7%,transparent)}.hc-ranks span.on{background:var(--hcc);color:#fff;font-weight:700}.hc-ranks span.lk{opacity:.55}.hc-mv{font-weight:700}
+.hc-info .btn.sm{align-self:flex-start;padding:6px 14px}.hc-paints{display:flex;flex-direction:column;gap:3px}.hc-paints>div{display:flex;flex-wrap:wrap;gap:6px}
+.hc-sw{position:relative;width:26px;height:26px;border-radius:50%;border:2px solid #1B2421;background:var(--pc);padding:0;cursor:pointer}.hc-sw.on{box-shadow:0 0 0 3px var(--hcc,#E8B93A)}.hc-sw[data-rb]{background:conic-gradient(#f55,#fb3,#6d6,#3bf,#a6f,#f55)}.hc-sw em{position:absolute;right:-6px;bottom:-6px;font-style:normal;font-size:11px}.hc-sw-big{display:inline-block;width:56px;height:56px}
+.hc-svg{overflow:visible}.hc-svg .hc-body,.hc-svg .hc-blades{transform-box:view-box;transform-origin:60px 130px;transition:transform .2s}.hc-sil .hc-blades{opacity:.6}
+.hc-svg .hc-blades{animation:hcFloat 2.6s ease-in-out infinite}@keyframes hcFloat{50%{transform:translateY(-4px)}}.hc-svg .hc-aura{animation:hcAura 2.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes hcAura{50%{opacity:.5;transform:scale(1.05)}}
+.hc-p-attack .hc-body{transform:rotate(-7deg) translateX(6px)}.hc-p-attack .hc-blades{animation:none;transform:translateX(26px) rotate(-10deg)}.hc-p-hurt .hc-body{transform:rotate(7deg) translateX(-6px)}.hc-p-hurt .hc-blades{animation:none;transform:translate(-8px,6px)}.hc-p-win .hc-body{transform:translateY(-5px)}.hc-p-win .hc-blades{animation:none;transform:translateY(-14px)}
+.hc-rb .hc-body path[stroke-width="4"],.hc-paint.hc-rb{animation:hcRb 3s linear infinite}@keyframes hcRb{to{filter:hue-rotate(360deg)}}
+.hc-art .ha-in{position:relative}.hc-paint{position:absolute;inset:0;background:var(--pc);mix-blend-mode:multiply;-webkit-mask-size:100% 100%;mask-size:100% 100%;pointer-events:none;z-index:2}
+.hcfx{position:absolute;inset:-25%;pointer-events:none;z-index:5;--c1:#fff}.hcfx *{position:absolute}.hx-name{left:50%;bottom:6%;transform:translateX(-50%);white-space:nowrap;font-size:13px;font-weight:900;color:#fff;text-shadow:0 0 6px var(--c1),0 0 2px #1B2421,0 1px 0 #1B2421;animation:hxName 1s ease-out forwards;opacity:0}@keyframes hxName{15%{opacity:1;transform:translateX(-50%) scale(1.15)}70%{opacity:1}100%{opacity:0;transform:translateX(-50%) translateY(-8px)}}
+.hx-slash{inset:15%;width:70%;height:70%;overflow:visible}.hx-slash path{fill:none;stroke:#fff;stroke-width:6;stroke-linecap:round;filter:drop-shadow(0 0 4px var(--c1)) drop-shadow(0 0 8px var(--c1));stroke-dasharray:140;stroke-dashoffset:140;animation:hxDraw .35s ease-out forwards}.hx-slash .hx-s2{animation-delay:.12s}@keyframes hxDraw{70%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+.hx-spark{left:50%;top:50%;width:6px;height:16px;margin:-8px -3px;border-radius:3px;background:#fff;box-shadow:0 0 6px var(--c1);transform:rotate(var(--a)) translateY(0);opacity:0;animation:hxSpark .5s ease-out var(--d) forwards}@keyframes hxSpark{0%{opacity:1;transform:rotate(var(--a)) translateY(-6px)}100%{opacity:0;transform:rotate(var(--a)) translateY(-56px) scaleY(.4)}}
+.hx-blade{left:-30%;top:var(--y);width:44px;height:12px;clip-path:polygon(0 50%,30% 0,100% 50%,30% 100%);background:linear-gradient(90deg,transparent,var(--c1),#fff);filter:drop-shadow(0 0 4px var(--c1));opacity:0;animation:hxFly .45s cubic-bezier(.5,0,.8,.4) var(--d) forwards}@keyframes hxFly{0%{opacity:0;transform:translateX(0)}20%{opacity:1}100%{opacity:0;transform:translateX(260%)}}
+.hx-fan{left:50%;top:50%;width:0;height:0;animation:hxSpin .7s ease-out .1s both}.hx-fb{left:-5px;top:-70px;width:10px;height:64px;transform-origin:5px 70px;transform:rotate(var(--a));clip-path:polygon(50% 0,100% 30%,50% 100%,0 30%);background:linear-gradient(#fff,var(--c1));opacity:.9;filter:drop-shadow(0 0 5px var(--c1))}@keyframes hxSpin{0%{transform:rotate(-90deg) scale(.3);opacity:0}40%{opacity:1}100%{transform:rotate(90deg) scale(1.1);opacity:0}}
+.hx-ring{left:50%;top:50%;width:40px;height:40px;margin:-20px;border-radius:50%;border:5px solid #fff;box-shadow:0 0 12px var(--c1),inset 0 0 10px var(--c1);animation:hxRing .6s ease-out .25s both}.hx-ring.r2{animation-delay:.4s;border-width:3px}.hx-ring.r3{border-color:transparent;background:conic-gradient(#f55,#fb3,#6d6,#3bf,#a6f,#f55);-webkit-mask:radial-gradient(circle,transparent 58%,#000 60%);mask:radial-gradient(circle,transparent 58%,#000 60%);animation-delay:.75s;animation-duration:.8s}@keyframes hxRing{0%{transform:scale(.2);opacity:1}100%{transform:scale(4.2);opacity:0}}
+.hx-halo{left:50%;top:50%;width:0;height:0;animation:hxHalo .9s linear .05s both}.hx-hb{left:-4px;top:-52px;width:8px;height:22px;transform-origin:4px 52px;transform:rotate(var(--a));background:#fff;clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);box-shadow:0 0 6px var(--c1)}@keyframes hxHalo{0%{transform:rotate(0) scale(.5);opacity:0}25%{opacity:1}100%{transform:rotate(300deg) scale(1.3);opacity:0}}
+.hx-pillar{left:50%;bottom:20%;width:44px;height:140%;margin-left:-22px;border-radius:22px;background:linear-gradient(90deg,transparent,var(--c1),#fff,var(--c1),transparent);animation:pzPil .8s ease-out .3s both}
+.hx-star{left:var(--x);top:-20%;width:14px;height:14px;background:#fff;clip-path:polygon(50% 0,61% 38%,100% 50%,61% 62%,50% 100%,39% 62%,0 50%,39% 38%);filter:drop-shadow(0 0 6px var(--c1));opacity:0;animation:hxStar .55s ease-in calc(.2s + var(--d)) forwards}@keyframes hxStar{0%{opacity:1;transform:translateY(0) rotate(0) scale(1.4)}100%{opacity:0;transform:translateY(150px) rotate(200deg) scale(.6)}}
+.hx-flash{position:fixed!important;inset:0;background:#fff;opacity:0;animation:hxFlash .5s ease-out .55s forwards;z-index:50}@keyframes hxFlash{0%{opacity:0}20%{opacity:.75}100%{opacity:0}}
+.hx-wing{left:50%;top:18%;width:46%;height:46%;margin-left:-46%;background:radial-gradient(ellipse at 100% 60%,#fff 0,color-mix(in srgb,var(--c1) 70%,#fff) 35%,transparent 70%);clip-path:polygon(100% 60%,0 0,18% 30%,4% 40%,26% 58%,10% 70%,40% 80%,100% 80%);opacity:0;transform-origin:100% 60%;animation:hxWing .9s ease-out .05s forwards}.hx-wing.wr{margin-left:0;transform:scaleX(-1);transform-origin:0 60%;animation-name:hxWingR}@keyframes hxWing{0%{opacity:0;transform:rotate(30deg) scale(.4)}35%{opacity:1;transform:rotate(-6deg) scale(1.1)}100%{opacity:0;transform:rotate(0) scale(1)}}@keyframes hxWingR{0%{opacity:0;transform:scaleX(-1) rotate(30deg) scale(.4)}35%{opacity:1;transform:scaleX(-1) rotate(-6deg) scale(1.1)}100%{opacity:0;transform:scaleX(-1) scale(1)}}
+.hx-giant{left:50%;top:-60%;width:30px;height:120%;margin-left:-15px;background:linear-gradient(90deg,color-mix(in srgb,var(--c1) 60%,#fff),#fff 45%,#fff 55%,color-mix(in srgb,var(--c1) 60%,#fff));clip-path:polygon(50% 100%,100% 82%,100% 0,0 0,0 82%);filter:drop-shadow(0 0 12px var(--c1)) drop-shadow(0 0 24px #fff);opacity:0;animation:hxGiant .5s cubic-bezier(.6,0,.9,.4) .3s forwards}@keyframes hxGiant{0%{opacity:0;transform:translateY(-40%)}30%{opacity:1}85%{opacity:1;transform:translateY(30%)}100%{opacity:0;transform:translateY(32%)}}
+.hcfx.crit .hx-slash path{stroke-width:9}.hcfx.crit{filter:saturate(1.3)}
+@media (prefers-reduced-motion:reduce){.hcfx *,.hc-svg *{animation-duration:.01s!important}.hx-flash{display:none}}
+.hc-els{display:flex;flex-wrap:wrap;align-items:center;gap:3px}.hc-els small{margin-left:4px}.hc-st small{font-size:11px;margin-left:2px}.hc-st small.up{color:#2E9A5B}.hc-st small.dn{color:#C8463C}
+.hx-disc{left:-10%;top:40%;width:46px;height:46px;margin-top:-23px;border-radius:50%;border:7px solid #fff;box-shadow:0 0 8px var(--c1),inset 0 0 8px var(--c1);animation:hxDisc .55s cubic-bezier(.3,0,.7,1) forwards}.hx-disc.d2{top:62%;animation-delay:.12s}@keyframes hxDisc{0%{transform:translateX(0) rotate(0);opacity:0}15%{opacity:1}100%{transform:translateX(220%) rotate(720deg);opacity:0}}
+.hx-wave path{stroke-dasharray:none;stroke-dashoffset:0;animation:hxWave .6s ease-out forwards;transform-box:fill-box;transform-origin:left center}.hx-wave .hx-s3{animation-delay:.2s}@keyframes hxWave{0%{opacity:0;transform:translateX(-20px) scale(.6)}30%{opacity:1}100%{opacity:0;transform:translateX(60px) scale(1.4)}}
+.hx-blade.hb-ring{width:26px;height:26px;clip-path:none;border-radius:50%;background:none;border:5px solid #fff}.hx-blade.hb-harp{width:18px;height:24px;clip-path:polygon(40% 0,100% 0,100% 20%,55% 20%,55% 80%,30% 100%,0 85%,30% 70%,40% 70%);background:#fff}.hx-blade.hb-chain{height:8px;clip-path:polygon(0 50%,100% 0,100% 100%);background:repeating-linear-gradient(90deg,#fff 0 6px,var(--c1) 6px 8px)}
+.hc-fig .hc-pic{position:absolute;inset:-6px -14px 0;width:auto;height:auto}.hc-pic .ha-in,.hc-pic img{width:100%;height:100%;object-fit:contain}
+.hc-puz{position:absolute;left:0;top:10px;width:92px;height:92px;display:grid;grid-template-columns:repeat(var(--n),1fr);grid-template-rows:repeat(var(--m),1fr);border-radius:12px;overflow:hidden;border:2px solid #1B2421}.hc-puz img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.hc-puz i{position:relative;background:#2a3330;border:1px solid rgba(255,255,255,.18)}.hc-puz i.on{background:transparent;border-color:rgba(255,255,255,.35)}
+/* ===== 寶箱 reward boxes ===== */
+.bx-card{display:flex;align-items:center;gap:12px;width:100%;text-align:left;border:2px solid #e2a91c;cursor:pointer;font:inherit;color:inherit}
+.bx-card img{width:58px;height:58px;flex:0 0 auto;animation:bxBob 1.6s ease-in-out infinite}
+.bx-card b{display:block;font-size:17px}.bx-card small{color:var(--muted,#6b7a72)}
+@keyframes bxBob{50%{transform:translateY(-4px) rotate(-3deg)}}
+.bx-arena{min-height:250px;cursor:pointer;touch-action:manipulation;user-select:none;-webkit-user-select:none}
+.bx-arena .foe .f-stage{overflow:visible}
+.bxw{position:absolute;inset:-6% -10% 0 -10%;z-index:1}
+.bxw .bx-im{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;z-index:2}
+.bx-glow{position:absolute;left:50%;top:62%;width:120%;height:120%;transform:translate(-50%,-50%) scale(var(--gs,0));border-radius:50%;background:radial-gradient(circle,var(--gc,#fff) 0%,color-mix(in srgb,var(--gc,#fff) 55%,transparent) 28%,transparent 62%);opacity:var(--go,0);transition:transform .35s,opacity .35s;z-index:1;pointer-events:none}
+.bx-glow.pulse{animation:bxGp var(--gp,1.2s) ease-in-out infinite}
+@keyframes bxGp{50%{opacity:calc(var(--go,0)*.55);transform:translate(-50%,-50%) scale(calc(var(--gs,0)*.9))}}
+.bx-rays{position:absolute;left:50%;top:62%;width:150%;height:150%;transform:translate(-50%,-50%);background:repeating-conic-gradient(from 0deg,color-mix(in srgb,var(--gc,#fff) 70%,transparent) 0 6deg,transparent 6deg 24deg);-webkit-mask:radial-gradient(circle,#000 10%,transparent 60%);mask:radial-gradient(circle,#000 10%,transparent 60%);opacity:var(--ro,0);z-index:0;pointer-events:none;animation:bxSpin 9s linear infinite}
+@keyframes bxSpin{to{transform:translate(-50%,-50%) rotate(360deg)}}
+.bxw .bx-crk{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;z-index:3;pointer-events:none;opacity:0}
+.bxw .bx-crk.on{animation:bxCk var(--gp,1.2s) ease-in-out infinite}
+@keyframes bxCk{0%,100%{opacity:var(--co,0)}50%{opacity:calc(var(--co,0)*.5)}}
+.bx-motes{position:absolute;inset:0;z-index:4;pointer-events:none}
+.bx-mote{position:absolute;width:7px;height:7px;border-radius:50%;background:var(--gc,#fff);box-shadow:0 0 8px var(--gc,#fff);animation:bxMt 1.4s ease-out forwards}
+@keyframes bxMt{from{transform:translateY(0);opacity:1}to{transform:translateY(-70px);opacity:0}}
+.bxw.tr .bx-im{animation:bxTrm var(--tt,.3s) linear infinite}
+.bxw.tr .bx-crk.on{animation:bxTrm var(--tt,.3s) linear infinite,bxCk var(--gp,1.2s) ease-in-out infinite}
+@keyframes bxTrm{0%,100%{transform:none}25%{transform:translate(calc(var(--ta,2px)*-1),1px) rotate(calc(var(--ta,2px)*-.4deg))}75%{transform:translate(var(--ta,2px),-1px) rotate(calc(var(--ta,2px)*.4deg))}}
+.bxw.hit .bx-im{animation:bxHit .28s}
+@keyframes bxHit{0%{transform:translateX(0);filter:brightness(2.2)}30%{transform:translateX(9px) rotate(2deg)}60%{transform:translateX(-6px) rotate(-1.5deg);filter:brightness(1)}100%{transform:none}}
+.bxw.up .bx-im{animation:bxUpg .7s}
+@keyframes bxUpg{30%{filter:brightness(3) drop-shadow(0 0 30px #ffe27a);transform:scale(1.15) rotate(-4deg)}60%{transform:scale(.9) rotate(3deg)}100%{filter:none;transform:none}}
+.bx-arena.shk{animation:bxShk .3s}
+@keyframes bxShk{20%{transform:translate(-6px,3px)}40%{transform:translate(5px,-4px)}60%{transform:translate(-4px,2px)}80%{transform:translate(3px,-1px)}}
+.bx-dim{position:absolute;inset:0;background:radial-gradient(circle at 75% 70%,transparent 20%,#000c 75%);opacity:0;transition:opacity .25s;pointer-events:none;z-index:3}
+.bx-arena.charge .bx-dim{opacity:1}
+.bx-arena.charge .bxw{transition:transform .45s cubic-bezier(.3,1.6,.5,1);transform:scale(1.18);z-index:4}
+.bx-arena.charge .bx-im{animation:bxTrm .06s linear infinite}
+.bx-flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none;z-index:7}
+.bx-flash.go{animation:bxFl .5s}
+@keyframes bxFl{20%{opacity:.75}100%{opacity:0}}
+.bx-hp{position:absolute;right:6%;top:12px;width:44%;height:12px;border-radius:99px;background:#0005;border:2px solid #1b2421;overflow:hidden;z-index:5}
+.bx-hp i{display:block;height:100%;background:linear-gradient(90deg,#f0c44a,#e2862a);transition:width .25s}
+.bx-left{position:absolute;right:6%;top:28px;font:800 13px system-ui,sans-serif;color:#fff;-webkit-text-stroke:2px #1b2421;paint-order:stroke;z-index:5}
+.bx-fx{position:absolute;pointer-events:none}
+.bx-ring{width:40px;height:40px;border-radius:50%;border:6px solid var(--gc,#fff);box-shadow:0 0 24px var(--gc,#fff);transform:translate(-50%,-50%) scale(.2);animation:bxRg .7s ease-out forwards;z-index:7}
+@keyframes bxRg{to{transform:translate(-50%,-50%) scale(var(--rs,8));opacity:0}}
+.bx-pillar{bottom:30px;width:120px;height:0;transform:translateX(-50%);background:linear-gradient(to top,var(--gc,#fff),color-mix(in srgb,var(--gc,#fff) 40%,transparent) 70%,transparent);border-radius:60px 60px 0 0;animation:bxPl 1.3s ease-out forwards;z-index:6}
+@keyframes bxPl{30%{height:320px;opacity:1}100%{height:340px;opacity:0}}
+.bx-star{font-size:18px;color:var(--gc,#fff);text-shadow:0 0 8px var(--gc,#fff);z-index:8;transition:transform 1s cubic-bezier(.15,.7,.3,1),opacity 1s}
+.bx-deb{z-index:6;transition:transform .9s cubic-bezier(.2,.6,.4,1),opacity .9s}
+.bx-dmg{font:900 24px system-ui,sans-serif;color:#fff;-webkit-text-stroke:2px #1b2421;paint-order:stroke;animation:bxUp .7s forwards;z-index:8}
+@keyframes bxUp{to{transform:translateY(-50px);opacity:0}}
+.bx-spark{width:70px;height:70px;border-radius:50%;background:radial-gradient(#fff,#fff7 40%,transparent 70%);animation:bxSp .25s forwards;z-index:6}
+@keyframes bxSp{from{transform:scale(.3)}to{transform:scale(1.4);opacity:0}}
+.bx-title{left:50%;top:40%;transform:translate(-50%,-50%) scale(0);z-index:9;font:900 30px system-ui,"PingFang TC",sans-serif;color:#fff;white-space:nowrap;-webkit-text-stroke:3px #1b2421;paint-order:stroke;text-shadow:0 4px 0 #1b2421,0 0 24px var(--gc,#fff);animation:bxTt 1.5s cubic-bezier(.2,1.6,.4,1) forwards}
+@keyframes bxTt{0%{transform:translate(-50%,-50%) scale(0) rotate(-8deg)}20%{transform:translate(-50%,-50%) scale(1.25) rotate(3deg)}32%{transform:translate(-50%,-50%) scale(1) rotate(0)}80%{opacity:1}100%{transform:translate(-50%,-60%) scale(1);opacity:0}}
+.bx-reveal{left:50%;top:44%;transform:translate(-50%,-50%) scale(0);z-index:9;display:grid;justify-items:center;gap:4px;text-align:center;animation:bxRv 2.6s cubic-bezier(.2,1.6,.4,1) forwards}
+.bx-reveal img{width:104px;height:104px;object-fit:contain;filter:drop-shadow(0 0 18px var(--gc,#fff))}
+.bx-reveal .emo{font-size:84px;line-height:104px;filter:drop-shadow(0 0 18px var(--gc,#fff))}
+.bx-reveal b{font:900 21px system-ui,"PingFang TC",sans-serif;color:#fff;-webkit-text-stroke:3px #1b2421;paint-order:stroke;text-shadow:0 3px 0 #1b2421;white-space:nowrap}
+.bx-reveal small{font:800 14px system-ui,"PingFang TC",sans-serif;color:#ffe27a;-webkit-text-stroke:2px #1b2421;paint-order:stroke}
+@keyframes bxRv{0%{transform:translate(-50%,-50%) scale(0) rotate(-10deg)}18%{transform:translate(-50%,-50%) scale(1.25) rotate(3deg)}28%{transform:translate(-50%,-50%) scale(1)}85%{opacity:1}100%{transform:translate(-50%,-50%) scale(1);opacity:0}}
+.bx-upb{left:50%;top:52px;transform:translateX(-50%);display:flex;align-items:center;gap:8px;padding:6px 14px 6px 8px;border-radius:99px;background:linear-gradient(180deg,#fff8dc,#ffe08a);border:2px solid #1b2421;box-shadow:0 3px 0 #1b2421;white-space:nowrap;animation:bxUpt 1.6s forwards;z-index:8;font:700 14px system-ui,"PingFang TC",sans-serif;color:#1b2421}
+.bx-upb .st{width:26px;height:26px;border-radius:50%;background:#e2a91c;color:#fff;display:grid;place-items:center;font-size:15px;border:2px solid #1b2421}
+.bx-upb img{width:34px;height:34px;object-fit:contain}
+.bx-upb .ar{color:#b07a10;font-weight:900}
+@keyframes bxUpt{0%{transform:translateX(-50%) translateY(-8px) scale(.85);opacity:0}15%{transform:translateX(-50%) scale(1.04);opacity:1}25%{transform:translateX(-50%) scale(1)}85%{opacity:1}100%{opacity:0}}
+.bx-prize{border:2px solid var(--gc,#e2a91c);border-radius:14px;padding:10px 12px;display:grid;gap:8px;animation:bxPb .55s cubic-bezier(.2,1.7,.4,1)}
+.bx-prize .pr{display:flex;gap:10px;align-items:center}
+.bx-prize .pr img,.bx-prize .pr .emo{width:48px;height:48px;flex:0 0 auto;object-fit:contain;font-size:38px;line-height:48px;text-align:center}
+.bx-prize .pr b{display:block}.bx-prize .pr small{color:var(--muted,#6b7a72)}
+@keyframes bxPb{0%{transform:scale(.3) rotate(-6deg);opacity:0}60%{transform:scale(1.04) rotate(1deg)}100%{transform:none}}
+.bx-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.bx-row .btn{flex:1}
+.bx-q{display:flex;gap:4px;flex-wrap:wrap}.bx-q img{width:30px;height:30px;object-fit:contain}
+.bx-odds summary{cursor:pointer;font-weight:700}.bx-odds table{width:100%;border-collapse:collapse;font-size:13px;margin-top:6px}.bx-odds td,.bx-odds th{padding:3px 4px;border-bottom:1px solid var(--line,#dde5dd);text-align:left}
+.ire-map .tw-bdg{pointer-events:none}
+@media (prefers-reduced-motion:reduce){.bx-card img,.bx-glow.pulse,.bx-rays,.bxw .bx-crk.on,.bx-mote,.bxw.tr .bx-im,.bxw.hit .bx-im,.bxw.up .bx-im,.bx-arena.shk,.bx-ring,.bx-pillar,.bx-dmg,.bx-spark,.bx-flash.go,.bx-arena.charge .bx-im{animation:none}.bx-title,.bx-reveal{animation:none;transform:translate(-50%,-50%)}.bx-deb,.bx-star{transition:none}}
+
+.bx-upb{max-width:calc(100% - 20px);box-sizing:border-box;gap:6px;padding:4px 12px 4px 6px;font-size:14px}
+.bx-upb>span{flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis}
+.bx-upb img{width:28px;height:28px;flex:0 0 auto}
+.bx-upb .st{flex:0 0 auto;width:22px;height:22px;font-size:13px}
+@media (max-width:380px){.bx-upb .nm{display:none}}
+.bx-lib-h{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.bx-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px;margin-top:8px}
+.bx-tile{display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 4px;border-radius:14px;border:1px solid var(--line,#e3ded3);background:radial-gradient(circle at 50% 38%,color-mix(in srgb,var(--gc) 45%,transparent),transparent 70%),var(--card,#fff);color:inherit;font:inherit;cursor:pointer}
+.bx-tile:active{transform:scale(.96)}
+.bx-tile img{width:64px;height:64px;object-fit:contain}
+.bx-tile b{font-size:13px;line-height:1.2;text-align:center}
+.bx-tile small{font-size:11px;color:var(--muted,#6b7a75);text-align:center;line-height:1.2}
+.bx-tile.wk{border-color:#e2a91c;box-shadow:0 0 0 1px #e2a91c inset}
+.mast-bx{position:relative;display:inline-flex;vertical-align:middle;margin-right:6px;padding:0;border:0;background:none;line-height:0;cursor:pointer;animation:mastBx 2.4s ease-in-out infinite}
+.mast-bx img{width:26px;height:26px;object-fit:contain}
+.mast-bx i{position:absolute;top:-5px;right:-7px;min-width:16px;height:16px;padding:0 4px;box-sizing:border-box;border-radius:8px;background:#e5484d;color:#fff;font:700 10px/16px system-ui,sans-serif;font-style:normal;text-align:center}
+@keyframes mastBx{0%,80%,100%{transform:none}86%{transform:rotate(-10deg)}92%{transform:rotate(8deg)}}
+@media (prefers-reduced-motion:reduce){.mast-bx{animation:none}}
+.bx-tile em{font:800 15px system-ui,sans-serif;font-style:normal}
+.bx-nx{position:absolute;left:50%;top:58%;width:150%;height:150%;transform:translate(-50%,-50%) scale(var(--ns,.8));border-radius:50%;background:radial-gradient(circle,#fff 0%,var(--nc,#fff) 16%,color-mix(in srgb,var(--nc,#fff) 50%,transparent) 34%,transparent 64%);opacity:0;transition:opacity .4s,transform .4s;z-index:0;pointer-events:none}
+.bx-nx.on{opacity:var(--no,.3);animation:bxNx 1.1s ease-in-out infinite alternate}
+.bx-nx.rb{background:radial-gradient(circle,#fff 0%,#ff9de2 14%,#9de8ff 26%,color-mix(in srgb,#fff59d 50%,transparent) 38%,transparent 64%)}
+@keyframes bxNx{from{filter:brightness(1)}to{filter:brightness(1.35)}}
+@media (prefers-reduced-motion:reduce){.bx-nx.on{animation:none}}
 </style>
 
 </head>
@@ -2537,7 +2672,7 @@ function renderInner(){
   vpApply();
   document.querySelectorAll("nav.tabs button,#setBtn").forEach(b=>{ b.setAttribute("aria-current", (b.id==="tab-read"?(S.tab==="dict"||S.tab==="arch"||S.tab==="ovw"):b.dataset.tab===S.tab)?"page":"false"); b.classList.toggle("locked", !!(b.dataset.tab&&featLock(b.dataset.tab))); });
   if(typeof readStopIfLeft==="function") readStopIfLeft(); setTimeout(()=>{ if(typeof pgLockSync==="function") pgLockSync(); },0);
-  { const g=game(); const tt=PLANS_ON?0:streakTier(); $("#mastInfo").innerHTML = (tt?`<span class="mast-tt" title="${esc(T("lgTitleN",{t:titleName(tt)}))}">${sbArt(tt,18,false)}</span>`:"")+T("mast",{lv:g.lv,gold:g.gold,t:g.tickets}).split(" · ").map(x=>`<span style="white-space:nowrap">${x}</span>`).join(" · "); }
+  { const g=game(); const tt=PLANS_ON?0:streakTier(); $("#mastInfo").innerHTML = (typeof bxMastBtn==="function"?bxMastBtn():"")+(tt?`<span class="mast-tt" title="${esc(T("lgTitleN",{t:titleName(tt)}))}">${sbArt(tt,18,false)}</span>`:"")+T("mast",{lv:g.lv,gold:g.gold,t:g.tickets}).split(" · ").map(x=>`<span style="white-space:nowrap">${x}</span>`).join(" · "); }
   const app=$("#app");
   if(S.view==="today") app.innerHTML=viewToday();
   else if(S.view==="read") app.innerHTML=viewRead();
@@ -3960,13 +4095,14 @@ function collectTax(){ const g=game(); if(g.taxDate===today()) return; const n=t
 const COAST=[[-7.37,55.38],[-6.95,55.24],[-6.65,55.21],[-6.15,55.23],[-5.8,54.85],[-5.7,54.67],[-5.45,54.5],[-5.55,54.3],[-5.88,54.2],[-6.1,54.0],[-6.35,54.0],[-6.2,53.8],[-6.05,53.38],[-6.2,53.33],[-5.99,52.97],[-6.13,52.8],[-6.2,52.56],[-6.35,52.25],[-6.36,52.17],[-6.93,52.12],[-7.6,52.07],[-7.85,51.95],[-8.25,51.8],[-8.53,51.6],[-9.4,51.5],[-9.8,51.45],[-10.1,51.6],[-10.35,51.9],[-10.45,52.1],[-9.95,52.42],[-9.93,52.56],[-9.45,52.95],[-9.05,53.2],[-9.6,53.25],[-10.1,53.4],[-10.2,53.45],[-9.9,53.6],[-10.2,53.95],[-10.0,54.25],[-9.35,54.3],[-9.2,54.2],[-8.6,54.3],[-8.45,54.6],[-8.75,54.65],[-8.8,54.68],[-8.55,54.85],[-8.3,55.15],[-7.95,55.2],[-7.63,55.27]];
 const PX=lon=>(lon+10.75)*56.5+8, PY=lat=>(55.5-lat)*95+8;
 function mapSvg(){
-  const c=conquered(), sel=S.selTown;
+  const c=conquered(), sel=S.selTown, bdg=bxBadges();
   const d="M"+COAST.map(([x,y])=>PX(x).toFixed(1)+" "+PY(y).toFixed(1)).join("L")+"Z";
   const dots=TOWNS.map(t=>{ const x=PX(t.lon).toFixed(1), y=PY(t.lat).toFixed(1); const r=t.boss?8:t.pop>=60000?6.5:5;
     const cls=c[t.id]?"tw-own":canAttack(t)?`tw-open el-fill-${t.el}`:"tw-lock";
-    return `<g data-town="${t.id}" class="tw${sel===t.id?" sel":""}"><circle cx="${x}" cy="${y}" r="15" class="tw-hit"/>${sel===t.id?`<circle cx="${x}" cy="${y}" r="${r+5}" class="tw-ring"/>`:""}<circle cx="${x}" cy="${y}" r="${r}" class="${cls}"/></g>`; }).join("");
+    return `<g data-town="${t.id}" class="tw${sel===t.id?" sel":""}"><circle cx="${x}" cy="${y}" r="15" class="tw-hit"/>${sel===t.id?`<circle cx="${x}" cy="${y}" r="${r+5}" class="tw-ring"/>`:""}${bdg[t.id]?`<image href="assets/art/box/badge-${t.id}.webp" x="${(+x-12).toFixed(1)}" y="${(+y-12).toFixed(1)}" width="24" height="24" class="tw-bdg"/>`:`<circle cx="${x}" cy="${y}" r="${r}" class="${cls}"/>`}</g>`; }).join("");
   const st=sel&&MONS[sel], lab=st?`<text x="${PX(st.lon).toFixed(1)}" y="${(PY(st.lat)-12).toFixed(1)}" text-anchor="middle" class="tw-lab">${esc(townShort(st))}</text>`:"";
-  return `<svg viewBox="0 0 320 400" class="ire-map" role="img" aria-label="${T("mapAria")}"><path d="${d}" class="land"/>${dots}${lab}</svg>`;
+  const dk=matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches&&document.documentElement.dataset.theme!=="light"||document.documentElement.dataset.theme==="dark";
+  return `<svg viewBox="0 0 320 400" class="ire-map" role="img" aria-label="${T("mapAria")}"><path d="${d}" class="land"/><image href="assets/art/box/map${dk?"-dark":""}.webp" x="0" y="0" width="320" height="400" preserveAspectRatio="none"/>${dots}${lab}</svg>`;
 }
 function townCard(t){
   const c=conquered(), own=!!c[t.id], open=canAttack(t);
@@ -3984,7 +4120,7 @@ function viewConquest(){
   const sel=S.selTown&&MONS[S.selTown];
   const next=TOWNS.find(t=>!c[t.id]);
   return `${n===TOWNS.length?`<div class="reward win"><div class="eyebrow">${T("win")}</div><b style="font-size:18px">${T("allConq")}</b></div>`:""}
-    <div class="ch-tag">📖 ${T("ch1")}</div>
+    ${bxCard()}<div class="ch-tag">📖 ${T("ch1")}</div>
     <div class="conq-head"><b>${T("conqProg",{n,t:TOWNS.length})}</b><div class="conq-bar"><i style="width:${n/TOWNS.length*100}%"></i></div><span class="muted sm-t">${T("goal")}</span></div>
     ${tax?(g.taxDate===today()?`<div class="muted sm-t">${T("taxDone")}</div>`:`<button class="btn" data-act="tax">${T("taxBtn",{n:tax})}</button>`):`<div class="muted sm-t">${T("taxHint")}</div>`}
     <div class="map-wrap">${mapSvg()}<div class="legend"><span><i class="lg tw-own"></i>${T("conqTag")}</span><span><i class="lg lg-open"></i>${T("attack")}</span><span><i class="lg tw-lock"></i>${T("lockShort")}</span></div></div>
@@ -4031,9 +4167,11 @@ function srcStamp(g){ if(!g||g.src) return; try{ const v=JSON.parse(localStorage
 function saveGame(){ if(S.game){ S.game._t=Date.now(); srcStamp(S.game); } lsSave(); cloudMark(null); }
 const EXP_CURVE={k:50,p:1.52};   // EXP needed for the next level = k × lv^p (tuned by simulation: a regular player ≈ 7 months, a very keen one ≈ 4.5)
 const expNeed=lv=>Math.round(EXP_CURVE.k*Math.pow(lv,EXP_CURVE.p));
-function stats(g=game()){
+function stats(g=game(), noHc){
   const w=g.weapon&&ITEMS[g.weapon], a=g.armor&&ITEMS[g.armor], wt=w?itemTotal(w):{}, at=a?itemTotal(a):{};
-  const b=baseStats(g.lv); return {hp:b.hp+(at.hp||0), atk:b.atk+(wt.atk||0), def:b.def+(at.def||0), wEl:w?w.el:null, aEl:a?a.el:null};
+  const b=baseStats(g.lv), r={hp:b.hp+(at.hp||0), atk:b.atk+(wt.atk||0), def:b.def+(at.def||0), wEl:w?w.el:null, aEl:a?a.el:null};
+  const hc=!noHc&&g===game()&&typeof hcCur==="function"&&hcCur();   // 隱藏角色: own level-based stats and several elements instead of the shop gear
+  return hc?hcStats(hc,g):r;
 }
 
 /* ----- rewards from studying ----- */
@@ -4060,11 +4198,13 @@ function awardQuiz(kind, score, total, isMainPost, art){
     saveDay({...d, oldPaid:[...paid, art.id]}); }
   if(isMainPost){
     const d=dayRec();
-    if(!d.bonus){ r.bonus=30; r.bonusTickets=2; saveDay({...d, bonus:true}); }
+    if(!d.bonus){ saveDay({...d, bonus:true}); r.dayBox=1; }   // the 3-step bonus (was 30 gold + 2 passes) now comes in a reward box
   }
   r.gold=r.base+r.acc+r.bonus;
   r.exp=score*QUIZ_EXP.per+(acc>=0.8?QUIZ_EXP.acc:0);
-  g.gold+=r.gold; g.tickets+=r.tickets+r.bonusTickets; r.lvUp=gainExp(g,r.exp); r.lv=g.lv; saveGame();
+  r.boxes=[]; if(r.base+r.acc+r.tickets>0){ const t=bxLoot(r.base+r.acc,r.tickets); r.boxes.push({t}); }   // quiz gold + passes come in a box
+  if(r.dayBox){ const d2=bxDaily(); r.boxes.push({t:d2.t}); if(d2.wk) r.boxes.push({t:3}); }
+  r.lvUp=gainExp(g,r.exp); r.lv=g.lv; saveGame();
   if(r.lvUp) setTimeout(()=>sfx("lvup"),400);
   return r;
 }
@@ -4073,10 +4213,9 @@ function rewardBox(r){
   if(r.noPay) return `<div class="reward"><div class="eyebrow">${T("loot")}</div><div class="rw-row muted"><span>${T(r.noPay,{n:OLD_ART_DAY})}</span><b>+0</b></div>
     <button class="btn ghost" data-tab="adv" style="align-self:flex-start;padding:6px 14px;font-size:13px">${T("goAdv")}</button></div>`;
   return `<div class="reward"><div class="eyebrow">${T("loot")}</div>
-    <div class="rw-row"><span>${T("lootRight",{n:r.base/10})}</span><b>${T("goldAmt",{n:r.base})}</b></div>
+    ${r.boxes?`<div class="rw-row muted"><span>${T("lootRight",{n:r.base/10})} · ${r.acc?T("lootAcc",{p:r.acc100}):T("lootAccNo",{p:r.acc100})}</span></div>${bxLootRows(r)}`:`<div class="rw-row"><span>${T("lootRight",{n:r.base/10})}</span><b>${T("goldAmt",{n:r.base})}</b></div>
     ${r.acc?`<div class="rw-row"><span>${T("lootAcc",{p:r.acc100})}</span><b>${T("goldAmt",{n:r.acc})}</b></div>`:`<div class="rw-row muted"><span>${T("lootAccNo",{p:r.acc100})}</span><b>+0</b></div>`}
-    ${r.bonus?`<div class="rw-row"><span>${T("lootDay")}</span><b>${T("goldAmt",{n:r.bonus})}</b></div>`:""}
-    ${r.tickets+r.bonusTickets?`<div class="rw-row"><span>${T("tickets")}</span><b>${T("lootT",{n:r.tickets+r.bonusTickets})}</b></div>`:""}
+    ${r.tickets?`<div class="rw-row"><span>${T("tickets")}</span><b>${T("lootT",{n:r.tickets})}</b></div>`:""}`}
     ${r.exp?`<div class="rw-row"><span>${T("exp")}</span><b>+${r.exp}</b></div>`:""}
     ${r.lvUp?`<div class="rw-row"><span>🎉 ${T("lvUp")}</span><b>Lv ${r.lv}</b></div>`:""}
     ${r.kind==="pre"?`<button class="btn ghost" data-act="read" style="align-self:flex-start;padding:6px 14px;font-size:13px">${T("goFirstNews")}</button>`:`<button class="btn ghost" data-tab="adv" style="align-self:flex-start;padding:6px 14px;font-size:13px">${T("goAdv")}</button>`}</div>`;
@@ -4153,11 +4292,11 @@ function* simGen(m, spellOk){
   let php=s.hp, mhp=m.hp, ahp=al?al.hp:0; const ev=[]; let first=true, mt=0, raged=false, combo=0, pt=0;
   const awm=al?elMult(al.wEl,m.el):1, aam=al?elMult(m.el,al.aEl):1;
   const roll=()=>1-BATTLE_RNG.roll+Math.random()*BATTLE_RNG.roll*2, mcrit=()=>Math.random()<BATTLE_RNG.mCrit;
-  let wm=elMult(s.wEl,m.el); if(m.boss) wm= wm>1?BOSS.wAdv: wm<1?BOSS.wDis: 1;
-  const pam0=elMult(m.el,s.aEl), pam= m.boss ? (pam0<1?BOSS.aAdv: pam0>1?BOSS.aDis: 1) : pam0;
+  let wm=s.els?Math.max(...s.els.map(e=>elMult(e,m.el))):elMult(s.wEl,m.el); if(m.boss) wm= wm>1?BOSS.wAdv: wm<1?BOSS.wDis: 1;
+  const pam0=s.els?Math.min(...s.els.map(e=>elMult(m.el,e))):elMult(m.el,s.aEl), pam= m.boss ? (pam0<1?BOSS.aAdv: pam0>1?BOSS.aDis: 1) : pam0;
   for(let round=1; round<=40 && php>0 && mhp>0; round++){
     const ans=yield {ask:"atk", ev, maxP:s.hp, ally:al, combo}; let q=1; if(ans===true){ combo++; q=1+QB.step*Math.min(combo,QB.cap); } else if(ans===false){ combo=0; q=QB.wrong; }
-    const crit=Math.random()<0.1 || (first&&spellOk);
+    const crit=Math.random()<(s.crit||0.1) || (first&&spellOk);
     let dmg=Math.max(1, Math.round((s.atk*wm - m.def*0.5)*roll()*(crit?(first&&spellOk?2:1.5):1)*q));
     mhp=Math.max(0,mhp-dmg); ev.push({who:"p", dmg, crit, spell:first&&spellOk, php, mhp, ahp, combo:ans===true?combo:0, weak:ans===false}); first=false;
     if(mhp<=0) break;
@@ -4196,7 +4335,7 @@ function startBattle(mid, opt){
   const g=game(), m=MONS[mid]; if(!m) return; opt=opt||{};
   if(m.wild){ if(stamina().v<1&&!opt.free) return toast(T("noStam",{m:stamNextMin()})); }
   else if(g.tickets<1&&!opt.trial) return toast(T("noTicket"));
-  S.battle={m:opt.trial?m:foeOf(m), stage:"spell", plz:!!opt.plz, free:!!opt.free, first:!!opt.first, trial:opt.trial||0};
+  S.battle={hcT:opt.hcT||null, m:opt.trial?m:foeOf(m), stage:"spell", plz:!!opt.plz, free:!!opt.free, first:!!opt.first, trial:opt.trial||0};
   // spell question needs at least one word in the dictionary
   if(!S.words.size) S.battle.stage="ready";
   else { const lu=luToday(), tw=opt.first?[...S.words.values()].filter(x=>lu.has(x.key)):[]; const w=weightedPick(tw.length?tw:[...S.words.values()],1)[0]; S.battle.q=makeQuestion(w); }
@@ -4231,15 +4370,16 @@ function fight(){
 /* rewards, scars and level-ups for a finished battle (auto or quiz) */
 function battleSettle(B,res){ const g=game();
   if(B.first&&!B.ffPaid){ B.ffPaid=true; g.battles=(g.battles||0)+1; const st=stamina(); if(st.v>0){ if(st.v>=STAM_MAX) st.t=Date.now(); st.v-=1; } }
+  if(B.hcT){ B.exp=0; B.gold=0; const q=B.hcT; if(res.win&&hcRank(HC_BY[q.c])===q.r-1){ g.hcRank=g.hcRank||{}; g.hcRank[q.c]=q.r; delete g.hcQ; B.hcUp=q; } return; }   // hidden character job trial
   if(B.trial){ B.exp=0; B.gold=0; if(res.win&&jobRank()===B.trial-1){ g.job=B.trial; g.jobGift=B.trial; delete g.jq; B.jobUp=B.trial; } return; }   // trial: no exp/gold, the prize is the rank
   if(res.win&&!B.m.wild) jobEvent("siege");
   if(res.win){
     let gold=B.m.gold;
     if(B.m.wild){ gold=Math.round(gold*wildGoldFactor(B.m.id)); if(!g.wildDay||g.wildDay.date!==today()) g.wildDay={date:today(),n:{}}; g.wildDay.n[B.m.id]=(g.wildDay.n[B.m.id]||0)+1; }
     restCheck(); const rest=!B.free&&(g.rest||0)>0; B.exp=B.free?0:B.m.exp*(rest?REST.mult:1); B.rest=rest; if(rest) g.rest--;   // 廣場 free fights: gold and drops only, so level growth stays as tuned
-    B.gold=gold; const before=g.lv; g.exp+=B.exp; g.gold+=gold; g.wins[B.m.id]=(g.wins[B.m.id]||0)+1;
+    B.gold=gold; const before=g.lv; g.exp+=B.exp; g.wins[B.m.id]=(g.wins[B.m.id]||0)+1;
     if(B.m.rare){ const k=plzRareKey(B.m), got=plzRareGot(); if(!got[k]){ got[k]=today(); B.rareNew=true; } }
-    if(B.m.wild&&Math.random()<(B.m.rare?PLZ_RARE.drop:GEM.wildDrop)){ const t=tierOfLv(B.m.lv); addShard(B.m.el,t,1); B.shard={el:B.m.el,t}; }
+    { const sh=B.m.wild&&Math.random()<(B.m.rare?PLZ_RARE.drop:GEM.wildDrop)?{el:B.m.el,tier:tierOfLv(B.m.lv)}:null; B.box=bxBattle(B.m,B.gold,sh); B.boxSh=!!sh; }   // gold + shard drop come in a reward box
     const c=conquered(); if(!B.m.wild&&!c[B.m.id]){ c[B.m.id]=today(); B.conquered=true; if(g.scar) delete g.scar[B.m.id]; }
     while(g.lv<LV_MAX&&g.exp>=expNeed(g.lv)){ g.exp-=expNeed(g.lv); g.lv++; } if(g.lv>=LV_MAX) g.exp=Math.min(g.exp,expNeed(LV_MAX));
     B.lvUp=g.lv-before;
@@ -4335,7 +4475,7 @@ function arenaScene(B, last, cur){
     <div class="fighter hero${heroCls}"><div class="f-name"><span class="${g.nick?nickTier(g.lv):""}">${esc(g.nick||T("hero"))}</span> · Lv ${g.lv}</div>${hpBar(cur.php,B.res.maxP,"p")}${B.res.ally?`<div class="ally-hp"><span>🤝 ${esc(B.res.ally.n)} ${Math.max(0,cur.ahp!=null?cur.ahp:B.res.ally.hp)}/${B.res.ally.hp}</span><div class="ally-bar"><i style="width:${Math.max(0,(cur.ahp!=null?cur.ahp:B.res.ally.hp)/B.res.ally.hp*100)}%"></i></div></div>`:""}
       <div class="f-stage${al?" with-ally":""}">${allyFig}${heroH}${showAnim&&mAtk?`<span class="shield-fx"></span><svg class="slash claw" viewBox="0 0 100 100"><path d="M30 20L60 80"/><path d="M44 16L74 76"/><path d="M58 14L86 70"/></svg>${hitBurst(hl,"foe")}${pop(last,last&&last.eye?"eye":"")}`:""}${showAnim&&mAtk&&last.eye?'<span class="eye-fx"></span>':""}</div></div>
     <div class="fighter foe${foeCls}"><div class="f-name">${esc(monName(m))} · Lv ${m.lv}</div>${hpBar(cur.mhp,m.hp,"m")}
-      <div class="f-stage">${monArt(m)}${showAnim&&pAtk&&!aAtk?cosBurst():""}${showAnim&&pAtk?`${mesh?meshGlow(ITEMS[game().weapon],hl):""}${atkFx(ITEMS[game().weapon],last.crit)}${hitBurst(hl,"you")}${pop(last,"foe-hit")}`:""}</div></div>
+      <div class="f-stage">${monArt(m)}${showAnim&&pAtk&&!aAtk?cosBurst():""}${showAnim&&pAtk?`${mesh?meshGlow(ITEMS[game().weapon],hl):""}${hcCur()?hcAtkFx(hcCur(),last.crit):atkFx(ITEMS[game().weapon],last.crit)}${hitBurst(hl,"you")}${pop(last,"foe-hit")}`:""}</div></div>
   </div>`;
 }
 function viewBattle(){
@@ -4364,11 +4504,11 @@ function viewBattle(){
   const al=B.res.ally;
   const log=ev.slice(0,upto).map(e=>e.who==="a"?`<li class="lp">🤝 ${T("logAlly",{a:esc(al?al.n:""),n:e.dmg})}</li>`:e.who==="m"&&e.tgt==="a"?`<li class="lm">${T("logMonAlly",{m:esc(monName(m)),a:esc(al?al.n:""),n:e.dmg})}</li>`:e.who==="p"?`<li class="lp">${e.spell?T("logSpell"):e.crit?T("logCrit"):""}${T("logYou",{n:e.dmg})}${e.combo>1?` <small class="chip">${T("bqCombo",{n:e.combo})}</small>`:""}</li>`:`<li class="lm">${e.rage?`<b>${T("bossRageLog",{m:esc(monName(m))})}</b> `:""}${e.crit?T("logMonCrit"):""}${e.eye?T("bossEyeLog",{m:esc(monName(m)),n:e.dmg}):T("logMon",{m:esc(monName(m)),n:e.dmg})}${e.block?` <small class="chip">🛡️ ${T("bqBlockS")}</small>`:""}</li>`).reverse().join("");
   const last=ev[upto-1];
-  const end = B.stage==="end"&&B.trial ? (B.jobUp
+  const end = B.stage==="end"&&B.trial ? (B.hcUp ? `<div class="reward win job-win"><div class="eyebrow">${T("hcTrialWinE")}</div><div class="hc-fig" style="margin:6px auto">${hcArt(HC_BY[B.hcUp.c],"win","hc-pic")}</div><b class="job-new">${esc(hcJob(HC_BY[B.hcUp.c],B.hcUp.r))}</b><p>${T("hcTrialNew",{m:esc(hcMove(HC_BY[B.hcUp.c],B.hcUp.r))})} · ${esc(hcSet(HC_BY[B.hcUp.c],B.hcUp.r))}</p><button class="btn" data-act="advback">OK</button></div>` : B.jobUp
     ? `<div class="reward win job-win"><div class="eyebrow">${T("jqWinE")}</div>${jobBadge(heroKind(),B.jobUp,"jb-win")}<b class="job-new">${esc(jobTitle(heroKind(),B.jobUp))}</b><p>${T("jqNewMove",{m:esc(T((JOB_MOVE[heroKind()]||JOB_MOVE.sword)[B.jobUp]))})}</p><button class="btn" data-act="advback">🎁 ${T("jqGetGift")}</button></div>`
     : `<div class="reward lose"><div class="eyebrow">${T("lose")}</div><p style="margin:0">${T("jqLose")}</p></div>`)
     : B.stage==="end" ? (B.res.win
-    ? `<div class="reward win"><div class="eyebrow">${T("win")}</div>${B.free?`<div class="rw-row"><span>${T("exp")}</span><b>+0</b><small class="muted"> ${T("plzNoExp")}</small></div>`:""}<div class="rw-row"${B.free?" hidden":""}><span>${T("exp")}${B.rest?` <small class="chip rest">😴 ×${REST.mult}</small>`:""}</span><b>+${B.exp||m.exp}</b></div><div class="rw-row"><span>${T("gold")}</span><b>+${B.gold!=null?B.gold:m.gold}</b>${m.wild&&B.gold<m.gold?`<small class="muted"> ${T("wildLess")}</small>`:""}</div>${B.lvUp?`<div class="rw-row lvup"><span>${T("lvUp")}</span><b>Lv ${g.lv}</b></div>`:""}${B.shard?`<div class="rw-row lvup"><span>💎 ${esc(T("pShard",{e:elName(B.shard.el),t:TIER[B.shard.t].n,n:1}))}</span></div>`:""}${B.conquered?`<div class="rw-row lvup"><span>${T("conqNew",{c:esc(townName(m))})}</span></div><div class="rw-row muted"><span>${T("taxLine",{n:m.tax})}</span></div>`:""}</div>${invWinCard(B)}`
+    ? `<div class="reward win"><div class="eyebrow">${T("win")}</div>${B.free?`<div class="rw-row"><span>${T("exp")}</span><b>+0</b><small class="muted"> ${T("plzNoExp")}</small></div>`:""}<div class="rw-row"${B.free?" hidden":""}><span>${T("exp")}${B.rest?` <small class="chip rest">😴 ×${REST.mult}</small>`:""}</span><b>+${B.exp||m.exp}</b></div>${B.box!=null?"":`<div class="rw-row"><span>${T("gold")}</span><b>+${B.gold!=null?B.gold:m.gold}</b>${m.wild&&B.gold<m.gold?`<small class="muted"> ${T("wildLess")}</small>`:""}</div>`}${B.lvUp?`<div class="rw-row lvup"><span>${T("lvUp")}</span><b>Lv ${g.lv}</b></div>`:""}${B.shard?`<div class="rw-row lvup"><span>💎 ${esc(T("pShard",{e:elName(B.shard.el),t:TIER[B.shard.t].n,n:1}))}</span></div>`:""}${B.box!=null?`<div class="rw-row lvup"><span><img src="${bxArt(B.box)}" alt="" style="width:30px;height:30px;vertical-align:middle"> ${T("bxGot",{b:esc(bxName(B.box))})}</span><button class="btn sm" data-act="bxopen">${T("bxGo")}</button></div>`:""}${B.conquered?`<div class="rw-row lvup"><span>${T("conqNew",{c:esc(townName(m))})}</span></div><div class="rw-row muted"><span>${T("taxLine",{n:m.tax})}</span></div>`:""}</div>${invWinCard(B)}`
     : `<div class="reward lose"><div class="eyebrow">${T("lose")}</div>${loseNext(B)||`<p style="margin:0">${T("loseTip",{m:esc(monName(m)),e:elName(m.el),c:elName(Object.keys(BEATS).find(k=>BEATS[k]===m.el))})}</p>`}${B.scarNew?`<p class="sm-t" style="margin:6px 0 0">🩹 ${T("scarNew",{m:esc(monName(m)),p:B.scarNew})}</p>`:""}</div>`) : "";
   const A=B.stage==="fight"&&B.ask, Q=B.quiz, asking=A&&(A.picked==null||!A.go);   // after answering, keep the last round's hit hidden until the new events play (else the monster's old hit replays first)
   const qcard=A?(()=>{ const q=A.q, p=A.picked, ok=p!=null&&p>=0&&q.opts[p].ok;
@@ -4440,7 +4580,7 @@ function gemOut(id,i){ const g=game(), a=socketsOf(id), key=a[i]; if(!key) retur
   if(S.gemOutAsk!==id+"|"+i){ S.gemOutAsk=id+"|"+i; return toast(T("gemOutAsk",{g:gemName(key)})); }
   S.gemOutAsk=null; g.charms--; a[i]=null; g.sock[id]=a; const gs=gemsOf(); gs[key]=(gs[key]||0)+1; saveGame(); toast(T("gemOut",{g:gemName(key)})); render(); }
 function elFilterSeg(){ const f=S.shopEl||"all"; return `<div class="seg">${[["all",T("all")],...ELS_KE.map(e=>[e.k,elName(e.k)])].map(([k,l])=>`<button data-shopel="${k}" aria-pressed="${f===k}">${l}</button>`).join("")}</div>`; }
-const ADV_PAGES={coop:["🎓","tabExam"], think:["🧠","tabThink"], rank:["🏆","tabRank"]};
+const ADV_PAGES={box:["🎁","bxTitle"], coop:["🎓","tabExam"], think:["🧠","tabThink"], rank:["🏆","tabRank"]};
 /* the 冒險 tab in the bottom bar opens a small menu: adventure, exams, reasoning, leaderboard */
 const ADV_MENU=[["go","⚔️","tabAdv"],["rank","🏆","tabRank"],["coop","🎓","tabExam"],["think","🧠","tabThink"]];
 function advMenuHtml(){ const cur=S.tab==="adv"?(ADV_PAGES[S.advTab]?S.advTab:"go"):null;
@@ -4509,7 +4649,7 @@ function viewAdv(){ restCheck();
     const f=S.shopEl||"all";
     const fseg=elFilterSeg();
     const list=Object.values(ITEMS).filter(it=>f==="all"||it.el===f).sort((a,b)=>a.slot.localeCompare(b.slot)||elRank(a.el)-elRank(b.el));
-    body=jobCard()+fseg+`<p class="muted sm-t" style="margin:0">${T("shopHint2")}</p>`+TIER_LV.map((L,t)=>`<div class="eyebrow">${TIER[t].n} · Lv ${L}${L>g.lv?" 🔒":""} · ${T("sockN",{n:t+1})}</div><div class="items">${list.filter(it=>it.tier===t).map(it=>itemRow(it,"shop")).join("")}</div>`).join("");
+    body=jobCard()+hcCard()+fseg+`<p class="muted sm-t" style="margin:0">${T("shopHint2")}</p>`+TIER_LV.map((L,t)=>`<div class="eyebrow">${TIER[t].n} · Lv ${L}${L>g.lv?" 🔒":""} · ${T("sockN",{n:t+1})}</div><div class="items">${list.filter(it=>it.tier===t).map(it=>itemRow(it,"shop")).join("")}</div>`).join("");
   } else if(sub==="rank"){
     body=viewRank();
   } else if(sub==="coop"){
@@ -4520,6 +4660,8 @@ function viewAdv(){ restCheck();
     body=featLock("vault")?`<section class="card"><p class="muted">🔒 ${T("lockVault")}</p></section>`:viewVault();
   } else if(sub==="luck"){
     body=viewLuck();
+  } else if(sub==="box"){
+    body=viewBox();
   } else if(sub==="train"){
     body=viewTrain();
   } else if(sub==="style"){
@@ -4803,6 +4945,10 @@ function devAct(k){
   else if(k==="shards"){ for(const e of ELS) for(let i=0;i<TIER.length;i++) addShard(e.k,i,5); }
   else if(k==="lvup"){ g.lv=Math.min(LV_MAX,g.lv+1); g.exp=0; }
   else if(k==="lv20"){ g.lv=Math.max(g.lv,LV_MAX); g.exp=0; }
+  else if(k==="bx"){ for(let i=0;i<4;i++) bxGive(Math.floor(Math.random()*5),"dev"); toast("🎁 +4"); }
+  else if(k==="hcpc"){ const r=hcRollPiece(6,{force:true}); toast(r?`🧩 ${hcName(HC_BY[r.c])} #${r.i+1}${r.done?" ✨":""}`:"🧩 —"); }
+  else if(k==="hcall"){ g.hcp={}; for(const c of HC) g.hcp[c.id]=[...Array(c.pcs).keys()]; }
+  else if(k==="hcclr"){ g.hcp={}; g.hc=null; g.hcDry=0; g.hcPaints=["white"]; g.hcPaint=null; g.hcRank={}; delete g.hcQ; }
   else if(k==="items"){ g.inv=[...new Set([...g.inv, ...Object.keys(ITEMS)])]; }
   else if(k==="conq"){ g.conq=g.conq||{}; for(const t of TOWNS) g.conq[t.id]=g.conq[t.id]||today(); }
   else if(k==="unconq"){ g.conq={}; }
@@ -5122,7 +5268,7 @@ function devPanel(){
   const tab=["test","watch","run","players"].includes(S.devTab)?S.devTab:"test";
   const tabs=`<div class="seg dev-tabs" role="tablist">${[["test","🧪","dtTest"],["watch","📊","dtWatch"],["run","📢","dtRun"],["players","💬","dtPlayers"]].map(([k,ic,l])=>`<button role="tab" data-act="devtab" data-k="${k}" aria-pressed="${tab===k}">${ic} ${T(l)}</button>`).join("")}</div>`;
   const body=tab==="test"?`<p class="muted sm-t">${T("dtTestSub")}</p>${PLANS_ON?planSel:stSel}
-    <div class="dev-grid">${b("gold","dGold")}${b("tickets","dTickets")}${b("lotto","dLotto")}${b("shards","dShards")}${b("lvup","dLvUp")}${b("lv20","dLv20")}${b("items","dItems")}${b("conq","dConq")}${b("unconq","dUnconq")}${b("today","dToday")}${b("style","dStyle")}</div><button class="btn sm" style="width:100%;margin-top:8px" data-act="dev" data-k="fresh">🐣 ${T("dFresh")}</button>
+    <div class="dev-grid">${b("gold","dGold")}${b("tickets","dTickets")}${b("lotto","dLotto")}${b("shards","dShards")}${b("lvup","dLvUp")}${b("lv20","dLv20")}${b("items","dItems")}${b("conq","dConq")}${b("unconq","dUnconq")}${b("today","dToday")}${b("style","dStyle")}${b("hcpc","dHcPiece")}${b("bx","dBx")}${b("hcall","dHcAll")}${b("hcclr","dHcClr")}</div><button class="btn sm" style="width:100%;margin-top:8px" data-act="dev" data-k="fresh">🐣 ${T("dFresh")}</button>
     ${devBadgeHtml()}`
    :tab==="watch"?`<p class="muted sm-t">${T("dtWatchSub")}</p>${devStatsHtml()}${devErrHtml()}`
    :tab==="run"?`<p class="muted sm-t">${T("dtRunSub")}</p><div id="devMaint" class="dev-maint">${devMaintInner()}</div><div id="devAnn" class="dev-ann">${devAnnInner()}</div>${devFeatHtml()}`
@@ -5709,6 +5855,8 @@ document.addEventListener("click", e=>{
   if(a==="signout") return cloudSignOut();
   if(a==="fight") return fight();
   if(a==="trhit") return trainHit();
+  if(a==="hcuse") return hcUse(t.dataset.k); if(a==="hcoff") return hcUse(null); if(a==="hcpaint") return hcBuyPaint(t.dataset.k); if(a==="hctrial") return hcTrial(t.dataset.k);
+  if(a==="bxopen") return bxOpen(); if(a==="bxhit") return bxHit(); if(a==="bxnext"){ S.bxRun=null; render(); return; } if(a==="bxall") return bxOpenAll(); if(a==="bxlib"){ S.bxRun=null; render(); window.scrollTo(0,0); return; } if(a==="bxpick"){ bxStart(+t.dataset.k); render(); return; }
   if(a==="jobstart") return jobStart(); if(a==="jobtrial") return jobTrial(); if(a==="jobgift") return jobGift(t.dataset.k);
   if(a==="trel"||a==="trtier"||a==="trmon"||a==="trrank"){ const R=trainState(); if(a==="trel") R.el=t.dataset.k; else if(a==="trtier") R.t=+t.dataset.k; else if(a==="trrank") R.rank=+t.dataset.k; else R.mi=(R.mi+1)%trainMons().length; R.hit=null; R.sum=0; R.n=0; return render(); }
   if(a==="tax") return collectTax();
@@ -8734,13 +8882,15 @@ function rigPaint(c,o,R,f,G,rec){
     M["arm"+K+"u"]=M.root.multiply(new DOMMatrix().translate(Sh[0],Sh[1]).rotate(sol.ua-A.ru).multiply(dS(A.ru,sol.st)).translate(-A.sh[0],-A.sh[1]));
     M["arm"+K+"l"]=M.root.multiply(new DOMMatrix().translate(E[0],E[1]).rotate(sol.fa-A.rf).multiply(dS(A.rf,sol.st)).translate(-A.el[0],-A.el[1])); }
   const man=RIG.man.h[o.key];
-  const part=(m,n)=>{ const p=man[n]; if(!p) return; const im=rigImg(`assets/art/rig/h/${o.key}/${n}.webp`); if(!im.naturalWidth) return; c.setTransform(base.multiply(m)); c.drawImage(im,p[0],p[1],p[2],p[3]); };
+  const part=(m,n)=>{ const p=man[n]; if(!p) return; const im=rigImg(`assets/art/rig/h/${o.key}/${n}.webp`); if(!im.naturalWidth) return; c.setTransform(base.multiply(m)); c.drawImage(im,p[0],p[1],p[2],p[3]);
+    if(o.paint&&o.masks&&o.masks.has(n)){ const tc=rigTint(`assets/art/rig/h/${o.key}/${n}-m.webp`,rigPaintCol(o,performance.now())); if(tc){ c.globalCompositeOperation="multiply"; c.drawImage(tc,p[0],p[1],p[2],p[3]); c.globalCompositeOperation="source-over"; } } };
   const rootM=base.multiply(M.root), rootInv=M.root.inverse();
   const fist=K=>{ const p=M[K==="N"?"armNl":"armFl"].transformPoint(new DOMPoint(...(K==="N"?RIG_HP.gripN:RIG_HP.gripF))); const q=rootInv.transformPoint(p); return [q.x,q.y]; };
   let wb=null, gpx=null;
   const weapon=()=>{ if(!o.wimg) return; const im=rigImg(o.wimg); if(!im.naturalWidth) return; const g1=fist(mainK), S_=o.grip[2]*1010, gx=(R.grip||o.grip)[0], gy=(R.grip||o.grip)[1];
     c.setTransform(rootM); c.translate(g1[0],g1[1]); c.rotate((f.H[2]+45)*RIG_D2R);
-    if(rec){ const m=c.getTransform(), tp=RIG_TIP[o.kind]||RIG_TIP.sword, q=m.transformPoint(new DOMPoint((tp[0]-gx)*S_,(tp[1]-gy)*S_)); RIG.tipP=[q.x,q.y]; }
+    if(rec){ const m=c.getTransform(), tp=RIG_TIP[o.kind]||RIG_TIP.sword, q=m.transformPoint(new DOMPoint((tp[0]-gx)*S_,(tp[1]-gy)*S_)); RIG.tipP=[q.x,q.y]; RIG.fistP=[m.e,m.f]; }
+    if(R.hideW&&RIG.act==="atk"&&R.hideW.some(w=>f.dt>=w[0]&&f.dt<=w[1])) return;   // thrown or unrolled: drawn by the move's effect instead
     if(rec&&R.trail&&(o.rank||o.vr)&&R.trail.some(w=>f.dt>=w[0]&&f.dt<=w[1])){ const m=c.getTransform(), tp=RIG_TIP[o.kind]||RIG_TIP.sword, P=(u,v)=>{ const q=m.transformPoint(new DOMPoint((u-gx)*S_,(v-gy)*S_)); return [q.x,q.y]; };
       const mu=gx+(tp[0]-gx)*.45, mv=gy+(tp[1]-gy)*.45; (RIG.trail=RIG.trail||[]).push({t:f.dt,a:P(mu,mv),b:P(tp[0],tp[1])}); }
     const st=o.kind==="bow"&&(RIG_BOW[o.tier]||RIG_BOW[0]);
@@ -8764,12 +8914,13 @@ function rigPaint(c,o,R,f,G,rec){
       c.fillStyle="#FF6A2A"; c.beginPath(); c.moveTo(Lr+50*px1,0); c.lineTo(Lr,-22*px1); c.lineTo(Lr,22*px1); c.fill(); c.restore(); } };
   // weapon always sits in the layer of the hand holding it, never behind the torso
   const two=!!R.two&&tk>.5, farFront=two||mainK==="F";
-  if(!farFront) part(M.armFl,"armFl");
-  part(M.armFu,"armFu"); part(M.legF,"legF"); part(M.legN,"legN"); part(M.hips,"torso"); part(M.head,f.head in man?f.head:"head");
+  if(!farFront&&!R.ff) part(M.armFl,"armFl");
+  if(!R.ff) part(M.armFu,"armFu"); part(M.legF,"legF"); part(M.legN,"legN"); part(M.hips,"torso"); part(M.head,f.head in man?f.head:"head");
+  if(o.simg){ const im=rigImg(o.simg), q=fist("F"); if(im.naturalWidth){ const S_=o.sgrip[2]*1010; c.setTransform(rootM); c.translate(q[0],q[1]); c.rotate((-6+f.lean*.3)*RIG_D2R); c.drawImage(im,-o.sgrip[0]*S_,-o.sgrip[1]*S_,S_,S_); if(rec){ const m=c.getTransform(); RIG.shP=[m.e,m.f]; } } }   // fionn's shield in the far hand
   // arms sit behind the shaft, only the fist wraps over it (CheChe 2026-11-30)
   const fistOver=K=>{ const q=fist(K); c.save(); c.setTransform(rootM); c.beginPath(); c.arc(q[0],q[1],46,0,Math.PI*2); c.clip(); part(M["arm"+K+"l"],"arm"+K+"l"); c.restore(); };
   if(mainK==="F"){ part(M.armFl,"armFl"); weapon(); bowString(); part(M.armNu,"armNu"); part(M.armNl,"armNl"); }
-  else { if(two) part(M.armFl,"armFl"); part(M.armNu,"armNu"); part(M.armNl,"armNl"); weapon(); if(o.wimg){ fistOver("N"); if(two) fistOver("F"); } }
+  else { if(two) part(M.armFl,"armFl"); part(M.armNu,"armNu"); part(M.armNl,"armNl"); weapon(); if(o.wimg){ fistOver("N"); if(two) fistOver("F"); } if(R.ff){ part(M.armFu,"armFu"); part(M.armFl,"armFl"); } }
   if(f.flash>0){ c.setTransform(1,0,0,1,0,0); c.globalCompositeOperation="source-atop"; c.fillStyle=`rgba(255,255,255,${f.flash*.75})`; c.fillRect(0,0,W,Hh); c.globalCompositeOperation="source-over"; }
   if(rec) RIG.hp={x:sx*DPR,y:sy*DPR,gy:(oy+SW*.963)*DPR,k:k*DPR};   // feet point (canvas px) for the ground effects
 }
@@ -8819,6 +8970,287 @@ function jobCard(){ const g=game(), r=jobRank(), nx=r+1;
 function jobBadge(kind,r,cls){ const k=`job-${RIG_KIND[kind]||kind||"sword"}-${r|0}`; return PICS.has(k)?`<img src="assets/art/${k}.webp" alt="" class="job-bdg ${cls||""}" loading="lazy">`:""; }
 function mentorArt(m){ const k="mentor-"+(m||"talk"); return PICS.has(k)?`<img src="assets/art/${k}.webp" alt="" class="job-mentor">`:""; }
 function lookKind(L){ const it=L&&L.w&&ITEMS[L.w]; return RIG_KIND[it?WKIND[it.el][it.tier]:"sword"]||"sword"; }
+/* ===== 隱藏角色 hidden characters (CheChe 2026-12-06) =====
+   4 hidden characters of rarity O > S+ > S > S- (the normal hero is rarity I), each with a weapon of its own that the shop never sells
+   (月輪 chakram, 戰琴 battle harp, 蛇腹劍 chain blade, 神諭浮刃 floating blades + aegis) and 2–5 built-in elements.
+   Unlocked by collecting every piece of the character's puzzle; pieces drop from reward boxes and are never duplicates.
+   Stats grow with the player's level (base stats + the character's own set at your level), not with shop gear or gems;
+   each rank caps the set level until the next 轉職 (job trial): S- 4 ranks (like I), S 3, S+ 2, O 1 (no cap).
+   In battle the character always attacks and defends with its best element against that monster, so more elements = stronger.
+   Sim (wild monsters, random element, no ally): wins vs same level ≈ S- 40–100 %, S 60–100 %, S+ 80–100 %, O 100 %; O 100 % vs +2 and +4. */
+const HC=[
+ {id:"fionn",    r:"O",  gen:"m", wpn:"aegis", pcs:16, lv:[1],          els:["metal","wood","water","fire","earth"], mul:{hp:1.06,atk:1.08,def:1.06}, crit:.18, minBox:4, w:10, fx:6, col:["#F4F6FA"], hair:"#F2E2B0", aura:"#FFF4C8"},
+ {id:"scathach", r:"S+", gen:"f", wpn:"chain", pcs:12, lv:[1,30],       els:["metal","water","fire","earth"],        mul:{hp:1.04,atk:1.06,def:1.04}, crit:.15, minBox:3, w:20, fx:4, col:["#5B3F8C","#2E2148"], hair:"#2B2340", aura:"#C9A2FF"},
+ {id:"oisin",    r:"S",  gen:"m", wpn:"harp",  pcs:9,  lv:[1,20,35],    els:["wood","fire","earth"],                 mul:{hp:1.02,atk:1.03,def:1.02}, crit:.13, minBox:2, w:30, fx:2, col:["#3E7D5A","#2F6B8C","#B88A2E"], hair:"#C7742E", aura:"#FFD36A"},
+ {id:"aoife",    r:"S-", gen:"f", wpn:"ring",  pcs:6,  lv:[1,13,26,39], els:["water","wood"],                        mul:{hp:1,atk:1,def:1},          crit:.11, minBox:1, w:40, fx:0, col:["#7FB8E8","#5B8FD6","#8E7BE0","#3FC1C9"], hair:"#E8C27A", aura:"#9FD8FF"}];
+const HC_BY=Object.fromEntries(HC.map(c=>[c.id,c]));
+/* drop rules (with the reward-box thread, 2026-12-06): chance per opened box by box tier t0 信封 … t6 鑽石; the weekly box always gives one;
+   no pity (CheChe 2026-12-11). The character is picked by weight among the unfinished ones the box tier allows.
+   Estimated with ~8 boxes a week (1 daily + 1 weekly): S- ~1.5 months, S ~2.5, S+ ~4, O ~6.5 (all numbers easy to tune here). */
+const HC_P=[0,.02,.04,.075,.15,.28,1], HC_PITY=0;   // lowered a little 2026-12-08: boxes also drop from battles
+/* O's white set can be painted, paid in style coins (CheChe 2026-12-11: every look is bought with style coins). "rainbow" cycles colours. */
+const HC_PAINT=[["white",null,0],["crimson","#C8323C",800],["azure","#2F6FD6",800],["emerald","#1F9D6B",800],["violet","#7A4CC8",1200],["obsidian","#2A2D36",1500],["gold","#D9A520",2000],["rainbow","rainbow",3000]];
+/* finished Codex pictures: assets/art/hc/<id>-<rank>-<pose>.webp (+ -mask for the paintable parts of fionn); list them here as they arrive */
+const HC_FILES=new Set(["aoife-0-idle", "aoife-0-attack", "aoife-0-special", "aoife-0-hurt", "aoife-0-win", "aoife-1-idle", "aoife-1-attack", "aoife-1-special", "aoife-1-hurt", "aoife-1-win", "aoife-2-idle", "aoife-2-attack", "aoife-2-special", "aoife-2-hurt", "aoife-2-win", "aoife-3-idle", "aoife-3-attack", "aoife-3-special", "aoife-3-hurt", "aoife-3-win", "aoife-portrait", "oisin-0-idle", "oisin-0-attack", "oisin-0-special", "oisin-0-hurt", "oisin-0-win", "oisin-1-idle", "oisin-1-attack", "oisin-1-special", "oisin-1-hurt", "oisin-1-win", "oisin-2-idle", "oisin-2-attack", "oisin-2-special", "oisin-2-hurt", "oisin-2-win", "oisin-portrait", "scathach-0-idle", "scathach-0-attack", "scathach-0-special", "scathach-0-hurt", "scathach-0-win", "scathach-1-idle", "scathach-1-attack", "scathach-1-special", "scathach-1-hurt", "scathach-1-win", "scathach-portrait", "fionn-0-idle", "fionn-0-attack", "fionn-0-special", "fionn-0-hurt", "fionn-0-win", "fionn-portrait", "fionn-0-idle-mask", "fionn-0-attack-mask", "fionn-0-special-mask", "fionn-0-hurt-mask", "fionn-0-win-mask"]);   // Codex art 2026-12-07 (512px, feet at y≈494 like the hero pictures)
+const HC_POSES=["idle","attack","special","hurt","win"];
+function hcPcs(id){ const g=game(); return ((g&&g.hcp)||{})[id]||[]; }
+function hcDone(id){ const c=HC_BY[id]; return !!c&&hcPcs(id).length>=c.pcs; }
+function hcCur(){ const g=game(); return g&&g.hc&&hcDone(g.hc)?HC_BY[g.hc]:null; }
+function hcRank(c){ const g=game(); return Math.min(c.lv.length-1,((g&&g.hcRank)||{})[c.id]|0); }
+const hcFx=(c,r)=>Math.min(6,c.fx+(r==null?hcRank(c):r));
+const hcName=c=>T("hcN_"+c.id), hcSet=(c,r)=>T("hcSet_"+c.id+(r|0)), hcJob=(c,r)=>T("hcJ_"+c.id+(r|0)), hcMove=(c,r)=>T("hcM_"+c.id+(r|0)), hcWpn=c=>T("hcW_"+c.wpn);
+/* level-based stats: base stats + the character's own set at your level (capped by rank until the next job trial), times a small rarity bonus */
+function hcStats(c,g){ g=g||game(); const r=hcRank(c), cap=r+1<c.lv.length?c.lv[r+1]-1:LV_MAX, q=pl(Math.min(g.lv,cap)), b=baseStats(g.lv);
+  return {hp:Math.round((b.hp+GEAR_H(q))*c.mul.hp), atk:Math.round((b.atk+GEAR_W(q))*c.mul.atk), def:Math.round((b.def+GEAR_D(q))*c.mul.def), wEl:c.els[0], aEl:c.els[0], els:c.els, crit:c.crit, capped:g.lv>cap}; }
+/* 轉職 for hidden characters: from the next rank's level, pay the fee once and win a trial battle fought as that character */
+const hcNext=c=>{ const r=hcRank(c); return r+1<c.lv.length?r+1:0; };
+const hcFee=(c,r)=>GEAR_TIER_PRICE[tierOfLv(c.lv[r])];
+function hcTrialTown(L){ let t=TOWNS[0]; for(const x of TOWNS) if(x.lv<=L&&!x.boss) t=x; return t; }
+function hcTrial(id,sure){ const g=game(), c=HC_BY[id]; if(!c||!hcDone(id)) return; const r=hcNext(c); if(!r||g.lv<c.lv[r]) return;
+  const paid=g.hcQ&&g.hcQ.c===id&&g.hcQ.r===r, fee=hcFee(c,r);
+  if(!paid){ if(g.gold<fee) return toast(T("noGold",{n:fee-g.gold}));
+    if(!sure) return askBuy({name:T("hcTrialN",{n:hcName(c),j:hcJob(c,r)}), cost:fee, have:g.gold, cur:"🪙", pic:""}, ()=>hcTrial(id,true));
+    g.gold-=fee; g.hcQ={c:id, r}; sfx("coin"); }
+  g.hc=id; saveGame(); startBattle(hcTrialTown(c.lv[r]).id,{trial:r, hcT:{c:id, r}}); }
+function hcPaintCol(){ const g=game(), p=HC_PAINT.find(x=>x[0]===(g&&g.hcPaint)); return p?p[1]:null; }
+/* called by the reward box when it bursts: tier 0–6, o.weekly = guaranteed. Returns null or {c, i, done}. Saves nothing itself (the box payout saves). */
+function hcRollPiece(tier,o){ o=o||{}; const g=game(); if(!g) return null; g.hcp=g.hcp||{};
+  const pool=HC.filter(c=>hcPcs(c.id).length<c.pcs&&tier>=c.minBox); if(!pool.length) return null;
+  const hit=o.weekly||o.force||Math.random()<(HC_P[tier]||0);
+  if(!hit){ g.hcDry=(g.hcDry|0)+1; return null; } g.hcDry=0;
+  let r=Math.random()*pool.reduce((s,c)=>s+c.w,0), c=pool[0]; for(const x of pool){ r-=x.w; if(r<0){ c=x; break; } }
+  const have=hcPcs(c.id), miss=[...Array(c.pcs).keys()].filter(i=>!have.includes(i)), i=miss[Math.floor(Math.random()*miss.length)];
+  g.hcp[c.id]=[...have,i].sort((a,b)=>a-b); const done=g.hcp[c.id].length>=c.pcs; if(done) g.hcNew=c.id;
+  return {c:c.id, i, done}; }
+function hcUse(id){ const g=game(); if(id&&!hcDone(id)) return; g.hc=id||null; sfx("coin"); saveGame(); render(); }
+function hcBuyPaint(k,sure){ const g=game(), p=HC_PAINT.find(x=>x[0]===k); if(!p||!hcDone("fionn")) return; g.hcPaints=g.hcPaints||["white"];
+  if(g.hcPaints.includes(k)){ g.hcPaint=k; saveGame(); render(); return; }
+  if((g.style||0)<p[2]) return toast(T("cosNoCoin",{n:p[2]-(g.style||0)}));
+  if(!sure) return askBuy({name:T("hcPaintN_"+k), cost:p[2], have:g.style||0, cur:STYLE_IC, pic:`<span class="hc-sw hc-sw-big" style="--pc:${p[1]==="rainbow"?"#fff":p[1]}"${p[1]==="rainbow"?' data-rb="1"':""}></span>`}, ()=>hcBuyPaint(k,true));
+  g.style=(g.style||0)-p[2]; g.hcPaints.push(k); g.hcPaint=k; sfx("coin"); saveGame(); toast(T("bought",{i:T("hcPaintN_"+k)})); render(); }
+/* placeholder figure until Codex draws the sets: chibi body in the set colour, floating twin blades (the class weapon), aura by rarity */
+function hcSvg(c,r,pose,sil){ r=r|0; const ink=INK, k=sil?ink:null, main=k||c.col[Math.min(r,c.col.length-1)], pc=c.id==="fionn"?hcPaintCol():null;
+  const trim=k||(pc&&pc!=="rainbow"?pc:c.id==="fionn"?"#C9D3E3":"#E8C547"), hair=k||c.hair, skin=k||"#F2C9A0", n=2+Math.floor(hcFx(c,r)/2), big=c.r==="O"||r>=2;
+  const W=k||"#fff", Wt=k||trim;
+  const blade=(x,y,a,s)=>`<g transform="translate(${x} ${y}) rotate(${a}) scale(${s})"><path d="M0 -16L4 0L0 16L-4 0Z" fill="${W}" stroke="${Wt}" stroke-width="1.6"/><path d="M0 -12L0 12" stroke="${k||c.aura}" stroke-width="1.2"/></g>`;
+  const wp={ring:`<g><circle cx="98" cy="82" r="11" fill="none" stroke="${ink}" stroke-width="7"/><circle cx="98" cy="82" r="11" fill="none" stroke="${k||c.aura}" stroke-width="4"/>${[0,90,180,270].map(a=>`<path transform="rotate(${a+(r*15)} 98 82)" d="M98 66L101 71L95 71Z" fill="${W}" stroke="${ink}" stroke-width="1.2"/>`).join("")}<circle cx="24" cy="80" r="${8+r}" fill="none" stroke="${k||c.aura}" stroke-width="3.5" opacity=".9"/></g>`,
+    harp:`<g><path d="M86 96Q84 62 104 58Q112 72 104 96Z" fill="none" stroke="${ink}" stroke-width="6" stroke-linejoin="round"/><path d="M86 96Q84 62 104 58Q112 72 104 96Z" fill="none" stroke="${k||"#E8C547"}" stroke-width="3.5"/>${[0,1,2,3].map(i=>`<path d="M${90+i*4} ${92-i*2}L${92+i*4} ${66+i*2}" stroke="${k||"#fff"}" stroke-width="1.2"/>`).join("")}${r>=1?`<path d="M104 58Q110 50 106 44" fill="none" stroke="${k||"#7BC86C"}" stroke-width="3"/>`:""}</g>`,
+    chain:`<g><path d="M91 85L100 70" stroke="${ink}" stroke-width="5" stroke-linecap="round"/><path d="M100 70${[...Array(5+r*2)].map((_,i)=>` Q${106+i*3} ${62-i*7} ${100+i*2} ${56-i*7}`).join("")}" fill="none" stroke="${k||"#C9CDD8"}" stroke-width="3.2" stroke-dasharray="5 2" stroke-linecap="round"/><path d="M${100+(4+r*2)*2} ${56-(4+r*2)*7}l6 -8l-1 10z" fill="${W}" stroke="${ink}" stroke-width="1.4"/></g>`,
+    aegis:`<g><path d="M22 70L36 66L38 84Q34 96 26 100Q18 92 18 82Z" fill="${W}" stroke="${ink}" stroke-width="2.2" stroke-linejoin="round"/><path d="M28 72L28 94" stroke="${k||"#E8C547"}" stroke-width="2.5"/>${[[100,50,20,1.2],[104,80,-10,1.1],[96,28,40,.9],[14,48,-30,.85],[108,104,-30,.8],[20,116,15,.75]].map(b=>blade(...b)).join("")}</g>`}[c.wpn];
+  const dots=sil?"":c.els.map((e,i)=>`<circle cx="${60+(i-(c.els.length-1)/2)*10}" cy="14" r="4" fill="rgb(${GLOW_RGB[e]})" stroke="${ink}" stroke-width="1.2"/>`).join("");
+  const longHair=c.gen==="f"?`<path d="M38 44Q34 76 42 88L52 80Q46 64 48 48ZM82 44Q86 76 78 88L68 80Q74 64 72 48Z" fill="${hair}" stroke="${ink}" stroke-width="2.2" stroke-linejoin="round"/>`:"";
+  const wings=c.r==="O"?`<g class="hc-wings"><path d="M52 70Q18 40 6 58Q14 66 10 76Q24 74 26 84Q38 80 50 84Z" fill="${k||"#fff"}" stroke="${k||trim}" stroke-width="2"/><path d="M68 70Q102 40 114 58Q106 66 110 76Q96 74 94 84Q82 80 70 84Z" fill="${k||"#fff"}" stroke="${k||trim}" stroke-width="2"/></g>`:"";
+  const cape=big||c.gen==="m"&&r>=1?`<path d="M44 62Q34 104 30 128L90 128Q86 104 76 62Z" fill="${k||trim}" opacity="${k?1:.85}" stroke="${ink}" stroke-width="2.2" stroke-linejoin="round"/>`:"";
+  const crown=c.r==="O"||c.r==="S+"&&r>=1||c.r==="S"&&r>=2||r>=3?`<path d="M48 30L52 22L56 29L60 20L64 29L68 22L72 30Z" fill="${k||(c.r==="O"?"#FFE07A":trim)}" stroke="${ink}" stroke-width="1.8" stroke-linejoin="round"/>`:"";
+  return `<svg viewBox="0 0 120 150" class="hc-svg hc-p-${pose}${sil?" hc-sil":""}${pc==="rainbow"?" hc-rb":""}" aria-hidden="true">
+   ${sil?"":`<ellipse class="hc-aura" cx="60" cy="86" rx="${40+r*4}" ry="${54+r*4}" fill="${c.aura}" opacity="${.18+r*.06+(c.r==="O"?.12:0)}"/>`}<ellipse cx="60" cy="138" rx="30" ry="6" fill="${ink}" opacity=".15"/>
+   <g class="hc-body">${wings}${cape}
+    <path d="M50 108L48 134L58 134L59 108ZM61 108L62 134L72 134L70 108Z" fill="${k||"#3A3550"}" stroke="${ink}" stroke-width="2.2" stroke-linejoin="round"/>
+    <path d="M46 62Q60 56 74 62L78 110Q60 116 42 110Z" fill="${main}" stroke="${ink}" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M44 92L76 92" stroke="${trim}" stroke-width="4"/><path d="M60 62L60 108" stroke="${trim}" stroke-width="2" opacity=".8"/>
+    ${c.gen==="f"?`<path d="M42 104Q60 124 78 104L82 118Q60 128 38 118Z" fill="${main}" stroke="${ink}" stroke-width="2.2" stroke-linejoin="round"/>`:""}
+    <g class="hc-arm"><path d="M76 66L90 84" stroke="${ink}" stroke-width="9" stroke-linecap="round"/><path d="M76 66L90 84" stroke="${main}" stroke-width="5.5" stroke-linecap="round"/><circle cx="91" cy="85" r="4.5" fill="${skin}" stroke="${ink}" stroke-width="1.8"/></g>
+    <path d="M44 66L32 84" stroke="${ink}" stroke-width="9" stroke-linecap="round"/><path d="M44 66L32 84" stroke="${main}" stroke-width="5.5" stroke-linecap="round"/><circle cx="31" cy="85" r="4.5" fill="${skin}" stroke="${ink}" stroke-width="1.8"/>
+    ${longHair}<circle cx="60" cy="44" r="17" fill="${skin}" stroke="${ink}" stroke-width="2.4"/>
+    <path d="M43 44Q44 26 60 26Q76 26 77 44Q70 34 60 36Q50 34 43 44Z" fill="${hair}" stroke="${ink}" stroke-width="2.2" stroke-linejoin="round"/>${crown}
+    ${sil?"":`<circle cx="54" cy="46" r="2.4" fill="${ink}"/><circle cx="66" cy="46" r="2.4" fill="${ink}"/><path d="M56 53Q60 56 64 53" fill="none" stroke="${ink}" stroke-width="1.8" stroke-linecap="round"/>`}
+   </g><g class="hc-blades">${wp}</g>${dots}${sil?`<text x="60" y="96" text-anchor="middle" font-size="34" font-weight="800" fill="#fff" opacity=".9">?</text>`:""}</svg>`; }
+/* the drawn figure (Codex art when it exists, the placeholder otherwise). Fionn's paint is a colour laid over the mask picture. */
+function hcArt(c,pose,cls){ const r=hcRank(c), act=pose==="attack"&&HC_FILES.has(`${c.id}-${r}-special`)&&Math.random()<.35?"special":pose, key=`${c.id}-${r}-${act}`;
+  if(!HC_FILES.has(key)) return `<div class="${cls||"hero-svg"} hero-art hc-art ha-${pose}">${hcSvg(c,r,pose)}</div>`;
+  const pc=c.id==="fionn"&&hcPaintCol(), mk=pc&&HC_FILES.has(key+"-mask")?`<i class="hc-paint${pc==="rainbow"?" hc-rb":""}" style="--pc:${pc==="rainbow"?"#f55":pc};-webkit-mask-image:url(assets/art/hc/${key}-mask.webp);mask-image:url(assets/art/hc/${key}-mask.webp)"></i>`:"";
+  return `<div class="${cls||"hero-svg"} hero-art hc-art ha-${pose}"><div class="ha-in"><img src="assets/art/hc/${key}.webp" alt="" draggable="false">${mk}</div></div>`; }
+/* attack effect laid over the monster: one more layer per level 0–6 (twin cut → sparks → flying blades → blade fan → halo + shockwave → starfall + pillar → wings + giant sword + flash) */
+function hcAtkFx(c,crit,L,rk){ L=L==null?hcFx(c):L; const c1=c.r==="O"&&hcPaintCol()&&hcPaintCol()!=="rainbow"?hcPaintCol():c.aura, sp=(n,cl,f)=>Array.from({length:n},(_,i)=>`<i class="${cl}" style="${f(i)}"></i>`).join("");
+  let h={ring:`<i class="hx-disc"></i><i class="hx-disc d2"></i>`, harp:`<svg class="hx-slash hx-wave" viewBox="0 0 100 100"><path d="M8 30Q20 50 8 70"/><path class="hx-s2" d="M20 20Q38 50 20 80"/><path class="hx-s3" d="M34 10Q58 50 34 90"/></svg>`,
+    chain:`<svg class="hx-slash" viewBox="0 0 100 100"><path d="M4 80Q24 20 44 60T84 30T98 50"/><path class="hx-s2" d="M6 30Q30 90 54 40T96 70"/></svg>`}[c.wpn]||`<svg class="hx-slash" viewBox="0 0 100 100"><path d="M10 82Q46 50 92 16"/><path class="hx-s2" d="M12 22Q50 48 90 84"/></svg>`;
+  if(L>=1) h+=sp(8,"hx-spark",i=>`--a:${i*45}deg;--d:${i*30}ms`);
+  if(L>=2) h+=sp(3+(L>=4?2:0),"hx-blade hb-"+c.wpn,i=>`--y:${20+i*16}%;--d:${80+i*70}ms`);
+  if(L>=3) h+=`<div class="hx-fan">${sp(6,"hx-fb",i=>`--a:${-75+i*30}deg`)}</div>`;
+  if(L>=4) h+=`<i class="hx-ring"></i><i class="hx-ring r2"></i><div class="hx-halo">${sp(8,"hx-hb",i=>`--a:${i*45}deg`)}</div>`;
+  if(L>=5) h+=`<i class="hx-pillar"></i>`+sp(7,"hx-star",i=>`--x:${8+i*13}%;--d:${i*60}ms`);
+  if(L>=6) h+=`<i class="hx-flash"></i><i class="hx-wing"></i><i class="hx-wing wr"></i><i class="hx-giant"></i><i class="hx-ring r3"></i>`;
+  return `<div class="hcfx hcfx${L}${crit?" crit":""}" style="--c1:${c1}"><b class="hx-name">${esc(hcMove(c,rk==null?hcRank(c):rk))}</b>${h}</div>`; }
+/* shop card: the four characters (O first): puzzle progress, or stats, elements, ranks, job trial and use button; Fionn's paint swatches */
+function hcCard(){ const g=game(), cur=hcCur(), mine=stats(g,true);
+  const row=c=>{ const have=hcPcs(c.id), done=have.length>=c.pcs, r=hcRank(c), on=cur&&cur.id===c.id, st=hcStats(c,g), nx=hcNext(c);
+    const grid=`<div class="hc-grid" style="--n:${Math.ceil(Math.sqrt(c.pcs))}">${[...Array(c.pcs).keys()].map(i=>`<i class="${have.includes(i)?"on":""}"></i>`).join("")}</div>`;
+    const ranks=c.lv.map((L,i)=>`<span class="${i===r?"on":i<r?"":"lk"}">${i>r?"🔒 ":""}${esc(hcJob(c,i))}</span>`).join("");
+    const cmp=(a,b)=>`${a}<small class="${a>=b?"up":"dn"}">${a>=b?"▲":"▼"}${Math.abs(a-b)}</small>`;
+    const trial=done&&nx?(g.lv<c.lv[nx]?`<small class="muted">🔒 ${T("hcTrialLv",{n:c.lv[nx],j:esc(hcJob(c,nx))})}</small>`
+      :`<button class="btn sm" data-act="hctrial" data-k="${c.id}">⚔️ ${T("hcTrialB",{j:esc(hcJob(c,nx))})}${g.hcQ&&g.hcQ.c===c.id&&g.hcQ.r===nx?"":` · 🪙${hcFee(c,nx).toLocaleString()}`}</button>`):"";
+    const paint=done&&c.id==="fionn"?`<div class="hc-paints"><small>${T("hcPaint")}</small><div>${HC_PAINT.map(([k,col,pr])=>{ const own=(g.hcPaints||["white"]).includes(k)||!pr; return `<button class="hc-sw${(g.hcPaint||"white")===k?" on":""}" data-act="hcpaint" data-k="${k}" style="--pc:${col==="rainbow"?"#fff":col||"#F4F6FA"}"${col==="rainbow"?' data-rb="1"':""} aria-label="${esc(T("hcPaintN_"+k))}" title="${esc(T("hcPaintN_"+k))}${own?"":" · ✨"+pr.toLocaleString()}">${own?"":"<em>✨</em>"}</button>`; }).join("")}</div></div>`:"";
+    return `<div class="hc-it hc-r${c.r.replace("+","p").replace("-","m")}${done?"":" hc-lock"}${on?" on":""}">
+      <div class="hc-fig">${done&&HC_FILES.has(`${c.id}-${r}-idle`)?hcArt(c,"idle","hc-pic"):!done&&HC_FILES.has(c.id+"-portrait")?`<div class="hc-puz" style="--n:${Math.ceil(Math.sqrt(c.pcs))};--m:${Math.ceil(c.pcs/Math.ceil(Math.sqrt(c.pcs)))}"><img src="assets/art/hc/${c.id}-portrait.webp" alt="" loading="lazy">${[...Array(c.pcs).keys()].map(i=>`<i class="${have.includes(i)?"on":""}"></i>`).join("")}</div>`:hcSvg(c,done?r:0,"idle",!done)}<span class="hc-rar">${c.r}</span></div>
+      <div class="hc-info"><b>${done?esc(hcName(c)):"???"}</b> <small class="muted">${done?esc(hcJob(c,r))+" · ":""}${T(c.gen==="m"?"genM":"genF")} · ${esc(hcWpn(c))}</small>
+        <div class="hc-els">${c.els.map(e=>elBadge(e)).join("")}<small class="muted">${T("hcEls",{n:c.els.length})}</small></div>
+        ${done?`<div class="hc-st"><span>❤️ ${cmp(st.hp,mine.hp)}</span><span>⚔️ ${cmp(st.atk,mine.atk)}</span><span>🛡 ${cmp(st.def,mine.def)}</span><span>💥 ${Math.round(c.crit*100)}%</span></div>
+          <div class="hc-ranks">${ranks}</div><small class="hc-mv">⚔️ ${esc(hcMove(c,r))}</small>${st.capped?`<small class="muted">${T("hcCapped")}</small>`:""}${trial}${paint}
+          <button class="btn${on?" ghost":""} sm" data-act="${on?"hcoff":"hcuse"}" data-k="${c.id}">${on?T("hcOff"):T("hcUse")}</button>`
+        :`${grid}<small class="muted">🧩 ${T("hcPieces",{n:have.length,m:c.pcs})} · ${T("hcFrom",{b:T("hcBox"+c.minBox)})}</small>`}
+      </div></div>`; };
+  return `<section class="card hc-card"><div class="hc-head"><b>🧩 ${T("hcTitle")}</b><small class="muted">${T("hcSub")}</small></div>
+    ${cur?`<p class="sm-t hc-now">✨ ${T("hcNow2",{n:esc(hcName(cur))})}</p>`:""}
+    <div class="hc-list">${HC.map(row).join("")}</div><p class="muted sm-t" style="margin:0">${T("hcRule2")}</p></section>`; }
+/* ===== 寶箱 reward boxes (CheChe 2026-12-04 … 12-08) =====
+   Earned only, never bought. Sources (CheChe 2026-12-08 "兩種都要"): finishing the daily 3 steps (tier by the last quiz's accuracy),
+   a weekly box on the 5th day of a week (always gives a puzzle piece), and a small chance after any won battle (tier by monster level).
+   The player attacks the box with their own character; it cracks, glows from the cracks, may upgrade mid-fight (chance by login streak,
+   decided when the box is given so leaving and coming back changes nothing), and bursts on the last hit with its prize.
+   7 tiers: 信封 陶罐 木盒 鐵箱 黃金大寶箱 翡翠寶箱 鑽石寶箱. Town badges drop only for conquered towns (higher-level towns rarer). */
+const BX=[{k:"t0-envelope",h:2,c:"#ffe9b8",g:.35},{k:"t1-jar",h:3,c:"#ffd9a0",g:.45},{k:"t2-box",h:5,c:"#ffe08a",g:.55},{k:"t3-chest",h:7,c:"#e8f4ff",g:.7},
+  {k:"t4-grand",h:10,c:"#ffd23f",g:.85},{k:"t5-emerald",h:12,c:"#5dffa0",g:.95},{k:"t6-diamond",h:15,c:"#ffffff",g:1}];
+/* CheChe 2026-12-08: boxes REPLACE the old extra rewards (3-step bonus, wild-monster shard drop). 70 % of boxes hold the same as before,
+   10 % a bit less (the box starts one tier lower), 20 % more (it upgrades mid-fight; after that each further upgrade is rarer). */
+const BX_ODDS={worse:.1, better:.2}, BX_MORE=[.25,.2,.15,.1];   // chance of each further upgrade after the first
+const BX_DAY=[[15,1],[30,2],[60,3],[100,4],[160,5],[250,6]];      // daily box by offset -1,0,+1,+2…: [gold, quest passes]
+const BX_BADGE=[0,0,0,.25,.45,.65,.9], BX_BSCALE={3:10,4:16,5:26,6:42};
+const BX_SC=[0,1,1,3,5,8,15];   // lowered 2026-12-11 after the 1-year sim (style income was ~2.5x the old rate)             // style coins, only in boxes that upgraded
+const BX_PR=[                                 // main prize: [weight, prize] (same prize types as the lucky wheel; shards get a random element)
+ [[5,{type:"gold",n:30}],[3,{type:"ticket",n:1}],[2,{type:"lotto",n:1}]],
+ [[4,{type:"gold",n:60}],[3,{type:"shard",tier:0,n:1}],[2,{type:"lotto",n:1}],[1,{type:"ticket",n:2}]],
+ [[4,{type:"shard",tier:1,n:1}],[3,{type:"lotto",n:2}],[2,{type:"shard",tier:0,n:2}],[1,{type:"charm",n:1}]],
+ [[4,{type:"shard",tier:2,n:1}],[3,{type:"charm",n:1}],[3,{type:"shard",tier:1,n:2}]],
+ [[4,{type:"shard",tier:3,n:1}],[3,{type:"shard",tier:2,n:2}],[3,{type:"lotto",n:4}]],
+ [[5,{type:"shard",tier:3,n:2}],[5,{type:"charm",n:3}]],
+ [[5,{type:"shard",tier:3,n:3}],[5,{type:"lotto",n:8}]]];
+const bxArt=(t,s)=>`assets/art/box/box-${BX[t].k}-${s||"00"}.webp`;
+const bxName=t=>T("bxN"+t);
+function bxSt(g=game()){ if(!g.bx||typeof g.bx!=="object") g.bx={q:[],wk:null,n:0}; if(!Array.isArray(g.bx.q)) g.bx.q=[]; return g.bx; }
+const bxQ=()=>bxSt().q;
+function bxWeek(d=today()){ const x=new Date(d+"T12:00:00"); x.setDate(x.getDate()-((x.getDay()+6)%7)); return ymd(x); }   // Monday of that week
+/* give a box: the upgrade chain is rolled now */
+function bxGive(base,src,pay){ const st=bxSt(); base=Math.max(0,Math.min(6,base|0)); const sm=base>0&&Math.random()<BX_ODDS.worse;   // a smaller box shows as the smaller box right away
+  const t=base-(sm?1:0); st.q.push({t,u:sm?0:null,off:sm?-1:null,src,w:src==="week"?1:0,pay:pay||null,d:today()}); while(st.q.length>40){ const o=bxRollOpen(st.q.shift()); bxPay({t:Math.min(6,o.t+(o.u|0)),item:o}); } return t; }
+/* CheChe 2026-12-09: upgrades are decided when the player starts opening the box (saved at once, so leaving and coming back can't re-roll) */
+function bxRollOpen(it){ if(it&&it.u==null){ let u=0; if(it.t<6&&Math.random()<BX_ODDS.better/(1-BX_ODDS.worse)){ u=1; while(it.t+u<6&&Math.random()<(BX_MORE[u-1]||.05)) u++; } it.u=u; it.off=u; saveGame(); } return it; }   // never lose a reward: past 40 waiting boxes the oldest opens by itself
+/* daily 3 steps done: tier by the main quiz accuracy; the 5th such day of the week also gives the weekly box */
+/* CheChe 2026-12-08 "全部換成寶箱": quiz gold + passes, the 3-step bonus, and battle gold + shard drops all come in boxes (exp stays immediate) */
+const bxTierOf=v=>v<30?0:v<70?1:v<130?2:3;
+function bxLoot(gold,tk,src){ return bxGive(bxTierOf(gold+tk*30),src||"quiz",{k:"loot",gold,tk}); }
+/* CheChe 2026-12-11: a won battle gives 70% jar, 25% wooden box, 5% iron chest (any level); upgrades can still happen on top */
+const BX_MON=[[.70,1],[.25,2],[.05,3]];
+function bxBattle(m,gold,sh){ return bxGive(wpick(BX_MON,x=>x[0])[1],"mon",{k:"loot",gold,tk:0,sh}); }
+function bxDaily(){ const t=bxGive(2,"day",{k:"loot",gold:30,tk:2}); const st=bxSt(), w=bxWeek();
+  if(!st.wk||st.wk.w!==w) st.wk={w,n:0,got:0}; st.wk.n++; let wk=false; if(st.wk.n>=5&&!st.wk.got){ st.wk.got=1; bxGive(3,"week"); wk=true; } return {t,wk}; }
+function bxShard(el,tier){ return bxGive(1+tier,"shard",{k:"shard",el,tier}); }   // replaces the wild-monster shard drop
+/* ----- prize ----- */
+const BX_EMO={gold:"🪙",ticket:"🎫",lotto:"🍀",charm:"🪄",shard:"💎",style:"✨"};
+function bxBadges(g=game()){ g.badges=g.badges||{}; return g.badges; }
+function bxPickBadge(t){ const c=conquered(), have=bxBadges(), own=TOWNS.filter(x=>c[x.id]); if(!own.length) return null;
+  const can=own.filter(x=>!have[x.id]); if(!can.length) return {dup:true};
+  const sc=BX_BSCALE[t]||10; return {town:wpick(can,x=>Math.exp(-x.lv/sc))}; }
+const bxRar=lv=>lv>=34?"bxR3":lv>=17?"bxR2":"bxR1";
+function bxPay(run){ const g=game(), t=run.t, it=run.item||{}, pay=it.pay||{}, off=it.off|0, out=[];
+  if(pay.k==="loot"){ const mu=off<0?.5:1+.6*off, gd=Math.round((pay.gold||0)*mu), tk=off<0?Math.max(0,(pay.tk||0)-1):(pay.tk||0)+(pay.tk&&off>0?off:0);
+    if(gd){ g.gold+=gd; out.push({emo:"🪙", t:T("goldAmt",{n:gd})}); } if(tk){ g.tickets+=tk; out.push({emo:"🎫", t:T("pTicket",{n:tk})}); }
+    const sh=pay.sh; if(sh){ let tr=sh.tier, n=1; if(off<0){ if(tr>0) tr--; else n=0; } else if(off===1) n=2; else if(off>=2){ if(tr<3){ tr++; n=off-1; } else n=off+1; }
+      if(n){ addShard(sh.el,tr,n); out.push({emo:"💎", t:T("pShard",{e:elName(sh.el),t:TIER[tr].n,n})}); } }
+    if(!out.length){ g.gold+=10; out.push({emo:"🪙", t:T("goldAmt",{n:10})}); } }
+  else if(pay.k==="day"){ const [gd,tk]=BX_DAY[Math.min(BX_DAY.length-1,off+1)]; g.gold+=gd; g.tickets+=tk; out.push({emo:"🪙", t:T("goldAmt",{n:gd})}); out.push({emo:"🎫", t:T("pTicket",{n:tk})}); }
+  else if(pay.k==="shard"){ let tr=pay.tier, n=1; if(off<0){ if(tr>0) tr--; else { g.gold+=20; out.push({emo:"🪙", t:T("goldAmt",{n:20})}); n=0; } } else if(off===1) n=2; else if(off>=2){ if(tr<3){ tr++; n=off-1; } else n=off+1; }
+    if(n){ addShard(pay.el,tr,n); out.push({emo:"💎", t:T("pShard",{e:elName(pay.el),t:TIER[tr].n,n})}); } }
+  else { const p=applyPrize(wpick(BX_PR[t],x=>x[0])[1]); out.push({emo:BX_EMO[p.type]||"🎁", t:prizeText(p)}); }
+  if(off>0&&BX_SC[t]){ g.style=(g.style||0)+BX_SC[t]; out.push({emo:"✨", t:T("vtStyle",{n:BX_SC[t]})}); }
+  const bd=Math.random()<BX_BADGE[t]?bxPickBadge(t):null;   // surprises on top: town badge, puzzle piece
+  if(bd&&bd.town){ bxBadges()[bd.town.id]=today(); out.unshift({img:`assets/art/box/badge-${bd.town.id}.webp`, t:T("bxBadge",{c:townName(bd.town)}), s:T(bxRar(bd.town.lv))+" · Lv "+bd.town.lv, big:1}); }
+  else if(bd&&bd.dup){ g.style=(g.style||0)+2; out.push({emo:"✨", t:T("vtStyle",{n:2}), s:T("bxDup")}); }
+  let pc=null; try{ pc=typeof hcRollPiece==="function"?hcRollPiece(t,{weekly:!!it.w}):null; }catch(e){}
+  if(pc){ const c=HC_BY[pc.c]; out.unshift({img:HC_FILES.has(c.id+"-portrait")?`assets/art/hc/${c.id}-portrait.webp`:null, emo:"🧩", t:T("bxPiece",{n:hcName(c)}), s:pc.done?T("bxPieceDone"):T("hcPieces",{n:hcPcs(c.id).length,m:c.pcs}), big:1}); }
+  bxSt().n=(bxSt().n||0)+1; saveGame(); return out; }
+/* ----- the box stage (adventure → 寶箱) ----- */
+function bxOpen(){ if(typeof rigLoad==="function"&&!RIG.man) rigLoad().then(()=>{ if(document.getElementById("bxAr")&&!(S.bxRun&&S.bxRun.busy)) render(); }); S.advTab="box"; S.bxRun=null; S.tab="adv"; S.view="adv"; S.quiz=null; S.battle=null; render(); window.scrollTo(0,0); }
+function bxStart(i){ const it=bxRollOpen(bxQ()[i|0]); if(!it){ S.bxRun=null; return; } S.bxRun={item:it, t:it.t, left:it.u|0, ups:0, hits:0, upAt:-1, busy:false, done:false, charging:false, res:null}; bxRollUp(S.bxRun); setTimeout(bxTitle,120); setTimeout(()=>{ if(S.bxRun&&$bx("bxW")) bxGlow(S.bxRun); },60); }
+function bxRollUp(R){ R.upAt=-1; }
+function bxUpNow(R){ if(!(R.left>0&&R.t<6)) return false; const n=BX[R.t].h-1; return R.hits>=n||Math.random()<R.hits/(n+1); }
+function bxStage(R){ const t=R.t, s=bxStg(R);
+  return `<div class="bxw" id="bxW"><div class="bx-rays"></div><div class="bx-nx" id="bxNx"></div><div class="bx-glow" id="bxGl"></div><img class="bx-im" id="bxIm" src="${bxArt(t,s)}" alt="${esc(bxName(t))}" draggable="false"><img class="bx-crk" id="bxCrk" alt="" draggable="false"><div class="bx-motes" id="bxMo"></div></div>`; }
+function bxStg(R){ const f=R.hits/BX[R.t].h; return R.hits>=BX[R.t].h?(R.charging?"03":"04"):f>=.75?"03":f>=.5?"02":f>=.25?"01":"00"; }
+function viewBox(){ const g=game(), q=bxQ();
+  const R=S.bxRun, back=`<button class="btn ghost sm" data-advtab="go" style="align-self:flex-start">← ${T("backAdv")}</button>`;
+  const odds=`<details class="card bx-odds"><summary>${T("bxOddsT")}</summary><p class="muted sm-t">${T("bxOddsSub2",{a:70,b:10,c:20})}</p><table><tr><th>${T("bxBoxW")}</th><th>${T("bxHitsW")}</th><th>${T("bxBadgeW")}</th><th>${T("bxPieceW")}</th></tr>${BX.map((b,i)=>`<tr><td>${esc(bxName(i))}</td><td>${b.h}</td><td>${Math.round(BX_BADGE[i]*100)}%</td><td>${Math.round(HC_P[i]*100)}%</td></tr>`).join("")}</table><p class="muted sm-t">${T("bxOddsFoot",{p:HC_PITY})}</p></details>`;
+  if(!R) return `${back}${bxLib(q)}${odds}`;
+  const lib=`<button class="btn ghost sm" data-act="bxlib" style="align-self:flex-start">← ${T("bxLibBack")}</button>`;
+  if(R.all) return `${lib}<section class="card"><b>⚡ ${T("bxAllDone",{n:R.all})}</b></section><div id="bxPrize">${bxPrizeHtml(R)}</div>${odds}`;
+  const hero=g.gender?rigHeroHtml(g.gender, g.weapon&&ITEMS[g.weapon], g.armor&&ITEMS[g.armor], ()=>heroArt("idle")):heroArt("idle"), rig=hero.includes("rig-host");
+  const b=BX[R.t], more=R.done?q.length:q.length-1, rest=R.done?q:q.slice(1);
+  return `${lib}<div class="arena2 bx-arena${rig?" rig-on":""}" id="bxAr" data-act="bxhit" style="--gc:${b.c}"><div class="fighter hero"><div class="f-name">${esc(g.nick||T("hero"))}</div><div class="f-stage">${hero}</div></div>
+    <div class="fighter foe"><div class="f-name" id="bxNm">${esc(bxName(R.t))}</div><div class="f-stage">${bxStage(R)}</div></div>
+    <div class="bx-hp"><i id="bxHp" style="width:${100-R.hits/b.h*100}%"></i></div><div class="bx-left" id="bxLeft">${R.done?T("bxOpened"):T("bxLeft",{n:b.h-R.hits})}</div><div class="bx-dim"></div><div class="bx-flash" id="bxFl"></div></div>
+    <div class="bx-row" style="margin-top:8px">${R.done?(q.length?`<button class="btn" data-act="bxlib">🎁 ${T("bxLibMore",{n:q.length})}</button>`:`<button class="btn ghost" data-advtab="go">${T("backAdv")}</button>`):`<button class="btn" data-act="bxhit" id="bxBtn">⚔️ ${T("bxHitBtn")}</button>`}</div>
+    <div id="bxPrize">${R.res?bxPrizeHtml(R):""}</div>
+    ${odds}`; }
+function bxPrizeHtml(R){ return `<div class="bx-prize" style="--gc:${R.all?"#e2a91c":BX[R.t].c==="#ffffff"?"#9de8ff":BX[R.t].c}">${R.res.map(r=>`<div class="pr">${r.img?`<img src="${r.img}" alt="">`:`<span class="emo">${r.emo}</span>`}<div><b>${esc(r.t)}</b>${r.s?`<small>${esc(r.s)}</small>`:""}</div></div>`).join("")}</div>`; }
+const $bx=id=>document.getElementById(id);
+function bxFx(cls,x,y,html,ms){ const ar=$bx("bxAr"); if(!ar) return null; const e=document.createElement("div"); e.className="bx-fx "+cls; if(x!=null){ e.style.left=x+"px"; e.style.top=y+"px"; } if(html) e.innerHTML=html; ar.appendChild(e); setTimeout(()=>e.remove(),ms||800); return e; }
+function bxDraw(){ const R=S.bxRun; if(!R) return; const b=BX[R.t], s=bxStg(R), im=$bx("bxIm"); if(!im) return;
+  const src=bxArt(R.t,s); if(im.getAttribute("src")!==src) im.src=src;
+  const hp=$bx("bxHp"); if(hp) hp.style.width=Math.max(0,100-R.hits/b.h*100)+"%"; const lf=$bx("bxLeft"); if(lf) lf.textContent=R.hits>=b.h?T("bxOpened"):T("bxLeft",{n:b.h-R.hits});
+  const nm=$bx("bxNm"); if(nm) nm.textContent=bxName(R.t); bxGlow(R); }
+let BX_MT=0;
+function bxGlow(R){ const b=BX[R.t], w=$bx("bxW"), gl=$bx("bxGl"), ck=$bx("bxCrk"), ar=$bx("bxAr"); if(!w) return; const f=Math.min(1,R.hits/b.h), p=Math.max(0,(f-.2)/.8)**1.3, k=b.g;
+  ar.style.setProperty("--gc",b.c); const nx=$bx("bxNx"); if(nx){ const on=R.left>0&&R.t<6&&!R.done; nx.classList.toggle("on",on); nx.classList.toggle("rb",on&&R.t===5); if(on){ nx.style.setProperty("--nc",BX[R.t+1].c==="#ffffff"?"#bfe3ff":BX[R.t+1].c); nx.style.setProperty("--no",(.4+.6*Math.min(1,R.hits/Math.max(1,b.h-1))).toFixed(2)); nx.style.setProperty("--ns",(.75+.45*Math.min(1,R.hits/Math.max(1,b.h-1))).toFixed(2)); } } w.style.setProperty("--go",(p*k*.9).toFixed(2)); w.style.setProperty("--gs",(.4+p*1.3*k).toFixed(2));
+  w.style.setProperty("--ro",R.t>=2?Math.min(1,p*k*1.3).toFixed(2):0); w.style.setProperty("--gp",(1.3-p*k*.8).toFixed(2)+"s"); gl.classList.toggle("pulse",p>0);
+  const sg=bxStg(R); if((sg==="02"||sg==="03")&&!(R.hits>=b.h&&!R.charging)){ const src=`assets/art/box/crk-${b.k}-${sg==="02"?"c2":"c3"}.webp`; if(ck.getAttribute("src")!==src) ck.src=src; w.style.setProperty("--co",(sg==="02"?.45+.55*k:1).toFixed(2)); ck.classList.add("on"); }
+  else { ck.classList.remove("on"); w.style.setProperty("--co",0); }
+  $bx("bxIm").style.filter=p>0?`brightness(${(1+p*k*.35).toFixed(2)}) drop-shadow(0 0 ${Math.round(p*k*22)}px ${R.t===6?"#bfe3ff":b.c})`:"";
+  w.classList.toggle("tr",sg==="03"&&(R.hits<b.h||R.charging)); w.style.setProperty("--ta",(1.5+k*4)+"px"); w.style.setProperty("--tt",(.32-k*.18).toFixed(2)+"s");
+  clearInterval(BX_MT); if(p>.15&&R.t>=1&&R.hits<b.h&&!rigReduced()) BX_MT=setInterval(()=>{ const mo=$bx("bxMo"); if(!mo){ clearInterval(BX_MT); return; } for(let i=0;i<(k>.6?2:1);i++){ const m=document.createElement("i"); m.className="bx-mote"; const z=5+Math.random()*6*k+3; m.style.width=m.style.height=z+"px"; if(R.t===6) m.style.background=["#ff9de2","#9de8ff","#fff59d","#b8ffb0"][Math.floor(Math.random()*4)]; m.style.left=(25+Math.random()*50)+"%"; m.style.top=(45+Math.random()*35)+"%"; mo.appendChild(m); setTimeout(()=>m.remove(),1500); } },Math.max(70,420-p*k*360)); }
+function bxTitle(){ const R=S.bxRun; if(!R) return; const e=bxFx("bx-title",null,null,esc(bxName(R.t)),1600); if(e) e.style.fontSize=(24+R.t*3)+"px"; }
+function bxHitPt(){ const ar=$bx("bxAr"), w=$bx("bxW"); if(!ar||!w) return [0,0]; const a=ar.getBoundingClientRect(), r=w.getBoundingClientRect(); return [r.left-a.left+r.width*.45, r.top-a.top+r.height*.6]; }
+/* one attack: the character swings (basic move; the last hit uses the full rank move), the box takes the hit at impact */
+function bxHit(){ const R=S.bxRun; if(!R||R.busy||R.done||R.charging) return; const b=BX[R.t]; if(R.hits>=b.h) return; R.busy=true;
+  const last=R.hits+1>=b.h&&R.upAt!==R.hits+1, rig=document.getElementById("rigHero")&&RIG.cur;
+  const impact=()=>{ bxImpact(); };
+  if(rig){ const rk=RIG.cur.rank; if(!last) RIG.cur.rank=0; const M=rigAttack(impact); RIG.cur.rank=rk; setTimeout(()=>{ if(S.bxRun===R) R.busy=false; },Math.min(M.impact+160,last?M.impact+200:900)); }
+  else { const h=document.querySelector("#bxAr .hero-art,#bxAr .hero-svg"); if(h&&h.animate) h.animate([{transform:"none"},{transform:"translateX(30%)"},{transform:"none"}],{duration:260}); setTimeout(impact,120); setTimeout(()=>{ if(S.bxRun===R) R.busy=false; },300); } }
+function bxImpact(){ const R=S.bxRun; if(!R||R.done) return; const b=BX[R.t]; R.hits++; const [cx,cy]=bxHitPt();
+  bxFx("bx-spark",cx-35+Math.random()*30,cy-35+Math.random()*20); bxFx("bx-dmg",cx+Math.random()*40-10,cy-60,R.hits>=b.h?T("bxBoom"):"-1");
+  const w=$bx("bxW"); if(w){ w.classList.remove("hit"); void w.offsetWidth; w.classList.add("hit"); }
+  if(R.t>=3&&R.hits/b.h>=.5) bxShake(); sfx("tap"); try{ navigator.vibrate&&navigator.vibrate(R.hits>=b.h?60:20); }catch(e){}
+  if(R.hits<b.h&&bxUpNow(R)){ bxDraw(); setTimeout(bxUpgrade,180); return; }
+  if(R.hits>=b.h){ const ch=R.t>=2&&!rigReduced()?380+R.t*90:0; const ar=$bx("bxAr");
+    if(ch){ R.charging=true; bxDraw(); ar.classList.add("charge"); setTimeout(()=>{ R.charging=false; ar.classList.remove("charge"); bxBurst(cx,cy); },ch); } else bxBurst(cx,cy); }
+  else bxDraw(); }
+function bxShake(){ const ar=$bx("bxAr"); if(!ar||rigReduced()) return; ar.classList.remove("shk"); void ar.offsetWidth; ar.classList.add("shk"); }
+function bxFlash(col){ const f=$bx("bxFl"); if(!f) return; f.style.background=col||"#fff"; f.classList.remove("go"); void f.offsetWidth; f.classList.add("go"); }
+function bxUpgrade(){ const R=S.bxRun; if(!R) return; const from=R.t; R.t++; R.left--; R.ups++; R.hits=0; bxRollUp(R);
+  const w=$bx("bxW"); if(w){ w.classList.remove("hit","up"); void w.offsetWidth; w.classList.add("up"); } bxFlash();
+  bxFx("bx-upb",null,null,`<span class="st">★</span><span>${T(R.ups>1?"bxUp2":"bxUp")}</span><img src="${bxArt(from)}" alt=""><span class="ar">›</span><img src="${bxArt(R.t)}" alt=""><span class="nm">${esc(bxName(R.t))}</span>`,1700);
+  try{ navigator.vibrate&&navigator.vibrate([40,40,80]); }catch(e){} sfx("coin"); setTimeout(()=>{ bxDraw(); },250); }
+function bxBurst(cx,cy){ const R=S.bxRun; if(!R) return; const t=R.t, b=BX[t], col=b.c, ar=$bx("bxAr"); R.done=true;
+  // take the box out of the queue and pay it right away (the effects below are only for show)
+  const q=bxQ(), i=q.indexOf(R.item); if(i>=0) q.splice(i,1); else q.shift(); R.res=bxPay(R);
+  bxDraw(); const btn=$bx("bxBtn"); if(btn) btn.disabled=true;
+  if(!rigReduced()){
+    const rings=t>=5?3:t>=3?2:1; for(let r=0;r<rings;r++) setTimeout(()=>{ const e=bxFx("bx-ring",cx,cy,null,800); if(e){ e.style.setProperty("--rs",6+t*1.5+r*2); if(t===6) e.style.borderColor=["#ff9de2","#9de8ff","#fff59d"][r]; } },r*140);
+    if(t>=2){ const e=bxFx("bx-pillar",cx,null,null,1400); if(e){ e.style.top=""; e.style.width=(70+t*18)+"px"; } }
+    for(let i=0;i<6+t*5;i++){ const e=bxFx("bx-star",cx,cy,Math.random()<.5?"✦":"★",1100); if(!e) break; e.style.fontSize=(12+Math.random()*10+t*2)+"px"; if(t===6) e.style.color=["#ff9de2","#9de8ff","#fff59d","#b8ffb0"][i%4];
+      const a=Math.random()*Math.PI*2, d=60+Math.random()*(90+t*25); requestAnimationFrame(()=>requestAnimationFrame(()=>{ e.style.transform=`translate(${Math.cos(a)*d}px,${Math.sin(a)*d}px) rotate(${Math.random()*360}deg)`; e.style.opacity="0"; })); }
+    for(let i=0;i<6+Math.floor(t*1.5);i++){ const wd=30+Math.random()*20, e=bxFx("bx-deb",cx-wd/2,cy-wd/2,`<img src="assets/art/box/deb-${b.k}-${i%6}.webp" alt="" style="width:${wd}px">`,1000); if(!e) break;
+      const a=-Math.PI*(.05+.9*Math.random()), d=100+Math.random()*(80+t*20); requestAnimationFrame(()=>requestAnimationFrame(()=>{ e.style.transform=`translate(${Math.cos(a)*d}px,${Math.sin(a)*d*.8+90}px) rotate(${Math.random()*720-360}deg)`; e.style.opacity="0"; })); }
+    if(t>=4) bxShake(); }
+  bxFlash(t>=4?col:"#fff"); sfx("prize");
+  setTimeout(()=>{ const r=R.res.find(x=>x.big)||R.res[0]; bxFx("bx-reveal",null,null,`${r.img?`<img src="${r.img}" alt="">`:`<span class="emo">${r.emo}</span>`}<b>${esc(r.t)}</b>${R.ups?`<small>${T("bxUpN",{n:R.ups})}</small>`:r.s?`<small>${esc(r.s)}</small>`:""}`,2700); },260);
+  setTimeout(()=>{ if(S.bxRun===R&&S.advTab==="box"&&S.view==="adv") render(); },1100); }
+function bxCard(){ const q=bxQ(); if(!q.length) return ""; const best=q.reduce((a,x)=>Math.max(a,x.t),0);
+  return `<button class="card bx-card" data-act="bxopen"><img src="${bxArt(best)}" alt=""><span><b>🎁 ${T("bxHave",{n:q.length})}</b><small>${T("bxTap")}</small></span></button>`; }
+
+/* open every waiting box at once (no fight): CheChe's boxes can pile up, this pays them all and lists the total */
+function bxOpenAll(){ const q=bxQ(); if(!q.length) return; const sum={}, extra=[]; let n=0;
+  while(q.length){ const it=bxRollOpen(q.shift()); n++; const res=bxPay({t:Math.min(6,it.t+(it.u|0)),item:it});
+    for(const r of res){ if(r.big) extra.push(r); else { const k=r.emo+"|"+r.t.replace(/[0-9]+/g,"#"); const m=/([0-9]+)/.exec(r.t); (sum[k]=sum[k]||{emo:r.emo,t:r.t,n:0,num:!!m}).n+=m?+m[1]:1; } } }
+  const list=Object.values(sum).map(x=>({emo:x.emo,t:x.num?x.t.replace(/[0-9]+/,x.n):x.t}));
+  S.bxRun={t:0,done:true,all:n,res:extra.concat(list),item:null,hits:0}; saveGame(); render(); }
+function bxCount(list){ const c={}; for(const x of list) c[x.t]=(c[x.t]||0)+1; return Object.keys(c).map(Number).sort((a,b)=>b-a).map(t=>({t,n:c[t]})); }
+function bxLootRows(r){ const g=bxCount(r.boxes||[]); return g.map(b=>`<div class="rw-row lvup"><span><img src="${bxArt(b.t)}" alt="" style="width:30px;height:30px;vertical-align:middle"> ${esc(bxName(b.t))}</span><b>×${b.n}</b></div>`).join("")+(g.length?`<button class="btn" data-act="bxopen" style="align-self:flex-start;padding:6px 14px;font-size:13px">🎁 ${T("bxGo")}</button>`:""); }
+
+/* 寶箱庫 (CheChe 2026-12-08): boxes wait here; the player picks which one to open, or opens them all */
+const BX_SRC={quiz:"bxSrcQuiz",day:"bxSrcDay",week:"bxSrcWeek",mon:"bxSrcMon",shard:"bxSrcMon",dev:"bxSrcDev"};
+function bxLib(q){ if(!q.length) return `<section class="card"><b>🎁 ${T("bxNone")}</b><p class="muted sm-t">${T("bxHow")}</p></section>`;
+  return `<section class="card bx-lib"><div class="bx-lib-h"><b>🎁 ${T("bxHave",{n:q.length})}</b>${q.length>1?`<button class="btn ghost sm" data-act="bxall">⚡ ${T("bxAll")}</button>`:""}</div><p class="muted sm-t">${T("bxPick")}</p>
+    <div class="bx-grid">${bxCount(q).map(b=>`<button class="bx-tile" data-act="bxpick" data-k="${q.findIndex(x=>x.t===b.t)}" style="--gc:${BX[b.t].c}"><img src="${bxArt(b.t)}" alt=""><b>${esc(bxName(b.t))}</b><em>×${b.n}</em></button>`).join("")}</div></section>`; }
+function bxMastBtn(){ let n=0; try{ n=bxQ().length; }catch(e){} return n?`<button class="mast-bx" data-act="bxopen" aria-label="${esc(T("bxHave",{n}))}"><img src="${bxArt(2)}" alt=""><i>${n>99?"99+":n}</i></button>`:""; }
 function heroRank(){ return RIG.rankOvr!=null?RIG.rankOvr:jobRank(); }
 const JOB_KS={sword:"Sw",hammer:"Hm",trident:"Tr",staff:"St",bow:"Bw"}; const jobTitle=(kind,r)=>T("jb"+(JOB_KS[kind]||"Sw")+(r|0));   // job title follows the held weapon kind and the rank
 const JOB_MOVE={sword:["mvSw0","mvSw1","mvSw2","mvSw3"],hammer:["mvHm0","mvHm1","mvHm2","mvHm3"],trident:["mvTr0","mvTr1","mvTr2","mvTr3"],staff:["mvSt0","mvSt1","mvSt2","mvSt3"],bow:["mvBw0","mvBw1","mvBw2","mvBw3"]};
@@ -8908,18 +9340,141 @@ function rigFx(c,o,R,f,G){
       c.strokeStyle=c1; c.lineWidth=10*k; c.beginPath(); c.ellipse(cx,gy,90*k,22*k,0,0,7); c.stroke(); }
     else if(e.k==="rocks"){ for(let j=0;j<9;j++){ const a=-Math.PI*(.15+.7*rigRnd(j+11)), v=(300+rigRnd(j+5)*400)*k, rx=x+Math.cos(a)*v*p, ry=gy+Math.sin(a)*v*p+700*k*p*p; c.globalAlpha=1-p*.5; c.fillStyle=j%3?"#8a6a48":"#5e4630";
         c.beginPath(); c.arc(rx,ry,(16+rigRnd(j)*16)*k,0,7); c.fill(); } }
+    else if(RIG_FX2[e.k]) RIG_FX2[e.k](c,o,R,f,G,e,p,x,y,gy,k,c1,c2,V,t0);
     else if(e.k==="flash"){ c.globalAlpha=.3*(1-p); c.fillStyle="#fff"; c.fillRect(0,0,G.W,G.Hh); }
   }
   c.restore();
 }
+/* ===== hidden characters on the parts rig (CheChe 2026-12-08: "攻擊的樣子要跟部件版一樣精緻"). Codex drew every outfit as parts on the
+   hero skeleton (assets/art/rig/h/<id>-<rank>) and each character's own weapon (assets/art/rig/w). Four new move kinds:
+   ring 月輪 (thrown, flies to the monster and comes back), harp 戰琴 (held in the near hand, the far hand strums, notes and sound waves fly),
+   chain 蛇腹劍 (slashes like a sword, then unrolls into a whip of blade segments), aegis 神諭浮刃 (blade + shield, summons floating blades).
+   Higher rarity and rank = longer, flashier moves. Grip = [x, y, size] of the handle in the weapon picture, like KIND_GRIP. */
+const HC_RW={
+ ring:{img:r=>`aoife-${r}`, grip:[.33,.68,.46]},
+ harp:{img:r=>`oisin-${r}`, grip:[[.27,.58,.56],[.30,.60,.56],[.36,.68,.56]]},
+ chain:{img:r=>`scathach-${r}`, grip:[[.28,.73,.46],[.26,.77,.48]], seg:r=>`scathach-${r}-seg`},
+ aegis:{img:()=>"fionn-blade", grip:[.29,.69,.44], shield:"fionn-shield", sgrip:[.5,.45,.34]}};
+Object.assign(RIG_TIP,{ring:[.52,.48],harp:[.55,.22],chain:[.92,.08],aegis:[.88,.12]});
+function rigHcHtml(c,fallback){ const r=hcRank(c), key=`${c.id}-${r}`, man=RIG.man; if(!man.h[key]) return fallback();
+  const W=HC_RW[c.wpn], gp=Array.isArray(W.grip[0])?W.grip[r]:W.grip, lv=Math.min(3,1+Math.floor((c.fx+2*r)/3)), A="assets/art/rig/w/";
+  RIG.cur={key, hc:c.id, kind:c.wpn, rank:r, tier:lv-1, vr:lv, el:c.els[0], els:c.els, wimg:`${A}${W.img(r)}.webp`, grip:gp,
+    seg:W.seg?`${A}${W.seg(r)}.webp`:null, simg:W.shield?`${A}${W.shield}.webp`:null, sgrip:W.sgrip, paint:c.r==="O"?hcPaintCol():null, masks:new Set((man.hm||{})[key]||[])};
+  const o=RIG.cur; if(!rigReady(key)) Object.keys(man.h[key]).forEach(n=>rigImg(`assets/art/rig/h/${key}/${n}.webp`));
+  [o.wimg,o.seg,o.simg].forEach(s=>s&&rigImg(s)); if(o.paint) o.masks.forEach(n=>rigImg(`assets/art/rig/h/${key}/${n}-m.webp`));
+  setTimeout(rigStart,0);
+  return `<div class="hero-svg rig-host hero-art"><canvas id="rigHero" class="rig-cv" aria-hidden="true"></canvas></div>`; }
+/* O's paint on the parts: the white areas (mask from Codex's magenta key picture) multiplied by the paint colour; rainbow steps through 12 hues */
+function rigTint(src,col){ const id=src+col, ca=RIG.tint=RIG.tint||{}; if(ca[id]) return ca[id]; const im=rigImg(src); if(!im.naturalWidth) return null;
+  const cv=document.createElement("canvas"); cv.width=im.naturalWidth; cv.height=im.naturalHeight; const x=cv.getContext("2d"); x.drawImage(im,0,0); x.globalCompositeOperation="source-in"; x.fillStyle=col; x.fillRect(0,0,cv.width,cv.height); return ca[id]=cv; }
+function rigPaintCol(o,t){ return o.paint==="rainbow"?`hsl(${Math.floor(t/250)%12*30},75%,58%)`:o.paint; }
+/* extra effects for the hidden characters' moves (drawn by rigFx; x,y = monster, gy = its ground) */
+function rigWpnAt(c,src,x,y,size,rot,al){ const im=rigImg(src); if(!im.naturalWidth) return; c.save(); c.globalAlpha=al==null?1:al; c.translate(x,y); c.rotate(rot); c.drawImage(im,-size/2,-size/2,size,size); c.restore(); }
+const RIG_FX2={
+ throw(c,o,R,f,G,e,p,x,y,gy,k,c1,c2,V,t0){   // chakram flies out on an arc, spins through the monster and returns to the hand; n copies 80 ms apart
+  const n=e.n||1, D=(Array.isArray(e.t)?e.t[1]:e.t+500)-t0-(n-1)*80, key="thr"+t0, st=RIG.fxs&&(RIG.fxs[key]||(RIG.fxs[key]=(RIG.tipP||[x-600*k,y]).slice())); if(!st) return;
+  const S=o.grip[2]*1010*k*(e.big||1), back=RIG.tipP||st;
+  for(let j=0;j<n;j++){ const q=rigClamp((f.dt-t0-j*80)/D); if(q<=0||q>=1) continue; const side=j%2?-1:1, bulge=(e.arc||160)*k*(1+j*.5)*side;
+    const pos=u=>{ if(u<.5){ const s=RIG_E.outQ(u*2); return [st[0]+(x-st[0])*s, st[1]+(y-st[1])*s-Math.sin(Math.PI*s)*bulge]; }
+      const s=RIG_E.inQ((u-.5)*2); return [x+(back[0]-x)*s, y+(back[1]-y)*s+Math.sin(Math.PI*s)*bulge]; };
+    for(let g=4;g>=1;g--){ const P=pos(Math.max(0,q-g*.025)); c.globalAlpha=.13*(5-g); c.fillStyle=c2; c.beginPath(); c.arc(P[0],P[1],S*.3,0,7); c.fill(); }
+    const P=pos(q); c.globalAlpha=.55; c.strokeStyle=c1; c.lineWidth=10*k; c.beginPath(); c.arc(P[0],P[1],S*.36,0,7); c.stroke();
+    rigWpnAt(c,o.wimg,P[0],P[1],S,f.dt/38*side,1);
+    if(V>=2){ c.fillStyle="#fff"; for(let s=0;s<3;s++){ const a=f.dt/90+s*2.1; c.globalAlpha=.9; rigStar(c,P[0]+Math.cos(a)*S*.42,P[1]+Math.sin(a)*S*.42,(10+V*3)*k); } } } },
+ whip(c,o,R,f,G,e,p,x,y,gy,k,c1,c2,V){   // the chain blade unrolls from the fist to the monster and snaps back
+  const F=RIG.fistP; if(!F) return; const ext=p<.4?RIG_E.outC(p/.4):p>.75?1-RIG_E.inQ((p-.75)/.25):1; if(ext<=0) return;
+  const dx=x-F[0], dy=(y+(e.dy||0)*k)-F[1], D=Math.hypot(dx,dy)*1.04*ext, ux=dx/Math.hypot(dx,dy), uy=dy/Math.hypot(dx,dy), nx=-uy, ny=ux, amp=(e.amp||90)*k, w=f.dt/55;
+  const P=s=>{ const off=amp*Math.sin(Math.PI*s)*Math.sin(w+s*7)*(e.curl?1+s:1); return [F[0]+ux*D*s+nx*off, F[1]+uy*D*s+ny*off]; };
+  const segL=73*k, n=Math.max(2,Math.ceil(D/(segL*.92))), im=o.seg&&rigImg(o.seg);
+  c.globalAlpha=.45; c.strokeStyle=c2; c.lineWidth=26*k; c.beginPath(); for(let i=0;i<=24;i++){ const q=P(i/24); i?c.lineTo(q[0],q[1]):c.moveTo(q[0],q[1]); } c.stroke();
+  c.globalAlpha=1; for(let i=0;i<n;i++){ const s0=i/n, s1=(i+1)/n, a=P(s0), b=P(s1), an=Math.atan2(b[1]-a[1],b[0]-a[0]);
+    if(im&&im.naturalWidth){ const h=segL*im.naturalHeight/im.naturalWidth; c.save(); c.translate((a[0]+b[0])/2,(a[1]+b[1])/2); c.rotate(an); c.drawImage(im,-segL/2,-h/2,segL,h); c.restore(); }
+    else { c.strokeStyle="#cfc6e8"; c.lineWidth=16*k; c.beginPath(); c.moveTo(...a); c.lineTo(...b); c.stroke(); } }
+  const tp=P(1), tq=P(.97), an=Math.atan2(tp[1]-tq[1],tp[0]-tq[0]); c.save(); c.translate(tp[0],tp[1]); c.rotate(an);
+  c.fillStyle="#2a2140"; c.beginPath(); c.moveTo(70*k,0); c.lineTo(-10*k,-26*k); c.lineTo(-10*k,26*k); c.fill(); c.fillStyle="#efe9ff"; c.beginPath(); c.moveTo(58*k,0); c.lineTo(-4*k,-17*k); c.lineTo(-4*k,17*k); c.fill(); c.restore();
+  if(V>=2){ c.fillStyle="#fff"; for(let i=1;i<5;i++){ const q=P(i/5); c.globalAlpha=.8; rigStar(c,q[0],q[1],(8+V*3)*k*(.6+.4*Math.sin(w*2+i))); } } },
+ blades(c,o,R,f,G,e,p,x,y,gy,k,c1,c2,V){   // floating blades appear in a fan above the hero, aim, then fly at the monster one by one
+  const h=RIG.hp; if(!h) return; const n=e.n||6, S=o.grip[2]*1010*k*.75, cx=h.x+60*k, cy=h.y-560*k;
+  for(let j=0;j<n;j++){ const a=Math.PI*(-.92+.84*j/(n-1)), hx=cx+Math.cos(a)*340*k, hy=cy+Math.sin(a)*180*k+Math.sin(f.dt/180+j)*12*k;
+    const ap=RIG_E.outBack?RIG_E.outC(rigClamp(p/.3-j*.08)):rigClamp(p/.3), l0=.4+j*.06, q=rigClamp((p-l0)/.16); if(ap<=0||q>=1) continue;
+    const px=hx+(x-hx)*RIG_E.inQ(q), py=hy+(y-hy)*RIG_E.inQ(q), an=Math.atan2(y-hy,x-hx);
+    if(q>0){ c.globalAlpha=.5; c.strokeStyle=c2; c.lineWidth=22*k; c.beginPath(); c.moveTo(hx+(x-hx)*Math.max(0,RIG_E.inQ(q)-.35),hy+(y-hy)*Math.max(0,RIG_E.inQ(q)-.35)); c.lineTo(px,py); c.stroke(); }
+    c.globalAlpha=.35*ap; c.fillStyle=c1; c.beginPath(); c.arc(px,py,S*.42,0,7); c.fill();
+    rigWpnAt(c,o.wimg,px,py,S*ap,an+Math.PI/4,ap); } },
+ notes(c,o,R,f,G,e,p,x,y,gy,k,c1,c2,V,t0){   // music notes float from the harp to the monster, with sound arcs
+  const key="nt"+t0, st=RIG.fxs&&(RIG.fxs[key]||(RIG.fxs[key]=(RIG.tipP||[x-600*k,y]).slice())); if(!st) return; const n=e.n||5;
+  for(let j=0;j<n;j++){ const q=rigClamp(p*1.6-j/n*.6); if(q<=0||q>=1) continue; const s=RIG_E.io(q), wob=Math.sin(q*9+j)*60*k;
+    const px=st[0]+(x-st[0])*s, py=st[1]+(y-st[1])*s-Math.sin(Math.PI*q)*(120+40*(j%3))*k+wob; c.globalAlpha=q<.85?1:(1-q)/.15;
+    c.font=`bold ${Math.round((70+V*10)*k)}px serif`; c.textAlign="center"; c.textBaseline="middle"; c.lineWidth=10*k; c.strokeStyle="#fff"; const g=j%3?"♪":"♫"; c.strokeText(g,px,py); c.fillStyle=j%2?c2:c1; c.fillText(g,px,py); }
+  for(let a=0;a<3;a++){ const q=rigClamp(p*1.4-a*.18); if(q<=0||q>=1) continue; const r=(80+q*520)*k, an=Math.atan2(y-st[1],x-st[0]);
+    c.globalAlpha=(1-q)*.8; c.strokeStyle=a%2?c1:c2; c.lineWidth=(16-10*q)*k; c.beginPath(); c.arc(st[0],st[1],r,an-.5,an+.5); c.stroke(); } },
+ shield(c,o,R,f,G,e,p,x,y,gy,k,c1,c2){   // bright dome flash around the shield (fionn's guard)
+  const F=RIG.shP; if(!F) return; c.globalAlpha=(1-p)*.8; c.strokeStyle=c1; c.lineWidth=14*k*(1-p); c.beginPath(); c.arc(F[0],F[1],(120+300*RIG_E.outC(p))*k,0,7); c.stroke();
+  c.globalAlpha=(1-p)*.35; c.fillStyle="#fff"; c.beginPath(); c.arc(F[0],F[1],(100+180*RIG_E.outC(p))*k,0,7); c.fill(); }
+};
+/* moves. rank 0 goes in RIG_RW, ranks 1+ in RIG_RANK. hideW = windows where the weapon has left the hand (thrown / unrolled); ff = far arm drawn over the weapon (harp strumming) */
+const rigCp=o=>JSON.parse(JSON.stringify(o));
+const RING_REST=[470,700,-60], HARP_REST=[465,630,-25];
+const rigThrow=(t,ext)=>Object.assign({main:"N",shout:[t-120,t+500],
+  hand:[[0,[...RING_REST]],[t-120,[370,620,-160],"outQ"],[t-30,[380,610,-165]],[t+40,[730,560,-20],"inQ"],[t+200,[690,600,-30]],[t+ext,[680,610,-30]],[t+ext+90,[640,640,-40],"outQ"],[t+ext+420,[...RING_REST],"io"]],
+  far:[[0,[720,700]],[t-120,[790,600],"outQ"],[t+40,[620,690],"inQ"],[t+ext+420,[720,700],"io"]],
+  lean:[[0,0],[t-120,-16,"outQ"],[t-30,-18],[t+40,20,"inQ"],[t+200,14],[t+ext,10],[t+ext+90,-6],[t+ext+420,0,"io"]],
+  x:[[0,0],[t-120,-.04,"outQ"],[t+40,.07,"inQ"],[t+ext,.06],[t+ext+420,0,"io"]],
+  sq:[[0,0],[t-120,.05],[t+40,-.05,"inQ"],[t+200,0],[t+ext+90,.04],[t+ext+250,0]],
+  legN:[[0,0],[t-120,-12],[t+40,26,"inQ"],[t+ext,20],[t+ext+420,0,"io"]],legF:[[0,0],[t-120,12],[t+40,-26,"inQ"],[t+ext,-20],[t+ext+420,0,"io"]],
+  hideW:[[t+40,t+ext]],dur:t+ext+420},{});
+Object.assign(RIG_RW,{
+ ring:Object.assign(rigThrow(260,620),{impact:600,hits:[600],fx:[{k:"throw",t:[300,900]},{k:"burst",t:600,n:6}]}),
+ harp:{impact:640,hits:[640],shout:[200,800],main:"N",ff:1,dur:1200,
+  hand:[[0,[...HARP_REST]],[200,[475,620,-20],"outQ"],[900,[475,620,-20]],[1200,[...HARP_REST],"io"]],
+  far:[[0,[640,620]],[200,[660,500],"outQ"],[300,[655,505]],[420,[640,625],"inQ"],[520,[660,500],"outQ"],[620,[640,625],"inQ"],[900,[645,610]],[1200,[640,620],"io"]],
+  lean:[[0,0],[200,-8,"outQ"],[420,6],[620,10],[900,6],[1200,0,"io"]], x:[[0,0],[200,.02],[1200,0,"io"]], y:[[0,0],[200,-.02,"outQ"],[700,-.02],[900,0,"io"]],
+  sq:[[0,0],[300,-.03],[420,.03],[520,-.03],[620,.03],[760,0]], legN:[[0,0],[200,8],[1000,8],[1200,0,"io"]],legF:[[0,0],[200,-8],[1000,-8],[1200,0,"io"]],
+  fx:[{k:"notes",t:[360,980],n:4},{k:"wave",t:[440,640],r:.8},{k:"burst",t:640,n:6}]},
+ chain:Object.assign(rigCp(RIG_RANK.sword[1]),{hits:[330,640],hideW:[[250,440],[480,760]],trail:[],x:[[0,0],[170,-.04,"outQ"],[290,.05,"inQ"],[800,.05],[1150,0,"outC"]],
+  fx:[{k:"whip",t:[250,470],amp:60},{k:"burst",t:330,n:6},{k:"whip",t:[480,800]},{k:"burst",t:640,n:9}]}),
+ aegis:Object.assign(rigCp(RIG_RANK.sword[3]),{hits:[780,860,980,1100,1220],shake:[[780,1.6],[1100,1],[1220,2.6]],
+  glow:[[0,0],[340,1,"outQ"],[1300,1],[1600,0]],
+  fx:[{k:"charge",t:[0,340],at:"hero"},{k:"shield",t:120,dur:500},{k:"blades",t:[200,1200],n:7},{k:"dust",t:360,at:"hero",dur:450},{k:"crack",t:780,at:"front",dur:900},{k:"ring",t:780,at:"front",dur:500,r:520},{k:"burst",t:780,n:12,r:200},
+      {k:"circle",t:[700,1500],r:340},{k:"wave",t:[1040,1220],r:1.4},{k:"pillar",t:1220,dur:700,w:260},{k:"burst",t:1220,n:16,r:300},{k:"ring",t:1220,dur:500,r:600},{k:"flash",t:1220,dur:240}]})
+});
+Object.assign(RIG_RANK,{
+ ring:[null,
+  Object.assign(rigThrow(260,700),{impact:640,hits:[640,720],fx:[{k:"throw",t:[300,1060],n:2},{k:"burst",t:640,n:6},{k:"burst",t:720,n:8},{k:"ring",t:720,dur:400}],trail:[[150,300]]}),
+  Object.assign(rigThrow(420,780),{impact:750,hits:[750,830,910],ghost:[150,480],glow:[[0,0],[300,.6],[1100,.6],[1400,0]],shake:[[910,1]],
+   y:[[0,0],[150,.02],[300,-.12,"outQ"],[460,-.12],[600,0,"inQ"]],rot:[[0,0],[160,0],[420,-360,"io"],[1700,-360]],
+   fx:[{k:"charge",t:[0,300],at:"hero"},{k:"throw",t:[460,1200],n:3,arc:200},{k:"burst",t:750,n:7},{k:"burst",t:830,n:7},{k:"burst",t:910,n:10,r:200},{k:"ring",t:910,dur:450,r:480}]}),
+  Object.assign(rigThrow(560,900),{impact:870,hits:[870,950,1030,1110,1400],ghost:[200,640],glow:[[0,0],[400,1,"outQ"],[1400,1],[1800,0]],shake:[[1110,1.2],[1400,2.2]],
+   y:[[0,0],[200,.03],[420,-.16,"outQ"],[600,-.16],[760,0,"inQ"]],rot:[[0,0],[240,0],[560,-360,"io"],[2000,-360]],
+   fx:[{k:"charge",t:[0,420],at:"hero"},{k:"circle",t:[0,1700],r:320,at:"hero"},{k:"throw",t:[600,1460],n:5,arc:240,big:1.15},{k:"burst",t:870,n:8},{k:"burst",t:950,n:8},{k:"burst",t:1030,n:8},{k:"burst",t:1110,n:10,r:200},
+       {k:"pillar",t:1400,dur:650},{k:"burst",t:1400,n:16,r:280},{k:"ring",t:1400,dur:500,r:600},{k:"flash",t:1400,dur:220}]})],
+ harp:[null,
+  Object.assign(rigCp(RIG_RW.harp),{hits:[600,900],dur:1400,glow:[[0,0],[300,.5],[1000,.5],[1300,0]],
+   far:[[0,[640,620]],[200,[660,500],"outQ"],[300,[655,505]],[420,[640,625],"inQ"],[520,[660,500],"outQ"],[620,[640,625],"inQ"],[720,[660,500],"outQ"],[820,[640,625],"inQ"],[1100,[645,610]],[1400,[640,620],"io"]],
+   hand:[[0,[...HARP_REST]],[200,[475,620,-20],"outQ"],[1100,[475,620,-20]],[1400,[...HARP_REST],"io"]],
+   fx:[{k:"notes",t:[330,1100],n:7},{k:"wave",t:[420,600],r:.9},{k:"burst",t:600,n:7},{k:"wave",t:[720,900],r:1.1},{k:"burst",t:900,n:9},{k:"ring",t:900,dur:450,r:460}]}),
+  {impact:700,hits:[700,950,1250],shout:[250,1400],main:"N",ff:1,dur:1900,ghost:[1000,1300],glow:[[0,0],[400,1,"outQ"],[1500,1],[1900,0]],shake:[[950,.8],[1250,2]],
+   hand:[[0,[460,700,-25]],[300,[470,690,-20],"outQ"],[1500,[470,690,-20]],[1900,[460,700,-25],"io"]],
+   far:[[0,[600,690]],[300,[650,560],"outQ"],[420,[620,690],"inQ"],[520,[650,560],"outQ"],[620,[620,690],"inQ"],[720,[650,560],"outQ"],[880,[620,700],"inQ"],[1000,[660,550],"outQ"],[1180,[620,710],"inQ"],[1500,[640,650]],[1900,[600,690],"io"]],
+   lean:[[0,0],[300,-14,"outQ"],[1180,-6],[1500,-8],[1900,0,"io"]], y:[[0,0],[300,-.06,"outQ"],[1300,-.06],[1600,0,"io"]],
+   sq:[[0,0],[420,.03],[620,.03],[880,.04],[1180,-.06],[1300,0]], legN:[[0,0],[300,-14],[1500,-14],[1900,0,"io"]],legF:[[0,0],[300,14],[1500,14],[1900,0,"io"]],
+   fx:[{k:"charge",t:[0,400],at:"hero"},{k:"circle",t:[200,1700],r:360},{k:"notes",t:[380,1400],n:12},{k:"wave",t:[520,700],r:1},{k:"burst",t:700,n:8},{k:"wave",t:[780,950],r:1.2},{k:"burst",t:950,n:10},
+       {k:"pillar",t:1250,dur:650},{k:"burst",t:1250,n:16,r:280},{k:"ring",t:1250,dur:500,r:580},{k:"flash",t:1250,dur:220}]}],
+ chain:[null,
+  Object.assign(rigCp(RIG_RANK.sword[2]),{hits:[370,530,800,900],hideW:[[290,460],[450,620],[700,1080]],trail:[],x:[[0,0],[160,-.05,"outQ"],[300,.07,"outQ"],[960,.07],[1500,0,"io"]],ghost:[150,740],shake:[[330,.6],[490,.8],[900,2]],glow:[[0,0],[600,.8],[1200,.8],[1500,0]],
+   fx:[{k:"dust",t:170,at:"hero",dur:400},{k:"whip",t:[290,480],amp:70},{k:"burst",t:370,n:7},{k:"whip",t:[450,640],amp:-70},{k:"burst",t:530,n:7},{k:"whip",t:[700,1120],amp:150,curl:1},{k:"burst",t:800,n:9},{k:"circle",t:[750,1400],r:300},
+       {k:"burst",t:900,n:14,r:240},{k:"ring",t:900,dur:500,r:560},{k:"crack",t:900,dur:800},{k:"flash",t:900,dur:200}]})]
+});
 function rigLoop(){ RIG.raf=0; const cv=document.getElementById("rigHero"); if(!cv||!RIG.cur) return;
-  try{ rigDraw(cv,RIG.cur,performance.now()); }catch(e){ console.warn(e); }
+  const o=RIG.cur, now=performance.now(); if(o.els&&o.els.length>1) o.el=RIG.act==="atk"?o.els[Math.floor((now-RIG.t0)/260)%o.els.length]:o.els[0];   // hidden characters: effects cycle through their elements
+  try{ rigDraw(cv,o,now); }catch(e){ console.warn(e); }
   RIG.raf=requestAnimationFrame(rigLoop); }
 function rigStart(){ if(!RIG.raf) RIG.raf=requestAnimationFrame(rigLoop); }
 /* the hero figure for the practice arena: a canvas once the parts are loaded, the old single drawing until then */
 function rigHeroHtml(gen,w,armor,fallback,cos){
   if(rigReduced()||!gen) return fallback();
-  if(!RIG.man){ rigLoad().then(j=>{ if(j){ const b=document.getElementById("trStage"); if(b){ if(!(S.train&&S.train.busy)) b.innerHTML=trainScene(); } else if(document.querySelector(".sty-stage")) render(); else if(S.view==="battle"&&S.battle&&S.battle.stage==="fight") renderBattleOnly(); } }); return fallback(); }
+  if(!RIG.man){ rigLoad().then(j=>{ if(j){ const b=document.getElementById("trStage"); if(b){ if(!(S.train&&S.train.busy)) b.innerHTML=trainScene(); } else if(document.querySelector(".sty-stage")) render(); else if(S.view==="battle"&&S.battle&&S.battle.stage==="fight") renderBattleOnly(); else if(document.getElementById("bxAr")&&!(S.bxRun&&S.bxRun.busy)) render(); } }); return fallback(); }
+  const hcc=hcCur(); if(hcc) return rigHcHtml(hcc,fallback);   // hidden characters: their own parts and weapon
   const key=rigOutfit(gen,armor); if(!key) return fallback();
   const kind=w?WKIND[w.el][w.tier]:"sword", pk=w&&picOfItem(w);
   RIG.cur={key, tier:w?w.tier:0, el:w?w.el:"metal", rank:heroRank(), vr:w&&w.var|0, kind:RIG_KIND[kind]||"sword", wimg:pk?`assets/art/${pk}.webp`:null, grip:KIND_GRIP[kind]||[.24,.76,.42]};
@@ -9569,7 +10124,7 @@ function charArt(gen, pose, w, armor, cls, glow, cos){
   return `<div class="${cls||"hero-svg"} hero-art ha-${pose}"><div class="ha-in ha-a-${act}${act.startsWith("idle-")&&act!=="idle-hammer"?" wfront":""}${gpose?" gpose":""}">${cos?cos.under:""}<img src="assets/art/hero/${key}.webp" alt="" draggable="false"${ag?` class="ha-glow"${ag}`:""}${glow&&glow.lazy?' loading="lazy"':""}>${wpn}${fist}${cos?cos.over:""}</div></div>`;
 }
 function heroArt(pose, gOverride){
-  const g=game(), gen=gOverride||g.gender; if(!gen) return heroSvg(gOverride);
+  const g=game(), gen=gOverride||g.gender, hc=!gOverride&&hcCur(); if(hc) return hcArt(hc,pose); if(!gen) return heroSvg(gOverride);
   return charArt(gen, pose, !gOverride&&g.weapon&&ITEMS[g.weapon], !gOverride&&g.armor&&ITEMS[g.armor], null, null, gOverride?null:cosLayers(cosWorn()));
 }
 /* the ally uses its own drawings once they exist (assets/art/hero/a-*); until then the old vector figure */
@@ -13666,6 +14221,7 @@ Object.assign(STR.hi,{"fbGiftLab":"उपहार जोड़ें (वैक
 Object.assign(STR.es,{"fbGiftLab":"Añadir regalo (opcional)","ibGift":"Regalo:","ibClaim":"Aceptar","ibGot":"¡Has recibido {g}!"});
 Object.assign(STR.ja,{"fbGiftLab":"プレゼントを付ける（任意）","ibGift":"プレゼント：","ibClaim":"受け取る","ibGot":"{g} を受け取りました！"});
 Object.assign(STR.ko,{"fbGiftLab":"선물 추가 (선택)","ibGift":"선물:","ibClaim":"받기","ibGot":"{g} 받았어요!"});
+Object.assign(STR.zh,{"onbReg": "你想看哪裡的新聞？", "onbRegSub": "每天早上會準備新的英文新聞給你讀。選你住的地方，或你最關心的地方。", "onbRegGet": "選「{r}」，你每天會讀到：", "onbRegIE4": "愛爾蘭全國頭條 4 篇：當天最多人在討論的大新聞", "onbRegIE2": "愛爾蘭全國頭條 2 篇", "onbRegCounty": "{c} 郡在地新聞 2 篇", "onbRegLocal": "{r}在地新聞 2 篇", "onbRegIEalso": "愛爾蘭全國頭條也會一起列出，想讀就讀", "onbRegWorld": "世界頭條 1 篇：全世界都在關注的國際新聞", "onbRegWxIE": "氣象特報：愛爾蘭氣象局發布暴風、大雨等警報時，多加一篇", "onbRegWxLocal": "氣象特報：當地發布暴風、大雨等警報時，多加一篇", "onbRegStart": "在地新聞要登入後才會開始準備，通常從隔天早上開始。", "onbRegLock": "選好後 {n} 天內不能再改，之後可以到「設定 → 新聞地區」更改。"});Object.assign(STR.en,{"onbReg": "Which news do you want?", "onbRegSub": "Fresh English news is ready for you every morning. Pick where you live, or the place you care about most.", "onbRegGet": "With {r} you get every day:", "onbRegIE4": "4 national Irish headlines: the biggest stories people are talking about", "onbRegIE2": "2 national Irish headlines", "onbRegCounty": "2 local stories from County {c}", "onbRegLocal": "2 local stories from {r}", "onbRegIEalso": "The national Irish headlines are listed too, to read if you like", "onbRegWorld": "1 world headline: the international story everyone is following", "onbRegWxIE": "Weather warning: one extra story when Met Éireann warns of storms or heavy rain", "onbRegWxLocal": "Weather warning: one extra story when a storm or heavy-rain warning is issued there", "onbRegStart": "Local stories start once you're signed in, usually from the next morning.", "onbRegLock": "After choosing, you can't change it for {n} days. Later you can change it in Settings → News region."});Object.assign(STR.hi,{"onbReg": "आप कहाँ की ख़बरें पढ़ना चाहते हैं?", "onbRegSub": "हर सुबह आपके लिए नई अंग्रेज़ी ख़बरें तैयार होती हैं। जहाँ आप रहते हैं या जिस जगह की आपको सबसे ज़्यादा परवाह है, उसे चुनें।", "onbRegGet": "{r} चुनने पर आपको रोज़ मिलेगा:", "onbRegIE4": "आयरलैंड की 4 राष्ट्रीय सुर्खियाँ: दिन की सबसे बड़ी ख़बरें", "onbRegIE2": "आयरलैंड की 2 राष्ट्रीय सुर्खियाँ", "onbRegCounty": "काउंटी {c} की 2 स्थानीय ख़बरें", "onbRegLocal": "{r} की 2 स्थानीय ख़बरें", "onbRegIEalso": "आयरलैंड की राष्ट्रीय सुर्खियाँ भी दिखेंगी, चाहें तो पढ़ें", "onbRegWorld": "1 विश्व सुर्ख़ी: वह अंतरराष्ट्रीय ख़बर जिस पर सबकी नज़र है", "onbRegWxIE": "मौसम चेतावनी: जब Met Éireann तूफ़ान या भारी बारिश की चेतावनी दे, तो एक ख़बर और", "onbRegWxLocal": "मौसम चेतावनी: वहाँ तूफ़ान या भारी बारिश की चेतावनी होने पर एक ख़बर और", "onbRegStart": "स्थानीय ख़बरें साइन इन करने के बाद शुरू होती हैं, आमतौर पर अगली सुबह से।", "onbRegLock": "चुनने के बाद {n} दिन तक नहीं बदल सकते। बाद में सेटिंग्स → ख़बरों का क्षेत्र में बदल सकते हैं।"});Object.assign(STR.es,{"onbReg": "¿De dónde quieres las noticias?", "onbRegSub": "Cada mañana tendrás noticias nuevas en inglés para leer. Elige donde vives o el lugar que más te importa.", "onbRegGet": "Con {r} recibes cada día:", "onbRegIE4": "4 titulares nacionales de Irlanda: las noticias de las que más se habla", "onbRegIE2": "2 titulares nacionales de Irlanda", "onbRegCounty": "2 noticias locales del condado de {c}", "onbRegLocal": "2 noticias locales de {r}", "onbRegIEalso": "También verás los titulares nacionales de Irlanda, por si quieres leerlos", "onbRegWorld": "1 titular mundial: la noticia internacional que todos siguen", "onbRegWxIE": "Aviso meteorológico: una noticia extra cuando Met Éireann avisa de tormentas o lluvias fuertes", "onbRegWxLocal": "Aviso meteorológico: una noticia extra cuando allí hay aviso de tormenta o lluvias fuertes", "onbRegStart": "Las noticias locales empiezan cuando inicias sesión, normalmente a la mañana siguiente.", "onbRegLock": "Una vez elegida, no podrás cambiarla durante {n} días. Después puedes cambiarla en Ajustes → Región de noticias."});Object.assign(STR.ja,{"onbReg": "どこのニュースを読みたい？", "onbRegSub": "毎朝、新しい英語ニュースを用意します。住んでいる場所か、いちばん気になる場所を選んでください。", "onbRegGet": "「{r}」を選ぶと、毎日読めるのは：", "onbRegIE4": "アイルランド全国のトップニュース 4 本：その日いちばん話題の大きなニュース", "onbRegIE2": "アイルランド全国のトップニュース 2 本", "onbRegCounty": "{c} 州の地元ニュース 2 本", "onbRegLocal": "{r}の地元ニュース 2 本", "onbRegIEalso": "アイルランド全国のトップニュースも一緒に並びます（読むのは自由）", "onbRegWorld": "世界のトップニュース 1 本：世界中が注目する国際ニュース", "onbRegWxIE": "気象警報：アイルランド気象局が暴風・大雨などの警報を出した日は 1 本追加", "onbRegWxLocal": "気象警報：現地で暴風・大雨などの警報が出た日は 1 本追加", "onbRegStart": "地元ニュースはログイン後に準備が始まり、ふつうは翌朝から届きます。", "onbRegLock": "選ぶと {n} 日間は変更できません。あとで「設定 → ニュースの地域」から変更できます。"});Object.assign(STR.ko,{"onbReg": "어느 지역 뉴스를 볼까요?", "onbRegSub": "매일 아침 새 영어 뉴스를 준비해 드려요. 사는 곳이나 가장 관심 있는 곳을 고르세요.", "onbRegGet": "'{r}'을(를) 고르면 매일 읽게 되는 뉴스:", "onbRegIE4": "아일랜드 전국 헤드라인 4편: 그날 가장 화제인 큰 뉴스", "onbRegIE2": "아일랜드 전국 헤드라인 2편", "onbRegCounty": "{c} 카운티 지역 뉴스 2편", "onbRegLocal": "{r} 지역 뉴스 2편", "onbRegIEalso": "아일랜드 전국 헤드라인도 함께 보여요 (읽고 싶을 때 읽기)", "onbRegWorld": "세계 헤드라인 1편: 전 세계가 주목하는 국제 뉴스", "onbRegWxIE": "기상 특보: 아일랜드 기상청이 폭풍·폭우 경보를 내리면 1편 추가", "onbRegWxLocal": "기상 특보: 그 지역에 폭풍·폭우 경보가 나오면 1편 추가", "onbRegStart": "지역 뉴스는 로그인한 뒤 준비가 시작되고, 보통 다음 날 아침부터 와요.", "onbRegLock": "고른 뒤 {n}일 동안은 바꿀 수 없어요. 나중에 '설정 → 뉴스 지역'에서 바꿀 수 있어요."});Object.assign(STR.zh,{"hcTitle": "隱藏角色", "hcSub": "打開寶箱有機會拿到角色拼圖，拼完就能讓他出戰。每個隱藏角色都有自己的武器和 2～5 種屬性。", "hcClass": "幻刃使", "hcN_fionn": "芬恩", "hcN_scathach": "斯卡哈", "hcN_oisin": "奧辛", "hcN_aoife": "伊法", "hcSet_fionn0": "白銀神諭聖鎧", "hcSet_scathach0": "影之島戰甲", "hcSet_scathach1": "暗夜女王鎧", "hcSet_oisin0": "遊吟戰袍", "hcSet_oisin1": "金枝騎裝", "hcSet_oisin2": "永恆之鄉鎧", "hcSet_aoife0": "晨霧輕裝", "hcSet_aoife1": "月影戰裙", "hcSet_aoife2": "星紗羽衣", "hcSet_aoife3": "極光聖裝", "hcPieces": "拼圖 {n}/{m} 片", "hcFrom": "{b}以上的寶箱才開得到", "hcBox1": "陶罐", "hcBox2": "木盒", "hcBox3": "鐵箱", "hcBox4": "黃金大寶箱", "hcUse": "⚔️ 出戰", "hcOff": "換回原本角色", "hcPaint": "噴漆顏色", "hcPaintN_white": "原色純白", "hcPaintN_crimson": "緋紅噴漆", "hcPaintN_azure": "蒼藍噴漆", "hcPaintN_emerald": "翠綠噴漆", "hcPaintN_violet": "紫晶噴漆", "hcPaintN_obsidian": "曜黑噴漆", "hcPaintN_gold": "鎏金噴漆", "hcPaintN_rainbow": "流光虹彩噴漆", "dHcPiece": "🧩 給拼圖", "dHcAll": "🧩 全部解鎖", "dHcClr": "🧩 清空拼圖", "hcW_ring": "月輪", "hcW_harp": "戰琴", "hcW_chain": "蛇腹劍", "hcW_aegis": "神諭浮刃與聖盾", "hcJ_aoife0": "輪舞者", "hcJ_aoife1": "月輪舞姬", "hcJ_aoife2": "星輪舞姬", "hcJ_aoife3": "極光輪后", "hcJ_oisin0": "吟遊詩人", "hcJ_oisin1": "金枝詩騎", "hcJ_oisin2": "永恆詩王", "hcJ_scathach0": "影刃師", "hcJ_scathach1": "影之女王", "hcJ_fionn0": "神諭騎士", "hcM_aoife0": "月輪斬", "hcM_aoife1": "雙月迴旋", "hcM_aoife2": "星輪亂舞", "hcM_aoife3": "極光輪舞", "hcM_oisin0": "戰歌衝擊", "hcM_oisin1": "金枝狂想曲", "hcM_oisin2": "永恆交響", "hcM_scathach0": "蛇影鞭擊", "hcM_scathach1": "暗夜千刃", "hcM_fionn0": "白翼神劍", "hcEls": "自帶 {n} 種屬性，戰鬥時自動用最有利的", "hcNow2": "{n} 出戰中，能力跟著你的等級成長", "hcTrialLv": "Lv{n} 可以轉職成「{j}」", "hcTrialB": "轉職試煉：{j}", "hcTrialN": "{n} 的轉職試煉：{j}", "hcCapped": "能力已到這個職級的上限，轉職後才會繼續變強", "hcRule2": "拼圖不會重複，稀有度越高需要越多片。隱藏角色的能力跟著你的等級成長，不吃商店裝備和寶石；每個職級有上限，要通過轉職試煉才能換新套裝、學新招式。", "hcTrialWinE": "轉職成功！", "hcTrialNew": "新招式：{m}", "bxN0": "信封", "bxN1": "陶罐", "bxN2": "木盒", "bxN3": "鐵箱", "bxN4": "黃金大寶箱", "bxN5": "翡翠寶箱", "bxN6": "鑽石寶箱", "bxHave": "你有 {n} 個寶箱", "bxTap": "點這裡用你的角色打開它", "bxNone": "現在沒有寶箱", "bxHow": "測驗的金幣和出征令、三步驟獎勵、打贏怪物的金幣和碎片，都會裝進寶箱存在這裡（經驗值照舊直接加）。同一週做滿 5 天再多送 1 個保證有拼圖的鐵箱。", "bxLeft": "還要 {n} 下", "bxOpened": "打開了！", "bxBoom": "爆！", "bxNext": "打開下一個（還有 {n} 個）", "bxQueue": "還在排隊：", "bxUp": "升級", "bxUp2": "再升級", "bxUpN": "升了 {n} 級！", "bxBadge": "{c}徽章", "bxDup": "重複的徽章換成造型幣", "bxPiece": "{n}的拼圖", "bxPieceDone": "拼圖完成！到商店讓他出戰", "bxR1": "普通徽章", "bxR2": "稀有徽章", "bxR3": "傳說徽章", "bxOddsT": "寶箱機率", "bxOddsSub": "打到一半有機會升級成下一級的箱子，你現在的升級機率是 {u}%（連續登入越久越高，最多 30%），每多升一級機率會更低。", "bxBoxW": "寶箱", "bxHitsW": "要打幾下", "bxBadgeW": "城鎮徽章", "bxPieceW": "角色拼圖", "bxOddsFoot": "打贏怪物得到的寶箱：70% 陶罐、25% 木盒、5% 鐵箱。所有寶箱規則一樣，開出拼圖和徽章的機率只看箱子種類；每週寶箱一定有拼圖。徽章只會開出你已佔領城市的，城市等級越高越難抽到。", "bxGot": "🎁 獲得 {b}", "bxGotW": "🎁 這週做滿 5 天，多送 1 個鐵箱！", "bxGo": "去打開", "dBx": "🎁 給寶箱", "bxTitle": "寶箱", "bxOddsSub2": "每個寶箱打到一半有 {c}% 的機會升級成更好的箱子，升越多次獎勵越多，之後還有更小的機會再升。拼圖和城鎮徽章是額外的驚喜。", "rules3": "金幣從測驗來：答對一題 10 金幣，答對率 80% 以上再加 20，全對再加 20，這些會裝在一個寶箱裡。三步驟全部完成再送 1 個寶箱（通常是 30 金幣＋2 張出征令）。打贏怪物的金幣和碎片也裝在寶箱裡。", "bxUsuallyG": "（通常裝 {g} 金幣）", "bxUsuallyT": "（通常裝 {g} 金幣＋{t} 張出征令）", "bxUsuallyS": "（通常裝 {g} 金幣＋1 顆碎片）", "bxInBox": "金幣、出征令和碎片都裝在寶箱裡，打開才拿得到（經驗值已經加好了）", "bxAll": "全部直接打開", "bxAllDone": "一次打開了 {n} 個寶箱", "bxHitBtn": "打開它！", "bxLibBack": "回寶箱庫", "bxLibMore": "回寶箱庫（還有 {n} 個）", "bxPick": "寶箱會一直幫你存著，想開哪個就點哪個。", "bxSrcQuiz": "測驗", "bxSrcDay": "三步驟", "bxSrcWeek": "週箱", "bxSrcMon": "打怪", "bxSrcDev": "禮物"});Object.assign(STR.en,{"hcTitle": "Hidden characters", "hcSub": "Reward boxes can drop character puzzle pieces. Finish a puzzle to fight as that character. Each has their own weapon and 2–5 elements.", "hcClass": "Phantom Blade", "hcN_fionn": "Fionn", "hcN_scathach": "Scáthach", "hcN_oisin": "Oisín", "hcN_aoife": "Aoife", "hcSet_fionn0": "Silver Oracle Armour", "hcSet_scathach0": "Isle of Shadow Plate", "hcSet_scathach1": "Night Queen Armour", "hcSet_oisin0": "Bard's Battle Robe", "hcSet_oisin1": "Golden Bough Rider", "hcSet_oisin2": "Tír na nÓg Armour", "hcSet_aoife0": "Morning Mist", "hcSet_aoife1": "Moonshadow Dress", "hcSet_aoife2": "Stargauze Robe", "hcSet_aoife3": "Aurora Regalia", "hcPieces": "Pieces {n}/{m}", "hcFrom": "from a {b} or better", "hcBox1": "clay jar", "hcBox2": "wooden box", "hcBox3": "iron chest", "hcBox4": "grand gold chest", "hcUse": "⚔️ Fight", "hcOff": "Back to my hero", "hcPaint": "Paint colour", "hcPaintN_white": "Pure white", "hcPaintN_crimson": "Crimson paint", "hcPaintN_azure": "Azure paint", "hcPaintN_emerald": "Emerald paint", "hcPaintN_violet": "Amethyst paint", "hcPaintN_obsidian": "Obsidian paint", "hcPaintN_gold": "Gilded paint", "hcPaintN_rainbow": "Shimmer rainbow paint", "dHcPiece": "🧩 Give piece", "dHcAll": "🧩 Unlock all", "dHcClr": "🧩 Clear pieces", "hcW_ring": "Moon chakram", "hcW_harp": "Battle harp", "hcW_chain": "Chain blade", "hcW_aegis": "Oracle blades & aegis", "hcJ_aoife0": "Ring Dancer", "hcJ_aoife1": "Moon Ring Dancer", "hcJ_aoife2": "Star Ring Dancer", "hcJ_aoife3": "Aurora Ring Queen", "hcJ_oisin0": "Bard", "hcJ_oisin1": "Golden Bough Bard", "hcJ_oisin2": "Eternal Bard King", "hcJ_scathach0": "Shadow Blade", "hcJ_scathach1": "Shadow Queen", "hcJ_fionn0": "Oracle Knight", "hcM_aoife0": "Moon Cut", "hcM_aoife1": "Twin Moon Spin", "hcM_aoife2": "Star Ring Storm", "hcM_aoife3": "Aurora Ring Dance", "hcM_oisin0": "War Song", "hcM_oisin1": "Golden Rhapsody", "hcM_oisin2": "Eternal Symphony", "hcM_scathach0": "Serpent Lash", "hcM_scathach1": "Thousand Night Blades", "hcM_fionn0": "Wings of Dawn", "hcEls": "{n} built-in elements, the best one is used automatically", "hcNow2": "{n} is fighting and grows with your level", "hcTrialLv": "At Lv{n} you can advance to {j}", "hcTrialB": "Job trial: {j}", "hcTrialN": "{n}'s job trial: {j}", "hcCapped": "At this rank's limit: pass the job trial to keep growing", "hcRule2": "Pieces never repeat; rarer characters need more pieces. Hidden characters grow with your level, not with shop gear or gems. Each rank has a cap: pass the job trial for a new set and a new move.", "hcTrialWinE": "Job advanced!", "hcTrialNew": "New move: {m}", "bxN0": "Envelope", "bxN1": "Clay jar", "bxN2": "Wooden box", "bxN3": "Iron chest", "bxN4": "Grand gold chest", "bxN5": "Emerald chest", "bxN6": "Diamond chest", "bxHave": "You have {n} reward box(es)", "bxTap": "Tap to open it with your character", "bxNone": "No reward boxes right now", "bxHow": "Quiz gold and passes, the daily 3-step reward, and gold and shards from won battles all come in reward boxes kept here (exp is still added right away). 5 days in one week gives a bonus iron chest that always has a puzzle piece.", "bxLeft": "{n} more hits", "bxOpened": "Opened!", "bxBoom": "Boom!", "bxNext": "Open the next one ({n} left)", "bxQueue": "Waiting:", "bxUp": "Upgrade", "bxUp2": "Upgrade again", "bxUpN": "Upgraded {n} times!", "bxBadge": "{c} badge", "bxDup": "Duplicate badge turned into style coins", "bxPiece": "{n} puzzle piece", "bxPieceDone": "Puzzle complete! Pick them in the shop", "bxR1": "Common badge", "bxR2": "Rare badge", "bxR3": "Legendary badge", "bxOddsT": "Box odds", "bxOddsSub": "Halfway through a box may upgrade to the next tier. Your chance now: {u}% (grows with your login streak, max 30%); each extra upgrade is rarer.", "bxBoxW": "Box", "bxHitsW": "Hits", "bxBadgeW": "Town badge", "bxPieceW": "Puzzle piece", "bxOddsFoot": "Boxes from won battles: 70% jar, 25% wooden box, 5% iron chest. Every box follows the same rules: the chance of a piece or badge depends only on the box type; the weekly box always has a piece. Badges only come from towns you have conquered; higher-level towns are rarer.", "bxGot": "🎁 You got a {b}", "bxGotW": "🎁 5 days this week: bonus iron chest!", "bxGo": "Open", "dBx": "🎁 Give boxes", "bxTitle": "Reward boxes", "bxOddsSub2": "Each box has a {c}% chance to upgrade to a better box halfway through; every upgrade means more inside, with a smaller chance of upgrading again. Puzzle pieces and town badges are extra surprises.", "rules3": "Gold comes from quizzes: 10 per correct answer, +20 for 80%+ accuracy, +20 more for a perfect score, all packed in one reward box. Finishing all three daily steps gives another box (usually 30 gold + 2 passes). Gold and shards from won battles come in boxes too.", "bxUsuallyG": "(usually {g} gold)", "bxUsuallyT": "(usually {g} gold + {t} pass)", "bxUsuallyS": "(usually {g} gold + 1 shard)", "bxInBox": "Gold, passes and shards are inside the boxes: open them to collect (exp is already added)", "bxAll": "Open all at once", "bxAllDone": "Opened {n} boxes at once", "bxHitBtn": "Open it!", "bxLibBack": "Back to my boxes", "bxLibMore": "Back to my boxes ({n} left)", "bxPick": "Your boxes are kept here. Tap the one you want to open.", "bxSrcQuiz": "Quiz", "bxSrcDay": "3 steps", "bxSrcWeek": "Weekly", "bxSrcMon": "Battle", "bxSrcDev": "Gift"});Object.assign(STR.zh,{"legalT": "關於、條款與退款", "legalSub": "營運者資訊、彩虹寶庫商品與價格、付款與退款政策、使用條款和隱私權政策。", "legalOpen": "查看", "vtLegal": "購買即表示你同意道具立即交付，並了解交付後不再適用 14 天撤回權。沒收到道具或重複扣款一定退款。", "vtLegalLink": "付款與退款政策"});
 Object.assign(STR.zh,{"onbReg": "你想看哪裡的新聞？", "onbRegSub": "每天早上會準備新的英文新聞給你讀。選你住的地方，或你最關心的地方。", "onbRegGet": "選「{r}」，你每天會讀到：", "onbRegIE4": "愛爾蘭全國頭條 4 篇：當天最多人在討論的大新聞", "onbRegIE2": "愛爾蘭全國頭條 2 篇", "onbRegCounty": "{c} 郡在地新聞 2 篇", "onbRegLocal": "{r}在地新聞 2 篇", "onbRegIEalso": "愛爾蘭全國頭條也會一起列出，想讀就讀", "onbRegWorld": "世界頭條 1 篇：全世界都在關注的國際新聞", "onbRegWxIE": "氣象特報：愛爾蘭氣象局發布暴風、大雨等警報時，多加一篇", "onbRegWxLocal": "氣象特報：當地發布暴風、大雨等警報時，多加一篇", "onbRegStart": "在地新聞要登入後才會開始準備，通常從隔天早上開始。", "onbRegLock": "選好後 {n} 天內不能再改，之後可以到「設定 → 新聞地區」更改。"});Object.assign(STR.en,{"onbReg": "Which news do you want?", "onbRegSub": "Fresh English news is ready for you every morning. Pick where you live, or the place you care about most.", "onbRegGet": "With {r} you get every day:", "onbRegIE4": "4 national Irish headlines: the biggest stories people are talking about", "onbRegIE2": "2 national Irish headlines", "onbRegCounty": "2 local stories from County {c}", "onbRegLocal": "2 local stories from {r}", "onbRegIEalso": "The national Irish headlines are listed too, to read if you like", "onbRegWorld": "1 world headline: the international story everyone is following", "onbRegWxIE": "Weather warning: one extra story when Met Éireann warns of storms or heavy rain", "onbRegWxLocal": "Weather warning: one extra story when a storm or heavy-rain warning is issued there", "onbRegStart": "Local stories start once you're signed in, usually from the next morning.", "onbRegLock": "After choosing, you can't change it for {n} days. Later you can change it in Settings → News region."});Object.assign(STR.hi,{"onbReg": "आप कहाँ की ख़बरें पढ़ना चाहते हैं?", "onbRegSub": "हर सुबह आपके लिए नई अंग्रेज़ी ख़बरें तैयार होती हैं। जहाँ आप रहते हैं या जिस जगह की आपको सबसे ज़्यादा परवाह है, उसे चुनें।", "onbRegGet": "{r} चुनने पर आपको रोज़ मिलेगा:", "onbRegIE4": "आयरलैंड की 4 राष्ट्रीय सुर्खियाँ: दिन की सबसे बड़ी ख़बरें", "onbRegIE2": "आयरलैंड की 2 राष्ट्रीय सुर्खियाँ", "onbRegCounty": "काउंटी {c} की 2 स्थानीय ख़बरें", "onbRegLocal": "{r} की 2 स्थानीय ख़बरें", "onbRegIEalso": "आयरलैंड की राष्ट्रीय सुर्खियाँ भी दिखेंगी, चाहें तो पढ़ें", "onbRegWorld": "1 विश्व सुर्ख़ी: वह अंतरराष्ट्रीय ख़बर जिस पर सबकी नज़र है", "onbRegWxIE": "मौसम चेतावनी: जब Met Éireann तूफ़ान या भारी बारिश की चेतावनी दे, तो एक ख़बर और", "onbRegWxLocal": "मौसम चेतावनी: वहाँ तूफ़ान या भारी बारिश की चेतावनी होने पर एक ख़बर और", "onbRegStart": "स्थानीय ख़बरें साइन इन करने के बाद शुरू होती हैं, आमतौर पर अगली सुबह से।", "onbRegLock": "चुनने के बाद {n} दिन तक नहीं बदल सकते। बाद में सेटिंग्स → ख़बरों का क्षेत्र में बदल सकते हैं।"});Object.assign(STR.es,{"onbReg": "¿De dónde quieres las noticias?", "onbRegSub": "Cada mañana tendrás noticias nuevas en inglés para leer. Elige donde vives o el lugar que más te importa.", "onbRegGet": "Con {r} recibes cada día:", "onbRegIE4": "4 titulares nacionales de Irlanda: las noticias de las que más se habla", "onbRegIE2": "2 titulares nacionales de Irlanda", "onbRegCounty": "2 noticias locales del condado de {c}", "onbRegLocal": "2 noticias locales de {r}", "onbRegIEalso": "También verás los titulares nacionales de Irlanda, por si quieres leerlos", "onbRegWorld": "1 titular mundial: la noticia internacional que todos siguen", "onbRegWxIE": "Aviso meteorológico: una noticia extra cuando Met Éireann avisa de tormentas o lluvias fuertes", "onbRegWxLocal": "Aviso meteorológico: una noticia extra cuando allí hay aviso de tormenta o lluvias fuertes", "onbRegStart": "Las noticias locales empiezan cuando inicias sesión, normalmente a la mañana siguiente.", "onbRegLock": "Una vez elegida, no podrás cambiarla durante {n} días. Después puedes cambiarla en Ajustes → Región de noticias."});Object.assign(STR.ja,{"onbReg": "どこのニュースを読みたい？", "onbRegSub": "毎朝、新しい英語ニュースを用意します。住んでいる場所か、いちばん気になる場所を選んでください。", "onbRegGet": "「{r}」を選ぶと、毎日読めるのは：", "onbRegIE4": "アイルランド全国のトップニュース 4 本：その日いちばん話題の大きなニュース", "onbRegIE2": "アイルランド全国のトップニュース 2 本", "onbRegCounty": "{c} 州の地元ニュース 2 本", "onbRegLocal": "{r}の地元ニュース 2 本", "onbRegIEalso": "アイルランド全国のトップニュースも一緒に並びます（読むのは自由）", "onbRegWorld": "世界のトップニュース 1 本：世界中が注目する国際ニュース", "onbRegWxIE": "気象警報：アイルランド気象局が暴風・大雨などの警報を出した日は 1 本追加", "onbRegWxLocal": "気象警報：現地で暴風・大雨などの警報が出た日は 1 本追加", "onbRegStart": "地元ニュースはログイン後に準備が始まり、ふつうは翌朝から届きます。", "onbRegLock": "選ぶと {n} 日間は変更できません。あとで「設定 → ニュースの地域」から変更できます。"});Object.assign(STR.ko,{"onbReg": "어느 지역 뉴스를 볼까요?", "onbRegSub": "매일 아침 새 영어 뉴스를 준비해 드려요. 사는 곳이나 가장 관심 있는 곳을 고르세요.", "onbRegGet": "'{r}'을(를) 고르면 매일 읽게 되는 뉴스:", "onbRegIE4": "아일랜드 전국 헤드라인 4편: 그날 가장 화제인 큰 뉴스", "onbRegIE2": "아일랜드 전국 헤드라인 2편", "onbRegCounty": "{c} 카운티 지역 뉴스 2편", "onbRegLocal": "{r} 지역 뉴스 2편", "onbRegIEalso": "아일랜드 전국 헤드라인도 함께 보여요 (읽고 싶을 때 읽기)", "onbRegWorld": "세계 헤드라인 1편: 전 세계가 주목하는 국제 뉴스", "onbRegWxIE": "기상 특보: 아일랜드 기상청이 폭풍·폭우 경보를 내리면 1편 추가", "onbRegWxLocal": "기상 특보: 그 지역에 폭풍·폭우 경보가 나오면 1편 추가", "onbRegStart": "지역 뉴스는 로그인한 뒤 준비가 시작되고, 보통 다음 날 아침부터 와요.", "onbRegLock": "고른 뒤 {n}일 동안은 바꿀 수 없어요. 나중에 '설정 → 뉴스 지역'에서 바꿀 수 있어요."});Object.assign(STR.zh,{"invWinT": "打得漂亮！找朋友一起玩", "invWinSub": "朋友用你的邀請碼加入、連續 {d} 天完成每日步驟，你拿 {a} 造型幣，朋友拿 {b}。"});
 Object.assign(STR.en,{"invWinT": "Nice win! Bring a friend", "invWinSub": "A friend joins with your code and plays {d} days in a row: you get {a} style coins, they get {b}."});
 Object.assign(STR.es,{"invWinT": "¡Buena victoria! Trae a un amigo", "invWinSub": "Un amigo se une con tu código y juega {d} días seguidos: tú recibes {a} monedas de estilo y tu amigo {b}."});
