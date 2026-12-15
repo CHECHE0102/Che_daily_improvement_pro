@@ -1339,7 +1339,7 @@ body.onb-open{overflow:hidden}
 .priv-view .card{display:flex;flex-direction:column;gap:6px}.priv-view p,.priv-view li{font-size:14px;line-height:1.65;margin:0}.priv-view ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px}
 .ie-disc{line-height:1.5;margin:4px 2px 0}
 .read-rec{font-size:12px;font-weight:700;color:var(--accent);background:color-mix(in srgb,var(--accent) 12%,transparent);border-radius:99px;padding:4px 10px}
-.gen-card{display:flex;flex-direction:column;gap:10px}.gen-opts{display:grid;grid-template-columns:1fr 1fr;gap:10px;width:100%}
+.gen-card{display:flex;flex-direction:column;gap:10px}.gen-card.ff-pick{box-shadow:0 0 0 3px var(--gorse)}.ff-hint{margin:0;font-weight:700;color:var(--ink)}@media (prefers-reduced-motion:no-preference){.gen-card.ff-pick{animation:ffPulse 1.6s ease-in-out 2}@keyframes ffPulse{50%{box-shadow:0 0 0 6px var(--gorse)}}}.gen-opts{display:grid;grid-template-columns:1fr 1fr;gap:10px;width:100%}
 .gen-opt{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:10px 8px 12px;display:flex;flex-direction:column;align-items:center;gap:4px;color:var(--ink);font:inherit}
 .gen-opt.on{border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 25%,transparent)}
 .gen-fig{width:110px;height:118px}.gen-fig .hero-svg{width:100%;height:100%}
@@ -2496,7 +2496,7 @@ const lockMsg=lk=>String(lk).startsWith("ul:")?T("ulLock",{n:lk.slice(3)}):T(lk)
 function featLock(k){ const ul=ulLeft(k); if(ul==="q") return "ulQuiz"; if(ul) return "ul:"+ul;
   if((k==="vault"||k==="style")&&!featOpen(k)) return k==="vault"?"lockVault":"lockStyle";   // the Rainbow Vault now only has gifting and the wishing well, so it is open to everyone by default
   const st=(game().story)||{}; if(!st.lock||st.ul) return null; if(k==="luck"&&!st.d2) return "lockLuck"; return null; }
-function setTab(t){ const lk=featLock(t); if(lk) return toast("🔒 "+lockMsg(lk)); try{ if(ROOM&&ROOM.away){ if(S.battle&&S.battle.plz) S.battle=null; plazaClose(); } }catch(e){} S.monInfo=null; S.tab=t; S.view=t; S.open=null; render(); window.scrollTo(0,0); }
+function setTab(t){ if(!(t==="adv"&&S.ffPick===true&&S.view!=="adv")) S.ffPick=false; const lk=featLock(t); if(lk) return toast("🔒 "+lockMsg(lk)); try{ if(ROOM&&ROOM.away){ if(S.battle&&S.battle.plz) S.battle=null; plazaClose(); } }catch(e){} S.monInfo=null; S.tab=t; S.view=t; S.open=null; render(); window.scrollTo(0,0); }
 /* a page that fails to draw shows what went wrong instead of silently doing nothing */
 function render(){ try{ loginVisit(); renderInner(); loginHint(); if(!PLANS_ON) setTimeout(loginPop,0); quizKeep(); if(S.view==="read"&&window.LS&&LS.on) setTimeout(lsHighlight,0); if(S.story&&S.story.u!==!!CLOUD.user) storyRender(); if(typeof SND!=="undefined"&&SND.ctx) musicForView(); setTimeout(()=>{ if(typeof storyCheck==="function") storyCheck(); },0); }catch(e){ console.error(e); errReport(e,"render:"+S.view+"/"+(S.view==="adv"?S.advTab||"":"")); const app=$("#app"); if(app) app.innerHTML=`<div class="view"><section class="card err-card"><b>⚠️ ${T("errTitle")}</b><button class="btn sm" data-tab="today" style="align-self:flex-start">${T("errBack")}</button>${DEV?`<pre class="err-pre">${esc(String(e&&e.message||e))}\n${esc(String(e&&e.stack||"").split("\n").slice(1,6).join("\n"))}\nview=${esc(S.view)} tab=${esc(S.tab)} sub=${esc(S.advTab||"")} v${APP_VERSION}</pre>`:""}</section></div>`; } }
 /* errors are saved to the cloud (errors/{id}) so the developer can see them in developer mode; players only see a short notice */
@@ -3330,7 +3330,8 @@ function postSignCard(Q){ if(CLOUD.user||!CLOUD.fb||SANDBOX()) return ""; const 
   const left=BETA_ON&&BETA.at?Math.max(0,betaShow()-BETA.n):0;
   return `<section class="card post-sign"><div class="beta-ic">${left?betaSvg(48):"☁️"}</div><div><b>${left?T("psBetaT",{n:left}):T("psSaveT")}</b><p class="muted sm-t">${T("psSub")}</p>
     <div class="acct-btns"><button class="btn gbtn" data-act="signin">${G_SVG}<span>${T("signIn")}</span></button><button class="btn ghost em-btn" data-act="signinem">✉️ <span>${T("emSignIn")}</span></button></div>${emInAppNote()}</div></section>`; }
-function ffGo(){ const lk=featLock("adv"); if(lk) return toast("🔒 "+lockMsg(lk)); const g=game(); g.story=g.story||{}; if(!g.story.u1) g.story.u1=today(); saveGame(); S.quiz=null; S.advTab="go"; setTab("adv");
+function ffGo(){ const lk=featLock("adv"); if(lk) return toast("🔒 "+lockMsg(lk)); const g=game(); g.story=g.story||{}; if(!g.story.u1) g.story.u1=today(); saveGame(); S.quiz=null; S.advTab="go"; S.ffPick=!g.gender; setTab("adv");
+  if(S.ffPick) requestAnimationFrame(()=>{ const c=document.querySelector(".gen-card"); if(c) c.scrollIntoView({block:"center",behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"}); });
   if(g.gender&&g.story.intro&&!(g.battles||0)) startBattle(FF_MON,{first:true}); }
 /* 讀懂題: art.gist = {a: right option, q:{lang:text}, o:{lang:[4 options]}, ev:{level: the sentence that answers it}} */
 const gTxt=o=>o&&(o[LANG]||o.en||o.zh)||"";
@@ -9511,7 +9512,8 @@ Object.assign(STR.zh,{readRec:"錄音版"}); Object.assign(STR.en,{readRec:"Reco
 function genderPick(inOnb){
   const sel=S.genPick||null;
   const opt=k=>`<button class="gen-opt${sel===k?" on":""}" data-act="genpick" data-k="${k}" aria-pressed="${sel===k}"><div class="gen-fig">${heroArt("idle",k)}</div><b>${T(k==="m"?"genM":"genF")}</b></button>`;
-  return `<section class="${inOnb?"":"card "}gen-card">${inOnb?"":`<b>${T("genTitle")}</b>`}<p class="muted sm-t" style="margin:0">${T("genSub")}</p><div class="gen-opts">${opt("m")}${opt("f")}</div>
+  const ff=!inOnb&&S.ffPick;
+  return `<section class="${inOnb?"":"card "}gen-card${ff?" ff-pick":""}">${ff?`<p class="ff-hint">⚔️ ${T("ffPickHint")}</p>`:""}${inOnb?"":`<b>${T("genTitle")}</b>`}<p class="muted sm-t" style="margin:0">${T("genSub")}</p><div class="gen-opts">${opt("m")}${opt("f")}</div>
     ${sel&&!inOnb?`<div class="gen-ask"><b>${T("genConfirm",{g:T(sel==="m"?"genM":"genF")})}</b><div class="row"><button class="btn sm" data-act="genyes">${T("genYes")}</button><button class="btn ghost sm" data-act="genno">${T("nickNo")}</button></div></div>`:""}</section>`;
 }
 function genderSet(k){ const g=game(); if(g.gender||!(k==="m"||k==="f")) return; g.gender=k; S.genPick=null; saveGame(); toast(T("genDone")); render(); }
@@ -13678,6 +13680,12 @@ Object.assign(STR.hi,{"lsnEnTag": "अंग्रेज़ी में + स�
 Object.assign(STR.es,{"lsnEnTag": "En inglés + subtítulos"});
 Object.assign(STR.ja,{"lsnEnTag": "英語で授業・字幕つき"});
 Object.assign(STR.ko,{"lsnEnTag": "영어 수업 · 자막"});
+Object.assign(STR.zh,{"ffPickHint":"選好角色，第一場戰鬥就開始！"});
+Object.assign(STR.en,{"ffPickHint":"Pick your character, and your first battle starts right after!"});
+Object.assign(STR.es,{"ffPickHint":"Elige tu personaje y tu primera batalla empieza enseguida."});
+Object.assign(STR.ja,{"ffPickHint":"キャラクターを選ぶと、すぐ最初のバトルが始まります！"});
+Object.assign(STR.ko,{"ffPickHint":"캐릭터를 고르면 바로 첫 전투가 시작돼요!"});
+Object.assign(STR.hi,{"ffPickHint":"अपना किरदार चुनिए, फिर तुरंत पहली लड़ाई शुरू होगी!"});
 Object.assign(STR.zh,{"legalT": "關於、條款與退款", "legalSub": "營運者資訊、彩虹寶庫商品與價格、付款與退款政策、使用條款和隱私權政策。", "legalOpen": "查看", "vtLegal": "購買即表示你同意道具立即交付，並了解交付後不再適用 14 天撤回權。沒收到道具或重複扣款一定退款。", "vtLegalLink": "付款與退款政策"});
 Object.assign(STR.zh,{"grLooksNote":"你在字典查過單字的次數（同一個字再查也算）。","grWordsNote":"讀過的文章裡出現的單字，加上你查過的字，每個字只算一次。"});
 Object.assign(STR.zh,{"backOvw":"回總覽","tabOvw":"總覽","ovwToDict":"打開字典（{n} 個單字）"});
