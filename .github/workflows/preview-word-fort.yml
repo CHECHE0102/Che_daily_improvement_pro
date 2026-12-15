@@ -1,0 +1,26 @@
+name: Preview Word Fort (Cloudflare preview, not production)
+# Trial-only: deploys THIS branch to a Cloudflare Pages *preview* alias (word-fort.binbin-daily.pages.dev).
+# Production stays on main (GitHub Pages + backup-site.yml). Remove this file before merging the PR.
+on:
+  push:
+    branches: ['claude/project-thread-3ffn3f']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: preview-word-fort
+  cancel-in-progress: true
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Deploy this branch as a Cloudflare Pages preview
+        run: |
+          mkdir -p /tmp/site
+          rsync -a --exclude .git --exclude .github --exclude tools --exclude functions --exclude art-requests ./ /tmp/site/
+          npx -y wrangler@3 pages deploy /tmp/site --project-name=binbin-daily --branch=word-fort --commit-dirty=true
