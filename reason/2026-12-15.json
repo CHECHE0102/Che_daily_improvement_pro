@@ -1,0 +1,195 @@
+{
+ "date": "2026-12-15",
+ "items": {
+  "2026-12-15": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "Irish fares on all public transport will be cut next year to encourage people to leave their cars at home.",
+     "A plan for 140 new or improved public transport services in 2027 has been announced alongside an average 15% rise in adult fares, which the minister defends and the opposition criticises.",
+     "The NTA has cancelled several rural Local Link routes in order to pay for new Dublin city services.",
+     "Cork's new city bus network has been completed and will open to passengers in January."
+    ],
+    "a": 1,
+    "exp": "The passage opens with plans \"to introduce 140 new or enhanced bus, rail and Luas services throughout Ireland in 2027\", then notes that \"adult fares on State-subsidised services will increase by an average of 15% from January\", which the minister \"defended\" and Aidan Farrelly \"characterised ... as piecemeal\"."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about adult fares after the January increase?",
+    "opts": [
+     "They will be higher than at any time in the past decade.",
+     "They will be higher than fares in most other European countries.",
+     "They will still be lower than they were three or four years ago.",
+     "They will be the same as fares for children and young adults."
+    ],
+    "a": 2,
+    "exp": "The minister said \"fares had been reduced by 20% in the early 2020s; consequently, the rise would not even restore them to their level of three or four years ago\" — so adult fares will remain below that earlier level."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer include Aidan Farrelly's comments in the final paragraph?",
+    "opts": [
+     "To present an opposing view that the fare rise could worsen congestion and climate goals.",
+     "To explain how the NTA will measure punctuality and reliability.",
+     "To show that all political parties support the new transport plan.",
+     "To give further details about the routes planned for Cork and Galway."
+    ],
+    "a": 0,
+    "exp": "Farrelly \"contended that higher fares could push people back into private cars, thereby exacerbating congestion and undermining climate objectives\", which balances the minister's defence of the increase."
+   }
+  ],
+  "2026-12-15-2": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "Data centres have agreed to pay higher network charges so that household bills can fall.",
+     "The CRU has decided to stop new data centres from connecting to the grid.",
+     "Irish households now use more electricity than data centres for the first time in a decade.",
+     "The Energy Minister has told the regulator that data centres and other large users must pay fair grid charges so households are not burdened, as part of a review of network tariffs."
+    ],
+    "a": 3,
+    "exp": "O'Brien \"informed Ireland's energy regulator that data centres and other substantial energy consumers must pay fair charges\", and \"The letter constitutes part of the CRU's review of network tariffs\"."
+   },
+   {
+    "type": "infer",
+    "q": "What does the CRU's statement about network charges suggest?",
+    "opts": [
+     "The regulator believes large users have already been asked to pay considerably more in recent years.",
+     "The regulator agrees that households have been subsidising data centres.",
+     "The regulator plans to reduce charges for large users after the review.",
+     "The regulator was unaware of the growth in data centre demand."
+    ],
+    "a": 0,
+    "exp": "The CRU emphasised \"that large users already contribute more: their network charges increased by 175% between 2020 and 2025, in contrast to 31% for households\", implying it sees their burden as having risen substantially already."
+   },
+   {
+    "type": "tone",
+    "q": "How would you describe Lynn Boylan's attitude to the minister's letter?",
+    "opts": [
+     "Grateful and supportive",
+     "Neutral and uninterested",
+     "Dismissive and critical",
+     "Confused and uncertain"
+    ],
+    "a": 2,
+    "exp": "Boylan \"characterised the letter as buck-passing\" — that is, she criticises the minister for shifting responsibility to the regulator."
+   }
+  ],
+  "2026-12-15-3": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "Councils must now sell all their land to small builders within a reasonable period.",
+     "Councils are receiving an extra €60 million to buy land for housing, with conditions that push them to build on sites and looser rules on what land qualifies.",
+     "The Land Acquisition Fund has been closed after reaching its €500 million target.",
+     "The Housing Agency has completed 3,000 social homes on 69 sites since 2022."
+    ],
+    "a": 1,
+    "exp": "Local authorities \"are to be allocated an additional €60 million for the acquisition of land for housing\"; further funding \"will be contingent upon councils activating the sites\", and \"the eligibility rules have been relaxed\"."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about why further funding depends on activating sites?",
+    "opts": [
+     "The government wants to stop councils from buying land at auction.",
+     "Councils have refused to accept money from the fund in the past.",
+     "Small builders asked the minister to delay construction on public land.",
+     "The minister is concerned that councils might hold land without building homes on it."
+    ],
+    "a": 3,
+    "exp": "The passage says authorities \"will be unable to accumulate land indefinitely without commencing construction\" and that \"the public is frustrated at seeing sites remain vacant\" — the condition is meant to prevent land being left idle."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer mention that land may be sold to small and medium-sized builders?",
+    "opts": [
+     "To illustrate one of the relaxed rules intended to produce a more varied mix of housing.",
+     "To show that councils are losing money on the land they buy.",
+     "To explain why the fund was first established in 2022.",
+     "To criticise the minister for favouring private builders."
+    ],
+    "a": 0,
+    "exp": "It appears among the relaxed rules: \"portions of sites may be sold to small and medium-sized builders in order to achieve a more diverse mix of housing\"."
+   }
+  ],
+  "2026-12-15-4": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "The Taoiseach announced on a podcast that Ireland will hold a vote on unification next year.",
+     "The Taoiseach said Ireland is in a recession similar to the crash of the mid-2000s.",
+     "The Taoiseach acknowledged that young people are not feeling Ireland's economic success, naming housing as the core problem, and also discussed Trump and a united Ireland.",
+     "The Taoiseach criticised British politicians for ignoring Ireland's housing crisis."
+    ],
+    "a": 2,
+    "exp": "Martin \"acknowledged that young people in Ireland are not experiencing the benefits of the nation's economic success\", \"identified housing as the fundamental problem\", and also spoke about Trump and \"a united Ireland\"."
+   },
+   {
+    "type": "infer",
+    "q": "What does Martin's comparison with the mid-2000s suggest?",
+    "opts": [
+     "He thinks a new crash is certain to happen within a year.",
+     "He is uneasy about the current public mood but believes today's economy is on firmer ground.",
+     "He blames young people for the economic crash of the mid-2000s.",
+     "He believes growth statistics prove there is no problem to worry about."
+    ],
+    "a": 1,
+    "exp": "He said a comparable mood \"preceded the economic crash of the mid-2000s, which he found concerning; nevertheless, he maintained that considerably more secure employment exists today\"."
+   },
+   {
+    "type": "tone",
+    "q": "How does Martin's attitude towards Donald Trump come across?",
+    "opts": [
+     "Enthusiastic admiration",
+     "Complete indifference",
+     "Open hostility and contempt",
+     "Measured and pragmatic, disagreeing with him while valuing the US relationship"
+    ],
+    "a": 3,
+    "exp": "He emphasised \"his fundamental disagreement with Trump on numerous issues\" yet \"stressed the importance of protecting Ireland's economic relationship with the US\"."
+   }
+  ],
+  "2026-12-15-world": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "A shallow earthquake in Gansu province killed at least 62 people, and rescue efforts were complicated by freezing weather.",
+     "China and the US disagreed at the G20 summit over how to measure earthquakes.",
+     "An earthquake in Qinghai province destroyed most of the homes in Huining County.",
+     "Western China has introduced new building rules after a series of deadly earthquakes."
+    ],
+    "a": 0,
+    "exp": "The passage opens: \"A shallow earthquake struck Gansu province ... resulting in at least 62 deaths\", and adds that \"Freezing conditions ... considerably complicated the situation\"."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred from the fact that many older rural homes collapsed?",
+    "opts": [
+     "Most of the people killed were living in modern city apartments.",
+     "Older rural buildings in the area were particularly vulnerable to the shaking.",
+     "The earthquake lasted for several minutes.",
+     "Local authorities had already evacuated all rural villages."
+    ],
+    "a": 1,
+    "exp": "\"A substantial number of older rural homes collapsed\" even though one woman said \"the shaking had lasted less than 30 seconds\", suggesting these buildings were especially weak."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer mention the December 2023 earthquake in the final paragraph?",
+    "opts": [
+     "To show that the 2023 quake caused fewer deaths than this one.",
+     "To argue that Gansu has recovered quickly from past disasters.",
+     "To give background showing that deadly earthquakes in western China are not unusual.",
+     "To explain how President Xi responded to the 2023 disaster."
+    ],
+    "a": 2,
+    "exp": "The paragraph begins \"Earthquakes are relatively frequent in western China\" and cites the 2023 quake that \"claimed approximately 150 lives\" as context."
+   }
+  ]
+ }
+}
