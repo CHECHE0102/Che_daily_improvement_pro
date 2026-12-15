@@ -1,0 +1,47 @@
+{
+ "date": "2026-12-15",
+ "time": "16:00",
+ "topic": "fun vs funny (opening test A: ask the viewer)",
+ "kind": "english",
+ "chip": "別再說錯",
+ "music": "pzLofi",
+ "sources": [
+  "https://dictionary.cambridge.org/dictionary/english/fun",
+  "https://dictionary.cambridge.org/dictionary/english/funny"
+ ],
+ "lines": [
+  {
+   "en": "The party was funny, or fun? Which one?",
+   "zh": "「派對很好玩」是 funny 還是 fun？<b>你選哪個？</b>",
+   "key": ["Which"],
+   "art": "(t, L, H) => { return H.spot(1) + H.at(540, H.CY + 200, 0.75, H.person(t, {shirt:'var(--sky)', hair:'#7A4A2A', mouth:'o'})) + H.bubble('The party was ___!', H.C, H.CY - 380, 1, 70) + H.pill('funny?', H.C - 220, H.CY - 170, 1, 84) + H.pill('fun?', H.C + 230, H.CY - 170, 1, 84, '#fff'); }"
+  },
+  {
+   "en": "Fun means you enjoyed it.",
+   "zh": "<b>fun</b>：好玩、玩得開心。",
+   "key": ["enjoyed"],
+   "art": "(t, L, H) => { return H.spot(1) + H.pill('fun', H.C, H.CY - 260, H.pop(t, .05), 120) + H.pill('= enjoyable', H.C, H.CY - 40, H.pop(t, H.wt(L, 'enjoyed') - .1), 80, '#fff') + H.twinkles(t, 0, [[230, 760], [850, 820, .2]]); }"
+  },
+  {
+   "en": "Funny means it made you laugh.",
+   "zh": "<b>funny</b>：好笑、讓人笑出來。",
+   "key": ["laugh"],
+   "art": "(t, L, H) => { return H.spot(1) + H.pill('funny', H.C, H.CY - 260, H.pop(t, .05), 120) + H.pill('= makes you laugh', H.C, H.CY - 40, H.pop(t, H.wt(L, 'laugh') - .1), 72, '#fff'); }"
+  },
+  {
+   "en": "So: the party was fun, and the joke was funny!",
+   "zh": "所以：派對 <b>fun</b>，笑話 <b>funny</b>！",
+   "key": ["fun", "funny"],
+   "art": "(t, L, H) => { return H.spot(1) + H.pill('The party was fun!', H.C, H.CY - 260, H.pop(t, .1), 72) + H.tick(H.C + 380, H.CY - 260, H.pop(t, H.wt(L, 'fun') + .1) * .7) + H.pill('The joke was funny!', H.C, H.CY - 20, H.pop(t, H.wt(L, 'joke') - .2), 72, '#fff') + H.tick(H.C + 380, H.CY - 20, H.pop(t, H.wt(L, 'funny') + .1) * .7); }"
+  },
+  {
+   "en": "Follow for the next one!",
+   "zh": "<b>追蹤</b>，下一個更好用！",
+   "key": ["Follow"],
+   "art": "(t, L, H) => { return H.spot(1) + H.at(540, H.CY + 150, 0.8, H.person(t, {shirt:'var(--sky)', hair:'#7A4A2A', mouth:'smile', wave:true})) + H.bubble('Follow for the next one!', H.C, H.CY - 330, H.pop(t, .1), 64); }"
+  }
+ ],
+ "caption": "🤔「派對很好玩」你會說 The party was funny 還是 fun？\n\nfun = 好玩、玩得開心（enjoyable）\nfunny = 好笑、讓人笑出來\n\n📌 今天學到：\nThe party was fun! 派對很好玩\nThe joke was funny! 那個笑話很好笑\n\n說 The party was funny，聽起來像派對很好笑（或有點怪）喔！你選對了嗎？留言告訴我們 👇",
+ "yt_title": "「派對很好玩」不是 funny！fun 和 funny 差在哪？ #Shorts",
+ "hashtags": "#英文 #英文學習 #常見錯誤 #英文口說 #打工度假 #遊學 #LearnEnglish #BinBinDaily"
+}
