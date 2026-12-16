@@ -1,195 +1,309 @@
 {
- "date": "2026-12-16",
- "items": {
-  "2026-12-16": [
-   {
-    "type": "main",
-    "q": "What is the main idea of the passage?",
-    "opts": [
-     "Aer Lingus has announced that it will cancel most of its flights on 23 December because of staff shortages.",
-     "Aer Lingus cabin crew and office staff plan a 12-hour strike on 23 December in a dispute over the airline's plan to impose compulsory redundancies.",
-     "Fórsa members have rejected a new pay offer from Aer Lingus and voted for a series of strikes in January.",
-     "IAG has ordered Aer Lingus to hire 26 new external staff before Christmas to meet its profit targets."
+  "date": "2026-12-16",
+  "items": {
+    "2026-12-16": [
+      {
+        "type": "main",
+        "q": "What is the main idea of the passage?",
+        "opts": [
+          "Aer Lingus has announced that it will cancel most of its flights on 23 December because of staff shortages.",
+          "Aer Lingus cabin crew and office staff plan a 12-hour strike on 23 December in a dispute over the airline's plan to impose compulsory redundancies.",
+          "Fórsa members have rejected a new pay offer from Aer Lingus and voted for a series of strikes in January.",
+          "IAG has ordered Aer Lingus to hire 26 new external staff before Christmas to meet its profit targets."
+        ],
+        "a": 1,
+        "exp": "The passage says staff \"are scheduled to undertake a 12-hour strike on Wednesday 23 December\" and that \"The fundamental issue is the airline's intention to impose compulsory redundancies.\""
+      },
+      {
+        "type": "infer",
+        "q": "What can be inferred about the strike from the passage?",
+        "opts": [
+          "It could still be called off if Aer Lingus drops its plan for compulsory redundancies and negotiates.",
+          "It will affect every passenger the airline expects to carry during Christmas week.",
+          "It was supported by only a narrow majority of the staff who were balloted.",
+          "It will last for several days unless the Government intervenes."
+        ],
+        "a": 0,
+        "exp": "Hazel Nolan said \"the strike remains avoidable, contingent upon management withdrawing the threat and negotiating alternative means of preventing job losses\"; only about 20,000 of 135,000 passengers could be affected, and over 97% voted in favour."
+      },
+      {
+        "type": "tone",
+        "q": "How does Aer Lingus regard the planned industrial action?",
+        "opts": [
+          "Sympathetic, accepting that staff have legitimate concerns about their jobs.",
+          "Indifferent, since few customers are likely to notice the disruption.",
+          "Hopeful, expecting the union to accept its proposals before Christmas.",
+          "Dismissive and critical, calling the action cynical and needless."
+        ],
+        "a": 3,
+        "exp": "Aer Lingus \"characterised the industrial action as cynical and unnecessary, arguing that it would generate considerable anxiety and uncertainty for customers at Christmas.\""
+      }
     ],
-    "a": 1,
-    "exp": "The passage says staff \"are scheduled to undertake a 12-hour strike on Wednesday 23 December\" and that \"The fundamental issue is the airline's intention to impose compulsory redundancies.\""
-   },
-   {
-    "type": "infer",
-    "q": "What can be inferred about the strike from the passage?",
-    "opts": [
-     "It could still be called off if Aer Lingus drops its plan for compulsory redundancies and negotiates.",
-     "It will affect every passenger the airline expects to carry during Christmas week.",
-     "It was supported by only a narrow majority of the staff who were balloted.",
-     "It will last for several days unless the Government intervenes."
+    "2026-12-16-2": [
+      {
+        "type": "main",
+        "q": "What is the main idea of the passage?",
+        "opts": [
+          "The new National Children's Hospital has finally been completed and will open to patients next month.",
+          "BAM has been replaced as contractor after a dispute over fire safety at the new children's hospital.",
+          "The new National Children's Hospital still has hundreds of unfinished rooms and many defects, and there is no date for its completion.",
+          "The cost of the new children's hospital has been confirmed at a record level by the Minister for Health."
+        ],
+        "a": 2,
+        "exp": "The passage opens: \"376 rooms at the new National Children's Hospital in Dublin remain incomplete, and no completion date has been established\", adding that \"approximately 1,200 defects ... remain unresolved.\""
+      },
+      {
+        "type": "infer",
+        "q": "What can be inferred about when patients will be treated in the hospital?",
+        "opts": [
+          "Patients will be moved in as soon as BAM finishes its commissioning stages.",
+          "It will be at least around seven months after substantial completion, which itself has no date.",
+          "Patients will start arriving within nine months of today.",
+          "Patients are already being treated in the completed parts of the building."
+        ],
+        "a": 1,
+        "exp": "\"Even after substantial completion, Children's Health Ireland will require approximately seven months to prepare the building for patients\", and \"no completion date has been established.\""
+      },
+      {
+        "type": "purpose",
+        "q": "Why does the writer mention that BAM has revised its completion date \"on 20 occasions over the past six years\"?",
+        "opts": [
+          "To show that the project's timetable has repeatedly slipped, which makes any new date hard to trust.",
+          "To praise BAM for keeping the Government regularly informed about the project.",
+          "To explain why the number of unfinished rooms fell from 499 to 376.",
+          "To suggest that the compliance issue with the bathroom pods concerns fire safety."
+        ],
+        "a": 0,
+        "exp": "The minister \"observed that the contractor, BAM, has revised its substantial completion date on 20 occasions\", which supports Mr Brady's view that \"it remains entirely unclear when the hospital will become operational.\""
+      }
     ],
-    "a": 0,
-    "exp": "Hazel Nolan said \"the strike remains avoidable, contingent upon management withdrawing the threat and negotiating alternative means of preventing job losses\"; only about 20,000 of 135,000 passengers could be affected, and over 97% voted in favour."
-   },
-   {
-    "type": "tone",
-    "q": "How does Aer Lingus regard the planned industrial action?",
-    "opts": [
-     "Sympathetic, accepting that staff have legitimate concerns about their jobs.",
-     "Indifferent, since few customers are likely to notice the disruption.",
-     "Hopeful, expecting the union to accept its proposals before Christmas.",
-     "Dismissive and critical, calling the action cynical and needless."
+    "2026-12-16-3": [
+      {
+        "type": "main",
+        "q": "What is the main idea of the passage?",
+        "opts": [
+          "Brown Thomas and Arnotts have been fined by the Data Protection Commission for losing customers' passwords.",
+          "Hackers stole payment card details from Brown Thomas and Arnotts shoppers during a Ryanair cyberattack.",
+          "Yotpo has bought the Brown Thomas Arnotts group's online ordering system.",
+          "Some Brown Thomas and Arnotts customers' personal and order details may have been exposed in a breach at one of the group's software suppliers."
+        ],
+        "a": 3,
+        "exp": "The passage says customers' information \"may have been compromised as a consequence of a security breach at one of the retail group's online suppliers\", namely Yotpo, with \"Names, email addresses and order details\" possibly accessed."
+      },
+      {
+        "type": "infer",
+        "q": "Why are customers told to be careful about unexpected emails, texts or calls about their orders?",
+        "opts": [
+          "Because the retailer plans to stop contacting customers by email.",
+          "Because criminals could use the stolen names, contact details and order information to make fake messages look genuine.",
+          "Because their payment card details and passwords were definitely accessed.",
+          "Because Yotpo will be calling customers to collect new ratings."
+        ],
+        "a": 1,
+        "exp": "The breach may have exposed \"Names, email addresses and order details, including order numbers and product descriptions\", so customers are \"advised to exercise caution regarding unexpected emails, texts or calls about their orders.\""
+      },
+      {
+        "type": "purpose",
+        "q": "Why does the writer mention the breach affecting about half a million Ryanair passengers?",
+        "opts": [
+          "To show that Ryanair and Brown Thomas use the same supplier.",
+          "To suggest that the Ryanair breach was far less serious than this one.",
+          "To place the incident within a wider wave of recent cyberattacks.",
+          "To explain how the hackers gained access to Yotpo's systems."
+        ],
+        "a": 2,
+        "exp": "The final sentence states that \"The incident represents the latest in a substantial wave of cyberattacks, following a breach that affected approximately half a million Ryanair passengers.\""
+      }
     ],
-    "a": 3,
-    "exp": "Aer Lingus \"characterised the industrial action as cynical and unnecessary, arguing that it would generate considerable anxiety and uncertainty for customers at Christmas.\""
-   }
-  ],
-  "2026-12-16-2": [
-   {
-    "type": "main",
-    "q": "What is the main idea of the passage?",
-    "opts": [
-     "The new National Children's Hospital has finally been completed and will open to patients next month.",
-     "BAM has been replaced as contractor after a dispute over fire safety at the new children's hospital.",
-     "The new National Children's Hospital still has hundreds of unfinished rooms and many defects, and there is no date for its completion.",
-     "The cost of the new children's hospital has been confirmed at a record level by the Minister for Health."
+    "2026-12-16-4": [
+      {
+        "type": "main",
+        "q": "What is the main idea of the passage?",
+        "opts": [
+          "Ireland is expected to be prevented from using the Hague Preferences to win extra fish quotas at the EU talks on 2027 catch limits.",
+          "Ireland has successfully used the Hague Preferences to gain an extra €43 million in fishing quotas.",
+          "The EU has decided to end the Hague Preferences agreement after almost 50 years.",
+          "France and Germany have asked Ireland to share its fishing waters during its EU presidency."
+        ],
+        "a": 0,
+        "exp": "The passage begins: \"Ireland is reportedly expected to be prevented from invoking the Hague Preferences as negotiations on 2027 fishing quotas approach their conclusion in Brussels.\""
+      },
+      {
+        "type": "infer",
+        "q": "What can be inferred about Ireland's efforts in the quota negotiations?",
+        "opts": [
+          "They are likely to succeed because Ireland now holds the EU presidency.",
+          "They have the full support of France, the Netherlands, Germany and Poland.",
+          "They are unnecessary because the national quota will rise by a third anyway.",
+          "Despite Minister Dooley's lobbying in EU capitals, they appear unlikely to overcome opposition from other member states."
+        ],
+        "a": 3,
+        "exp": "Dooley \"visited several EU capitals in recent weeks in an attempt to secure support\", yet Ireland \"is reportedly expected to be prevented from invoking the Hague Preferences\", as a blocking minority did last year."
+      },
+      {
+        "type": "purpose",
+        "q": "Why does the writer include the Marine Institute's figure of €43 million?",
+        "opts": [
+          "To show the total value of Ireland's national fish quota.",
+          "To indicate how much extra money the Irish fleet stands to lose if the preferences are blocked.",
+          "To explain how much Ireland pays other member states for access to their waters.",
+          "To show how much the quota fell by after last year's talks."
+        ],
+        "a": 1,
+        "exp": "\"A Marine Institute analysis estimates that the preferences would generate an additional €43 million for the Irish fleet in 2027\", which is what is at stake if Ireland is blocked."
+      }
     ],
-    "a": 2,
-    "exp": "The passage opens: \"376 rooms at the new National Children's Hospital in Dublin remain incomplete, and no completion date has been established\", adding that \"approximately 1,200 defects ... remain unresolved.\""
-   },
-   {
-    "type": "infer",
-    "q": "What can be inferred about when patients will be treated in the hospital?",
-    "opts": [
-     "Patients will be moved in as soon as BAM finishes its commissioning stages.",
-     "It will be at least around seven months after substantial completion, which itself has no date.",
-     "Patients will start arriving within nine months of today.",
-     "Patients are already being treated in the completed parts of the building."
+    "2026-12-16-world": [
+      {
+        "type": "main",
+        "q": "What is the main idea of the passage?",
+        "opts": [
+          "The G20 summit in Miami agreed a new global plan to tackle climate change and end the war in Ukraine.",
+          "Brazil hosted a G20 summit at which the US refused to sign the final declaration.",
+          "The G20 summit hosted by Donald Trump near Miami ended with a declaration focused on growth, energy, trade and AI that Brazil declined to sign.",
+          "China and Russia walked out of the G20 summit after a dispute over artificial intelligence."
+        ],
+        "a": 2,
+        "exp": "The passage says the summit \"concluded on Tuesday with a final declaration that Brazil declined to sign\" and that the Doral Declaration \"emphasises economic growth, energy security, trade and artificial intelligence.\""
+      },
+      {
+        "type": "infer",
+        "q": "What can be inferred about Brazil's reason for refusing to sign the declaration?",
+        "opts": [
+          "It objected to the declaration's failure to address climate change.",
+          "It disagreed with the plan to discuss AI safeguards with China.",
+          "It was angry that the UK will host the next summit.",
+          "It wanted stricter rules on energy security."
+        ],
+        "a": 0,
+        "exp": "Lula \"stated that it was the first G20 summit in 18 years to disregard climate change\", and \"the declaration makes no reference to climate change.\""
+      },
+      {
+        "type": "tone",
+        "q": "How is the declaration's attitude towards regulation best described?",
+        "opts": [
+          "Enthusiastic about creating strict new global rules for AI.",
+          "Neutral, avoiding any position on regulation.",
+          "Wary of regulation, aiming to reduce rules seen as too burdensome.",
+          "Strongly in favour of regulating energy companies more tightly."
+        ],
+        "a": 2,
+        "exp": "The declaration \"commits signatories to simplifying regulations that it regards as excessively burdensome\", and Trump \"rejected any global attempt to over-regulate the technology.\""
+      }
     ],
-    "a": 1,
-    "exp": "\"Even after substantial completion, Children's Health Ireland will require approximately seven months to prepare the building for patients\", and \"no completion date has been established.\""
-   },
-   {
-    "type": "purpose",
-    "q": "Why does the writer mention that BAM has revised its completion date \"on 20 occasions over the past six years\"?",
-    "opts": [
-     "To show that the project's timetable has repeatedly slipped, which makes any new date hard to trust.",
-     "To praise BAM for keeping the Government regularly informed about the project.",
-     "To explain why the number of unfinished rooms fell from 499 to 376.",
-     "To suggest that the compliance issue with the bathroom pods concerns fire safety."
+    "2026-12-16-tw-1": [
+      {
+        "type": "main",
+        "q": "What is the main point of the workplace AI guidelines?",
+        "opts": [
+          "Employers must stop using AI in recruitment.",
+          "Employers should keep people in charge of workplace decisions and cannot dismiss staff merely because they adopted AI.",
+          "Taiwan has introduced a separate law requiring every business to adopt AI.",
+          "Employees must approve every use of AI before it can begin."
+        ],
+        "a": 1,
+        "exp": "The guidelines retain human oversight and reaffirm existing dismissal safeguards. They do not ban AI recruitment tools, compel adoption, or give each employee a veto."
+      },
+      {
+        "type": "infer",
+        "q": "What does the passage suggest a company should do if a genuine change in its operations puts jobs at risk?",
+        "opts": [
+          "Look for suitable alternative roles before considering dismissal.",
+          "Dismiss employees immediately and offer them new roles afterwards.",
+          "Let its AI system choose which workers to dismiss.",
+          "Assume that any task automated by AI is no longer essential."
+        ],
+        "a": 0,
+        "exp": "The third paragraph says that an employer must explore redeployment and use dismissal only as a last resort. Immediate layoffs, automated dismissal decisions and assumptions about essential tasks are not supported."
+      },
+      {
+        "type": "purpose",
+        "q": "Why does the writer mention two court rulings in favour of workers?",
+        "opts": [
+          "To explain why an English edition is planned.",
+          "To suggest that the EU's AI Act governs Taiwan directly.",
+          "To show how existing safeguards have been applied in dismissal cases.",
+          "To show that the guidelines created a new legal duty."
+        ],
+        "a": 2,
+        "exp": "The judges sided with workers whose employers had not sought alternative roles. The examples concern existing protections, not translation plans, direct EU jurisdiction or new obligations."
+      }
     ],
-    "a": 0,
-    "exp": "The minister \"observed that the contractor, BAM, has revised its substantial completion date on 20 occasions\", which supports Mr Brady's view that \"it remains entirely unclear when the hospital will become operational.\""
-   }
-  ],
-  "2026-12-16-3": [
-   {
-    "type": "main",
-    "q": "What is the main idea of the passage?",
-    "opts": [
-     "Brown Thomas and Arnotts have been fined by the Data Protection Commission for losing customers' passwords.",
-     "Hackers stole payment card details from Brown Thomas and Arnotts shoppers during a Ryanair cyberattack.",
-     "Yotpo has bought the Brown Thomas Arnotts group's online ordering system.",
-     "Some Brown Thomas and Arnotts customers' personal and order details may have been exposed in a breach at one of the group's software suppliers."
+    "2026-12-16-tw-2": [
+      {
+        "type": "main",
+        "q": "Which statement best summarises the passage?",
+        "opts": [
+          "Taiwan's share index rose as investment in AI accelerated.",
+          "Taiwanese stocks fell sharply as doubts about AI spending returned and foreign investors sold shares.",
+          "A fall in the Taiwan dollar made TSMC shares rise despite global weakness.",
+          "Taiwan's stock market fell because trading in technology shares was suspended."
+        ],
+        "a": 1,
+        "exp": "The opening links the Taiex decline to renewed AI worries, while the article also reports net foreign selling. The index and TSMC both fell, and no suspension is reported."
+      },
+      {
+        "type": "infer",
+        "q": "What does TSMC's contribution to the decline suggest about the Taiex?",
+        "opts": [
+          "All listed companies have the same influence on the index.",
+          "Only TSMC shares fell during the session.",
+          "The index measures the Taiwan dollar as well as stock prices.",
+          "A large company's share-price movement can substantially affect the index."
+        ],
+        "a": 3,
+        "exp": "The article attributes about 400 points of the fall to TSMC and notes its large index weight. Other shares fell too, and the index tracks stocks rather than the exchange rate."
+      },
+      {
+        "type": "purpose",
+        "q": "Why does the writer include analysts' advice in the final paragraph?",
+        "opts": [
+          "To show how analysts suggest individual investors respond to the sell-off.",
+          "To explain how the Taiex is calculated.",
+          "To prove that foreign investors caused every stock to fall.",
+          "To announce a ban on buying shares with borrowed money."
+        ],
+        "a": 0,
+        "exp": "The final paragraph advises against borrowing to buy and urges readers to monitor capital flows and exchange rates. It provides practical guidance, not an index formula, proof about every stock or a new rule."
+      }
     ],
-    "a": 3,
-    "exp": "The passage says customers' information \"may have been compromised as a consequence of a security breach at one of the retail group's online suppliers\", namely Yotpo, with \"Names, email addresses and order details\" possibly accessed."
-   },
-   {
-    "type": "infer",
-    "q": "Why are customers told to be careful about unexpected emails, texts or calls about their orders?",
-    "opts": [
-     "Because the retailer plans to stop contacting customers by email.",
-     "Because criminals could use the stolen names, contact details and order information to make fake messages look genuine.",
-     "Because their payment card details and passwords were definitely accessed.",
-     "Because Yotpo will be calling customers to collect new ratings."
-    ],
-    "a": 1,
-    "exp": "The breach may have exposed \"Names, email addresses and order details, including order numbers and product descriptions\", so customers are \"advised to exercise caution regarding unexpected emails, texts or calls about their orders.\""
-   },
-   {
-    "type": "purpose",
-    "q": "Why does the writer mention the breach affecting about half a million Ryanair passengers?",
-    "opts": [
-     "To show that Ryanair and Brown Thomas use the same supplier.",
-     "To suggest that the Ryanair breach was far less serious than this one.",
-     "To place the incident within a wider wave of recent cyberattacks.",
-     "To explain how the hackers gained access to Yotpo's systems."
-    ],
-    "a": 2,
-    "exp": "The final sentence states that \"The incident represents the latest in a substantial wave of cyberattacks, following a breach that affected approximately half a million Ryanair passengers.\""
-   }
-  ],
-  "2026-12-16-4": [
-   {
-    "type": "main",
-    "q": "What is the main idea of the passage?",
-    "opts": [
-     "Ireland is expected to be prevented from using the Hague Preferences to win extra fish quotas at the EU talks on 2027 catch limits.",
-     "Ireland has successfully used the Hague Preferences to gain an extra €43 million in fishing quotas.",
-     "The EU has decided to end the Hague Preferences agreement after almost 50 years.",
-     "France and Germany have asked Ireland to share its fishing waters during its EU presidency."
-    ],
-    "a": 0,
-    "exp": "The passage begins: \"Ireland is reportedly expected to be prevented from invoking the Hague Preferences as negotiations on 2027 fishing quotas approach their conclusion in Brussels.\""
-   },
-   {
-    "type": "infer",
-    "q": "What can be inferred about Ireland's efforts in the quota negotiations?",
-    "opts": [
-     "They are likely to succeed because Ireland now holds the EU presidency.",
-     "They have the full support of France, the Netherlands, Germany and Poland.",
-     "They are unnecessary because the national quota will rise by a third anyway.",
-     "Despite Minister Dooley's lobbying in EU capitals, they appear unlikely to overcome opposition from other member states."
-    ],
-    "a": 3,
-    "exp": "Dooley \"visited several EU capitals in recent weeks in an attempt to secure support\", yet Ireland \"is reportedly expected to be prevented from invoking the Hague Preferences\", as a blocking minority did last year."
-   },
-   {
-    "type": "purpose",
-    "q": "Why does the writer include the Marine Institute's figure of €43 million?",
-    "opts": [
-     "To show the total value of Ireland's national fish quota.",
-     "To indicate how much extra money the Irish fleet stands to lose if the preferences are blocked.",
-     "To explain how much Ireland pays other member states for access to their waters.",
-     "To show how much the quota fell by after last year's talks."
-    ],
-    "a": 1,
-    "exp": "\"A Marine Institute analysis estimates that the preferences would generate an additional €43 million for the Irish fleet in 2027\", which is what is at stake if Ireland is blocked."
-   }
-  ],
-  "2026-12-16-world": [
-   {
-    "type": "main",
-    "q": "What is the main idea of the passage?",
-    "opts": [
-     "The G20 summit in Miami agreed a new global plan to tackle climate change and end the war in Ukraine.",
-     "Brazil hosted a G20 summit at which the US refused to sign the final declaration.",
-     "The G20 summit hosted by Donald Trump near Miami ended with a declaration focused on growth, energy, trade and AI that Brazil declined to sign.",
-     "China and Russia walked out of the G20 summit after a dispute over artificial intelligence."
-    ],
-    "a": 2,
-    "exp": "The passage says the summit \"concluded on Tuesday with a final declaration that Brazil declined to sign\" and that the Doral Declaration \"emphasises economic growth, energy security, trade and artificial intelligence.\""
-   },
-   {
-    "type": "infer",
-    "q": "What can be inferred about Brazil's reason for refusing to sign the declaration?",
-    "opts": [
-     "It objected to the declaration's failure to address climate change.",
-     "It disagreed with the plan to discuss AI safeguards with China.",
-     "It was angry that the UK will host the next summit.",
-     "It wanted stricter rules on energy security."
-    ],
-    "a": 0,
-    "exp": "Lula \"stated that it was the first G20 summit in 18 years to disregard climate change\", and \"the declaration makes no reference to climate change.\""
-   },
-   {
-    "type": "tone",
-    "q": "How is the declaration's attitude towards regulation best described?",
-    "opts": [
-     "Enthusiastic about creating strict new global rules for AI.",
-     "Neutral, avoiding any position on regulation.",
-     "Wary of regulation, aiming to reduce rules seen as too burdensome.",
-     "Strongly in favour of regulating energy companies more tightly."
-    ],
-    "a": 2,
-    "exp": "The declaration \"commits signatories to simplifying regulations that it regards as excessively burdensome\", and Trump \"rejected any global attempt to over-regulate the technology.\""
-   }
-  ]
- }
+    "2026-12-16-tw-3": [
+      {
+        "type": "main",
+        "q": "Which statement best captures the passage?",
+        "opts": [
+          "The wind advisory covers all of Taiwan until Sunday.",
+          "A drought is expected to continue even after the monsoon strengthens.",
+          "A wind advisory covers parts of five areas, and more rain and cooler weather are forecast later in the week.",
+          "Ferry services have been cancelled across Taiwan for the entire week."
+        ],
+        "a": 2,
+        "exp": "The article gives a limited advisory for Wednesday and forecasts rain and cooler weather later. It does not extend the advisory nationwide or through Sunday, forecast a drought, or confirm ferry cancellations."
+      },
+      {
+        "type": "infer",
+        "q": "What can a traveller planning a ferry trip to an outlying island infer?",
+        "opts": [
+          "The ferry is certain to depart because the advisory concerns land.",
+          "It is sensible to check the ferry schedule before leaving.",
+          "All ferries will resume as soon as the advisory expires.",
+          "Ferry services can be affected only if it rains."
+        ],
+        "a": 1,
+        "exp": "The passage describes stronger offshore gusts that may affect ferries and recommends checking schedules. It offers no guarantee of departure or restart time and links disruption to wind, not only rain."
+      },
+      {
+        "type": "purpose",
+        "q": "Why does the passage mention the cold front expected on Friday?",
+        "opts": [
+          "To explain why the wind advisory was first issued on Wednesday.",
+          "To identify which ferry routes are already cancelled.",
+          "To compare Friday's temperatures with a record from last year.",
+          "To explain why cooler, unsettled conditions could continue into the weekend."
+        ],
+        "a": 3,
+        "exp": "The Friday front is linked to intermittent weekend rain and falling temperatures. The paragraph does not explain the earlier advisory, list cancellations or make a historical comparison."
+      }
+    ]
+  }
 }
