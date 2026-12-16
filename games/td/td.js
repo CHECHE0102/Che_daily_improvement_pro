@@ -152,10 +152,17 @@ async function drawMap(){
 }
 /* ================= layout ================= */
 const $=id=>document.getElementById(id), stage=$("stage"), cv=$("cv"); let FIT={s:1,rot:0}, Q=1;
-function fit(){ const vw=innerWidth, vh=innerHeight, rot=vh>vw*1.05?1:0, s=rot?Math.min(vh/LW,vw/LH):Math.min(vw/LW,vh/LH);
-  FIT={s,rot}; stage.style.transform=`translate(-50%,-50%) rotate(${rot?90:0}deg) scale(${s})`;
+/* The map keeps still relative to the phone: when the phone turns and the browser turns the page, the stage turns back
+   by the same angle (iPhone web pages can't lock orientation). Base angle = how the phone was held when the game opened. */
+const devAngle=()=>{ const o=screen.orientation&&typeof screen.orientation.angle==="number"?screen.orientation.angle:(typeof window.orientation==="number"?window.orientation:0); return ((o%360)+360)%360; };
+const A0=devAngle(), R0=innerHeight>innerWidth*1.05?90:0;
+function fit(){ const vw=innerWidth, vh=innerHeight, port=vh>vw*1.05;
+  let deg=(((R0-(devAngle()-A0))%360)+360)%360; if((deg%180!==0)!==port) deg=port?90:0;   // angle not updated yet / unknown: plain fit
+  const side=deg%180!==0, s=side?Math.min(vh/LW,vw/LH):Math.min(vw/LW,vh/LH);
+  FIT={s,deg}; stage.style.transform=`translate(-50%,-50%) rotate(${deg}deg) scale(${s})`;
   Q=Math.min(2.4,s*(devicePixelRatio||1)); cv.width=Math.round(LW*Q); cv.height=Math.round(LH*Q); }
-function toStage(cx,cy){ const dx=(cx-innerWidth/2)/FIT.s, dy=(cy-innerHeight/2)/FIT.s; return FIT.rot?[dy+LW/2,-dx+LH/2]:[dx+LW/2,dy+LH/2]; }
+function toStage(cx,cy){ const x=(cx-innerWidth/2)/FIT.s, y=(cy-innerHeight/2)/FIT.s, r=FIT.deg*Math.PI/180, c=Math.round(Math.cos(r)), n=Math.round(Math.sin(r));
+  return [x*c+y*n+LW/2, -x*n+y*c+LH/2]; }
 /* ================= state ================= */
 let G=null, HERO=Object.keys(HEROES)[0]||null;
 function newGame(){
@@ -438,10 +445,10 @@ function end(win){
 let closed=false; addEventListener("pagehide",()=>{ closed=true; });
 document.documentElement.lang=BR.htmlLang||"en";
 $("qtitle").textContent=t("qTitle"); $("go").textContent=t("go"); $("load").textContent=t("loading");
-addEventListener("resize",fit); fit(); drawMap();
+addEventListener("resize",fit); addEventListener("orientationchange",()=>setTimeout(fit,60)); if(screen.orientation) screen.orientation.addEventListener("change",fit); fit(); drawMap();
 rigLoad().then(()=>{ $("load").remove(); showStart(); requestAnimationFrame(loop);
   for(const k of KORDER) for(let r=0;r<4;r++) preloadUnit(unitObj({k,r}));
   for(const h in HEROES) for(let r=0;r<HEROES[h].ranks;r++) preloadUnit(unitObj({hero:h,r}));
 });
-window.TD={get G(){return G}, SPOTS, REC, KINDS, HEROES, newGame, startWave, qAnswer, placeUnit, upgradeUnit, useCard, TUNE, get QZ(){return QZ}, endQuiz, setHero:h=>HERO=h};
+window.TD={get G(){return G}, toStage, fit, SPOTS, REC, KINDS, HEROES, newGame, startWave, qAnswer, placeUnit, upgradeUnit, useCard, TUNE, get QZ(){return QZ}, endQuiz, setHero:h=>HERO=h};
 })();
