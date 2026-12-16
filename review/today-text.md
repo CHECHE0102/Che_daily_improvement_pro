@@ -1,5 +1,652 @@
 # BinBin TEXT proofreading — 2026-12-16
-date: 2026-12-16 | 3 articles | read this WHOLE file, it is the complete job for today
+date: 2026-12-16 | 7 articles | read this WHOLE file, it is the complete job for today
+
+# 2026-12-16  (Ireland national)
+date: 2026-12-16 | rank: 1 | topic: 勞資 | main level: B2
+file: articles/2026-12-16.json
+
+## title
+Aer Lingus Cabin Crew and Office Staff to Strike on 23 December Over Forced Job Cuts
+
+## summaries
+- summaryEn: Aer Lingus cabin crew and office staff will strike for 12 hours on 23 December because the airline plans forced job cuts.
+- summaryZh: 愛爾蘭航空空服員與辦公室員工將於12月23日罷工12小時，抗議強制裁員。
+- summaryJa: エアリンガスの客室乗務員と事務職員が、強制的な人員削減に抗議し、12月23日に12時間のストライキを行う。
+- summaryKo: 에어링구스 승무원과 사무직 직원들이 강제 해고에 반대해 12월 23일 12시간 파업을 벌인다.
+- summaryEs: La tripulación de cabina y el personal de oficina de Aer Lingus harán una huelga de 12 horas el 23 de diciembre contra los despidos forzosos.
+- summaryHi: एयर लिंगस के केबिन क्रू और दफ़्तर कर्मचारी ज़बरन छंटनी के विरोध में 23 दिसंबर को 12 घंटे की हड़ताल करेंगे।
+
+## sources
+- The Irish Times: https://www.irishtimes.com/business/2026/12/15/aer-lingus-strike-to-hit-20000-christmas-travellers/
+- RTÉ News: https://www.rte.ie/news/ireland/2026/1216/1603047-aer-lingus-forsa/
+
+## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
+
+## level A2
+A2 P1 S1: Aer Lingus workers plan to strike on Wednesday 23 December.
+    zh: 愛爾蘭航空的員工計畫在12月23日星期三罷工。
+A2 P1 S2: The strike will last 12 hours, from 5am to 5pm.
+    zh: 罷工將持續12小時，從早上5點到下午5點。
+A2 P1 S3: About 2,000 cabin crew and office workers are in the union Fórsa.
+    zh: 大約2,000名空服員和辦公室員工是Fórsa工會的成員。
+A2 P1 S4: More than 97% of them voted for the strike.
+    zh: 其中超過97%的人投票支持罷工。
+A2 P2 S1: The workers are angry about job cuts.
+    zh: 員工對裁員感到憤怒。
+A2 P2 S2: In July, Aer Lingus said it wanted to cut up to 500 jobs.
+    zh: 今年七月，愛爾蘭航空說它想裁減最多500個職位。
+A2 P2 S3: Now the airline says some workers must leave in January.
+    zh: 現在航空公司說，有些員工必須在一月離職。
+A2 P2 S4: They cannot choose to stay.
+    zh: 他們不能選擇留下來。
+A2 P3 S1: About 20,000 people could have problems with their flights on that day.
+    zh: 那天大約有20,000人的航班可能會出問題。
+A2 P3 S2: Many of them are travelling home for Christmas.
+    zh: 他們當中很多人要回家過聖誕節。
+A2 P4 S1: Fórsa says the strike can stop if Aer Lingus drops its plan.
+    zh: Fórsa說，如果愛爾蘭航空放棄這個計畫，罷工就可以取消。
+A2 P4 S2: The airline says the strike is unfair to its customers.
+    zh: 航空公司說，罷工對它的顧客不公平。
+A2 P4 S3: Talks to stop the strike continue today.
+    zh: 為阻止罷工而進行的談判今天繼續。
+
+## level B1
+B1 P1 S1: Cabin crew and office staff at Aer Lingus will go on strike for 12 hours next week, two days before Christmas.
+    zh: 愛爾蘭航空的空服員和辦公室員工下週將罷工12小時，就在聖誕節前兩天。
+B1 P1 S2: The stoppage will run from 5am to 5pm on Wednesday 23 December.
+    zh: 停工時間是12月23日星期三早上5點到下午5點。
+B1 P1 S3: Their union, Fórsa, announced the strike on Tuesday.
+    zh: 他們的工會Fórsa在星期二宣布了這次罷工。
+B1 P2 S1: Just over 2,000 workers took part in the vote.
+    zh: 略多於2,000名員工參加了投票。
+B1 P2 S2: More than 97% of them supported industrial action, and 85.2% of members voted.
+    zh: 其中超過97%的人支持勞工行動，投票率為85.2%。
+B1 P2 S3: A work-to-rule will also start on the same day, which means staff will do only the tasks in their contracts.
+    zh: 同一天也會開始「按章工作」，意思是員工只做合約裡規定的工作。
+B1 P3 S1: The dispute is about compulsory redundancies, which happen when a company forces workers to leave their jobs.
+    zh: 這場爭議是關於強制裁員，也就是公司強迫員工離開工作。
+B1 P3 S2: In July, Aer Lingus said it planned to cut up to 500 jobs to save money.
+    zh: 今年七月，愛爾蘭航空說它計畫裁減最多500個職位來省錢。
+B1 P3 S3: These include 290 jobs in its head office, 140 cabin crew jobs and 70 pilot jobs.
+    zh: 其中包括總部的290個職位、140個空服員職位和70個機師職位。
+B1 P3 S4: On 7 December, the airline said some workers would lose their jobs in January whether they agreed or not.
+    zh: 12月7日，航空公司表示，不論員工是否同意，有些人都會在一月失去工作。
+B1 P4 S1: Hazel Nolan of Fórsa said the strike could still be stopped if Aer Lingus withdraws the threat of compulsory redundancies.
+    zh: Fórsa的海柔・諾蘭說，如果愛爾蘭航空撤回強制裁員的威脅，罷工仍然可以停止。
+B1 P4 S2: She also criticised the airline for advertising 26 new jobs outside the company while it plans to force staff out.
+    zh: 她也批評航空公司一邊計畫逼員工離開，一邊對外招聘26個新職位。
+B1 P5 S1: Aer Lingus called the strike cynical and unnecessary.
+    zh: 愛爾蘭航空說這次罷工是投機的、沒有必要的。
+B1 P5 S2: It said the action would cause worry for customers at Christmas and asked Fórsa to call it off.
+    zh: 它說這個行動會讓顧客在聖誕節期間感到擔心，並要求Fórsa取消罷工。
+B1 P6 S1: The strike could hit about 20,000 passengers on the day before Christmas Eve.
+    zh: 罷工可能影響平安夜前一天大約20,000名乘客。
+B1 P6 S2: The airline expects to carry 135,000 passengers during Christmas week.
+    zh: 航空公司預計聖誕週會載運135,000名乘客。
+B1 P6 S3: Efforts to find a solution are continuing today.
+    zh: 尋找解決辦法的努力今天仍在繼續。
+
+## level B2
+B2 P1 S1: Aer Lingus cabin crew and office-based staff are set to stage a 12-hour strike on Wednesday 23 December, threatening significant disruption at the peak of the Christmas travel period.
+    zh: 愛爾蘭航空的空服員和辦公室員工將於12月23日星期三舉行12小時罷工，可能在聖誕旅遊高峰期造成嚴重混亂。
+B2 P1 S2: The Fórsa trade union confirmed on Tuesday that the stoppage will run from 5am to 5pm.
+    zh: Fórsa工會星期二證實，停工時間為早上5點到下午5點。
+B2 P2 S1: Members of Fórsa's cabin crew branch and its IAESA branch, which represents office workers, backed industrial action by a margin of more than 97% on a turnout of 85.2%.
+    zh: Fórsa空服員分會和代表辦公室員工的IAESA分會的成員，以超過97%的比例支持勞工行動，投票率為85.2%。
+B2 P2 S2: Just over 2,000 workers were balloted.
+    zh: 略多於2,000名員工參與了投票。
+B2 P2 S3: A work-to-rule will begin on the same day.
+    zh: 按章工作也將在同一天開始。
+B2 P3 S1: The dispute centres on compulsory redundancies.
+    zh: 這場爭議的核心是強制裁員。
+B2 P3 S2: In July, the airline proposed cutting up to 500 jobs, including 290 head-office roles, 140 cabin crew positions and 70 pilot jobs, as part of a restructuring aimed at meeting profit targets set by its parent company, IAG.
+    zh: 七月時，航空公司提議裁減最多500個職位，包括290個總部職位、140個空服員職位和70個機師職位，這是為了達到母公司IAG設定的獲利目標而進行的重組的一部分。
+B2 P3 S3: On 7 December, Aer Lingus announced that it would issue compulsory redundancies in January.
+    zh: 12月7日，愛爾蘭航空宣布將在一月實施強制裁員。
+B2 P4 S1: Fórsa national secretary Hazel Nolan said the strike could still be avoided if management withdrew the threat of compulsory redundancies and agreed ways to prevent job losses.
+    zh: Fórsa全國書記海柔・諾蘭說，如果管理層撤回強制裁員的威脅並商定避免失業的方法，罷工仍可避免。
+B2 P4 S2: She also criticised the airline for advertising 26 external positions while threatening its own staff.
+    zh: 她也批評航空公司一邊威脅自己的員工，一邊對外招聘26個職位。
+B2 P5 S1: Aer Lingus described the action as cynical and unnecessary, saying it would cause anxiety and uncertainty for customers at Christmas.
+    zh: 愛爾蘭航空形容這次行動投機且沒有必要，說它會在聖誕節給顧客帶來焦慮與不確定。
+B2 P5 S2: It has called on the union to withdraw the notice.
+    zh: 它已呼籲工會撤回罷工通知。
+B2 P6 S1: According to an industry estimate, the strike could affect around 20,000 passengers.
+    zh: 根據業界估計，罷工可能影響大約20,000名乘客。
+B2 P6 S2: The airline expects to carry 135,000 people during Christmas week, and efforts to avert the stoppage are continuing.
+    zh: 航空公司預計聖誕週會載運135,000人，而避免停工的努力仍在繼續。
+
+## level C1
+C1 P1 S1: Aer Lingus cabin crew and office-based staff are poised to stage a 12-hour walkout on Wednesday 23 December, raising the spectre of widespread disruption at the height of the Christmas getaway.
+    zh: 愛爾蘭航空的空服員和辦公室員工準備在12月23日星期三舉行12小時罷工，令人擔心聖誕出遊高峰會出現大範圍混亂。
+C1 P1 S2: The Fórsa trade union confirmed on Tuesday that the stoppage will run from 5am until 5pm.
+    zh: Fórsa工會星期二證實，停工將從早上5點持續到下午5點。
+C1 P2 S1: The mandate is emphatic: more than 97% of those balloted in Fórsa's cabin crew and IAESA branches endorsed industrial action, on a turnout of 85.2%.
+    zh: 這次授權非常明確：Fórsa空服員分會和IAESA分會的受訪成員中，超過97%支持勞工行動，投票率為85.2%。
+C1 P2 S2: Just over 2,000 employees were eligible to vote, and an open-ended work-to-rule is due to commence on the same day.
+    zh: 略多於2,000名員工有投票資格，而無限期的按章工作也將在同一天開始。
+C1 P3 S1: At the heart of the dispute lies the prospect of compulsory redundancies.
+    zh: 爭議的核心是可能出現的強制裁員。
+C1 P3 S2: In July, the airline unveiled plans to shed up to 500 jobs, comprising 290 head-office roles, 140 cabin crew posts and 70 pilot positions, as part of a restructuring designed to hit profit targets imposed by its parent, IAG.
+    zh: 七月時，航空公司公布計畫，要裁減最多500個職位，包括290個總部職位、140個空服員職位和70個機師職位，這是為達成母公司IAG所訂獲利目標而設計的重組的一部分。
+C1 P3 S3: Earlier this month, it signalled that compulsory redundancies would be issued in January.
+    zh: 本月稍早，它表示將在一月實施強制裁員。
+C1 P4 S1: Fórsa national secretary Hazel Nolan insisted that the strike could still be averted if management rescinded the threat and sought a negotiated route to avoiding job losses.
+    zh: Fórsa全國書記海柔・諾蘭堅稱，如果管理層撤銷威脅，並透過協商找出避免失業的方法，罷工仍可避免。
+C1 P4 S2: She also took issue with the airline advertising 26 external vacancies while simultaneously threatening to dismiss existing staff.
+    zh: 她也對航空公司一邊威脅解僱現有員工、一邊對外招聘26個空缺表示不滿。
+C1 P5 S1: Aer Lingus, for its part, condemned the move as cynical and unnecessary, contending that it would sow anxiety and uncertainty among customers during the festive season.
+    zh: 愛爾蘭航空則譴責此舉投機且沒有必要，認為它會在節日期間讓顧客產生焦慮與不確定感。
+C1 P6 S1: An industry estimate suggests that roughly 20,000 passengers could be caught up in the stoppage.
+    zh: 業界估計，大約20,000名乘客可能受到停工波及。
+C1 P6 S2: With the airline expecting to carry 135,000 people over Christmas week, efforts to broker a resolution are continuing.
+    zh: 航空公司預計聖誕週將載運135,000人，促成解決方案的努力仍在進行中。
+
+## level IELTS
+IELTS P1 S1: Cabin crew and office-based employees at Aer Lingus are scheduled to undertake a 12-hour strike on Wednesday 23 December, which would consequently cause substantial disruption during the busiest period of the Christmas travel season.
+    zh: 愛爾蘭航空的空服員和辦公室員工預定於12月23日星期三舉行12小時罷工，因而將在聖誕旅遊季最繁忙的時段造成重大混亂。
+IELTS P1 S2: The Fórsa trade union confirmed on Tuesday that the stoppage would take place between 5am and 5pm.
+    zh: Fórsa工會星期二證實，停工將在早上5點到下午5點之間進行。
+IELTS P2 S1: The ballot results indicate overwhelming support for the action: more than 97% of participating members voted in favour, with a turnout of 85.2%.
+    zh: 投票結果顯示這次行動獲得壓倒性支持：超過97%的投票成員贊成，投票率為85.2%。
+IELTS P2 S2: Approximately 2,000 employees were balloted, and a work-to-rule is also due to commence on the same date.
+    zh: 大約2,000名員工參與投票，而按章工作也預定在同一天開始。
+IELTS P3 S1: The fundamental issue is the airline's intention to impose compulsory redundancies.
+    zh: 根本問題在於航空公司打算實施強制裁員。
+IELTS P3 S2: In July, Aer Lingus proposed eliminating up to 500 positions, namely 290 head-office roles, 140 cabin crew posts and 70 pilot jobs, as part of a restructuring programme intended to achieve profit targets established by its parent company, IAG.
+    zh: 七月時，愛爾蘭航空提議裁撤最多500個職位，即290個總部職位、140個空服員職位和70個機師職位，這是為了達成母公司IAG所定獲利目標的重組計畫的一部分。
+IELTS P3 S3: Subsequently, on 7 December, it announced that compulsory redundancies would be issued in January.
+    zh: 隨後在12月7日，它宣布將在一月實施強制裁員。
+IELTS P4 S1: According to Fórsa national secretary Hazel Nolan, the strike remains avoidable, contingent upon management withdrawing the threat and negotiating alternative means of preventing job losses.
+    zh: 據Fórsa全國書記海柔・諾蘭表示，罷工仍可避免，前提是管理層撤回威脅，並協商其他避免失業的方法。
+IELTS P4 S2: She further criticised the company for advertising 26 external positions while threatening existing employees with dismissal.
+    zh: 她進一步批評公司一邊以解僱威脅現有員工，一邊對外招聘26個職位。
+IELTS P5 S1: Aer Lingus, nevertheless, characterised the industrial action as cynical and unnecessary, arguing that it would generate considerable anxiety and uncertainty for customers at Christmas.
+    zh: 然而，愛爾蘭航空將這次勞工行動定性為投機且沒有必要，認為它會在聖誕節給顧客帶來相當大的焦慮與不確定。
+IELTS P6 S1: Industry estimates suggest that approximately 20,000 passengers could be affected.
+    zh: 業界估計大約20,000名乘客可能受到影響。
+IELTS P6 S2: Given that the airline anticipates carrying 135,000 passengers during Christmas week, efforts to reach a resolution are ongoing.
+    zh: 由於航空公司預計聖誕週將載運135,000名乘客，尋求解決方案的努力仍在進行中。
+
+## reading questions (file reason/2026-12-16.json)
+Q1 [main]: What is the main idea of the passage?
+   A. Aer Lingus has announced that it will cancel most of its flights on 23 December because of staff shortages.
+   B. Aer Lingus cabin crew and office staff plan a 12-hour strike on 23 December in a dispute over the airline's plan to impose compulsory redundancies.  <- answer
+   C. Fórsa members have rejected a new pay offer from Aer Lingus and voted for a series of strikes in January.
+   D. IAG has ordered Aer Lingus to hire 26 new external staff before Christmas to meet its profit targets.
+   explanation: The passage says staff "are scheduled to undertake a 12-hour strike on Wednesday 23 December" and that "The fundamental issue is the airline's intention to impose compulsory redundancies."
+Q2 [infer]: What can be inferred about the strike from the passage?
+   A. It could still be called off if Aer Lingus drops its plan for compulsory redundancies and negotiates.  <- answer
+   B. It will affect every passenger the airline expects to carry during Christmas week.
+   C. It was supported by only a narrow majority of the staff who were balloted.
+   D. It will last for several days unless the Government intervenes.
+   explanation: Hazel Nolan said "the strike remains avoidable, contingent upon management withdrawing the threat and negotiating alternative means of preventing job losses"; only about 20,000 of 135,000 passengers could be affected, and over 97% voted in favour.
+Q3 [tone]: How does Aer Lingus regard the planned industrial action?
+   A. Sympathetic, accepting that staff have legitimate concerns about their jobs.
+   B. Indifferent, since few customers are likely to notice the disruption.
+   C. Hopeful, expecting the union to accept its proposals before Christmas.
+   D. Dismissive and critical, calling the action cynical and needless.  <- answer
+   explanation: Aer Lingus "characterised the industrial action as cynical and unnecessary, arguing that it would generate considerable anxiety and uncertainty for customers at Christmas."
+
+
+# 2026-12-16-2  (Ireland national)
+date: 2026-12-16 | rank: 2 | topic: 健康 | main level: B2
+file: articles/2026-12-16-2.json
+
+## title
+New Children's Hospital Still Has 376 Unfinished Rooms and No Opening Date
+
+## summaries
+- summaryEn: Ireland's new children's hospital still has 376 unfinished rooms, and nobody knows when it will open.
+- summaryZh: 衛生部長表示，新國家兒童醫院仍有376間房未完工，完工日期仍未確定。
+- summaryJa: 保健相によると、新しい国立小児病院ではまだ376室が未完成で、完成日も決まっていない。
+- summaryKo: 보건부 장관은 새 국립 어린이병원에 아직 376개 병실이 미완성이며 완공 날짜도 정해지지 않았다고 말했다.
+- summaryEs: La ministra de Sanidad dice que el nuevo Hospital Nacional Infantil aún tiene 376 salas sin terminar y no hay fecha de finalización.
+- summaryHi: स्वास्थ्य मंत्री ने कहा कि नए राष्ट्रीय बाल अस्पताल के 376 कमरे अभी अधूरे हैं और पूरा होने की कोई तारीख तय नहीं है।
+
+## sources
+- RTÉ News: https://www.rte.ie/news/ireland/2026/1215/1603039-national-childrens-hospital-latest/
+
+## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
+
+## level A2
+A2 P1 S1: Ireland is building a big new hospital for children in Dublin.
+    zh: 愛爾蘭正在都柏林興建一間大型的新兒童醫院。
+A2 P1 S2: But it is still not finished.
+    zh: 但它還沒有完工。
+A2 P1 S3: The Minister for Health, Jennifer Carroll MacNeill, gave new numbers this week.
+    zh: 衛生部長珍妮佛・卡羅爾・麥克尼爾本週公布了新的數字。
+A2 P2 S1: She said 376 rooms are still not ready.
+    zh: 她說還有376間房沒有準備好。
+A2 P2 S2: In the middle of November, the number was 499.
+    zh: 十一月中的時候，這個數字是499。
+A2 P2 S3: There are also about 1,200 small problems to fix.
+    zh: 另外還有大約1,200個小問題需要修理。
+A2 P3 S1: The builder is a company called BAM.
+    zh: 建商是一家叫BAM的公司。
+A2 P3 S2: It has changed its finish date 20 times in six years.
+    zh: 它在六年內改了20次完工日期。
+A2 P3 S3: Now there is no date at all.
+    zh: 現在則完全沒有日期。
+A2 P4 S1: When the building is ready, staff need seven more months to prepare it.
+    zh: 大樓完工後，員工還需要七個月來做準備。
+A2 P4 S2: A TD, John Brady, said nobody knows when the hospital will open.
+    zh: 國會議員約翰・布雷迪說，沒有人知道醫院什麼時候會開幕。
+
+## level B1
+B1 P1 S1: The new National Children's Hospital in Dublin still has 376 unfinished rooms, and there is no date for when building work will end.
+    zh: 都柏林的新國家兒童醫院仍有376間房未完工，而且工程何時結束還沒有日期。
+B1 P1 S2: The Minister for Health, Jennifer Carroll MacNeill, gave the figures in an answer to Sinn Féin TD John Brady.
+    zh: 衛生部長珍妮佛・卡羅爾・麥克尼爾在回答新芬黨議員約翰・布雷迪時公布了這些數字。
+B1 P2 S1: The number of unfinished rooms has fallen from 499 in the middle of November.
+    zh: 未完工房間的數量已從十一月中的499間下降。
+B1 P2 S2: However, about 1,200 smaller faults, called snags, still need to be fixed.
+    zh: 不過，大約1,200個較小的缺陷（稱為snags）仍需要修理。
+B1 P2 S3: There is also a problem with bathroom units that were built in a factory, but the minister said it is not about fire safety.
+    zh: 工廠預製的浴室單元也有問題，但部長說這與消防安全無關。
+B1 P3 S1: The builder, BAM, has changed its date for finishing the main work 20 times in the last six years.
+    zh: 建商BAM在過去六年內把主要工程的完工日期改了20次。
+B1 P3 S2: BAM says the project is in its final stages.
+    zh: BAM說這個工程已進入最後階段。
+B1 P3 S3: The hospital will have 5,728 rooms in total, and its final cost is still not known.
+    zh: 醫院總共會有5,728間房，最終造價仍不清楚。
+B1 P4 S1: After the builder hands over the hospital, Children's Health Ireland needs about seven months to get it ready for patients.
+    zh: 建商交出醫院後，愛爾蘭兒童健康機構需要大約七個月讓它準備好接收病人。
+B1 P4 S2: It has cut this time from nine months.
+    zh: 它已把這段時間從九個月縮短。
+B1 P5 S1: John Brady said the delays were unacceptable.
+    zh: 約翰・布雷迪說這些延誤令人無法接受。
+B1 P5 S2: He said nobody had any idea when the hospital would open.
+    zh: 他說沒有人知道醫院什麼時候會開幕。
+
+## level B2
+B2 P1 S1: There are still 376 unfinished rooms at the new National Children's Hospital in Dublin, and no date has been set for the building's completion, Minister for Health Jennifer Carroll MacNeill has said.
+    zh: 衛生部長珍妮佛・卡羅爾・麥克尼爾表示，都柏林新國家兒童醫院仍有376間房未完工，大樓的完工日期也尚未確定。
+B2 P1 S2: She provided the figures in a parliamentary reply to Sinn Féin TD John Brady.
+    zh: 她在回覆新芬黨議員約翰・布雷迪的國會質詢時提供了這些數字。
+B2 P2 S1: The number of incomplete rooms has dropped from 499 in mid-November, but around 1,200 snags, or minor defects, remain open.
+    zh: 未完工房間的數量已從十一月中的499間下降，但仍有大約1,200個小缺陷尚未處理。
+B2 P2 S2: There is also an outstanding compliance issue with prefabricated en-suite bathroom pods, although the minister stressed that it is not related to fire safety.
+    zh: 預製的套房浴室單元也還有一個未解決的合規問題，不過部長強調這與消防安全無關。
+B2 P3 S1: According to the minister, the contractor BAM has moved its substantial completion date 20 times over the past six years.
+    zh: 據部長表示，承包商BAM在過去六年內已將其「實質完工」日期更改了20次。
+B2 P3 S2: BAM said the project was in its final commissioning stages.
+    zh: BAM說工程正處於最後的試運轉階段。
+B2 P3 S3: The 5,728-room hospital's final cost is still unknown.
+    zh: 這間擁有5,728間房的醫院最終造價仍然未知。
+B2 P4 S1: Once substantial completion is reached, Children's Health Ireland will need about seven months to prepare the building for patients, down from an earlier estimate of nine months.
+    zh: 一旦達到實質完工，愛爾蘭兒童健康機構將需要大約七個月讓大樓準備好接收病人，比先前估計的九個月短。
+B2 P5 S1: Mr Brady called the delays unacceptable, saying there was still absolutely no idea when the hospital would open.
+    zh: 布雷迪說這些延誤令人無法接受，並表示至今仍完全不知道醫院何時會開幕。
+
+## level C1
+C1 P1 S1: Some 376 rooms at the new National Children's Hospital in Dublin remain unfinished, and no completion date has yet been fixed, according to Minister for Health Jennifer Carroll MacNeill.
+    zh: 據衛生部長珍妮佛・卡羅爾・麥克尼爾表示，都柏林新國家兒童醫院約有376間房仍未完工，完工日期也尚未確定。
+C1 P1 S2: The figures emerged in a parliamentary reply to Sinn Féin TD John Brady.
+    zh: 這些數字是在她回覆新芬黨議員約翰・布雷迪的國會質詢時披露的。
+C1 P2 S1: While the tally of incomplete rooms has fallen from 499 in mid-November, roughly 1,200 snags remain outstanding.
+    zh: 雖然未完工房間的總數已從十一月中的499間下降，但仍有大約1,200個小缺陷尚未解決。
+C1 P2 S2: A further compliance problem concerns prefabricated en-suite bathroom pods, though the minister was at pains to stress that it has no bearing on fire safety.
+    zh: 另一個合規問題涉及預製的套房浴室單元，不過部長特別強調這與消防安全毫無關係。
+C1 P3 S1: The contractor, BAM, has pushed back its substantial completion date no fewer than 20 times in six years, the minister noted.
+    zh: 部長指出，承包商BAM在六年內推遲實質完工日期多達20次。
+C1 P3 S2: For its part, BAM maintains that the project has reached its final commissioning phase.
+    zh: BAM則堅稱工程已進入最後的試運轉階段。
+C1 P3 S3: The ultimate cost of the 5,728-room facility has yet to be determined.
+    zh: 這座擁有5,728間房的設施最終造價仍有待確定。
+C1 P4 S1: Even once the building is handed over, Children's Health Ireland will require around seven months of operational commissioning before patients can be admitted, a period it has trimmed from nine months.
+    zh: 即使大樓交付之後，愛爾蘭兒童健康機構仍需要大約七個月的營運試行，才能收治病人；這段時間已從九個月縮短。
+C1 P5 S1: Mr Brady branded the repeated delays unacceptable, remarking that there was still no indication of when the hospital might finally open its doors.
+    zh: 布雷迪痛批一再的延誤令人無法接受，並表示至今仍看不出醫院究竟何時才能啟用。
+
+## level IELTS
+IELTS P1 S1: According to Minister for Health Jennifer Carroll MacNeill, 376 rooms at the new National Children's Hospital in Dublin remain incomplete, and no completion date has been established.
+    zh: 據衛生部長珍妮佛・卡羅爾・麥克尼爾表示，都柏林新國家兒童醫院有376間房仍未完工，且尚未確定完工日期。
+IELTS P1 S2: The data were provided in a parliamentary response to Sinn Féin TD John Brady.
+    zh: 這些數據是在回覆新芬黨議員約翰・布雷迪的國會質詢中提供的。
+IELTS P2 S1: Although the number of unfinished rooms has declined from 499 in mid-November, approximately 1,200 defects, known as snags, remain unresolved.
+    zh: 雖然未完工房間的數量已從十一月中的499間減少，但仍有大約1,200個被稱為snags的缺陷尚未解決。
+IELTS P2 S2: Furthermore, an outstanding compliance issue concerns prefabricated en-suite bathroom pods; however, the minister emphasised that it is unrelated to fire safety.
+    zh: 此外，預製套房浴室單元還有一個未解決的合規問題；不過部長強調這與消防安全無關。
+IELTS P3 S1: The minister observed that the contractor, BAM, has revised its substantial completion date on 20 occasions over the past six years.
+    zh: 部長指出，承包商BAM在過去六年中已20次修改其實質完工日期。
+IELTS P3 S2: BAM, nevertheless, asserts that the project is in its final commissioning stages.
+    zh: 然而BAM堅稱工程正處於最後的試運轉階段。
+IELTS P3 S3: The eventual cost of the 5,728-room facility remains undetermined.
+    zh: 這座擁有5,728間房的設施最終造價仍未確定。
+IELTS P4 S1: Consequently, even after substantial completion, Children's Health Ireland will require approximately seven months to prepare the building for patients, a period it has reduced from nine months.
+    zh: 因此，即使在實質完工之後，愛爾蘭兒童健康機構仍需要大約七個月讓大樓準備好接收病人；這段時間已從九個月縮短。
+IELTS P5 S1: Mr Brady described the delays as unacceptable, contending that it remains entirely unclear when the hospital will become operational.
+    zh: 布雷迪形容這些延誤令人無法接受，並認為醫院何時能投入運作仍完全不明。
+
+## reading questions (file reason/2026-12-16.json)
+Q1 [main]: What is the main idea of the passage?
+   A. The new National Children's Hospital has finally been completed and will open to patients next month.
+   B. BAM has been replaced as contractor after a dispute over fire safety at the new children's hospital.
+   C. The new National Children's Hospital still has hundreds of unfinished rooms and many defects, and there is no date for its completion.  <- answer
+   D. The cost of the new children's hospital has been confirmed at a record level by the Minister for Health.
+   explanation: The passage opens: "376 rooms at the new National Children's Hospital in Dublin remain incomplete, and no completion date has been established", adding that "approximately 1,200 defects ... remain unresolved."
+Q2 [infer]: What can be inferred about when patients will be treated in the hospital?
+   A. Patients will be moved in as soon as BAM finishes its commissioning stages.
+   B. It will be at least around seven months after substantial completion, which itself has no date.  <- answer
+   C. Patients will start arriving within nine months of today.
+   D. Patients are already being treated in the completed parts of the building.
+   explanation: "Even after substantial completion, Children's Health Ireland will require approximately seven months to prepare the building for patients", and "no completion date has been established."
+Q3 [purpose]: Why does the writer mention that BAM has revised its completion date "on 20 occasions over the past six years"?
+   A. To show that the project's timetable has repeatedly slipped, which makes any new date hard to trust.  <- answer
+   B. To praise BAM for keeping the Government regularly informed about the project.
+   C. To explain why the number of unfinished rooms fell from 499 to 376.
+   D. To suggest that the compliance issue with the bathroom pods concerns fire safety.
+   explanation: The minister "observed that the contractor, BAM, has revised its substantial completion date on 20 occasions", which supports Mr Brady's view that "it remains entirely unclear when the hospital will become operational."
+
+
+# 2026-12-16-3  (Ireland national)
+date: 2026-12-16 | rank: 3 | topic: 科技 | main level: B2
+file: articles/2026-12-16-3.json
+
+## title
+Brown Thomas and Arnotts Customers' Details May Have Been Stolen in Data Breach
+
+## summaries
+- summaryEn: Brown Thomas and Arnotts say customers' names, emails and order details may have been stolen after a supplier was hacked.
+- summaryZh: 百貨公司Brown Thomas與Arnotts表示，顧客姓名、電郵與訂單資料可能在供應商遭駭時外洩。
+- summaryJa: 百貨店ブラウン・トーマスとアーノッツは、委託先へのサイバー攻撃で顧客の氏名やメール、注文情報が盗まれた可能性があると発表した。
+- summaryKo: 브라운 토머스와 아노츠 백화점은 협력업체 해킹으로 고객 이름, 이메일, 주문 정보가 유출됐을 수 있다고 밝혔다.
+- summaryEs: Brown Thomas y Arnotts dicen que nombres, correos y datos de pedidos de clientes pudieron ser robados en un ciberataque a un proveedor.
+- summaryHi: ब्राउन थॉमस और आर्नॉट्स ने कहा कि एक सप्लायर पर साइबर हमले में ग्राहकों के नाम, ईमेल और ऑर्डर की जानकारी चोरी हो सकती है।
+
+## sources
+- The Irish Times: https://www.irishtimes.com/ireland/2026/12/15/brown-thomas-and-arnotts-customer-details-potentially-stolen-in-data-breach/
+
+## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
+
+## level A2
+A2 P1 S1: Brown Thomas and Arnotts are two big shops in Ireland.
+    zh: Brown Thomas和Arnotts是愛爾蘭的兩家大型商店。
+A2 P1 S2: They belong to the same company.
+    zh: 它們屬於同一家公司。
+A2 P1 S3: This week, the company told customers that some of their details may have been stolen.
+    zh: 本週，這家公司告訴顧客，他們的部分資料可能被偷了。
+A2 P2 S1: Another company, Yotpo, had a cyberattack.
+    zh: 另一家叫Yotpo的公司遭到網路攻擊。
+A2 P2 S2: Yotpo works with the shops on customer reviews.
+    zh: Yotpo和這些商店合作處理顧客評論。
+A2 P2 S3: It had some order information.
+    zh: 它持有一些訂單資料。
+A2 P3 S1: Someone may have taken names, email addresses and order details.
+    zh: 有人可能拿走了姓名、電子郵件地址和訂單資料。
+A2 P3 S2: But the company says bank card details and passwords are safe.
+    zh: 但公司說銀行卡資料和密碼是安全的。
+A2 P4 S1: The shops stopped using Yotpo.
+    zh: 這些商店已停止使用Yotpo。
+A2 P4 S2: They also told the Data Protection Commission.
+    zh: 它們也通報了資料保護委員會。
+A2 P4 S3: They ask customers to be careful with strange emails, texts and calls.
+    zh: 它們請顧客小心奇怪的電子郵件、簡訊和電話。
+A2 P4 S4: The shops will never ask for your password.
+    zh: 商店絕對不會向你要密碼。
+
+## level B1
+B1 P1 S1: The company that owns the Brown Thomas and Arnotts department stores says some customer details may have been stolen in a data breach.
+    zh: 擁有Brown Thomas和Arnotts百貨公司的企業表示，部分顧客資料可能在一次資料外洩中被盜。
+B1 P1 S2: It sent an email to customers on Tuesday.
+    zh: 它在星期二寄了一封電子郵件給顧客。
+B1 P2 S1: The problem started at Yotpo, a company that makes software for customer ratings and reviews.
+    zh: 問題出在Yotpo，一家製作顧客評分與評論軟體的公司。
+B1 P2 S2: Yotpo handles some order information for the stores, and it was hit by a cyberattack.
+    zh: Yotpo替這些商店處理部分訂單資料，而它遭到了網路攻擊。
+B1 P3 S1: The details that may have been taken are customers' names, email addresses and order details, such as order numbers and product descriptions.
+    zh: 可能被拿走的資料是顧客的姓名、電子郵件地址和訂單資料，例如訂單編號和商品描述。
+B1 P3 S2: The company says no payment card details, loyalty information or passwords were accessed.
+    zh: 公司說，付款卡資料、會員資料和密碼都沒有被存取。
+B1 P4 S1: Brown Thomas Arnotts stopped using Yotpo as soon as it learned about the attack.
+    zh: Brown Thomas Arnotts一得知這次攻擊就停止使用Yotpo。
+B1 P4 S2: It has hired an independent cyber security company to look into what happened, and it has informed the Data Protection Commission.
+    zh: 它已聘請一家獨立的網路安全公司調查事件經過，並已通報資料保護委員會。
+B1 P4 S3: Yotpo says it has blocked the attackers and added extra security.
+    zh: Yotpo說它已經擋下攻擊者，並加強了安全措施。
+B1 P5 S1: The company warned customers to be careful about unexpected emails, texts or calls about their orders.
+    zh: 公司提醒顧客，要小心有關訂單的意外電子郵件、簡訊或電話。
+B1 P5 S2: It said it will never ask for passwords or payment details in this way.
+    zh: 它說絕不會用這種方式索取密碼或付款資料。
+B1 P5 S3: The breach is the latest in a series of cyberattacks, including one at Ryanair last week.
+    zh: 這次外洩是一連串網路攻擊中最新的一起，上週瑞安航空也發生了一起。
+
+## level B2
+B2 P1 S1: Customers of Brown Thomas and Arnotts may have had their personal details stolen after a data breach at one of the retail group's online suppliers.
+    zh: Brown Thomas和Arnotts的顧客，可能因為該零售集團一家網路供應商發生資料外洩而被盜取個人資料。
+B2 P1 S2: The company informed customers by email on Tuesday afternoon.
+    zh: 公司在星期二下午以電子郵件通知了顧客。
+B2 P2 S1: The breach occurred at Yotpo, a customer rating software provider that processes some order information for the group.
+    zh: 外洩發生在Yotpo，一家替該集團處理部分訂單資料的顧客評分軟體供應商。
+B2 P2 S2: Yotpo was targeted in a cyberattack and says it has since shut down the unauthorised access and introduced additional security measures.
+    zh: Yotpo遭到網路攻擊，它表示之後已切斷未經授權的存取，並採取了額外的安全措施。
+B2 P3 S1: Names, email addresses and order details, including order numbers and product descriptions, may have been accessed.
+    zh: 姓名、電子郵件地址和訂單資料，包括訂單編號和商品描述，可能已被存取。
+B2 P3 S2: However, the retailer stressed that no payment card details, loyalty information or passwords were shared or accessed.
+    zh: 不過，這家零售商強調，付款卡資料、會員資料和密碼都沒有被分享或存取。
+B2 P4 S1: Brown Thomas Arnotts said it suspended its use of Yotpo as soon as it became aware of the incident.
+    zh: Brown Thomas Arnotts說，它一得知事件就暫停使用Yotpo。
+B2 P4 S2: It has hired a leading independent cyber security firm to review what happened and has notified the Data Protection Commission.
+    zh: 它已聘請一家頂尖的獨立網路安全公司檢討事件經過，並已通報資料保護委員會。
+B2 P5 S1: Customers have been advised to be cautious about unexpected emails, texts or calls relating to their orders.
+    zh: 顧客被建議要小心與訂單有關的意外電子郵件、簡訊或電話。
+B2 P5 S2: The incident is the latest in a wave of high-profile cyberattacks, following a breach affecting half a million Ryanair passengers last week.
+    zh: 這起事件是一波引人注目的網路攻擊中最新的一起，上週已有一起資料外洩影響了五十萬名瑞安航空乘客。
+
+## level C1
+C1 P1 S1: Brown Thomas and Arnotts customers may have had personal information compromised following a breach at one of the retail group's online suppliers, the company has disclosed.
+    zh: 公司披露，由於該零售集團一家網路供應商遭入侵，Brown Thomas和Arnotts的顧客個人資料可能已經外洩。
+C1 P1 S2: Customers were alerted by email on Tuesday afternoon.
+    zh: 顧客在星期二下午收到電子郵件警示。
+C1 P2 S1: The breach originated at Yotpo, a provider of customer rating software that handles certain order data on the group's behalf.
+    zh: 這次外洩源自Yotpo，一家代該集團處理部分訂單資料的顧客評分軟體供應商。
+C1 P2 S2: Yotpo, which fell victim to a cyberattack, says it has since cut off the unauthorised access and bolstered its security.
+    zh: 遭受網路攻擊的Yotpo表示，之後已切斷未經授權的存取並加強了安全防護。
+C1 P3 S1: Names, email addresses and order details, such as order numbers and product descriptions, may have been exposed.
+    zh: 姓名、電子郵件地址和訂單資料，例如訂單編號和商品描述，可能已經外洩。
+C1 P3 S2: The retailer was, however, emphatic that no payment card details, loyalty information or passwords had been shared or accessed.
+    zh: 不過這家零售商明確強調，付款卡資料、會員資料和密碼都沒有被分享或存取。
+C1 P4 S1: Brown Thomas Arnotts said it suspended its use of Yotpo the moment it learned of the incident, enlisted a leading independent cyber security firm to investigate and notified the Data Protection Commission.
+    zh: Brown Thomas Arnotts說，它一得知事件就立刻暫停使用Yotpo，延請一家頂尖的獨立網路安全公司調查，並通報了資料保護委員會。
+C1 P5 S1: Customers have been urged to remain vigilant against unsolicited emails, texts or calls concerning their orders.
+    zh: 顧客被呼籲對有關訂單的不明電子郵件、簡訊或電話保持警覺。
+C1 P5 S2: The episode is the latest in a spate of high-profile cyberattacks, coming hard on the heels of a breach that affected half a million Ryanair passengers.
+    zh: 這起事件是一連串引人注目的網路攻擊中最新的一起，緊接在一起影響五十萬名瑞安航空乘客的資料外洩之後。
+
+## level IELTS
+IELTS P1 S1: The personal information of Brown Thomas and Arnotts customers may have been compromised as a consequence of a security breach at one of the retail group's online suppliers.
+    zh: 由於該零售集團一家網路供應商發生安全漏洞，Brown Thomas和Arnotts顧客的個人資料可能已經外洩。
+IELTS P1 S2: The company notified customers of the incident by email on Tuesday afternoon.
+    zh: 公司在星期二下午以電子郵件通知顧客此事。
+IELTS P2 S1: The breach occurred at Yotpo, a customer rating software provider responsible for processing a proportion of the group's order information.
+    zh: 外洩發生在Yotpo，一家負責處理該集團部分訂單資料的顧客評分軟體供應商。
+IELTS P2 S2: Following the cyberattack, Yotpo reportedly terminated the unauthorised access and implemented additional security measures.
+    zh: 據報導，在網路攻擊之後，Yotpo已終止未經授權的存取，並實施了額外的安全措施。
+IELTS P3 S1: Names, email addresses and order details, including order numbers and product descriptions, may have been accessed.
+    zh: 姓名、電子郵件地址和訂單資料，包括訂單編號和商品描述，可能已被存取。
+IELTS P3 S2: Nevertheless, the retailer maintained that no payment card details, loyalty information or passwords were shared or accessed.
+    zh: 然而，這家零售商堅稱付款卡資料、會員資料和密碼都沒有被分享或存取。
+IELTS P4 S1: Brown Thomas Arnotts stated that it suspended its use of Yotpo immediately upon becoming aware of the incident.
+    zh: Brown Thomas Arnotts表示，它在得知事件後立即暫停使用Yotpo。
+IELTS P4 S2: In addition, it commissioned a leading independent cyber security firm to conduct a review and notified the Data Protection Commission.
+    zh: 此外，它委託一家頂尖的獨立網路安全公司進行檢討，並通報了資料保護委員會。
+IELTS P5 S1: Customers have been advised to exercise caution regarding unexpected emails, texts or calls about their orders.
+    zh: 顧客被建議對有關訂單的意外電子郵件、簡訊或電話保持謹慎。
+IELTS P5 S2: The incident represents the latest in a substantial wave of cyberattacks, following a breach that affected approximately half a million Ryanair passengers.
+    zh: 這起事件是一大波網路攻擊中最新的一起，此前一起資料外洩影響了大約五十萬名瑞安航空乘客。
+
+## reading questions (file reason/2026-12-16.json)
+Q1 [main]: What is the main idea of the passage?
+   A. Brown Thomas and Arnotts have been fined by the Data Protection Commission for losing customers' passwords.
+   B. Hackers stole payment card details from Brown Thomas and Arnotts shoppers during a Ryanair cyberattack.
+   C. Yotpo has bought the Brown Thomas Arnotts group's online ordering system.
+   D. Some Brown Thomas and Arnotts customers' personal and order details may have been exposed in a breach at one of the group's software suppliers.  <- answer
+   explanation: The passage says customers' information "may have been compromised as a consequence of a security breach at one of the retail group's online suppliers", namely Yotpo, with "Names, email addresses and order details" possibly accessed.
+Q2 [infer]: Why are customers told to be careful about unexpected emails, texts or calls about their orders?
+   A. Because the retailer plans to stop contacting customers by email.
+   B. Because criminals could use the stolen names, contact details and order information to make fake messages look genuine.  <- answer
+   C. Because their payment card details and passwords were definitely accessed.
+   D. Because Yotpo will be calling customers to collect new ratings.
+   explanation: The breach may have exposed "Names, email addresses and order details, including order numbers and product descriptions", so customers are "advised to exercise caution regarding unexpected emails, texts or calls about their orders."
+Q3 [purpose]: Why does the writer mention the breach affecting about half a million Ryanair passengers?
+   A. To show that Ryanair and Brown Thomas use the same supplier.
+   B. To suggest that the Ryanair breach was far less serious than this one.
+   C. To place the incident within a wider wave of recent cyberattacks.  <- answer
+   D. To explain how the hackers gained access to Yotpo's systems.
+   explanation: The final sentence states that "The incident represents the latest in a substantial wave of cyberattacks, following a breach that affected approximately half a million Ryanair passengers."
+
+
+# 2026-12-16-4  (Ireland national)
+date: 2026-12-16 | rank: 4 | topic: 經濟 | main level: B2
+file: articles/2026-12-16-4.json
+
+## title
+Ireland Expected to Be Blocked From Extra Fish Quotas in EU Talks
+
+## summaries
+- summaryEn: In EU talks on 2027 fishing quotas, Ireland is expected to be stopped from getting extra fish under an old 1976 deal.
+- summaryZh: 歐盟2027年漁獲配額談判中，愛爾蘭預料無法啟用「海牙優惠」爭取額外配額。
+- summaryJa: EUの2027年漁獲枠交渉で、アイルランドは「ハーグ優遇措置」による追加枠の確保を阻まれる見通しだ。
+- summaryKo: EU의 2027년 어획 할당량 협상에서 아일랜드는 '헤이그 우대 조항'을 통한 추가 할당량 확보가 막힐 것으로 보인다.
+- summaryEs: Se espera que Irlanda no pueda usar las Preferencias de La Haya para conseguir más cuotas de pesca en las negociaciones de la UE para 2027.
+- summaryHi: यूरोपीय संघ की 2027 मछली कोटा वार्ता में आयरलैंड को 'हेग प्राथमिकताओं' के ज़रिए अतिरिक्त कोटा मिलने से रोके जाने की उम्मीद है।
+
+## sources
+- RTÉ News: https://www.rte.ie/news/2026/1215/1603043-fish-quotes-eu/
+
+## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
+
+## level A2
+A2 P1 S1: Every year, EU countries meet to decide how many fish each country can catch.
+    zh: 每年，歐盟國家都會開會決定每個國家可以捕多少魚。
+A2 P1 S2: This year, the meeting is in Brussels.
+    zh: 今年的會議在布魯塞爾舉行。
+A2 P1 S3: It is about fishing in 2027.
+    zh: 會議討論的是2027年的捕魚。
+A2 P2 S1: Ireland wants to use an old agreement from 1976, called the Hague Preferences.
+    zh: 愛爾蘭想使用一項1976年的舊協議，叫做「海牙優惠」。
+A2 P2 S2: It can give Ireland a bigger share of some fish.
+    zh: 它可以讓愛爾蘭分到較多的某些魚種。
+A2 P2 S3: But some countries are expected to block it again.
+    zh: 但預料有些國家會再次阻擋。
+A2 P3 S1: Last year, France, the Netherlands, Germany and Poland blocked it.
+    zh: 去年，法國、荷蘭、德國和波蘭阻擋了它。
+A2 P3 S2: It was the first time.
+    zh: 那是第一次。
+A2 P3 S3: Ireland's fishing quota also fell by one third.
+    zh: 愛爾蘭的捕魚配額也減少了三分之一。
+A2 P4 S1: Experts say the agreement could be worth an extra €43 million to Irish fishing boats in 2027.
+    zh: 專家說，這項協議在2027年可以為愛爾蘭漁船多帶來4,300萬歐元。
+A2 P4 S2: Irish fishing groups say losing it again is not acceptable.
+    zh: 愛爾蘭漁業團體說，再次失去它是無法接受的。
+
+## level B1
+B1 P1 S1: Ireland is expected to be blocked from getting extra fishing quotas for 2027, RTÉ News understands.
+    zh: 據RTÉ新聞了解，愛爾蘭預料將無法取得2027年的額外捕魚配額。
+B1 P1 S2: EU ministers have been meeting in Brussels for two days to agree how many fish can be caught next year.
+    zh: 歐盟部長們在布魯塞爾開了兩天會，商定明年可以捕撈多少魚。
+B1 P2 S1: Ireland wants to use the Hague Preferences, an agreement from 1976.
+    zh: 愛爾蘭想使用「海牙優惠」，這是一項1976年的協議。
+B1 P2 S2: It lets Ireland ask for a bigger share of some fish when stocks fall below a certain level.
+    zh: 當魚群數量低於某個水準時，它讓愛爾蘭可以要求分到較多的某些魚種。
+B1 P2 S3: The deal was made to help the Irish fishing fleet and to make up for other countries fishing in Irish waters.
+    zh: 這項協議是為了幫助愛爾蘭漁船隊，並補償其他國家在愛爾蘭海域捕魚。
+B1 P3 S1: Last year, France, the Netherlands, Germany and Poland joined together to block the Hague Preferences for the first time.
+    zh: 去年，法國、荷蘭、德國和波蘭聯手，第一次阻擋了海牙優惠。
+B1 P3 S2: Ireland's total fish quota was also cut by one third.
+    zh: 愛爾蘭的總捕魚配額也被削減了三分之一。
+B1 P4 S1: The Marine Institute says the Hague Preferences would be worth an extra €43 million for Irish boats in 2027.
+    zh: 海洋研究所說，海牙優惠在2027年可為愛爾蘭漁船多帶來4,300萬歐元。
+B1 P4 S2: Without them, Ireland's quota may rise by about 5%, with a value of around €259 million.
+    zh: 沒有它的話，愛爾蘭的配額可能增加約5%，價值約2億5,900萬歐元。
+B1 P5 S1: Minister of State Timmy Dooley visited other EU capitals in recent weeks to look for support.
+    zh: 國務部長提米・杜利最近幾週走訪了其他歐盟國家的首都尋求支持。
+B1 P5 S2: Fishing groups had said another failure would be unacceptable, especially while Ireland holds the EU presidency.
+    zh: 漁業團體曾說，再次失敗是無法接受的，尤其是在愛爾蘭擔任歐盟輪值主席國期間。
+
+## level B2
+B2 P1 S1: Ireland is expected to be blocked from invoking the Hague Preferences as EU negotiations on 2027 fishing quotas near a conclusion in Brussels, RTÉ News understands.
+    zh: 據RTÉ新聞了解，隨著歐盟在布魯塞爾的2027年捕魚配額談判接近尾聲，愛爾蘭預料將無法啟用海牙優惠。
+B2 P1 S2: Ministers at the two-day Agriculture and Fisheries Council have been working to agree catch limits for next year.
+    zh: 出席為期兩天的農業與漁業理事會的部長們，一直在努力商定明年的捕撈上限。
+B2 P2 S1: Ireland is seeking to invoke the Hague Preferences, a 1976 agreement that allows it to request a larger share of certain stocks when they fall below a set level.
+    zh: 愛爾蘭正尋求啟用海牙優惠，這項1976年的協議允許它在某些魚群低於既定水準時，要求分配較大的份額。
+B2 P2 S2: The arrangement was designed to support the development of the Irish fleet and to compensate for other member states' access to Irish waters.
+    zh: 這項安排的目的是支持愛爾蘭船隊的發展，並補償其他成員國進入愛爾蘭海域捕魚。
+B2 P3 S1: Last year, France, the Netherlands, Germany and Poland formed a blocking minority that stopped Ireland from using the preferences for the first time.
+    zh: 去年，法國、荷蘭、德國和波蘭組成了「阻擋少數」，首次阻止愛爾蘭使用這項優惠。
+B2 P3 S2: That outcome came on top of a one-third cut in Ireland's overall national quota.
+    zh: 這個結果還加上愛爾蘭全國總配額被削減三分之一。
+B2 P4 S1: A Marine Institute analysis estimates that the preferences would be worth an extra €43 million to the Irish fleet in 2027.
+    zh: 海洋研究所的分析估計，這項優惠在2027年將為愛爾蘭船隊多帶來4,300萬歐元。
+B2 P4 S2: Without them, Ireland's quota could rise by about 5%, with a direct value of €259 million.
+    zh: 沒有它，愛爾蘭的配額可能增加約5%，直接價值為2億5,900萬歐元。
+B2 P5 S1: Minister of State for Fisheries Timmy Dooley visited EU capitals in recent weeks to build support.
+    zh: 漁業國務部長提米・杜利最近幾週走訪歐盟各國首都，爭取支持。
+B2 P5 S2: The fishing industry had warned that another failure during Ireland's EU presidency would be unacceptable.
+    zh: 漁業界曾警告，在愛爾蘭擔任歐盟輪值主席國期間再次失敗將是無法接受的。
+
+## level C1
+C1 P1 S1: Ireland looks set to be thwarted in its bid to invoke the Hague Preferences as talks on 2027 fishing quotas draw to a close in Brussels, RTÉ News understands.
+    zh: 據RTÉ新聞了解，隨著布魯塞爾的2027年捕魚配額談判接近尾聲，愛爾蘭啟用海牙優惠的努力看來將受挫。
+C1 P1 S2: Ministers at the two-day Agriculture and Fisheries Council have been striving to hammer out catch limits for the coming year.
+    zh: 出席為期兩天的農業與漁業理事會的部長們，一直在努力敲定來年的捕撈上限。
+C1 P2 S1: Ireland is pressing to invoke the Hague Preferences, a 1976 accord entitling it to seek a larger share of certain stocks whenever they dip below a specified threshold.
+    zh: 愛爾蘭正力爭啟用海牙優惠，這項1976年的協定讓它在某些魚群跌破特定門檻時，有權要求較大的份額。
+C1 P2 S2: The mechanism was conceived to foster the Irish fleet and to offset the access other member states enjoy to Irish waters.
+    zh: 這個機制的設計初衷是扶植愛爾蘭船隊，並抵銷其他成員國進入愛爾蘭海域的權利。
+C1 P3 S1: Last year, France, the Netherlands, Germany and Poland assembled a blocking minority, denying Ireland the preferences for the first time.
+    zh: 去年，法國、荷蘭、德國和波蘭組成阻擋少數，首次讓愛爾蘭無法享有這項優惠。
+C1 P3 S2: That setback compounded a one-third reduction in the country's overall quota.
+    zh: 這次挫敗讓該國總配額被削減三分之一的情況雪上加霜。
+C1 P4 S1: According to Marine Institute analysis, the preferences would be worth an additional €43 million to the Irish fleet in 2027, whereas without them the national quota might edge up by roughly 5%, to a direct value of €259 million.
+    zh: 根據海洋研究所的分析，這項優惠在2027年將為愛爾蘭船隊額外帶來4,300萬歐元，而若沒有它，全國配額可能小幅增加約5%，直接價值為2億5,900萬歐元。
+C1 P5 S1: Minister of State for Fisheries Timmy Dooley has toured EU capitals in recent weeks to drum up support, while industry representatives had warned that a repeat failure during Ireland's EU presidency would be unacceptable.
+    zh: 漁業國務部長提米・杜利最近幾週巡訪歐盟各國首都爭取支持，而業界代表曾警告，在愛爾蘭擔任歐盟輪值主席國期間若再次失敗將無法接受。
+
+## level IELTS
+IELTS P1 S1: Ireland is reportedly expected to be prevented from invoking the Hague Preferences as negotiations on 2027 fishing quotas approach their conclusion in Brussels, according to RTÉ News.
+    zh: 據RTÉ新聞報導，隨著布魯塞爾的2027年捕魚配額談判接近結束，愛爾蘭預料將被阻止啟用海牙優惠。
+IELTS P1 S2: Ministers attending the two-day Agriculture and Fisheries Council have sought to establish catch limits for the forthcoming year.
+    zh: 出席為期兩天的農業與漁業理事會的部長們，一直設法訂定來年的捕撈上限。
+IELTS P2 S1: Ireland is endeavouring to invoke the Hague Preferences, a 1976 agreement which permits it to request a larger proportion of certain stocks when they fall below a specified level.
+    zh: 愛爾蘭正努力啟用海牙優惠，這項1976年的協議允許它在某些魚群低於特定水準時，要求較大的比例。
+IELTS P2 S2: The arrangement was intended to facilitate the development of the Irish fleet and to compensate for other member states' access to Irish waters.
+    zh: 這項安排旨在促進愛爾蘭船隊的發展，並補償其他成員國進入愛爾蘭海域。
+IELTS P3 S1: Last year, France, the Netherlands, Germany and Poland constituted a blocking minority, thereby preventing Ireland from applying the preferences for the first time.
+    zh: 去年，法國、荷蘭、德國和波蘭組成阻擋少數，因而首次阻止愛爾蘭適用這項優惠。
+IELTS P3 S2: Consequently, this outcome compounded a one-third reduction in Ireland's overall national quota.
+    zh: 因此，這個結果使愛爾蘭全國總配額削減三分之一的情況更加惡化。
+IELTS P4 S1: A Marine Institute analysis estimates that the preferences would generate an additional €43 million for the Irish fleet in 2027.
+    zh: 海洋研究所的分析估計，這項優惠在2027年將為愛爾蘭船隊額外創造4,300萬歐元。
+IELTS P4 S2: In their absence, the national quota may increase by approximately 5%, representing a direct value of €259 million.
+    zh: 若沒有它，全國配額可能增加約5%，相當於2億5,900萬歐元的直接價值。
+IELTS P5 S1: Minister of State for Fisheries Timmy Dooley visited several EU capitals in recent weeks in an attempt to secure support.
+    zh: 漁業國務部長提米・杜利最近幾週走訪了數個歐盟國家首都，試圖爭取支持。
+IELTS P5 S2: Nevertheless, industry representatives had cautioned that a further failure during Ireland's EU presidency would be unacceptable.
+    zh: 然而，業界代表曾提醒，在愛爾蘭擔任歐盟輪值主席國期間若再次失敗將無法接受。
+
+## reading questions (file reason/2026-12-16.json)
+Q1 [main]: What is the main idea of the passage?
+   A. Ireland is expected to be prevented from using the Hague Preferences to win extra fish quotas at the EU talks on 2027 catch limits.  <- answer
+   B. Ireland has successfully used the Hague Preferences to gain an extra €43 million in fishing quotas.
+   C. The EU has decided to end the Hague Preferences agreement after almost 50 years.
+   D. France and Germany have asked Ireland to share its fishing waters during its EU presidency.
+   explanation: The passage begins: "Ireland is reportedly expected to be prevented from invoking the Hague Preferences as negotiations on 2027 fishing quotas approach their conclusion in Brussels."
+Q2 [infer]: What can be inferred about Ireland's efforts in the quota negotiations?
+   A. They are likely to succeed because Ireland now holds the EU presidency.
+   B. They have the full support of France, the Netherlands, Germany and Poland.
+   C. They are unnecessary because the national quota will rise by a third anyway.
+   D. Despite Minister Dooley's lobbying in EU capitals, they appear unlikely to overcome opposition from other member states.  <- answer
+   explanation: Dooley "visited several EU capitals in recent weeks in an attempt to secure support", yet Ireland "is reportedly expected to be prevented from invoking the Hague Preferences", as a blocking minority did last year.
+Q3 [purpose]: Why does the writer include the Marine Institute's figure of €43 million?
+   A. To show the total value of Ireland's national fish quota.
+   B. To indicate how much extra money the Irish fleet stands to lose if the preferences are blocked.  <- answer
+   C. To explain how much Ireland pays other member states for access to their waters.
+   D. To show how much the quota fell by after last year's talks.
+   explanation: "A Marine Institute analysis estimates that the preferences would generate an additional €43 million for the Irish fleet in 2027", which is what is at stake if Ireland is blocked.
+
 
 # 2026-12-16-tw-1  (region TW)
 date: 2026-12-16 | rank: 1 | topic: 勞資 | main level: B2
