@@ -41,7 +41,7 @@ const STR={
   qk_choice:"📝 四選一",qk_spell:"🔤 拼字：點字母拼出英文",qk_listen:"🎧 聽力：聽發音選意思",
   ln_north:"DART 北線",ln_south:"DART 南線",ln_west:"西線 Maynooth",railT:"🚆 都柏林鐵路守城",railSub:"從 Connolly 出發，每一站都是一關。越遠越難，每條線的怪物和玩法都不一樣。",
   tutSt:"新手關",locked:"🔒 先打過前一站",go2:"出發 ▶",waves:"{n} 波",bossW:"最後一波有頭目",replayTut:"重玩新手關",toRail:"🚆 回路線圖",retry:"再挑戰",
-  trainT:"🚆 列車進站！",trainSub:"Connolly 總站守住了。三條路線的車站都需要你，越遠的站怪物越強。",trainGo:"看路線圖 ▶",tutTitle:"🏰 新手關：Connolly 總站",
+  trainT:"🚆 列車進站！",trainSub:"Connolly 總站守住了。三條路線的車站都需要你，越遠的站怪物越強。",trainGo:"看路線圖 ▶",trainBoard:"🚆 搭上列車 ▶",tutTitle:"🏰 新手關：Connolly 總站",
   move:"🔀 移動",moveCd:"移動冷卻 {s} 秒",moveTap:"點一個空的石台",shortS:"還差 💎{n}，打怪拿碎片",shardHud:"碎片",
   sAtk:"攻擊",pickSpell:"看中文，照順序點字母拼出英文",pickListen:"聽發音，選中文意思（可以再按 🔊）",sRng:"射程",sAoe:"範圍",sGrow:"成長",n_aoife:"單體，轉職 3 次後最強",n_oisin:"打一群，攻擊偏低",n_scathach:"一開始就很痛，只能轉職 1 次",n_fionn:"每招都剋屬性，但攻擊普通、不能轉職"},
  en:{wave:"Wave {n}/{m}",bolt:"⚡ Bolt {n}",go:"Fight ▶",qTitle:"📝 Quiz before the wave: answers earn 💰",loading:"Loading heroes…",
@@ -73,7 +73,7 @@ const STR={
   qk_choice:"📝 Multiple choice",qk_spell:"🔤 Spelling: tap the letters",qk_listen:"🎧 Listening: hear it, pick the meaning",
   ln_north:"DART North",ln_south:"DART South",ln_west:"Maynooth Line",railT:"🚆 Dublin Rail Defence",railSub:"Start at Connolly. Every station is a stage; further out is harder, and every line has its own monsters and rules.",
   tutSt:"Tutorial",locked:"🔒 Clear the station before",go2:"Go ▶",waves:"{n} waves",bossW:"Boss on the last wave",replayTut:"Replay tutorial",toRail:"🚆 Rail map",retry:"Try again",
-  trainT:"🚆 The train is in!",trainSub:"Connolly is safe. Stations on three lines need you, and monsters get stronger further out.",trainGo:"See the rail map ▶",tutTitle:"🏰 Tutorial: Connolly Station",
+  trainT:"🚆 The train is in!",trainSub:"Connolly is safe. Stations on three lines need you, and monsters get stronger further out.",trainGo:"See the rail map ▶",trainBoard:"🚆 Board the train ▶",tutTitle:"🏰 Tutorial: Connolly Station",
   move:"🔀 Move",moveCd:"Move ready in {s} s",moveTap:"Tap an empty pad",shortS:"Need 💎{n} more, defeat monsters for shards",shardHud:"Shards",
   sAtk:"ATK",pickSpell:"Read the meaning, tap the letters in order",pickListen:"Listen, then pick the meaning (tap 🔊 again)",sRng:"Range",sAoe:"Area",sGrow:"Growth",n_aoife:"Single target, strongest after 3 upgrades",n_oisin:"Hits groups, low attack",n_scathach:"Hard-hitting from the start, only 1 upgrade",n_fionn:"Always uses the winning element, but average attack and no upgrades"}
 };
@@ -560,7 +560,7 @@ function end(win){
    <p style="text-align:center">${t("stat",{a:G.asked,r:G.right,p:acc,l:LVN[G.bestLv],k:G.kills})}</p>
    <div class="rwd">${rw.paid?t("rwd",{g:rw.gold,e:rw.exp})+(rw.lvUp?` ・ ${t("lvUp")}`:""):t("rwdNone",{n:rw.daily||5})}</div>
    ${G.miss.length?`<p style="font-weight:800;margin-top:6px">${t("missT",{n:G.miss.length})}</p><div class="miss">${G.miss.map(w=>`<b>${w.w}</b><span>${w.z}</span>`).join("")}</div>`:`<p style="font-weight:800;text-align:center">${t("allRight")}</p>`}
-   ${first?`<button class="big" id="trainBtn">${t("trainGo")}</button>`:PROG.tut?`<button class="big" id="railBtn">${t("toRail")}</button>`:""}
+   ${first?`<button class="big" id="trainBtn">${t("trainBoard")}</button>`:PROG.tut?`<button class="big" id="railBtn">${t("toRail")}</button>`:""}
    <button class="big" id="againBtn" style="${first||PROG.tut?"background:#fff":""}">${t("retry")}</button><button class="big" id="exitBtn" style="background:#fff">${t("exit")}</button></div>`;
   stage.appendChild(s); const id=L.id;
   const tb=s.querySelector("#trainBtn"); if(tb) tb.addEventListener("pointerdown",e=>{ e.stopPropagation(); s.remove(); G=null; showTrain(); });
