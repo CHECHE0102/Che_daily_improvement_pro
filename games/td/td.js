@@ -145,7 +145,7 @@ function pathAt(s){ s=Math.max(0,Math.min(PLEN-.01,s)); let lo=0,hi=SEG.length-1
   const g=SEG[lo], f=(s-g.s)/g.l; return [g.a[0]+(g.b[0]-g.a[0])*f, g.a[1]+(g.b[1]-g.a[1])*f, g.b[0]-g.a[0]]; }
 function distToPath(x,y){ let d=1e9; for(const g of SEG){ const vx=g.b[0]-g.a[0],vy=g.b[1]-g.a[1],f=Math.max(0,Math.min(1,((x-g.a[0])*vx+(y-g.a[1])*vy)/(g.l*g.l||1))); d=Math.min(d,Math.hypot(x-g.a[0]-vx*f,y-g.a[1]-vy*f)); } return d; }
 function cover(x,y,r){ let n=0; for(let s=0;s<PLEN;s+=10){ const p=pathAt(s); if(Math.hypot(p[0]-x,(p[1]-y)*1.25)<=r) n++; } return n; }
-const AVOID={0:[[845,388,80],[578,478,50]],2:[[865,205,50],[665,292,45],[180,262,40]],4:[[205,322,48],[512,176,55],[780,262,40],[912,272,40]]};   // painted ponds/stones/houses no pad may sit on (layout*2+flip)
+const AVOID={0:[[845,388,80],[578,478,50]],2:[[865,205,50],[665,292,45],[180,262,40]],4:[[205,322,48],[512,176,55],[780,262,40],[912,272,40],[505,322,78],[340,238,40],[615,400,40]]};   // painted ponds/stones/houses no pad may sit on (layout*2+flip)
 function setLayout(i,flip){ const key=i*2+(flip?1:0); if(key===LAYOUT){ SPOTS.forEach(p=>p.u=null); return; } LAYOUT=key;
   PATH=catmull(LAYOUTS[i].map(([x,y])=>[x,flip?600-y:y]),4); SEG=[]; PLEN=0;
   for(let k=0;k<PATH.length-1;k++){ const a=PATH[k],b=PATH[k+1],l=Math.hypot(b[0]-a[0],b[1]-a[1]); SEG.push({a,b,l,s:PLEN}); PLEN+=l; }
