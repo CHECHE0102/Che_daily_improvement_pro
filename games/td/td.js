@@ -6,7 +6,7 @@
 (function(){
 const BR=(()=>{ try{ return parent!==window&&parent.TD_BRIDGE?parent.TD_BRIDGE():null; }catch(e){ return null; } })();
 if(!BR){ document.getElementById("load").textContent="Open this from the BinBin game."; return; }
-const SAY=BR.say||(()=>{}); const {RIG,rigFrame,rigPaint,rigFx,rigAura,rigAttack,rigMove,rigImg,rigReady,rigLoad,WKIND,KIND_GRIP,RIG_KIND,HC_BY,HC_RW,MON_FLIP}=BR;
+const SAY=BR.say||(()=>{}), PRE=BR.pre||(()=>{}); const {RIG,rigFrame,rigPaint,rigFx,rigAura,rigAttack,rigMove,rigImg,rigReady,rigLoad,WKIND,KIND_GRIP,RIG_KIND,HC_BY,HC_RW,MON_FLIP}=BR;
 const A="../../";   // asset root (this page lives in games/td/)
 
 /* ================= text ================= */
@@ -28,7 +28,7 @@ const STR={
   autoEl:"自動挑剋制的屬性打",range:"射程 {n}",sendFree:"派出（免費）",short:"還差 💰{n}",send:"派出 💰{n}",dmgUp:"轉職後傷害 ×{x}",up:"⬆ 轉職：{j} 💰{c}",maxed:"已是最高階",sell:"撤退 +💰{n}",
   shortQ:"還差 💰{n}，答題賺錢",boltLater:"開戰後才能用雷擊",boltAim:"點怪物身邊劈下去！",
   title:"🏰 單字守城",
-  how1:"每一波開打前有 <b>20 秒答題</b>：從簡單的字開始，連續答對會越來越難，越難的字給越多 💰。每答對 {n} 題送 1 次 ⚡雷擊。",
+  how1:"每一波開打前有 <b>{s} 秒答題</b>：從簡單的字開始，連續答對會越來越難，越難的字給越多 💰。每答對 {n} 題送 1 次 ⚡雷擊。",
   how2:"答完題後點路邊的<b>石台</b>派夥伴，點夥伴可以<b>轉職</b>（換裝、換武器、招式變強）。準備好按「開戰」。",
   how3:"上一輪<b>答錯的字</b>，下一輪會先用例句再考一次（🆘 救場題），答對就變成戰鬥魔法 🪄：開戰後按下去，全場怪物變慢。",
   how4:"開戰後不出題，專心守城。怪物走到城門會扣 ❤️。屬性相剋多打 50%：金剋木、木剋土、土剋水、水剋火、火剋金。",
@@ -41,7 +41,7 @@ const STR={
   qk_choice:"📝 四選一",qk_spell:"🔤 拼字：點字母拼出英文",qk_listen:"🎧 聽力：聽發音選意思",
   ln_north:"DART 北線",ln_south:"DART 南線",ln_west:"西線 Maynooth",railT:"🚆 都柏林鐵路守城",railSub:"從 Connolly 出發，每一站都是一關。越遠越難，每條線的怪物和玩法都不一樣。",
   tutSt:"新手關",locked:"🔒 先打過前一站",go2:"出發 ▶",waves:"{n} 波",bossW:"最後一波有頭目",replayTut:"重玩新手關",toRail:"🚆 回路線圖",retry:"再挑戰",
-  trainT:"🚆 列車進站！",trainSub:"Connolly 總站守住了。三條路線的車站都需要你，越遠的站怪物越強。",trainGo:"看路線圖 ▶",trainBoard:"🚆 在 Connolly 上車 ▶",noAns:"這局沒有作答",up2:"⬆ 轉職：{j} {c}",tutTitle:"🏰 新手關：Connolly 總站",
+  trainT:"🚆 列車進站！",trainSub:"Connolly 總站守住了。三條路線的車站都需要你，越遠的站怪物越強。",trainGo:"看路線圖 ▶",trainBoard:"🚆 在 Connolly 上車 ▶",help:"❓ 玩法",helpT:"❓ 怎麼玩",helpLine:"這一站",helpOk:"知道了，繼續 ▶",noAns:"這局沒有作答",up2:"⬆ 轉職：{j} {c}",tutTitle:"🏰 新手關：Connolly 總站",
   move:"🔀 移動",moveCd:"移動冷卻 {s} 秒",moveTap:"點一個空的石台",shortS:"還差 💎{n}，打怪拿碎片",shardHud:"碎片",
   sAtk:"攻擊",pickSpell:"看中文，照順序點字母拼出英文",pickListen:"聽發音，選中文意思（可以再按 🔊）",sRng:"射程",sAoe:"範圍",sGrow:"成長",n_aoife:"單體，轉職 3 次後最強",n_oisin:"打一群，攻擊偏低",n_scathach:"一開始就很痛，只能轉職 1 次",n_fionn:"每招都剋屬性，但攻擊普通、不能轉職"},
  en:{wave:"Wave {n}/{m}",bolt:"⚡ Bolt {n}",go:"Fight ▶",qTitle:"📝 Quiz before the wave: answers earn 💰",loading:"Loading heroes…",
@@ -60,7 +60,7 @@ const STR={
   autoEl:"Picks the element that beats each monster",range:"range {n}",sendFree:"Send (free)",short:"Need 💰{n} more",send:"Send 💰{n}",dmgUp:"damage ×{x} after upgrade",up:"⬆ Upgrade: {j} 💰{c}",maxed:"Top rank",sell:"Withdraw +💰{n}",
   shortQ:"Need 💰{n} more, answer words to earn",boltLater:"Bolts work once the fight starts",boltAim:"Tap near the monsters!",
   title:"🏰 Word Fort",
-  how1:"Before each wave you get a <b>20-second word quiz</b>: it starts easy and gets harder as you answer, and harder words pay more 💰. Every {n} correct answers give 1 ⚡ bolt.",
+  how1:"Before each wave you get a <b>{s}-second word quiz</b>: it starts easy and gets harder as you answer, and harder words pay more 💰. Every {n} correct answers give 1 ⚡ bolt.",
   how2:"Then tap a <b>stone pad</b> by the road to send a hero, and tap a hero to <b>upgrade</b> (new outfit, weapon and moves). Press Fight when ready.",
   how3:"Words you <b>missed</b> come back next round in an example sentence (🆘 rescue). Get them right and they become a battle spell 🪄 that slows every monster.",
   how4:"No questions during the fight. Monsters that reach the gate cost ❤️. Elements: Metal beats Wood, Wood beats Earth, Earth beats Water, Water beats Fire, Fire beats Metal (+50%).",
@@ -73,7 +73,7 @@ const STR={
   qk_choice:"📝 Multiple choice",qk_spell:"🔤 Spelling: tap the letters",qk_listen:"🎧 Listening: hear it, pick the meaning",
   ln_north:"DART North",ln_south:"DART South",ln_west:"Maynooth Line",railT:"🚆 Dublin Rail Defence",railSub:"Start at Connolly. Every station is a stage; further out is harder, and every line has its own monsters and rules.",
   tutSt:"Tutorial",locked:"🔒 Clear the station before",go2:"Go ▶",waves:"{n} waves",bossW:"Boss on the last wave",replayTut:"Replay tutorial",toRail:"🚆 Rail map",retry:"Try again",
-  trainT:"🚆 The train is in!",trainSub:"Connolly is safe. Stations on three lines need you, and monsters get stronger further out.",trainGo:"See the rail map ▶",trainBoard:"🚆 Board at Connolly ▶",noAns:"No questions answered this game",up2:"⬆ Upgrade: {j} {c}",tutTitle:"🏰 Tutorial: Connolly Station",
+  trainT:"🚆 The train is in!",trainSub:"Connolly is safe. Stations on three lines need you, and monsters get stronger further out.",trainGo:"See the rail map ▶",trainBoard:"🚆 Board at Connolly ▶",help:"❓ How to play",helpT:"❓ How to play",helpLine:"This station",helpOk:"Got it, continue ▶",noAns:"No questions answered this game",up2:"⬆ Upgrade: {j} {c}",tutTitle:"🏰 Tutorial: Connolly Station",
   move:"🔀 Move",moveCd:"Move ready in {s} s",moveTap:"Tap an empty pad",shortS:"Need 💎{n} more, defeat monsters for shards",shardHud:"Shards",
   sAtk:"ATK",pickSpell:"Read the meaning, tap the letters in order",pickListen:"Listen, then pick the meaning (tap 🔊 again)",sRng:"Range",sAoe:"Area",sGrow:"Growth",n_aoife:"Single target, strongest after 3 upgrades",n_oisin:"Hits groups, low attack",n_scathach:"Hard-hitting from the start, only 1 upgrade",n_fionn:"Always uses the winning element, but average attack and no upgrades"}
 };
@@ -120,7 +120,7 @@ function level(id){
   const [lk,si]=id.split("-"), li=LINES.findIndex(l=>l.k===lk), L=LINES[li], i=+si, n=6+i, waves=[];
   for(let w=0;w<n;w++){ const tier=Math.min(6,Math.floor((w+i*1.6)/1.5)), cnt=Math.round((8+w*1.1+i)*(L.trait==="swarm"?1.5:1));
     waves.push([SP_TIER[tier],cnt, w===n-1&&i>=2?(i===4?"balor":"leprechaun"):null]); }
-  return {id,name:L.st[i],line:L,waves,mode:L.mode,trait:L.trait,qk:L.qk,i,hpK:1+i*.12,layout:(li+i)%3,flip:(li+i)%2===1}; }
+  return {id,name:L.st[i],line:L,waves,mode:L.mode,trait:L.trait,qk:L.qk,i,hpK:1+i*.12,layout:(li+i)%3,flip:false}; }   // no mirroring: each road has its own painted map (Dot)
 const TUNE={hp0:.85,hpN:.09,quiz:20,startMoney:90,lives:20,boltEvery:4};
 const MONS=new Set(["wild-hare-metal","wild-hare-wood","wild-hare-water","wild-hare-fire","wild-hare-earth","wild-fox-metal","wild-fox-wood","wild-fox-water","wild-fox-fire","wild-fox-earth","wild-wolf-metal","wild-wolf-wood","wild-wolf-water","wild-wolf-fire","wild-wolf-earth","wild-badger-metal","wild-badger-wood","wild-badger-water","wild-badger-fire","wild-badger-earth","wild-boar-metal","wild-boar-wood","wild-boar-water","wild-boar-fire","wild-boar-earth","wild-stag-metal","wild-stag-wood","wild-stag-fire","wild-stag-earth","wild-bear-metal","wild-bear-wood","wild-bear-water","wild-bear-fire","wild-bear-earth","wild-golem-metal","wild-golem-wood","wild-golem-water","wild-golem-fire","wild-golem-earth"]);
 const FLIP=MON_FLIP;
@@ -148,16 +148,16 @@ function setLayout(i,flip){ const key=i*2+(flip?1:0); if(key===LAYOUT){ SPOTS.fo
   for(let k=0;k<PATH.length-1;k++){ const a=PATH[k],b=PATH[k+1],l=Math.hypot(b[0]-a[0],b[1]-a[1]); SEG.push({a,b,l,s:PLEN}); PLEN+=l; }
   SPOTS=[]; let side=1; for(let s=90;s<PLEN-60;s+=48){ const [x,y]=pathAt(s), [x2,y2]=pathAt(s+4), dx=x2-x, dy=y2-y, L=Math.hypot(dx,dy)||1;
     for(const sd of [side,-side]){ const px=x-dy/L*72*sd, py=y+dx/L*72*sd;
-      if(px<70||px>900||py<95||py>505) continue; if(px<130&&Math.abs(py-PATH[PATH.length-1][1])<150) continue; if(key===0&&[[845,388,80],[578,478,50]].some(([ax,ay,ar])=>Math.hypot(px-ax,py-ay)<ar)) continue; if(distToPath(px,py)<58) continue; if(SPOTS.some(p=>Math.hypot(p.x-px,p.y-py)<92)) continue;
+      if(px<70||px>900||py<95||py>505) continue; if(px<130&&Math.abs(py-PATH[PATH.length-1][1])<150) continue; if(px>820&&Math.abs(py-PATH[0][1])<115) continue; if(key===0&&[[845,388,80],[578,478,50]].some(([ax,ay,ar])=>Math.hypot(px-ax,py-ay)<ar)) continue; if(distToPath(px,py)<58) continue; if(SPOTS.some(p=>Math.hypot(p.x-px,p.y-py)<92)) continue;
       SPOTS.push({x:Math.round(px),y:Math.round(py)}); break; } side=-side; }
   REC=SPOTS.reduce((b,p)=>cover(p.x,p.y,150)>cover(b.x,b.y,150)?p:b,SPOTS[0]);
   drawMap(); }
 /* finished art (Dot): assets/art/td/map-1.webp etc. Until it arrives the map is drawn here. */
-const ART={map:A+"assets/art/td/map-1.webp",pad:A+"assets/art/td/pad.webp",gate:A+"assets/art/td/gate.webp",portal:A+"assets/art/td/portal.webp"};
+const ART={maps:[1,2,3].map(n=>A+"assets/art/td/map-"+n+".webp"),pad:A+"assets/art/td/pad.webp",gate:A+"assets/art/td/gate.webp",portal:A+"assets/art/td/portal.webp"};
 const loadImg=src=>new Promise(r=>{ const i=new Image(); i.onload=()=>r(i); i.onerror=()=>r(null); i.src=src; });
 async function drawMap(){
-  const lay=LAYOUT, [mp0,pad,gate,portal]=await Promise.all([ART.map,ART.pad,ART.gate,ART.portal].map(loadImg)); if(lay!==LAYOUT) return;
-  const mp=LAYOUT===0?mp0:null;   // the painted map matches layout 0 only; other stations draw their own road
+  const lay=LAYOUT, [mp0,pad,gate,portal]=await Promise.all([LAYOUT%2?"":ART.maps[LAYOUT>>1],ART.pad,ART.gate,ART.portal].map(s=>s?loadImg(s):null)); if(lay!==LAYOUT) return;
+  const mp=mp0;   // painted map for this road (map-1/2/3); if it is missing the road is drawn here
   const P0=PATH[0], PE=PATH[PATH.length-1], gy=Math.max(150,Math.min(LH-90,PE[1]));
   const q=2, c=document.createElement("canvas"); c.width=LW*q; c.height=LH*q; const x=c.getContext("2d"); x.scale(q,q);
   let sd=7; const rnd=()=>{ sd=(sd*9301+49297)%233280; return sd/233280; };
@@ -208,7 +208,7 @@ function newGame(id){
   const L=level(id||"tut"); setLayout(L.layout,L.flip);
   closeMenu(); $("banner").classList.remove("show"); G={L,shards:0,clock:0,money:TUNE.startMoney,lives:TUNE.lives,wave:0,units:[],mons:[],queue:[],fx:[],speed:1,paused:false,over:false,phase:"quiz",
     heroUsed:!HERO,bolts:0,boltArm:false,asked:0,right:0,miss:[],kills:0,bestLv:0,lastMiss:[],cards:[],saved:[],wl:0,wk:0,wlh:0,sel:null,slowAll:0};
-  $("spd").textContent="1×"; $("pause").textContent="⏸"; $("shardp").style.display=L.mode==="shard"?"":"none"; updHud(); startQuiz();
+  $("help").textContent=t("help"); $("spd").textContent="1×"; $("pause").textContent="⏸"; $("shardp").style.display=L.mode==="shard"?"":"none"; updHud(); listenPre(); startQuiz();
 }
 function updHud(){ $("cards").innerHTML=G.cards.map((c,i)=>`<button data-card="${i}">🪄 ${c.w}</button>`).join(""); $("money").textContent=G.money; $("hp").textContent=G.lives;
   $("wv").textContent=t("wave",{n:Math.min(G.L.waves.length,G.wave+1),m:G.L.waves.length}); $("shard").textContent=G.shards; $("bolt").textContent=t("bolt",{n:G.bolts}); $("bolt").classList.toggle("on",G.boltArm); }
@@ -221,6 +221,9 @@ function startQuiz(){
 }
 function lvTag(li){ const lv=$("qlv"); lv.textContent=t("lvPay",{l:LVN[li],p:LV_PAY[li]}); lv.className="lv"+li; }
 function qFoot(){ $("qstat").textContent=t("right",{n:QZ.right})+(QZ.right?t("boltHint",{n:TUNE.boltEvery}):""); $("qgain").textContent=`+💰${QZ.gain}`; }
+/* listening: the next word of each level is picked early and its recording fetched, so the sound plays without a wait */
+const LPRE=[];
+function listenPre(){ if(!G||G.L.qk!=="listen") return; for(let l=0;l<LVN.length;l++) if(!LPRE[l]&&WORDS[l].length){ LPRE[l]=WORDS[l][Math.random()*WORDS[l].length|0]; PRE(LPRE[l].w); } }
 function nextQ(){
   if(QZ.resc.length){ // 救場題: last quiz's wrong word, asked again inside its example sentence
     const w=QZ.resc.shift(), li=Math.max(0,LVN.indexOf(w.l)), opts=[w], src=WORDS[li]; while(opts.length<4){ const o=src[Math.random()*src.length|0]; if(!opts.some(p=>p.w===o.w)) opts.push(o); } opts.sort(()=>Math.random()-.5);
@@ -235,7 +238,7 @@ function nextQ(){
     const tiles=[...w.w.split(""),...extra].sort(()=>Math.random()-.5);
     QZ.q={w,spell:true,typed:"",used:[],tiles}; QZ.lock=false; $("qsub").textContent=t("pickSpell"); lvTag(QZ.lv); spellDraw(); qFoot(); return; }
   if(qk==="listen"){ // 聽力: hear the word, pick its meaning
-    const pool=WORDS[QZ.lv]; let w=pool[Math.random()*pool.length|0]; const opts=[w]; while(opts.length<4){ const o=pool[Math.random()*pool.length|0]; if(!opts.some(p=>p.w===o.w||p.z===o.z)) opts.push(o); } opts.sort(()=>Math.random()-.5);
+    const pool=WORDS[QZ.lv]; let w=LPRE[QZ.lv]||pool[Math.random()*pool.length|0]; LPRE[QZ.lv]=null; listenPre(); const opts=[w]; while(opts.length<4){ const o=pool[Math.random()*pool.length|0]; if(!opts.some(p=>p.w===o.w||p.z===o.z)) opts.push(o); } opts.sort(()=>Math.random()-.5);
     QZ.q={w,zh:true,opts,listen:true}; QZ.lock=false; $("qw").innerHTML=`<button class="op" id="qsay" style="font-size:30px;padding:6px 26px">🔊</button>`; $("qsub").textContent=t("pickListen"); lvTag(QZ.lv);
     $("opts").className=""; $("opts").innerHTML=opts.map((o,i)=>`<button class="op" data-i="${i}">${o.z}</button>`).join(""); qFoot(); SAY(w.w); return; }
   const pool=WORDS[QZ.lv]; let w=pool[Math.random()*pool.length|0]; const recent=G.miss.length&&Math.random()<.25?G.miss[Math.random()*G.miss.length|0]:null; if(recent) w=recent;
@@ -478,6 +481,18 @@ $("qw").addEventListener("pointerdown",e=>{ if(e.target.closest("#qsay")&&QZ&&QZ
 $("go").addEventListener("pointerdown",e=>{ e.stopPropagation(); startWave(); });
 $("bolt").addEventListener("pointerdown",e=>{ e.stopPropagation(); if(!G||!G.bolts) return; if(G.phase!=="fight"){ fxText(480,300,t("boltLater"),"#fff",18); return; } G.boltArm=!G.boltArm; updHud(); if(G.boltArm) fxText(480,280,t("boltAim"),"#fff36b",18); });
 $("spd").addEventListener("pointerdown",e=>{ e.stopPropagation(); if(!G) return; G.speed=G.speed===1?2:1; $("spd").textContent=G.speed+"×"; });
+/* ❓ how-to-play box any time (CheChe 12/16: some players only look for the rules once the game has started); pauses the game while open */
+function showHelp(){ if(!G||G.over||document.querySelector(".scr.help")) return; const was=G.paused; G.paused=true; closeMenu(); const L=G.L;
+  const s=document.createElement("div"); s.className="scr help"; s.style.zIndex="30";
+  s.innerHTML=`<div class="card"><h1>${t("helpT")}</h1>
+   <ul><li>${t("how1",{n:TUNE.boltEvery,s:qSec()})}</li><li>${t("how2")}</li><li>${t("how3")}</li><li>${t("how4")}</li></ul>
+   ${L.id!=="tut"?`<p style="font-weight:800;margin:6px 0 2px">${t("helpLine")}</p><ul><li>${t("qk_"+L.qk)}</li><li>${t("md_"+L.mode)}</li>${L.trait?`<li>${t("tr_"+L.trait)}</li>`:""}</ul>`:""}
+   <button class="big" id="helpOk">${t("helpOk")}</button></div>`;
+  stage.appendChild(s);
+  s.addEventListener("pointerdown",e=>e.stopPropagation());
+  s.querySelector("#helpOk").addEventListener("pointerdown",e=>{ e.stopPropagation(); s.remove(); if(G) G.paused=was; });
+}
+$("help").addEventListener("pointerdown",e=>{ e.stopPropagation(); showHelp(); });
 $("pause").addEventListener("pointerdown",e=>{ e.stopPropagation(); if(!G||G.over) return; G.paused=!G.paused; $("pause").textContent=G.paused?"▶":"⏸"; });
 $("quit").addEventListener("pointerdown",e=>{ e.stopPropagation(); if(!G||G.over){ BR.close(); return; }
   const was=G.paused; G.paused=true; const s=document.createElement("div"); s.className="scr";
@@ -497,7 +512,7 @@ function bindHeroes(s){ s.querySelectorAll(".heroes button").forEach(b=>b.addEve
 function showStart(){
   const s=document.createElement("div"); s.className="scr"; const best=BR.best();
   s.innerHTML=`<div class="card"><h1>${t("tutTitle")}</h1>
-   <ul><li>${t("how1",{n:TUNE.boltEvery})}</li><li>${t("how2")}</li><li>${t("how3")}</li><li>${t("how4")}</li></ul>
+   <ul><li>${t("how1",{n:TUNE.boltEvery,s:qSec()})}</li><li>${t("how2")}</li><li>${t("how3")}</li><li>${t("how4")}</li></ul>
    ${heroPicker()}
    <button class="big" id="startBtn">${t("startBtn")}</button>
    ${PROG.tut?`<button class="big" id="railBtn" style="background:#fff">${t("toRail")}</button>`:""}
@@ -580,5 +595,5 @@ rigLoad().then(()=>{ $("load").remove(); if(PROG.tut) showRail(); else showStart
   for(const k of KORDER) for(let r=0;r<4;r++) preloadUnit(unitObj({k,r}));
   for(const h in HEROES) for(let r=0;r<HEROES[h].ranks;r++) preloadUnit(unitObj({hero:h,r}));
 });
-window.TD={get G(){return G}, toStage, fit, get SPOTS(){return SPOTS}, get REC(){return REC}, showRail, showTrain, level, get PROG(){return PROG}, KINDS, HEROES, newGame, startWave, qAnswer, placeUnit, upgradeUnit, useCard, TUNE, get QZ(){return QZ}, endQuiz, setHero:h=>HERO=h};
+window.TD={get G(){return G}, get PATH(){return PATH}, toStage, fit, get SPOTS(){return SPOTS}, get REC(){return REC}, showRail, showTrain, level, get PROG(){return PROG}, KINDS, HEROES, newGame, startWave, qAnswer, placeUnit, upgradeUnit, useCard, TUNE, get QZ(){return QZ}, endQuiz, showHelp, setHero:h=>HERO=h};
 })();

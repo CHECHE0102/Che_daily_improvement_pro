@@ -2510,6 +2510,11 @@ function waUrl(text){ const t=String(text||"").trim().toLowerCase().replace(/’
   // one small branch per first letter (jsDelivr only serves branches up to 50 MB); older manifests have only "sha"
   const ref=(WORD_AUDIO.sh&&WORD_AUDIO.sh[k[0]])||WORD_AUDIO.sha;
   return `https://cdn.jsdelivr.net/gh/${WORD_AUDIO.repo}@${ref}/w/${encodeURIComponent(k)}.mp3`; }
+/* fetch a word's recording ahead of time so it plays at once (Word Fort listening questions) */
+const WA_BLOB=new Map();
+function waPre(text){ waLoad(); const url=waUrl(text); if(!url||WA_BLOB.has(url)) return; WA_BLOB.set(url,null);
+  fetch(url).then(r=>r.ok?r.blob():null).then(b=>{ if(b) WA_BLOB.set(url,URL.createObjectURL(b)); else WA_BLOB.delete(url); }).catch(()=>WA_BLOB.delete(url));
+  if(WA_BLOB.size>40){ const [k,v]=WA_BLOB.entries().next().value; if(v) URL.revokeObjectURL(v); WA_BLOB.delete(k); } }
 function speak(text){ try{
   // news being read aloud: pause it for the word, then carry on from the same place
   const held=typeof READ!=="undefined"&&READ.on&&!READ.paused; if(held){ readPause(); READ.heldBySay=true; }
@@ -2520,7 +2525,7 @@ function speak(text){ try{
     if(!v&&!SAY_NOTE&&speechSynthesis.getVoices().length){ SAY_NOTE=true; toast(T("noEnVoice")); }
     u.onend=back; u.onerror=back; speechSynthesis.cancel(); speechSynthesis.speak(u); };
   const url=waUrl(text);
-  if(url){ const a=new Audio(url); SAY_AUDIO=a; let done=false; const fb=()=>{ if(done) return; done=true; if(SAY_AUDIO===a) SAY_AUDIO=null; tts(); };
+  if(url){ const a=new Audio(WA_BLOB.get(url)||url); SAY_AUDIO=a; let done=false; const fb=()=>{ if(done) return; done=true; if(SAY_AUDIO===a) SAY_AUDIO=null; tts(); };
     a.onended=()=>{ done=true; if(SAY_AUDIO===a) SAY_AUDIO=null; back(); }; a.onerror=fb; try{ speechSynthesis.cancel(); }catch(e){} a.play().catch(fb); return; }
   tts(); }catch(e){} }
 const SPEAK_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16.5 8.5a5 5 0 0 1 0 7"/></svg>';
@@ -5277,7 +5282,7 @@ function devPanel(){
     <div class="dev-body">${body}</div>
     <button class="btn" data-act="devexit" style="background:var(--bad)">${T("devExit")}</button></section>`;
 }
-const APP_VERSION="2026.12.109";
+const APP_VERSION="2026.12.110";
 const SUPPORT_ON=false;   // 「贊助開發者」card: hidden until the official release (still shown in developer mode for preview)   // 年份.月份.版號 — bump the build number on every release, reset to 1 each new month
 function devFooter(){
   return `<div class="dev-foot"><button class="ver" data-act="devtap">${T("version")} ${APP_VERSION}</button><div class="muted sm-t copy-foot">© 2026 BinBin daily · All rights reserved</div>
@@ -7179,7 +7184,7 @@ function TD_BRIDGE(){ const hc=typeof HC_BY!=="undefined";
     words:()=>(PG_QUIZ||[]).map(o=>({w:o.w,l:o.l,x:o.x,z:qzMean(o)})),
     heroPic:id=>hc&&HC_FILES.has(id+"-0-idle")?`assets/art/hc/${id}-0-idle.webp`:"assets/art/job-staff-0.webp",
     best:()=>game().tdBest||0, end:tdEnd, close:tdClose,
-    say:w=>speak(w),
+    say:w=>speak(w), pre:w=>waPre(w),
     prog:()=>JSON.parse(JSON.stringify(game().tdp||{})), progSave:o=>{ game().tdp=o; saveGame(); }}; }
 async function tdOpen(fromPlaza){
   if(document.getElementById("tdWrap")) return; await pgLoadQuiz(); if(!(PG_QUIZ||[]).length){ toast(T("syncFail")); if(fromPlaza) plzReturn(); return; }
