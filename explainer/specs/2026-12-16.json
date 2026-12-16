@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-16",
+ "article": "2026-12-16",
+ "region": "IE",
+ "hosts": ["niamh", "tunde"],
+ "title": "WHY STRIKE ON DEC 23?",
+ "titleZh": "愛爾蘭航空為何聖誕前罷工？",
+ "summaryZh": "愛爾蘭航空空服員與辦公室員工將於12月23日罷工12小時，抗議強制裁員，可能影響約兩萬名聖誕旅客。",
+ "lines": [
+  {"who": "A", "scene": 0, "en": "Aer Lingus cabin crew and office staff will strike for twelve hours on the twenty-third of December.",
+   "zh": "愛爾蘭航空的空服員和辦公室員工將在 12 月 23 日罷工 12 小時。", "key": ["strike", "twelve", "hours"]},
+  {"who": "B", "scene": 1, "en": "Right before Christmas? Who does that hit?",
+   "zh": "就在聖誕節前？會影響到誰？", "key": ["Christmas", "hit"]},
+  {"who": "A", "scene": 1, "en": "Around twenty thousand passengers could be caught up in it.",
+   "zh": "大約兩萬名旅客可能受到影響。", "key": ["twenty", "thousand", "passengers"]},
+  {"who": "B", "scene": 2, "en": "Wait, why are they striking?",
+   "zh": "等等，他們為什麼要罷工？", "key": ["why", "striking"]},
+  {"who": "A", "scene": 2, "en": "The airline plans to cut up to five hundred jobs, and some people could be forced out in January.",
+   "zh": "航空公司計劃裁掉最多 500 個職位，有些人一月可能被強制裁員。", "key": ["five", "hundred", "jobs", "forced"]},
+  {"who": "A", "scene": 3, "en": "More than ninety-seven percent of staff voted for the strike.",
+   "zh": "超過 97% 的員工投票支持罷工。", "key": ["ninety-seven", "percent", "voted"]},
+  {"who": "B", "scene": 4, "en": "What does Aer Lingus say?",
+   "zh": "愛爾蘭航空怎麼說？", "key": ["say"]},
+  {"who": "A", "scene": 4, "en": "It calls the strike cynical and unnecessary, and says it will worry customers.",
+   "zh": "它說這次罷工既投機又沒必要，還會讓旅客擔心。", "key": ["cynical", "unnecessary"]},
+  {"who": "B", "scene": 5, "en": "So what happens next?",
+   "zh": "那接下來呢？", "key": ["next"]},
+  {"who": "A", "scene": 5, "en": "Talks continue. The union says the strike can be stopped if the threat of forced job cuts is dropped.",
+   "zh": "雙方還在協商。工會說，只要取消強制裁員，罷工就可以取消。", "key": ["Talks", "stopped", "dropped"]}
+ ],
+ "scenes": [
+  {"t": "place", "flag": "🇮🇪", "name": "AER LINGUS STRIKE", "nameZh": "愛爾蘭航空罷工", "at": "strike"},
+  {"t": "grid", "icon": "plane", "label": "≈ 20,000 PASSENGERS", "at": "thousand"},
+  {"t": "number", "icon": "briefcase", "value": "500", "label": "JOBS TO BE CUT", "at": "hundred"},
+  {"t": "number", "icon": "ballot", "value": "97%", "label": "VOTED TO STRIKE", "at": "ninety-seven"},
+  {"t": "versus", "left": {"icon": "people", "label": "STAFF: SAVE JOBS"}, "right": {"icon": "plane", "label": "AIRLINE: UNNECESSARY"}, "at": "cynical"},
+  {"t": "timeline", "points": [{"when": "DEC 23", "text": "5AM–5PM STRIKE", "at": "strike"}, {"when": "NOW", "text": "TALKS CONTINUE", "at": "Talks"}, {"when": "JAN", "text": "JOB CUTS?", "at": "forced"}], "at": "next"}
+ ],
+ "vocab": [["strike", "罷工"], ["cabin crew", "空服員"], ["caught up in", "被捲入、受影響"], ["unnecessary", "不必要的"]]
+}
