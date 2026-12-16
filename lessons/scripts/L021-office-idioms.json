@@ -1,44 +1,93 @@
 {
  "id": "L021",
- "title": "職場慣用語",
+ "lang": "en",
+ "title": {
+  "en": "Office idioms",
+  "zh": "職場慣用語",
+  "es": "Expresiones de oficina",
+  "ja": "職場のイディオム",
+  "ko": "직장 관용어",
+  "hi": "ऑफ़िस के मुहावरे",
+  "pt": "Expressões de escritório"
+ },
  "subtitle": "on the same page・touch base・drop the ball",
  "level": "B2–C1",
  "kind": "phrase",
  "date": "2026-11-03",
  "teacher": "declan",
  "voices": {
-  "T": "zh-TW-YunJheNeural",
-  "TE": "en-GB-RyanNeural",
+  "T": "en-US-BrianMultilingualNeural",
+  "TE": "en-US-BrianMultilingualNeural",
   "A": "en-IE-EmilyNeural",
   "B": "en-IE-ConnorNeural"
  },
  "prosody": {
   "T": [
-   "-4%",
-   "-14Hz"
+   "+0%",
+   "+0Hz"
   ],
   "TE": [
-   "-8%",
-   "-4Hz"
+   "+0%",
+   "+0Hz"
+  ],
+  "A": [
+   "-4%",
+   "+2Hz"
+  ],
+  "B": [
+   "-4%",
+   "+4Hz"
   ]
  },
  "slides": [
   {
    "type": "hook",
    "big": [
-    "開會時老闆說",
+    {
+     "en": "In a meeting, the boss says",
+     "zh": "開會時老闆說",
+     "es": "En una reunión, el jefe dice",
+     "ja": "会議で上司が言った",
+     "ko": "회의에서 상사가 말해요",
+     "hi": "मीटिंग में बॉस कहता है",
+     "pt": "Numa reunião, o chefe diz"
+    },
     "drop the ball",
-    "是要丟球嗎？"
+    {
+     "en": "Drop a ball?",
+     "zh": "是要丟球嗎？",
+     "es": "¿Tirar una pelota?",
+     "ja": "ボールを落とす？",
+     "ko": "공을 떨어뜨린다고?",
+     "hi": "गेंद गिराना?",
+     "pt": "Deixar a bola cair?"
+    }
    ],
    "emoji": "🏀",
    "lines": [
     {
      "v": "T",
-     "say": "開會時聽到 drop the ball，難道是在打球？"
+     "say": "In a meeting you hear drop the ball. Is someone playing basketball?",
+     "tr": {
+      "zh": "開會時聽到 drop the ball，難道是在打球？",
+      "es": "En una reunión oyes drop the ball. ¿Alguien juega al baloncesto?",
+      "ja": "会議で drop the ball と聞こえた。バスケでもしてるの？",
+      "ko": "회의에서 drop the ball이라고 들었어요. 농구라도 하나요?",
+      "hi": "मीटिंग में सुना drop the ball. क्या कोई बास्केटबॉल खेल रहा है?",
+      "pt": "Na reunião você ouve drop the ball. Alguém está jogando basquete?"
+     }
     },
     {
      "v": "T",
-     "say": "今天學三個職場上超常見的慣用語。"
+     "say": "Let's learn three idioms you hear at work all the time.",
+     "tr": {
+      "zh": "今天學三個職場上超常見的慣用語。",
+      "es": "Aprendamos tres expresiones muy comunes en el trabajo.",
+      "ja": "職場でよく聞くイディオムを3つ学ぼう。",
+      "ko": "직장에서 자주 듣는 관용어 세 가지를 배워요.",
+      "hi": "काम पर अक्सर सुने जाने वाले तीन मुहावरे सीखते हैं।",
+      "pt": "Vamos aprender três expressões muito comuns no trabalho."
+     }
     }
    ]
   },
@@ -46,27 +95,65 @@
    "type": "phrase",
    "num": "1",
    "phrase": "on the same page",
-   "meaning": "想法一致",
+   "meaning": {
+    "en": "we all agree",
+    "zh": "想法一致",
+    "es": "estar de acuerdo",
+    "ja": "認識が一致している",
+    "ko": "생각이 같다",
+    "hi": "सब सहमत हैं",
+    "pt": "estar alinhados"
+   },
    "img": "scene-study",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第一個，on the same page，意思是大家想法一致。"
+     "say": "Number one: on the same page. It means everyone agrees and understands.",
+     "tr": {
+      "zh": "第一個：on the same page，意思是大家想法一致。",
+      "es": "Número uno: on the same page. Significa que todos están de acuerdo.",
+      "ja": "1つ目は on the same page。みんなの認識が一致していること。",
+      "ko": "첫 번째는 on the same page. 모두 생각이 같다는 뜻이에요.",
+      "hi": "पहला: on the same page. मतलब सब सहमत हैं और समझते हैं।",
+      "pt": "Número um: on the same page. Quer dizer que todos concordam."
+     }
     },
     {
      "v": "A",
      "say": "Before we start, are we all on the same page?",
-     "zh": "開始之前，大家的想法都一致嗎？"
+     "tr": {
+      "zh": "開始之前，大家的想法都一致嗎？",
+      "es": "Antes de empezar, ¿estamos todos de acuerdo?",
+      "ja": "始める前に、みんな認識は合ってる？",
+      "ko": "시작하기 전에, 다들 생각 같은 거죠?",
+      "hi": "शुरू करने से पहले, क्या हम सब एकमत हैं?",
+      "pt": "Antes de começar, estamos todos alinhados?"
+     }
     },
     {
      "v": "B",
      "say": "I think so. The deadline is Friday, right?",
-     "zh": "應該是，截止日是週五對吧？"
+     "tr": {
+      "zh": "應該是，截止日是週五對吧？",
+      "es": "Creo que sí. La fecha límite es el viernes, ¿no?",
+      "ja": "たぶんね。締め切りは金曜だよね？",
+      "ko": "그런 것 같아요. 마감이 금요일 맞죠?",
+      "hi": "मुझे लगता है हाँ। डेडलाइन शुक्रवार है, है ना?",
+      "pt": "Acho que sim. O prazo é sexta, certo?"
+     }
     },
     {
      "v": "T",
-     "say": "開會前後最常聽到，確認大家有共識。"
+     "say": "You hear it before and after meetings, to check everyone agrees.",
+     "tr": {
+      "zh": "開會前後最常聽到，確認大家有共識。",
+      "es": "Se oye antes y después de las reuniones, para comprobarlo.",
+      "ja": "会議の前後によく聞く。合意を確認するときに使う。",
+      "ko": "회의 전후에 자주 들어요. 다들 합의했는지 확인할 때.",
+      "hi": "मीटिंग से पहले और बाद में सुनेंगे, सहमति पक्की करने के लिए।",
+      "pt": "Você ouve antes e depois de reuniões, para confirmar o acordo."
+     }
     }
    ]
   },
@@ -74,27 +161,65 @@
    "type": "phrase",
    "num": "2",
    "phrase": "touch base",
-   "meaning": "簡單聯絡一下",
+   "meaning": {
+    "en": "contact someone briefly",
+    "zh": "簡單聯絡一下",
+    "es": "ponerse en contacto",
+    "ja": "軽く連絡を取る",
+    "ko": "잠깐 연락하다",
+    "hi": "थोड़ी बात कर लेना",
+    "pt": "dar um alô"
+   },
    "img": "scene-bell",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第二個，touch base，就是簡單聯絡、確認一下進度。"
+     "say": "Number two: touch base. It means talk briefly to check how things are going.",
+     "tr": {
+      "zh": "第二個：touch base，就是簡單聯絡、確認一下進度。",
+      "es": "Número dos: touch base. Hablar un momento para ver cómo va todo.",
+      "ja": "2つ目は touch base。軽く連絡して進み具合を確認すること。",
+      "ko": "두 번째는 touch base. 잠깐 연락해서 진행 상황을 확인하는 거예요.",
+      "hi": "दूसरा: touch base. थोड़ी बात करके प्रगति देखना।",
+      "pt": "Número dois: touch base. Conversar rapidinho para ver como está."
+     }
     },
     {
      "v": "A",
      "say": "Let's touch base next week about the menu.",
-     "zh": "我們下週再聯絡一下菜單的事。"
+     "tr": {
+      "zh": "我們下週再聯絡一下菜單的事。",
+      "es": "Hablemos la semana que viene sobre el menú.",
+      "ja": "来週、メニューのことでまた連絡しよう。",
+      "ko": "다음 주에 메뉴 얘기로 다시 연락해요.",
+      "hi": "अगले हफ़्ते मेन्यू के बारे में बात कर लेते हैं।",
+      "pt": "Vamos nos falar semana que vem sobre o cardápio."
+     }
     },
     {
      "v": "B",
      "say": "Sounds good. I'll send you a message.",
-     "zh": "好，我再傳訊息給你。"
+     "tr": {
+      "zh": "好，我再傳訊息給你。",
+      "es": "Me parece bien. Te mando un mensaje.",
+      "ja": "いいね。メッセージ送るよ。",
+      "ko": "좋아요. 메시지 보낼게요.",
+      "hi": "ठीक है। मैं तुम्हें मैसेज करूँगा।",
+      "pt": "Combinado. Te mando uma mensagem."
+     }
     },
     {
      "v": "T",
-     "say": "touch base with someone，跟某人聯絡一下。"
+     "say": "Touch base with someone means get in touch with them.",
+     "tr": {
+      "zh": "touch base with someone，跟某人聯絡一下。",
+      "es": "Touch base with someone: contactar con alguien.",
+      "ja": "touch base with someone で「誰かと連絡を取る」。",
+      "ko": "touch base with someone은 누군가와 연락하는 거예요.",
+      "hi": "Touch base with someone मतलब किसी से संपर्क करना।",
+      "pt": "Touch base with someone: entrar em contato com alguém."
+     }
     }
    ]
   },
@@ -102,64 +227,173 @@
    "type": "phrase",
    "num": "3",
    "phrase": "drop the ball",
-   "meaning": "出包・疏忽",
+   "meaning": {
+    "en": "make a mistake, forget something",
+    "zh": "出包・疏忽",
+    "es": "meter la pata",
+    "ja": "ミスをする・うっかりする",
+    "ko": "실수하다",
+    "hi": "गड़बड़ कर देना",
+    "pt": "vacilar"
+   },
    "img": "scene-rest",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第三個，drop the ball，是出包、把事情搞砸。"
+     "say": "Number three: drop the ball. It means make a mistake or forget something.",
+     "tr": {
+      "zh": "第三個：drop the ball，是出包、把事情搞砸。",
+      "es": "Número tres: drop the ball. Significa cometer un error o olvidar algo.",
+      "ja": "3つ目は drop the ball。ミスをする、忘れること。",
+      "ko": "세 번째는 drop the ball. 실수하거나 뭘 잊었다는 뜻이에요.",
+      "hi": "तीसरा: drop the ball. मतलब गलती करना या कुछ भूल जाना।",
+      "pt": "Número três: drop the ball. Errar ou esquecer algo."
+     }
     },
     {
      "v": "A",
      "say": "Who forgot to order the bread?",
-     "zh": "誰忘了訂麵包？"
+     "tr": {
+      "zh": "誰忘了訂麵包？",
+      "es": "¿Quién se olvidó de pedir el pan?",
+      "ja": "パンを注文し忘れたのは誰？",
+      "ko": "빵 주문 깜빡한 사람 누구야?",
+      "hi": "ब्रेड ऑर्डर करना कौन भूल गया?",
+      "pt": "Quem esqueceu de pedir o pão?"
+     }
     },
     {
      "v": "B",
      "say": "Sorry, I dropped the ball on that one.",
-     "zh": "抱歉，那件事是我疏忽了。"
+     "tr": {
+      "zh": "抱歉，那件事是我疏忽了。",
+      "es": "Perdón, eso fue culpa mía.",
+      "ja": "ごめん、それは僕のミスだ。",
+      "ko": "미안, 그건 내 실수야.",
+      "hi": "माफ़ करना, वह मेरी गलती थी।",
+      "pt": "Desculpa, essa foi minha falha."
+     }
     },
     {
      "v": "T",
-     "say": "主動承認 I dropped the ball，反而顯得負責。"
+     "say": "Saying I dropped the ball yourself makes you look responsible.",
+     "tr": {
+      "zh": "主動承認 I dropped the ball，反而顯得負責。",
+      "es": "Decir tú mismo I dropped the ball te hace parecer responsable.",
+      "ja": "自分から I dropped the ball と認めると、責任感があるように見える。",
+      "ko": "스스로 I dropped the ball이라고 인정하면 오히려 책임감 있어 보여요.",
+      "hi": "खुद मानना कि I dropped the ball, आपको ज़िम्मेदार दिखाता है।",
+      "pt": "Admitir I dropped the ball faz você parecer responsável."
+     }
     }
    ]
   },
   {
    "type": "quiz",
    "q": "Let's touch base on Monday.",
-   "ask": "主管這樣說，意思是？",
+   "ask": {
+    "en": "What does your manager mean?",
+    "zh": "主管這樣說，意思是？",
+    "es": "¿Qué quiere decir tu jefa?",
+    "ja": "上司の意味は？",
+    "ko": "매니저의 말은 무슨 뜻일까요?",
+    "hi": "मैनेजर का क्या मतलब है?",
+    "pt": "O que sua gerente quer dizer?"
+   },
    "opts": [
-    "週一放假",
-    "週一再聯絡",
-    "週一要開除你"
+    {
+     "en": "Monday is a day off",
+     "zh": "週一放假",
+     "es": "El lunes es fiesta",
+     "ja": "月曜は休み",
+     "ko": "월요일은 쉬는 날",
+     "hi": "सोमवार छुट्टी है",
+     "pt": "Segunda é folga"
+    },
+    {
+     "en": "We'll talk again on Monday",
+     "zh": "週一再聯絡",
+     "es": "Hablamos el lunes",
+     "ja": "月曜にまた連絡しよう",
+     "ko": "월요일에 다시 얘기해요",
+     "hi": "सोमवार को फिर बात करेंगे",
+     "pt": "A gente se fala na segunda"
+    },
+    {
+     "en": "You're fired on Monday",
+     "zh": "週一要開除你",
+     "es": "El lunes te despiden",
+     "ja": "月曜にクビ",
+     "ko": "월요일에 해고",
+     "hi": "सोमवार को नौकरी से निकाल देंगे",
+     "pt": "Você será demitido na segunda"
+    }
    ],
    "ans": 1,
    "lines": [
     {
      "v": "T",
-     "say": "小測驗！主管跟你說："
+     "say": "Quiz time! Your manager says:",
+     "tr": {
+      "zh": "小測驗！主管跟你說：",
+      "es": "¡Hora del quiz! Tu jefa te dice:",
+      "ja": "クイズ！上司がこう言いました：",
+      "ko": "퀴즈! 매니저가 이렇게 말해요:",
+      "hi": "क्विज़! आपकी मैनेजर कहती है:",
+      "pt": "Hora do quiz! Sua gerente diz:"
+     }
     },
     {
      "v": "A",
      "say": "Let's touch base on Monday.",
-     "zh": "？？？"
+     "tr": {
+      "zh": "？？？",
+      "es": "???",
+      "ja": "???",
+      "ko": "???",
+      "hi": "???",
+      "pt": "???"
+     }
     },
     {
      "v": "T",
-     "say": "是什麼意思？A、B、還是 C？"
+     "say": "What does it mean? A, B, or C?",
+     "tr": {
+      "zh": "是什麼意思？A、B 還是 C？",
+      "es": "¿Qué significa? ¿A, B o C?",
+      "ja": "どういう意味？A、B、それとも C？",
+      "ko": "무슨 뜻일까요? A, B, C?",
+      "hi": "इसका मतलब क्या है? A, B या C?",
+      "pt": "O que quer dizer? A, B ou C?"
+     }
     },
     {
      "v": "T",
      "say": "",
-     "cap": "倒數⋯⋯",
+     "cap": {
+      "en": "Counting down…",
+      "zh": "倒數⋯⋯",
+      "es": "Cuenta atrás…",
+      "ja": "カウントダウン…",
+      "ko": "카운트다운…",
+      "hi": "उलटी गिनती…",
+      "pt": "Contagem regressiva…"
+     },
      "pause": 3,
      "countdown": true
     },
     {
      "v": "T",
-     "say": "答案是 B！touch base，週一再聯絡確認一下。",
+     "say": "It's B! Touch base means we'll talk again on Monday.",
+     "tr": {
+      "zh": "答案是 B！touch base，週一再聯絡確認一下。",
+      "es": "¡Es la B! Touch base: hablamos el lunes.",
+      "ja": "答えは B！touch base は月曜にまた連絡。",
+      "ko": "정답은 B! touch base, 월요일에 다시 연락.",
+      "hi": "जवाब है B! touch base मतलब सोमवार को फिर बात।",
+      "pt": "É a B! Touch base: a gente se fala na segunda."
+     },
      "reveal": true
     }
    ]
@@ -170,25 +404,65 @@
    "items": [
     [
      "on the same page",
-     "想法一致"
+     {
+      "en": "we all agree",
+      "zh": "想法一致",
+      "es": "de acuerdo",
+      "ja": "認識が一致",
+      "ko": "생각이 같음",
+      "hi": "सब सहमत",
+      "pt": "alinhados"
+     }
     ],
     [
      "touch base",
-     "聯絡一下"
+     {
+      "en": "talk briefly",
+      "zh": "聯絡一下",
+      "es": "hablar un momento",
+      "ja": "軽く連絡",
+      "ko": "잠깐 연락",
+      "hi": "थोड़ी बात",
+      "pt": "dar um alô"
+     }
     ],
     [
      "drop the ball",
-     "出包"
+     {
+      "en": "make a mistake",
+      "zh": "出包",
+      "es": "meter la pata",
+      "ja": "ミスをする",
+      "ko": "실수",
+      "hi": "गड़बड़",
+      "pt": "vacilar"
+     }
     ]
    ],
    "lines": [
     {
      "v": "T",
-     "say": "今天學會了三個職場慣用語！"
+     "say": "Today we learned three office idioms!",
+     "tr": {
+      "zh": "今天學會了三個職場慣用語！",
+      "es": "¡Hoy aprendimos tres expresiones de oficina!",
+      "ja": "今日は職場のイディオムを3つ覚えたね！",
+      "ko": "오늘은 직장 관용어 세 가지를 배웠어요!",
+      "hi": "आज हमने ऑफ़िस के तीन मुहावरे सीखे!",
+      "pt": "Hoje aprendemos três expressões de escritório!"
+     }
     },
     {
      "v": "T",
-     "say": "打開 BinBin，每天用一則新聞練英文。我們下次見！",
+     "say": "Practise with one news story a day in BinBin. See you next time!",
+     "tr": {
+      "zh": "打開 BinBin，每天用一則新聞練英文。下次見！",
+      "es": "Practica con una noticia al día en BinBin. ¡Hasta la próxima!",
+      "ja": "BinBin で毎日ニュース1本で練習しよう。またね！",
+      "ko": "BinBin에서 매일 뉴스 한 편으로 연습해요. 다음에 또 만나요!",
+      "hi": "BinBin में रोज़ एक खबर से अभ्यास करें। फिर मिलेंगे!",
+      "pt": "Pratique com uma notícia por dia no BinBin. Até a próxima!"
+     },
      "end": true
     }
    ]

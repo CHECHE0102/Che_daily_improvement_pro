@@ -1,33 +1,93 @@
 {
  "id": "L004",
- "title": "去看 GP 怎麼說",
+ "lang": "en",
+ "title": {
+  "en": "Seeing a GP",
+  "zh": "去看 GP 怎麼說",
+  "es": "Ir al médico de cabecera",
+  "ja": "GP（かかりつけ医）に行く",
+  "ko": "GP(가정의) 진료 받기",
+  "hi": "GP डॉक्टर के पास जाना",
+  "pt": "Indo ao clínico geral"
+ },
  "subtitle": "appointment・sore throat・prescription",
  "level": "A2–B1",
  "kind": "phrase",
  "date": "2026-11-01",
+ "teacher": "cian",
  "voices": {
-  "T": "zh-TW-YunJheNeural",
-  "TE": "en-IE-ConnorNeural",
+  "T": "en-US-AndrewMultilingualNeural",
+  "TE": "en-US-AndrewMultilingualNeural",
   "A": "en-IE-EmilyNeural",
   "B": "en-IE-ConnorNeural"
+ },
+ "prosody": {
+  "T": [
+   "+0%",
+   "+0Hz"
+  ],
+  "TE": [
+   "+0%",
+   "+0Hz"
+  ],
+  "A": [
+   "-4%",
+   "+2Hz"
+  ],
+  "B": [
+   "-4%",
+   "+4Hz"
+  ]
  },
  "slides": [
   {
    "type": "hook",
    "big": [
-    "在愛爾蘭生病",
+    {
+     "en": "Sick in Ireland?",
+     "zh": "在愛爾蘭生病",
+     "es": "¿Enfermo en Irlanda?",
+     "ja": "アイルランドで病気？",
+     "ko": "아일랜드에서 아프면?",
+     "hi": "आयरलैंड में बीमार?",
+     "pt": "Doente na Irlanda?"
+    },
     "GP",
-    "是什麼？"
+    {
+     "en": "What is it?",
+     "zh": "是什麼？",
+     "es": "¿Qué es?",
+     "ja": "って何？",
+     "ko": "그게 뭐예요?",
+     "hi": "यह क्या है?",
+     "pt": "O que é?"
+    }
    ],
    "emoji": "🩺",
    "lines": [
     {
      "v": "T",
-     "say": "在愛爾蘭生病，不是直接去醫院，而是先看 GP，家庭醫生。"
+     "say": "Sick in Ireland? You don't go to the hospital. You see a GP, a family doctor.",
+     "tr": {
+      "zh": "在愛爾蘭生病，不是直接去醫院，而是先看 GP，家庭醫生。",
+      "es": "¿Enfermo en Irlanda? No vas al hospital: vas al GP, el médico de cabecera.",
+      "ja": "アイルランドでは病院ではなく、まず GP（かかりつけ医）に行くよ。",
+      "ko": "아일랜드에서 아프면 병원 대신 GP, 가정의에게 가요.",
+      "hi": "आयरलैंड में बीमार हों तो अस्पताल नहीं, पहले GP यानी फ़ैमिली डॉक्टर के पास जाते हैं।",
+      "pt": "Doente na Irlanda? Você não vai ao hospital, vai ao GP, o médico de família."
+     }
     },
     {
      "v": "T",
-     "say": "今天教你看 GP 最常用的三句英文！"
+     "say": "Here are three phrases you need at the GP!",
+     "tr": {
+      "zh": "今天教你看 GP 最常用的三句英文！",
+      "es": "¡Tres frases que necesitas en el GP!",
+      "ja": "GP でよく使う英語を3つ教えるよ！",
+      "ko": "GP에서 꼭 쓰는 영어 세 가지!",
+      "hi": "GP के पास काम आने वाले तीन वाक्य!",
+      "pt": "Três frases que você precisa no GP!"
+     }
     }
    ]
   },
@@ -35,27 +95,65 @@
    "type": "phrase",
    "num": "1",
    "phrase": "appointment",
-   "meaning": "預約掛號",
+   "meaning": {
+    "en": "a time booked to see someone",
+    "zh": "預約掛號",
+    "es": "cita",
+    "ja": "予約",
+    "ko": "예약",
+    "hi": "अपॉइंटमेंट",
+    "pt": "consulta marcada"
+   },
    "img": "scene-bell",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第一個，appointment，預約。看 GP 通常要先打電話預約。"
+     "say": "Number one: appointment. You usually phone first to book one.",
+     "tr": {
+      "zh": "第一個：appointment，預約。看 GP 通常要先打電話預約。",
+      "es": "Número uno: appointment, una cita. Normalmente llamas antes para pedirla.",
+      "ja": "1つ目は appointment、予約。ふつうは先に電話で予約する。",
+      "ko": "첫 번째는 appointment, 예약. 보통 먼저 전화로 예약해요.",
+      "hi": "पहला: appointment. आम तौर पर पहले फ़ोन करके बुक करते हैं।",
+      "pt": "Número um: appointment, a consulta. Normalmente você liga antes para marcar."
+     }
     },
     {
      "v": "A",
      "say": "Hi, I'd like to make an appointment, please.",
-     "zh": "你好，我想預約看診。"
+     "tr": {
+      "zh": "你好，我想預約看診。",
+      "es": "Hola, quería pedir una cita, por favor.",
+      "ja": "こんにちは、診察の予約をしたいです。",
+      "ko": "안녕하세요, 진료 예약하고 싶어요.",
+      "hi": "नमस्ते, मुझे एक अपॉइंटमेंट चाहिए।",
+      "pt": "Olá, queria marcar uma consulta, por favor."
+     }
     },
     {
      "v": "B",
      "say": "We have one at half ten tomorrow.",
-     "zh": "明天十點半有空檔。"
+     "tr": {
+      "zh": "明天十點半有空檔。",
+      "es": "Tenemos una mañana a las diez y media.",
+      "ja": "明日の10時半が空いています。",
+      "ko": "내일 10시 반에 자리가 있어요.",
+      "hi": "कल साढ़े दस बजे का समय है।",
+      "pt": "Temos uma amanhã às dez e meia."
+     }
     },
     {
      "v": "T",
-     "say": "half ten 是愛爾蘭說法，意思是十點半喔！"
+     "say": "Half ten is how the Irish say ten thirty!",
+     "tr": {
+      "zh": "half ten 是愛爾蘭說法，意思是十點半！",
+      "es": "¡Half ten es como dicen los irlandeses las diez y media!",
+      "ja": "half ten はアイルランド流の「10時半」！",
+      "ko": "half ten은 아일랜드식으로 '10시 반'이에요!",
+      "hi": "Half ten आयरिश तरीका है साढ़े दस कहने का!",
+      "pt": "Half ten é como os irlandeses dizem dez e meia!"
+     }
     }
    ]
   },
@@ -63,27 +161,65 @@
    "type": "phrase",
    "num": "2",
    "phrase": "I've a sore throat",
-   "meaning": "我喉嚨痛",
+   "meaning": {
+    "en": "my throat hurts",
+    "zh": "我喉嚨痛",
+    "es": "me duele la garganta",
+    "ja": "喉が痛い",
+    "ko": "목이 아파요",
+    "hi": "मेरा गला खराब है",
+    "pt": "estou com dor de garganta"
+   },
    "img": "scene-rest",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第二個，描述症狀。愛爾蘭人常說 I've a，不說 I have a。"
+     "say": "Number two: say what's wrong. Irish people say I've a, not I have a.",
+     "tr": {
+      "zh": "第二個：說症狀。愛爾蘭人常說 I've a，不說 I have a。",
+      "es": "Número dos: di qué te pasa. Los irlandeses dicen I've a, no I have a.",
+      "ja": "2つ目は症状。アイルランド人は I have a じゃなく I've a と言う。",
+      "ko": "두 번째, 증상 말하기. 아일랜드 사람은 I have a 대신 I've a라고 해요.",
+      "hi": "दूसरा: अपनी तकलीफ़ बताएँ। आयरिश लोग I have a नहीं, I've a कहते हैं।",
+      "pt": "Número dois: diga o que sente. Os irlandeses dizem I've a, não I have a."
+     }
     },
     {
      "v": "B",
      "say": "So, what seems to be the problem?",
-     "zh": "那麼，哪裡不舒服呢？"
+     "tr": {
+      "zh": "那麼，哪裡不舒服呢？",
+      "es": "Bueno, ¿qué le pasa?",
+      "ja": "それで、どうしましたか？",
+      "ko": "그럼, 어디가 불편하세요?",
+      "hi": "तो, क्या परेशानी है?",
+      "pt": "Então, qual é o problema?"
+     }
     },
     {
      "v": "A",
      "say": "I've a sore throat and a bit of a temperature.",
-     "zh": "我喉嚨痛，還有一點發燒。"
+     "tr": {
+      "zh": "我喉嚨痛，還有一點發燒。",
+      "es": "Me duele la garganta y tengo un poco de fiebre.",
+      "ja": "喉が痛くて、少し熱があります。",
+      "ko": "목이 아프고 열이 좀 있어요.",
+      "hi": "मेरा गला खराब है और थोड़ा बुखार है।",
+      "pt": "Estou com dor de garganta e um pouco de febre."
+     }
     },
     {
      "v": "T",
-     "say": "a temperature，在這裡就是發燒的意思。"
+     "say": "Here, a temperature means a fever.",
+     "tr": {
+      "zh": "a temperature 在這裡就是發燒的意思。",
+      "es": "Aquí, a temperature significa fiebre.",
+      "ja": "ここでの a temperature は「熱がある」。",
+      "ko": "여기서 a temperature는 '열'이에요.",
+      "hi": "यहाँ a temperature का मतलब बुखार है।",
+      "pt": "Aqui, a temperature quer dizer febre."
+     }
     }
    ]
   },
@@ -91,65 +227,173 @@
    "type": "phrase",
    "num": "3",
    "phrase": "prescription",
-   "meaning": "處方箋",
+   "meaning": {
+    "en": "a note from the doctor for medicine",
+    "zh": "處方箋",
+    "es": "receta médica",
+    "ja": "処方箋",
+    "ko": "처방전",
+    "hi": "डॉक्टर की पर्ची",
+    "pt": "receita médica"
+   },
    "img": "scene-study",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第三個，prescription，處方箋，拿去藥局 pharmacy 領藥。"
+     "say": "Number three: prescription. You take it to a pharmacy to get medicine.",
+     "tr": {
+      "zh": "第三個：prescription，處方箋，拿去藥局領藥。",
+      "es": "Número tres: prescription, la receta. La llevas a la farmacia.",
+      "ja": "3つ目は prescription、処方箋。薬局に持っていく。",
+      "ko": "세 번째는 prescription, 처방전. 약국에 가져가서 약을 받아요.",
+      "hi": "तीसरा: prescription. इसे फ़ार्मेसी ले जाकर दवा लेते हैं।",
+      "pt": "Número três: prescription, a receita. Você leva à farmácia."
+     }
     },
     {
      "v": "B",
      "say": "I'll give you a prescription for antibiotics.",
-     "zh": "我開抗生素的處方箋給你。"
+     "tr": {
+      "zh": "我開抗生素的處方箋給你。",
+      "es": "Le voy a dar una receta de antibióticos.",
+      "ja": "抗生物質の処方箋を出しますね。",
+      "ko": "항생제 처방전을 드릴게요.",
+      "hi": "मैं आपको एंटीबायोटिक की पर्ची देता हूँ।",
+      "pt": "Vou te dar uma receita de antibiótico."
+     }
     },
     {
      "v": "A",
      "say": "Thanks. Can I get it at any pharmacy?",
-     "zh": "謝謝，任何藥局都可以領嗎？"
+     "tr": {
+      "zh": "謝謝，任何藥局都可以領嗎？",
+      "es": "Gracias. ¿Puedo ir a cualquier farmacia?",
+      "ja": "ありがとう。どの薬局でも大丈夫？",
+      "ko": "감사합니다. 아무 약국이나 가도 돼요?",
+      "hi": "धन्यवाद। क्या किसी भी फ़ार्मेसी से ले सकती हूँ?",
+      "pt": "Obrigada. Posso ir a qualquer farmácia?"
+     }
     },
     {
      "v": "T",
-     "say": "小感冒也可以直接去藥局問，叫 over the counter，不用處方。",
-     "cap": "over the counter ＝ 不用處方就能買的藥"
+     "say": "For a small cold, ask the pharmacy. Over the counter means no prescription.",
+     "tr": {
+      "zh": "小感冒可以直接問藥局。over the counter 就是不用處方。",
+      "es": "Para un resfriado, pregunta en la farmacia. Over the counter: sin receta.",
+      "ja": "軽い風邪なら薬局へ。over the counter は処方箋なしで買える薬。",
+      "ko": "가벼운 감기는 약국에 물어보세요. over the counter는 처방전 없이 사는 약.",
+      "hi": "छोटी सर्दी हो तो फ़ार्मेसी से पूछें। Over the counter मतलब बिना पर्ची।",
+      "pt": "Para um resfriado, pergunte na farmácia. Over the counter: sem receita."
+     }
     }
    ]
   },
   {
    "type": "quiz",
    "q": "I've a bit of a temperature.",
-   "ask": "這句話的意思是？",
+   "ask": {
+    "en": "What does it mean?",
+    "zh": "這句話的意思是？",
+    "es": "¿Qué significa?",
+    "ja": "どういう意味？",
+    "ko": "무슨 뜻일까요?",
+    "hi": "इसका मतलब क्या है?",
+    "pt": "O que quer dizer?"
+   },
    "opts": [
-    "我有點冷",
-    "我有點發燒",
-    "我量了體溫"
+    {
+     "en": "I feel a bit cold",
+     "zh": "我有點冷",
+     "es": "Tengo un poco de frío",
+     "ja": "ちょっと寒い",
+     "ko": "좀 추워요",
+     "hi": "मुझे थोड़ी ठंड लग रही है",
+     "pt": "Estou com um pouco de frio"
+    },
+    {
+     "en": "I have a bit of a fever",
+     "zh": "我有點發燒",
+     "es": "Tengo un poco de fiebre",
+     "ja": "少し熱がある",
+     "ko": "열이 좀 있어요",
+     "hi": "मुझे थोड़ा बुखार है",
+     "pt": "Estou com um pouco de febre"
+    },
+    {
+     "en": "I took my temperature",
+     "zh": "我量了體溫",
+     "es": "Me tomé la temperatura",
+     "ja": "体温を測った",
+     "ko": "체온을 쟀어요",
+     "hi": "मैंने तापमान नापा",
+     "pt": "Medi a temperatura"
+    }
    ],
    "ans": 1,
    "lines": [
     {
      "v": "T",
-     "say": "小測驗！你跟醫生說："
+     "say": "Quiz time! You tell the doctor:",
+     "tr": {
+      "zh": "小測驗！你跟醫生說：",
+      "es": "¡Hora del quiz! Le dices al médico:",
+      "ja": "クイズ！お医者さんにこう言います：",
+      "ko": "퀴즈! 의사에게 이렇게 말해요:",
+      "hi": "क्विज़! आप डॉक्टर से कहते हैं:",
+      "pt": "Hora do quiz! Você diz ao médico:"
+     }
     },
     {
      "v": "A",
      "say": "I've a bit of a temperature.",
-     "zh": "？？？"
+     "tr": {
+      "zh": "？？？",
+      "es": "???",
+      "ja": "???",
+      "ko": "???",
+      "hi": "???",
+      "pt": "???"
+     }
     },
     {
      "v": "T",
-     "say": "是什麼意思？A、B、還是 C？"
+     "say": "What does it mean? A, B, or C?",
+     "tr": {
+      "zh": "是什麼意思？A、B 還是 C？",
+      "es": "¿Qué significa? ¿A, B o C?",
+      "ja": "どういう意味？A、B、それとも C？",
+      "ko": "무슨 뜻일까요? A, B, C?",
+      "hi": "इसका मतलब क्या है? A, B या C?",
+      "pt": "O que quer dizer? A, B ou C?"
+     }
     },
     {
      "v": "T",
      "say": "",
-     "cap": "倒數⋯⋯",
+     "cap": {
+      "en": "Counting down…",
+      "zh": "倒數⋯⋯",
+      "es": "Cuenta atrás…",
+      "ja": "カウントダウン…",
+      "ko": "카운트다운…",
+      "hi": "उलटी गिनती…",
+      "pt": "Contagem regressiva…"
+     },
      "pause": 3,
      "countdown": true
     },
     {
      "v": "T",
-     "say": "答案是 B！a temperature，就是發燒。",
+     "say": "It's B! A temperature means a fever.",
+     "tr": {
+      "zh": "答案是 B！a temperature 就是發燒。",
+      "es": "¡Es la B! A temperature significa fiebre.",
+      "ja": "答えは B！a temperature は熱のこと。",
+      "ko": "정답은 B! a temperature는 열이에요.",
+      "hi": "जवाब है B! a temperature मतलब बुखार।",
+      "pt": "É a B! A temperature quer dizer febre."
+     },
      "reveal": true
     }
    ]
@@ -160,25 +404,65 @@
    "items": [
     [
      "appointment",
-     "預約"
+     {
+      "en": "a booked time",
+      "zh": "預約",
+      "es": "cita",
+      "ja": "予約",
+      "ko": "예약",
+      "hi": "अपॉइंटमेंट",
+      "pt": "consulta"
+     }
     ],
     [
      "sore throat",
-     "喉嚨痛"
+     {
+      "en": "my throat hurts",
+      "zh": "喉嚨痛",
+      "es": "dolor de garganta",
+      "ja": "喉の痛み",
+      "ko": "목 아픔",
+      "hi": "गले में दर्द",
+      "pt": "dor de garganta"
+     }
     ],
     [
      "prescription",
-     "處方箋"
+     {
+      "en": "doctor's note for medicine",
+      "zh": "處方箋",
+      "es": "receta",
+      "ja": "処方箋",
+      "ko": "처방전",
+      "hi": "डॉक्टर की पर्ची",
+      "pt": "receita"
+     }
     ]
    ],
    "lines": [
     {
      "v": "T",
-     "say": "今天學會了：appointment、sore throat、prescription！"
+     "say": "Today we learned appointment, sore throat and prescription!",
+     "tr": {
+      "zh": "今天學會了：appointment、sore throat、prescription！",
+      "es": "¡Hoy aprendimos appointment, sore throat y prescription!",
+      "ja": "今日は appointment、sore throat、prescription を覚えたね！",
+      "ko": "오늘은 appointment, sore throat, prescription을 배웠어요!",
+      "hi": "आज सीखा: appointment, sore throat और prescription!",
+      "pt": "Hoje aprendemos appointment, sore throat e prescription!"
+     }
     },
     {
      "v": "T",
-     "say": "打開 BinBin，每天用一則新聞練英文。我們下次見！",
+     "say": "Practise with one news story a day in BinBin. See you next time!",
+     "tr": {
+      "zh": "打開 BinBin，每天用一則新聞練英文。下次見！",
+      "es": "Practica con una noticia al día en BinBin. ¡Hasta la próxima!",
+      "ja": "BinBin で毎日ニュース1本で練習しよう。またね！",
+      "ko": "BinBin에서 매일 뉴스 한 편으로 연습해요. 다음에 또 만나요!",
+      "hi": "BinBin में रोज़ एक खबर से अभ्यास करें। फिर मिलेंगे!",
+      "pt": "Pratique com uma notícia por dia no BinBin. Até a próxima!"
+     },
      "end": true
     }
    ]

@@ -4,6 +4,10 @@
      lead   seconds before the voice starts; speech = voice length; bounds = [[offset, dur, token]] (edge-tts)
      t0     time of this line in the whole lesson; ts = time since the slide started; p0/p1 progress 0..1
    opts: {art: "assets/art/" or "file:///.../assets/art/", interactive: bool (app: quiz options are buttons)}
+     lang: player language (zh en es ja ko hi pt) for lessons taught in English ("lang": "en" in the script);
+       tx: optional text transform (the app passes toSC for Simplified Chinese players)
+   English-taught lessons: every on-screen text may be a string or {en, zh, es, ja, ko, hi, pt}; lines carry "tr" (translations)
+   shown under the English caption in the player's language (none for English players).
    The page is 1080x1920; the app scales it down. Every animation is CSS, so the video tool can
    pause and seek them frame by frame. */
 (function (root) {
@@ -82,6 +86,12 @@ body{width:1080px;height:1920px;overflow:hidden;position:relative;color:#fff;
 .opt.bad{background:#e8846b;color:#fff;border-color:#fff}
 `;
   const LEAD_IN = 0.45;
+  // labels drawn by the renderer itself, for lessons taught in English (old Chinese lessons keep their Chinese labels)
+  const UI = {
+    quiz: { en: "Quiz", zh: "小測驗", es: "Prueba", ja: "クイズ", ko: "퀴즈", hi: "क्विज़", pt: "Quiz" },
+    recap: { en: "Today you learned", zh: "今天學會了", es: "Hoy aprendiste", ja: "今日学んだこと", ko: "오늘 배운 표현", hi: "आज आपने सीखा", pt: "Hoje você aprendeu" },
+    cta: { en: "📲 Practise with BinBin", zh: "📲 打開 BinBin 一起練習", es: "📲 Practica con BinBin", ja: "📲 BinBin で練習しよう", ko: "📲 BinBin으로 연습해요", hi: "📲 BinBin के साथ अभ्यास करें", pt: "📲 Pratique com o BinBin" }
+  };
   // one teacher per 10 lessons (CheChe): pick with the script's "teacher" field; art in assets/art/lesson/<prefix>-<pose>.webp
   const pose = (name, icon, pre) => ({ name, icon, talk: `lesson/${pre}-talk`, happy: `lesson/${pre}-yay`, hi: `lesson/${pre}-hi`, bye: `lesson/${pre}-bye`,
     think: `lesson/${pre}-think`, wow: `lesson/${pre}-wow`, point: `lesson/${pre}-point` });
@@ -126,14 +136,14 @@ body{width:1080px;height:1920px;overflow:hidden;position:relative;color:#fff;
     flush(); return out.join("");
   }
 
-  function stage(s, ln, first, ts, img, opts, pops) {
+  function stage(s, ln, first, ts, img, opts, pops, L, enL) {
     const D = d => first ? LEAD_IN * 0.6 + d : -30;
     const E = (name, d, dur = 0.6) => { if (first) pops.push(D(d)); return an(name, dur, D(d)); };
     const kb = an("kb", 14, -ts, "linear");
     const circle = (w, d, extra = "") => `<div class="circle" style="width:${w}px;height:${w}px;${extra}${E("up", d)}"><img src="${img(s.img)}" style="${kb}"></div>`;
     switch (s.type) {
       case "hook": {
-        const [a, b, c] = s.big;
+        const [a, b, c] = s.big.map(L);
         return `<div class="big" style="margin-top:120px;${E("up", 0.1)}">${esc(a)}</div>`
           + `<div style="${E("pop", 0.7, 0.7)}"><div class="big hl" style="font-size:${fit(b, 230)}px;${an("shake", 0.8, D(1.3), "ease")}">${esc(b)}</div></div>`
           + `<div class="big" style="font-size:84px;${E("up", 1.6)}">${esc(c)}</div>`
@@ -142,28 +152,28 @@ body{width:1080px;height:1920px;overflow:hidden;position:relative;color:#fff;
       case "phrase":
         return `<div class="num" style="${E("pop", 0.1)}">${esc(s.num)}</div>`
           + `<div class="phrase" style="font-size:${fit(s.phrase, [...s.phrase].length > 14 ? 130 : 190)}px;${E("pop", 0.4, 0.7)}">${esc(s.phrase)}</div>`
-          + (s.pron ? `<div class="pron" style="${E("up", 0.9)}">${esc(s.pron)}</div>` : "")
-          + `<div class="meaning" style="${E("up", 1.1)}">${esc(s.meaning)}</div>` + circle(470, 1.5, "margin-top:46px;");
+          + (s.pron ? `<div class="pron" style="${E("up", 0.9)}">${esc(L(s.pron))}</div>` : "")
+          + `<div class="meaning" style="${E("up", 1.1)}">${esc(L(s.meaning))}</div>` + circle(470, 1.5, "margin-top:46px;");
       case "grammar":
-        return `<div class="kicker" style="${E("up", 0.1)}">${esc(s.kicker)}</div>`
+        return `<div class="kicker" style="${E("up", 0.1)}">${esc(L(s.kicker))}</div>`
           + `<div class="big" style="font-size:${fit(s.head, 100)}px;font-family:Poppins;${E("pop", 0.4, 0.7)}">${esc(s.head)}</div>`
-          + `<div class="points">${s.points.map((p, i) => `<div style="${E("fromL", 0.9 + i * 0.5)}">✦ ${esc(p)}</div>`).join("")}</div>` + circle(380, 2.0);
+          + `<div class="points">${s.points.map((p, i) => `<div style="${E("fromL", 0.9 + i * 0.5)}">✦ ${esc(L(p))}</div>`).join("")}</div>` + circle(380, 2.0);
       case "quiz": {
         const rev = ln.reveal, pick = opts.picked, ask = opts.interactive && ln.countdown;
         const os = s.opts.map((o, i) => {
           const ok = rev && i === s.ans, wrong = rev && pick === i && i !== s.ans;
           let st = E("fromL", 1.0 + i * 0.25, 0.55); if (rev && !ok && !wrong) st += "opacity:.35;";
-          const inner = `<div style="${ok ? an("pulse", 0.6, 0, "ease", "infinite") : ""}">${"ABC"[i]}. ${esc(o)}${ok ? " ✓" : wrong ? " ✗" : ""}</div>`;
+          const inner = `<div style="${ok ? an("pulse", 0.6, 0, "ease", "infinite") : ""}">${"ABC"[i]}. ${esc(L(o))}${ok ? " ✓" : wrong ? " ✗" : ""}</div>`;
           return ask ? `<button class="opt tap" data-i="${i}" style="${st}">${inner}</button>`
             : `<div class="opt${ok ? " ok" : ""}${wrong ? " bad" : ""}" style="${st}">${inner}</div>`;
         }).join("");
-        return `<div class="kicker" style="${E("pop", 0.1)}">🎯 小測驗</div><div class="q" style="${E("pop", 0.4, 0.7)}">“${esc(s.q)}”</div>`
-          + `<div class="ask" style="${E("up", 0.8)}">${esc(s.ask)}</div>${os}`;
+        return `<div class="kicker" style="${E("pop", 0.1)}">🎯 ${esc(enL ? L(UI.quiz) : "小測驗")}</div><div class="q" style="${E("pop", 0.4, 0.7)}">“${esc(L(s.q))}”</div>`
+          + `<div class="ask" style="${E("up", 0.8)}">${esc(L(s.ask))}</div>${os}`;
       }
       case "recap": {
-        const cards = s.items.map(([a, b], i) => `<div class="card" style="${E("fromR", 0.3 + i * 0.45)}"><b style="font-size:${fit(String(a).replace(/ /g, "i"), 84, 500)}px">${esc(a)}</b><span>${esc(b)}</span></div>`).join("");
-        const cta = ln.end ? `<div class="cta" style="${an("pop", 0.7, 0.5)}"><div style="${an("pulse", 0.9, 1.2, "ease", "infinite")}">${esc(opts.cta || "📲 打開 BinBin 一起練習")}</div></div>` : "";
-        return `<div class="kicker" style="${E("up", 0.1)}">✅ 今天學會了</div>${cards}` + (cta || circle(340, 1.8, "margin-top:40px;"));
+        const cards = s.items.map(([a, b], i) => `<div class="card" style="${E("fromR", 0.3 + i * 0.45)}"><b style="font-size:${fit(String(a).replace(/ /g, "i"), 84, 500)}px">${esc(a)}</b><span>${esc(L(b))}</span></div>`).join("");
+        const cta = ln.end ? `<div class="cta" style="${an("pop", 0.7, 0.5)}"><div style="${an("pulse", 0.9, 1.2, "ease", "infinite")}">${esc(opts.cta || (enL ? L(UI.cta) : "📲 打開 BinBin 一起練習"))}</div></div>` : "";
+        return `<div class="kicker" style="${E("up", 0.1)}">✅ ${esc(enL ? L(UI.recap) : "今天學會了")}</div>${cards}` + (cta || circle(340, 1.8, "margin-top:40px;"));
       }
     }
     throw new Error("unknown slide type " + s.type);
@@ -172,12 +182,12 @@ body{width:1080px;height:1920px;overflow:hidden;position:relative;color:#fff;
   // caption bubble: long lines get a smaller font so they never spill out of the bubble (CheChe 2026-11-03, L012).
   // Simulates word wrap with estimated glyph widths; returns null when the normal size already fits.
   const txtOf = h => String(h).replace(/<[^>]*>/g, "");
-  const capFit = (text, en, zhText) => {
+  const capFit = (text, en, zhText, zhPx = 44) => {
     const base = en ? 66 : 56, lh = en ? 1.28 : 1.42, inner = 840;
     const cw = ch => /[\u2e80-\uffff]/.test(ch) ? 1.02 : /[mwMW@]/.test(ch) ? 0.98 : /[A-Z0-9]/.test(ch) ? 0.74 : /[il.,'’!|:;]/.test(ch) ? 0.34 : 0.66;
-    const zhLines = zhText ? Math.ceil([...zhText].reduce((a, ch) => a + cw(ch), 0) * 44 / inner) : 0;
+    const zhLines = zhText ? Math.ceil([...zhText].reduce((a, ch) => a + cw(ch), 0) * zhPx / inner) : 0;
     // bubble inside is 340px tall; keep name + caption + translation within 316px (12px clear of the border)
-    const room = 316 - 50 - (zhText ? 14 + zhLines * 62 : 0);
+    const room = 316 - 50 - (zhText ? 14 + zhLines * Math.round(zhPx * 1.41) : 0);
     const lines = px => {
       let n = 1, x = 0;
       for (const tok of String(text).match(/[\u2e80-\uffff]|[^\s\u2e80-\uffff]+|\s+/g) || []) {
@@ -193,12 +203,17 @@ body{width:1080px;height:1920px;overflow:hidden;position:relative;color:#fff;
 
   function frame(lesson, si, li, info, opts = {}) {
     const s = lesson.slides[si], ln = s.lines[li], v = ln.v, en = v !== "T";
+    // English-taught lesson: teacher lines are English too (white karaoke bubble) and every line shows a translation
+    const enL = lesson.lang === "en", enTxt = en || enL;
+    const lang = opts.lang || "zh", tx = opts.tx || (t => t);
+    const L = x => x == null ? "" : typeof x === "object" ? tx(x[lang] || x.en || x.zh || "") : tx(String(x));
+    const trOf = l => !enL ? (en && l.zh ? tx(l.zh) : "") : lang === "en" ? "" : L(Object.assign({ en: "" }, l.tr || {}));
     const cast = Object.assign({}, CAST, { T: TEACHERS[lesson.teacher] || TEACHERS.cian }, lesson.cast || {});
     const art = opts.art || "assets/art/";
     const img = n => art + n + ".webp";
     const { lead, speech: sp, t0: tglob, ts, p0, p1, first } = info;
     const pops = [], ticks = [];
-    const body = stage(s, ln, first, ts, img, opts, pops);
+    const body = stage(s, ln, first, ts, img, opts, pops, L, enL);
     const r = rng(7);
     let deco = "";
     for (let k = 0; k < 9; k++) {
@@ -225,18 +240,22 @@ body{width:1080px;height:1920px;overflow:hidden;position:relative;color:#fff;
         || (s.type === "hook" && c.wow) || (first && ["phrase", "grammar"].includes(s.type) && c.point) || c.talk;
       avs = `<div class="av l" style="${avIn}"><div style="${talkN ? talk : idle}"><img src="${img(face)}"></div></div>`;
     }
-    const cap = ln.cap || ln.say;
+    const cap = L(ln.cap) || ln.say;
     let txt;
     if (ln.countdown) txt = esc(opts.interactive ? (opts.askCap || "點一個答案！") : cap);
     else {
       let times = cap === ln.say ? charTimes(cap, info.bounds, lead) : null;
       if (!times) { const n = Math.max([...cap].length, 1), span = Math.max(sp, 0.8) * 0.92; times = [...cap].map((_, i) => lead + span * i / n); }
-      txt = captionSpans(cap, times, en);
+      txt = captionSpans(cap, times, enTxt);
     }
-    const zh = en && ln.zh ? `<div class="zh" style="${an("fade", 0.4, lead + sp * 0.7, "ease")}">${esc(ln.zh)}</div>` : "";
-    const capPx = capFit(ln.countdown ? txtOf(txt) : cap, en, en && ln.zh);
-    const bub = `<div class="bub ${side}${en ? " en" : ""}" style="${first || en || info.prevV !== v ? an("pop", 0.45, 0.02) : ""}">`
-      + `<div class="who">${cast[v].icon || ""} ${esc(cast[v].name)}</div><div class="txt"${capPx ? ` style="font-size:${capPx}px"` : ""}>${txt}</div>${zh}</div>`;
+    // the translation comes in a little before the voice ends (English lessons: right away, beginners read along)
+    const trT = ln.countdown ? "" : trOf(ln);
+    // English lessons put a translation under every line, so it is a little smaller to leave the English big
+    const trPx = enL ? 38 : 44;
+    const zh = trT ? `<div class="zh" style="${enL ? `font-size:${trPx}px;line-height:1.41;` : ""}${an("fade", 0.4, enL ? lead + 0.2 : lead + sp * 0.7, "ease")}">${esc(trT)}</div>` : "";
+    const capPx = capFit(ln.countdown ? txtOf(txt) : cap, enTxt, trT, trPx);
+    const bub = `<div class="bub ${side}${enTxt ? " en" : ""}" style="${first || en || info.prevV !== v ? an("pop", 0.45, 0.02) : ""}">`
+      + `<div class="who">${cast[v].icon || ""} ${esc(enL ? String(cast[v].name).replace(/\s*老師$/, "") : cast[v].name)}</div><div class="txt"${capPx ? ` style="font-size:${capPx}px"` : ""}>${txt}</div>${zh}</div>`;
     let extra = "";
     if (ln.countdown && !opts.interactive) {
       const n = Math.round(ln.pause || 3);
@@ -251,6 +270,6 @@ body{width:1080px;height:1920px;overflow:hidden;position:relative;color:#fff;
     return { html, pops, ticks };
   }
   const page = body => `<!doctype html><html><head><meta charset="utf-8"><style>${CSS}</style></head><body>${body}</body></html>`;
-  const api = { CSS, LEAD_IN, frame, page, charTimes };
+  const api = { CSS, LEAD_IN, UI, frame, page, charTimes };
   if (typeof module !== "undefined" && module.exports) module.exports = api; else root.LessonRender = api;
 })(typeof window !== "undefined" ? window : globalThis);

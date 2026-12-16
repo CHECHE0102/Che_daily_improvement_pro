@@ -1,0 +1,309 @@
+{
+  "date": "2026-12-13",
+  "items": {
+    "2026-12-13": [
+      {
+        "type": "main",
+        "q": "What is the main idea of the passage?",
+        "opts": [
+          "The HSE has confirmed that flu admissions this winter will be lower than last year.",
+          "Irish hospitals have been told to prepare for an early and growing flu surge, amid debate about whether the health system has enough capacity.",
+          "The Health Minister lost a Dáil vote because of the HSE's handling of flu vaccines.",
+          "GPs are refusing to see patients with respiratory symptoms during the holiday period."
+        ],
+        "a": 1,
+        "exp": "The passage opens by saying hospitals \"have been instructed to prepare for a substantial increase in influenza admissions\" and then presents both the Government's view that it \"was adequately prepared\" and Darren O'Rourke's warning about vacancies and overcrowding."
+      },
+      {
+        "type": "infer",
+        "q": "What can be inferred from Darren O'Rourke's comments?",
+        "opts": [
+          "He believes the flu vaccine is ineffective for young children.",
+          "He thinks winter planning should have started later than it did.",
+          "He doubts that current staffing and bed numbers are sufficient to cope with the winter peak.",
+          "He supports the Government's claim that hospitals are fully prepared."
+        ],
+        "a": 2,
+        "exp": "He \"drew attention to almost 3,000 vacant nursing and midwifery positions\" and \"record levels of overcrowding\", arguing the peak would add pressure \"unless bed capacity were expanded\" — implying current capacity is inadequate."
+      },
+      {
+        "type": "purpose",
+        "q": "Why does the writer mention that the HSE \"does not currently have a permanent chief executive\"?",
+        "opts": [
+          "To show that the warning comes at a time of instability in the health service's leadership.",
+          "To explain why the flu virus emerged earlier than usual.",
+          "To suggest that Dr Colm Henry will soon be appointed chief executive.",
+          "To prove that the Dáil vote on the Health Minister was unnecessary."
+        ],
+        "a": 0,
+        "exp": "The final paragraph says the warning \"is set against a backdrop of prolonged controversy at the HSE, which does not currently have a permanent chief executive\", providing context of instability rather than a cause of the flu."
+      }
+    ],
+    "2026-12-13-2": [
+      {
+        "type": "main",
+        "q": "What is the main idea of the passage?",
+        "opts": [
+          "The Derelict Sites Levy will be abolished everywhere in Ireland next year.",
+          "Dublin City Council has already inspected 450,000 derelict properties.",
+          "Rural areas will be the first to pay a new tax on empty buildings.",
+          "The Government is preparing a new derelict property tax for larger towns and cities, beginning with street-by-street inspections."
+        ],
+        "a": 3,
+        "exp": "The passage describes \"a comprehensive programme of street-by-street inspections\" carried out \"in preparation for the introduction of a new derelict property tax\", which will \"initially... apply to 107 towns and cities with a population of 4,000 or more\"."
+      },
+      {
+        "type": "infer",
+        "q": "What can be inferred about property owners in small rural villages?",
+        "opts": [
+          "They will be the first to receive inspections in the new year.",
+          "They will continue to be covered by the existing levy rather than the new tax, at least at first.",
+          "They will pay a higher rate than 7% of market value.",
+          "They will be exempt from any charge on derelict buildings."
+        ],
+        "a": 1,
+        "exp": "The passage states that \"the existing levy will remain in force in rural areas and smaller towns\", while the new tax applies to towns \"with a population of 4,000 or more\"."
+      },
+      {
+        "type": "tone",
+        "q": "What is Rory Hearne's attitude towards the measure?",
+        "opts": [
+          "Critical, viewing it as evidence of past governments' neglect of dereliction.",
+          "Enthusiastic, seeing it as the solution to the housing crisis.",
+          "Indifferent, because it does not affect his constituency.",
+          "Confused about how the inspections will work."
+        ],
+        "a": 0,
+        "exp": "He \"maintained that it demonstrated successive governments' failure to prioritise dereliction\", which is a critical view of past policy."
+      }
+    ],
+    "2026-12-13-3": [
+      {
+        "type": "main",
+        "q": "What is the main idea of the passage?",
+        "opts": [
+          "Ireland has become a full member of the G20.",
+          "Climate change will be the main topic at this year's G20 summit.",
+          "Micheál Martin is attending a Trump-hosted G20 summit as a guest, with an agenda focused on deregulation, energy and technology.",
+          "The G20 summit has been moved from Miami to Palm Beach."
+        ],
+        "a": 2,
+        "exp": "The passage says Mr Martin \"has arrived in Florida to participate in the G20 summit... hosted by US President Donald Trump\", that \"Ireland is not a member\" and that \"the agenda prioritises deregulation, energy supplies and technological innovation\"."
+      },
+      {
+        "type": "infer",
+        "q": "What can be inferred from the fact that Mr Martin is attending \"for the second consecutive year\"?",
+        "opts": [
+          "Ireland will automatically become a G20 member next year.",
+          "Ireland was also invited to last year's G20 summit.",
+          "Mr Martin missed the previous summit.",
+          "Only European countries are invited as guests."
+        ],
+        "a": 1,
+        "exp": "Attending \"as an invited guest for the second consecutive year\" means he also attended as a guest the year before. Guests also include \"Singapore and Nigeria\", so it is not only Europe."
+      },
+      {
+        "type": "purpose",
+        "q": "Why does the writer mention that climate change \"featured prominently at previous summits\"?",
+        "opts": [
+          "To explain why the summit is being held in Florida.",
+          "To argue that the final declaration will be legally binding.",
+          "To show that Ireland asked for climate change to be removed.",
+          "To highlight a shift in priorities at this year's summit compared with earlier ones."
+        ],
+        "a": 3,
+        "exp": "The writer contrasts this year's agenda with the past using \"conversely, climate change, which featured prominently at previous summits, has been excluded\", pointing to a change in priorities."
+      }
+    ],
+    "2026-12-13-4": [
+      {
+        "type": "main",
+        "q": "What is the main idea of the passage?",
+        "opts": [
+          "Three northwest councils have launched a 20-year plan seeking €6.5 billion to boost jobs and infrastructure in the region.",
+          "The Government has already approved €6.5 billion for the northwest.",
+          "Sligo has been chosen as the location of a new national harbour.",
+          "Donegal County Council plans to cut 29,000 jobs by 2045."
+        ],
+        "a": 0,
+        "exp": "The passage explains that the councils \"have collaborated to request €6.5 billion from the Government and private investors in order to stimulate employment and infrastructure\" through a \"20-year strategy\"."
+      },
+      {
+        "type": "infer",
+        "q": "What can be inferred about the projected €10.6 billion in economic output?",
+        "opts": [
+          "It has already been achieved in the region.",
+          "It depends on the requested investment actually being provided.",
+          "It will come entirely from tourism.",
+          "It will be paid directly to the three councils."
+        ],
+        "a": 1,
+        "exp": "The figure is conditional: \"Provided that the investment is delivered, it could generate €10.6 billion in economic output\"."
+      },
+      {
+        "type": "tone",
+        "q": "How would you describe John McLaughlin's view of the strategy?",
+        "opts": [
+          "Sceptical, as he doubts the investment will make any difference.",
+          "Neutral, as he gives no opinion.",
+          "Strongly supportive, seeing the investment as essential for the region's future.",
+          "Hostile, because Donegal was given the smallest share."
+        ],
+        "a": 2,
+        "exp": "He \"emphasised that investment was essential, arguing that the strategy would provide a substantially different future for people born in the region today\"."
+      }
+    ],
+    "2026-12-13-world": [
+      {
+        "type": "main",
+        "q": "What is the main idea of the passage?",
+        "opts": [
+          "Serbia's government has confirmed that sabotage caused a factory fire.",
+          "An earthquake of magnitude 2.8 destroyed a town near Belgrade.",
+          "Belgrade's water supply has been contaminated by a chemical leak.",
+          "Deadly explosions at an explosives factory near Belgrade forced a town's evacuation, and their cause is still unknown."
+        ],
+        "a": 3,
+        "exp": "The passage reports explosions \"resulting in at least 11 deaths\", says authorities \"ordered the evacuation of the entire town\", and states that \"the cause has not yet been determined\". The tremor was \"recorded\" as a result of the blasts, not an earthquake."
+      },
+      {
+        "type": "infer",
+        "q": "Why was the whole town of Baric most likely evacuated?",
+        "opts": [
+          "Because officials believed the danger from the plant had not yet passed.",
+          "Because the national mourning period required it.",
+          "Because sabotage had been proven.",
+          "Because residents had already left their damaged homes."
+        ],
+        "a": 0,
+        "exp": "Authorities acted \"since they feared further explosions and the potential spread of the fire to a second section of the plant containing explosive material\"."
+      },
+      {
+        "type": "tone",
+        "q": "What is the tone of acting President Aleksandar Cupic's message, as reported?",
+        "opts": [
+          "Accusatory, blaming foreign agents for the blasts.",
+          "Cautious, urging people to avoid speculation and promising only verified information.",
+          "Dismissive, suggesting the damage was minor.",
+          "Celebratory, praising the factory's safety record."
+        ],
+        "a": 1,
+        "exp": "Cupic \"urged the public to avoid speculation and undertook to publish only verified information\", which is a cautious, measured tone."
+      }
+    ],
+    "2026-12-13-tw-1": [
+      {
+        "type": "main",
+        "q": "Which statement best summarises the passage?",
+        "opts": [
+          "Taiwan plans to develop its own AI infrastructure and expand AI use beyond chip manufacturing.",
+          "Taiwan plans to sell its semiconductor companies to foreign investors.",
+          "Taiwan has already completed all the research projects in its new plan.",
+          "Taiwan's AI policy focuses solely on building new semiconductor factories."
+        ],
+        "a": 0,
+        "exp": "The first paragraph frames the plan as a move beyond component supply, and later paragraphs describe computing infrastructure, research and public services. The text mentions no sale (B), presents research as a priority (C), and covers much more than chip manufacturing (D)."
+      },
+      {
+        "type": "infer",
+        "q": "What does the premier's reassurance suggest about smaller businesses?",
+        "opts": [
+          "They are expected to fund the programme without support.",
+          "They will have to stop using existing digital services.",
+          "The government wants them to be able to use the new computing capacity alongside large companies.",
+          "They have already received exclusive access to the new infrastructure."
+        ],
+        "a": 2,
+        "exp": "Cho says the capacity would not be monopolised by tech giants, and the previous paragraph mentions helping smaller businesses adopt AI. No sole funding duty (A), ban on existing services (B) or exclusive access (D) is stated."
+      },
+      {
+        "type": "purpose",
+        "q": "Why does the final paragraph refer to slowing growth and recent stock market turbulence?",
+        "opts": [
+          "To explain how the government arrived at the computing capacity target.",
+          "To contrast the plan's ambitions with uncertainty about the pace and durability of the AI boom.",
+          "To show that the science park has abandoned its revenue forecast.",
+          "To argue that small businesses caused the slowdown."
+        ],
+        "a": 1,
+        "exp": "The final paragraph puts projected record revenue alongside slower growth and concerns about an AI bubble. It does not derive the capacity target (A), withdraw the forecast (C) or blame smaller companies (D)."
+      }
+    ],
+    "2026-12-13-tw-2": [
+      {
+        "type": "main",
+        "q": "Which statement best summarises the passage?",
+        "opts": [
+          "Taiwan has cancelled its order because it no longer expects a delivery.",
+          "All 66 aircraft have already been delivered.",
+          "Taiwan is expecting another batch under a delayed procurement programme.",
+          "Taiwan has announced it will replace the entire order with locally manufactured aircraft."
+        ],
+        "a": 2,
+        "exp": "The first paragraph describes a possible upcoming batch, and the third describes the order and delays. The article reports continued deliveries rather than a cancellation (A), says earlier deliveries totalled only five (B), and mentions no replacement order (D)."
+      },
+      {
+        "type": "infer",
+        "q": "What can be inferred from the difference between the planned and actual start of deliveries?",
+        "opts": [
+          "The purchase timetable depended partly on the supplier's ability to finish manufacturing.",
+          "Taiwan had always planned for deliveries to begin in October.",
+          "The first delivery fulfilled the entire purchase agreement.",
+          "The delay means that officials have stopped working with their American counterparts."
+        ],
+        "a": 0,
+        "exp": "The third paragraph says deliveries were initially expected in 2023 but manufacturing delays pushed back the first arrival. October was later than planned (B), only two arrived initially (C), and officials continue working together (D)."
+      },
+      {
+        "type": "purpose",
+        "q": "Why does the writer give the number of aircraft that arrived in the previous two batches?",
+        "opts": [
+          "To argue that Taiwan should cancel the purchase.",
+          "To claim that deliveries have always run on schedule.",
+          "To explain how the manufacturer set the price of each jet.",
+          "To give readers a comparison for assessing the expected size of the next batch."
+        ],
+        "a": 3,
+        "exp": "The passage describes two earlier arrivals followed by three and then notes that an expected batch of six would exceed both combined. The comparison gives no case for cancellation (A), does not erase the delay (B), and is not a price calculation (C)."
+      }
+    ],
+    "2026-12-13-tw-3": [
+      {
+        "type": "main",
+        "q": "Which statement best summarises the passage?",
+        "opts": [
+          "Taiwan's wind advisory covers the whole island, and colder weather will arrive on Sunday morning.",
+          "A wind advisory covers 13 areas, with warm weather on Sunday expected to give way to a cooler and wetter pattern.",
+          "The northeast monsoon is expected to weaken on Monday, leaving the north dry.",
+          "Forecasters have confirmed exactly how cold every region will be next weekend."
+        ],
+        "a": 1,
+        "exp": "The opening gives the advisory coverage, and the last two paragraphs describe a warm Sunday followed by rain and lower northern temperatures. Coverage is limited (A), the monsoon is expected to strengthen (C), and next weekend's outlook remains uncertain (D)."
+      },
+      {
+        "type": "infer",
+        "q": "What does the forecast suggest about Sunday's high temperatures?",
+        "opts": [
+          "They show that the strong winds will miss the areas under advisory.",
+          "They mean rain is unlikely anywhere after dark.",
+          "They are a reliable guide to daytime temperatures throughout the following week.",
+          "They do not rule out a marked drop in northern temperatures when the weather pattern changes."
+        ],
+        "a": 3,
+        "exp": "The passage puts Sunday's highs alongside a forecast front and lower northern highs from Monday. Warmth does not cancel the advisory (A); showers are forecast after dark in the north (B); and the expected temperature drop rules out extrapolating Sunday's warmth (C)."
+      },
+      {
+        "type": "purpose",
+        "q": "Why does the writer mention an uncertain forecast for next weekend?",
+        "opts": [
+          "To distinguish a possible further cold spell from the nearer-term change already expected from Monday.",
+          "To suggest that the current wind advisory has been withdrawn.",
+          "To claim that Sunday's warmth will continue through the weekend that follows.",
+          "To replace the forecast for Monday with a prediction about ferry schedules."
+        ],
+        "a": 0,
+        "exp": "The final paragraph first describes the Monday change, then says forecasters are monitoring a potentially colder air mass. It says nothing about withdrawing the advisory (B), continuing Sunday's warmth (C), or forecasting ferry schedules (D)."
+      }
+    ]
+  }
+}

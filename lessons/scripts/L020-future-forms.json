@@ -1,171 +1,453 @@
 {
  "id": "L020",
- "title": "will 還是 going to？未來式",
+ "lang": "en",
+ "title": {
+  "en": "will or going to? Talking about the future",
+  "zh": "will 還是 going to？未來式",
+  "es": "¿will o going to? El futuro",
+  "ja": "will か going to か？未来の言い方",
+  "ko": "will이냐 going to냐? 미래 표현",
+  "hi": "will या going to? भविष्य की बात",
+  "pt": "will ou going to? Falando do futuro"
+ },
  "subtitle": "will・be going to・現在進行式",
  "level": "B1–B2",
  "kind": "grammar",
  "date": "2026-11-14",
  "teacher": "aoife",
  "voices": {
-  "T": "zh-TW-HsiaoChenNeural",
-  "TE": "en-IE-EmilyNeural",
+  "T": "en-US-AvaMultilingualNeural",
+  "TE": "en-US-AvaMultilingualNeural",
   "A": "en-IE-EmilyNeural",
   "B": "en-IE-ConnorNeural"
  },
  "prosody": {
   "T": [
-   "+4%",
+   "+0%",
    "+0Hz"
   ],
   "TE": [
-   "-6%",
+   "+0%",
+   "+0Hz"
+  ],
+  "A": [
+   "-4%",
    "+2Hz"
+  ],
+  "B": [
+   "-4%",
+   "+4Hz"
   ]
  },
  "slides": [
   {
    "type": "hook",
    "big": [
-    "說未來的事",
+    {
+     "en": "Talking about the future",
+     "zh": "說未來的事",
+     "es": "Hablar del futuro",
+     "ja": "未来のことを言う",
+     "ko": "미래 이야기하기",
+     "hi": "भविष्य की बात",
+     "pt": "Falando do futuro"
+    },
     "will or",
-    "going to?"
+    {
+     "en": "going to?",
+     "zh": "going to?",
+     "es": "going to?",
+     "ja": "going to?",
+     "ko": "going to?",
+     "hi": "going to?",
+     "pt": "going to?"
+    }
    ],
    "emoji": "📅",
    "lines": [
     {
      "v": "T",
-     "say": "說未來的事，用 will 還是 going to？"
+     "say": "Talking about the future. Do you use will or going to?",
+     "tr": {
+      "zh": "說未來的事，用 will 還是 going to？",
+      "es": "Para hablar del futuro, ¿usas will o going to?",
+      "ja": "未来の話は will？それとも going to？",
+      "ko": "미래 얘기할 때 will? going to?",
+      "hi": "भविष्य के लिए will या going to?",
+      "pt": "Para falar do futuro, will ou going to?"
+     }
     },
     {
      "v": "T",
-     "say": "今天一次分清楚！"
+     "say": "Let's make it clear today!",
+     "tr": {
+      "zh": "今天一次分清楚！",
+      "es": "¡Hoy lo dejamos claro!",
+      "ja": "今日スッキリ区別しよう！",
+      "ko": "오늘 확실히 정리해요!",
+      "hi": "आज साफ़-साफ़ समझते हैं!",
+      "pt": "Hoje vamos deixar claro!"
+     }
     }
    ]
   },
   {
    "type": "grammar",
    "img": "scene-study",
-   "kicker": "文法 1",
-   "head": "will：當下決定",
+   "kicker": {
+    "en": "Grammar 1",
+    "zh": "文法 1",
+    "es": "Gramática 1",
+    "ja": "文法 1",
+    "ko": "문법 1",
+    "hi": "व्याकरण 1",
+    "pt": "Gramática 1"
+   },
+   "head": "will: decide now",
    "points": [
-    "說話當下才決定",
-    "Don't worry, I'll get it."
+    {
+     "en": "you decide as you speak",
+     "zh": "說話當下才決定",
+     "es": "decides al hablar",
+     "ja": "話しているその場で決める",
+     "ko": "말하는 순간 결정",
+     "hi": "बोलते समय तय करना",
+     "pt": "decide na hora"
+    },
+    {
+     "en": "Don't worry, I'll get it.",
+     "zh": "Don't worry, I'll get it. ＝ 別擔心，我來。",
+     "es": "Don't worry, I'll get it. = Tranquilo, ya voy yo.",
+     "ja": "Don't worry, I'll get it. ＝ 大丈夫、私が出る。",
+     "ko": "Don't worry, I'll get it. = 걱정 마, 내가 받을게.",
+     "hi": "Don't worry, I'll get it. = चिंता मत करो, मैं उठाता हूँ।",
+     "pt": "Don't worry, I'll get it. = Calma, eu atendo."
+    }
    ],
    "lines": [
     {
      "v": "T",
-     "say": "第一個，說話當下才決定的事，用 will。"
+     "say": "First: if you decide as you speak, use will.",
+     "tr": {
+      "zh": "第一個：說話當下才決定的事，用 will。",
+      "es": "Primero: si lo decides al hablar, usa will.",
+      "ja": "1つ目：話しながら決めたことは will。",
+      "ko": "첫째: 말하면서 결정한 건 will.",
+      "hi": "पहला: अगर बोलते समय तय किया, तो will.",
+      "pt": "Primeiro: se decide na hora, use will."
+     }
     },
     {
      "v": "A",
      "say": "The phone's ringing!",
-     "zh": "電話在響！"
+     "tr": {
+      "zh": "電話在響！",
+      "es": "¡Está sonando el teléfono!",
+      "ja": "電話が鳴ってる！",
+      "ko": "전화 울려!",
+      "hi": "फ़ोन बज रहा है!",
+      "pt": "O telefone está tocando!"
+     }
     },
     {
      "v": "B",
      "say": "Don't worry, I'll get it.",
-     "zh": "別擔心，我來接。"
+     "tr": {
+      "zh": "別擔心，我來接。",
+      "es": "Tranquila, ya lo cojo yo.",
+      "ja": "大丈夫、僕が出るよ。",
+      "ko": "걱정 마, 내가 받을게.",
+      "hi": "चिंता मत करो, मैं उठाता हूँ।",
+      "pt": "Calma, eu atendo."
+     }
     },
     {
      "v": "T",
-     "say": "臨時決定、主動幫忙，都用 will。"
+     "say": "Quick decisions and offers to help use will.",
+     "tr": {
+      "zh": "臨時決定、主動幫忙，都用 will。",
+      "es": "Decisiones rápidas y ofrecer ayuda: will.",
+      "ja": "とっさの決定や、手伝いの申し出は will。",
+      "ko": "즉석 결정이나 도움 제안은 will.",
+      "hi": "तुरंत फ़ैसले और मदद की पेशकश में will.",
+      "pt": "Decisões rápidas e oferecer ajuda: will."
+     }
     }
    ]
   },
   {
    "type": "grammar",
    "img": "scene-rest",
-   "kicker": "文法 2",
-   "head": "be going to：早有打算",
+   "kicker": {
+    "en": "Grammar 2",
+    "zh": "文法 2",
+    "es": "Gramática 2",
+    "ja": "文法 2",
+    "ko": "문법 2",
+    "hi": "व्याकरण 2",
+    "pt": "Gramática 2"
+   },
+   "head": "be going to: a plan",
    "points": [
-    "之前就計畫好",
-    "I'm going to travel around Ireland."
+    {
+     "en": "you planned it before",
+     "zh": "之前就計畫好",
+     "es": "lo planeaste antes",
+     "ja": "前から計画していた",
+     "ko": "미리 계획한 것",
+     "hi": "पहले से योजना बनाई",
+     "pt": "planejou antes"
+    },
+    {
+     "en": "I'm going to travel around Ireland.",
+     "zh": "I'm going to travel around Ireland. ＝ 我打算環遊愛爾蘭。",
+     "es": "I'm going to travel around Ireland. = Voy a recorrer Irlanda.",
+     "ja": "I'm going to travel around Ireland. ＝ アイルランドを旅するつもり。",
+     "ko": "I'm going to travel around Ireland. = 아일랜드 여행할 거야.",
+     "hi": "I'm going to travel around Ireland. = मैं आयरलैंड घूमने वाला हूँ।",
+     "pt": "I'm going to travel around Ireland. = Vou viajar pela Irlanda."
+    }
    ],
    "lines": [
     {
      "v": "T",
-     "say": "第二個，之前就打算好的事，用 be going to。"
+     "say": "Second: for something you planned before, use be going to.",
+     "tr": {
+      "zh": "第二個：之前就打算好的事，用 be going to。",
+      "es": "Segundo: para algo planeado antes, usa be going to.",
+      "ja": "2つ目：前から決めていたことは be going to。",
+      "ko": "둘째: 미리 계획한 일은 be going to.",
+      "hi": "दूसरा: पहले से तय बात के लिए be going to.",
+      "pt": "Segundo: para algo planejado antes, use be going to."
+     }
     },
     {
      "v": "A",
      "say": "Any plans for the summer?",
-     "zh": "夏天有什麼計畫嗎？"
+     "tr": {
+      "zh": "夏天有什麼計畫嗎？",
+      "es": "¿Algún plan para el verano?",
+      "ja": "夏の予定ある？",
+      "ko": "여름에 계획 있어?",
+      "hi": "गर्मियों के लिए कोई प्लान?",
+      "pt": "Algum plano para o verão?"
+     }
     },
     {
      "v": "B",
      "say": "I'm going to travel around Ireland.",
-     "zh": "我打算環遊愛爾蘭。"
+     "tr": {
+      "zh": "我打算環遊愛爾蘭。",
+      "es": "Voy a recorrer Irlanda.",
+      "ja": "アイルランドを旅するつもり。",
+      "ko": "아일랜드 일주할 거야.",
+      "hi": "मैं पूरा आयरलैंड घूमने वाला हूँ।",
+      "pt": "Vou viajar pela Irlanda."
+     }
     },
     {
      "v": "T",
-     "say": "早就想好了，所以用 going to。"
+     "say": "She thought about it before, so it's going to.",
+     "tr": {
+      "zh": "早就想好了，所以用 going to。",
+      "es": "Ya lo tenía pensado, por eso going to.",
+      "ja": "前から考えていたから going to。",
+      "ko": "미리 생각해 둔 거라서 going to.",
+      "hi": "पहले से सोचा था, इसलिए going to.",
+      "pt": "Já tinha pensado, por isso going to."
+     }
     }
    ]
   },
   {
    "type": "grammar",
    "img": "scene-win",
-   "kicker": "文法 3",
-   "head": "現在進行式：排好的行程",
+   "kicker": {
+    "en": "Grammar 3",
+    "zh": "文法 3",
+    "es": "Gramática 3",
+    "ja": "文法 3",
+    "ko": "문법 3",
+    "hi": "व्याकरण 3",
+    "pt": "Gramática 3"
+   },
+   "head": "present continuous: fixed plans",
    "points": [
-    "時間都定好了",
-    "I'm working until ten."
+    {
+     "en": "the time is already set",
+     "zh": "時間都定好了",
+     "es": "la hora ya está fijada",
+     "ja": "時間がもう決まっている",
+     "ko": "시간이 이미 정해짐",
+     "hi": "समय पहले से तय",
+     "pt": "o horário já está marcado"
+    },
+    {
+     "en": "I'm working until ten.",
+     "zh": "I'm working until ten. ＝ 我要上班到十點。",
+     "es": "I'm working until ten. = Trabajo hasta las diez.",
+     "ja": "I'm working until ten. ＝ 10時まで仕事。",
+     "ko": "I'm working until ten. = 10시까지 일해.",
+     "hi": "I'm working until ten. = मैं दस बजे तक काम कर रहा हूँ।",
+     "pt": "I'm working until ten. = Trabalho até as dez."
+    }
    ],
    "lines": [
     {
      "v": "T",
-     "say": "第三個，已經排好時間的行程，用現在進行式。"
+     "say": "Third: for plans with a set time, use the present continuous.",
+     "tr": {
+      "zh": "第三個：已經排好時間的行程，用現在進行式。",
+      "es": "Tercero: para planes con hora fijada, usa el presente continuo.",
+      "ja": "3つ目：時間が決まった予定は現在進行形。",
+      "ko": "셋째: 시간이 정해진 일정은 현재진행형.",
+      "hi": "तीसरा: तय समय वाली योजना के लिए present continuous.",
+      "pt": "Terceiro: para planos com horário marcado, use o presente contínuo."
+     }
     },
     {
      "v": "A",
      "say": "Do you want to grab dinner tonight?",
-     "zh": "今晚要一起吃晚餐嗎？"
+     "tr": {
+      "zh": "今晚要一起吃晚餐嗎？",
+      "es": "¿Quieres ir a cenar esta noche?",
+      "ja": "今夜、一緒にご飯行かない？",
+      "ko": "오늘 저녁 같이 먹을래?",
+      "hi": "आज रात खाना खाने चलें?",
+      "pt": "Quer jantar hoje à noite?"
+     }
     },
     {
      "v": "B",
      "say": "Sorry, I'm working until ten.",
-     "zh": "抱歉，我要上班到十點。"
+     "tr": {
+      "zh": "抱歉，我要上班到十點。",
+      "es": "Lo siento, trabajo hasta las diez.",
+      "ja": "ごめん、10時まで仕事なんだ。",
+      "ko": "미안, 10시까지 일해.",
+      "hi": "माफ़ करना, मैं दस बजे तक काम कर रहा हूँ।",
+      "pt": "Desculpa, trabalho até as dez."
+     }
     },
     {
      "v": "T",
-     "say": "班表排好了，說 I'm working 就很自然。"
+     "say": "The rota is set, so I'm working sounds natural.",
+     "tr": {
+      "zh": "班表排好了，說 I'm working 就很自然。",
+      "es": "Los turnos ya están, así que I'm working suena natural.",
+      "ja": "シフトが決まっているから I'm working が自然。",
+      "ko": "근무표가 정해져 있으니 I'm working이 자연스러워요.",
+      "hi": "शेड्यूल तय है, इसलिए I'm working स्वाभाविक है।",
+      "pt": "A escala já está feita, então I'm working soa natural."
+     }
     }
    ]
   },
   {
    "type": "quiz",
    "q": "Hold on, I ___ help you with that bag.",
-   "ask": "要填什麼？",
+   "ask": {
+    "en": "What goes in the blank?",
+    "zh": "要填什麼？",
+    "es": "¿Qué va en el hueco?",
+    "ja": "空欄に入るのは？",
+    "ko": "빈칸에 뭐가 들어갈까요?",
+    "hi": "खाली जगह में क्या आएगा?",
+    "pt": "O que vai no espaço?"
+   },
    "opts": [
-    "will",
-    "am going",
-    "was"
+    {
+     "en": "will",
+     "zh": "will",
+     "es": "will",
+     "ja": "will",
+     "ko": "will",
+     "hi": "will",
+     "pt": "will"
+    },
+    {
+     "en": "am going",
+     "zh": "am going",
+     "es": "am going",
+     "ja": "am going",
+     "ko": "am going",
+     "hi": "am going",
+     "pt": "am going"
+    },
+    {
+     "en": "was",
+     "zh": "was",
+     "es": "was",
+     "ja": "was",
+     "ko": "was",
+     "hi": "was",
+     "pt": "was"
+    }
    ],
    "ans": 0,
    "lines": [
     {
      "v": "T",
-     "say": "小測驗！看到別人提重物，想馬上說：我來幫你拿。"
+     "say": "Quiz time! Someone has a heavy bag. You quickly say: I'll help you.",
+     "tr": {
+      "zh": "小測驗！看到別人提重物，想馬上說：我來幫你拿。",
+      "es": "¡Hora del quiz! Alguien lleva una bolsa pesada. Dices rápido: te ayudo.",
+      "ja": "クイズ！重い荷物を持った人に、すぐ「手伝うよ」と言いたい。",
+      "ko": "퀴즈! 무거운 가방 든 사람에게 바로 '도와줄게'라고 하고 싶어요.",
+      "hi": "क्विज़! किसी के पास भारी बैग है। आप तुरंत कहते हैं: मैं मदद करता हूँ।",
+      "pt": "Hora do quiz! Alguém está com uma bolsa pesada. Você logo diz: eu ajudo."
+     }
     },
     {
      "v": "A",
      "say": "Hold on, I blank help you with that bag.",
-     "zh": "？？？"
+     "tr": {
+      "zh": "？？？",
+      "es": "???",
+      "ja": "???",
+      "ko": "???",
+      "hi": "???",
+      "pt": "???"
+     }
     },
     {
      "v": "T",
-     "say": "空格要填什麼？A、B、還是 C？"
+     "say": "What goes in the blank? A, B, or C?",
+     "tr": {
+      "zh": "空格要填什麼？A、B 還是 C？",
+      "es": "¿Qué va en el hueco? ¿A, B o C?",
+      "ja": "空欄に入るのは？A、B、それとも C？",
+      "ko": "빈칸에 뭐가 들어갈까요? A, B, C?",
+      "hi": "खाली जगह में क्या आएगा? A, B या C?",
+      "pt": "O que vai no espaço? A, B ou C?"
+     }
     },
     {
      "v": "T",
      "say": "",
-     "cap": "倒數⋯⋯",
+     "cap": {
+      "en": "Counting down…",
+      "zh": "倒數⋯⋯",
+      "es": "Cuenta atrás…",
+      "ja": "カウントダウン…",
+      "ko": "카운트다운…",
+      "hi": "उलटी गिनती…",
+      "pt": "Contagem regressiva…"
+     },
      "pause": 3,
      "countdown": true
     },
     {
      "v": "T",
-     "say": "答案是 A！當下決定要幫忙，用 will。",
+     "say": "It's A! You decided to help right now, so it's will.",
+     "tr": {
+      "zh": "答案是 A！當下決定要幫忙，用 will。",
+      "es": "¡Es la A! Decides ayudar en el momento: will.",
+      "ja": "答えは A！その場で手伝うと決めたので will。",
+      "ko": "정답은 A! 그 자리에서 돕기로 했으니 will.",
+      "hi": "जवाब है A! तुरंत मदद का फ़ैसला, तो will.",
+      "pt": "É a A! Decidiu ajudar na hora: will."
+     },
      "reveal": true
     }
    ]
@@ -176,25 +458,65 @@
    "items": [
     [
      "will",
-     "當下決定"
+     {
+      "en": "decide now",
+      "zh": "當下決定",
+      "es": "decidir ahora",
+      "ja": "その場で決める",
+      "ko": "즉석 결정",
+      "hi": "अभी तय करना",
+      "pt": "decidir agora"
+     }
     ],
     [
      "be going to",
-     "早有打算"
+     {
+      "en": "a plan",
+      "zh": "早有打算",
+      "es": "un plan",
+      "ja": "予定・計画",
+      "ko": "계획",
+      "hi": "योजना",
+      "pt": "um plano"
+     }
     ],
     [
      "I'm working…",
-     "排好的行程"
+     {
+      "en": "a set time",
+      "zh": "排好的行程",
+      "es": "hora fijada",
+      "ja": "決まった予定",
+      "ko": "정해진 일정",
+      "hi": "तय समय",
+      "pt": "horário marcado"
+     }
     ]
    ],
    "lines": [
     {
      "v": "T",
-     "say": "今天學會了三種未來式！"
+     "say": "Today we learned three ways to talk about the future!",
+     "tr": {
+      "zh": "今天學會了三種未來式！",
+      "es": "¡Hoy aprendimos tres formas de hablar del futuro!",
+      "ja": "今日は未来の言い方を3つ覚えたね！",
+      "ko": "오늘은 미래 표현 세 가지를 배웠어요!",
+      "hi": "आज हमने भविष्य के तीन तरीके सीखे!",
+      "pt": "Hoje aprendemos três jeitos de falar do futuro!"
+     }
     },
     {
      "v": "T",
-     "say": "打開 BinBin，每天用一則新聞練英文。我們下次見！",
+     "say": "Practise with one news story a day in BinBin. See you next time!",
+     "tr": {
+      "zh": "打開 BinBin，每天用一則新聞練英文。下次見！",
+      "es": "Practica con una noticia al día en BinBin. ¡Hasta la próxima!",
+      "ja": "BinBin で毎日ニュース1本で練習しよう。またね！",
+      "ko": "BinBin에서 매일 뉴스 한 편으로 연습해요. 다음에 또 만나요!",
+      "hi": "BinBin में रोज़ एक खबर से अभ्यास करें। फिर मिलेंगे!",
+      "pt": "Pratique com uma notícia por dia no BinBin. Até a próxima!"
+     },
      "end": true
     }
    ]

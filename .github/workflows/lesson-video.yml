@@ -10,7 +10,7 @@ on:
   workflow_dispatch:
     inputs:
       videos:
-        description: 'Which videos to render: changed, missing, all, none'
+        description: 'Which videos to render: changed, missing, all, none, or lesson ids like L011-L020 or L003 L021'
         default: 'all'
 permissions:
   contents: write
@@ -57,12 +57,14 @@ jobs:
           mode="${{ github.event.inputs.videos }}"
           [ -z "$mode" ] && { [ "${{ github.event_name }}" = schedule ] && mode=missing || mode=changed; }
           before="${{ github.event.before }}"
-          if [ "$mode" = missing ]; then   # lessons with no video on the lesson-videos branch yet
+          if [ "$mode" = none ]; then list=""
+          elif echo "$mode" | grep -qE '^L[0-9]'; then   # ids or ranges, e.g. "L011-L020 L003"
+            list=$(for w in $mode; do a=${w%%-*}; z=${w##*-}; for f in lessons/scripts/L*.json; do id=$(basename "$f" | cut -c1-4); if [[ ! "$id" < "$a" && ! "$id" > "$z" ]]; then echo "$f"; fi; done; done | sort -u)
+          elif [ "$mode" = missing ]; then   # lessons with no video on the lesson-videos branch yet
             have=$(git fetch -q origin lesson-videos && git ls-tree --name-only origin/lesson-videos || true)
             list=$(for f in lessons/scripts/*.json; do id=$(python -c "import json,sys;print(json.load(open(sys.argv[1]))['id'])" "$f"); echo "$have" | grep -qx "$id.mp4" || echo "$f"; done)
           elif [ "$mode" = all ] || [ -z "$before" ] || [ "$before" = 0000000000000000000000000000000000000000 ]; then
             list=$(ls lessons/scripts/*.json)
-          elif [ "$mode" = none ]; then list=""
           else list=$(git diff --name-only "$before" "${{ github.sha }}" -- lessons/scripts | grep '\.json$' || true); fi
           echo "list=$(echo $list)" >> "$GITHUB_OUTPUT"
           echo "videos: $list"

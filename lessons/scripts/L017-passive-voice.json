@@ -1,171 +1,453 @@
 {
  "id": "L017",
- "title": "My bike was stolen 被動語態",
+ "lang": "en",
+ "title": {
+  "en": "My bike was stolen (passive voice)",
+  "zh": "My bike was stolen 被動語態",
+  "es": "My bike was stolen (voz pasiva)",
+  "ja": "My bike was stolen（受動態）",
+  "ko": "My bike was stolen (수동태)",
+  "hi": "My bike was stolen (passive voice)",
+  "pt": "My bike was stolen (voz passiva)"
+ },
  "subtitle": "be + p.p.・being・get it done",
  "level": "B1–B2",
  "kind": "grammar",
  "date": "2026-11-14",
  "teacher": "aoife",
  "voices": {
-  "T": "zh-TW-HsiaoChenNeural",
-  "TE": "en-IE-EmilyNeural",
+  "T": "en-US-AvaMultilingualNeural",
+  "TE": "en-US-AvaMultilingualNeural",
   "A": "en-IE-EmilyNeural",
   "B": "en-IE-ConnorNeural"
  },
  "prosody": {
   "T": [
-   "+4%",
+   "+0%",
    "+0Hz"
   ],
   "TE": [
-   "-6%",
+   "+0%",
+   "+0Hz"
+  ],
+  "A": [
+   "-4%",
    "+2Hz"
+  ],
+  "B": [
+   "-4%",
+   "+4Hz"
   ]
  },
  "slides": [
   {
    "type": "hook",
    "big": [
-    "腳踏車被偷了！",
+    {
+     "en": "Someone took my bike!",
+     "zh": "腳踏車被偷了！",
+     "es": "¡Me robaron la bici!",
+     "ja": "自転車を盗まれた！",
+     "ko": "자전거를 도둑맞았어요!",
+     "hi": "मेरी साइकिल चोरी हो गई!",
+     "pt": "Roubaram minha bicicleta!"
+    },
     "was stolen",
-    "怎麼說？"
+    {
+     "en": "How do you say it?",
+     "zh": "怎麼說？",
+     "es": "¿Cómo se dice?",
+     "ja": "どう言う？",
+     "ko": "어떻게 말할까요?",
+     "hi": "कैसे कहें?",
+     "pt": "Como se diz?"
+    }
    ],
    "emoji": "🚲",
    "lines": [
     {
      "v": "T",
-     "say": "腳踏車被偷了，英文要怎麼說？"
+     "say": "Someone took your bike. How do you say it in English?",
+     "tr": {
+      "zh": "腳踏車被偷了，英文要怎麼說？",
+      "es": "Te robaron la bici. ¿Cómo se dice en inglés?",
+      "ja": "自転車を盗まれた。英語でどう言う？",
+      "ko": "자전거를 도둑맞았어요. 영어로 어떻게 말할까요?",
+      "hi": "आपकी साइकिल चोरी हो गई। अंग्रेज़ी में कैसे कहें?",
+      "pt": "Roubaram sua bicicleta. Como dizer em inglês?"
+     }
     },
     {
      "v": "T",
-     "say": "今天搞懂被動語態！"
+     "say": "Today let's get the passive voice!",
+     "tr": {
+      "zh": "今天搞懂被動語態！",
+      "es": "¡Hoy entendemos la voz pasiva!",
+      "ja": "今日は受動態をマスターしよう！",
+      "ko": "오늘은 수동태를 정복해요!",
+      "hi": "आज passive voice समझते हैं!",
+      "pt": "Hoje vamos entender a voz passiva!"
+     }
     }
    ]
   },
   {
    "type": "grammar",
    "img": "scene-study",
-   "kicker": "文法 1",
+   "kicker": {
+    "en": "Grammar 1",
+    "zh": "文法 1",
+    "es": "Gramática 1",
+    "ja": "文法 1",
+    "ko": "문법 1",
+    "hi": "व्याकरण 1",
+    "pt": "Gramática 1"
+   },
    "head": "be + p.p.",
    "points": [
-    "重點是「被怎樣」",
-    "My bike was stolen last night."
+    {
+     "en": "what happened to it matters most",
+     "zh": "重點是「被怎樣」",
+     "es": "lo importante es lo que le pasó",
+     "ja": "「何をされたか」が大事",
+     "ko": "'무엇을 당했는지'가 중요",
+     "hi": "अहम बात: उसके साथ क्या हुआ",
+     "pt": "o importante é o que aconteceu"
+    },
+    {
+     "en": "My bike was stolen last night.",
+     "zh": "My bike was stolen last night. ＝ 我的腳踏車昨晚被偷了。",
+     "es": "My bike was stolen last night. = Anoche me robaron la bici.",
+     "ja": "My bike was stolen last night. ＝ 昨夜、自転車を盗まれた。",
+     "ko": "My bike was stolen last night. = 어젯밤 자전거를 도둑맞았어.",
+     "hi": "My bike was stolen last night. = कल रात मेरी साइकिल चोरी हो गई।",
+     "pt": "My bike was stolen last night. = Minha bicicleta foi roubada ontem à noite."
+    }
    ],
    "lines": [
     {
      "v": "T",
-     "say": "第一個，不知道誰做的，就用 be 加過去分詞。"
+     "say": "First: if you don't know who did it, use be plus the past participle.",
+     "tr": {
+      "zh": "第一個：不知道誰做的，就用 be 加過去分詞。",
+      "es": "Primero: si no sabes quién lo hizo, usa be más el participio.",
+      "ja": "1つ目：誰がやったかわからないなら be ＋過去分詞。",
+      "ko": "첫째: 누가 했는지 모르면 be + 과거분사.",
+      "hi": "पहला: अगर पता नहीं किसने किया, तो be + past participle.",
+      "pt": "Primeiro: se não sabe quem fez, use be + particípio."
+     }
     },
     {
      "v": "A",
      "say": "My bike was stolen last night.",
-     "zh": "我的腳踏車昨晚被偷了。"
+     "tr": {
+      "zh": "我的腳踏車昨晚被偷了。",
+      "es": "Anoche me robaron la bici.",
+      "ja": "昨夜、自転車を盗まれたの。",
+      "ko": "어젯밤에 자전거 도둑맞았어.",
+      "hi": "कल रात मेरी साइकिल चोरी हो गई।",
+      "pt": "Minha bicicleta foi roubada ontem à noite."
+     }
     },
     {
      "v": "B",
      "say": "Oh no! Did you report it?",
-     "zh": "天啊！你報案了嗎？"
+     "tr": {
+      "zh": "天啊！你報案了嗎？",
+      "es": "¡Qué mal! ¿Lo denunciaste?",
+      "ja": "えー！警察に届けた？",
+      "ko": "이런! 신고했어?",
+      "hi": "अरे नहीं! रिपोर्ट की?",
+      "pt": "Ah, não! Você registrou queixa?"
+     }
     },
     {
      "v": "T",
-     "say": "小偷是誰不知道，重點是腳踏車被偷了。"
+     "say": "We don't know the thief. What matters is the bike was stolen.",
+     "tr": {
+      "zh": "小偷是誰不知道，重點是腳踏車被偷了。",
+      "es": "No sabemos quién fue. Lo importante es que robaron la bici.",
+      "ja": "犯人はわからない。大事なのは自転車が盗まれたこと。",
+      "ko": "도둑은 몰라요. 중요한 건 자전거를 도둑맞았다는 거예요.",
+      "hi": "चोर का पता नहीं। अहम बात यह है कि साइकिल चोरी हुई।",
+      "pt": "Não sabemos quem foi. O importante é que a bicicleta foi roubada."
+     }
     }
    ]
   },
   {
    "type": "grammar",
    "img": "scene-rest",
-   "kicker": "文法 2",
+   "kicker": {
+    "en": "Grammar 2",
+    "zh": "文法 2",
+    "es": "Gramática 2",
+    "ja": "文法 2",
+    "ko": "문법 2",
+    "hi": "व्याकरण 2",
+    "pt": "Gramática 2"
+   },
    "head": "is being + p.p.",
    "points": [
-    "正在被處理",
-    "The road is being fixed."
+    {
+     "en": "it's happening to it right now",
+     "zh": "正在被處理",
+     "es": "se está haciendo ahora",
+     "ja": "今、されている最中",
+     "ko": "지금 진행 중",
+     "hi": "अभी हो रहा है",
+     "pt": "está sendo feito agora"
+    },
+    {
+     "en": "The road is being fixed.",
+     "zh": "The road is being fixed. ＝ 路正在修。",
+     "es": "The road is being fixed. = Están arreglando la carretera.",
+     "ja": "The road is being fixed. ＝ 道路を工事中。",
+     "ko": "The road is being fixed. = 도로를 고치는 중이야.",
+     "hi": "The road is being fixed. = सड़क ठीक की जा रही है।",
+     "pt": "The road is being fixed. = A rua está sendo consertada."
+    }
    ],
    "lines": [
     {
      "v": "T",
-     "say": "第二個，正在被處理，用 is being 加過去分詞。"
+     "say": "Second: if it's happening right now, use is being plus the past participle.",
+     "tr": {
+      "zh": "第二個：正在被處理，用 is being 加過去分詞。",
+      "es": "Segundo: si está pasando ahora, usa is being más el participio.",
+      "ja": "2つ目：今されている最中なら is being ＋過去分詞。",
+      "ko": "둘째: 지금 되고 있으면 is being + 과거분사.",
+      "hi": "दूसरा: अगर अभी हो रहा है, तो is being + past participle.",
+      "pt": "Segundo: se está acontecendo agora, use is being + particípio."
+     }
     },
     {
      "v": "A",
      "say": "Why is the bus so late today?",
-     "zh": "今天公車怎麼這麼慢？"
+     "tr": {
+      "zh": "今天公車怎麼這麼慢？",
+      "es": "¿Por qué tarda tanto hoy el bus?",
+      "ja": "今日のバス、なんでこんなに遅いの？",
+      "ko": "오늘 버스 왜 이렇게 늦어?",
+      "hi": "आज बस इतनी देर से क्यों है?",
+      "pt": "Por que o ônibus está tão atrasado hoje?"
+     }
     },
     {
      "v": "B",
      "say": "The road is being fixed in town.",
-     "zh": "市區的路正在修。"
+     "tr": {
+      "zh": "市區的路正在修。",
+      "es": "Están arreglando la carretera en el centro.",
+      "ja": "街中で道路工事してるんだ。",
+      "ko": "시내에서 도로 공사 중이야.",
+      "hi": "शहर में सड़क ठीक की जा रही है।",
+      "pt": "Estão consertando a rua no centro."
+     }
     },
     {
      "v": "T",
-     "say": "being 表示事情現在還在進行中。"
+     "say": "Being shows it's still going on now.",
+     "tr": {
+      "zh": "being 表示事情現在還在進行中。",
+      "es": "Being indica que sigue en marcha ahora.",
+      "ja": "being は今まだ続いていることを表す。",
+      "ko": "being은 지금도 진행 중이라는 뜻이에요.",
+      "hi": "Being बताता है कि काम अभी चल रहा है।",
+      "pt": "Being mostra que ainda está acontecendo."
+     }
     }
    ]
   },
   {
    "type": "grammar",
    "img": "scene-win",
-   "kicker": "文法 3",
-   "head": "get + 東西 + p.p.",
+   "kicker": {
+    "en": "Grammar 3",
+    "zh": "文法 3",
+    "es": "Gramática 3",
+    "ja": "文法 3",
+    "ko": "문법 3",
+    "hi": "व्याकरण 3",
+    "pt": "Gramática 3"
+   },
+   "head": "get + thing + p.p.",
    "points": [
-    "請別人幫你做",
-    "I got my hair cut."
+    {
+     "en": "someone else does it for you",
+     "zh": "請別人幫你做",
+     "es": "otra persona lo hace por ti",
+     "ja": "人にしてもらう",
+     "ko": "다른 사람이 해 주다",
+     "hi": "कोई और आपके लिए करता है",
+     "pt": "outra pessoa faz por você"
+    },
+    {
+     "en": "I got my hair cut.",
+     "zh": "I got my hair cut. ＝ 我去剪頭髮了。",
+     "es": "I got my hair cut. = Me corté el pelo (en la peluquería).",
+     "ja": "I got my hair cut. ＝ 髪を切ってもらった。",
+     "ko": "I got my hair cut. = 머리 잘랐어.",
+     "hi": "I got my hair cut. = मैंने बाल कटवाए।",
+     "pt": "I got my hair cut. = Cortei o cabelo (no salão)."
+    }
    ],
    "lines": [
     {
      "v": "T",
-     "say": "第三個，請別人幫你做，用 get 加東西加過去分詞。"
+     "say": "Third: when someone does it for you, use get, the thing, then the past participle.",
+     "tr": {
+      "zh": "第三個：請別人幫你做，用 get 加東西加過去分詞。",
+      "es": "Tercero: si otro lo hace por ti, usa get, la cosa y el participio.",
+      "ja": "3つ目：人にしてもらうなら get ＋物＋過去分詞。",
+      "ko": "셋째: 남이 해 주면 get + 물건 + 과거분사.",
+      "hi": "तीसरा: कोई और करे तो get + चीज़ + past participle.",
+      "pt": "Terceiro: se outra pessoa faz, use get + coisa + particípio."
+     }
     },
     {
      "v": "A",
      "say": "You look different today!",
-     "zh": "你今天看起來不一樣！"
+     "tr": {
+      "zh": "你今天看起來不一樣！",
+      "es": "¡Hoy estás distinta!",
+      "ja": "今日なんか違うね！",
+      "ko": "오늘 뭔가 달라 보여!",
+      "hi": "आज तुम अलग लग रहे हो!",
+      "pt": "Você está diferente hoje!"
+     }
     },
     {
      "v": "B",
      "say": "I got my hair cut yesterday.",
-     "zh": "我昨天去剪頭髮了。"
+     "tr": {
+      "zh": "我昨天去剪頭髮了。",
+      "es": "Ayer me corté el pelo.",
+      "ja": "昨日、髪を切ってもらったんだ。",
+      "ko": "어제 머리 잘랐어.",
+      "hi": "मैंने कल बाल कटवाए।",
+      "pt": "Cortei o cabelo ontem."
+     }
     },
     {
      "v": "T",
-     "say": "不是自己剪，是請人剪，所以用 got my hair cut。"
+     "say": "You didn't cut it yourself. Someone did, so it's got my hair cut.",
+     "tr": {
+      "zh": "不是自己剪，是請人剪，所以用 got my hair cut。",
+      "es": "No te lo cortaste tú: lo hizo otra persona. Por eso got my hair cut.",
+      "ja": "自分で切ったんじゃなく、切ってもらった。だから got my hair cut。",
+      "ko": "직접 자른 게 아니라 남이 잘라 줬으니 got my hair cut.",
+      "hi": "खुद नहीं काटे, किसी ने काटे, इसलिए got my hair cut.",
+      "pt": "Você não cortou sozinho, alguém cortou. Por isso got my hair cut."
+     }
     }
    ]
   },
   {
    "type": "quiz",
    "q": "My phone ___ last week.",
-   "ask": "要填什麼？",
+   "ask": {
+    "en": "What goes in the blank?",
+    "zh": "要填什麼？",
+    "es": "¿Qué va en el hueco?",
+    "ja": "空欄に入るのは？",
+    "ko": "빈칸에 뭐가 들어갈까요?",
+    "hi": "खाली जगह में क्या आएगा?",
+    "pt": "O que vai no espaço?"
+   },
    "opts": [
-    "stole",
-    "was stolen",
-    "is stealing"
+    {
+     "en": "stole",
+     "zh": "stole",
+     "es": "stole",
+     "ja": "stole",
+     "ko": "stole",
+     "hi": "stole",
+     "pt": "stole"
+    },
+    {
+     "en": "was stolen",
+     "zh": "was stolen",
+     "es": "was stolen",
+     "ja": "was stolen",
+     "ko": "was stolen",
+     "hi": "was stolen",
+     "pt": "was stolen"
+    },
+    {
+     "en": "is stealing",
+     "zh": "is stealing",
+     "es": "is stealing",
+     "ja": "is stealing",
+     "ko": "is stealing",
+     "hi": "is stealing",
+     "pt": "is stealing"
+    }
    ],
    "ans": 1,
    "lines": [
     {
      "v": "T",
-     "say": "小測驗！想說：我的手機上週被偷了。"
+     "say": "Quiz time! You want to say: someone took my phone last week.",
+     "tr": {
+      "zh": "小測驗！想說：我的手機上週被偷了。",
+      "es": "¡Hora del quiz! Quieres decir: me robaron el móvil la semana pasada.",
+      "ja": "クイズ！「先週スマホを盗まれた」と言いたい。",
+      "ko": "퀴즈! '지난주에 휴대폰을 도둑맞았어'라고 하고 싶어요.",
+      "hi": "क्विज़! आप कहना चाहते हैं: पिछले हफ़्ते मेरा फ़ोन चोरी हो गया।",
+      "pt": "Hora do quiz! Você quer dizer: roubaram meu celular semana passada."
+     }
     },
     {
      "v": "A",
      "say": "My phone blank last week.",
-     "zh": "？？？"
+     "tr": {
+      "zh": "？？？",
+      "es": "???",
+      "ja": "???",
+      "ko": "???",
+      "hi": "???",
+      "pt": "???"
+     }
     },
     {
      "v": "T",
-     "say": "空格要填什麼？A、B、還是 C？"
+     "say": "What goes in the blank? A, B, or C?",
+     "tr": {
+      "zh": "空格要填什麼？A、B 還是 C？",
+      "es": "¿Qué va en el hueco? ¿A, B o C?",
+      "ja": "空欄に入るのは？A、B、それとも C？",
+      "ko": "빈칸에 뭐가 들어갈까요? A, B, C?",
+      "hi": "खाली जगह में क्या आएगा? A, B या C?",
+      "pt": "O que vai no espaço? A, B ou C?"
+     }
     },
     {
      "v": "T",
      "say": "",
-     "cap": "倒數⋯⋯",
+     "cap": {
+      "en": "Counting down…",
+      "zh": "倒數⋯⋯",
+      "es": "Cuenta atrás…",
+      "ja": "カウントダウン…",
+      "ko": "카운트다운…",
+      "hi": "उलटी गिनती…",
+      "pt": "Contagem regressiva…"
+     },
      "pause": 3,
      "countdown": true
     },
     {
      "v": "T",
-     "say": "答案是 B！手機是被偷的，要用 was stolen。",
+     "say": "It's B! Someone stole the phone, so it was stolen.",
+     "tr": {
+      "zh": "答案是 B！手機是被偷的，要用 was stolen。",
+      "es": "¡Es la B! Alguien robó el móvil: was stolen.",
+      "ja": "答えは B！スマホは盗まれたので was stolen。",
+      "ko": "정답은 B! 휴대폰은 도둑맞은 거라 was stolen.",
+      "hi": "जवाब है B! फ़ोन चोरी हुआ, तो was stolen.",
+      "pt": "É a B! Alguém roubou o celular: was stolen."
+     },
      "reveal": true
     }
    ]
@@ -176,25 +458,65 @@
    "items": [
     [
      "was stolen",
-     "被…了"
+     {
+      "en": "someone did it to it",
+      "zh": "被…了",
+      "es": "le pasó algo",
+      "ja": "…された",
+      "ko": "…당했다",
+      "hi": "…किया गया",
+      "pt": "foi …"
+     }
     ],
     [
      "is being fixed",
-     "正在被處理"
+     {
+      "en": "happening now",
+      "zh": "正在被處理",
+      "es": "se está haciendo",
+      "ja": "処理中",
+      "ko": "진행 중",
+      "hi": "अभी हो रहा",
+      "pt": "sendo feito"
+     }
     ],
     [
      "get it done",
-     "請人幫你做"
+     {
+      "en": "someone does it for you",
+      "zh": "請人幫你做",
+      "es": "te lo hacen",
+      "ja": "してもらう",
+      "ko": "남이 해 줌",
+      "hi": "करवाना",
+      "pt": "mandar fazer"
+     }
     ]
    ],
    "lines": [
     {
      "v": "T",
-     "say": "今天學會了被動語態！"
+     "say": "Today we learned the passive voice!",
+     "tr": {
+      "zh": "今天學會了被動語態！",
+      "es": "¡Hoy aprendimos la voz pasiva!",
+      "ja": "今日は受動態を覚えたね！",
+      "ko": "오늘은 수동태를 배웠어요!",
+      "hi": "आज हमने passive voice सीखा!",
+      "pt": "Hoje aprendemos a voz passiva!"
+     }
     },
     {
      "v": "T",
-     "say": "打開 BinBin，每天用一則新聞練英文。我們下次見！",
+     "say": "Practise with one news story a day in BinBin. See you next time!",
+     "tr": {
+      "zh": "打開 BinBin，每天用一則新聞練英文。下次見！",
+      "es": "Practica con una noticia al día en BinBin. ¡Hasta la próxima!",
+      "ja": "BinBin で毎日ニュース1本で練習しよう。またね！",
+      "ko": "BinBin에서 매일 뉴스 한 편으로 연습해요. 다음에 또 만나요!",
+      "hi": "BinBin में रोज़ एक खबर से अभ्यास करें। फिर मिलेंगे!",
+      "pt": "Pratique com uma notícia por dia no BinBin. Até a próxima!"
+     },
      "end": true
     }
    ]

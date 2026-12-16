@@ -1,33 +1,93 @@
 {
  "id": "L007",
- "title": "愛爾蘭口頭禪 2",
+ "lang": "en",
+ "title": {
+  "en": "More Irish slang",
+  "zh": "愛爾蘭口頭禪 2",
+  "es": "Más jerga irlandesa",
+  "ja": "アイルランドの口ぐせ 2",
+  "ko": "아일랜드 입버릇 2",
+  "hi": "और आयरिश बोलचाल",
+  "pt": "Mais gírias irlandesas"
+ },
  "subtitle": "giving out・your man・the jacks",
  "level": "A2–B1",
  "kind": "phrase",
  "date": "2026-11-02",
+ "teacher": "cian",
  "voices": {
-  "T": "zh-TW-YunJheNeural",
-  "TE": "en-IE-ConnorNeural",
+  "T": "en-US-AndrewMultilingualNeural",
+  "TE": "en-US-AndrewMultilingualNeural",
   "A": "en-IE-EmilyNeural",
   "B": "en-IE-ConnorNeural"
+ },
+ "prosody": {
+  "T": [
+   "+0%",
+   "+0Hz"
+  ],
+  "TE": [
+   "+0%",
+   "+0Hz"
+  ],
+  "A": [
+   "-4%",
+   "+2Hz"
+  ],
+  "B": [
+   "-4%",
+   "+4Hz"
+  ]
  },
  "slides": [
   {
    "type": "hook",
    "big": [
-    "同事說他被",
+    {
+     "en": "Your coworker says",
+     "zh": "同事說他被",
+     "es": "Tu compañero dice",
+     "ja": "同僚が言った",
+     "ko": "동료가 말해요",
+     "hi": "आपका साथी कहता है",
+     "pt": "Seu colega diz"
+    },
     "giving out",
-    "是在發東西？"
+    {
+     "en": "Giving out what?!",
+     "zh": "是在發東西？",
+     "es": "¿Repartir qué?!",
+     "ja": "何かを配ってる？",
+     "ko": "뭘 나눠 준다고?!",
+     "hi": "क्या बाँट रहा है?!",
+     "pt": "Distribuindo o quê?!"
+    }
    ],
    "emoji": "😤",
    "lines": [
     {
      "v": "T",
-     "say": "同事說主管一直 giving out，難道是在發東西？"
+     "say": "Your coworker says the manager is always giving out. Giving out what?",
+     "tr": {
+      "zh": "同事說主管一直 giving out，難道是在發東西？",
+      "es": "Tu compañero dice que el jefe siempre está giving out. ¿Repartiendo qué?",
+      "ja": "同僚が「店長がいつも giving out してる」って。何を配ってるの？",
+      "ko": "동료가 매니저가 맨날 giving out 한대요. 뭘 나눠 준다는 걸까요?",
+      "hi": "साथी कहता है मैनेजर हमेशा giving out करता है। क्या बाँटता है?",
+      "pt": "Seu colega diz que o gerente vive giving out. Distribuindo o quê?"
+     }
     },
     {
      "v": "T",
-     "say": "今天再教你三個愛爾蘭人超愛講的口頭禪！"
+     "say": "Here are three more phrases Irish people love!",
+     "tr": {
+      "zh": "今天再教你三個愛爾蘭人超愛講的口頭禪！",
+      "es": "¡Tres frases más que encantan a los irlandeses!",
+      "ja": "アイルランド人が大好きな口ぐせをあと3つ！",
+      "ko": "아일랜드 사람들이 사랑하는 표현 세 가지 더!",
+      "hi": "आयरिश लोगों के तीन और पसंदीदा वाक्य!",
+      "pt": "Mais três frases que os irlandeses adoram!"
+     }
     }
    ]
   },
@@ -35,28 +95,65 @@
    "type": "phrase",
    "num": "1",
    "phrase": "giving out",
-   "meaning": "抱怨・唸人・罵人",
+   "meaning": {
+    "en": "complaining, telling someone off",
+    "zh": "抱怨・唸人・罵人",
+    "es": "quejarse, regañar",
+    "ja": "文句を言う・叱る",
+    "ko": "불평하다・잔소리하다",
+    "hi": "शिकायत करना, डाँटना",
+    "pt": "reclamar, dar bronca"
+   },
    "img": "scene-bell",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第一個，giving out，不是發東西，是抱怨或唸人。"
+     "say": "Number one: giving out. It doesn't mean handing things out. It means complaining.",
+     "tr": {
+      "zh": "第一個：giving out，不是發東西，是抱怨或唸人。",
+      "es": "Número uno: giving out. No es repartir cosas. Es quejarse.",
+      "ja": "1つ目は giving out。物を配るんじゃなくて、文句を言うこと。",
+      "ko": "첫 번째는 giving out. 나눠 주는 게 아니라 불평하는 거예요.",
+      "hi": "पहला: giving out. चीज़ें बाँटना नहीं, बल्कि शिकायत करना।",
+      "pt": "Número um: giving out. Não é distribuir coisas. É reclamar."
+     }
     },
     {
      "v": "A",
      "say": "Why is the manager in such a mood?",
-     "zh": "主管怎麼心情這麼差？"
+     "tr": {
+      "zh": "主管怎麼心情這麼差？",
+      "es": "¿Por qué está el jefe de tan mal humor?",
+      "ja": "店長、なんであんなに機嫌悪いの？",
+      "ko": "매니저 왜 저렇게 기분이 안 좋아?",
+      "hi": "मैनेजर का मूड इतना खराब क्यों है?",
+      "pt": "Por que o gerente está tão mal-humorado?"
+     }
     },
     {
      "v": "B",
      "say": "He's giving out about the late deliveries.",
-     "zh": "他在抱怨送貨遲到。"
+     "tr": {
+      "zh": "他在抱怨送貨遲到。",
+      "es": "Se está quejando de las entregas tardías.",
+      "ja": "配達が遅れてることに文句言ってるんだよ。",
+      "ko": "배달이 늦는다고 불평하고 있어.",
+      "hi": "वह देर से आई डिलीवरी की शिकायत कर रहा है।",
+      "pt": "Está reclamando das entregas atrasadas."
+     }
     },
     {
      "v": "T",
-     "say": "被唸的時候可以說 giving out to me，他在唸我。",
-     "cap": "giving out to me ＝ 在唸我"
+     "say": "Giving out to me means someone is telling me off.",
+     "tr": {
+      "zh": "giving out to me，就是有人在唸我。",
+      "es": "Giving out to me significa que alguien me está regañando.",
+      "ja": "giving out to me は「私が叱られている」。",
+      "ko": "giving out to me는 누가 나한테 잔소리한다는 뜻이에요.",
+      "hi": "Giving out to me मतलब कोई मुझे डाँट रहा है।",
+      "pt": "Giving out to me quer dizer que alguém está me dando bronca."
+     }
     }
    ]
   },
@@ -64,27 +161,65 @@
    "type": "phrase",
    "num": "2",
    "phrase": "your man",
-   "meaning": "那個男的・那傢伙",
+   "meaning": {
+    "en": "that man over there",
+    "zh": "那個男的・那傢伙",
+    "es": "ese tío",
+    "ja": "あの男の人",
+    "ko": "저 남자",
+    "hi": "वो आदमी",
+    "pt": "aquele cara"
+   },
    "img": "scene-party",
    "scene": "scene-party",
    "lines": [
     {
      "v": "T",
-     "say": "第二個，your man，不是你的男人，是指那個男的。"
+     "say": "Number two: your man. It's not your boyfriend! It means that man.",
+     "tr": {
+      "zh": "第二個：your man，不是你的男人，是指那個男的。",
+      "es": "Número dos: your man. ¡No es tu novio! Significa ese hombre.",
+      "ja": "2つ目は your man。あなたの彼氏じゃなくて「あの男の人」。",
+      "ko": "두 번째는 your man. 네 남자가 아니라 '저 남자'예요.",
+      "hi": "दूसरा: your man. आपका बॉयफ़्रेंड नहीं! मतलब वो आदमी।",
+      "pt": "Número dois: your man. Não é seu namorado! Quer dizer aquele homem."
+     }
     },
     {
      "v": "A",
      "say": "Who's that at the bar?",
-     "zh": "吧檯那個是誰？"
+     "tr": {
+      "zh": "吧檯那個是誰？",
+      "es": "¿Quién es ese de la barra?",
+      "ja": "カウンターにいるのは誰？",
+      "ko": "바에 있는 저 사람 누구야?",
+      "hi": "बार पर वो कौन है?",
+      "pt": "Quem é aquele no balcão?"
+     }
     },
     {
      "v": "B",
      "say": "Your man there? He's the new chef.",
-     "zh": "那邊那個男的？他是新來的廚師。"
+     "tr": {
+      "zh": "那邊那個男的？他是新來的廚師。",
+      "es": "¿Ese de ahí? Es el nuevo cocinero.",
+      "ja": "あそこの彼？新しいシェフだよ。",
+      "ko": "저기 저 남자? 새로 온 셰프야.",
+      "hi": "वहाँ वाला आदमी? वह नया शेफ़ है।",
+      "pt": "Aquele ali? É o novo chef."
+     }
     },
     {
      "v": "T",
-     "say": "女生就說 your one，指那個女的。"
+     "say": "For a woman, say your one. It means that woman.",
+     "tr": {
+      "zh": "女生就說 your one，指那個女的。",
+      "es": "Para una mujer, di your one: esa mujer.",
+      "ja": "女性なら your one、「あの女の人」。",
+      "ko": "여자는 your one이라고 해요. '저 여자'.",
+      "hi": "औरत के लिए कहें your one, मतलब वो औरत।",
+      "pt": "Para mulher, diga your one: aquela mulher."
+     }
     }
    ]
   },
@@ -92,64 +227,173 @@
    "type": "phrase",
    "num": "3",
    "phrase": "the jacks",
-   "meaning": "廁所",
+   "meaning": {
+    "en": "the toilet",
+    "zh": "廁所",
+    "es": "el baño",
+    "ja": "トイレ",
+    "ko": "화장실",
+    "hi": "टॉयलेट",
+    "pt": "o banheiro"
+   },
    "img": "scene-rest",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第三個，the jacks，就是廁所！"
+     "say": "Number three: the jacks. It means the toilet!",
+     "tr": {
+      "zh": "第三個：the jacks，就是廁所！",
+      "es": "Número tres: the jacks. ¡Es el baño!",
+      "ja": "3つ目は the jacks。トイレのこと！",
+      "ko": "세 번째는 the jacks. 화장실이에요!",
+      "hi": "तीसरा: the jacks. मतलब टॉयलेट!",
+      "pt": "Número três: the jacks. É o banheiro!"
+     }
     },
     {
      "v": "A",
      "say": "Where's the jacks?",
-     "zh": "廁所在哪？"
+     "tr": {
+      "zh": "廁所在哪？",
+      "es": "¿Dónde está el baño?",
+      "ja": "トイレどこ？",
+      "ko": "화장실 어디야?",
+      "hi": "टॉयलेट कहाँ है?",
+      "pt": "Onde fica o banheiro?"
+     }
     },
     {
      "v": "B",
      "say": "Down the stairs, on the left.",
-     "zh": "下樓梯左手邊。"
+     "tr": {
+      "zh": "下樓梯左手邊。",
+      "es": "Bajando las escaleras, a la izquierda.",
+      "ja": "階段を下りて左だよ。",
+      "ko": "계단 내려가서 왼쪽.",
+      "hi": "सीढ़ियों से नीचे, बाईं तरफ़।",
+      "pt": "Descendo a escada, à esquerda."
+     }
     },
     {
      "v": "T",
-     "say": "在 pub 或朋友家都很常聽到喔。"
+     "say": "You'll hear it in pubs and at friends' houses.",
+     "tr": {
+      "zh": "在 pub 或朋友家都很常聽到。",
+      "es": "Lo oirás en pubs y en casa de amigos.",
+      "ja": "パブや友達の家でよく聞くよ。",
+      "ko": "펍이나 친구 집에서 자주 들어요.",
+      "hi": "पब और दोस्तों के घर में अक्सर सुनेंगे।",
+      "pt": "Você vai ouvir em pubs e na casa de amigos."
+     }
     }
    ]
   },
   {
    "type": "quiz",
    "q": "She's giving out to me again.",
-   "ask": "同事這樣說，意思是？",
+   "ask": {
+    "en": "What does your coworker mean?",
+    "zh": "同事這樣說，意思是？",
+    "es": "¿Qué quiere decir tu compañera?",
+    "ja": "同僚の言いたいことは？",
+    "ko": "동료의 말은 무슨 뜻일까요?",
+    "hi": "आपकी साथी का क्या मतलब है?",
+    "pt": "O que sua colega quer dizer?"
+   },
    "opts": [
-    "她又在罵我了",
-    "她又送我東西了",
-    "她又請我喝飲料"
+    {
+     "en": "She's telling me off again",
+     "zh": "她又在罵我了",
+     "es": "Me está regañando otra vez",
+     "ja": "また私を叱ってる",
+     "ko": "또 나한테 잔소리해",
+     "hi": "वह फिर से मुझे डाँट रही है",
+     "pt": "Ela está me dando bronca de novo"
+    },
+    {
+     "en": "She gave me a present again",
+     "zh": "她又送我東西了",
+     "es": "Me ha vuelto a regalar algo",
+     "ja": "また何かくれた",
+     "ko": "또 선물을 줬어",
+     "hi": "उसने फिर से तोहफ़ा दिया",
+     "pt": "Ela me deu um presente de novo"
+    },
+    {
+     "en": "She bought me a drink again",
+     "zh": "她又請我喝飲料",
+     "es": "Me ha invitado a una bebida otra vez",
+     "ja": "またおごってくれた",
+     "ko": "또 음료를 사 줬어",
+     "hi": "उसने फिर से ड्रिंक दिलाई",
+     "pt": "Ela me pagou uma bebida de novo"
+    }
    ],
    "ans": 0,
    "lines": [
     {
      "v": "T",
-     "say": "小測驗！同事跟你說："
+     "say": "Quiz time! Your coworker says:",
+     "tr": {
+      "zh": "小測驗！同事跟你說：",
+      "es": "¡Hora del quiz! Tu compañera dice:",
+      "ja": "クイズ！同僚がこう言いました：",
+      "ko": "퀴즈! 동료가 이렇게 말해요:",
+      "hi": "क्विज़! आपकी साथी कहती है:",
+      "pt": "Hora do quiz! Sua colega diz:"
+     }
     },
     {
      "v": "A",
      "say": "She's giving out to me again.",
-     "zh": "？？？"
+     "tr": {
+      "zh": "？？？",
+      "es": "???",
+      "ja": "???",
+      "ko": "???",
+      "hi": "???",
+      "pt": "???"
+     }
     },
     {
      "v": "T",
-     "say": "是什麼意思？A、B、還是 C？"
+     "say": "What does it mean? A, B, or C?",
+     "tr": {
+      "zh": "是什麼意思？A、B 還是 C？",
+      "es": "¿Qué significa? ¿A, B o C?",
+      "ja": "どういう意味？A、B、それとも C？",
+      "ko": "무슨 뜻일까요? A, B, C?",
+      "hi": "इसका मतलब क्या है? A, B या C?",
+      "pt": "O que quer dizer? A, B ou C?"
+     }
     },
     {
      "v": "T",
      "say": "",
-     "cap": "倒數⋯⋯",
+     "cap": {
+      "en": "Counting down…",
+      "zh": "倒數⋯⋯",
+      "es": "Cuenta atrás…",
+      "ja": "カウントダウン…",
+      "ko": "카운트다운…",
+      "hi": "उलटी गिनती…",
+      "pt": "Contagem regressiva…"
+     },
      "pause": 3,
      "countdown": true
     },
     {
      "v": "T",
-     "say": "答案是 A！giving out to me，就是她又在唸我了。",
+     "say": "It's A! She's telling me off again.",
+     "tr": {
+      "zh": "答案是 A！她又在唸我了。",
+      "es": "¡Es la A! Me está regañando otra vez.",
+      "ja": "答えは A！また叱られてる。",
+      "ko": "정답은 A! 또 잔소리하는 거예요.",
+      "hi": "जवाब है A! वह फिर से डाँट रही है।",
+      "pt": "É a A! Ela está me dando bronca de novo."
+     },
      "reveal": true
     }
    ]
@@ -160,25 +404,65 @@
    "items": [
     [
      "giving out",
-     "抱怨・唸人"
+     {
+      "en": "complaining",
+      "zh": "抱怨・唸人",
+      "es": "quejarse",
+      "ja": "文句を言う",
+      "ko": "불평하다",
+      "hi": "शिकायत करना",
+      "pt": "reclamar"
+     }
     ],
     [
      "your man",
-     "那個男的"
+     {
+      "en": "that man",
+      "zh": "那個男的",
+      "es": "ese tío",
+      "ja": "あの男の人",
+      "ko": "저 남자",
+      "hi": "वो आदमी",
+      "pt": "aquele cara"
+     }
     ],
     [
      "the jacks",
-     "廁所"
+     {
+      "en": "the toilet",
+      "zh": "廁所",
+      "es": "el baño",
+      "ja": "トイレ",
+      "ko": "화장실",
+      "hi": "टॉयलेट",
+      "pt": "o banheiro"
+     }
     ]
    ],
    "lines": [
     {
      "v": "T",
-     "say": "今天學會了：giving out、your man、the jacks！"
+     "say": "Today we learned giving out, your man and the jacks!",
+     "tr": {
+      "zh": "今天學會了：giving out、your man、the jacks！",
+      "es": "¡Hoy aprendimos giving out, your man y the jacks!",
+      "ja": "今日は giving out、your man、the jacks を覚えたね！",
+      "ko": "오늘은 giving out, your man, the jacks를 배웠어요!",
+      "hi": "आज सीखा: giving out, your man और the jacks!",
+      "pt": "Hoje aprendemos giving out, your man e the jacks!"
+     }
     },
     {
      "v": "T",
-     "say": "打開 BinBin，每天用一則新聞練英文。我們下次見！",
+     "say": "Practise with one news story a day in BinBin. See you next time!",
+     "tr": {
+      "zh": "打開 BinBin，每天用一則新聞練英文。下次見！",
+      "es": "Practica con una noticia al día en BinBin. ¡Hasta la próxima!",
+      "ja": "BinBin で毎日ニュース1本で練習しよう。またね！",
+      "ko": "BinBin에서 매일 뉴스 한 편으로 연습해요. 다음에 또 만나요!",
+      "hi": "BinBin में रोज़ एक खबर से अभ्यास करें। फिर मिलेंगे!",
+      "pt": "Pratique com uma notícia por dia no BinBin. Até a próxima!"
+     },
      "end": true
     }
    ]

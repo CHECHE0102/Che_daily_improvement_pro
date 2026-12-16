@@ -1,171 +1,453 @@
 {
  "id": "L018",
- "title": "The guy who… 關係子句",
+ "lang": "en",
+ "title": {
+  "en": "The guy who… (relative clauses)",
+  "zh": "The guy who… 關係子句",
+  "es": "The guy who… (oraciones de relativo)",
+  "ja": "The guy who…（関係詞節）",
+  "ko": "The guy who… (관계절)",
+  "hi": "The guy who… (relative clauses)",
+  "pt": "The guy who… (orações relativas)"
+ },
  "subtitle": "who・which・that・省略",
  "level": "B1–B2",
  "kind": "grammar",
  "date": "2026-11-14",
  "teacher": "aoife",
  "voices": {
-  "T": "zh-TW-HsiaoChenNeural",
-  "TE": "en-IE-EmilyNeural",
+  "T": "en-US-AvaMultilingualNeural",
+  "TE": "en-US-AvaMultilingualNeural",
   "A": "en-IE-EmilyNeural",
   "B": "en-IE-ConnorNeural"
  },
  "prosody": {
   "T": [
-   "+4%",
+   "+0%",
    "+0Hz"
   ],
   "TE": [
-   "-6%",
+   "+0%",
+   "+0Hz"
+  ],
+  "A": [
+   "-4%",
    "+2Hz"
+  ],
+  "B": [
+   "-4%",
+   "+4Hz"
   ]
  },
  "slides": [
   {
    "type": "hook",
    "big": [
-    "那個…的人",
+    {
+     "en": "That person who…",
+     "zh": "那個…的人",
+     "es": "La persona que…",
+     "ja": "…の人",
+     "ko": "…한 사람",
+     "hi": "वह इंसान जो…",
+     "pt": "A pessoa que…"
+    },
     "the guy who",
-    "怎麼說？"
+    {
+     "en": "How do you say it?",
+     "zh": "怎麼說？",
+     "es": "¿Cómo se dice?",
+     "ja": "どう言う？",
+     "ko": "어떻게 말할까요?",
+     "hi": "कैसे कहें?",
+     "pt": "Como se diz?"
+    }
    ],
    "emoji": "👉",
    "lines": [
     {
      "v": "T",
-     "say": "想說「幫我們修水槽的那個人」，英文要怎麼接？"
+     "say": "You want to say: the man who fixed our sink. How do you join it up?",
+     "tr": {
+      "zh": "想說「幫我們修水槽的那個人」，英文要怎麼接？",
+      "es": "Quieres decir: el hombre que arregló el fregadero. ¿Cómo se une?",
+      "ja": "「シンクを直してくれた人」と言いたい。どうつなぐ？",
+      "ko": "'싱크대 고쳐 준 사람'이라고 하고 싶어요. 어떻게 이을까요?",
+      "hi": "आप कहना चाहते हैं: वह आदमी जिसने सिंक ठीक किया। कैसे जोड़ें?",
+      "pt": "Você quer dizer: o homem que consertou a pia. Como juntar?"
+     }
     },
     {
      "v": "T",
-     "say": "今天學關係子句！"
+     "say": "Today, relative clauses!",
+     "tr": {
+      "zh": "今天學關係子句！",
+      "es": "¡Hoy, oraciones de relativo!",
+      "ja": "今日は関係詞節！",
+      "ko": "오늘은 관계절!",
+      "hi": "आज relative clauses!",
+      "pt": "Hoje, orações relativas!"
+     }
     }
    ]
   },
   {
    "type": "grammar",
    "img": "scene-study",
-   "kicker": "文法 1",
-   "head": "人 + who",
+   "kicker": {
+    "en": "Grammar 1",
+    "zh": "文法 1",
+    "es": "Gramática 1",
+    "ja": "文法 1",
+    "ko": "문법 1",
+    "hi": "व्याकरण 1",
+    "pt": "Gramática 1"
+   },
+   "head": "person + who",
    "points": [
-    "who 用來說明人",
-    "the guy who fixed our sink"
+    {
+     "en": "who tells us about a person",
+     "zh": "who 用來說明人",
+     "es": "who describe a una persona",
+     "ja": "who は人を説明する",
+     "ko": "who는 사람을 설명해요",
+     "hi": "who किसी इंसान के बारे में बताता है",
+     "pt": "who descreve uma pessoa"
+    },
+    {
+     "en": "the guy who fixed our sink",
+     "zh": "the guy who fixed our sink ＝ 幫我們修水槽的那個人",
+     "es": "the guy who fixed our sink = el tío que arregló el fregadero",
+     "ja": "the guy who fixed our sink ＝ シンクを直した人",
+     "ko": "the guy who fixed our sink = 싱크대 고쳐 준 사람",
+     "hi": "the guy who fixed our sink = वह आदमी जिसने सिंक ठीक किया",
+     "pt": "the guy who fixed our sink = o cara que consertou a pia"
+    }
    ],
    "lines": [
     {
      "v": "T",
-     "say": "第一個，要補充說明一個人，就用 who。"
+     "say": "First: to say more about a person, use who.",
+     "tr": {
+      "zh": "第一個：要補充說明一個人，就用 who。",
+      "es": "Primero: para hablar más de una persona, usa who.",
+      "ja": "1つ目：人について説明するなら who。",
+      "ko": "첫째: 사람을 더 설명할 땐 who.",
+      "hi": "पहला: किसी इंसान के बारे में और बताने के लिए who.",
+      "pt": "Primeiro: para falar mais de uma pessoa, use who."
+     }
     },
     {
      "v": "A",
      "say": "Who's that at the door?",
-     "zh": "門口那是誰？"
+     "tr": {
+      "zh": "門口那是誰？",
+      "es": "¿Quién está en la puerta?",
+      "ja": "ドアのところにいるのは誰？",
+      "ko": "문 앞에 누구야?",
+      "hi": "दरवाज़े पर कौन है?",
+      "pt": "Quem está na porta?"
+     }
     },
     {
      "v": "B",
      "say": "It's the guy who fixed our sink.",
-     "zh": "是幫我們修水槽的那個人。"
+     "tr": {
+      "zh": "是幫我們修水槽的那個人。",
+      "es": "Es el tío que arregló el fregadero.",
+      "ja": "シンクを直してくれた人だよ。",
+      "ko": "싱크대 고쳐 준 사람이야.",
+      "hi": "वही आदमी जिसने हमारा सिंक ठीक किया था।",
+      "pt": "É o cara que consertou a pia."
+     }
     },
     {
      "v": "T",
-     "say": "who fixed our sink，說明是哪一個人。"
+     "say": "Who fixed our sink tells you which man.",
+     "tr": {
+      "zh": "who fixed our sink，說明是哪一個人。",
+      "es": "Who fixed our sink dice qué hombre es.",
+      "ja": "who fixed our sink で「どの人か」がわかる。",
+      "ko": "who fixed our sink가 어떤 사람인지 알려 줘요.",
+      "hi": "Who fixed our sink बताता है कौन-सा आदमी।",
+      "pt": "Who fixed our sink diz qual homem."
+     }
     }
    ]
   },
   {
    "type": "grammar",
    "img": "scene-rest",
-   "kicker": "文法 2",
-   "head": "東西 + which / that",
+   "kicker": {
+    "en": "Grammar 2",
+    "zh": "文法 2",
+    "es": "Gramática 2",
+    "ja": "文法 2",
+    "ko": "문법 2",
+    "hi": "व्याकरण 2",
+    "pt": "Gramática 2"
+   },
+   "head": "thing + which / that",
    "points": [
-    "which、that 說明東西",
-    "the bus that goes to town"
+    {
+     "en": "which and that tell us about things",
+     "zh": "which、that 說明東西",
+     "es": "which y that describen cosas",
+     "ja": "which と that は物を説明する",
+     "ko": "which, that은 사물을 설명해요",
+     "hi": "which और that चीज़ों के बारे में बताते हैं",
+     "pt": "which e that descrevem coisas"
+    },
+    {
+     "en": "the bus that goes to town",
+     "zh": "the bus that goes to town ＝ 去市區的那班公車",
+     "es": "the bus that goes to town = el bus que va al centro",
+     "ja": "the bus that goes to town ＝ 街に行くバス",
+     "ko": "the bus that goes to town = 시내 가는 버스",
+     "hi": "the bus that goes to town = वह बस जो शहर जाती है",
+     "pt": "the bus that goes to town = o ônibus que vai ao centro"
+    }
    ],
    "lines": [
     {
      "v": "T",
-     "say": "第二個，說明東西，用 which 或 that。"
+     "say": "Second: for things, use which or that.",
+     "tr": {
+      "zh": "第二個：說明東西，用 which 或 that。",
+      "es": "Segundo: para cosas, usa which o that.",
+      "ja": "2つ目：物なら which か that。",
+      "ko": "둘째: 사물은 which나 that.",
+      "hi": "दूसरा: चीज़ों के लिए which या that.",
+      "pt": "Segundo: para coisas, use which ou that."
+     }
     },
     {
      "v": "A",
      "say": "Which bus should I take?",
-     "zh": "我該搭哪一班公車？"
+     "tr": {
+      "zh": "我該搭哪一班公車？",
+      "es": "¿Qué autobús debería coger?",
+      "ja": "どのバスに乗ればいい？",
+      "ko": "어떤 버스 타야 해?",
+      "hi": "मुझे कौन-सी बस लेनी चाहिए?",
+      "pt": "Qual ônibus eu pego?"
+     }
     },
     {
      "v": "B",
      "say": "Take the one that goes to the city centre.",
-     "zh": "搭去市中心的那班。"
+     "tr": {
+      "zh": "搭去市中心的那班。",
+      "es": "Coge el que va al centro.",
+      "ja": "市内中心部に行くのに乗って。",
+      "ko": "시내 가는 거 타.",
+      "hi": "वह लो जो सिटी सेंटर जाती है।",
+      "pt": "Pega o que vai ao centro."
+     }
     },
     {
      "v": "T",
-     "say": "口語裡 that 比 which 更常用。"
+     "say": "When we speak, that is more common than which.",
+     "tr": {
+      "zh": "口語裡 that 比 which 更常用。",
+      "es": "Al hablar, that es más común que which.",
+      "ja": "会話では which より that をよく使う。",
+      "ko": "말할 때는 which보다 that을 더 많이 써요.",
+      "hi": "बोलचाल में which से ज़्यादा that चलता है।",
+      "pt": "Na fala, that é mais comum que which."
+     }
     }
    ]
   },
   {
    "type": "grammar",
    "img": "scene-win",
-   "kicker": "文法 3",
-   "head": "省略 that",
+   "kicker": {
+    "en": "Grammar 3",
+    "zh": "文法 3",
+    "es": "Gramática 3",
+    "ja": "文法 3",
+    "ko": "문법 3",
+    "hi": "व्याकरण 3",
+    "pt": "Gramática 3"
+   },
+   "head": "Drop that",
    "points": [
-    "後面還有主詞就能省",
-    "the jacket (that) you bought"
+    {
+     "en": "you can drop it if a subject comes next",
+     "zh": "後面還有主詞就能省",
+     "es": "puedes quitarlo si sigue un sujeto",
+     "ja": "後ろに主語があれば省略できる",
+     "ko": "뒤에 주어가 있으면 생략 가능",
+     "hi": "आगे कर्ता हो तो हटा सकते हैं",
+     "pt": "pode tirar se vier um sujeito"
+    },
+    {
+     "en": "the jacket (that) you bought",
+     "zh": "the jacket (that) you bought ＝ 你買的外套",
+     "es": "the jacket (that) you bought = la chaqueta que compraste",
+     "ja": "the jacket (that) you bought ＝ あなたが買った上着",
+     "ko": "the jacket (that) you bought = 네가 산 재킷",
+     "hi": "the jacket (that) you bought = जो जैकेट तुमने खरीदी",
+     "pt": "the jacket (that) you bought = a jaqueta que você comprou"
+    }
    ],
    "lines": [
     {
      "v": "T",
-     "say": "第三個，that 後面還有主詞的話，可以省略。"
+     "say": "Third: if there's a subject after that, you can drop it.",
+     "tr": {
+      "zh": "第三個：that 後面還有主詞的話，可以省略。",
+      "es": "Tercero: si hay un sujeto después de that, puedes quitarlo.",
+      "ja": "3つ目：that の後に主語があれば省略できる。",
+      "ko": "셋째: that 뒤에 주어가 있으면 생략할 수 있어요.",
+      "hi": "तीसरा: that के बाद कर्ता हो, तो that हटा सकते हैं।",
+      "pt": "Terceiro: se houver sujeito depois de that, pode tirar."
+     }
     },
     {
      "v": "A",
      "say": "I love the jacket you bought!",
-     "zh": "我好喜歡你買的那件外套！"
+     "tr": {
+      "zh": "我好喜歡你買的那件外套！",
+      "es": "¡Me encanta la chaqueta que te compraste!",
+      "ja": "あなたが買った上着、すごくいいね！",
+      "ko": "네가 산 재킷 너무 예뻐!",
+      "hi": "मुझे तुम्हारी खरीदी जैकेट बहुत पसंद है!",
+      "pt": "Amei a jaqueta que você comprou!"
+     }
     },
     {
      "v": "B",
      "say": "Thanks! I got it in town.",
-     "zh": "謝謝！我在市區買的。"
+     "tr": {
+      "zh": "謝謝！我在市區買的。",
+      "es": "¡Gracias! La compré en el centro.",
+      "ja": "ありがとう！街で買ったんだ。",
+      "ko": "고마워! 시내에서 샀어.",
+      "hi": "धन्यवाद! शहर से ली।",
+      "pt": "Obrigado! Comprei no centro."
+     }
     },
     {
      "v": "T",
-     "say": "the jacket you bought，中間的 that 省略了。"
+     "say": "The jacket you bought. The word that is dropped.",
+     "tr": {
+      "zh": "the jacket you bought，中間的 that 省略了。",
+      "es": "The jacket you bought: el that desaparece.",
+      "ja": "the jacket you bought は、間の that を省略。",
+      "ko": "the jacket you bought, 가운데 that이 빠졌어요.",
+      "hi": "The jacket you bought: बीच का that हटा दिया।",
+      "pt": "The jacket you bought: o that some."
+     }
     }
    ]
   },
   {
    "type": "quiz",
    "q": "She's the nurse ___ helped me.",
-   "ask": "要填什麼？",
+   "ask": {
+    "en": "What goes in the blank?",
+    "zh": "要填什麼？",
+    "es": "¿Qué va en el hueco?",
+    "ja": "空欄に入るのは？",
+    "ko": "빈칸에 뭐가 들어갈까요?",
+    "hi": "खाली जगह में क्या आएगा?",
+    "pt": "O que vai no espaço?"
+   },
    "opts": [
-    "which",
-    "who",
-    "what"
+    {
+     "en": "which",
+     "zh": "which",
+     "es": "which",
+     "ja": "which",
+     "ko": "which",
+     "hi": "which",
+     "pt": "which"
+    },
+    {
+     "en": "who",
+     "zh": "who",
+     "es": "who",
+     "ja": "who",
+     "ko": "who",
+     "hi": "who",
+     "pt": "who"
+    },
+    {
+     "en": "what",
+     "zh": "what",
+     "es": "what",
+     "ja": "what",
+     "ko": "what",
+     "hi": "what",
+     "pt": "what"
+    }
    ],
    "ans": 1,
    "lines": [
     {
      "v": "T",
-     "say": "小測驗！想說：她就是幫過我的那位護士。"
+     "say": "Quiz time! You want to say: she's the nurse who helped me.",
+     "tr": {
+      "zh": "小測驗！想說：她就是幫過我的那位護士。",
+      "es": "¡Hora del quiz! Quieres decir: es la enfermera que me ayudó.",
+      "ja": "クイズ！「彼女が私を助けてくれた看護師」と言いたい。",
+      "ko": "퀴즈! '그녀가 나를 도와준 간호사야'라고 하고 싶어요.",
+      "hi": "क्विज़! आप कहना चाहते हैं: वह नर्स है जिसने मेरी मदद की।",
+      "pt": "Hora do quiz! Você quer dizer: ela é a enfermeira que me ajudou."
+     }
     },
     {
      "v": "A",
      "say": "She's the nurse blank helped me.",
-     "zh": "？？？"
+     "tr": {
+      "zh": "？？？",
+      "es": "???",
+      "ja": "???",
+      "ko": "???",
+      "hi": "???",
+      "pt": "???"
+     }
     },
     {
      "v": "T",
-     "say": "空格要填什麼？A、B、還是 C？"
+     "say": "What goes in the blank? A, B, or C?",
+     "tr": {
+      "zh": "空格要填什麼？A、B 還是 C？",
+      "es": "¿Qué va en el hueco? ¿A, B o C?",
+      "ja": "空欄に入るのは？A、B、それとも C？",
+      "ko": "빈칸에 뭐가 들어갈까요? A, B, C?",
+      "hi": "खाली जगह में क्या आएगा? A, B या C?",
+      "pt": "O que vai no espaço? A, B ou C?"
+     }
     },
     {
      "v": "T",
      "say": "",
-     "cap": "倒數⋯⋯",
+     "cap": {
+      "en": "Counting down…",
+      "zh": "倒數⋯⋯",
+      "es": "Cuenta atrás…",
+      "ja": "カウントダウン…",
+      "ko": "카운트다운…",
+      "hi": "उलटी गिनती…",
+      "pt": "Contagem regressiva…"
+     },
      "pause": 3,
      "countdown": true
     },
     {
      "v": "T",
-     "say": "答案是 B！護士是人，要用 who。",
+     "say": "It's B! A nurse is a person, so we use who.",
+     "tr": {
+      "zh": "答案是 B！護士是人，要用 who。",
+      "es": "¡Es la B! Una enfermera es una persona: who.",
+      "ja": "答えは B！看護師は人なので who。",
+      "ko": "정답은 B! 간호사는 사람이니까 who.",
+      "hi": "जवाब है B! नर्स इंसान है, तो who.",
+      "pt": "É a B! Enfermeira é pessoa, então who."
+     },
      "reveal": true
     }
    ]
@@ -176,25 +458,65 @@
    "items": [
     [
      "who",
-     "說明人"
+     {
+      "en": "for people",
+      "zh": "說明人",
+      "es": "para personas",
+      "ja": "人の説明",
+      "ko": "사람 설명",
+      "hi": "लोगों के लिए",
+      "pt": "para pessoas"
+     }
     ],
     [
      "which / that",
-     "說明東西"
+     {
+      "en": "for things",
+      "zh": "說明東西",
+      "es": "para cosas",
+      "ja": "物の説明",
+      "ko": "사물 설명",
+      "hi": "चीज़ों के लिए",
+      "pt": "para coisas"
+     }
     ],
     [
-     "省略 that",
-     "後面有主詞"
+     "drop that",
+     {
+      "en": "when a subject comes next",
+      "zh": "後面有主詞",
+      "es": "si sigue un sujeto",
+      "ja": "後ろに主語",
+      "ko": "뒤에 주어",
+      "hi": "आगे कर्ता हो",
+      "pt": "se vier sujeito"
+     }
     ]
    ],
    "lines": [
     {
      "v": "T",
-     "say": "今天學會了關係子句！"
+     "say": "Today we learned relative clauses!",
+     "tr": {
+      "zh": "今天學會了關係子句！",
+      "es": "¡Hoy aprendimos las oraciones de relativo!",
+      "ja": "今日は関係詞節を覚えたね！",
+      "ko": "오늘은 관계절을 배웠어요!",
+      "hi": "आज हमने relative clauses सीखे!",
+      "pt": "Hoje aprendemos orações relativas!"
+     }
     },
     {
      "v": "T",
-     "say": "打開 BinBin，每天用一則新聞練英文。我們下次見！",
+     "say": "Practise with one news story a day in BinBin. See you next time!",
+     "tr": {
+      "zh": "打開 BinBin，每天用一則新聞練英文。下次見！",
+      "es": "Practica con una noticia al día en BinBin. ¡Hasta la próxima!",
+      "ja": "BinBin で毎日ニュース1本で練習しよう。またね！",
+      "ko": "BinBin에서 매일 뉴스 한 편으로 연습해요. 다음에 또 만나요!",
+      "hi": "BinBin में रोज़ एक खबर से अभ्यास करें। फिर मिलेंगे!",
+      "pt": "Pratique com uma notícia por dia no BinBin. Até a próxima!"
+     },
      "end": true
     }
    ]

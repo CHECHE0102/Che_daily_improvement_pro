@@ -1,44 +1,93 @@
 {
  "id": "L014",
- "title": "愛爾蘭人怎麼聊天氣",
+ "lang": "en",
+ "title": {
+  "en": "Talking about the weather, Irish style",
+  "zh": "愛爾蘭人怎麼聊天氣",
+  "es": "Hablar del tiempo al estilo irlandés",
+  "ja": "アイルランド流・天気の話",
+  "ko": "아일랜드식 날씨 이야기",
+  "hi": "आयरिश अंदाज़ में मौसम की बात",
+  "pt": "Falando do tempo do jeito irlandês"
+ },
  "subtitle": "lashing・baltic・a grand stretch",
  "level": "B1–B2",
  "kind": "phrase",
  "date": "2026-11-03",
  "teacher": "aoife",
  "voices": {
-  "T": "zh-TW-HsiaoChenNeural",
-  "TE": "en-IE-EmilyNeural",
+  "T": "en-US-AvaMultilingualNeural",
+  "TE": "en-US-AvaMultilingualNeural",
   "A": "en-IE-EmilyNeural",
   "B": "en-IE-ConnorNeural"
  },
  "prosody": {
   "T": [
-   "+4%",
+   "+0%",
    "+0Hz"
   ],
   "TE": [
-   "-6%",
+   "+0%",
+   "+0Hz"
+  ],
+  "A": [
+   "-4%",
    "+2Hz"
+  ],
+  "B": [
+   "-4%",
+   "+4Hz"
   ]
  },
  "slides": [
   {
    "type": "hook",
    "big": [
-    "愛爾蘭人說",
+    {
+     "en": "Irish people say",
+     "zh": "愛爾蘭人說",
+     "es": "Los irlandeses dicen",
+     "ja": "アイルランド人は言う",
+     "ko": "아일랜드 사람들은 말해요",
+     "hi": "आयरिश लोग कहते हैं",
+     "pt": "Os irlandeses dizem"
+    },
     "It's lashing",
-    "是在打人嗎？"
+    {
+     "en": "Is someone hitting someone?",
+     "zh": "是在打人嗎？",
+     "es": "¿Alguien está pegando?",
+     "ja": "誰かを叩いてる？",
+     "ko": "누굴 때린다는 거예요?",
+     "hi": "कोई किसी को मार रहा है?",
+     "pt": "Alguém está batendo?"
+    }
    ],
    "emoji": "🌧️",
    "lines": [
     {
      "v": "T",
-     "say": "愛爾蘭人最愛聊天氣，但你聽得懂嗎？"
+     "say": "Irish people love talking about the weather. But can you understand them?",
+     "tr": {
+      "zh": "愛爾蘭人最愛聊天氣，但你聽得懂嗎？",
+      "es": "A los irlandeses les encanta hablar del tiempo. ¿Pero los entiendes?",
+      "ja": "アイルランド人は天気の話が大好き。でも聞き取れる？",
+      "ko": "아일랜드 사람들은 날씨 얘기를 좋아해요. 근데 알아들을 수 있나요?",
+      "hi": "आयरिश लोग मौसम की बातें बहुत करते हैं। पर क्या आप समझते हैं?",
+      "pt": "Os irlandeses adoram falar do tempo. Mas você entende?"
+     }
     },
     {
      "v": "T",
-     "say": "今天學三句道地的愛爾蘭天氣用語！"
+     "say": "Let's learn three real Irish weather phrases!",
+     "tr": {
+      "zh": "今天學三句道地的愛爾蘭天氣用語！",
+      "es": "¡Tres expresiones irlandesas de verdad sobre el tiempo!",
+      "ja": "本場アイルランドの天気フレーズを3つ！",
+      "ko": "진짜 아일랜드 날씨 표현 세 가지!",
+      "hi": "मौसम के तीन असली आयरिश वाक्य!",
+      "pt": "Três expressões irlandesas de verdade sobre o tempo!"
+     }
     }
    ]
   },
@@ -46,27 +95,65 @@
    "type": "phrase",
    "num": "1",
    "phrase": "It's lashing",
-   "meaning": "雨下超大",
+   "meaning": {
+    "en": "it's raining very hard",
+    "zh": "雨下超大",
+    "es": "llueve a cántaros",
+    "ja": "土砂降り",
+    "ko": "비가 억수같이 와요",
+    "hi": "मूसलाधार बारिश",
+    "pt": "está chovendo muito"
+   },
    "img": "scene-rest",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第一個，It's lashing，就是雨下得超級大。"
+     "say": "Number one: it's lashing. It means it's raining really hard.",
+     "tr": {
+      "zh": "第一個：It's lashing，就是雨下得超級大。",
+      "es": "Número uno: it's lashing. Significa que llueve muchísimo.",
+      "ja": "1つ目は It's lashing。ものすごい雨という意味。",
+      "ko": "첫 번째는 It's lashing. 비가 엄청 온다는 뜻이에요.",
+      "hi": "पहला: it's lashing. मतलब बहुत तेज़ बारिश हो रही है।",
+      "pt": "Número um: it's lashing. Quer dizer que está chovendo muito."
+     }
     },
     {
      "v": "A",
      "say": "Did you bring a brolly? It's lashing out there.",
-     "zh": "你有帶傘嗎？外面下超大雨。"
+     "tr": {
+      "zh": "你有帶傘嗎？外面下超大雨。",
+      "es": "¿Has traído paraguas? Está diluviando.",
+      "ja": "傘持ってきた？外すごい雨だよ。",
+      "ko": "우산 가져왔어? 밖에 비 엄청 와.",
+      "hi": "छाता लाई हो? बाहर बहुत तेज़ बारिश है।",
+      "pt": "Trouxe guarda-chuva? Está caindo um temporal."
+     }
     },
     {
      "v": "B",
      "say": "Ah no, I'll be drowned!",
-     "zh": "啊沒帶，我會淋成落湯雞！"
+     "tr": {
+      "zh": "啊沒帶，我會淋成落湯雞！",
+      "es": "¡Ay, no! ¡Voy a acabar empapado!",
+      "ja": "持ってない、びしょ濡れになる！",
+      "ko": "아, 안 가져왔어. 홀딱 젖겠다!",
+      "hi": "अरे नहीं, मैं पूरा भीग जाऊँगा!",
+      "pt": "Ah, não! Vou ficar encharcado!"
+     }
     },
     {
      "v": "T",
-     "say": "brolly 是雨傘，愛爾蘭和英國常這樣說。"
+     "say": "A brolly is an umbrella. People say it in Ireland and the UK.",
+     "tr": {
+      "zh": "brolly 是雨傘，愛爾蘭和英國常這樣說。",
+      "es": "Brolly es paraguas. Se dice en Irlanda y Reino Unido.",
+      "ja": "brolly は傘。アイルランドやイギリスでよく使う。",
+      "ko": "brolly는 우산. 아일랜드와 영국에서 자주 써요.",
+      "hi": "Brolly मतलब छाता। आयरलैंड और ब्रिटेन में कहते हैं।",
+      "pt": "Brolly é guarda-chuva. Dizem isso na Irlanda e no Reino Unido."
+     }
     }
    ]
   },
@@ -74,27 +161,65 @@
    "type": "phrase",
    "num": "2",
    "phrase": "It's baltic",
-   "meaning": "冷得要命",
+   "meaning": {
+    "en": "it's freezing cold",
+    "zh": "冷得要命",
+    "es": "hace un frío que pela",
+    "ja": "めちゃくちゃ寒い",
+    "ko": "너무 추워요",
+    "hi": "कड़ाके की ठंड",
+    "pt": "está um frio de rachar"
+   },
    "img": "scene-bell",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第二個，It's baltic，意思是冷到不行。"
+     "say": "Number two: it's baltic. It means it's freezing cold.",
+     "tr": {
+      "zh": "第二個：It's baltic，意思是冷到不行。",
+      "es": "Número dos: it's baltic. Significa que hace muchísimo frío.",
+      "ja": "2つ目は It's baltic。凍えるほど寒いこと。",
+      "ko": "두 번째는 It's baltic. 엄청 춥다는 뜻이에요.",
+      "hi": "दूसरा: it's baltic. मतलब बहुत ठंड है।",
+      "pt": "Número dois: it's baltic. Quer dizer que está congelando."
+     }
     },
     {
      "v": "A",
      "say": "Close the door, it's baltic in here!",
-     "zh": "把門關上，這裡冷死了！"
+     "tr": {
+      "zh": "把門關上，這裡冷死了！",
+      "es": "¡Cierra la puerta, que aquí hace un frío que pela!",
+      "ja": "ドア閉めて、ここ寒すぎ！",
+      "ko": "문 닫아, 여기 너무 추워!",
+      "hi": "दरवाज़ा बंद करो, यहाँ बहुत ठंड है!",
+      "pt": "Fecha a porta, está um gelo aqui!"
+     }
     },
     {
      "v": "B",
      "say": "Sorry, the heating's broken again.",
-     "zh": "抱歉，暖氣又壞了。"
+     "tr": {
+      "zh": "抱歉，暖氣又壞了。",
+      "es": "Perdón, la calefacción se ha vuelto a romper.",
+      "ja": "ごめん、暖房がまた壊れてるんだ。",
+      "ko": "미안, 난방이 또 고장 났어.",
+      "hi": "माफ़ करना, हीटिंग फिर से खराब है।",
+      "pt": "Desculpa, o aquecimento quebrou de novo."
+     }
     },
     {
      "v": "T",
-     "say": "baltic 來自很冷的波羅的海，非常形象。"
+     "say": "Baltic comes from the Baltic Sea, which is very cold.",
+     "tr": {
+      "zh": "baltic 來自很冷的波羅的海，非常形象。",
+      "es": "Baltic viene del mar Báltico, que es muy frío.",
+      "ja": "baltic はとても冷たいバルト海から来ている。",
+      "ko": "baltic은 아주 차가운 발트해에서 왔어요.",
+      "hi": "Baltic आता है बाल्टिक सागर से, जो बहुत ठंडा है।",
+      "pt": "Baltic vem do mar Báltico, que é muito frio."
+     }
     }
    ]
   },
@@ -102,64 +227,173 @@
    "type": "phrase",
    "num": "3",
    "phrase": "a grand stretch",
-   "meaning": "白天變長了",
+   "meaning": {
+    "en": "the days are getting longer",
+    "zh": "白天變長了",
+    "es": "los días se alargan",
+    "ja": "日が長くなった",
+    "ko": "해가 길어졌어요",
+    "hi": "दिन लंबे हो रहे हैं",
+    "pt": "os dias estão mais longos"
+   },
    "img": "scene-win",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第三個，a grand stretch，是說白天變長了。"
+     "say": "Number three: a grand stretch. It means the days are getting longer.",
+     "tr": {
+      "zh": "第三個：a grand stretch，是說白天變長了。",
+      "es": "Número tres: a grand stretch. Significa que los días se alargan.",
+      "ja": "3つ目は a grand stretch。日が長くなったという意味。",
+      "ko": "세 번째는 a grand stretch. 해가 길어졌다는 뜻이에요.",
+      "hi": "तीसरा: a grand stretch. मतलब दिन लंबे हो रहे हैं।",
+      "pt": "Número três: a grand stretch. Quer dizer que os dias estão mais longos."
+     }
     },
     {
      "v": "A",
      "say": "There's a grand stretch in the evenings now.",
-     "zh": "現在傍晚天黑得晚多了。"
+     "tr": {
+      "zh": "現在傍晚天黑得晚多了。",
+      "es": "Ahora anochece mucho más tarde.",
+      "ja": "最近は夕方、暗くなるのが遅いね。",
+      "ko": "요즘 저녁에 해가 훨씬 늦게 져.",
+      "hi": "अब शाम को अंधेरा काफ़ी देर से होता है।",
+      "pt": "Agora escurece bem mais tarde."
+     }
     },
     {
      "v": "B",
      "say": "Sure, summer's nearly here.",
-     "zh": "對啊，夏天快到了。"
+     "tr": {
+      "zh": "對啊，夏天快到了。",
+      "es": "Claro, ya casi está aquí el verano.",
+      "ja": "そうだね、もうすぐ夏だ。",
+      "ko": "그러게, 곧 여름이야.",
+      "hi": "हाँ, गर्मी आने ही वाली है।",
+      "pt": "Pois é, o verão está chegando."
+     }
     },
     {
      "v": "T",
-     "say": "春天的時候，愛爾蘭人超愛說這句！"
+     "say": "In spring, Irish people love to say this!",
+     "tr": {
+      "zh": "春天的時候，愛爾蘭人超愛說這句！",
+      "es": "¡En primavera a los irlandeses les encanta decirlo!",
+      "ja": "春になると、アイルランド人はこれを言いたがる！",
+      "ko": "봄이 되면 아일랜드 사람들이 이 말을 정말 좋아해요!",
+      "hi": "वसंत में आयरिश लोग यह बहुत कहते हैं!",
+      "pt": "Na primavera, os irlandeses adoram dizer isso!"
+     }
     }
    ]
   },
   {
    "type": "quiz",
    "q": "It's baltic today.",
-   "ask": "同事這樣說，今天天氣怎樣？",
+   "ask": {
+    "en": "What is the weather like today?",
+    "zh": "同事這樣說，今天天氣怎樣？",
+    "es": "¿Qué tiempo hace hoy?",
+    "ja": "今日の天気は？",
+    "ko": "오늘 날씨는 어때요?",
+    "hi": "आज मौसम कैसा है?",
+    "pt": "Como está o tempo hoje?"
+   },
    "opts": [
-    "很熱",
-    "很冷",
-    "下大雨"
+    {
+     "en": "Very hot",
+     "zh": "很熱",
+     "es": "Mucho calor",
+     "ja": "とても暑い",
+     "ko": "아주 더워요",
+     "hi": "बहुत गर्मी",
+     "pt": "Muito calor"
+    },
+    {
+     "en": "Very cold",
+     "zh": "很冷",
+     "es": "Mucho frío",
+     "ja": "とても寒い",
+     "ko": "아주 추워요",
+     "hi": "बहुत ठंड",
+     "pt": "Muito frio"
+    },
+    {
+     "en": "Heavy rain",
+     "zh": "下大雨",
+     "es": "Lluvia fuerte",
+     "ja": "大雨",
+     "ko": "큰비",
+     "hi": "तेज़ बारिश",
+     "pt": "Chuva forte"
+    }
    ],
    "ans": 1,
    "lines": [
     {
      "v": "T",
-     "say": "小測驗！同事一進門就說："
+     "say": "Quiz time! Your coworker walks in and says:",
+     "tr": {
+      "zh": "小測驗！同事一進門就說：",
+      "es": "¡Hora del quiz! Tu compañera entra y dice:",
+      "ja": "クイズ！同僚が入ってくるなり言いました：",
+      "ko": "퀴즈! 동료가 들어오자마자 말해요:",
+      "hi": "क्विज़! आपकी साथी अंदर आते ही कहती है:",
+      "pt": "Hora do quiz! Sua colega entra e diz:"
+     }
     },
     {
      "v": "A",
      "say": "It's baltic today.",
-     "zh": "？？？"
+     "tr": {
+      "zh": "？？？",
+      "es": "???",
+      "ja": "???",
+      "ko": "???",
+      "hi": "???",
+      "pt": "???"
+     }
     },
     {
      "v": "T",
-     "say": "今天天氣怎樣？A、B、還是 C？"
+     "say": "What's the weather like? A, B, or C?",
+     "tr": {
+      "zh": "今天天氣怎樣？A、B 還是 C？",
+      "es": "¿Qué tiempo hace? ¿A, B o C?",
+      "ja": "天気はどう？A、B、それとも C？",
+      "ko": "날씨가 어떨까요? A, B, C?",
+      "hi": "मौसम कैसा है? A, B या C?",
+      "pt": "Como está o tempo? A, B ou C?"
+     }
     },
     {
      "v": "T",
      "say": "",
-     "cap": "倒數⋯⋯",
+     "cap": {
+      "en": "Counting down…",
+      "zh": "倒數⋯⋯",
+      "es": "Cuenta atrás…",
+      "ja": "カウントダウン…",
+      "ko": "카운트다운…",
+      "hi": "उलटी गिनती…",
+      "pt": "Contagem regressiva…"
+     },
      "pause": 3,
      "countdown": true
     },
     {
      "v": "T",
-     "say": "答案是 B！baltic，就是冷得要命。",
+     "say": "It's B! Baltic means freezing cold.",
+     "tr": {
+      "zh": "答案是 B！baltic，就是冷得要命。",
+      "es": "¡Es la B! Baltic: un frío tremendo.",
+      "ja": "答えは B！baltic はめちゃくちゃ寒い。",
+      "ko": "정답은 B! baltic은 엄청 춥다는 뜻.",
+      "hi": "जवाब है B! baltic मतलब कड़ाके की ठंड।",
+      "pt": "É a B! Baltic: um frio de rachar."
+     },
      "reveal": true
     }
    ]
@@ -170,25 +404,65 @@
    "items": [
     [
      "It's lashing",
-     "雨下超大"
+     {
+      "en": "raining very hard",
+      "zh": "雨下超大",
+      "es": "llueve mucho",
+      "ja": "土砂降り",
+      "ko": "폭우",
+      "hi": "तेज़ बारिश",
+      "pt": "chovendo muito"
+     }
     ],
     [
      "It's baltic",
-     "冷得要命"
+     {
+      "en": "freezing cold",
+      "zh": "冷得要命",
+      "es": "mucho frío",
+      "ja": "激寒",
+      "ko": "엄청 추움",
+      "hi": "बहुत ठंड",
+      "pt": "muito frio"
+     }
     ],
     [
      "a grand stretch",
-     "白天變長"
+     {
+      "en": "longer days",
+      "zh": "白天變長",
+      "es": "días más largos",
+      "ja": "日が長い",
+      "ko": "해가 길어짐",
+      "hi": "लंबे दिन",
+      "pt": "dias mais longos"
+     }
     ]
    ],
    "lines": [
     {
      "v": "T",
-     "say": "今天學會了三句愛爾蘭天氣用語！"
+     "say": "Today we learned three Irish weather phrases!",
+     "tr": {
+      "zh": "今天學會了三句愛爾蘭天氣用語！",
+      "es": "¡Hoy aprendimos tres expresiones irlandesas del tiempo!",
+      "ja": "今日はアイルランドの天気フレーズを3つ覚えたね！",
+      "ko": "오늘은 아일랜드 날씨 표현 세 가지를 배웠어요!",
+      "hi": "आज हमने मौसम के तीन आयरिश वाक्य सीखे!",
+      "pt": "Hoje aprendemos três expressões irlandesas do tempo!"
+     }
     },
     {
      "v": "T",
-     "say": "打開 BinBin，每天用一則新聞練英文。我們下次見！",
+     "say": "Practise with one news story a day in BinBin. See you next time!",
+     "tr": {
+      "zh": "打開 BinBin，每天用一則新聞練英文。下次見！",
+      "es": "Practica con una noticia al día en BinBin. ¡Hasta la próxima!",
+      "ja": "BinBin で毎日ニュース1本で練習しよう。またね！",
+      "ko": "BinBin에서 매일 뉴스 한 편으로 연습해요. 다음에 또 만나요!",
+      "hi": "BinBin में रोज़ एक खबर से अभ्यास करें। फिर मिलेंगे!",
+      "pt": "Pratique com uma notícia por dia no BinBin. Até a próxima!"
+     },
      "end": true
     }
    ]

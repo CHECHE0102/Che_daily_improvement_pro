@@ -1,171 +1,453 @@
 {
  "id": "L023",
- "title": "If I had known… 與過去相反",
+ "lang": "en",
+ "title": {
+  "en": "If I had known… (third conditional)",
+  "zh": "If I had known… 與過去相反",
+  "es": "If I had known… (tercer condicional)",
+  "ja": "If I had known…（仮定法過去完了）",
+  "ko": "If I had known… (가정법 과거완료)",
+  "hi": "If I had known… (third conditional)",
+  "pt": "If I had known… (terceira condicional)"
+ },
  "subtitle": "第三條件句・混合條件句",
  "level": "B2–C1",
  "kind": "grammar",
  "date": "2026-11-03",
  "teacher": "declan",
  "voices": {
-  "T": "zh-TW-YunJheNeural",
-  "TE": "en-GB-RyanNeural",
+  "T": "en-US-BrianMultilingualNeural",
+  "TE": "en-US-BrianMultilingualNeural",
   "A": "en-IE-EmilyNeural",
   "B": "en-IE-ConnorNeural"
  },
  "prosody": {
   "T": [
-   "-4%",
-   "-14Hz"
+   "+0%",
+   "+0Hz"
   ],
   "TE": [
-   "-8%",
-   "-4Hz"
+   "+0%",
+   "+0Hz"
+  ],
+  "A": [
+   "-4%",
+   "+2Hz"
+  ],
+  "B": [
+   "-4%",
+   "+4Hz"
   ]
  },
  "slides": [
   {
    "type": "hook",
    "big": [
-    "早知道就…",
+    {
+     "en": "If only I'd known…",
+     "zh": "早知道就…",
+     "es": "Si lo hubiera sabido…",
+     "ja": "知っていたら…",
+     "ko": "알았더라면…",
+     "hi": "काश मुझे पता होता…",
+     "pt": "Se eu soubesse…"
+    },
     "If I had",
-    "known…"
+    {
+     "en": "known…",
+     "zh": "known…",
+     "es": "known…",
+     "ja": "known…",
+     "ko": "known…",
+     "hi": "known…",
+     "pt": "known…"
+    }
    ],
    "emoji": "😩",
    "lines": [
     {
      "v": "T",
-     "say": "早知道就不要錯過那班車！英文要怎麼說？"
+     "say": "If only I hadn't missed that bus! How do you say it in English?",
+     "tr": {
+      "zh": "早知道就不要錯過那班車！英文要怎麼說？",
+      "es": "¡Ojalá no hubiera perdido ese bus! ¿Cómo se dice en inglés?",
+      "ja": "あのバスに乗り遅れなければ！英語でどう言う？",
+      "ko": "그 버스를 놓치지 말 걸! 영어로 어떻게 말할까요?",
+      "hi": "काश वह बस न छूटती! अंग्रेज़ी में कैसे कहें?",
+      "pt": "Se eu não tivesse perdido aquele ônibus! Como dizer em inglês?"
+     }
     },
     {
      "v": "T",
-     "say": "今天學與過去事實相反的條件句。"
+     "say": "Today, conditionals that go against what really happened.",
+     "tr": {
+      "zh": "今天學與過去事實相反的條件句。",
+      "es": "Hoy, condicionales contrarios a lo que pasó de verdad.",
+      "ja": "今日は過去の事実と反対の仮定を学ぼう。",
+      "ko": "오늘은 과거 사실과 반대되는 가정을 배워요.",
+      "hi": "आज ऐसे conditionals जो असल में हुई बात के उलट हैं।",
+      "pt": "Hoje, condicionais contrárias ao que aconteceu de verdade."
+     }
     }
    ]
   },
   {
    "type": "grammar",
    "img": "scene-study",
-   "kicker": "文法 1",
+   "kicker": {
+    "en": "Grammar 1",
+    "zh": "文法 1",
+    "es": "Gramática 1",
+    "ja": "文法 1",
+    "ko": "문법 1",
+    "hi": "व्याकरण 1",
+    "pt": "Gramática 1"
+   },
    "head": "If + had p.p., would have p.p.",
    "points": [
-    "跟過去事實相反",
-    "If I had left earlier, I'd have caught the bus."
+    {
+     "en": "the opposite of what really happened",
+     "zh": "跟過去事實相反",
+     "es": "lo contrario de lo que pasó",
+     "ja": "過去の事実の反対",
+     "ko": "과거 사실의 반대",
+     "hi": "जो हुआ उसके उलट",
+     "pt": "o contrário do que aconteceu"
+    },
+    {
+     "en": "If I had left earlier, I'd have caught the bus.",
+     "zh": "If I had left earlier, I'd have caught the bus. ＝ 如果我早點出門，就趕上公車了。",
+     "es": "If I had left earlier, I'd have caught the bus. = Si hubiera salido antes, habría cogido el bus.",
+     "ja": "If I had left earlier, I'd have caught the bus. ＝ 早く出ていればバスに間に合ったのに。",
+     "ko": "If I had left earlier, I'd have caught the bus. = 일찍 나왔으면 버스 탔을 텐데.",
+     "hi": "If I had left earlier, I'd have caught the bus. = जल्दी निकलता तो बस मिल जाती।",
+     "pt": "If I had left earlier, I'd have caught the bus. = Se tivesse saído antes, teria pegado o ônibus."
+    }
    ],
    "lines": [
     {
      "v": "T",
-     "say": "第一個，跟過去事實相反，就用 had 加過去分詞。"
+     "say": "First: for the opposite of what really happened, use had plus the past participle.",
+     "tr": {
+      "zh": "第一個：跟過去事實相反，就用 had 加過去分詞。",
+      "es": "Primero: para lo contrario de lo que pasó, usa had más el participio.",
+      "ja": "1つ目：過去の事実と反対なら had ＋過去分詞。",
+      "ko": "첫째: 과거 사실과 반대면 had + 과거분사.",
+      "hi": "पहला: जो हुआ उसके उलट के लिए had + past participle.",
+      "pt": "Primeiro: para o contrário do que aconteceu, use had + particípio."
+     }
     },
     {
      "v": "A",
      "say": "You missed the bus again?",
-     "zh": "你又錯過公車了？"
+     "tr": {
+      "zh": "你又錯過公車了？",
+      "es": "¿Has vuelto a perder el bus?",
+      "ja": "またバスに乗り遅れたの？",
+      "ko": "또 버스 놓쳤어?",
+      "hi": "फिर से बस छूट गई?",
+      "pt": "Perdeu o ônibus de novo?"
+     }
     },
     {
      "v": "B",
      "say": "If I had left earlier, I'd have caught it.",
-     "zh": "如果我早點出門，就趕上了。"
+     "tr": {
+      "zh": "如果我早點出門，就趕上了。",
+      "es": "Si hubiera salido antes, lo habría cogido.",
+      "ja": "早く出ていれば間に合ったのに。",
+      "ko": "일찍 나왔으면 탔을 텐데.",
+      "hi": "जल्दी निकलता तो पकड़ लेता।",
+      "pt": "Se tivesse saído antes, teria pegado."
+     }
     },
     {
      "v": "T",
-     "say": "事實是：沒早點出門，也沒趕上。"
+     "say": "The truth is, he didn't leave early, and he missed it.",
+     "tr": {
+      "zh": "事實是：沒早點出門，也沒趕上。",
+      "es": "La verdad: no salió antes y lo perdió.",
+      "ja": "実際は、早く出なかったし、間に合わなかった。",
+      "ko": "사실은 일찍 안 나와서 놓친 거예요.",
+      "hi": "सच यह है: वह जल्दी नहीं निकला और बस छूट गई।",
+      "pt": "A verdade: ele não saiu antes e perdeu."
+     }
     }
    ]
   },
   {
    "type": "grammar",
    "img": "scene-rest",
-   "kicker": "文法 2",
+   "kicker": {
+    "en": "Grammar 2",
+    "zh": "文法 2",
+    "es": "Gramática 2",
+    "ja": "文法 2",
+    "ko": "문법 2",
+    "hi": "व्याकरण 2",
+    "pt": "Gramática 2"
+   },
    "head": "should have / could have",
    "points": [
-    "should have：早該…",
-    "could have：本來可以…"
+    {
+     "en": "should have: it was the right thing to do",
+     "zh": "should have：早該…",
+     "es": "should have: debería haber…",
+     "ja": "should have：…すべきだった",
+     "ko": "should have: …했어야 했는데",
+     "hi": "should have: मुझे … करना चाहिए था",
+     "pt": "should have: eu deveria ter…"
+    },
+    {
+     "en": "could have: it was possible",
+     "zh": "could have：本來可以…",
+     "es": "could have: podría haber…",
+     "ja": "could have：…できたのに",
+     "ko": "could have: …할 수도 있었는데",
+     "hi": "could have: … कर सकते थे",
+     "pt": "could have: poderia ter…"
+    }
    ],
    "lines": [
     {
      "v": "T",
-     "say": "第二個，表達後悔，常用 should have 和 could have。"
+     "say": "Second: to show regret, people often use should have and could have.",
+     "tr": {
+      "zh": "第二個：表達後悔，常用 should have 和 could have。",
+      "es": "Segundo: para expresar arrepentimiento, se usa should have y could have.",
+      "ja": "2つ目：後悔を表すなら should have と could have。",
+      "ko": "둘째: 후회할 때 should have, could have를 자주 써요.",
+      "hi": "दूसरा: पछतावा जताने के लिए should have और could have.",
+      "pt": "Segundo: para mostrar arrependimento, usa-se should have e could have."
+     }
     },
     {
      "v": "A",
      "say": "I should have booked the tickets sooner.",
-     "zh": "我早該早點訂票的。"
+     "tr": {
+      "zh": "我早該早點訂票的。",
+      "es": "Debería haber reservado las entradas antes.",
+      "ja": "もっと早くチケットを予約すべきだった。",
+      "ko": "표를 더 일찍 예약했어야 했는데.",
+      "hi": "मुझे टिकट पहले बुक करने चाहिए थे।",
+      "pt": "Eu deveria ter reservado os ingressos antes."
+     }
     },
     {
      "v": "B",
      "say": "You could have asked me to help.",
-     "zh": "你本來可以找我幫忙的。"
+     "tr": {
+      "zh": "你本來可以找我幫忙的。",
+      "es": "Podrías haberme pedido ayuda.",
+      "ja": "僕に頼んでくれてもよかったのに。",
+      "ko": "나한테 도와 달라고 할 수도 있었잖아.",
+      "hi": "तुम मुझसे मदद माँग सकती थीं।",
+      "pt": "Você poderia ter me pedido ajuda."
+     }
     },
     {
      "v": "T",
-     "say": "口語常縮成 should've、could've。"
+     "say": "When we speak, they're often should've and could've.",
+     "tr": {
+      "zh": "口語常縮成 should've、could've。",
+      "es": "Al hablar, suelen ser should've y could've.",
+      "ja": "会話では should've、could've と短くなる。",
+      "ko": "말할 땐 should've, could've로 줄여요.",
+      "hi": "बोलचाल में अक्सर should've और could've.",
+      "pt": "Na fala, viram should've e could've."
+     }
     }
    ]
   },
   {
    "type": "grammar",
    "img": "scene-win",
-   "kicker": "文法 3",
-   "head": "混合條件句",
+   "kicker": {
+    "en": "Grammar 3",
+    "zh": "文法 3",
+    "es": "Gramática 3",
+    "ja": "文法 3",
+    "ko": "문법 3",
+    "hi": "व्याकरण 3",
+    "pt": "Gramática 3"
+   },
+   "head": "Mixed conditionals",
    "points": [
-    "過去的事影響現在",
-    "If I had studied, I'd be a nurse now."
+    {
+     "en": "the past changes the present",
+     "zh": "過去的事影響現在",
+     "es": "el pasado cambia el presente",
+     "ja": "過去が今に影響する",
+     "ko": "과거가 현재에 영향",
+     "hi": "अतीत वर्तमान को बदलता है",
+     "pt": "o passado muda o presente"
+    },
+    {
+     "en": "If I had studied, I'd be a nurse now.",
+     "zh": "If I had studied, I'd be a nurse now. ＝ 如果當初有念書，我現在就是護士了。",
+     "es": "If I had studied, I'd be a nurse now. = Si hubiera estudiado, ahora sería enfermera.",
+     "ja": "If I had studied, I'd be a nurse now. ＝ 勉強していたら今ごろ看護師なのに。",
+     "ko": "If I had studied, I'd be a nurse now. = 공부했으면 지금 간호사일 텐데.",
+     "hi": "If I had studied, I'd be a nurse now. = पढ़ाई की होती तो आज नर्स होती।",
+     "pt": "If I had studied, I'd be a nurse now. = Se tivesse estudado, seria enfermeira agora."
+    }
    ],
    "lines": [
     {
      "v": "T",
-     "say": "第三個，過去的事影響到現在，就用混合條件句。"
+     "say": "Third: when the past changes the present, use a mixed conditional.",
+     "tr": {
+      "zh": "第三個：過去的事影響到現在，就用混合條件句。",
+      "es": "Tercero: si el pasado cambia el presente, usa un condicional mixto.",
+      "ja": "3つ目：過去が今に影響するなら混合仮定法。",
+      "ko": "셋째: 과거가 현재에 영향을 주면 혼합 가정법.",
+      "hi": "तीसरा: जब अतीत वर्तमान को बदले, तो mixed conditional.",
+      "pt": "Terceiro: quando o passado muda o presente, use a condicional mista."
+     }
     },
     {
      "v": "A",
      "say": "If I had taken that job, I'd be living in Cork now.",
-     "zh": "如果當初接那份工作，我現在就住在 Cork 了。"
+     "tr": {
+      "zh": "如果當初接那份工作，我現在就住在 Cork 了。",
+      "es": "Si hubiera aceptado ese trabajo, ahora viviría en Cork.",
+      "ja": "あの仕事を受けていたら、今ごろ Cork に住んでるのに。",
+      "ko": "그때 그 일을 받았으면 지금 Cork에 살고 있을 텐데.",
+      "hi": "अगर वह नौकरी ली होती, तो आज Cork में रह रही होती।",
+      "pt": "Se tivesse aceitado aquele emprego, estaria morando em Cork agora."
+     }
     },
     {
      "v": "B",
      "say": "Do you regret it?",
-     "zh": "你後悔嗎？"
+     "tr": {
+      "zh": "你後悔嗎？",
+      "es": "¿Te arrepientes?",
+      "ja": "後悔してる？",
+      "ko": "후회해?",
+      "hi": "क्या तुम्हें पछतावा है?",
+      "pt": "Você se arrepende?"
+     }
     },
     {
      "v": "T",
-     "say": "前半是過去，後半是現在，用 would 加原形。"
+     "say": "The first half is the past. The second half is now, with would plus a verb.",
+     "tr": {
+      "zh": "前半是過去，後半是現在，用 would 加原形。",
+      "es": "La primera parte es pasado; la segunda es ahora, con would más verbo.",
+      "ja": "前半は過去、後半は今。would ＋動詞の原形。",
+      "ko": "앞은 과거, 뒤는 현재. would + 동사원형.",
+      "hi": "पहला हिस्सा अतीत, दूसरा अभी, would + क्रिया के साथ।",
+      "pt": "A primeira parte é passado; a segunda é agora, com would + verbo."
+     }
     }
    ]
   },
   {
    "type": "quiz",
    "q": "If I ___ the email, I'd have replied.",
-   "ask": "要填什麼？",
+   "ask": {
+    "en": "What goes in the blank?",
+    "zh": "要填什麼？",
+    "es": "¿Qué va en el hueco?",
+    "ja": "空欄に入るのは？",
+    "ko": "빈칸에 뭐가 들어갈까요?",
+    "hi": "खाली जगह में क्या आएगा?",
+    "pt": "O que vai no espaço?"
+   },
    "opts": [
-    "saw",
-    "had seen",
-    "have seen"
+    {
+     "en": "saw",
+     "zh": "saw",
+     "es": "saw",
+     "ja": "saw",
+     "ko": "saw",
+     "hi": "saw",
+     "pt": "saw"
+    },
+    {
+     "en": "had seen",
+     "zh": "had seen",
+     "es": "had seen",
+     "ja": "had seen",
+     "ko": "had seen",
+     "hi": "had seen",
+     "pt": "had seen"
+    },
+    {
+     "en": "have seen",
+     "zh": "have seen",
+     "es": "have seen",
+     "ja": "have seen",
+     "ko": "have seen",
+     "hi": "have seen",
+     "pt": "have seen"
+    }
    ],
    "ans": 1,
    "lines": [
     {
      "v": "T",
-     "say": "小測驗！想說：如果我有看到信，我就會回了。"
+     "say": "Quiz time! You want to say: if I had seen the email, I'd have replied.",
+     "tr": {
+      "zh": "小測驗！想說：如果我有看到信，我就會回了。",
+      "es": "¡Hora del quiz! Quieres decir: si hubiera visto el email, habría respondido.",
+      "ja": "クイズ！「メールを見ていたら返信したのに」と言いたい。",
+      "ko": "퀴즈! '이메일을 봤으면 답장했을 텐데'라고 하고 싶어요.",
+      "hi": "क्विज़! आप कहना चाहते हैं: ईमेल देखा होता तो जवाब दे देता।",
+      "pt": "Hora do quiz! Você quer dizer: se tivesse visto o email, teria respondido."
+     }
     },
     {
      "v": "A",
      "say": "If I blank the email, I'd have replied.",
-     "zh": "？？？"
+     "tr": {
+      "zh": "？？？",
+      "es": "???",
+      "ja": "???",
+      "ko": "???",
+      "hi": "???",
+      "pt": "???"
+     }
     },
     {
      "v": "T",
-     "say": "空格要填什麼？A、B、還是 C？"
+     "say": "What goes in the blank? A, B, or C?",
+     "tr": {
+      "zh": "空格要填什麼？A、B 還是 C？",
+      "es": "¿Qué va en el hueco? ¿A, B o C?",
+      "ja": "空欄に入るのは？A、B、それとも C？",
+      "ko": "빈칸에 뭐가 들어갈까요? A, B, C?",
+      "hi": "खाली जगह में क्या आएगा? A, B या C?",
+      "pt": "O que vai no espaço? A, B ou C?"
+     }
     },
     {
      "v": "T",
      "say": "",
-     "cap": "倒數⋯⋯",
+     "cap": {
+      "en": "Counting down…",
+      "zh": "倒數⋯⋯",
+      "es": "Cuenta atrás…",
+      "ja": "カウントダウン…",
+      "ko": "카운트다운…",
+      "hi": "उलटी गिनती…",
+      "pt": "Contagem regressiva…"
+     },
      "pause": 3,
      "countdown": true
     },
     {
      "v": "T",
-     "say": "答案是 B！與過去相反，要用 had seen。",
+     "say": "It's B! It's the opposite of the past, so we use had seen.",
+     "tr": {
+      "zh": "答案是 B！與過去相反，要用 had seen。",
+      "es": "¡Es la B! Es lo contrario del pasado: had seen.",
+      "ja": "答えは B！過去の反対なので had seen。",
+      "ko": "정답은 B! 과거와 반대니까 had seen.",
+      "hi": "जवाब है B! अतीत के उलट, तो had seen.",
+      "pt": "É a B! É o contrário do passado: had seen."
+     },
      "reveal": true
     }
    ]
@@ -176,25 +458,65 @@
    "items": [
     [
      "If I had known…",
-     "與過去相反"
+     {
+      "en": "opposite of the past",
+      "zh": "與過去相反",
+      "es": "contrario al pasado",
+      "ja": "過去の反対",
+      "ko": "과거와 반대",
+      "hi": "अतीत के उलट",
+      "pt": "contrário do passado"
+     }
     ],
     [
      "should have",
-     "早該…"
+     {
+      "en": "it was the right thing",
+      "zh": "早該…",
+      "es": "debería haber…",
+      "ja": "…すべきだった",
+      "ko": "…했어야 했는데",
+      "hi": "करना चाहिए था",
+      "pt": "deveria ter…"
+     }
     ],
     [
-     "混合條件句",
-     "過去影響現在"
+     "mixed conditional",
+     {
+      "en": "the past changes now",
+      "zh": "過去影響現在",
+      "es": "el pasado cambia el presente",
+      "ja": "過去が今に影響",
+      "ko": "과거가 현재에 영향",
+      "hi": "अतीत अभी को बदले",
+      "pt": "passado muda o agora"
+     }
     ]
    ],
    "lines": [
     {
      "v": "T",
-     "say": "今天學會了第三條件句和混合條件句！"
+     "say": "Today we learned the third conditional and mixed conditionals!",
+     "tr": {
+      "zh": "今天學會了第三條件句和混合條件句！",
+      "es": "¡Hoy aprendimos el tercer condicional y los mixtos!",
+      "ja": "今日は仮定法過去完了と混合仮定法を覚えたね！",
+      "ko": "오늘은 가정법 과거완료와 혼합 가정법을 배웠어요!",
+      "hi": "आज हमने third और mixed conditionals सीखे!",
+      "pt": "Hoje aprendemos a terceira condicional e a mista!"
+     }
     },
     {
      "v": "T",
-     "say": "打開 BinBin，每天用一則新聞練英文。我們下次見！",
+     "say": "Practise with one news story a day in BinBin. See you next time!",
+     "tr": {
+      "zh": "打開 BinBin，每天用一則新聞練英文。下次見！",
+      "es": "Practica con una noticia al día en BinBin. ¡Hasta la próxima!",
+      "ja": "BinBin で毎日ニュース1本で練習しよう。またね！",
+      "ko": "BinBin에서 매일 뉴스 한 편으로 연습해요. 다음에 또 만나요!",
+      "hi": "BinBin में रोज़ एक खबर से अभ्यास करें। फिर मिलेंगे!",
+      "pt": "Pratique com uma notícia por dia no BinBin. Até a próxima!"
+     },
      "end": true
     }
    ]

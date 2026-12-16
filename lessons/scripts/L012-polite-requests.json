@@ -1,44 +1,93 @@
 {
  "id": "L012",
- "title": "客氣地拜託別人",
+ "lang": "en",
+ "title": {
+  "en": "Asking politely",
+  "zh": "客氣地拜託別人",
+  "es": "Pedir con educación",
+  "ja": "丁寧にお願いする",
+  "ko": "정중하게 부탁하기",
+  "hi": "विनम्रता से कुछ माँगना",
+  "pt": "Pedindo com educação"
+ },
  "subtitle": "I was wondering if・Would you mind・Any chance",
  "level": "B1–B2",
  "kind": "phrase",
  "date": "2026-11-03",
  "teacher": "aoife",
  "voices": {
-  "T": "zh-TW-HsiaoChenNeural",
-  "TE": "en-IE-EmilyNeural",
+  "T": "en-US-AvaMultilingualNeural",
+  "TE": "en-US-AvaMultilingualNeural",
   "A": "en-IE-EmilyNeural",
   "B": "en-IE-ConnorNeural"
  },
  "prosody": {
   "T": [
-   "+4%",
+   "+0%",
    "+0Hz"
   ],
   "TE": [
-   "-6%",
+   "+0%",
+   "+0Hz"
+  ],
+  "A": [
+   "-4%",
    "+2Hz"
+  ],
+  "B": [
+   "-4%",
+   "+4Hz"
   ]
  },
  "slides": [
   {
    "type": "hook",
    "big": [
-    "想請人幫忙",
+    {
+     "en": "Need a favour?",
+     "zh": "想請人幫忙",
+     "es": "¿Necesitas un favor?",
+     "ja": "頼みごとがある？",
+     "ko": "부탁할 게 있어요?",
+     "hi": "कोई मदद चाहिए?",
+     "pt": "Precisa de um favor?"
+    },
     "Can you…?",
-    "太直接了嗎？"
+    {
+     "en": "Too direct?",
+     "zh": "太直接了嗎？",
+     "es": "¿Demasiado directo?",
+     "ja": "直接すぎる？",
+     "ko": "너무 직설적인가요?",
+     "hi": "बहुत सीधा है?",
+     "pt": "Direto demais?"
+    }
    ],
    "emoji": "🙏",
    "lines": [
     {
      "v": "T",
-     "say": "想拜託別人，只會說 Can you 嗎？"
+     "say": "When you ask for something, do you only say can you?",
+     "tr": {
+      "zh": "想拜託別人，只會說 Can you 嗎？",
+      "es": "Cuando pides algo, ¿solo dices can you?",
+      "ja": "頼むとき Can you しか言えない？",
+      "ko": "부탁할 때 Can you만 쓰나요?",
+      "hi": "कुछ माँगते समय क्या सिर्फ़ can you कहते हैं?",
+      "pt": "Quando pede algo, só diz can you?"
+     }
     },
     {
      "v": "T",
-     "say": "今天學三種更客氣、更像母語人士的說法！"
+     "say": "Let's learn three more polite ways, like a native speaker!",
+     "tr": {
+      "zh": "今天學三種更客氣、更像母語人士的說法！",
+      "es": "¡Tres formas más educadas, como un nativo!",
+      "ja": "もっと丁寧でネイティブらしい言い方を3つ！",
+      "ko": "더 정중하고 원어민 같은 표현 세 가지!",
+      "hi": "तीन और विनम्र तरीके, बिल्कुल नेटिव जैसे!",
+      "pt": "Três jeitos mais educados, como um nativo!"
+     }
     }
    ]
   },
@@ -46,27 +95,65 @@
    "type": "phrase",
    "num": "1",
    "phrase": "I was wondering if…",
-   "meaning": "不知道能不能…",
+   "meaning": {
+    "en": "I'd like to ask if…",
+    "zh": "不知道能不能…",
+    "es": "me preguntaba si…",
+    "ja": "…できないかなと思って",
+    "ko": "혹시 …할 수 있을까 해서요",
+    "hi": "मैं सोच रहा था कि क्या…",
+    "pt": "eu queria saber se…"
+   },
    "img": "scene-study",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第一個，I was wondering if，聽起來非常客氣。"
+     "say": "Number one: I was wondering if. It sounds very polite.",
+     "tr": {
+      "zh": "第一個：I was wondering if，聽起來非常客氣。",
+      "es": "Número uno: I was wondering if. Suena muy educado.",
+      "ja": "1つ目は I was wondering if。とても丁寧に聞こえる。",
+      "ko": "첫 번째는 I was wondering if. 아주 정중하게 들려요.",
+      "hi": "पहला: I was wondering if. यह बहुत विनम्र लगता है।",
+      "pt": "Número um: I was wondering if. Soa muito educado."
+     }
     },
     {
      "v": "A",
      "say": "I was wondering if I could leave early today.",
-     "zh": "不知道我今天能不能早點下班？"
+     "tr": {
+      "zh": "不知道我今天能不能早點下班？",
+      "es": "Me preguntaba si podría salir antes hoy.",
+      "ja": "今日、早めに上がれないかなと思って。",
+      "ko": "혹시 오늘 좀 일찍 퇴근해도 될까요?",
+      "hi": "मैं सोच रही थी कि क्या आज जल्दी जा सकती हूँ।",
+      "pt": "Eu queria saber se posso sair mais cedo hoje."
+     }
     },
     {
      "v": "B",
      "say": "That should be grand. Just let me know.",
-     "zh": "應該沒問題，跟我說一聲就好。"
+     "tr": {
+      "zh": "應該沒問題，跟我說一聲就好。",
+      "es": "No debería haber problema. Solo avísame.",
+      "ja": "大丈夫だと思うよ。声だけかけてね。",
+      "ko": "괜찮을 거예요. 말만 해 줘요.",
+      "hi": "कोई दिक्कत नहीं होनी चाहिए। बस बता देना।",
+      "pt": "Deve dar, sim. Só me avisa."
+     }
     },
     {
      "v": "T",
-     "say": "雖然用過去式，但其實是在問現在的事喔。"
+     "say": "It uses the past tense, but you're asking about now.",
+     "tr": {
+      "zh": "雖然用過去式，但其實是在問現在的事。",
+      "es": "Usa el pasado, pero preguntas por ahora.",
+      "ja": "過去形を使うけど、今のことを聞いている。",
+      "ko": "과거형이지만 지금 일을 묻는 거예요.",
+      "hi": "इसमें past tense है, पर आप अभी के बारे में पूछ रहे हैं।",
+      "pt": "Usa o passado, mas você pergunta sobre agora."
+     }
     }
    ]
   },
@@ -74,27 +161,65 @@
    "type": "phrase",
    "num": "2",
    "phrase": "Would you mind…?",
-   "meaning": "你介意…嗎？",
+   "meaning": {
+    "en": "Is it OK for you if…?",
+    "zh": "你介意…嗎？",
+    "es": "¿Te importaría…?",
+    "ja": "…してもらえますか？",
+    "ko": "…해 주실래요?",
+    "hi": "क्या आपको … में दिक्कत होगी?",
+    "pt": "Você se importaria de…?"
+   },
    "img": "scene-bell",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第二個，Would you mind，後面要接動詞 ing。"
+     "say": "Number two: would you mind. Put a verb with -ing after it.",
+     "tr": {
+      "zh": "第二個：Would you mind，後面要接動詞 ing。",
+      "es": "Número dos: would you mind. Después va un verbo con -ing.",
+      "ja": "2つ目は Would you mind。後ろは動詞の -ing 形。",
+      "ko": "두 번째는 Would you mind. 뒤에 동사 -ing가 와요.",
+      "hi": "दूसरा: would you mind. इसके बाद -ing वाली क्रिया आती है।",
+      "pt": "Número dois: would you mind. Depois vem um verbo com -ing."
+     }
     },
     {
      "v": "A",
      "say": "Would you mind closing the window?",
-     "zh": "你介意把窗戶關起來嗎？"
+     "tr": {
+      "zh": "你介意把窗戶關起來嗎？",
+      "es": "¿Te importaría cerrar la ventana?",
+      "ja": "窓を閉めてもらえますか？",
+      "ko": "창문 좀 닫아 줄래요?",
+      "hi": "क्या आप खिड़की बंद कर देंगे?",
+      "pt": "Você se importaria de fechar a janela?"
+     }
     },
     {
      "v": "B",
      "say": "Not at all.",
-     "zh": "一點也不介意。"
+     "tr": {
+      "zh": "一點也不介意。",
+      "es": "Para nada.",
+      "ja": "もちろんいいですよ。",
+      "ko": "전혀요.",
+      "hi": "बिल्कुल नहीं।",
+      "pt": "De jeito nenhum."
+     }
     },
     {
      "v": "T",
-     "say": "注意！回答 Not at all，意思是不介意，可以。"
+     "say": "Careful! Not at all means no problem, I'll do it.",
+     "tr": {
+      "zh": "注意！回答 Not at all，意思是不介意，可以。",
+      "es": "¡Ojo! Not at all significa «no me importa, lo hago».",
+      "ja": "注意！Not at all は「全然かまわない」＝OK。",
+      "ko": "주의! Not at all은 '전혀 괜찮아요', 즉 해 준다는 뜻.",
+      "hi": "ध्यान दें! Not at all मतलब कोई दिक्कत नहीं, कर दूँगा।",
+      "pt": "Atenção! Not at all quer dizer «sem problema, eu faço»."
+     }
     }
    ]
   },
@@ -102,64 +227,173 @@
    "type": "phrase",
    "num": "3",
    "phrase": "Is there any chance…?",
-   "meaning": "有沒有可能…？",
+   "meaning": {
+    "en": "Could it be possible…?",
+    "zh": "有沒有可能…？",
+    "es": "¿Habría alguna posibilidad…?",
+    "ja": "…の可能性はありますか？",
+    "ko": "혹시 …할 수 있을까요?",
+    "hi": "क्या कोई गुंजाइश है…?",
+    "pt": "Teria alguma chance…?"
+   },
    "img": "scene-rest",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第三個，Is there any chance，適合比較難開口的請求。"
+     "say": "Number three: is there any chance. Use it for a bigger favour.",
+     "tr": {
+      "zh": "第三個：Is there any chance，適合比較難開口的請求。",
+      "es": "Número tres: is there any chance. Para favores más grandes.",
+      "ja": "3つ目は Is there any chance。言いにくいお願いに。",
+      "ko": "세 번째는 Is there any chance. 부탁하기 어려울 때 써요.",
+      "hi": "तीसरा: is there any chance. बड़े अनुरोध के लिए।",
+      "pt": "Número três: is there any chance. Para pedidos mais difíceis."
+     }
     },
     {
      "v": "A",
      "say": "Is there any chance I could swap my Monday shift?",
-     "zh": "我週一的班有沒有可能換掉？"
+     "tr": {
+      "zh": "我週一的班有沒有可能換掉？",
+      "es": "¿Habría alguna posibilidad de cambiar mi turno del lunes?",
+      "ja": "月曜のシフト、変えてもらえる可能性はありますか？",
+      "ko": "혹시 월요일 근무 바꿀 수 있을까요?",
+      "hi": "क्या मेरी सोमवार की शिफ्ट बदलने की कोई गुंजाइश है?",
+      "pt": "Teria alguma chance de trocar meu turno de segunda?"
+     }
     },
     {
      "v": "B",
      "say": "I'll have a look at the rota.",
-     "zh": "我看一下班表。"
+     "tr": {
+      "zh": "我看一下班表。",
+      "es": "Echaré un vistazo a los turnos.",
+      "ja": "シフト表を見てみるね。",
+      "ko": "근무표 한번 볼게요.",
+      "hi": "मैं शेड्यूल देख लेता हूँ।",
+      "pt": "Vou dar uma olhada na escala."
+     }
     },
     {
      "v": "T",
-     "say": "口語也常縮短成 Any chance，更輕鬆。"
+     "say": "People often say just any chance. It's more relaxed.",
+     "tr": {
+      "zh": "口語也常縮短成 Any chance，更輕鬆。",
+      "es": "Muchos dicen solo any chance. Es más relajado.",
+      "ja": "会話では Any chance と短くすることも多い。",
+      "ko": "줄여서 Any chance라고도 많이 해요. 더 편하게.",
+      "hi": "लोग अक्सर बस any chance कहते हैं। ज़्यादा सहज।",
+      "pt": "Muita gente diz só any chance. Fica mais leve."
+     }
     }
    ]
   },
   {
    "type": "quiz",
    "q": "Would you mind helping me?",
-   "ask": "對方回 Not at all，意思是？",
+   "ask": {
+    "en": "They answer Not at all. What does it mean?",
+    "zh": "對方回 Not at all，意思是？",
+    "es": "Responde Not at all. ¿Qué significa?",
+    "ja": "相手が Not at all と答えた。意味は？",
+    "ko": "상대가 Not at all이라고 했어요. 무슨 뜻일까요?",
+    "hi": "जवाब मिला Not at all. मतलब क्या है?",
+    "pt": "A resposta foi Not at all. O que significa?"
+   },
    "opts": [
-    "不幫你",
-    "願意幫你",
-    "不知道"
+    {
+     "en": "No, I won't help",
+     "zh": "不幫你",
+     "es": "No te ayudo",
+     "ja": "手伝わない",
+     "ko": "안 도와줄게",
+     "hi": "मैं मदद नहीं करूँगा",
+     "pt": "Não vou ajudar"
+    },
+    {
+     "en": "Yes, I'm happy to help",
+     "zh": "願意幫你",
+     "es": "Sí, te ayudo encantado",
+     "ja": "喜んで手伝う",
+     "ko": "기꺼이 도와줄게",
+     "hi": "हाँ, खुशी से मदद करूँगा",
+     "pt": "Sim, ajudo com prazer"
+    },
+    {
+     "en": "I don't know",
+     "zh": "不知道",
+     "es": "No lo sé",
+     "ja": "わからない",
+     "ko": "모르겠어",
+     "hi": "मुझे नहीं पता",
+     "pt": "Não sei"
+    }
    ],
    "ans": 1,
    "lines": [
     {
      "v": "T",
-     "say": "小測驗！你問同事："
+     "say": "Quiz time! You ask your coworker:",
+     "tr": {
+      "zh": "小測驗！你問同事：",
+      "es": "¡Hora del quiz! Le preguntas a tu compañero:",
+      "ja": "クイズ！同僚に聞きます：",
+      "ko": "퀴즈! 동료에게 물어요:",
+      "hi": "क्विज़! आप साथी से पूछते हैं:",
+      "pt": "Hora do quiz! Você pergunta ao colega:"
+     }
     },
     {
      "v": "A",
      "say": "Would you mind helping me?",
-     "zh": "？？？"
+     "tr": {
+      "zh": "？？？",
+      "es": "???",
+      "ja": "???",
+      "ko": "???",
+      "hi": "???",
+      "pt": "???"
+     }
     },
     {
      "v": "T",
-     "say": "他回答 Not at all，是什麼意思？A、B、還是 C？"
+     "say": "He says not at all. What does it mean? A, B, or C?",
+     "tr": {
+      "zh": "他回答 Not at all，是什麼意思？A、B 還是 C？",
+      "es": "Te dice not at all. ¿Qué significa? ¿A, B o C?",
+      "ja": "彼は Not at all と答えた。意味は？A、B、C？",
+      "ko": "그가 Not at all이래요. 무슨 뜻? A, B, C?",
+      "hi": "वह कहता है not at all. मतलब? A, B या C?",
+      "pt": "Ele diz not at all. O que significa? A, B ou C?"
+     }
     },
     {
      "v": "T",
      "say": "",
-     "cap": "倒數⋯⋯",
+     "cap": {
+      "en": "Counting down…",
+      "zh": "倒數⋯⋯",
+      "es": "Cuenta atrás…",
+      "ja": "カウントダウン…",
+      "ko": "카운트다운…",
+      "hi": "उलटी गिनती…",
+      "pt": "Contagem regressiva…"
+     },
      "pause": 3,
      "countdown": true
     },
     {
      "v": "T",
-     "say": "答案是 B！Not at all，就是不介意，願意幫你。",
+     "say": "It's B! Not at all means I don't mind. Happy to help!",
+     "tr": {
+      "zh": "答案是 B！Not at all，就是不介意，願意幫你。",
+      "es": "¡Es la B! Not at all: no me importa, ¡te ayudo!",
+      "ja": "答えは B！Not at all は「全然いいよ」。",
+      "ko": "정답은 B! Not at all은 '괜찮아, 도와줄게'.",
+      "hi": "जवाब है B! Not at all मतलब कोई दिक्कत नहीं, मदद करूँगा!",
+      "pt": "É a B! Not at all: não me importo, ajudo sim!"
+     },
      "reveal": true
     }
    ]
@@ -170,25 +404,65 @@
    "items": [
     [
      "I was wondering if…",
-     "不知道能不能…"
+     {
+      "en": "I'd like to ask if…",
+      "zh": "不知道能不能…",
+      "es": "me preguntaba si…",
+      "ja": "…できないかな",
+      "ko": "혹시 …할까요",
+      "hi": "क्या मैं…",
+      "pt": "será que…"
+     }
     ],
     [
      "Would you mind…?",
-     "你介意…嗎？"
+     {
+      "en": "Is it OK for you to…?",
+      "zh": "你介意…嗎？",
+      "es": "¿te importaría…?",
+      "ja": "…してもらえる？",
+      "ko": "…해 줄래요?",
+      "hi": "क्या आप…",
+      "pt": "se importaria de…?"
+     }
     ],
     [
      "Any chance…?",
-     "有沒有可能…？"
+     {
+      "en": "Could it be possible…?",
+      "zh": "有沒有可能…？",
+      "es": "¿alguna posibilidad…?",
+      "ja": "…は可能？",
+      "ko": "혹시 …?",
+      "hi": "कोई गुंजाइश…?",
+      "pt": "alguma chance…?"
+     }
     ]
    ],
    "lines": [
     {
      "v": "T",
-     "say": "今天學會了三種客氣的拜託說法！"
+     "say": "Today we learned three polite ways to ask!",
+     "tr": {
+      "zh": "今天學會了三種客氣的拜託說法！",
+      "es": "¡Hoy aprendimos tres formas educadas de pedir!",
+      "ja": "今日は丁寧なお願いの仕方を3つ覚えたね！",
+      "ko": "오늘은 정중하게 부탁하는 법 세 가지를 배웠어요!",
+      "hi": "आज हमने विनम्रता से माँगने के तीन तरीके सीखे!",
+      "pt": "Hoje aprendemos três jeitos educados de pedir!"
+     }
     },
     {
      "v": "T",
-     "say": "打開 BinBin，每天用一則新聞練英文。我們下次見！",
+     "say": "Practise with one news story a day in BinBin. See you next time!",
+     "tr": {
+      "zh": "打開 BinBin，每天用一則新聞練英文。下次見！",
+      "es": "Practica con una noticia al día en BinBin. ¡Hasta la próxima!",
+      "ja": "BinBin で毎日ニュース1本で練習しよう。またね！",
+      "ko": "BinBin에서 매일 뉴스 한 편으로 연습해요. 다음에 또 만나요!",
+      "hi": "BinBin में रोज़ एक खबर से अभ्यास करें। फिर मिलेंगे!",
+      "pt": "Pratique com uma notícia por dia no BinBin. Até a próxima!"
+     },
      "end": true
     }
    ]

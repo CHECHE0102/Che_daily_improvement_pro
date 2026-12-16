@@ -1,34 +1,93 @@
 {
  "id": "L037",
- "title": "約朋友出去三句話",
+ "lang": "en",
+ "title": {
+  "en": "Three lines for making plans with friends",
+  "zh": "約朋友出去三句話",
+  "es": "Tres frases para quedar con amigos",
+  "ja": "友達を誘う3つのフレーズ",
+  "ko": "친구랑 약속 잡는 세 문장",
+  "hi": "दोस्तों के साथ प्लान बनाने के तीन वाक्य",
+  "pt": "Três frases para marcar com amigos"
+ },
  "subtitle": "Are you free・What time suits you・See you there",
  "level": "A2",
  "kind": "phrase",
  "date": "2026-11-23",
  "teacher": "cian",
  "voices": {
-  "T": "zh-TW-YunJheNeural",
-  "TE": "en-IE-ConnorNeural",
+  "T": "en-US-AndrewMultilingualNeural",
+  "TE": "en-US-AndrewMultilingualNeural",
   "A": "en-IE-EmilyNeural",
   "B": "en-IE-ConnorNeural"
+ },
+ "prosody": {
+  "T": [
+   "+0%",
+   "+0Hz"
+  ],
+  "TE": [
+   "+0%",
+   "+0Hz"
+  ],
+  "A": [
+   "-4%",
+   "+2Hz"
+  ],
+  "B": [
+   "-4%",
+   "+4Hz"
+  ]
  },
  "slides": [
   {
    "type": "hook",
    "big": [
-    "想約朋友",
+    {
+     "en": "Want to meet up?",
+     "zh": "想約朋友",
+     "es": "¿Quieres quedar?",
+     "ja": "友達を誘いたい",
+     "ko": "친구랑 만나고 싶어요",
+     "hi": "मिलना चाहते हैं?",
+     "pt": "Quer marcar algo?"
+    },
     "Are you free?",
-    "接下來怎麼說？"
+    {
+     "en": "What comes next?",
+     "zh": "接下來怎麼說？",
+     "es": "¿Y luego qué dices?",
+     "ja": "次は何て言う？",
+     "ko": "다음엔 뭐라고 하죠?",
+     "hi": "आगे क्या कहें?",
+     "pt": "E depois, o que dizer?"
+    }
    ],
    "emoji": "📅",
    "lines": [
     {
      "v": "T",
-     "say": "想約新朋友出去，卻不知道怎麼開口？"
+     "say": "Want to ask a new friend out, but don't know how to start?",
+     "tr": {
+      "zh": "想約新朋友出去，卻不知道怎麼開口？",
+      "es": "¿Quieres quedar con un amigo nuevo pero no sabes cómo empezar?",
+      "ja": "新しい友達を誘いたいけど、どう切り出せばいい？",
+      "ko": "새 친구랑 만나고 싶은데 어떻게 말을 꺼낼지 모르겠어요?",
+      "hi": "किसी नए दोस्त को बुलाना है, पर शुरू कैसे करें?",
+      "pt": "Quer chamar um amigo novo para sair, mas não sabe como começar?"
+     }
     },
     {
      "v": "T",
-     "say": "今天教你約朋友最好用的三句英文！"
+     "say": "Today, the three best lines for making plans!",
+     "tr": {
+      "zh": "今天教你約朋友最好用的三句英文！",
+      "es": "¡Hoy, las tres mejores frases para hacer planes!",
+      "ja": "今日は予定を立てるのに最高の3つのフレーズ！",
+      "ko": "오늘은 약속 잡을 때 최고의 세 문장!",
+      "hi": "आज, प्लान बनाने के तीन सबसे अच्छे वाक्य!",
+      "pt": "Hoje, as três melhores frases para fazer planos!"
+     }
     }
    ]
   },
@@ -36,27 +95,65 @@
    "type": "phrase",
    "num": "1",
    "phrase": "Are you free on…?",
-   "meaning": "你…有空嗎？",
+   "meaning": {
+    "en": "do you have time on…?",
+    "zh": "你…有空嗎？",
+    "es": "¿tienes tiempo el…?",
+    "ja": "…は空いてる？",
+    "ko": "…에 시간 있어?",
+    "hi": "… को फ़्री हो?",
+    "pt": "está livre na…?"
+   },
    "img": "scene-bell",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第一個，先問對方哪天有沒有空。"
+     "say": "Number one: first ask if they're free on a certain day.",
+     "tr": {
+      "zh": "第一個，先問對方哪天有沒有空。",
+      "es": "Número uno: primero pregunta si está libre algún día.",
+      "ja": "1つ目：まずその日が空いているか聞こう。",
+      "ko": "첫 번째: 먼저 그날 시간 있는지 물어봐요.",
+      "hi": "पहला: पहले पूछें कि किसी दिन फ़्री हैं या नहीं।",
+      "pt": "Número um: primeiro pergunte se a pessoa está livre num dia."
+     }
     },
     {
      "v": "A",
      "say": "Are you free on Saturday?",
-     "zh": "你星期六有空嗎？"
+     "tr": {
+      "zh": "你星期六有空嗎？",
+      "es": "¿Estás libre el sábado?",
+      "ja": "土曜日、空いてる？",
+      "ko": "토요일에 시간 있어?",
+      "hi": "शनिवार को फ़्री हो?",
+      "pt": "Você está livre no sábado?"
+     }
     },
     {
      "v": "B",
      "say": "I am, yeah. What's the plan?",
-     "zh": "有啊，要做什麼？"
+     "tr": {
+      "zh": "有啊，要做什麼？",
+      "es": "Sí. ¿Cuál es el plan?",
+      "ja": "うん、空いてるよ。何するの？",
+      "ko": "응, 있어. 뭐 할 건데?",
+      "hi": "हाँ। क्या प्लान है?",
+      "pt": "Estou, sim. Qual é o plano?"
+     }
     },
     {
      "v": "T",
-     "say": "星期幾前面用 on，像 on Friday。"
+     "say": "Use on before days of the week, like on Friday.",
+     "tr": {
+      "zh": "星期幾前面用 on，像 on Friday。",
+      "es": "Usa on antes de los días de la semana, como on Friday.",
+      "ja": "曜日の前は on。on Friday みたいに。",
+      "ko": "요일 앞에는 on, 예를 들어 on Friday.",
+      "hi": "हफ़्ते के दिनों से पहले on, जैसे on Friday.",
+      "pt": "Use on antes dos dias da semana, como on Friday."
+     }
     }
    ]
   },
@@ -64,27 +161,65 @@
    "type": "phrase",
    "num": "2",
    "phrase": "What time suits you?",
-   "meaning": "你幾點方便？",
+   "meaning": {
+    "en": "what time is good for you?",
+    "zh": "你幾點方便？",
+    "es": "¿a qué hora te viene bien?",
+    "ja": "何時が都合いい？",
+    "ko": "몇 시가 편해?",
+    "hi": "आपके लिए कौन सा समय ठीक है?",
+    "pt": "que horas fica bom para você?"
+   },
    "img": "scene-study",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第二個，問對方幾點方便，很貼心。"
+     "say": "Number two: asking what time works for them is really thoughtful.",
+     "tr": {
+      "zh": "第二個，問對方幾點方便，很貼心。",
+      "es": "Número dos: preguntar qué hora le viene bien es muy considerado.",
+      "ja": "2つ目：相手の都合のいい時間を聞くのは気が利いてる。",
+      "ko": "두 번째: 몇 시가 편한지 물어보면 배려 있어 보여요.",
+      "hi": "दूसरा: पूछना कि कौन सा समय ठीक रहेगा, बहुत अच्छा लगता है।",
+      "pt": "Número dois: perguntar que horas fica bom é bem atencioso."
+     }
     },
     {
      "v": "A",
      "say": "What time suits you?",
-     "zh": "你幾點方便？"
+     "tr": {
+      "zh": "你幾點方便？",
+      "es": "¿A qué hora te viene bien?",
+      "ja": "何時が都合いい？",
+      "ko": "몇 시가 편해?",
+      "hi": "तुम्हारे लिए कौन सा समय ठीक है?",
+      "pt": "Que horas fica bom para você?"
+     }
     },
     {
      "v": "B",
      "say": "Anytime after two is grand.",
-     "zh": "兩點以後都可以。"
+     "tr": {
+      "zh": "兩點以後都可以。",
+      "es": "Cualquier hora después de las dos me va bien.",
+      "ja": "2時以降ならいつでも大丈夫。",
+      "ko": "두 시 이후면 아무 때나 괜찮아.",
+      "hi": "दो बजे के बाद कभी भी ठीक है।",
+      "pt": "Qualquer hora depois das duas está ótimo."
+     }
     },
     {
      "v": "T",
-     "say": "suits you，就是對你來說方便。"
+     "say": "Suits you means it works well for you.",
+     "tr": {
+      "zh": "suits you，就是對你來說方便。",
+      "es": "Suits you significa que te viene bien.",
+      "ja": "suits you は「あなたに都合がいい」。",
+      "ko": "suits you는 너한테 편하다는 뜻.",
+      "hi": "Suits you मतलब आपके लिए ठीक है।",
+      "pt": "Suits you quer dizer que fica bom para você."
+     }
     }
    ]
   },
@@ -92,64 +227,173 @@
    "type": "phrase",
    "num": "3",
    "phrase": "See you there!",
-   "meaning": "到時見！",
+   "meaning": {
+    "en": "see you then!",
+    "zh": "到時見！",
+    "es": "¡nos vemos allí!",
+    "ja": "じゃあ、そこで！",
+    "ko": "거기서 봐!",
+    "hi": "वहीं मिलते हैं!",
+    "pt": "te vejo lá!"
+   },
    "img": "scene-win",
    "scene": "scene-party",
    "lines": [
     {
      "v": "T",
-     "say": "第三個，約好了，最後這樣說。"
+     "say": "Number three: once it's all set, finish like this.",
+     "tr": {
+      "zh": "第三個，約好了，最後這樣說。",
+      "es": "Número tres: cuando ya está todo, termina así.",
+      "ja": "3つ目：約束が決まったら、最後にこう言おう。",
+      "ko": "세 번째: 약속이 정해지면 마지막에 이렇게 말해요.",
+      "hi": "तीसरा: सब तय हो जाए, तो आख़िर में ऐसा कहें।",
+      "pt": "Número três: quando estiver tudo certo, termine assim."
+     }
     },
     {
      "v": "A",
      "say": "Grand, the café at three, so.",
-     "zh": "好，那就三點咖啡店。"
+     "tr": {
+      "zh": "好，那就三點咖啡店。",
+      "es": "Vale, entonces en la cafetería a las tres.",
+      "ja": "よし、じゃあ3時にカフェね。",
+      "ko": "좋아, 그럼 세 시에 카페에서.",
+      "hi": "ठीक है, तो तीन बजे कैफ़े में।",
+      "pt": "Beleza, então no café às três."
+     }
     },
     {
      "v": "B",
      "say": "Perfect. See you there!",
-     "zh": "完美，到時見！"
+     "tr": {
+      "zh": "完美，到時見！",
+      "es": "Perfecto. ¡Nos vemos allí!",
+      "ja": "完璧。じゃあ、そこで！",
+      "ko": "완벽해. 거기서 봐!",
+      "hi": "बढ़िया। वहीं मिलते हैं!",
+      "pt": "Perfeito. Te vejo lá!"
+     }
     },
     {
      "v": "T",
-     "say": "so 放句尾，是愛爾蘭人說那就這樣。"
+     "say": "So at the end of a sentence is Irish for: that's settled, then.",
+     "tr": {
+      "zh": "so 放句尾，是愛爾蘭人說那就這樣。",
+      "es": "So al final de la frase es el modo irlandés de decir: entonces, así queda.",
+      "ja": "文末の so はアイルランド流の「じゃあ、そういうことで」。",
+      "ko": "문장 끝의 so는 아일랜드식 '그럼 그렇게 하자'.",
+      "hi": "वाक्य के अंत में so आयरिश तरीका है: तो, तय रहा।",
+      "pt": "So no fim da frase é o jeito irlandês de dizer: então, combinado."
+     }
     }
    ]
   },
   {
    "type": "quiz",
    "q": "What time suits you?",
-   "ask": "朋友問你這句，意思是？",
+   "ask": {
+    "en": "A friend asks you this. What does it mean?",
+    "zh": "朋友問你這句，意思是？",
+    "es": "Un amigo te pregunta esto. ¿Qué significa?",
+    "ja": "友達にこう聞かれた。意味は？",
+    "ko": "친구가 이렇게 물어요. 무슨 뜻일까요?",
+    "hi": "दोस्त यह पूछता है। मतलब क्या है?",
+    "pt": "Um amigo te pergunta isso. O que significa?"
+   },
    "opts": [
-    "你幾點下班？",
-    "你幾點方便？",
-    "現在幾點？"
+    {
+     "en": "What time do you finish work?",
+     "zh": "你幾點下班？",
+     "es": "¿A qué hora sales del trabajo?",
+     "ja": "何時に仕事終わる？",
+     "ko": "몇 시에 퇴근해?",
+     "hi": "काम कितने बजे खत्म होता है?",
+     "pt": "Que horas você sai do trabalho?"
+    },
+    {
+     "en": "What time is good for you?",
+     "zh": "你幾點方便？",
+     "es": "¿A qué hora te viene bien?",
+     "ja": "何時が都合いい？",
+     "ko": "몇 시가 편해?",
+     "hi": "आपके लिए कौन सा समय ठीक है?",
+     "pt": "Que horas fica bom para você?"
+    },
+    {
+     "en": "What time is it now?",
+     "zh": "現在幾點？",
+     "es": "¿Qué hora es?",
+     "ja": "今何時？",
+     "ko": "지금 몇 시야?",
+     "hi": "अभी क्या समय है?",
+     "pt": "Que horas são agora?"
+    }
    ],
    "ans": 1,
    "lines": [
     {
      "v": "T",
-     "say": "小測驗！朋友問你："
+     "say": "Quiz time! A friend asks you:",
+     "tr": {
+      "zh": "小測驗！朋友問你：",
+      "es": "¡Hora del quiz! Un amigo te pregunta:",
+      "ja": "クイズ！友達に聞かれた：",
+      "ko": "퀴즈! 친구가 물어요:",
+      "hi": "क्विज़! दोस्त पूछता है:",
+      "pt": "Hora do quiz! Um amigo te pergunta:"
+     }
     },
     {
      "v": "A",
      "say": "What time suits you?",
-     "zh": "？？？"
+     "tr": {
+      "zh": "？？？",
+      "es": "???",
+      "ja": "???",
+      "ko": "???",
+      "hi": "???",
+      "pt": "???"
+     }
     },
     {
      "v": "T",
-     "say": "意思是什麼？A、B、還是 C？"
+     "say": "What does it mean? A, B, or C?",
+     "tr": {
+      "zh": "意思是什麼？A、B 還是 C？",
+      "es": "¿Qué significa? ¿A, B o C?",
+      "ja": "意味は？A、B、それとも C？",
+      "ko": "무슨 뜻일까요? A, B, C?",
+      "hi": "मतलब क्या है? A, B या C?",
+      "pt": "O que significa? A, B ou C?"
+     }
     },
     {
      "v": "T",
      "say": "",
-     "cap": "倒數⋯⋯",
+     "cap": {
+      "en": "Counting down…",
+      "zh": "倒數⋯⋯",
+      "es": "Cuenta atrás…",
+      "ja": "カウントダウン…",
+      "ko": "카운트다운…",
+      "hi": "उलटी गिनती…",
+      "pt": "Contagem regressiva…"
+     },
      "pause": 3,
      "countdown": true
     },
     {
      "v": "T",
-     "say": "答案是 B！suits you，是問你幾點方便。",
+     "say": "It's B! Suits you asks what time is good for you.",
+     "tr": {
+      "zh": "答案是 B！suits you，是問你幾點方便。",
+      "es": "¡Es la B! Suits you pregunta qué hora te viene bien.",
+      "ja": "答えは B！suits you は都合のいい時間を聞いている。",
+      "ko": "정답은 B! suits you는 몇 시가 편한지 묻는 거예요.",
+      "hi": "जवाब है B! Suits you पूछता है कि कौन सा समय ठीक है।",
+      "pt": "É a B! Suits you pergunta que horas fica bom."
+     },
      "reveal": true
     }
    ]
@@ -160,25 +404,65 @@
    "items": [
     [
      "Are you free on…?",
-     "…有空嗎"
+     {
+      "en": "free on…?",
+      "zh": "…有空嗎",
+      "es": "¿libre el…?",
+      "ja": "…空いてる？",
+      "ko": "…에 시간 있어?",
+      "hi": "… को फ़्री?",
+      "pt": "livre na…?"
+     }
     ],
     [
      "What time suits you?",
-     "幾點方便"
+     {
+      "en": "what time is good?",
+      "zh": "幾點方便",
+      "es": "¿a qué hora?",
+      "ja": "何時がいい？",
+      "ko": "몇 시가 편해?",
+      "hi": "कौन सा समय?",
+      "pt": "que horas fica bom?"
+     }
     ],
     [
      "See you there!",
-     "到時見"
+     {
+      "en": "see you then",
+      "zh": "到時見",
+      "es": "nos vemos",
+      "ja": "じゃあそこで",
+      "ko": "그때 봐",
+      "hi": "तब मिलते हैं",
+      "pt": "te vejo lá"
+     }
     ]
    ],
    "lines": [
     {
      "v": "T",
-     "say": "今天學會了三句約朋友的英文，快去約人吧！"
+     "say": "Today we learned three lines for making plans. Go and invite someone!",
+     "tr": {
+      "zh": "今天學會了三句約朋友的英文，快去約人吧！",
+      "es": "Hoy aprendimos tres frases para quedar. ¡Ve a invitar a alguien!",
+      "ja": "今日は友達を誘うフレーズを3つ覚えたね。さっそく誘ってみよう！",
+      "ko": "오늘은 약속 잡는 세 문장을 배웠어요. 어서 친구한테 연락해 봐요!",
+      "hi": "आज हमने प्लान बनाने के तीन वाक्य सीखे। जाइए, किसी को बुलाइए!",
+      "pt": "Hoje aprendemos três frases para marcar com amigos. Vai lá chamar alguém!"
+     }
     },
     {
      "v": "T",
-     "say": "打開 BinBin，每天用一則新聞練英文。我們下次見！",
+     "say": "Practise with one news story a day in BinBin. See you next time!",
+     "tr": {
+      "zh": "打開 BinBin，每天用一則新聞練英文。下次見！",
+      "es": "Practica con una noticia al día en BinBin. ¡Hasta la próxima!",
+      "ja": "BinBin で毎日ニュース1本で練習しよう。またね！",
+      "ko": "BinBin에서 매일 뉴스 한 편으로 연습해요. 다음에 또 만나요!",
+      "hi": "BinBin में रोज़ एक खबर से अभ्यास करें। फिर मिलेंगे!",
+      "pt": "Pratique com uma notícia por dia no BinBin. Até a próxima!"
+     },
      "end": true
     }
    ]

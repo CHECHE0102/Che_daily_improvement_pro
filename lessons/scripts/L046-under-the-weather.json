@@ -1,44 +1,93 @@
 {
  "id": "L046",
- "title": "身體有點不舒服",
+ "lang": "en",
+ "title": {
+  "en": "Feeling a bit unwell",
+  "zh": "身體有點不舒服",
+  "es": "Sentirse un poco mal",
+  "ja": "ちょっと体調が悪い",
+  "ko": "몸이 좀 안 좋아요",
+  "hi": "तबीयत थोड़ी ठीक नहीं",
+  "pt": "Meio indisposto"
+ },
  "subtitle": "under the weather・coming down with・splitting headache",
  "level": "B1",
  "kind": "phrase",
  "date": "2026-12-07",
  "teacher": "aoife",
  "voices": {
-  "T": "zh-TW-HsiaoChenNeural",
-  "TE": "en-IE-EmilyNeural",
+  "T": "en-US-AvaMultilingualNeural",
+  "TE": "en-US-AvaMultilingualNeural",
   "A": "en-IE-EmilyNeural",
   "B": "en-IE-ConnorNeural"
  },
  "prosody": {
   "T": [
-   "+4%",
+   "+0%",
    "+0Hz"
   ],
   "TE": [
-   "-6%",
+   "+0%",
+   "+0Hz"
+  ],
+  "A": [
+   "-4%",
    "+2Hz"
+  ],
+  "B": [
+   "-4%",
+   "+4Hz"
   ]
  },
  "slides": [
   {
    "type": "hook",
    "big": [
-    "身體怪怪的",
+    {
+     "en": "Feeling off",
+     "zh": "身體怪怪的",
+     "es": "Me noto raro",
+     "ja": "なんだか体調が変",
+     "ko": "몸이 이상해요",
+     "hi": "कुछ ठीक नहीं लग रहा",
+     "pt": "Me sentindo estranho"
+    },
     "Under the weather",
-    "怎麼說？"
+    {
+     "en": "How do you say it?",
+     "zh": "怎麼說？",
+     "es": "¿Cómo se dice?",
+     "ja": "どう言う？",
+     "ko": "어떻게 말할까요?",
+     "hi": "कैसे कहें?",
+     "pt": "Como se diz?"
+    }
    ],
    "emoji": "🤒",
    "lines": [
     {
      "v": "T",
-     "say": "覺得自己快感冒了，英文要怎麼說？"
+     "say": "Feel like you're getting a cold? How do you say it in English?",
+     "tr": {
+      "zh": "覺得自己快感冒了，英文要怎麼說？",
+      "es": "¿Sientes que te estás resfriando? ¿Cómo se dice en inglés?",
+      "ja": "風邪をひきそう。英語でどう言う？",
+      "ko": "감기 걸릴 것 같아요. 영어로 어떻게 말할까요?",
+      "hi": "लग रहा है ज़ुकाम होने वाला है? अंग्रेज़ी में कैसे कहें?",
+      "pt": "Sentindo que vai gripar? Como se diz em inglês?"
+     }
     },
     {
      "v": "T",
-     "say": "今天學三句身體不舒服的說法！"
+     "say": "Today, three ways to say you don't feel well!",
+     "tr": {
+      "zh": "今天學三句身體不舒服的說法！",
+      "es": "¡Hoy, tres formas de decir que no te encuentras bien!",
+      "ja": "今日は体調が悪いときの3つの言い方！",
+      "ko": "오늘은 몸이 안 좋을 때 쓰는 세 가지 표현!",
+      "hi": "आज, तबीयत ठीक न होने के तीन तरीके!",
+      "pt": "Hoje, três jeitos de dizer que não está bem!"
+     }
     }
    ]
   },
@@ -46,27 +95,65 @@
    "type": "phrase",
    "num": "1",
    "phrase": "under the weather",
-   "meaning": "身體不太舒服",
+   "meaning": {
+    "en": "a bit unwell",
+    "zh": "身體不太舒服",
+    "es": "un poco pachucho",
+    "ja": "少し具合が悪い",
+    "ko": "몸이 좀 안 좋은",
+    "hi": "थोड़ी तबीयत खराब",
+    "pt": "meio indisposto"
+   },
    "img": "scene-rest",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第一個，under the weather，身體有點不舒服。"
+     "say": "Number one: under the weather. It means a bit unwell.",
+     "tr": {
+      "zh": "第一個，under the weather，身體有點不舒服。",
+      "es": "Número uno: under the weather. Un poco pachucho.",
+      "ja": "1つ目：under the weather。少し具合が悪い。",
+      "ko": "첫 번째: under the weather. 몸이 좀 안 좋다는 뜻.",
+      "hi": "पहला: under the weather. मतलब थोड़ी तबीयत खराब।",
+      "pt": "Número um: under the weather. Meio indisposto."
+     }
     },
     {
      "v": "A",
      "say": "You okay? You look a bit pale.",
-     "zh": "你還好嗎？臉色有點白。"
+     "tr": {
+      "zh": "你還好嗎？臉色有點白。",
+      "es": "¿Estás bien? Te veo un poco pálido.",
+      "ja": "大丈夫？ちょっと顔色悪いよ。",
+      "ko": "괜찮아? 얼굴이 좀 창백해.",
+      "hi": "ठीक हो? थोड़े पीले लग रहे हो।",
+      "pt": "Tudo bem? Você está meio pálido."
+     }
     },
     {
      "v": "B",
      "say": "I'm feeling a bit under the weather.",
-     "zh": "我覺得有點不舒服。"
+     "tr": {
+      "zh": "我覺得有點不舒服。",
+      "es": "Me encuentro un poco pachucho.",
+      "ja": "ちょっと具合が悪くて。",
+      "ko": "몸이 좀 안 좋아.",
+      "hi": "मेरी तबीयत थोड़ी ठीक नहीं है।",
+      "pt": "Estou meio indisposto."
+     }
     },
     {
      "v": "T",
-     "say": "不是天氣，是身體！小病小痛最常用這句。"
+     "say": "It's not about the weather, it's about you! Use it for small aches and pains.",
+     "tr": {
+      "zh": "不是天氣，是身體！小病小痛最常用這句。",
+      "es": "¡No es el tiempo, eres tú! Úsala para molestias pequeñas.",
+      "ja": "天気じゃなくて体のこと！ちょっとした不調に一番使う。",
+      "ko": "날씨가 아니라 몸 얘기예요! 가벼운 아픔에 제일 많이 써요.",
+      "hi": "मौसम नहीं, आपकी तबीयत! छोटी-मोटी तकलीफ़ में यही कहते हैं।",
+      "pt": "Não é o tempo, é você! Use para pequenos mal-estares."
+     }
     }
    ]
   },
@@ -74,27 +161,65 @@
    "type": "phrase",
    "num": "2",
    "phrase": "coming down with something",
-   "meaning": "好像快生病了",
+   "meaning": {
+    "en": "starting to get sick",
+    "zh": "好像快生病了",
+    "es": "ponerse malo",
+    "ja": "何か病気になりかけ",
+    "ko": "아플 것 같은",
+    "hi": "बीमार पड़ने वाला",
+    "pt": "começando a ficar doente"
+   },
    "img": "scene-bell",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第二個，coming down with something，好像快生病了。"
+     "say": "Number two: coming down with something. You're starting to get sick.",
+     "tr": {
+      "zh": "第二個，coming down with something，好像快生病了。",
+      "es": "Número dos: coming down with something. Empiezas a ponerte malo.",
+      "ja": "2つ目：coming down with something。体調を崩しかけている。",
+      "ko": "두 번째: coming down with something. 아프기 시작하는 느낌.",
+      "hi": "दूसरा: coming down with something. आप बीमार पड़ने लगे हैं।",
+      "pt": "Número dois: coming down with something. Começando a ficar doente."
+     }
     },
     {
      "v": "A",
      "say": "I think I'm coming down with something.",
-     "zh": "我好像快生病了。"
+     "tr": {
+      "zh": "我好像快生病了。",
+      "es": "Creo que me estoy poniendo malo.",
+      "ja": "何か病気になりかけてるかも。",
+      "ko": "나 아플 것 같아.",
+      "hi": "मुझे लगता है मैं बीमार पड़ रहा हूँ।",
+      "pt": "Acho que estou ficando doente."
+     }
     },
     {
      "v": "B",
      "say": "Go home and get some rest.",
-     "zh": "回家好好休息吧。"
+     "tr": {
+      "zh": "回家好好休息吧。",
+      "es": "Vete a casa a descansar.",
+      "ja": "家に帰って休みなよ。",
+      "ko": "집에 가서 좀 쉬어.",
+      "hi": "घर जाकर आराम करो।",
+      "pt": "Vai para casa descansar."
+     }
     },
     {
      "v": "T",
-     "say": "也可以說清楚：coming down with a cold，快感冒了。"
+     "say": "You can be exact too: coming down with a cold.",
+     "tr": {
+      "zh": "也可以說清楚：coming down with a cold，快感冒了。",
+      "es": "También puedes concretar: coming down with a cold.",
+      "ja": "はっきり言うなら coming down with a cold。",
+      "ko": "구체적으로 coming down with a cold라고도 해요.",
+      "hi": "साफ़ भी कह सकते हैं: coming down with a cold.",
+      "pt": "Também dá para ser exato: coming down with a cold."
+     }
     }
    ]
   },
@@ -102,64 +227,173 @@
    "type": "phrase",
    "num": "3",
    "phrase": "a splitting headache",
-   "meaning": "頭痛欲裂",
+   "meaning": {
+    "en": "a really bad headache",
+    "zh": "頭痛欲裂",
+    "es": "un dolor de cabeza horrible",
+    "ja": "割れるような頭痛",
+    "ko": "머리가 깨질 듯한 두통",
+    "hi": "तेज़ सिरदर्द",
+    "pt": "uma dor de cabeça horrível"
+   },
    "img": "scene-study",
    "scene": "scene-welcome",
    "lines": [
     {
      "v": "T",
-     "say": "第三個，a splitting headache，頭痛到快裂開。"
+     "say": "Number three: a splitting headache. A headache so bad your head could split.",
+     "tr": {
+      "zh": "第三個，a splitting headache，頭痛到快裂開。",
+      "es": "Número tres: a splitting headache. Te va a estallar la cabeza.",
+      "ja": "3つ目：a splitting headache。頭が割れそうな頭痛。",
+      "ko": "세 번째: a splitting headache. 머리가 깨질 것 같은 두통.",
+      "hi": "तीसरा: a splitting headache. सिर फटने जैसा दर्द।",
+      "pt": "Número três: a splitting headache. Uma dor de cabeça de rachar."
+     }
     },
     {
      "v": "A",
      "say": "Turn it down, I've a splitting headache.",
-     "zh": "小聲點，我頭痛到快裂開。"
+     "tr": {
+      "zh": "小聲點，我頭痛到快裂開。",
+      "es": "Bájalo, que me va a estallar la cabeza.",
+      "ja": "音下げて、頭が割れそうなの。",
+      "ko": "소리 좀 줄여, 머리가 깨질 것 같아.",
+      "hi": "आवाज़ कम करो, मेरा सिर फट रहा है।",
+      "pt": "Abaixa isso, estou com uma dor de cabeça de rachar."
+     }
     },
     {
      "v": "B",
      "say": "Sorry! Do you want some water?",
-     "zh": "抱歉！要不要喝點水？"
+     "tr": {
+      "zh": "抱歉！要不要喝點水？",
+      "es": "¡Perdona! ¿Quieres agua?",
+      "ja": "ごめん！お水いる？",
+      "ko": "미안! 물 좀 줄까?",
+      "hi": "माफ़ करना! पानी चाहिए?",
+      "pt": "Desculpa! Quer água?"
+     }
     },
     {
      "v": "T",
-     "say": "I've a… 是愛爾蘭常見說法，等於 I have a…。"
+     "say": "I've a is common in Ireland. It means I have a.",
+     "tr": {
+      "zh": "I've a… 是愛爾蘭常見說法，等於 I have a…。",
+      "es": "I've a es muy irlandés. Significa I have a.",
+      "ja": "I've a… はアイルランドでよく使う。I have a… と同じ。",
+      "ko": "I've a…는 아일랜드에서 흔한 표현, I have a…와 같아요.",
+      "hi": "I've a आयरलैंड में आम है। मतलब I have a.",
+      "pt": "I've a é comum na Irlanda. Quer dizer I have a."
+     }
     }
    ]
   },
   {
    "type": "quiz",
    "q": "I'm a bit under the weather.",
-   "ask": "同事是什麼意思？",
+   "ask": {
+    "en": "What does your coworker mean?",
+    "zh": "同事是什麼意思？",
+    "es": "¿Qué quiere decir tu compañero?",
+    "ja": "同僚はどういう意味で言った？",
+    "ko": "동료는 무슨 뜻으로 말했을까요?",
+    "hi": "साथी का मतलब क्या है?",
+    "pt": "O que seu colega quer dizer?"
+   },
    "opts": [
-    "他不喜歡天氣",
-    "他在外面淋雨",
-    "他身體不舒服"
+    {
+     "en": "doesn't like the weather",
+     "zh": "他不喜歡天氣",
+     "es": "no le gusta el tiempo",
+     "ja": "天気が嫌い",
+     "ko": "날씨가 싫어",
+     "hi": "मौसम पसंद नहीं",
+     "pt": "não gosta do tempo"
+    },
+    {
+     "en": "got caught in the rain",
+     "zh": "他在外面淋雨",
+     "es": "le pilló la lluvia",
+     "ja": "外で雨に降られた",
+     "ko": "밖에서 비를 맞았어",
+     "hi": "बारिश में भीग गया",
+     "pt": "pegou chuva"
+    },
+    {
+     "en": "isn't feeling well",
+     "zh": "他身體不舒服",
+     "es": "no se encuentra bien",
+     "ja": "体調が悪い",
+     "ko": "몸이 안 좋아",
+     "hi": "तबीयत ठीक नहीं",
+     "pt": "não está se sentindo bem"
+    }
    ],
    "ans": 2,
    "lines": [
     {
      "v": "T",
-     "say": "小測驗！朋友這樣說："
+     "say": "Quiz time! Your friend says:",
+     "tr": {
+      "zh": "小測驗！朋友這樣說：",
+      "es": "¡Hora del quiz! Tu amigo dice:",
+      "ja": "クイズ！友達がこう言った：",
+      "ko": "퀴즈! 친구가 이렇게 말해요:",
+      "hi": "क्विज़! दोस्त कहता है:",
+      "pt": "Hora do quiz! Seu amigo diz:"
+     }
     },
     {
      "v": "A",
      "say": "I'm a bit under the weather.",
-     "zh": "？？？"
+     "tr": {
+      "zh": "？？？",
+      "es": "???",
+      "ja": "???",
+      "ko": "???",
+      "hi": "???",
+      "pt": "???"
+     }
     },
     {
      "v": "T",
-     "say": "同事是什麼意思？A、B、還是 C？"
+     "say": "What do they mean? A, B, or C?",
+     "tr": {
+      "zh": "同事是什麼意思？A、B、還是 C？",
+      "es": "¿Qué quiere decir? ¿A, B o C?",
+      "ja": "どういう意味？A、B、それとも C？",
+      "ko": "무슨 뜻일까요? A, B, C?",
+      "hi": "मतलब क्या है? A, B या C?",
+      "pt": "O que quer dizer? A, B ou C?"
+     }
     },
     {
      "v": "T",
      "say": "",
-     "cap": "倒數⋯⋯",
+     "cap": {
+      "en": "Counting down…",
+      "zh": "倒數⋯⋯",
+      "es": "Cuenta atrás…",
+      "ja": "カウントダウン…",
+      "ko": "카운트다운…",
+      "hi": "उलटी गिनती…",
+      "pt": "Contagem regressiva…"
+     },
      "pause": 3,
      "countdown": true
     },
     {
      "v": "T",
-     "say": "答案是 C！under the weather，就是身體不太舒服。",
+     "say": "It's C! Under the weather means not feeling very well.",
+     "tr": {
+      "zh": "答案是 C！under the weather，就是身體不太舒服。",
+      "es": "¡Es la C! Under the weather: no encontrarse muy bien.",
+      "ja": "答えは C！under the weather は体調があまりよくない。",
+      "ko": "정답은 C! under the weather는 몸이 별로 안 좋다는 뜻.",
+      "hi": "जवाब है C! Under the weather मतलब तबीयत ठीक नहीं।",
+      "pt": "É a C! Under the weather: não estar se sentindo bem."
+     },
      "reveal": true
     }
    ]
@@ -170,25 +404,65 @@
    "items": [
     [
      "under the weather",
-     "身體不太舒服"
+     {
+      "en": "a bit unwell",
+      "zh": "身體不太舒服",
+      "es": "pachucho",
+      "ja": "少し具合が悪い",
+      "ko": "몸이 좀 안 좋음",
+      "hi": "थोड़ी तबीयत खराब",
+      "pt": "indisposto"
+     }
     ],
     [
      "coming down with something",
-     "好像快生病了"
+     {
+      "en": "starting to get sick",
+      "zh": "好像快生病了",
+      "es": "poniéndose malo",
+      "ja": "病気になりかけ",
+      "ko": "아플 것 같음",
+      "hi": "बीमार पड़ने वाला",
+      "pt": "ficando doente"
+     }
     ],
     [
      "a splitting headache",
-     "頭痛欲裂"
+     {
+      "en": "a really bad headache",
+      "zh": "頭痛欲裂",
+      "es": "dolor de cabeza horrible",
+      "ja": "ひどい頭痛",
+      "ko": "심한 두통",
+      "hi": "तेज़ सिरदर्द",
+      "pt": "dor de cabeça forte"
+     }
     ]
    ],
    "lines": [
     {
      "v": "T",
-     "say": "今天學會了三句身體不舒服的說法！"
+     "say": "Today we learned three ways to say you're unwell!",
+     "tr": {
+      "zh": "今天學會了三句身體不舒服的說法！",
+      "es": "¡Hoy aprendimos tres formas de decir que estás malo!",
+      "ja": "今日は体調が悪いときの言い方を3つ覚えたね！",
+      "ko": "오늘은 몸이 안 좋을 때 쓰는 세 표현을 배웠어요!",
+      "hi": "आज हमने तबीयत खराब होने के तीन तरीके सीखे!",
+      "pt": "Hoje aprendemos três jeitos de dizer que não está bem!"
+     }
     },
     {
      "v": "T",
-     "say": "打開 BinBin，每天用一則新聞練英文。我們下次見！",
+     "say": "Practise with one news story a day in BinBin. See you next time!",
+     "tr": {
+      "zh": "打開 BinBin，每天用一則新聞練英文。下次見！",
+      "es": "Practica con una noticia al día en BinBin. ¡Hasta la próxima!",
+      "ja": "BinBin で毎日ニュース1本で練習しよう。またね！",
+      "ko": "BinBin에서 매일 뉴스 한 편으로 연습해요. 다음에 또 만나요!",
+      "hi": "BinBin में रोज़ एक खबर से अभ्यास करें। फिर मिलेंगे!",
+      "pt": "Pratique com uma notícia por dia no BinBin. Até a próxima!"
+     },
      "end": true
     }
    ]

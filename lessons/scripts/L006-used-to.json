@@ -1,157 +1,441 @@
 {
  "id": "L006",
- "title": "used to 和 be used to",
+ "lang": "en",
+ "title": {
+  "en": "used to vs be used to",
+  "zh": "used to 和 be used to",
+  "es": "used to y be used to",
+  "ja": "used to と be used to",
+  "ko": "used to와 be used to",
+  "hi": "used to और be used to",
+  "pt": "used to e be used to"
+ },
  "subtitle": "以前會・已經習慣",
  "level": "B1",
  "kind": "grammar",
  "date": "2026-11-01",
+ "teacher": "cian",
  "voices": {
-  "T": "zh-TW-YunJheNeural",
-  "TE": "en-IE-ConnorNeural",
+  "T": "en-US-AndrewMultilingualNeural",
+  "TE": "en-US-AndrewMultilingualNeural",
   "A": "en-IE-EmilyNeural",
   "B": "en-IE-ConnorNeural"
+ },
+ "prosody": {
+  "T": [
+   "+0%",
+   "+0Hz"
+  ],
+  "TE": [
+   "+0%",
+   "+0Hz"
+  ],
+  "A": [
+   "-4%",
+   "+2Hz"
+  ],
+  "B": [
+   "-4%",
+   "+4Hz"
+  ]
  },
  "slides": [
   {
    "type": "hook",
    "big": [
-    "used to",
+    {
+     "en": "used to",
+     "zh": "used to",
+     "es": "used to",
+     "ja": "used to",
+     "ko": "used to",
+     "hi": "used to",
+     "pt": "used to"
+    },
     "be used to",
-    "差一個字，意思差很多！"
+    {
+     "en": "One small word, a big difference!",
+     "zh": "差一個字，意思差很多！",
+     "es": "¡Una palabra, gran diferencia!",
+     "ja": "1語違いで意味が大違い！",
+     "ko": "한 단어 차이, 뜻은 완전 달라요!",
+     "hi": "एक शब्द का फ़र्क, मतलब बिल्कुल अलग!",
+     "pt": "Uma palavra, grande diferença!"
+    }
    ],
    "emoji": "😵",
    "lines": [
     {
      "v": "T",
-     "say": "used to 和 be used to，只差一個字，意思完全不同！"
+     "say": "used to and be used to. One small word, but a very different meaning!",
+     "tr": {
+      "zh": "used to 和 be used to，只差一個字，意思完全不同！",
+      "es": "used to y be used to: una palabra de diferencia, ¡pero significan cosas muy distintas!",
+      "ja": "used to と be used to、1語違うだけで意味が全然違う！",
+      "ko": "used to와 be used to, 한 단어 차이지만 뜻은 완전 달라요!",
+      "hi": "used to और be used to: बस एक शब्द का फ़र्क, पर मतलब बिल्कुल अलग!",
+      "pt": "used to e be used to: só uma palavra de diferença, mas sentidos bem diferentes!"
+     }
     },
     {
      "v": "T",
-     "say": "一分鐘幫你分清楚！"
+     "say": "Let's make it clear in one minute!",
+     "tr": {
+      "zh": "一分鐘幫你分清楚！",
+      "es": "¡Lo aclaramos en un minuto!",
+      "ja": "1分でスッキリ整理しよう！",
+      "ko": "1분 만에 정리해 줄게요!",
+      "hi": "एक मिनट में समझ लेते हैं!",
+      "pt": "Vamos esclarecer em um minuto!"
+     }
     }
    ]
   },
   {
    "type": "grammar",
-   "kicker": "文法 1",
-   "head": "used to + 原形動詞",
+   "kicker": {
+    "en": "Grammar 1",
+    "zh": "文法 1",
+    "es": "Gramática 1",
+    "ja": "文法 1",
+    "ko": "문법 1",
+    "hi": "व्याकरण 1",
+    "pt": "Gramática 1"
+   },
+   "head": "used to + verb",
    "points": [
-    "以前常常做，現在不做了",
-    "I used to work in a café."
+    {
+     "en": "I did it often before, but not now",
+     "zh": "以前常常做，現在不做了",
+     "es": "Lo hacía antes, pero ya no",
+     "ja": "以前はよくしていた、今はしない",
+     "ko": "예전엔 자주 했지만 지금은 안 해요",
+     "hi": "पहले अक्सर करता था, अब नहीं",
+     "pt": "Fazia antes, mas agora não"
+    },
+    {
+     "en": "I used to work in a café.",
+     "zh": "I used to work in a café. ＝ 我以前在咖啡店工作。",
+     "es": "I used to work in a café. = Antes trabajaba en un café.",
+     "ja": "I used to work in a café. ＝ 前はカフェで働いていた。",
+     "ko": "I used to work in a café. = 예전에 카페에서 일했어요.",
+     "hi": "I used to work in a café. = मैं पहले कैफ़े में काम करता था।",
+     "pt": "I used to work in a café. = Eu trabalhava num café."
+    }
    ],
    "img": "scene-study",
    "lines": [
     {
      "v": "T",
-     "say": "第一個，used to 加原形動詞，表示以前常做，現在不做了。"
+     "say": "First: used to plus a verb. You did it often before, but not now.",
+     "tr": {
+      "zh": "第一個：used to 加原形動詞，表示以前常做，現在不做了。",
+      "es": "Primero: used to más un verbo. Lo hacías antes, pero ya no.",
+      "ja": "1つ目：used to ＋動詞の原形。以前はよくしたけど、今はしない。",
+      "ko": "첫째: used to + 동사원형. 예전엔 자주 했지만 지금은 안 해요.",
+      "hi": "पहला: used to + क्रिया। पहले अक्सर करते थे, अब नहीं।",
+      "pt": "Primeiro: used to + verbo. Você fazia antes, mas agora não."
+     }
     },
     {
      "v": "A",
      "say": "I used to work in a café in Taipei.",
-     "zh": "我以前在台北的咖啡店工作。"
+     "tr": {
+      "zh": "我以前在台北的咖啡店工作。",
+      "es": "Antes trabajaba en un café en Taipéi.",
+      "ja": "前は台北のカフェで働いていたの。",
+      "ko": "예전에 타이베이 카페에서 일했어.",
+      "hi": "मैं पहले ताइपे के एक कैफ़े में काम करती थी।",
+      "pt": "Eu trabalhava num café em Taipé."
+     }
     },
     {
      "v": "B",
      "say": "Oh nice! Do you still make coffee?",
-     "zh": "不錯喔！你現在還會煮咖啡嗎？"
+     "tr": {
+      "zh": "不錯喔！你現在還會煮咖啡嗎？",
+      "es": "¡Qué bien! ¿Todavía haces café?",
+      "ja": "いいね！今でもコーヒー淹れるの？",
+      "ko": "좋네! 지금도 커피 만들어?",
+      "hi": "अरे वाह! क्या तुम अब भी कॉफ़ी बनाती हो?",
+      "pt": "Que legal! Ainda faz café?"
+     }
     },
     {
      "v": "T",
-     "say": "重點是：以前會，現在已經沒有了。"
+     "say": "The key: you did it before, but you don't now.",
+     "tr": {
+      "zh": "重點是：以前會，現在已經沒有了。",
+      "es": "La clave: antes sí, ahora no.",
+      "ja": "ポイントは「以前はしていた、今はしていない」。",
+      "ko": "핵심: 예전엔 했지만 지금은 안 해요.",
+      "hi": "मुख्य बात: पहले करते थे, अब नहीं करते।",
+      "pt": "O ponto: antes sim, agora não."
+     }
     }
    ]
   },
   {
    "type": "grammar",
-   "kicker": "文法 2",
-   "head": "be used to + 名詞 / V-ing",
+   "kicker": {
+    "en": "Grammar 2",
+    "zh": "文法 2",
+    "es": "Gramática 2",
+    "ja": "文法 2",
+    "ko": "문법 2",
+    "hi": "व्याकरण 2",
+    "pt": "Gramática 2"
+   },
+   "head": "be used to + noun / -ing",
    "points": [
-    "已經習慣某件事",
-    "I'm used to the rain now."
+    {
+     "en": "It feels normal to me now",
+     "zh": "已經習慣某件事",
+     "es": "Ya estoy acostumbrado",
+     "ja": "もう慣れている",
+     "ko": "이미 익숙해요",
+     "hi": "अब आदत हो गई है",
+     "pt": "Já estou acostumado"
+    },
+    {
+     "en": "I'm used to the rain now.",
+     "zh": "I'm used to the rain now. ＝ 我已經習慣下雨了。",
+     "es": "I'm used to the rain now. = Ya me acostumbré a la lluvia.",
+     "ja": "I'm used to the rain now. ＝ もう雨に慣れた。",
+     "ko": "I'm used to the rain now. = 이제 비에 익숙해요.",
+     "hi": "I'm used to the rain now. = अब मुझे बारिश की आदत है।",
+     "pt": "I'm used to the rain now. = Já me acostumei com a chuva."
+    }
    ],
    "img": "scene-rest",
    "lines": [
     {
      "v": "T",
-     "say": "第二個，be used to 加名詞或 ing，表示已經習慣。"
+     "say": "Second: be used to plus a noun or -ing. It means it feels normal now.",
+     "tr": {
+      "zh": "第二個：be used to 加名詞或 ing，表示已經習慣了。",
+      "es": "Segundo: be used to más un nombre o -ing. Significa que ya es normal para ti.",
+      "ja": "2つ目：be used to ＋名詞か -ing。「もう慣れている」。",
+      "ko": "둘째: be used to + 명사나 -ing. 이미 익숙하다는 뜻이에요.",
+      "hi": "दूसरा: be used to + संज्ञा या -ing. मतलब अब आदत हो गई है।",
+      "pt": "Segundo: be used to + substantivo ou -ing. Quer dizer que já é normal."
+     }
     },
     {
      "v": "B",
      "say": "Are you used to the weather here?",
-     "zh": "你習慣這裡的天氣了嗎？"
+     "tr": {
+      "zh": "你習慣這裡的天氣了嗎？",
+      "es": "¿Ya te acostumbraste al tiempo de aquí?",
+      "ja": "ここの天気には慣れた？",
+      "ko": "여기 날씨에 익숙해졌어?",
+      "hi": "क्या तुम्हें यहाँ के मौसम की आदत हो गई?",
+      "pt": "Já se acostumou com o tempo daqui?"
+     }
     },
     {
      "v": "A",
      "say": "Yeah, I'm used to the rain now.",
-     "zh": "嗯，我現在已經習慣下雨了。"
+     "tr": {
+      "zh": "嗯，我現在已經習慣下雨了。",
+      "es": "Sí, ya me acostumbré a la lluvia.",
+      "ja": "うん、もう雨には慣れたよ。",
+      "ko": "응, 이제 비에 익숙해.",
+      "hi": "हाँ, अब मुझे बारिश की आदत हो गई है।",
+      "pt": "Sim, já me acostumei com a chuva."
+     }
     },
     {
      "v": "T",
-     "say": "想說還沒習慣，就說 I'm not used to it yet。",
-     "cap": "I'm not used to it yet. ＝ 我還不習慣。"
+     "say": "Not yet? Say: I'm not used to it yet.",
+     "tr": {
+      "zh": "還沒習慣？就說 I'm not used to it yet。",
+      "es": "¿Todavía no? Di: I'm not used to it yet.",
+      "ja": "まだなら I'm not used to it yet. と言おう。",
+      "ko": "아직이라면 I'm not used to it yet.라고 해요.",
+      "hi": "अभी नहीं? कहें: I'm not used to it yet.",
+      "pt": "Ainda não? Diga: I'm not used to it yet."
+     }
     }
    ]
   },
   {
    "type": "grammar",
-   "kicker": "小技巧",
+   "kicker": {
+    "en": "Tip",
+    "zh": "小技巧",
+    "es": "Truco",
+    "ja": "ちょっとしたコツ",
+    "ko": "꿀팁",
+    "hi": "टिप",
+    "pt": "Dica"
+   },
    "head": "get used to",
    "points": [
-    "慢慢變得習慣",
-    "You'll get used to it!"
+    {
+     "en": "slowly start to feel normal",
+     "zh": "慢慢變得習慣",
+     "es": "acostumbrarse poco a poco",
+     "ja": "だんだん慣れる",
+     "ko": "점점 익숙해지다",
+     "hi": "धीरे-धीरे आदत पड़ना",
+     "pt": "se acostumar aos poucos"
+    },
+    {
+     "en": "You'll get used to it!",
+     "zh": "You'll get used to it! ＝ 你會習慣的！",
+     "es": "You'll get used to it! = ¡Ya te acostumbrarás!",
+     "ja": "You'll get used to it! ＝ すぐ慣れるよ！",
+     "ko": "You'll get used to it! = 곧 익숙해질 거야!",
+     "hi": "You'll get used to it! = तुम्हें आदत पड़ जाएगी!",
+     "pt": "You'll get used to it! = Você vai se acostumar!"
+    }
    ],
    "img": "scene-win",
    "lines": [
     {
      "v": "T",
-     "say": "加碼一個，get used to，慢慢變得習慣，很適合安慰新朋友。"
+     "say": "One more: get used to. It's great for cheering up a new friend.",
+     "tr": {
+      "zh": "加碼一個：get used to，慢慢變得習慣，很適合安慰新朋友。",
+      "es": "Uno más: get used to. Ideal para animar a un amigo nuevo.",
+      "ja": "もう1つ：get used to、だんだん慣れる。新しい友達を励ますのにぴったり。",
+      "ko": "하나 더: get used to. 새 친구를 위로할 때 딱이에요.",
+      "hi": "एक और: get used to. नए दोस्त का हौसला बढ़ाने के लिए बढ़िया।",
+      "pt": "Mais um: get used to. Ótimo para animar um amigo novo."
+     }
     },
     {
      "v": "A",
      "say": "Driving on the left is so hard!",
-     "zh": "靠左開車好難！"
+     "tr": {
+      "zh": "靠左開車好難！",
+      "es": "¡Conducir por la izquierda es dificilísimo!",
+      "ja": "左側通行の運転、難しすぎる！",
+      "ko": "왼쪽 운전 너무 어려워!",
+      "hi": "बाईं तरफ़ गाड़ी चलाना बहुत मुश्किल है!",
+      "pt": "Dirigir pela esquerda é muito difícil!"
+     }
     },
     {
      "v": "B",
      "say": "Don't worry, you'll get used to it.",
-     "zh": "別擔心，你會習慣的。"
+     "tr": {
+      "zh": "別擔心，你會習慣的。",
+      "es": "Tranquila, ya te acostumbrarás.",
+      "ja": "大丈夫、すぐ慣れるよ。",
+      "ko": "걱정 마, 곧 익숙해질 거야.",
+      "hi": "चिंता मत करो, आदत पड़ जाएगी।",
+      "pt": "Calma, você vai se acostumar."
+     }
     }
    ]
   },
   {
    "type": "quiz",
    "q": "I ___ driving on the left now.",
-   "ask": "想說「我現在習慣靠左開車了」，要填？",
+   "ask": {
+    "en": "To say \"Driving on the left feels normal to me now\", fill in:",
+    "zh": "想說「我現在習慣靠左開車了」，要填？",
+    "es": "Para decir «ya me acostumbré a conducir por la izquierda», ¿qué pones?",
+    "ja": "「もう左側通行に慣れた」と言うには？",
+    "ko": "'이제 왼쪽 운전에 익숙해'라고 하려면?",
+    "hi": "\"अब मुझे बाईं तरफ़ चलाने की आदत है\" कहने के लिए क्या भरें?",
+    "pt": "Para dizer «já me acostumei a dirigir pela esquerda», o que vai no espaço?"
+   },
    "opts": [
-    "used to",
-    "am used to",
-    "use to"
+    {
+     "en": "used to",
+     "zh": "used to",
+     "es": "used to",
+     "ja": "used to",
+     "ko": "used to",
+     "hi": "used to",
+     "pt": "used to"
+    },
+    {
+     "en": "am used to",
+     "zh": "am used to",
+     "es": "am used to",
+     "ja": "am used to",
+     "ko": "am used to",
+     "hi": "am used to",
+     "pt": "am used to"
+    },
+    {
+     "en": "use to",
+     "zh": "use to",
+     "es": "use to",
+     "ja": "use to",
+     "ko": "use to",
+     "hi": "use to",
+     "pt": "use to"
+    }
    ],
    "ans": 1,
    "lines": [
     {
      "v": "T",
-     "say": "小測驗！想說：我現在已經習慣靠左開車了。"
+     "say": "Quiz time! You want to say: driving on the left feels normal now.",
+     "tr": {
+      "zh": "小測驗！想說：我現在已經習慣靠左開車了。",
+      "es": "¡Hora del quiz! Quieres decir: ya me acostumbré a conducir por la izquierda.",
+      "ja": "クイズ！「もう左側通行に慣れた」と言いたい。",
+      "ko": "퀴즈! '이제 왼쪽 운전에 익숙해'라고 말하고 싶어요.",
+      "hi": "क्विज़! आप कहना चाहते हैं: अब बाईं तरफ़ चलाने की आदत है।",
+      "pt": "Hora do quiz! Você quer dizer: já me acostumei a dirigir pela esquerda."
+     }
     },
     {
      "v": "A",
      "say": "I blank driving on the left now.",
-     "zh": "？？？"
+     "tr": {
+      "zh": "？？？",
+      "es": "???",
+      "ja": "???",
+      "ko": "???",
+      "hi": "???",
+      "pt": "???"
+     }
     },
     {
      "v": "T",
-     "say": "空格要填什麼？A、B、還是 C？"
+     "say": "What goes in the blank? A, B, or C?",
+     "tr": {
+      "zh": "空格要填什麼？A、B 還是 C？",
+      "es": "¿Qué va en el hueco? ¿A, B o C?",
+      "ja": "空欄に入るのは？A、B、それとも C？",
+      "ko": "빈칸에 뭐가 들어갈까요? A, B, C?",
+      "hi": "खाली जगह में क्या आएगा? A, B या C?",
+      "pt": "O que vai no espaço? A, B ou C?"
+     }
     },
     {
      "v": "T",
      "say": "",
-     "cap": "倒數⋯⋯",
+     "cap": {
+      "en": "Counting down…",
+      "zh": "倒數⋯⋯",
+      "es": "Cuenta atrás…",
+      "ja": "カウントダウン…",
+      "ko": "카운트다운…",
+      "hi": "उलटी गिनती…",
+      "pt": "Contagem regressiva…"
+     },
      "pause": 3,
      "countdown": true
     },
     {
      "v": "T",
-     "say": "答案是 B！am used to，已經習慣了。",
+     "say": "It's B! Am used to. It feels normal now.",
+     "tr": {
+      "zh": "答案是 B！am used to，已經習慣了。",
+      "es": "¡Es la B! Am used to: ya es normal para mí.",
+      "ja": "答えは B！am used to、もう慣れた。",
+      "ko": "정답은 B! am used to, 이제 익숙해요.",
+      "hi": "जवाब है B! am used to, अब आदत है।",
+      "pt": "É a B! Am used to: já me acostumei."
+     },
      "reveal": true
     }
    ]
@@ -162,25 +446,65 @@
    "items": [
     [
      "used to",
-     "以前常做"
+     {
+      "en": "did it before, not now",
+      "zh": "以前常做",
+      "es": "antes sí, ahora no",
+      "ja": "以前はしていた",
+      "ko": "예전에 했던 것",
+      "hi": "पहले करता था",
+      "pt": "fazia antes"
+     }
     ],
     [
      "be used to",
-     "已經習慣"
+     {
+      "en": "feels normal now",
+      "zh": "已經習慣",
+      "es": "ya acostumbrado",
+      "ja": "もう慣れている",
+      "ko": "이미 익숙함",
+      "hi": "आदत है",
+      "pt": "já acostumado"
+     }
     ],
     [
      "get used to",
-     "慢慢習慣"
+     {
+      "en": "slowly feel normal",
+      "zh": "慢慢習慣",
+      "es": "acostumbrarse",
+      "ja": "だんだん慣れる",
+      "ko": "점점 익숙해짐",
+      "hi": "आदत पड़ना",
+      "pt": "se acostumar"
+     }
     ]
    ],
    "lines": [
     {
      "v": "T",
-     "say": "今天分清楚了：used to、be used to、get used to！"
+     "say": "Now you know used to, be used to and get used to!",
+     "tr": {
+      "zh": "今天分清楚了：used to、be used to、get used to！",
+      "es": "¡Ya distingues used to, be used to y get used to!",
+      "ja": "used to、be used to、get used to、もう区別できるね！",
+      "ko": "이제 used to, be used to, get used to를 구분할 수 있어요!",
+      "hi": "अब आप used to, be used to और get used to समझ गए!",
+      "pt": "Agora você sabe used to, be used to e get used to!"
+     }
     },
     {
      "v": "T",
-     "say": "打開 BinBin，每天用一則新聞練英文。我們下次見！",
+     "say": "Practise with one news story a day in BinBin. See you next time!",
+     "tr": {
+      "zh": "打開 BinBin，每天用一則新聞練英文。下次見！",
+      "es": "Practica con una noticia al día en BinBin. ¡Hasta la próxima!",
+      "ja": "BinBin で毎日ニュース1本で練習しよう。またね！",
+      "ko": "BinBin에서 매일 뉴스 한 편으로 연습해요. 다음에 또 만나요!",
+      "hi": "BinBin में रोज़ एक खबर से अभ्यास करें। फिर मिलेंगे!",
+      "pt": "Pratique com uma notícia por dia no BinBin. Até a próxima!"
+     },
      "end": true
     }
    ]
