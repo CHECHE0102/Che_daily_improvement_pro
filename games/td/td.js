@@ -264,18 +264,19 @@ function boltAt(x,y){ G.bolts--; G.boltArm=false; updHud(); G.fx.push({k:"bolt",
 let last=0;
 function tick(dt){
   G.clock+=dt*1000; if(G.slowAll>0) G.slowAll-=dt;
+  for(const m of G.mons) if(m.dead) m.dieT-=dt;   // fade-outs run in every phase, so the last monster of a wave doesn't stay as a ghost
   if(G.phase==="fight"){
     G.spawnT-=dt; if(G.queue.length&&G.spawnT<=0){ spawn(G.queue.shift()); G.spawnT=Math.max(.75,2.1-G.wave*.12)*(.7+Math.random()*.6); }
-    for(const m of G.mons){ if(m.dead){ m.dieT-=dt; continue; } m.flash=Math.max(0,m.flash-dt);
+    for(const m of G.mons){ if(m.dead) continue; m.flash=Math.max(0,m.flash-dt);
       if(m.stun>0){ m.stun-=dt; continue; } if(m.slow>0) m.slow-=dt;
       const p0=pathAt(m.s); m.s+=m.spd*dt*(m.slow>0?.5:1); const p1=pathAt(m.s); if(Math.abs(p1[0]-p0[0])>.01) m.face=p1[0]<p0[0]?-1:1;
       if(m.s>=PLEN-25){ m.dead=1; m.dieT=0; G.wl++; G.wlh+=Math.min(G.lives,m.lives); G.lives=Math.max(0,G.lives-m.lives); updHud(); shake(); if(G.lives<=0) return end(false); } }
-    G.mons=G.mons.filter(m=>!m.dead||m.dieT>0);
     for(const u of G.units){ u.cd-=dt; if(u.cd<=0&&!u.rs.act) unitAttack(u); }
     if(!G.queue.length&&!G.mons.some(m=>!m.dead)){ G.wave++; G.units.forEach(u=>{ u.rs.act=null; });
       if(G.wave>=WAVES.length) return end(true);
       const bonus=25+G.wave*5; G.money+=bonus; updHud(); G.phase="wait"; setTimeout(()=>{ if(G&&!G.over) showSum(bonus); },700); }
   }
+  G.mons=G.mons.filter(m=>!m.dead||m.dieT>0);
   for(const f of G.fx) f.life-=dt; G.fx=G.fx.filter(f=>f.life>0);
 }
 function showSum(bonus){

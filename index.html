@@ -5277,7 +5277,7 @@ function devPanel(){
     <div class="dev-body">${body}</div>
     <button class="btn" data-act="devexit" style="background:var(--bad)">${T("devExit")}</button></section>`;
 }
-const APP_VERSION="2026.12.102";
+const APP_VERSION="2026.12.103";
 const SUPPORT_ON=false;   // 「贊助開發者」card: hidden until the official release (still shown in developer mode for preview)   // 年份.月份.版號 — bump the build number on every release, reset to 1 each new month
 function devFooter(){
   return `<div class="dev-foot"><button class="ver" data-act="devtap">${T("version")} ${APP_VERSION}</button><div class="muted sm-t copy-foot">© 2026 BinBin daily · All rights reserved</div>
@@ -8263,7 +8263,7 @@ function pgSections(){
   const pg=S.pg;
   if(!pg){
     const login=CLOUD.user?"":`<p class="muted sm-t">${T("pgNeedLogin")}</p>${accountCard(true)}`;
-    const card=(k,ic)=>`<div class="card pg-game"><div class="pg-ic">${ic}</div><div style="flex:1"><span class="pg-ppl">👥 ${T("pgPpl",{n:PG_PPL[k]||"2–6"})}</span><b>${T({spell:"pgSpell",drop:"pgDrop",bomb:"bmName",quiz:"qzName",hunt:"huName",duel:"duName",draw:"drName",root:"rtName",spy:"syName",five:"feName",adj:"adName",td:"tdName"}[k])}${PG_NEW.has(k)?` <span class="chip new">NEW</span>`:""}</b><p class="muted sm-t" style="margin:4px 0 8px">${T({spell:"pgSpellSub",drop:"pgDropSub",bomb:"bmSub",quiz:"qzSub",hunt:"huSub",duel:"duSub",draw:"drSub",root:"rtSub",spy:"sySub",five:"feSub",adj:"adSub",td:"tdSub"}[k],{s:PG.life})}</p>${k==="td"?`<button class="btn sm" data-act="tdplay">${T("tdPlay")}</button>${game().tdBest?` <span class="muted sm-t">${T("tdBest",{n:game().tdBest})}</span>`:""}`:CLOUD.user?`<button class="btn sm" data-act="pgcreate" data-k="${k}">${T("pgCreate")}</button>`:""}${DEV&&(k==="duel"||k==="draw"||k==="root"||k==="spy"||k==="five"||k==="adj")?` <button class="btn ghost sm" data-act="pgbot" data-k="${k}">🤖 ${T("botPractice")}</button>`:""}</div></div>`;
+    const card=(k,ic)=>`<div class="card pg-game"><div class="pg-ic">${ic}</div><div style="flex:1"><span class="pg-ppl">👥 ${T("pgPpl",{n:PG_PPL[k]||"2–6"})}</span><b>${T({spell:"pgSpell",drop:"pgDrop",bomb:"bmName",quiz:"qzName",hunt:"huName",duel:"duName",draw:"drName",root:"rtName",spy:"syName",five:"feName",adj:"adName",td:"tdName"}[k])}${PG_NEW.has(k)?` <span class="chip new">NEW</span>`:""}</b><p class="muted sm-t" style="margin:4px 0 8px">${T({spell:"pgSpellSub",drop:"pgDropSub",bomb:"bmSub",quiz:"qzSub",hunt:"huSub",duel:"duSub",draw:"drSub",root:"rtSub",spy:"sySub",five:"feSub",adj:"adSub",td:"tdSub"}[k],{s:PG.life})}</p>${k==="td"?`<button class="btn sm" data-act="pgtd">${T("tdPlay")}</button>${game().tdBest?` <span class="muted sm-t">${T("tdBest",{n:game().tdBest})}</span>`:""}`:CLOUD.user?`<button class="btn sm" data-act="pgcreate" data-k="${k}">${T("pgCreate")}</button>`:""}${DEV&&(k==="duel"||k==="draw"||k==="root"||k==="spy"||k==="five"||k==="adj")?` <button class="btn ghost sm" data-act="pgbot" data-k="${k}">🤖 ${T("botPractice")}</button>`:""}</div></div>`;
     const last=CLOUD.user&&pgLastRoom();
     const back=last?`<div class="card pg-back"><div><b>${T("pgBackT",{c:esc(last)})}</b><p class="muted sm-t" style="margin:2px 0 0">${T("pgBackSub")}</p></div><button class="btn sm" data-act="pgrejoin" data-k="${esc(last)}">${T("pgBackBtn")}</button></div>`:"";
     const joinBox=CLOUD.user?back+`<div class="card pg-joinbox"><b>${T("pgJoinTitle")}</b><div class="row" style="flex-wrap:nowrap;margin-top:8px"><input id="pgCode" class="search" inputmode="numeric" maxlength="4" placeholder="${T("pgCodePh")}" autocomplete="off"><button class="btn" data-act="pgjoin" style="flex:none">${T("pgJoin")}</button></div></div>`:"";
@@ -8319,7 +8319,7 @@ function pgAct(a,t){
   if(a.startsWith("fe")) return feAct(a,t);
   if(a==="pgcat"){ S.pgCat=t.dataset.k||null; pgRender(); const b=document.getElementById("pgBox"); if(b&&b.getBoundingClientRect().top<0) b.scrollIntoView({block:"start"}); return; }
   if(a==="pgcreate") return pgCreate(t.dataset.k);
-  if(a==="tdplay") return tdOpen();
+  if(a==="pgtd") return tdOpen();
   if(a==="pgbot") return pgBotRoom(t.dataset.k);
   if(a==="pginv") return pgInvShare();
   if(a==="pgrejoin") return pgJoin(t.dataset.k);
