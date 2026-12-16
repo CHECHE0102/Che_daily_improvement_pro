@@ -41,7 +41,7 @@ const STR={
   qk_choice:"📝 四選一",qk_spell:"🔤 拼字：點字母拼出英文",qk_listen:"🎧 聽力：聽發音選意思",
   ln_north:"DART 北線",ln_south:"DART 南線",ln_west:"西線 Maynooth",railT:"🚆 都柏林鐵路守城",railSub:"從 Connolly 出發，每一站都是一關。越遠越難，每條線的怪物和玩法都不一樣。",
   tutSt:"新手關",locked:"🔒 先打過前一站",go2:"出發 ▶",waves:"{n} 波",bossW:"最後一波有頭目",replayTut:"重玩新手關",toRail:"🚆 回路線圖",retry:"再挑戰",
-  trainT:"🚆 列車進站！",trainSub:"Connolly 總站守住了。三條路線的車站都需要你，越遠的站怪物越強。",trainGo:"看路線圖 ▶",trainBoard:"🚆 搭上列車 ▶",tutTitle:"🏰 新手關：Connolly 總站",
+  trainT:"🚆 列車進站！",trainSub:"Connolly 總站守住了。三條路線的車站都需要你，越遠的站怪物越強。",trainGo:"看路線圖 ▶",trainBoard:"🚆 在 Connolly 上車 ▶",noAns:"這局沒有作答",up2:"⬆ 轉職：{j} {c}",tutTitle:"🏰 新手關：Connolly 總站",
   move:"🔀 移動",moveCd:"移動冷卻 {s} 秒",moveTap:"點一個空的石台",shortS:"還差 💎{n}，打怪拿碎片",shardHud:"碎片",
   sAtk:"攻擊",pickSpell:"看中文，照順序點字母拼出英文",pickListen:"聽發音，選中文意思（可以再按 🔊）",sRng:"射程",sAoe:"範圍",sGrow:"成長",n_aoife:"單體，轉職 3 次後最強",n_oisin:"打一群，攻擊偏低",n_scathach:"一開始就很痛，只能轉職 1 次",n_fionn:"每招都剋屬性，但攻擊普通、不能轉職"},
  en:{wave:"Wave {n}/{m}",bolt:"⚡ Bolt {n}",go:"Fight ▶",qTitle:"📝 Quiz before the wave: answers earn 💰",loading:"Loading heroes…",
@@ -73,7 +73,7 @@ const STR={
   qk_choice:"📝 Multiple choice",qk_spell:"🔤 Spelling: tap the letters",qk_listen:"🎧 Listening: hear it, pick the meaning",
   ln_north:"DART North",ln_south:"DART South",ln_west:"Maynooth Line",railT:"🚆 Dublin Rail Defence",railSub:"Start at Connolly. Every station is a stage; further out is harder, and every line has its own monsters and rules.",
   tutSt:"Tutorial",locked:"🔒 Clear the station before",go2:"Go ▶",waves:"{n} waves",bossW:"Boss on the last wave",replayTut:"Replay tutorial",toRail:"🚆 Rail map",retry:"Try again",
-  trainT:"🚆 The train is in!",trainSub:"Connolly is safe. Stations on three lines need you, and monsters get stronger further out.",trainGo:"See the rail map ▶",trainBoard:"🚆 Board the train ▶",tutTitle:"🏰 Tutorial: Connolly Station",
+  trainT:"🚆 The train is in!",trainSub:"Connolly is safe. Stations on three lines need you, and monsters get stronger further out.",trainGo:"See the rail map ▶",trainBoard:"🚆 Board at Connolly ▶",noAns:"No questions answered this game",up2:"⬆ Upgrade: {j} {c}",tutTitle:"🏰 Tutorial: Connolly Station",
   move:"🔀 Move",moveCd:"Move ready in {s} s",moveTap:"Tap an empty pad",shortS:"Need 💎{n} more, defeat monsters for shards",shardHud:"Shards",
   sAtk:"ATK",pickSpell:"Read the meaning, tap the letters in order",pickListen:"Listen, then pick the meaning (tap 🔊 again)",sRng:"Range",sAoe:"Area",sGrow:"Growth",n_aoife:"Single target, strongest after 3 upgrades",n_oisin:"Hits groups, low attack",n_scathach:"Hard-hitting from the start, only 1 upgrade",n_fionn:"Always uses the winning element, but average attack and no upgrades"}
 };
@@ -206,7 +206,7 @@ function toStage(cx,cy){ const x=(cx-innerWidth/2)/FIT.s, y=(cy-innerHeight/2)/F
 let G=null, HERO=Object.keys(HEROES)[0]||null;
 function newGame(id){
   const L=level(id||"tut"); setLayout(L.layout,L.flip);
-  closeMenu(); G={L,shards:0,clock:0,money:TUNE.startMoney,lives:TUNE.lives,wave:0,units:[],mons:[],queue:[],fx:[],speed:1,paused:false,over:false,phase:"quiz",
+  closeMenu(); $("banner").classList.remove("show"); G={L,shards:0,clock:0,money:TUNE.startMoney,lives:TUNE.lives,wave:0,units:[],mons:[],queue:[],fx:[],speed:1,paused:false,over:false,phase:"quiz",
     heroUsed:!HERO,bolts:0,boltArm:false,asked:0,right:0,miss:[],kills:0,bestLv:0,lastMiss:[],cards:[],saved:[],wl:0,wk:0,wlh:0,sel:null,slowAll:0};
   $("spd").textContent="1×"; $("pause").textContent="⏸"; $("shardp").style.display=L.mode==="shard"?"":"none"; updHud(); startQuiz();
 }
@@ -214,9 +214,10 @@ function updHud(){ $("cards").innerHTML=G.cards.map((c,i)=>`<button data-card="$
   $("wv").textContent=t("wave",{n:Math.min(G.L.waves.length,G.wave+1),m:G.L.waves.length}); $("shard").textContent=G.shards; $("bolt").textContent=t("bolt",{n:G.bolts}); $("bolt").classList.toggle("on",G.boltArm); }
 /* ================= quiz phase ================= */
 let QZ=null;
+const qSec=()=>G&&G.L.qk==="spell"?30:TUNE.quiz;   // spelling needs more time than picking (Dot 12/16)
 function startQuiz(){
   G.phase="quiz"; closeMenu(); $("go").style.display="none"; $("nextinfo").style.display="none";
-  QZ={left:TUNE.quiz,lv:0,streakLv:0,right:0,gain:0,q:null,lock:false,resc:G.lastMiss.filter(w=>w.c).slice(0,2),miss:[]}; $("quiz").style.display="flex"; nextQ(); qLast=0; qTick();
+  const qs=qSec(); QZ={max:qs,left:qs,lv:0,streakLv:0,right:0,gain:0,q:null,lock:false,resc:G.lastMiss.filter(w=>w.c).slice(0,2),miss:[]}; $("quiz").style.display="flex"; nextQ(); qLast=0; qTick();
 }
 function lvTag(li){ const lv=$("qlv"); lv.textContent=t("lvPay",{l:LVN[li],p:LV_PAY[li]}); lv.className="lv"+li; }
 function qFoot(){ $("qstat").textContent=t("right",{n:QZ.right})+(QZ.right?t("boltHint",{n:TUNE.boltEvery}):""); $("qgain").textContent=`+💰${QZ.gain}`; }
@@ -266,7 +267,7 @@ function qAnswer(i){
 }
 let qLast=0;
 function qTick(){ if(!QZ||!G||G.phase!=="quiz") return; const n=performance.now(); if(!qLast) qLast=n; if(!G.paused) QZ.left-=(n-qLast)/1000; qLast=n;
-  $("qbar").firstElementChild.style.width=Math.max(0,QZ.left/TUNE.quiz*100)+"%";
+  $("qbar").firstElementChild.style.width=Math.max(0,QZ.left/QZ.max*100)+"%";
   if(QZ.left<=0){ qLast=0; endQuiz(); return; } requestAnimationFrame(qTick); }
 function endQuiz(){ if(!QZ) return; G.lastMiss=QZ.miss; $("quiz").style.display="none"; G.phase="build"; prepWave(); banner(t("quizDone",{n:QZ.right,g:QZ.gain})); QZ=null; updHud(); }
 /* ================= build / waves ================= */
@@ -355,7 +356,7 @@ function showSum(bonus){
    ${G.lastMiss.length?`<b>${t("sMiss")}</b><span>${G.lastMiss.map(w=>`<b style="text-align:left">${w.w}</b> ${w.z}`).join(", ")}</span>`:""}
    <b>${t("sNext")}</b><span>${t("nextW",{n:G.wave+1,c:def[1],boss:def[2]?" + 👑 "+BOSS[def[2]].name:""})}</span></div>
    ${G.lastMiss.some(w=>w.c)?`<p style="font-weight:800;color:#7b4bd0">${t("rescNote")}</p>`:""}
-   <button class="big" id="qGo">${t("startQ",{s:TUNE.quiz})}</button></div>`;
+   <button class="big" id="qGo">${t("startQ",{s:qSec()})}</button></div>`;
   stage.appendChild(s); s.querySelector("#qGo").addEventListener("pointerdown",e=>{ e.stopPropagation(); s.remove(); startQuiz(); });
 }
 function useCard(i){ const c=G.cards[i]; if(!c||G.phase!=="fight"){ fxText(480,300,t("magicLater"),"#fff",18); return; } G.cards.splice(i,1);
@@ -401,6 +402,7 @@ function drawUnit(c,u,tm,S){
   c.setTransform(S,0,0,S,0,0);
   c.font="800 10px system-ui,sans-serif"; c.textAlign="center"; const lab=jobName(u), w=c.measureText(lab).width+8;
   c.fillStyle=u.hero?"rgba(150,100,0,.9)":"rgba(27,36,33,.85)"; c.fillRect(u.x-w/2,u.y+6,w,13); c.fillStyle="#fff"; c.fillText(lab,u.x,u.y+16);
+  if(u.mvT>G.clock){ const cd="🔀"+Math.ceil((u.mvT-G.clock)/1000)+"s"; c.font="900 12px system-ui,sans-serif"; c.lineWidth=3; c.strokeStyle="#1B2421"; c.strokeText(cd,u.x,u.y+32); c.fillStyle="#9fe7ff"; c.fillText(cd,u.x,u.y+32); }
 }
 function drawMon(c,m){
   const im=m.img; if(!im.naturalWidth) return; const [x,y]=monPos(m), sz=58*m.size, ts=G.clock/1000;
@@ -444,7 +446,7 @@ function openUnit(u){
   const nxt=u.r<maxR?(u.hero?jobs(u.hero):jobs(u.k))[u.r+1]:"", st=stats(u), el=u.hero?null:KINDS[u.k].el;
   const mul=u.r<maxR?((u.hero?1+(u.r+1)*.55:DPS_MUL[u.r+1])/(u.hero?1+u.r*.55:DPS_MUL[u.r])).toFixed(1):0;
   $("sheet").innerHTML=`<div class="inf" style="margin-top:0"><span class="t"><b>${jobName(u)}</b>・${u.hero?t("t_"+u.hero):t("r_"+u.k)}・${t("range",{n:Math.round(st.range)})}<br>${el?elLine(el):t("autoEl")}${mul?"・"+t("dmgUp",{x:mul}):""}</span>
-    ${u.r<maxR?`<button class="act${have()<cost?" no":""}" data-up="${cost}">${t("up",{j:nxt,c:cur()+cost})}</button>`:`<span class="act no">${t("maxed")}</span>`}
+    ${u.r<maxR?`<button class="act${have()<cost?" no":""}" data-up="${cost}">${t("up2",{j:nxt,c:cur()+cost})}</button>`:`<span class="act no">${t("maxed")}</span>`}
     ${G.L.mode==="move"?`<button class="act alt${u.mvT>G.clock?" no":""}" data-mv="1">${u.mvT>G.clock?t("moveCd",{s:Math.ceil((u.mvT-G.clock)/1000)}):t("move")}</button>`:""}
     ${u.hero?"":`<button class="act alt" data-sell="1">${t("sell",{n:refund})}</button>`}<button class="x" data-x="1">✕</button></div>`;
   sheetPos(u.y);
@@ -482,7 +484,7 @@ $("quit").addEventListener("pointerdown",e=>{ e.stopPropagation(); if(!G||G.over
   s.innerHTML=`<div class="card" style="width:420px;text-align:center"><h1 style="font-size:22px">${t("quitQ")}</h1><button class="big" id="qy">${t("quitYes")}</button><button class="big" id="qn" style="background:#fff">${t("quitNo")}</button></div>`;
   stage.appendChild(s); s.querySelector("#qy").addEventListener("pointerdown",ev=>{ ev.stopPropagation(); BR.close(); });
   s.querySelector("#qn").addEventListener("pointerdown",ev=>{ ev.stopPropagation(); s.remove(); G.paused=was; }); });
-function banner(s){ const b=$("banner"); b.textContent=s; b.classList.remove("show"); void b.offsetWidth; b.classList.add("show"); }
+function banner(s){ const b=$("banner"); b.onanimationend=()=>b.classList.remove("show"); b.textContent=s; b.classList.remove("show"); void b.offsetWidth; b.classList.add("show"); }
 /* ================= screens ================= */
 const bar=n=>"●".repeat(n)+"○".repeat(5-n);
 function heroStats(id){ const H=HEROES[id], atk=Math.max(1,Math.min(5,Math.round(H.dps/9))), rng=Math.max(1,Math.min(5,Math.round((H.range-110)/25))), area=H.aoe?Math.max(2,Math.min(5,Math.round(H.aoe/15))):1, grow=H.ranks+1;
@@ -559,7 +561,7 @@ function end(win){
    <p style="text-align:center;font-size:26px">${win?"⭐".repeat(stars)+"☆".repeat(3-stars):t("reached",{n:reached})}</p>
    <p style="text-align:center">${t("stat",{a:G.asked,r:G.right,p:acc,l:LVN[G.bestLv],k:G.kills})}</p>
    <div class="rwd">${rw.paid?t("rwd",{g:rw.gold,e:rw.exp})+(rw.lvUp?` ・ ${t("lvUp")}`:""):t("rwdNone",{n:rw.daily||5})}</div>
-   ${G.miss.length?`<p style="font-weight:800;margin-top:6px">${t("missT",{n:G.miss.length})}</p><div class="miss">${G.miss.map(w=>`<b>${w.w}</b><span>${w.z}</span>`).join("")}</div>`:`<p style="font-weight:800;text-align:center">${t("allRight")}</p>`}
+   ${G.miss.length?`<p style="font-weight:800;margin-top:6px">${t("missT",{n:G.miss.length})}</p><div class="miss">${G.miss.map(w=>`<b>${w.w}</b><span>${w.z}</span>`).join("")}</div>`:`<p style="font-weight:800;text-align:center">${G.asked?t("allRight"):t("noAns")}</p>`}
    ${first?`<button class="big" id="trainBtn">${t("trainBoard")}</button>`:PROG.tut?`<button class="big" id="railBtn">${t("toRail")}</button>`:""}
    <button class="big" id="againBtn" style="${first||PROG.tut?"background:#fff":""}">${t("retry")}</button><button class="big" id="exitBtn" style="background:#fff">${t("exit")}</button></div>`;
   stage.appendChild(s); const id=L.id;
