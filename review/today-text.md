@@ -788,6 +788,26 @@ IELTS P4 S1: Although the document introduces no additional legal obligations, i
 IELTS P5 S1: Overall, the initiative reflects a broader attempt to balance industrial innovation with the protection of workers' rights.
     zh: 整體而言，這項措施反映出在產業創新與保障勞工權益之間取得平衡的更廣泛努力。
 
+## reading questions (file reason/2026-12-16.json)
+Q1 [main]: What is the main point of the workplace AI guidelines?
+   A. Employers must stop using AI in recruitment.
+   B. Employers should keep people in charge of workplace decisions and cannot dismiss staff merely because they adopted AI.  <- answer
+   C. Taiwan has introduced a separate law requiring every business to adopt AI.
+   D. Employees must approve every use of AI before it can begin.
+   explanation: The guidelines retain human oversight and reaffirm existing dismissal safeguards. They do not ban AI recruitment tools, compel adoption, or give each employee a veto.
+Q2 [infer]: What does the passage suggest a company should do if a genuine change in its operations puts jobs at risk?
+   A. Look for suitable alternative roles before considering dismissal.  <- answer
+   B. Dismiss employees immediately and offer them new roles afterwards.
+   C. Let its AI system choose which workers to dismiss.
+   D. Assume that any task automated by AI is no longer essential.
+   explanation: The third paragraph says that an employer must explore redeployment and use dismissal only as a last resort. Immediate layoffs, automated dismissal decisions and assumptions about essential tasks are not supported.
+Q3 [purpose]: Why does the writer mention two court rulings in favour of workers?
+   A. To explain why an English edition is planned.
+   B. To suggest that the EU's AI Act governs Taiwan directly.
+   C. To show how existing safeguards have been applied in dismissal cases.  <- answer
+   D. To show that the guidelines created a new legal duty.
+   explanation: The judges sided with workers whose employers had not sought alternative roles. The examples concern existing protections, not translation plans, direct EU jurisdiction or new obligations.
+
 
 # 2026-12-16-tw-2  (region TW)
 date: 2026-12-16 | rank: 2 | topic: 經濟 | main level: B2
@@ -926,6 +946,26 @@ IELTS P4 S1: Meanwhile, foreign institutional investors were net sellers of shar
 IELTS P5 S1: In response, market commentators recommended that individual investors avoid borrowing to buy shares and instead monitor capital flows and exchange rates closely.
     zh: 對此，市場評論人士建議個人投資者避免借錢買股，並密切留意資金流向和匯率。
 
+## reading questions (file reason/2026-12-16.json)
+Q1 [main]: Which statement best summarises the passage?
+   A. Taiwan's share index rose as investment in AI accelerated.
+   B. Taiwanese stocks fell sharply as doubts about AI spending returned and foreign investors sold shares.  <- answer
+   C. A fall in the Taiwan dollar made TSMC shares rise despite global weakness.
+   D. Taiwan's stock market fell because trading in technology shares was suspended.
+   explanation: The opening links the Taiex decline to renewed AI worries, while the article also reports net foreign selling. The index and TSMC both fell, and no suspension is reported.
+Q2 [infer]: What does TSMC's contribution to the decline suggest about the Taiex?
+   A. All listed companies have the same influence on the index.
+   B. Only TSMC shares fell during the session.
+   C. The index measures the Taiwan dollar as well as stock prices.
+   D. A large company's share-price movement can substantially affect the index.  <- answer
+   explanation: The article attributes about 400 points of the fall to TSMC and notes its large index weight. Other shares fell too, and the index tracks stocks rather than the exchange rate.
+Q3 [purpose]: Why does the writer include analysts' advice in the final paragraph?
+   A. To show how analysts suggest individual investors respond to the sell-off.  <- answer
+   B. To explain how the Taiex is calculated.
+   C. To prove that foreign investors caused every stock to fall.
+   D. To announce a ban on buying shares with borrowed money.
+   explanation: The final paragraph advises against borrowing to buy and urges readers to monitor capital flows and exchange rates. It provides practical guidance, not an index formula, proof about every stock or a new rule.
+
 
 # 2026-12-16-tw-3  (region TW)
 date: 2026-12-16 | rank: 3 | topic: 環境 | main level: B2
@@ -1056,3 +1096,23 @@ IELTS P4 S2: Minimum temperatures in the north are projected to fall to approxim
     zh: 北部的最低氣溫預計在星期日早上降到約14度。
 IELTS P5 S1: Residents are therefore urged to secure outdoor objects, remain cautious near trees and billboards, and verify transport schedules before traveling.
     zh: 因此，呼籲民眾固定戶外物品、在樹木和廣告看板附近保持謹慎，並在出行前確認交通班次。
+
+## reading questions (file reason/2026-12-16.json)
+Q1 [main]: Which statement best captures the passage?
+   A. The wind advisory covers all of Taiwan until Sunday.
+   B. A drought is expected to continue even after the monsoon strengthens.
+   C. A wind advisory covers parts of five areas, and more rain and cooler weather are forecast later in the week.  <- answer
+   D. Ferry services have been cancelled across Taiwan for the entire week.
+   explanation: The article gives a limited advisory for Wednesday and forecasts rain and cooler weather later. It does not extend the advisory nationwide or through Sunday, forecast a drought, or confirm ferry cancellations.
+Q2 [infer]: What can a traveller planning a ferry trip to an outlying island infer?
+   A. The ferry is certain to depart because the advisory concerns land.
+   B. It is sensible to check the ferry schedule before leaving.  <- answer
+   C. All ferries will resume as soon as the advisory expires.
+   D. Ferry services can be affected only if it rains.
+   explanation: The passage describes stronger offshore gusts that may affect ferries and recommends checking schedules. It offers no guarantee of departure or restart time and links disruption to wind, not only rain.
+Q3 [purpose]: Why does the passage mention the cold front expected on Friday?
+   A. To explain why the wind advisory was first issued on Wednesday.
+   B. To identify which ferry routes are already cancelled.
+   C. To compare Friday's temperatures with a record from last year.
+   D. To explain why cooler, unsettled conditions could continue into the weekend.  <- answer
+   explanation: The Friday front is linked to intermittent weekend rain and falling temperatures. The paragraph does not explain the earlier advisory, list cancellations or make a historical comparison.
