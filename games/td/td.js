@@ -211,7 +211,9 @@ function newGame(id){
   $("help").textContent=t("help"); $("spd").textContent="1×"; $("pause").textContent="⏸"; $("shardp").style.display=L.mode==="shard"?"":"none"; updHud(); listenPre(); startQuiz();
 }
 function updHud(){ $("cards").innerHTML=G.cards.map((c,i)=>`<button data-card="${i}">🪄 ${c.w}</button>`).join(""); $("money").textContent=G.money; $("hp").textContent=G.lives;
-  $("wv").textContent=t("wave",{n:Math.min(G.L.waves.length,G.wave+1),m:G.L.waves.length}); $("shard").textContent=G.shards; $("bolt").textContent=t("bolt",{n:G.bolts}); $("bolt").classList.toggle("on",G.boltArm); }
+  $("wv").textContent=t("wave",{n:Math.min(G.L.waves.length,G.wave+1),m:G.L.waves.length}); $("shard").textContent=G.shards; $("bolt").textContent=t("bolt",{n:G.bolts}); $("bolt").classList.toggle("on",G.boltArm);
+  // an open build/upgrade sheet follows the money: buttons light up as soon as the coins or shards are enough (CheChe 12/16)
+  if(MENU.u||MENU.spot){ const k=G.money+"/"+G.shards; if(k!==MENU.k){ if(MENU.u) openUnit(MENU.u); else renderSpot(showRec()&&MENU.spot===REC?recKind():null); MENU.k=k; } } }
 /* ================= quiz phase ================= */
 let QZ=null;
 const qSec=()=>G&&G.L.qk==="spell"?30:TUNE.quiz;   // spelling needs more time than picking (Dot 12/16)
@@ -430,7 +432,7 @@ function elLine(el){ const nx=G.next?G.next.els:[], hit=nx.includes(BEATS[el]), 
   return t("beats",{a:elN(el),b:elN(BEATS[el])})+(hit?`・<span style="color:#1f8a3a">${t("hasEl",{e:elN(BEATS[el])})}</span>`:"")+(weak?`・<span style="color:#c0392b">${t("fears",{e:elN(weak)})}</span>`:""); }
 function sheetPos(y){ const sh=$("sheet"); sh.className=y>LH-230?"top":"bot"; sh.style.display="block"; $("go").style.display="none"; $("nextinfo").style.display="none"; }
 function closeSheet(){ $("sheet").style.display="none"; if(G&&G.phase==="build"){ $("go").style.display="block"; $("nextinfo").style.display="block"; } }
-function closeMenu(){ MENU.spot=null; MENU.u=null; if(G) G.sel=null; closeSheet(); }
+function closeMenu(){ MENU.spot=null; MENU.u=null; MENU.k=null; if(G) G.sel=null; closeSheet(); }
 function openSpot(sp){ closeMenu(); MENU.spot=sp; const rk=showRec()&&sp===REC?recKind():null; G.sel=rk||null; renderSpot(rk); sheetPos(sp.y); }
 function renderSpot(rk){
   const items=[...KORDER, ...(!G.heroUsed?["hero"]:[])], sel=G.sel;
@@ -595,5 +597,5 @@ rigLoad().then(()=>{ $("load").remove(); if(PROG.tut) showRail(); else showStart
   for(const k of KORDER) for(let r=0;r<4;r++) preloadUnit(unitObj({k,r}));
   for(const h in HEROES) for(let r=0;r<HEROES[h].ranks;r++) preloadUnit(unitObj({hero:h,r}));
 });
-window.TD={get G(){return G}, get PATH(){return PATH}, toStage, fit, get SPOTS(){return SPOTS}, get REC(){return REC}, showRail, showTrain, level, get PROG(){return PROG}, KINDS, HEROES, newGame, startWave, qAnswer, placeUnit, upgradeUnit, useCard, TUNE, get QZ(){return QZ}, endQuiz, showHelp, setHero:h=>HERO=h};
+window.TD={get G(){return G}, get PATH(){return PATH}, toStage, fit, get SPOTS(){return SPOTS}, get REC(){return REC}, showRail, showTrain, level, get PROG(){return PROG}, KINDS, HEROES, newGame, startWave, qAnswer, placeUnit, upgradeUnit, useCard, TUNE, get QZ(){return QZ}, endQuiz, showHelp, updHud, setHero:h=>HERO=h};
 })();
