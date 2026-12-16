@@ -132,7 +132,7 @@ const SW=82;   // rig "host width" of one figure in stage px (figure ≈ 0.87·S
 /* ================= map ================= */
 /* road layouts: monsters come from the portal (first point) and walk to the gate (last point). Stations pick one, maybe mirrored top↔bottom. */
 const LAYOUTS=[
-  [[1010,120],[820,120],[730,170],[715,300],[620,395],[460,400],[380,320],[410,200],[330,120],[190,125],[110,235],[150,360],[90,445],[-40,445]],
+  [[1010,120],[915,119],[835,120],[795,125],[758,140],[730,169],[722,208],[722,248],[718,288],[701,323],[675,354],[645,381],[609,397],[570,405],[530,407],[490,405],[451,396],[418,375],[391,345],[379,307],[390,268],[406,231],[407,191],[385,158],[354,132],[318,117],[278,111],[238,112],[199,121],[165,142],[139,172],[118,207],[109,246],[122,284],[139,320],[150,359],[137,396],[113,428],[77,444],[34,444],[-40,444]],   // traced from Dot's map-1
   [[1010,430],[850,430],[770,350],[790,210],[700,130],[570,150],[530,280],[570,410],[450,465],[310,420],[290,290],[330,170],[210,120],[100,190],[80,320],[-40,360]],
   [[1010,160],[720,150],[620,180],[590,260],[660,320],[820,340],[860,420],[760,475],[420,470],[270,420],[300,330],[430,280],[400,190],[230,160],[120,230],[110,360],[-40,410]]];
 function catmull(P,n){ const out=[]; for(let i=0;i<P.length-1;i++){ const p0=P[Math.max(0,i-1)],p1=P[i],p2=P[i+1],p3=P[Math.min(P.length-1,i+2)];
@@ -144,11 +144,11 @@ function pathAt(s){ s=Math.max(0,Math.min(PLEN-.01,s)); let lo=0,hi=SEG.length-1
 function distToPath(x,y){ let d=1e9; for(const g of SEG){ const vx=g.b[0]-g.a[0],vy=g.b[1]-g.a[1],f=Math.max(0,Math.min(1,((x-g.a[0])*vx+(y-g.a[1])*vy)/(g.l*g.l||1))); d=Math.min(d,Math.hypot(x-g.a[0]-vx*f,y-g.a[1]-vy*f)); } return d; }
 function cover(x,y,r){ let n=0; for(let s=0;s<PLEN;s+=10){ const p=pathAt(s); if(Math.hypot(p[0]-x,(p[1]-y)*1.25)<=r) n++; } return n; }
 function setLayout(i,flip){ const key=i*2+(flip?1:0); if(key===LAYOUT){ SPOTS.forEach(p=>p.u=null); return; } LAYOUT=key;
-  PATH=catmull(LAYOUTS[i].map(([x,y])=>[x,flip?600-y:y]),18); SEG=[]; PLEN=0;
+  PATH=catmull(LAYOUTS[i].map(([x,y])=>[x,flip?600-y:y]),i===0?4:18); SEG=[]; PLEN=0;
   for(let k=0;k<PATH.length-1;k++){ const a=PATH[k],b=PATH[k+1],l=Math.hypot(b[0]-a[0],b[1]-a[1]); SEG.push({a,b,l,s:PLEN}); PLEN+=l; }
   SPOTS=[]; let side=1; for(let s=90;s<PLEN-60;s+=48){ const [x,y]=pathAt(s), [x2,y2]=pathAt(s+4), dx=x2-x, dy=y2-y, L=Math.hypot(dx,dy)||1;
     for(const sd of [side,-side]){ const px=x-dy/L*72*sd, py=y+dx/L*72*sd;
-      if(px<70||px>900||py<95||py>505) continue; if(distToPath(px,py)<58) continue; if(SPOTS.some(p=>Math.hypot(p.x-px,p.y-py)<92)) continue;
+      if(px<70||px>900||py<95||py>505) continue; if(px<130&&Math.abs(py-PATH[PATH.length-1][1])<150) continue; if(key===0&&[[845,388,80],[578,478,50]].some(([ax,ay,ar])=>Math.hypot(px-ax,py-ay)<ar)) continue; if(distToPath(px,py)<58) continue; if(SPOTS.some(p=>Math.hypot(p.x-px,p.y-py)<92)) continue;
       SPOTS.push({x:Math.round(px),y:Math.round(py)}); break; } side=-side; }
   REC=SPOTS.reduce((b,p)=>cover(p.x,p.y,150)>cover(b.x,b.y,150)?p:b,SPOTS[0]);
   drawMap(); }
