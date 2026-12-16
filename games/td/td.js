@@ -145,7 +145,7 @@ function pathAt(s){ s=Math.max(0,Math.min(PLEN-.01,s)); let lo=0,hi=SEG.length-1
   const g=SEG[lo], f=(s-g.s)/g.l; return [g.a[0]+(g.b[0]-g.a[0])*f, g.a[1]+(g.b[1]-g.a[1])*f, g.b[0]-g.a[0]]; }
 function distToPath(x,y){ let d=1e9; for(const g of SEG){ const vx=g.b[0]-g.a[0],vy=g.b[1]-g.a[1],f=Math.max(0,Math.min(1,((x-g.a[0])*vx+(y-g.a[1])*vy)/(g.l*g.l||1))); d=Math.min(d,Math.hypot(x-g.a[0]-vx*f,y-g.a[1]-vy*f)); } return d; }
 function cover(x,y,r){ let n=0; for(let s=0;s<PLEN;s+=10){ const p=pathAt(s); if(Math.hypot(p[0]-x,(p[1]-y)*1.25)<=r) n++; } return n; }
-const AVOID={0:[[845,388,80],[578,478,50]],2:[[865,205,50],[665,292,45],[180,262,40]],4:[[205,322,48],[512,176,55],[780,262,40],[912,272,40],[505,322,78],[340,238,40],[615,400,40]]};   // painted ponds/stones/houses no pad may sit on (layout*2+flip)
+const AVOID={0:[[845,388,80],[578,478,50]],2:[[865,205,50],[665,292,45],[180,262,40]],4:[[505,175,55],[125,500,60],[905,490,60]]};   // painted ponds/stones/houses no pad may sit on (layout*2+flip)
 function setLayout(i,flip){ const key=i*2+(flip?1:0); if(key===LAYOUT){ SPOTS.forEach(p=>p.u=null); return; } LAYOUT=key;
   PATH=catmull(LAYOUTS[i].map(([x,y])=>[x,flip?600-y:y]),4); SEG=[]; PLEN=0;
   for(let k=0;k<PATH.length-1;k++){ const a=PATH[k],b=PATH[k+1],l=Math.hypot(b[0]-a[0],b[1]-a[1]); SEG.push({a,b,l,s:PLEN}); PLEN+=l; }
@@ -575,8 +575,8 @@ function showRail(sel){
       <text y="${(li===1)?32:-20}" text-anchor="middle" font-size="12.5" font-weight="800" fill="#1B2421" paint-order="stroke" stroke="#dfeee0" stroke-width="4">${L.st[i]}</text>
       ${stars?`<text y="${(li===1)?47:-34}" text-anchor="middle" font-size="11">${"⭐".repeat(stars)}</text>`:""}</g>`; };
   let svg=`<svg viewBox="0 0 960 540" width="960" height="540" style="position:absolute;inset:0">
-    <path d="M960 0 L960 540 L700 540 C760 470 880 330 900 200 C915 110 880 40 860 0 Z" fill="#9fd3ef"/><text x="905" y="300" font-size="13" fill="#3a7ca5" font-weight="700" text-anchor="middle">Dublin Bay</text>
-    <path d="M0 330 C180 320 330 315 470 300 C600 290 720 300 880 290" stroke="#7fb8d8" stroke-width="9" fill="none" opacity=".7"/><text x="200" y="345" font-size="12" fill="#3a7ca5" font-weight="700">River Liffey</text>`;
+    <g class="rbg"><path d="M960 0 L960 540 L700 540 C760 470 880 330 900 200 C915 110 880 40 860 0 Z" fill="#9fd3ef"/></g><image href="${A}assets/art/td/rail-map.webp" x="0" y="0" width="960" height="540" preserveAspectRatio="none" onload="this.parentNode.querySelectorAll('.rbg,.rriv').forEach(e=>e.remove())"/><text x="905" y="300" font-size="13" fill="#3a7ca5" font-weight="700" text-anchor="middle">Dublin Bay</text>
+    <path class="rriv" d="M0 330 C180 320 330 315 470 300 C600 290 720 300 880 290" stroke="#7fb8d8" stroke-width="9" fill="none" opacity=".7"/><text x="200" y="345" font-size="12" fill="#3a7ca5" font-weight="700">River Liffey</text>`;
   LINES.forEach((L,li)=>{ const P=[RAIL_C,...RAIL_PTS[L.k]]; svg+=`<polyline points="${P.map(p=>p.join(",")).join(" ")}" fill="none" stroke="${L.col}" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>`;
     const e=P[P.length-1]; svg+=`<text x="${e[0]+(li===2?-6:8)}" y="${e[1]+(li===0?-46:li===1?62:-46)}" font-size="13" font-weight="900" fill="${L.col}" text-anchor="${li===2?"start":"end"}">${t("ln_"+L.k)}</text>`; });
   LINES.forEach((L,li)=>RAIL_PTS[L.k].forEach((p,i)=>{ svg+=st(`${L.k}-${i}`,li,i,p); }));
