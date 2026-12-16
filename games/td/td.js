@@ -135,8 +135,8 @@ const SW=82;   // rig "host width" of one figure in stage px (figure ≈ 0.87·S
 /* road layouts: monsters come from the portal (first point) and walk to the gate (last point). Stations pick one, maybe mirrored top↔bottom. */
 const LAYOUTS=[
   [[1010,120],[915,119],[835,120],[795,125],[758,140],[730,169],[722,208],[722,248],[718,288],[701,323],[675,354],[645,381],[609,397],[570,405],[530,407],[490,405],[451,396],[418,375],[391,345],[379,307],[390,268],[406,231],[407,191],[385,158],[354,132],[318,117],[278,111],[238,112],[199,121],[165,142],[139,172],[118,207],[109,246],[122,284],[139,320],[150,359],[137,396],[113,428],[77,444],[34,444],[-40,444]],   // traced from Dot's map-1
-  [[1010,430],[850,430],[770,350],[790,210],[700,130],[570,150],[530,280],[570,410],[450,465],[310,420],[290,290],[330,170],[210,120],[100,190],[80,320],[-40,360]],
-  [[1010,160],[720,150],[620,180],[590,260],[660,320],[820,340],[860,420],[760,475],[420,470],[270,420],[300,330],[430,280],[400,190],[230,160],[120,230],[110,360],[-40,410]]];
+  [[1010,434],[915,435],[875,435],[836,425],[803,403],[778,371],[768,333],[776,293],[787,255],[790,215],[773,179],[744,151],[709,133],[670,125],[630,127],[591,137],[559,161],[542,197],[533,237],[530,277],[538,315],[556,352],[570,391],[555,428],[520,449],[482,460],[442,465],[402,461],[364,450],[327,434],[300,405],[289,366],[287,326],[290,286],[304,249],[322,213],[328,170],[299,143],[262,127],[223,120],[184,125],[148,144],[117,169],[95,202],[90,241],[90,282],[78,321],[43,338],[-40,340]],   // traced from map-2
+  [[1010,157],[915,155],[875,153],[835,151],[795,150],[755,149],[715,150],[675,154],[637,166],[608,193],[591,229],[594,269],[620,299],[655,318],[695,326],[735,328],[774,330],[814,337],[846,361],[862,400],[850,438],[817,461],[779,472],[739,477],[699,478],[659,479],[619,479],[579,478],[539,477],[498,476],[458,473],[418,469],[378,464],[339,456],[301,442],[268,415],[267,375],[288,341],[320,318],[359,307],[398,297],[433,271],[432,232],[411,198],[376,179],[337,168],[298,161],[258,158],[218,162],[180,175],[147,198],[120,228],[113,267],[118,307],[116,348],[87,375],[48,390],[-40,398]]];   // traced from map-3
 function catmull(P,n){ const out=[]; for(let i=0;i<P.length-1;i++){ const p0=P[Math.max(0,i-1)],p1=P[i],p2=P[i+1],p3=P[Math.min(P.length-1,i+2)];
   for(let j=0;j<n;j++){ const s=j/n,s2=s*s,s3=s2*s; out.push([0,1].map(k=>.5*((2*p1[k])+(-p0[k]+p2[k])*s+(2*p0[k]-5*p1[k]+4*p2[k]-p3[k])*s2+(-p0[k]+3*p1[k]-3*p2[k]+p3[k])*s3))); } }
   out.push(P[P.length-1]); return out; }
@@ -145,12 +145,13 @@ function pathAt(s){ s=Math.max(0,Math.min(PLEN-.01,s)); let lo=0,hi=SEG.length-1
   const g=SEG[lo], f=(s-g.s)/g.l; return [g.a[0]+(g.b[0]-g.a[0])*f, g.a[1]+(g.b[1]-g.a[1])*f, g.b[0]-g.a[0]]; }
 function distToPath(x,y){ let d=1e9; for(const g of SEG){ const vx=g.b[0]-g.a[0],vy=g.b[1]-g.a[1],f=Math.max(0,Math.min(1,((x-g.a[0])*vx+(y-g.a[1])*vy)/(g.l*g.l||1))); d=Math.min(d,Math.hypot(x-g.a[0]-vx*f,y-g.a[1]-vy*f)); } return d; }
 function cover(x,y,r){ let n=0; for(let s=0;s<PLEN;s+=10){ const p=pathAt(s); if(Math.hypot(p[0]-x,(p[1]-y)*1.25)<=r) n++; } return n; }
+const AVOID={0:[[845,388,80],[578,478,50]],2:[[865,205,50],[665,292,45],[180,262,40]],4:[[205,322,48],[512,176,55],[780,262,40],[912,272,40]]};   // painted ponds/stones/houses no pad may sit on (layout*2+flip)
 function setLayout(i,flip){ const key=i*2+(flip?1:0); if(key===LAYOUT){ SPOTS.forEach(p=>p.u=null); return; } LAYOUT=key;
-  PATH=catmull(LAYOUTS[i].map(([x,y])=>[x,flip?600-y:y]),i===0?4:18); SEG=[]; PLEN=0;
+  PATH=catmull(LAYOUTS[i].map(([x,y])=>[x,flip?600-y:y]),4); SEG=[]; PLEN=0;
   for(let k=0;k<PATH.length-1;k++){ const a=PATH[k],b=PATH[k+1],l=Math.hypot(b[0]-a[0],b[1]-a[1]); SEG.push({a,b,l,s:PLEN}); PLEN+=l; }
   SPOTS=[]; let side=1; for(let s=90;s<PLEN-60;s+=48){ const [x,y]=pathAt(s), [x2,y2]=pathAt(s+4), dx=x2-x, dy=y2-y, L=Math.hypot(dx,dy)||1;
     for(const sd of [side,-side]){ const px=x-dy/L*72*sd, py=y+dx/L*72*sd;
-      if(px<70||px>900||py<95||py>505) continue; if(px<130&&Math.abs(py-PATH[PATH.length-1][1])<150) continue; if(px>820&&Math.abs(py-PATH[0][1])<115) continue; if(key===0&&[[845,388,80],[578,478,50]].some(([ax,ay,ar])=>Math.hypot(px-ax,py-ay)<ar)) continue; if(distToPath(px,py)<58) continue; if(SPOTS.some(p=>Math.hypot(p.x-px,p.y-py)<92)) continue;
+      if(px<70||px>900||py<95||py>505) continue; if(px<130&&Math.abs(py-PATH[PATH.length-1][1])<150) continue; if(px>820&&Math.abs(py-PATH[0][1])<115) continue; if((AVOID[key]||[]).some(([ax,ay,ar])=>Math.hypot(px-ax,py-ay)<ar)) continue; if(distToPath(px,py)<58) continue; if(SPOTS.some(p=>Math.hypot(p.x-px,p.y-py)<92)) continue;
       SPOTS.push({x:Math.round(px),y:Math.round(py)}); break; } side=-side; }
   REC=SPOTS.reduce((b,p)=>cover(p.x,p.y,150)>cover(b.x,b.y,150)?p:b,SPOTS[0]);
   drawMap(); }
@@ -604,7 +605,7 @@ function railCard(s,id){
 function showTrain(){
   const s=document.createElement("div"); s.className="scr train";
   s.innerHTML=`<div class="tr-sky"></div><div class="tr-sign">Connolly<small>Conghaile</small></div><div class="tr-plat"></div>
-    <div class="tr-train"><div class="tr-car">${"<i></i>".repeat(6)}</div><div class="tr-car">${"<i></i>".repeat(6)}</div><div class="tr-nose"></div></div>
+    <div class="tr-train"><img class="tr-img" src="${A}assets/art/td/train.webp" alt="" onerror="this.parentNode.classList.add('css')"><div class="tr-car">${"<i></i>".repeat(6)}</div><div class="tr-car">${"<i></i>".repeat(6)}</div><div class="tr-nose"></div></div>
     <div class="tr-txt"><b>${t("trainT")}</b><p>${t("trainSub")}</p><button class="big" id="trGo">${t("trainGo")}</button></div>`;
   stage.appendChild(s);
   s.querySelector("#trGo").addEventListener("pointerdown",e=>{ e.stopPropagation(); s.remove(); showRail(); });
