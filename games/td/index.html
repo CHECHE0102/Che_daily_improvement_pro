@@ -47,6 +47,9 @@ html,body{margin:0;height:100%;background:#16201b;font-family:-apple-system,"Pin
 .op:active{transform:translateY(2px);box-shadow:0 1px 0 var(--ink)}
 .op.ok{background:#7be08f}.op.no{background:#ff9a8f}
 #opts.lock .op{pointer-events:none}
+#opts.spell{grid-template-columns:repeat(5,1fr)}
+#opts.spell .op{font-size:24px;min-height:52px;text-transform:lowercase;padding:6px}
+#opts.spell .op.used{opacity:.25;pointer-events:none}
 #qfoot{display:flex;justify-content:space-between;margin-top:10px;font-weight:800;font-size:15px}
 #qgain{color:#b07800}
 .scr{position:absolute;inset:0;z-index:20;background:rgba(22,32,27,.86);display:flex;align-items:center;justify-content:center;padding:16px}
@@ -91,6 +94,19 @@ html,body{margin:0;height:100%;background:#16201b;font-family:-apple-system,"Pin
 #qresc{display:none;text-align:center;font-weight:900;color:#fff;background:#7b4bd0;border-radius:10px;padding:2px 10px;margin:6px auto 0;width:max-content;font-size:14px}
 #qw.sent{font-size:24px;line-height:1.35;font-weight:800}
 .rwd{background:#fff;border:2px solid var(--ink);border-radius:14px;padding:8px 12px;margin:8px 0;font-weight:800;text-align:center;font-size:17px}
+.rail .rst{cursor:pointer}.rail .rst.lk{opacity:.55}
+.train{background:linear-gradient(#bfe3f7 0 55%,#9aa39b 55% 62%,#6b6f6a 62%)!important;overflow:hidden}
+.tr-sign{position:absolute;left:60px;top:70px;background:#1b4d8c;color:#fff;font-weight:900;font-size:30px;padding:8px 22px;border:3px solid var(--ink);border-radius:8px;line-height:1}
+.tr-sign small{display:block;font-size:15px;font-weight:700;opacity:.85;margin-top:3px}
+.tr-plat{position:absolute;left:0;right:0;top:330px;height:12px;background:#f4c430;border-top:3px solid var(--ink);border-bottom:3px solid var(--ink)}
+.tr-train{position:absolute;top:200px;left:100%;display:flex;animation:trIn 2.6s cubic-bezier(.15,.7,.25,1) .2s forwards}
+@keyframes trIn{to{left:60px}}
+.tr-car{width:300px;height:120px;background:#2a9d4b;border:4px solid var(--ink);border-radius:14px;margin-right:6px;display:flex;gap:10px;padding:18px 14px;box-shadow:inset 0 -22px 0 #f4c430}
+.tr-car i{flex:1;height:44px;background:#d9f2ff;border:3px solid var(--ink);border-radius:6px}
+.tr-nose{width:60px;height:120px;background:#2a9d4b;border:4px solid var(--ink);border-left:0;border-radius:0 50px 14px 0;box-shadow:inset 0 -22px 0 #f4c430}
+.tr-txt{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);width:640px;background:var(--paper);border:3px solid var(--ink);border-radius:18px;padding:10px 18px;text-align:center;opacity:0;animation:trTx .5s 2.6s forwards}
+.tr-txt b{font-size:24px}.tr-txt p{margin:4px 0;font-weight:700}
+@keyframes trTx{to{opacity:1}}
 #load{position:absolute;inset:0;z-index:30;background:#16201b;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:18px}
 </style>
 </head>
@@ -98,7 +114,7 @@ html,body{margin:0;height:100%;background:#16201b;font-family:-apple-system,"Pin
 <div id="stage">
   <img id="bg" alt="">
   <canvas id="cv"></canvas>
-  <div id="hud"><span class="pill" id="wv"></span><span class="pill">❤️ <span id="hp">20</span></span><span class="pill">💰 <span id="money">0</span></span><span class="grow"></span><span id="cards"></span><button id="bolt"></button><button id="spd">1×</button><button id="pause">⏸</button><button id="quit">✕</button></div>
+  <div id="hud"><span class="pill" id="wv"></span><span class="pill">❤️ <span id="hp">20</span></span><span class="pill">💰 <span id="money">0</span></span><span class="pill" id="shardp" style="display:none">💎 <span id="shard">0</span></span><span class="grow"></span><span id="cards"></span><button id="bolt"></button><button id="spd">1×</button><button id="pause">⏸</button><button id="quit">✕</button></div>
   <div id="nextinfo"></div>
   <button id="go"></button>
   <div id="sheet"></div>
