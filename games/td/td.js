@@ -565,20 +565,27 @@ function showStart(){
   const rb=s.querySelector("#railBtn"); if(rb) rb.addEventListener("pointerdown",e=>{ e.stopPropagation(); s.remove(); showRail(); });
 }
 /* ----- rail map ----- */
-const RAIL_C=[470,300], RAIL_PTS={north:[[545,245],[615,200],[690,160],[770,125],[855,95]],south:[[545,355],[615,400],[690,435],[770,462],[855,488]],west:[[395,280],[320,262],[245,248],[170,236],[95,226]]};
+/* real station lat/lon projected around Connolly (centre magnified, suburbs compressed) */
+const RAIL_C=[560,275], RAIL_PTS={north:[[634,212],[681,180],[754,139],[812,150],[864,170]],south:[[519,327],[593,365],[616,380],[708,457],[773,461]],west:[[506,204],[417,187],[362,189],[247,187],[91,218]]};
+/* station label placement [dx,dy,anchor] where the default (above / below for the south line) would overlap */
+const RAIL_LBL={"south-0":[-16,5,"end"],"north-3":[0,30,"middle"],"south-1":[-16,5,"end"],"south-2":[16,5,"start"],"south-3":[-16,5,"end"],"west-1":[0,30,"middle"]};
 const stOpen=(li,i)=>PROG.tut&&(i===0||(PROG.st[`${LINES[li].k}-${i-1}`]||0)>0);
 function showRail(sel){
   if(G){ G=null; } closeMenu();
   const s=document.createElement("div"); s.className="scr rail"; s.style.background="#dfeee0"; s.style.padding="0";
   const st=(id,li,i,[x,y])=>{ const L=LINES[li], open=stOpen(li,i), stars=PROG.st[id]||0;
     return `<g class="rst${open?"":" lk"}" data-id="${id}" transform="translate(${x},${y})"><circle r="${i===4?15:12}" fill="#fff" stroke="${open?L.col:"#aab"}" stroke-width="5"/>${open?"":`<text y="5" text-anchor="middle" font-size="12">🔒</text>`}
-      <text y="${(li===1)?32:-20}" text-anchor="middle" font-size="12.5" font-weight="800" fill="#1B2421" paint-order="stroke" stroke="#dfeee0" stroke-width="4">${L.st[i]}</text>
-      ${stars?`<text y="${(li===1)?47:-34}" text-anchor="middle" font-size="11">${"⭐".repeat(stars)}</text>`:""}</g>`; };
+      ${(()=>{ const [lx,ly,la]=RAIL_LBL[id]||[0,li===1?32:-20,"middle"], sy=ly>0?ly+15:ly-14;
+      return `<text x="${lx}" y="${ly}" text-anchor="${la}" font-size="12.5" font-weight="800" fill="#1B2421" paint-order="stroke" stroke="#dfeee0" stroke-width="4">${L.st[i]}</text>
+      ${stars?`<text x="${lx}" y="${sy}" text-anchor="${la}" font-size="11">${"⭐".repeat(stars)}</text>`:""}`; })()}</g>`; };
   let svg=`<svg viewBox="0 0 960 540" width="960" height="540" style="position:absolute;inset:0">
-    <g class="rbg"><path d="M960 0 L960 540 L700 540 C760 470 880 330 900 200 C915 110 880 40 860 0 Z" fill="#9fd3ef"/></g><image href="${A}assets/art/td/rail-map.webp" x="0" y="0" width="960" height="540" preserveAspectRatio="none" onload="this.parentNode.querySelectorAll('.rbg,.rriv').forEach(e=>e.remove())"/><text x="905" y="300" font-size="13" fill="#3a7ca5" font-weight="700" text-anchor="middle">Dublin Bay</text>
-    <path class="rriv" d="M0 330 C180 320 330 315 470 300 C600 290 720 300 880 290" stroke="#7fb8d8" stroke-width="9" fill="none" opacity=".7"/><text x="200" y="345" font-size="12" fill="#3a7ca5" font-weight="700">River Liffey</text>`;
+    <g class="rbg"><path d="M656 -245 L727 -6 L775 69 L795 124 L816 151 L849 156 L871 163 L895 189 L901 222 L893 250 L868 236 L839 215 L812 192 L783 170 L757 201 L716 234 L675 236 L655 282 L690 302 L726 307 L771 310 L765 326 L705 332 L672 353 L652 389 L665 425 L689 448 L707 459 L740 464 L769 459 L799 466 L816 485 L822 502 L783 556 L773 646 L1200 900 L1200 -200 Z" fill="#9fd3ef" stroke="#7fb8d8" stroke-width="2"/>
+      <ellipse cx="358" cy="264" rx="40" ry="24" fill="#b9dca5"/><text x="358" y="268" font-size="11" fill="#4a7a3a" font-weight="700" text-anchor="middle">Phoenix Park</text>
+      <polyline points="91,214 241,189 365,190 414,190 473,209 567,239 616,310" stroke="#a9cfe4" stroke-width="3" fill="none"/>
+      <polyline points="0,262 269,269 317,279 358,291 406,309 445,315 497,321 538,327 613,324 656,319 690,307" stroke="#7fb8d8" stroke-width="8" fill="none" stroke-linecap="round"/><text x="200" y="290" font-size="12" fill="#3a7ca5" font-weight="700">River Liffey</text></g>
+    <image href="${A}assets/art/td/rail-map-v2.webp" x="0" y="0" width="960" height="540" preserveAspectRatio="none" onload="this.parentNode.querySelectorAll('.rbg').forEach(e=>e.remove())"/><text x="880" y="330" font-size="14" fill="#3a7ca5" font-weight="800" text-anchor="middle">Dublin Bay</text>`;
   LINES.forEach((L,li)=>{ const P=[RAIL_C,...RAIL_PTS[L.k]]; svg+=`<polyline points="${P.map(p=>p.join(",")).join(" ")}" fill="none" stroke="${L.col}" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>`;
-    const e=P[P.length-1]; svg+=`<text x="${e[0]+(li===2?-6:8)}" y="${e[1]+(li===0?-46:li===1?62:-46)}" font-size="13" font-weight="900" fill="${L.col}" text-anchor="${li===2?"start":"end"}">${t("ln_"+L.k)}</text>`; });
+    const e=P[P.length-1]; svg+=`<text x="${e[0]+(li===2?-6:8)}" y="${e[1]+(li===0?44:li===1?62:-46)}" font-size="13" font-weight="900" fill="${L.col}" text-anchor="${li===2?"start":"end"}">${t("ln_"+L.k)}</text>`; });
   LINES.forEach((L,li)=>RAIL_PTS[L.k].forEach((p,i)=>{ svg+=st(`${L.k}-${i}`,li,i,p); }));
   svg+=`<g class="rst" data-id="tut" transform="translate(${RAIL_C[0]},${RAIL_C[1]})"><rect x="-26" y="-18" width="52" height="36" rx="10" fill="#1B2421"/><text y="6" text-anchor="middle" font-size="18">🚉</text>
     <text y="38" text-anchor="middle" font-size="14" font-weight="900" fill="#1B2421" paint-order="stroke" stroke="#dfeee0" stroke-width="4">Connolly</text></g></svg>`;
