@@ -35,7 +35,7 @@ const STR={
   pickHero:"選一位隱藏角色當英雄（每場派一次，免費試用）",startBtn:"開始守城",rotate:"手機直拿畫面會自動轉橫。",best:"最佳紀錄：第 {n} 波",
   win:"🏆 守住城門了！",lose:"💥 城門被攻破",reached:"撐到第 {n} 波",stat:"答題 {a}・答對 {r}（{p}%）・最難答到 {l}・打倒 {k} 隻",
   rwd:"獎勵：💰 +{g}・經驗 +{e}",rwdNone:"今天的小遊戲獎勵次數用完了（每天 {n} 場），一樣可以練習",lvUp:"升級！",
-  missT:"答錯的字（{n}）",allRight:"全部答對！",again:"再玩一次",exit:"離開",quitQ:"要離開這一局嗎？",quitYes:"離開",quitNo:"繼續玩",noHero:"更新到有隱藏角色的版本後就能選英雄",
+  missT:"答錯的字（{n}）",allRight:"全部答對！",again:"再玩一次",exit:"離開",quitQ:"要離開這一局嗎？",quitQ2:"離開這一局，回到鐵路地圖？",quitYes:"離開",quitNo:"繼續玩",noHero:"更新到有隱藏角色的版本後就能選英雄",
   tr_swift:"🌊 海風：怪物跑得比較快",tr_armor:"🛡 鐵甲：怪物只怕相剋的屬性，其他攻擊打得比較少",tr_swarm:"🐾 成群：怪物數量多、血比較少",
   md_classic:"🏰 經典守城",md_move:"🔀 英雄可以移動：點夥伴 →「移動」→ 點空石台",md_shard:"💎 打怪掉碎片，轉職用碎片不用錢",
   qk_choice:"📝 四選一",qk_spell:"🔤 拼字：點字母拼出英文",qk_listen:"🎧 聽力：聽發音選意思",
@@ -67,7 +67,7 @@ const STR={
   pickHero:"Pick a hidden character as your hero (one free trial per game)",startBtn:"Defend the fort",rotate:"Holding the phone upright turns the map sideways.",best:"Best: wave {n}",
   win:"🏆 The gate held!",lose:"💥 The gate fell",reached:"Reached wave {n}",stat:"{a} questions · {r} correct ({p}%) · hardest {l} · {k} defeated",
   rwd:"Reward: 💰 +{g} · EXP +{e}",rwdNone:"Today's mini-game rewards are used up ({n} a day). Practice still counts.",lvUp:"Level up!",
-  missT:"Missed words ({n})",allRight:"All correct!",again:"Play again",exit:"Exit",quitQ:"Leave this game?",quitYes:"Leave",quitNo:"Keep playing",noHero:"Hidden-character heroes arrive with the next update",
+  missT:"Missed words ({n})",allRight:"All correct!",again:"Play again",exit:"Exit",quitQ:"Leave this game?",quitQ2:"Leave this game and go back to the rail map?",quitYes:"Leave",quitNo:"Keep playing",noHero:"Hidden-character heroes arrive with the next update",
   tr_swift:"🌊 Sea wind: monsters run faster",tr_armor:"🛡 Armour: only the winning element hurts fully",tr_swarm:"🐾 Swarm: many more monsters, less health each",
   md_classic:"🏰 Classic defence",md_move:"🔀 Heroes can move: tap a hero → Move → tap an empty pad",md_shard:"💎 Monsters drop shards; upgrades cost shards, not coins",
   qk_choice:"📝 Multiple choice",qk_spell:"🔤 Spelling: tap the letters",qk_listen:"🎧 Listening: hear it, pick the meaning",
@@ -128,7 +128,7 @@ const FLIP=MON_FLIP;
 function cloze(w,x){ if(!x||/\s/.test(w)) return null; for(const st of [w, w.length>4?w.slice(0,-1):null, w.length>5?w.slice(0,-2):null]){ if(!st) continue;
   const m=new RegExp("\\b"+st.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+"[a-z]*\\b","i").exec(x); if(m&&m[0].length<=w.length+4) return x.slice(0,m.index)+"____"+x.slice(m.index+m[0].length); } return null; }
 /* a meaning must never show the answer: drop a leading "tend to：" style English label, then skip words whose meaning still contains the word */
-const cleanZ=(w,z)=>{ z=String(z||"").replace(/^\s*[A-Za-z][A-Za-z '.\-]*[：:]\s*/,"").trim(); return z&&!z.toLowerCase().includes(w.toLowerCase())?z:null; };
+const cleanZ=(w,z)=>{ z=String(z||"").replace(/^\s*[A-Za-z][A-Za-z '.\-]*[：:]\s*/,"").replace(/\s*[（(][^）)]*[A-Za-z][^）)]*[）)]/g,"").trim(); return z&&!z.toLowerCase().includes(w.toLowerCase())?z:null; };
 const WORDS=LVN.map(l=>BR.words().filter(o=>o.l===l&&o.z).map(o=>({w:o.w,z:ZH_UI||/[^\x00-\x7f]/.test(o.z)?cleanZ(o.w,o.z):(o.z.toLowerCase().includes(o.w.toLowerCase())?null:o.z),l:o.l,c:cloze(o.w,o.x)})).filter(o=>o.z&&o.z.length<=(ZH_UI?12:28)));
 const SW=82;   // rig "host width" of one figure in stage px (figure ≈ 0.87·SW tall)
 /* ================= map ================= */
@@ -227,27 +227,37 @@ function lvTag(li){ const lv=$("qlv"); lv.textContent=t("lvPay",{l:LVN[li],p:LV_
 function qFoot(){ $("qstat").textContent=t("right",{n:QZ.right})+(QZ.right?t("boltHint",{n:TUNE.boltEvery}):""); $("qgain").textContent=`+💰${QZ.gain}`; }
 /* listening: the next word of each level is picked early and its recording fetched, so the sound plays without a wait */
 const LPRE=[];
-function listenPre(){ if(!G||G.L.qk!=="listen") return; for(let l=0;l<LVN.length;l++) if(!LPRE[l]&&WORDS[l].length){ LPRE[l]=WORDS[l][Math.random()*WORDS[l].length|0]; PRE(LPRE[l].w); } }
+function listenPre(){ if(!G||G.L.qk!=="listen") return; for(let l=0;l<LVN.length;l++) if(!LPRE[l]&&WORDS[l].length){ const fr=WORDS[l].filter(o=>!(G.seen&&G.seen.has(o.w))), src=fr.length?fr:WORDS[l]; LPRE[l]=src[Math.random()*src.length|0]; PRE(LPRE[l].w); } }
+/* wrong options must really be wrong: no option may share a meaning (or a 2-character piece of one) or a word stem with the answer (CheChe 12/16) */
+const zSeg=z=>String(z).split(/[；;，,、\/]/).map(x=>x.trim()).filter(Boolean);
+const zBi=z=>{ const b=new Set(); for(const seg of zSeg(z)){ const c=seg.replace(/[^\u3400-\u9fff]/g,""); for(let i=0;i<c.length-1;i++) b.add(c.slice(i,i+2)); if(c.length===1) b.add(c); } return b; };
+const DEGREE=new Set("well much far very so too quite still just even really pretty rather fairly almost nearly".split(" "));   // these fit the same blanks ("___ above our budget")
+function clash(a,b){ if(a.w===b.w||a.z===b.z) return true; if(DEGREE.has(a.w)&&DEGREE.has(b.w)) return true; const n=Math.min(4,a.w.length,b.w.length); if(n>=3&&a.w.slice(0,n)===b.w.slice(0,n)) return true;
+  const sa=zSeg(a.z), sb=new Set(zSeg(b.z)); if(sa.some(x=>sb.has(x))) return true; const ba=zBi(a.z), bb=zBi(b.z); for(const x of ba) if(bb.has(x)) return true; return false; }
+function pickOpts(w,src){ const opts=[w]; let tries=0; while(opts.length<4&&tries++<400){ const o=src[Math.random()*src.length|0]; if(!opts.some(p=>clash(p,o))) opts.push(o); }
+  while(opts.length<4){ const o=src[Math.random()*src.length|0]; if(!opts.some(p=>p.w===o.w||p.z===o.z)) opts.push(o); } return opts.sort(()=>Math.random()-.5); }
+/* fewer repeats: a word is not asked again in the same game until its level's pool has been used up */
+function pickW(pool){ G.seen=G.seen||new Set(); let left=pool.filter(o=>!G.seen.has(o.w)); if(!left.length){ pool.forEach(o=>G.seen.delete(o.w)); left=pool; } const w=left[Math.random()*left.length|0]; G.seen.add(w.w); return w; }
 function nextQ(){
   if(QZ.resc.length){ // 救場題: last quiz's wrong word, asked again inside its example sentence
-    const w=QZ.resc.shift(), li=Math.max(0,LVN.indexOf(w.l)), opts=[w], src=WORDS[li]; while(opts.length<4){ const o=src[Math.random()*src.length|0]; if(!opts.some(p=>p.w===o.w)) opts.push(o); } opts.sort(()=>Math.random()-.5);
+    const w=QZ.resc.shift(), li=Math.max(0,LVN.indexOf(w.l)), opts=pickOpts(w,WORDS[li]);
     QZ.q={w,zh:false,opts,resc:true}; QZ.lock=false; $("qresc").style.display="block"; $("qresc").textContent=t("rescT");
     $("qw").className="sent"; $("qw").textContent=w.c; $("qsub").textContent=t("rescSub",{z:w.z}); lvTag(li); qFoot();
     $("opts").className=""; $("opts").innerHTML=opts.map((o,i)=>`<button class="op" data-i="${i}">${o.w}</button>`).join(""); return; }
   $("qresc").style.display="none"; $("qw").className="";
   const qk=G.L.qk;
   if(qk==="spell"){ // 拼字: meaning shown, tap the letters in order (a few spare letters mixed in)
-    const pool=WORDS[QZ.lv].filter(o=>/^[a-z]{3,8}$/.test(o.w)); const w=pool[Math.random()*pool.length|0];
+    const pool=WORDS[QZ.lv].filter(o=>/^[a-z]{3,8}$/.test(o.w)); const w=pickW(pool);
     const extra="etaoinsrhl".split("").sort(()=>Math.random()-.5).slice(0,w.w.length>6?1:2);
     const n=w.w.length, giv=new Set(); while(giv.size<Math.max(1,Math.round(n*.3))) giv.add(Math.random()*n|0);
     const miss=[...Array(n).keys()].filter(i=>!giv.has(i)), tiles=[...miss.map(i=>w.w[i]),...extra].sort(()=>Math.random()-.5);
     QZ.q={w,spell:true,giv,miss,fill:Array(n).fill(null),used:[],tiles,hn:0,el:0,next:HINT_GAP[0]}; QZ.lock=false; $("qsub").textContent=t("pickSpell"); lvTag(QZ.lv); spellDraw(); qFoot(); return; }
   if(qk==="listen"){ // 聽力: hear the word, pick its meaning
-    const pool=WORDS[QZ.lv]; let w=LPRE[QZ.lv]||pool[Math.random()*pool.length|0]; LPRE[QZ.lv]=null; listenPre(); const opts=[w]; while(opts.length<4){ const o=pool[Math.random()*pool.length|0]; if(!opts.some(p=>p.w===o.w||p.z===o.z)) opts.push(o); } opts.sort(()=>Math.random()-.5);
+    const pool=WORDS[QZ.lv]; let w=LPRE[QZ.lv]&&!(G.seen&&G.seen.has(LPRE[QZ.lv].w))?LPRE[QZ.lv]:pickW(pool); (G.seen=G.seen||new Set()).add(w.w); LPRE[QZ.lv]=null; listenPre(); const opts=pickOpts(w,pool);
     QZ.q={w,zh:true,opts,listen:true}; QZ.lock=false; $("qw").innerHTML=`<button class="op" id="qsay" style="font-size:30px;padding:6px 26px">🔊</button>`; $("qsub").textContent=t("pickListen"); lvTag(QZ.lv);
     $("opts").className=""; $("opts").innerHTML=opts.map((o,i)=>`<button class="op" data-i="${i}">${o.z}</button>`).join(""); qFoot(); SAY(w.w); return; }
-  const pool=WORDS[QZ.lv]; let w=pool[Math.random()*pool.length|0]; const recent=G.miss.length&&Math.random()<.25?G.miss[Math.random()*G.miss.length|0]:null; if(recent) w=recent;
-  const zh=Math.random()<.5, opts=[w], src=WORDS[QZ.lv]; while(opts.length<4){ const o=src[Math.random()*src.length|0]; if(!opts.some(p=>p.w===o.w||p.z===o.z)) opts.push(o); } opts.sort(()=>Math.random()-.5);
+  const pool=WORDS[QZ.lv]; let w=pickW(pool);
+  const zh=Math.random()<.5, opts=pickOpts(w,pool);
   QZ.q={w,zh,opts}; QZ.lock=false; $("qw").textContent=zh?w.w:w.z; $("qsub").textContent=zh?t("pickZh"):t("pickEn"); lvTag(QZ.lv);
   $("opts").className=""; $("opts").innerHTML=opts.map((o,i)=>`<button class="op" data-i="${i}">${zh?o.z:o.w}</button>`).join(""); qFoot();
 }
@@ -281,7 +291,7 @@ function qAnswer(i){
     if(!G.miss.some(m=>m.w===q.w.w)) G.miss.push(q.w); if(!q.resc&&!QZ.miss.some(m=>m.w===q.w.w)) QZ.miss.push(q.w); setTimeout(()=>{ if(QZ&&G.phase==="quiz") nextQ(); },1100); }
 }
 let qLast=0;
-function qTick(){ if(!QZ||!G||G.phase!=="quiz") return; const n=performance.now(); if(!qLast) qLast=n; const dt=G.paused?0:(n-qLast)/1000; QZ.left-=dt; qLast=n;
+function qTick(){ if(!QZ||!G||G.phase!=="quiz") return; const n=performance.now(); if(!qLast) qLast=n; const dt=G.paused?0:(n-qLast)/1000; if(!(QZ.q&&QZ.q.resc)) QZ.left-=dt;   // 🆘 rescue questions are outside the countdown (CheChe 12/16) qLast=n;
   const sq=QZ.q; if(sq&&sq.spell&&!QZ.lock&&sq.hn<sq.miss.length){ sq.el+=dt; if(sq.el>=sq.next){ sq.hn++; sq.next+=HINT_GAP[Math.min(sq.hn,HINT_GAP.length-1)]; spellDraw(true); } }
   $("qbar").firstElementChild.style.width=Math.max(0,QZ.left/QZ.max*100)+"%";
   if(QZ.left<=0){ qLast=0; endQuiz(); return; } requestAnimationFrame(qTick); }
@@ -509,9 +519,11 @@ $("help").addEventListener("pointerdown",e=>{ e.stopPropagation(); showHelp(); }
 $("pause").addEventListener("pointerdown",e=>{ e.stopPropagation(); if(!G||G.over) return; G.paused=!G.paused; $("pause").textContent=G.paused?"▶":"⏸"; });
 $("quit").addEventListener("pointerdown",e=>{ e.stopPropagation(); if(!G||G.over){ BR.close(); return; }
   const was=G.paused; G.paused=true; const s=document.createElement("div"); s.className="scr";
-  s.innerHTML=`<div class="card" style="width:420px;text-align:center"><h1 style="font-size:22px">${t("quitQ")}</h1><button class="big" id="qy">${t("quitYes")}</button><button class="big" id="qn" style="background:#fff">${t("quitNo")}</button></div>`;
-  stage.appendChild(s); s.querySelector("#qy").addEventListener("pointerdown",ev=>{ ev.stopPropagation(); BR.close(); });
+  s.innerHTML=`<div class="card" style="width:420px;text-align:center"><h1 style="font-size:22px">${t(PROG.tut?"quitQ2":"quitQ")}</h1><button class="big" id="qy">${t("quitYes")}</button><button class="big" id="qn" style="background:#fff">${t("quitNo")}</button></div>`;
+  stage.appendChild(s); s.querySelector("#qy").addEventListener("pointerdown",ev=>{ ev.stopPropagation(); s.remove(); leaveGame(); });
   s.querySelector("#qn").addEventListener("pointerdown",ev=>{ ev.stopPropagation(); s.remove(); G.paused=was; }); });
+function leaveGame(){ $("quiz").style.display="none"; closeMenu(); $("go").style.display="none"; $("nextinfo").style.display="none"; $("sheet").style.display="none";
+  MOVING=null; QZ=null; G=null; document.querySelectorAll(".scr").forEach(x=>x.remove()); if(PROG.tut) showRail(); else showStart(); }
 function banner(s){ const b=$("banner"); b.onanimationend=()=>b.classList.remove("show"); b.textContent=s; b.classList.remove("show"); void b.offsetWidth; b.classList.add("show"); }
 /* ================= screens ================= */
 const bar=n=>"●".repeat(n)+"○".repeat(5-n);
@@ -583,10 +595,10 @@ function end(win){
   G.over=true; closeMenu(); const L=G.L, n=L.waves.length, acc=G.asked?Math.round(G.right/G.asked*100):0, stars=win?(G.lives>=16?3:G.lives>=8?2:1):0, reached=win?n:G.wave+1;
   const first=win&&L.id==="tut"&&!PROG.tut; if(win){ if(L.id==="tut") PROG.tut=1; PROG.st[L.id]=Math.max(PROG.st[L.id]||0,stars); saveProg(); }
   const rw=BR.end({win,wave:reached,level:L.id,right:G.right,asked:G.asked,bestLv:G.bestLv,stars,miss:G.miss.map(w=>w.w),saved:G.saved})||{};
-  const s=document.createElement("div"); s.className="scr";
+  const s=document.createElement("div"); s.className="scr"+(win?" won":"");
   s.innerHTML=`<div class="card"><h1>${win?t("win"):t("lose")}</h1>
    <p style="text-align:center;font-size:15px;font-weight:800;margin:0">${L.id==="tut"?"Connolly・"+t("tutSt"):L.name}</p>
-   <p style="text-align:center;font-size:26px">${win?"⭐".repeat(stars)+"☆".repeat(3-stars):t("reached",{n:reached})}</p>
+   ${win?`<div class="stamps">${[0,1,2].map(i=>`<span class="stamp${i<stars?" on":""}" style="animation-delay:${.35+i*.45}s">${i<stars?"⭐":"☆"}</span>`).join("")}</div>`:`<p style="text-align:center;font-size:26px">${t("reached",{n:reached})}</p>`}
    <p style="text-align:center">${t("stat",{a:G.asked,r:G.right,p:acc,l:LVN[G.bestLv],k:G.kills})}</p>
    <div class="rwd">${rw.paid?t("rwd",{g:rw.gold,e:rw.exp})+(rw.lvUp?` ・ ${t("lvUp")}`:""):t("rwdNone",{n:rw.daily||5})}</div>
    ${G.miss.length?`<p style="font-weight:800;margin-top:6px">${t("missT",{n:G.miss.length})}</p><div class="miss">${G.miss.map(w=>`<b>${w.w}</b><span>${w.z}</span>`).join("")}</div>`:`<p style="font-weight:800;text-align:center">${G.asked?t("allRight"):t("noAns")}</p>`}
@@ -594,7 +606,7 @@ function end(win){
    <button class="big" id="againBtn" style="${first||PROG.tut?"background:#fff":""}">${t("retry")}</button><button class="big" id="exitBtn" style="background:#fff">${t("exit")}</button></div>`;
   stage.appendChild(s); const id=L.id;
   const tb=s.querySelector("#trainBtn"); if(tb) tb.addEventListener("pointerdown",e=>{ e.stopPropagation(); s.remove(); G=null; showTrain(); });
-  const rb=s.querySelector("#railBtn"); if(rb) rb.addEventListener("pointerdown",e=>{ e.stopPropagation(); s.remove(); G=null; showRail(id); });
+  const rb=s.querySelector("#railBtn"); if(rb) rb.addEventListener("pointerdown",e=>{ e.stopPropagation(); s.remove(); G=null; showRail(); });
   s.querySelector("#againBtn").addEventListener("pointerdown",e=>{ e.stopPropagation(); s.remove(); G=null; newGame(id); });
   s.querySelector("#exitBtn").addEventListener("pointerdown",e=>{ e.stopPropagation(); BR.close(); });
 }
@@ -608,5 +620,5 @@ rigLoad().then(()=>{ $("load").remove(); if(PROG.tut) showRail(); else showStart
   for(const k of KORDER) for(let r=0;r<4;r++) preloadUnit(unitObj({k,r}));
   for(const h in HEROES) for(let r=0;r<HEROES[h].ranks;r++) preloadUnit(unitObj({hero:h,r}));
 });
-window.TD={get G(){return G}, get PATH(){return PATH}, toStage, fit, get SPOTS(){return SPOTS}, get REC(){return REC}, showRail, showTrain, level, get PROG(){return PROG}, KINDS, HEROES, newGame, startWave, qAnswer, placeUnit, upgradeUnit, useCard, TUNE, get QZ(){return QZ}, endQuiz, showHelp, updHud, setHero:h=>HERO=h};
+window.TD={get G(){return G}, get PATH(){return PATH}, toStage, fit, get SPOTS(){return SPOTS}, get REC(){return REC}, showRail, showTrain, level, get PROG(){return PROG}, KINDS, HEROES, newGame, startWave, qAnswer, placeUnit, upgradeUnit, useCard, TUNE, get QZ(){return QZ}, endQuiz, showHelp, updHud, end, nextQ:()=>nextQ(), clash, setHero:h=>HERO=h};
 })();

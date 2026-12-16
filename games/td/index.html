@@ -17,9 +17,16 @@ html,body{margin:0;height:100%;background:#16201b;font-family:-apple-system,"Pin
 #hud button{pointer-events:auto;background:rgba(27,36,33,.82);color:#fff;border:0;border-radius:20px;padding:6px 12px;font-weight:800;font-size:15px}
 #hud button.on{background:var(--gold);color:var(--ink)}
 #help{background:#ffe680!important;color:#1B2421!important}
+/* win screen: each earned star is stamped on */
+.stamps{display:flex;justify-content:center;gap:14px;margin:6px 0 4px}
+.stamp{font-size:58px;line-height:1;opacity:0;animation:stampIn .42s cubic-bezier(.2,1.6,.4,1) forwards;filter:drop-shadow(0 3px 0 rgba(0,0,0,.25))}
+.stamp:not(.on){color:#b9b2a3;font-size:50px}
+@keyframes stampIn{0%{opacity:0;transform:scale(3) rotate(-25deg)}60%{opacity:1;transform:scale(.85) rotate(6deg)}100%{opacity:1;transform:scale(1) rotate(0)}}
+.won .card{animation:wonPop .3s ease-out}
+@keyframes wonPop{from{transform:scale(.9);opacity:.4}to{transform:scale(1);opacity:1}}
 /* the ❓ button stays usable during the word quiz (HUD sits above the quiz layer); the other HUD buttons wait */
 #stage:has(#quiz[style*="flex"]) #hud{z-index:11}
-#stage:has(#quiz[style*="flex"]) #hud button:not(#help){pointer-events:none;opacity:.45}
+#stage:has(#quiz[style*="flex"]) #hud button:not(#help):not(#quit){pointer-events:none;opacity:.45}
 #money{color:var(--gold)}
 #go{position:absolute;right:12px;bottom:12px;z-index:5;border:3px solid var(--ink);border-radius:16px;background:var(--gold);font-weight:900;font-size:18px;padding:10px 18px;box-shadow:0 4px 0 var(--ink);display:none}
 #nextinfo{position:absolute;left:12px;bottom:12px;z-index:5;background:rgba(255,248,230,.95);border:2px solid var(--ink);border-radius:12px;padding:5px 10px;font-size:13px;font-weight:700;display:none;max-width:60%}
