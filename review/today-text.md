@@ -29,8 +29,8 @@ A2 P1 S2: The strike will last 12 hours, from 5am to 5pm.
     zh: 罷工將持續12小時，從早上5點到下午5點。
 A2 P1 S3: About 2,000 cabin crew and office workers are in the union Fórsa.
     zh: 大約2,000名空服員和辦公室員工是Fórsa工會的成員。
-A2 P1 S4: More than 97% of them voted for the strike.
-    zh: 其中超過97%的人投票支持罷工。
+A2 P1 S4: More than 97% of the workers who voted said yes to action like a strike.
+    zh: 投票的員工中，超過97%贊成包括罷工在內的行動。
 A2 P2 S1: The workers are angry about job cuts.
     zh: 員工對裁員感到憤怒。
 A2 P2 S2: In July, Aer Lingus said it wanted to cut up to 500 jobs.
@@ -57,8 +57,8 @@ B1 P1 S2: The stoppage will run from 5am to 5pm on Wednesday 23 December.
     zh: 停工時間是12月23日星期三早上5點到下午5點。
 B1 P1 S3: Their union, Fórsa, announced the strike on Tuesday.
     zh: 他們的工會Fórsa在星期二宣布了這次罷工。
-B1 P2 S1: Just over 2,000 workers took part in the vote.
-    zh: 略多於2,000名員工參加了投票。
+B1 P2 S1: Just over 2,000 workers were asked to vote.
+    zh: 略多於2,000名員工獲邀投票。
 B1 P2 S2: More than 97% of them supported industrial action, and 85.2% of members voted.
     zh: 其中超過97%的人支持勞工行動，投票率為85.2%。
 B1 P2 S3: A work-to-rule will also start on the same day, which means staff will do only the tasks in their contracts.
@@ -94,7 +94,7 @@ B2 P1 S2: The Fórsa trade union confirmed on Tuesday that the stoppage will run
 B2 P2 S1: Members of Fórsa's cabin crew branch and its IAESA branch, which represents office workers, backed industrial action by a margin of more than 97% on a turnout of 85.2%.
     zh: Fórsa空服員分會和代表辦公室員工的IAESA分會的成員，以超過97%的比例支持勞工行動，投票率為85.2%。
 B2 P2 S2: Just over 2,000 workers were balloted.
-    zh: 略多於2,000名員工參與了投票。
+    zh: 略多於2,000名員工獲邀投票。
 B2 P2 S3: A work-to-rule will begin on the same day.
     zh: 按章工作也將在同一天開始。
 B2 P3 S1: The dispute centres on compulsory redundancies.
@@ -121,8 +121,8 @@ C1 P1 S1: Aer Lingus cabin crew and office-based staff are poised to stage a 12-
     zh: 愛爾蘭航空的空服員和辦公室員工準備在12月23日星期三舉行12小時罷工，令人擔心聖誕出遊高峰會出現大範圍混亂。
 C1 P1 S2: The Fórsa trade union confirmed on Tuesday that the stoppage will run from 5am until 5pm.
     zh: Fórsa工會星期二證實，停工將從早上5點持續到下午5點。
-C1 P2 S1: The mandate is emphatic: more than 97% of those balloted in Fórsa's cabin crew and IAESA branches endorsed industrial action, on a turnout of 85.2%.
-    zh: 這次授權非常明確：Fórsa空服員分會和IAESA分會的受訪成員中，超過97%支持勞工行動，投票率為85.2%。
+C1 P2 S1: The mandate is emphatic: more than 97% of those who voted in Fórsa's cabin crew and IAESA branches endorsed industrial action, on a turnout of 85.2%.
+    zh: 這次授權非常明確：Fórsa空服員分會和IAESA分會的投票成員中，超過97%支持勞工行動，投票率為85.2%。
 C1 P2 S2: Just over 2,000 employees were eligible to vote, and an open-ended work-to-rule is due to commence on the same day.
     zh: 略多於2,000名員工有投票資格，而無限期的按章工作也將在同一天開始。
 C1 P3 S1: At the heart of the dispute lies the prospect of compulsory redundancies.
@@ -150,7 +150,7 @@ IELTS P1 S2: The Fórsa trade union confirmed on Tuesday that the stoppage would
 IELTS P2 S1: The ballot results indicate overwhelming support for the action: more than 97% of participating members voted in favour, with a turnout of 85.2%.
     zh: 投票結果顯示這次行動獲得壓倒性支持：超過97%的投票成員贊成，投票率為85.2%。
 IELTS P2 S2: Approximately 2,000 employees were balloted, and a work-to-rule is also due to commence on the same date.
-    zh: 大約2,000名員工參與投票，而按章工作也預定在同一天開始。
+    zh: 大約2,000名員工獲邀投票，而按章工作也預定在同一天開始。
 IELTS P3 S1: The fundamental issue is the airline's intention to impose compulsory redundancies.
     zh: 根本問題在於航空公司打算實施強制裁員。
 IELTS P3 S2: In July, Aer Lingus proposed eliminating up to 500 positions, namely 290 head-office roles, 140 cabin crew posts and 70 pilot jobs, as part of a restructuring programme intended to achieve profit targets established by its parent company, IAG.
@@ -551,7 +551,7 @@ B1 P2 S1: Ireland wants to use the Hague Preferences, an agreement from 1976.
 B1 P2 S2: It lets Ireland ask for a bigger share of some fish when stocks fall below a certain level.
     zh: 當魚群數量低於某個水準時，它讓愛爾蘭可以要求分到較多的某些魚種。
 B1 P2 S3: The deal was made to help the Irish fishing fleet and to make up for other countries fishing in Irish waters.
-    zh: 這項協議是為了幫助愛爾蘭漁船隊，並補償其他國家在愛爾蘭海域捕魚。
+    zh: 這項協議是為了幫助愛爾蘭漁船隊，並彌補其他國家在愛爾蘭海域捕撈對愛爾蘭漁業造成的影響。
 B1 P3 S1: Last year, France, the Netherlands, Germany and Poland joined together to block the Hague Preferences for the first time.
     zh: 去年，法國、荷蘭、德國和波蘭聯手，第一次阻擋了海牙優惠。
 B1 P3 S2: Ireland's total fish quota was also cut by one third.
@@ -573,7 +573,7 @@ B2 P1 S2: Ministers at the two-day Agriculture and Fisheries Council have been w
 B2 P2 S1: Ireland is seeking to invoke the Hague Preferences, a 1976 agreement that allows it to request a larger share of certain stocks when they fall below a set level.
     zh: 愛爾蘭正尋求啟用海牙優惠，這項1976年的協議允許它在某些魚群低於既定水準時，要求分配較大的份額。
 B2 P2 S2: The arrangement was designed to support the development of the Irish fleet and to compensate for other member states' access to Irish waters.
-    zh: 這項安排的目的是支持愛爾蘭船隊的發展，並補償其他成員國進入愛爾蘭海域捕魚。
+    zh: 這項安排的目的是支持愛爾蘭船隊的發展，並彌補其他成員國得以在愛爾蘭海域捕撈對愛爾蘭漁業造成的影響。
 B2 P3 S1: Last year, France, the Netherlands, Germany and Poland formed a blocking minority that stopped Ireland from using the preferences for the first time.
     zh: 去年，法國、荷蘭、德國和波蘭組成了「阻擋少數」，首次阻止愛爾蘭使用這項優惠。
 B2 P3 S2: That outcome came on top of a one-third cut in Ireland's overall national quota.
@@ -595,7 +595,7 @@ C1 P1 S2: Ministers at the two-day Agriculture and Fisheries Council have been s
 C1 P2 S1: Ireland is pressing to invoke the Hague Preferences, a 1976 accord entitling it to seek a larger share of certain stocks whenever they dip below a specified threshold.
     zh: 愛爾蘭正力爭啟用海牙優惠，這項1976年的協定讓它在某些魚群跌破特定門檻時，有權要求較大的份額。
 C1 P2 S2: The mechanism was conceived to foster the Irish fleet and to offset the access other member states enjoy to Irish waters.
-    zh: 這個機制的設計初衷是扶植愛爾蘭船隊，並抵銷其他成員國進入愛爾蘭海域的權利。
+    zh: 這個機制的設計初衷是扶植愛爾蘭船隊，並彌補其他成員國可在愛爾蘭海域捕撈對愛爾蘭漁業造成的影響。
 C1 P3 S1: Last year, France, the Netherlands, Germany and Poland assembled a blocking minority, denying Ireland the preferences for the first time.
     zh: 去年，法國、荷蘭、德國和波蘭組成阻擋少數，首次讓愛爾蘭無法享有這項優惠。
 C1 P3 S2: That setback compounded a one-third reduction in the country's overall quota.
@@ -613,7 +613,7 @@ IELTS P1 S2: Ministers attending the two-day Agriculture and Fisheries Council h
 IELTS P2 S1: Ireland is endeavouring to invoke the Hague Preferences, a 1976 agreement which permits it to request a larger proportion of certain stocks when they fall below a specified level.
     zh: 愛爾蘭正努力啟用海牙優惠，這項1976年的協議允許它在某些魚群低於特定水準時，要求較大的比例。
 IELTS P2 S2: The arrangement was intended to facilitate the development of the Irish fleet and to compensate for other member states' access to Irish waters.
-    zh: 這項安排旨在促進愛爾蘭船隊的發展，並補償其他成員國進入愛爾蘭海域。
+    zh: 這項安排旨在促進愛爾蘭船隊的發展，並彌補其他成員國可在愛爾蘭海域捕撈對愛爾蘭漁業造成的影響。
 IELTS P3 S1: Last year, France, the Netherlands, Germany and Poland constituted a blocking minority, thereby preventing Ireland from applying the preferences for the first time.
     zh: 去年，法國、荷蘭、德國和波蘭組成阻擋少數，因而首次阻止愛爾蘭適用這項優惠。
 IELTS P3 S2: Consequently, this outcome compounded a one-third reduction in Ireland's overall national quota.
@@ -679,8 +679,8 @@ A2 P2 S1: The main message is simple.
     zh: 主要的訊息很簡單。
 A2 P2 S2: A company cannot fire a worker only because it now uses AI.
     zh: 公司不能只因為現在使用AI就解僱員工。
-A2 P2 S3: If the business is the same, the job must stay safe.
-    zh: 如果業務內容不變，工作就必須受到保障。
+A2 P2 S3: This is true if the company's business stays the same.
+    zh: 這條規定適用於公司業務沒有改變的情況。
 A2 P3 S1: Deputy Labor Minister Lee Chien-hung said AI is only a tool.
     zh: 勞動部次長李健鴻說，AI只是一種工具。
 A2 P3 S2: People, not machines, must make the big decisions.
@@ -977,7 +977,7 @@ Strong Wind Advisory for Five Areas as Monsoon Picks Up Again
 ## summaries
 - summaryEn: ⚠️ Strong wind advisory for Taoyuan, Taichung, Pingtung, Penghu and Matsu until 11 pm Wednesday; level-8 gusts, then a colder, wet weekend.
 - summaryZh: ⚠️ 強風特報：桃園、台中、屏東、澎湖、連江今晚11點前防8級陣風
-- summaryJa: ⚠️ 桃園・台中・屏東・澎湖・馬祖に強風注意報（水曜23時まで）。最大8級の突風、週末は寒気と雨。
+- summaryJa: ⚠️ 桃園・台中・屏東・澎湖・馬祖に強風注意報（水曜23時まで）。8級以上の突風、週末は寒気と雨。
 - summaryKo: ⚠️ 타오위안·타이중·핑둥·펑후·마쭈에 강풍 주의보(수요일 밤 11시까지). 8급 돌풍, 주말엔 추위와 비.
 - summaryEs: ⚠️ Aviso por viento fuerte en Taoyuan, Taichung, Pingtung, Penghu y Matsu hasta las 23:00 del miércoles; ráfagas de nivel 8 y frío con lluvia el fin de semana.
 - summaryHi: ⚠️ तेज़ हवा की चेतावनी: ताओयुआन, ताइचुंग, पिंगतुंग, पेंगहू और मात्सू में बुधवार रात 11 बजे तक 8 स्तर के झोंके संभव; सप्ताहांत में ठंड और बारिश।

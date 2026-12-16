@@ -19,6 +19,6 @@ Paths are files on the main branch of GitHub repo CHECHE0102/Che_daily_improveme
 - 2026-12-16-tw-3 (region TW, 環境): Strong Wind Advisory for Five Areas as Monsoon Picks Up Again
   - review/2026-12-16/2026-12-16-tw-3.md
 
-## WORDS job: 214 new glossary entries today, in 2 part(s)
+## WORDS job: 213 new glossary entries today, in 2 part(s)
 - review/2026-12-16/words-new-1.md
 - review/2026-12-16/words-new-2.md
