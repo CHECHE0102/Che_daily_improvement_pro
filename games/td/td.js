@@ -6,7 +6,7 @@
 (function(){
 const BR=(()=>{ try{ return parent!==window&&parent.TD_BRIDGE?parent.TD_BRIDGE():null; }catch(e){ return null; } })();
 if(!BR){ document.getElementById("load").textContent="Open this from the BinBin game."; return; }
-const SAY=BR.say||(()=>{}), PRE=BR.pre||(()=>{}); const {RIG,rigFrame,rigPaint,rigFx,rigAura,rigAttack,rigMove,rigImg,rigReady,rigLoad,WKIND,KIND_GRIP,RIG_KIND,HC_BY,HC_RW,MON_FLIP}=BR;
+const SAY=BR.say||(()=>{}), PRE=w=>(BR.pre&&BR.pre(w))||Promise.resolve(); const {RIG,rigFrame,rigPaint,rigFx,rigAura,rigAttack,rigMove,rigImg,rigReady,rigLoad,WKIND,KIND_GRIP,RIG_KIND,HC_BY,HC_RW,MON_FLIP}=BR;
 const A="../../";   // asset root (this page lives in games/td/)
 
 /* ================= text ================= */
@@ -35,7 +35,7 @@ const STR={
   pickHero:"選一位隱藏角色當英雄（每場派一次，免費試用）",startBtn:"開始守城",rotate:"手機直拿畫面會自動轉橫。",best:"最佳紀錄：第 {n} 波",
   win:"🏆 守住城門了！",lose:"💥 城門被攻破",reached:"撐到第 {n} 波",stat:"答題 {a}・答對 {r}（{p}%）・最難答到 {l}・打倒 {k} 隻",
   rwd:"獎勵：💰 +{g}・經驗 +{e}",rwdNone:"今天的小遊戲獎勵次數用完了（每天 {n} 場），一樣可以練習",lvUp:"升級！",
-  missT:"答錯的字（{n}）",allRight:"全部答對！",again:"再玩一次",exit:"離開",quitQ:"要離開這一局嗎？",quitQ2:"離開這一局，回到鐵路地圖？",quitYes:"離開",quitNo:"繼續玩",noHero:"更新到有隱藏角色的版本後就能選英雄",
+  missT:"答錯的字（{n}）",allRight:"全部答對！",again:"再玩一次",exit:"離開",quitQ:"要離開這一局嗎？",closeQ:"要離開單字守城嗎？",quitQ2:"離開這一局，回到鐵路地圖？",quitYes:"離開",quitNo:"繼續玩",noHero:"更新到有隱藏角色的版本後就能選英雄",
   tr_swift:"🌊 海風：怪物跑得比較快",tr_armor:"🛡 鐵甲：怪物只怕相剋的屬性，其他攻擊打得比較少",tr_swarm:"🐾 成群：怪物數量多、血比較少",
   md_classic:"🏰 經典守城",md_move:"🔀 英雄可以移動：點夥伴 →「移動」→ 點空石台",md_shard:"💎 打怪掉碎片，轉職用碎片不用錢",
   qk_choice:"📝 四選一",qk_spell:"🔤 拼字：點字母拼出英文",qk_listen:"🎧 聽力：聽發音選意思",
@@ -67,7 +67,7 @@ const STR={
   pickHero:"Pick a hidden character as your hero (one free trial per game)",startBtn:"Defend the fort",rotate:"Holding the phone upright turns the map sideways.",best:"Best: wave {n}",
   win:"🏆 The gate held!",lose:"💥 The gate fell",reached:"Reached wave {n}",stat:"{a} questions · {r} correct ({p}%) · hardest {l} · {k} defeated",
   rwd:"Reward: 💰 +{g} · EXP +{e}",rwdNone:"Today's mini-game rewards are used up ({n} a day). Practice still counts.",lvUp:"Level up!",
-  missT:"Missed words ({n})",allRight:"All correct!",again:"Play again",exit:"Exit",quitQ:"Leave this game?",quitQ2:"Leave this game and go back to the rail map?",quitYes:"Leave",quitNo:"Keep playing",noHero:"Hidden-character heroes arrive with the next update",
+  missT:"Missed words ({n})",allRight:"All correct!",again:"Play again",exit:"Exit",quitQ:"Leave this game?",closeQ:"Leave Word Fort?",quitQ2:"Leave this game and go back to the rail map?",quitYes:"Leave",quitNo:"Keep playing",noHero:"Hidden-character heroes arrive with the next update",
   tr_swift:"🌊 Sea wind: monsters run faster",tr_armor:"🛡 Armour: only the winning element hurts fully",tr_swarm:"🐾 Swarm: many more monsters, less health each",
   md_classic:"🏰 Classic defence",md_move:"🔀 Heroes can move: tap a hero → Move → tap an empty pad",md_shard:"💎 Monsters drop shards; upgrades cost shards, not coins",
   qk_choice:"📝 Multiple choice",qk_spell:"🔤 Spelling: tap the letters",qk_listen:"🎧 Listening: hear it, pick the meaning",
@@ -206,11 +206,21 @@ function toStage(cx,cy){ const x=(cx-innerWidth/2)/FIT.s, y=(cy-innerHeight/2)/F
   return [x*c+y*n+LW/2, -x*n+y*c+LH/2]; }
 /* ================= state ================= */
 let G=null, HERO=Object.keys(HEROES)[0]||null;
+/* opening shot (CheChe 12/16): zoom in on the portal, follow the road to the castle, pull back to the whole map. Tap to skip.
+   It also gives the first listening word time to load; the quiz waits for it at most 2.5 s more. */
+function intro(done){
+  const els=[$("bg"),$("cv")], P=PATH, n=P.length, S=2, cam=(x,y,s)=>{ const tx=Math.min(0,Math.max(LW-LW*s,LW/2-x*s)), ty=Math.min(0,Math.max(LH-LH*s,LH/2-y*s)); return `translate(${tx}px,${ty}px) scale(${s})`; };
+  const pts=[0,.25,.5,.75,.99].map(f=>P[Math.min(n-1,Math.floor(f*(n-1)))]), kf=[...pts.map((p,i)=>({transform:cam(p[0],p[1],S),offset:i/(pts.length)*.8})),{transform:cam(480,270,1),offset:1}];
+  els.forEach(e=>e.style.transformOrigin="0 0"); const an=els.map(e=>e.animate(kf,{duration:3400,easing:"ease-in-out"}));
+  banner(G.L.id==="tut"?"Connolly":G.L.name);
+  let fin=false; const finish=()=>{ if(fin) return; fin=true; an.forEach(a=>a.cancel()); stage.removeEventListener("pointerdown",skip,true);
+    Promise.race([LWAIT,new Promise(r=>setTimeout(r,2500))]).then(done); };
+  const skip=e=>{ e.stopPropagation(); finish(); }; stage.addEventListener("pointerdown",skip,true); an[0].onfinish=finish; }
 function newGame(id){
   const L=level(id||"tut"); setLayout(L.layout,L.flip);
   closeMenu(); $("banner").classList.remove("show"); G={L,shards:0,clock:0,money:TUNE.startMoney,lives:TUNE.lives,wave:0,units:[],mons:[],queue:[],fx:[],speed:1,paused:false,over:false,phase:"quiz",
     heroUsed:!HERO,bolts:0,boltArm:false,asked:0,right:0,miss:[],kills:0,bestLv:0,lastMiss:[],cards:[],saved:[],wl:0,wk:0,wlh:0,sel:null,slowAll:0};
-  $("help").textContent=t("help"); $("spd").textContent="1×"; $("pause").textContent="⏸"; $("shardp").style.display=L.mode==="shard"?"":"none"; updHud(); listenPre(); startQuiz();
+  $("help").textContent=t("help"); $("spd").textContent="1×"; $("pause").textContent="⏸"; $("shardp").style.display=L.mode==="shard"?"":"none"; updHud(); listenPre(); intro(()=>{ if(G&&G.L===L) startQuiz(); });
 }
 function updHud(){ $("cards").innerHTML=G.cards.map((c,i)=>`<button data-card="${i}">🪄 ${c.w}</button>`).join(""); $("money").textContent=G.money; $("hp").textContent=G.lives;
   $("wv").textContent=t("wave",{n:Math.min(G.L.waves.length,G.wave+1),m:G.L.waves.length}); $("shard").textContent=G.shards; $("bolt").textContent=t("bolt",{n:G.bolts}); $("bolt").classList.toggle("on",G.boltArm);
@@ -227,7 +237,8 @@ function lvTag(li){ const lv=$("qlv"); lv.textContent=t("lvPay",{l:LVN[li],p:LV_
 function qFoot(){ $("qstat").textContent=t("right",{n:QZ.right})+(QZ.right?t("boltHint",{n:TUNE.boltEvery}):""); $("qgain").textContent=`+💰${QZ.gain}`; }
 /* listening: the next word of each level is picked early and its recording fetched, so the sound plays without a wait */
 const LPRE=[];
-function listenPre(){ if(!G||G.L.qk!=="listen") return; for(let l=0;l<LVN.length;l++) if(!LPRE[l]&&WORDS[l].length){ const fr=WORDS[l].filter(o=>!(G.seen&&G.seen.has(o.w))), src=fr.length?fr:WORDS[l]; LPRE[l]=src[Math.random()*src.length|0]; PRE(LPRE[l].w); } }
+let LWAIT=Promise.resolve();
+function listenPre(qk){ if((qk||(G&&G.L.qk))!=="listen") return; for(let l=0;l<LVN.length;l++) if(!LPRE[l]&&WORDS[l].length){ const fr=WORDS[l].filter(o=>!(G.seen&&G.seen.has(o.w))), src=fr.length?fr:WORDS[l]; LPRE[l]=src[Math.random()*src.length|0]; const pr=PRE(LPRE[l].w); if(l===0) LWAIT=pr; } }
 /* wrong options must really be wrong: no option may share a meaning (or a 2-character piece of one) or a word stem with the answer (CheChe 12/16) */
 const zSeg=z=>String(z).split(/[；;，,、\/]/).map(x=>x.trim()).filter(Boolean);
 const zBi=z=>{ const b=new Set(); for(const seg of zSeg(z)){ const c=seg.replace(/[^\u3400-\u9fff]/g,""); for(let i=0;i<c.length-1;i++) b.add(c.slice(i,i+2)); if(c.length===1) b.add(c); } return b; };
@@ -291,7 +302,7 @@ function qAnswer(i){
     if(!G.miss.some(m=>m.w===q.w.w)) G.miss.push(q.w); if(!q.resc&&!QZ.miss.some(m=>m.w===q.w.w)) QZ.miss.push(q.w); setTimeout(()=>{ if(QZ&&G.phase==="quiz") nextQ(); },1100); }
 }
 let qLast=0;
-function qTick(){ if(!QZ||!G||G.phase!=="quiz") return; const n=performance.now(); if(!qLast) qLast=n; const dt=G.paused?0:(n-qLast)/1000; if(!(QZ.q&&QZ.q.resc)) QZ.left-=dt;   // 🆘 rescue questions are outside the countdown (CheChe 12/16) qLast=n;
+function qTick(){ if(!QZ||!G||G.phase!=="quiz") return; const n=performance.now(); if(!qLast) qLast=n; const dt=G.paused?0:(n-qLast)/1000; if(!(QZ.q&&QZ.q.resc)) QZ.left-=dt; qLast=n;   // 🆘 rescue questions are outside the countdown (CheChe 12/16)
   const sq=QZ.q; if(sq&&sq.spell&&!QZ.lock&&sq.hn<sq.miss.length){ sq.el+=dt; if(sq.el>=sq.next){ sq.hn++; sq.next+=HINT_GAP[Math.min(sq.hn,HINT_GAP.length-1)]; spellDraw(true); } }
   $("qbar").firstElementChild.style.width=Math.max(0,QZ.left/QZ.max*100)+"%";
   if(QZ.left<=0){ qLast=0; endQuiz(); return; } requestAnimationFrame(qTick); }
@@ -517,7 +528,13 @@ function showHelp(){ if(!G||G.over||document.querySelector(".scr.help")) return;
 }
 $("help").addEventListener("pointerdown",e=>{ e.stopPropagation(); showHelp(); });
 $("pause").addEventListener("pointerdown",e=>{ e.stopPropagation(); if(!G||G.over) return; G.paused=!G.paused; $("pause").textContent=G.paused?"▶":"⏸"; });
-$("quit").addEventListener("pointerdown",e=>{ e.stopPropagation(); if(!G||G.over){ BR.close(); return; }
+/* leaving the whole game always asks first (CheChe 12/16) */
+function askClose(){ if(document.querySelector(".scr.ask")) return; const s=document.createElement("div"); s.className="scr ask"; s.style.zIndex="40";
+  s.innerHTML=`<div class="card" style="width:420px;text-align:center"><h1 style="font-size:22px">${t("closeQ")}</h1><button class="big" id="cy">${t("quitYes")}</button><button class="big" id="cn" style="background:#fff">${t("quitNo")}</button></div>`;
+  stage.appendChild(s); s.addEventListener("pointerdown",e=>e.stopPropagation());
+  s.querySelector("#cy").addEventListener("pointerdown",e=>{ e.stopPropagation(); BR.close(); });
+  s.querySelector("#cn").addEventListener("pointerdown",e=>{ e.stopPropagation(); s.remove(); }); }
+$("quit").addEventListener("pointerdown",e=>{ e.stopPropagation(); if(!G||G.over){ askClose(); return; }
   const was=G.paused; G.paused=true; const s=document.createElement("div"); s.className="scr";
   s.innerHTML=`<div class="card" style="width:420px;text-align:center"><h1 style="font-size:22px">${t(PROG.tut?"quitQ2":"quitQ")}</h1><button class="big" id="qy">${t("quitYes")}</button><button class="big" id="qn" style="background:#fff">${t("quitNo")}</button></div>`;
   stage.appendChild(s); s.querySelector("#qy").addEventListener("pointerdown",ev=>{ ev.stopPropagation(); s.remove(); leaveGame(); });
@@ -567,7 +584,7 @@ function showRail(sel){
   s.innerHTML=svg+`<div style="position:absolute;left:14px;top:10px;max-width:420px"><b style="font-size:22px">${t("railT")}</b><p style="margin:2px 0 0;font-size:13px;font-weight:600;color:#355">${t("railSub")}</p></div>
     <button class="big" id="rExit" style="position:absolute;right:12px;top:10px;width:auto;padding:6px 14px;font-size:15px;margin:0;background:#fff">✕</button><div id="rCard"></div>`;
   stage.appendChild(s);
-  s.querySelector("#rExit").addEventListener("pointerdown",e=>{ e.stopPropagation(); BR.close(); });
+  s.querySelector("#rExit").addEventListener("pointerdown",e=>{ e.stopPropagation(); askClose(); });
   s.querySelectorAll(".rst").forEach(g=>g.addEventListener("pointerdown",e=>{ e.stopPropagation(); railCard(s,g.dataset.id); }));
   if(sel) railCard(s,sel);
 }
@@ -580,6 +597,7 @@ function railCard(s,id){
     <p style="margin:4px 0;font-size:14px;font-weight:700">${t("waves",{n:L.waves.length})}${L.waves[L.waves.length-1][2]?"・"+t("bossW"):""}・${t("qk_"+L.qk)}・${t("md_"+L.mode)}${L.trait?"<br>"+t("tr_"+L.trait):""}</p>
     ${heroPicker()}<button class="big" id="rGo" style="margin-top:4px">${t("go2")}</button></div>`;
   bindHeroes(box); box.querySelector("#rX").addEventListener("pointerdown",e=>{ e.stopPropagation(); box.innerHTML=""; });
+  listenPre(LINES[li]&&LINES[li].qk);
   box.querySelector("#rGo").addEventListener("pointerdown",e=>{ e.stopPropagation(); s.remove(); newGame(id); });
 }
 /* ----- after the tutorial: the train pulls into Connolly, then the rail map ----- */
@@ -608,7 +626,7 @@ function end(win){
   const tb=s.querySelector("#trainBtn"); if(tb) tb.addEventListener("pointerdown",e=>{ e.stopPropagation(); s.remove(); G=null; showTrain(); });
   const rb=s.querySelector("#railBtn"); if(rb) rb.addEventListener("pointerdown",e=>{ e.stopPropagation(); s.remove(); G=null; showRail(); });
   s.querySelector("#againBtn").addEventListener("pointerdown",e=>{ e.stopPropagation(); s.remove(); G=null; newGame(id); });
-  s.querySelector("#exitBtn").addEventListener("pointerdown",e=>{ e.stopPropagation(); BR.close(); });
+  s.querySelector("#exitBtn").addEventListener("pointerdown",e=>{ e.stopPropagation(); askClose(); });
 }
 /* ================= boot ================= */
 let closed=false; addEventListener("pagehide",()=>{ closed=true; });

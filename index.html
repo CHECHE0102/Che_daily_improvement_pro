@@ -2512,9 +2512,10 @@ function waUrl(text){ const t=String(text||"").trim().toLowerCase().replace(/’
   return `https://cdn.jsdelivr.net/gh/${WORD_AUDIO.repo}@${ref}/w/${encodeURIComponent(k)}.mp3`; }
 /* fetch a word's recording ahead of time so it plays at once (Word Fort listening questions) */
 const WA_BLOB=new Map();
-function waPre(text){ waLoad(); const url=waUrl(text); if(!url||WA_BLOB.has(url)) return; WA_BLOB.set(url,null);
-  fetch(url).then(r=>r.ok?r.blob():null).then(b=>{ if(b) WA_BLOB.set(url,URL.createObjectURL(b)); else WA_BLOB.delete(url); }).catch(()=>WA_BLOB.delete(url));
-  if(WA_BLOB.size>40){ const [k,v]=WA_BLOB.entries().next().value; if(v) URL.revokeObjectURL(v); WA_BLOB.delete(k); } }
+const WA_WAIT=new Map();
+function waPre(text){ waLoad(); const url=waUrl(text); if(!url) return Promise.resolve(); if(WA_BLOB.has(url)) return WA_WAIT.get(url)||Promise.resolve(); WA_BLOB.set(url,null);
+  const pr=fetch(url).then(r=>r.ok?r.blob():null).then(b=>{ if(b) WA_BLOB.set(url,URL.createObjectURL(b)); else WA_BLOB.delete(url); }).catch(()=>WA_BLOB.delete(url)).finally(()=>WA_WAIT.delete(url)); WA_WAIT.set(url,pr);
+  if(WA_BLOB.size>40){ const [k,v]=WA_BLOB.entries().next().value; if(v) URL.revokeObjectURL(v); WA_BLOB.delete(k); } return pr; }
 function speak(text){ try{
   // news being read aloud: pause it for the word, then carry on from the same place
   const held=typeof READ!=="undefined"&&READ.on&&!READ.paused; if(held){ readPause(); READ.heldBySay=true; }
@@ -5282,7 +5283,7 @@ function devPanel(){
     <div class="dev-body">${body}</div>
     <button class="btn" data-act="devexit" style="background:var(--bad)">${T("devExit")}</button></section>`;
 }
-const APP_VERSION="2026.12.113";
+const APP_VERSION="2026.12.114";
 const SUPPORT_ON=false;   // 「贊助開發者」card: hidden until the official release (still shown in developer mode for preview)   // 年份.月份.版號 — bump the build number on every release, reset to 1 each new month
 function devFooter(){
   return `<div class="dev-foot"><button class="ver" data-act="devtap">${T("version")} ${APP_VERSION}</button><div class="muted sm-t copy-foot">© 2026 BinBin daily · All rights reserved</div>
