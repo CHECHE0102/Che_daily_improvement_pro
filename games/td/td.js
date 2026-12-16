@@ -127,7 +127,9 @@ const FLIP=MON_FLIP;
 /* words: {w, z = meaning in the player's language, l = CEFR level, c = example sentence with the word blanked} */
 function cloze(w,x){ if(!x||/\s/.test(w)) return null; for(const st of [w, w.length>4?w.slice(0,-1):null, w.length>5?w.slice(0,-2):null]){ if(!st) continue;
   const m=new RegExp("\\b"+st.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+"[a-z]*\\b","i").exec(x); if(m&&m[0].length<=w.length+4) return x.slice(0,m.index)+"____"+x.slice(m.index+m[0].length); } return null; }
-const WORDS=LVN.map(l=>BR.words().filter(o=>o.l===l&&o.z&&o.z.length<=(ZH_UI?12:28)).map(o=>({w:o.w,z:o.z,l:o.l,c:cloze(o.w,o.x)})));
+/* a meaning must never show the answer: drop a leading "tend to：" style English label, then skip words whose meaning still contains the word */
+const cleanZ=(w,z)=>{ z=String(z||"").replace(/^\s*[A-Za-z][A-Za-z '.\-]*[：:]\s*/,"").trim(); return z&&!z.toLowerCase().includes(w.toLowerCase())?z:null; };
+const WORDS=LVN.map(l=>BR.words().filter(o=>o.l===l&&o.z).map(o=>({w:o.w,z:ZH_UI||/[^\x00-\x7f]/.test(o.z)?cleanZ(o.w,o.z):(o.z.toLowerCase().includes(o.w.toLowerCase())?null:o.z),l:o.l,c:cloze(o.w,o.x)})).filter(o=>o.z&&o.z.length<=(ZH_UI?12:28)));
 const SW=82;   // rig "host width" of one figure in stage px (figure ≈ 0.87·SW tall)
 /* ================= map ================= */
 /* road layouts: monsters come from the portal (first point) and walk to the gate (last point). Stations pick one, maybe mirrored top↔bottom. */
@@ -237,8 +239,9 @@ function nextQ(){
   if(qk==="spell"){ // 拼字: meaning shown, tap the letters in order (a few spare letters mixed in)
     const pool=WORDS[QZ.lv].filter(o=>/^[a-z]{3,8}$/.test(o.w)); const w=pool[Math.random()*pool.length|0];
     const extra="etaoinsrhl".split("").sort(()=>Math.random()-.5).slice(0,w.w.length>6?1:2);
-    const tiles=[...w.w.split(""),...extra].sort(()=>Math.random()-.5);
-    QZ.q={w,spell:true,typed:"",used:[],tiles}; QZ.lock=false; $("qsub").textContent=t("pickSpell"); lvTag(QZ.lv); spellDraw(); qFoot(); return; }
+    const n=w.w.length, giv=new Set(); while(giv.size<Math.max(1,Math.round(n*.3))) giv.add(Math.random()*n|0);
+    const miss=[...Array(n).keys()].filter(i=>!giv.has(i)), tiles=[...miss.map(i=>w.w[i]),...extra].sort(()=>Math.random()-.5);
+    QZ.q={w,spell:true,giv,miss,fill:Array(n).fill(null),used:[],tiles,hn:0,el:0,next:HINT_GAP[0]}; QZ.lock=false; $("qsub").textContent=t("pickSpell"); lvTag(QZ.lv); spellDraw(); qFoot(); return; }
   if(qk==="listen"){ // 聽力: hear the word, pick its meaning
     const pool=WORDS[QZ.lv]; let w=LPRE[QZ.lv]||pool[Math.random()*pool.length|0]; LPRE[QZ.lv]=null; listenPre(); const opts=[w]; while(opts.length<4){ const o=pool[Math.random()*pool.length|0]; if(!opts.some(p=>p.w===o.w||p.z===o.z)) opts.push(o); } opts.sort(()=>Math.random()-.5);
     QZ.q={w,zh:true,opts,listen:true}; QZ.lock=false; $("qw").innerHTML=`<button class="op" id="qsay" style="font-size:30px;padding:6px 26px">🔊</button>`; $("qsub").textContent=t("pickListen"); lvTag(QZ.lv);
@@ -248,15 +251,22 @@ function nextQ(){
   QZ.q={w,zh,opts}; QZ.lock=false; $("qw").textContent=zh?w.w:w.z; $("qsub").textContent=zh?t("pickZh"):t("pickEn"); lvTag(QZ.lv);
   $("opts").className=""; $("opts").innerHTML=opts.map((o,i)=>`<button class="op" data-i="${i}">${zh?o.z:o.w}</button>`).join(""); qFoot();
 }
-function spellDraw(){ const q=QZ.q; $("qw").innerHTML=`<div style="font-size:24px;color:#555">${q.w.z}</div><div style="letter-spacing:4px">${q.w.w.split("").map((c,i)=>q.typed[i]||"_").join(" ")}</div>`;
-  $("opts").className="spell"; $("opts").innerHTML=q.tiles.map((c,i)=>`<button class="op${q.used.includes(i)?" used":""}" data-l="${i}">${c}</button>`).join("")+`<button class="op" data-back="1">⌫</button>`; }
-function qLetter(i){ const q=QZ&&QZ.q; if(!q||!q.spell||QZ.lock||q.used.includes(i)) return; q.used.push(i); q.typed+=q.tiles[i]; spellDraw();
-  if(q.typed.length===q.w.w.length){ QZ.lock=true; const ok=q.typed===q.w.w; G.asked++; $("opts").className="spell lock";
+const HINT_GAP=[2.5,1.5,1.2,1];
+const row=(cells,st)=>`<div style="display:flex;justify-content:center;gap:4px;${st}">${cells.map(c=>`<span style="display:inline-block;width:30px;text-align:center">${c||"&nbsp;"}</span>`).join("")}</div>`;   // seconds before the first hint letter, then between hints (CheChe 12/16: 1.5 → 1.2 → 1 s)
+function spellDraw(hintOnly){ const q=QZ.q, hs=new Set(q.miss.slice(0,q.hn));
+  $("qw").innerHTML=`<div style="font-size:24px;color:#555">${q.w.z}</div>`
+   +row(q.w.w.split("").map((c,i)=>hs.has(i)?c:""),"font-size:20px;color:#e08a1e;min-height:24px")   // hint letters sit right above their blanks
+   +row(q.w.w.split("").map((c,i)=>q.giv.has(i)?`<span style="color:#7a8a84">${c}</span>`:(q.fill[i]||"_")),"");
+  if(hintOnly) return;
+  $("opts").className="spell"; $("opts").innerHTML=q.tiles.map((c,i)=>`<button class="op${q.used.some(u=>u.t===i)?" used":""}" data-l="${i}">${c}</button>`).join("")+`<button class="op" data-back="1">⌫</button>`; }
+function qLetter(i){ const q=QZ&&QZ.q; if(!q||!q.spell||QZ.lock||q.used.some(u=>u.t===i)) return; const pos=q.miss.find(p=>!q.fill[p]); if(pos==null) return;
+  q.used.push({t:i,p:pos}); q.fill[pos]=q.tiles[i]; spellDraw();
+  if(q.miss.every(p=>q.fill[p])){ QZ.lock=true; const typed=q.w.w.split("").map((c,j)=>q.giv.has(j)?c:q.fill[j]).join(""), ok=typed===q.w.w; G.asked++; $("opts").className="spell lock";
     $("qw").innerHTML=`<div style="font-size:24px;color:#555">${q.w.z}</div><div style="letter-spacing:4px">${q.w.w.split("").join(" ")}</div>`; $("qw").style.color=ok?"#1f8a3a":"#c0392b"; setTimeout(()=>{ $("qw").style.color=""; },ok?250:1100);
     if(ok){ G.right++; QZ.right++; const pay=LV_PAY[QZ.lv]; QZ.gain+=pay; G.money+=pay; G.bestLv=Math.max(G.bestLv,QZ.lv); if(QZ.right%TUNE.boltEvery===0) G.bolts++;
       if(++QZ.streakLv>=2&&QZ.lv<3){ QZ.lv++; QZ.streakLv=0; } updHud(); setTimeout(()=>{ if(QZ&&G.phase==="quiz") nextQ(); },350); }
     else { QZ.streakLv=0; if(!G.miss.some(m=>m.w===q.w.w)) G.miss.push(q.w); if(!QZ.miss.some(m=>m.w===q.w.w)) QZ.miss.push(q.w); setTimeout(()=>{ if(QZ&&G.phase==="quiz") nextQ(); },1200); } } }
-function qBack(){ const q=QZ&&QZ.q; if(!q||!q.spell||QZ.lock||!q.used.length) return; q.used.pop(); q.typed=q.typed.slice(0,-1); spellDraw(); }
+function qBack(){ const q=QZ&&QZ.q; if(!q||!q.spell||QZ.lock||!q.used.length) return; const u=q.used.pop(); q.fill[u.p]=null; spellDraw(); }
 function qAnswer(i){
   if(!QZ||QZ.lock||G.phase!=="quiz"||!QZ.q.opts) return; QZ.lock=true; const q=QZ.q, ok=q.opts[i].w===q.w.w, btn=$("opts").children[i]; $("opts").className="lock"; G.asked++;
   if(q.listen) $("qw").innerHTML=`<span style="font-size:34px">${q.w.w}</span>`;
@@ -271,7 +281,8 @@ function qAnswer(i){
     if(!G.miss.some(m=>m.w===q.w.w)) G.miss.push(q.w); if(!q.resc&&!QZ.miss.some(m=>m.w===q.w.w)) QZ.miss.push(q.w); setTimeout(()=>{ if(QZ&&G.phase==="quiz") nextQ(); },1100); }
 }
 let qLast=0;
-function qTick(){ if(!QZ||!G||G.phase!=="quiz") return; const n=performance.now(); if(!qLast) qLast=n; if(!G.paused) QZ.left-=(n-qLast)/1000; qLast=n;
+function qTick(){ if(!QZ||!G||G.phase!=="quiz") return; const n=performance.now(); if(!qLast) qLast=n; const dt=G.paused?0:(n-qLast)/1000; QZ.left-=dt; qLast=n;
+  const sq=QZ.q; if(sq&&sq.spell&&!QZ.lock&&sq.hn<sq.miss.length){ sq.el+=dt; if(sq.el>=sq.next){ sq.hn++; sq.next+=HINT_GAP[Math.min(sq.hn,HINT_GAP.length-1)]; spellDraw(true); } }
   $("qbar").firstElementChild.style.width=Math.max(0,QZ.left/QZ.max*100)+"%";
   if(QZ.left<=0){ qLast=0; endQuiz(); return; } requestAnimationFrame(qTick); }
 function endQuiz(){ if(!QZ) return; G.lastMiss=QZ.miss; $("quiz").style.display="none"; G.phase="build"; prepWave(); banner(t("quizDone",{n:QZ.right,g:QZ.gain})); QZ=null; updHud(); }
