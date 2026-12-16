@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-16",
+ "time": "16:00",
+ "topic": "the press = cupboard in Irish English (opening test B: act out the mix-up)",
+ "kind": "english",
+ "chip": "別再說錯",
+ "music": "pzLofi",
+ "sources": [
+  "https://www.collinsdictionary.com/dictionary/english/press"
+ ],
+ "lines": [
+  {
+   "en": "Grab a mug, it's in the press. The press? The newspaper?",
+   "zh": "「杯子在 press 裡」……他拿起了<b>報紙</b>？",
+   "key": ["newspaper"],
+   "art": "(t, L, H) => { const u = H.pop(t, H.wt(L, 'newspaper') - .1); return H.spot(1) + H.at(330, H.CY + 200, 0.62, H.person(t, {shirt:'var(--sky)', hair:'#2B2B2B', mouth:'smile', wave:true})) + H.at(760, H.CY + 200, 0.62, H.person(t, {shirt:'#E8A33D', hair:'#7A4A2A', mouth:'o'})) + H.bubble(\"It's in the press!\", 430, H.CY - 330, 1, 60) + H.pill('newspaper?', 760, H.CY - 120, u, 64, '#fff'); }"
+  },
+  {
+   "en": "No! In Ireland, the press means a cupboard.",
+   "zh": "不是！在愛爾蘭，<b>press</b> 是<b>櫥櫃</b>。",
+   "key": ["cupboard"],
+   "art": "(t, L, H) => { const u = H.cl((t - .1) / .5, 0, 1); return H.spot(1) + H.pill('newspaper', H.C, H.CY - 280, 1, 84, '#fff') + H.cross(H.C, H.CY - 280, 100, u) + H.pill('press = cupboard', H.C, H.CY - 40, H.pop(t, H.wt(L, 'cupboard') - .2), 80) + H.tick(H.C + 380, H.CY - 40, H.pop(t, H.wt(L, 'cupboard') + .2) * .7); }"
+  },
+  {
+   "en": "So the mugs are in the kitchen cupboard.",
+   "zh": "所以杯子在<b>廚房櫃子</b>裡。",
+   "key": ["kitchen"],
+   "art": "(t, L, H) => { return H.spot(1) + H.pill(\"It's in the press.\", H.C, H.CY - 260, H.pop(t, .1), 76) + H.pill(\"= It's in the cupboard.\", H.C, H.CY - 30, H.pop(t, H.wt(L, 'kitchen') - .2), 68, '#fff') + H.twinkles(t, 0, [[220, 760], [860, 820, .2]]); }"
+  },
+  {
+   "en": "Follow for the next one!",
+   "zh": "<b>追蹤</b>，下一個更好用！",
+   "key": ["Follow"],
+   "art": "(t, L, H) => { return H.spot(1) + H.at(540, H.CY + 150, 0.8, H.person(t, {shirt:'#E8A33D', hair:'#7A4A2A', mouth:'smile', wave:true})) + H.bubble('Follow for the next one!', H.C, H.CY - 330, H.pop(t, .1), 64); }"
+  }
+ ],
+ "caption": "☕ 同事說「Grab a mug, it's in the press.」你會去找報紙嗎？\n\n在愛爾蘭英文裡，press 常常是指「櫥櫃」（cupboard），不是報紙或新聞媒體！\n\n📌 今天學到：\nIt's in the press. 在櫃子裡\nthe hot press 放熱水器、晾衣物的小櫃子\n\n剛到愛爾蘭的你，還聽過哪些讓你愣住的說法？留言告訴我們 👇",
+ "yt_title": "愛爾蘭人說 press 不是報紙！原來是這個意思 ☕ #Shorts",
+ "hashtags": "#英文 #愛爾蘭 #打工度假 #遊學 #愛爾蘭英文 #LearnEnglish #BinBinDaily"
+}
