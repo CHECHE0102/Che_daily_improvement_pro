@@ -1,0 +1,447 @@
+/* 單字守城 Word Fort — tower defense mini-game.
+   Runs inside an <iframe> opened from the 遊戲 tab (index.html: tdOpen). It borrows the game's own parts rig,
+   hidden characters and word list through parent.TD_BRIDGE(), so the attacks are exactly the battle-screen moves.
+   Flow per wave: 20 s word quiz (easy → hard, harder pays more) → build on stone pads → fight (no questions) → summary. */
+"use strict";
+(function(){
+const BR=(()=>{ try{ return parent!==window&&parent.TD_BRIDGE?parent.TD_BRIDGE():null; }catch(e){ return null; } })();
+if(!BR){ document.getElementById("load").textContent="Open this from the BinBin game."; return; }
+const {RIG,rigFrame,rigPaint,rigFx,rigAura,rigAttack,rigMove,rigImg,rigReady,rigLoad,WKIND,KIND_GRIP,RIG_KIND,HC_BY,HC_RW,MON_FLIP}=BR;
+const A="../../";   // asset root (this page lives in games/td/)
+
+/* ================= text ================= */
+const LANG=BR.lang==="cn"?"zh":BR.lang, TR=BR.tr||(s=>s);
+const STR={
+ zh:{wave:"第 {n}/10 波",bolt:"⚡ 雷擊 {n}",go:"開戰 ▶",qTitle:"📝 開戰前答題：答對拿 💰",loading:"載入角色中…",
+  el_metal:"金",el_wood:"木",el_water:"水",el_fire:"火",el_earth:"土",
+  j_sword:"見習劍士|劍士|騎士|劍聖",j_hammer:"見習戰士|戰士|狂戰士|戰神",j_trident:"見習槍兵|槍兵|龍騎士|槍聖",j_staff:"見習法師|法師|魔導士|大賢者",j_bow:"見習弓手|弓箭手|遊俠|神射手",
+  r_sword:"擋在路邊砍，單體傷害最高",r_hammer:"近戰範圍重擊，打中會暈",r_trident:"中距離戳刺，被打到的怪變慢",r_staff:"遠程魔法，一次打一群",r_bow:"射程最遠，一隻一隻射",
+  j_aoife:"月輪見習|月輪舞者|月影術士|月神",j_oisin:"吟遊詩人|戰琴師|詠嘆賢者",j_scathach:"蛇腹劍士|影之女王",j_fionn:"神諭騎士",
+  t_aoife:"月輪：遠程連擊",t_oisin:"戰琴：音波範圍",t_scathach:"蛇腹劍：中距離連鞭",t_fionn:"浮刃齊射：全能",
+  rescT:"🆘 救場題：上一輪答錯的字，答對變成戰鬥魔法",rescSub:"選填進空格的字（{z}）",lvPay:"{l}・答對 +💰{p}",right:"答對 {n} 題",boltHint:"（每 {n} 題送 1 次雷擊）",
+  pickZh:"選中文意思",pickEn:"選英文單字",saved:"✨ 救回 {w}！開戰後按 🪄 {w} 讓怪物變慢",quizDone:"答對 {n} 題，+💰{g}",
+  next:"第 {n} 波：{boss}{c} 隻・屬性",nextTip:"點石台派角色・點角色轉職",waveB:"👑 第 {n} 波・頭目來了",waveN:"第 {n} 波",
+  beat:"剋!",weak:"弱",bossDown:"👑 {n} 倒下！",sumT:"✅ 第 {n} 波守住了",sKill:"打倒",sLeak:"漏掉",sBonus:"過關獎勵",sMiss:"剛才答錯",sNext:"下一波",
+  nUnits:"{n} 隻",leak:"{n} 隻（❤️ −{h}）",perfect:"0 隻，完美！",bonus:"+💰{b}（現在 💰{m}）",nextW:"第 {n} 波・{c} 隻{boss}",
+  rescNote:"🆘 答錯的字會先用例句再考一次，答對變成戰鬥魔法 🪄",startQ:"開始答題 ▶（{s} 秒）",magicLater:"開戰後才能用魔法",magic:"🪄 {w}！全場變慢",
+  recHere:"👇 先點這裡派第一位夥伴",beats:"{a}剋{b}",hasEl:"這波有{e}屬性怪 ✓",fears:"怕{e}",free:"免費",rec:"推薦",pickJob:"點一個職業看射程和用途，再按「派出」",
+  autoEl:"自動挑剋制的屬性打",range:"射程 {n}",sendFree:"派出（免費）",short:"還差 💰{n}",send:"派出 💰{n}",dmgUp:"轉職後傷害 ×{x}",up:"⬆ 轉職：{j} 💰{c}",maxed:"已是最高階",sell:"撤退 +💰{n}",
+  shortQ:"還差 💰{n}，答題賺錢",boltLater:"開戰後才能用雷擊",boltAim:"點怪物身邊劈下去！",
+  title:"🏰 單字守城",
+  how1:"每一波開打前有 <b>20 秒答題</b>：從簡單的字開始，連續答對會越來越難，越難的字給越多 💰。每答對 {n} 題送 1 次 ⚡雷擊。",
+  how2:"答完題後點路邊的<b>石台</b>派夥伴，點夥伴可以<b>轉職</b>（換裝、換武器、招式變強）。準備好按「開戰」。",
+  how3:"上一輪<b>答錯的字</b>，下一輪會先用例句再考一次（🆘 救場題），答對就變成戰鬥魔法 🪄：開戰後按下去，全場怪物變慢。",
+  how4:"開戰後不出題，專心守城。怪物走到城門會扣 ❤️。屬性相剋多打 50%：金剋木、木剋土、土剋水、水剋火、火剋金。",
+  pickHero:"選一位隱藏角色當英雄（每場派一次，免費試用）",startBtn:"開始守城",rotate:"手機直拿畫面會自動轉橫。",best:"最佳紀錄：第 {n} 波",
+  win:"🏆 守住城門了！",lose:"💥 城門被攻破",reached:"撐到第 {n} 波",stat:"答題 {a}・答對 {r}（{p}%）・最難答到 {l}・打倒 {k} 隻",
+  rwd:"獎勵：💰 +{g}・經驗 +{e}",rwdNone:"今天的小遊戲獎勵次數用完了（每天 {n} 場），一樣可以練習",lvUp:"升級！",
+  missT:"答錯的字（{n}）",allRight:"全部答對！",again:"再玩一次",exit:"離開",quitQ:"要離開這一局嗎？",quitYes:"離開",quitNo:"繼續玩",noHero:"更新到有隱藏角色的版本後就能選英雄",
+  sAtk:"攻擊",sRng:"射程",sAoe:"範圍",sGrow:"成長",n_aoife:"單體，轉職 3 次後最強",n_oisin:"打一群，攻擊偏低",n_scathach:"一開始就很痛，只能轉職 1 次",n_fionn:"每招都剋屬性，但攻擊普通、不能轉職"},
+ en:{wave:"Wave {n}/10",bolt:"⚡ Bolt {n}",go:"Fight ▶",qTitle:"📝 Quiz before the wave: answers earn 💰",loading:"Loading heroes…",
+  el_metal:"Metal",el_wood:"Wood",el_water:"Water",el_fire:"Fire",el_earth:"Earth",
+  j_sword:"Squire|Swordsman|Knight|Sword Saint",j_hammer:"Recruit|Warrior|Berserker|War God",j_trident:"Cadet|Lancer|Dragoon|Spear Saint",j_staff:"Apprentice|Mage|Sorcerer|Archmage",j_bow:"Novice Archer|Archer|Ranger|Sharpshooter",
+  r_sword:"Blocks the road, strongest single hits",r_hammer:"Melee area smash that stuns",r_trident:"Mid-range thrusts that slow monsters",r_staff:"Long-range magic that hits a group",r_bow:"Longest range, one target at a time",
+  j_aoife:"Moon Novice|Moon Dancer|Moonshade Mage|Moon Goddess",j_oisin:"Bard|War Harpist|Song Sage",j_scathach:"Chain Blade|Shadow Queen",j_fionn:"Oracle Knight",
+  t_aoife:"Chakram: long-range combo",t_oisin:"Harp: sound-wave area",t_scathach:"Chain blade: mid-range lashes",t_fionn:"Floating blades: all-round",
+  rescT:"🆘 Rescue word: you missed it last round, get it right for a battle spell",rescSub:"Pick the word for the gap ({z})",lvPay:"{l} · correct +💰{p}",right:"{n} correct",boltHint:" (1 bolt every {n})",
+  pickZh:"Pick the meaning",pickEn:"Pick the English word",saved:"✨ {w} rescued! Tap 🪄 {w} in battle to slow monsters",quizDone:"{n} correct, +💰{g}",
+  next:"Wave {n}: {boss}{c} monsters · elements",nextTip:"Tap a stone pad to send a hero · tap a hero to upgrade",waveB:"👑 Wave {n} · boss incoming",waveN:"Wave {n}",
+  beat:"Strong!",weak:"Weak",bossDown:"👑 {n} defeated!",sumT:"✅ Wave {n} held",sKill:"Defeated",sLeak:"Got through",sBonus:"Wave bonus",sMiss:"Just missed",sNext:"Next",
+  nUnits:"{n}",leak:"{n} (❤️ −{h})",perfect:"0, perfect!",bonus:"+💰{b} (now 💰{m})",nextW:"Wave {n} · {c} monsters{boss}",
+  rescNote:"🆘 Missed words come back in an example sentence; get them right for a battle spell 🪄",startQ:"Start quiz ▶ ({s} s)",magicLater:"Spells work once the fight starts",magic:"🪄 {w}! Everything slows",
+  recHere:"👇 Tap here for your first hero",beats:"{a} beats {b}",hasEl:"{e} monsters this wave ✓",fears:"weak to {e}",free:"Free",rec:"Best",pickJob:"Tap a class to see its range and role, then Send",
+  autoEl:"Picks the element that beats each monster",range:"range {n}",sendFree:"Send (free)",short:"Need 💰{n} more",send:"Send 💰{n}",dmgUp:"damage ×{x} after upgrade",up:"⬆ Upgrade: {j} 💰{c}",maxed:"Top rank",sell:"Withdraw +💰{n}",
+  shortQ:"Need 💰{n} more, answer words to earn",boltLater:"Bolts work once the fight starts",boltAim:"Tap near the monsters!",
+  title:"🏰 Word Fort",
+  how1:"Before each wave you get a <b>20-second word quiz</b>: it starts easy and gets harder as you answer, and harder words pay more 💰. Every {n} correct answers give 1 ⚡ bolt.",
+  how2:"Then tap a <b>stone pad</b> by the road to send a hero, and tap a hero to <b>upgrade</b> (new outfit, weapon and moves). Press Fight when ready.",
+  how3:"Words you <b>missed</b> come back next round in an example sentence (🆘 rescue). Get them right and they become a battle spell 🪄 that slows every monster.",
+  how4:"No questions during the fight. Monsters that reach the gate cost ❤️. Elements: Metal beats Wood, Wood beats Earth, Earth beats Water, Water beats Fire, Fire beats Metal (+50%).",
+  pickHero:"Pick a hidden character as your hero (one free trial per game)",startBtn:"Defend the fort",rotate:"Holding the phone upright turns the map sideways.",best:"Best: wave {n}",
+  win:"🏆 The gate held!",lose:"💥 The gate fell",reached:"Reached wave {n}",stat:"{a} questions · {r} correct ({p}%) · hardest {l} · {k} defeated",
+  rwd:"Reward: 💰 +{g} · EXP +{e}",rwdNone:"Today's mini-game rewards are used up ({n} a day). Practice still counts.",lvUp:"Level up!",
+  missT:"Missed words ({n})",allRight:"All correct!",again:"Play again",exit:"Exit",quitQ:"Leave this game?",quitYes:"Leave",quitNo:"Keep playing",noHero:"Hidden-character heroes arrive with the next update",
+  sAtk:"ATK",sRng:"Range",sAoe:"Area",sGrow:"Growth",n_aoife:"Single target, strongest after 3 upgrades",n_oisin:"Hits groups, low attack",n_scathach:"Hard-hitting from the start, only 1 upgrade",n_fionn:"Always uses the winning element, but average attack and no upgrades"}
+};
+const t=(k,v)=>{ let s=(STR[LANG]&&STR[LANG][k])||STR.en[k]||k; if(v) s=s.replace(/\{(\w+)\}/g,(m,x)=>v[x]!==undefined?v[x]:m); return BR.lang==="cn"?TR(s):s; };
+const jobs=k=>t("j_"+k).split("|");
+const ZH_UI=LANG==="zh";
+
+/* ================= config ================= */
+const LW=960, LH=540;
+const ELS=["metal","wood","water","fire","earth"], elN=e=>t("el_"+e);
+const BEATS={metal:"wood",wood:"earth",earth:"water",water:"fire",fire:"metal"};
+const KINDS={  // dps = damage per second at rank 0; the per-attack hit is dps × the real length of that rank's move
+  sword:  {gen:"m",el:"metal",cost:70, dps:26,range:95},
+  hammer: {gen:"m",el:"earth",cost:110,dps:20,range:95, aoe:70,stun:.6},
+  trident:{gen:"f",el:"water",cost:80, dps:14,range:130,slow:1},
+  staff:  {gen:"a",el:"wood", cost:100,dps:14,range:170,aoe:60},
+  bow:    {gen:"f",el:"fire", cost:70, dps:15,range:230},
+};
+const KORDER=["sword","bow","staff","trident","hammer"];
+const UP_COST=[0,1,1.4,1.9], DPS_MUL=[1,1.6,2.4,3.5];
+const HEROES_ALL={
+  // balance: rarer = stronger at the start but fewer upgrades; Fionn always hits with the counter element (×1.5) but cannot upgrade
+  aoife:   {name:"Aoife",   r:"S-",ranks:4,dps:28,range:210,aoe:0},
+  oisin:   {name:"Oisín",   r:"S", ranks:3,dps:22,range:190,aoe:75},
+  scathach:{name:"Scáthach",r:"S+",ranks:2,dps:40,range:150,aoe:55},
+  fionn:   {name:"Fionn",   r:"O", ranks:1,dps:26,range:200,aoe:50},
+};
+const HEROES=Object.fromEntries(Object.entries(HEROES_ALL).filter(([id])=>HC_BY&&HC_BY[id]&&HC_RW));
+const HERO_UP=[0,160,260,380];
+const SPEC={hare:{spd:52,hp:60},fox:{spd:44,hp:95},wolf:{spd:40,hp:140},badger:{spd:32,hp:200},stag:{spd:38,hp:190},boar:{spd:30,hp:280},bear:{spd:24,hp:480},golem:{spd:18,hp:820}};
+const WAVES=[[["hare","fox"],8],[["hare","fox","wolf"],10],[["fox","wolf","badger"],12],[["wolf","badger","stag"],13],[["wolf","stag"],8,"leprechaun"],
+  [["badger","boar","stag"],15],[["boar","stag","bear"],16],[["boar","bear","wolf"],18],[["bear","golem","hare"],19],[["bear","golem","boar"],12,"balor"]];
+const BOSS={leprechaun:{hp:3200,spd:15,el:"earth",name:"Leprechaun",lives:5},balor:{hp:7000,spd:11,el:"fire",name:"Balor",lives:20}};
+const LVN=["A2","B1","B2","C1"], LV_PAY=[10,15,22,30];
+const TUNE={hp0:.85,hpN:.09,quiz:20,startMoney:90,lives:20,boltEvery:4};
+const MONS=new Set(["wild-hare-metal","wild-hare-wood","wild-hare-water","wild-hare-fire","wild-hare-earth","wild-fox-metal","wild-fox-wood","wild-fox-water","wild-fox-fire","wild-fox-earth","wild-wolf-metal","wild-wolf-wood","wild-wolf-water","wild-wolf-fire","wild-wolf-earth","wild-badger-metal","wild-badger-wood","wild-badger-water","wild-badger-fire","wild-badger-earth","wild-boar-metal","wild-boar-wood","wild-boar-water","wild-boar-fire","wild-boar-earth","wild-stag-metal","wild-stag-wood","wild-stag-fire","wild-stag-earth","wild-bear-metal","wild-bear-wood","wild-bear-water","wild-bear-fire","wild-bear-earth","wild-golem-metal","wild-golem-wood","wild-golem-water","wild-golem-fire","wild-golem-earth"]);
+const FLIP=MON_FLIP;
+/* words: {w, z = meaning in the player's language, l = CEFR level, c = example sentence with the word blanked} */
+function cloze(w,x){ if(!x||/\s/.test(w)) return null; for(const st of [w, w.length>4?w.slice(0,-1):null, w.length>5?w.slice(0,-2):null]){ if(!st) continue;
+  const m=new RegExp("\\b"+st.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+"[a-z]*\\b","i").exec(x); if(m&&m[0].length<=w.length+4) return x.slice(0,m.index)+"____"+x.slice(m.index+m[0].length); } return null; }
+const WORDS=LVN.map(l=>BR.words().filter(o=>o.l===l&&o.z&&o.z.length<=(ZH_UI?12:28)).map(o=>({w:o.w,z:o.z,l:o.l,c:cloze(o.w,o.x)})));
+const SW=82;   // rig "host width" of one figure in stage px (figure ≈ 0.87·SW tall)
+/* ================= map ================= */
+const CTRL=[[1010,120],[820,120],[730,170],[715,300],[620,395],[460,400],[380,320],[410,200],[330,120],[190,125],[110,235],[150,360],[90,445],[-40,445]];
+function catmull(P,n){ const out=[]; for(let i=0;i<P.length-1;i++){ const p0=P[Math.max(0,i-1)],p1=P[i],p2=P[i+1],p3=P[Math.min(P.length-1,i+2)];
+  for(let j=0;j<n;j++){ const s=j/n,s2=s*s,s3=s2*s; out.push([0,1].map(k=>.5*((2*p1[k])+(-p0[k]+p2[k])*s+(2*p0[k]-5*p1[k]+4*p2[k]-p3[k])*s2+(-p0[k]+3*p1[k]-3*p2[k]+p3[k])*s3))); } }
+  out.push(P[P.length-1]); return out; }
+const PATH=catmull(CTRL,18), SEG=[]; let PLEN=0;
+for(let i=0;i<PATH.length-1;i++){ const a=PATH[i],b=PATH[i+1],l=Math.hypot(b[0]-a[0],b[1]-a[1]); SEG.push({a,b,l,s:PLEN}); PLEN+=l; }
+function pathAt(s){ s=Math.max(0,Math.min(PLEN-.01,s)); let lo=0,hi=SEG.length-1; while(lo<hi){ const m=(lo+hi+1)>>1; if(SEG[m].s<=s) lo=m; else hi=m-1; }
+  const g=SEG[lo], f=(s-g.s)/g.l; return [g.a[0]+(g.b[0]-g.a[0])*f, g.a[1]+(g.b[1]-g.a[1])*f, g.b[0]-g.a[0]]; }
+function distToPath(x,y){ let d=1e9; for(const g of SEG){ const vx=g.b[0]-g.a[0],vy=g.b[1]-g.a[1],f=Math.max(0,Math.min(1,((x-g.a[0])*vx+(y-g.a[1])*vy)/(g.l*g.l||1))); d=Math.min(d,Math.hypot(x-g.a[0]-vx*f,y-g.a[1]-vy*f)); } return d; }
+const SPOTS=[];
+(function(){ let side=1; for(let s=90;s<PLEN-60;s+=48){ const [x,y]=pathAt(s), [x2,y2]=pathAt(s+4), dx=x2-x, dy=y2-y, L=Math.hypot(dx,dy)||1;
+  for(const sd of [side,-side]){ const px=x-dy/L*72*sd, py=y+dx/L*72*sd;
+    if(px<70||px>900||py<95||py>505) continue; if(distToPath(px,py)<58) continue; if(SPOTS.some(p=>Math.hypot(p.x-px,p.y-py)<92)) continue;
+    SPOTS.push({x:Math.round(px),y:Math.round(py)}); break; } side=-side; } })();
+/* finished art (Dot): assets/art/td/map-1.webp etc. Until it arrives the map is drawn here. */
+const ART={map:A+"assets/art/td/map-1.webp",pad:A+"assets/art/td/pad.webp",gate:A+"assets/art/td/gate.webp",portal:A+"assets/art/td/portal.webp"};
+const loadImg=src=>new Promise(r=>{ const i=new Image(); i.onload=()=>r(i); i.onerror=()=>r(null); i.src=src; });
+async function drawMap(){
+  const [mp,pad,gate,portal]=await Promise.all([ART.map,ART.pad,ART.gate,ART.portal].map(loadImg));
+  const q=2, c=document.createElement("canvas"); c.width=LW*q; c.height=LH*q; const x=c.getContext("2d"); x.scale(q,q);
+  let sd=7; const rnd=()=>{ sd=(sd*9301+49297)%233280; return sd/233280; };
+  if(mp) x.drawImage(mp,0,0,LW,LH);
+  else {
+    const g=x.createLinearGradient(0,0,0,LH); g.addColorStop(0,"#79b956"); g.addColorStop(1,"#5f9e45"); x.fillStyle=g; x.fillRect(0,0,LW,LH);
+    for(let i=0;i<520;i++){ x.fillStyle=rnd()<.5?"rgba(255,255,255,.07)":"rgba(0,60,0,.08)"; const px=rnd()*LW,py=rnd()*LH; x.beginPath(); x.ellipse(px,py,6+rnd()*10,3+rnd()*4,0,0,7); x.fill(); }
+    const road=(w,col)=>{ x.strokeStyle=col; x.lineWidth=w; x.lineCap="round"; x.lineJoin="round"; x.beginPath(); PATH.forEach((p,i)=>i?x.lineTo(p[0],p[1]):x.moveTo(p[0],p[1])); x.stroke(); };
+    road(66,"#1B2421"); road(60,"#a8834f"); road(50,"#d9bd86");
+    for(let i=0;i<160;i++){ const [px,py]=pathAt(rnd()*PLEN); x.fillStyle="rgba(120,90,50,.25)"; x.beginPath(); x.arc(px+(rnd()-.5)*36,py+(rnd()-.5)*36,1.5+rnd()*2.5,0,7); x.fill(); }
+    const tree=(tx,ty,s)=>{ x.fillStyle="#6b4a2b"; x.strokeStyle="#1B2421"; x.lineWidth=2.5; x.fillRect(tx-4*s,ty-6*s,8*s,16*s); x.strokeRect(tx-4*s,ty-6*s,8*s,16*s);
+      for(const [ox,oy,r,cl] of [[0,-22,18,"#3f8a3a"],[-12,-12,14,"#4c9a44"],[12,-12,14,"#4c9a44"],[0,-14,15,"#58a84d"]]){ x.fillStyle=cl; x.beginPath(); x.arc(tx+ox*s,ty+oy*s,r*s,0,7); x.fill(); x.stroke(); } };
+    for(let i=0;i<70;i++){ const tx=rnd()*LW, ty=40+rnd()*(LH-40); if(distToPath(tx,ty)<60||SPOTS.some(p=>Math.hypot(p.x-tx,p.y-ty)<58)||tx<70&&ty>360||tx>880) continue; tree(tx,ty,.7+rnd()*.5); }
+    for(let i=0;i<26;i++){ const tx=rnd()*LW, ty=rnd()*LH; if(distToPath(tx,ty)<45) continue; x.fillStyle="#9aa3a0"; x.strokeStyle="#1B2421"; x.lineWidth=2; x.beginPath(); x.ellipse(tx,ty,7+rnd()*6,5+rnd()*3,0,0,7); x.fill(); x.stroke(); }
+  }
+  if(portal) x.drawImage(portal,840,20,150,150);
+  else { const pg=x.createRadialGradient(960,120,10,960,120,140); pg.addColorStop(0,"rgba(220,180,255,.95)"); pg.addColorStop(.5,"rgba(120,60,190,.55)"); pg.addColorStop(1,"rgba(60,20,120,0)"); x.fillStyle=pg; x.fillRect(800,0,160,280); }
+  if(gate) x.drawImage(gate,-10,300,110,220);
+  else { x.fillStyle="#8d8a83"; x.strokeStyle="#1B2421"; x.lineWidth=3; x.fillRect(0,360,52,180); x.strokeRect(-3,360,55,183);
+    for(let i=0;i<6;i++) x.strokeRect(0,360+i*30,26+(i%2)*26,30);
+    for(let i=0;i<3;i++){ x.fillStyle="#8d8a83"; x.fillRect(4+i*16,346,12,16); x.strokeRect(4+i*16,346,12,16); }
+    x.fillStyle="#5a3a22"; x.beginPath(); x.moveTo(52,470); x.lineTo(52,420); x.arc(30,420,22,0,Math.PI,true); x.lineTo(8,470); x.fill(); x.stroke(); }
+  for(const p of SPOTS){
+    if(pad){ x.drawImage(pad,p.x-40,p.y-40,80,80); continue; }
+    x.fillStyle="rgba(0,0,0,.18)"; x.beginPath(); x.ellipse(p.x,p.y+4,34,14,0,0,7); x.fill();
+    x.fillStyle="#b9b2a3"; x.strokeStyle="#1B2421"; x.lineWidth=2.5; x.beginPath(); x.ellipse(p.x,p.y,32,13,0,0,7); x.fill(); x.stroke();
+    x.fillStyle="#d4cdbd"; x.beginPath(); x.ellipse(p.x,p.y-2,24,8,0,0,7); x.fill(); }
+  document.getElementById("bg").src=c.toDataURL("image/jpeg",.86); c.width=c.height=0;
+}
+/* ================= layout ================= */
+const $=id=>document.getElementById(id), stage=$("stage"), cv=$("cv"); let FIT={s:1,rot:0}, Q=1;
+function fit(){ const vw=innerWidth, vh=innerHeight, rot=vh>vw*1.05?1:0, s=rot?Math.min(vh/LW,vw/LH):Math.min(vw/LW,vh/LH);
+  FIT={s,rot}; stage.style.transform=`translate(-50%,-50%) rotate(${rot?90:0}deg) scale(${s})`;
+  Q=Math.min(2.4,s*(devicePixelRatio||1)); cv.width=Math.round(LW*Q); cv.height=Math.round(LH*Q); }
+function toStage(cx,cy){ const dx=(cx-innerWidth/2)/FIT.s, dy=(cy-innerHeight/2)/FIT.s; return FIT.rot?[dy+LW/2,-dx+LH/2]:[dx+LW/2,dy+LH/2]; }
+/* ================= state ================= */
+let G=null, HERO=Object.keys(HEROES)[0]||null;
+function newGame(){
+  closeMenu(); G={clock:0,money:TUNE.startMoney,lives:TUNE.lives,wave:0,units:[],mons:[],queue:[],fx:[],speed:1,paused:false,over:false,phase:"quiz",
+    heroUsed:!HERO,bolts:0,boltArm:false,asked:0,right:0,miss:[],kills:0,bestLv:0,lastMiss:[],cards:[],saved:[],wl:0,wk:0,wlh:0,sel:null,slowAll:0};
+  $("spd").textContent="1×"; $("pause").textContent="⏸"; updHud(); startQuiz();
+}
+function updHud(){ $("cards").innerHTML=G.cards.map((c,i)=>`<button data-card="${i}">🪄 ${c.w}</button>`).join(""); $("money").textContent=G.money; $("hp").textContent=G.lives;
+  $("wv").textContent=t("wave",{n:Math.min(10,G.wave+1)}); $("bolt").textContent=t("bolt",{n:G.bolts}); $("bolt").classList.toggle("on",G.boltArm); }
+/* ================= quiz phase ================= */
+let QZ=null;
+function startQuiz(){
+  G.phase="quiz"; closeMenu(); $("go").style.display="none"; $("nextinfo").style.display="none";
+  QZ={left:TUNE.quiz,lv:0,streakLv:0,right:0,gain:0,q:null,lock:false,resc:G.lastMiss.filter(w=>w.c).slice(0,2),miss:[]}; $("quiz").style.display="flex"; nextQ(); qLast=0; qTick();
+}
+function lvTag(li){ const lv=$("qlv"); lv.textContent=t("lvPay",{l:LVN[li],p:LV_PAY[li]}); lv.className="lv"+li; }
+function qFoot(){ $("qstat").textContent=t("right",{n:QZ.right})+(QZ.right?t("boltHint",{n:TUNE.boltEvery}):""); $("qgain").textContent=`+💰${QZ.gain}`; }
+function nextQ(){
+  if(QZ.resc.length){ // 救場題: last quiz's wrong word, asked again inside its example sentence
+    const w=QZ.resc.shift(), li=Math.max(0,LVN.indexOf(w.l)), opts=[w], src=WORDS[li]; while(opts.length<4){ const o=src[Math.random()*src.length|0]; if(!opts.some(p=>p.w===o.w)) opts.push(o); } opts.sort(()=>Math.random()-.5);
+    QZ.q={w,zh:false,opts,resc:true}; QZ.lock=false; $("qresc").style.display="block"; $("qresc").textContent=t("rescT");
+    $("qw").className="sent"; $("qw").textContent=w.c; $("qsub").textContent=t("rescSub",{z:w.z}); lvTag(li); qFoot();
+    $("opts").className=""; $("opts").innerHTML=opts.map((o,i)=>`<button class="op" data-i="${i}">${o.w}</button>`).join(""); return; }
+  $("qresc").style.display="none"; $("qw").className="";
+  const pool=WORDS[QZ.lv]; let w=pool[Math.random()*pool.length|0]; const recent=G.miss.length&&Math.random()<.25?G.miss[Math.random()*G.miss.length|0]:null; if(recent) w=recent;
+  const zh=Math.random()<.5, opts=[w], src=WORDS[QZ.lv]; while(opts.length<4){ const o=src[Math.random()*src.length|0]; if(!opts.some(p=>p.w===o.w||p.z===o.z)) opts.push(o); } opts.sort(()=>Math.random()-.5);
+  QZ.q={w,zh,opts}; QZ.lock=false; $("qw").textContent=zh?w.w:w.z; $("qsub").textContent=zh?t("pickZh"):t("pickEn"); lvTag(QZ.lv);
+  $("opts").className=""; $("opts").innerHTML=opts.map((o,i)=>`<button class="op" data-i="${i}">${zh?o.z:o.w}</button>`).join(""); qFoot();
+}
+function qAnswer(i){
+  if(!QZ||QZ.lock||G.phase!=="quiz") return; QZ.lock=true; const q=QZ.q, ok=q.opts[i].w===q.w.w, btn=$("opts").children[i]; $("opts").className="lock"; G.asked++;
+  if(ok&&q.resc){ G.right++; QZ.right++; const pay=LV_PAY[Math.max(0,LVN.indexOf(q.w.l))]; QZ.gain+=pay; G.money+=pay; btn.classList.add("ok");
+    if(G.cards.length<3) G.cards.push({w:q.w.w,z:q.w.z}); if(!G.saved.includes(q.w.w)) G.saved.push(q.w.w); $("qresc").textContent=t("saved",{w:q.w.w});
+    updHud(); qFoot(); setTimeout(()=>{ if(QZ&&G.phase==="quiz") nextQ(); },900); return; }
+  if(ok){ G.right++; QZ.right++; const pay=LV_PAY[QZ.lv]; QZ.gain+=pay; G.money+=pay; btn.classList.add("ok"); G.bestLv=Math.max(G.bestLv,QZ.lv);
+    if(QZ.right%TUNE.boltEvery===0) G.bolts++;
+    if(++QZ.streakLv>=2&&QZ.lv<3){ QZ.lv++; QZ.streakLv=0; }
+    updHud(); setTimeout(()=>{ if(QZ&&G.phase==="quiz") nextQ(); },250);
+  } else { btn.classList.add("no"); const r=q.opts.findIndex(p=>p.w===q.w.w); $("opts").children[r].classList.add("ok"); QZ.streakLv=0;
+    if(!G.miss.some(m=>m.w===q.w.w)) G.miss.push(q.w); if(!q.resc&&!QZ.miss.some(m=>m.w===q.w.w)) QZ.miss.push(q.w); setTimeout(()=>{ if(QZ&&G.phase==="quiz") nextQ(); },1100); }
+}
+let qLast=0;
+function qTick(){ if(!QZ||!G||G.phase!=="quiz") return; const n=performance.now(); if(!qLast) qLast=n; if(!G.paused) QZ.left-=(n-qLast)/1000; qLast=n;
+  $("qbar").firstElementChild.style.width=Math.max(0,QZ.left/TUNE.quiz*100)+"%";
+  if(QZ.left<=0){ qLast=0; endQuiz(); return; } requestAnimationFrame(qTick); }
+function endQuiz(){ if(!QZ) return; G.lastMiss=QZ.miss; $("quiz").style.display="none"; G.phase="build"; prepWave(); banner(t("quizDone",{n:QZ.right,g:QZ.gain})); QZ=null; updHud(); }
+/* ================= build / waves ================= */
+function waveEls(n){ const s=[...ELS].sort(()=>Math.random()-.5); return n<2?s.slice(0,2):n<6?s.slice(0,3):s; }
+function prepWave(){ const def=WAVES[G.wave]; G.next={els:waveEls(G.wave),def};
+  const ni=$("nextinfo"); ni.style.display="block"; ni.innerHTML=t("next",{n:G.wave+1,boss:def[2]?"👑 "+BOSS[def[2]].name+" + ":"",c:def[1]})+G.next.els.map(e=>`<span class="elb el-${e}"></span>${elN(e)}`).join("")+`<br>${t("nextTip")}`;
+  $("go").style.display="block"; }
+function startWave(){ if(!G||G.phase!=="build") return; closeMenu(); const def=G.next.def; $("go").style.display="none"; $("nextinfo").style.display="none";
+  const q=[]; for(let i=0;i<def[1];i++) q.push({sp:def[0][Math.random()*def[0].length|0],el:G.next.els[Math.random()*G.next.els.length|0]});
+  if(def[2]) q.splice(Math.floor(q.length*.6),0,{boss:def[2]});
+  G.queue=q; G.spawnT=.5; G.phase="fight"; G.wl=0; G.wk=0; G.wlh=0; banner(def[2]?t("waveB",{n:G.wave+1}):t("waveN",{n:G.wave+1})); updHud(); }
+function spawn(s){ const n=G.wave; let m;
+  if(s.boss){ const B=BOSS[s.boss]; m={boss:1,pk:"town-"+s.boss,hp:B.hp,max:B.hp,spd:B.spd,el:B.el,lives:B.lives,size:1.7,name:B.name}; }
+  else { const S=SPEC[s.sp]; let pk=`wild-${s.sp}-${s.el}`, el=s.el; if(!MONS.has(pk)){ el=ELS.find(e=>MONS.has(`wild-${s.sp}-${e}`)); pk=`wild-${s.sp}-${el}`; }
+    const hm=TUNE.hp0+n*TUNE.hpN; m={pk,hp:S.hp*hm,max:S.hp*hm,spd:S.spd*(.95+Math.random()*.12),el,lives:1,size:s.sp==="golem"||s.sp==="bear"?1.2:1}; }
+  Object.assign(m,{s:0,off:(Math.random()-.5)*18,slow:G.slowAll>0?G.slowAll:0,stun:0,flash:0,face:-1,img:img(`${A}assets/art/${m.pk}.webp`)}); G.mons.push(m); }
+/* ================= units (the game's own parts rig, one shared canvas) ================= */
+const IMGS={}; function img(src){ return IMGS[src]||(IMGS[src]=Object.assign(new Image(),{src})); }
+const RKEYS=["act","t0","impactDone","impactCb","hitCb","hitI","shI","trail","fxs","tgt","tgtT","hp","tipP","fistP","shP","cur"];
+function swapIn(u){ for(const k of RKEYS) RIG[k]=u.rs[k]; }
+function swapOut(u){ for(const k of RKEYS) u.rs[k]=RIG[k]; }
+function unitObj(u){
+  if(u.hero){ const c=HC_BY[u.hero], r=u.r, key=`${c.id}-${r}`, W=HC_RW[c.wpn], gp=Array.isArray(W.grip[0])?W.grip[r]:W.grip, lv=Math.min(3,1+Math.floor((c.fx+2*r)/3)), P="assets/art/rig/w/";
+    return {key,hc:c.id,kind:c.wpn,rank:r,tier:lv-1,vr:lv,el:c.els[0],els:c.els,wimg:`${P}${W.img(r)}.webp`,grip:gp,seg:W.seg?`${P}${W.seg(r)}.webp`:null,simg:W.shield?`${P}${W.shield}.webp`:null,sgrip:W.sgrip,paint:null,masks:new Set()}; }
+  const K=KINDS[u.k], kind=WKIND[K.el][u.r];
+  return {key:`${K.gen}-${K.el}${u.r+1}`,tier:u.r,el:K.el,rank:u.r,vr:0,kind:RIG_KIND[kind]||u.k,wimg:`assets/art/weapon-${K.el}-${u.r+1}.webp`,grip:KIND_GRIP[kind]||[.24,.76,.42]};
+}
+function preloadUnit(o){ const h=RIG.man&&RIG.man.h[o.key]; if(h) Object.keys(h).forEach(n=>rigImg(`assets/art/rig/h/${o.key}/${n}.webp`)); [o.wimg,o.seg,o.simg].forEach(s=>s&&rigImg(s)); }
+function moveLen(o){ const R=rigMove(o); return Math.max(R.hand[R.hand.length-1][0],R.dur||0)+80; }
+function stats(u){ if(u.hero){ const H=HEROES[u.hero]; return {dps:H.dps*(1+u.r*.55),range:H.range,aoe:H.aoe,el:null}; }
+  const K=KINDS[u.k]; return {dps:K.dps*DPS_MUL[u.r],range:K.range*(1+u.r*.06),aoe:K.aoe||0,el:K.el,slow:K.slow,stun:K.stun}; }
+function placeUnit(spot,k,hero){
+  const u={spot,x:spot.x,y:spot.y+6,k,hero,r:0,cd:0,face:spot.x<480?1:-1,rs:{act:null,t0:0,impactDone:true,hitI:0,shI:0,trail:[],fxs:{}},spent:0,tgtM:null};
+  u.o=unitObj(u); preloadUnit(u.o); u.rs.cur=u.o; spot.u=u; G.units.push(u); return u; }
+function upgradeUnit(u){ u.r++; u.o=unitObj(u); u.rs.cur=u.o; u.rs.act=null; preloadUnit(u.o); fxText(u.x,u.y-80,"⬆ "+jobName(u),"#ffe680",16); }
+const jobName=u=>(u.hero?jobs(u.hero):jobs(u.k))[u.r];
+function bestEl(u,m){ const els=HC_BY[u.hero].els; return els.find(e=>BEATS[e]===m.el)||els.find(e=>BEATS[m.el]!==e)||els[0]; }
+function monPos(m){ const p=pathAt(m.s); return [p[0],p[1]+m.off]; }
+function inRange(u,m,range){ const [mx,my]=monPos(m); return Math.hypot(mx-u.x,(my-u.y)*1.25)<=range; }
+function unitAttack(u){
+  const st=stats(u); let tgt=G.mons.filter(m=>!m.dead&&m.s>0&&inRange(u,m,st.range)).sort((a,b)=>b.s-a.s)[0]; if(!tgt) return;
+  const len=moveLen(u.o)/1000, per=st.dps*Math.max(1.05,len+.25);
+  u.tgtM=tgt; const [mx]=monPos(tgt); u.face=mx>=u.x?1:-1;
+  swapIn(u);
+  rigAttack(null,(i,n)=>{ if(!G||G.over) return; let m=u.tgtM; if(!m||m.dead){ m=G.mons.filter(x=>!x.dead&&inRange(u,x,st.range+30)).sort((a,b)=>b.s-a.s)[0]; u.tgtM=m; } if(!m) return;
+    const el=u.hero?bestEl(u,m):st.el, d=per/n;
+    if(st.aoe){ const [tx,ty]=monPos(m); G.mons.filter(x=>!x.dead&&Math.hypot(monPos(x)[0]-tx,monPos(x)[1]-ty)<=st.aoe).forEach(x=>hurt(x,x===m?d:d*.6,el,st)); }
+    else hurt(m,d,el,st); });
+  RIG.t0=G.clock; swapOut(u); u.cd=Math.max(1.05,len+.25);
+}
+/* ================= combat ================= */
+const mult=(a,d)=>BEATS[a]===d?1.5:BEATS[d]===a?.7:1;
+function hurt(m,dmg,el,st){ if(m.dead) return; const mu=mult(el,m.el); m.hp-=dmg*mu; m.flash=.12;
+  if(st&&st.slow) m.slow=Math.max(m.slow,2.2); if(st&&st.stun&&!m.boss) m.stun=Math.max(m.stun,st.stun);
+  if(mu!==1&&Math.random()<.5){ const [x,y]=monPos(m); fxText(x,y-50*m.size,mu>1?t("beat"):t("weak"),mu>1?"#fff":"#ffc9c9",13); }
+  if(m.hp<=0) kill(m); }
+function kill(m){ m.dead=1; m.dieT=.35; G.kills++; G.wk++; if(m.boss) banner(t("bossDown",{n:m.name})); }
+function fxText(x,y,s,col,size){ G.fx.push({k:"txt",x,y,t:s,col,size:size||14,life:.8,max:.8}); }
+function boltAt(x,y){ G.bolts--; G.boltArm=false; updHud(); G.fx.push({k:"bolt",x,y,life:.4,max:.4});
+  G.mons.filter(m=>!m.dead&&Math.hypot(monPos(m)[0]-x,monPos(m)[1]-y)<85).forEach(m=>{ m.hp-=m.boss?m.max*.1:260+G.wave*60; m.flash=.2; m.stun=Math.max(m.stun,m.boss?.5:1.2); if(m.hp<=0) kill(m); }); }
+/* ================= loop ================= */
+let last=0;
+function tick(dt){
+  G.clock+=dt*1000; if(G.slowAll>0) G.slowAll-=dt;
+  for(const m of G.mons) if(m.dead) m.dieT-=dt;   // fade-outs run in every phase, so the last monster of a wave doesn't stay as a ghost
+  if(G.phase==="fight"){
+    G.spawnT-=dt; if(G.queue.length&&G.spawnT<=0){ spawn(G.queue.shift()); G.spawnT=Math.max(.75,2.1-G.wave*.12)*(.7+Math.random()*.6); }
+    for(const m of G.mons){ if(m.dead) continue; m.flash=Math.max(0,m.flash-dt);
+      if(m.stun>0){ m.stun-=dt; continue; } if(m.slow>0) m.slow-=dt;
+      const p0=pathAt(m.s); m.s+=m.spd*dt*(m.slow>0?.5:1); const p1=pathAt(m.s); if(Math.abs(p1[0]-p0[0])>.01) m.face=p1[0]<p0[0]?-1:1;
+      if(m.s>=PLEN-25){ m.dead=1; m.dieT=0; G.wl++; G.wlh+=Math.min(G.lives,m.lives); G.lives=Math.max(0,G.lives-m.lives); updHud(); shake(); if(G.lives<=0) return end(false); } }
+    for(const u of G.units){ u.cd-=dt; if(u.cd<=0&&!u.rs.act) unitAttack(u); }
+    if(!G.queue.length&&!G.mons.some(m=>!m.dead)){ G.wave++; G.units.forEach(u=>{ u.rs.act=null; });
+      if(G.wave>=WAVES.length) return end(true);
+      const bonus=25+G.wave*5; G.money+=bonus; updHud(); G.phase="wait"; setTimeout(()=>{ if(G&&!G.over) showSum(bonus); },700); }
+  }
+  G.mons=G.mons.filter(m=>!m.dead||m.dieT>0);
+  for(const f of G.fx) f.life-=dt; G.fx=G.fx.filter(f=>f.life>0);
+}
+function showSum(bonus){
+  const def=WAVES[G.wave], s=document.createElement("div"); s.className="scr"; s.id="sum";
+  s.innerHTML=`<div class="card"><h1>${t("sumT",{n:G.wave})}</h1>
+   <div class="rows"><b>${t("sKill")}</b><span>${t("nUnits",{n:G.wk})}</span><b>${t("sLeak")}</b><span>${G.wl?t("leak",{n:G.wl,h:G.wlh}):t("perfect")}</span><b>${t("sBonus")}</b><span>${t("bonus",{b:bonus,m:G.money})}</span>
+   ${G.lastMiss.length?`<b>${t("sMiss")}</b><span>${G.lastMiss.map(w=>`<b style="text-align:left">${w.w}</b> ${w.z}`).join(", ")}</span>`:""}
+   <b>${t("sNext")}</b><span>${t("nextW",{n:G.wave+1,c:def[1],boss:def[2]?" + 👑 "+BOSS[def[2]].name:""})}</span></div>
+   ${G.lastMiss.some(w=>w.c)?`<p style="font-weight:800;color:#7b4bd0">${t("rescNote")}</p>`:""}
+   <button class="big" id="qGo">${t("startQ",{s:TUNE.quiz})}</button></div>`;
+  stage.appendChild(s); s.querySelector("#qGo").addEventListener("pointerdown",e=>{ e.stopPropagation(); s.remove(); startQuiz(); });
+}
+function useCard(i){ const c=G.cards[i]; if(!c||G.phase!=="fight"){ fxText(480,300,t("magicLater"),"#fff",18); return; } G.cards.splice(i,1);
+  for(const m of G.mons){ if(m.dead) continue; m.slow=Math.max(m.slow,5); const [x,y]=monPos(m); fxText(x,y-50,c.w.toUpperCase()+"!","#d9b8ff",15); }
+  G.slowAll=5; banner(t("magic",{w:c.w.toUpperCase()})); updHud(); }
+function shake(){ stage.animate([{marginLeft:"-5px"},{marginLeft:"5px"},{marginLeft:"0"}],{duration:200}); }
+function draw(){
+  const c=cv.getContext("2d"); c.setTransform(1,0,0,1,0,0); c.clearRect(0,0,cv.width,cv.height);
+  if(!G) return; const S=Q, tm=G.clock;
+  c.setTransform(S,0,0,S,0,0);
+  if(showRec()&&!MENU.spot){ const p=REC, k=(Date.now()%1200)/1200; c.strokeStyle=`rgba(255,230,80,${1-k})`; c.lineWidth=4; c.beginPath(); c.ellipse(p.x,p.y,30+k*26,12+k*10,0,0,7); c.stroke();
+    c.font="900 15px system-ui,sans-serif"; c.textAlign="center"; c.lineWidth=4; c.strokeStyle="#1B2421"; c.strokeText(t("recHere"),p.x,p.y-30); c.fillStyle="#ffe680"; c.fillText(t("recHere"),p.x,p.y-30); }
+  const rr=MENU.spot&&G.sel?(G.sel==="hero"?HEROES[HERO].range:KINDS[G.sel].range):MENU.u?stats(MENU.u).range:0, rp=MENU.spot||MENU.u;
+  if(rp){ c.fillStyle="rgba(255,255,255,.35)"; c.beginPath(); c.ellipse(rp.x,rp.y,34,14,0,0,7); c.fill(); }
+  if(rr){ c.fillStyle="rgba(255,240,120,.16)"; c.strokeStyle="rgba(255,255,255,.9)"; c.lineWidth=3; c.setLineDash([10,7]); c.beginPath(); c.ellipse(rp.x,rp.y,rr,rr/1.25,0,0,7); c.fill(); c.stroke(); c.setLineDash([]); }
+  const list=[...G.units.map(u=>({y:u.y,u})),...G.mons.map(m=>({y:monPos(m)[1],m}))].sort((a,b)=>a.y-b.y);
+  for(const e of list){ if(e.u) drawUnit(c,e.u,tm,S); else drawMon(c,e.m); c.setTransform(S,0,0,S,0,0); }
+  c.setTransform(S,0,0,S,0,0);
+  for(const f of G.fx){ const a=f.life/f.max;
+    if(f.k==="txt"){ c.globalAlpha=Math.min(1,a*1.5); c.font=`900 ${f.size}px system-ui,sans-serif`; c.textAlign="center"; c.lineWidth=4; c.strokeStyle="#1B2421"; const y=f.y-(1-a)*22; c.strokeText(f.t,f.x,y); c.fillStyle=f.col; c.fillText(f.t,f.x,y); c.globalAlpha=1; }
+    if(f.k==="bolt"){ c.globalAlpha=a; c.strokeStyle="#fff7a0"; c.lineWidth=8; c.shadowColor="#fff36b"; c.shadowBlur=20; c.beginPath(); c.moveTo(f.x+10,0); c.lineTo(f.x-14,f.y*.45); c.lineTo(f.x+12,f.y*.65); c.lineTo(f.x,f.y); c.stroke(); c.shadowBlur=0;
+      c.fillStyle="rgba(255,250,180,.5)"; c.beginPath(); c.ellipse(f.x,f.y,85*(1.2-a*.2),34,0,0,7); c.fill(); c.globalAlpha=1; } }
+  if(G.boltArm){ c.fillStyle="rgba(255,240,120,.12)"; c.fillRect(0,0,LW,LH); }
+}
+function flipCtx(c,F){ const Fi=F.inverse(); return new Proxy(c,{ get(o,p){ if(p==="setTransform") return (a,...r)=>o.setTransform(F.multiply(typeof a==="object"?DOMMatrix.fromMatrix(a):new DOMMatrix([a,...r])));
+  if(p==="getTransform") return ()=>Fi.multiply(o.getTransform()); const v=o[p]; return typeof v==="function"?v.bind(o):v; }, set(o,p,v){ o[p]=v; return true; } }); }
+function drawUnit(c,u,tm,S){
+  const o=u.o; if(!rigReady(o.key)) return;
+  swapIn(u);
+  try{
+    if(o.els&&o.els.length>1) o.el=RIG.act==="atk"?o.els[Math.floor((tm-RIG.t0)/260)%o.els.length]:o.els[0];
+    const R=rigMove(o), f=rigFrame(R,tm), m=u.tgtM;
+    let dist=SW*1.75; if(m&&!m.dead){ const [mx,my]=monPos(m); dist=Math.abs(mx-u.x); RIG.tgt={x:(u.face>0?mx:2*u.x-mx)*S, y:(my-30*m.size)*S, gy:my*S}; RIG.tgtT=RIG.t0; }
+    const lunge=Math.max(.12,Math.min(1,dist/(SW*1.75)));
+    const G2={SW,DPR:S,W:0,Hh:0,k:SW*.871/841,Wd:SW*.871/.30*lunge,ox:u.x-SW*.45,oy:u.y-SW*.963};
+    const cc=u.face>0?c:flipCtx(c,new DOMMatrix().translate(2*u.x*S,0).scale(-1,1));
+    if(f.glow>0) rigAura(cc,o,f,G2);
+    rigPaint(cc,o,R,f,G2,true);
+    if(RIG.act==="atk") rigFx(cc,o,R,f,G2);
+  }catch(e){ console.warn(e); }
+  swapOut(u);
+  c.setTransform(S,0,0,S,0,0);
+  c.font="800 10px system-ui,sans-serif"; c.textAlign="center"; const lab=jobName(u), w=c.measureText(lab).width+8;
+  c.fillStyle=u.hero?"rgba(150,100,0,.9)":"rgba(27,36,33,.85)"; c.fillRect(u.x-w/2,u.y+6,w,13); c.fillStyle="#fff"; c.fillText(lab,u.x,u.y+16);
+}
+function drawMon(c,m){
+  const im=m.img; if(!im.naturalWidth) return; const [x,y]=monPos(m), sz=58*m.size, ts=G.clock/1000;
+  const bob=m.stun>0?0:Math.abs(Math.sin(ts*9+m.off))*3, a=m.dead?Math.max(0,m.dieT/.35):1;
+  c.globalAlpha=a; c.fillStyle="rgba(0,0,0,.22)"; c.beginPath(); c.ellipse(x,y,sz*.38,sz*.12,0,0,7); c.fill();
+  const flip=(m.face<0)===FLIP.has(m.pk);   // pictures face left unless listed in MON_FLIP (same rule as the battle screen)
+  c.save(); c.translate(x,y-bob); if(flip) c.scale(-1,1); if(m.stun>0) c.rotate(.12);
+  if(m.flash>0) c.filter="brightness(2.2)"; else if(m.slow>0) c.filter="hue-rotate(170deg) saturate(1.4)";
+  c.drawImage(im,-sz/2,-sz*.95,sz,sz); c.restore(); c.filter="none";
+  if(!m.dead){ const w=sz*.6; c.fillStyle="rgba(0,0,0,.45)"; c.fillRect(x-w/2,y-sz-6,w,5); c.fillStyle=m.boss?"#ff3b6b":"#ff5a4f"; c.fillRect(x-w/2,y-sz-6,w*Math.max(0,m.hp/m.max),5);
+    c.fillStyle=({metal:"#c9ccd6",wood:"#5cb85c",water:"#3a8ee6",fire:"#ef5a3c",earth:"#b48a4a"})[m.el]; c.strokeStyle="#fff"; c.lineWidth=1.5; c.beginPath(); c.arc(x+w/2+6,y-sz-4,5,0,7); c.fill(); c.stroke(); }
+  c.globalAlpha=1;
+}
+function loop(ts){ if(closed) return; requestAnimationFrame(loop); const dt=Math.min(.05,(ts-(last||ts))/1000); last=ts; if(G&&!G.over&&!G.paused&&G.phase!=="quiz") tick(dt*G.speed); draw(); }
+/* ================= build sheet ================= */
+const MENU={spot:null,u:null};
+function cover(x,y,r){ let n=0; for(let s=0;s<PLEN;s+=10){ const p=pathAt(s); if(Math.hypot(p[0]-x,(p[1]-y)*1.25)<=r) n++; } return n; }
+const REC=SPOTS.reduce((b,p)=>cover(p.x,p.y,150)>cover(b.x,b.y,150)?p:b,SPOTS[0]);
+function recKind(){ const els=G.next?G.next.els:[]; const ok=KORDER.filter(k=>KINDS[k].cost<=G.money);
+  const beat=ok.filter(k=>els.includes(BEATS[KINDS[k].el])).sort((a,b)=>KINDS[b].range-KINDS[a].range);
+  return beat[0]||(ok.includes("bow")?"bow":ok[0]); }
+const showRec=()=>G&&G.phase==="build"&&!G.units.length;
+function elLine(el){ const nx=G.next?G.next.els:[], hit=nx.includes(BEATS[el]), weak=nx.find(e=>BEATS[e]===el);
+  return t("beats",{a:elN(el),b:elN(BEATS[el])})+(hit?`・<span style="color:#1f8a3a">${t("hasEl",{e:elN(BEATS[el])})}</span>`:"")+(weak?`・<span style="color:#c0392b">${t("fears",{e:elN(weak)})}</span>`:""); }
+function sheetPos(y){ const sh=$("sheet"); sh.className=y>LH-230?"top":"bot"; sh.style.display="block"; $("go").style.display="none"; $("nextinfo").style.display="none"; }
+function closeSheet(){ $("sheet").style.display="none"; if(G&&G.phase==="build"){ $("go").style.display="block"; $("nextinfo").style.display="block"; } }
+function closeMenu(){ MENU.spot=null; MENU.u=null; if(G) G.sel=null; closeSheet(); }
+function openSpot(sp){ closeMenu(); MENU.spot=sp; const rk=showRec()&&sp===REC?recKind():null; G.sel=rk||null; renderSpot(rk); sheetPos(sp.y); }
+function renderSpot(rk){
+  const items=[...KORDER, ...(!G.heroUsed?["hero"]:[])], sel=G.sel;
+  let h=`<div class="row">`+items.map(k=>{ if(k==="hero"){ const H=HEROES[HERO]; return `<button class="jb hero${sel==="hero"?" sel":""}" data-j="hero"><span class="tag" style="background:#b07800">${H.r}</span><img src="${A}${BR.heroPic(HERO)}" alt="">${H.name}<br><span class="c">${t("free")}</span></button>`; }
+    const K=KINDS[k]; return `<button class="jb${G.money<K.cost?" poor":""}${sel===k?" sel":""}" data-j="${k}">${rk===k?`<span class="rec">${t("rec")}</span>`:""}<span class="tag el-${K.el}">${elN(K.el)}</span><img src="${A}assets/art/job-${k}-0.webp" alt="">${jobs(k)[1]}<br><span class="c">💰${K.cost}</span></button>`; }).join("")+`</div>`;
+  if(!sel) h+=`<div class="inf"><span class="t">${t("pickJob")}</span><button class="x" data-x="1">✕</button></div>`;
+  else if(sel==="hero"){ const H=HEROES[HERO]; h+=`<div class="inf"><span class="t"><b>${H.name} (${H.r})</b>・${t("t_"+HERO)}・${t("autoEl")}・${t("range",{n:H.range})}</span><button class="act" data-buy="hero">${t("sendFree")}</button><button class="x" data-x="1">✕</button></div>`; }
+  else { const K=KINDS[sel], poor=G.money<K.cost; h+=`<div class="inf"><span class="t"><b>${jobs(sel)[1]}</b>・${t("r_"+sel)}・${t("range",{n:K.range})}<br>${elLine(K.el)}</span><button class="act${poor?" no":""}" data-buy="${sel}">${poor?t("short",{n:K.cost-G.money}):t("send",{n:K.cost})}</button><button class="x" data-x="1">✕</button></div>`; }
+  $("sheet").innerHTML=h;
+}
+function openUnit(u){
+  closeMenu(); MENU.u=u; const maxR=u.hero?HEROES[u.hero].ranks-1:3, cost=u.r<maxR?(u.hero?HERO_UP[u.r+1]:Math.round(KINDS[u.k].cost*UP_COST[u.r+1])):0, refund=Math.floor(u.spent*.6);
+  const nxt=u.r<maxR?(u.hero?jobs(u.hero):jobs(u.k))[u.r+1]:"", st=stats(u), el=u.hero?null:KINDS[u.k].el;
+  const mul=u.r<maxR?((u.hero?1+(u.r+1)*.55:DPS_MUL[u.r+1])/(u.hero?1+u.r*.55:DPS_MUL[u.r])).toFixed(1):0;
+  $("sheet").innerHTML=`<div class="inf" style="margin-top:0"><span class="t"><b>${jobName(u)}</b>・${u.hero?t("t_"+u.hero):t("r_"+u.k)}・${t("range",{n:Math.round(st.range)})}<br>${el?elLine(el):t("autoEl")}${mul?"・"+t("dmgUp",{x:mul}):""}</span>
+    ${u.r<maxR?`<button class="act${G.money<cost?" no":""}" data-up="${cost}">${t("up",{j:nxt,c:cost})}</button>`:`<span class="act no">${t("maxed")}</span>`}
+    ${u.hero?"":`<button class="act alt" data-sell="1">${t("sell",{n:refund})}</button>`}<button class="x" data-x="1">✕</button></div>`;
+  sheetPos(u.y);
+}
+$("sheet").addEventListener("pointerdown",e=>{ e.stopPropagation(); const b=e.target.closest("button"); if(!b||!G) return;
+  if(b.dataset.x){ closeMenu(); return; }
+  if(b.dataset.j){ G.sel=b.dataset.j; renderSpot(showRec()&&MENU.spot===REC?recKind():null); return; }
+  if(b.dataset.buy){ const k=b.dataset.buy, sp=MENU.spot;
+    if(k==="hero"){ placeUnit(sp,null,HERO); G.heroUsed=true; }
+    else { const K=KINDS[k]; if(G.money<K.cost){ fxText(sp.x,sp.y-40,t("shortQ",{n:K.cost-G.money}),"#ffd0d0",14); return; } G.money-=K.cost; const u=placeUnit(sp,k); u.spent=K.cost; }
+    updHud(); closeMenu(); return; }
+  if(b.dataset.up){ const c=+b.dataset.up, u=MENU.u; if(G.money<c){ fxText(u.x,u.y-90,t("short",{n:c-G.money}),"#ffd0d0",14); return; } G.money-=c; u.spent+=c; upgradeUnit(u); updHud(); closeMenu(); return; }
+  if(b.dataset.sell){ const u=MENU.u; G.money+=Math.floor(u.spent*.6); u.spot.u=null; G.units=G.units.filter(x=>x!==u); updHud(); closeMenu(); return; }
+});
+$("cards").addEventListener("pointerdown",e=>{ e.stopPropagation(); const b=e.target.closest("button"); if(b&&G) useCard(+b.dataset.card); });
+stage.addEventListener("pointerdown",e=>{ if(!G||G.over||G.phase==="quiz"||e.target.closest("button")||e.target.closest(".scr")) return;
+  const [x,y]=toStage(e.clientX,e.clientY);
+  if(G.boltArm){ if(G.phase==="fight") boltAt(x,y); else { G.boltArm=false; updHud(); } return; }
+  const sp=SPOTS.find(p=>Math.hypot(p.x-x,(p.y-y)*1.6)<42||(p.u&&Math.abs(p.x-x)<30&&y<p.y+16&&y>p.y-80));
+  if(!sp){ closeMenu(); return; } if(sp.u) openUnit(sp.u); else openSpot(sp); });
+$("opts").addEventListener("pointerdown",e=>{ const b=e.target.closest(".op"); if(b) qAnswer(+b.dataset.i); });
+$("go").addEventListener("pointerdown",e=>{ e.stopPropagation(); startWave(); });
+$("bolt").addEventListener("pointerdown",e=>{ e.stopPropagation(); if(!G||!G.bolts) return; if(G.phase!=="fight"){ fxText(480,300,t("boltLater"),"#fff",18); return; } G.boltArm=!G.boltArm; updHud(); if(G.boltArm) fxText(480,280,t("boltAim"),"#fff36b",18); });
+$("spd").addEventListener("pointerdown",e=>{ e.stopPropagation(); if(!G) return; G.speed=G.speed===1?2:1; $("spd").textContent=G.speed+"×"; });
+$("pause").addEventListener("pointerdown",e=>{ e.stopPropagation(); if(!G||G.over) return; G.paused=!G.paused; $("pause").textContent=G.paused?"▶":"⏸"; });
+$("quit").addEventListener("pointerdown",e=>{ e.stopPropagation(); if(!G||G.over){ BR.close(); return; }
+  const was=G.paused; G.paused=true; const s=document.createElement("div"); s.className="scr";
+  s.innerHTML=`<div class="card" style="width:420px;text-align:center"><h1 style="font-size:22px">${t("quitQ")}</h1><button class="big" id="qy">${t("quitYes")}</button><button class="big" id="qn" style="background:#fff">${t("quitNo")}</button></div>`;
+  stage.appendChild(s); s.querySelector("#qy").addEventListener("pointerdown",ev=>{ ev.stopPropagation(); BR.close(); });
+  s.querySelector("#qn").addEventListener("pointerdown",ev=>{ ev.stopPropagation(); s.remove(); G.paused=was; }); });
+function banner(s){ const b=$("banner"); b.textContent=s; b.classList.remove("show"); void b.offsetWidth; b.classList.add("show"); }
+/* ================= screens ================= */
+const bar=n=>"●".repeat(n)+"○".repeat(5-n);
+function heroStats(id){ const H=HEROES[id], atk=Math.max(1,Math.min(5,Math.round(H.dps/9))), rng=Math.max(1,Math.min(5,Math.round((H.range-110)/25))), area=H.aoe?Math.max(2,Math.min(5,Math.round(H.aoe/15))):1, grow=H.ranks+1;
+  return `<span class="hst"><i>${t("sAtk")}</i>${bar(atk)}<i>${t("sRng")}</i>${bar(rng)}<i>${t("sAoe")}</i>${bar(area)}<i>${t("sGrow")}</i>${bar(Math.min(5,grow))}</span><em class="hnote">${t("n_"+id)}</em>`; }
+function showStart(){
+  const s=document.createElement("div"); s.className="scr"; const best=BR.best();
+  s.innerHTML=`<div class="card"><h1>${t("title")}</h1>
+   <ul><li>${t("how1",{n:TUNE.boltEvery})}</li><li>${t("how2")}</li><li>${t("how3")}</li><li>${t("how4")}</li></ul>
+   ${HERO?`<p style="font-weight:800;margin-top:8px">${t("pickHero")}</p>
+   <div class="heroes">${Object.entries(HEROES).map(([id,H])=>`<button data-h="${id}" class="${id===HERO?"on":""}"><img src="${A}${BR.heroPic(id)}" alt="">${H.name}・${H.r}<small>${t("t_"+id)}</small>${heroStats(id)}</button>`).join("")}</div>`:`<p class="muted" style="font-size:13px">${t("noHero")}</p>`}
+   <button class="big" id="startBtn">${t("startBtn")}</button>
+   <p style="font-size:12px;color:#777;text-align:center;margin-top:6px">${best?t("best",{n:best})+"・":""}${t("rotate")}</p></div>`;
+  stage.appendChild(s);
+  s.querySelectorAll(".heroes button").forEach(b=>b.addEventListener("pointerdown",e=>{ e.stopPropagation(); HERO=b.dataset.h; s.querySelectorAll(".heroes button").forEach(x=>x.classList.toggle("on",x===b)); }));
+  s.querySelector("#startBtn").addEventListener("pointerdown",e=>{ e.stopPropagation(); s.remove(); newGame(); });
+}
+function end(win){
+  G.over=true; closeMenu(); const acc=G.asked?Math.round(G.right/G.asked*100):0, stars=win?(G.lives>=16?3:G.lives>=8?2:1):0, reached=win?10:G.wave+1;
+  const rw=BR.end({win,wave:reached,right:G.right,asked:G.asked,bestLv:G.bestLv,stars,miss:G.miss.map(w=>w.w),saved:G.saved})||{};
+  const s=document.createElement("div"); s.className="scr";
+  s.innerHTML=`<div class="card"><h1>${win?t("win"):t("lose")}</h1>
+   <p style="text-align:center;font-size:26px">${win?"⭐".repeat(stars)+"☆".repeat(3-stars):t("reached",{n:reached})}</p>
+   <p style="text-align:center">${t("stat",{a:G.asked,r:G.right,p:acc,l:LVN[G.bestLv],k:G.kills})}</p>
+   <div class="rwd">${rw.paid?t("rwd",{g:rw.gold,e:rw.exp})+(rw.lvUp?` ・ ${t("lvUp")}`:""):t("rwdNone",{n:rw.daily||5})}</div>
+   ${G.miss.length?`<p style="font-weight:800;margin-top:6px">${t("missT",{n:G.miss.length})}</p><div class="miss">${G.miss.map(w=>`<b>${w.w}</b><span>${w.z}</span>`).join("")}</div>`:`<p style="font-weight:800;text-align:center">${t("allRight")}</p>`}
+   <button class="big" id="againBtn">${t("again")}</button><button class="big" id="exitBtn" style="background:#fff">${t("exit")}</button></div>`;
+  stage.appendChild(s);
+  s.querySelector("#againBtn").addEventListener("pointerdown",e=>{ e.stopPropagation(); s.remove(); G=null; showStart(); });
+  s.querySelector("#exitBtn").addEventListener("pointerdown",e=>{ e.stopPropagation(); BR.close(); });
+}
+/* ================= boot ================= */
+let closed=false; addEventListener("pagehide",()=>{ closed=true; });
+document.documentElement.lang=BR.htmlLang||"en";
+$("qtitle").textContent=t("qTitle"); $("go").textContent=t("go"); $("load").textContent=t("loading");
+addEventListener("resize",fit); fit(); drawMap();
+rigLoad().then(()=>{ $("load").remove(); showStart(); requestAnimationFrame(loop);
+  for(const k of KORDER) for(let r=0;r<4;r++) preloadUnit(unitObj({k,r}));
+  for(const h in HEROES) for(let r=0;r<HEROES[h].ranks;r++) preloadUnit(unitObj({hero:h,r}));
+});
+window.TD={get G(){return G}, SPOTS, REC, KINDS, HEROES, newGame, startWave, qAnswer, placeUnit, upgradeUnit, useCard, TUNE, get QZ(){return QZ}, endQuiz, setHero:h=>HERO=h};
+})();
