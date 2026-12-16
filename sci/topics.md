@@ -7,3 +7,4 @@
 2026-12-14 | holiday | Why Christmas crackers go bang (Tom Smith's sweet wrappers)
 2026-12-15 | holiday | Merry Christmas or Happy Christmas (where merry comes from)
 2026-12-16 | holiday | Why tinsel is on Christmas trees (first made of real silver; word means spark)
+2026-12-17 | holiday | Poinsettia red parts are leaves (bracts), named after Joel Poinsett
