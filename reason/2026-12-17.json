@@ -190,6 +190,120 @@
     "a": 0,
     "exp": "The quotation follows the description of the signing ceremony and stresses the significance EU leaders attach to the \"landmark free trade agreement\"."
    }
-  ]
- }
+  ],
+    "2026-12-17-tw-1": [
+      {
+        "type": "main",
+        "q": "What is the main purpose of the new Taiwan–Japan framework?",
+        "opts": [
+          "To cut all tariffs immediately",
+          "To replace the CPTPP with a two-country trade bloc",
+          "To make economic cooperation more regular and support Taiwan's wider trade ambitions",
+          "To establish formal diplomatic relations"
+        ],
+        "a": 2,
+        "exp": "The framework creates a regular channel for talks in areas such as digital trade and resilience. It neither immediately reduces tariffs nor replaces the CPTPP, and the two sides continue to use their existing representative bodies."
+      },
+      {
+        "type": "infer",
+        "q": "What could Taiwan and Japan do if both identify a new area for cooperation?",
+        "opts": [
+          "Add it to the framework by mutual agreement",
+          "Add it only after Taiwan joins the CPTPP",
+          "Require the other side to adopt it without consultation",
+          "Replace all the current priority areas"
+        ],
+        "a": 0,
+        "exp": "The passage says both sides can add new sectors if they agree. It does not require CPTPP membership, unilateral action or the removal of existing priorities."
+      },
+      {
+        "type": "purpose",
+        "q": "Why does the writer mention Taiwan's 2021 application to the CPTPP?",
+        "opts": [
+          "To date the signing of the new framework",
+          "To explain the broader trade goal Taipei hopes the framework will support",
+          "To show that Japan opposes Taiwan's application",
+          "To explain why tariffs were lowered in 2021"
+        ],
+        "a": 1,
+        "exp": "The application provides context for Hsu's claim that the framework demonstrates readiness for the CPTPP. The framework was signed later, and the passage establishes neither Japanese opposition nor tariff cuts in 2021."
+      }
+    ],
+    "2026-12-17-tw-2": [
+      {
+        "type": "main",
+        "q": "Which statement best summarises the passage?",
+        "opts": [
+          "TSMC will move its core operations overseas as soon as the park expands.",
+          "Local suppliers have abandoned the park after an environmental review.",
+          "The government has refused to expand the science park because of electricity concerns.",
+          "TSMC has shown interest in the expanded park, but a project there would depend on an environmental review."
+        ],
+        "a": 3,
+        "exp": "The opening reports TSMC's interest, and the article says any project depends on the review. The expansion was approved, the passage does not say suppliers abandoned the park, and Chang said core operations would remain in Taiwan."
+      },
+      {
+        "type": "infer",
+        "q": "What should readers infer from the government's approval of the expansion?",
+        "opts": [
+          "The expansion approval does not settle whether TSMC will build there.",
+          "The environmental review is already complete.",
+          "TSMC's board has chosen the technology it will use.",
+          "The extra land is reserved entirely for TSMC."
+        ],
+        "a": 0,
+        "exp": "The article separates approval of the land expansion from any TSMC project. The review is pending, the board would select the technology, and the additional land is intended mainly for local suppliers."
+      },
+      {
+        "type": "purpose",
+        "q": "Why does the writer mention local protests in 2023?",
+        "opts": [
+          "To explain why the current environmental review has already failed",
+          "To give the background to TSMC's possible return to Longtan",
+          "To show that TSMC closed all of its operations in Longtan",
+          "To say that local opposition has now ended"
+        ],
+        "a": 1,
+        "exp": "The protests explain why TSMC cancelled its earlier factory plan and why its renewed interest matters. The current review has no reported outcome, TSMC still operates a nearby facility, and the passage does not say that opposition has ended."
+      }
+    ],
+    "2026-12-17-tw-3": [
+      {
+        "type": "main",
+        "q": "Which statement best summarises the passage?",
+        "opts": [
+          "All of Taiwan is under one rain warning until Tuesday.",
+          "Northern Taiwan faces rain and wind advisories on Thursday, with a colder spell expected from Sunday.",
+          "Warmer weather will continue throughout the weekend and into next week.",
+          "The cold air has already arrived and all island transport is suspended."
+        ],
+        "a": 1,
+        "exp": "The article describes separate Thursday advisories and forecasts a cold air mass from Sunday. It does not describe a single nationwide warning, sustained warmth or a confirmed shutdown of island transport."
+      },
+      {
+        "type": "infer",
+        "q": "What should someone planning to travel to an outlying island on Thursday infer?",
+        "opts": [
+          "Transport is guaranteed to run once the rain advisory expires.",
+          "Only people on mountain roads need to consider the weather.",
+          "It is worth checking ferry or flight schedules before leaving.",
+          "Every passenger should wait until Tuesday because services have been cancelled."
+        ],
+        "a": 2,
+        "exp": "The passage links rough seas to possible travel disruptions and recommends checking schedules. The end of the rain advisory does not guarantee services, and no blanket cancellation is reported."
+      },
+      {
+        "type": "purpose",
+        "q": "Why does the writer mention that the monsoon should weaken on Friday?",
+        "opts": [
+          "To show that the break before the colder spell is likely to be brief",
+          "To predict that the heavy rain advisory will remain in force all weekend",
+          "To explain why Thursday's strong wind advisory covers Matsu",
+          "To suggest that the cold air mass will arrive earlier than forecast"
+        ],
+        "a": 0,
+        "exp": "Friday's milder weather is contrasted with a front on Saturday night and colder conditions from Sunday. The point is the brief respite, not an extension of the rain advisory, the geographic scope of the wind advisory, or an earlier arrival of cold air."
+      }
+    ]
+  }
 }
