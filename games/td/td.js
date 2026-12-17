@@ -136,7 +136,7 @@ const SW=82;   // rig "host width" of one figure in stage px (figure ≈ 0.87·S
 const LAYOUTS=[
   [[1010,120],[915,119],[835,120],[795,125],[758,140],[730,169],[722,208],[722,248],[718,288],[701,323],[675,354],[645,381],[609,397],[570,405],[530,407],[490,405],[451,396],[418,375],[391,345],[379,307],[390,268],[406,231],[407,191],[385,158],[354,132],[318,117],[278,111],[238,112],[199,121],[165,142],[139,172],[118,207],[109,246],[122,284],[139,320],[150,359],[137,396],[113,428],[77,444],[34,444],[-40,444]],   // traced from Dot's map-1
   [[1010,434],[915,435],[875,435],[836,425],[803,403],[778,371],[768,333],[776,293],[787,255],[790,215],[773,179],[744,151],[709,133],[670,125],[630,127],[591,137],[559,161],[542,197],[533,237],[530,277],[538,315],[556,352],[570,391],[555,428],[520,449],[482,460],[442,465],[402,461],[364,450],[327,434],[300,405],[289,366],[287,326],[290,286],[304,249],[322,213],[328,170],[299,143],[262,127],[223,120],[184,125],[148,144],[117,169],[95,202],[90,241],[90,282],[78,321],[43,338],[-40,340]],   // traced from map-2
-  [[1010,157],[915,155],[875,153],[835,151],[795,150],[755,149],[715,150],[675,154],[637,166],[608,193],[591,229],[594,269],[620,299],[655,318],[695,326],[735,328],[774,330],[814,337],[846,361],[862,400],[850,438],[817,461],[779,472],[739,477],[699,478],[659,479],[619,479],[579,478],[539,477],[498,476],[458,473],[418,469],[378,464],[339,456],[301,442],[268,415],[267,375],[288,341],[320,318],[359,307],[398,297],[433,271],[432,232],[411,198],[376,179],[337,168],[298,161],[258,158],[218,162],[180,175],[147,198],[120,228],[113,267],[118,307],[116,348],[87,375],[48,390],[-40,398]]];   // traced from map-3
+  [[1010,157],[929,156],[875,153],[835,151],[795,150],[755,149],[715,150],[675,154],[636,166],[602,190],[582,228],[587,271],[616,303],[654,319],[695,325],[735,328],[774,332],[808,346],[833,370],[843,400],[834,428],[810,450],[777,465],[739,472],[699,475],[659,476],[619,477],[579,477],[539,476],[498,474],[458,472],[418,469],[378,464],[338,457],[300,442],[271,414],[267,376],[288,342],[321,320],[359,307],[398,293],[425,268],[428,234],[407,202],[375,181],[337,169],[298,162],[258,160],[218,164],[181,177],[149,200],[126,231],[116,268],[117,308],[111,346],[86,374],[36,389],[-40,398]]];   // traced from map-3
 function catmull(P,n){ const out=[]; for(let i=0;i<P.length-1;i++){ const p0=P[Math.max(0,i-1)],p1=P[i],p2=P[i+1],p3=P[Math.min(P.length-1,i+2)];
   for(let j=0;j<n;j++){ const s=j/n,s2=s*s,s3=s2*s; out.push([0,1].map(k=>.5*((2*p1[k])+(-p0[k]+p2[k])*s+(2*p0[k]-5*p1[k]+4*p2[k]-p3[k])*s2+(-p0[k]+3*p1[k]-3*p2[k]+p3[k])*s3))); } }
   out.push(P[P.length-1]); return out; }
@@ -145,7 +145,7 @@ function pathAt(s){ s=Math.max(0,Math.min(PLEN-.01,s)); let lo=0,hi=SEG.length-1
   const g=SEG[lo], f=(s-g.s)/g.l; return [g.a[0]+(g.b[0]-g.a[0])*f, g.a[1]+(g.b[1]-g.a[1])*f, g.b[0]-g.a[0]]; }
 function distToPath(x,y){ let d=1e9; for(const g of SEG){ const vx=g.b[0]-g.a[0],vy=g.b[1]-g.a[1],f=Math.max(0,Math.min(1,((x-g.a[0])*vx+(y-g.a[1])*vy)/(g.l*g.l||1))); d=Math.min(d,Math.hypot(x-g.a[0]-vx*f,y-g.a[1]-vy*f)); } return d; }
 function cover(x,y,r){ let n=0; for(let s=0;s<PLEN;s+=10){ const p=pathAt(s); if(Math.hypot(p[0]-x,(p[1]-y)*1.25)<=r) n++; } return n; }
-const AVOID={0:[[845,388,80],[578,478,50]],2:[[865,205,50],[665,292,45],[180,262,40]],4:[[505,175,55],[125,500,60],[905,490,60]]};   // painted ponds/stones/houses no pad may sit on (layout*2+flip)
+const AVOID={0:[[845,388,80],[578,478,50]],2:[[865,205,50],[665,292,45],[180,262,40]],4:[[180,55,70],[480,55,70],[780,55,70],[600,95,40],[110,130,45],[30,230,55],[110,480,90],[920,400,70],[860,515,60]]};   // painted ponds/stones/houses no pad may sit on (layout*2+flip)
 function setLayout(i,flip){ const key=i*2+(flip?1:0); if(key===LAYOUT){ SPOTS.forEach(p=>p.u=null); return; } LAYOUT=key;
   PATH=catmull(LAYOUTS[i].map(([x,y])=>[x,flip?600-y:y]),4); SEG=[]; PLEN=0;
   for(let k=0;k<PATH.length-1;k++){ const a=PATH[k],b=PATH[k+1],l=Math.hypot(b[0]-a[0],b[1]-a[1]); SEG.push({a,b,l,s:PLEN}); PLEN+=l; }
@@ -566,7 +566,7 @@ function showStart(){
 }
 /* ----- rail map ----- */
 /* real station lat/lon projected around Connolly (centre magnified, suburbs compressed) */
-const RAIL_C=[560,275], RAIL_PTS={north:[[634,212],[681,180],[754,139],[812,150],[864,170]],south:[[519,327],[593,365],[616,380],[708,457],[773,461]],west:[[506,204],[417,187],[362,189],[247,187],[91,218]]};
+const RAIL_C=[556,264], RAIL_PTS={north:[[628,192],[672,152],[750,125],[824,137],[882,157]],south:[[511,322],[581,357],[622,384],[718,456],[795,461]],west:[[506,184],[413,169],[352,167],[243,167],[87,192]]};   // = platforms painted in rail-map-v2
 /* station label placement [dx,dy,anchor] where the default (above / below for the south line) would overlap */
 const RAIL_LBL={"south-0":[-16,5,"end"],"north-3":[0,30,"middle"],"south-1":[-16,5,"end"],"south-2":[16,5,"start"],"south-3":[-16,5,"end"],"west-1":[0,30,"middle"]};
 const stOpen=(li,i)=>PROG.tut&&(i===0||(PROG.st[`${LINES[li].k}-${i-1}`]||0)>0);
@@ -583,13 +583,13 @@ function showRail(sel){
       <ellipse cx="358" cy="264" rx="40" ry="24" fill="#b9dca5"/><text x="358" y="268" font-size="11" fill="#4a7a3a" font-weight="700" text-anchor="middle">Phoenix Park</text>
       <polyline points="91,214 241,189 365,190 414,190 473,209 567,239 616,310" stroke="#a9cfe4" stroke-width="3" fill="none"/>
       <polyline points="0,262 269,269 317,279 358,291 406,309 445,315 497,321 538,327 613,324 656,319 690,307" stroke="#7fb8d8" stroke-width="8" fill="none" stroke-linecap="round"/><text x="200" y="290" font-size="12" fill="#3a7ca5" font-weight="700">River Liffey</text></g>
-    <image href="${A}assets/art/td/rail-map-v2.webp" x="0" y="0" width="960" height="540" preserveAspectRatio="none" onload="this.parentNode.querySelectorAll('.rbg').forEach(e=>e.remove())"/><text x="880" y="330" font-size="14" fill="#3a7ca5" font-weight="800" text-anchor="middle">Dublin Bay</text>`;
+    <image href="${A}assets/art/td/rail-map-v2.webp" x="0" y="0" width="960" height="540" preserveAspectRatio="none" onload="this.parentNode.querySelectorAll('.rbg').forEach(e=>e.remove())"/><text x="880" y="330" font-size="15" fill="#fff" font-weight="900" text-anchor="middle" paint-order="stroke" stroke="#2f7fa8" stroke-width="4">Dublin Bay</text>`;
   LINES.forEach((L,li)=>{ const P=[RAIL_C,...RAIL_PTS[L.k]]; svg+=`<polyline points="${P.map(p=>p.join(",")).join(" ")}" fill="none" stroke="${L.col}" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>`;
-    const e=P[P.length-1]; svg+=`<text x="${e[0]+(li===2?-6:8)}" y="${e[1]+(li===0?44:li===1?62:-46)}" font-size="13" font-weight="900" fill="${L.col}" text-anchor="${li===2?"start":"end"}">${t("ln_"+L.k)}</text>`; });
+    const e=P[P.length-1]; svg+=`<text x="${e[0]+(li===2?-6:8)}" y="${e[1]+(li===0?44:li===1?62:-46)}" font-size="14" font-weight="900" fill="${L.col}" paint-order="stroke" stroke="#fff" stroke-width="4" text-anchor="${li===2?"start":"end"}">${t("ln_"+L.k)}</text>`; });
   LINES.forEach((L,li)=>RAIL_PTS[L.k].forEach((p,i)=>{ svg+=st(`${L.k}-${i}`,li,i,p); }));
   svg+=`<g class="rst" data-id="tut" transform="translate(${RAIL_C[0]},${RAIL_C[1]})"><rect x="-26" y="-18" width="52" height="36" rx="10" fill="#1B2421"/><text y="6" text-anchor="middle" font-size="18">🚉</text>
     <text y="38" text-anchor="middle" font-size="14" font-weight="900" fill="#1B2421" paint-order="stroke" stroke="#dfeee0" stroke-width="4">Connolly</text></g></svg>`;
-  s.innerHTML=svg+`<div style="position:absolute;left:14px;top:10px;max-width:420px"><b style="font-size:22px">${t("railT")}</b><p style="margin:2px 0 0;font-size:13px;font-weight:600;color:#355">${t("railSub")}</p></div>
+  s.innerHTML=svg+`<div style="position:absolute;left:10px;top:8px;max-width:420px;background:rgba(255,253,245,.9);border:2px solid #1B2421;border-radius:12px;padding:6px 12px"><b style="font-size:22px">${t("railT")}</b><p style="margin:2px 0 0;font-size:13px;font-weight:600;color:#355">${t("railSub")}</p></div>
     <button class="big" id="rExit" style="position:absolute;right:12px;top:10px;width:auto;padding:6px 14px;font-size:15px;margin:0;background:#fff">✕</button><div id="rCard"></div>`;
   stage.appendChild(s);
   s.querySelector("#rExit").addEventListener("pointerdown",e=>{ e.stopPropagation(); askClose(); });
