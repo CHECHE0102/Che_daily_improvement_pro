@@ -4,7 +4,7 @@
 Paths are files on the main branch of GitHub repo CHECHE0102/Che_daily_improvement_pro (read them with the GitHub connector); the same files are also at https://binbindaily.com/review/<path after review/>.
 
 ## TEXT job: one file per article (all 5 levels, zh lines, summaries, questions)
-- 2026-12-17 (Ireland national, 政治): Minister Not Ruling Out Protection for Current Applicants as Citizenship Wait Set to Rise to Eight Years
+- 2026-12-17 (Ireland national, 政治): Minister Not Ruling Out Protection for Residents Close to Qualifying as Citizenship Wait Set to Rise to Eight Years
   - review/2026-12-17/2026-12-17.md
 - 2026-12-17-2 (Ireland national, 經濟): Flogas to Raise Electricity and Gas Prices by More Than 14% in January
   - review/2026-12-17/2026-12-17-2.md
@@ -21,7 +21,7 @@ Paths are files on the main branch of GitHub repo CHECHE0102/Che_daily_improveme
 - 2026-12-17-tw-3 (region TW, 環境): Heavy Rain and Strong Wind Advisories; First Cold Air Mass Due Sunday
   - review/2026-12-17/2026-12-17-tw-3.md
 
-## WORDS job: 272 new glossary entries today, in 3 part(s)
+## WORDS job: 273 new glossary entries today, in 3 part(s)
 - review/2026-12-17/words-new-1.md
 - review/2026-12-17/words-new-2.md
 - review/2026-12-17/words-new-3.md

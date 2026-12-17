@@ -6,12 +6,12 @@ date: 2026-12-17 | rank: 1 | topic: 政治 | main level: B2
 file: articles/2026-12-17.json
 
 ## title
-Minister Not Ruling Out Protection for Current Applicants as Citizenship Wait Set to Rise to Eight Years
+Minister Not Ruling Out Protection for Residents Close to Qualifying as Citizenship Wait Set to Rise to Eight Years
 
 ## summaries
-- summaryEn: Ireland plans to make people wait eight years instead of five before they can apply for citizenship, but the minister may protect people who are already close to five years.
-- summaryZh: 愛爾蘭入籍居住要求將從五年延長為八年，部長不排除為現有申請人設過渡期。
-- summaryJa: アイルランドで市民権取得に必要な居住期間を5年から8年に延ばす法案が審議され、法相は現在の申請者への移行措置を否定しなかった。
+- summaryEn: Ireland plans to make most people wait eight years instead of five before they can apply for citizenship, but the minister may protect people who are already close to five years.
+- summaryZh: 愛爾蘭入籍居住要求將從五年延長為八年，部長不排除為接近符合現行資格的居民設過渡期。
+- summaryJa: アイルランドで市民権取得に必要な居住期間を5年から8年に延ばす法案が審議され、法相は現行の居住要件をまもなく満たす人への移行措置を否定しなかった。
 - summaryKo: 아일랜드 의회가 시민권 취득 거주 요건을 5년에서 8년으로 늘리는 법안을 논의 중이며, 법무장관은 기존 신청자를 위한 경과 조치를 배제하지 않았다.
 - summaryEs: Irlanda debate una ley que eleva de cinco a ocho años la residencia exigida para la ciudadanía; el ministro no descarta un periodo de transición para quienes ya están en el país.
 - summaryHi: आयरलैंड में नागरिकता के लिए निवास अवधि पाँच से बढ़ाकर आठ साल करने वाला विधेयक संसद में बहस में है; मंत्री ने मौजूदा आवेदकों के लिए संक्रमण अवधि से इनकार नहीं किया।
@@ -28,8 +28,8 @@ A2 P1 S1: Ireland wants to change the rules for becoming an Irish citizen.
     zh: 愛爾蘭想改變成為愛爾蘭公民的規定。
 A2 P1 S2: The Dáil talked about the new law on Tuesday and Wednesday.
     zh: 眾議院在星期二和星期三討論了這項新法。
-A2 P2 S1: Now, people must live in Ireland for five years before they can ask for citizenship.
-    zh: 目前，人們必須在愛爾蘭住滿五年才能申請公民身分。
+A2 P2 S1: Now, most people must live in Ireland for five years before they can ask for citizenship.
+    zh: 目前，大多數人必須在愛爾蘭住滿五年才能申請公民身分。
 A2 P2 S2: The new law will change this to eight years.
     zh: 新法將把這個期限改成八年。
 A2 P2 S3: People will also need to speak English or Irish well.
@@ -166,12 +166,12 @@ Q1 [main]: What is the main idea of the passage?
    C. A Bill that would lengthen the residence requirement for citizenship and add new conditions is being debated, amid calls to protect people close to qualifying.  <- answer
    D. The Government has agreed to keep the five-year rule for all applicants following a Labour amendment.
    explanation: The passage says the Bill would extend residence "from five years to eight" and add language, civic knowledge and self-sufficiency conditions, while "considerable concern has been expressed regarding residents who are close to qualifying under the existing framework."
-Q2 [infer]: What can be inferred about a transitional provision for current applicants?
-   A. It has a realistic chance of being included, since neither the minister nor the Taoiseach appears opposed to it.  <- answer
+Q2 [infer]: What can be inferred about a transitional provision for residents close to qualifying?
+   A. It remains possible, since the minister has not ruled it out and the Taoiseach reportedly supports it.  <- answer
    B. It has already been written into the Bill by the Department of Justice.
    C. It was rejected by the minister because it would be unconstitutional.
    D. It is supported only by employers such as Intel, not by any politicians.
-   explanation: The minister "indicated that he was not ruling out such a transitional provision, and the Taoiseach, Micheál Martin, is reportedly in favour of one", which suggests it may well be adopted, though it has not yet been agreed.
+   explanation: The minister "indicated that he was not ruling out such a transitional provision, and the Taoiseach, Micheál Martin, is reportedly in favour of one", which suggests it remains under consideration, though it has not yet been agreed.
 Q3 [purpose]: Why does the writer mention that many EU member states "stipulate eight to ten years of residence"?
    A. To show that Ireland's new rule would be stricter than that of every other EU country.
    B. To suggest that the minister misunderstood the rules in other member states.
@@ -218,7 +218,7 @@ A2 P3 S1: The change is for customers on standard plans.
     zh: 這項調整適用於標準方案的客戶。
 A2 P3 S2: People with pay-as-you-go meters or fixed prices will not pay more for now.
     zh: 使用預付電錶或固定價格方案的人暫時不會多付。
-A2 P4 S1: Flogas says the gas and electricity it buys costs much more now.
+A2 P4 S1: Flogas says the gas and electricity it buys cost much more now.
     zh: Flogas 說，它購買的瓦斯和電力現在貴了很多。
 A2 P4 S2: Gas is harder to get around the world.
     zh: 全球各地的天然氣更難取得。
@@ -235,11 +235,11 @@ B1 P1 S1: Flogas Energy has announced that its electricity and gas prices will r
 B1 P1 S2: It is the company's second price increase in recent months, after a rise of about 10% in August.
     zh: 這是該公司近幾個月來第二次漲價，8月時已上漲約10%。
 B1 P2 S1: Electricity bills for customers on standard variable price plans will go up by about 14.1%, or €5.86 a week.
-    zh: 標準浮動價格方案客戶的電費將上漲約14.1%，即每週5.86歐元。
+    zh: 標準浮動價格方案客戶的電費將上漲約14.1%，即每週多付5.86歐元。
 B1 P2 S2: That adds about €305 a year.
     zh: 一年約多出305歐元。
 B1 P2 S3: Gas bills will rise by about 14.6%, or €4.68 a week, which is about €243 a year.
-    zh: 瓦斯費將上漲約14.6%，即每週4.68歐元，一年約243歐元。
+    zh: 瓦斯費將上漲約14.6%，即每週多付4.68歐元，一年約多付243歐元。
 B1 P2 S4: Customers with pay-as-you-go meters, or on fixed-price contracts, will not be affected until their contract ends.
     zh: 使用預付電錶或簽固定價格合約的客戶，在合約結束前不受影響。
 B1 P3 S1: The company says the price of the energy it buys has gone up because of problems with global gas supplies.
@@ -261,9 +261,9 @@ B2 P1 S1: Flogas Energy has become the latest supplier to announce a price incre
 B2 P1 S2: The move comes just months after the company raised its prices by around 10% in August.
     zh: 此舉距離該公司8月漲價約10%才幾個月。
 B2 P2 S1: Residential customers on standard variable price plans will see electricity bills climb by approximately 14.1%, or €5.86 a week, adding roughly €305 a year.
-    zh: 標準浮動價格方案的住宅客戶，電費將上漲約14.1%，即每週5.86歐元，一年約多出305歐元。
+    zh: 標準浮動價格方案的住宅客戶，電費將上漲約14.1%，即每週多付5.86歐元，一年約多出305歐元。
 B2 P2 S2: Natural gas bills will increase by about 14.6%, or €4.68 a week, which amounts to around €243 annually.
-    zh: 天然氣費將上漲約14.6%，即每週4.68歐元，每年約243歐元。
+    zh: 天然氣費將上漲約14.6%，即每週多付4.68歐元，每年約多付243歐元。
 B2 P2 S3: Pay-as-you-go customers and those on fixed-rate contracts will not be affected for the rest of their agreed term.
     zh: 預付客戶和固定費率合約的客戶，在約定期限的剩餘時間內不受影響。
 B2 P3 S1: The company blamed global natural gas supply problems, which it said have pushed up wholesale energy costs.
@@ -323,7 +323,7 @@ Q2 [infer]: What can be inferred about Flogas customers on fixed-rate contracts?
    D. They may face higher prices once their current agreed term ends.  <- answer
    explanation: Fixed-rate customers "will be unaffected for the duration of their agreed term", which implies the protection is temporary and could end when that term finishes.
 Q3 [tone]: How would you describe the tone of the managing director's comments as reported in the passage?
-   A. Apologetic and sympathetic, acknowledging the impact on customers  <- answer
+   A. Sympathetic and supportive, acknowledging the impact on customers  <- answer
    B. Defiant and dismissive of customer complaints
    C. Enthusiastic about the company's rising profits
    D. Uncertain and confused about the reasons for the increase
@@ -342,7 +342,7 @@ Land Development Agency to Get an Extra €2.5 Billion to Build Homes Faster
 - summaryZh: 政府追加25億歐元給土地開發署，目標2030年前蓋最多17,500戶。
 - summaryJa: 政府は土地開発庁に25億ユーロを追加し、2030年までに最大1万7500戸の住宅建設を目指す。
 - summaryKo: 정부가 토지개발청에 25억 유로를 추가 투입해 2030년까지 최대 1만7,500채의 새 주택을 짓겠다는 계획이다.
-- summaryEs: El Gobierno dará 2.500 millones de euros más a la Agencia de Desarrollo del Suelo para construir hasta 17.500 viviendas antes de 2030.
+- summaryEs: El Gobierno dará 2.500 millones de euros más a la Agencia de Desarrollo del Suelo para construir hasta 17.500 viviendas para 2030.
 - summaryHi: सरकार भूमि विकास एजेंसी को 2.5 अरब यूरो अतिरिक्त देगी, ताकि 2030 तक 17,500 तक नए घर बन सकें।
 
 ## sources
@@ -364,7 +364,7 @@ A2 P2 S3: Some of this money will be borrowed.
 A2 P3 S1: Housing Minister James Browne brought a new plan to the Cabinet on Wednesday.
     zh: 住房部長詹姆斯・布朗星期三向內閣提出了一項新計畫。
 A2 P3 S2: The LDA wants to build up to 17,500 new homes by 2030.
-    zh: LDA 希望在2030年前蓋最多17,500間新住宅。
+    zh: LDA 希望到2030年蓋最多17,500間新住宅。
 A2 P4 S1: Since 2022, the LDA has finished 3,125 homes.
     zh: 自2022年以來，LDA 已完成3,125間住宅。
 A2 P4 S2: In October, almost 8,000 more homes were being built at 29 sites.
@@ -384,7 +384,7 @@ B1 P1 S2: The LDA is a state body that builds social and affordable housing on p
 B1 P2 S1: Housing Minister James Browne brought a new business plan for the agency to the Cabinet on Wednesday.
     zh: 住房部長詹姆斯・布朗星期三向內閣提出該機構的新營運計畫。
 B1 P2 S2: Under the plan, the LDA hopes to build up to 17,500 new homes by 2030.
-    zh: 根據該計畫，LDA 希望在2030年前興建最多17,500間新住宅。
+    zh: 根據該計畫，LDA 希望到2030年興建最多17,500間新住宅。
 B1 P3 S1: The extra money will bring the State's investment in the LDA to €6.25 billion.
     zh: 這筆額外資金將使國家對 LDA 的投資達到62.5億歐元。
 B1 P3 S2: Another €2.5 billion will come from borrowing, possibly from the European Investment Bank, so the total will be €8.75 billion.
@@ -406,7 +406,7 @@ B2 P1 S1: Housing Minister James Browne is moving ahead with plans to give the L
 B2 P2 S1: Mr Browne brought a memo to Cabinet on Wednesday on a new business plan for the State agency, which develops social and affordable housing on public land.
     zh: 布朗先生星期三就這個國家機構的新營運計畫向內閣提交備忘錄，該機構在公有土地上開發社會住宅和平價住宅。
 B2 P2 S2: The plan aims to deliver up to 17,500 new homes by 2030.
-    zh: 該計畫目標是在2030年前提供最多17,500間新住宅。
+    zh: 該計畫目標是到2030年提供最多17,500間新住宅。
 B2 P3 S1: The additional funding will raise the State's equity in the LDA to €6.25 billion, within a total planned budget of €8.75 billion.
     zh: 這筆額外資金將使國家在 LDA 的股權提高到62.5億歐元，總計畫預算為87.5億歐元。
 B2 P3 S2: The remaining €2.5 billion is expected to come from borrowing, possibly including loans from the European Investment Bank or a bond issue.
@@ -426,7 +426,7 @@ C1 P1 S1: Housing Minister James Browne is pressing ahead with plans to inject a
 C1 P2 S1: Mr Browne brought a memo to Cabinet on Wednesday outlining a new business plan for the State agency, which assembles public land for social and affordable housing.
     zh: 布朗先生星期三向內閣提交備忘錄，概述這個國家機構的新營運計畫，該機構整合公有土地用於社會住宅和平價住宅。
 C1 P2 S2: The blueprint envisages up to 17,500 new homes by 2030.
-    zh: 這份藍圖預計在2030年前興建最多17,500間新住宅。
+    zh: 這份藍圖預計到2030年興建最多17,500間新住宅。
 C1 P3 S1: The injection would lift the State's equity stake to €6.25 billion, within an overall funding envelope of €8.75 billion.
     zh: 這筆注資將使國家持股提高到62.5億歐元，整體資金額度為87.5億歐元。
 C1 P3 S2: The balance is to be raised through borrowing, potentially from the European Investment Bank or via a bond issue, and draft legislation will shortly be published to put the decision on a statutory footing.
@@ -444,7 +444,7 @@ IELTS P1 S1: The Minister for Housing, James Browne, is advancing plans to alloc
 IELTS P2 S1: On Wednesday, Mr Browne presented a memorandum to Cabinet regarding a new business plan for the State agency, which develops social and affordable housing on public land.
     zh: 布朗先生星期三就這個國家機構的新營運計畫向內閣提交備忘錄，該機構在公有土地上開發社會住宅和平價住宅。
 IELTS P2 S2: The plan projects the delivery of up to 17,500 new homes by 2030.
-    zh: 該計畫預計在2030年前提供最多17,500間新住宅。
+    zh: 該計畫預計到2030年提供最多17,500間新住宅。
 IELTS P3 S1: The additional allocation would increase the State's equity in the agency to €6.25 billion, within a total planned funding framework of €8.75 billion.
     zh: 這筆額外撥款將使國家在該機構的股權增加到62.5億歐元，總計畫資金架構為87.5億歐元。
 IELTS P3 S2: The remaining €2.5 billion is to be obtained through borrowing, potentially from the European Investment Bank or through a bond issue, and draft legislation will be published to give the decision a statutory basis.
@@ -526,7 +526,7 @@ B1 P1 S1: The Government has agreed to draft an emergency road safety bill, with
 B1 P1 S2: It says the law is needed because the number of deaths on Irish roads is rising.
     zh: 政府說需要這項法律，是因為愛爾蘭道路上的死亡人數正在上升。
 B1 P2 S1: Under the plan, dangerous driving that creates a serious risk of death or injury will become a more serious crime.
-    zh: 根據該計畫，造成嚴重死亡或受傷風險的危險駕駛將成為更嚴重的罪行。
+    zh: 根據該計畫，造成死亡或重傷的重大風險的危險駕駛將成為更嚴重的罪行。
 B1 P2 S2: People found guilty could get up to seven years in prison and a fine of up to €20,000.
     zh: 被判有罪的人可能面臨最多七年徒刑和最高20,000歐元的罰款。
 B1 P3 S1: The Department of Transport says this is mainly aimed at drivers who go the wrong way on motorways and dual carriageways on purpose.
@@ -544,7 +544,7 @@ B1 P5 S2: The bill must now be written and passed by the Oireachtas.
 B2 P1 S1: The Government has approved the drafting of emergency road safety legislation that would introduce tougher penalties for dangerous driving, amid a rising trend in road deaths.
     zh: 政府已批准起草緊急道路安全立法，在道路死亡人數上升的趨勢下，對危險駕駛施以更嚴厲的處罰。
 B2 P2 S1: Under the proposed bill, dangerous driving that causes a substantial risk of death or serious injury would become an indictable offence.
-    zh: 根據擬議的法案，造成重大死亡或重傷風險的危險駕駛將成為可起訴的重罪。
+    zh: 根據擬議的法案，造成死亡或重傷的重大風險的危險駕駛將成為可起訴的重罪。
 B2 P2 S2: Offenders could face a fine of up to €20,000 and up to seven years in prison.
     zh: 違法者可能面臨最高20,000歐元的罰款和最多七年的徒刑。
 B2 P3 S1: The Department of Transport said the measure is particularly aimed at deliberate wrong-way driving on motorways and dual carriageways.
@@ -564,7 +564,7 @@ B2 P5 S2: The bill still has to be drafted and passed by the Oireachtas.
 C1 P1 S1: The Government has given the green light to emergency road safety legislation that would toughen penalties for dangerous driving, against a backdrop of rising road deaths.
     zh: 在道路死亡人數上升的背景下，政府已為加重危險駕駛罰則的緊急道路安全立法開綠燈。
 C1 P2 S1: Under the proposed bill, dangerous driving that poses a substantial risk of death or serious injury would be tried on indictment.
-    zh: 根據擬議的法案，構成重大死亡或重傷風險的危險駕駛將以正式起訴方式審理。
+    zh: 根據擬議的法案，構成死亡或重傷的重大風險的危險駕駛將以正式起訴方式審理。
 C1 P2 S2: Those convicted could incur a fine of up to €20,000 and a prison term of up to seven years.
     zh: 被定罪者可能被處以最高20,000歐元的罰款和最多七年的徒刑。
 C1 P3 S1: The Department of Transport said the provision is chiefly designed to tackle deliberate wrong-way driving on motorways and dual carriageways.
@@ -582,7 +582,7 @@ C1 P5 S1: Transport Minister Darragh O'Brien and Minister of State Seán Canney 
 IELTS P1 S1: The Government has approved the drafting of emergency road safety legislation which would substantially increase penalties for dangerous driving, in light of a rising trend in road fatalities.
     zh: 鑑於道路死亡人數呈上升趨勢，政府已批准起草緊急道路安全立法，大幅加重對危險駕駛的處罰。
 IELTS P2 S1: Under the proposed bill, dangerous driving that creates a substantial risk of death or serious injury would be tried on indictment.
-    zh: 根據擬議的法案，造成重大死亡或重傷風險的危險駕駛將以正式起訴方式審理。
+    zh: 根據擬議的法案，造成死亡或重傷的重大風險的危險駕駛將以正式起訴方式審理。
 IELTS P2 S2: Consequently, offenders would be liable to a fine of up to €20,000 and a custodial sentence of up to seven years.
     zh: 因此，違法者可被處以最高20,000歐元的罰款和最多七年的有期徒刑。
 IELTS P3 S1: According to the Department of Transport, the provision is primarily intended to address deliberate wrong-way driving on motorways and dual carriageways.
@@ -656,8 +656,8 @@ A2 P3 S3: A gale warning is in place for all Irish coasts from 6am on Thursday t
     zh: 從星期四早上6點到星期五早上6點，愛爾蘭所有海岸都有大風警報。
 A2 P4 S1: Heavy rain can cause flooding on roads.
     zh: 大雨可能造成道路淹水。
-A2 P4 S2: Drive slowly, and do not drive through deep water.
-    zh: 請慢慢開，不要開車穿越深水。
+A2 P4 S2: Drive slowly, and do not drive through floodwater.
+    zh: 請慢慢開，不要開車駛入積水路段。
 A2 P4 S3: Stay away from the sea when it is very windy.
     zh: 風很大時請遠離海邊。
 A2 P4 S4: Check met.ie for the latest news.
@@ -942,8 +942,8 @@ A2 P3 S2: Now the company may come back.
     zh: 現在這家公司可能會回來。
 A2 P3 S3: It could make the most advanced chips there.
     zh: 它可能會在那裡生產最先進的晶片。
-A2 P4 S1: First, there must be a study on how the factory will change the environment.
-    zh: 首先，必須先研究工廠會怎樣改變環境。
+A2 P4 S1: First, there must be a study on how making the park bigger could change the environment.
+    zh: 首先，必須先研究園區擴建可能如何影響環境。
 A2 P4 S2: This study may take two years.
     zh: 這項研究可能要花兩年。
 A2 P4 S3: Some people worry about electricity, but the minister said the power supply is OK.
@@ -1025,7 +1025,7 @@ IELTS P3 S1: Nothing has been decided yet.
 IELTS P3 S2: Any project will depend on an environmental impact assessment, which could take two years, and TSMC's board will choose which technology to install.
     zh: 任何計畫都要看可能需時兩年的環境影響評估，而要採用哪種技術則由台積電董事會決定。
 IELTS P3 S3: Analysts suggest the site could eventually produce chips at 1 nanometre or smaller, more advanced than anything currently in mass production.
-    zh: 分析師指出，該地最終可能生產1奈米或更小的晶片，比目前任何量產中的晶片都更先進。
+    zh: 分析師指出，該地最終可能以1奈米或更先進的製程生產晶片，比目前任何量產中的晶片都更先進。
 IELTS P4 S1: Energy is a recurring concern.
     zh: 能源是一個反覆出現的隱憂。
 IELTS P4 S2: TSMC founder Morris Chang recently admitted that Taiwan was running short of electricity.
@@ -1201,7 +1201,7 @@ IELTS P5 S2: People are advised to prepare warm clothing and to be careful durin
 ## reading questions (file reason/2026-12-17.json)
 Q1 [main]: Which statement best summarises the passage?
    A. All of Taiwan is under one rain warning until Tuesday.
-   B. Northern Taiwan faces rain and wind advisories on Thursday, with a colder spell expected from Sunday.  <- answer
+   B. Parts of Taiwan face rain and wind advisories on Thursday, with a colder spell expected from Sunday.  <- answer
    C. Warmer weather will continue throughout the weekend and into next week.
    D. The cold air has already arrived and all island transport is suspended.
    explanation: The article describes separate Thursday advisories and forecasts a cold air mass from Sunday. It does not describe a single nationwide warning, sustained warmth or a confirmed shutdown of island transport.

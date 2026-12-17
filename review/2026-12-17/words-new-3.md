@@ -4,13 +4,14 @@ A line lists every article that uses this sense; a confirmed fix applies to all 
 format: article:key (one or more) | base | pos | lvl | en | zh | ja | ko | es | hi | ex | syn | ant | col
 In a report use article = the first article id of the line and where = "gloss:<key>.<field>".
 
+2026-12-17-tw-1:standing | standing | adj. | C1 | existing all the time, not just for one event | 常設的 | 常設の | 상설의 | permanente | स्थायी | They formed a standing committee. | permanent, ongoing | temporary, ad hoc | standing committee, standing mechanism
 2026-12-17-tw-1:taiwan-japan | Taiwan-Japan | adj. | PN | between Taiwan and Japan | 台日 | 台日 | 대만-일본 | Taiwán-Japón | ताइवान-जापान |  |  |  | 
 2026-12-17-tw-1:tariffs | tariff | n. | B2 | taxes on goods coming into a country | 關稅（複數） | 関税 | 관세 | aranceles | आयात शुल्क | New tariffs raised the price of cars. | duties, import taxes | subsidies | cut tariffs, tariff reductions
 2026-12-17-tw-1:tokyo | Tokyo | n. | PN | the capital of Japan | 東京 | 東京 | 도쿄 | Tokio | टोक्यो |  |  |  | 
 2026-12-17-tw-1:top 2026-12-17-tw-2:top | top | adj. | A1 | most important; highest in rank | 最高的；最高層的 | トップの | 최고위의 | principal; máximo | शीर्ष | She is the top official in the city. | chief, leading, senior | junior | top official, top priority
 2026-12-17-tw-1:trans-pacific | trans-Pacific | adj. | PN | across or around the Pacific Ocean | 跨太平洋的 | 環太平洋の | 환태평양의 | transpacífico | ट्रांस-पैसिफिक |  |  |  | 
 2026-12-17-tw-1:unofficial | unofficial | adj. | B2 | not formally approved by a government | 非官方的 | 非公式の | 비공식적인 | no oficial | अनौपचारिक | They keep strong unofficial ties. | informal, non-governmental | official, formal | unofficial ties, unofficial relations
-2026-12-17-tw-1:up 2026-12-17-tw-2:up 2026-12-17-tw-3:up | up | adv. | A1 | used in phrasal verbs such as set up | 起來（set up：設立） | （set up：設立する） | (set up: 설립하다) | (set up: crear) | ऊपर (set up) |  |  |  | 
+2026-12-17-tw-1:up 2026-12-17-tw-2:up 2026-12-17-tw-3:up | up | adv. | A1 | used in phrasal verbs such as set up | 起來（set up：設立） | （set up：設立する） | (set up: 설립하다) | (set up: crear) | स्थापित करना (set up) |  |  |  | 
 2026-12-17-tw-2:back-end | back-end | adj. | C1 | relating to the final stages of a process, such as chip packaging | 後段（製程）的 | 後工程の | 후공정의 | de fase final | बैक-एंड | The back-end plant packages finished chips. | final-stage, later-stage | front-end | back-end packaging, back-end facility
 2026-12-17-tw-2:chang | Chang | n. | PN | surname of Morris Chang, founder of TSMC | 張（張忠謀之姓） | 張（張忠謀） | 장(장중머우) | Chang | चांग |  |  |  | 
 2026-12-17-tw-2:cheng-wen | Cheng-wen | n. | PN | given name of Wu Cheng-wen, Taiwan's science minister | 誠文（吳誠文之名） | 誠文（呉誠文） | 청원(우청원) | Cheng-wen | चेंग-वेन |  |  |  | 
