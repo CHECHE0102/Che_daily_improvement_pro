@@ -116,11 +116,11 @@ const LINES=[
   {k:"west",col:"#e08a1e",mode:"shard",trait:"swarm",qk:"listen",st:["Drumcondra","Broombridge","Ashtown","Clonsilla","Maynooth"]}];
 const SP_TIER=[["hare","fox"],["fox","wolf"],["wolf","badger"],["badger","stag"],["stag","boar"],["boar","bear"],["bear","golem"]];
 function level(id){
-  if(id==="tut") return {id,name:"Connolly",waves:WAVES.slice(0,5),mode:"classic",trait:null,qk:"choice",i:0,hpK:1,layout:0,flip:false};
+  if(id==="tut") return {id,name:"Connolly",waves:WAVES.slice(0,5),mode:"classic",trait:null,qk:"choice",i:0,hpK:1,layout:2,flip:false};
   const [lk,si]=id.split("-"), li=LINES.findIndex(l=>l.k===lk), L=LINES[li], i=+si, n=6+i, waves=[];
   for(let w=0;w<n;w++){ const tier=Math.min(6,Math.floor((w+i*1.6)/1.5)), cnt=Math.round((8+w*1.1+i)*(L.trait==="swarm"?1.5:1));
     waves.push([SP_TIER[tier],cnt, w===n-1&&i>=2?(i===4?"balor":"leprechaun"):null]); }
-  return {id,name:L.st[i],line:L,waves,mode:L.mode,trait:L.trait,qk:L.qk,i,hpK:1+i*.12,layout:(li+i)%3,flip:false}; }   // no mirroring: each road has its own painted map (Dot)
+  return {id,name:L.st[i],line:L,waves,mode:L.mode,trait:L.trait,qk:L.qk,i,hpK:1+i*.12,layout:ST_LAY[id]??(li+i)%2,flip:false}; }   // no mirroring: each road has its own painted map (Dot)
 const TUNE={hp0:.85,hpN:.09,quiz:20,startMoney:90,lives:20,boltEvery:4};
 const MONS=new Set(["wild-hare-metal","wild-hare-wood","wild-hare-water","wild-hare-fire","wild-hare-earth","wild-fox-metal","wild-fox-wood","wild-fox-water","wild-fox-fire","wild-fox-earth","wild-wolf-metal","wild-wolf-wood","wild-wolf-water","wild-wolf-fire","wild-wolf-earth","wild-badger-metal","wild-badger-wood","wild-badger-water","wild-badger-fire","wild-badger-earth","wild-boar-metal","wild-boar-wood","wild-boar-water","wild-boar-fire","wild-boar-earth","wild-stag-metal","wild-stag-wood","wild-stag-fire","wild-stag-earth","wild-bear-metal","wild-bear-wood","wild-bear-water","wild-bear-fire","wild-bear-earth","wild-golem-metal","wild-golem-wood","wild-golem-water","wild-golem-fire","wild-golem-earth"]);
 const FLIP=MON_FLIP;
@@ -133,6 +133,9 @@ const WORDS=LVN.map(l=>BR.words().filter(o=>o.l===l&&o.z).map(o=>({w:o.w,z:ZH_UI
 const SW=82;   // rig "host width" of one figure in stage px (figure ≈ 0.87·SW tall)
 /* ================= map ================= */
 /* road layouts: monsters come from the portal (first point) and walk to the gate (last point). Stations pick one, maybe mirrored top↔bottom. */
+/* painted map per road. map-3 (autumn) = tutorial only. Each station gets its own map st-<id> (ChatGPT, 2026-12):
+   add its file to MAPS, its traced road to LAYOUTS at the same index, and ST_LAY[id]=index. Until then stations share map-1/map-2. */
+const MAPS=["map-1","map-2","map-3"], ST_LAY={};
 const LAYOUTS=[
   [[1010,120],[915,119],[835,120],[795,125],[758,140],[730,169],[722,208],[722,248],[718,288],[701,323],[675,354],[645,381],[609,397],[570,405],[530,407],[490,405],[451,396],[418,375],[391,345],[379,307],[390,268],[406,231],[407,191],[385,158],[354,132],[318,117],[278,111],[238,112],[199,121],[165,142],[139,172],[118,207],[109,246],[122,284],[139,320],[150,359],[137,396],[113,428],[77,444],[34,444],[-40,444]],   // traced from Dot's map-1
   [[1010,434],[915,435],[875,435],[836,425],[803,403],[778,371],[768,333],[776,293],[787,255],[790,215],[773,179],[744,151],[709,133],[670,125],[630,127],[591,137],[559,161],[542,197],[533,237],[530,277],[538,315],[556,352],[570,391],[555,428],[520,449],[482,460],[442,465],[402,461],[364,450],[327,434],[300,405],[289,366],[287,326],[290,286],[304,249],[322,213],[328,170],[299,143],[262,127],[223,120],[184,125],[148,144],[117,169],[95,202],[90,241],[90,282],[78,321],[43,338],[-40,340]],   // traced from map-2
@@ -156,10 +159,10 @@ function setLayout(i,flip){ const key=i*2+(flip?1:0); if(key===LAYOUT){ SPOTS.fo
   REC=SPOTS.reduce((b,p)=>cover(p.x,p.y,150)>cover(b.x,b.y,150)?p:b,SPOTS[0]);
   drawMap(); }
 /* finished art (Dot): assets/art/td/map-1.webp etc. Until it arrives the map is drawn here. */
-const ART={maps:[1,2,3].map(n=>A+"assets/art/td/map-"+n+".webp"),pad:A+"assets/art/td/pad.webp",gate:A+"assets/art/td/gate.webp",portal:A+"assets/art/td/portal.webp"};
+const ART={maps:MAPS.map(n=>A+"assets/art/td/"+n+".webp"),pad:A+"assets/art/td/pad.webp",gate:A+"assets/art/td/gate.webp",portal:A+"assets/art/td/portal.webp"};
 const loadImg=src=>new Promise(r=>{ const i=new Image(); i.onload=()=>r(i); i.onerror=()=>r(null); i.src=src; });
 async function drawMap(){
-  const lay=LAYOUT, [mp0,pad,gate,portal]=await Promise.all([LAYOUT%2?"":ART.maps[LAYOUT>>1],ART.pad,ART.gate,ART.portal].map(s=>s?loadImg(s):null)); if(lay!==LAYOUT) return;
+  const lay=LAYOUT, [mp0,pad,gate,portal]=await Promise.all([LAYOUT%2?"":ART.maps[LAYOUT>>1],ART.pad,(LAYOUT>>1)<3&&ART.gate,(LAYOUT>>1)<3&&ART.portal].map(s=>s?loadImg(s):null)); if(lay!==LAYOUT) return;
   const mp=mp0;   // painted map for this road (map-1/2/3); if it is missing the road is drawn here
   const P0=PATH[0], PE=PATH[PATH.length-1], gy=Math.max(150,Math.min(LH-90,PE[1]));
   const q=2, c=document.createElement("canvas"); c.width=LW*q; c.height=LH*q; const x=c.getContext("2d"); x.scale(q,q);
@@ -641,7 +644,7 @@ let closed=false; addEventListener("pagehide",()=>{ closed=true; });
 document.documentElement.lang=BR.htmlLang||"en";
 $("qtitle").textContent=t("qTitle"); $("go").textContent=t("go"); $("load").textContent=t("loading");
 addEventListener("resize",fit); addEventListener("orientationchange",()=>setTimeout(fit,60)); if(screen.orientation) screen.orientation.addEventListener("change",fit); fit();
-setLayout(0,false);
+setLayout(2,false);
 rigLoad().then(()=>{ $("load").remove(); if(PROG.tut) showRail(); else showStart(); requestAnimationFrame(loop);
   for(const k of KORDER) for(let r=0;r<4;r++) preloadUnit(unitObj({k,r}));
   for(const h in HEROES) for(let r=0;r<HEROES[h].ranks;r++) preloadUnit(unitObj({hero:h,r}));
