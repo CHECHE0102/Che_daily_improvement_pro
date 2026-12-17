@@ -8,3 +8,4 @@
 2026-12-15 | holiday | Merry Christmas or Happy Christmas (where merry comes from)
 2026-12-16 | holiday | Why tinsel is on Christmas trees (first made of real silver; word means spark)
 2026-12-17 | holiday | Poinsettia red parts are leaves (bracts), named after Joel Poinsett
+2026-12-18 | holiday | Mistletoe has no toe: Old English tan meant twig; it grows on trees, planted by birds
