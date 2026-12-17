@@ -1,5 +1,748 @@
 # BinBin TEXT proofreading — 2026-12-17
-date: 2026-12-17 | 3 articles | read this WHOLE file, it is the complete job for today
+date: 2026-12-17 | 8 articles | read this WHOLE file, it is the complete job for today
+
+# 2026-12-17  (Ireland national)
+date: 2026-12-17 | rank: 1 | topic: 政治 | main level: B2
+file: articles/2026-12-17.json
+
+## title
+Minister Not Ruling Out Protection for Current Applicants as Citizenship Wait Set to Rise to Eight Years
+
+## summaries
+- summaryEn: Ireland plans to make people wait eight years instead of five before they can apply for citizenship, but the minister may protect people who are already close to five years.
+- summaryZh: 愛爾蘭入籍居住要求將從五年延長為八年，部長不排除為現有申請人設過渡期。
+- summaryJa: アイルランドで市民権取得に必要な居住期間を5年から8年に延ばす法案が審議され、法相は現在の申請者への移行措置を否定しなかった。
+- summaryKo: 아일랜드 의회가 시민권 취득 거주 요건을 5년에서 8년으로 늘리는 법안을 논의 중이며, 법무장관은 기존 신청자를 위한 경과 조치를 배제하지 않았다.
+- summaryEs: Irlanda debate una ley que eleva de cinco a ocho años la residencia exigida para la ciudadanía; el ministro no descarta un periodo de transición para quienes ya están en el país.
+- summaryHi: आयरलैंड में नागरिकता के लिए निवास अवधि पाँच से बढ़ाकर आठ साल करने वाला विधेयक संसद में बहस में है; मंत्री ने मौजूदा आवेदकों के लिए संक्रमण अवधि से इनकार नहीं किया।
+
+## sources
+- RTÉ News: https://www.rte.ie/news/2026/1215/1602953-citizenship-legislation/
+- Irish Examiner: https://irishexaminer.com/news/politics/arid-41951473.html
+- The Irish Times: https://www.irishtimes.com/politics/2026/12/15/citizenship-changes-constitutionally-sound-says-jim-ocallaghan/
+
+## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
+
+## level A2
+A2 P1 S1: Ireland wants to change the rules for becoming an Irish citizen.
+    zh: 愛爾蘭想改變成為愛爾蘭公民的規定。
+A2 P1 S2: The Dáil talked about the new law on Tuesday and Wednesday.
+    zh: 眾議院在星期二和星期三討論了這項新法。
+A2 P2 S1: Now, people must live in Ireland for five years before they can ask for citizenship.
+    zh: 目前，人們必須在愛爾蘭住滿五年才能申請公民身分。
+A2 P2 S2: The new law will change this to eight years.
+    zh: 新法將把這個期限改成八年。
+A2 P2 S3: People will also need to speak English or Irish well.
+    zh: 申請人也需要說好英語或愛爾蘭語。
+A2 P2 S4: They will need to know about life and society in Ireland.
+    zh: 他們需要了解愛爾蘭的生活和社會。
+A2 P2 S5: They must also pay for themselves and not get social welfare.
+    zh: 他們也必須能養活自己，不能領社會福利。
+A2 P3 S1: Many people already live here and are close to five years.
+    zh: 許多已經住在這裡的人快滿五年了。
+A2 P3 S2: They are worried.
+    zh: 他們很擔心。
+A2 P3 S3: Some TDs want a special rule for them.
+    zh: 有些國會議員希望為他們訂一條特別規定。
+A2 P3 S4: Then they can still use the old rules.
+    zh: 這樣他們仍然可以適用舊規定。
+A2 P4 S1: Justice Minister Jim O'Callaghan said he is not saying no to this idea.
+    zh: 司法部長吉姆・奧卡拉漢說，他並沒有拒絕這個想法。
+A2 P4 S2: The Taoiseach, Micheál Martin, also wants help for these people.
+    zh: 總理米豪・馬丁也希望幫助這些人。
+A2 P5 S1: Some companies and a nurses' group say the change could make it harder to bring workers to Ireland.
+    zh: 一些公司和一個護理師團體說，這項改變可能讓愛爾蘭更難招到工人。
+
+## level B1
+B1 P1 S1: The Government's plan to change Ireland's citizenship rules was debated in the Dáil on Tuesday and Wednesday.
+    zh: 政府修改愛爾蘭公民身分規定的計畫，於星期二和星期三在眾議院進行辯論。
+B1 P1 S2: Justice Minister Jim O'Callaghan says it is the biggest change to the rules in a generation.
+    zh: 司法部長吉姆・奧卡拉漢說，這是一個世代以來最大的規定變革。
+B1 P2 S1: At the moment, most people must live in Ireland for five years before they can apply to become citizens.
+    zh: 目前，大多數人必須在愛爾蘭住滿五年才能申請成為公民。
+B1 P2 S2: The new bill would raise this to eight years.
+    zh: 新法案將把這個期限提高到八年。
+B1 P2 S3: Applicants would also need to show that they can speak English or Irish well, and that they know about Irish society.
+    zh: 申請人也需要證明自己英語或愛爾蘭語說得好，並且了解愛爾蘭社會。
+B1 P2 S4: They would have to support themselves without social welfare or housing help.
+    zh: 他們必須在不依賴社會福利或住房補助的情況下養活自己。
+B1 P3 S1: The minister says the changes would bring Ireland into line with most other EU countries, where people often wait eight to ten years.
+    zh: 部長說，這些改變會讓愛爾蘭與大多數其他歐盟國家一致，那些國家的人通常要等八到十年。
+B1 P3 S2: He also says the bill is allowed under the Constitution.
+    zh: 他也說這項法案符合憲法。
+B1 P4 S1: However, many people who already live in Ireland are worried.
+    zh: 然而，許多已經住在愛爾蘭的人感到擔心。
+B1 P4 S2: Some are close to the five-year limit and now fear they will have to wait three more years.
+    zh: 有些人快達到五年的門檻，現在擔心還得再等三年。
+B1 P4 S3: Opposition TDs have asked for a 'grandfather clause', a rule that would let these people apply under the old system.
+    zh: 反對黨議員要求訂立「祖父條款」，讓這些人可以依照舊制度申請。
+B1 P5 S1: On Wednesday, Mr O'Callaghan said he was not ruling out this idea.
+    zh: 星期三，奧卡拉漢先生說他不排除這個想法。
+B1 P5 S2: Taoiseach Micheál Martin is also pushing for a transition period for current applicants.
+    zh: 總理米豪・馬丁也在爭取為目前的申請人設立過渡期。
+B1 P6 S1: Employers and health workers have also spoken out.
+    zh: 雇主和醫療工作者也公開表態。
+B1 P6 S2: The tech company Intel says the change creates uncertainty for its foreign staff, and the nurses' union says Ireland will need nurses from abroad for decades.
+    zh: 科技公司英特爾表示，這項改變讓其外籍員工感到不確定，護理師工會則說愛爾蘭未來數十年都需要來自國外的護理師。
+B1 P6 S3: The Labour Party wants the five-year rule to stay for everyone.
+    zh: 工黨希望五年的規定對所有人維持不變。
+
+## level B2
+B2 P1 S1: The Government's overhaul of Ireland's citizenship laws was debated in the Dáil this week, with Justice Minister Jim O'Callaghan describing it as the biggest reform of the rules in a generation.
+    zh: 政府對愛爾蘭公民身分法的全面改革本週在眾議院進行辯論，司法部長吉姆・奧卡拉漢形容這是一個世代以來對相關規定最大的改革。
+B2 P2 S1: Under the Irish Nationality and Citizenship (Amendment) Bill 2026, the standard residence requirement for naturalisation would rise from five years to eight.
+    zh: 根據《2026年愛爾蘭國籍與公民身分（修正）法案》，歸化的標準居住要求將從五年提高到八年。
+B2 P2 S2: Applicants would also have to prove they can speak English or Irish to a good standard, pass a test of civic knowledge and show they are self-sufficient, meaning they do not depend on social welfare or housing supports.
+    zh: 申請人還必須證明自己的英語或愛爾蘭語達到良好水準、通過公民知識測驗，並證明能自給自足，也就是不依賴社會福利或住房補助。
+B2 P3 S1: Mr O'Callaghan argues that the changes bring Ireland into line with most European Union countries, many of which require eight to ten years of residence.
+    zh: 奧卡拉漢先生主張，這些改變讓愛爾蘭與大多數歐盟國家看齊，其中許多國家要求八到十年的居住期。
+B2 P3 S2: He has also insisted that the bill is constitutionally sound.
+    zh: 他也堅稱該法案在憲法上站得住腳。
+B2 P4 S1: The biggest concern is for people who are already living in Ireland and are close to qualifying under the current rules.
+    zh: 最大的擔憂在於那些已經住在愛爾蘭、且依現行規定即將符合資格的人。
+B2 P4 S2: Opposition TDs have called for a so-called grandfather clause, which would allow them to apply under the old system rather than wait another three years.
+    zh: 反對黨議員呼籲訂立所謂的祖父條款，讓他們可以依舊制度申請，而不必再等三年。
+B2 P5 S1: Speaking on Wednesday, the minister said he was not ruling out such a transitional arrangement, while the Taoiseach, Micheál Martin, is reported to be pushing for one.
+    zh: 部長星期三發言時表示，他不排除採取這樣的過渡安排，而據報導，總理米豪・馬丁也在爭取這項安排。
+B2 P6 S1: Employers have raised concerns as well.
+    zh: 雇主們也提出了疑慮。
+B2 P6 S2: Intel warned that the proposal creates uncertainty for staff who expected to apply after five years, and the Irish Nurses and Midwives Organisation pointed out that the health service will rely on international recruits for decades.
+    zh: 英特爾警告，這項提案讓原本預期五年後就能申請的員工陷入不確定，愛爾蘭護理師與助產士組織則指出，醫療體系未來數十年都將仰賴國際招聘的人員。
+B2 P6 S3: Labour said it would table amendments to keep the five-year rule for everyone.
+    zh: 工黨表示將提出修正案，讓五年規定適用於所有人。
+
+## level C1
+C1 P1 S1: The Government's sweeping overhaul of Ireland's citizenship laws came before the Dáil this week, with Justice Minister Jim O'Callaghan hailing it as the most significant reform of naturalisation in a generation.
+    zh: 政府對愛爾蘭公民身分法的大幅全面改革本週提交眾議院審議，司法部長吉姆・奧卡拉漢稱讚這是一個世代以來最重大的歸化制度改革。
+C1 P2 S1: The Irish Nationality and Citizenship (Amendment) Bill 2026 would lengthen the standard residency requirement from five years to eight.
+    zh: 《2026年愛爾蘭國籍與公民身分（修正）法案》將把標準居留要求從五年延長到八年。
+C1 P2 S2: Prospective citizens would also need to demonstrate proficiency in English or Irish, pass a civic knowledge test and prove they are self-sufficient, rather than reliant on social welfare or housing supports.
+    zh: 未來的公民還需要證明精通英語或愛爾蘭語、通過公民知識測驗，並證明自己能自給自足，而非依賴社會福利或住房補助。
+C1 P3 S1: Mr O'Callaghan contends that Ireland's current threshold is unusually lenient and that the reforms merely bring it into line with most EU member states, many of which insist on eight to ten years of residence.
+    zh: 奧卡拉漢先生主張，愛爾蘭現行門檻異常寬鬆，這些改革只是讓它與大多數歐盟成員國一致，其中許多國家堅持要求八到十年的居留期。
+C1 P3 S2: He maintains that the legislation is constitutionally robust.
+    zh: 他堅稱這項立法在憲法上十分穩固。
+C1 P4 S1: The most contentious issue concerns people already living here who are on the cusp of qualifying under the existing rules.
+    zh: 最具爭議的問題涉及已經住在這裡、即將依現行規定取得資格的人。
+C1 P4 S2: Opposition TDs have lobbied for a so-called grandfather clause, which would spare them an additional three-year wait by letting them apply under the old regime.
+    zh: 反對黨議員遊說訂立所謂的祖父條款，讓他們依舊制度申請，免於額外等待三年。
+C1 P5 S1: On Wednesday, the minister signalled that he was not ruling out such a transitional arrangement, and the Taoiseach, Micheál Martin, is reportedly pressing for one.
+    zh: 部長星期三表示，他不排除這樣的過渡安排，而據報導，總理米豪・馬丁正力促採行。
+C1 P6 S1: The proposals have also drawn criticism from employers and unions.
+    zh: 這些提案也招致雇主和工會的批評。
+C1 P6 S2: Intel cautioned that the change has left foreign employees in limbo, while the Irish Nurses and Midwives Organisation stressed that the health service will depend on overseas recruits for decades.
+    zh: 英特爾提醒，這項改變讓外籍員工陷入懸而未決的處境，愛爾蘭護理師與助產士組織則強調，醫療體系未來數十年將依賴海外招聘的人員。
+C1 P6 S3: Labour intends to table amendments retaining the five-year rule for all applicants.
+    zh: 工黨打算提出修正案，為所有申請人保留五年規定。
+
+## level IELTS
+IELTS P1 S1: Legislation that would substantially overhaul Ireland's citizenship regime was debated in the Dáil this week, with the Minister for Justice, Jim O'Callaghan, characterising it as the most significant reform of naturalisation in a generation.
+    zh: 一項將大幅改革愛爾蘭公民身分制度的立法本週在眾議院進行辯論，司法部長吉姆・奧卡拉漢將其描述為一個世代以來最重大的歸化制度改革。
+IELTS P2 S1: Under the Irish Nationality and Citizenship (Amendment) Bill 2026, the standard period of reckonable residence would be extended from five years to eight.
+    zh: 根據《2026年愛爾蘭國籍與公民身分（修正）法案》，標準的可計算居留期將從五年延長至八年。
+IELTS P2 S2: Furthermore, applicants would be required to demonstrate proficiency in English or Irish, satisfy a civic knowledge requirement and establish that they are self-sufficient, rather than dependent upon social welfare or housing supports.
+    zh: 此外，申請人將被要求證明精通英語或愛爾蘭語、符合公民知識要求，並證明自己能自給自足，而非依賴社會福利或住房補助。
+IELTS P3 S1: The minister contends that the current requirement is comparatively lenient and that the reform would consequently align Ireland with the majority of EU member states, many of which stipulate eight to ten years of residence.
+    zh: 部長主張，現行要求相對寬鬆，因此這項改革將使愛爾蘭與大多數歐盟成員國一致，其中許多國家規定八到十年的居留期。
+IELTS P3 S2: He has also asserted that the Bill is constitutionally sound.
+    zh: 他也斷言該法案在憲法上是站得住腳的。
+IELTS P4 S1: Nevertheless, considerable concern has been expressed regarding residents who are close to qualifying under the existing framework.
+    zh: 然而，對於那些依現行制度即將符合資格的居民，各界表達了相當大的關切。
+IELTS P4 S2: Opposition TDs have advocated a so-called grandfather clause, whereby such individuals could apply under the previous rules rather than face an additional three-year wait.
+    zh: 反對黨議員提倡所謂的祖父條款，讓這些人可以依先前的規定申請，而不必再額外等待三年。
+IELTS P5 S1: On Wednesday, the minister indicated that he was not ruling out such a transitional provision, and the Taoiseach, Micheál Martin, is reportedly in favour of one.
+    zh: 部長星期三表示，他不排除這樣的過渡條款，而據報導，總理米豪・馬丁也贊成設立。
+IELTS P6 S1: Employers and unions have also voiced reservations.
+    zh: 雇主和工會也表達了保留意見。
+IELTS P6 S2: Intel argued that the proposal generates uncertainty for international employees, while the Irish Nurses and Midwives Organisation emphasised that the health service will remain dependent on overseas recruitment for decades.
+    zh: 英特爾認為，該提案為國際員工帶來不確定性，而愛爾蘭護理師與助產士組織則強調，醫療體系未來數十年仍將依賴海外招聘。
+IELTS P6 S3: Labour intends to table amendments preserving the five-year rule for all applicants.
+    zh: 工黨打算提出修正案，為所有申請人保留五年規定。
+
+## reading questions (file reason/2026-12-17.json)
+Q1 [main]: What is the main idea of the passage?
+   A. The Minister for Justice has withdrawn a plan to change citizenship rules after strong opposition from employers and unions.
+   B. Ireland has already introduced an eight-year residence rule, and applicants who arrived before 2026 must now wait longer.
+   C. A Bill that would lengthen the residence requirement for citizenship and add new conditions is being debated, amid calls to protect people close to qualifying.  <- answer
+   D. The Government has agreed to keep the five-year rule for all applicants following a Labour amendment.
+   explanation: The passage says the Bill would extend residence "from five years to eight" and add language, civic knowledge and self-sufficiency conditions, while "considerable concern has been expressed regarding residents who are close to qualifying under the existing framework."
+Q2 [infer]: What can be inferred about a transitional provision for current applicants?
+   A. It has a realistic chance of being included, since neither the minister nor the Taoiseach appears opposed to it.  <- answer
+   B. It has already been written into the Bill by the Department of Justice.
+   C. It was rejected by the minister because it would be unconstitutional.
+   D. It is supported only by employers such as Intel, not by any politicians.
+   explanation: The minister "indicated that he was not ruling out such a transitional provision, and the Taoiseach, Micheál Martin, is reportedly in favour of one", which suggests it may well be adopted, though it has not yet been agreed.
+Q3 [purpose]: Why does the writer mention that many EU member states "stipulate eight to ten years of residence"?
+   A. To show that Ireland's new rule would be stricter than that of every other EU country.
+   B. To suggest that the minister misunderstood the rules in other member states.
+   C. To explain why Intel believes the proposal creates uncertainty for its employees.
+   D. To present the minister's reasoning that the reform would bring Ireland into line with most of the EU.  <- answer
+   explanation: The writer reports that "The minister contends that the current requirement is comparatively lenient and that the reform would consequently align Ireland with the majority of EU member states, many of which stipulate eight to ten years of residence."
+
+
+# 2026-12-17-2  (Ireland national)
+date: 2026-12-17 | rank: 2 | topic: 經濟 | main level: B2
+file: articles/2026-12-17-2.json
+
+## title
+Flogas to Raise Electricity and Gas Prices by More Than 14% in January
+
+## summaries
+- summaryEn: Energy company Flogas will raise electricity and gas prices by more than 14% from 18 January because the energy it buys costs more.
+- summaryZh: Flogas 1月18日起電費漲14.1%、瓦斯漲14.6%，專家料其他業者跟進。
+- summaryJa: Flogasは1月18日から電気料金を約14.1%、ガス料金を約14.6%値上げし、専門家は他社も追随するとみている。
+- summaryKo: Flogas가 1월 18일부터 전기요금을 약 14.1%, 가스요금을 약 14.6% 인상하며, 전문가는 다른 업체들도 뒤따를 것으로 본다.
+- summaryEs: Flogas subirá la luz un 14,1 % y el gas un 14,6 % a partir del 18 de enero, y un experto prevé que otras compañías hagan lo mismo.
+- summaryHi: फ्लोगैस 18 जनवरी से बिजली के दाम लगभग 14.1% और गैस के दाम 14.6% बढ़ाएगी; विशेषज्ञों का कहना है कि दूसरी कंपनियाँ भी ऐसा कर सकती हैं।
+
+## sources
+- RTÉ News: https://www.rte.ie/news/business/2026/1216/1603119-flogas-price-increases/
+- TheJournal.ie: https://www.thejournal.ie/flogas-price-increases-7260795-Dec2026/
+
+## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
+
+## level A2
+A2 P1 S1: The energy company Flogas will make its prices higher.
+    zh: 能源公司 Flogas 將調漲價格。
+A2 P1 S2: The new prices start on 18 January.
+    zh: 新價格從1月18日開始。
+A2 P2 S1: Electricity bills will go up by about 14%.
+    zh: 電費將上漲約14%。
+A2 P2 S2: That is about €5.86 more every week.
+    zh: 也就是每週多付約5.86歐元。
+A2 P2 S3: Gas bills will go up by about 14.6%.
+    zh: 瓦斯費將上漲約14.6%。
+A2 P2 S4: That is about €4.68 more every week.
+    zh: 也就是每週多付約4.68歐元。
+A2 P3 S1: The change is for customers on standard plans.
+    zh: 這項調整適用於標準方案的客戶。
+A2 P3 S2: People with pay-as-you-go meters or fixed prices will not pay more for now.
+    zh: 使用預付電錶或固定價格方案的人暫時不會多付。
+A2 P4 S1: Flogas says the gas and electricity it buys costs much more now.
+    zh: Flogas 說，它購買的瓦斯和電力現在貴了很多。
+A2 P4 S2: Gas is harder to get around the world.
+    zh: 全球各地的天然氣更難取得。
+A2 P4 S3: Flogas also put its prices up in August.
+    zh: Flogas 在8月也漲過價。
+A2 P5 S1: An expert says other companies may also raise their prices soon.
+    zh: 一位專家說，其他公司可能很快也會漲價。
+A2 P5 S2: He tells people to compare prices and change company to save money.
+    zh: 他建議大家比價，並更換公司來省錢。
+
+## level B1
+B1 P1 S1: Flogas Energy has announced that its electricity and gas prices will rise by more than 14% from 18 January.
+    zh: Flogas 能源公司宣布，從1月18日起電價和瓦斯價格將上漲超過14%。
+B1 P1 S2: It is the company's second price increase in recent months, after a rise of about 10% in August.
+    zh: 這是該公司近幾個月來第二次漲價，8月時已上漲約10%。
+B1 P2 S1: Electricity bills for customers on standard variable price plans will go up by about 14.1%, or €5.86 a week.
+    zh: 標準浮動價格方案客戶的電費將上漲約14.1%，即每週5.86歐元。
+B1 P2 S2: That adds about €305 a year.
+    zh: 一年約多出305歐元。
+B1 P2 S3: Gas bills will rise by about 14.6%, or €4.68 a week, which is about €243 a year.
+    zh: 瓦斯費將上漲約14.6%，即每週4.68歐元，一年約243歐元。
+B1 P2 S4: Customers with pay-as-you-go meters, or on fixed-price contracts, will not be affected until their contract ends.
+    zh: 使用預付電錶或簽固定價格合約的客戶，在合約結束前不受影響。
+B1 P3 S1: The company says the price of the energy it buys has gone up because of problems with global gas supplies.
+    zh: 公司說，由於全球天然氣供應出現問題，它購買能源的價格已經上漲。
+B1 P3 S2: Wholesale prices from July to December were about 60% higher than in the first half of the year.
+    zh: 7月到12月的批發價格比上半年高出約60%。
+B1 P4 S1: Managing director Ken O'Byrne said the news was unwelcome, especially in winter.
+    zh: 總經理肯・奧伯恩說，這是令人不快的消息，尤其是在冬天。
+B1 P4 S2: He asked customers who are worried about their bills to contact the company early for support.
+    zh: 他請擔心帳單的客戶及早聯絡公司以取得協助。
+B1 P5 S1: Daragh Cassidy of the price comparison website Bonkers.ie said other suppliers will probably raise their prices early in the new year.
+    zh: 比價網站 Bonkers.ie 的達拉・卡西迪說，其他供應商很可能在新年初也會漲價。
+B1 P5 S2: He said switching supplier is one of the quickest ways to save money.
+    zh: 他說，更換供應商是最快的省錢方法之一。
+
+## level B2
+B2 P1 S1: Flogas Energy has become the latest supplier to announce a price increase, with electricity and gas bills set to rise by more than 14% from 18 January.
+    zh: Flogas 能源公司成為最新一家宣布漲價的供應商，電費和瓦斯費將從1月18日起上漲超過14%。
+B2 P1 S2: The move comes just months after the company raised its prices by around 10% in August.
+    zh: 此舉距離該公司8月漲價約10%才幾個月。
+B2 P2 S1: Residential customers on standard variable price plans will see electricity bills climb by approximately 14.1%, or €5.86 a week, adding roughly €305 a year.
+    zh: 標準浮動價格方案的住宅客戶，電費將上漲約14.1%，即每週5.86歐元，一年約多出305歐元。
+B2 P2 S2: Natural gas bills will increase by about 14.6%, or €4.68 a week, which amounts to around €243 annually.
+    zh: 天然氣費將上漲約14.6%，即每週4.68歐元，每年約243歐元。
+B2 P2 S3: Pay-as-you-go customers and those on fixed-rate contracts will not be affected for the rest of their agreed term.
+    zh: 預付客戶和固定費率合約的客戶，在約定期限的剩餘時間內不受影響。
+B2 P3 S1: The company blamed global natural gas supply problems, which it said have pushed up wholesale energy costs.
+    zh: 公司歸咎於全球天然氣供應問題，並說這推高了能源批發成本。
+B2 P3 S2: Wholesale prices in the second half of the year were about 60% higher than in the first half.
+    zh: 下半年的批發價格比上半年高出約60%。
+B2 P4 S1: Managing director Ken O'Byrne acknowledged that the increase was unwelcome news, particularly during the winter months, and urged anyone struggling with bills to contact Flogas early to access supports.
+    zh: 總經理肯・奧伯恩承認，漲價是令人不快的消息，尤其是在冬季月份，並敦促任何繳費有困難的人及早聯絡 Flogas 以取得協助。
+B2 P5 S1: Daragh Cassidy of Bonkers.ie said it was highly likely that other suppliers would follow early in the new year, and advised households to compare prices and switch.
+    zh: Bonkers.ie 的達拉・卡西迪說，其他供應商很可能在新年初跟進，並建議家庭比價和更換供應商。
+
+## level C1
+C1 P1 S1: Flogas Energy has become the latest supplier to unveil a price hike, with electricity and gas bills poised to rise by more than 14% from 18 January, barely months after an increase of around 10% in August.
+    zh: Flogas 能源公司成為最新一家公布漲價的供應商，電費和瓦斯費將從1月18日起上漲超過14%，距離8月約10%的漲幅才短短幾個月。
+C1 P2 S1: Households on standard variable price plans face an electricity increase of approximately 14.1%, equivalent to €5.86 a week or roughly €305 a year, while natural gas bills will climb by about 14.6%, or €4.68 a week.
+    zh: 標準浮動價格方案的家庭將面臨約14.1%的電費漲幅，相當於每週5.86歐元或一年約305歐元，天然氣費則將上漲約14.6%，即每週4.68歐元。
+C1 P2 S2: Pay-as-you-go customers and those locked into fixed-rate contracts are shielded for the remainder of their agreed term.
+    zh: 預付客戶和簽了固定費率合約的客戶，在約定期限的剩餘時間內受到保護。
+C1 P3 S1: The company attributed the rise to turbulence in global natural gas supply, which it said has driven up wholesale energy costs.
+    zh: 公司將漲價歸因於全球天然氣供應的動盪，並說這推高了能源批發成本。
+C1 P3 S2: Wholesale prices between July and December were roughly 60% higher than in the preceding six months.
+    zh: 7月至12月的批發價格比前六個月高出約60%。
+C1 P4 S1: Managing director Ken O'Byrne conceded that the news would be unwelcome, particularly in the depths of winter, and encouraged customers in financial difficulty to get in touch early to access supports.
+    zh: 總經理肯・奧伯恩承認，在隆冬時節這個消息不會受歡迎，並鼓勵有財務困難的客戶及早聯繫以取得協助。
+C1 P5 S1: Daragh Cassidy of Bonkers.ie predicted that rival suppliers would almost certainly follow suit in the new year, and urged households to shop around and switch.
+    zh: Bonkers.ie 的達拉・卡西迪預測，競爭對手幾乎肯定會在新年跟進，並敦促家庭貨比三家並更換供應商。
+
+## level IELTS
+IELTS P1 S1: Flogas Energy has announced a substantial price increase, with electricity and gas tariffs set to rise by more than 14% from 18 January.
+    zh: Flogas 能源公司宣布大幅漲價，電費和瓦斯費率將從1月18日起上漲超過14%。
+IELTS P1 S2: This represents the company's second increase within a matter of months, following a rise of approximately 10% in August.
+    zh: 這是該公司短短幾個月內的第二次漲價，8月時已上漲約10%。
+IELTS P2 S1: Residential customers on standard variable price plans will experience an electricity increase of approximately 14.1%, equivalent to €5.86 per week or roughly €305 per annum, while natural gas charges will rise by about 14.6%, or €4.68 per week.
+    zh: 標準浮動價格方案的住宅客戶，電費將上漲約14.1%，相當於每週5.86歐元或每年約305歐元，天然氣費則將上漲約14.6%，即每週4.68歐元。
+IELTS P2 S2: Customers using pay-as-you-go meters or holding fixed-rate contracts will be unaffected for the duration of their agreed term.
+    zh: 使用預付電錶或持有固定費率合約的客戶，在約定期間內不受影響。
+IELTS P3 S1: The company attributed the increase to persistent disruption in global natural gas supply, which it stated has consequently raised wholesale energy costs.
+    zh: 公司將漲價歸因於全球天然氣供應持續中斷，並表示這因而推高了能源批發成本。
+IELTS P3 S2: Wholesale prices between July and December were approximately 60% higher than those recorded in the first half of the year.
+    zh: 7月至12月的批發價格比上半年記錄的價格高出約60%。
+IELTS P4 S1: The managing director, Ken O'Byrne, acknowledged that the announcement would be unwelcome, particularly during the winter months, and encouraged customers experiencing financial difficulty to seek support at an early stage.
+    zh: 總經理肯・奧伯恩承認，這項公告不會受歡迎，尤其是在冬季月份，並鼓勵有財務困難的客戶儘早尋求協助。
+IELTS P5 S1: Nevertheless, Daragh Cassidy of Bonkers.ie anticipated that other suppliers would implement comparable increases early in the new year, and advised households to compare tariffs and consider switching.
+    zh: 然而，Bonkers.ie 的達拉・卡西迪預期，其他供應商將在新年初實施類似的漲價，並建議家庭比較費率並考慮更換供應商。
+
+## reading questions (file reason/2026-12-17.json)
+Q1 [main]: What is the main idea of the passage?
+   A. Flogas is cutting its prices for pay-as-you-go and fixed-rate customers this winter.
+   B. Flogas will raise electricity and gas prices for standard variable customers by over 14% in January, blaming higher wholesale costs.  <- answer
+   C. Wholesale energy prices have fallen sharply since the summer, according to Bonkers.ie.
+   D. The Government has ordered all energy suppliers to raise their prices from 18 January.
+   explanation: The passage states that "electricity and gas tariffs set to rise by more than 14% from 18 January" and that the company "attributed the increase to persistent disruption in global natural gas supply".
+Q2 [infer]: What can be inferred about Flogas customers on fixed-rate contracts?
+   A. They will pay about €305 more per year from 18 January.
+   B. They were the only customers affected by the August increase.
+   C. They must switch to a pay-as-you-go meter to avoid the increase.
+   D. They may face higher prices once their current agreed term ends.  <- answer
+   explanation: Fixed-rate customers "will be unaffected for the duration of their agreed term", which implies the protection is temporary and could end when that term finishes.
+Q3 [tone]: How would you describe the tone of the managing director's comments as reported in the passage?
+   A. Apologetic and sympathetic, acknowledging the impact on customers  <- answer
+   B. Defiant and dismissive of customer complaints
+   C. Enthusiastic about the company's rising profits
+   D. Uncertain and confused about the reasons for the increase
+   explanation: Ken O'Byrne "acknowledged that the announcement would be unwelcome, particularly during the winter months, and encouraged customers experiencing financial difficulty to seek support at an early stage."
+
+
+# 2026-12-17-3  (Ireland national)
+date: 2026-12-17 | rank: 3 | topic: 住房 | main level: B2
+file: articles/2026-12-17-3.json
+
+## title
+Land Development Agency to Get an Extra €2.5 Billion to Build Homes Faster
+
+## summaries
+- summaryEn: The Government will give the state housing body LDA an extra €2.5 billion so it can build up to 17,500 homes by 2030.
+- summaryZh: 政府追加25億歐元給土地開發署，目標2030年前蓋最多17,500戶。
+- summaryJa: 政府は土地開発庁に25億ユーロを追加し、2030年までに最大1万7500戸の住宅建設を目指す。
+- summaryKo: 정부가 토지개발청에 25억 유로를 추가 투입해 2030년까지 최대 1만7,500채의 새 주택을 짓겠다는 계획이다.
+- summaryEs: El Gobierno dará 2.500 millones de euros más a la Agencia de Desarrollo del Suelo para construir hasta 17.500 viviendas antes de 2030.
+- summaryHi: सरकार भूमि विकास एजेंसी को 2.5 अरब यूरो अतिरिक्त देगी, ताकि 2030 तक 17,500 तक नए घर बन सकें।
+
+## sources
+- The Irish Times: https://www.irishtimes.com/business/economy/2026/12/15/minister-to-advance-plans-for-25bn-increase-in-lda-funding-to-escalate-housing-delivery/
+
+## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
+
+## level A2
+A2 P1 S1: The Land Development Agency, or LDA, is a state group.
+    zh: 土地開發署（LDA）是一個國家機構。
+A2 P1 S2: It builds homes on public land.
+    zh: 它在公有土地上蓋房子。
+A2 P2 S1: The Government will give the LDA €2.5 billion more.
+    zh: 政府將再給 LDA 25億歐元。
+A2 P2 S2: In total, it will have €8.75 billion.
+    zh: 總計它將有87.5億歐元。
+A2 P2 S3: Some of this money will be borrowed.
+    zh: 其中一部分錢是借來的。
+A2 P3 S1: Housing Minister James Browne brought a new plan to the Cabinet on Wednesday.
+    zh: 住房部長詹姆斯・布朗星期三向內閣提出了一項新計畫。
+A2 P3 S2: The LDA wants to build up to 17,500 new homes by 2030.
+    zh: LDA 希望在2030年前蓋最多17,500間新住宅。
+A2 P4 S1: Since 2022, the LDA has finished 3,125 homes.
+    zh: 自2022年以來，LDA 已完成3,125間住宅。
+A2 P4 S2: In October, almost 8,000 more homes were being built at 29 sites.
+    zh: 10月時，還有將近8,000間住宅正在29個地點興建。
+A2 P4 S3: Some politicians say the LDA builds homes too slowly.
+    zh: 一些政治人物說 LDA 蓋房子太慢。
+A2 P5 S1: The head of the LDA, John Coleman, is leaving.
+    zh: LDA 的負責人約翰・科爾曼要離職了。
+A2 P5 S2: He will start a new job at the company that runs Dublin Airport.
+    zh: 他將到經營都柏林機場的公司就任新職。
+
+## level B1
+B1 P1 S1: The Government is planning to give the Land Development Agency (LDA) an extra €2.5 billion so it can build homes faster.
+    zh: 政府計畫額外撥給土地開發署（LDA）25億歐元，讓它能更快蓋房子。
+B1 P1 S2: The LDA is a state body that builds social and affordable housing on public land.
+    zh: LDA 是一個在公有土地上興建社會住宅和平價住宅的國家機構。
+B1 P2 S1: Housing Minister James Browne brought a new business plan for the agency to the Cabinet on Wednesday.
+    zh: 住房部長詹姆斯・布朗星期三向內閣提出該機構的新營運計畫。
+B1 P2 S2: Under the plan, the LDA hopes to build up to 17,500 new homes by 2030.
+    zh: 根據該計畫，LDA 希望在2030年前興建最多17,500間新住宅。
+B1 P3 S1: The extra money will bring the State's investment in the LDA to €6.25 billion.
+    zh: 這筆額外資金將使國家對 LDA 的投資達到62.5億歐元。
+B1 P3 S2: Another €2.5 billion will come from borrowing, possibly from the European Investment Bank, so the total will be €8.75 billion.
+    zh: 另外25億歐元將來自借貸，可能向歐洲投資銀行借款，因此總額將是87.5億歐元。
+B1 P3 S3: A new law is needed to make the extra funding official.
+    zh: 需要一項新法律才能讓這筆額外資金正式生效。
+B1 P4 S1: The LDA was set up in 2018, but many politicians have complained that it builds homes too slowly.
+    zh: LDA 成立於2018年，但許多政治人物抱怨它蓋房子太慢。
+B1 P4 S2: It says it has finished 3,125 homes since 2022, and almost 8,000 more were being built at 29 sites in October.
+    zh: 它表示自2022年以來已完成3,125間住宅，10月時還有將近8,000間正在29個地點興建。
+B1 P5 S1: The agency will also need a new leader.
+    zh: 該機構也需要一位新領導人。
+B1 P5 S2: Its chief executive, John Coleman, is leaving to run DAA, the company that operates Dublin Airport.
+    zh: 執行長約翰・科爾曼將離職，去經營營運都柏林機場的 DAA 公司。
+
+## level B2
+B2 P1 S1: Housing Minister James Browne is moving ahead with plans to give the Land Development Agency (LDA) an extra €2.5 billion, in an effort to speed up the delivery of homes.
+    zh: 住房部長詹姆斯・布朗正推進計畫，額外撥給土地開發署（LDA）25億歐元，以加快住宅供應。
+B2 P2 S1: Mr Browne brought a memo to Cabinet on Wednesday on a new business plan for the State agency, which develops social and affordable housing on public land.
+    zh: 布朗先生星期三就這個國家機構的新營運計畫向內閣提交備忘錄，該機構在公有土地上開發社會住宅和平價住宅。
+B2 P2 S2: The plan aims to deliver up to 17,500 new homes by 2030.
+    zh: 該計畫目標是在2030年前提供最多17,500間新住宅。
+B2 P3 S1: The additional funding will raise the State's equity in the LDA to €6.25 billion, within a total planned budget of €8.75 billion.
+    zh: 這筆額外資金將使國家在 LDA 的股權提高到62.5億歐元，總計畫預算為87.5億歐元。
+B2 P3 S2: The remaining €2.5 billion is expected to come from borrowing, possibly including loans from the European Investment Bank or a bond issue.
+    zh: 其餘25億歐元預計來自借貸，可能包括向歐洲投資銀行貸款或發行債券。
+B2 P3 S3: Draft legislation will soon be published to give the decision legal force.
+    zh: 相關法案草案將很快公布，讓這項決定具有法律效力。
+B2 P4 S1: The agency, which was established in 2018, has faced intense political criticism over slow delivery.
+    zh: 該機構成立於2018年，因進度緩慢而面臨強烈的政治批評。
+B2 P4 S2: It says it has completed 3,125 homes since 2022, while almost 8,000 were under construction at 29 sites in October.
+    zh: 它表示自2022年以來已完成3,125間住宅，而10月時有將近8,000間正在29個地點施工。
+B2 P5 S1: The LDA is also searching for a new chief executive, as John Coleman is leaving to head Dublin Airport operator DAA.
+    zh: LDA 也在尋找新的執行長，因為約翰・科爾曼將離職，去領導都柏林機場營運商 DAA。
+
+## level C1
+C1 P1 S1: Housing Minister James Browne is pressing ahead with plans to inject an additional €2.5 billion into the Land Development Agency (LDA), in a bid to accelerate the delivery of much-needed homes.
+    zh: 住房部長詹姆斯・布朗正推進計畫，向土地開發署（LDA）額外注資25億歐元，以加速提供急需的住宅。
+C1 P2 S1: Mr Browne brought a memo to Cabinet on Wednesday outlining a new business plan for the State agency, which assembles public land for social and affordable housing.
+    zh: 布朗先生星期三向內閣提交備忘錄，概述這個國家機構的新營運計畫，該機構整合公有土地用於社會住宅和平價住宅。
+C1 P2 S2: The blueprint envisages up to 17,500 new homes by 2030.
+    zh: 這份藍圖預計在2030年前興建最多17,500間新住宅。
+C1 P3 S1: The injection would lift the State's equity stake to €6.25 billion, within an overall funding envelope of €8.75 billion.
+    zh: 這筆注資將使國家持股提高到62.5億歐元，整體資金額度為87.5億歐元。
+C1 P3 S2: The balance is to be raised through borrowing, potentially from the European Investment Bank or via a bond issue, and draft legislation will shortly be published to put the decision on a statutory footing.
+    zh: 其餘款項將透過借貸籌措，可能向歐洲投資銀行借款或發行債券，相關法案草案也將很快公布，讓這項決定有法律依據。
+C1 P4 S1: Established in 2018, the agency has come under fierce political scrutiny amid complaints of sluggish progress.
+    zh: 該機構成立於2018年，因進度遲緩遭到抱怨，受到激烈的政治審視。
+C1 P4 S2: It reports that 3,125 homes have been completed since 2022, with almost 8,000 under construction across 29 sites in October.
+    zh: 它報告自2022年以來已完成3,125間住宅，10月時則有將近8,000間在29個地點施工中。
+C1 P5 S1: The LDA is also seeking a successor to chief executive John Coleman, who is departing to lead Dublin Airport operator DAA.
+    zh: LDA 也在物色執行長約翰・科爾曼的繼任者，因為他即將離職去領導都柏林機場營運商 DAA。
+
+## level IELTS
+IELTS P1 S1: The Minister for Housing, James Browne, is advancing plans to allocate an additional €2.5 billion to the Land Development Agency (LDA), with the objective of accelerating housing delivery.
+    zh: 住房部長詹姆斯・布朗正推進計畫，向土地開發署（LDA）額外撥款25億歐元，目標是加速住宅供應。
+IELTS P2 S1: On Wednesday, Mr Browne presented a memorandum to Cabinet regarding a new business plan for the State agency, which develops social and affordable housing on public land.
+    zh: 布朗先生星期三就這個國家機構的新營運計畫向內閣提交備忘錄，該機構在公有土地上開發社會住宅和平價住宅。
+IELTS P2 S2: The plan projects the delivery of up to 17,500 new homes by 2030.
+    zh: 該計畫預計在2030年前提供最多17,500間新住宅。
+IELTS P3 S1: The additional allocation would increase the State's equity in the agency to €6.25 billion, within a total planned funding framework of €8.75 billion.
+    zh: 這筆額外撥款將使國家在該機構的股權增加到62.5億歐元，總計畫資金架構為87.5億歐元。
+IELTS P3 S2: The remaining €2.5 billion is to be obtained through borrowing, potentially from the European Investment Bank or through a bond issue, and draft legislation will be published to give the decision a statutory basis.
+    zh: 其餘25億歐元將透過借貸取得，可能來自歐洲投資銀行或發行債券，相關法案草案也將公布，讓這項決定具有法定依據。
+IELTS P4 S1: Since its establishment in 2018, the agency has been subject to considerable political scrutiny owing to concerns about the pace of delivery.
+    zh: 自2018年成立以來，該機構因交付速度問題而受到相當多的政治審視。
+IELTS P4 S2: It reports that 3,125 homes have been completed since 2022, while almost 8,000 were under construction across 29 sites in October.
+    zh: 它報告自2022年以來已完成3,125間住宅，而10月時有將近8,000間在29個地點施工中。
+IELTS P5 S1: In addition, the LDA must appoint a successor to its chief executive, John Coleman, who is leaving to lead DAA, the operator of Dublin Airport.
+    zh: 此外，LDA 必須任命執行長約翰・科爾曼的繼任者，因為他將離職去領導都柏林機場的營運商 DAA。
+
+## reading questions (file reason/2026-12-17.json)
+Q1 [main]: What is the main idea of the passage?
+   A. The Land Development Agency has finished building 17,500 homes ahead of schedule.
+   B. The European Investment Bank has taken over the Land Development Agency's housing projects.
+   C. The LDA's chief executive has resigned because of political criticism over slow delivery.
+   D. The Housing Minister plans to give the Land Development Agency an extra €2.5 billion to speed up housing delivery.  <- answer
+   explanation: The passage opens by saying James Browne "is advancing plans to allocate an additional €2.5 billion to the Land Development Agency (LDA), with the objective of accelerating housing delivery."
+Q2 [infer]: What can be inferred from the passage about the LDA's record so far?
+   A. It has delivered more homes than any other State body in Europe.
+   B. Its progress has been slower than some politicians expected.  <- answer
+   C. It has not yet started construction on any of its sites.
+   D. It has never borrowed money or received State funding.
+   explanation: The agency "has been subject to considerable political scrutiny owing to concerns about the pace of delivery", and it reports only 3,125 homes completed since 2022.
+Q3 [purpose]: Why does the writer mention that "draft legislation will be published"?
+   A. To show that the LDA will be closed down and replaced by a new agency.
+   B. To explain why John Coleman is leaving to lead DAA.
+   C. To indicate that the funding decision will be given a legal basis in law.  <- answer
+   D. To suggest that the Cabinet has rejected the minister's memorandum.
+   explanation: The passage says that "draft legislation will be published to give the decision a statutory basis", i.e. the funding will be set out in law.
+
+
+# 2026-12-17-4  (Ireland national)
+date: 2026-12-17 | rank: 4 | topic: 社會 | main level: B2
+file: articles/2026-12-17-4.json
+
+## title
+Up to Seven Years in Prison Planned for Dangerous Driving Such as Going the Wrong Way
+
+## summaries
+- summaryEn: A new emergency law will mean up to seven years in prison for very dangerous driving, such as going the wrong way on a motorway.
+- summaryZh: 政府擬緊急立法，蓄意逆向等危險駕駛最高可判七年、罰兩萬歐元。
+- summaryJa: 政府は緊急の道路安全法案を準備し、故意の逆走など危険運転に最長7年の禁錮と2万ユーロの罰金を科す方針だ。
+- summaryKo: 정부가 긴급 도로안전법을 추진해 고의 역주행 같은 위험 운전에 최대 징역 7년과 벌금 2만 유로를 물릴 계획이다.
+- summaryEs: El Gobierno prepara una ley urgente: la conducción peligrosa, como circular en sentido contrario a propósito, podrá castigarse con hasta siete años de cárcel y 20.000 euros de multa.
+- summaryHi: सरकार आपात सड़क सुरक्षा क़ानून लाएगी: जानबूझकर उल्टी दिशा में गाड़ी चलाने जैसी ख़तरनाक ड्राइविंग पर सात साल तक की जेल और 20,000 यूरो तक जुर्माना।
+
+## sources
+- RTÉ News: https://www.rte.ie/news/politics/2026/1216/1603173-road-safety-legislation/
+- TheJournal.ie: https://www.thejournal.ie/new-reckless-driving-laws-7261491-Dec2026/
+
+## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
+
+## level A2
+A2 P1 S1: The Government wants new laws to make roads safer.
+    zh: 政府希望用新法律讓道路更安全。
+A2 P1 S2: On Wednesday, it agreed to write an emergency road safety bill.
+    zh: 星期三，政府同意起草一項緊急道路安全法案。
+A2 P2 S1: Some drivers go the wrong way on motorways on purpose.
+    zh: 有些駕駛人故意在高速公路上逆向行駛。
+A2 P2 S2: This is very dangerous.
+    zh: 這非常危險。
+A2 P2 S3: Under the new law, very dangerous driving could mean up to seven years in prison.
+    zh: 根據新法，非常危險的駕駛可能被判最多七年徒刑。
+A2 P2 S4: Drivers could also pay a fine of up to €20,000.
+    zh: 駕駛人也可能被罰款最多20,000歐元。
+A2 P3 S1: If dangerous driving kills or badly hurts someone, the longest prison time will go up from 10 years to 14 years.
+    zh: 如果危險駕駛導致他人死亡或重傷，最高刑期將從10年提高到14年。
+A2 P4 S1: The Government says more people are dying on Irish roads.
+    zh: 政府說，愛爾蘭道路上的死亡人數正在增加。
+A2 P4 S2: Transport Minister Darragh O'Brien and junior minister Seán Canney welcomed the plan.
+    zh: 交通部長達拉・奧布萊恩和副部長肖恩・坎尼對這項計畫表示歡迎。
+A2 P4 S3: The bill still needs to be written and passed.
+    zh: 這項法案仍需起草並通過。
+
+## level B1
+B1 P1 S1: The Government has agreed to draft an emergency road safety bill, with tough new punishments for dangerous drivers.
+    zh: 政府已同意起草一項緊急道路安全法案，對危險駕駛者訂定嚴厲的新罰則。
+B1 P1 S2: It says the law is needed because the number of deaths on Irish roads is rising.
+    zh: 政府說需要這項法律，是因為愛爾蘭道路上的死亡人數正在上升。
+B1 P2 S1: Under the plan, dangerous driving that creates a serious risk of death or injury will become a more serious crime.
+    zh: 根據該計畫，造成嚴重死亡或受傷風險的危險駕駛將成為更嚴重的罪行。
+B1 P2 S2: People found guilty could get up to seven years in prison and a fine of up to €20,000.
+    zh: 被判有罪的人可能面臨最多七年徒刑和最高20,000歐元的罰款。
+B1 P3 S1: The Department of Transport says this is mainly aimed at drivers who go the wrong way on motorways and dual carriageways on purpose.
+    zh: 交通部說，這主要針對故意在高速公路和雙向分隔道路上逆向行駛的駕駛人。
+B1 P3 S2: The plan follows a serious crash on the M9 motorway in Co Kildare, where a car was driven the wrong way.
+    zh: 這項計畫是在基爾代爾郡 M9 高速公路發生一起嚴重車禍之後提出的，當時一輛車逆向行駛。
+B1 P4 S1: The bill will also raise the longest prison sentence for dangerous driving that causes death or serious injury from 10 years to 14 years.
+    zh: 該法案也將把危險駕駛致人死亡或重傷的最高刑期從10年提高到14年。
+B1 P5 S1: Transport Minister Darragh O'Brien and Minister of State Seán Canney welcomed the decision.
+    zh: 交通部長達拉・奧布萊恩和國務部長肖恩・坎尼對這項決定表示歡迎。
+B1 P5 S2: The bill must now be written and passed by the Oireachtas.
+    zh: 這項法案現在必須起草並經國會通過。
+
+## level B2
+B2 P1 S1: The Government has approved the drafting of emergency road safety legislation that would introduce tougher penalties for dangerous driving, amid a rising trend in road deaths.
+    zh: 政府已批准起草緊急道路安全立法，在道路死亡人數上升的趨勢下，對危險駕駛施以更嚴厲的處罰。
+B2 P2 S1: Under the proposed bill, dangerous driving that causes a substantial risk of death or serious injury would become an indictable offence.
+    zh: 根據擬議的法案，造成重大死亡或重傷風險的危險駕駛將成為可起訴的重罪。
+B2 P2 S2: Offenders could face a fine of up to €20,000 and up to seven years in prison.
+    zh: 違法者可能面臨最高20,000歐元的罰款和最多七年的徒刑。
+B2 P3 S1: The Department of Transport said the measure is particularly aimed at deliberate wrong-way driving on motorways and dual carriageways.
+    zh: 交通部表示，這項措施特別針對在高速公路和雙向分隔道路上故意逆向行駛的行為。
+B2 P3 S2: It follows a serious crash on the M9 in Co Kildare involving a car travelling in the wrong direction.
+    zh: 此前，基爾代爾郡 M9 高速公路發生了一起涉及逆向行駛車輛的嚴重車禍。
+B2 P4 S1: The legislation would also increase the maximum sentence for dangerous driving causing death or serious injury from 10 to 14 years.
+    zh: 這項立法也將把危險駕駛致人死亡或重傷的最高刑期從10年提高到14年。
+B2 P4 S2: Further amendments will clarify the law where gardaí are charged with careless or dangerous driving.
+    zh: 後續的修正案將釐清警察被控疏忽駕駛或危險駕駛時的法律適用。
+B2 P5 S1: Transport Minister Darragh O'Brien and Minister of State for road safety Seán Canney welcomed the decision.
+    zh: 交通部長達拉・奧布萊恩和負責道路安全的國務部長肖恩・坎尼歡迎這項決定。
+B2 P5 S2: The bill still has to be drafted and passed by the Oireachtas.
+    zh: 這項法案仍需起草並經國會通過。
+
+## level C1
+C1 P1 S1: The Government has given the green light to emergency road safety legislation that would toughen penalties for dangerous driving, against a backdrop of rising road deaths.
+    zh: 在道路死亡人數上升的背景下，政府已為加重危險駕駛罰則的緊急道路安全立法開綠燈。
+C1 P2 S1: Under the proposed bill, dangerous driving that poses a substantial risk of death or serious injury would be tried on indictment.
+    zh: 根據擬議的法案，構成重大死亡或重傷風險的危險駕駛將以正式起訴方式審理。
+C1 P2 S2: Those convicted could incur a fine of up to €20,000 and a prison term of up to seven years.
+    zh: 被定罪者可能被處以最高20,000歐元的罰款和最多七年的徒刑。
+C1 P3 S1: The Department of Transport said the provision is chiefly designed to tackle deliberate wrong-way driving on motorways and dual carriageways.
+    zh: 交通部表示，這項條款主要是為了處理在高速公路和雙向分隔道路上故意逆向行駛的問題。
+C1 P3 S2: It comes in the wake of a serious collision on the M9 in Co Kildare involving a vehicle travelling against the flow of traffic.
+    zh: 此前，基爾代爾郡 M9 高速公路發生一起嚴重碰撞事故，涉及一輛逆著車流行駛的車輛。
+C1 P4 S1: The bill would also raise the maximum sentence for dangerous driving causing death or serious injury from 10 to 14 years.
+    zh: 該法案也將把危險駕駛致人死亡或重傷的最高刑期從10年提高到14年。
+C1 P4 S2: Subsequent amendments are expected to clarify the law where gardaí themselves face careless or dangerous driving charges.
+    zh: 預計後續修正案將釐清警察本身面臨疏忽或危險駕駛指控時的法律規定。
+C1 P5 S1: Transport Minister Darragh O'Brien and Minister of State Seán Canney welcomed the move, although the legislation has yet to be drafted and enacted.
+    zh: 交通部長達拉・奧布萊恩和國務部長肖恩・坎尼對此舉表示歡迎，不過這項立法尚待起草和通過。
+
+## level IELTS
+IELTS P1 S1: The Government has approved the drafting of emergency road safety legislation which would substantially increase penalties for dangerous driving, in light of a rising trend in road fatalities.
+    zh: 鑑於道路死亡人數呈上升趨勢，政府已批准起草緊急道路安全立法，大幅加重對危險駕駛的處罰。
+IELTS P2 S1: Under the proposed bill, dangerous driving that creates a substantial risk of death or serious injury would be tried on indictment.
+    zh: 根據擬議的法案，造成重大死亡或重傷風險的危險駕駛將以正式起訴方式審理。
+IELTS P2 S2: Consequently, offenders would be liable to a fine of up to €20,000 and a custodial sentence of up to seven years.
+    zh: 因此，違法者可被處以最高20,000歐元的罰款和最多七年的有期徒刑。
+IELTS P3 S1: According to the Department of Transport, the provision is primarily intended to address deliberate wrong-way driving on motorways and dual carriageways.
+    zh: 根據交通部的說法，這項條款主要旨在處理在高速公路和雙向分隔道路上故意逆向行駛的問題。
+IELTS P3 S2: It follows a serious collision on the M9 in Co Kildare involving a vehicle travelling in the wrong direction.
+    zh: 此前，基爾代爾郡 M9 高速公路發生一起涉及逆向行駛車輛的嚴重碰撞事故。
+IELTS P4 S1: The legislation would also increase the maximum sentence for dangerous driving causing death or serious injury from 10 to 14 years.
+    zh: 該立法也將把危險駕駛致人死亡或重傷的最高刑期從10年提高到14年。
+IELTS P4 S2: Further amendments are anticipated to clarify the legal position where members of An Garda Síochána are charged with careless or dangerous driving.
+    zh: 預計進一步的修正案將釐清愛爾蘭警察人員被控疏忽或危險駕駛時的法律立場。
+IELTS P5 S1: The Minister for Transport, Darragh O'Brien, and the Minister of State with responsibility for road safety, Seán Canney, welcomed the decision; nevertheless, the bill must still be drafted and passed by the Oireachtas.
+    zh: 交通部長達拉・奧布萊恩和負責道路安全的國務部長肖恩・坎尼歡迎這項決定；然而，該法案仍須起草並經國會通過。
+
+## reading questions (file reason/2026-12-17.json)
+Q1 [main]: What is the main idea of the passage?
+   A. The Government has approved drafting a bill that would sharply increase penalties for dangerous driving, including wrong-way driving.  <- answer
+   B. A new law already in force sends all careless drivers to prison for seven years.
+   C. Gardaí charged with careless driving will no longer be prosecuted under the new rules.
+   D. Road deaths have fallen so much that the Government is reducing driving penalties.
+   explanation: The passage states that "The Government has approved the drafting of emergency road safety legislation which would substantially increase penalties for dangerous driving", primarily to address "deliberate wrong-way driving on motorways".
+Q2 [infer]: What can be inferred about the proposed penalties?
+   A. They have already been applied to the driver in the M9 collision.
+   B. They were opposed by the Minister for Transport.
+   C. They cannot take effect until the Oireachtas passes the bill.  <- answer
+   D. They will replace all existing fines for speeding.
+   explanation: The final paragraph notes that "the bill must still be drafted and passed by the Oireachtas", so the new penalties are not yet law.
+Q3 [tone]: What is the overall tone of the passage?
+   A. Strongly critical of the Government's road safety record
+   B. Neutral and informative, reporting the plans and their limits  <- answer
+   C. Humorous and light-hearted about motorway accidents
+   D. Openly sceptical that the bill will ever become law
+   explanation: The passage reports facts such as "a fine of up to €20,000 and a custodial sentence of up to seven years" and notes the remaining steps without giving the writer's own opinion.
+
+
+# 2026-12-17-wx  (Ireland national)
+date: 2026-12-17 | rank: 5 | topic: 環境 | main level: B2
+file: articles/2026-12-17-wx.json
+
+## title
+Weather Warning: Heavy Rain for Kerry and Gales Around the Coast on Thursday
+
+## summaries
+- summaryEn: ⚠️ There is a yellow rain warning for Kerry on Thursday, and strong winds around all Irish coasts until 6am on Friday.
+- summaryZh: ⚠️ 凱里郡週四黃色降雨警報；全國海岸6時至週五6時大風警報。
+- summaryJa: ⚠️ 12月17日（木）ケリー州に黄色の大雨警報、木曜6時から金曜6時まで全沿岸に強風警報。
+- summaryKo: ⚠️ 12월 17일(목) 케리주에 황색 호우 경보, 목요일 오전 6시부터 금요일 오전 6시까지 전 해안에 강풍 경보.
+- summaryEs: ⚠️ Aviso amarillo por lluvia en Kerry el jueves 17 de diciembre y aviso de temporal en todas las costas desde las 6:00 del jueves hasta las 6:00 del viernes.
+- summaryHi: ⚠️ गुरुवार 17 दिसंबर को केरी के लिए पीली बारिश चेतावनी; गुरुवार सुबह 6 बजे से शुक्रवार सुबह 6 बजे तक सभी तटों पर आंधी की चेतावनी।
+
+## sources
+- Met Éireann: https://www.met.ie/warnings-tomorrow.html
+- Connaught Telegraph: https://www.con-telegraph.ie/2026/12/16/wet-and-windy-weather-forecast-ahead-for-mayo/
+- Yr (Met Éireann warning feed): https://www.yr.no/en/forecast/daily-table/2-2963517/Ireland/Munster/County%20Kerry/County%20Kerry
+
+## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
+
+## level A2
+A2 P1 S1: Met Éireann has a Status Yellow rain warning for County Kerry on Thursday, 17 December.
+    zh: 愛爾蘭氣象局對凱里郡發布12月17日星期四的黃色降雨警報。
+A2 P2 S1: Heavy rain will move from west to east in the morning.
+    zh: 早上大雨會由西向東移動。
+A2 P2 S2: It will be heaviest in the southwest.
+    zh: 西南部的雨勢最大。
+A2 P2 S3: The rain will clear in the afternoon, but there will be showers later.
+    zh: 下午雨會停，但稍後會有陣雨。
+A2 P3 S1: It will also be very windy.
+    zh: 風也會很大。
+A2 P3 S2: Strong winds could reach gale force on the coast.
+    zh: 強風在海岸可能達到大風等級。
+A2 P3 S3: A gale warning is in place for all Irish coasts from 6am on Thursday to 6am on Friday.
+    zh: 從星期四早上6點到星期五早上6點，愛爾蘭所有海岸都有大風警報。
+A2 P4 S1: Heavy rain can cause flooding on roads.
+    zh: 大雨可能造成道路淹水。
+A2 P4 S2: Drive slowly, and do not drive through deep water.
+    zh: 請慢慢開，不要開車穿越深水。
+A2 P4 S3: Stay away from the sea when it is very windy.
+    zh: 風很大時請遠離海邊。
+A2 P4 S4: Check met.ie for the latest news.
+    zh: 請查看 met.ie 獲得最新消息。
+
+## level B1
+B1 P1 S1: Met Éireann has a Status Yellow rain warning in place for County Kerry for Thursday, 17 December.
+    zh: 愛爾蘭氣象局對凱里郡發布12月17日星期四的黃色降雨警報。
+B1 P1 S2: A wet and windy day is expected across the whole country.
+    zh: 預計全國都會是又濕又多風的一天。
+B1 P2 S1: Rain will spread from the west during the morning and will be heavy at times, especially in the southwest.
+    zh: 早上雨勢會從西邊擴散，有時會很大，尤其是在西南部。
+B1 P2 S2: It should clear in the afternoon and evening, but blustery showers will follow in the west.
+    zh: 下午和傍晚雨應該會停，但西部隨後會有狂風陣雨。
+B1 P2 S3: Temperatures will be between 8 and 11 degrees.
+    zh: 氣溫在8到11度之間。
+B1 P3 S1: Winds will be fresh to strong and gusty from the south, and could reach near gale or gale force on the coasts.
+    zh: 南風將強勁且帶有陣風，海岸可能達到接近大風或大風等級。
+B1 P3 S2: A Status Yellow gale warning is in place for all Irish coasts and the Irish Sea from 6am on Thursday until 6am on Friday.
+    zh: 從星期四早上6點到星期五早上6點，愛爾蘭所有海岸和愛爾蘭海都有黃色大風警報。
+B1 P4 S1: Heavy rain can lead to spot flooding and difficult driving conditions.
+    zh: 大雨可能導致局部淹水和行車困難。
+B1 P4 S2: Drivers should slow down, leave more space and never drive into floodwater.
+    zh: 駕駛人應減速、保持更大的車距，絕不要開進積水。
+B1 P4 S3: People should keep away from exposed coasts and cliffs while the winds are strong.
+    zh: 強風期間，民眾應遠離無遮蔽的海岸和懸崖。
+B1 P5 S1: The weather will stay unsettled over the weekend, so check met.ie for the latest warnings.
+    zh: 週末天氣將持續不穩定，請上 met.ie 查看最新警報。
+
+## level B2
+B2 P1 S1: Met Éireann has issued a Status Yellow rain warning for County Kerry for Thursday, 17 December, as a band of heavy rain and strong winds crosses the country.
+    zh: 隨著一道大雨帶和強風橫越全國，愛爾蘭氣象局已對凱里郡發布12月17日星期四的黃色降雨警報。
+B2 P2 S1: Rain will spread eastwards through the morning, turning heavy at times, particularly in the southwest.
+    zh: 雨勢將在早上向東擴散，有時轉為大雨，特別是在西南部。
+B2 P2 S2: It is expected to clear gradually during the afternoon and evening, followed by blustery showers in western areas.
+    zh: 預計下午到傍晚會逐漸停止，隨後西部地區將出現狂風陣雨。
+B2 P2 S3: Highest temperatures will range from 8 to 11 degrees.
+    zh: 最高氣溫介於8到11度。
+B2 P3 S1: Fresh to strong and gusty southerly winds will veer southwesterly as the rain clears, with near gale or gale force winds possible along the coasts.
+    zh: 雨停時，強勁且帶陣風的南風將轉為西南風，沿海可能出現接近大風或大風等級的風。
+B2 P3 S2: A Status Yellow marine gale warning covers all Irish coasts and the Irish Sea from 6am on Thursday to 6am on Friday.
+    zh: 從星期四早上6點到星期五早上6點，黃色海上大風警報涵蓋愛爾蘭所有海岸和愛爾蘭海。
+B2 P4 S1: Heavy rain can cause localised flooding and difficult travelling conditions.
+    zh: 大雨可能造成局部淹水和交通困難。
+B2 P4 S2: Motorists are advised to slow down, allow extra braking distance and avoid driving through floodwater, while people should stay well back from exposed coastal areas.
+    zh: 建議駕駛人減速、預留更長的煞車距離並避免駛過積水，民眾則應遠離無遮蔽的沿海地區。
+B2 P5 S1: The weather is set to remain unsettled into the weekend, so people should keep an eye on the latest forecasts and warnings at met.ie.
+    zh: 天氣預計將持續不穩定到週末，因此民眾應留意 met.ie 上的最新預報和警報。
+
+## level C1
+C1 P1 S1: Met Éireann has issued a Status Yellow rain warning for County Kerry for Thursday, 17 December, as a vigorous band of rain and squally winds sweeps across the country.
+    zh: 隨著一道強勁的雨帶和狂風橫掃全國，愛爾蘭氣象局已對凱里郡發布12月17日星期四的黃色降雨警報。
+C1 P2 S1: Rain will push eastwards through the morning, turning torrential at times, especially in the southwest, before gradually clearing in the afternoon and evening.
+    zh: 雨勢將在早上向東推進，有時轉為傾盆大雨，尤其是在西南部，之後在下午和傍晚逐漸消散。
+C1 P2 S2: Blustery showers will follow in western areas, with highest temperatures of 8 to 11 degrees.
+    zh: 西部地區隨後將出現狂風陣雨，最高氣溫8到11度。
+C1 P3 S1: Fresh to strong and gusty southerly winds will veer southwesterly as the rain clears, potentially reaching near gale or gale force along exposed coasts.
+    zh: 雨停時，強勁且帶陣風的南風將轉為西南風，在無遮蔽的海岸可能達到接近大風或大風等級。
+C1 P3 S2: A Status Yellow marine gale warning is in force for all Irish coasts and the Irish Sea from 6am on Thursday until 6am on Friday.
+    zh: 從星期四早上6點到星期五早上6點，愛爾蘭所有海岸和愛爾蘭海都實施黃色海上大風警報。
+C1 P4 S1: Intense downpours can trigger localised flooding and treacherous driving conditions.
+    zh: 強降雨可能引發局部淹水和危險的行車狀況。
+C1 P4 S2: Motorists should reduce their speed, leave ample braking distance and steer clear of floodwater, while the public is urged to keep a safe distance from exposed coastlines.
+    zh: 駕駛人應降低車速、保持充足的煞車距離並避開積水，同時呼籲民眾與無遮蔽的海岸線保持安全距離。
+C1 P5 S1: With unsettled conditions set to persist into the weekend, people are advised to monitor the latest forecasts and warnings on met.ie.
+    zh: 由於不穩定的天氣預計持續到週末，建議民眾在 met.ie 上留意最新預報和警報。
+
+## level IELTS
+IELTS P1 S1: Met Éireann has issued a Status Yellow rain warning for County Kerry for Thursday, 17 December, as a substantial band of rain accompanied by strong winds traverses the country.
+    zh: 隨著一道伴隨強風的大範圍雨帶橫越全國，愛爾蘭氣象局已對凱里郡發布12月17日星期四的黃色降雨警報。
+IELTS P2 S1: Rain is forecast to advance eastwards during the morning and to become heavy at times, particularly in the southwest, before gradually clearing in the afternoon and evening.
+    zh: 預報指出，雨勢將在早上向東推進，有時轉為大雨，特別是在西南部，之後在下午和傍晚逐漸消散。
+IELTS P2 S2: Blustery showers are subsequently anticipated in western areas, with maximum temperatures of 8 to 11 degrees.
+    zh: 隨後預計西部地區將出現狂風陣雨，最高氣溫為8到11度。
+IELTS P3 S1: Fresh to strong and gusty southerly winds are expected to veer southwesterly as the rain clears, potentially reaching near gale or gale force in coastal areas.
+    zh: 雨停時，強勁且帶陣風的南風預計將轉為西南風，沿海地區可能達到接近大風或大風等級。
+IELTS P3 S2: Consequently, a Status Yellow marine gale warning is in effect for all Irish coasts and the Irish Sea from 6am on Thursday until 6am on Friday.
+    zh: 因此，從星期四早上6點到星期五早上6點，愛爾蘭所有海岸和愛爾蘭海都實施黃色海上大風警報。
+IELTS P4 S1: Heavy rainfall of this kind can result in localised flooding and hazardous travelling conditions.
+    zh: 這類強降雨可能導致局部淹水和危險的交通狀況。
+IELTS P4 S2: Motorists are therefore advised to reduce their speed, maintain a greater braking distance and refrain from driving through floodwater, while members of the public should remain at a safe distance from exposed coastlines.
+    zh: 因此建議駕駛人降低車速、保持更長的煞車距離，並避免駛過積水，民眾則應與無遮蔽的海岸線保持安全距離。
+IELTS P5 S1: Since conditions are expected to remain unsettled into the weekend, the public is encouraged to consult the latest forecasts and warnings on met.ie.
+    zh: 由於天氣預計將持續不穩定到週末，鼓勵民眾查閱 met.ie 上的最新預報和警報。
+
 
 # 2026-12-17-tw-1  (region TW)
 date: 2026-12-17 | rank: 1 | topic: 經濟 | main level: B2
