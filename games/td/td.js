@@ -177,10 +177,10 @@ async function drawMap(){
     for(let i=0;i<26;i++){ const tx=rnd()*LW, ty=rnd()*LH; if(distToPath(tx,ty)<45) continue; x.fillStyle="#9aa3a0"; x.strokeStyle="#1B2421"; x.lineWidth=2; x.beginPath(); x.ellipse(tx,ty,7+rnd()*6,5+rnd()*3,0,0,7); x.fill(); x.stroke(); }
   }
   const py=P0[1];
-  if(portal) x.drawImage(portal,840,py-100,150,150);
+  if(portal) x.drawImage(portal,815,py-124,170,145);   // stone arch: opening floor lands on the road start
   else { const pg=x.createRadialGradient(960,py,10,960,py,140); pg.addColorStop(0,"rgba(220,180,255,.95)"); pg.addColorStop(.5,"rgba(120,60,190,.55)"); pg.addColorStop(1,"rgba(60,20,120,0)"); x.fillStyle=pg; x.fillRect(800,py-140,160,280); }
   const g0=gy-85;
-  if(gate) x.drawImage(gate,-10,g0-60,110,220);
+  if(gate) x.drawImage(gate,-29,gy-129,150,147);   // tower: the door path ends on the road
   else { x.fillStyle="#8d8a83"; x.strokeStyle="#1B2421"; x.lineWidth=3; x.fillRect(0,g0,52,180); x.strokeRect(-3,g0,55,183);
     for(let i=0;i<6;i++) x.strokeRect(0,g0+i*30,26+(i%2)*26,30);
     for(let i=0;i<3;i++){ x.fillStyle="#8d8a83"; x.fillRect(4+i*16,g0-14,12,16); x.strokeRect(4+i*16,g0-14,12,16); }
