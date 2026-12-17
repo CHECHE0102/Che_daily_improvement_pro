@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-17",
+ "time": "16:00",
+ "topic": "I'm cold vs I have a cold (opening test A: ask the viewer)",
+ "kind": "english",
+ "chip": "別再說錯",
+ "music": "pzLofi",
+ "sources": [
+  "https://dictionary.cambridge.org/dictionary/english/cold"
+ ],
+ "lines": [
+  {
+   "en": "You're sneezing all day. I'm cold, or I have a cold? Which one?",
+   "zh": "「我感冒了」是 I'm cold 還是 I have a cold？<b>你選哪個？</b>",
+   "key": [
+    "Which"
+   ],
+   "art": "(t, L, H) => { return H.spot(1) + H.at(540, H.CY + 200, 0.75, H.person(t, {shirt:'var(--sky)', hair:'#2B2B2B', mouth:'o'})) + H.bubble('Achoo! I ___!', H.C, H.CY - 380, 1, 70) + H.pill(\"I'm cold?\", H.C, H.CY - 240, 1, 72) + H.pill('I have a cold?', H.C, H.CY - 115, 1, 72, '#fff'); }"
+  },
+  {
+   "en": "I'm cold means you feel cold.",
+   "zh": "<b>I'm cold</b>：我覺得冷。",
+   "key": [
+    "feel"
+   ],
+   "art": "(t, L, H) => { return H.spot(1) + H.pill(\"I'm cold\", H.C, H.CY - 260, H.pop(t, .05), 110) + H.pill('= I feel cold', H.C, H.CY - 40, H.pop(t, H.wt(L, 'feel') - .1), 80, '#fff'); }"
+  },
+  {
+   "en": "I have a cold means you're sick.",
+   "zh": "<b>I have a cold</b>：我感冒了。",
+   "key": [
+    "sick"
+   ],
+   "art": "(t, L, H) => { return H.spot(1) + H.pill('I have a cold', H.C, H.CY - 260, H.pop(t, .05), 96) + H.pill(\"= I'm sick\", H.C, H.CY - 40, H.pop(t, H.wt(L, 'sick') - .1), 80, '#fff'); }"
+  },
+  {
+   "en": "So when you're sneezing, say: I have a cold!",
+   "zh": "所以感冒要說 <b>I have a cold</b>！",
+   "key": [
+    "have"
+   ],
+   "art": "(t, L, H) => { const u = H.cl((t - .1) / .5, 0, 1); return H.spot(1) + H.pill(\"I'm cold\", H.C, H.CY - 280, 1, 80, '#fff') + H.cross(H.C, H.CY - 280, 90, u) + H.pill('I have a cold', H.C, H.CY - 40, H.pop(t, H.wt(L, 'have') - .2), 84) + H.tick(H.C + 360, H.CY - 40, H.pop(t, H.wt(L, 'have') + .3) * .7); }"
+  },
+  {
+   "en": "Follow for the next one!",
+   "zh": "<b>追蹤</b>，下一個更好用！",
+   "key": [
+    "Follow"
+   ],
+   "art": "(t, L, H) => { return H.spot(1) + H.at(540, H.CY + 150, 0.8, H.person(t, {shirt:'var(--sky)', hair:'#2B2B2B', mouth:'smile', wave:true})) + H.bubble('Follow for the next one!', H.C, H.CY - 330, H.pop(t, .1), 64); }"
+  }
+ ],
+ "outro": {
+  "en": "And play a daily English quiz on BinBin. Link below!",
+  "zh": "每天來 <b>BinBin</b> 玩英文題，連結在下面！",
+  "key": [
+   "BinBin"
+  ],
+  "art": "(t, L, H) => { const s = H.pop(t, 0, .5), u = H.fade(t, .3, .4); return H.spot(1) + H.at(H.C, H.CY - 170, .62 * s, H.phone(1, `<rect x='-150' y='-300' width='300' height='70' rx='20' fill='#14473A'/><rect x='-150' y='-190' width='300' height='110' rx='22' fill='#fff' stroke='#1B2421' stroke-width='6'/><rect x='-150' y='-50' width='300' height='90' rx='22' fill='#F2C230'/><rect x='-150' y='70' width='300' height='90' rx='22' fill='#fff' stroke='#1B2421' stroke-width='6'/><rect x='-150' y='190' width='300' height='90' rx='22' fill='#fff' stroke='#1B2421' stroke-width='6'/>`)) + `<g opacity='${u}'>${H.text('binbindaily.com', H.C, H.CY + 330, 92)}</g>`; }"
+ },
+ "caption": "🤧 打噴嚏、流鼻水一整天，你會說 I'm cold 還是 I have a cold？\n\nI'm cold = 我覺得冷\nI have a cold = 我感冒了\n\n📌 今天學到：\nI have a cold. 我感冒了\nI'm cold, can you close the window? 我好冷，可以關窗嗎？\n\n你選對了嗎？留言告訴我們 👇",
+ "yt_title": "「我感冒了」不是 I'm cold！差一個字意思差很多 🤧 #Shorts",
+ "hashtags": "#英文 #英文學習 #常見錯誤 #英文口說 #打工度假 #遊學 #LearnEnglish #BinBinDaily"
+}
