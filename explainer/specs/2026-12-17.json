@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-17",
+ "article": "2026-12-17-2",
+ "region": "IE",
+ "hosts": ["niamh", "mateo"],
+ "title": "BILLS UP AGAIN?",
+ "titleZh": "電費瓦斯又要漲？",
+ "summaryZh": "Flogas 1月18日起電費漲14.1%、瓦斯漲14.6%，專家料其他業者明年初跟進，建議比價換業者。",
+ "lines": [
+  {"who": "A", "scene": 0, "en": "Flogas will raise electricity and gas prices by over fourteen percent from January.",
+   "zh": "Flogas 從一月起，電費和瓦斯費要漲超過 14%。", "key": ["raise", "fourteen", "percent"]},
+  {"who": "B", "scene": 0, "en": "Again? How much more?", "zh": "又漲？要多付多少？", "key": ["Again"]},
+  {"who": "A", "scene": 1, "en": "Electricity goes up almost six euro a week. That's about three hundred euro a year.",
+   "zh": "電費每週多將近 6 歐元，一年大約多 300 歐元。", "key": ["Electricity", "week", "year"]},
+  {"who": "A", "scene": 1, "en": "Gas rises too, by about two hundred and forty euro a year.",
+   "zh": "瓦斯費也漲，一年大約多 240 歐元。", "key": ["Gas", "rises"]},
+  {"who": "B", "scene": 2, "en": "But why?", "zh": "可是為什麼？", "key": ["why"]},
+  {"who": "A", "scene": 2, "en": "Global gas problems. Wholesale prices rose about sixty percent in the second half of the year.",
+   "zh": "全球天然氣供應出問題，下半年批發價漲了大約 60%。", "key": ["Wholesale", "sixty", "percent"]},
+  {"who": "B", "scene": 3, "en": "Does everyone pay more?", "zh": "每個人都要多付嗎？", "key": ["everyone"]},
+  {"who": "A", "scene": 3, "en": "Only standard plans. Pay as you go and fixed price customers are safe until their contract ends.",
+   "zh": "只有標準方案會漲。預付卡和固定價格的客戶，合約結束前不受影響。", "key": ["standard", "fixed", "contract"]},
+  {"who": "B", "scene": 4, "en": "What happens next?", "zh": "接下來呢？", "key": ["next"]},
+  {"who": "A", "scene": 4, "en": "Experts say other suppliers will probably raise prices early in the new year.",
+   "zh": "專家說，其他業者明年初可能也會漲價。", "key": ["suppliers", "probably"]},
+  {"who": "A", "scene": 5, "en": "So compare prices and switch. It's one of the quickest ways to save.",
+   "zh": "所以記得比價、換業者，這是最快的省錢方法之一。", "key": ["compare", "switch", "save"]}
+ ],
+ "scenes": [
+  {"t": "number", "icon": "bolt", "value": "14%", "label": "FLOGAS PRICE RISE", "at": "fourteen"},
+  {"t": "compare", "items": [{"label": "ELECTRICITY", "value": 305, "text": "€305/YR"}, {"label": "GAS", "value": 243, "text": "€243/YR"}], "highlight": 0, "at": "Electricity"},
+  {"t": "trend", "from": 100, "to": 160, "fromLabel": "JAN–JUN", "toLabel": "JUL–DEC +60%", "dir": "up", "at": "sixty"},
+  {"t": "list", "items": [
+    {"icon": "house", "text": "STANDARD PLAN: UP", "at": "standard"},
+    {"icon": "phone", "text": "PAY AS YOU GO: NOT YET", "at": "Pay"},
+    {"icon": "key", "text": "FIXED PRICE: NOT YET", "at": "fixed"}], "at": "standard"},
+  {"t": "flow", "from": "factory", "to": "house", "item": "euro", "label": "OTHERS MAY FOLLOW", "stamp": "NEXT?", "at": "suppliers"},
+  {"t": "icon", "icon": "money", "stamp": "SWITCH!", "note": "比價、換業者省錢", "anim": "pulse", "at": "switch"}
+ ],
+ "vocab": [["raise prices", "漲價"], ["wholesale", "批發"], ["supplier", "供應商、業者"], ["switch", "轉換（業者）"]]
+}
