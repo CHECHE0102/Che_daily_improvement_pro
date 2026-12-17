@@ -884,6 +884,26 @@ IELTS P5 S1: Public opinion appears favourable.
 IELTS P5 S2: Frank Hsieh, who signed for Taiwan, said surveys show that more than 80 percent of Taiwanese feel close to Japan, while over 70 percent of Japanese feel the same way about Taiwan.
     zh: 代表台灣簽字的謝長廷說，調查顯示超過80%的台灣人覺得和日本親近，而超過70%的日本人對台灣也有同樣的感受。
 
+## reading questions (file reason/2026-12-17.json)
+Q1 [main]: What is the main purpose of the new Taiwan–Japan framework?
+   A. To cut all tariffs immediately
+   B. To replace the CPTPP with a two-country trade bloc
+   C. To make economic cooperation more regular and support Taiwan's wider trade ambitions  <- answer
+   D. To establish formal diplomatic relations
+   explanation: The framework creates a regular channel for talks in areas such as digital trade and resilience. It neither immediately reduces tariffs nor replaces the CPTPP, and the two sides continue to use their existing representative bodies.
+Q2 [infer]: What could Taiwan and Japan do if both identify a new area for cooperation?
+   A. Add it to the framework by mutual agreement  <- answer
+   B. Add it only after Taiwan joins the CPTPP
+   C. Require the other side to adopt it without consultation
+   D. Replace all the current priority areas
+   explanation: The passage says both sides can add new sectors if they agree. It does not require CPTPP membership, unilateral action or the removal of existing priorities.
+Q3 [purpose]: Why does the writer mention Taiwan's 2021 application to the CPTPP?
+   A. To date the signing of the new framework
+   B. To explain the broader trade goal Taipei hopes the framework will support  <- answer
+   C. To show that Japan opposes Taiwan's application
+   D. To explain why tariffs were lowered in 2021
+   explanation: The application provides context for Hsu's claim that the framework demonstrates readiness for the CPTPP. The framework was signed later, and the passage establishes neither Japanese opposition nor tariff cuts in 2021.
+
 
 # 2026-12-17-tw-2  (region TW)
 date: 2026-12-17 | rank: 2 | topic: 科技 | main level: B2
@@ -1014,6 +1034,26 @@ IELTS P4 S3: Wu responded that no science park had reported shortages and that f
     zh: 吳誠文回應說，沒有科學園區通報缺電，而且未來的需求都已經仔細規劃。
 IELTS P5 S1: Chang also stressed that, even as TSMC builds more plants abroad, its core operations will remain in Taiwan, a point that matters greatly to an economy that depends heavily on semiconductors.
     zh: 張忠謀也強調，即使台積電在海外興建更多工廠，它的核心營運仍會留在台灣；這一點對高度依賴半導體的經濟來說非常重要。
+
+## reading questions (file reason/2026-12-17.json)
+Q1 [main]: Which statement best summarises the passage?
+   A. TSMC will move its core operations overseas as soon as the park expands.
+   B. Local suppliers have abandoned the park after an environmental review.
+   C. The government has refused to expand the science park because of electricity concerns.
+   D. TSMC has shown interest in the expanded park, but a project there would depend on an environmental review.  <- answer
+   explanation: The opening reports TSMC's interest, and the article says any project depends on the review. The expansion was approved, the passage does not say suppliers abandoned the park, and Chang said core operations would remain in Taiwan.
+Q2 [infer]: What should readers infer from the government's approval of the expansion?
+   A. The expansion approval does not settle whether TSMC will build there.  <- answer
+   B. The environmental review is already complete.
+   C. TSMC's board has chosen the technology it will use.
+   D. The extra land is reserved entirely for TSMC.
+   explanation: The article separates approval of the land expansion from any TSMC project. The review is pending, the board would select the technology, and the additional land is intended mainly for local suppliers.
+Q3 [purpose]: Why does the writer mention local protests in 2023?
+   A. To explain why the current environmental review has already failed
+   B. To give the background to TSMC's possible return to Longtan  <- answer
+   C. To show that TSMC closed all of its operations in Longtan
+   D. To say that local opposition has now ended
+   explanation: The protests explain why TSMC cancelled its earlier factory plan and why its renewed interest matters. The current review has no reported outcome, TSMC still operates a nearby facility, and the passage does not say that opposition has ended.
 
 
 # 2026-12-17-tw-3  (region TW)
@@ -1157,3 +1197,23 @@ IELTS P5 S1: According to one forecaster, temperatures in Taipei could fall belo
     zh: 一位氣象專家表示，台北氣溫可能降到14度以下，苗栗以北的部分平地可能跌破8度。
 IELTS P5 S2: People are advised to prepare warm clothing and to be careful during the sharp swing in temperatures.
     zh: 建議民眾準備保暖衣物，並留意氣溫劇烈變化。
+
+## reading questions (file reason/2026-12-17.json)
+Q1 [main]: Which statement best summarises the passage?
+   A. All of Taiwan is under one rain warning until Tuesday.
+   B. Northern Taiwan faces rain and wind advisories on Thursday, with a colder spell expected from Sunday.  <- answer
+   C. Warmer weather will continue throughout the weekend and into next week.
+   D. The cold air has already arrived and all island transport is suspended.
+   explanation: The article describes separate Thursday advisories and forecasts a cold air mass from Sunday. It does not describe a single nationwide warning, sustained warmth or a confirmed shutdown of island transport.
+Q2 [infer]: What should someone planning to travel to an outlying island on Thursday infer?
+   A. Transport is guaranteed to run once the rain advisory expires.
+   B. Only people on mountain roads need to consider the weather.
+   C. It is worth checking ferry or flight schedules before leaving.  <- answer
+   D. Every passenger should wait until Tuesday because services have been cancelled.
+   explanation: The passage links rough seas to possible travel disruptions and recommends checking schedules. The end of the rain advisory does not guarantee services, and no blanket cancellation is reported.
+Q3 [purpose]: Why does the writer mention that the monsoon should weaken on Friday?
+   A. To show that the break before the colder spell is likely to be brief  <- answer
+   B. To predict that the heavy rain advisory will remain in force all weekend
+   C. To explain why Thursday's strong wind advisory covers Matsu
+   D. To suggest that the cold air mass will arrive earlier than forecast
+   explanation: Friday's milder weather is contrasted with a front on Saturday night and colder conditions from Sunday. The point is the brief respite, not an extension of the rain advisory, the geographic scope of the wind advisory, or an earlier arrival of cold air.
