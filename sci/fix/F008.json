@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-18",
+ "time": "16:00",
+ "topic": "open the light vs turn on the light (opening test B: act out the mix-up)",
+ "kind": "english",
+ "chip": "別再說錯",
+ "music": "pzLofi",
+ "sources": [
+  "https://dictionary.cambridge.org/dictionary/english/turn-on"
+ ],
+ "lines": [
+  {
+   "en": "Can you open the light? Open it? Like... this?",
+   "zh": "「幫我開燈」…他居然想把燈<b>打開</b>來？",
+   "key": [
+    "this"
+   ],
+   "art": "(t, L, H) => { const u = H.pop(t, H.wt(L, 'this') - .1); return H.spot(1) + H.at(320, H.CY + 200, 0.62, H.person(t, {shirt:'var(--sky)', hair:'#2B2B2B', mouth:'smile', wave:true})) + H.at(770, H.CY + 200, 0.62, H.person(t, {shirt:'#E8A33D', hair:'#7A4A2A', mouth:'o'})) + H.bubble('Can you open the light?', 430, H.CY - 340, 1, 58) + H.at(770, H.CY - 110, 1 + .1 * Math.sin(t * 9), `<g><circle cx='0' cy='-40' r='70' fill='#E8E4DA' stroke='#1B2421' stroke-width='8'/><rect x='-34' y='26' width='68' height='50' rx='10' fill='#8A8F8C' stroke='#1B2421' stroke-width='8'/></g>`) + H.pill('open it??', 770, H.CY + 10, u, 60, '#fff'); }"
+  },
+  {
+   "en": "No! For lights, we say turn on, not open.",
+   "zh": "不是！開燈要說 <b>turn on</b>，不是 open。",
+   "key": [
+    "turn"
+   ],
+   "art": "(t, L, H) => { const u = H.cl((t - .1) / .5, 0, 1); return H.spot(1) + H.pill('open the light', H.C, H.CY - 280, 1, 80, '#fff') + H.cross(H.C, H.CY - 280, 100, u) + H.pill('turn on the light', H.C, H.CY - 40, H.pop(t, H.wt(L, 'turn') - .2), 80) + H.tick(H.C + 400, H.CY - 40, H.pop(t, H.wt(L, 'turn') + .3) * .7); }"
+  },
+  {
+   "en": "Can you turn on the light? And later: turn it off.",
+   "zh": "<b>turn on</b> 開燈，<b>turn off</b> 關燈。",
+   "key": [
+    "off"
+   ],
+   "art": "(t, L, H) => { return H.spot(1) + H.at(H.C - 200, H.CY - 150, 1.2, `<g><circle cx='0' cy='-40' r='70' fill='#F2C230' stroke='#1B2421' stroke-width='8'/><rect x='-34' y='26' width='68' height='50' rx='10' fill='#8A8F8C' stroke='#1B2421' stroke-width='8'/></g>`) + H.pill('turn on', H.C - 200, H.CY + 60, H.pop(t, .1), 72) + H.at(H.C + 200, H.CY - 150, 1.2, `<g><circle cx='0' cy='-40' r='70' fill='#E8E4DA' stroke='#1B2421' stroke-width='8'/><rect x='-34' y='26' width='68' height='50' rx='10' fill='#8A8F8C' stroke='#1B2421' stroke-width='8'/></g>`) + H.pill('turn off', H.C + 200, H.CY + 60, H.pop(t, H.wt(L, 'off') - .2), 72, '#fff'); }"
+  },
+  {
+   "en": "Follow for the next one!",
+   "zh": "<b>追蹤</b>，下一個更好用！",
+   "key": [
+    "Follow"
+   ],
+   "art": "(t, L, H) => { return H.spot(1) + H.at(540, H.CY + 150, 0.8, H.person(t, {shirt:'#E8A33D', hair:'#7A4A2A', mouth:'smile', wave:true})) + H.bubble('Follow for the next one!', H.C, H.CY - 330, H.pop(t, .1), 64); }"
+  }
+ ],
+ "outro": {
+  "en": "Play a daily English quiz at binbindaily.com!",
+  "zh": "每天來 <b>binbindaily.com</b> 玩英文題！",
+  "key": [
+   "binbindaily"
+  ],
+  "art": "(t, L, H) => { const s = H.pop(t, 0, .5), u = H.fade(t, .3, .4); return H.spot(1) + H.at(H.C, H.CY - 170, .62 * s, H.phone(1, `<rect x='-150' y='-300' width='300' height='70' rx='20' fill='#14473A'/><rect x='-150' y='-190' width='300' height='110' rx='22' fill='#fff' stroke='#1B2421' stroke-width='6'/><rect x='-150' y='-50' width='300' height='90' rx='22' fill='#F2C230'/><rect x='-150' y='70' width='300' height='90' rx='22' fill='#fff' stroke='#1B2421' stroke-width='6'/><rect x='-150' y='190' width='300' height='90' rx='22' fill='#fff' stroke='#1B2421' stroke-width='6'/>`)) + `<g opacity='${u}'>${H.text('binbindaily.com', H.C, H.CY + 330, 92)}</g>`; }"
+ },
+ "caption": "💡 你會說 Can you open the light? 嗎？\n\n中文說「開燈」，英文不能用 open！\nturn on the light = 開燈\nturn off the light = 關燈\n\n📌 今天學到：\nCan you turn on the light? 可以開燈嗎？\nDon't forget to turn off the light. 記得關燈喔\n\n你以前也說過 open the light 嗎？留言告訴我們 👇",
+ "yt_title": "「開燈」不是 open the light！英文要這樣說 💡 #Shorts",
+ "hashtags": "#英文 #英文學習 #常見錯誤 #英文口說 #打工度假 #遊學 #LearnEnglish #BinBinDaily"
+}
