@@ -608,7 +608,7 @@ function showRail(sel){
       <ellipse cx="358" cy="264" rx="40" ry="24" fill="#b9dca5"/><text x="358" y="268" font-size="11" fill="#4a7a3a" font-weight="700" text-anchor="middle">Phoenix Park</text>
       <polyline points="91,214 241,189 365,190 414,190 473,209 567,239 616,310" stroke="#a9cfe4" stroke-width="3" fill="none"/>
       <polyline points="0,262 269,269 317,279 358,291 406,309 445,315 497,321 538,327 613,324 656,319 690,307" stroke="#7fb8d8" stroke-width="8" fill="none" stroke-linecap="round"/><text x="200" y="290" font-size="12" fill="#3a7ca5" font-weight="700">River Liffey</text></g>
-    <image href="${A}assets/art/td/rail-map-v2.webp" x="0" y="0" width="960" height="540" preserveAspectRatio="none" onload="this.parentNode.querySelectorAll('.rbg').forEach(e=>e.remove())"/><text x="880" y="330" font-size="15" fill="#fff" font-weight="900" text-anchor="middle" paint-order="stroke" stroke="#2f7fa8" stroke-width="4">Dublin Bay</text>`;
+    <text x="880" y="330" font-size="15" fill="#fff" font-weight="900" text-anchor="middle" paint-order="stroke" stroke="#2f7fa8" stroke-width="4">Dublin Bay</text>`;
   LINES.forEach((L,li)=>{ const P=[RAIL_C,...RAIL_PTS[L.k]]; svg+=`<polyline points="${P.map(p=>p.join(",")).join(" ")}" fill="none" stroke="${L.col}" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>`;
     const e=P[P.length-1]; svg+=`<text x="${e[0]+(li===2?-6:8)}" y="${e[1]+(li===0?44:li===1?62:-46)}" font-size="14" font-weight="900" fill="${L.col}" paint-order="stroke" stroke="#fff" stroke-width="4" text-anchor="${li===2?"start":"end"}">${t("ln_"+L.k)}</text>`; });
   LINES.forEach((L,li)=>RAIL_PTS[L.k].forEach((p,i)=>{ svg+=st(`${L.k}-${i}`,li,i,p); }));
@@ -617,6 +617,9 @@ function showRail(sel){
   s.innerHTML=svg+`<div style="position:absolute;left:10px;top:8px;max-width:420px;background:rgba(255,253,245,.9);border:2px solid #1B2421;border-radius:12px;padding:6px 12px"><b style="font-size:22px">${t("railT")}</b><p style="margin:2px 0 0;font-size:13px;font-weight:600;color:#355">${t("railSub")}</p></div>
     <button class="big" id="rExit" style="position:absolute;right:12px;top:10px;width:auto;padding:6px 14px;font-size:15px;margin:0;background:#fff">✕</button><div id="rCard"></div>`;
   stage.appendChild(s);
+  /* painted map as a plain <img> under the SVG: an SVG <image> rendered as a blue blur on iPhone (12/18) */
+  const rm=new Image(); rm.alt=""; rm.style.cssText="position:absolute;inset:0;width:960px;height:540px;pointer-events:none";
+  rm.onload=()=>{ s.querySelectorAll(".rbg").forEach(e=>e.style.display="none"); }; rm.src=A+"assets/art/td/rail-map-v2.webp"; s.insertBefore(rm,s.firstChild);
   s.querySelector("#rExit").addEventListener("pointerdown",e=>{ e.stopPropagation(); askClose(); });
   s.querySelectorAll(".rst").forEach(g=>g.addEventListener("pointerdown",e=>{ e.stopPropagation(); railCard(s,g.dataset.id); }));
   if(sel) railCard(s,sel);
