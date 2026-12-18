@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-18",
+ "article": "2026-12-18",
+ "region": "IE",
+ "hosts": ["conor", "zanele"],
+ "title": "WHY PAY MORE AGAIN?",
+ "titleZh": "房貸為什麼又要多繳？",
+ "summaryZh": "歐洲央行今年第三度升息，12月23日存款利率升至2.75%，愛爾蘭約十萬筆追蹤型房貸每月將多繳約17到18歐元。",
+ "lines": [
+  {"who": "A", "scene": 0, "en": "The European Central Bank has raised interest rates again, to two point seven five percent.",
+   "zh": "歐洲央行再度升息，利率升到 2.75%。", "key": ["raised", "interest", "rates"]},
+  {"who": "B", "scene": 1, "en": "Again? Why?",
+   "zh": "又升？為什麼？", "key": ["Why"]},
+  {"who": "A", "scene": 1, "en": "Prices are rising too fast. Inflation hit three point seven percent, but the target is two.",
+   "zh": "物價漲太快了。通膨達到 3.7%，但目標是 2%。", "key": ["Inflation", "target"]},
+  {"who": "B", "scene": 2, "en": "So who pays more?",
+   "zh": "那誰要多付錢？", "key": ["pays", "more"]},
+  {"who": "A", "scene": 2, "en": "About one hundred thousand tracker mortgages in Ireland. They feel it almost immediately.",
+   "zh": "愛爾蘭大約十萬筆追蹤型房貸，幾乎馬上就會感受到。", "key": ["tracker", "mortgages", "immediately"]},
+  {"who": "B", "scene": 3, "en": "How much more?",
+   "zh": "要多付多少？", "key": ["much"]},
+  {"who": "A", "scene": 3, "en": "With one hundred and fifty thousand euro left, about seventeen or eighteen euro a month.",
+   "zh": "如果還剩十五萬歐元要還，每月大約多 17 到 18 歐元。", "key": ["seventeen", "month"]},
+  {"who": "B", "scene": 4, "en": "And fixed rates?",
+   "zh": "那固定利率呢？", "key": ["fixed", "rates"]},
+  {"who": "A", "scene": 4, "en": "They're protected for now. But savers may get slightly better returns.",
+   "zh": "目前不受影響。而存款的人可能會拿到稍微好一點的利息。", "key": ["protected", "savers"]},
+  {"who": "B", "scene": 5, "en": "What happens next?",
+   "zh": "接下來呢？", "key": ["next"]},
+  {"who": "A", "scene": 5, "en": "The rise starts on December twenty-third, and lenders will probably raise fixed rates for new customers soon.",
+   "zh": "升息 12 月 23 日生效，銀行可能很快也會調高新客戶的固定利率。", "key": ["December", "lenders", "new"]}
+ ],
+ "scenes": [
+  {"t": "trend", "from": "2.50%", "to": "2.75%", "fromLabel": "SEPT", "toLabel": "DEC 23", "dir": "up", "at": "raised"},
+  {"t": "compare", "items": [{"label": "INFLATION", "value": 3.7, "text": "3.7%"}, {"label": "TARGET", "value": 2, "text": "2%"}], "highlight": 0, "at": "Inflation"},
+  {"t": "grid", "icon": "house", "label": "≈ 100,000 TRACKER MORTGAGES", "at": "tracker"},
+  {"t": "price", "icon": "euro", "amount": "+€17–18", "unit": "/month", "note": "還剩15萬歐元的房貸", "at": "seventeen"},
+  {"t": "versus", "left": {"icon": "key", "label": "FIXED: SAFE FOR NOW"}, "right": {"icon": "money", "label": "SAVERS: A BIT MORE"}, "at": "protected"},
+  {"t": "timeline", "points": [{"when": "DEC 23", "text": "RATE RISE STARTS", "at": "December"}, {"when": "SOON", "text": "NEW FIXED RATES UP", "at": "lenders"}], "at": "next"}
+ ],
+ "vocab": [["interest rates", "利率"], ["inflation", "通貨膨脹"], ["tracker mortgage", "追蹤型房貸"], ["savers", "存款人"]]
+}
