@@ -24,8 +24,8 @@ ECB Raises Interest Rates Again: What It Means for Irish Mortgages
 ## level A2
 A2 P1 S1: The European Central Bank (ECB) put up its interest rates again on Thursday.
     zh: 歐洲中央銀行（歐洲央行）星期四再次調高利率。
-A2 P1 S2: Its rate for bank deposits is now 2.75%.
-    zh: 它的銀行存款利率現在是2.75%。
+A2 P1 S2: Its rate for bank deposits will be 2.75% from 23 December.
+    zh: 它的銀行存款利率將從12月23日起調為2.75%。
 A2 P1 S3: This is the third rise this year.
     zh: 這是今年第三次升息。
 A2 P2 S1: Why did the ECB do this?
@@ -58,8 +58,8 @@ A2 P5 S2: But banks may soon put up fixed rates for new customers.
 ## level B1
 B1 P1 S1: The European Central Bank (ECB) raised interest rates again on Thursday.
     zh: 歐洲中央銀行（歐洲央行）星期四再次升息。
-B1 P1 S2: Its deposit rate went up by 0.25 percentage points to 2.75%.
-    zh: 它的存款利率上調0.25個百分點，達到2.75%。
+B1 P1 S2: Its deposit rate will go up by 0.25 percentage points to 2.75% on 23 December.
+    zh: 它的存款利率將於12月23日上調0.25個百分點，達到2.75%。
 B1 P1 S3: This is the highest level since February 2025.
     zh: 這是2025年2月以來的最高水準。
 B1 P1 S4: Most experts expected the move.
@@ -104,8 +104,8 @@ B1 P7 S2: However, people with savings may get slightly better returns.
     zh: 不過，有存款的人可能會得到稍微好一點的報酬。
 
 ## level B2
-B2 P1 S1: The European Central Bank (ECB) has raised interest rates for the third time this year, lifting its deposit rate by 0.25 percentage points to 2.75%.
-    zh: 歐洲中央銀行（歐洲央行）今年第三度升息，將存款利率調高0.25個百分點至2.75%。
+B2 P1 S1: The European Central Bank (ECB) has raised interest rates for the third time this year, with its deposit rate due to rise by 0.25 percentage points to 2.75% on 23 December.
+    zh: 歐洲中央銀行（歐洲央行）今年第三度升息，存款利率將於12月23日調高0.25個百分點至2.75%。
 B2 P1 S2: The widely expected decision, announced on Thursday, takes the rate to its highest level since February 2025 and is likely to be the final increase under ECB president Christine Lagarde.
     zh: 這項普遍在預料之中的決定於星期四宣布，使利率升至2025年2月以來的最高水準，而且很可能是歐洲央行總裁克莉絲蒂娜・拉加德任內的最後一次升息。
 B2 P2 S1: The bank acted mainly to tackle stubborn inflation, which reached 3.7% across the eurozone in November, well above its 2% target.
@@ -130,8 +130,8 @@ B2 P7 S1: More broadly, higher rates make borrowing more expensive, while savers
     zh: 更廣泛地說，利率升高會讓借貸更昂貴，而儲蓄者則可能獲得稍好的報酬。
 
 ## level C1
-C1 P1 S1: The European Central Bank (ECB) has tightened monetary policy once more, raising its deposit rate by a quarter of a percentage point to 2.75%, its highest level since February 2025.
-    zh: 歐洲中央銀行（歐洲央行）再度緊縮貨幣政策，將存款利率調高四分之一個百分點至2.75%，為2025年2月以來的最高水準。
+C1 P1 S1: The European Central Bank (ECB) has tightened monetary policy once more, with its deposit rate due to rise by a quarter of a percentage point to 2.75% on 23 December, its highest level since February 2025.
+    zh: 歐洲中央銀行（歐洲央行）再度緊縮貨幣政策，存款利率將於12月23日調高四分之一個百分點至2.75%，為2025年2月以來的最高水準。
 C1 P1 S2: The widely anticipated move, announced on Thursday, marks the third increase this year and is expected to be the last under the stewardship of ECB president Christine Lagarde.
     zh: 這項普遍預期中的舉措於星期四宣布，是今年第三次升息，預料也將是歐洲央行總裁克莉絲蒂娜・拉加德掌舵期間的最後一次。
 C1 P2 S1: The decision was driven chiefly by persistent inflation, which stood at 3.7% across the eurozone in November, far exceeding the bank's 2% target.
@@ -156,8 +156,8 @@ C1 P7 S1: In broad terms, dearer borrowing is the inevitable corollary of higher
     zh: 大致而言，借貸成本上升是利率升高的必然結果，不過儲蓄者可能會獲得略佳的報酬。
 
 ## level IELTS
-IELTS P1 S1: The European Central Bank (ECB) has raised interest rates once again, increasing its deposit rate by 0.25 percentage points to 2.75%, the highest level since February 2025.
-    zh: 歐洲中央銀行（歐洲央行）再次升息，將存款利率調高0.25個百分點至2.75%，為2025年2月以來的最高水準。
+IELTS P1 S1: The European Central Bank (ECB) has raised interest rates once again, with its deposit rate due to rise by 0.25 percentage points to 2.75% on 23 December, the highest level since February 2025.
+    zh: 歐洲中央銀行（歐洲央行）再次升息，存款利率將於12月23日調高0.25個百分點至2.75%，為2025年2月以來的最高水準。
 IELTS P1 S2: The decision, which was announced on Thursday and had been widely anticipated, constitutes the third increase this year and is likely to be the final one under ECB president Christine Lagarde.
     zh: 這項決定於星期四宣布，早已在普遍預期之中，是今年第三次升息，而且很可能是歐洲央行總裁克莉絲蒂娜・拉加德任內的最後一次。
 IELTS P2 S1: The principal rationale for the decision was persistently high inflation, which reached 3.7% in the eurozone in November, substantially above the bank's 2% target.
@@ -169,7 +169,7 @@ IELTS P3 S1: This increase represents the continuation of a notable policy rever
 IELTS P3 S2: Rates peaked at 4% in September 2023 and were subsequently reduced throughout 2024 and 2025; nevertheless, they began to rise again in 2026, with the deposit rate reaching 2.25% in June and 2.50% in September.
     zh: 利率在2023年9月達到4%的高峰，隨後在2024年和2025年間持續下調；然而，利率在2026年再度上升，存款利率在6月達到2.25%，9月達到2.50%。
 IELTS P4 S1: According to Darragh Cassidy of the price-comparison site Bonkers.ie, the main refinancing rate will increase from 2.65% to 2.90%.
-    zh: 根據比價網站Bonkers.ie的達拉・卡西迪表示，主要再融資利率將從2.65%升至2.90%。
+    zh: 比價網站Bonkers.ie的達拉・卡西迪表示，主要再融資利率將從2.65%升至2.90%。
 IELTS P4 S2: Consequently, the approximately 100,000 tracker mortgage holders remaining in Ireland will experience the effects almost immediately, since their repayments are directly linked to ECB rates.
     zh: 因此，愛爾蘭仍有的約十萬名追蹤型房貸戶幾乎會立即感受到影響，因為他們的還款額與歐洲央行利率直接掛鉤。
 IELTS P4 S3: A borrower with €150,000 outstanding over 10 to 15 years would pay approximately €17 to €18 more per month, or just over €200 annually.
@@ -239,8 +239,8 @@ A2 P2 S3: Some users watch more than 500 videos a day.
     zh: 有些使用者一天看超過500支影片。
 A2 P3 S1: Now TikTok must change the app.
     zh: 現在TikTok必須修改這個應用程式。
-A2 P3 S2: It must turn off endless scrolling and autoplay.
-    zh: 它必須關掉無限滑動和自動播放。
+A2 P3 S2: It must turn off endless scrolling and make autoplay off by default.
+    zh: 它必須停用無限滑動，並預設關閉自動播放。
 A2 P3 S3: It must also stop children from using the app at night.
     zh: 它也必須阻止兒童在夜間使用這個應用程式。
 A2 P4 S1: TikTok says it strongly disagrees.
@@ -339,8 +339,8 @@ IELTS P2 S3: The features under scrutiny include endless scrolling, autoplay and
     zh: 受到審視的功能包括無限滑動、自動播放和高度個人化的動態，而研究顯示，13至17歲的青少年中有29%花在這個應用程式上的時間明顯超過原本的打算。
 IELTS P3 S1: Consequently, TikTok is required to disable endless scrolling, deactivate autoplay by default, introduce effective screen-time breaks and prevent minors from using the app at night.
     zh: 因此，TikTok必須停用無限滑動、預設關閉自動播放、引入有效的螢幕時間休息，並防止未成年人在夜間使用該應用程式。
-IELTS P3 S2: Further penalties are contingent upon whether it complies by late May 2027.
-    zh: 是否會有進一步的處罰，取決於它能否在2027年5月下旬前遵守規定。
+IELTS P3 S2: It must set out its measures by late May 2027, and further penalties are contingent upon whether it complies with the decision.
+    zh: 它必須在2027年5月下旬前提出改善措施，是否會有進一步的處罰，則取決於它是否遵守這項決定。
 IELTS P4 S1: EU tech commissioner Henna Virkkunen argued that the app functions like a slot machine available to children 24 hours a day and that platforms should not prioritise profits over well-being.
     zh: 歐盟科技執委亨娜・維爾庫寧認為，這個應用程式的運作就像一台兒童一天24小時都能使用的吃角子老虎機，平台不應把利潤置於福祉之上。
 IELTS P4 S2: Nevertheless, TikTok strongly disagrees, maintaining that it engaged in good faith, and describes the decision as political rather than evidence-based.
@@ -355,12 +355,12 @@ Q1 [main]: What is the main idea of the passage?
    C. The EU has banned TikTok for users under 18 at night and in schools.
    D. The EU has fined TikTok a record sum for addictive design that harms young users and ordered changes, which TikTok plans to challenge.  <- answer
    explanation: The Commission "imposed a fine of €1.91 billion" because TikTok "failed to protect users, particularly children, from the harmful consequences of its addictive design", and "The company intends to appeal to the EU courts."
-Q2 [infer]: What can be inferred from the statement that "Further penalties are contingent upon whether it complies by late May 2027"?
+Q2 [infer]: What can be inferred about TikTok's obligations after the fine?
    A. TikTok has already paid all the penalties it will ever face.
-   B. TikTok could be fined again if it has not made the required changes by that deadline.  <- answer
+   B. TikTok could face further penalties if it fails to comply with the decision.  <- answer
    C. The required changes will only take effect after 2028.
    D. The EU has withdrawn its demands until the appeal is decided.
-   explanation: Additional penalties depend on compliance with the orders to "disable endless scrolling, deactivate autoplay by default" and so on, so failure to comply by late May 2027 could bring further fines.
+   explanation: TikTok must set out its measures by late May 2027, and "further penalties are contingent upon whether it complies with the decision", so failing to comply could lead to more fines.
 Q3 [tone]: How would you describe Henna Virkkunen's attitude towards TikTok's design?
    A. Strongly critical  <- answer
    B. Cautiously approving
@@ -745,7 +745,7 @@ US House Passes Bill to Speed Up Arms Sales to Taiwan
 ## level A2
 A2 P1 S1: The United States wants to help Taiwan get weapons faster.
     zh: 美國想幫助台灣更快取得武器。
-A2 P1 S2: On Wednesday, December 16, the US House of Representatives passed a new law.
+A2 P1 S2: On Wednesday, December 16, the US House of Representatives passed a bill.
     zh: 12月16日星期三，美國眾議院通過了一項新法案。
 A2 P1 S3: Its name is the PORCUPINE Act.
     zh: 它的名字叫做「豪豬法案」。
@@ -759,8 +759,8 @@ A2 P3 S1: The Senate passed the law last year.
     zh: 參議院去年已經通過這項法案。
 A2 P3 S2: Now it goes to President Donald Trump.
     zh: 現在法案送到川普總統那裡。
-A2 P3 S3: He needs to sign it.
-    zh: 他需要簽署它。
+A2 P3 S3: It will become law if he signs it.
+    zh: 如果他簽署，它就會成為法律。
 A2 P4 S1: With the new law, the US can sell weapons to Taiwan more quickly.
     zh: 有了新法，美國可以更快地把武器賣給台灣。
 A2 P4 S2: Some steps will take only 15 days.
@@ -902,8 +902,8 @@ A2 P1 S1: China is building a very big new airport in Xiamen.
     zh: 中國正在廈門興建一座非常大的新機場。
 A2 P1 S2: It will open on January 21.
     zh: 它將在1月21日啟用。
-A2 P1 S3: The airport is only about 10 kilometres from Kinmen, an island that belongs to Taiwan.
-    zh: 這座機場距離屬於台灣的金門島只有大約10公里。
+A2 P1 S3: The airport is only about 10 kilometres from the airport on Kinmen, an island controlled by Taiwan.
+    zh: 這座機場距離台灣管轄的金門島上的機場只有大約10公里。
 A2 P2 S1: Kinmen has a small airport.
     zh: 金門有一座小機場。
 A2 P2 S2: It has about 80 to 100 flights a day.
@@ -1120,8 +1120,8 @@ B2 P2 S1: A heavy rain advisory was issued early on Friday for Taipei, New Taipe
     zh: 星期五清晨，氣象署對台北、新北、基隆和宜蘭發布大雨特報，其中基隆北海岸和台北山區風險最高。
 B2 P2 S2: The agency warned of landslides and falling rocks in hilly areas.
     zh: 該署提醒山區注意坍方和落石。
-B2 P2 S3: Separately, a land strong wind advisory covers 13 cities and counties along the west coast, from New Taipei to Pingtung, as well as Penghu and Matsu, from Friday morning until Saturday night.
-    zh: 另外，陸上強風特報涵蓋西部沿海從新北到屏東的13個縣市，以及澎湖和馬祖，時間從星期五早上到星期六晚上。
+B2 P2 S3: Separately, a land strong wind advisory covers 13 cities and counties in total, including areas from New Taipei to Pingtung and the outlying islands of Penghu and Matsu, from Friday morning until Saturday night.
+    zh: 另外，陸上強風特報涵蓋共13個縣市，包括新北至屏東一帶，以及離島澎湖和馬祖，時間從星期五早上到星期六晚上。
 B2 P2 S4: Average winds could reach Beaufort force 6, with gusts of force 8.
     zh: 平均風力可達蒲福風級6級，陣風可達8級。
 B2 P3 S1: Friday itself will be relatively mild, with highs of 24 to 27°C in the north and up to 30°C in the south.
@@ -1168,8 +1168,8 @@ IELTS P2 S1: Early on Friday, a heavy rain advisory was announced for Taipei, Ne
     zh: 星期五清晨，台北、新北、基隆和宜蘭被發布大雨特報。
 IELTS P2 S2: The Keelung north coast and the Taipei mountains face the greatest risk, and the agency cautioned that saturated slopes could trigger landslides and rockfalls.
     zh: 基隆北海岸和台北山區風險最大，氣象署提醒，吸飽雨水的山坡可能引發坍方和落石。
-IELTS P3 S1: At the same time, a land strong wind advisory is in effect for 13 cities and counties stretching from New Taipei to Pingtung, together with Penghu and Matsu, until Saturday night.
-    zh: 同時，從新北延伸到屏東的13個縣市，加上澎湖和馬祖，陸上強風特報生效至星期六晚上。
+IELTS P3 S1: At the same time, a land strong wind advisory is in effect for 13 cities and counties in total, including areas from New Taipei to Pingtung as well as Penghu and Matsu, until Saturday night.
+    zh: 同時，陸上強風特報涵蓋從新北到屏東一帶以及澎湖和馬祖，合計13個縣市，生效至星期六晚上。
 IELTS P3 S2: Average wind speeds may reach Beaufort force 6, while gusts could attain force 8, posing a danger to trees, temporary structures and motorists.
     zh: 平均風速可能達到蒲福風級6級，陣風可達8級，對樹木、臨時結構物和駕駛人構成危險。
 IELTS P4 S1: Although Friday will remain comparatively mild, a front is forecast to cross Taiwan between Saturday night and Sunday.
