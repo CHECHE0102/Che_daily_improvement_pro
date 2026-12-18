@@ -17,11 +17,19 @@ html,body{margin:0;height:100%;background:#16201b;font-family:-apple-system,"Pin
 #hud button{pointer-events:auto;background:rgba(27,36,33,.82);color:#fff;border:0;border-radius:20px;padding:6px 12px;font-weight:800;font-size:15px}
 #hud button.on{background:var(--gold);color:var(--ink)}
 #help{background:#ffe680!important;color:#1B2421!important}
-/* win screen: each earned star is stamped on */
-.stamps{display:flex;justify-content:center;gap:14px;margin:6px 0 4px}
-.stamp{font-size:58px;line-height:1;opacity:0;animation:stampIn .42s cubic-bezier(.2,1.6,.4,1) forwards;filter:drop-shadow(0 3px 0 rgba(0,0,0,.25))}
-.stamp:not(.on){color:#b9b2a3;font-size:50px}
-@keyframes stampIn{0%{opacity:0;transform:scale(3) rotate(-25deg)}60%{opacity:1;transform:scale(.85) rotate(6deg)}100%{opacity:1;transform:scale(1) rotate(0)}}
+/* win screen: only earned stars, stamped harder the more you earn; 3 stars: middle one last, raised and bigger */
+.stamps{display:flex;justify-content:center;align-items:flex-end;gap:14px;margin:6px 0 4px;min-height:70px}
+.stamp{font-size:58px;line-height:1;opacity:0;filter:drop-shadow(0 3px 0 rgba(0,0,0,.25));animation:stamp1 .45s cubic-bezier(.2,1.4,.4,1) forwards}
+.s2 .stamp{animation-name:stamp2;animation-duration:.4s}
+.s3 .stamp{font-size:50px;animation-name:stamp3;animation-duration:.36s}
+.s3 .stamp.mid{font-size:76px;margin-bottom:22px;animation-name:stamp3m;animation-duration:.42s}
+@keyframes stamp1{0%{opacity:0;transform:scale(1.8) rotate(-10deg)}70%{opacity:1;transform:scale(.95)}100%{opacity:1;transform:scale(1)}}
+@keyframes stamp2{0%{opacity:0;transform:scale(2.8) rotate(-20deg)}60%{opacity:1;transform:scale(.86) rotate(5deg)}100%{opacity:1;transform:scale(1)}}
+@keyframes stamp3{0%{opacity:0;transform:scale(3.4) rotate(-25deg)}55%{opacity:1;transform:scale(.8) rotate(7deg)}100%{opacity:1;transform:scale(1)}}
+@keyframes stamp3m{0%{opacity:0;transform:scale(4.5) rotate(-30deg)}50%{opacity:1;transform:scale(.72) rotate(8deg)}75%{transform:scale(1.12)}100%{opacity:1;transform:scale(1)}}
+.won.s2 .card{animation:wonPop .3s ease-out,thud2 .3s 1.1s}.won.s3 .card{animation:wonPop .3s ease-out,thud3 .45s 1.55s}
+@keyframes thud2{30%{transform:translateY(4px)}}
+@keyframes thud3{15%{transform:translate(-6px,7px)}35%{transform:translate(6px,-4px)}55%{transform:translate(-4px,3px)}75%{transform:translate(2px,-1px)}}
 .won .card{animation:wonPop .3s ease-out}
 @keyframes wonPop{from{transform:scale(.9);opacity:.4}to{transform:scale(1);opacity:1}}
 /* the ❓ button stays usable during the word quiz (HUD sits above the quiz layer); the other HUD buttons wait */
