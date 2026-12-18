@@ -1,0 +1,195 @@
+{
+ "date": "2026-12-18",
+ "items": {
+  "2026-12-18": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "The ECB has cut interest rates to protect households from rising energy prices.",
+     "The ECB has raised rates again to fight high inflation, and the effect on Irish households depends largely on the type of loan they have.",
+     "Irish fixed-rate mortgage holders will face immediate increases in their monthly repayments.",
+     "Christine Lagarde has announced that the ECB will keep raising rates throughout 2027."
+    ],
+    "a": 1,
+    "exp": "The passage reports that the ECB raised its deposit rate \"to 2.75%\" because of \"persistently high inflation\", and concludes that \"the extent to which households are affected is contingent upon their type of loan\"."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about borrowers whose fixed-rate deals are ending soon?",
+    "opts": [
+     "They will benefit because savers obtain marginally improved returns.",
+     "They will be unaffected because fixed rates are protected by law.",
+     "They are likely to face noticeably higher repayments when they move to a new rate.",
+     "They will automatically be switched to tracker mortgages."
+    ],
+    "a": 2,
+    "exp": "Rachel McGovern says \"those coming off fixed-rate agreements will probably encounter a considerable increase in repayments\", and lenders \"are likely to raise fixed rates for new customers\"."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer mention a borrower with \"€150,000 outstanding over 10 to 15 years\"?",
+    "opts": [
+     "To give a concrete example of how much the rise will cost a tracker mortgage holder.",
+     "To show that most Irish homeowners have very small mortgages.",
+     "To argue that the ECB's decision was a mistake.",
+     "To explain why savers will earn more interest."
+    ],
+    "a": 0,
+    "exp": "Right after stating that tracker holders \"will experience the effects almost immediately\", the writer illustrates this: such a borrower \"would pay approximately €17 to €18 more per month, or just over €200 annually\"."
+   }
+  ],
+  "2026-12-18-2": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "TikTok has agreed to remove all personalised feeds after a court ruling in Dublin.",
+     "Studies show that most teenagers in the EU spend less time on TikTok than they intend.",
+     "The EU has banned TikTok for users under 18 at night and in schools.",
+     "The EU has fined TikTok a record sum for addictive design that harms young users and ordered changes, which TikTok plans to challenge."
+    ],
+    "a": 3,
+    "exp": "The Commission \"imposed a fine of €1.91 billion\" because TikTok \"failed to protect users, particularly children, from the harmful consequences of its addictive design\", and \"The company intends to appeal to the EU courts.\""
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred from the statement that \"Further penalties are contingent upon whether it complies by late May 2027\"?",
+    "opts": [
+     "TikTok has already paid all the penalties it will ever face.",
+     "TikTok could be fined again if it has not made the required changes by that deadline.",
+     "The required changes will only take effect after 2028.",
+     "The EU has withdrawn its demands until the appeal is decided."
+    ],
+    "a": 1,
+    "exp": "Additional penalties depend on compliance with the orders to \"disable endless scrolling, deactivate autoplay by default\" and so on, so failure to comply by late May 2027 could bring further fines."
+   },
+   {
+    "type": "tone",
+    "q": "How would you describe Henna Virkkunen's attitude towards TikTok's design?",
+    "opts": [
+     "Strongly critical",
+     "Cautiously approving",
+     "Indifferent",
+     "Openly sympathetic"
+    ],
+    "a": 0,
+    "exp": "She \"argued that the app functions like a slot machine available to children 24 hours a day and that platforms should not prioritise profits over well-being\" — a clearly disapproving comparison."
+   }
+  ],
+  "2026-12-18-3": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "Ireland has banned all nicotine pouches for adults from Thursday.",
+     "Ireland has made it a criminal offence to sell any nicotine product to under-18s, though questions remain about enforcement.",
+     "Sales of nicotine pouches in Ireland have fallen sharply because of new packaging rules.",
+     "The Health Minister has decided not to regulate flavours or advertising of nicotine products."
+    ],
+    "a": 1,
+    "exp": "The passage states that \"it is a criminal offence in Ireland to sell nicotine pouches, or any other nicotine product, to individuals under the age of 18\", while \"critics question whether the ban can be enforced effectively\"."
+   },
+   {
+    "type": "infer",
+    "q": "What does the phrase \"future-proofed\" suggest about the new law?",
+    "opts": [
+     "It will expire automatically after a few years.",
+     "It only applies to products already on sale in 2026.",
+     "It is designed to cover new kinds of nicotine products without needing to be changed.",
+     "It allows the industry to create new products for children."
+    ],
+    "a": 2,
+    "exp": "The law \"will apply automatically to any nicotine products developed subsequently\", so that \"the industry cannot exploit regulatory loopholes to foster a new generation of nicotine users\"."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer mention that some pouches contain \"up to 20mg of nicotine, approximately twice the quantity in a cigarette\"?",
+    "opts": [
+     "To suggest that pouches are a safer alternative to cigarettes.",
+     "To explain how pouches are placed under the lip.",
+     "To argue that the fines in the new law are too high.",
+     "To highlight how strong these products can be, which helps explain concern about young users."
+    ],
+    "a": 3,
+    "exp": "The figure appears alongside the products' \"numerous flavours and vivid packaging\", rising sales and principals' \"concern about pupils using them in school\", emphasising the potential harm to young people."
+   }
+  ],
+  "2026-12-18-4": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "The ESRI warns that Ireland relies too heavily on tech companies' corporation tax and should save more of it.",
+     "The ESRI predicts that the AI bubble will burst next year and cause a deep recession in Ireland.",
+     "Corporation tax now makes up a smaller share of Irish tax receipts than the EU average.",
+     "Google, Meta, Microsoft and Amazon plan to leave Ireland because of high taxes."
+    ],
+    "a": 0,
+    "exp": "The ESRI says Ireland \"has become excessively dependent on corporation tax paid by multinational technology firms\" and \"recommends that the Government save a larger proportion of corporation tax and run larger surpluses\"."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about the ESRI's view of current government spending?",
+    "opts": [
+     "It believes spending should rise faster to support household consumption.",
+     "It believes the economy is too weak to cope without extra spending.",
+     "It thinks the Government is adding more stimulus than the growing economy needs.",
+     "It thinks spending cuts must be made immediately to eliminate the deficit this year."
+    ],
+    "a": 2,
+    "exp": "The institute notes \"the economy is growing above its trend rate, while government expenditure is rising\" and \"therefore argues that this degree of stimulus is unnecessary\"."
+   },
+   {
+    "type": "tone",
+    "q": "What is the overall tone of the ESRI's warning as presented in the passage?",
+    "opts": [
+     "Panicked and alarmist",
+     "Cautious but measured",
+     "Enthusiastic and optimistic",
+     "Dismissive and sarcastic"
+    ],
+    "a": 1,
+    "exp": "The ESRI warns the State \"could lose billions\" but also suggests reducing the deficit \"gradually\" and \"maintains that a downturn need not be catastrophic, particularly if spending is controlled promptly\"."
+   }
+  ],
+  "2026-12-18-world": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "Sara Duterte has been elected president of the Philippines in 2028.",
+     "The Philippine Senate acquitted Sara Duterte after finding no evidence against her.",
+     "Rodrigo Duterte has been convicted by the International Criminal Court.",
+     "The Philippine Senate convicted Vice President Sara Duterte over unexplained wealth, removing her from office and barring her from public service."
+    ],
+    "a": 3,
+    "exp": "The Senate \"convicted Vice President Sara Duterte of amassing unexplained wealth\"; \"she has been removed from office and permanently disqualified from public service\"."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about the 2028 presidential election?",
+    "opts": [
+     "A leading potential candidate will no longer be able to take part.",
+     "It has been postponed because of the impeachment trial.",
+     "Ferdinand Marcos Jr will be the only candidate.",
+     "Sara Duterte is expected to win it after her appeal."
+    ],
+    "a": 0,
+    "exp": "The disqualification \"precludes her from contesting the 2028 presidential election, a race in which she was regarded as a leading contender\"."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer mention that \"Approximately 5,000 riot police were deployed near the Senate\"?",
+    "opts": [
+     "To show that the verdict was delayed by violent protests.",
+     "To prove that the police supported Ms Duterte.",
+     "To show how tense and closely watched the verdict was, with both supporters and opponents gathering.",
+     "To explain why Senator Cayetano refrained from voting."
+    ],
+    "a": 2,
+    "exp": "The police were deployed \"near the Senate, where supporters and opponents had assembled\", indicating the strong feelings and security concerns surrounding the ruling."
+   }
+  ]
+ }
+}
