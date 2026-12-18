@@ -190,6 +190,120 @@
     "a": 2,
     "exp": "The police were deployed \"near the Senate, where supporters and opponents had assembled\", indicating the strong feelings and security concerns surrounding the ruling."
    }
-  ]
- }
+  ],
+    "2026-12-18-tw-1": [
+      {
+        "type": "main",
+        "q": "What is the main development reported in the passage?",
+        "opts": [
+          "The US House passed a bill concerning defence sales to Taiwan.",
+          "Taiwan's legislature passed a bill on US elections.",
+          "The US Senate voted to cancel the bill.",
+          "The US president announced that the law had been repealed."
+        ],
+        "a": 0,
+        "exp": "The opening reports that the US House passed the PORCUPINE Act. The article does not describe a vote in Taiwan, a Senate rejection or a repeal."
+      },
+      {
+        "type": "infer",
+        "q": "What does the passage suggest about the bill's status after Wednesday's vote?",
+        "opts": [
+          "It had already taken effect before the vote.",
+          "The House vote was the first action either chamber had taken.",
+          "A presidential decision was still ahead.",
+          "Congress had referred the matter to a court for review."
+        ],
+        "a": 2,
+        "exp": "The opening says that the measure will be sent to the president, after action in both chambers. There is no indication that it was already law or that a court would decide its fate."
+      },
+      {
+        "type": "purpose",
+        "q": "Why does the writer include Representative Ami Bera's comments?",
+        "opts": [
+          "To criticise the House for using a voice vote",
+          "To explain how a supporter describes the bill's objective",
+          "To announce that he had withdrawn his support",
+          "To compare the bill's popularity with that of other legislation"
+        ],
+        "a": 1,
+        "exp": "Bera describes the measure as intended to discourage a unilateral change to the status quo. His comments do not criticise the voting procedure, withdraw support or compare vote totals."
+      }
+    ],
+    "2026-12-18-tw-2": [
+      {
+        "type": "main",
+        "q": "Why did Taiwan and China sign the agreement described in the passage?",
+        "opts": [
+          "To merge the two airports into one authority",
+          "To replace Kinmen's airport with a new international terminal",
+          "To coordinate air traffic for safety as a new airport opens near Kinmen",
+          "To set a new fare for flights to Kinmen"
+        ],
+        "a": 2,
+        "exp": "The passage describes two nearby airports with overlapping flight paths and explains that the agreement addresses safety. It does not announce a merger, replacement terminal or fare changes."
+      },
+      {
+        "type": "infer",
+        "q": "What can be inferred about the likely relationship between the two airports?",
+        "opts": [
+          "The new airport is expected to replace all of Shangyi's services.",
+          "They will continue to fulfil different roles despite the need to coordinate.",
+          "The coordination agreement ends the need to monitor noise.",
+          "Both airports are expected to handle the same volume of traffic."
+        ],
+        "a": 1,
+        "exp": "Ho says the airports fulfil different functions, while the article explains why coordination is needed. It gives different traffic figures and says baseline noise is being recorded."
+      },
+      {
+        "type": "purpose",
+        "q": "Why does the writer mention Kinmen County's baseline noise measurements?",
+        "opts": [
+          "To show that the authorities are preparing to assess a possible effect of the new airport",
+          "To show that both airports have already breached accepted standards",
+          "To explain why the agreement was signed on November 6",
+          "To suggest that the new airport will be closed at night"
+        ],
+        "a": 0,
+        "exp": "Baseline data provide a comparison for assessing noise once continuous operations begin. The passage does not say standards have already been breached or that the airport will close at night."
+      }
+    ],
+    "2026-12-18-tw-3": [
+      {
+        "type": "main",
+        "q": "Which statement best summarises the passage?",
+        "opts": [
+          "Heavy rain and strong winds have prompted advisories, and much colder weather could follow on Sunday night.",
+          "The coldest weather was expected on Friday afternoon before the rain started.",
+          "The wind advisory is expected to remain in effect through Thursday, December 24.",
+          "All regions are forecast to remain warm and dry throughout the weekend."
+        ],
+        "a": 0,
+        "exp": "The opening describes current advisories and a colder spell at the weekend. Friday remains comparatively mild, the wind advisory ends on Saturday night, and showers are forecast."
+      },
+      {
+        "type": "infer",
+        "q": "What does Friday's relatively mild weather suggest about preparing for the weekend?",
+        "opts": [
+          "Warm conditions are expected to continue until Thursday.",
+          "Only the east is expected to become colder.",
+          "Friday's temperatures set the minimum for the next several days.",
+          "People should still prepare for a marked temperature drop after the front."
+        ],
+        "a": 3,
+        "exp": "The passage contrasts mild conditions on Friday with a front and a colder air mass. Lows in some areas could fall to around 10°C, so Friday's warmth is not expected to persist."
+      },
+      {
+        "type": "purpose",
+        "q": "Why does the writer mention that temperatures should recover on Tuesday and Wednesday?",
+        "opts": [
+          "To give the expiry time of Friday's heavy rain advisory",
+          "To explain why the front will not arrive until Thursday",
+          "To show that the coldest spell should ease before another monsoon surge",
+          "To suggest that the next monsoon surge took place on Friday"
+        ],
+        "a": 2,
+        "exp": "The final paragraph places the recovery before another monsoon surge on December 24. It does not connect that recovery to the rain advisory or move the weekend front to Thursday."
+      }
+    ]
+  }
 }
