@@ -1,1234 +1,1204 @@
-# BinBin TEXT proofreading — 2026-12-14
-date: 2026-12-14 | 7 articles | read this WHOLE file, it is the complete job for today
+# BinBin TEXT proofreading — 2026-12-18
+date: 2026-12-18 | 7 articles | read this WHOLE file, it is the complete job for today
 
-# 2026-12-14  (Ireland national)
-date: 2026-12-14 | rank: 1 | topic: 政治 | main level: B2
-file: articles/2026-12-14.json
+# 2026-12-18  (Ireland national)
+date: 2026-12-18 | rank: 1 | topic: 經濟 | main level: B2
+file: articles/2026-12-18.json
 
 ## title
-Israel to Reopen Its Embassy in Dublin, and the Government Welcomes the Move
+ECB Raises Interest Rates Again: What It Means for Irish Mortgages
 
 ## summaries
-- summaryEn: Israel's new foreign minister says Israel will reopen its embassy in Dublin, and the Irish Government welcomes the move.
-- summaryZh: 以色列新外長宣布重開駐都柏林大使館，愛爾蘭政府表示歡迎。
-- summaryJa: イスラエルの新外相がダブリンの大使館再開を発表し、アイルランド政府はこれを歓迎した。
-- summaryKo: 이스라엘 새 외무장관이 더블린 대사관 재개를 발표했고, 아일랜드 정부는 이를 환영했다.
-- summaryEs: El nuevo ministro de Exteriores de Israel anunció que reabrirá la embajada en Dublín, y el Gobierno irlandés celebró la decisión.
-- summaryHi: इज़राइल के नए विदेश मंत्री ने डबलिन में दूतावास फिर से खोलने की घोषणा की, और आयरिश सरकार ने इसका स्वागत किया।
+- summaryEn: The ECB has raised interest rates again, so many Irish mortgage holders will pay more.
+- summaryZh: 歐洲央行再度升息，愛爾蘭追蹤型房貸族每月還款將增加。
+- summaryJa: 欧州中央銀行が再び利上げし、アイルランドの変動型住宅ローンの返済額が増える。
+- summaryKo: 유럽중앙은행이 다시 금리를 올려 아일랜드 트래커 주택담보대출 상환액이 늘어난다.
+- summaryEs: El BCE vuelve a subir los tipos y las hipotecas tracker en Irlanda pagarán más cada mes.
+- summaryHi: यूरोपीय केंद्रीय बैंक ने फिर ब्याज दरें बढ़ाईं, आयरलैंड में ट्रैकर गिरवी वालों की किस्तें बढ़ेंगी।
 
 ## sources
-- The Irish Times: https://www.irishtimes.com/politics/2026/12/13/israels-new-foreign-minister-announces-that-he-will-reopen-embassy-in-dublin/
-- Irish Examiner: https://www.irishexaminer.com/news/politics/arid-41949892.html
+- TheJournal.ie: https://www.thejournal.ie/ecb-interest-rate-hike-2-7261566-Dec2026/
 
 ## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
 
 ## level A2
-A2 P1 S1: Israel will open its embassy in Dublin again.
-    zh: 以色列將再次開放它在都柏林的大使館。
-A2 P1 S2: Israel's new foreign minister, Yair Lapid, said this on Sunday.
-    zh: 以色列新任外交部長拉皮德在星期日這樣說。
-A2 P1 S3: He was a prime minister in the past.
-    zh: 他過去曾是總理。
-A2 P2 S1: Israel closed the embassy in December 2024.
-    zh: 以色列在2024年12月關閉了這個大使館。
-A2 P2 S2: The old Israeli government was angry with Ireland.
-    zh: 以色列的舊政府當時對愛爾蘭很生氣。
-A2 P2 S3: Ireland said that Palestine is a country.
-    zh: 愛爾蘭說巴勒斯坦是一個國家。
-A2 P2 S4: Ireland also helped a case at a world court.
-    zh: 愛爾蘭也支持了國際法院的一個案子。
-A2 P2 S5: The case says Israel did very bad things in Gaza.
-    zh: 這個案子說以色列在加薩做了非常壞的事。
-A2 P2 S6: Israel says this is not true.
-    zh: 以色列說這不是真的。
-A2 P3 S1: Lapid says it is better to talk about problems.
-    zh: 拉皮德說，把問題談開比較好。
-A2 P3 S2: He thinks some things Ireland says about Israel are wrong.
-    zh: 他認為愛爾蘭說的一些關於以色列的話是錯的。
-A2 P3 S3: That is why Israel wants to come back.
-    zh: 這就是以色列想回來的原因。
-A2 P4 S1: The Taoiseach, Micheál Martin, said this is good news.
-    zh: 愛爾蘭總理馬丁說這是好消息。
-A2 P4 S2: Foreign Affairs Minister Helen McEntee called it a good step.
-    zh: 外交部長麥肯蒂說這是好的一步。
-A2 P4 S3: She said Ireland is ready to talk with the new government in Israel.
-    zh: 她說愛爾蘭準備好和以色列新政府對話。
-A2 P5 S1: Also on Sunday, Ireland gave €10 million more to a UN group.
-    zh: 同樣在星期日，愛爾蘭又多給了聯合國一個組織一千萬歐元。
-A2 P5 S2: This group helps Palestinian people who lost their homes.
-    zh: 這個組織幫助失去家園的巴勒斯坦人。
+A2 P1 S1: The European Central Bank (ECB) put up its interest rates again on Thursday.
+    zh: 歐洲中央銀行（歐洲央行）星期四再次調高利率。
+A2 P1 S2: Its rate for bank deposits will be 2.75% from 23 December.
+    zh: 它的銀行存款利率將從12月23日起調為2.75%。
+A2 P1 S3: This is the third rise this year.
+    zh: 這是今年第三次升息。
+A2 P2 S1: Why did the ECB do this?
+    zh: 歐洲央行為什麼這樣做？
+A2 P2 S2: Prices in the eurozone are going up too fast.
+    zh: 歐元區的物價上漲得太快。
+A2 P2 S3: They rose by 3.7% in November.
+    zh: 十一月物價上漲了3.7%。
+A2 P2 S4: The ECB wants this number to be 2%.
+    zh: 歐洲央行希望這個數字是2%。
+A2 P3 S1: Energy costs went up after the war involving Iran.
+    zh: 在涉及伊朗的戰爭之後，能源費用上漲了。
+A2 P3 S2: This made many other prices go up too.
+    zh: 這也讓許多其他物價跟著上漲。
+A2 P4 S1: A tracker mortgage is a home loan.
+    zh: 追蹤型房貸是一種購屋貸款。
+A2 P4 S2: Its rate follows the ECB rate.
+    zh: 它的利率跟著歐洲央行的利率走。
+A2 P4 S3: About 100,000 people in Ireland still have one.
+    zh: 愛爾蘭仍有大約十萬人有這種房貸。
+A2 P4 S4: They will pay more very soon.
+    zh: 他們很快就要多付錢。
+A2 P4 S5: Someone who still owes €150,000 will pay about €17 to €18 more each month, says Darragh Cassidy from Bonkers.ie.
+    zh: Bonkers.ie的達拉・卡西迪說，還欠十五萬歐元的人每個月大約要多付17到18歐元。
+A2 P5 S1: People with a fixed rate will not pay more for now.
+    zh: 固定利率的人目前不會多付錢。
+A2 P5 S2: But banks may soon put up fixed rates for new customers.
+    zh: 但是銀行可能很快會調高新客戶的固定利率。
 
 ## level B1
-B1 P1 S1: Israel will reopen its embassy in Dublin, its new foreign minister has said.
-    zh: 以色列新任外交部長表示，以色列將重新開放駐都柏林大使館。
-B1 P1 S2: Yair Lapid, a former prime minister, made the announcement on Sunday in his first big speech in the job.
-    zh: 曾任總理的拉皮德在星期日上任後的第一場重要演說中宣布了這項消息。
-B1 P1 S3: He said Israel would tell Ireland that same day that it wants to open the embassy again.
-    zh: 他說以色列當天就會告訴愛爾蘭，表示想再次開放大使館。
-B1 P1 S4: He also said Israel's ambassador will go back to Madrid, in Spain.
-    zh: 他也說以色列大使將回到西班牙的馬德里。
-B1 P2 S1: The last Israeli government, led by Benjamin Netanyahu, closed the embassy in Dublin in December 2024.
-    zh: 由納坦雅胡領導的上一屆以色列政府在2024年12月關閉了駐都柏林大使館。
-B1 P2 S2: It said the Irish government had an "extreme anti-Israel policy".
-    zh: 它說愛爾蘭政府採取「極端反以色列的政策」。
-B1 P2 S3: Israel was unhappy that Ireland recognised a Palestinian state in 2024.
-    zh: 以色列對愛爾蘭在2024年承認巴勒斯坦國感到不滿。
-B1 P2 S4: It was also angry that Ireland supported a case by South Africa at the International Court of Justice accusing Israel of genocide in Gaza.
-    zh: 以色列也對愛爾蘭支持南非在國際法院提出的案子感到憤怒，該案指控以色列在加薩犯下種族滅絕罪。
-B1 P2 S5: Israel denies this.
-    zh: 以色列否認這項指控。
-B1 P2 S6: Ireland kept its own embassy in Tel Aviv open.
-    zh: 愛爾蘭則讓自己在特拉維夫的大使館繼續開著。
-B1 P3 S1: Lapid said "all boycott policies end today".
-    zh: 拉皮德說「所有抵制政策今天結束」。
-B1 P3 S2: He said it is better to solve problems than to boycott them.
-    zh: 他說解決問題比抵制問題更好。
-B1 P3 S3: He also said some things the Irish and Spanish governments say about Israel are "outright lies", and that this is exactly why Israel is coming back.
-    zh: 他也說愛爾蘭和西班牙政府對以色列說的一些話是「徹頭徹尾的謊言」，而這正是以色列要回來的原因。
-B1 P3 S4: In September, he called the closures a "huge mistake".
-    zh: 他在九月時曾說關閉大使館是「巨大的錯誤」。
-B1 P4 S1: Taoiseach Micheál Martin welcomed the decision.
-    zh: 愛爾蘭總理馬丁對這項決定表示歡迎。
-B1 P4 S2: Speaking in Florida before the G20 summit, he said he felt the embassy had "never closed".
-    zh: 他在G20峰會前於佛羅里達表示，他覺得大使館「從未真正關閉」。
-B1 P4 S3: He added that it is very important for countries to keep talking.
-    zh: 他補充說，各國持續對話非常重要。
-B1 P5 S1: Foreign Affairs Minister Helen McEntee called the news a positive step.
-    zh: 外交部長麥肯蒂說這個消息是正面的一步。
-B1 P5 S2: She said Ireland was sorry about the old government's decision to close the embassy.
-    zh: 她說愛爾蘭對舊政府關閉大使館的決定感到遺憾。
-B1 P5 S3: She said the new government in Israel is a chance to take a different path, and that Ireland is ready to work with it.
-    zh: 她說以色列的新政府是走另一條路的機會，而愛爾蘭準備好與它合作。
-B1 P6 S1: Lapid said relations with the Palestinians are "not a zero-sum game".
-    zh: 拉皮德說，與巴勒斯坦人的關係「不是零和遊戲」。
-B1 P6 S2: He promised careful progress, step by step, and said his government would try to make life better in the West Bank and follow US President Trump's 20-point plan for Gaza.
-    zh: 他承諾會一步一步謹慎地推進，並說他的政府會努力改善約旦河西岸的生活，並遵循美國總統川普的20點加薩計畫。
-B1 P6 S3: The new Prime Minister, Gadi Eisenkot, said he wants to improve how Israel is seen in the world, especially in Europe.
-    zh: 新任總理艾森科特說，他想改善世界對以色列的看法，尤其是在歐洲。
-B1 P7 S1: Also on Sunday, the Taoiseach announced an extra €10 million for UNRWA, the UN agency that helps Palestinian refugees.
-    zh: 同樣在星期日，愛爾蘭總理宣布額外撥款一千萬歐元給幫助巴勒斯坦難民的聯合國機構UNRWA。
+B1 P1 S1: The European Central Bank (ECB) raised interest rates again on Thursday.
+    zh: 歐洲中央銀行（歐洲央行）星期四再次升息。
+B1 P1 S2: Its deposit rate will go up by 0.25 percentage points to 2.75% on 23 December.
+    zh: 它的存款利率將於12月23日上調0.25個百分點，達到2.75%。
+B1 P1 S3: This is the highest level since February 2025.
+    zh: 這是2025年2月以來的最高水準。
+B1 P1 S4: Most experts expected the move.
+    zh: 大多數專家都預料到這個決定。
+B1 P1 S5: It is the third rise this year, and it will probably be the last one under ECB president Christine Lagarde.
+    zh: 這是今年第三次升息，而且很可能是歐洲央行總裁克莉絲蒂娜・拉加德任內的最後一次。
+B1 P2 S1: The ECB raised rates mainly because prices are rising too fast.
+    zh: 歐洲央行升息主要是因為物價上漲太快。
+B1 P2 S2: Prices in the eurozone rose by 3.7% in November, much higher than the ECB's target of 2%.
+    zh: 歐元區十一月物價上漲3.7%，遠高於歐洲央行2%的目標。
+B1 P2 S3: Prices jumped after the war involving the US, Israel and Iran.
+    zh: 在美國、以色列和伊朗之間的戰爭之後，物價大幅上漲。
+B1 P2 S4: The war pushed up energy costs, and countries that buy their energy from abroad became worried about their supply.
+    zh: 這場戰爭推高了能源成本，從國外購買能源的國家也開始擔心供應問題。
+B1 P3 S1: Rates have changed a lot in recent years.
+    zh: 近幾年利率變化很大。
+B1 P3 S2: They reached a peak of 4% in September 2023.
+    zh: 利率在2023年9月達到4%的高峰。
+B1 P3 S3: The ECB then cut them during 2024 and 2025.
+    zh: 歐洲央行隨後在2024年和2025年降息。
+B1 P3 S4: This year they started to rise again: the deposit rate was 2.25% in June and 2.50% in September.
+    zh: 今年利率又開始上升：存款利率在6月是2.25%，9月是2.50%。
+B1 P4 S1: For Irish home owners, the effect depends on their type of mortgage.
+    zh: 對愛爾蘭的屋主來說，影響取決於他們的房貸類型。
+B1 P4 S2: A tracker mortgage follows the ECB rate, so people with one will pay more almost at once, says Darragh Cassidy of the price-comparison website Bonkers.ie.
+    zh: 比價網站Bonkers.ie的達拉・卡西迪說，追蹤型房貸跟著歐洲央行利率走，所以有這種房貸的人幾乎會立刻多付錢。
+B1 P4 S3: There are still about 100,000 tracker mortgages in Ireland.
+    zh: 愛爾蘭仍有大約十萬筆追蹤型房貸。
+B1 P4 S4: A person who owes €150,000 over 10 to 15 years will pay about €17 to €18 more a month, or just over €200 a year.
+    zh: 一個在10到15年內要還十五萬歐元的人，每個月大約要多付17到18歐元，一年就是200多歐元。
+B1 P5 S1: People on fixed rates are safe for now, Mr Cassidy says.
+    zh: 卡西迪先生說，固定利率的人目前是安全的。
+B1 P5 S2: But he expects banks to raise fixed rates for new customers in the next few weeks.
+    zh: 但他預期銀行會在接下來幾週調高新客戶的固定利率。
+B1 P6 S1: Rachel McGovern, deputy chief executive of Brokers Ireland, says people whose fixed-rate deals are ending will probably see a big jump in their repayments.
+    zh: 愛爾蘭經紀人協會副執行長瑞秋・麥高文說，固定利率合約即將到期的人，還款金額可能會大幅增加。
+B1 P6 S2: She also says that recent buyers have borrowed a lot of money because house prices have risen quickly.
+    zh: 她也說，最近的買家借了很多錢，因為房價上漲得很快。
+B1 P7 S1: In general, higher rates make borrowing more expensive.
+    zh: 一般來說，利率升高會讓借錢變得更貴。
+B1 P7 S2: However, people with savings may get slightly better returns.
+    zh: 不過，有存款的人可能會得到稍微好一點的報酬。
 
 ## level B2
-B2 P1 S1: Israel's new foreign minister, Yair Lapid, has announced that Israel will reopen its embassy in Dublin, two years after it was closed.
-    zh: 以色列新任外交部長拉皮德宣布，以色列將重新開放駐都柏林大使館，距離它關閉已有兩年。
-B2 P1 S2: Speaking on Sunday at a handover ceremony, in his first major address since taking office under new Prime Minister Gadi Eisenkot, the former prime minister said Israel would inform Ireland that day of its wish to reopen the mission.
-    zh: 這位前總理星期日在交接典禮上發表了他在新總理艾森科特領導下上任以來的第一次重要演說，表示以色列當天就會通知愛爾蘭希望重開使館。
-B2 P1 S3: He added that Israel's ambassador would also return to Madrid.
-    zh: 他還說以色列大使也會回到馬德里。
-B2 P2 S1: The previous government, led by Benjamin Netanyahu with Gideon Sa'ar as foreign minister, closed the Dublin embassy in December 2024, citing what it called the Irish government's "extreme anti-Israel policy".
-    zh: 由納坦雅胡領導、薩爾擔任外交部長的上一屆政府在2024年12月關閉了駐都柏林大使館，理由是它所說的愛爾蘭政府「極端反以色列的政策」。
-B2 P2 S2: Israel pointed to Ireland's recognition of a Palestinian state and its support for South Africa's case at the International Court of Justice accusing Israel of genocide in Gaza.
-    zh: 以色列指出愛爾蘭承認巴勒斯坦國，並支持南非在國際法院提出的案件，該案指控以色列在加薩犯下種族滅絕罪。
-B2 P2 S3: Israel denies the accusation.
-    zh: 以色列否認這項指控。
-B2 P2 S4: Israel had earlier recalled its ambassador, while Ireland kept its embassy in Tel Aviv open.
-    zh: 以色列先前已召回大使，而愛爾蘭則讓駐特拉維夫大使館繼續運作。
-B2 P3 S1: "All boycott policies end today," Lapid said, arguing that it is better to solve problems than to boycott them.
-    zh: 「所有抵制政策今天結束，」拉皮德說，並主張解決問題比抵制更好。
-B2 P3 S2: He described some statements by the Irish and Spanish governments about Israel as "outrageous" and others as "outright lies", saying that was exactly why Israel was returning.
-    zh: 他形容愛爾蘭和西班牙政府對以色列的一些言論「令人憤慨」，另一些則是「徹頭徹尾的謊言」，並說這正是以色列回來的原因。
-B2 P3 S3: In September, he had called the closures a "huge mistake".
-    zh: 他在九月時曾稱關閉使館是「巨大的錯誤」。
-B2 P4 S1: Taoiseach Micheál Martin, speaking in Florida ahead of the G20 summit, welcomed the decision.
-    zh: 愛爾蘭總理馬丁在G20峰會前於佛羅里達表示歡迎這項決定。
-B2 P4 S2: He said his sense was that the embassy had "never closed" and stressed that diplomatic channels are very important.
-    zh: 他說他的感覺是大使館「從未關閉」，並強調外交管道非常重要。
-B2 P5 S1: Foreign Affairs Minister Helen McEntee called the move a positive step and said Ireland had regretted the previous government's decision.
-    zh: 外交部長麥肯蒂稱此舉是正面的一步，並說愛爾蘭對上一屆政府的決定感到遺憾。
-B2 P5 S2: She said the new Israeli government offered an opportunity to "pursue a different path", adding that dialogue and engagement were urgently needed and that Ireland was ready to engage constructively.
-    zh: 她說以色列新政府提供了「走另一條路」的機會，並補充說迫切需要對話與交流，愛爾蘭已準備好建設性地參與。
-B2 P6 S1: Lapid said relations with the Palestinians were "not a zero-sum game" and promised cautious, step-by-step progress.
-    zh: 拉皮德說與巴勒斯坦人的關係「不是零和遊戲」，並承諾謹慎、循序漸進地推進。
-B2 P6 S2: He said his government would work to improve the situation in the West Bank and implement US President Trump's 20-point plan for Gaza, describing the suffering there as a "human tragedy".
-    zh: 他說他的政府會努力改善約旦河西岸的情勢，並落實美國總統川普的20點加薩計畫，同時把當地人民的苦難形容為「人道悲劇」。
-B2 P6 S3: Eisenkot told the Knesset his government would restore Israel's international standing, particularly among European democracies.
-    zh: 艾森科特告訴以色列國會，他的政府將恢復以色列的國際地位，特別是在歐洲民主國家之間。
-B2 P7 S1: Separately, the Taoiseach announced an additional €10 million in Irish funding for UNRWA, the UN agency for Palestinian refugees.
-    zh: 另外，愛爾蘭總理宣布再撥出一千萬歐元給巴勒斯坦難民的聯合國機構UNRWA。
+B2 P1 S1: The European Central Bank (ECB) has raised interest rates for the third time this year, with its deposit rate due to rise by 0.25 percentage points to 2.75% on 23 December.
+    zh: 歐洲中央銀行（歐洲央行）今年第三度升息，存款利率將於12月23日調高0.25個百分點至2.75%。
+B2 P1 S2: The widely expected decision, announced on Thursday, takes the rate to its highest level since February 2025 and is likely to be the final increase under ECB president Christine Lagarde.
+    zh: 這項普遍在預料之中的決定於星期四宣布，使利率升至2025年2月以來的最高水準，而且很可能是歐洲央行總裁克莉絲蒂娜・拉加德任內的最後一次升息。
+B2 P2 S1: The bank acted mainly to tackle stubborn inflation, which reached 3.7% across the eurozone in November, well above its 2% target.
+    zh: 央行採取行動主要是為了對付頑固的通膨；歐元區十一月的通膨率達3.7%，遠高於2%的目標。
+B2 P2 S2: Prices surged after the war involving the US, Israel and Iran drove up energy costs and raised concerns about energy security in countries that rely on imports.
+    zh: 美國、以色列和伊朗之間的戰爭推高了能源成本，也讓依賴進口的國家擔心能源安全，物價因此飆升。
+B2 P3 S1: The increase continues a sharp change of direction.
+    zh: 這次升息延續了一次急轉彎。
+B2 P3 S2: ECB rates peaked at 4% in September 2023 before being cut throughout 2024 and 2025, but they began climbing again this year, with the deposit rate rising to 2.25% in June and 2.50% in September.
+    zh: 歐洲央行利率在2023年9月達到4%的高峰，之後在2024年和2025年持續下調，但今年又開始攀升，存款利率在6月升至2.25%，9月升至2.50%。
+B2 P4 S1: According to Darragh Cassidy of price-comparison site Bonkers.ie, the main refinancing rate will rise from 2.65% to 2.90%, and the roughly 100,000 tracker mortgage holders still in Ireland will feel the impact almost immediately.
+    zh: 比價網站Bonkers.ie的達拉・卡西迪表示，主要再融資利率將從2.65%升至2.90%，愛爾蘭仍有的約十萬名追蹤型房貸戶幾乎會立即感受到影響。
+B2 P4 S2: A borrower with €150,000 left to repay over 10 to 15 years faces an extra €17 to €18 a month, or just over €200 a year.
+    zh: 一位在10到15年內還剩十五萬歐元要還的借款人，每月將多付17到18歐元，一年略多於200歐元。
+B2 P5 S1: Those on fixed-rate mortgages are protected for the time being, Mr Cassidy says, although lenders are likely to increase fixed rates for new customers in the coming weeks.
+    zh: 卡西迪先生說，固定利率房貸戶暫時受到保護，不過放款機構很可能在未來幾週調高新客戶的固定利率。
+B2 P6 S1: Rachel McGovern, deputy chief executive of Brokers Ireland, says borrowers coming off fixed-rate deals will probably face a sharp rise in repayments.
+    zh: 愛爾蘭經紀人協會副執行長瑞秋・麥高文說，固定利率方案到期的借款人，還款額可能會大幅增加。
+B2 P6 S2: She points out that many recent buyers have taken on large loans because house prices have climbed rapidly.
+    zh: 她指出，由於房價快速攀升，許多近期購屋者都背負了大筆貸款。
+B2 P7 S1: More broadly, higher rates make borrowing more expensive, while savers may see slightly better returns.
+    zh: 更廣泛地說，利率升高會讓借貸更昂貴，而儲蓄者則可能獲得稍好的報酬。
 
 ## level C1
-C1 P1 S1: Israel is to reopen its embassy in Dublin, its newly appointed foreign minister has declared.
-    zh: 以色列新任命的外交部長宣布，以色列將重開駐都柏林大使館。
-C1 P1 S2: Yair Lapid, a former prime minister, made the pledge on Sunday at a handover ceremony, in his inaugural major address under Prime Minister Gadi Eisenkot.
-    zh: 曾任總理的拉皮德星期日在交接典禮上作出這項承諾，那是他在總理艾森科特領導下的首次重要演說。
-C1 P1 S3: He said Ireland would be notified that very day of Israel's intention to reopen the mission, and that Israel's ambassador would likewise return to Madrid.
-    zh: 他說愛爾蘭當天就會收到以色列有意重開使館的通知，而以色列大使也同樣會返回馬德里。
-C1 P2 S1: The embassy was shut in December 2024 by the Netanyahu government, in which Gideon Sa'ar was foreign minister, citing what it termed the Irish government's "extreme anti-Israel policy".
-    zh: 這個大使館於2024年12月由納坦雅胡政府關閉，當時薩爾擔任外交部長，政府所持理由是它所稱的愛爾蘭政府「極端反以色列的政策」。
-C1 P2 S2: Israel took issue with Ireland's recognition of a Palestinian state and its backing for South Africa's case at the International Court of Justice alleging genocide in Gaza, an allegation Israel rejects.
-    zh: 以色列不滿愛爾蘭承認巴勒斯坦國，也不滿它支持南非在國際法院指控以色列在加薩犯下種族滅絕的案件，而以色列駁斥這項指控。
-C1 P2 S3: Israel had previously recalled its ambassador, although Ireland kept its own embassy in Tel Aviv open.
-    zh: 以色列先前已召回大使，不過愛爾蘭仍讓自己駐特拉維夫的大使館繼續開放。
-C1 P3 S1: Declaring that "all boycott policies end today", Lapid argued that problems are better solved than boycotted.
-    zh: 拉皮德宣稱「所有抵制政策今天結束」，並主張問題與其抵制不如解決。
-C1 P3 S2: He was blunt in his assessment of Dublin and Madrid, branding some of their remarks about Israel "outrageous" and others "outright lies", and insisting that this was precisely why Israel was coming back.
-    zh: 他對都柏林和馬德里的評價毫不客氣，把兩國對以色列的部分言論稱為「令人憤慨」，另一些稱為「徹頭徹尾的謊言」，並堅稱這正是以色列要回來的原因。
-C1 P3 S3: In September, he had denounced the closures as a "huge mistake".
-    zh: 他在九月時曾譴責關閉使館是「巨大的錯誤」。
-C1 P4 S1: The Taoiseach, Micheál Martin, who was in Florida ahead of the G20 summit, welcomed the announcement, remarking that his sense was that the embassy had "never closed" and underlining the importance of diplomatic channels.
-    zh: 正在佛羅里達準備出席G20峰會的愛爾蘭總理馬丁歡迎這項宣布，表示他的感覺是大使館「從未關閉」，並強調外交管道的重要性。
-C1 P5 S1: Foreign Affairs Minister Helen McEntee hailed a positive step, saying Ireland had regretted the decision to close the embassy.
-    zh: 外交部長麥肯蒂稱讚這是正面的一步，並說愛爾蘭對關閉使館的決定感到遺憾。
-C1 P5 S2: The new Israeli government, she said, presented an opportunity to "pursue a different path"; dialogue and engagement were urgently required, and Ireland hoped to see genuine determination and early progress.
-    zh: 她說以色列新政府帶來了「走另一條路」的機會；對話與交流迫在眉睫，愛爾蘭希望看到真正的決心和早日的進展。
-C1 P5 S3: She added that Ireland stood ready to engage constructively.
-    zh: 她補充說，愛爾蘭已準備好建設性地參與。
-C1 P6 S1: Lapid characterised relations with the Palestinians as "not a zero-sum game", pledging cautious, incremental progress, efforts to improve conditions in the West Bank and the implementation of US President Trump's 20-point plan for Gaza, where he acknowledged a "human tragedy".
-    zh: 拉皮德把與巴勒斯坦人的關係形容為「不是零和遊戲」，承諾謹慎、逐步地推進，努力改善約旦河西岸的狀況，並落實美國總統川普的20點加薩計畫，他也承認加薩正發生「人道悲劇」。
-C1 P6 S2: Eisenkot told the Knesset that his administration would restore Israel's international standing, notably among European democracies.
-    zh: 艾森科特告訴以色列國會，他的政府將恢復以色列的國際地位，尤其是在歐洲民主國家之間。
-C1 P7 S1: Separately, the Taoiseach unveiled an additional €10 million in Irish funding for UNRWA, the UN agency for Palestinian refugees, saying every effort was needed to alleviate Palestinian suffering.
-    zh: 另外，愛爾蘭總理公布再撥一千萬歐元給巴勒斯坦難民的聯合國機構UNRWA，並說必須盡一切努力減輕巴勒斯坦人的苦難。
+C1 P1 S1: The European Central Bank (ECB) has tightened monetary policy once more, with its deposit rate due to rise by a quarter of a percentage point to 2.75% on 23 December, its highest level since February 2025.
+    zh: 歐洲中央銀行（歐洲央行）再度緊縮貨幣政策，存款利率將於12月23日調高四分之一個百分點至2.75%，為2025年2月以來的最高水準。
+C1 P1 S2: The widely anticipated move, announced on Thursday, marks the third increase this year and is expected to be the last under the stewardship of ECB president Christine Lagarde.
+    zh: 這項普遍預期中的舉措於星期四宣布，是今年第三次升息，預料也將是歐洲央行總裁克莉絲蒂娜・拉加德掌舵期間的最後一次。
+C1 P2 S1: The decision was driven chiefly by persistent inflation, which stood at 3.7% across the eurozone in November, far exceeding the bank's 2% target.
+    zh: 這項決定主要是受持續的通膨所驅動；歐元區十一月通膨率為3.7%，遠超過央行2%的目標。
+C1 P2 S2: Prices soared after the war involving the US, Israel and Iran sent energy costs spiralling and heightened anxieties over energy security among import-dependent nations.
+    zh: 美國、以色列和伊朗之間的戰爭使能源成本急遽攀升，並加深了依賴進口的國家對能源安全的憂慮，物價隨之飆漲。
+C1 P3 S1: The rise extends a striking turnaround.
+    zh: 這次升息延續了一個引人注目的大逆轉。
+C1 P3 S2: Having peaked at 4% in September 2023, ECB rates were pared back throughout 2024 and 2025, only to resume their ascent this year, with the deposit rate climbing to 2.25% in June and 2.50% in September.
+    zh: 歐洲央行利率在2023年9月觸及4%的高峰後，於2024年和2025年間逐步下調，今年卻又重新攀升，存款利率在6月升至2.25%，9月升至2.50%。
+C1 P4 S1: Darragh Cassidy of price-comparison site Bonkers.ie notes that the main refinancing rate will rise from 2.65% to 2.90%, and that the roughly 100,000 tracker mortgages still outstanding in Ireland will feel the pinch almost immediately.
+    zh: 比價網站Bonkers.ie的達拉・卡西迪指出，主要再融資利率將從2.65%升至2.90%，愛爾蘭仍未清償的約十萬筆追蹤型房貸幾乎會立刻感受到壓力。
+C1 P4 S2: A borrower with €150,000 left to repay over 10 to 15 years would have to find an additional €17 to €18 a month, or just over €200 annually.
+    zh: 一位在10到15年內還剩十五萬歐元待還的借款人，每月必須多籌出17到18歐元，一年略多於200歐元。
+C1 P5 S1: Borrowers on fixed rates are shielded for now, according to Mr Cassidy, though lenders will in all likelihood lift fixed rates for new customers in the coming weeks.
+    zh: 卡西迪先生表示，固定利率的借款人目前受到保護，不過放款機構極有可能在未來幾週調高新客戶的固定利率。
+C1 P6 S1: Rachel McGovern, deputy chief executive of Brokers Ireland, says those rolling off fixed-rate deals are liable to confront a steep hike in repayments.
+    zh: 愛爾蘭經紀人協會副執行長瑞秋・麥高文說，固定利率方案到期的人可能會面臨還款額的大幅上升。
+C1 P6 S2: She observes that recent buyers have shouldered hefty loans owing to rapidly escalating house prices.
+    zh: 她觀察到，由於房價快速飆升，近期購屋者都扛下了沉重的貸款。
+C1 P7 S1: In broad terms, dearer borrowing is the inevitable corollary of higher rates, although savers may reap marginally better returns.
+    zh: 大致而言，借貸成本上升是利率升高的必然結果，不過儲蓄者可能會獲得略佳的報酬。
 
 ## level IELTS
-IELTS P1 S1: Israel's newly appointed foreign minister, Yair Lapid, has announced that his country will reopen its embassy in Dublin, thereby reversing a decision taken two years ago.
-    zh: 以色列新任命的外交部長拉皮德宣布，以色列將重開駐都柏林大使館，從而推翻兩年前所做的決定。
-IELTS P1 S2: Speaking on Sunday at a handover ceremony, in his first substantial address under Prime Minister Gadi Eisenkot, Lapid stated that Ireland would be formally informed that day of Israel's intention.
-    zh: 拉皮德星期日在交接典禮上，於總理艾森科特領導下發表首次重要演說，表示以色列當天就會正式通知愛爾蘭其意向。
-IELTS P1 S3: He further indicated that Israel's ambassador would return to Madrid.
-    zh: 他進一步表示，以色列大使將返回馬德里。
-IELTS P2 S1: The embassy was closed in December 2024 by the government of Benjamin Netanyahu, in which Gideon Sa'ar served as foreign minister, citing what it described as the Irish government's "extreme anti-Israel policy".
-    zh: 這個大使館於2024年12月由納坦雅胡政府關閉，當時薩爾擔任外交部長，理由是該政府所說的愛爾蘭政府「極端反以色列的政策」。
-IELTS P2 S2: Israel objected to Ireland's recognition of a Palestinian state and its support for South Africa's case at the International Court of Justice accusing Israel of genocide in Gaza, a charge Israel denies.
-    zh: 以色列反對愛爾蘭承認巴勒斯坦國，也反對它支持南非在國際法院的案件，該案指控以色列在加薩犯下種族滅絕，而以色列否認這項指控。
-IELTS P2 S3: Israel had previously recalled its ambassador; nevertheless, Ireland maintained its own embassy in Tel Aviv.
-    zh: 以色列先前已召回大使；儘管如此，愛爾蘭仍維持其駐特拉維夫的大使館。
-IELTS P3 S1: Lapid asserted that "all boycott policies end today", contending that resolving problems is preferable to boycotting them.
-    zh: 拉皮德斷言「所有抵制政策今天結束」，主張解決問題比抵制問題更可取。
-IELTS P3 S2: Nevertheless, he characterised certain statements by the Irish and Spanish governments as "outrageous" and others as "outright lies", maintaining that this was precisely the reason for Israel's return.
-    zh: 儘管如此，他把愛爾蘭和西班牙政府的某些言論形容為「令人憤慨」，另一些則是「徹頭徹尾的謊言」，並堅稱這正是以色列回歸的原因。
-IELTS P4 S1: Taoiseach Micheál Martin, speaking in Florida prior to the G20 summit, welcomed the decision, observing that, in his view, the embassy had "never closed" and emphasising the significance of diplomatic channels.
-    zh: 愛爾蘭總理馬丁在G20峰會前於佛羅里達表示歡迎這項決定，並指出在他看來大使館「從未關閉」，同時強調外交管道的重要性。
-IELTS P5 S1: Foreign Affairs Minister Helen McEntee described the development as a positive step and stated that Ireland had regretted the original closure.
-    zh: 外交部長麥肯蒂把這項發展形容為正面的一步，並表示愛爾蘭當初對關閉使館感到遺憾。
-IELTS P5 S2: She argued that the new Israeli government constitutes an opportunity to "pursue a different path", that dialogue and engagement are urgently required, and that Ireland wishes to see genuine determination and early progress.
-    zh: 她主張以色列新政府構成了「走另一條路」的機會，對話與交流是迫切需要的，而愛爾蘭希望看到真正的決心和早日的進展。
-IELTS P5 S3: Consequently, she said, Ireland is prepared to engage constructively.
-    zh: 她說，因此愛爾蘭已準備好建設性地參與。
-IELTS P6 S1: Regarding the Palestinians, Lapid maintained that relations are "not a zero-sum game" and committed to cautious, incremental progress, including efforts to improve the situation in the West Bank and to implement US President Trump's 20-point plan for Gaza.
-    zh: 關於巴勒斯坦人，拉皮德堅稱雙方關係「不是零和遊戲」，並承諾謹慎、逐步地推進，包括努力改善約旦河西岸的情勢及落實美國總統川普的20點加薩計畫。
-IELTS P6 S2: Eisenkot, meanwhile, informed the Knesset that his government would restore Israel's international standing, particularly among European democracies.
-    zh: 與此同時，艾森科特告知以色列國會，他的政府將恢復以色列的國際地位，特別是在歐洲民主國家之間。
-IELTS P7 S1: In a separate announcement, the Taoiseach allocated an additional €10 million in Irish funding to UNRWA, the UN agency for Palestinian refugees, stating that every effort is necessary to alleviate Palestinian suffering.
-    zh: 在另一項宣布中，愛爾蘭總理向巴勒斯坦難民的聯合國機構UNRWA額外撥款一千萬歐元，並表示必須盡一切努力減輕巴勒斯坦人的苦難。
+IELTS P1 S1: The European Central Bank (ECB) has raised interest rates once again, with its deposit rate due to rise by 0.25 percentage points to 2.75% on 23 December, the highest level since February 2025.
+    zh: 歐洲中央銀行（歐洲央行）再次升息，存款利率將於12月23日調高0.25個百分點至2.75%，為2025年2月以來的最高水準。
+IELTS P1 S2: The decision, which was announced on Thursday and had been widely anticipated, constitutes the third increase this year and is likely to be the final one under ECB president Christine Lagarde.
+    zh: 這項決定於星期四宣布，早已在普遍預期之中，是今年第三次升息，而且很可能是歐洲央行總裁克莉絲蒂娜・拉加德任內的最後一次。
+IELTS P2 S1: The principal rationale for the decision was persistently high inflation, which reached 3.7% in the eurozone in November, substantially above the bank's 2% target.
+    zh: 這項決定的主要理由是居高不下的通膨；歐元區十一月通膨率達3.7%，大幅高於央行2%的目標。
+IELTS P2 S2: Prices rose sharply following the war involving the US, Israel and Iran, which significantly increased energy costs and generated concerns regarding energy security in countries reliant on imports.
+    zh: 在美國、以色列和伊朗之間的戰爭之後，物價急劇上漲；這場戰爭大幅推高能源成本，並引發依賴進口的國家對能源安全的擔憂。
+IELTS P3 S1: This increase represents the continuation of a notable policy reversal.
+    zh: 這次升息代表一項顯著政策逆轉的延續。
+IELTS P3 S2: Rates peaked at 4% in September 2023 and were subsequently reduced throughout 2024 and 2025; nevertheless, they began to rise again in 2026, with the deposit rate reaching 2.25% in June and 2.50% in September.
+    zh: 利率在2023年9月達到4%的高峰，隨後在2024年和2025年間持續下調；然而，利率在2026年再度上升，存款利率在6月達到2.25%，9月達到2.50%。
+IELTS P4 S1: According to Darragh Cassidy of the price-comparison site Bonkers.ie, the main refinancing rate will increase from 2.65% to 2.90%.
+    zh: 比價網站Bonkers.ie的達拉・卡西迪表示，主要再融資利率將從2.65%升至2.90%。
+IELTS P4 S2: Consequently, the approximately 100,000 tracker mortgage holders remaining in Ireland will experience the effects almost immediately, since their repayments are directly linked to ECB rates.
+    zh: 因此，愛爾蘭仍有的約十萬名追蹤型房貸戶幾乎會立即感受到影響，因為他們的還款額與歐洲央行利率直接掛鉤。
+IELTS P4 S3: A borrower with €150,000 outstanding over 10 to 15 years would pay approximately €17 to €18 more per month, or just over €200 annually.
+    zh: 一位在10到15年內尚欠十五萬歐元的借款人，每月約需多付17到18歐元，一年略多於200歐元。
+IELTS P5 S1: Borrowers on fixed-rate mortgages are protected for the time being, Mr Cassidy states, although lenders are likely to raise fixed rates for new customers in the coming weeks.
+    zh: 卡西迪先生表示，固定利率房貸的借款人暫時受到保護，不過放款機構很可能在未來幾週調高新客戶的固定利率。
+IELTS P6 S1: Rachel McGovern, deputy chief executive of Brokers Ireland, maintains that those coming off fixed-rate agreements will probably encounter a considerable increase in repayments.
+    zh: 愛爾蘭經紀人協會副執行長瑞秋・麥高文認為，固定利率合約到期的人可能會面臨還款額的顯著增加。
+IELTS P6 S2: She further notes that recent purchasers have taken on substantial loans, given that house prices have risen rapidly.
+    zh: 她進一步指出，由於房價快速上漲，近期購屋者都承擔了大筆貸款。
+IELTS P7 S1: In general terms, the extent to which households are affected is contingent upon their type of loan: higher rates render borrowing more expensive, whereas savers may obtain marginally improved returns.
+    zh: 一般而言，家庭受影響的程度取決於他們的貸款類型：利率升高使借貸更加昂貴，而儲蓄者則可能獲得略為改善的報酬。
 
-## reading questions (file reason/2026-12-14.json)
+## reading questions (file reason/2026-12-18.json)
 Q1 [main]: What is the main idea of the passage?
-   A. Israel has announced it will reopen its Dublin embassy, a move the Irish Government welcomed while both sides signalled lingering differences.  <- answer
-   B. Ireland has decided to close its embassy in Tel Aviv in response to Israel's criticism.
-   C. Israel's new government has formally recognised a Palestinian state at the request of Ireland and Spain.
-   D. The Taoiseach has withdrawn Ireland's support for South Africa's case at the International Court of Justice.
-   explanation: The passage opens with Lapid announcing that Israel "will reopen its embassy in Dublin, thereby reversing a decision taken two years ago", then reports that Micheál Martin "welcomed the decision" while Lapid still called some Irish statements "outrageous".
-Q2 [infer]: What can be inferred from Micheál Martin's remark that the embassy had "never closed"?
-   A. He believes Israel's embassy building in Dublin was never physically shut.
-   B. He is criticising Israel for misleading the Irish public about the closure.
-   C. He wants to stress that diplomatic contact between the two countries continued despite the formal closure.  <- answer
-   D. He regards the reopening as unnecessary and will not cooperate with it.
-   explanation: Martin made the remark while "emphasising the significance of diplomatic channels", and the passage notes that "Ireland maintained its own embassy in Tel Aviv", suggesting he means communication never fully stopped.
-Q3 [tone]: How would you describe Lapid's attitude towards Ireland as presented in the passage?
-   A. Wholly apologetic, admitting that Israel was wrong to close the embassy.
-   B. Indifferent, showing little interest in relations with Ireland.
-   C. Openly hostile, refusing any further engagement with Dublin.
-   D. Conciliatory but still critical, favouring dialogue while rejecting some Irish statements.  <- answer
-   explanation: Lapid said "all boycott policies end today" and that resolving problems is preferable to boycotting them, yet he called certain Irish statements "outrageous" and "outright lies".
+   A. The ECB has cut interest rates to protect households from rising energy prices.
+   B. The ECB has raised rates again to fight high inflation, and the effect on Irish households depends largely on the type of loan they have.  <- answer
+   C. Irish fixed-rate mortgage holders will face immediate increases in their monthly repayments.
+   D. Christine Lagarde has announced that the ECB will keep raising rates throughout 2027.
+   explanation: The passage reports that the ECB raised its deposit rate "to 2.75%" because of "persistently high inflation", and concludes that "the extent to which households are affected is contingent upon their type of loan".
+Q2 [infer]: What can be inferred about borrowers whose fixed-rate deals are ending soon?
+   A. They will benefit because savers obtain marginally improved returns.
+   B. They will be unaffected because fixed rates are protected by law.
+   C. They are likely to face noticeably higher repayments when they move to a new rate.  <- answer
+   D. They will automatically be switched to tracker mortgages.
+   explanation: Rachel McGovern says "those coming off fixed-rate agreements will probably encounter a considerable increase in repayments", and lenders "are likely to raise fixed rates for new customers".
+Q3 [purpose]: Why does the writer mention a borrower with "€150,000 outstanding over 10 to 15 years"?
+   A. To give a concrete example of how much the rise will cost a tracker mortgage holder.  <- answer
+   B. To show that most Irish homeowners have very small mortgages.
+   C. To argue that the ECB's decision was a mistake.
+   D. To explain why savers will earn more interest.
+   explanation: Right after stating that tracker holders "will experience the effects almost immediately", the writer illustrates this: such a borrower "would pay approximately €17 to €18 more per month, or just over €200 annually".
 
 
-# 2026-12-14-2  (Ireland national)
-date: 2026-12-14 | rank: 2 | topic: 社會 | main level: B2
-file: articles/2026-12-14-2.json
+# 2026-12-18-2  (Ireland national)
+date: 2026-12-18 | rank: 2 | topic: 科技 | main level: B2
+file: articles/2026-12-18-2.json
 
 ## title
-Many Migrants Say Tougher Citizenship Rules Could Make Them Leave Ireland
+EU Fines TikTok Record €1.9 Billion Over 'Addictive' Design
 
 ## summaries
-- summaryEn: A survey says more than half of the migrants surveyed might think about leaving Ireland if citizenship rules get stricter.
-- summaryZh: 調查顯示，若入籍規定收緊，過半受訪移民可能考慮離開愛爾蘭。
-- summaryJa: 調査によると、国籍取得の規則が厳しくなれば、調査に回答した移民の半数以上がアイルランドを離れることを考えるかもしれない。
-- summaryKo: 설문조사에 따르면 시민권 규정이 강화되면 응답한 이주민의 절반 이상이 아일랜드를 떠나는 것을 고려할 수 있다.
-- summaryEs: Según una encuesta, más de la mitad de los migrantes encuestados podría pensar en irse de Irlanda si se endurecen las reglas de ciudadanía.
-- summaryHi: एक सर्वे के अनुसार, अगर नागरिकता के नियम सख़्त हुए तो सर्वे में शामिल आधे से ज़्यादा प्रवासी आयरलैंड छोड़ने पर विचार कर सकते हैं।
+- summaryEn: The EU fined TikTok a record €1.91 billion because it says the app's design is addictive.
+- summaryZh: 歐盟指TikTok設計令人上癮，開罰創紀錄的19.1億歐元。
+- summaryJa: EUはTikTokの中毒性のある設計を理由に、過去最高の19億1000万ユーロの罰金を科した。
+- summaryKo: EU가 중독성 있는 디자인을 이유로 틱톡에 사상 최대인 19억 1천만 유로의 벌금을 부과했다.
+- summaryEs: La UE multó a TikTok con un récord de 1.910 millones de euros por su diseño adictivo.
+- summaryHi: यूरोपीय संघ ने टिकटॉक के लत लगाने वाले डिज़ाइन के कारण उस पर रिकॉर्ड 1.91 अरब यूरो का जुर्माना लगाया।
 
 ## sources
-- RTÉ News: https://www.rte.ie/news/2026/1214/1602780-migrant-citizenship-survey/
+- TheJournal.ie: https://www.thejournal.ie/eu-fines-tiktok-1-9-bn-euros-over-harmful-design-7262054-Dec2026/
 
 ## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
 
 ## level A2
-A2 P1 S1: Many people from other countries live and work in Ireland.
-    zh: 許多來自其他國家的人在愛爾蘭生活和工作。
-A2 P1 S2: Some of them want to become Irish citizens.
-    zh: 他們當中有些人想成為愛爾蘭公民。
-A2 P1 S3: This is called naturalisation.
-    zh: 這叫做「歸化」。
-A2 P1 S4: Now the Government wants to make the rules harder.
-    zh: 現在政府想讓規定變得更嚴格。
-A2 P2 S1: Today, people must live in Ireland for five years before they can ask.
-    zh: 目前，人們必須在愛爾蘭住滿五年才能申請。
-A2 P2 S2: The new plan says eight years.
-    zh: 新計畫規定要八年。
-A2 P2 S3: People will also need to pass a language test (in English, Irish or Irish Sign Language) and a test about Ireland.
-    zh: 人們還需要通過語言考試（英語、愛爾蘭語或愛爾蘭手語）和一項關於愛爾蘭的考試。
-A2 P2 S4: They must show they have enough money, too.
-    zh: 他們也必須證明自己有足夠的錢。
-A2 P3 S1: A group called Migrant Rights Centre Ireland asked 1,058 migrants about the plan.
-    zh: 一個名為「愛爾蘭移民權利中心」的團體就這項計畫詢問了1,058名移民。
-A2 P3 S2: More than half said they would think about moving to another country if the plan becomes law.
-    zh: 超過一半的人說，如果計畫成為法律，他們會考慮搬到其他國家。
-A2 P3 S3: For health and care workers, the number was 63%.
-    zh: 在醫療和照護工作者中，這個比例是63%。
-A2 P4 S1: The group's director, Neil Bruton, says the Government is moving too fast.
-    zh: 該團體的主任尼爾・布魯頓說，政府行動太快了。
-A2 P4 S2: He wants it to study the effects first.
-    zh: 他希望政府先研究這些改變會帶來的影響。
-A2 P4 S3: The Government says the changes will make citizenship mean more.
-    zh: 政府說，這些改變會讓公民身分更有意義。
+A2 P1 S1: The European Union has given TikTok a very big fine.
+    zh: 歐盟對TikTok開出了一筆非常大的罰款。
+A2 P1 S2: TikTok must pay €1.91 billion.
+    zh: TikTok必須支付19.1億歐元。
+A2 P1 S3: This is the biggest fine of its kind so far.
+    zh: 這是目前為止同類罰款中最大的一筆。
+A2 P2 S1: The EU says the app's design is addictive and harms users, especially children.
+    zh: 歐盟說，這個應用程式的設計會讓人上癮，並傷害使用者，尤其是兒童。
+A2 P2 S2: People can scroll for hours, and videos play on their own.
+    zh: 人們可以一連滑好幾個小時，影片也會自動播放。
+A2 P2 S3: Some users watch more than 500 videos a day.
+    zh: 有些使用者一天看超過500支影片。
+A2 P3 S1: Now TikTok must change the app.
+    zh: 現在TikTok必須修改這個應用程式。
+A2 P3 S2: It must turn off endless scrolling and make autoplay off by default.
+    zh: 它必須停用無限滑動，並預設關閉自動播放。
+A2 P3 S3: It must also stop children from using the app at night.
+    zh: 它也必須阻止兒童在夜間使用這個應用程式。
+A2 P4 S1: TikTok says it strongly disagrees.
+    zh: TikTok說它強烈不同意。
+A2 P4 S2: It says the decision is political, and it will go to court.
+    zh: 它說這個決定是出於政治考量，它將訴諸法院。
+A2 P4 S3: TikTok has its European office in Dublin.
+    zh: TikTok的歐洲辦公室設在都柏林。
 
 ## level B1
-B1 P1 S1: Many migrants in Ireland say they could leave the country if the Government makes it harder to become an Irish citizen, according to a new survey.
-    zh: 一項新調查顯示，許多在愛爾蘭的移民表示，如果政府讓取得愛爾蘭公民身分變得更困難，他們可能會離開這個國家。
-B1 P2 S1: Becoming a citizen of a new country is called naturalisation.
-    zh: 成為一個新國家的公民叫做「歸化」。
-B1 P2 S2: The Government has approved a new bill, the Irish Nationality and Citizenship (Amendment) Bill 2026.
-    zh: 政府已批准一項新法案，即《2026年愛爾蘭國籍與公民身分（修正）法案》。
-B1 P2 S3: Under the plan, most people would need to live in Ireland for eight years before they can apply, instead of five years now.
-    zh: 根據這項計畫，大多數人需要在愛爾蘭住滿八年才能申請，而不是現在的五年。
-B1 P2 S4: They would also have to pass a language test (in English, Irish or Irish Sign Language) and a test about how Irish society works, show that they can support themselves, and have no debts to the State.
-    zh: 他們還必須通過語言考試（英語、愛爾蘭語或愛爾蘭手語），以及一項關於愛爾蘭社會如何運作的考試，證明自己能養活自己，並且沒有積欠國家債務。
-B1 P3 S1: Migrant Rights Centre Ireland (MRCI) asked 1,058 migrants about the plan online.
-    zh: 愛爾蘭移民權利中心（MRCI）在網路上就這項計畫詢問了1,058名移民。
-B1 P3 S2: 56% said they would probably think about moving to another country if the changes become law.
-    zh: 56%的人說，如果這些改變成為法律，他們可能會考慮搬到其他國家。
-B1 P3 S3: Among health and social care workers, the figure was 63%.
-    zh: 在醫療和社會照護工作者中，這個數字是63%。
-B1 P3 S4: 77% said the new rules would have made them less likely to choose Ireland in the first place.
-    zh: 77%的人說，如果當初就有這些新規定，他們選擇愛爾蘭的可能性會比較低。
-B1 P4 S1: MRCI director Neil Bruton called the decision to go ahead "reckless".
-    zh: MRCI主任尼爾・布魯頓稱繼續推進的決定是「魯莽的」。
-B1 P4 S2: He asked why the plan was so urgent and said the Government should first publish a study of its likely effects.
-    zh: 他質問這項計畫為何如此緊急，並說政府應該先公布一份關於其可能影響的研究。
-B1 P4 S3: Some people also worry that there is no protection for people who already live in Ireland under the five-year rule.
-    zh: 也有人擔心，對於已經在五年規定下住在愛爾蘭的人，並沒有任何保障。
-B1 P5 S1: The Government says the changes will make Irish citizenship stronger and more valuable.
-    zh: 政府表示，這些改變會讓愛爾蘭公民身分更有分量、更有價值。
+B1 P1 S1: The European Commission fined TikTok €1.91 billion on Thursday.
+    zh: 歐盟執委會星期四對TikTok處以19.1億歐元罰款。
+B1 P1 S2: It is the biggest fine so far under the EU's Digital Services Act, a law for online platforms.
+    zh: 這是根據歐盟《數位服務法》（一部規範網路平台的法律）目前為止開出的最大罰款。
+B1 P1 S3: TikTok's European headquarters is in Dublin, and the app has about 189 million users in the EU.
+    zh: TikTok的歐洲總部位於都柏林，這個應用程式在歐盟約有1億8,900萬名使用者。
+B1 P2 S1: The Commission says TikTok did not protect users, especially children, from its addictive design.
+    zh: 執委會說，TikTok沒有保護使用者，尤其是兒童，免受其成癮性設計的影響。
+B1 P2 S2: It says the company did not check the risks properly and did not do enough to reduce them.
+    zh: 執委會說，該公司沒有好好評估風險，也沒有採取足夠措施來降低風險。
+B1 P2 S3: Officials criticised endless scrolling, autoplay, very personal feeds such as "For You", and use late at night.
+    zh: 官員批評了無限滑動、自動播放、像「為你推薦」這類高度個人化的動態，以及深夜使用。
+B1 P2 S4: Data showed that some users watch more than 500 videos a day.
+    zh: 數據顯示，有些使用者一天看超過500支影片。
+B1 P3 S1: TikTok must now turn off endless scrolling, switch off autoplay by default and add real screen-time breaks.
+    zh: TikTok現在必須關掉無限滑動、預設關閉自動播放，並加入真正有效的螢幕使用時間休息。
+B1 P3 S2: It must also stop children from using the app at night.
+    zh: 它也必須阻止兒童在夜間使用這個應用程式。
+B1 P3 S3: It has three months to pay and until late May 2027 to explain its changes.
+    zh: 它有三個月時間繳納罰款，並須在2027年5月下旬前說明它的改變。
+B1 P4 S1: EU tech commissioner Henna Virkkunen said the app works like a slot machine that even children can use all day and night.
+    zh: 歐盟科技執委亨娜・維爾庫寧說，這個應用程式就像一台連兒童都能日夜使用的吃角子老虎機。
+B1 P4 S2: She said platforms should not put profits before well-being.
+    zh: 她說，平台不應該把利潤放在使用者的福祉之前。
+B1 P5 S1: TikTok says it strongly disagrees with the decision.
+    zh: TikTok說它強烈不同意這項決定。
+B1 P5 S2: It says it worked in good faith, calls the decision political and plans to appeal to the EU courts.
+    zh: 它說自己一直是誠心配合的，稱這項決定是出於政治考量，並計劃向歐盟法院上訴。
 
 ## level B2
-B2 P1 S1: More than half of the migrants who took part in a new survey say they would be likely to consider leaving Ireland if the Government's plans to tighten citizenship rules become law.
-    zh: 在一項新調查中，超過一半的受訪移民表示，如果政府收緊公民身分規定的計畫成為法律，他們很可能會考慮離開愛爾蘭。
-B2 P2 S1: The Government has approved the Irish Nationality and Citizenship (Amendment) Bill 2026, which would raise the standard residence requirement for naturalisation from five years to eight.
-    zh: 政府已批准《2026年愛爾蘭國籍與公民身分（修正）法案》，該法案將把歸化的標準居住年限從五年提高到八年。
-B2 P2 S2: Applicants would also face a language test in English, Irish or Irish Sign Language, an Irish civics test and financial conditions, while people with debts to the State would be barred.
-    zh: 申請人還將面臨英語、愛爾蘭語或愛爾蘭手語的語言考試、愛爾蘭公民知識考試及財務條件，而積欠國家債務的人將被排除在外。
-B2 P2 S3: Many details would be set later by the minister.
-    zh: 許多細節將由部長日後訂定。
-B2 P2 S4: Cabinet approved the bill before the Oireachtas Justice Committee had finished examining it.
-    zh: 內閣在國會司法委員會完成審查之前就批准了這項法案。
-B2 P3 S1: The online survey of 1,058 migrants was carried out by Migrant Rights Centre Ireland (MRCI).
-    zh: 這項針對1,058名移民的線上調查由愛爾蘭移民權利中心（MRCI）進行。
-B2 P3 S2: It found that 56% would likely consider moving to another country if the changes are passed, rising to 63% among health and social care workers.
-    zh: 調查發現，如果這些改變獲得通過，56%的人可能會考慮搬到其他國家，在醫療和社會照護工作者中，這一比例升至63%。
-B2 P3 S3: Some 77% said the new rules would have made them less likely to choose Ireland in the first place.
-    zh: 約77%的人表示，如果當初就有這些新規定，他們選擇愛爾蘭的可能性會較低。
-B2 P4 S1: MRCI director Neil Bruton described the decision to press ahead as "reckless" and questioned the urgency.
-    zh: MRCI主任尼爾・布魯頓形容堅持推進的決定「魯莽」，並質疑其緊迫性。
-B2 P4 S2: He argued that the Government should publish an impact assessment before the bill goes to the Dáil, noting that nobody would build a road without one.
-    zh: 他主張政府應在法案送交眾議院之前公布影響評估，並指出沒有人會在沒有評估的情況下修建道路。
-B2 P4 S3: Concerns have also been raised that there is no "grandfather clause" to protect people already living here under the five-year rule.
-    zh: 也有人擔心，法案中沒有「祖父條款」來保護已經在五年規定下住在這裡的人。
-B2 P5 S1: The Government says the changes will strengthen the meaning and value of Irish citizenship.
-    zh: 政府表示，這些改變將強化愛爾蘭公民身分的意義與價值。
+B2 P1 S1: The European Commission has fined TikTok €1.91 billion for failing to protect users from its "addictive" design, the largest penalty yet under the EU's Digital Services Act (DSA).
+    zh: 歐盟執委會以TikTok未能保護使用者免受其「成癮性」設計傷害為由，對其處以19.1億歐元罰款，這是《數位服務法》（DSA）實施以來金額最高的罰款。
+B2 P1 S2: The video app, whose European headquarters is in Dublin, has about 189 million users in the EU, nearly half of the bloc's population.
+    zh: 這個影音應用程式的歐洲總部位於都柏林，在歐盟約有1億8,900萬名使用者，將近歐盟人口的一半。
+B2 P2 S1: According to the Commission, TikTok did not properly assess the risks of features such as endless scrolling, autoplay, highly personalised feeds and late-night use, and did not take effective steps to reduce them.
+    zh: 根據執委會的說法，TikTok沒有好好評估無限滑動、自動播放、高度個人化動態和深夜使用等功能的風險，也沒有採取有效措施降低這些風險。
+B2 P2 S2: Data suggested some users watch more than 500 videos a day, while studies found that 29% of 13- to 17-year-olds spend far more time on the app than they planned.
+    zh: 數據顯示有些使用者一天看超過500支影片，而研究發現，13至17歲的青少年中有29%花在這個應用程式上的時間遠超過原本的打算。
+B2 P3 S1: TikTok must now disable endless scrolling, switch off autoplay by default, introduce effective screen-time breaks and stop minors using the app at night.
+    zh: TikTok現在必須停用無限滑動、預設關閉自動播放、引入有效的螢幕使用時間休息，並阻止未成年人在夜間使用該應用程式。
+B2 P3 S2: It has three months to pay and must set out its measures by late May 2027, or it could face further fines.
+    zh: 它有三個月時間繳納罰款，並須在2027年5月下旬前提出因應措施，否則可能面臨更多罰款。
+B2 P4 S1: EU tech commissioner Henna Virkkunen compared the app to a slot machine that even children can use 24 hours a day, adding that platforms should not put profits ahead of well-being.
+    zh: 歐盟科技執委亨娜・維爾庫寧把這個應用程式比作一台連兒童都能一天24小時使用的吃角子老虎機，並補充說平台不應把利潤置於福祉之上。
+B2 P4 S2: Commission spokesman Thomas Regnier said the fine sends a very strong signal to all online platforms.
+    zh: 執委會發言人托馬斯・雷尼耶說，這筆罰款向所有網路平台傳達了非常強烈的訊號。
+B2 P5 S1: TikTok says it strongly disagrees, insisting it engaged in good faith and made proposals.
+    zh: TikTok說它強烈不同意，堅稱自己是誠心配合並提出了方案。
+B2 P5 S2: It calls the decision political rather than evidence-based and will appeal to the EU courts.
+    zh: 它稱這項決定出於政治考量而非基於證據，並將向歐盟法院上訴。
 
 ## level C1
-C1 P1 S1: A majority of migrants surveyed by an advocacy group say they would be inclined to contemplate leaving Ireland should the Government's tougher citizenship rules be enacted.
-    zh: 一個倡議團體調查的多數移民表示，若政府更嚴格的公民身分規定立法通過，他們傾向考慮離開愛爾蘭。
-C1 P2 S1: Ministers have signed off on the Irish Nationality and Citizenship (Amendment) Bill 2026, which would extend the standard residence requirement for naturalisation from five to eight years.
-    zh: 部長們已批准《2026年愛爾蘭國籍與公民身分（修正）法案》，該法案將把歸化的標準居住年限從五年延長至八年。
-C1 P2 S2: It would also introduce a language test in English, Irish or Irish Sign Language, an Irish civics test and self-sufficiency conditions, and bar those with debts to the State, with many specifics left to ministerial regulations.
-    zh: 法案還將引入英語、愛爾蘭語或愛爾蘭手語的語言考試、愛爾蘭公民知識考試及自給自足條件，並排除積欠國家債務者，許多具體細節則留待部長規章訂定。
-C1 P2 S3: Notably, Cabinet gave its approval before the Oireachtas Justice Committee had concluded its pre-legislative scrutiny.
-    zh: 值得注意的是，內閣在國會司法委員會完成立法前審查之前就已批准。
-C1 P3 S1: In an online poll of 1,058 migrants, Migrant Rights Centre Ireland (MRCI) found that 56% would probably weigh up relocating elsewhere if the measures become law, a figure that climbs to 63% among health and social care workers.
-    zh: 愛爾蘭移民權利中心（MRCI）在一項針對1,058名移民的線上民調中發現，如果這些措施成為法律，56%的人可能會權衡遷往他處，而在醫療和社會照護工作者中，這一數字攀升至63%。
-C1 P3 S2: Some 77% said the rules would have deterred them from choosing Ireland at the outset.
-    zh: 約77%的人表示，這些規定若在當初就存在，會使他們打消選擇愛爾蘭的念頭。
-C1 P4 S1: MRCI director Neil Bruton branded the decision to forge ahead "reckless", queried the urgency and urged the Government to publish an impact assessment before the bill reaches the Dáil, remarking that no road would be built without one.
-    zh: MRCI主任尼爾・布魯頓指強行推進的決定「魯莽」，質疑其緊迫性，並敦促政府在法案提交眾議院之前公布影響評估，他指出沒有人會在沒有評估的情況下修路。
-C1 P4 S2: Critics have also highlighted the absence of a "grandfather clause" shielding existing residents, although the committee recommended transitional protections.
-    zh: 批評者也指出，法案缺少保護現有居民的「祖父條款」，儘管委員會曾建議設立過渡保障。
-C1 P5 S1: For its part, the Government maintains that the reforms will bolster the meaning and value of citizenship.
-    zh: 政府則堅稱，這些改革將鞏固公民身分的意義與價值。
+C1 P1 S1: Brussels has hit TikTok with a €1.91 billion fine for failing to shield users from its "addictive" design, the heftiest penalty yet imposed under the EU's Digital Services Act (DSA).
+    zh: 布魯塞爾以TikTok未能保護使用者免受其「成癮性」設計之害為由，對其開出19.1億歐元罰單，這是《數位服務法》（DSA）至今最重的處罰。
+C1 P1 S2: The Dublin-based platform counts roughly 189 million users across the EU, close to half the bloc's population.
+    zh: 這個總部設在都柏林的平台在歐盟各地約有1億8,900萬名使用者，接近歐盟人口的一半。
+C1 P2 S1: The Commission contends that TikTok neglected to protect users, notably children, from the detrimental effects of infinite scrolling, autoplay, hyper-personalised feeds and late-night use.
+    zh: 執委會主張，TikTok疏於保護使用者，特別是兒童，使其免受無限滑動、自動播放、超個人化動態和深夜使用的有害影響。
+C1 P2 S2: It also faults the company for inadequately assessing these risks and for failing to adopt reasonable, proportionate and effective safeguards.
+    zh: 執委會也指責該公司未充分評估這些風險，且未能採取合理、適度且有效的防護措施。
+C1 P2 S3: Data indicated that some users watch upwards of 500 videos a day.
+    zh: 數據顯示，有些使用者一天觀看超過500支影片。
+C1 P3 S1: The company must now disable endless scrolling, switch off autoplay by default, introduce meaningful screen-time breaks and bar minors from using the app overnight.
+    zh: 該公司現在必須停用無限滑動、預設關閉自動播放、引入有意義的螢幕時間休息，並禁止未成年人在夜間使用這個應用程式。
+C1 P3 S2: It has three months to pay and until late May 2027 to outline its remedies, failing which further fines may follow.
+    zh: 它有三個月時間繳納罰款，並須在2027年5月下旬前提出補救措施，否則可能遭到更多罰款。
+C1 P4 S1: EU tech commissioner Henna Virkkunen likened the app to a slot machine accessible even to children around the clock, insisting that platforms must not prioritise profits over well-being.
+    zh: 歐盟科技執委亨娜・維爾庫寧把這個應用程式比喻為連兒童都能全天候使用的吃角子老虎機，並堅稱平台不得把利潤看得比福祉更重要。
+C1 P4 S2: She dismissed TikTok's earlier proposals as "very limited".
+    zh: 她認為TikTok先前提出的方案「非常有限」而不予採納。
+C1 P5 S1: TikTok vehemently disputes the ruling, maintaining that it engaged in good faith, and has branded it political rather than evidence-based.
+    zh: TikTok強烈反對這項裁決，堅稱自己是誠心配合，並稱這項決定出於政治考量而非基於證據。
+C1 P5 S2: It intends to challenge the decision before the EU courts.
+    zh: 它打算在歐盟法院對這項決定提出異議。
 
 ## level IELTS
-IELTS P1 S1: A substantial proportion of migrants living in Ireland have indicated that they would consider relocating to another country if proposed changes to citizenship rules are enacted, according to a recent survey.
-    zh: 根據最近一項調查，相當大比例居住在愛爾蘭的移民表示，若擬議的公民身分規定修改立法通過，他們會考慮遷往其他國家。
-IELTS P2 S1: The Government has approved the Irish Nationality and Citizenship (Amendment) Bill 2026, under which the standard residence requirement for naturalisation would be extended from five to eight years.
-    zh: 政府已批准《2026年愛爾蘭國籍與公民身分（修正）法案》，根據該法案，歸化的標準居住年限將從五年延長至八年。
-IELTS P2 S2: Furthermore, applicants would be required to pass a language test in English, Irish or Irish Sign Language and an Irish civics test, to satisfy self-sufficiency criteria and to have no outstanding debts to the State.
-    zh: 此外，申請人將須通過英語、愛爾蘭語或愛爾蘭手語的語言考試和愛爾蘭公民知識考試，符合自給自足標準，且不得有積欠國家的未清償債務。
-IELTS P2 S3: Significantly, Cabinet granted approval prior to the completion of pre-legislative scrutiny by the Oireachtas Justice Committee.
-    zh: 值得注意的是，內閣在國會司法委員會完成立法前審查之前就批准了該法案。
-IELTS P3 S1: The survey, conducted online by Migrant Rights Centre Ireland (MRCI) among 1,058 respondents, found that 56% would be likely to consider relocating should the legislation be passed, a proportion that rose to 63% among health and social care workers.
-    zh: 這項由愛爾蘭移民權利中心（MRCI）在線上對1,058名受訪者進行的調查發現，若該立法獲得通過，56%的人可能會考慮遷居，而在醫療和社會照護工作者中，這一比例升至63%。
-IELTS P3 S2: Moreover, 77% stated that the revised criteria would have made them less inclined to choose Ireland initially.
-    zh: 此外，77%的人表示，修訂後的標準會使他們當初較不願意選擇愛爾蘭。
-IELTS P4 S1: MRCI director Neil Bruton characterised the decision to proceed as "reckless", questioned its urgency and contended that an impact assessment ought to be published before the bill reaches the Dáil, observing that no road would be constructed without one.
-    zh: MRCI主任尼爾・布魯頓將繼續推進的決定形容為「魯莽」，質疑其緊迫性，並主張在法案送交眾議院之前應公布影響評估，他指出沒有任何道路會在沒有評估的情況下興建。
-IELTS P4 S2: Concerns have additionally been expressed regarding the absence of a "grandfather clause" for existing residents, notwithstanding the committee's recommendation of transitional protections.
-    zh: 此外，也有人對缺乏保障現有居民的「祖父條款」表示擔憂，儘管委員會曾建議提供過渡保障。
-IELTS P5 S1: For its part, the Government maintains that the reforms will strengthen both the meaning and the value of Irish citizenship.
-    zh: 政府則堅稱，這些改革將強化愛爾蘭公民身分的意義與價值。
+IELTS P1 S1: The European Commission has imposed a fine of €1.91 billion on TikTok, the most substantial penalty issued to date under the EU's Digital Services Act (DSA).
+    zh: 歐盟執委會對TikTok處以19.1億歐元罰款，這是《數位服務法》（DSA）至今開出金額最高的罰款。
+IELTS P1 S2: The platform, whose European headquarters is located in Dublin, has approximately 189 million users in the EU, which represents nearly half of the bloc's population.
+    zh: 該平台的歐洲總部位於都柏林，在歐盟約有1億8,900萬名使用者，約占歐盟人口的近一半。
+IELTS P2 S1: The Commission maintains that TikTok failed to protect users, particularly children, from the harmful consequences of its addictive design.
+    zh: 執委會認為，TikTok未能保護使用者，特別是兒童，免受其成癮性設計所帶來的有害後果。
+IELTS P2 S2: Specifically, it argues that the company did not adequately assess the associated risks and did not implement reasonable, proportionate and effective measures to mitigate them.
+    zh: 具體而言，執委會指出該公司沒有充分評估相關風險，也沒有實施合理、適度且有效的措施來減輕這些風險。
+IELTS P2 S3: The features under scrutiny include endless scrolling, autoplay and highly personalised feeds, and studies indicated that 29% of 13- to 17-year-olds spend considerably more time on the app than they intended.
+    zh: 受到審視的功能包括無限滑動、自動播放和高度個人化的動態，而研究顯示，13至17歲的青少年中有29%花在這個應用程式上的時間明顯超過原本的打算。
+IELTS P3 S1: Consequently, TikTok is required to disable endless scrolling, deactivate autoplay by default, introduce effective screen-time breaks and prevent minors from using the app at night.
+    zh: 因此，TikTok必須停用無限滑動、預設關閉自動播放、引入有效的螢幕時間休息，並防止未成年人在夜間使用該應用程式。
+IELTS P3 S2: It must set out its measures by late May 2027, and further penalties are contingent upon whether it complies with the decision.
+    zh: 它必須在2027年5月下旬前提出改善措施，是否會有進一步的處罰，則取決於它是否遵守這項決定。
+IELTS P4 S1: EU tech commissioner Henna Virkkunen argued that the app functions like a slot machine available to children 24 hours a day and that platforms should not prioritise profits over well-being.
+    zh: 歐盟科技執委亨娜・維爾庫寧認為，這個應用程式的運作就像一台兒童一天24小時都能使用的吃角子老虎機，平台不應把利潤置於福祉之上。
+IELTS P4 S2: Nevertheless, TikTok strongly disagrees, maintaining that it engaged in good faith, and describes the decision as political rather than evidence-based.
+    zh: 然而，TikTok強烈不同意，堅稱自己是誠心配合，並形容這項決定出於政治考量而非基於證據。
+IELTS P4 S3: The company intends to appeal to the EU courts.
+    zh: 該公司打算向歐盟法院上訴。
 
-## reading questions (file reason/2026-12-14.json)
+## reading questions (file reason/2026-12-18.json)
 Q1 [main]: What is the main idea of the passage?
-   A. The Government has dropped its plans to change citizenship rules after a survey of migrants.
-   B. A survey suggests that many migrants would consider leaving Ireland if stricter citizenship rules approved by Cabinet become law.  <- answer
-   C. Most migrants in Ireland support the new English language and civics tests.
-   D. The Oireachtas Justice Committee has rejected the Citizenship (Amendment) Bill 2026.
-   explanation: The passage states that migrants "would consider relocating to another country if proposed changes to citizenship rules are enacted", with the survey finding that "56% would be likely to consider relocating".
-Q2 [infer]: What can be inferred from the higher figure of 63% among health and social care workers?
-   A. The new rules could affect sectors that already depend heavily on migrant staff.  <- answer
-   B. Health and social care workers are exempt from the proposed language test.
-   C. Most health workers in Ireland have already left the country.
-   D. The Government designed the bill specifically to reduce the number of health workers.
-   explanation: The passage reports that the proportion considering relocation "rose to 63% among health and social care workers", implying a possible particular impact on that workforce.
-Q3 [purpose]: Why does Neil Bruton mention that "no road would be constructed without" an impact assessment?
-   A. To argue that the Government should invest more money in roads.
-   B. To praise the Government for its careful planning of public projects.
-   C. To suggest that the citizenship bill deserves at least as much scrutiny as a routine infrastructure project.  <- answer
-   D. To explain why the survey was conducted online.
-   explanation: Bruton "contended that an impact assessment ought to be published before the bill reaches the Dáil, observing that no road would be constructed without one" — a comparison highlighting what he sees as missing scrutiny.
+   A. TikTok has agreed to remove all personalised feeds after a court ruling in Dublin.
+   B. Studies show that most teenagers in the EU spend less time on TikTok than they intend.
+   C. The EU has banned TikTok for users under 18 at night and in schools.
+   D. The EU has fined TikTok a record sum for addictive design that harms young users and ordered changes, which TikTok plans to challenge.  <- answer
+   explanation: The Commission "imposed a fine of €1.91 billion" because TikTok "failed to protect users, particularly children, from the harmful consequences of its addictive design", and "The company intends to appeal to the EU courts."
+Q2 [infer]: What can be inferred about TikTok's obligations after the fine?
+   A. TikTok has already paid all the penalties it will ever face.
+   B. TikTok could face further penalties if it fails to comply with the decision.  <- answer
+   C. The required changes will only take effect after 2028.
+   D. The EU has withdrawn its demands until the appeal is decided.
+   explanation: TikTok must set out its measures by late May 2027, and "further penalties are contingent upon whether it complies with the decision", so failing to comply could lead to more fines.
+Q3 [tone]: How would you describe Henna Virkkunen's attitude towards TikTok's design?
+   A. Strongly critical  <- answer
+   B. Cautiously approving
+   C. Indifferent
+   D. Openly sympathetic
+   explanation: She "argued that the app functions like a slot machine available to children 24 hours a day and that platforms should not prioritise profits over well-being" — a clearly disapproving comparison.
 
 
-# 2026-12-14-3  (Ireland national)
-date: 2026-12-14 | rank: 3 | topic: 經濟 | main level: B2
-file: articles/2026-12-14-3.json
+# 2026-12-18-3  (Ireland national)
+date: 2026-12-18 | rank: 3 | topic: 健康 | main level: B2
+file: articles/2026-12-18-3.json
 
 ## title
-Ireland Pays Child Benefit for More Than 5,800 Children Living Abroad
+Ireland Makes It Illegal to Sell Nicotine Pouches to Children
 
 ## summaries
-- summaryEn: Under EU rules, Ireland pays child benefit for 5,851 children who live in other countries.
-- summaryZh: 愛爾蘭依歐盟規定，為5,851名住在國外的孩子支付兒童津貼。
-- summaryJa: アイルランドはEUの規則に基づき、海外に住む5,851人の子どもに児童手当を支払っている。
-- summaryKo: 아일랜드는 EU 규정에 따라 해외에 사는 아이 5,851명에게 아동수당을 지급한다.
-- summaryEs: Según las normas de la UE, Irlanda paga la prestación por hijos a 5.851 niños que viven en el extranjero.
-- summaryHi: EU नियमों के तहत आयरलैंड विदेश में रहने वाले 5,851 बच्चों के लिए बाल भत्ता देता है।
+- summaryEn: A new law in Ireland makes it illegal to sell nicotine pouches and other nicotine products to children.
+- summaryZh: 愛爾蘭新法上路，向未滿18歲者販售尼古丁袋等產品即屬違法。
+- summaryJa: アイルランドで新法が施行され、18歳未満にニコチンパウチなどのニコチン製品を売ることが違法になった。
+- summaryKo: 아일랜드에서 새 법이 시행돼 18세 미만에게 니코틴 파우치 등 니코틴 제품을 파는 것이 불법이 됐다.
+- summaryEs: En Irlanda ya es delito vender bolsitas de nicotina o cualquier producto con nicotina a menores de 18 años.
+- summaryHi: आयरलैंड में नया कानून लागू हुआ: अब 18 साल से कम उम्र के बच्चों को निकोटीन पाउच या कोई भी निकोटीन उत्पाद बेचना अपराध है।
 
 ## sources
-- The Irish Times: https://www.irishtimes.com/ireland/
+- TheJournal.ie: https://www.thejournal.ie/nicotine-pouches-banned-children-7262648-Dec2026/
 
 ## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
 
 ## level A2
-A2 P1 S1: Ireland pays child benefit for 5,851 children who live in other countries.
-    zh: 愛爾蘭為 5,851 名住在其他國家的孩子支付兒童津貼。
-A2 P1 S2: The Department of Social Protection gave these numbers to The Irish Times.
-    zh: 社會保障部把這些數字提供給《愛爾蘭時報》。
-A2 P1 S3: The numbers are from the end of June 2026.
-    zh: 這些數字是 2026 年 6 月底的。
-A2 P1 S4: At the end of 2025, the number was 5,836.
-    zh: 2025 年底時，這個數字是 5,836。
-A2 P2 S1: Child benefit is €140 for each child every month.
-    zh: 兒童津貼是每個孩子每月 140 歐元。
-A2 P2 S2: The money goes to 3,175 people.
-    zh: 這筆錢發給 3,175 人。
-A2 P2 S3: Some families have more than one child.
-    zh: 有些家庭不只一個孩子。
-A2 P3 S1: The children live in 27 countries.
-    zh: 這些孩子住在 27 個國家。
-A2 P3 S2: Nearly half of them live in the UK.
-    zh: 其中將近一半住在英國。
-A2 P3 S3: Many others live in Romania and Poland.
-    zh: 還有許多住在羅馬尼亞和波蘭。
-A2 P4 S1: Why does Ireland pay?
-    zh: 愛爾蘭為什麼要付錢？
-A2 P4 S2: EU rules allow it in some cases.
-    zh: 歐盟規定在某些情況下允許這麼做。
-A2 P4 S3: Usually, the country where the parent works must pay.
-    zh: 通常，父母工作所在的國家必須支付。
-A2 P4 S4: Some parents live in another country but work in Ireland.
-    zh: 有些家長住在其他國家，但在愛爾蘭工作。
-A2 P4 S5: In 2025, Ireland said no to 705 claims.
-    zh: 2025 年，愛爾蘭拒絕了 705 件申請。
-A2 P5 S1: In total, Ireland pays child benefit for nearly 1.27 million children.
-    zh: 整體而言，愛爾蘭為將近 127 萬名孩子支付兒童津貼。
-A2 P5 S2: So the children in other countries are a very small group.
-    zh: 所以住在其他國家的孩子只是很小的一群。
+A2 P1 S1: A new law in Ireland started on Thursday.
+    zh: 愛爾蘭一項新法律在星期四開始實施。
+A2 P1 S2: Shops can no longer sell nicotine products to children.
+    zh: 商店不能再把尼古丁產品賣給兒童。
+A2 P1 S3: This includes nicotine pouches.
+    zh: 這也包括尼古丁袋。
+A2 P1 S4: A child is anyone under 18.
+    zh: 兒童是指未滿18歲的任何人。
+A2 P2 S1: People who break the law can get a fine of up to €4,000.
+    zh: 違反這項法律的人可能被罰款最高4,000歐元。
+A2 P2 S2: They can also go to prison for up to six months.
+    zh: 他們也可能坐牢最多六個月。
+A2 P3 S1: Nicotine pouches are small bags.
+    zh: 尼古丁袋是小小的袋子。
+A2 P3 S2: People put them under the lip.
+    zh: 人們把它們放在嘴唇下面。
+A2 P3 S3: They come in many flavours and bright packs.
+    zh: 它們有很多種口味，包裝也很鮮豔。
+A2 P3 S4: Some have about twice as much nicotine as a cigarette.
+    zh: 有些含有的尼古丁大約是一支香菸的兩倍。
+A2 P3 S5: School principals are worried about pupils who use them.
+    zh: 學校校長擔心使用它們的學生。
+A2 P4 S1: Health Minister Jennifer Carroll MacNeill says selling these products to children is not acceptable.
+    zh: 衛生部長珍妮佛・卡羅爾・麥克尼爾說，把這些產品賣給兒童是不能接受的。
+A2 P4 S2: The law will also cover new nicotine products in the future.
+    zh: 這項法律將來也會涵蓋新的尼古丁產品。
+A2 P5 S1: Next year, the minister wants more rules on advertising, packs and flavours.
+    zh: 明年，部長希望針對廣告、包裝和口味訂定更多規定。
+A2 P5 S2: A ban on single-use vapes starts on 24 January 2027.
+    zh: 一次性電子菸的禁令將於2027年1月24日開始。
 
 ## level B1
-B1 P1 S1: Ireland is paying child benefit for more than 5,800 children who live in other countries, new figures show.
-    zh: 新數據顯示，愛爾蘭正為 5,800 多名住在其他國家的孩子支付兒童津貼。
-B1 P1 S2: The Department of Social Protection gave the figures to The Irish Times.
-    zh: 社會保障部把這些數據提供給《愛爾蘭時報》。
-B1 P1 S3: At the end of June 2026, the State was making 5,851 monthly payments for children living outside Ireland, a small rise from 5,836 at the end of 2025.
-    zh: 2026 年 6 月底，國家每月為住在愛爾蘭境外的孩子支付 5,851 筆款項，比 2025 年底的 5,836 筆略有增加。
-B1 P2 S1: Child benefit is €140 per child each month.
-    zh: 兒童津貼是每個孩子每月 140 歐元。
-B1 P2 S2: The payments go to 3,175 people, because some families have more than one child.
-    zh: 這些款項發給 3,175 人，因為有些家庭不只一個孩子。
-B1 P2 S3: The children live in 27 different countries.
-    zh: 這些孩子住在 27 個不同的國家。
-B1 P2 S4: The UK has 2,749 payments, nearly half of the total, followed by Romania with nearly 1,200 and Poland with 968.
-    zh: 英國有 2,749 筆，將近總數的一半，其次是羅馬尼亞將近 1,200 筆，波蘭 968 筆。
-B1 P3 S1: Ireland pays because of EU rules.
-    zh: 愛爾蘭支付是因為歐盟的規定。
-B1 P3 S2: Under these rules, child benefit is a family benefit, and a family can sometimes get it for a child who lives in another EU or EEA country.
-    zh: 根據這些規定，兒童津貼屬於家庭福利，家庭有時可以為住在另一個歐盟或歐洲經濟區國家的孩子領取。
-B1 P3 S3: Usually, the country where the parent works is responsible.
-    zh: 通常由父母工作所在的國家負責。
-B1 P3 S4: Some parents live in another country but work in Ireland, and each case is checked separately.
-    zh: 有些家長住在其他國家，但在愛爾蘭工作，而且每個案例都會分別審查。
-B1 P3 S5: If another country is responsible and pays more, Ireland usually does not pay.
-    zh: 如果另一個國家負責且支付較多，愛爾蘭通常不會支付。
-B1 P4 S1: Not every claim is accepted.
-    zh: 並非每件申請都會通過。
-B1 P4 S2: In 2025, 705 claims were refused, and 171 more were refused in the first six months of 2026.
-    zh: 2025 年有 705 件申請被拒，2026 年前六個月又有 171 件被拒。
-B1 P4 S3: The Department says people were usually refused because they did not meet the conditions or another country was responsible.
-    zh: 社會保障部表示，被拒的原因通常是不符合條件，或由另一個國家負責。
-B1 P5 S1: Overall, child benefit was paid for nearly 1.27 million children at the end of September 2026, so the children abroad are less than 0.5% of the total.
-    zh: 整體而言，2026 年 9 月底共為將近 127 萬名孩子支付兒童津貼，因此住在國外的孩子不到總數的 0.5%。
+B1 P1 S1: From Thursday, it is against the law in Ireland to sell any nicotine product to a child under 18.
+    zh: 從星期四起，在愛爾蘭把任何尼古丁產品賣給未滿18歲的兒童都是違法的。
+B1 P1 S2: This includes nicotine pouches, which have become popular with young people.
+    zh: 這包括在年輕人之間流行起來的尼古丁袋。
+B1 P1 S3: Anyone who breaks the law can get a fine of up to €4,000, up to six months in prison, or both.
+    zh: 違法的人可能被罰款最高4,000歐元、坐牢最多六個月，或兩者並罰。
+B1 P2 S1: Ireland already had these rules for cigarettes and vapes.
+    zh: 愛爾蘭原本就對香菸和電子菸有這些規定。
+B1 P2 S2: The new law makes them cover all nicotine products, and it will also cover new products in the future.
+    zh: 新法律讓這些規定涵蓋所有尼古丁產品，將來也會涵蓋新產品。
+B1 P2 S3: Health Minister Jennifer Carroll MacNeill said the law is "future-proofed".
+    zh: 衛生部長珍妮佛・卡羅爾・麥克尼爾說，這項法律「經得起未來考驗」。
+B1 P2 S4: She said companies should not be able to use gaps in the rules to create a new generation of nicotine users.
+    zh: 她說，公司不應該能利用規定的漏洞，製造新一代的尼古丁使用者。
+B1 P3 S1: Nicotine pouches are small bags that people put under their lip.
+    zh: 尼古丁袋是人們放在嘴唇下的小袋子。
+B1 P3 S2: They come in many flavours and colourful packs.
+    zh: 它們有很多口味，包裝色彩鮮豔。
+B1 P3 S3: Some contain up to 20mg of nicotine, about twice as much as a cigarette, and a tin of 20 costs around €7.
+    zh: 有些含有高達20毫克的尼古丁，大約是一支香菸的兩倍，而一盒20包大約要7歐元。
+B1 P3 S4: School principals have said they are worried about pupils using pouches in school.
+    zh: 學校校長表示，他們擔心學生在學校使用尼古丁袋。
+B1 P4 S1: The National Environmental Health Service will also get more powers to make sure the rules are followed.
+    zh: 國家環境衛生服務處也將獲得更多權力，確保規定被遵守。
+B1 P4 S2: Some critics ask whether the ban can really work in practice.
+    zh: 一些批評者質疑這項禁令實際上是否真的有效。
+B1 P4 S3: Next year, the minister plans rules on advertising, packaging and flavours, and a ban on single-use vapes begins on 24 January 2027.
+    zh: 明年，部長計劃針對廣告、包裝和口味訂定規定，而一次性電子菸的禁令將於2027年1月24日開始。
 
 ## level B2
-B2 P1 S1: Ireland is paying child benefit for more than 5,800 children who live abroad, according to figures released to The Irish Times by the Department of Social Protection.
-    zh: 根據社會保障部提供給《愛爾蘭時報》的數據，愛爾蘭正為 5,800 多名住在國外的孩子支付兒童津貼。
-B2 P1 S2: At the end of June 2026, the State was making 5,851 monthly payments for children in 27 other countries, up slightly from 5,836 at the end of 2025.
-    zh: 2026 年 6 月底，國家每月為住在其他 27 個國家的孩子支付 5,851 筆款項，比 2025 年底的 5,836 筆略增。
-B2 P2 S1: Child benefit is worth €140 per child per month, and the payments go to 3,175 recipients, as some families have more than one child abroad.
-    zh: 兒童津貼為每個孩子每月 140 歐元，款項發給 3,175 名領取者，因為有些家庭有不只一個孩子在國外。
-B2 P2 S2: The UK accounts for 2,749 payments, nearly half of the total.
-    zh: 英國佔 2,749 筆，將近總數的一半。
-B2 P2 S3: Romania has almost 1,200 and Poland 968, followed by Lithuania, Spain, Slovakia, Latvia, the Czech Republic and Portugal.
-    zh: 羅馬尼亞將近 1,200 筆，波蘭 968 筆，其次是立陶宛、西班牙、斯洛伐克、拉脫維亞、捷克和葡萄牙。
-B2 P3 S1: The payments are made under EU rules, which treat child benefit as a family benefit.
-    zh: 這些款項是依據歐盟規定支付的，該規定把兒童津貼視為家庭福利。
-B2 P3 S2: In some cases, a family can receive it for a child living in another EU or EEA country, although the country where the parent works is usually responsible.
-    zh: 在某些情況下，家庭可為住在另一個歐盟或歐洲經濟區國家的孩子領取津貼，不過通常由父母工作所在的國家負責。
-B2 P3 S3: The parent must meet the eligibility rules, which can be met by working in Ireland, and each case is assessed individually.
-    zh: 家長必須符合請領條件（在愛爾蘭工作也可能符合），且每個案例都會個別評估。
-B2 P3 S4: If another country has responsibility and pays a higher family benefit, the Irish claim is generally not paid.
-    zh: 如果另一個國家負有責任並支付較高的家庭福利，愛爾蘭的申請一般不予支付。
-B2 P4 S1: A total of 705 claims under the EU rules were refused in 2025, along with 81 in the first three months of 2026 and 90 between April and June.
-    zh: 2025 年共有 705 件依歐盟規定提出的申請被拒，2026 年前三個月有 81 件，4 月至 6 月有 90 件。
-B2 P4 S2: According to the Department, refusals usually happen because applicants did not meet the conditions or another member state had primary responsibility.
-    zh: 社會保障部表示，被拒通常是因為申請人不符合條件，或另一個成員國負有主要責任。
-B2 P5 S1: Children abroad make up a very small share of the overall scheme.
-    zh: 住在國外的孩子只佔整個計畫中很小的比例。
-B2 P5 S2: At the end of September 2026, child benefit was paid to 683,296 people for nearly 1.27 million children.
-    zh: 2026 年 9 月底，共有 683,296 人領取兒童津貼，涵蓋將近 127 萬名孩子。
+B2 P1 S1: Selling nicotine pouches, or any other nicotine product, to anyone under 18 became a criminal offence in Ireland on Thursday.
+    zh: 星期四起，在愛爾蘭把尼古丁袋或任何其他尼古丁產品賣給未滿18歲的人，成為刑事犯罪。
+B2 P1 S2: Retailers who break the law face a fine of up to €4,000, a prison sentence of up to six months, or both.
+    zh: 違法的零售商將面臨最高4,000歐元的罰款、最長六個月的徒刑，或兩者並罰。
+B2 P2 S1: The change comes under Section 18 of the Public Health (Tobacco Products and Nicotine Inhaling Products) (Amendment) Act 2026, which extends existing age limits on tobacco and vapes to all nicotine products.
+    zh: 這項改變依據的是《2026年公共衛生（菸草產品及尼古丁吸入產品）（修正）法》第18條，該條把現有對菸草和電子菸的年齡限制擴大到所有尼古丁產品。
+B2 P2 S2: It will also apply automatically to any new nicotine products launched in the future.
+    zh: 它也將自動適用於未來推出的任何新尼古丁產品。
+B2 P3 S1: Health Minister Jennifer Carroll MacNeill said the law had been future-proofed so that the industry could not exploit gaps in the rules to create a new generation of nicotine users.
+    zh: 衛生部長珍妮佛・卡羅爾・麥克尼爾說，這項法律已經「面向未來」設計，讓業界無法利用規定的漏洞製造新一代尼古丁使用者。
+B2 P3 S2: She described selling these products to children as unacceptable.
+    zh: 她形容把這些產品賣給兒童是不可接受的。
+B2 P3 S3: From the same day, the National Environmental Health Service has also been given stronger enforcement powers.
+    zh: 從同一天起，國家環境衛生服務處也獲得了更強的執法權力。
+B2 P4 S1: Nicotine pouches are small sachets placed under the lip and sold in a range of flavours and colourful packaging.
+    zh: 尼古丁袋是放在嘴唇下的小袋子，有多種口味，並以色彩鮮豔的包裝販售。
+B2 P4 S2: Some contain up to 20mg of nicotine, roughly double the amount in a cigarette, and illegal pouches with up to 150mg have been reported.
+    zh: 有些含有高達20毫克的尼古丁，大約是一支香菸的兩倍，另外也有報導指出含量高達150毫克的非法尼古丁袋。
+B2 P4 S3: School principals have raised concerns about pupils using them in school.
+    zh: 學校校長對學生在學校使用尼古丁袋表示擔憂。
+B2 P5 S1: Critics question whether the ban can be enforced.
+    zh: 批評者質疑這項禁令能否落實執行。
+B2 P5 S2: The minister plans further rules on display, advertising, packaging and flavours in 2027, and a ban on disposable vapes takes effect on 24 January.
+    zh: 部長計劃在2027年針對陳列、廣告、包裝和口味訂定更多規定，而拋棄式電子菸的禁令將於1月24日生效。
 
 ## level C1
-C1 P1 S1: The State is currently paying child benefit in respect of more than 5,800 children residing outside Ireland, figures released to The Irish Times by the Department of Social Protection reveal.
-    zh: 社會保障部提供給《愛爾蘭時報》的數據顯示，國家目前為 5,800 多名居住在愛爾蘭境外的孩子支付兒童津貼。
-C1 P1 S2: By the end of June 2026, 5,851 monthly payments were being made for children in 27 other countries, a marginal increase on the 5,836 recorded at the close of 2025.
-    zh: 截至 2026 年 6 月底，每月為其他 27 個國家的孩子支付 5,851 筆款項，比 2025 年底記錄的 5,836 筆微幅增加。
-C1 P2 S1: Worth €140 per child each month, the payments are channelled to 3,175 recipients, since a number of families have more than one child abroad.
-    zh: 這些每名孩子每月價值 140 歐元的款項發放給 3,175 名領取者，因為部分家庭有不只一個孩子在國外。
-C1 P2 S2: The UK accounts for 2,749 payments, or almost half, while Romania and Poland trail with nearly 1,200 and 968 respectively.
-    zh: 英國佔 2,749 筆，即將近一半，羅馬尼亞和波蘭則分別以將近 1,200 筆和 968 筆居次。
-C1 P3 S1: The arrangement stems from EU rules, under which child benefit is classified as a family benefit.
-    zh: 這項安排源於歐盟規定，根據規定，兒童津貼被歸類為家庭福利。
-C1 P3 S2: A family may, in certain circumstances, be entitled to it for a child living elsewhere in the EU or EEA, although responsibility ordinarily rests with the country where the parent is employed.
-    zh: 在某些情況下，家庭可為居住在歐盟或歐洲經濟區其他地方的孩子領取津貼，不過責任通常落在父母受僱所在的國家。
-C1 P3 S3: Claimants must satisfy the eligibility rules, which take account of cross-border employment, and every case is scrutinised on its own merits.
-    zh: 申請人必須符合請領條件，跨境工作的情況也會納入考量，每個案例都會依其個別情況仔細審查。
-C1 P3 S4: Where another country bears responsibility and pays a more generous family benefit, the Irish claim is generally not paid.
-    zh: 若另一個國家負有責任且支付更優厚的家庭福利，愛爾蘭的申請一般不予支付。
-C1 P4 S1: Eligibility is far from automatic.
-    zh: 申請資格絕非自動取得。
-C1 P4 S2: Some 705 claims under the EU rules were turned down in 2025, followed by 81 in the first quarter of 2026 and 90 in the second.
-    zh: 2025 年約有 705 件依歐盟規定提出的申請遭拒，2026 年第一季有 81 件，第二季有 90 件。
-C1 P4 S3: The Department attributes most refusals to applicants failing to meet the conditions or to another member state holding primary responsibility.
-    zh: 社會保障部將大多數拒絕歸因於申請人不符合條件，或另一個成員國負有主要責任。
-C1 P5 S1: Viewed in context, the figures are modest: at the end of September 2026, child benefit was paid to 683,296 people in respect of nearly 1.27 million children.
-    zh: 放在整體脈絡中看，這些數字並不大：2026 年 9 月底，共有 683,296 人為將近 127 萬名孩子領取兒童津貼。
+C1 P1 S1: Selling nicotine pouches, or indeed any nicotine product, to minors has been a criminal offence in Ireland since Thursday, with immediate effect.
+    zh: 自星期四起，在愛爾蘭把尼古丁袋、甚至任何尼古丁產品賣給未成年人，都屬於刑事犯罪，並立即生效。
+C1 P1 S2: Offenders face fines of up to €4,000, up to six months behind bars, or both.
+    zh: 違法者將面臨最高4,000歐元的罰款、最長六個月的牢獄，或兩者並罰。
+C1 P2 S1: The measure, contained in Section 18 of the Public Health (Tobacco Products and Nicotine Inhaling Products) (Amendment) Act 2026, broadens restrictions that previously covered only tobacco and vapes.
+    zh: 這項措施載於《2026年公共衛生（菸草產品及尼古丁吸入產品）（修正）法》第18條，擴大了過去只涵蓋菸草和電子菸的限制。
+C1 P2 S2: Crucially, it will also apply automatically to any nicotine products that reach the market in future.
+    zh: 關鍵的是，它也將自動適用於未來上市的任何尼古丁產品。
+C1 P3 S1: Health Minister Jennifer Carroll MacNeill said the legislation had been future-proofed to stop the industry from exploiting loopholes to cultivate a new generation of nicotine users, adding that selling such products to children was unacceptable.
+    zh: 衛生部長珍妮佛・卡羅爾・麥克尼爾說，這項立法已經「面向未來」設計，以阻止業界利用漏洞培養新一代尼古丁使用者，並補充說把這類產品賣給兒童是不可接受的。
+C1 P3 S2: The National Environmental Health Service has simultaneously been granted wider enforcement powers.
+    zh: 國家環境衛生服務處也同時獲得了更廣泛的執法權力。
+C1 P4 S1: The pouches, which are tucked under the lip, come in an array of flavours and eye-catching packaging, and some contain up to 20mg of nicotine, roughly twice that of a cigarette.
+    zh: 這些尼古丁袋塞在嘴唇下方，有各式各樣的口味和吸睛的包裝，有些含有高達20毫克的尼古丁，大約是一支香菸的兩倍。
+C1 P4 S2: There have been reports of aggressive marketing at festivals and free samples targeting young people, while school principals have voiced alarm about pupils using pouches on school premises.
+    zh: 有報導指出，業者在音樂節上積極行銷，並發放針對年輕人的免費試用品，而學校校長也對學生在校園內使用尼古丁袋表示憂慮。
+C1 P5 S1: Sceptics doubt whether the ban can be effectively policed.
+    zh: 懷疑者質疑這項禁令能否有效執行。
+C1 P5 S2: The minister intends to regulate display, advertising, packaging and flavours as early as possible in 2027, while a ban on disposable vapes comes into force on 24 January.
+    zh: 部長打算在2027年盡早規範陳列、廣告、包裝和口味，而拋棄式電子菸的禁令將於1月24日生效。
 
 ## level IELTS
-IELTS P1 S1: According to figures released to The Irish Times by the Department of Social Protection, the State is currently providing child benefit for more than 5,800 children who reside outside Ireland.
-    zh: 根據社會保障部提供給《愛爾蘭時報》的數據，國家目前為 5,800 多名居住在愛爾蘭境外的孩子提供兒童津貼。
-IELTS P1 S2: At the end of June 2026, 5,851 monthly payments were being made in respect of children in 27 other countries, representing a marginal rise from 5,836 at the end of 2025.
-    zh: 2026 年 6 月底，每月為其他 27 個國家的孩子支付 5,851 筆款項，比 2025 年底的 5,836 筆微幅上升。
-IELTS P2 S1: Child benefit amounts to €140 per child per month, and the payments are distributed to 3,175 recipients, as a proportion of families have more than one eligible child.
-    zh: 兒童津貼為每名孩子每月 140 歐元，款項分配給 3,175 名領取者，因為部分家庭有不只一名符合資格的孩子。
-IELTS P2 S2: The UK accounts for 2,749 payments, which constitutes nearly half of the total, whereas Romania and Poland account for approximately 1,200 and 968 respectively.
-    zh: 英國佔 2,749 筆，構成將近總數的一半，而羅馬尼亞和波蘭則分別約佔 1,200 筆和 968 筆。
-IELTS P3 S1: These payments are a consequence of EU regulations, which categorise child benefit as a family benefit.
-    zh: 這些款項源自歐盟法規，法規將兒童津貼歸類為家庭福利。
-IELTS P3 S2: Consequently, a family may be entitled to it for a child living in another EU or EEA country, although the country of the parent's employment typically bears primary responsibility.
-    zh: 因此，家庭可為住在另一個歐盟或歐洲經濟區國家的孩子享有這項津貼，不過通常由父母就業所在國承擔主要責任。
-IELTS P3 S3: Payment is contingent upon the applicable eligibility rules, including cross-border coordination, and each application is assessed individually.
-    zh: 能否領取取決於適用的請領條件及跨境協調規則，每份申請都會個別評估。
-IELTS P3 S4: Nevertheless, where another state is responsible and provides a higher family benefit, the Irish claim is generally not paid.
-    zh: 然而，若另一個國家負有責任並提供較高的家庭福利，愛爾蘭的申請一般不予支付。
-IELTS P4 S1: Furthermore, approval is by no means guaranteed: 705 claims were refused in 2025, with a further 81 and 90 refused in the first and second quarters of 2026.
-    zh: 此外，申請絕非一定獲准：2025 年有 705 件申請遭拒，2026 年第一季和第二季又分別有 81 件和 90 件被拒。
-IELTS P4 S2: The Department maintains that refusals predominantly occur because claimants fail to satisfy the conditions or because another member state holds primary responsibility.
-    zh: 社會保障部表示，被拒主要是因為申請人未能符合條件，或另一個成員國負有主要責任。
-IELTS P5 S1: Ultimately, these children constitute a negligible proportion of the overall scheme, which covered nearly 1.27 million children at the end of September 2026.
-    zh: 歸根結底，這些孩子在整個計畫中只佔微不足道的比例；該計畫在 2026 年 9 月底涵蓋將近 127 萬名孩子。
+IELTS P1 S1: As of Thursday, it is a criminal offence in Ireland to sell nicotine pouches, or any other nicotine product, to individuals under the age of 18.
+    zh: 自星期四起，在愛爾蘭向未滿18歲的人販售尼古丁袋或任何其他尼古丁產品，屬於刑事犯罪。
+IELTS P1 S2: Those convicted are liable to a fine of up to €4,000, a custodial sentence of up to six months, or both.
+    zh: 被定罪者可被處以最高4,000歐元的罰款、最長六個月的監禁，或兩者並罰。
+IELTS P2 S1: The provision, Section 18 of the Public Health (Tobacco Products and Nicotine Inhaling Products) (Amendment) Act 2026, extends the restrictions already applicable to tobacco and vapes to all existing nicotine products.
+    zh: 這項條文，即《2026年公共衛生（菸草產品及尼古丁吸入產品）（修正）法》第18條，把原本適用於菸草和電子菸的限制擴大到所有現有的尼古丁產品。
+IELTS P2 S2: Furthermore, it will apply automatically to any nicotine products developed subsequently.
+    zh: 此外，它也將自動適用於日後開發的任何尼古丁產品。
+IELTS P3 S1: According to Health Minister Jennifer Carroll MacNeill, the legislation has been future-proofed so that the industry cannot exploit regulatory loopholes to foster a new generation of nicotine users, and she characterised the sale of such products to children as unacceptable.
+    zh: 根據衛生部長珍妮佛・卡羅爾・麥克尼爾的說法，這項立法已經「面向未來」設計，讓業界無法利用法規漏洞培養新一代尼古丁使用者，她也形容把這類產品賣給兒童是不可接受的。
+IELTS P3 S2: Concurrently, the National Environmental Health Service has acquired enhanced enforcement powers.
+    zh: 同時，國家環境衛生服務處也獲得了更強的執法權力。
+IELTS P4 S1: Nicotine pouches, which are placed under the lip, are marketed in numerous flavours and vivid packaging, and certain products contain up to 20mg of nicotine, approximately twice the quantity in a cigarette.
+    zh: 尼古丁袋放在嘴唇下方，以多種口味和鮮豔包裝行銷，某些產品含有高達20毫克的尼古丁，大約是一支香菸含量的兩倍。
+IELTS P4 S2: Their popularity has grown substantially, with the brand Velo reporting an almost fivefold rise in sales in 2024, and school principals have expressed concern about pupils using them in school.
+    zh: 它們的受歡迎程度大幅成長，Velo品牌表示其2024年銷量增加了將近五倍，而學校校長也對學生在校內使用尼古丁袋表示擔憂。
+IELTS P5 S1: Nevertheless, critics question whether the ban can be enforced effectively.
+    zh: 然而，批評者質疑這項禁令能否有效執行。
+IELTS P5 S2: The minister intends to introduce regulations on display, advertising, packaging and flavours as early as possible in 2027, while a prohibition on disposable vapes takes effect on 24 January.
+    zh: 部長打算在2027年盡早針對陳列、廣告、包裝和口味推出法規，而拋棄式電子菸的禁令將於1月24日生效。
 
-## reading questions (file reason/2026-12-14.json)
+## reading questions (file reason/2026-12-18.json)
 Q1 [main]: What is the main idea of the passage?
-   A. Ireland plans to stop paying child benefit for children living outside the country.
-   B. Child benefit fraud by families abroad has risen sharply since 2025.
-   C. The UK has asked Ireland to pay higher family benefits to Irish citizens living there.
-   D. Ireland pays child benefit for over 5,800 children abroad under EU rules, a small and closely conditioned part of the overall scheme.  <- answer
-   explanation: The passage says the State is "providing child benefit for more than 5,800 children who reside outside Ireland", explains these payments "are a consequence of EU regulations", and concludes they are "a negligible proportion of the overall scheme".
-Q2 [infer]: What can be inferred about whether these overseas payments are automatic?
-   A. Applications are assessed individually, and claims that do not meet the rules can be refused.  <- answer
-   B. The Department stopped accepting new applications in 2026.
-   C. The payment rate was cut, discouraging new claims.
-   D. Most families abroad moved back to Ireland during 2026.
-   explanation: The passage says that "each application is assessed individually" and that claims are refused when applicants "did not meet the conditions or another member state had primary responsibility", so the payments are not automatic.
-Q3 [tone]: What is the overall tone of the passage?
-   A. Alarmed, warning that the scheme is being widely abused.
-   B. Neutral and informative, presenting figures and explaining the rules behind them.  <- answer
-   C. Sarcastic, mocking the Department of Social Protection.
-   D. Enthusiastic, urging more families abroad to apply.
-   explanation: The passage relies on figures "released to The Irish Times by the Department" and explains the EU rules without judgement, ending that these children are "a negligible proportion of the overall scheme".
+   A. Ireland has banned all nicotine pouches for adults from Thursday.
+   B. Ireland has made it a criminal offence to sell any nicotine product to under-18s, though questions remain about enforcement.  <- answer
+   C. Sales of nicotine pouches in Ireland have fallen sharply because of new packaging rules.
+   D. The Health Minister has decided not to regulate flavours or advertising of nicotine products.
+   explanation: The passage states that "it is a criminal offence in Ireland to sell nicotine pouches, or any other nicotine product, to individuals under the age of 18", while "critics question whether the ban can be enforced effectively".
+Q2 [infer]: What does the phrase "future-proofed" suggest about the new law?
+   A. It will expire automatically after a few years.
+   B. It only applies to products already on sale in 2026.
+   C. It is designed to cover new kinds of nicotine products without needing to be changed.  <- answer
+   D. It allows the industry to create new products for children.
+   explanation: The law "will apply automatically to any nicotine products developed subsequently", so that "the industry cannot exploit regulatory loopholes to foster a new generation of nicotine users".
+Q3 [purpose]: Why does the writer mention that some pouches contain "up to 20mg of nicotine, approximately twice the quantity in a cigarette"?
+   A. To suggest that pouches are a safer alternative to cigarettes.
+   B. To explain how pouches are placed under the lip.
+   C. To argue that the fines in the new law are too high.
+   D. To highlight how strong these products can be, which helps explain concern about young users.  <- answer
+   explanation: The figure appears alongside the products' "numerous flavours and vivid packaging", rising sales and principals' "concern about pupils using them in school", emphasising the potential harm to young people.
 
 
-# 2026-12-14-4  (Ireland national)
-date: 2026-12-14 | rank: 4 | topic: 科技 | main level: B2
-file: articles/2026-12-14-4.json
+# 2026-12-18-4  (Ireland national)
+date: 2026-12-18 | rank: 4 | topic: 經濟 | main level: B2
+file: articles/2026-12-18-4.json
 
 ## title
-Cyberattack Disrupts Trinity College Systems as Exams Go Ahead on Paper
+ESRI Warns Ireland Relies Too Much on Tech Tax as AI Bubble Fears Grow
 
 ## summaries
-- summaryEn: A cyberattack took some Trinity College Dublin systems offline, but exams go ahead, with computer exams moved to paper.
-- summaryZh: 都柏林聖三一學院遭網路攻擊，考試照常但電腦考改紙本。
-- summaryJa: サイバー攻撃でトリニティ・カレッジ・ダブリンの一部システムが停止したが、試験は予定通り行われ、コンピューター試験は紙に切り替わる。
-- summaryKo: 사이버 공격으로 트리니티 칼리지 더블린의 일부 시스템이 중단됐지만, 시험은 예정대로 치러지며 컴퓨터 시험은 종이 시험으로 바뀐다.
-- summaryEs: Un ciberataque dejó sin conexión algunos sistemas del Trinity College Dublin, pero los exámenes siguen y los de ordenador pasan a papel.
-- summaryHi: साइबर हमले से ट्रिनिटी कॉलेज डबलिन के कुछ सिस्टम बंद हुए, पर परीक्षाएँ होंगी और कंप्यूटर परीक्षाएँ कागज़ पर होंगी।
+- summaryEn: An Irish research group says Ireland depends too much on tax from tech companies and should save more money.
+- summaryZh: ESRI警告愛爾蘭過度依賴科技公司稅收，若AI泡沫破裂恐損失數十億。
+- summaryJa: ESRIは、アイルランドがIT企業の税収に頼りすぎており、AIバブルがはじければ数十億ユーロを失いかねないと警告した。
+- summaryKo: ESRI는 아일랜드가 기술 기업 세수에 지나치게 의존해 AI 거품이 꺼지면 수십억 유로를 잃을 수 있다고 경고했다.
+- summaryEs: El ESRI advierte que Irlanda depende demasiado de los impuestos de las tecnológicas y podría perder miles de millones si estalla la burbuja de la IA.
+- summaryHi: ESRI ने चेताया कि आयरलैंड टेक कंपनियों के कर पर बहुत निर्भर है और AI बुलबुला फूटने पर अरबों गँवा सकता है।
 
 ## sources
-- Irish Examiner: https://www.irishexaminer.com/news/arid-41950003.html
-- The Irish Times: https://www.irishtimes.com/ireland/
+- TheJournal.ie: https://www.thejournal.ie/ai-bubble-irish-economy-jobs-corporate-tax-receipts-7260373-Dec2026/
+- The Irish Times: https://www.irishtimes.com/business/economy/2026/12/17/irelands-corporate-tax-receipts-fuel-worrying-economic-expansion/
 
 ## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
 
 ## level A2
-A2 P1 S1: Trinity College Dublin had a cyberattack on Sunday.
-    zh: 都柏林聖三一學院週日遭到網路攻擊。
-A2 P1 S2: A cyberattack is when people attack computers through the internet.
-    zh: 網路攻擊是指有人透過網路攻擊電腦。
-A2 P1 S3: The college turned off some computer systems to keep them safe.
-    zh: 學院關閉了一些電腦系統，以確保它們安全。
-A2 P1 S4: So these systems were offline, which means they were not on the internet.
-    zh: 所以這些系統處於離線狀態，也就是沒有連上網路。
-A2 P2 S1: The college website, staff email, staff wifi and Zoom stopped working.
-    zh: 學院網站、職員電子郵件、職員無線網路和 Zoom 都停止運作。
-A2 P2 S2: Some students could not see their exam times.
-    zh: 有些學生無法查看考試時間。
-A2 P2 S3: Now most of these services are working again.
-    zh: 現在這些服務大部分已恢復運作。
-A2 P3 S1: But the internet cables on campus still do not work.
-    zh: 但校園內的網路線仍然無法使用。
-A2 P3 S2: Staff must bring their own laptops to work.
-    zh: 職員必須自備筆電上班。
-A2 P4 S1: The college says there is "no evidence" that anyone took any data.
-    zh: 學院表示，「沒有證據」顯示有人拿走任何資料。
-A2 P4 S2: Exams will still happen.
-    zh: 考試仍會照常舉行。
-A2 P4 S3: But some exams on computers will now be on paper.
-    zh: 但部分電腦考試現在會改成紙本。
-A2 P5 S1: The college says many universities and colleges have had attacks like this.
-    zh: 學院表示，許多大學和學院都遭遇過類似的攻擊。
-A2 P5 S2: In Ireland, study after secondary school is called third-level education.
-    zh: 在愛爾蘭，中學之後的學習稱為第三級教育。
-A2 P5 S3: Teams are working carefully to fix everything.
-    zh: 各團隊正在小心地修復一切。
+A2 P1 S1: An Irish research group says Ireland depends too much on tax from big tech companies.
+    zh: 一個愛爾蘭研究機構說，愛爾蘭太依賴大型科技公司繳的稅。
+A2 P1 S2: The group is called the ESRI.
+    zh: 這個機構叫做ESRI。
+A2 P1 S3: It gave its report on 17 December.
+    zh: 它在12月17日發表了報告。
+A2 P2 S1: Google, Meta, Microsoft and Amazon have big offices in Ireland.
+    zh: Google、Meta、微軟和亞馬遜在愛爾蘭都有大型辦公室。
+A2 P2 S2: In 2025, Ireland got €34.7 billion in tax from companies.
+    zh: 2025年，愛爾蘭從公司收到347億歐元的稅。
+A2 P2 S3: This tax is now about one third of all tax in Ireland.
+    zh: 這種稅現在大約占愛爾蘭全部稅收的三分之一。
+A2 P3 S1: Some experts think there is an AI bubble.
+    zh: 有些專家認為現在有AI泡沫。
+A2 P3 S2: If it bursts, tech companies could make less money.
+    zh: 如果泡沫破裂，科技公司可能會賺比較少的錢。
+A2 P3 S3: Then they could pay less tax, and some people could lose their jobs.
+    zh: 那麼它們可能會繳比較少的稅，有些人也可能失去工作。
+A2 P4 S1: The ESRI says the Government should save more of this money and spend less of it.
+    zh: ESRI說，政府應該把更多這筆錢存起來，少花一點。
+A2 P4 S2: Then it will have money when the economy slows down.
+    zh: 這樣在經濟放緩時，政府就還有錢可用。
 
 ## level B1
-B1 P1 S1: Trinity College Dublin has been hit by a cyberattack, which is a deliberate attack on computer systems or networks.
-    zh: 都柏林聖三一學院遭到網路攻擊，也就是蓄意針對電腦系統或網路發動的攻擊。
-B1 P1 S2: The college, which calls it a "cybersecurity incident", said on Sunday that it had taken some systems offline to protect them.
-    zh: 學院稱之為「資安事件」，並於週日表示已將部分系統離線以保護它們。
-B1 P2 S1: The problem affected the college's main website, staff email, staff wifi and the university's Zoom service.
-    zh: 這個問題影響了學院的主網站、職員電子郵件、職員無線網路以及大學的 Zoom 服務。
-B1 P2 S2: Some students who were trying to check exam timetables and other information could not reach them.
-    zh: 一些想查看考試時間表和其他資訊的學生無法連上。
-B1 P2 S3: Most of these services are now working again, and the college says the incident is mostly under control.
-    zh: 這些服務大多已恢復運作，學院表示事件已大致受到控制。
-B1 P3 S1: However, wired internet connections on campus are still not available.
-    zh: 不過，校園內的有線網路連線仍無法使用。
-B1 P3 S2: Staff have been told to bring their own laptops.
-    zh: 職員已被告知要自備筆電。
-B1 P4 S1: A spokesperson said there is "no evidence" that any data has been stolen or shown to other people.
-    zh: 一名發言人表示，「沒有證據」顯示任何資料遭竊或被外人看到。
-B1 P4 S2: Exams will go ahead as planned.
-    zh: 考試將按計畫進行。
-B1 P4 S3: But computer-based exams are being moved to paper, and this affects a number of students.
-    zh: 但電腦考試將改為紙本，這會影響部分學生。
-B1 P5 S1: The college said the attack is part of a wave of cyberattacks on third-level institutions, meaning universities and colleges.
-    zh: 學院表示，這次攻擊是針對第三級教育機構（即大學和學院）的一波網路攻擊之一。
-B1 P5 S2: It said such incidents are "not unique to Trinity".
-    zh: 學院說，這類事件「並非聖三一獨有」。
-B1 P5 S3: Teams are working carefully to bring back normal services.
-    zh: 各團隊正小心地恢復正常服務。
+B1 P1 S1: Ireland depends too much on tax from big technology companies, according to the Economic and Social Research Institute (ESRI).
+    zh: 根據經濟與社會研究所（ESRI）的說法，愛爾蘭太依賴大型科技公司繳的稅。
+B1 P1 S2: In its latest report on the economy, published on 17 December, the ESRI warns that the State could lose billions if an "AI bubble" bursts.
+    zh: ESRI在12月17日發表的最新經濟報告中警告，如果「AI泡沫」破裂，國家可能損失數十億。
+B1 P2 S1: Google, Meta, Microsoft and Amazon all have large offices in Ireland.
+    zh: Google、Meta、微軟和亞馬遜在愛爾蘭都設有大型辦公室。
+B1 P2 S2: The country collected €34.7 billion in corporation tax in 2025, and this year's total is expected to be even higher.
+    zh: 這個國家在2025年收了347億歐元的公司稅，今年的總額預計還會更高。
+B1 P2 S3: Corporation tax is now about a third of all the tax the State collects.
+    zh: 公司稅現在大約占國家全部稅收的三分之一。
+B1 P3 S1: A bubble happens when things are valued too highly, or when too many companies enter one industry and not all of them can succeed.
+    zh: 當東西被估值過高，或太多公司進入同一個產業、而不是每家都能成功時，就會出現泡沫。
+B1 P3 S2: Some economists fear this could happen with AI.
+    zh: 有些經濟學家擔心AI可能會發生這種情況。
+B1 P3 S3: The ESRI says that if the tech sector slumps, companies could cut jobs and pay less tax.
+    zh: ESRI說，如果科技業陷入低迷，公司可能會裁員並少繳稅。
+B1 P3 S4: The Government might then have to cut public spending.
+    zh: 政府接著可能就得削減公共支出。
+B1 P4 S1: The ESRI also says the economy is already growing fast, so it does not need so much extra government spending.
+    zh: ESRI也說，經濟已經成長得很快，所以不需要這麼多額外的政府支出。
+B1 P4 S2: Without the extra company tax, the Government's deficit is expected to be about €12 billion this year.
+    zh: 如果不算這筆額外的公司稅，政府今年的赤字預計約為120億歐元。
+B1 P5 S1: The ESRI wants the Government to save more of the corporation tax and spend less of it.
+    zh: ESRI希望政府把更多公司稅存起來，少花一些。
+B1 P5 S2: ESRI economist Alan Barrett suggests cutting the deficit slowly to zero over five to ten years.
+    zh: ESRI經濟學家艾倫・巴瑞特建議，在五到十年內慢慢把赤字降到零。
+B1 P5 S3: The ESRI says a downturn is possible, but it does not have to be a very bad recession.
+    zh: ESRI說，經濟下滑是有可能的，但不一定會是非常嚴重的衰退。
 
 ## level B2
-B2 P1 S1: Trinity College Dublin has been targeted in a cyberattack, forcing the university to take a number of its systems offline as a precaution.
-    zh: 都柏林聖三一學院成為網路攻擊的目標，迫使大學預防性地將多個系統離線。
-B2 P1 S2: The college, which described the event as a "cybersecurity incident", confirmed the disruption on Sunday.
-    zh: 學院將此事描述為「資安事件」，並於週日證實了這次中斷。
-B2 P2 S1: The attack disrupted the college's main website, staff email, staff wifi and its Zoom service.
-    zh: 這次攻擊使學院主網站、職員電子郵件、職員無線網路及其 Zoom 服務中斷。
-B2 P2 S2: Some students attempting to access exam timetables and other information were affected.
-    zh: 部分試圖查看考試時間表和其他資訊的學生受到影響。
-B2 P2 S3: These services have now largely been restored, and the incident is described as largely contained.
-    zh: 這些服務現已大致恢復，事件據稱也已大致受控。
-B2 P3 S1: Wired internet connections on campus remain unavailable, however, and staff have been told to bring their own laptops.
-    zh: 不過，校園內的有線網路連線仍無法使用，職員已被告知自備筆電。
-B2 P4 S1: A spokesperson said there was "no evidence" that any data had been compromised.
-    zh: 一名發言人表示，「沒有證據」顯示任何資料遭到外洩。
-B2 P4 S2: Exams will proceed as scheduled, although computer-based exams are being switched to paper, a change that affects a number of students.
-    zh: 考試將如期進行，但電腦考試將改為紙本，此變更影響部分學生。
-B2 P5 S1: According to the college, the incident forms part of a wave of external cyberattacks on third-level institutions, and such incidents are "not unique to Trinity".
-    zh: 學院表示，這起事件屬於針對第三級教育機構的一波外部網路攻擊，而這類事件「並非聖三一獨有」。
-B2 P5 S2: Teams are working to restore normal services in a careful and controlled way.
-    zh: 各團隊正以謹慎、有序的方式恢復正常服務。
+B2 P1 S1: Ireland's public finances are too dependent on tax paid by large technology companies, the Economic and Social Research Institute (ESRI) has warned.
+    zh: 經濟與社會研究所（ESRI）警告，愛爾蘭的公共財政過度依賴大型科技公司繳納的稅。
+B2 P1 S2: In its quarterly economic commentary, published on 17 December, the ESRI says the State could lose billions if an "AI bubble" bursts.
+    zh: 在12月17日發表的季度經濟評論中，ESRI表示如果「AI泡沫」破裂，國家可能損失數十億。
+B2 P2 S1: Google, Meta, Microsoft and Amazon all have major Irish offices.
+    zh: Google、Meta、微軟和亞馬遜在愛爾蘭都設有主要辦公室。
+B2 P2 S2: Ireland collected €34.7 billion in corporation tax in 2025, and this year's figure is expected to be higher.
+    zh: 愛爾蘭在2025年徵收了347億歐元的公司稅，今年的數字預計會更高。
+B2 P2 S3: Corporation tax now makes up about a third of all tax revenue, up from 24% in 2024, compared with an EU average of 8.3%.
+    zh: 公司稅現在約占全部稅收的三分之一，高於2024年的24%，而歐盟平均只有8.3%。
+B2 P2 S4: Public spending also relies on income tax paid by well-paid multinational workers.
+    zh: 公共支出也仰賴高薪跨國企業員工繳納的所得稅。
+B2 P3 S1: A bubble occurs when assets are overvalued or when an industry becomes so crowded that not every firm can succeed, and some economists fear this may happen with AI.
+    zh: 當資產被高估，或某個產業擁擠到並非每家公司都能成功時，就會出現泡沫，而有些經濟學家擔心AI可能出現這種情況。
+B2 P3 S2: According to the ESRI, a fall in the global profits of these multinationals would probably reduce their Irish tax payments.
+    zh: 根據ESRI的說法，這些跨國企業的全球利潤一旦下降，很可能會減少它們在愛爾蘭繳納的稅。
+B2 P3 S3: Layoffs and lower tax receipts could then cost jobs and force cuts in public spending.
+    zh: 裁員和稅收減少接著可能導致工作流失，並迫使政府削減公共支出。
+B2 P4 S1: The institute also says the economy is growing above its trend rate, yet government spending is rising alongside household spending.
+    zh: 該機構也說，經濟正以高於趨勢的速度成長，但政府支出卻與家庭支出同步增加。
+B2 P4 S2: In its view, the economy does not need this level of stimulus.
+    zh: 它認為，經濟並不需要這種程度的刺激。
+B2 P4 S3: Excluding the windfall corporate tax, the underlying deficit is expected to reach about €12 billion this year.
+    zh: 若排除公司稅的意外收入，基本赤字預計今年將達到約120億歐元。
+B2 P5 S1: The ESRI urges the Government to save more of the corporation tax and run bigger surpluses now.
+    zh: ESRI敦促政府把更多公司稅存起來，並且現在就維持更大的盈餘。
+B2 P5 S2: ESRI economist Alan Barrett suggests reducing the underlying deficit gradually to zero over five to ten years.
+    zh: ESRI經濟學家艾倫・巴瑞特建議，在五到十年內把基本赤字逐步降到零。
 
 ## level C1
-C1 P1 S1: Trinity College Dublin has fallen victim to a cyberattack, prompting the university to pull several systems offline as a precautionary measure.
-    zh: 都柏林聖三一學院遭受網路攻擊，促使大學作為預防措施將數個系統撤下離線。
-C1 P1 S2: The college, which has characterised the episode as a "cybersecurity incident", confirmed the disruption on Sunday.
-    zh: 學院將此事定性為「資安事件」，並於週日證實了服務中斷。
-C1 P2 S1: The college's main website, staff email, staff wifi and the university's Zoom platform were all disrupted, while some students seeking exam timetables and other information found themselves unable to access them.
-    zh: 學院主網站、職員電子郵件、職員無線網路及大學的 Zoom 平台全數中斷，部分查詢考試時間表和其他資訊的學生也發現自己無法存取。
-C1 P2 S2: These services have since been largely restored, and the incident is said to be largely contained.
-    zh: 這些服務此後已大致恢復，事件據稱已大致受到控制。
-C1 P3 S1: Wired internet connections across the campus, however, remain out of action, and staff have been instructed to bring their own laptops.
-    zh: 不過，整個校園的有線網路連線仍無法運作，職員已被指示自備筆電。
-C1 P4 S1: A spokesperson stated that there was "no evidence" that any data had been compromised.
-    zh: 一名發言人表示，「沒有證據」顯示任何資料遭到外洩。
-C1 P4 S2: Examinations will go ahead as planned, although computer-based papers are being converted to a pen-and-paper format, a shift that affects a number of students.
-    zh: 考試將按計畫進行，但電腦考卷正改為紙筆形式，此一轉變影響部分學生。
-C1 P5 S1: The college framed the incident as part of a broader wave of external cyberattacks targeting third-level institutions, stressing that such episodes are "not unique to Trinity".
-    zh: 學院將此事件定位為一波更廣泛、針對第三級教育機構的外部網路攻擊的一部分，並強調這類事件「並非聖三一獨有」。
-C1 P5 S2: Teams are working methodically to bring services back to normal.
-    zh: 各團隊正有條不紊地讓服務恢復正常。
+C1 P1 S1: Ireland's public finances have become perilously reliant on the tax contributions of a handful of technology giants, the Economic and Social Research Institute (ESRI) has cautioned.
+    zh: 經濟與社會研究所（ESRI）警告，愛爾蘭的公共財政已危險地依賴少數科技巨頭繳納的稅款。
+C1 P1 S2: In its quarterly economic commentary, released on 17 December, the think tank warns that the State could forfeit billions should an "AI bubble" burst.
+    zh: 在12月17日發布的季度經濟評論中，這個智庫警告，一旦「AI泡沫」破裂，國家可能損失數十億。
+C1 P2 S1: Google, Meta, Microsoft and Amazon all maintain sizeable Irish operations.
+    zh: Google、Meta、微軟和亞馬遜在愛爾蘭都有相當規模的營運。
+C1 P2 S2: Corporation tax receipts reached €34.7 billion in 2025 and are set to climb further this year, now accounting for roughly a third of the overall tax take, up from 24% in 2024 and far above the EU average of 8.3%.
+    zh: 公司稅收入在2025年達到347億歐元，今年預計會進一步攀升，目前約占整體稅收的三分之一，高於2024年的24%，也遠高於歐盟平均的8.3%。
+C1 P3 S1: A bubble arises when assets are overvalued or a sector grows so crowded that not every firm can thrive, a scenario some economists fear in AI.
+    zh: 當資產被高估，或某個產業擁擠到並非每家公司都能興旺時，泡沫就會出現，而有些經濟學家擔心AI正是如此。
+C1 P3 S2: The ESRI argues that any dip in these multinationals' global profits would likely erode their Irish tax bills, while redundancies could ripple through the wider economy, squeezing employment and public services.
+    zh: ESRI認為，這些跨國企業的全球利潤只要稍有下滑，很可能就會侵蝕它們在愛爾蘭的稅款，而裁員可能波及整體經濟，壓縮就業與公共服務。
+C1 P4 S1: The institute further notes that the economy is expanding above its trend rate, yet state spending is rising in tandem with household consumption, fuelling an economy that does not need such stimulus.
+    zh: 該機構進一步指出，經濟正以高於趨勢的速度擴張，但國家支出卻與家庭消費同步上升，為一個並不需要這種刺激的經濟火上加油。
+C1 P4 S2: Stripped of windfall corporate tax, the underlying deficit is projected to hit about €12 billion this year.
+    zh: 若扣除公司稅的意外之財，基本赤字預計今年將達到約120億歐元。
+C1 P5 S1: The ESRI urges the Government to bank more of the windfall and run larger surpluses.
+    zh: ESRI敦促政府把更多意外之財存起來，並維持更大的盈餘。
+C1 P5 S2: Its economist Alan Barrett proposes phasing out the underlying deficit over five to ten years.
+    zh: 該機構的經濟學家艾倫・巴瑞特提議在五到十年內逐步消除基本赤字。
+C1 P5 S3: The ESRI stresses that a downturn need not prove catastrophic, provided spending is reined in soon.
+    zh: ESRI強調，只要盡快控制支出，經濟下滑不一定會是災難性的。
 
 ## level IELTS
-IELTS P1 S1: Trinity College Dublin has been subjected to a cyberattack, which consequently compelled the institution to take a number of its systems offline as a precautionary measure.
-    zh: 都柏林聖三一學院遭受網路攻擊，因此該校不得不作為預防措施將部分系統離線。
-IELTS P1 S2: The college, which has referred to the matter as a "cybersecurity incident", confirmed the disruption on Sunday.
-    zh: 學院將此事稱為「資安事件」，並於週日證實了服務中斷。
-IELTS P2 S1: The disruption affected the college's principal website, staff email, staff wifi and the university's Zoom platform, and a proportion of students attempting to access examination timetables and other information were adversely affected.
-    zh: 這次中斷影響了學院的主要網站、職員電子郵件、職員無線網路及大學的 Zoom 平台，部分試圖查詢考試時間表和其他資訊的學生也受到不利影響。
-IELTS P2 S2: Nevertheless, these services have now been substantially restored, and the incident is reported to be largely contained.
-    zh: 儘管如此，這些服務現已大幅恢復，據報事件已大致受到控制。
-IELTS P3 S1: Wired internet connections on campus, however, remain unavailable, and staff have been instructed to bring their own laptops.
-    zh: 不過，校園內的有線網路連線仍無法使用，職員已被指示自備筆電。
-IELTS P4 S1: A spokesperson stated that there was "no evidence" of any data having been compromised.
-    zh: 一名發言人表示，「沒有證據」顯示有任何資料遭到外洩。
-IELTS P4 S2: Examinations will proceed as scheduled; however, computer-based assessments are being transferred to paper, a modification which affects a number of students.
-    zh: 考試將如期進行；不過，電腦評量正改為紙本，此一調整影響部分學生。
-IELTS P5 S1: The college maintained that the incident constitutes part of a wider wave of external cyberattacks on third-level institutions, emphasising that such occurrences are "not unique to Trinity".
-    zh: 學院堅稱，此事件是針對第三級教育機構的一波更大規模外部網路攻擊的一部分，並強調這類事件「並非聖三一獨有」。
-IELTS P5 S2: Teams are endeavouring to restore normal services in a meticulous and controlled manner.
-    zh: 各團隊正努力以一絲不苟且有序的方式恢復正常服務。
+IELTS P1 S1: According to the Economic and Social Research Institute (ESRI), Ireland has become excessively dependent on corporation tax paid by multinational technology firms.
+    zh: 根據經濟與社會研究所（ESRI）的說法，愛爾蘭已過度依賴跨國科技企業繳納的公司稅。
+IELTS P1 S2: Its quarterly economic commentary, published on 17 December, warns that the State could lose billions if an "AI bubble" were to burst.
+    zh: 該機構在12月17日發表的季度經濟評論警告，假如「AI泡沫」破裂，國家可能損失數十億。
+IELTS P2 S1: Google, Meta, Microsoft and Amazon have substantial operations in Ireland.
+    zh: Google、Meta、微軟和亞馬遜在愛爾蘭都有大規模的營運。
+IELTS P2 S2: Corporation tax receipts amounted to €34.7 billion in 2025 and are anticipated to be higher this year.
+    zh: 公司稅收入在2025年總計347億歐元，預計今年會更高。
+IELTS P2 S3: Such revenue now constitutes approximately one third of total tax receipts, compared with 24% in 2024 and an EU average of merely 8.3%.
+    zh: 這類收入現在約占總稅收的三分之一，相較之下2024年為24%，而歐盟平均僅有8.3%。
+IELTS P3 S1: A bubble emerges when assets are overvalued or when an industry becomes so saturated that not all firms can succeed, and some economists fear AI may follow this pattern.
+    zh: 當資產被高估，或某個產業飽和到並非所有公司都能成功時，泡沫就會出現，而有些經濟學家擔心AI可能走上這條路。
+IELTS P3 S2: The ESRI contends that any decline in these companies' global profits would probably diminish their Irish tax payments.
+    zh: ESRI主張，這些公司的全球利潤一旦下降，很可能會減少它們在愛爾蘭繳納的稅款。
+IELTS P3 S3: Consequently, job losses and reduced revenue could necessitate cuts to public expenditure.
+    zh: 因此，工作流失和收入減少可能迫使政府削減公共支出。
+IELTS P4 S1: Furthermore, the institute observes that the economy is growing above its trend rate, while government expenditure is rising simultaneously with household consumption.
+    zh: 此外，該機構觀察到，經濟正以高於趨勢的速度成長，而政府支出卻與家庭消費同時上升。
+IELTS P4 S2: It therefore argues that this degree of stimulus is unnecessary.
+    zh: 因此它認為，這種程度的刺激是不必要的。
+IELTS P4 S3: Excluding windfall corporate tax, the underlying deficit is projected to reach approximately €12 billion this year.
+    zh: 若排除公司稅的意外收入，基本赤字預計今年將達到約120億歐元。
+IELTS P5 S1: The ESRI recommends that the Government save a larger proportion of corporation tax and run larger surpluses.
+    zh: ESRI建議政府把更大比例的公司稅存起來，並維持更大的盈餘。
+IELTS P5 S2: ESRI economist Alan Barrett suggests that the underlying deficit be reduced gradually to zero over five to ten years.
+    zh: ESRI經濟學家艾倫・巴瑞特建議在五到十年內把基本赤字逐步降到零。
+IELTS P5 S3: Nevertheless, the institute maintains that a downturn need not be catastrophic, particularly if spending is controlled promptly.
+    zh: 儘管如此，該機構堅稱，經濟下滑不一定會是災難性的，特別是如果能及時控制支出的話。
 
-## reading questions (file reason/2026-12-14.json)
+## reading questions (file reason/2026-12-18.json)
 Q1 [main]: What is the main idea of the passage?
-   A. Trinity College has cancelled its exams because hackers stole student data.
-   B. A cyberattack forced Trinity College to take systems offline, but most services are back and exams are going ahead.  <- answer
-   C. Trinity College has introduced paper exams to save money.
-   D. Staff at Trinity College caused a cybersecurity incident by using their own laptops.
-   explanation: Trinity was "compelled... to take a number of its systems offline"; services "have now been substantially restored" and "Examinations will proceed as scheduled".
-Q2 [infer]: What can be inferred from the college's statement that such attacks are "not unique to Trinity"?
-   A. Trinity admits that its security was weaker than at other universities.
-   B. Trinity has identified the specific group responsible for the attack.
-   C. Other third-level institutions may also be facing similar attacks.  <- answer
-   D. The attack was carried out by Trinity students.
-   explanation: The college said the incident is "part of a wider wave of external cyberattacks on third-level institutions", implying other colleges are also targets.
-Q3 [purpose]: Why does the passage mention that computer-based assessments are being transferred to paper?
-   A. To criticise students for relying too much on technology.
-   B. To argue that paper exams are more reliable than computer ones.
-   C. To show that the college is planning to abandon digital assessment permanently.
-   D. To show how the college is adapting so that exams can continue despite the disruption.  <- answer
-   explanation: Right after stating "Examinations will proceed as scheduled", the passage explains that "computer-based assessments are being transferred to paper", showing the workaround that lets exams go ahead.
+   A. The ESRI warns that Ireland relies too heavily on tech companies' corporation tax and should save more of it.  <- answer
+   B. The ESRI predicts that the AI bubble will burst next year and cause a deep recession in Ireland.
+   C. Corporation tax now makes up a smaller share of Irish tax receipts than the EU average.
+   D. Google, Meta, Microsoft and Amazon plan to leave Ireland because of high taxes.
+   explanation: The ESRI says Ireland "has become excessively dependent on corporation tax paid by multinational technology firms" and "recommends that the Government save a larger proportion of corporation tax and run larger surpluses".
+Q2 [infer]: What can be inferred about the ESRI's view of current government spending?
+   A. It believes spending should rise faster to support household consumption.
+   B. It believes the economy is too weak to cope without extra spending.
+   C. It thinks the Government is adding more stimulus than the growing economy needs.  <- answer
+   D. It thinks spending cuts must be made immediately to eliminate the deficit this year.
+   explanation: The institute notes "the economy is growing above its trend rate, while government expenditure is rising" and "therefore argues that this degree of stimulus is unnecessary".
+Q3 [tone]: What is the overall tone of the ESRI's warning as presented in the passage?
+   A. Panicked and alarmist
+   B. Cautious but measured  <- answer
+   C. Enthusiastic and optimistic
+   D. Dismissive and sarcastic
+   explanation: The ESRI warns the State "could lose billions" but also suggests reducing the deficit "gradually" and "maintains that a downturn need not be catastrophic, particularly if spending is controlled promptly".
 
 
-# 2026-12-14-tw-1  (region TW)
-date: 2026-12-14 | rank: 1 | topic: 經濟 | main level: B2
-file: articles/2026-12-14-tw-1.json
+# 2026-12-18-tw-1  (region TW)
+date: 2026-12-18 | rank: 1 | topic: 政治 | main level: B2
+file: articles/2026-12-18-tw-1.json
 
 ## title
-Vice Premier Says US Tariff Deal Protects Taiwan's Chip Lead
+US House Passes Bill to Speed Up Arms Sales to Taiwan
 
 ## summaries
-- summaryEn: Vice Premier Cheng Li-chiun says the US tariff deal averted a crisis: duties are capped at 15%, and over 80% of TSMC's advanced capacity will stay in Taiwan.
-- summaryZh: 鄭麗君：台美關稅協議化解危機，台積電先進產能八成留台
-- summaryJa: 鄭麗君行政院副院長は、対米関税合意が危機を回避したと強調。関税は最大15%で、TSMCの先端生産能力の8割超は台湾に残るという。
-- summaryKo: 정리쥔 행정원 부원장은 대미 관세 합의가 위기를 막았다고 밝혔다. 관세 상한은 15%이며 TSMC 첨단 생산능력의 80% 이상은 대만에 남는다.
-- summaryEs: La viceprimera ministra Cheng Li-chiun dice que el acuerdo arancelario con EE. UU. evitó una crisis: aranceles de hasta el 15% y más del 80% de la capacidad avanzada de TSMC seguirá en Taiwán.
-- summaryHi: उप-प्रधानमंत्री चेंग ली-चुन ने कहा कि अमेरिका के साथ टैरिफ़ समझौते ने संकट टाला: शुल्क अधिकतम 15% है और TSMC की 80% से ज़्यादा उन्नत क्षमता ताइवान में ही रहेगी।
+- summaryEn: The US House passed the PORCUPINE Act to speed up arms sales to Taiwan; it now goes to President Trump.
+- summaryZh: 美眾院通過「豪豬法案」，加快對台軍售
+- summaryJa: 米下院、台湾への武器売却を迅速化する「ポーキュパイン法」を可決
+- summaryKo: 미 하원, 대만 무기 판매 가속화하는 '포큐파인법' 통과
+- summaryEs: La Cámara de EE. UU. aprueba la ley PORCUPINE para acelerar la venta de armas a Taiwán
+- summaryHi: अमेरिकी सदन ने ताइवान को हथियार बिक्री तेज़ करने वाला पोर्क्यूपाइन एक्ट पारित किया
 
 ## sources
-- Taipei Times: https://www.taipeitimes.com/News/front/archives/2026/12/14/2003869416
+- Taipei Times: https://www.taipeitimes.com/News/front/archives/2026/12/18/2003869668
 
 ## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
 
 ## level A2
-A2 P1 S1: Taiwan's Vice Premier Cheng Li-chiun talked about a trade deal with the United States.
-    zh: 台灣行政院副院長鄭麗君談到與美國的一項貿易協議。
-A2 P1 S2: She spoke to the Liberty Times newspaper on Friday.
-    zh: 她星期五接受了《自由時報》的訪問。
-A2 P1 S3: She said the deal helped Taiwan stop a big problem.
-    zh: 她說這項協議幫助台灣避免了一個大問題。
-A2 P2 S1: Under the deal, the US will put a tax of no more than 15 percent on most goods from Taiwan.
-    zh: 根據這項協議，美國對大部分台灣商品課徵的稅不會超過百分之十五。
-A2 P2 S2: This tax is called a tariff.
-    zh: 這種稅叫做關稅。
-A2 P2 S3: American companies plan to buy about 400 billion US dollars of Taiwanese goods by 2028.
-    zh: 美國公司計畫在2028年前購買大約四千億美元的台灣商品。
-A2 P3 S1: The chip company TSMC is building more factories in Arizona.
-    zh: 晶片公司台積電正在亞利桑那州建造更多工廠。
-A2 P3 S2: It now plans to spend 265 billion dollars in the US.
-    zh: 它現在計畫在美國投入兩千六百五十億美元。
-A2 P3 S3: But Cheng said most of its best chip factories will stay in Taiwan.
-    zh: 但是鄭麗君說，它大部分最好的晶片工廠會留在台灣。
-A2 P4 S1: Taiwan made chips worth 6.5 trillion Taiwan dollars last year.
-    zh: 台灣去年生產了價值六兆五千億新台幣的晶片。
-A2 P4 S2: This year, the number may be more than 9 trillion.
-    zh: 今年，這個數字可能超過九兆。
+A2 P1 S1: The United States wants to help Taiwan get weapons faster.
+    zh: 美國想幫助台灣更快取得武器。
+A2 P1 S2: On Wednesday, December 16, the US House of Representatives passed a bill.
+    zh: 12月16日星期三，美國眾議院通過了一項新法案。
+A2 P1 S3: Its name is the PORCUPINE Act.
+    zh: 它的名字叫做「豪豬法案」。
+A2 P2 S1: A porcupine is a small animal with sharp spines.
+    zh: 豪豬是一種身上有尖刺的小動物。
+A2 P2 S2: Other animals do not want to attack it.
+    zh: 其他動物不想攻擊牠。
+A2 P2 S3: The name shows the idea: Taiwan should be hard to attack.
+    zh: 這個名字表達了一個想法：台灣應該很難被攻擊。
+A2 P3 S1: The Senate passed the law last year.
+    zh: 參議院去年已經通過這項法案。
+A2 P3 S2: Now it goes to President Donald Trump.
+    zh: 現在法案送到川普總統那裡。
+A2 P3 S3: It will become law if he signs it.
+    zh: 如果他簽署，它就會成為法律。
+A2 P4 S1: With the new law, the US can sell weapons to Taiwan more quickly.
+    zh: 有了新法，美國可以更快地把武器賣給台灣。
+A2 P4 S2: Some steps will take only 15 days.
+    zh: 有些程序只需要15天。
+A2 P4 S3: Friends of the US, like Japan and Australia, can also send American weapons to Taiwan more easily.
+    zh: 美國的朋友，例如日本和澳洲，也可以更容易地把美國武器送到台灣。
+A2 P5 S1: One US lawmaker said the law is not about starting a war.
+    zh: 一位美國議員說，這項法律不是為了發動戰爭。
+A2 P5 S2: It is about keeping peace.
+    zh: 它是為了維護和平。
 
 ## level B1
-B1 P1 S1: Vice Premier Cheng Li-chiun says Taiwan's new tariff deal with the United States helped the country avoid a crisis.
-    zh: 行政院副院長鄭麗君說，台灣與美國的新關稅協議幫助國家避免了一場危機。
-B1 P1 S2: In an interview with the Liberty Times on Friday, she said the deal also made Taiwan more important in global supply chains.
-    zh: 她星期五接受《自由時報》訪問時說，這項協議也讓台灣在全球供應鏈中變得更重要。
-B1 P2 S1: After a US investigation last month, Taiwan's tariff rate was set at a maximum of 15 percent, and different tariffs will not be added on top of each other.
-    zh: 在美國上個月的一項調查之後，台灣的關稅稅率被定為最高百分之十五，而且不同的關稅不會互相疊加。
-B1 P2 S2: Under the agreement, American companies are expected to buy about US$400 billion of Taiwanese goods between last year and 2028.
-    zh: 根據這項協議，美國公司預計從去年到2028年將購買大約四千億美元的台灣商品。
-B1 P3 S1: Taiwan has also promised about US$250 billion of investment by its companies in the US, plus up to US$250 billion more in credit guarantees.
-    zh: 台灣也承諾由其企業在美國投資大約兩千五百億美元，另外還有最多兩千五百億美元的信用保證。
-B1 P3 S2: TSMC, the world's biggest chipmaker, started building its fifth factory in Arizona on December 4.
-    zh: 全球最大的晶片製造商台積電，在12月4日開始興建它在亞利桑那州的第五座工廠。
-B1 P3 S3: Its total US plans have grown from US$65 billion to US$265 billion.
-    zh: 它在美國的總計畫已經從六百五十億美元增加到兩千六百五十億美元。
-B1 P4 S1: Some people worry that Taiwan will lose its chip industry.
-    zh: 有些人擔心台灣會失去它的晶片產業。
-B1 P4 S2: Cheng disagreed.
-    zh: 鄭麗君不同意。
-B1 P4 S3: She said TSMC plans 13 advanced factories in Taiwan, and more than 80 percent of its most advanced production will stay at home until 2030.
-    zh: 她說台積電計畫在台灣設立13座先進工廠，而且到2030年為止，它八成以上最先進的產能都會留在國內。
-B1 P5 S1: The industry is growing fast.
-    zh: 這個產業成長得很快。
-B1 P5 S2: Taiwan's chip production was worth NT$6.5 trillion last year and is expected to pass NT$9 trillion this year.
-    zh: 台灣去年的晶片產值是新台幣六兆五千億元，今年預計會超過九兆元。
+B1 P1 S1: The US House of Representatives has passed a bill that will make it faster for Taiwan to buy American weapons.
+    zh: 美國眾議院通過一項法案，讓台灣能更快購買美國武器。
+B1 P1 S2: The bill, called the PORCUPINE Act, was approved on Wednesday, December 16, without a recorded vote.
+    zh: 這項名為「豪豬法案」的法案於12月16日星期三獲得通過，沒有記名表決。
+B1 P2 S1: The Senate already passed its version of the bill in December last year.
+    zh: 參議院已在去年12月通過自己的版本。
+B1 P2 S2: The bill now goes to US President Donald Trump, who must sign it before it becomes law.
+    zh: 法案現在送交美國總統川普，他必須簽署後才會成為法律。
+B1 P3 S1: The new law will put Taiwan in the same group as close US partners such as Japan, South Korea, Australia, New Zealand and Israel.
+    zh: 新法將把台灣和日本、南韓、澳洲、紐西蘭及以色列等美國親密夥伴列為同一類。
+B1 P3 S2: For some arms sales, the US Congress will have only 15 days to review the deal.
+    zh: 對某些軍售案，美國國會只有15天可以審查。
+B1 P3 S3: Countries that already own American weapons will also be able to pass them on to Taiwan without first asking the US president.
+    zh: 已經擁有美國武器的國家，也將能把武器轉交給台灣，而不必先徵求美國總統同意。
+B1 P4 S1: Ami Bera, a lawmaker who leads a group of Taiwan supporters in Congress, welcomed the vote.
+    zh: 領導國會友台團體的議員貝拉歡迎這次表決。
+B1 P4 S2: He said the goal is to stop anyone from changing the situation by force, not to start a conflict.
+    zh: 他說，目標是阻止任何人以武力改變現狀，而不是挑起衝突。
+B1 P4 S3: He also asked the government to move ahead with a US$14 billion arms package that was cleared in January.
+    zh: 他也要求政府推進一月已獲放行的140億美元軍售案。
 
 ## level B2
-B2 P1 S1: Taiwan's tariff agreement with the United States has spared the country a crisis and strengthened its place in global supply chains, according to Vice Premier Cheng Li-chiun.
-    zh: 根據行政院副院長鄭麗君的說法，台灣與美國的關稅協議讓國家免於一場危機，並強化了台灣在全球供應鏈中的地位。
-B2 P1 S2: She made the comments in an interview with the Liberty Times published over the weekend.
-    zh: 她是在週末刊出的《自由時報》專訪中發表這些談話的。
-B2 P2 S1: The results of a US Section 301 investigation, announced late last month, capped Taiwan's tariff rate at 15 percent with no stacking of duties.
-    zh: 美國上個月底公布的301條款調查結果，將台灣的關稅稅率上限定為百分之十五，且不疊加關稅。
-B2 P2 S2: A memorandum of understanding commits Taiwanese firms to about US$250 billion of planned investment in the US, backed by up to a further US$250 billion in financing and credit guarantees.
-    zh: 一份合作備忘錄讓台灣企業承諾在美國進行約兩千五百億美元的規劃投資，並另有最高兩千五百億美元的融資與信用保證作為後盾。
-B2 P2 S3: American companies, meanwhile, are expected to buy roughly US$400 billion of Taiwanese goods from last year through 2028.
-    zh: 同時，美國企業預計從去年到2028年將購買約四千億美元的台灣商品。
-B2 P3 S1: TSMC is central to the deal.
-    zh: 台積電是這項協議的核心。
-B2 P3 S2: The chipmaker broke ground on its fifth Arizona plant on December 4, and its US commitment now totals US$265 billion, up from an original US$65 billion.
-    zh: 這家晶片製造商在12月4日為它在亞利桑那州的第五座廠動土，它在美國的承諾投資目前總計兩千六百五十億美元，高於原本的六百五十億美元。
-B2 P3 S3: New US plants will receive tariff-free import quotas worth 2.5 times their planned capacity during construction, falling to 1.5 times once they are completed.
-    zh: 新的美國工廠在興建期間將獲得相當於規劃產能2.5倍的免關稅進口配額，完工後則降為1.5倍。
-B2 P4 S1: Cheng rejected fears that Taiwan's chip industry is being hollowed out.
-    zh: 鄭麗君駁斥了台灣晶片產業正被掏空的擔憂。
-B2 P4 S2: TSMC has 13 advanced process and packaging facilities planned at home, she said, and more than 80 percent of its advanced capacity will remain in Taiwan through 2030.
-    zh: 她說，台積電在國內規劃了13座先進製程與封裝廠，而且到2030年為止，八成以上的先進產能將留在台灣。
-B2 P4 S3: Separate US tariffs on semiconductors under Section 232 have yet to be finalized.
-    zh: 美國依據232條款另外對半導體課徵的關稅則尚未定案。
-B2 P5 S1: Taiwan's semiconductor output reached NT$6.5 trillion last year, up from about NT$4.3 trillion in 2023, and is forecast to exceed NT$9 trillion this year.
-    zh: 台灣半導體產值去年達到新台幣六兆五千億元，高於2023年的約四兆三千億元，今年預估將超過九兆元。
+B2 P1 S1: The US House of Representatives on Wednesday passed the PORCUPINE Act, a bill designed to speed up American arms sales to Taiwan and strengthen the island's ability to defend itself.
+    zh: 美國眾議院週三通過「豪豬法案」，這項法案旨在加快美國對台軍售，並強化台灣的自我防衛能力。
+B2 P1 S2: The measure was approved by voice vote, a sign of broad support from both parties.
+    zh: 該法案以口頭表決通過，顯示兩黨廣泛支持。
+B2 P2 S1: The Senate cleared its own version unanimously in December last year, so the bill now heads to President Donald Trump for his signature.
+    zh: 參議院去年12月已一致通過自己的版本，因此法案現在送交川普總統簽署。
+B2 P2 S2: Its name is a short form of a much longer title, and it also reflects an idea often heard in debates about Taiwan's defence: making the island as difficult to attack as a porcupine.
+    zh: 它的名稱是一個長得多的正式名稱的縮寫，也反映了台灣防衛討論中常聽到的想法：讓台灣像豪豬一樣難以攻擊。
+B2 P3 S1: Under the bill, Taiwan would be added to the list of partners that enjoy shorter review periods in Congress, including a 15-day process for some weapons transfers and export licences.
+    zh: 根據該法案，台灣將被納入享有較短國會審查期的夥伴名單，包括部分武器移轉和出口許可只需15天的程序。
+B2 P3 S2: Countries and organisations holding US-made equipment could transfer it to Taiwan without the president's prior consent.
+    zh: 持有美製裝備的國家和組織，可以不經總統事先同意就把裝備轉移給台灣。
+B2 P3 S3: The State Department would also study faster approvals for transfers from NATO members, Japan, Australia, South Korea, New Zealand and Israel.
+    zh: 美國國務院也將研究加快批准北約成員國、日本、澳洲、南韓、紐西蘭和以色列對台移轉的可能性。
+B2 P4 S1: Representative Ami Bera, co-chair of the Congressional Taiwan Caucus, said the aim was to deter any one-sided change to the status quo rather than to provoke a conflict.
+    zh: 國會台灣連線共同主席貝拉眾議員表示，目的在於嚇阻任何片面改變現狀的行為，而不是挑起衝突。
+B2 P4 S2: He urged the administration to push ahead with a US$14 billion arms package approved in January.
+    zh: 他敦促政府推進一月獲批的140億美元軍售案。
+B2 P4 S3: A Taiwanese American lobby group said the bill would give Taiwan the same treatment as many of America's closest partners.
+    zh: 一個台美人遊說團體表示，該法案將讓台灣享有和美國許多最親密夥伴相同的待遇。
 
 ## level C1
-C1 P1 S1: Vice Premier Cheng Li-chiun has mounted a robust defence of Taiwan's tariff settlement with Washington, arguing in a Liberty Times interview that it averted a crisis and cemented the island's standing in global supply chains.
-    zh: 行政院副院長鄭麗君強力為台灣與華府的關稅協議辯護，她在《自由時報》專訪中主張，這項協議避免了一場危機，並鞏固了台灣在全球供應鏈中的地位。
-C1 P2 S1: The results of a US Section 301 investigation, announced late last month, capped tariffs on Taiwanese goods at 15 percent and ruled out stacking.
-    zh: 美國上個月底公布的301條款調查結果，將台灣商品的關稅上限定為百分之十五，並排除疊加。
-C1 P2 S2: The accompanying memorandum of understanding pairs US$250 billion in corporate investment pledges with a further US$250 billion ceiling for financing and credit guarantees.
-    zh: 隨附的合作備忘錄將兩千五百億美元的企業投資承諾，與另外兩千五百億美元的融資及信用保證上限搭配在一起。
-C1 P2 S3: American firms, meanwhile, are projected to purchase around US$400 billion of Taiwanese products between last year and 2028.
-    zh: 同時，預計美國企業從去年到2028年將採購約四千億美元的台灣產品。
-C1 P3 S1: TSMC sits at the heart of the arrangement.
-    zh: 台積電位於這項安排的核心。
-C1 P3 S2: Having broken ground on its fifth Arizona fab on December 4, the chipmaker has lifted its US commitment to US$265 billion, roughly four times its initial pledge.
-    zh: 這家晶片製造商在12月4日為亞利桑那州第五座晶圓廠動土後，已將在美承諾投資提高到兩千六百五十億美元，大約是最初承諾的四倍。
-C1 P3 S3: Its American plants will enjoy tariff-free quotas equal to 2.5 times planned capacity during construction, tapering to 1.5 times on completion.
-    zh: 它的美國工廠在興建期間將享有相當於規劃產能2.5倍的免關稅配額，完工後逐步降為1.5倍。
-C1 P4 S1: Critics fear an exodus of Taiwan's most prized industry, but Cheng was dismissive.
-    zh: 批評者擔心台灣最珍貴的產業會大舉外移，但鄭麗君不以為然。
-C1 P4 S2: With 13 advanced process and packaging sites in the pipeline at home, she said, more than 80 percent of TSMC's leading-edge capacity will stay in Taiwan through 2030.
-    zh: 她說，國內有13座先進製程與封裝廠正在籌備中，到2030年為止，台積電八成以上的尖端產能都會留在台灣。
-C1 P4 S3: Sector-specific Section 232 chip tariffs, however, remain unresolved.
-    zh: 不過，針對特定產業的232條款晶片關稅仍未解決。
-C1 P5 S1: For now, the numbers favour her optimism: semiconductor output is expected to top NT$9 trillion this year, more than double the 2023 figure.
-    zh: 目前的數字支持她的樂觀看法：今年半導體產值預計將突破新台幣九兆元，是2023年數字的兩倍以上。
+C1 P1 S1: Taiwan's push for faster access to American weaponry cleared a significant hurdle on Wednesday, when the US House of Representatives passed the PORCUPINE Act by voice vote.
+    zh: 台灣爭取更快取得美國武器的努力週三跨過重要關卡，美國眾議院以口頭表決通過「豪豬法案」。
+C1 P1 S2: The bill, whose Senate counterpart was approved unanimously a year ago, now awaits President Donald Trump's signature.
+    zh: 該法案的參議院版本一年前已獲一致通過，現在只待川普總統簽署。
+C1 P2 S1: At its core, the legislation amends the Arms Export Control Act so that Taiwan qualifies for the expedited treatment already granted to close partners such as Japan, South Korea, Australia, New Zealand and Israel.
+    zh: 這項立法的核心是修改《武器出口管制法》，讓台灣能享有日本、南韓、澳洲、紐西蘭和以色列等親密夥伴已獲得的快速處理待遇。
+C1 P2 S2: That includes a compressed 15-day congressional notification window for certain defence transfers and export licences, a meaningful change for a buyer whose orders have often faced long delays.
+    zh: 這包括部分國防移轉和出口許可縮短為15天的國會通知期，對於訂單常面臨長期延誤的買方而言，是一項意義重大的改變。
+C1 P3 S1: The bill would also allow third countries and organisations to hand over US-supplied defence articles to Taiwan without seeking presidential consent beforehand, while instructing the State Department to examine whether transfers from NATO members and other key allies could be approved more quickly.
+    zh: 該法案也將允許第三國和組織在不事先徵求總統同意的情況下，把美國提供的國防物資轉交台灣，同時指示國務院研究北約成員國和其他主要盟友的移轉能否更快獲批。
+C1 P4 S1: Supporters were careful to frame the measure as defensive.
+    zh: 支持者謹慎地把這項法案定位為防禦性質。
+C1 P4 S2: Representative Ami Bera, who co-chairs the Congressional Taiwan Caucus, argued that its purpose was to deter unilateral attempts to alter the status quo, not to provoke Beijing, and pressed the administration to proceed with a US$14 billion arms package cleared in January.
+    zh: 國會台灣連線共同主席貝拉眾議員主張，其目的是嚇阻片面改變現狀的企圖，而非挑釁北京，並敦促政府推進一月已獲放行的140億美元軍售案。
+C1 P4 S3: The bill's bipartisan backing suggests that support for Taiwan in Congress remains firm.
+    zh: 該法案獲得兩黨支持，顯示國會對台灣的支持依然堅定。
 
 ## level IELTS
-IELTS P1 S1: Taiwan's tariff agreement with the United States has been portrayed by Vice Premier Cheng Li-chiun as a pragmatic compromise that prevented a crisis and reinforced the island's significance within global supply chains.
-    zh: 行政院副院長鄭麗君將台灣與美國的關稅協議描述為一項務實的妥協，既避免了危機，也強化了台灣在全球供應鏈中的重要性。
-IELTS P1 S2: Speaking to the Liberty Times, she sought to reassure a public anxious about the deal's long-term consequences.
-    zh: 她在接受《自由時報》訪問時，試圖讓擔憂協議長期後果的民眾安心。
-IELTS P2 S1: Under the terms established after a US Section 301 investigation, Taiwanese exports face a tariff ceiling of 15 percent, without additional duties being stacked on top.
-    zh: 根據美國301條款調查後確立的條件，台灣出口品面臨百分之十五的關稅上限，且不會再疊加其他關稅。
-IELTS P2 S2: In exchange, Taiwan has committed to substantial outbound investment: US$250 billion in planned corporate spending, supplemented by up to US$250 billion in credit guarantees.
-    zh: 作為交換，台灣承諾進行大量對外投資：兩千五百億美元的企業規劃支出，再加上最多兩千五百億美元的信用保證。
-IELTS P2 S3: American buyers, meanwhile, are expected to procure approximately US$400 billion of Taiwanese goods by 2028.
-    zh: 同時，美國買家預計在2028年前採購約四千億美元的台灣商品。
-IELTS P3 S1: The semiconductor giant TSMC is the cornerstone of this arrangement.
-    zh: 半導體巨擘台積電是這項安排的基石。
-IELTS P3 S2: Following the groundbreaking of its fifth Arizona facility on December 4, its cumulative US commitment has risen to US$265 billion, a dramatic increase from the original US$65 billion.
-    zh: 在12月4日為亞利桑那州第五座廠舉行動土典禮後，它在美國的累計承諾投資已升至兩千六百五十億美元，比原本的六百五十億美元大幅增加。
-IELTS P4 S1: Nevertheless, concerns that Taiwan is gradually relinquishing its technological advantage persist.
-    zh: 然而，外界對台灣正逐漸放棄其技術優勢的擔憂依然存在。
-IELTS P4 S2: Cheng countered that TSMC intends to build 13 advanced facilities domestically and that over 80 percent of its most sophisticated capacity will remain in Taiwan through 2030.
-    zh: 鄭麗君反駁說，台積電打算在國內興建13座先進廠，而且到2030年為止，它八成以上最精密的產能將留在台灣。
-IELTS P4 S3: Whether this balance can be sustained may depend on forthcoming Section 232 tariffs on chips, which are still undecided.
-    zh: 這種平衡能否維持，可能取決於即將公布、目前仍未定案的232條款晶片關稅。
-IELTS P5 S1: Domestic production figures appear encouraging, with output projected to surpass NT$9 trillion this year, compared with NT$6.5 trillion last year.
-    zh: 國內的生產數據看起來令人鼓舞，今年產值預計將超過新台幣九兆元，而去年是六兆五千億元。
+IELTS P1 S1: Legislation intended to accelerate American arms sales to Taiwan has passed the US House of Representatives, moving a step closer to becoming law.
+    zh: 一項旨在加速美國對台軍售的立法已在美國眾議院通過，離成為法律又近了一步。
+IELTS P1 S2: The PORCUPINE Act was approved by voice vote on Wednesday, mirroring a Senate version that passed unanimously last December, and will now be sent to President Donald Trump.
+    zh: 「豪豬法案」週三以口頭表決通過，與去年12月一致通過的參議院版本相呼應，現在將送交川普總統。
+IELTS P2 S1: The bill's central provision places Taiwan alongside a select group of partners, including Japan, South Korea, Australia, New Zealand and Israel, that benefit from shortened congressional review.
+    zh: 該法案的核心條款將台灣與日本、南韓、澳洲、紐西蘭和以色列等少數享有縮短國會審查的夥伴並列。
+IELTS P2 S2: Certain weapons transfers and export licences would be subject to a 15-day notification period, considerably reducing bureaucratic delays.
+    zh: 部分武器移轉和出口許可將適用15天的通知期，大幅減少官僚延誤。
+IELTS P3 S1: Equally significant is a clause permitting third parties that possess American-made defence equipment to transfer it to Taiwan without obtaining prior presidential approval.
+    zh: 同樣重要的是一項條款，允許擁有美製國防裝備的第三方不必事先取得總統批准，就能將裝備轉移給台灣。
+IELTS P3 S2: The State Department would further be required to assess whether transfers originating from NATO members and other allies could be expedited.
+    zh: 國務院還須評估來自北約成員國和其他盟友的移轉能否加快處理。
+IELTS P4 S1: Advocates have been keen to emphasise the measure's deterrent rather than provocative character.
+    zh: 支持者極力強調這項法案的嚇阻性質，而非挑釁性質。
+IELTS P4 S2: Representative Ami Bera, a co-chair of the Congressional Taiwan Caucus, maintained that the objective was to discourage unilateral changes to the status quo, and urged the administration to finalise a US$14 billion package approved in January.
+    zh: 國會台灣連線共同主席貝拉眾議員堅稱，目的是遏止片面改變現狀，並敦促政府完成一月獲批的140億美元軍售案。
+IELTS P5 S1: For Taiwan, the practical implications could be substantial.
+    zh: 對台灣而言，實際影響可能相當可觀。
+IELTS P5 S2: Faster procurement would allow the island to strengthen its defences more rapidly, although the final impact will depend on how quickly the US government processes individual sales.
+    zh: 更快的採購能讓台灣更迅速地強化防衛，不過最終影響將取決於美國政府處理個別軍售的速度。
 
-## reading questions (file reason/2026-12-14.json)
+## reading questions (file reason/2026-12-18.json)
+Q1 [main]: What is the main development reported in the passage?
+   A. The US House passed a bill concerning defence sales to Taiwan.  <- answer
+   B. Taiwan's legislature passed a bill on US elections.
+   C. The US Senate voted to cancel the bill.
+   D. The US president announced that the law had been repealed.
+   explanation: The opening reports that the US House passed the PORCUPINE Act. The article does not describe a vote in Taiwan, a Senate rejection or a repeal.
+Q2 [infer]: What does the passage suggest about the bill's status after Wednesday's vote?
+   A. It had already taken effect before the vote.
+   B. The House vote was the first action either chamber had taken.
+   C. A presidential decision was still ahead.  <- answer
+   D. Congress had referred the matter to a court for review.
+   explanation: The opening says that the measure will be sent to the president, after action in both chambers. There is no indication that it was already law or that a court would decide its fate.
+Q3 [purpose]: Why does the writer include Representative Ami Bera's comments?
+   A. To criticise the House for using a voice vote
+   B. To explain how a supporter describes the bill's objective  <- answer
+   C. To announce that he had withdrawn his support
+   D. To compare the bill's popularity with that of other legislation
+   explanation: Bera describes the measure as intended to discourage a unilateral change to the status quo. His comments do not criticise the voting procedure, withdraw support or compare vote totals.
+
+
+# 2026-12-18-tw-2  (region TW)
+date: 2026-12-18 | rank: 2 | topic: 社會 | main level: B2
+file: articles/2026-12-18-tw-2.json
+
+## title
+Taiwan and China Agree on Air Traffic Rules Near Kinmen
+
+## summaries
+- summaryEn: Taiwan and China signed an air traffic deal for Kinmen as a huge new Xiamen airport opens 10 km away.
+- summaryZh: 金門廈門空管協議簽署，翔安機場航機須走較高航路
+- summaryJa: 台湾と中国、金門周辺の航空管制で協定　廈門の新空港開港を前に
+- summaryKo: 대만·중국, 샤먼 신공항 개항 앞두고 진먼 주변 항공교통 협정 체결
+- summaryEs: Taiwán y China firman un acuerdo de tráfico aéreo para el espacio cercano a Kinmen
+- summaryHi: ताइवान और चीन ने किनमेन के पास हवाई यातायात नियमों पर समझौता किया
+
+## sources
+- Taipei Times: https://www.taipeitimes.com/News/taiwan/archives/2026/12/18/2003869678
+
+## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
+
+## level A2
+A2 P1 S1: China is building a very big new airport in Xiamen.
+    zh: 中國正在廈門興建一座非常大的新機場。
+A2 P1 S2: It will open on January 21.
+    zh: 它將在1月21日啟用。
+A2 P1 S3: The airport is only about 10 kilometres from the airport on Kinmen, an island controlled by Taiwan.
+    zh: 這座機場距離台灣管轄的金門島上的機場只有大約10公里。
+A2 P2 S1: Kinmen has a small airport.
+    zh: 金門有一座小機場。
+A2 P2 S2: It has about 80 to 100 flights a day.
+    zh: 它每天大約有80到100架次航班。
+A2 P2 S3: The new airport in Xiamen may have 600 flights a day.
+    zh: 廈門的新機場每天可能有600架次航班。
+A2 P3 S1: So many planes so close together can be dangerous.
+    zh: 這麼多飛機靠得這麼近可能很危險。
+A2 P3 S2: Taiwan and China signed an agreement about this on November 6.
+    zh: 台灣和中國在11月6日就此簽署了一份協議。
+A2 P3 S3: Planes from Xiamen must fly higher.
+    zh: 從廈門起降的飛機必須飛得比較高。
+A2 P3 S4: Planes between Taiwan and Kinmen will fly lower, on their own route.
+    zh: 往返台灣和金門的飛機會飛得比較低，走自己的航路。
+A2 P4 S1: Air traffic workers on both sides will talk directly if there is a problem.
+    zh: 如果有問題，兩邊的航管人員會直接聯絡。
+A2 P4 S2: Kinmen will also check the noise, because the new airport will be open day and night.
+    zh: 金門也會監測噪音，因為新機場將日夜開放。
+
+## level B1
+B1 P1 S1: Taiwan and China have signed an agreement to keep planes safe around Kinmen, a Taiwanese island very close to the Chinese coast.
+    zh: 台灣和中國簽署了一項協議，以確保金門周邊的飛行安全；金門是非常靠近中國海岸的台灣島嶼。
+B1 P1 S2: Taiwan's Civil Aviation Administration (CAA) shared the details on Thursday, December 17.
+    zh: 台灣民航局在12月17日星期四公布了細節。
+B1 P2 S1: The agreement was signed on November 6.
+    zh: 這份協議於11月6日簽署。
+B1 P2 S2: It is needed because China's new Xiamen Xiang'an Airport, which opens on January 21, is only about 10 kilometres from Kinmen's Shangyi Airport.
+    zh: 之所以需要它，是因為中國將於1月21日啟用的廈門翔安機場，距離金門尚義機場只有大約10公里。
+B1 P2 S3: Shangyi handles about 80 to 100 take-offs and landings a day, but China expects about 600 a day at Xiang'an.
+    zh: 尚義機場每天約有80到100架次起降，但中國預估翔安機場每天約有600架次。
+B1 P3 S1: Under the deal, planes flying to and from Xiang'an through the airspace around Kinmen must follow routes set by Taiwanese air traffic controllers.
+    zh: 根據協議，進出翔安機場並經過金門周邊空域的飛機，必須遵循台灣航管員設定的航路。
+B1 P3 S2: They will fly at a higher level, while flights between Taiwan and Kinmen will use a lower route.
+    zh: 它們會在較高的高度飛行，而台金之間的航班則使用較低的航路。
+B1 P3 S3: Controllers on both sides will contact each other directly in an emergency.
+    zh: 遇到緊急狀況時，兩邊的航管員會直接聯絡。
+B1 P4 S1: Kinmen is also measuring noise levels now, because the new airport will work 24 hours a day.
+    zh: 金門現在也在測量噪音，因為新機場將24小時運作。
+B1 P4 S2: CAA head Ho Shu-ping said Taiwan would raise the issue with China if the noise is too loud.
+    zh: 民航局長何淑萍表示，如果噪音太大，台灣會向中國提出這個問題。
+B1 P4 S3: She also said Xiang'an will not serve as an airport for both sides, as China has suggested.
+    zh: 她也說，翔安機場不會像中國所說的那樣成為兩岸共用的機場。
+
+## level B2
+B2 P1 S1: Taiwan and China have quietly agreed on rules for sharing the crowded skies around Kinmen, the Taiwanese-controlled island just off China's coast.
+    zh: 台灣和中國已低調地就金門周邊擁擠空域的共用規則達成協議；金門是緊鄰中國海岸、由台灣管轄的島嶼。
+B2 P1 S2: Taiwan's Civil Aviation Administration (CAA) revealed on Thursday that an air traffic coordination agreement covering Kinmen and Xiamen had been signed on November 6.
+    zh: 台灣民航局週四透露，一份涵蓋金門和廈門的空中交通協調協議已在11月6日簽署。
+B2 P2 S1: The deal was driven by safety concerns.
+    zh: 這項協議是出於安全考量。
+B2 P2 S2: China's huge new Xiamen Xiang'an Airport, due to open on January 21, sits only about 10 kilometres from Kinmen's Shangyi Airport, and their flight paths overlap.
+    zh: 中國龐大的廈門翔安新機場預定1月21日啟用，距離金門尚義機場只有約10公里，而且兩者的飛行路徑重疊。
+B2 P2 S3: While Shangyi handles 80 to 100 aircraft movements a day, Beijing expects Xiang'an to reach around 600.
+    zh: 尚義機場每天處理80到100架次起降，北京則預期翔安機場將達到約600架次。
+B2 P3 S1: Under the arrangement, aircraft using Xiang'an that pass through Kinmen's terminal control area must follow routes proposed by Taiwanese controllers, with fixed paths and vertical separation.
+    zh: 根據這項安排，使用翔安機場並穿越金門終端管制區的飛機，必須遵循台灣航管員提出的航路，採用固定路徑和垂直隔離。
+B2 P3 S2: Flights between Taiwan proper and Kinmen will stay on a lower route, while Xiamen traffic will cross at a higher altitude.
+    zh: 台灣本島與金門之間的航班將維持在較低的航路，而廈門的航機則在較高的高度通過。
+B2 P3 S3: Controllers on both sides will keep a direct line open for emergencies.
+    zh: 兩岸航管員將保持直接聯絡管道以應對緊急狀況。
+B2 P4 S1: CAA Director-General Ho Shu-ping said Kinmen County had begun measuring baseline noise levels, as the new airport will operate around the clock.
+    zh: 民航局長何淑萍表示，由於新機場將全天候運作，金門縣已開始測量背景噪音值。
+B2 P4 S2: She also rejected Beijing's suggestion that Xiang'an could serve people on both sides of the Taiwan Strait, saying the two airports have different roles.
+    zh: 她也駁斥北京所稱翔安機場可服務台灣海峽兩岸民眾的說法，表示兩座機場的角色不同。
+
+## level C1
+C1 P1 S1: In a rare example of practical cooperation across the Taiwan Strait, Taipei and Beijing have signed an agreement to manage air traffic around Kinmen, the Taiwanese-administered island that lies within sight of the Chinese city of Xiamen.
+    zh: 在台灣海峽兩岸少見的務實合作案例中，台北和北京簽署了一項管理金門周邊空中交通的協議；金門是由台灣管轄、與中國廈門遙遙相望的島嶼。
+C1 P1 S2: Taiwan's Civil Aviation Administration disclosed the arrangement on Thursday, more than a month after it was signed on November 6.
+    zh: 台灣民航局週四公開了這項安排，距離11月6日簽署已超過一個月。
+C1 P2 S1: The catalyst is Xiamen Xiang'an Airport, a vast new hub scheduled to open on January 21 just 10 kilometres from Kinmen's modest Shangyi Airport.
+    zh: 促成協議的是廈門翔安機場，這座龐大的新樞紐預定1月21日啟用，距離規模不大的金門尚義機場僅10公里。
+C1 P2 S2: Shangyi handles between 80 and 100 aircraft movements a day; Chinese authorities project roughly 600 at Xiang'an, and the two airports' approach paths overlap, creating obvious safety risks.
+    zh: 尚義機場每天處理80到100架次起降；中國當局預估翔安機場約有600架次，而且兩座機場的進場路徑重疊，造成明顯的安全風險。
+C1 P3 S1: Under the agreement, Xiang'an traffic passing through Kinmen's terminal control area must follow routes proposed by Taiwanese controllers, relying on fixed flight paths and vertical separation.
+    zh: 根據協議，穿越金門終端管制區的翔安航機必須遵循台灣航管員提出的航路，依靠固定飛行路徑和垂直隔離。
+C1 P3 S2: Flights linking Kinmen with Taiwan proper will remain on a lower corridor, and controllers on both sides will maintain direct communication for emergencies or abnormal situations.
+    zh: 連接金門與台灣本島的航班將維持在較低的航道，兩岸航管員也將在緊急或異常情況下保持直接溝通。
+C1 P4 S1: Director-General Ho Shu-ping was nonetheless careful to draw limits.
+    zh: 不過，民航局長何淑萍仍謹慎地劃清界線。
+C1 P4 S2: She dismissed Beijing's suggestion that Xiang'an could function as an airport for both sides of the strait, insisting that the two facilities serve distinct purposes, and noted that Kinmen was already monitoring baseline noise levels because the new hub will operate around the clock.
+    zh: 她駁斥北京所稱翔安機場可作為兩岸共用機場的說法，堅稱兩座設施的用途不同，並指出由於新樞紐將全天候運作，金門已在監測背景噪音值。
+
+## level IELTS
+IELTS P1 S1: Taiwan has confirmed that it signed an air traffic coordination agreement with China covering the airspace around Kinmen, an outlying island situated a short distance from the Chinese mainland.
+    zh: 台灣證實已與中國簽署一項涵蓋金門周邊空域的空中交通協調協議；金門是距離中國大陸不遠的離島。
+IELTS P1 S2: The Civil Aviation Administration announced the details on Thursday, although the document itself was signed on November 6.
+    zh: 民航局週四公布了細節，不過文件本身是在11月6日簽署的。
+IELTS P2 S1: The agreement responds to the imminent opening of Xiamen Xiang'an Airport on January 21.
+    zh: 這項協議是為了因應廈門翔安機場即將於1月21日啟用。
+IELTS P2 S2: Located approximately 10 kilometres from Kinmen's Shangyi Airport, the new facility is projected to handle around 600 aircraft movements daily, compared with 80 to 100 at Shangyi, and the overlapping routes pose considerable safety risks.
+    zh: 這座新設施距離金門尚義機場約10公里，預計每天處理約600架次起降，而尚義機場只有80到100架次，重疊的航路帶來相當大的安全風險。
+IELTS P3 S1: Aircraft travelling to or from Xiang'an through Kinmen's terminal control area will be required to follow routes proposed by Taiwanese controllers, using fixed paths and vertical separation.
+    zh: 經由金門終端管制區往返翔安的航機，將被要求遵循台灣航管員提出的航路，採用固定路徑和垂直隔離。
+IELTS P3 S2: Domestic flights between Kinmen and Taiwan will continue to operate on a lower route, and the two sides will maintain direct communication in the event of emergencies.
+    zh: 金門與台灣之間的國內航班將繼續在較低的航路運行，雙方也將在緊急情況下保持直接溝通。
+IELTS P4 S1: Environmental concerns have also been raised.
+    zh: 環境方面的疑慮也被提出。
+IELTS P4 S2: Because the new airport will operate twenty-four hours a day, Kinmen County has begun recording baseline noise data, and the aviation authority has pledged to raise the matter with Chinese counterparts should noise exceed accepted standards.
+    zh: 由於新機場將24小時運作，金門縣已開始記錄背景噪音數據，民航主管機關也承諾，若噪音超過公認標準，將向中國對口單位提出此事。
+IELTS P5 S1: Officials nevertheless set clear limits on the arrangement.
+    zh: 不過，官員們仍為這項安排設下明確界線。
+IELTS P5 S2: Director-General Ho Shu-ping rejected the Chinese claim that Xiang'an could serve travellers from both sides of the strait, arguing that the two airports fulfil entirely different functions.
+    zh: 民航局長何淑萍駁斥中方所稱翔安機場可服務兩岸旅客的說法，主張兩座機場的功能完全不同。
+
+## reading questions (file reason/2026-12-18.json)
+Q1 [main]: Why did Taiwan and China sign the agreement described in the passage?
+   A. To merge the two airports into one authority
+   B. To replace Kinmen's airport with a new international terminal
+   C. To coordinate air traffic for safety as a new airport opens near Kinmen  <- answer
+   D. To set a new fare for flights to Kinmen
+   explanation: The passage describes two nearby airports with overlapping flight paths and explains that the agreement addresses safety. It does not announce a merger, replacement terminal or fare changes.
+Q2 [infer]: What can be inferred about the likely relationship between the two airports?
+   A. The new airport is expected to replace all of Shangyi's services.
+   B. They will continue to fulfil different roles despite the need to coordinate.  <- answer
+   C. The coordination agreement ends the need to monitor noise.
+   D. Both airports are expected to handle the same volume of traffic.
+   explanation: Ho says the airports fulfil different functions, while the article explains why coordination is needed. It gives different traffic figures and says baseline noise is being recorded.
+Q3 [purpose]: Why does the writer mention Kinmen County's baseline noise measurements?
+   A. To show that the authorities are preparing to assess a possible effect of the new airport  <- answer
+   B. To show that both airports have already breached accepted standards
+   C. To explain why the agreement was signed on November 6
+   D. To suggest that the new airport will be closed at night
+   explanation: Baseline data provide a comparison for assessing noise once continuous operations begin. The passage does not say standards have already been breached or that the airport will close at night.
+
+
+# 2026-12-18-tw-3  (region TW)
+date: 2026-12-18 | rank: 3 | topic: 環境 | main level: B2
+file: articles/2026-12-18-tw-3.json
+
+## title
+Heavy Rain and Strong Wind Advisories as Strong Cold Air Mass Nears
+
+## summaries
+- summaryEn: ⚠️ Heavy rain advisory for Taipei, New Taipei, Keelung and Yilan, strong wind advisory for 13 areas; a strong cold air mass brings lows near 10°C by Monday.
+- summaryZh: ⚠️ 北北基宜大雨特報、13縣市強風特報，週日強烈冷氣團低溫約10度
+- summaryJa: ⚠️ 台湾北部に大雨特報、13県市に強風特報　週末は強い寒気団で最低10度前後
+- summaryKo: ⚠️ 대만 북부 호우 특보·13개 지역 강풍 특보, 주말 강한 한기로 10도 안팎
+- summaryEs: ⚠️ Aviso por lluvias fuertes en el norte de Taiwán y por viento en 13 zonas; llega una fuerte masa de aire frío
+- summaryHi: ⚠️ उत्तरी ताइवान में भारी बारिश और 13 क्षेत्रों में तेज़ हवा की चेतावनी; रविवार से कड़ाके की ठंड
+
+## sources
+- ETtoday: https://www.ettoday.net/news/20261218/3290742.htm
+- Newtalk: https://newtalk.tw/news/view/2026-12-18/1077619
+- CTi News: https://ctinews.com/news/items/m0x7RrpJav
+- Focus Taiwan: https://focustaiwan.tw/society/202612160023
+
+## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
+
+## level A2
+A2 P1 S1: Taiwan's weather office has warnings for rain and wind.
+    zh: 台灣的氣象單位發布了降雨和強風的警告。
+A2 P1 S2: On Friday morning, it said heavy rain may fall in Taipei, New Taipei, Keelung and Yilan.
+    zh: 星期五早上，它說台北、新北、基隆和宜蘭可能會下大雨。
+A2 P1 S3: In the mountains, rocks may fall onto roads.
+    zh: 在山區，石頭可能會掉到路上。
+A2 P2 S1: There is also a strong wind warning for 13 areas, from New Taipei to Pingtung, and for Penghu and Matsu.
+    zh: 從新北到屏東，還有澎湖和馬祖，共13個地區也有強風警告。
+A2 P2 S2: It lasts until Saturday night.
+    zh: 它會持續到星期六晚上。
+A2 P2 S3: Strong gusts can knock down trees.
+    zh: 強陣風可能會吹倒樹木。
+A2 P3 S1: Then a very cold air mass will come.
+    zh: 接著會有一波非常冷的冷氣團來襲。
+A2 P3 S2: A cold front arrives on Saturday night.
+    zh: 冷鋒在星期六晚上抵達。
+A2 P3 S3: The coldest time is Sunday night to Monday morning.
+    zh: 最冷的時間是星期日晚上到星期一早上。
+A2 P3 S4: In the north, it may drop to about 10°C.
+    zh: 北部氣溫可能降到大約攝氏10度。
+A2 P4 S1: Stay away from trees and old buildings in strong wind.
+    zh: 颳強風時要遠離樹木和老舊建築。
+A2 P4 S2: Put away things outside.
+    zh: 把放在戶外的東西收好。
+A2 P4 S3: Drive slowly.
+    zh: 開車要慢。
+A2 P4 S4: Wear warm clothes and check if your bus or train is late.
+    zh: 穿暖和的衣服，並查看你的公車或火車是否誤點。
+
+## level B1
+B1 P1 S1: Taiwan's Central Weather Administration (CWA) has warned of heavy rain and strong winds as the northeast monsoon blows across the island.
+    zh: 隨著東北季風吹過全島，台灣中央氣象署發布了大雨和強風的警告。
+B1 P1 S2: On Friday morning, it issued a heavy rain advisory for Taipei, New Taipei, Keelung and Yilan, especially the north coast near Keelung and the mountains around Taipei.
+    zh: 星期五早上，氣象署對台北、新北、基隆和宜蘭發布大雨特報，特別是基隆北海岸和台北山區。
+B1 P1 S3: People in mountain areas should watch out for landslides and falling rocks.
+    zh: 山區民眾應注意坍方和落石。
+B1 P2 S1: A strong wind advisory is also in force for 13 cities and counties, including New Taipei, Taoyuan, Hsinchu, Taichung, Tainan, Pingtung, Penghu and Matsu.
+    zh: 13個縣市也有強風特報，包括新北、桃園、新竹、台中、台南、屏東、澎湖和馬祖。
+B1 P2 S2: It runs from Friday morning to Saturday night.
+    zh: 特報從星期五早上持續到星期六晚上。
+B1 P2 S3: Winds may reach level 6, with gusts up to level 8.
+    zh: 風力可能達到6級，陣風可達8級。
+B1 P3 S1: After that, the first strong cold air mass of the winter is expected.
+    zh: 之後，預計會有今年冬天第一波強烈冷氣團。
+B1 P3 S2: A front will pass on Saturday night and Sunday, bringing rain to the north.
+    zh: 鋒面將在星期六晚上到星期日通過，為北部帶來降雨。
+B1 P3 S3: The coldest time will be Sunday night to Monday morning, when areas north of central Taiwan could fall to about 10°C.
+    zh: 最冷的時間是星期日晚上到星期一早上，中部以北地區可能降到約攝氏10度。
+B1 P3 S4: The south and east may see lows of 13 to 16°C.
+    zh: 南部和東部的低溫可能在13到16度。
+B1 P3 S5: Temperatures should rise again on Tuesday and Wednesday.
+    zh: 星期二和星期三氣溫應會再回升。
+B1 P4 S1: The CWA advises people to keep away from street trees, weak buildings and metal roofs, to tie down things outdoors and to drive slowly.
+    zh: 氣象署建議民眾遠離行道樹、不穩固的建築和鐵皮屋頂，固定戶外物品，並放慢車速。
+B1 P4 S2: Travellers should check for public transport delays.
+    zh: 旅客應留意大眾運輸的延誤消息。
+
+## level B2
+B2 P1 S1: The Central Weather Administration (CWA) has issued heavy rain and strong wind advisories as the northeast monsoon strengthens, and forecasters say the season's first strong continental cold air mass will follow at the weekend.
+    zh: 隨著東北季風增強，中央氣象署發布了大雨和強風特報，預報員表示，本季第一波強烈大陸冷氣團將在週末接著報到。
+B2 P1 S2: People in northern Taiwan should prepare for a wet Friday and a sharp drop in temperature by Monday.
+    zh: 北台灣民眾應做好準備，迎接潮濕的星期五，以及到星期一氣溫的急遽下降。
+B2 P2 S1: A heavy rain advisory was issued early on Friday for Taipei, New Taipei, Keelung and Yilan, with the Keelung north coast and the Taipei mountains most at risk.
+    zh: 星期五清晨，氣象署對台北、新北、基隆和宜蘭發布大雨特報，其中基隆北海岸和台北山區風險最高。
+B2 P2 S2: The agency warned of landslides and falling rocks in hilly areas.
+    zh: 該署提醒山區注意坍方和落石。
+B2 P2 S3: Separately, a land strong wind advisory covers 13 cities and counties in total, including areas from New Taipei to Pingtung and the outlying islands of Penghu and Matsu, from Friday morning until Saturday night.
+    zh: 另外，陸上強風特報涵蓋共13個縣市，包括新北至屏東一帶，以及離島澎湖和馬祖，時間從星期五早上到星期六晚上。
+B2 P2 S4: Average winds could reach Beaufort force 6, with gusts of force 8.
+    zh: 平均風力可達蒲福風級6級，陣風可達8級。
+B2 P3 S1: Friday itself will be relatively mild, with highs of 24 to 27°C in the north and up to 30°C in the south.
+    zh: 星期五本身相對溫和，北部高溫24到27度，南部最高可達30度。
+B2 P3 S2: However, a front will cross the island from Saturday night into Sunday, bringing showers, mainly in the north.
+    zh: 不過，鋒面將在星期六晚上到星期日通過全島，帶來陣雨，主要在北部。
+B2 P3 S3: The cold air behind it could reach strong cold air mass level.
+    zh: 鋒面後方的冷空氣可能達到強烈冷氣團等級。
+B2 P3 S4: Temperatures will bottom out between Sunday night and early Monday, when lowland areas north of central Taiwan may fall to around 10°C.
+    zh: 氣溫將在星期日晚上到星期一清晨降到最低，中部以北平地可能降到約10度。
+B2 P4 S1: Conditions should ease on Tuesday and Wednesday before another monsoon surge on Thursday, December 24.
+    zh: 天氣在星期二和星期三應會緩和，之後12月24日星期四將有另一波東北季風增強。
+B2 P4 S2: The CWA urges people to stay clear of street trees, weak structures and tin roofs, secure outdoor items, drive slowly and check for public transport delays.
+    zh: 氣象署呼籲民眾遠離行道樹、不穩固的結構物和鐵皮屋頂，固定戶外物品，放慢車速，並留意大眾運輸延誤。
+
+## level C1
+C1 P1 S1: Northern Taiwan is in for a turbulent few days.
+    zh: 北台灣接下來幾天天氣將十分不穩定。
+C1 P1 S2: The Central Weather Administration (CWA) issued a heavy rain advisory early on Friday for Taipei, New Taipei, Keelung and Yilan as the northeast monsoon intensified, and a strong wind advisory now covers 13 cities and counties.
+    zh: 隨著東北季風增強，中央氣象署星期五清晨對台北、新北、基隆和宜蘭發布大雨特報，強風特報目前也涵蓋13個縣市。
+C1 P1 S3: Behind it all, the season's first strong continental cold air mass is gathering.
+    zh: 在這一切的背後，本季第一波強烈大陸冷氣團正在集結。
+C1 P2 S1: The heaviest rain is expected along the Keelung north coast and in the mountains around Taipei, where the agency has warned of landslides and falling rocks.
+    zh: 最大的雨勢預計出現在基隆北海岸和台北周邊山區，氣象署已提醒當地注意坍方和落石。
+C1 P2 S2: The wind advisory, which applies from Friday morning until Saturday night, stretches down the western side of the island from New Taipei to Pingtung and includes the outlying islands of Penghu and Matsu, with average winds of Beaufort force 6 and gusts reaching force 8.
+    zh: 強風特報從星期五早上適用到星期六晚上，範圍沿著台灣西半部從新北延伸到屏東，並包括澎湖和馬祖等離島，平均風力達蒲福風級6級，陣風達8級。
+C1 P3 S1: Friday offers a brief, deceptive warm spell, with highs of 24 to 27°C in the north.
+    zh: 星期五會有短暫且容易讓人鬆懈的回暖，北部高溫24到27度。
+C1 P3 S2: A front is then forecast to sweep across the island between Saturday night and Sunday, ushering in air that may reach strong cold air mass level.
+    zh: 接著預計鋒面將在星期六晚上到星期日掃過全島，帶來可能達到強烈冷氣團等級的冷空氣。
+C1 P3 S3: The coldest window falls between Sunday night and early Monday, when lowland areas north of central Taiwan could dip to around 10°C, particularly in open countryside where heat escapes quickly on clear nights.
+    zh: 最冷的時段落在星期日晚上到星期一清晨，中部以北平地可能降到約10度，特別是在晴朗夜晚熱量快速散失的空曠郊區。
+C1 P4 S1: Relief should come on Tuesday and Wednesday, though another monsoon surge is expected on Christmas Eve.
+    zh: 星期二和星期三天氣應會好轉，不過聖誕夜預計又有一波東北季風增強。
+C1 P4 S2: In the meantime, the CWA advises residents to avoid street trees, flimsy structures and tin roofs, secure loose outdoor objects, drive cautiously and monitor public transport updates.
+    zh: 在此期間，氣象署建議民眾避開行道樹、不牢固的結構物和鐵皮屋頂，固定鬆動的戶外物品，謹慎駕駛，並隨時留意大眾運輸最新消息。
+
+## level IELTS
+IELTS P1 S1: Taiwan's Central Weather Administration (CWA) has issued several advisories as the northeast monsoon gathers strength, with forecasters warning that the first strong continental cold air mass of the winter is likely to arrive at the weekend.
+    zh: 隨著東北季風增強，台灣中央氣象署發布了多項特報，預報員警告今冬第一波強烈大陸冷氣團很可能在週末抵達。
+IELTS P1 S2: Residents of the north are being urged to prepare for heavy rain and a significant fall in temperature.
+    zh: 北部居民被呼籲為大雨和氣溫明顯下降做好準備。
+IELTS P2 S1: Early on Friday, a heavy rain advisory was announced for Taipei, New Taipei, Keelung and Yilan.
+    zh: 星期五清晨，台北、新北、基隆和宜蘭被發布大雨特報。
+IELTS P2 S2: The Keelung north coast and the Taipei mountains face the greatest risk, and the agency cautioned that saturated slopes could trigger landslides and rockfalls.
+    zh: 基隆北海岸和台北山區風險最大，氣象署提醒，吸飽雨水的山坡可能引發坍方和落石。
+IELTS P3 S1: At the same time, a land strong wind advisory is in effect for 13 cities and counties in total, including areas from New Taipei to Pingtung as well as Penghu and Matsu, until Saturday night.
+    zh: 同時，陸上強風特報涵蓋從新北到屏東一帶以及澎湖和馬祖，合計13個縣市，生效至星期六晚上。
+IELTS P3 S2: Average wind speeds may reach Beaufort force 6, while gusts could attain force 8, posing a danger to trees, temporary structures and motorists.
+    zh: 平均風速可能達到蒲福風級6級，陣風可達8級，對樹木、臨時結構物和駕駛人構成危險。
+IELTS P4 S1: Although Friday will remain comparatively mild, a front is forecast to cross Taiwan between Saturday night and Sunday.
+    zh: 雖然星期五仍相對溫和，但預報鋒面將在星期六晚上到星期日通過台灣。
+IELTS P4 S2: The subsequent cold air may reach strong cold air mass intensity, and the lowest temperatures are expected between Sunday night and early Monday, when lowland areas north of central Taiwan could fall to approximately 10°C.
+    zh: 隨後的冷空氣可能達到強烈冷氣團強度，最低溫預計出現在星期日晚上到星期一清晨，中部以北平地可能降到約10度。
+IELTS P4 S3: Southern and eastern districts are likely to record lows of 13 to 16°C.
+    zh: 南部和東部地區的低溫可能在13到16度。
+IELTS P5 S1: Temperatures should recover on Tuesday and Wednesday, although a further monsoon surge is anticipated on December 24.
+    zh: 氣溫在星期二和星期三應會回升，不過預計12月24日還會有另一波東北季風增強。
+IELTS P5 S2: Meanwhile, the CWA recommends that people avoid street trees and flimsy buildings, secure outdoor belongings, drive with caution and consult public transport updates.
+    zh: 在此同時，氣象署建議民眾避開行道樹和不牢固的建築，固定戶外物品，小心駕駛，並查看大眾運輸最新消息。
+
+## reading questions (file reason/2026-12-18.json)
 Q1 [main]: Which statement best summarises the passage?
-   A. The vice premier defends the US tariff agreement while addressing concerns about Taiwan's semiconductor industry.  <- answer
-   B. Taiwan has announced that it will end semiconductor investment in the United States.
-   C. The United States has already decided its separate tariffs on chips.
-   D. The vice premier says the agreement will move all advanced chipmaking outside Taiwan.
-   explanation: Cheng presents the tariff agreement as a compromise and points to planned domestic investment. US investment is continuing (B), separate chip tariffs are undecided (C), and Cheng expects most advanced capacity to remain in Taiwan (D).
-Q2 [infer]: What does the passage suggest about Taiwan's future position in advanced chipmaking?
-   A. It is guaranteed by the tariff agreement alone.
-   B. It depends entirely on closing factories in Arizona.
-   C. The government expects domestic investment to help preserve it, but separate US chip tariffs remain a source of uncertainty.  <- answer
-   D. The increase in domestic output removes the need to monitor US trade policy.
-   explanation: The fourth paragraph sets domestic investment plans alongside uncertainty over separate Section 232 tariffs. It offers no guarantee (A), does not propose closing US factories (B), and treats US policy as relevant (D).
-Q3 [purpose]: Why does the writer compare TSMC's original and current US commitments?
-   A. To show that Taiwan's domestic chip output has fallen.
-   B. To illustrate how substantially TSMC's planned US investment has grown.  <- answer
-   C. To explain how the US tariff ceiling was calculated.
-   D. To prove that all of TSMC's advanced production will move abroad.
-   explanation: The third paragraph contrasts the US$65 billion original commitment with US$265 billion. That comparison is about investment, not domestic output (A), tariff calculations (C), or the location of all future production (D).
-
-
-# 2026-12-14-tw-2  (region TW)
-date: 2026-12-14 | rank: 2 | topic: 健康 | main level: B2
-file: articles/2026-12-14-tw-2.json
-
-## title
-Taiwan Sets Timeline for Mandatory Nurse-to-Patient Ratios
-
-## summaries
-- summaryEn: The health ministry has set dates for mandatory nurse-to-patient ratios: medical centres from May 2027 and other hospitals in 2028. Nurses wanted faster action.
-- summaryZh: 衛福部公布三班護病比時程，醫學中心2027年5月先上路
-- summaryJa: 衛生福利部が3交代制の看護師対患者比率の実施日程を発表。医学センターは2027年5月から、他の病院は2028年から。
-- summaryKo: 위생복리부가 3교대 간호사 대 환자 비율 시행 일정을 발표했다. 의학센터는 2027년 5월부터, 나머지 병원은 2028년부터 적용된다.
-- summaryEs: El Ministerio de Salud fija el calendario de las ratios enfermero-paciente: desde mayo de 2027 en los grandes centros médicos y en 2028 en los demás hospitales.
-- summaryHi: स्वास्थ्य मंत्रालय ने नर्स-मरीज़ अनुपात के नियमों की समय-सारिणी घोषित की: बड़े मेडिकल सेंटरों में मई 2027 से और बाकी अस्पतालों में 2028 से।
-
-## sources
-- Focus Taiwan: https://focustaiwan.tw/society/202612130009
-- Focus Taiwan: https://focustaiwan.tw/society/202612130002
-
-## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
-
-## level A2
-A2 P1 S1: Nurses in Taiwan often look after too many patients.
-    zh: 台灣的護理師常常要照顧太多病人。
-A2 P1 S2: Now the Ministry of Health and Welfare has new rules.
-    zh: 現在衛生福利部有了新規定。
-A2 P1 S3: They say how many patients one nurse can have on each shift.
-    zh: 規定說明每一班一位護理師可以照顧多少病人。
-A2 P2 S1: In the biggest hospitals, one nurse can care for six patients in the day, nine in the evening and eleven at night.
-    zh: 在最大的醫院裡，一位護理師白天可以照顧六位病人，傍晚九位，晚上十一位。
-A2 P2 S2: Smaller hospitals can have a few more patients for each nurse.
-    zh: 比較小的醫院，每位護理師可以多照顧幾位病人。
-A2 P3 S1: The rules start in the biggest hospitals on May 1, 2027.
-    zh: 這些規定在2027年5月1日從最大的醫院開始實施。
-A2 P3 S2: Other hospitals will follow in 2028.
-    zh: 其他醫院將在2028年跟進。
-A2 P3 S3: The government is also giving money for nurse training and better pay.
-    zh: 政府也撥出經費用於護理師培訓和提高薪水。
-A2 P4 S1: A nurses' union is not happy.
-    zh: 一個護理師工會不滿意。
-A2 P4 S2: It wanted the rules to start sooner.
-    zh: 它希望規定更早開始。
-A2 P4 S3: Some small hospitals say they cannot find enough nurses.
-    zh: 有些小醫院說它們找不到足夠的護理師。
-A2 P4 S4: They may have to close some beds.
-    zh: 它們可能必須關閉一些病床。
-
-## level B1
-B1 P1 S1: Taiwan's Ministry of Health and Welfare has announced when new nurse-to-patient ratio rules will begin.
-    zh: 台灣衛生福利部宣布了新的護病比規定何時開始實施。
-B1 P1 S2: The rules set the highest number of patients one nurse can care for during the day, evening and night shifts.
-    zh: 這些規定訂出一位護理師在白班、小夜班和大夜班可以照顧的病人數上限。
-B1 P2 S1: At medical centres, the largest hospitals, one nurse may look after six patients during the day, nine in the evening and 11 at night.
-    zh: 在醫學中心，也就是最大的醫院，一位護理師白天可照顧六位病人，傍晚九位，夜間11位。
-B1 P2 S2: Regional and district hospitals are allowed slightly higher numbers.
-    zh: 區域醫院和地區醫院可以有稍微高一點的人數。
-B1 P3 S1: Medical centres must follow the rules from May 1, 2027.
-    zh: 醫學中心必須從2027年5月1日起遵守這些規定。
-B1 P3 S2: Regional hospitals will start on January 1, 2028, and district hospitals and hospitals in Hualien, Taitung, the outlying islands and Indigenous areas on May 1, 2028.
-    zh: 區域醫院將在2028年1月1日開始，而地區醫院以及花蓮、台東、離島和原住民地區的醫院則在2028年5月1日開始。
-B1 P3 S3: Hospitals that break the rules can be punished.
-    zh: 違反規定的醫院可能會受到處罰。
-B1 P4 S1: The government is spending NT$27.5 billion over four years on nurse training, pay and working conditions.
-    zh: 政府在四年內投入新台幣275億元，用於護理師培訓、薪資和工作環境。
-B1 P4 S2: About 201,700 licensed nurses are now working in Taiwan.
-    zh: 台灣目前約有20萬1700名持照護理人員在職。
-B1 P5 S1: However, the head of a nurses' union said she was disappointed because front-line nurses had wanted all the rules to take effect next year.
-    zh: 然而，一個護理師工會的負責人說她很失望，因為第一線護理師原本希望所有規定明年就生效。
-B1 P5 S2: A hospital group warned that some small hospitals may have to close beds.
-    zh: 一個醫院團體警告，有些小醫院可能必須關閉病床。
-
-## level B2
-B2 P1 S1: Taiwan's Ministry of Health and Welfare has set out a staged timeline for legally binding nurse-to-patient ratios, a long-standing demand of nurses who say heavy workloads are driving people out of the profession.
-    zh: 台灣衛生福利部公布了具法律約束力的護病比分階段時間表，這是護理師長期以來的訴求，他們表示沉重的工作量正把人們逼離這個職業。
-B2 P1 S2: The changes were issued on Friday as amendments to the standards for medical institutions.
-    zh: 這些變更已於星期五以醫療機構設置標準修正案的形式發布。
-B2 P2 S1: The ratios differ by shift and type of hospital.
-    zh: 護病比依班別和醫院類型而有所不同。
-B2 P2 S2: At medical centres, one nurse may care for no more than six patients during the day, nine in the evening and 11 overnight, while regional and district hospitals are allowed somewhat higher limits.
-    zh: 在醫學中心，一位護理師白天最多照顧六位病人，小夜班九位，大夜班11位，而區域醫院和地區醫院的上限則稍高一些。
-B2 P3 S1: Medical centres must comply from May 1, 2027, followed by regional hospitals on January 1, 2028.
-    zh: 醫學中心必須從2027年5月1日起遵守規定，接著是區域醫院於2028年1月1日開始。
-B2 P3 S2: District hospitals, along with facilities in Hualien, Taitung, outlying islands and Indigenous areas, have until May 1, 2028.
-    zh: 地區醫院以及花蓮、台東、離島和原住民地區的醫療機構，則可延到2028年5月1日。
-B2 P3 S3: Amendments to the Medical Care Act passed in May introduced penalties for hospitals that fail to comply.
-    zh: 今年5月通過的《醫療法》修正案，已對未遵守規定的醫院訂出罰則。
-B2 P4 S1: Tsay Shwu-Feng, who heads the ministry's nursing department, said the gradual approach reflects differences in staffing between regions.
-    zh: 衛福部護理及健康照護司司長蔡淑鳳表示，漸進的做法反映了各地區人力的差異。
-B2 P4 S2: Compliance has already improved sharply, with about 89 percent of medical centres meeting the targets in October, up from 36 percent in March 2024.
-    zh: 達成率已經大幅改善，10月時約有百分之89的醫學中心達標，高於2024年3月的百分之36。
-B2 P5 S1: Reactions were mixed.
-    zh: 各方反應不一。
-B2 P5 S2: Chen Li-chin of the Taiwan Union of Nurses Association said she was disappointed that the rules would not apply everywhere next year, while community hospitals warned that some may need to close beds.
-    zh: 台灣護理產業工會的陳麗琴表示，她對規定明年無法全面實施感到失望，而社區醫院則警告，有些醫院可能需要關閉病床。
-
-## level C1
-C1 P1 S1: After years of protest over punishing workloads, Taiwan's nurses finally have a firm timetable for mandatory staffing ratios.
-    zh: 在多年抗議繁重工作量之後，台灣的護理師終於有了強制人力比例的明確時間表。
-C1 P1 S2: The Ministry of Health and Welfare on Friday issued amendments to the standards governing medical institutions, phasing in caps on how many patients each nurse may be assigned.
-    zh: 衛生福利部星期五發布醫療機構設置標準的修正案，分階段實施每位護理師可分配病人數的上限。
-C1 P2 S1: The limits vary by shift and by tier of hospital.
-    zh: 上限依班別和醫院層級而異。
-C1 P2 S2: Medical centres will be held to one nurse for every six patients by day, nine in the evening and 11 overnight, with regional and district hospitals granted progressively looser ceilings.
-    zh: 醫學中心必須遵守白班一比六、小夜班一比九、大夜班一比十一的比例，區域醫院和地區醫院的上限則逐級放寬。
-C1 P3 S1: Medical centres must comply from May 1, 2027, regional hospitals from January 1, 2028, and district hospitals, together with those in Hualien, Taitung, the outlying islands and Indigenous areas, from May 1, 2028.
-    zh: 醫學中心必須從2027年5月1日起遵守，區域醫院從2028年1月1日起，地區醫院以及花蓮、台東、離島和原住民地區的醫院則從2028年5月1日起。
-C1 P3 S2: Penalties for non-compliance were written into the Medical Care Act in May, and a four-year NT$27.5 billion package is funding training, pay and better working conditions.
-    zh: 未遵守的罰則已於5月寫入《醫療法》，而一項為期四年、新台幣275億元的方案正資助培訓、薪資與更好的工作環境。
-C1 P4 S1: Officials point to rapid progress: compliance at medical centres has climbed from 36 percent in March 2024 to roughly 89 percent.
-    zh: 官員指出進展迅速：醫學中心的達成率已從2024年3月的百分之36攀升到約百分之89。
-C1 P4 S2: Yet the timetable has pleased few.
-    zh: 然而這份時間表讓很少人滿意。
-C1 P4 S3: The Taiwan Union of Nurses Association voiced disappointment that front-line demands for nationwide implementation next year went unheeded.
-    zh: 台灣護理產業工會對第一線要求明年全國實施的訴求未被採納表示失望。
-C1 P5 S1: Community hospitals, for their part, warn that chronic recruitment problems could force them to close beds or turn patients away.
-    zh: 社區醫院則警告，長期的招募困難可能迫使它們關閉病床或拒收病人。
-
-## level IELTS
-IELTS P1 S1: Taiwan has taken a significant step towards addressing chronic understaffing in its hospitals.
-    zh: 台灣在解決醫院長期人力不足的問題上邁出了重要的一步。
-IELTS P1 S2: The Ministry of Health and Welfare has announced a phased schedule for mandatory nurse-to-patient ratios, which campaigners have long argued are essential for both patient safety and staff retention.
-    zh: 衛生福利部公布了強制護病比的分階段時程，倡議者長期以來主張，這對病人安全和留住人才都至關重要。
-IELTS P2 S1: The regulations distinguish between shifts and categories of hospital.
-    zh: 這些規定區分了不同班別和醫院類別。
-IELTS P2 S2: In medical centres, a single nurse will be responsible for a maximum of six patients during the day, nine in the evening and 11 at night, whereas regional and district hospitals will be permitted somewhat higher ratios.
-    zh: 在醫學中心，一位護理師白天最多負責六位病人，傍晚九位，夜間11位，而區域醫院和地區醫院則可採用稍高的比例。
-IELTS P3 S1: Implementation will be gradual.
-    zh: 實施將是漸進的。
-IELTS P3 S2: Medical centres must comply from May 1, 2027, regional hospitals from the beginning of 2028 and district hospitals, as well as those in remote and Indigenous areas, from May 1, 2028.
-    zh: 醫學中心必須從2027年5月1日起遵守，區域醫院從2028年初起，地區醫院以及偏遠和原住民地區的醫院則從2028年5月1日起。
-IELTS P3 S3: Hospitals that fail to meet the standards will face penalties.
-    zh: 未達標準的醫院將面臨處罰。
-IELTS P4 S1: According to the ministry, a staged approach is necessary because staffing levels vary considerably across regions.
-    zh: 根據衛福部的說法，由於各地區的人力水準差異很大，分階段的做法是必要的。
-IELTS P4 S2: It also highlights encouraging progress, with compliance among medical centres rising from 36 percent to approximately 89 percent since early 2024.
-    zh: 衛福部也強調了令人鼓舞的進展，醫學中心的達成率自2024年初以來已從百分之36上升到約百分之89。
-IELTS P5 S1: Nevertheless, the announcement has satisfied neither side entirely.
-    zh: 然而，這項宣布並未讓任何一方完全滿意。
-IELTS P5 S2: Nurses' representatives had hoped for nationwide implementation next year, whereas smaller hospitals fear that recruitment difficulties could compel them to reduce the number of beds available.
-    zh: 護理師代表原本希望明年全國實施，而較小的醫院則擔心招募困難可能迫使它們減少可用病床數。
-
-## reading questions (file reason/2026-12-14.json)
-Q1 [main]: Which statement best summarises the passage?
-   A. Taiwan will apply the same nurse-to-patient limit in every hospital and on every shift.
-   B. Taiwan has dropped staff-to-patient rules over concerns about hospital beds.
-   C. Taiwan's health ministry says no hospital will face penalties under the new rules.
-   D. Taiwan plans to introduce mandatory nurse-to-patient ratios in stages, amid concerns about staffing and capacity.  <- answer
-   explanation: The opening announces a phased schedule, the middle outlines different requirements, and the final paragraph describes competing concerns. Limits vary by shift and hospital (A), the plan has not been dropped (B), and noncompliance will attract penalties (C).
-Q2 [infer]: Why might district hospitals welcome more time to comply?
-   A. It could give them more time to recruit the nurses needed to keep beds available.  <- answer
-   B. It will exempt them from the requirements permanently.
-   C. They already have higher compliance rates than medical centres.
-   D. It will let them apply the same limit on every shift.
-   explanation: The last paragraph says smaller hospitals fear recruitment difficulties could force them to cut bed numbers. The timetable still covers district hospitals (B), the cited compliance figures concern medical centres (C), and the rules distinguish between shifts (D).
-Q3 [purpose]: Why does the writer include the change in compliance among medical centres?
-   A. To calculate how many beds district hospitals will lose.
-   B. To show that meeting the standards has become more common in medical centres.  <- answer
-   C. To argue that every hospital has already met the rules.
-   D. To explain why the ministry no longer plans penalties.
-   explanation: The ministry cites a rise from 36 percent to about 89 percent as evidence of progress in medical centres. The figures do not predict district hospitals' bed numbers (A), prove universal compliance (C), or remove penalties (D).
-
-
-# 2026-12-14-tw-3  (region TW)
-date: 2026-12-14 | rank: 3 | topic: 環境 | main level: B2
-file: articles/2026-12-14-tw-3.json
-
-## title
-Strong Wind Advisory for 14 Areas as Monsoon Brings Chilly Rain
-
-## summaries
-- summaryEn: ⚠️ Strong wind advisory for 14 cities and counties until 11 pm Monday; the north turns wet and chilly, and a stronger cold front arrives on Saturday.
-- summaryZh: ⚠️ 14縣市陸上強風特報，北部轉濕涼，週六更強冷鋒南下
-- summaryJa: ⚠️ 14県市に陸上強風特報（月曜23時まで）。北部は雨で肌寒く、土曜にはより強い寒冷前線が到来。
-- summaryKo: ⚠️ 14개 현·시에 육상 강풍 특보(월요일 밤 11시까지). 북부는 비와 쌀쌀한 날씨, 토요일 더 강한 한랭전선 도착.
-- summaryEs: ⚠️ Aviso por viento fuerte en 14 ciudades y condados hasta las 23:00 del lunes; el norte, fresco y lluvioso, y un frente frío más fuerte llega el sábado.
-- summaryHi: ⚠️ 14 शहरों और काउंटियों के लिए तेज़ हवा की चेतावनी (सोमवार रात 11 बजे तक); उत्तर में ठंडी बारिश, शनिवार को और तेज़ ठंडा मोर्चा आएगा।
-
-## sources
-- Taipei Times: https://www.taipeitimes.com/News/taiwan/archives/2026/12/14/2003869447
-- CTi News: https://ctinews.com/news/items/1vWRbw4PWJ
-- Yam News (CNA): https://n.yam.com/Article/20261213556478
-- Mirror Media: https://mirrormedia.mg/story/20261214edi009
-
-## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
-
-## level A2
-A2 P1 S1: There is a strong wind warning for 14 cities and counties in Taiwan on Monday.
-    zh: 星期一台灣有14個縣市發布強風特報。
-A2 P1 S2: The Central Weather Administration says winds will be very strong, especially near the sea and on the small islands.
-    zh: 中央氣象署說風會非常強，特別是在海邊和小島上。
-A2 P2 S1: The places include New Taipei, Taoyuan, Taichung, Tainan, Pingtung, Taitung, Penghu and Matsu.
-    zh: 這些地方包括新北、桃園、台中、台南、屏東、台東、澎湖和馬祖。
-A2 P2 S2: The warning lasts until 11 pm on Monday.
-    zh: 這個特報持續到星期一晚上11點。
-A2 P3 S1: In the north, it will be cool and wet.
-    zh: 北部會又涼又濕。
-A2 P3 S2: The highest temperature will be only 20 to 22 degrees.
-    zh: 最高溫只有20到22度。
-A2 P3 S3: There will be some rain in the north and east.
-    zh: 北部和東部會下一些雨。
-A2 P4 S1: Ride your scooter slowly, and be careful on bridges.
-    zh: 騎機車要慢，在橋上要小心。
-A2 P4 S2: Put away things on your balcony.
-    zh: 把陽台上的東西收好。
-A2 P4 S3: Do not stand under trees or old signs.
-    zh: 不要站在樹下或老舊招牌下。
-A2 P5 S1: Another, stronger cold front will come on Saturday.
-    zh: 星期六會有另一道更強的冷鋒到來。
-A2 P5 S2: It may be only 14 degrees in the north on Sunday morning.
-    zh: 星期日早上北部可能只有14度。
-
-## level B1
-B1 P1 S1: Taiwan's Central Weather Administration has issued a land strong wind advisory for 14 cities and counties.
-    zh: 台灣中央氣象署對14個縣市發布了陸上強風特報。
-B1 P1 S2: It lasts until 11 pm on Monday.
-    zh: 特報持續到星期一晚上11點。
-B1 P1 S3: Average winds may reach level 6, with gusts of level 8 or more, especially on the coast and the outlying islands.
-    zh: 平均風力可能達到6級，陣風達8級以上，特別是在沿海和離島。
-B1 P2 S1: The areas are New Taipei, Taoyuan, Hsinchu City and County, Miaoli, Taichung, Changhua, Yunlin, Chiayi County, Tainan, Pingtung, Taitung, Penghu and Lienchiang, also known as Matsu.
-    zh: 這些地區是新北、桃園、新竹市和新竹縣、苗栗、台中、彰化、雲林、嘉義縣、台南、屏東、台東、澎湖和連江，也就是馬祖。
-B1 P3 S1: The northeast monsoon is getting stronger after a front passed.
-    zh: 鋒面通過後，東北季風正在增強。
-B1 P3 S2: Northern Taiwan will be cool and damp on Monday, with highs of only 20 to 22 degrees, while the south will still reach 27 to 30 degrees.
-    zh: 台灣北部星期一會又涼又潮濕，高溫只有20到22度，而南部仍會達到27到30度。
-B1 P3 S3: Short showers are likely in the north, the east and Hengchun.
-    zh: 北部、東部和恆春可能會有短暫陣雨。
-B1 P4 S1: Drivers and scooter riders should slow down on bridges and coastal roads.
-    zh: 駕駛人和機車騎士在橋上和沿海道路應該減速。
-B1 P4 S2: People should tie down things on balconies and keep away from trees, tin sheds and poles.
-    zh: 民眾應該固定陽台上的物品，並遠離樹木、鐵皮屋和電線桿。
-B1 P4 S3: Waves will also be high at sea, so stay away from the shore.
-    zh: 海上的浪也會很高，所以要遠離海邊。
-B1 P5 S1: Wednesday should be the driest day.
-    zh: 星期三應該是最乾的一天。
-B1 P5 S2: However, a stronger cold front will arrive on Saturday afternoon, and northern temperatures may drop to about 14 degrees by Sunday morning.
-    zh: 不過，星期六下午會有更強的冷鋒到來，到星期日早上北部氣溫可能降到大約14度。
-
-## level B2
-B2 P1 S1: The Central Weather Administration has placed 14 cities and counties under a land strong wind advisory, valid until 11 pm on Monday, as the northeast monsoon strengthens behind a passing front.
-    zh: 隨著鋒面通過後東北季風增強，中央氣象署對14個縣市發布陸上強風特報，有效至星期一晚上11點。
-B2 P1 S2: Average winds may reach level 6 on the Beaufort scale, with gusts of level 8 or higher, particularly along exposed coasts and on outlying islands.
-    zh: 平均風力可能達到蒲福風級6級，陣風達8級以上，特別是在空曠的海岸和離島。
-B2 P2 S1: The advisory covers New Taipei, Taoyuan, Hsinchu City and County, Miaoli, Taichung, Changhua, Yunlin, Chiayi County, Tainan, Pingtung, Taitung, including Lanyu and Green Island, as well as Penghu and Matsu.
-    zh: 特報範圍包括新北、桃園、新竹市和新竹縣、苗栗、台中、彰化、雲林、嘉義縣、台南、屏東、台東（包括蘭嶼和綠島），以及澎湖和馬祖。
-B2 P3 S1: Northern Taiwan will turn damp and chilly on Monday, with daytime highs of just 20 to 22 degrees, compared with 27 to 30 degrees in the south.
-    zh: 台灣北部星期一將轉為潮濕寒冷，白天高溫只有20到22度，而南部則是27到30度。
-B2 P3 S2: Brief showers are expected in the north, the east and the Hengchun Peninsula.
-    zh: 北部、東部和恆春半島預計會有短暫陣雨。
-B2 P3 S3: At sea, winds will stay strong on Tuesday, with waves of three to five metres.
-    zh: 海上的風在星期二仍會很強，浪高三到五公尺。
-B2 P4 S1: Officials advise motorists and scooter riders to slow down on bridges, elevated roads and coastal routes, where sudden crosswinds are common.
-    zh: 官方建議汽車駕駛和機車騎士在橋梁、高架道路和沿海路線減速，因為那裡常有突然的側風。
-B2 P4 S2: Residents should secure plants and other items on balconies and avoid tin sheds, trees and utility poles, while anyone travelling to the outlying islands should check for delays.
-    zh: 民眾應固定陽台上的盆栽和其他物品，避開鐵皮屋、樹木和電線桿，前往離島的人也應確認是否有延誤。
-B2 P5 S1: Conditions will ease on Wednesday, but a second, stronger cold front is due on Saturday afternoon, which could push northern lows down to around 14 degrees by Sunday.
-    zh: 星期三天氣將會緩和，但第二道更強的冷鋒預計星期六下午到來，可能讓北部低溫在星期日前降到14度左右。
-
-## level C1
-C1 P1 S1: A land strong wind advisory is in force across 14 cities and counties, the Central Weather Administration said, as a reinvigorated northeast monsoon sweeps in behind a passing front.
-    zh: 中央氣象署表示，隨著鋒面通過後重新增強的東北季風吹襲，14個縣市已發布陸上強風特報。
-C1 P1 S2: Sustained winds may hit level 6 on the Beaufort scale, with gusts of level 8 or above, the brunt falling on exposed coastlines and outlying islands.
-    zh: 持續風力可能達到蒲福風級6級，陣風8級以上，首當其衝的是空曠的海岸線和離島。
-C1 P1 S3: The advisory runs until 11 pm on Monday.
-    zh: 特報持續到星期一晚上11點。
-C1 P2 S1: Affected areas stretch from New Taipei and Taoyuan down the west coast to Tainan and Pingtung, and include Taitung, Penghu and Matsu.
-    zh: 受影響地區從新北和桃園沿著西海岸一路延伸到台南和屏東，也包括台東、澎湖和馬祖。
-C1 P3 S1: The north faces a raw, damp Monday, with highs capped at 20 to 22 degrees, while the south basks in up to 30 degrees.
-    zh: 北部星期一將濕冷刺骨，高溫只有20到22度，而南部則沐浴在高達30度的溫暖中。
-C1 P3 S2: Intermittent showers will dampen the north, the east and the Hengchun Peninsula, and seas will remain rough into Tuesday, with swells of three to five metres.
-    zh: 間歇性陣雨將打濕北部、東部和恆春半島，海面到星期二仍會波濤洶湧，湧浪達三到五公尺。
-C1 P4 S1: Forecasters urge road users to ease off on bridges and coastal highways, where sudden crosswinds can unsettle scooters.
-    zh: 預報員呼籲用路人在橋梁和沿海公路放慢速度，因為那裡突然的側風可能讓機車不穩。
-C1 P4 S2: Residents are advised to tie down balcony items and steer clear of trees, tin sheds and utility poles, and travellers bound for the outlying islands should check for disruption.
-    zh: 建議民眾固定陽台物品，遠離樹木、鐵皮屋和電線桿，前往離島的旅客也應確認交通是否受影響。
-C1 P5 S1: Midweek should bring a brief lull before a second, more potent cold front arrives on Saturday afternoon, potentially dragging northern temperatures down to 14 degrees by Sunday morning.
-    zh: 週中天氣應會短暫平靜，之後第二道更強勁的冷鋒將在星期六下午到來，可能在星期日早上前把北部氣溫拉低到14度。
-
-## level IELTS
-IELTS P1 S1: Taiwan's Central Weather Administration has issued a land strong wind advisory for 14 cities and counties, effective until 11 pm on Monday.
-    zh: 台灣中央氣象署對14個縣市發布陸上強風特報，有效至星期一晚上11點。
-IELTS P1 S2: The warning reflects the intensification of the northeast monsoon following the passage of a frontal system, with average winds potentially reaching level 6 and gusts of level 8 or higher.
-    zh: 這項特報反映了鋒面系統通過後東北季風的增強，平均風力可能達到6級，陣風達8級或以上。
-IELTS P2 S1: The affected regions are concentrated along the western coastline, from New Taipei to Pingtung, together with Taitung and the offshore islands of Penghu and Matsu, where exposure to the wind is greatest.
-    zh: 受影響地區集中在西部海岸線，從新北到屏東，以及台東和澎湖、馬祖等離島，這些地方受風最強。
-IELTS P3 S1: Temperatures will vary considerably across the island.
-    zh: 全島各地的氣溫將有相當大的差異。
-IELTS P3 S2: While northern areas are forecast to remain damp and cool, with maximum temperatures of only 20 to 22 degrees, southern regions may still experience highs of approximately 30 degrees.
-    zh: 北部地區預計仍將潮濕涼爽，最高溫只有20到22度，而南部地區仍可能出現約30度的高溫。
-IELTS P3 S3: Marine conditions are also expected to deteriorate, with waves of up to five metres on Tuesday.
-    zh: 海上狀況預計也會惡化，星期二浪高可達五公尺。
-IELTS P4 S1: The authorities have recommended a number of precautions.
-    zh: 當局建議了一些預防措施。
-IELTS P4 S2: Motorists are advised to reduce their speed on bridges and coastal roads, residents should secure loose objects, and the public is urged to avoid standing near trees, temporary structures or utility poles.
-    zh: 建議駕駛人在橋梁和沿海道路降低車速，民眾應固定鬆動的物品，並呼籲大眾避免站在樹木、臨時建物或電線桿附近。
-IELTS P5 S1: Although a temporary improvement is anticipated by Wednesday, a considerably stronger cold front is predicted to arrive on Saturday, potentially lowering northern temperatures to around 14 degrees.
-    zh: 雖然預計星期三前天氣會暫時好轉，但一道強得多的冷鋒預計將在星期六到來，可能使北部氣溫降至14度左右。
-
-## reading questions (file reason/2026-12-14.json)
-Q1 [main]: Which statement best summarises the passage?
-   A. Taiwan will experience the same conditions everywhere until Saturday.
-   B. A stronger northeast monsoon has brought a wind advisory, with weather conditions varying across Taiwan and another cold spell possible.  <- answer
-   C. The wind advisory is only about waves at sea.
-   D. Wednesday's forecast shows that the current wind advisory has already ended.
-   explanation: The opening describes a land advisory and the following paragraphs report regional contrasts and later forecasts. The north and south differ (A), the warning concerns land (C), and an expected Wednesday improvement does not say the advisory has already ended (D).
-Q2 [infer]: What can readers infer from the expected improvement by Wednesday?
-   A. It guarantees that conditions will stay mild through Saturday.
-   B. It means southern highs will immediately fall to 14 degrees.
-   C. It means the monsoon will no longer affect any part of Taiwan.
-   D. It may be short-lived because a stronger front could arrive on Saturday.  <- answer
-   explanation: The final paragraph contrasts a temporary improvement with a stronger front expected on Saturday. That makes a lasting warm spell doubtful (A), the 14-degree projection concerns the north (B), and no end to all monsoon effects is stated (C).
-Q3 [purpose]: Why does the writer compare forecast temperatures in northern and southern Taiwan?
-   A. To show that conditions can differ considerably across the island under the same weather pattern.  <- answer
-   B. To identify where the five-metre waves were measured.
-   C. To suggest that the advisory covers only the warmest counties.
-   D. To establish the exact time at which Saturday's front will arrive.
-   explanation: The third paragraph contrasts a cooler, wetter north with warmer southern highs. It separately discusses forecast waves (B), does not restrict the warning to the warmest counties (C), and does not provide an exact time for Saturday's front (D).
+   A. Heavy rain and strong winds have prompted advisories, and much colder weather could follow on Sunday night.  <- answer
+   B. The coldest weather was expected on Friday afternoon before the rain started.
+   C. The wind advisory is expected to remain in effect through Thursday, December 24.
+   D. All regions are forecast to remain warm and dry throughout the weekend.
+   explanation: The opening describes current advisories and a colder spell at the weekend. Friday remains comparatively mild, the wind advisory ends on Saturday night, and showers are forecast.
+Q2 [infer]: What does Friday's relatively mild weather suggest about preparing for the weekend?
+   A. Warm conditions are expected to continue until Thursday.
+   B. Only the east is expected to become colder.
+   C. Friday's temperatures set the minimum for the next several days.
+   D. People should still prepare for a marked temperature drop after the front.  <- answer
+   explanation: The passage contrasts mild conditions on Friday with a front and a colder air mass. Lows in some areas could fall to around 10°C, so Friday's warmth is not expected to persist.
+Q3 [purpose]: Why does the writer mention that temperatures should recover on Tuesday and Wednesday?
+   A. To give the expiry time of Friday's heavy rain advisory
+   B. To explain why the front will not arrive until Thursday
+   C. To show that the coldest spell should ease before another monsoon surge  <- answer
+   D. To suggest that the next monsoon surge took place on Friday
+   explanation: The final paragraph places the recovery before another monsoon surge on December 24. It does not connect that recovery to the rain advisory or move the weekend front to Thursday.

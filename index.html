@@ -5282,7 +5282,7 @@ function devPanel(){
     <div class="dev-body">${body}</div>
     <button class="btn" data-act="devexit" style="background:var(--bad)">${T("devExit")}</button></section>`;
 }
-const APP_VERSION="2026.12.96";
+const APP_VERSION="2026.12.116";
 const SUPPORT_ON=false;   // 「贊助開發者」card: hidden until the official release (still shown in developer mode for preview)   // 年份.月份.版號 — bump the build number on every release, reset to 1 each new month
 function devFooter(){
   return `<div class="dev-foot"><button class="ver" data-act="devtap">${T("version")} ${APP_VERSION}</button><div class="muted sm-t copy-foot">© 2026 BinBin daily · All rights reserved</div>
@@ -9005,17 +9005,18 @@ function hcRank(c){ const g=game(); return Math.min(c.lv.length-1,((g&&g.hcRank)
 const hcFx=(c,r)=>Math.min(6,c.fx+(r==null?hcRank(c):r));
 const hcName=c=>T("hcN_"+c.id), hcSet=(c,r)=>T("hcSet_"+c.id+(r|0)), hcJob=(c,r)=>T("hcJ_"+c.id+(r|0)), hcMove=(c,r)=>T("hcM_"+c.id+(r|0)), hcWpn=c=>T("hcW_"+c.wpn);
 /* level-based stats: base stats + the character's own set at your level (capped by rank until the next job trial), times a small rarity bonus */
-function hcStats(c,g){ g=g||game(); const r=hcRank(c), cap=r+1<c.lv.length?c.lv[r+1]-1:LV_MAX, t=tierOfLv(Math.min(g.lv,cap)), q=pl(TIER_LV[t]), b=baseStats(g.lv);   // gear of the tier open at this level, like the hero's shop gear (2026-12-16)
+function hcStats(c,g){ g=g||game(); const r=hcRank(c), cap=r+1<c.lv.length?c.lv[r+1]-1:LV_MAX, t=tierOfLv(Math.min(g.lv+(HC_AHEAD[c.id]|0),cap)), q=pl(TIER_LV[t]), b=baseStats(g.lv);   // gear of the tier open at this level, like the hero's shop gear (2026-12-16)
   const aw=(HC_K[c.id]||1)*(1+HC_AW.per[c.id]*hcStar(c.id,g)), sp=HC_SP[c.id]||{};
   return {hp:Math.round((b.hp+GEAR_H(q))*aw), atk:Math.round((b.atk+GEAR_W(q))*aw), def:Math.round((b.def+GEAR_D(q))*aw), wEl:c.els[0], aEl:c.els[0], els:c.els, crit:sp.crit||c.crit, critX:sp.critX, heal:sp.heal, dodge:sp.dodge, dodgeW:sp.dodgeW, shield:sp.shield, shEvery:sp.shEvery, elK:HC_ELK, capped:g.lv>cap}; }
 /* specialties (CheChe 2026-12-15): Fionn is the best all-rounder, each other character is better in its own kind of fight */
 const HC_SP={fionn:{shield:1, shEvery:7}, scathach:{crit:.3, critX:1.9}, oisin:{heal:.06}, aoife:{dodge:.08, dodgeW:5}};
 /* awakening: once a character is complete, its further pieces are awakening pieces; every star adds a share of all stats */
-const HC_AW={max:5, per:{fionn:.024,scathach:.029,oisin:.015,aoife:.012}, need:{fionn:4,scathach:3,oisin:3,aoife:2}};
+const HC_AW={max:5, per:{fionn:.01,scathach:.055,oisin:.042,aoife:.038}, need:{fionn:4,scathach:3,oisin:3,aoife:2}};
 /* overall strength scale (CheChe 2026-12-16, sim: wild +2 levels, 80% right answers, Lv10-40): fresh / 5★ win = Aoife 68/86%, Oisín 74/90, Scáthach 80/95, Fionn 88/98; hero with shop gear ~62%.
    Fionn and Aoife need little per star because their win rate climbs steeply; Aoife's scale is higher because she has only 2 elements */
+const HC_AHEAD={fionn:4};   // Fionn wears the next tier's strength 4 levels early, so a fresh Fionn never hits the tier-change dip (CheChe 2026-12-18)
 const HC_ELK=.3;   // the auto-picked element gives +15% hit / -10% taken instead of +50% / -33%
-const HC_K={fionn:.905, scathach:.954, oisin:.905, aoife:1.003};
+const HC_K={fionn:1.03, scathach:.954, oisin:.905, aoife:1.003};
 function hcStar(id,g){ g=g||game(); return Math.min(HC_AW.max,((g&&g.hcAw)||{})[id]|0); }
 /* 轉職 for hidden characters: from the next rank's level, pay the fee once and win a trial battle fought as that character */
 const hcNext=c=>{ const r=hcRank(c); return r+1<c.lv.length?r+1:0; };

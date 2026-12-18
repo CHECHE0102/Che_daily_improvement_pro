@@ -1,0 +1,309 @@
+{
+ "date": "2026-12-17",
+ "items": {
+  "2026-12-17": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "The Minister for Justice has withdrawn a plan to change citizenship rules after strong opposition from employers and unions.",
+     "Ireland has already introduced an eight-year residence rule, and applicants who arrived before 2026 must now wait longer.",
+     "A Bill that would lengthen the residence requirement for citizenship and add new conditions is being debated, amid calls to protect people close to qualifying.",
+     "The Government has agreed to keep the five-year rule for all applicants following a Labour amendment."
+    ],
+    "a": 2,
+    "exp": "The passage says the Bill would extend residence \"from five years to eight\" and add language, civic knowledge and self-sufficiency conditions, while \"considerable concern has been expressed regarding residents who are close to qualifying under the existing framework.\""
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about a transitional provision for residents close to qualifying?",
+    "opts": [
+     "It remains possible, since the minister has not ruled it out and the Taoiseach reportedly supports it.",
+     "It has already been written into the Bill by the Department of Justice.",
+     "It was rejected by the minister because it would be unconstitutional.",
+     "It is supported only by employers such as Intel, not by any politicians."
+    ],
+    "a": 0,
+    "exp": "The minister \"indicated that he was not ruling out such a transitional provision, and the Taoiseach, Micheál Martin, is reportedly in favour of one\", which suggests it remains under consideration, though it has not yet been agreed."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer mention that many EU member states \"stipulate eight to ten years of residence\"?",
+    "opts": [
+     "To show that Ireland's new rule would be stricter than that of every other EU country.",
+     "To suggest that the minister misunderstood the rules in other member states.",
+     "To explain why Intel believes the proposal creates uncertainty for its employees.",
+     "To present the minister's reasoning that the reform would bring Ireland into line with most of the EU."
+    ],
+    "a": 3,
+    "exp": "The writer reports that \"The minister contends that the current requirement is comparatively lenient and that the reform would consequently align Ireland with the majority of EU member states, many of which stipulate eight to ten years of residence.\""
+   }
+  ],
+  "2026-12-17-2": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "Flogas is cutting its prices for pay-as-you-go and fixed-rate customers this winter.",
+     "Flogas will raise electricity and gas prices for standard variable customers by over 14% in January, blaming higher wholesale costs.",
+     "Wholesale energy prices have fallen sharply since the summer, according to Bonkers.ie.",
+     "The Government has ordered all energy suppliers to raise their prices from 18 January."
+    ],
+    "a": 1,
+    "exp": "The passage states that \"electricity and gas tariffs set to rise by more than 14% from 18 January\" and that the company \"attributed the increase to persistent disruption in global natural gas supply\"."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about Flogas customers on fixed-rate contracts?",
+    "opts": [
+     "They will pay about €305 more per year from 18 January.",
+     "They were the only customers affected by the August increase.",
+     "They must switch to a pay-as-you-go meter to avoid the increase.",
+     "They may face higher prices once their current agreed term ends."
+    ],
+    "a": 3,
+    "exp": "Fixed-rate customers \"will be unaffected for the duration of their agreed term\", which implies the protection is temporary and could end when that term finishes."
+   },
+   {
+    "type": "tone",
+    "q": "How would you describe the tone of the managing director's comments as reported in the passage?",
+    "opts": [
+     "Sympathetic and supportive, acknowledging the impact on customers",
+     "Defiant and dismissive of customer complaints",
+     "Enthusiastic about the company's rising profits",
+     "Uncertain and confused about the reasons for the increase"
+    ],
+    "a": 0,
+    "exp": "Ken O'Byrne \"acknowledged that the announcement would be unwelcome, particularly during the winter months, and encouraged customers experiencing financial difficulty to seek support at an early stage.\""
+   }
+  ],
+  "2026-12-17-3": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "The Land Development Agency has finished building 17,500 homes ahead of schedule.",
+     "The European Investment Bank has taken over the Land Development Agency's housing projects.",
+     "The LDA's chief executive has resigned because of political criticism over slow delivery.",
+     "The Housing Minister plans to give the Land Development Agency an extra €2.5 billion to speed up housing delivery."
+    ],
+    "a": 3,
+    "exp": "The passage opens by saying James Browne \"is advancing plans to allocate an additional €2.5 billion to the Land Development Agency (LDA), with the objective of accelerating housing delivery.\""
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred from the passage about the LDA's record so far?",
+    "opts": [
+     "It has delivered more homes than any other State body in Europe.",
+     "Its progress has been slower than some politicians expected.",
+     "It has not yet started construction on any of its sites.",
+     "It has never borrowed money or received State funding."
+    ],
+    "a": 1,
+    "exp": "The agency \"has been subject to considerable political scrutiny owing to concerns about the pace of delivery\", and it reports only 3,125 homes completed since 2022."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer mention that \"draft legislation will be published\"?",
+    "opts": [
+     "To show that the LDA will be closed down and replaced by a new agency.",
+     "To explain why John Coleman is leaving to lead DAA.",
+     "To indicate that the funding decision will be given a legal basis in law.",
+     "To suggest that the Cabinet has rejected the minister's memorandum."
+    ],
+    "a": 2,
+    "exp": "The passage says that \"draft legislation will be published to give the decision a statutory basis\", i.e. the funding will be set out in law."
+   }
+  ],
+  "2026-12-17-4": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "The Government has approved drafting a bill that would sharply increase penalties for dangerous driving, including wrong-way driving.",
+     "A new law already in force sends all careless drivers to prison for seven years.",
+     "Gardaí charged with careless driving will no longer be prosecuted under the new rules.",
+     "Road deaths have fallen so much that the Government is reducing driving penalties."
+    ],
+    "a": 0,
+    "exp": "The passage states that \"The Government has approved the drafting of emergency road safety legislation which would substantially increase penalties for dangerous driving\", primarily to address \"deliberate wrong-way driving on motorways\"."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about the proposed penalties?",
+    "opts": [
+     "They have already been applied to the driver in the M9 collision.",
+     "They were opposed by the Minister for Transport.",
+     "They cannot take effect until the Oireachtas passes the bill.",
+     "They will replace all existing fines for speeding."
+    ],
+    "a": 2,
+    "exp": "The final paragraph notes that \"the bill must still be drafted and passed by the Oireachtas\", so the new penalties are not yet law."
+   },
+   {
+    "type": "tone",
+    "q": "What is the overall tone of the passage?",
+    "opts": [
+     "Strongly critical of the Government's road safety record",
+     "Neutral and informative, reporting the plans and their limits",
+     "Humorous and light-hearted about motorway accidents",
+     "Openly sceptical that the bill will ever become law"
+    ],
+    "a": 1,
+    "exp": "The passage reports facts such as \"a fine of up to €20,000 and a custodial sentence of up to seven years\" and notes the remaining steps without giving the writer's own opinion."
+   }
+  ],
+  "2026-12-17-world": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "Talks between the EU and India have collapsed after almost twenty years of negotiations.",
+     "India has agreed to remove all tariffs on EU beef, sugar, rice and dairy products.",
+     "The EU and India have signed a major free trade agreement that cuts most tariffs, although it still needs ratification.",
+     "The EU and China have formed a trade alliance against the United States."
+    ],
+    "a": 2,
+    "exp": "The passage says the two sides \"have signed a landmark free trade agreement in Brussels\" with large tariff reductions, and that it \"remains contingent upon ratification\"."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about the agreement from the passage?",
+    "opts": [
+     "It came into force on the day it was signed in Brussels.",
+     "It gives Indian farmers full access to EU markets for beef and dairy.",
+     "It was negotiated quickly in less than a year.",
+     "Part of its appeal for both sides is reducing reliance on other major economies."
+    ],
+    "a": 3,
+    "exp": "According to Reuters, \"both parties are seeking to diminish their dependence on China and the United States\", which suggests this is one motive for the deal."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer quote Ursula von der Leyen calling it \"the mother of all deals\"?",
+    "opts": [
+     "To show how important EU leaders consider the agreement to be.",
+     "To criticise the European Commission for exaggerating its trade figures.",
+     "To explain why agricultural products were excluded from the deal.",
+     "To suggest that the agreement has already been ratified."
+    ],
+    "a": 0,
+    "exp": "The quotation follows the description of the signing ceremony and stresses the significance EU leaders attach to the \"landmark free trade agreement\"."
+   }
+  ],
+    "2026-12-17-tw-1": [
+      {
+        "type": "main",
+        "q": "What is the main purpose of the new Taiwan–Japan framework?",
+        "opts": [
+          "To cut all tariffs immediately",
+          "To replace the CPTPP with a two-country trade bloc",
+          "To make economic cooperation more regular and support Taiwan's wider trade ambitions",
+          "To establish formal diplomatic relations"
+        ],
+        "a": 2,
+        "exp": "The framework creates a regular channel for talks in areas such as digital trade and resilience. It neither immediately reduces tariffs nor replaces the CPTPP, and the two sides continue to use their existing representative bodies."
+      },
+      {
+        "type": "infer",
+        "q": "What could Taiwan and Japan do if both identify a new area for cooperation?",
+        "opts": [
+          "Add it to the framework by mutual agreement",
+          "Add it only after Taiwan joins the CPTPP",
+          "Require the other side to adopt it without consultation",
+          "Replace all the current priority areas"
+        ],
+        "a": 0,
+        "exp": "The passage says both sides can add new sectors if they agree. It does not require CPTPP membership, unilateral action or the removal of existing priorities."
+      },
+      {
+        "type": "purpose",
+        "q": "Why does the writer mention Taiwan's 2021 application to the CPTPP?",
+        "opts": [
+          "To date the signing of the new framework",
+          "To explain the broader trade goal Taipei hopes the framework will support",
+          "To show that Japan opposes Taiwan's application",
+          "To explain why tariffs were lowered in 2021"
+        ],
+        "a": 1,
+        "exp": "The application provides context for Hsu's claim that the framework demonstrates readiness for the CPTPP. The framework was signed later, and the passage establishes neither Japanese opposition nor tariff cuts in 2021."
+      }
+    ],
+    "2026-12-17-tw-2": [
+      {
+        "type": "main",
+        "q": "Which statement best summarises the passage?",
+        "opts": [
+          "TSMC will move its core operations overseas as soon as the park expands.",
+          "Local suppliers have abandoned the park after an environmental review.",
+          "The government has refused to expand the science park because of electricity concerns.",
+          "TSMC has shown interest in the expanded park, but a project there would depend on an environmental review."
+        ],
+        "a": 3,
+        "exp": "The opening reports TSMC's interest, and the article says any project depends on the review. The expansion was approved, the passage does not say suppliers abandoned the park, and Chang said core operations would remain in Taiwan."
+      },
+      {
+        "type": "infer",
+        "q": "What should readers infer from the government's approval of the expansion?",
+        "opts": [
+          "The expansion approval does not settle whether TSMC will build there.",
+          "The environmental review is already complete.",
+          "TSMC's board has chosen the technology it will use.",
+          "The extra land is reserved entirely for TSMC."
+        ],
+        "a": 0,
+        "exp": "The article separates approval of the land expansion from any TSMC project. The review is pending, the board would select the technology, and the additional land is intended mainly for local suppliers."
+      },
+      {
+        "type": "purpose",
+        "q": "Why does the writer mention local protests in 2023?",
+        "opts": [
+          "To explain why the current environmental review has already failed",
+          "To give the background to TSMC's possible return to Longtan",
+          "To show that TSMC closed all of its operations in Longtan",
+          "To say that local opposition has now ended"
+        ],
+        "a": 1,
+        "exp": "The protests explain why TSMC cancelled its earlier factory plan and why its renewed interest matters. The current review has no reported outcome, TSMC still operates a nearby facility, and the passage does not say that opposition has ended."
+      }
+    ],
+    "2026-12-17-tw-3": [
+      {
+        "type": "main",
+        "q": "Which statement best summarises the passage?",
+        "opts": [
+          "All of Taiwan is under one rain warning until Tuesday.",
+          "Parts of Taiwan face rain and wind advisories on Thursday, with a colder spell expected from Sunday.",
+          "Warmer weather will continue throughout the weekend and into next week.",
+          "The cold air has already arrived and all island transport is suspended."
+        ],
+        "a": 1,
+        "exp": "The article describes separate Thursday advisories and forecasts a cold air mass from Sunday. It does not describe a single nationwide warning, sustained warmth or a confirmed shutdown of island transport."
+      },
+      {
+        "type": "infer",
+        "q": "What should someone planning to travel to an outlying island on Thursday infer?",
+        "opts": [
+          "Transport is guaranteed to run once the rain advisory expires.",
+          "Only people on mountain roads need to consider the weather.",
+          "It is worth checking ferry or flight schedules before leaving.",
+          "Every passenger should wait until Tuesday because services have been cancelled."
+        ],
+        "a": 2,
+        "exp": "The passage links rough seas to possible travel disruptions and recommends checking schedules. The end of the rain advisory does not guarantee services, and no blanket cancellation is reported."
+      },
+      {
+        "type": "purpose",
+        "q": "Why does the writer mention that the monsoon should weaken on Friday?",
+        "opts": [
+          "To show that the break before the colder spell is likely to be brief",
+          "To predict that the heavy rain advisory will remain in force all weekend",
+          "To explain why Thursday's strong wind advisory covers Matsu",
+          "To suggest that the cold air mass will arrive earlier than forecast"
+        ],
+        "a": 0,
+        "exp": "Friday's milder weather is contrasted with a front on Saturday night and colder conditions from Sunday. The point is the brief respite, not an extension of the rain advisory, the geographic scope of the wind advisory, or an earlier arrival of cold air."
+      }
+    ]
+  }
+}

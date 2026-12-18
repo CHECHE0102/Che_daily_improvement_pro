@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-18",
  "heat": {
   "dublin": 5,
   "east": 2,
@@ -54,6 +54,15 @@
    ],
    "n": "Passports, emergency help and Taiwanese community events in Ireland.",
    "u": "https://www.roc-taiwan.org/ie_en/index.html"
+  },
+  {
+   "t": "Ireland Japan Association: Japanese culture events in Dublin",
+   "c": "dublin",
+   "cc": [
+    "JP"
+   ],
+   "n": "Japanese culture, language and community gatherings.",
+   "u": "https://ija.ie/tag/dublin/"
   }
  ],
  "local": [
@@ -95,6 +104,15 @@
    "u": "https://www.theirishroadtrip.com/christmas-markets-in-ireland/"
   },
   {
+   "t": "Elf Town Dublin",
+   "d": "2026-11-14",
+   "d2": "2026-12-23",
+   "w": "RDS, Ballsbridge",
+   "c": "dublin",
+   "n": "Immersive family Christmas experience with Santa; from €18.",
+   "u": "https://www.visitdublin.com/elf-town-dublin-26"
+  },
+  {
    "t": "Elf Town Galway",
    "d": "2026-11-20",
    "d2": "2026-12-23",
@@ -120,6 +138,15 @@
    "c": "limerick",
    "n": "Festive family experience in the medieval castle.",
    "u": "https://www.limerick.ie/sites/default/files/media/documents/2026-11/christmas-in-limerick-2026-event-guide.pdf"
+  },
+  {
+   "t": "Limerick on Ice",
+   "d": "2026-11-21",
+   "d2": "2027-01-10",
+   "w": "Arthur's Quay Park",
+   "c": "limerick",
+   "n": "Outdoor ice rink in the city centre; 45-minute sessions.",
+   "u": "https://www.limerick.ie/christmas/events/limerick-on-ice"
   },
   {
    "t": "Henry Street & Mary Street Christmas Market",
@@ -263,6 +290,15 @@
    "c": "galway",
    "u": "https://www.galwaytourism.ie/?p=19955",
    "n": "Free family evening of music and art before the new year."
+  },
+  {
+   "t": "TradFest 2027: Irish traditional and folk music festival",
+   "d": "2027-01-20",
+   "d2": "2027-01-24",
+   "w": "Venues across Dublin",
+   "c": "dublin",
+   "n": "Five days of Irish music; tickets on sale soon.",
+   "u": "https://www.totallydublin.ie/?p=113748"
   }
  ],
  "sports": [
@@ -324,6 +360,37 @@
    "w": "Dexcom Stadium",
    "c": "galway",
    "u": "https://www.connachtrugby.ie/news/2026-27-fixtures-announced/bp3735/"
+  },
+  {
+   "t": "Leinster v Ulster (URC)",
+   "d": "2027-01-02",
+   "tm": "19:45",
+   "w": "Dublin",
+   "c": "dublin",
+   "u": "https://www.the42.ie/urc-fixture-list-202627-7044488-May2026/"
+  },
+  {
+   "t": "Leinster v Section Paloise (Champions Cup)",
+   "d": "2027-01-09",
+   "tm": "17:30",
+   "w": "Dublin, venue TBC",
+   "c": "dublin",
+   "u": "https://www.irishexaminer.com/sport/rugby/arid-41877296.html"
+  },
+  {
+   "t": "Connacht v Toulouse (Champions Cup)",
+   "d": "2027-01-09",
+   "w": "Dexcom Stadium",
+   "c": "galway",
+   "u": "https://www.irishexaminer.com/sport/rugby/arid-41877296.html"
+  },
+  {
+   "t": "Munster v Gloucester Rugby (Champions Cup)",
+   "d": "2027-01-16",
+   "tm": "17:30",
+   "w": "Thomond Park",
+   "c": "limerick",
+   "u": "https://www.munsterrugby.ie/?p=202958"
   }
  ]
 }
