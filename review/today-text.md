@@ -1,5 +1,726 @@
 # BinBin TEXT proofreading — 2026-12-18
-date: 2026-12-18 | 3 articles | read this WHOLE file, it is the complete job for today
+date: 2026-12-18 | 7 articles | read this WHOLE file, it is the complete job for today
+
+# 2026-12-18  (Ireland national)
+date: 2026-12-18 | rank: 1 | topic: 經濟 | main level: B2
+file: articles/2026-12-18.json
+
+## title
+ECB Raises Interest Rates Again: What It Means for Irish Mortgages
+
+## summaries
+- summaryEn: The ECB has raised interest rates again, so many Irish mortgage holders will pay more.
+- summaryZh: 歐洲央行再度升息，愛爾蘭追蹤型房貸族每月還款將增加。
+- summaryJa: 欧州中央銀行が再び利上げし、アイルランドの変動型住宅ローンの返済額が増える。
+- summaryKo: 유럽중앙은행이 다시 금리를 올려 아일랜드 트래커 주택담보대출 상환액이 늘어난다.
+- summaryEs: El BCE vuelve a subir los tipos y las hipotecas tracker en Irlanda pagarán más cada mes.
+- summaryHi: यूरोपीय केंद्रीय बैंक ने फिर ब्याज दरें बढ़ाईं, आयरलैंड में ट्रैकर गिरवी वालों की किस्तें बढ़ेंगी।
+
+## sources
+- TheJournal.ie: https://www.thejournal.ie/ecb-interest-rate-hike-2-7261566-Dec2026/
+
+## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
+
+## level A2
+A2 P1 S1: The European Central Bank (ECB) put up its interest rates again on Thursday.
+    zh: 歐洲中央銀行（歐洲央行）星期四再次調高利率。
+A2 P1 S2: Its rate for bank deposits is now 2.75%.
+    zh: 它的銀行存款利率現在是2.75%。
+A2 P1 S3: This is the third rise this year.
+    zh: 這是今年第三次升息。
+A2 P2 S1: Why did the ECB do this?
+    zh: 歐洲央行為什麼這樣做？
+A2 P2 S2: Prices in the eurozone are going up too fast.
+    zh: 歐元區的物價上漲得太快。
+A2 P2 S3: They rose by 3.7% in November.
+    zh: 十一月物價上漲了3.7%。
+A2 P2 S4: The ECB wants this number to be 2%.
+    zh: 歐洲央行希望這個數字是2%。
+A2 P3 S1: Energy costs went up after the war involving Iran.
+    zh: 在涉及伊朗的戰爭之後，能源費用上漲了。
+A2 P3 S2: This made many other prices go up too.
+    zh: 這也讓許多其他物價跟著上漲。
+A2 P4 S1: A tracker mortgage is a home loan.
+    zh: 追蹤型房貸是一種購屋貸款。
+A2 P4 S2: Its rate follows the ECB rate.
+    zh: 它的利率跟著歐洲央行的利率走。
+A2 P4 S3: About 100,000 people in Ireland still have one.
+    zh: 愛爾蘭仍有大約十萬人有這種房貸。
+A2 P4 S4: They will pay more very soon.
+    zh: 他們很快就要多付錢。
+A2 P4 S5: Someone who still owes €150,000 will pay about €17 to €18 more each month, says Darragh Cassidy from Bonkers.ie.
+    zh: Bonkers.ie的達拉・卡西迪說，還欠十五萬歐元的人每個月大約要多付17到18歐元。
+A2 P5 S1: People with a fixed rate will not pay more for now.
+    zh: 固定利率的人目前不會多付錢。
+A2 P5 S2: But banks may soon put up fixed rates for new customers.
+    zh: 但是銀行可能很快會調高新客戶的固定利率。
+
+## level B1
+B1 P1 S1: The European Central Bank (ECB) raised interest rates again on Thursday.
+    zh: 歐洲中央銀行（歐洲央行）星期四再次升息。
+B1 P1 S2: Its deposit rate went up by 0.25 percentage points to 2.75%.
+    zh: 它的存款利率上調0.25個百分點，達到2.75%。
+B1 P1 S3: This is the highest level since February 2025.
+    zh: 這是2025年2月以來的最高水準。
+B1 P1 S4: Most experts expected the move.
+    zh: 大多數專家都預料到這個決定。
+B1 P1 S5: It is the third rise this year, and it will probably be the last one under ECB president Christine Lagarde.
+    zh: 這是今年第三次升息，而且很可能是歐洲央行總裁克莉絲蒂娜・拉加德任內的最後一次。
+B1 P2 S1: The ECB raised rates mainly because prices are rising too fast.
+    zh: 歐洲央行升息主要是因為物價上漲太快。
+B1 P2 S2: Prices in the eurozone rose by 3.7% in November, much higher than the ECB's target of 2%.
+    zh: 歐元區十一月物價上漲3.7%，遠高於歐洲央行2%的目標。
+B1 P2 S3: Prices jumped after the war involving the US, Israel and Iran.
+    zh: 在美國、以色列和伊朗之間的戰爭之後，物價大幅上漲。
+B1 P2 S4: The war pushed up energy costs, and countries that buy their energy from abroad became worried about their supply.
+    zh: 這場戰爭推高了能源成本，從國外購買能源的國家也開始擔心供應問題。
+B1 P3 S1: Rates have changed a lot in recent years.
+    zh: 近幾年利率變化很大。
+B1 P3 S2: They reached a peak of 4% in September 2023.
+    zh: 利率在2023年9月達到4%的高峰。
+B1 P3 S3: The ECB then cut them during 2024 and 2025.
+    zh: 歐洲央行隨後在2024年和2025年降息。
+B1 P3 S4: This year they started to rise again: the deposit rate was 2.25% in June and 2.50% in September.
+    zh: 今年利率又開始上升：存款利率在6月是2.25%，9月是2.50%。
+B1 P4 S1: For Irish home owners, the effect depends on their type of mortgage.
+    zh: 對愛爾蘭的屋主來說，影響取決於他們的房貸類型。
+B1 P4 S2: A tracker mortgage follows the ECB rate, so people with one will pay more almost at once, says Darragh Cassidy of the price-comparison website Bonkers.ie.
+    zh: 比價網站Bonkers.ie的達拉・卡西迪說，追蹤型房貸跟著歐洲央行利率走，所以有這種房貸的人幾乎會立刻多付錢。
+B1 P4 S3: There are still about 100,000 tracker mortgages in Ireland.
+    zh: 愛爾蘭仍有大約十萬筆追蹤型房貸。
+B1 P4 S4: A person who owes €150,000 over 10 to 15 years will pay about €17 to €18 more a month, or just over €200 a year.
+    zh: 一個在10到15年內要還十五萬歐元的人，每個月大約要多付17到18歐元，一年就是200多歐元。
+B1 P5 S1: People on fixed rates are safe for now, Mr Cassidy says.
+    zh: 卡西迪先生說，固定利率的人目前是安全的。
+B1 P5 S2: But he expects banks to raise fixed rates for new customers in the next few weeks.
+    zh: 但他預期銀行會在接下來幾週調高新客戶的固定利率。
+B1 P6 S1: Rachel McGovern, deputy chief executive of Brokers Ireland, says people whose fixed-rate deals are ending will probably see a big jump in their repayments.
+    zh: 愛爾蘭經紀人協會副執行長瑞秋・麥高文說，固定利率合約即將到期的人，還款金額可能會大幅增加。
+B1 P6 S2: She also says that recent buyers have borrowed a lot of money because house prices have risen quickly.
+    zh: 她也說，最近的買家借了很多錢，因為房價上漲得很快。
+B1 P7 S1: In general, higher rates make borrowing more expensive.
+    zh: 一般來說，利率升高會讓借錢變得更貴。
+B1 P7 S2: However, people with savings may get slightly better returns.
+    zh: 不過，有存款的人可能會得到稍微好一點的報酬。
+
+## level B2
+B2 P1 S1: The European Central Bank (ECB) has raised interest rates for the third time this year, lifting its deposit rate by 0.25 percentage points to 2.75%.
+    zh: 歐洲中央銀行（歐洲央行）今年第三度升息，將存款利率調高0.25個百分點至2.75%。
+B2 P1 S2: The widely expected decision, announced on Thursday, takes the rate to its highest level since February 2025 and is likely to be the final increase under ECB president Christine Lagarde.
+    zh: 這項普遍在預料之中的決定於星期四宣布，使利率升至2025年2月以來的最高水準，而且很可能是歐洲央行總裁克莉絲蒂娜・拉加德任內的最後一次升息。
+B2 P2 S1: The bank acted mainly to tackle stubborn inflation, which reached 3.7% across the eurozone in November, well above its 2% target.
+    zh: 央行採取行動主要是為了對付頑固的通膨；歐元區十一月的通膨率達3.7%，遠高於2%的目標。
+B2 P2 S2: Prices surged after the war involving the US, Israel and Iran drove up energy costs and raised concerns about energy security in countries that rely on imports.
+    zh: 美國、以色列和伊朗之間的戰爭推高了能源成本，也讓依賴進口的國家擔心能源安全，物價因此飆升。
+B2 P3 S1: The increase continues a sharp change of direction.
+    zh: 這次升息延續了一次急轉彎。
+B2 P3 S2: ECB rates peaked at 4% in September 2023 before being cut throughout 2024 and 2025, but they began climbing again this year, with the deposit rate rising to 2.25% in June and 2.50% in September.
+    zh: 歐洲央行利率在2023年9月達到4%的高峰，之後在2024年和2025年持續下調，但今年又開始攀升，存款利率在6月升至2.25%，9月升至2.50%。
+B2 P4 S1: According to Darragh Cassidy of price-comparison site Bonkers.ie, the main refinancing rate will rise from 2.65% to 2.90%, and the roughly 100,000 tracker mortgage holders still in Ireland will feel the impact almost immediately.
+    zh: 比價網站Bonkers.ie的達拉・卡西迪表示，主要再融資利率將從2.65%升至2.90%，愛爾蘭仍有的約十萬名追蹤型房貸戶幾乎會立即感受到影響。
+B2 P4 S2: A borrower with €150,000 left to repay over 10 to 15 years faces an extra €17 to €18 a month, or just over €200 a year.
+    zh: 一位在10到15年內還剩十五萬歐元要還的借款人，每月將多付17到18歐元，一年略多於200歐元。
+B2 P5 S1: Those on fixed-rate mortgages are protected for the time being, Mr Cassidy says, although lenders are likely to increase fixed rates for new customers in the coming weeks.
+    zh: 卡西迪先生說，固定利率房貸戶暫時受到保護，不過放款機構很可能在未來幾週調高新客戶的固定利率。
+B2 P6 S1: Rachel McGovern, deputy chief executive of Brokers Ireland, says borrowers coming off fixed-rate deals will probably face a sharp rise in repayments.
+    zh: 愛爾蘭經紀人協會副執行長瑞秋・麥高文說，固定利率方案到期的借款人，還款額可能會大幅增加。
+B2 P6 S2: She points out that many recent buyers have taken on large loans because house prices have climbed rapidly.
+    zh: 她指出，由於房價快速攀升，許多近期購屋者都背負了大筆貸款。
+B2 P7 S1: More broadly, higher rates make borrowing more expensive, while savers may see slightly better returns.
+    zh: 更廣泛地說，利率升高會讓借貸更昂貴，而儲蓄者則可能獲得稍好的報酬。
+
+## level C1
+C1 P1 S1: The European Central Bank (ECB) has tightened monetary policy once more, raising its deposit rate by a quarter of a percentage point to 2.75%, its highest level since February 2025.
+    zh: 歐洲中央銀行（歐洲央行）再度緊縮貨幣政策，將存款利率調高四分之一個百分點至2.75%，為2025年2月以來的最高水準。
+C1 P1 S2: The widely anticipated move, announced on Thursday, marks the third increase this year and is expected to be the last under the stewardship of ECB president Christine Lagarde.
+    zh: 這項普遍預期中的舉措於星期四宣布，是今年第三次升息，預料也將是歐洲央行總裁克莉絲蒂娜・拉加德掌舵期間的最後一次。
+C1 P2 S1: The decision was driven chiefly by persistent inflation, which stood at 3.7% across the eurozone in November, far exceeding the bank's 2% target.
+    zh: 這項決定主要是受持續的通膨所驅動；歐元區十一月通膨率為3.7%，遠超過央行2%的目標。
+C1 P2 S2: Prices soared after the war involving the US, Israel and Iran sent energy costs spiralling and heightened anxieties over energy security among import-dependent nations.
+    zh: 美國、以色列和伊朗之間的戰爭使能源成本急遽攀升，並加深了依賴進口的國家對能源安全的憂慮，物價隨之飆漲。
+C1 P3 S1: The rise extends a striking turnaround.
+    zh: 這次升息延續了一個引人注目的大逆轉。
+C1 P3 S2: Having peaked at 4% in September 2023, ECB rates were pared back throughout 2024 and 2025, only to resume their ascent this year, with the deposit rate climbing to 2.25% in June and 2.50% in September.
+    zh: 歐洲央行利率在2023年9月觸及4%的高峰後，於2024年和2025年間逐步下調，今年卻又重新攀升，存款利率在6月升至2.25%，9月升至2.50%。
+C1 P4 S1: Darragh Cassidy of price-comparison site Bonkers.ie notes that the main refinancing rate will rise from 2.65% to 2.90%, and that the roughly 100,000 tracker mortgages still outstanding in Ireland will feel the pinch almost immediately.
+    zh: 比價網站Bonkers.ie的達拉・卡西迪指出，主要再融資利率將從2.65%升至2.90%，愛爾蘭仍未清償的約十萬筆追蹤型房貸幾乎會立刻感受到壓力。
+C1 P4 S2: A borrower with €150,000 left to repay over 10 to 15 years would have to find an additional €17 to €18 a month, or just over €200 annually.
+    zh: 一位在10到15年內還剩十五萬歐元待還的借款人，每月必須多籌出17到18歐元，一年略多於200歐元。
+C1 P5 S1: Borrowers on fixed rates are shielded for now, according to Mr Cassidy, though lenders will in all likelihood lift fixed rates for new customers in the coming weeks.
+    zh: 卡西迪先生表示，固定利率的借款人目前受到保護，不過放款機構極有可能在未來幾週調高新客戶的固定利率。
+C1 P6 S1: Rachel McGovern, deputy chief executive of Brokers Ireland, says those rolling off fixed-rate deals are liable to confront a steep hike in repayments.
+    zh: 愛爾蘭經紀人協會副執行長瑞秋・麥高文說，固定利率方案到期的人可能會面臨還款額的大幅上升。
+C1 P6 S2: She observes that recent buyers have shouldered hefty loans owing to rapidly escalating house prices.
+    zh: 她觀察到，由於房價快速飆升，近期購屋者都扛下了沉重的貸款。
+C1 P7 S1: In broad terms, dearer borrowing is the inevitable corollary of higher rates, although savers may reap marginally better returns.
+    zh: 大致而言，借貸成本上升是利率升高的必然結果，不過儲蓄者可能會獲得略佳的報酬。
+
+## level IELTS
+IELTS P1 S1: The European Central Bank (ECB) has raised interest rates once again, increasing its deposit rate by 0.25 percentage points to 2.75%, the highest level since February 2025.
+    zh: 歐洲中央銀行（歐洲央行）再次升息，將存款利率調高0.25個百分點至2.75%，為2025年2月以來的最高水準。
+IELTS P1 S2: The decision, which was announced on Thursday and had been widely anticipated, constitutes the third increase this year and is likely to be the final one under ECB president Christine Lagarde.
+    zh: 這項決定於星期四宣布，早已在普遍預期之中，是今年第三次升息，而且很可能是歐洲央行總裁克莉絲蒂娜・拉加德任內的最後一次。
+IELTS P2 S1: The principal rationale for the decision was persistently high inflation, which reached 3.7% in the eurozone in November, substantially above the bank's 2% target.
+    zh: 這項決定的主要理由是居高不下的通膨；歐元區十一月通膨率達3.7%，大幅高於央行2%的目標。
+IELTS P2 S2: Prices rose sharply following the war involving the US, Israel and Iran, which significantly increased energy costs and generated concerns regarding energy security in countries reliant on imports.
+    zh: 在美國、以色列和伊朗之間的戰爭之後，物價急劇上漲；這場戰爭大幅推高能源成本，並引發依賴進口的國家對能源安全的擔憂。
+IELTS P3 S1: This increase represents the continuation of a notable policy reversal.
+    zh: 這次升息代表一項顯著政策逆轉的延續。
+IELTS P3 S2: Rates peaked at 4% in September 2023 and were subsequently reduced throughout 2024 and 2025; nevertheless, they began to rise again in 2026, with the deposit rate reaching 2.25% in June and 2.50% in September.
+    zh: 利率在2023年9月達到4%的高峰，隨後在2024年和2025年間持續下調；然而，利率在2026年再度上升，存款利率在6月達到2.25%，9月達到2.50%。
+IELTS P4 S1: According to Darragh Cassidy of the price-comparison site Bonkers.ie, the main refinancing rate will increase from 2.65% to 2.90%.
+    zh: 根據比價網站Bonkers.ie的達拉・卡西迪表示，主要再融資利率將從2.65%升至2.90%。
+IELTS P4 S2: Consequently, the approximately 100,000 tracker mortgage holders remaining in Ireland will experience the effects almost immediately, since their repayments are directly linked to ECB rates.
+    zh: 因此，愛爾蘭仍有的約十萬名追蹤型房貸戶幾乎會立即感受到影響，因為他們的還款額與歐洲央行利率直接掛鉤。
+IELTS P4 S3: A borrower with €150,000 outstanding over 10 to 15 years would pay approximately €17 to €18 more per month, or just over €200 annually.
+    zh: 一位在10到15年內尚欠十五萬歐元的借款人，每月約需多付17到18歐元，一年略多於200歐元。
+IELTS P5 S1: Borrowers on fixed-rate mortgages are protected for the time being, Mr Cassidy states, although lenders are likely to raise fixed rates for new customers in the coming weeks.
+    zh: 卡西迪先生表示，固定利率房貸的借款人暫時受到保護，不過放款機構很可能在未來幾週調高新客戶的固定利率。
+IELTS P6 S1: Rachel McGovern, deputy chief executive of Brokers Ireland, maintains that those coming off fixed-rate agreements will probably encounter a considerable increase in repayments.
+    zh: 愛爾蘭經紀人協會副執行長瑞秋・麥高文認為，固定利率合約到期的人可能會面臨還款額的顯著增加。
+IELTS P6 S2: She further notes that recent purchasers have taken on substantial loans, given that house prices have risen rapidly.
+    zh: 她進一步指出，由於房價快速上漲，近期購屋者都承擔了大筆貸款。
+IELTS P7 S1: In general terms, the extent to which households are affected is contingent upon their type of loan: higher rates render borrowing more expensive, whereas savers may obtain marginally improved returns.
+    zh: 一般而言，家庭受影響的程度取決於他們的貸款類型：利率升高使借貸更加昂貴，而儲蓄者則可能獲得略為改善的報酬。
+
+## reading questions (file reason/2026-12-18.json)
+Q1 [main]: What is the main idea of the passage?
+   A. The ECB has cut interest rates to protect households from rising energy prices.
+   B. The ECB has raised rates again to fight high inflation, and the effect on Irish households depends largely on the type of loan they have.  <- answer
+   C. Irish fixed-rate mortgage holders will face immediate increases in their monthly repayments.
+   D. Christine Lagarde has announced that the ECB will keep raising rates throughout 2027.
+   explanation: The passage reports that the ECB raised its deposit rate "to 2.75%" because of "persistently high inflation", and concludes that "the extent to which households are affected is contingent upon their type of loan".
+Q2 [infer]: What can be inferred about borrowers whose fixed-rate deals are ending soon?
+   A. They will benefit because savers obtain marginally improved returns.
+   B. They will be unaffected because fixed rates are protected by law.
+   C. They are likely to face noticeably higher repayments when they move to a new rate.  <- answer
+   D. They will automatically be switched to tracker mortgages.
+   explanation: Rachel McGovern says "those coming off fixed-rate agreements will probably encounter a considerable increase in repayments", and lenders "are likely to raise fixed rates for new customers".
+Q3 [purpose]: Why does the writer mention a borrower with "€150,000 outstanding over 10 to 15 years"?
+   A. To give a concrete example of how much the rise will cost a tracker mortgage holder.  <- answer
+   B. To show that most Irish homeowners have very small mortgages.
+   C. To argue that the ECB's decision was a mistake.
+   D. To explain why savers will earn more interest.
+   explanation: Right after stating that tracker holders "will experience the effects almost immediately", the writer illustrates this: such a borrower "would pay approximately €17 to €18 more per month, or just over €200 annually".
+
+
+# 2026-12-18-2  (Ireland national)
+date: 2026-12-18 | rank: 2 | topic: 科技 | main level: B2
+file: articles/2026-12-18-2.json
+
+## title
+EU Fines TikTok Record €1.9 Billion Over 'Addictive' Design
+
+## summaries
+- summaryEn: The EU fined TikTok a record €1.91 billion because it says the app's design is addictive.
+- summaryZh: 歐盟指TikTok設計令人上癮，開罰創紀錄的19.1億歐元。
+- summaryJa: EUはTikTokの中毒性のある設計を理由に、過去最高の19億1000万ユーロの罰金を科した。
+- summaryKo: EU가 중독성 있는 디자인을 이유로 틱톡에 사상 최대인 19억 1천만 유로의 벌금을 부과했다.
+- summaryEs: La UE multó a TikTok con un récord de 1.910 millones de euros por su diseño adictivo.
+- summaryHi: यूरोपीय संघ ने टिकटॉक के लत लगाने वाले डिज़ाइन के कारण उस पर रिकॉर्ड 1.91 अरब यूरो का जुर्माना लगाया।
+
+## sources
+- TheJournal.ie: https://www.thejournal.ie/eu-fines-tiktok-1-9-bn-euros-over-harmful-design-7262054-Dec2026/
+
+## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
+
+## level A2
+A2 P1 S1: The European Union has given TikTok a very big fine.
+    zh: 歐盟對TikTok開出了一筆非常大的罰款。
+A2 P1 S2: TikTok must pay €1.91 billion.
+    zh: TikTok必須支付19.1億歐元。
+A2 P1 S3: This is the biggest fine of its kind so far.
+    zh: 這是目前為止同類罰款中最大的一筆。
+A2 P2 S1: The EU says the app's design is addictive and harms users, especially children.
+    zh: 歐盟說，這個應用程式的設計會讓人上癮，並傷害使用者，尤其是兒童。
+A2 P2 S2: People can scroll for hours, and videos play on their own.
+    zh: 人們可以一連滑好幾個小時，影片也會自動播放。
+A2 P2 S3: Some users watch more than 500 videos a day.
+    zh: 有些使用者一天看超過500支影片。
+A2 P3 S1: Now TikTok must change the app.
+    zh: 現在TikTok必須修改這個應用程式。
+A2 P3 S2: It must turn off endless scrolling and autoplay.
+    zh: 它必須關掉無限滑動和自動播放。
+A2 P3 S3: It must also stop children from using the app at night.
+    zh: 它也必須阻止兒童在夜間使用這個應用程式。
+A2 P4 S1: TikTok says it strongly disagrees.
+    zh: TikTok說它強烈不同意。
+A2 P4 S2: It says the decision is political, and it will go to court.
+    zh: 它說這個決定是出於政治考量，它將訴諸法院。
+A2 P4 S3: TikTok has its European office in Dublin.
+    zh: TikTok的歐洲辦公室設在都柏林。
+
+## level B1
+B1 P1 S1: The European Commission fined TikTok €1.91 billion on Thursday.
+    zh: 歐盟執委會星期四對TikTok處以19.1億歐元罰款。
+B1 P1 S2: It is the biggest fine so far under the EU's Digital Services Act, a law for online platforms.
+    zh: 這是根據歐盟《數位服務法》（一部規範網路平台的法律）目前為止開出的最大罰款。
+B1 P1 S3: TikTok's European headquarters is in Dublin, and the app has about 189 million users in the EU.
+    zh: TikTok的歐洲總部位於都柏林，這個應用程式在歐盟約有1億8,900萬名使用者。
+B1 P2 S1: The Commission says TikTok did not protect users, especially children, from its addictive design.
+    zh: 執委會說，TikTok沒有保護使用者，尤其是兒童，免受其成癮性設計的影響。
+B1 P2 S2: It says the company did not check the risks properly and did not do enough to reduce them.
+    zh: 執委會說，該公司沒有好好評估風險，也沒有採取足夠措施來降低風險。
+B1 P2 S3: Officials criticised endless scrolling, autoplay, very personal feeds such as "For You", and use late at night.
+    zh: 官員批評了無限滑動、自動播放、像「為你推薦」這類高度個人化的動態，以及深夜使用。
+B1 P2 S4: Data showed that some users watch more than 500 videos a day.
+    zh: 數據顯示，有些使用者一天看超過500支影片。
+B1 P3 S1: TikTok must now turn off endless scrolling, switch off autoplay by default and add real screen-time breaks.
+    zh: TikTok現在必須關掉無限滑動、預設關閉自動播放，並加入真正有效的螢幕使用時間休息。
+B1 P3 S2: It must also stop children from using the app at night.
+    zh: 它也必須阻止兒童在夜間使用這個應用程式。
+B1 P3 S3: It has three months to pay and until late May 2027 to explain its changes.
+    zh: 它有三個月時間繳納罰款，並須在2027年5月下旬前說明它的改變。
+B1 P4 S1: EU tech commissioner Henna Virkkunen said the app works like a slot machine that even children can use all day and night.
+    zh: 歐盟科技執委亨娜・維爾庫寧說，這個應用程式就像一台連兒童都能日夜使用的吃角子老虎機。
+B1 P4 S2: She said platforms should not put profits before well-being.
+    zh: 她說，平台不應該把利潤放在使用者的福祉之前。
+B1 P5 S1: TikTok says it strongly disagrees with the decision.
+    zh: TikTok說它強烈不同意這項決定。
+B1 P5 S2: It says it worked in good faith, calls the decision political and plans to appeal to the EU courts.
+    zh: 它說自己一直是誠心配合的，稱這項決定是出於政治考量，並計劃向歐盟法院上訴。
+
+## level B2
+B2 P1 S1: The European Commission has fined TikTok €1.91 billion for failing to protect users from its "addictive" design, the largest penalty yet under the EU's Digital Services Act (DSA).
+    zh: 歐盟執委會以TikTok未能保護使用者免受其「成癮性」設計傷害為由，對其處以19.1億歐元罰款，這是《數位服務法》（DSA）實施以來金額最高的罰款。
+B2 P1 S2: The video app, whose European headquarters is in Dublin, has about 189 million users in the EU, nearly half of the bloc's population.
+    zh: 這個影音應用程式的歐洲總部位於都柏林，在歐盟約有1億8,900萬名使用者，將近歐盟人口的一半。
+B2 P2 S1: According to the Commission, TikTok did not properly assess the risks of features such as endless scrolling, autoplay, highly personalised feeds and late-night use, and did not take effective steps to reduce them.
+    zh: 根據執委會的說法，TikTok沒有好好評估無限滑動、自動播放、高度個人化動態和深夜使用等功能的風險，也沒有採取有效措施降低這些風險。
+B2 P2 S2: Data suggested some users watch more than 500 videos a day, while studies found that 29% of 13- to 17-year-olds spend far more time on the app than they planned.
+    zh: 數據顯示有些使用者一天看超過500支影片，而研究發現，13至17歲的青少年中有29%花在這個應用程式上的時間遠超過原本的打算。
+B2 P3 S1: TikTok must now disable endless scrolling, switch off autoplay by default, introduce effective screen-time breaks and stop minors using the app at night.
+    zh: TikTok現在必須停用無限滑動、預設關閉自動播放、引入有效的螢幕使用時間休息，並阻止未成年人在夜間使用該應用程式。
+B2 P3 S2: It has three months to pay and must set out its measures by late May 2027, or it could face further fines.
+    zh: 它有三個月時間繳納罰款，並須在2027年5月下旬前提出因應措施，否則可能面臨更多罰款。
+B2 P4 S1: EU tech commissioner Henna Virkkunen compared the app to a slot machine that even children can use 24 hours a day, adding that platforms should not put profits ahead of well-being.
+    zh: 歐盟科技執委亨娜・維爾庫寧把這個應用程式比作一台連兒童都能一天24小時使用的吃角子老虎機，並補充說平台不應把利潤置於福祉之上。
+B2 P4 S2: Commission spokesman Thomas Regnier said the fine sends a very strong signal to all online platforms.
+    zh: 執委會發言人托馬斯・雷尼耶說，這筆罰款向所有網路平台傳達了非常強烈的訊號。
+B2 P5 S1: TikTok says it strongly disagrees, insisting it engaged in good faith and made proposals.
+    zh: TikTok說它強烈不同意，堅稱自己是誠心配合並提出了方案。
+B2 P5 S2: It calls the decision political rather than evidence-based and will appeal to the EU courts.
+    zh: 它稱這項決定出於政治考量而非基於證據，並將向歐盟法院上訴。
+
+## level C1
+C1 P1 S1: Brussels has hit TikTok with a €1.91 billion fine for failing to shield users from its "addictive" design, the heftiest penalty yet imposed under the EU's Digital Services Act (DSA).
+    zh: 布魯塞爾以TikTok未能保護使用者免受其「成癮性」設計之害為由，對其開出19.1億歐元罰單，這是《數位服務法》（DSA）至今最重的處罰。
+C1 P1 S2: The Dublin-based platform counts roughly 189 million users across the EU, close to half the bloc's population.
+    zh: 這個總部設在都柏林的平台在歐盟各地約有1億8,900萬名使用者，接近歐盟人口的一半。
+C1 P2 S1: The Commission contends that TikTok neglected to protect users, notably children, from the detrimental effects of infinite scrolling, autoplay, hyper-personalised feeds and late-night use.
+    zh: 執委會主張，TikTok疏於保護使用者，特別是兒童，使其免受無限滑動、自動播放、超個人化動態和深夜使用的有害影響。
+C1 P2 S2: It also faults the company for inadequately assessing these risks and for failing to adopt reasonable, proportionate and effective safeguards.
+    zh: 執委會也指責該公司未充分評估這些風險，且未能採取合理、適度且有效的防護措施。
+C1 P2 S3: Data indicated that some users watch upwards of 500 videos a day.
+    zh: 數據顯示，有些使用者一天觀看超過500支影片。
+C1 P3 S1: The company must now disable endless scrolling, switch off autoplay by default, introduce meaningful screen-time breaks and bar minors from using the app overnight.
+    zh: 該公司現在必須停用無限滑動、預設關閉自動播放、引入有意義的螢幕時間休息，並禁止未成年人在夜間使用這個應用程式。
+C1 P3 S2: It has three months to pay and until late May 2027 to outline its remedies, failing which further fines may follow.
+    zh: 它有三個月時間繳納罰款，並須在2027年5月下旬前提出補救措施，否則可能遭到更多罰款。
+C1 P4 S1: EU tech commissioner Henna Virkkunen likened the app to a slot machine accessible even to children around the clock, insisting that platforms must not prioritise profits over well-being.
+    zh: 歐盟科技執委亨娜・維爾庫寧把這個應用程式比喻為連兒童都能全天候使用的吃角子老虎機，並堅稱平台不得把利潤看得比福祉更重要。
+C1 P4 S2: She dismissed TikTok's earlier proposals as "very limited".
+    zh: 她認為TikTok先前提出的方案「非常有限」而不予採納。
+C1 P5 S1: TikTok vehemently disputes the ruling, maintaining that it engaged in good faith, and has branded it political rather than evidence-based.
+    zh: TikTok強烈反對這項裁決，堅稱自己是誠心配合，並稱這項決定出於政治考量而非基於證據。
+C1 P5 S2: It intends to challenge the decision before the EU courts.
+    zh: 它打算在歐盟法院對這項決定提出異議。
+
+## level IELTS
+IELTS P1 S1: The European Commission has imposed a fine of €1.91 billion on TikTok, the most substantial penalty issued to date under the EU's Digital Services Act (DSA).
+    zh: 歐盟執委會對TikTok處以19.1億歐元罰款，這是《數位服務法》（DSA）至今開出金額最高的罰款。
+IELTS P1 S2: The platform, whose European headquarters is located in Dublin, has approximately 189 million users in the EU, which represents nearly half of the bloc's population.
+    zh: 該平台的歐洲總部位於都柏林，在歐盟約有1億8,900萬名使用者，約占歐盟人口的近一半。
+IELTS P2 S1: The Commission maintains that TikTok failed to protect users, particularly children, from the harmful consequences of its addictive design.
+    zh: 執委會認為，TikTok未能保護使用者，特別是兒童，免受其成癮性設計所帶來的有害後果。
+IELTS P2 S2: Specifically, it argues that the company did not adequately assess the associated risks and did not implement reasonable, proportionate and effective measures to mitigate them.
+    zh: 具體而言，執委會指出該公司沒有充分評估相關風險，也沒有實施合理、適度且有效的措施來減輕這些風險。
+IELTS P2 S3: The features under scrutiny include endless scrolling, autoplay and highly personalised feeds, and studies indicated that 29% of 13- to 17-year-olds spend considerably more time on the app than they intended.
+    zh: 受到審視的功能包括無限滑動、自動播放和高度個人化的動態，而研究顯示，13至17歲的青少年中有29%花在這個應用程式上的時間明顯超過原本的打算。
+IELTS P3 S1: Consequently, TikTok is required to disable endless scrolling, deactivate autoplay by default, introduce effective screen-time breaks and prevent minors from using the app at night.
+    zh: 因此，TikTok必須停用無限滑動、預設關閉自動播放、引入有效的螢幕時間休息，並防止未成年人在夜間使用該應用程式。
+IELTS P3 S2: Further penalties are contingent upon whether it complies by late May 2027.
+    zh: 是否會有進一步的處罰，取決於它能否在2027年5月下旬前遵守規定。
+IELTS P4 S1: EU tech commissioner Henna Virkkunen argued that the app functions like a slot machine available to children 24 hours a day and that platforms should not prioritise profits over well-being.
+    zh: 歐盟科技執委亨娜・維爾庫寧認為，這個應用程式的運作就像一台兒童一天24小時都能使用的吃角子老虎機，平台不應把利潤置於福祉之上。
+IELTS P4 S2: Nevertheless, TikTok strongly disagrees, maintaining that it engaged in good faith, and describes the decision as political rather than evidence-based.
+    zh: 然而，TikTok強烈不同意，堅稱自己是誠心配合，並形容這項決定出於政治考量而非基於證據。
+IELTS P4 S3: The company intends to appeal to the EU courts.
+    zh: 該公司打算向歐盟法院上訴。
+
+## reading questions (file reason/2026-12-18.json)
+Q1 [main]: What is the main idea of the passage?
+   A. TikTok has agreed to remove all personalised feeds after a court ruling in Dublin.
+   B. Studies show that most teenagers in the EU spend less time on TikTok than they intend.
+   C. The EU has banned TikTok for users under 18 at night and in schools.
+   D. The EU has fined TikTok a record sum for addictive design that harms young users and ordered changes, which TikTok plans to challenge.  <- answer
+   explanation: The Commission "imposed a fine of €1.91 billion" because TikTok "failed to protect users, particularly children, from the harmful consequences of its addictive design", and "The company intends to appeal to the EU courts."
+Q2 [infer]: What can be inferred from the statement that "Further penalties are contingent upon whether it complies by late May 2027"?
+   A. TikTok has already paid all the penalties it will ever face.
+   B. TikTok could be fined again if it has not made the required changes by that deadline.  <- answer
+   C. The required changes will only take effect after 2028.
+   D. The EU has withdrawn its demands until the appeal is decided.
+   explanation: Additional penalties depend on compliance with the orders to "disable endless scrolling, deactivate autoplay by default" and so on, so failure to comply by late May 2027 could bring further fines.
+Q3 [tone]: How would you describe Henna Virkkunen's attitude towards TikTok's design?
+   A. Strongly critical  <- answer
+   B. Cautiously approving
+   C. Indifferent
+   D. Openly sympathetic
+   explanation: She "argued that the app functions like a slot machine available to children 24 hours a day and that platforms should not prioritise profits over well-being" — a clearly disapproving comparison.
+
+
+# 2026-12-18-3  (Ireland national)
+date: 2026-12-18 | rank: 3 | topic: 健康 | main level: B2
+file: articles/2026-12-18-3.json
+
+## title
+Ireland Makes It Illegal to Sell Nicotine Pouches to Children
+
+## summaries
+- summaryEn: A new law in Ireland makes it illegal to sell nicotine pouches and other nicotine products to children.
+- summaryZh: 愛爾蘭新法上路，向未滿18歲者販售尼古丁袋等產品即屬違法。
+- summaryJa: アイルランドで新法が施行され、18歳未満にニコチンパウチなどのニコチン製品を売ることが違法になった。
+- summaryKo: 아일랜드에서 새 법이 시행돼 18세 미만에게 니코틴 파우치 등 니코틴 제품을 파는 것이 불법이 됐다.
+- summaryEs: En Irlanda ya es delito vender bolsitas de nicotina o cualquier producto con nicotina a menores de 18 años.
+- summaryHi: आयरलैंड में नया कानून लागू हुआ: अब 18 साल से कम उम्र के बच्चों को निकोटीन पाउच या कोई भी निकोटीन उत्पाद बेचना अपराध है।
+
+## sources
+- TheJournal.ie: https://www.thejournal.ie/nicotine-pouches-banned-children-7262648-Dec2026/
+
+## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
+
+## level A2
+A2 P1 S1: A new law in Ireland started on Thursday.
+    zh: 愛爾蘭一項新法律在星期四開始實施。
+A2 P1 S2: Shops can no longer sell nicotine products to children.
+    zh: 商店不能再把尼古丁產品賣給兒童。
+A2 P1 S3: This includes nicotine pouches.
+    zh: 這也包括尼古丁袋。
+A2 P1 S4: A child is anyone under 18.
+    zh: 兒童是指未滿18歲的任何人。
+A2 P2 S1: People who break the law can get a fine of up to €4,000.
+    zh: 違反這項法律的人可能被罰款最高4,000歐元。
+A2 P2 S2: They can also go to prison for up to six months.
+    zh: 他們也可能坐牢最多六個月。
+A2 P3 S1: Nicotine pouches are small bags.
+    zh: 尼古丁袋是小小的袋子。
+A2 P3 S2: People put them under the lip.
+    zh: 人們把它們放在嘴唇下面。
+A2 P3 S3: They come in many flavours and bright packs.
+    zh: 它們有很多種口味，包裝也很鮮豔。
+A2 P3 S4: Some have about twice as much nicotine as a cigarette.
+    zh: 有些含有的尼古丁大約是一支香菸的兩倍。
+A2 P3 S5: School principals are worried about pupils who use them.
+    zh: 學校校長擔心使用它們的學生。
+A2 P4 S1: Health Minister Jennifer Carroll MacNeill says selling these products to children is not acceptable.
+    zh: 衛生部長珍妮佛・卡羅爾・麥克尼爾說，把這些產品賣給兒童是不能接受的。
+A2 P4 S2: The law will also cover new nicotine products in the future.
+    zh: 這項法律將來也會涵蓋新的尼古丁產品。
+A2 P5 S1: Next year, the minister wants more rules on advertising, packs and flavours.
+    zh: 明年，部長希望針對廣告、包裝和口味訂定更多規定。
+A2 P5 S2: A ban on single-use vapes starts on 24 January 2027.
+    zh: 一次性電子菸的禁令將於2027年1月24日開始。
+
+## level B1
+B1 P1 S1: From Thursday, it is against the law in Ireland to sell any nicotine product to a child under 18.
+    zh: 從星期四起，在愛爾蘭把任何尼古丁產品賣給未滿18歲的兒童都是違法的。
+B1 P1 S2: This includes nicotine pouches, which have become popular with young people.
+    zh: 這包括在年輕人之間流行起來的尼古丁袋。
+B1 P1 S3: Anyone who breaks the law can get a fine of up to €4,000, up to six months in prison, or both.
+    zh: 違法的人可能被罰款最高4,000歐元、坐牢最多六個月，或兩者並罰。
+B1 P2 S1: Ireland already had these rules for cigarettes and vapes.
+    zh: 愛爾蘭原本就對香菸和電子菸有這些規定。
+B1 P2 S2: The new law makes them cover all nicotine products, and it will also cover new products in the future.
+    zh: 新法律讓這些規定涵蓋所有尼古丁產品，將來也會涵蓋新產品。
+B1 P2 S3: Health Minister Jennifer Carroll MacNeill said the law is "future-proofed".
+    zh: 衛生部長珍妮佛・卡羅爾・麥克尼爾說，這項法律「經得起未來考驗」。
+B1 P2 S4: She said companies should not be able to use gaps in the rules to create a new generation of nicotine users.
+    zh: 她說，公司不應該能利用規定的漏洞，製造新一代的尼古丁使用者。
+B1 P3 S1: Nicotine pouches are small bags that people put under their lip.
+    zh: 尼古丁袋是人們放在嘴唇下的小袋子。
+B1 P3 S2: They come in many flavours and colourful packs.
+    zh: 它們有很多口味，包裝色彩鮮豔。
+B1 P3 S3: Some contain up to 20mg of nicotine, about twice as much as a cigarette, and a tin of 20 costs around €7.
+    zh: 有些含有高達20毫克的尼古丁，大約是一支香菸的兩倍，而一盒20包大約要7歐元。
+B1 P3 S4: School principals have said they are worried about pupils using pouches in school.
+    zh: 學校校長表示，他們擔心學生在學校使用尼古丁袋。
+B1 P4 S1: The National Environmental Health Service will also get more powers to make sure the rules are followed.
+    zh: 國家環境衛生服務處也將獲得更多權力，確保規定被遵守。
+B1 P4 S2: Some critics ask whether the ban can really work in practice.
+    zh: 一些批評者質疑這項禁令實際上是否真的有效。
+B1 P4 S3: Next year, the minister plans rules on advertising, packaging and flavours, and a ban on single-use vapes begins on 24 January 2027.
+    zh: 明年，部長計劃針對廣告、包裝和口味訂定規定，而一次性電子菸的禁令將於2027年1月24日開始。
+
+## level B2
+B2 P1 S1: Selling nicotine pouches, or any other nicotine product, to anyone under 18 became a criminal offence in Ireland on Thursday.
+    zh: 星期四起，在愛爾蘭把尼古丁袋或任何其他尼古丁產品賣給未滿18歲的人，成為刑事犯罪。
+B2 P1 S2: Retailers who break the law face a fine of up to €4,000, a prison sentence of up to six months, or both.
+    zh: 違法的零售商將面臨最高4,000歐元的罰款、最長六個月的徒刑，或兩者並罰。
+B2 P2 S1: The change comes under Section 18 of the Public Health (Tobacco Products and Nicotine Inhaling Products) (Amendment) Act 2026, which extends existing age limits on tobacco and vapes to all nicotine products.
+    zh: 這項改變依據的是《2026年公共衛生（菸草產品及尼古丁吸入產品）（修正）法》第18條，該條把現有對菸草和電子菸的年齡限制擴大到所有尼古丁產品。
+B2 P2 S2: It will also apply automatically to any new nicotine products launched in the future.
+    zh: 它也將自動適用於未來推出的任何新尼古丁產品。
+B2 P3 S1: Health Minister Jennifer Carroll MacNeill said the law had been future-proofed so that the industry could not exploit gaps in the rules to create a new generation of nicotine users.
+    zh: 衛生部長珍妮佛・卡羅爾・麥克尼爾說，這項法律已經「面向未來」設計，讓業界無法利用規定的漏洞製造新一代尼古丁使用者。
+B2 P3 S2: She described selling these products to children as unacceptable.
+    zh: 她形容把這些產品賣給兒童是不可接受的。
+B2 P3 S3: From the same day, the National Environmental Health Service has also been given stronger enforcement powers.
+    zh: 從同一天起，國家環境衛生服務處也獲得了更強的執法權力。
+B2 P4 S1: Nicotine pouches are small sachets placed under the lip and sold in a range of flavours and colourful packaging.
+    zh: 尼古丁袋是放在嘴唇下的小袋子，有多種口味，並以色彩鮮豔的包裝販售。
+B2 P4 S2: Some contain up to 20mg of nicotine, roughly double the amount in a cigarette, and illegal pouches with up to 150mg have been reported.
+    zh: 有些含有高達20毫克的尼古丁，大約是一支香菸的兩倍，另外也有報導指出含量高達150毫克的非法尼古丁袋。
+B2 P4 S3: School principals have raised concerns about pupils using them in school.
+    zh: 學校校長對學生在學校使用尼古丁袋表示擔憂。
+B2 P5 S1: Critics question whether the ban can be enforced.
+    zh: 批評者質疑這項禁令能否落實執行。
+B2 P5 S2: The minister plans further rules on display, advertising, packaging and flavours in 2027, and a ban on disposable vapes takes effect on 24 January.
+    zh: 部長計劃在2027年針對陳列、廣告、包裝和口味訂定更多規定，而拋棄式電子菸的禁令將於1月24日生效。
+
+## level C1
+C1 P1 S1: Selling nicotine pouches, or indeed any nicotine product, to minors has been a criminal offence in Ireland since Thursday, with immediate effect.
+    zh: 自星期四起，在愛爾蘭把尼古丁袋、甚至任何尼古丁產品賣給未成年人，都屬於刑事犯罪，並立即生效。
+C1 P1 S2: Offenders face fines of up to €4,000, up to six months behind bars, or both.
+    zh: 違法者將面臨最高4,000歐元的罰款、最長六個月的牢獄，或兩者並罰。
+C1 P2 S1: The measure, contained in Section 18 of the Public Health (Tobacco Products and Nicotine Inhaling Products) (Amendment) Act 2026, broadens restrictions that previously covered only tobacco and vapes.
+    zh: 這項措施載於《2026年公共衛生（菸草產品及尼古丁吸入產品）（修正）法》第18條，擴大了過去只涵蓋菸草和電子菸的限制。
+C1 P2 S2: Crucially, it will also apply automatically to any nicotine products that reach the market in future.
+    zh: 關鍵的是，它也將自動適用於未來上市的任何尼古丁產品。
+C1 P3 S1: Health Minister Jennifer Carroll MacNeill said the legislation had been future-proofed to stop the industry from exploiting loopholes to cultivate a new generation of nicotine users, adding that selling such products to children was unacceptable.
+    zh: 衛生部長珍妮佛・卡羅爾・麥克尼爾說，這項立法已經「面向未來」設計，以阻止業界利用漏洞培養新一代尼古丁使用者，並補充說把這類產品賣給兒童是不可接受的。
+C1 P3 S2: The National Environmental Health Service has simultaneously been granted wider enforcement powers.
+    zh: 國家環境衛生服務處也同時獲得了更廣泛的執法權力。
+C1 P4 S1: The pouches, which are tucked under the lip, come in an array of flavours and eye-catching packaging, and some contain up to 20mg of nicotine, roughly twice that of a cigarette.
+    zh: 這些尼古丁袋塞在嘴唇下方，有各式各樣的口味和吸睛的包裝，有些含有高達20毫克的尼古丁，大約是一支香菸的兩倍。
+C1 P4 S2: There have been reports of aggressive marketing at festivals and free samples targeting young people, while school principals have voiced alarm about pupils using pouches on school premises.
+    zh: 有報導指出，業者在音樂節上積極行銷，並發放針對年輕人的免費試用品，而學校校長也對學生在校園內使用尼古丁袋表示憂慮。
+C1 P5 S1: Sceptics doubt whether the ban can be effectively policed.
+    zh: 懷疑者質疑這項禁令能否有效執行。
+C1 P5 S2: The minister intends to regulate display, advertising, packaging and flavours as early as possible in 2027, while a ban on disposable vapes comes into force on 24 January.
+    zh: 部長打算在2027年盡早規範陳列、廣告、包裝和口味，而拋棄式電子菸的禁令將於1月24日生效。
+
+## level IELTS
+IELTS P1 S1: As of Thursday, it is a criminal offence in Ireland to sell nicotine pouches, or any other nicotine product, to individuals under the age of 18.
+    zh: 自星期四起，在愛爾蘭向未滿18歲的人販售尼古丁袋或任何其他尼古丁產品，屬於刑事犯罪。
+IELTS P1 S2: Those convicted are liable to a fine of up to €4,000, a custodial sentence of up to six months, or both.
+    zh: 被定罪者可被處以最高4,000歐元的罰款、最長六個月的監禁，或兩者並罰。
+IELTS P2 S1: The provision, Section 18 of the Public Health (Tobacco Products and Nicotine Inhaling Products) (Amendment) Act 2026, extends the restrictions already applicable to tobacco and vapes to all existing nicotine products.
+    zh: 這項條文，即《2026年公共衛生（菸草產品及尼古丁吸入產品）（修正）法》第18條，把原本適用於菸草和電子菸的限制擴大到所有現有的尼古丁產品。
+IELTS P2 S2: Furthermore, it will apply automatically to any nicotine products developed subsequently.
+    zh: 此外，它也將自動適用於日後開發的任何尼古丁產品。
+IELTS P3 S1: According to Health Minister Jennifer Carroll MacNeill, the legislation has been future-proofed so that the industry cannot exploit regulatory loopholes to foster a new generation of nicotine users, and she characterised the sale of such products to children as unacceptable.
+    zh: 根據衛生部長珍妮佛・卡羅爾・麥克尼爾的說法，這項立法已經「面向未來」設計，讓業界無法利用法規漏洞培養新一代尼古丁使用者，她也形容把這類產品賣給兒童是不可接受的。
+IELTS P3 S2: Concurrently, the National Environmental Health Service has acquired enhanced enforcement powers.
+    zh: 同時，國家環境衛生服務處也獲得了更強的執法權力。
+IELTS P4 S1: Nicotine pouches, which are placed under the lip, are marketed in numerous flavours and vivid packaging, and certain products contain up to 20mg of nicotine, approximately twice the quantity in a cigarette.
+    zh: 尼古丁袋放在嘴唇下方，以多種口味和鮮豔包裝行銷，某些產品含有高達20毫克的尼古丁，大約是一支香菸含量的兩倍。
+IELTS P4 S2: Their popularity has grown substantially, with the brand Velo reporting an almost fivefold rise in sales in 2024, and school principals have expressed concern about pupils using them in school.
+    zh: 它們的受歡迎程度大幅成長，Velo品牌表示其2024年銷量增加了將近五倍，而學校校長也對學生在校內使用尼古丁袋表示擔憂。
+IELTS P5 S1: Nevertheless, critics question whether the ban can be enforced effectively.
+    zh: 然而，批評者質疑這項禁令能否有效執行。
+IELTS P5 S2: The minister intends to introduce regulations on display, advertising, packaging and flavours as early as possible in 2027, while a prohibition on disposable vapes takes effect on 24 January.
+    zh: 部長打算在2027年盡早針對陳列、廣告、包裝和口味推出法規，而拋棄式電子菸的禁令將於1月24日生效。
+
+## reading questions (file reason/2026-12-18.json)
+Q1 [main]: What is the main idea of the passage?
+   A. Ireland has banned all nicotine pouches for adults from Thursday.
+   B. Ireland has made it a criminal offence to sell any nicotine product to under-18s, though questions remain about enforcement.  <- answer
+   C. Sales of nicotine pouches in Ireland have fallen sharply because of new packaging rules.
+   D. The Health Minister has decided not to regulate flavours or advertising of nicotine products.
+   explanation: The passage states that "it is a criminal offence in Ireland to sell nicotine pouches, or any other nicotine product, to individuals under the age of 18", while "critics question whether the ban can be enforced effectively".
+Q2 [infer]: What does the phrase "future-proofed" suggest about the new law?
+   A. It will expire automatically after a few years.
+   B. It only applies to products already on sale in 2026.
+   C. It is designed to cover new kinds of nicotine products without needing to be changed.  <- answer
+   D. It allows the industry to create new products for children.
+   explanation: The law "will apply automatically to any nicotine products developed subsequently", so that "the industry cannot exploit regulatory loopholes to foster a new generation of nicotine users".
+Q3 [purpose]: Why does the writer mention that some pouches contain "up to 20mg of nicotine, approximately twice the quantity in a cigarette"?
+   A. To suggest that pouches are a safer alternative to cigarettes.
+   B. To explain how pouches are placed under the lip.
+   C. To argue that the fines in the new law are too high.
+   D. To highlight how strong these products can be, which helps explain concern about young users.  <- answer
+   explanation: The figure appears alongside the products' "numerous flavours and vivid packaging", rising sales and principals' "concern about pupils using them in school", emphasising the potential harm to young people.
+
+
+# 2026-12-18-4  (Ireland national)
+date: 2026-12-18 | rank: 4 | topic: 經濟 | main level: B2
+file: articles/2026-12-18-4.json
+
+## title
+ESRI Warns Ireland Relies Too Much on Tech Tax as AI Bubble Fears Grow
+
+## summaries
+- summaryEn: An Irish research group says Ireland depends too much on tax from tech companies and should save more money.
+- summaryZh: ESRI警告愛爾蘭過度依賴科技公司稅收，若AI泡沫破裂恐損失數十億。
+- summaryJa: ESRIは、アイルランドがIT企業の税収に頼りすぎており、AIバブルがはじければ数十億ユーロを失いかねないと警告した。
+- summaryKo: ESRI는 아일랜드가 기술 기업 세수에 지나치게 의존해 AI 거품이 꺼지면 수십억 유로를 잃을 수 있다고 경고했다.
+- summaryEs: El ESRI advierte que Irlanda depende demasiado de los impuestos de las tecnológicas y podría perder miles de millones si estalla la burbuja de la IA.
+- summaryHi: ESRI ने चेताया कि आयरलैंड टेक कंपनियों के कर पर बहुत निर्भर है और AI बुलबुला फूटने पर अरबों गँवा सकता है।
+
+## sources
+- TheJournal.ie: https://www.thejournal.ie/ai-bubble-irish-economy-jobs-corporate-tax-receipts-7260373-Dec2026/
+- The Irish Times: https://www.irishtimes.com/business/economy/2026/12/17/irelands-corporate-tax-receipts-fuel-worrying-economic-expansion/
+
+## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
+
+## level A2
+A2 P1 S1: An Irish research group says Ireland depends too much on tax from big tech companies.
+    zh: 一個愛爾蘭研究機構說，愛爾蘭太依賴大型科技公司繳的稅。
+A2 P1 S2: The group is called the ESRI.
+    zh: 這個機構叫做ESRI。
+A2 P1 S3: It gave its report on 17 December.
+    zh: 它在12月17日發表了報告。
+A2 P2 S1: Google, Meta, Microsoft and Amazon have big offices in Ireland.
+    zh: Google、Meta、微軟和亞馬遜在愛爾蘭都有大型辦公室。
+A2 P2 S2: In 2025, Ireland got €34.7 billion in tax from companies.
+    zh: 2025年，愛爾蘭從公司收到347億歐元的稅。
+A2 P2 S3: This tax is now about one third of all tax in Ireland.
+    zh: 這種稅現在大約占愛爾蘭全部稅收的三分之一。
+A2 P3 S1: Some experts think there is an AI bubble.
+    zh: 有些專家認為現在有AI泡沫。
+A2 P3 S2: If it bursts, tech companies could make less money.
+    zh: 如果泡沫破裂，科技公司可能會賺比較少的錢。
+A2 P3 S3: Then they could pay less tax, and some people could lose their jobs.
+    zh: 那麼它們可能會繳比較少的稅，有些人也可能失去工作。
+A2 P4 S1: The ESRI says the Government should save more of this money and spend less of it.
+    zh: ESRI說，政府應該把更多這筆錢存起來，少花一點。
+A2 P4 S2: Then it will have money when the economy slows down.
+    zh: 這樣在經濟放緩時，政府就還有錢可用。
+
+## level B1
+B1 P1 S1: Ireland depends too much on tax from big technology companies, according to the Economic and Social Research Institute (ESRI).
+    zh: 根據經濟與社會研究所（ESRI）的說法，愛爾蘭太依賴大型科技公司繳的稅。
+B1 P1 S2: In its latest report on the economy, published on 17 December, the ESRI warns that the State could lose billions if an "AI bubble" bursts.
+    zh: ESRI在12月17日發表的最新經濟報告中警告，如果「AI泡沫」破裂，國家可能損失數十億。
+B1 P2 S1: Google, Meta, Microsoft and Amazon all have large offices in Ireland.
+    zh: Google、Meta、微軟和亞馬遜在愛爾蘭都設有大型辦公室。
+B1 P2 S2: The country collected €34.7 billion in corporation tax in 2025, and this year's total is expected to be even higher.
+    zh: 這個國家在2025年收了347億歐元的公司稅，今年的總額預計還會更高。
+B1 P2 S3: Corporation tax is now about a third of all the tax the State collects.
+    zh: 公司稅現在大約占國家全部稅收的三分之一。
+B1 P3 S1: A bubble happens when things are valued too highly, or when too many companies enter one industry and not all of them can succeed.
+    zh: 當東西被估值過高，或太多公司進入同一個產業、而不是每家都能成功時，就會出現泡沫。
+B1 P3 S2: Some economists fear this could happen with AI.
+    zh: 有些經濟學家擔心AI可能會發生這種情況。
+B1 P3 S3: The ESRI says that if the tech sector slumps, companies could cut jobs and pay less tax.
+    zh: ESRI說，如果科技業陷入低迷，公司可能會裁員並少繳稅。
+B1 P3 S4: The Government might then have to cut public spending.
+    zh: 政府接著可能就得削減公共支出。
+B1 P4 S1: The ESRI also says the economy is already growing fast, so it does not need so much extra government spending.
+    zh: ESRI也說，經濟已經成長得很快，所以不需要這麼多額外的政府支出。
+B1 P4 S2: Without the extra company tax, the Government's deficit is expected to be about €12 billion this year.
+    zh: 如果不算這筆額外的公司稅，政府今年的赤字預計約為120億歐元。
+B1 P5 S1: The ESRI wants the Government to save more of the corporation tax and spend less of it.
+    zh: ESRI希望政府把更多公司稅存起來，少花一些。
+B1 P5 S2: ESRI economist Alan Barrett suggests cutting the deficit slowly to zero over five to ten years.
+    zh: ESRI經濟學家艾倫・巴瑞特建議，在五到十年內慢慢把赤字降到零。
+B1 P5 S3: The ESRI says a downturn is possible, but it does not have to be a very bad recession.
+    zh: ESRI說，經濟下滑是有可能的，但不一定會是非常嚴重的衰退。
+
+## level B2
+B2 P1 S1: Ireland's public finances are too dependent on tax paid by large technology companies, the Economic and Social Research Institute (ESRI) has warned.
+    zh: 經濟與社會研究所（ESRI）警告，愛爾蘭的公共財政過度依賴大型科技公司繳納的稅。
+B2 P1 S2: In its quarterly economic commentary, published on 17 December, the ESRI says the State could lose billions if an "AI bubble" bursts.
+    zh: 在12月17日發表的季度經濟評論中，ESRI表示如果「AI泡沫」破裂，國家可能損失數十億。
+B2 P2 S1: Google, Meta, Microsoft and Amazon all have major Irish offices.
+    zh: Google、Meta、微軟和亞馬遜在愛爾蘭都設有主要辦公室。
+B2 P2 S2: Ireland collected €34.7 billion in corporation tax in 2025, and this year's figure is expected to be higher.
+    zh: 愛爾蘭在2025年徵收了347億歐元的公司稅，今年的數字預計會更高。
+B2 P2 S3: Corporation tax now makes up about a third of all tax revenue, up from 24% in 2024, compared with an EU average of 8.3%.
+    zh: 公司稅現在約占全部稅收的三分之一，高於2024年的24%，而歐盟平均只有8.3%。
+B2 P2 S4: Public spending also relies on income tax paid by well-paid multinational workers.
+    zh: 公共支出也仰賴高薪跨國企業員工繳納的所得稅。
+B2 P3 S1: A bubble occurs when assets are overvalued or when an industry becomes so crowded that not every firm can succeed, and some economists fear this may happen with AI.
+    zh: 當資產被高估，或某個產業擁擠到並非每家公司都能成功時，就會出現泡沫，而有些經濟學家擔心AI可能出現這種情況。
+B2 P3 S2: According to the ESRI, a fall in the global profits of these multinationals would probably reduce their Irish tax payments.
+    zh: 根據ESRI的說法，這些跨國企業的全球利潤一旦下降，很可能會減少它們在愛爾蘭繳納的稅。
+B2 P3 S3: Layoffs and lower tax receipts could then cost jobs and force cuts in public spending.
+    zh: 裁員和稅收減少接著可能導致工作流失，並迫使政府削減公共支出。
+B2 P4 S1: The institute also says the economy is growing above its trend rate, yet government spending is rising alongside household spending.
+    zh: 該機構也說，經濟正以高於趨勢的速度成長，但政府支出卻與家庭支出同步增加。
+B2 P4 S2: In its view, the economy does not need this level of stimulus.
+    zh: 它認為，經濟並不需要這種程度的刺激。
+B2 P4 S3: Excluding the windfall corporate tax, the underlying deficit is expected to reach about €12 billion this year.
+    zh: 若排除公司稅的意外收入，基本赤字預計今年將達到約120億歐元。
+B2 P5 S1: The ESRI urges the Government to save more of the corporation tax and run bigger surpluses now.
+    zh: ESRI敦促政府把更多公司稅存起來，並且現在就維持更大的盈餘。
+B2 P5 S2: ESRI economist Alan Barrett suggests reducing the underlying deficit gradually to zero over five to ten years.
+    zh: ESRI經濟學家艾倫・巴瑞特建議，在五到十年內把基本赤字逐步降到零。
+
+## level C1
+C1 P1 S1: Ireland's public finances have become perilously reliant on the tax contributions of a handful of technology giants, the Economic and Social Research Institute (ESRI) has cautioned.
+    zh: 經濟與社會研究所（ESRI）警告，愛爾蘭的公共財政已危險地依賴少數科技巨頭繳納的稅款。
+C1 P1 S2: In its quarterly economic commentary, released on 17 December, the think tank warns that the State could forfeit billions should an "AI bubble" burst.
+    zh: 在12月17日發布的季度經濟評論中，這個智庫警告，一旦「AI泡沫」破裂，國家可能損失數十億。
+C1 P2 S1: Google, Meta, Microsoft and Amazon all maintain sizeable Irish operations.
+    zh: Google、Meta、微軟和亞馬遜在愛爾蘭都有相當規模的營運。
+C1 P2 S2: Corporation tax receipts reached €34.7 billion in 2025 and are set to climb further this year, now accounting for roughly a third of the overall tax take, up from 24% in 2024 and far above the EU average of 8.3%.
+    zh: 公司稅收入在2025年達到347億歐元，今年預計會進一步攀升，目前約占整體稅收的三分之一，高於2024年的24%，也遠高於歐盟平均的8.3%。
+C1 P3 S1: A bubble arises when assets are overvalued or a sector grows so crowded that not every firm can thrive, a scenario some economists fear in AI.
+    zh: 當資產被高估，或某個產業擁擠到並非每家公司都能興旺時，泡沫就會出現，而有些經濟學家擔心AI正是如此。
+C1 P3 S2: The ESRI argues that any dip in these multinationals' global profits would likely erode their Irish tax bills, while redundancies could ripple through the wider economy, squeezing employment and public services.
+    zh: ESRI認為，這些跨國企業的全球利潤只要稍有下滑，很可能就會侵蝕它們在愛爾蘭的稅款，而裁員可能波及整體經濟，壓縮就業與公共服務。
+C1 P4 S1: The institute further notes that the economy is expanding above its trend rate, yet state spending is rising in tandem with household consumption, fuelling an economy that does not need such stimulus.
+    zh: 該機構進一步指出，經濟正以高於趨勢的速度擴張，但國家支出卻與家庭消費同步上升，為一個並不需要這種刺激的經濟火上加油。
+C1 P4 S2: Stripped of windfall corporate tax, the underlying deficit is projected to hit about €12 billion this year.
+    zh: 若扣除公司稅的意外之財，基本赤字預計今年將達到約120億歐元。
+C1 P5 S1: The ESRI urges the Government to bank more of the windfall and run larger surpluses.
+    zh: ESRI敦促政府把更多意外之財存起來，並維持更大的盈餘。
+C1 P5 S2: Its economist Alan Barrett proposes phasing out the underlying deficit over five to ten years.
+    zh: 該機構的經濟學家艾倫・巴瑞特提議在五到十年內逐步消除基本赤字。
+C1 P5 S3: The ESRI stresses that a downturn need not prove catastrophic, provided spending is reined in soon.
+    zh: ESRI強調，只要盡快控制支出，經濟下滑不一定會是災難性的。
+
+## level IELTS
+IELTS P1 S1: According to the Economic and Social Research Institute (ESRI), Ireland has become excessively dependent on corporation tax paid by multinational technology firms.
+    zh: 根據經濟與社會研究所（ESRI）的說法，愛爾蘭已過度依賴跨國科技企業繳納的公司稅。
+IELTS P1 S2: Its quarterly economic commentary, published on 17 December, warns that the State could lose billions if an "AI bubble" were to burst.
+    zh: 該機構在12月17日發表的季度經濟評論警告，假如「AI泡沫」破裂，國家可能損失數十億。
+IELTS P2 S1: Google, Meta, Microsoft and Amazon have substantial operations in Ireland.
+    zh: Google、Meta、微軟和亞馬遜在愛爾蘭都有大規模的營運。
+IELTS P2 S2: Corporation tax receipts amounted to €34.7 billion in 2025 and are anticipated to be higher this year.
+    zh: 公司稅收入在2025年總計347億歐元，預計今年會更高。
+IELTS P2 S3: Such revenue now constitutes approximately one third of total tax receipts, compared with 24% in 2024 and an EU average of merely 8.3%.
+    zh: 這類收入現在約占總稅收的三分之一，相較之下2024年為24%，而歐盟平均僅有8.3%。
+IELTS P3 S1: A bubble emerges when assets are overvalued or when an industry becomes so saturated that not all firms can succeed, and some economists fear AI may follow this pattern.
+    zh: 當資產被高估，或某個產業飽和到並非所有公司都能成功時，泡沫就會出現，而有些經濟學家擔心AI可能走上這條路。
+IELTS P3 S2: The ESRI contends that any decline in these companies' global profits would probably diminish their Irish tax payments.
+    zh: ESRI主張，這些公司的全球利潤一旦下降，很可能會減少它們在愛爾蘭繳納的稅款。
+IELTS P3 S3: Consequently, job losses and reduced revenue could necessitate cuts to public expenditure.
+    zh: 因此，工作流失和收入減少可能迫使政府削減公共支出。
+IELTS P4 S1: Furthermore, the institute observes that the economy is growing above its trend rate, while government expenditure is rising simultaneously with household consumption.
+    zh: 此外，該機構觀察到，經濟正以高於趨勢的速度成長，而政府支出卻與家庭消費同時上升。
+IELTS P4 S2: It therefore argues that this degree of stimulus is unnecessary.
+    zh: 因此它認為，這種程度的刺激是不必要的。
+IELTS P4 S3: Excluding windfall corporate tax, the underlying deficit is projected to reach approximately €12 billion this year.
+    zh: 若排除公司稅的意外收入，基本赤字預計今年將達到約120億歐元。
+IELTS P5 S1: The ESRI recommends that the Government save a larger proportion of corporation tax and run larger surpluses.
+    zh: ESRI建議政府把更大比例的公司稅存起來，並維持更大的盈餘。
+IELTS P5 S2: ESRI economist Alan Barrett suggests that the underlying deficit be reduced gradually to zero over five to ten years.
+    zh: ESRI經濟學家艾倫・巴瑞特建議在五到十年內把基本赤字逐步降到零。
+IELTS P5 S3: Nevertheless, the institute maintains that a downturn need not be catastrophic, particularly if spending is controlled promptly.
+    zh: 儘管如此，該機構堅稱，經濟下滑不一定會是災難性的，特別是如果能及時控制支出的話。
+
+## reading questions (file reason/2026-12-18.json)
+Q1 [main]: What is the main idea of the passage?
+   A. The ESRI warns that Ireland relies too heavily on tech companies' corporation tax and should save more of it.  <- answer
+   B. The ESRI predicts that the AI bubble will burst next year and cause a deep recession in Ireland.
+   C. Corporation tax now makes up a smaller share of Irish tax receipts than the EU average.
+   D. Google, Meta, Microsoft and Amazon plan to leave Ireland because of high taxes.
+   explanation: The ESRI says Ireland "has become excessively dependent on corporation tax paid by multinational technology firms" and "recommends that the Government save a larger proportion of corporation tax and run larger surpluses".
+Q2 [infer]: What can be inferred about the ESRI's view of current government spending?
+   A. It believes spending should rise faster to support household consumption.
+   B. It believes the economy is too weak to cope without extra spending.
+   C. It thinks the Government is adding more stimulus than the growing economy needs.  <- answer
+   D. It thinks spending cuts must be made immediately to eliminate the deficit this year.
+   explanation: The institute notes "the economy is growing above its trend rate, while government expenditure is rising" and "therefore argues that this degree of stimulus is unnecessary".
+Q3 [tone]: What is the overall tone of the ESRI's warning as presented in the passage?
+   A. Panicked and alarmist
+   B. Cautious but measured  <- answer
+   C. Enthusiastic and optimistic
+   D. Dismissive and sarcastic
+   explanation: The ESRI warns the State "could lose billions" but also suggests reducing the deficit "gradually" and "maintains that a downturn need not be catastrophic, particularly if spending is controlled promptly".
+
 
 # 2026-12-18-tw-1  (region TW)
 date: 2026-12-18 | rank: 1 | topic: 政治 | main level: B2
