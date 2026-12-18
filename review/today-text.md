@@ -856,6 +856,26 @@ IELTS P5 S1: For Taiwan, the practical implications could be substantial.
 IELTS P5 S2: Faster procurement would allow the island to strengthen its defences more rapidly, although the final impact will depend on how quickly the US government processes individual sales.
     zh: 更快的採購能讓台灣更迅速地強化防衛，不過最終影響將取決於美國政府處理個別軍售的速度。
 
+## reading questions (file reason/2026-12-18.json)
+Q1 [main]: What is the main development reported in the passage?
+   A. The US House passed a bill concerning defence sales to Taiwan.  <- answer
+   B. Taiwan's legislature passed a bill on US elections.
+   C. The US Senate voted to cancel the bill.
+   D. The US president announced that the law had been repealed.
+   explanation: The opening reports that the US House passed the PORCUPINE Act. The article does not describe a vote in Taiwan, a Senate rejection or a repeal.
+Q2 [infer]: What does the passage suggest about the bill's status after Wednesday's vote?
+   A. It had already taken effect before the vote.
+   B. The House vote was the first action either chamber had taken.
+   C. A presidential decision was still ahead.  <- answer
+   D. Congress had referred the matter to a court for review.
+   explanation: The opening says that the measure will be sent to the president, after action in both chambers. There is no indication that it was already law or that a court would decide its fate.
+Q3 [purpose]: Why does the writer include Representative Ami Bera's comments?
+   A. To criticise the House for using a voice vote
+   B. To explain how a supporter describes the bill's objective  <- answer
+   C. To announce that he had withdrawn his support
+   D. To compare the bill's popularity with that of other legislation
+   explanation: Bera describes the measure as intended to discourage a unilateral change to the status quo. His comments do not criticise the voting procedure, withdraw support or compare vote totals.
+
 
 # 2026-12-18-tw-2  (region TW)
 date: 2026-12-18 | rank: 2 | topic: 社會 | main level: B2
@@ -988,6 +1008,26 @@ IELTS P5 S1: Officials nevertheless set clear limits on the arrangement.
     zh: 不過，官員們仍為這項安排設下明確界線。
 IELTS P5 S2: Director-General Ho Shu-ping rejected the Chinese claim that Xiang'an could serve travellers from both sides of the strait, arguing that the two airports fulfil entirely different functions.
     zh: 民航局長何淑萍駁斥中方所稱翔安機場可服務兩岸旅客的說法，主張兩座機場的功能完全不同。
+
+## reading questions (file reason/2026-12-18.json)
+Q1 [main]: Why did Taiwan and China sign the agreement described in the passage?
+   A. To merge the two airports into one authority
+   B. To replace Kinmen's airport with a new international terminal
+   C. To coordinate air traffic for safety as a new airport opens near Kinmen  <- answer
+   D. To set a new fare for flights to Kinmen
+   explanation: The passage describes two nearby airports with overlapping flight paths and explains that the agreement addresses safety. It does not announce a merger, replacement terminal or fare changes.
+Q2 [infer]: What can be inferred about the likely relationship between the two airports?
+   A. The new airport is expected to replace all of Shangyi's services.
+   B. They will continue to fulfil different roles despite the need to coordinate.  <- answer
+   C. The coordination agreement ends the need to monitor noise.
+   D. Both airports are expected to handle the same volume of traffic.
+   explanation: Ho says the airports fulfil different functions, while the article explains why coordination is needed. It gives different traffic figures and says baseline noise is being recorded.
+Q3 [purpose]: Why does the writer mention Kinmen County's baseline noise measurements?
+   A. To show that the authorities are preparing to assess a possible effect of the new airport  <- answer
+   B. To show that both airports have already breached accepted standards
+   C. To explain why the agreement was signed on November 6
+   D. To suggest that the new airport will be closed at night
+   explanation: Baseline data provide a comparison for assessing noise once continuous operations begin. The passage does not say standards have already been breached or that the airport will close at night.
 
 
 # 2026-12-18-tw-3  (region TW)
@@ -1142,3 +1182,23 @@ IELTS P5 S1: Temperatures should recover on Tuesday and Wednesday, although a fu
     zh: 氣溫在星期二和星期三應會回升，不過預計12月24日還會有另一波東北季風增強。
 IELTS P5 S2: Meanwhile, the CWA recommends that people avoid street trees and flimsy buildings, secure outdoor belongings, drive with caution and consult public transport updates.
     zh: 在此同時，氣象署建議民眾避開行道樹和不牢固的建築，固定戶外物品，小心駕駛，並查看大眾運輸最新消息。
+
+## reading questions (file reason/2026-12-18.json)
+Q1 [main]: Which statement best summarises the passage?
+   A. Heavy rain and strong winds have prompted advisories, and much colder weather could follow on Sunday night.  <- answer
+   B. The coldest weather was expected on Friday afternoon before the rain started.
+   C. The wind advisory is expected to remain in effect through Thursday, December 24.
+   D. All regions are forecast to remain warm and dry throughout the weekend.
+   explanation: The opening describes current advisories and a colder spell at the weekend. Friday remains comparatively mild, the wind advisory ends on Saturday night, and showers are forecast.
+Q2 [infer]: What does Friday's relatively mild weather suggest about preparing for the weekend?
+   A. Warm conditions are expected to continue until Thursday.
+   B. Only the east is expected to become colder.
+   C. Friday's temperatures set the minimum for the next several days.
+   D. People should still prepare for a marked temperature drop after the front.  <- answer
+   explanation: The passage contrasts mild conditions on Friday with a front and a colder air mass. Lows in some areas could fall to around 10°C, so Friday's warmth is not expected to persist.
+Q3 [purpose]: Why does the writer mention that temperatures should recover on Tuesday and Wednesday?
+   A. To give the expiry time of Friday's heavy rain advisory
+   B. To explain why the front will not arrive until Thursday
+   C. To show that the coldest spell should ease before another monsoon surge  <- answer
+   D. To suggest that the next monsoon surge took place on Friday
+   explanation: The final paragraph places the recovery before another monsoon surge on December 24. It does not connect that recovery to the rain advisory or move the weekend front to Thursday.
