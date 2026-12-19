@@ -1,0 +1,195 @@
+{
+ "date": "2026-12-19",
+ "items": {
+  "2026-12-19": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "The Dáil has rejected a Bill that would have changed the rules on overseas troop deployments.",
+     "President Connolly has already referred the Defence (Amendment) Bill to the Supreme Court.",
+     "The Oireachtas has passed a Bill removing the UN element of the triple lock, and the President must now decide whether to sign it or refer it to the Supreme Court.",
+     "The United Nations has asked Ireland to send more troops on overseas missions."
+    ],
+    "a": 2,
+    "exp": "The passage says the Seanad \"has approved legislation to abolish the triple lock\" after a Dáil majority, and that the Bill \"has been presented to President Catherine Connolly\", who \"may either sign it into law or refer it to the Supreme Court\"."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about how the President is likely to make her decision?",
+    "opts": [
+     "She is expected to rely on whether there are genuine constitutional doubts rather than her earlier political opinion of the triple lock.",
+     "She is required to follow the advice of the Council of State.",
+     "She will refer the Bill because she supported the triple lock as a TD.",
+     "She can delay her decision until the opposition holds a referendum."
+    ],
+    "a": 0,
+    "exp": "Although she \"advocated retaining the triple lock as an Independent TD\", the passage stresses that \"a referral must be based on substantial doubts about constitutionality rather than on personal views\"."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer mention that presidents have referred legislation \"on 16 occasions in 88 years\"?",
+    "opts": [
+     "To show that the Supreme Court usually supports the Government.",
+     "To indicate that a referral would be relatively unusual, though not unprecedented.",
+     "To criticise previous presidents for interfering in legislation.",
+     "To prove that the Defence Bill will be found unconstitutional."
+    ],
+    "a": 1,
+    "exp": "The figure \"16 occasions in 88 years\" places a possible referral in historical context: it happens rarely, yet \"seven Bills were found to be unconstitutional\", so it is not unheard of."
+   }
+  ],
+  "2026-12-19-2": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "Aer Lingus cabin crew will strike on St Stephen's Day despite talks at the WRC.",
+     "Aer Lingus has cancelled thousands of Christmas flights because of staff shortages.",
+     "Fórsa has accepted 34 compulsory redundancies in exchange for higher pay.",
+     "Christmas strikes at Aer Lingus have been suspended after the airline withdrew planned compulsory redundancies."
+    ],
+    "a": 3,
+    "exp": "The passage opens by saying the industrial action \"has been suspended following a significant breakthrough\" and explains that \"Aer Lingus agreed to withdraw its redundancy notice\"."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about the dispute between Aer Lingus and Fórsa?",
+    "opts": [
+     "It has been fully and permanently resolved.",
+     "It has been eased for now, but further talks are still needed to settle it.",
+     "It was mainly about pay rises for cabin crew.",
+     "It will be decided by a court in January."
+    ],
+    "a": 1,
+    "exp": "The strikes were only \"suspended\", and \"both parties will now participate in an intensive process under the WRC, which is expected to conclude by the end of December\"."
+   },
+   {
+    "type": "tone",
+    "q": "How would you describe the tone of the passage?",
+    "opts": [
+     "Neutral and factual, reporting both sides' reactions to the deal.",
+     "Strongly critical of the union for threatening Christmas travel.",
+     "Sarcastic about the airline's promises to its staff.",
+     "Alarmed and pessimistic about future travel disruption."
+    ],
+    "a": 0,
+    "exp": "The writer simply reports that Hazel Nolan \"described the outcome as positive, whereas Aer Lingus emphasised that the agreement would safeguard Christmas travel\", without taking a side."
+   }
+  ],
+  "2026-12-19-3": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "The Central Bank expects energy prices to fall sharply in 2027.",
+     "The Central Bank forecasts that inflation will outpace income growth in 2027, mainly because of energy costs, although employment remains strong.",
+     "Irish unemployment is expected to rise to a record level next year.",
+     "The Government has met its housing target thanks to strong corporation tax revenue."
+    ],
+    "a": 1,
+    "exp": "The bank \"forecasts that inflation will exceed income growth\", the deterioration is \"largely attributable to energy costs\", yet \"the labour market remains strong\"."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about the Central Bank's view of corporation tax?",
+    "opts": [
+     "It considers the revenue too small to matter for the public finances.",
+     "It wants corporation tax rates to be increased immediately.",
+     "It believes the revenue will certainly keep growing.",
+     "It sees heavy dependence on this revenue as a risk to the public finances."
+    ],
+    "a": 3,
+    "exp": "The bank \"recommended that the Government reduce its reliance on corporation tax revenue\", which implies it regards that reliance, around \"€35 billion this year\", as risky."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer mention Ireland's \"substantial reliance on imported fossil fuels\"?",
+    "opts": [
+     "To explain why Ireland is particularly exposed to the rise in oil and gas prices.",
+     "To argue that Ireland should stop importing energy altogether.",
+     "To show that Ireland's inflation is lower than in other countries.",
+     "To praise the Government's energy policy."
+    ],
+    "a": 0,
+    "exp": "After noting oil prices up \"approximately 48%\" and gas \"approximately 84%\", the writer says this reliance \"has made it particularly vulnerable\"."
+   }
+  ],
+  "2026-12-19-4": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "Intel has decided to close its factory at Leixlip.",
+     "Foreign investment in Ireland fell in 2026 because of cyber threats.",
+     "Foreign investment in Ireland hit a record in 2026, although net job creation was modest and there are risks linked to the AI boom.",
+     "IDA Ireland has stopped supporting companies entering the Irish market for the first time."
+    ],
+    "a": 2,
+    "exp": "The passage reports \"a record level\" of 335 projects, but adds that \"net job creation amounted to only 2,344\" and that the ESRI warned of exposure \"if the AI bubble were to burst\"."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred from the gap between potential and net job figures?",
+    "opts": [
+     "Many jobs created by new projects were offset by job losses elsewhere, including in technology.",
+     "IDA Ireland made an error in counting the 335 projects.",
+     "All 17,230 jobs have already been filled.",
+     "OpenAI's headquarters will employ most of the new workers."
+    ],
+    "a": 0,
+    "exp": "The projects \"have the potential to create 17,230 jobs\", yet net creation was \"only 2,344, while employment in the technology sector declined by 1%\", so losses largely cancelled out gains."
+   },
+   {
+    "type": "tone",
+    "q": "Which best describes the writer's overall tone?",
+    "opts": [
+     "Entirely celebratory about Ireland's economic future.",
+     "Hostile towards multinational companies.",
+     "Indifferent to the economic figures being reported.",
+     "Balanced, presenting the record results alongside clear warnings."
+    ],
+    "a": 3,
+    "exp": "Positive figures such as \"a substantial €3.2 billion\" are followed by \"Nevertheless, the employment figures were less impressive\" and the ESRI's warning about \"Ireland's exposure\"."
+   }
+  ],
+  "2026-12-19-world": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "The UN has decided to expand UNIFIL to 45,000 personnel.",
+     "Israel and Hezbollah have jointly welcomed the end of UNIFIL.",
+     "Russia and China vetoed a French resolution on Lebanon.",
+     "The UN Security Council has voted to wind down its almost 50-year peacekeeping mission in Lebanon during 2027."
+    ],
+    "a": 3,
+    "exp": "The council \"adopted a resolution establishing the terms for the gradual withdrawal of its peacekeeping force from Lebanon during 2027, thereby concluding a mission that has lasted almost five decades\"."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred from the reaction of the Lebanese Prime Minister?",
+    "opts": [
+     "He wanted UNIFIL to leave immediately on 31 December.",
+     "He believes a gradual withdrawal is better for Lebanon's security than a sudden one.",
+     "He agrees with Israel that UNIFIL was a failure.",
+     "He opposed the resolution but accepted it reluctantly."
+    ],
+    "a": 1,
+    "exp": "Nawaf Salam \"welcomed the decision, stating that it would help to avert a security vacuum\", which suggests he values the gradual, managed withdrawal."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer include the views of Danny Danon and Hezbollah?",
+    "opts": [
+     "To show that the resolution has received criticism from different sides.",
+     "To prove that the resolution was rejected by the Security Council.",
+     "To explain how UNIFIL personnel are chosen.",
+     "To suggest that Israel and Hezbollah drafted the resolution."
+    ],
+    "a": 0,
+    "exp": "Introduced by \"Conversely\", Danon \"characterised UNIFIL as a failure, while Hezbollah described the resolution as dangerous\", contrasting with Lebanon's welcome."
+   }
+  ]
+ }
+}
