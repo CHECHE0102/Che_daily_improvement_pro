@@ -46,7 +46,7 @@ A2 P4 S2: She will meet her advisers, the Council of State, on Tuesday.
 A2 P4 S3: She can sign the law or send it to the Supreme Court.
     zh: 她可以簽署這項法律，或把它送交最高法院。
 A2 P4 S4: She must decide by Christmas Day.
-    zh: 她必須在聖誕節之前做出決定。
+    zh: 她必須最遲於聖誕節當天做出決定。
 
 ## level B1
 B1 P1 S1: The Seanad voted on Friday to end the triple lock, a rule that controls when Irish soldiers can serve abroad.
@@ -83,7 +83,7 @@ B1 P5 S4: She has until Christmas Day to decide.
     zh: 她必須在聖誕節之前做決定。
 B1 P6 S1: As a TD, Ms Connolly supported keeping the triple lock.
     zh: 擔任國會議員時，康諾利支持保留三重鎖。
-B1 P6 S2: However, a president can only send a law to the court if she has doubts about the Constitution, not because of her own views.
+B1 P6 S2: However, a president can only send a law to the court if she has doubts about whether the law is constitutional, not because of her own views.
     zh: 然而，總統只有在對法律是否合憲有疑慮時，才能把法律送交法院，而不能因為個人觀點。
 B1 P6 S3: Tánaiste Simon Harris says he is confident she will sign it.
     zh: 副總理西蒙·哈里斯說，他有信心她會簽署。
@@ -95,8 +95,8 @@ B2 P1 S2: The Defence (Amendment) Bill 2026 passed by 33 votes to 17 on Friday, 
     zh: 《2026年國防（修正）法案》週五以33票對17票通過，此前眾議院上週以89票對76票批准。
 B2 P2 S1: Under the current system, more than 12 armed members of the Defence Forces can only be sent abroad with the approval of the Government, the Dáil and the United Nations.
     zh: 在現行制度下，超過12名武裝的國防軍成員只有在政府、眾議院和聯合國都批准時，才能被派往海外。
-B2 P2 S2: The new legislation removes the requirement for a UN mandate.
-    zh: 新法例取消了需要聯合國授權的要求。
+B2 P2 S2: The bill would remove the requirement for a UN mandate.
+    zh: 這項法案將取消需要聯合國授權的要求。
 B2 P3 S1: Ministers argue that the change is necessary because permanent members of the UN Security Council can use their veto to block peacekeeping missions.
     zh: 部長們主張這項改變是必要的，因為聯合國安理會常任理事國可以用否決權阻擋維和任務。
 B2 P3 S2: In their view, Ireland should not allow other countries to decide where its soldiers serve.
@@ -203,7 +203,7 @@ file: articles/2026-12-19-2.json
 Aer Lingus Christmas Strikes Called Off After Deal to Protect 34 Jobs
 
 ## summaries
-- summaryEn: Aer Lingus strikes at Christmas are off because 34 workers will keep jobs in the airline.
+- summaryEn: Aer Lingus strikes at Christmas are off because 34 workers will be offered other jobs in the airline.
 - summaryZh: 愛爾蘭航空與工會達成協議，34人免遭裁員，聖誕節罷工暫停。
 - summaryJa: エアリンガスが34人の強制解雇を撤回し、クリスマスのストライキは中止された。
 - summaryKo: 에어링구스가 34명 강제 해고를 철회해 크리스마스 파업이 중단됐다.
@@ -237,8 +237,8 @@ A2 P4 S1: The two sides talked through the night at the Workplace Relations Comm
     zh: 雙方在勞資關係委員會談了一整夜。
 A2 P4 S2: Now the 34 workers will get new jobs and training inside the airline.
     zh: 現在這34名員工將在公司內部得到新工作和培訓。
-A2 P4 S3: Aer Lingus says Christmas travel is now safe.
-    zh: 愛爾蘭航空說聖誕節的旅行現在不受影響了。
+A2 P4 S3: Aer Lingus says Christmas flights will go ahead as normal.
+    zh: 愛爾蘭航空說聖誕節航班會照常飛行。
 A2 P4 S4: Talks will continue until the end of December.
     zh: 談判將持續到12月底。
 
@@ -270,7 +270,7 @@ B1 P5 S2: Fórsa called it a positive result, and Aer Lingus said Christmas trav
 B2 P1 S1: Industrial action planned at Aer Lingus over the Christmas period has been suspended after what the union Fórsa called a breakthrough at the Workplace Relations Commission (WRC).
     zh: 在Fórsa工會所稱的勞資關係委員會（WRC）談判突破後，愛爾蘭航空在聖誕期間的勞工行動已被暫停。
 B2 P2 S1: Cabin crew and administrative staff had been due to hold a 12-hour stoppage on 23 December and a 14-hour strike on St Stephen's Day, as well as a work-to-rule.
-    zh: 空服員和行政人員原定在12月23日停工12小時、在聖史蒂芬節罷工14小時，並同時進行依法工作（怠工）。
+    zh: 空服員和行政人員原定在12月23日停工12小時、在聖史蒂芬節罷工14小時，並同時進行按章工作。
 B2 P2 S2: Fórsa had warned that the action could disrupt the plans of thousands of passengers.
     zh: Fórsa曾警告這些行動可能打亂數千名旅客的計畫。
 B2 P3 S1: The dispute centred on the airline's plan to make 34 employees compulsorily redundant in January.
@@ -352,7 +352,7 @@ Central Bank Warns Prices Will Rise Faster Than Incomes in 2027
 
 ## summaries
 - summaryEn: The Central Bank says prices will rise faster than incomes in 2027, so many families will have less to spend.
-- summaryZh: 央行警告2027年物價漲幅將超過收入，多數家庭實質收入下降。
+- summaryZh: 央行警告2027年物價漲幅將超過收入增幅，多數家庭實質收入下降。
 - summaryJa: 中央銀行は、2027年は物価上昇が所得の伸びを上回り、多くの世帯の実質所得が減ると警告した。
 - summaryKo: 중앙은행은 2027년 물가 상승이 소득 증가를 앞질러 대부분 가구의 실질소득이 줄 것이라고 경고했다.
 - summaryEs: El Banco Central advierte que en 2027 los precios subirán más rápido que los ingresos de los hogares.
@@ -484,7 +484,7 @@ Q2 [infer]: What can be inferred about the Central Bank's view of corporation ta
    B. It wants corporation tax rates to be increased immediately.
    C. It believes the revenue will certainly keep growing.
    D. It sees heavy dependence on this revenue as a risk to the public finances.  <- answer
-   explanation: The bank "recommended that the Government reduce its reliance on corporation tax revenue", which implies it regards that reliance, around "€35 billion this year", as risky.
+   explanation: The bank "recommended that the Government reduce its reliance on corporation tax revenue", which implies it sees overreliance as risky. The €35 billion figure is the forecast for corporation tax receipts this year.
 Q3 [purpose]: Why does the writer mention Ireland's "substantial reliance on imported fossil fuels"?
    A. To explain why Ireland is particularly exposed to the rise in oil and gas prices.  <- answer
    B. To argue that Ireland should stop importing energy altogether.
@@ -570,8 +570,10 @@ B2 P1 S1: Multinational investment in Ireland reached a record level in 2026, wi
     zh: 跨國企業在愛爾蘭的投資於2026年達到創紀錄水準，愛爾蘭投資發展局支持了335項投資，比去年增加4%。
 B2 P1 S2: These projects have the potential to create 17,230 new jobs, and 85 of them came from companies new to Ireland.
     zh: 這些項目有可能創造17,230個新工作，其中85項來自首次來愛爾蘭的公司。
-B2 P2 S1: Multinationals also committed an unprecedented €3.2 billion to research, development and innovation across 98 projects, 28% more than the previous year.
-    zh: 跨國企業也在98個項目中承諾投入前所未有的32億歐元於研發與創新，項目數比前一年多28%。
+B2 P2 S1: IDA Ireland secured 98 research, development and innovation projects, nearly 23% more than in 2025.
+    zh: 愛爾蘭投資發展局爭取到98項研發與創新計畫，比2025年多近23%。
+B2 P2 S2: Future investment commitments for those projects reached a record €3.2 billion, up 28%.
+    zh: 這些計畫的未來投資承諾創新高，達32億歐元，比前一年增加28%。
 B2 P3 S1: Major announcements included Intel's €5 billion investment at Leixlip, Novo Nordisk's €432 million expansion in Athlone, and OpenAI's new European headquarters in Dublin, which will have 250 roles.
     zh: 重大宣布包括英特爾在利克斯利普的50億歐元投資、諾和諾德在阿斯隆的4.32億歐元擴建，以及OpenAI在都柏林、將有250個職位的歐洲新總部。
 B2 P4 S1: Employment in IDA client companies rose to 318,294, although net job creation was a modest 2,344 and employment in the tech sector fell by 1%.
@@ -588,8 +590,10 @@ C1 P1 S1: Foreign direct investment into Ireland hit a record high in 2026, with
     zh: 2026年外國直接投資愛爾蘭創下新高，愛爾蘭投資發展局支持了335個項目，比前一年增加4%。
 C1 P1 S2: Collectively, they could generate 17,230 jobs, and 85 came from firms setting up in Ireland for the first time.
     zh: 這些項目合計可創造17,230個工作，其中85個來自首次在愛爾蘭設點的公司。
-C1 P2 S1: Multinationals also pledged an unprecedented €3.2 billion to research, development and innovation across 98 projects, a 28% jump on last year.
-    zh: 跨國企業也承諾在98個項目中投入前所未有的32億歐元於研發與創新，比去年大增28%。
+C1 P2 S1: IDA Ireland secured 98 research, development and innovation projects, nearly 23% more than in 2025.
+    zh: 愛爾蘭投資發展局爭取到98項研發與創新計畫，比2025年多近23%。
+C1 P2 S2: Future investment commitments for those projects reached a record €3.2 billion, up 28%.
+    zh: 這些計畫的未來投資承諾創新高，達32億歐元，比前一年增加28%。
 C1 P3 S1: Among the headline commitments were Intel's €5 billion investment at Leixlip, Novo Nordisk's €432 million expansion in Athlone and OpenAI's decision to establish its European headquarters in Dublin, creating 250 roles.
     zh: 重點承諾包括英特爾在利克斯利普的50億歐元投資、諾和諾德在阿斯隆的4.32億歐元擴建，以及OpenAI決定在都柏林設立歐洲總部，創造250個職位。
 C1 P4 S1: Yet the headline figures conceal a more muted picture on jobs: net job creation amounted to just 2,344, and employment in the technology sector slipped by 1%.
@@ -606,8 +610,10 @@ IELTS P1 S1: Foreign direct investment in Ireland reached a record level in 2026
     zh: 2026年愛爾蘭的外國直接投資達到創紀錄水準，愛爾蘭投資發展局支持了335個項目，比前一年增加4%。
 IELTS P1 S2: These investments have the potential to create 17,230 jobs, and 85 of them were made by companies entering the Irish market for the first time.
     zh: 這些投資有可能創造17,230個工作，其中85項由首次進入愛爾蘭市場的公司進行。
-IELTS P2 S1: In addition, multinationals committed a substantial €3.2 billion to research, development and innovation across 98 projects, representing a 28% rise.
-    zh: 此外，跨國企業在98個項目中承諾投入可觀的32億歐元於研發與創新，增加了28%。
+IELTS P2 S1: IDA Ireland secured 98 research, development and innovation projects, nearly 23% more than in 2025.
+    zh: 愛爾蘭投資發展局爭取到98項研發與創新計畫，比2025年多近23%。
+IELTS P2 S2: Future investment commitments for those projects reached a record €3.2 billion, up 28%.
+    zh: 這些計畫的未來投資承諾創新高，達32億歐元，比前一年增加28%。
 IELTS P3 S1: Significant investments included €5 billion from Intel at Leixlip, €432 million from Novo Nordisk in Athlone and the establishment of OpenAI's European headquarters in Dublin, which will employ 250 people.
     zh: 重要投資包括英特爾在利克斯利普的50億歐元、諾和諾德在阿斯隆的4.32億歐元，以及OpenAI在都柏林設立歐洲總部，將僱用250人。
 IELTS P4 S1: Nevertheless, the employment figures were less impressive: net job creation amounted to only 2,344, while employment in the technology sector declined by 1%.
@@ -626,12 +632,12 @@ Q1 [main]: What is the main idea of the passage?
    C. Foreign investment in Ireland hit a record in 2026, although net job creation was modest and there are risks linked to the AI boom.  <- answer
    D. IDA Ireland has stopped supporting companies entering the Irish market for the first time.
    explanation: The passage reports "a record level" of 335 projects, but adds that "net job creation amounted to only 2,344" and that the ESRI warned of exposure "if the AI bubble were to burst".
-Q2 [infer]: What can be inferred from the gap between potential and net job figures?
-   A. Many jobs created by new projects were offset by job losses elsewhere, including in technology.  <- answer
+Q2 [infer]: Why should the potential jobs figure be read separately from the net job figure?
+   A. The potential figure describes jobs the new projects could create, while the net figure describes actual employment change this year.  <- answer
    B. IDA Ireland made an error in counting the 335 projects.
    C. All 17,230 jobs have already been filled.
    D. OpenAI's headquarters will employ most of the new workers.
-   explanation: The projects "have the potential to create 17,230 jobs", yet net creation was "only 2,344, while employment in the technology sector declined by 1%", so losses largely cancelled out gains.
+   explanation: The 17,230 figure is potential job creation from the projects. The 2,344 figure is the net change already recorded, so the two cannot be subtracted to estimate job losses.
 Q3 [tone]: Which best describes the writer's overall tone?
    A. Entirely celebratory about Ireland's economic future.
    B. Hostile towards multinational companies.
@@ -715,7 +721,7 @@ B1 P5 S2: Met Éireann says it has no plans to name a Storm Chloe for now.
 B2 P1 S1: Met Éireann has issued a Status Yellow wind warning for Clare, Donegal, Galway, Kerry, Mayo and Sligo, covering the entire western seaboard.
     zh: 愛爾蘭氣象局對克萊爾、多尼戈爾、高威、凱里、梅奧和斯萊戈發布黃色強風警報，涵蓋整個西部沿海。
 B2 P2 S1: The warning is valid from 5pm on Saturday 19 December until 5am on Sunday 20 December, and The Irish Times reports that it also applies to Sunday night at the same times.
-    zh: 警報有效時間為12月19日星期六下午5點至12月20日星期日早上5點，《愛爾蘭時報》報導，週日晚上同一時段也適用。
+    zh: 警報有效時間為12月19日星期六下午5點至12月20日星期日早上5點，《愛爾蘭時報》報導，週日下午5點至週一清晨5點另有同時段警報。
 B2 P2 S2: Strong northerly winds are forecast, particularly along coasts and in exposed areas, with gusts reaching gale force near the Atlantic.
     zh: 預計將有強勁北風，特別是沿海和空曠地區，大西洋沿岸陣風可達烈風等級。
 B2 P3 S1: Possible impacts include loose objects being displaced and difficult travelling conditions.
@@ -817,8 +823,8 @@ A2 P4 S1: The parties did not agree.
     zh: 各政黨意見不一。
 A2 P4 S2: The KMT first wanted NT$20,000 for each person.
     zh: 國民黨原本想每人發兩萬元。
-A2 P4 S3: The DPP did not vote.
-    zh: 民進黨沒有投票。
+A2 P4 S3: The DPP did not vote yes or no.
+    zh: 民進黨沒有投贊成票，也沒有投反對票。
 A2 P4 S4: The TPP voted no.
     zh: 民眾黨投下反對票。
 A2 P5 S1: Be careful of scams.
@@ -883,8 +889,8 @@ C1 P2 S2: The Cabinet intends to finance the handout from higher-than-expected t
     zh: 行政院打算以科技業蓬勃發展帶來的超預期稅收支應這筆普發現金。
 C1 P3 S1: Eligibility is broad and not means-tested.
     zh: 發放範圍廣泛，且不設排富條款。
-C1 P3 S2: Alongside citizens with household registration, it extends to nationals without household registration who hold residence permits, foreign nationals with permanent residency and the foreign or Chinese spouses of Taiwanese citizens.
-    zh: 除設有戶籍的國民外，也涵蓋無戶籍但持居留證的國民、具永久居留資格的外籍人士，以及台灣公民的外籍或陸籍配偶。
+C1 P3 S2: Alongside citizens with household registration, it extends to nationals without household registration who hold residence permits, foreign nationals with permanent residency and the foreign or Chinese spouses of Taiwanese citizens who hold residence permits.
+    zh: 除設有戶籍的國民外，也涵蓋無戶籍但持居留證的國民、具永久居留資格的外籍人士，以及持居留證的台灣公民外籍或陸籍配偶。
 C1 P4 S1: President Lai Ching-te has instructed agencies to accelerate preparations so that payments land before Lunar New Year on February 6, while lamenting that the review of the general budget remains unfinished as the year draws to a close.
     zh: 賴清德總統已指示各機關加速準備，讓款項在2月6日農曆新年前入帳，同時感嘆在年關將近之際，總預算審查仍未完成。
 C1 P5 S1: The episode caps a protracted standoff.
@@ -903,8 +909,8 @@ IELTS P2 S2: The relatively narrow base of support underlines the contentious na
     zh: 相對薄弱的支持基礎凸顯了這項方案的爭議性；行政院計畫以人工智慧熱潮帶來的稅收意外增加來支應。
 IELTS P3 S1: Crucially, the payment is not subject to any income threshold.
     zh: 關鍵在於，這筆款項不設任何所得門檻。
-IELTS P3 S2: Beneficiaries include citizens with household registration, nationals who hold residence permits, foreign nationals with permanent residency and the foreign or Chinese spouses of Taiwanese citizens.
-    zh: 受益對象包括設有戶籍的國民、持居留證的國民、具永久居留資格的外籍人士，以及台灣公民的外籍或陸籍配偶。
+IELTS P3 S2: Beneficiaries include citizens with household registration, nationals without household registration who hold residence permits, foreign nationals with permanent residency and the foreign or Chinese spouses of Taiwanese citizens who hold residence permits.
+    zh: 受益對象包括設有戶籍的國民、無戶籍但持居留證的國民、具永久居留資格的外籍人士，以及持居留證的台灣公民外籍或陸籍配偶。
 IELTS P4 S1: President Lai Ching-te has called on government agencies to expedite preparations so that the funds are disbursed before the holiday on February 6.
     zh: 賴清德總統呼籲各政府機關加速準備，讓款項在2月6日春節前撥付。
 IELTS P4 S2: Nevertheless, he voiced regret that the general budget review remains incomplete, which the Cabinet warns could disrupt other policies.
@@ -1112,7 +1118,7 @@ file: articles/2026-12-19-tw-3.json
 Strong Wind Advisory for 15 Areas as Winter's Strongest Cold Air Arrives
 
 ## summaries
-- summaryEn: ⚠️ Strong wind advisory for 15 cities and counties until Sunday night and a rain advisory for Taitung; winter's strongest cold air mass brings lows near 12°C by Monday morning.
+- summaryEn: ⚠️ Strong wind advisory for 15 cities and counties until Sunday night and a rain advisory for Taitung; the strongest cold air mass so far this winter brings lows near 12°C by Monday morning.
 - summaryZh: ⚠️ 15縣市陸上強風特報、台東大雨特報，入冬最強冷氣團今晚南下
 - summaryJa: ⚠️ 15県市に陸上強風特報、台東に大雨特報　今冬最強の寒気団が今夜南下
 - summaryKo: ⚠️ 15개 지역 육상 강풍 특보·타이둥 호우 특보, 올겨울 가장 강한 한기 오늘 밤 남하
@@ -1191,8 +1197,8 @@ B1 P5 S2: Keep warm, take care of older relatives and people with heart problems
 ## level B2
 B2 P1 S1: Taiwan's Central Weather Administration (CWA) issued a land strong wind advisory on Saturday morning for 15 cities and counties, valid until Sunday night.
     zh: 中央氣象署（CWA）星期六上午對15個縣市發布陸上強風特報，有效至星期日晚上。
-B2 P1 S2: Average winds of level 6 or gusts of level 8 are possible in New Taipei, Taoyuan, Hsinchu, Miaoli, Taichung, Changhua, Yunlin, Chiayi County, Tainan, Pingtung, Taitung, Hualien, Penghu and Matsu.
-    zh: 新北、桃園、新竹、苗栗、台中、彰化、雲林、嘉義縣、台南、屏東、台東、花蓮、澎湖和馬祖可能出現平均6級風或8級陣風。
+B2 P1 S2: Average winds of level 6 or gusts of level 8 are possible in places including New Taipei, Taoyuan, Hsinchu, Miaoli, Taichung, Changhua, Yunlin, Chiayi County, Tainan, Pingtung, Taitung, Hualien, Penghu and Matsu.
+    zh: 包括新北、桃園、新竹、苗栗、台中、彰化、雲林、嘉義縣、台南、屏東、台東、花蓮、澎湖和馬祖等地可能出現平均6級風或8級陣風。
 B2 P2 S1: The CWA also issued a rain advisory for Taitung County, valid until late Saturday afternoon, warning that Orchid Island could see short bursts of heavy rain from active convective clouds.
     zh: 氣象署也對台東縣發布降雨特報，有效至星期六下午稍晚，提醒蘭嶼可能因旺盛的對流雲系出現短延時強降雨。
 B2 P3 S1: The winds come ahead of a cold front that will sweep across Taiwan on Saturday evening.

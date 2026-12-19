@@ -4,6 +4,7 @@ A line lists every article that uses this sense; a confirmed fix applies to all 
 format: article:key (one or more) | base | pos | lvl | en | zh | ja | ko | es | hi | ex | syn | ant | col
 In a report use article = the first article id of the line and where = "gloss:<key>.<field>".
 
+2026-12-19-tw-1:ching-te | Ching-te | n. | PN | part of the name of Taiwan's president, Lai Ching-te | 清德（賴清德） | 清徳（頼清徳） | 칭더(라이칭더) | Ching-te | चिंग-ते |  |  |  | 
 2026-12-19-tw-1:lunar | lunar | adj. | B2 | based on the moon (Lunar New Year) | 農曆的 | 旧暦の | 음력의 | lunar | चंद्र | Families meet at Lunar New Year. | moon-based | solar | Lunar New Year, lunar calendar
 2026-12-19-tw-1:tpp | TPP | n. | PN | the Taiwan People's Party, a smaller opposition party | 民眾黨 | 民衆党 | 민중당 | TPP | टीपीपी |  |  |  | 
 2026-12-19-tw-1:handout | handout | n. | B2 | money or goods given free, often by a government | （政府）發放的錢；補助 | 給付金 | 지원금 | ayuda en efectivo | नकद सहायता | The cash handout will help many families. | payout, payment, grant |  | cash handout, government handout
@@ -52,12 +53,12 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-12-19-tw-1:disbursed | disburse | v. | C2 | paid out from a fund | 撥付；發放 | 支給される | 지급되다 | desembolsado | वितरित किया गया | The grants will be disbursed next month. | paid out, distributed, released | withheld | disburse funds, disburse payments
 2026-12-19-tw-1:sides | side | n. | A2 | groups with different views in a debate | 陣營；方面 | 陣営 | 진영 | lados | पक्ष | People on both sides want peace. | camps, parties, groups |  | on both sides, take sides
 2026-12-19-tw-1:separation | separation | n. | C1 | the keeping apart of things (separation of powers) | 分立（separation of powers：權力分立） | 分立 | 분립 | separación | पृथक्करण | The separation of powers protects democracy. | division, split | union | separation of powers
-2026-12-19-tw-2:discount | discount | n. | B2 | discount rate: the interest rate a central bank charges banks | 重貼現（重貼現率） | 割引（公定歩合） | 재할인 | descuento | छूट (डिस्काउंट दर) | The discount rate rose to 2.125%. | reduction, rebate | premium | discount rate
+2026-12-19-tw-2:discount | discount | n. | B2 | discount rate: the interest rate a central bank charges banks | 重貼現（重貼現率） | 割引（公定歩合） | 재할인 | descuento | छूट (डिस्काउंट दर) | The discount rate rose to 2.125%. | reduction, bank rate | premium | discount rate
 2026-12-19-tw-2:yang | Yang | n. | PN | family name of Taiwan's central bank governor, Yang Chin-long | 楊（楊金龍） | 楊（楊金龍） | 양(양진룽) | Yang | यांग |  |  |  | 
 2026-12-19-tw-2:chin-long | Chin-long | n. | PN | part of the name of Taiwan's central bank governor, Yang Chin-long | 金龍（楊金龍） | 金龍（楊金龍） | 진룽(양진룽) | Chin-long | चिन-लॉन्ग |  |  |  | 
 2026-12-19-tw-2:home's | home | n. | A1 | belonging to a house or flat | 房屋的 | 住宅の | 주택의 | de la vivienda | घर का | The bank checks the home's value first. | house's, property's |  | the home's value
 2026-12-19-tw-2:luxury | luxury | adj. | B1 | very expensive and comfortable | 豪宅的；奢侈的 | 高級な | 고급의 | de lujo | विलासिता | He bought a luxury flat in Taipei. | expensive, high-end, upmarket | cheap, basic | luxury homes, luxury goods
-2026-12-19-tw-2:basis | basis | n. | C1 | basis point: one hundredth of one percent | 基（basis point：基點，0.01%） | ベーシス | 베이시스 | básico | आधार | Rates rose by 25 basis points. | base |  | basis points
+2026-12-19-tw-2:basis | basis | n. | C1 | basis point: one hundredth of one percent | 基（basis point：基點，0.01%） | ベーシス | 베이시스 | punto básico (basis point) | आधार | Rates rose by 25 basis points. | base |  | basis points
 2026-12-19-tw-2:treats | treat | v. | B1 | considers something in a particular way | 視為 | みなす | 간주하다 | considera | मानता है | The bank treats 2% as a warning sign. | regards, sees, considers | ignores | treats as
 2026-12-19-tw-2:sign | sign | n. | A2 | something that shows something is happening | 跡象；信號 | 兆候 | 신호 | señal | संकेत | Rising prices are a warning sign. | signal, indication, warning |  | warning sign, a sign of
 2026-12-19-tw-2:comes | come | v. | A1 | happens | 發生；到來 | 起こる | 나오다 | llega | आता है | The news comes as prices keep rising. | happens, arrives, occurs |  | comes as, comes after
@@ -85,12 +86,12 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-12-19-tw-3:gave | give | v. | A1 | issued or announced | 發布 | 出した | 내렸다 | dio | दी | The agency gave a warning this morning. | issued, announced |  | gave a warning, gave advice
 2026-12-19-tw-3:orchid | Orchid | n. | PN | Orchid Island (Lanyu), a small island off Taitung | 蘭（Orchid Island：蘭嶼） | 蘭（蘭嶼） | 란(란위) | Orquídea | ऑर्किड |  |  |  | 
 2026-12-19-tw-3:check | check | v. | A1 | check on: see if someone is all right | 探望（check on） | 様子を見る | 살펴보다 | ver cómo está | हालचाल लेना | Check on your neighbours in the cold. | look in on, visit | ignore | check on
-2026-12-19-tw-3:down | down | adv. | A1 | used with tie/fasten to mean fixing firmly | （tie/fasten down：固定住） | しっかり | 단단히 | bien | नीचे |  |  |  | 
+2026-12-19-tw-3:down | down | adv. | A1 | used with tie/fasten to mean fixing firmly | （tie/fasten down：固定住） | しっかり | 단단히 | bien | मज़बूती से (बाँधना) |  |  |  | 
 2026-12-19-tw-3:level | level | n. | A2 | a number on a scale of wind strength | 級（風力） | （風力）〜級 | 등급 | nivel | स्तर | Winds may reach level 8. | force, grade |  | level 6, level 8
 2026-12-19-tw-3:see | see | v. | A1 | to experience weather or an event | 出現；遭遇 | 見舞われる | 맞다 | ver | देखना | The north could see heavy rain. | get, experience, have |  | see rain, see snow
 2026-12-19-tw-3:bursts | burst | n. | B2 | short sudden periods of something | 陣；一陣（雨） | 一時的な強まり | 한바탕 | ráfagas | बौछारें | Short bursts of rain hit the island. | spells, outbreaks, spurts |  | short bursts, bursts of rain
-2026-12-19-tw-3:followed | follow | v. | A2 | coming after something | 隨後是 | 続いて | 뒤이어 | seguido | के बाद | Rain followed by cold air is expected. | succeeded, trailed | preceded | followed by
-2026-12-19-tw-3:take | take | v. | A1 | take care of: look after | （take care of：照顧） | 気をつける | 돌보다 | cuidar | रखना | Take care of your grandparents. | look after |  | take care of
+2026-12-19-tw-3:followed | follow | v. | A2 | with something else coming next (followed by) | 隨後是 | 続いて | 뒤이어 | seguido | के बाद | Rain followed by cold air is expected. | succeeded, trailed | preceded | followed by
+2026-12-19-tw-3:take | take | v. | A1 | take care of: look after | （take care of：照顧） | 世話をする | 돌보다 | cuidar | देखभाल करना | Take care of your grandparents. | look after |  | take care of
 2026-12-19-tw-3:relatives | relative | n. | B1 | members of your family | 親戚 | 親戚 | 친척 | familiares | रिश्तेदार | Visit your elderly relatives this weekend. | family members, relations, kin | strangers | elderly relatives, close relatives
 2026-12-19-tw-3:open | open | v. | A1 | to move something so it is not closed | 打開 | 開ける | 열다 | abrir | खोलना | Open a window to let in fresh air. | unlock | close, shut | open a window, open the door
 2026-12-19-tw-3:heater 2026-12-19-tw-3:heaters | heater | n. | A2 | a machine that makes a room warm | 暖氣機；電暖器 | ヒーター | 난방기 | calefactor | हीटर | Turn off the heater before you sleep. | radiator, stove | cooler | electric heater, gas heater
@@ -111,6 +112,5 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-12-19-tw-3:lowlands | lowland | n. | C1 | low, flat areas of land | 低地；平地 | 低地 | 저지대 | tierras bajas | निचले इलाके | Lowlands near the coast can flood. | plains, flatlands | highlands, mountains | coastal lowlands
 2026-12-19-tw-3:clear | clear | adv. | B2 | steer clear of: avoid | 遠離（steer clear of：避開） | 避けて | 멀리 | lejos | दूर | Steer clear of fallen wires. | away | near | steer clear of
 2026-12-19-tw-3:snap | snap | n. | C1 | a short period (cold snap: a sudden cold spell) | 驟降（cold snap：寒流） | 寒波 | 한파 | ola | ठंड का दौर | The cold snap lasted three days. | spell, wave |  | cold snap
-2026-12-19-tw-3:cardiovascular | cardiovascular | adj. | C1 | related to the heart and blood vessels | 心血管的 | 心血管の | 심혈관의 | cardiovascular | हृदय-संबंधी | Cold weather is hard on cardiovascular patients. | heart-related, cardiac |  | cardiovascular disease, cardiovascular conditions
+2026-12-19-tw-3:cardiovascular | cardiovascular | adj. | C1 | related to the heart and blood vessels | 心血管的 | 心血管の | 심혈관의 | cardiovascular | हृदय-संबंधी | Cold weather is hard on cardiovascular patients. | heart-related, circulatory |  | cardiovascular disease, cardiovascular conditions
 2026-12-19-tw-3:ventilate | ventilate | v. | C1 | to let fresh air into a room | 使通風 | 換気する | 환기하다 | ventilar | हवादार करना | Ventilate the kitchen when you cook. | air, air out |  | ventilate a room, ventilate properly
-2026-12-19-tw-3:carbon | carbon | n. | B1 | a chemical element (carbon monoxide: a poisonous gas) | 碳（carbon monoxide：一氧化碳） | 炭素 | 탄소 | carbono | कार्बन | Carbon monoxide has no smell. | C |  | carbon monoxide, carbon emissions
