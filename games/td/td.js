@@ -162,7 +162,7 @@ const LAYOUTS=[
 function catmull(P,n){ const out=[]; for(let i=0;i<P.length-1;i++){ const p0=P[Math.max(0,i-1)],p1=P[i],p2=P[i+1],p3=P[Math.min(P.length-1,i+2)];
   for(let j=0;j<n;j++){ const s=j/n,s2=s*s,s3=s2*s; out.push([0,1].map(k=>.5*((2*p1[k])+(-p0[k]+p2[k])*s+(2*p0[k]-5*p1[k]+4*p2[k]-p3[k])*s2+(-p0[k]+3*p1[k]-3*p2[k]+p3[k])*s3))); } }
   out.push(P[P.length-1]); return out; }
-let PATH=[], SEG=[], PLEN=0, SPOTS=[], REC=null, LAYOUT=-1;
+let MAPP=Promise.resolve(), PATH=[], SEG=[], PLEN=0, SPOTS=[], REC=null, LAYOUT=-1;
 function pathAt(s){ s=Math.max(0,Math.min(PLEN-.01,s)); let lo=0,hi=SEG.length-1; while(lo<hi){ const m=(lo+hi+1)>>1; if(SEG[m].s<=s) lo=m; else hi=m-1; }
   const g=SEG[lo], f=(s-g.s)/g.l; return [g.a[0]+(g.b[0]-g.a[0])*f, g.a[1]+(g.b[1]-g.a[1])*f, g.b[0]-g.a[0]]; }
 function distToPath(x,y){ let d=1e9; for(const g of SEG){ const vx=g.b[0]-g.a[0],vy=g.b[1]-g.a[1],f=Math.max(0,Math.min(1,((x-g.a[0])*vx+(y-g.a[1])*vy)/(g.l*g.l||1))); d=Math.min(d,Math.hypot(x-g.a[0]-vx*f,y-g.a[1]-vy*f)); } return d; }
@@ -176,7 +176,7 @@ function setLayout(i,flip){ const key=i*2+(flip?1:0); if(key===LAYOUT){ SPOTS.fo
       if(px<70||px>900||py<95||py>505) continue; if(px<130&&Math.abs(py-PATH[PATH.length-1][1])<150) continue; if(px>820&&Math.abs(py-PATH[0][1])<115) continue; if((AVOID[key]||[]).some(([ax,ay,ar])=>Math.hypot(px-ax,py-ay)<ar)) continue; const dp=distToPath(px,py); if(dp<(BUILD[i]?52:58)||dp>88) continue; /* >88: swords and hammers (range 95) could not reach the road */ if(!canBuild(i,px,py)) continue; if(SPOTS.some(p=>Math.hypot(p.x-px,p.y-py)<92)) continue;
       SPOTS.push({x:Math.round(px),y:Math.round(py)}); break; } side=-side; }
   REC=SPOTS.reduce((b,p)=>cover(p.x,p.y,150)>cover(b.x,b.y,150)?p:b,SPOTS[0]);
-  drawMap(); }
+  MAPP=drawMap(); }
 /* finished art (Dot): assets/art/td/map-1.webp etc. Until it arrives the map is drawn here. */
 const ART={maps:MAPS.map(n=>A+"assets/art/td/"+n+".webp"),pad:A+"assets/art/td/pad.webp",gate:A+"assets/art/td/gate.webp",portal:A+"assets/art/td/portal.webp"};
 const loadImg=src=>new Promise(r=>{ const i=new Image(); i.onload=()=>r(i); i.onerror=()=>r(null); i.src=src; });
@@ -215,7 +215,7 @@ async function drawMap(){
     x.fillStyle="rgba(0,0,0,.18)"; x.beginPath(); x.ellipse(p.x,p.y+4,34,14,0,0,7); x.fill();
     x.fillStyle="#b9b2a3"; x.strokeStyle="#1B2421"; x.lineWidth=2.5; x.beginPath(); x.ellipse(p.x,p.y,32,13,0,0,7); x.fill(); x.stroke();
     x.fillStyle="#d4cdbd"; x.beginPath(); x.ellipse(p.x,p.y-2,24,8,0,0,7); x.fill(); }
-  document.getElementById("bg").src=c.toDataURL("image/jpeg",.86); c.width=c.height=0;
+  const bgi=document.getElementById("bg"); bgi.src=c.toDataURL("image/jpeg",.86); c.width=c.height=0; try{ await bgi.decode(); }catch(e){}
 }
 /* ================= layout ================= */
 const $=id=>document.getElementById(id), stage=$("stage"), cv=$("cv"); let FIT={s:1,rot:0}, Q=1;
@@ -244,9 +244,12 @@ function intro(done){
   const skip=e=>{ e.stopPropagation(); finish(); }; stage.addEventListener("pointerdown",skip,true); an[0].onfinish=finish; }
 function newGame(id){
   const L=level(id||"tut"); setLayout(L.layout,L.flip);
-  closeMenu(); $("banner").classList.remove("show"); G={L,shards:0,clock:0,money:TUNE.startMoney,lives:TUNE.lives,wave:0,units:[],mons:[],queue:[],fx:[],speed:1,paused:false,over:false,phase:"quiz",
+  closeMenu(); $("banner").classList.remove("show"); $("quiz").style.display="none"; G={L,shards:0,clock:0,money:TUNE.startMoney,lives:TUNE.lives,wave:0,units:[],mons:[],queue:[],fx:[],speed:1,paused:false,over:false,phase:"quiz",
     heroUsed:!HERO,bolts:0,boltArm:false,asked:0,right:0,miss:[],kills:0,bestLv:0,lastMiss:[],cards:[],saved:[],wl:0,wk:0,wlh:0,sel:null,slowAll:0};
-  $("help").textContent=t("help"); $("spd").textContent="1×"; $("pause").textContent="⏸"; $("shardp").style.display=L.mode==="shard"?"":"none"; updHud(); listenPre(); intro(()=>{ if(G&&G.L===L) startQuiz(); });
+  $("help").textContent=t("help"); $("spd").textContent="1×"; $("pause").textContent="⏸"; $("shardp").style.display=L.mode==="shard"?"":"none"; updHud(); listenPre();
+  /* the opening camera waits for this station's map, so it never pans over the previous one */
+  const bgi=$("bg"); bgi.style.visibility="hidden"; const go=()=>{ if(!G||G.L!==L) return; bgi.style.visibility=""; intro(()=>{ if(G&&G.L===L) startQuiz(); }); };
+  Promise.race([MAPP,new Promise(r=>setTimeout(r,4000))]).then(go);
 }
 function updHud(){ $("cards").innerHTML=G.cards.map((c,i)=>`<button data-card="${i}">🪄 ${c.w}</button>`).join(""); $("money").textContent=G.money; $("hp").textContent=G.lives;
   $("wv").textContent=t("wave",{n:Math.min(G.L.waves.length,G.wave+1),m:G.L.waves.length}); $("shard").textContent=G.shards; $("bolt").textContent=t("bolt",{n:G.bolts}); $("bolt").classList.toggle("on",G.boltArm);
