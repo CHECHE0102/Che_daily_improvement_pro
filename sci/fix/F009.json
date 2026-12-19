@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-19",
+ "time": "16:00",
+ "topic": "I'm agree vs I agree (opening test A: ask the viewer)",
+ "kind": "english",
+ "chip": "別再說錯",
+ "music": "pzLofi",
+ "sources": [
+  "https://dictionary.cambridge.org/dictionary/english/agree"
+ ],
+ "lines": [
+  {
+   "en": "Your coworker has a great idea. I'm agree, or I agree? Which one?",
+   "zh": "「我同意」是 I'm agree 還是 I agree？<b>你選哪個？</b>",
+   "key": [
+    "Which"
+   ],
+   "art": "(t, L, H) => { return H.spot(1) + H.at(540, H.CY + 200, 0.75, H.person(t, {shirt:'var(--sky)', hair:'#2B2B2B', mouth:'o'})) + H.bubble('Great idea! I ___!', H.C, H.CY - 380, 1, 70) + H.pill(\"I'm agree?\", H.C, H.CY - 240, 1, 72) + H.pill('I agree?', H.C, H.CY - 115, 1, 72, '#fff'); }"
+  },
+  {
+   "en": "Agree is already a verb, so no am.",
+   "zh": "<b>agree</b> 本身就是動詞，前面<b>不用 am</b>。",
+   "key": [
+    "verb"
+   ],
+   "art": "(t, L, H) => { const u = H.cl((t - .3) / .5, 0, 1); return H.spot(1) + H.pill(\"I'm agree\", H.C, H.CY - 280, 1, 84, '#fff') + H.cross(H.C, H.CY - 280, 100, u) + H.pill('agree = verb', H.C, H.CY - 40, H.pop(t, H.wt(L, 'verb') - .2), 80); }"
+  },
+  {
+   "en": "Just say: I agree, or I agree with you.",
+   "zh": "直接說 <b>I agree</b> 或 <b>I agree with you</b>。",
+   "key": [
+    "with"
+   ],
+   "art": "(t, L, H) => { return H.spot(1) + H.pill('I agree.', H.C, H.CY - 260, H.pop(t, .1), 90) + H.tick(H.C + 300, H.CY - 260, H.pop(t, .4) * .7) + H.pill('I agree with you.', H.C, H.CY - 30, H.pop(t, H.wt(L, 'with') - .2), 76, '#fff'); }"
+  },
+  {
+   "en": "Follow for the next one!",
+   "zh": "<b>追蹤</b>，下一個更好用！",
+   "key": [
+    "Follow"
+   ],
+   "art": "(t, L, H) => { return H.spot(1) + H.at(540, H.CY + 150, 0.8, H.person(t, {shirt:'#E8A33D', hair:'#7A4A2A', mouth:'smile', wave:true})) + H.bubble('Follow for the next one!', H.C, H.CY - 330, H.pop(t, .1), 64); }"
+  }
+ ],
+ "outro": {
+  "en": "Play a daily English quiz at binbindaily.com!",
+  "zh": "每天來 <b>binbindaily.com</b> 玩英文題！",
+  "key": [
+   "binbindaily"
+  ],
+  "art": "(t, L, H) => { const s = H.pop(t, 0, .5), u = H.fade(t, .3, .4); return H.spot(1) + H.at(H.C, H.CY - 170, .62 * s, H.phone(1, `<rect x='-150' y='-300' width='300' height='70' rx='20' fill='#14473A'/><rect x='-150' y='-190' width='300' height='110' rx='22' fill='#fff' stroke='#1B2421' stroke-width='6'/><rect x='-150' y='-50' width='300' height='90' rx='22' fill='#F2C230'/><rect x='-150' y='70' width='300' height='90' rx='22' fill='#fff' stroke='#1B2421' stroke-width='6'/><rect x='-150' y='190' width='300' height='90' rx='22' fill='#fff' stroke='#1B2421' stroke-width='6'/>`)) + `<g opacity='${u}'>${H.text('binbindaily.com', H.C, H.CY + 330, 92)}</g>`; }"
+ },
+ "caption": "🤝 同事提了一個好點子，你會說 I'm agree 還是 I agree？\n\nagree 本身就是動詞，前面不用加 am！\n✅ I agree. 我同意\n✅ I agree with you. 我同意你\n❌ I'm agree.\n\n📌 今天學到：\nI totally agree. 我完全同意\nI don't agree. 我不同意\n\n你選對了嗎？留言告訴我們 👇",
+ "yt_title": "「我同意」不是 I'm agree！少一個字才對 🤝 #Shorts",
+ "hashtags": "#英文 #英文學習 #常見錯誤 #英文口說 #打工度假 #遊學 #LearnEnglish #BinBinDaily"
+}
