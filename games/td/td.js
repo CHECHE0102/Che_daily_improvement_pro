@@ -264,7 +264,7 @@ function qFoot(){ $("qstat").textContent=t("right",{n:QZ.right})+(QZ.right?t("bo
 /* listening: the next word of each level is picked early and its recording fetched, so the sound plays without a wait */
 const LPRE=[];
 let LWAIT=Promise.resolve();
-function listenPre(qk){ if((qk||(G&&G.L.qk))!=="listen") return; for(let l=0;l<LVN.length;l++) if(!LPRE[l]&&WORDS[l].length){ const fr=WORDS[l].filter(o=>!(G.seen&&G.seen.has(o.w))), src=fr.length?fr:WORDS[l]; LPRE[l]=src[Math.random()*src.length|0]; const pr=PRE(LPRE[l].w); if(l===0) LWAIT=pr; } }
+function listenPre(qk){ if((qk||(G&&G.L.qk))!=="listen") return; for(let l=0;l<LVN.length;l++) if(!LPRE[l]&&WORDS[l].length){ const fr=WORDS[l].filter(o=>!(G&&G.seen&&G.seen.has(o.w))), src=fr.length?fr:WORDS[l]; LPRE[l]=src[Math.random()*src.length|0]; const pr=PRE(LPRE[l].w); if(l===0) LWAIT=pr; } }
 /* wrong options must really be wrong: no option may share a meaning (or a 2-character piece of one) or a word stem with the answer (CheChe 12/16) */
 const zSeg=z=>String(z).split(/[；;，,、\/]/).map(x=>x.trim()).filter(Boolean);
 const zBi=z=>{ const b=new Set(); for(const seg of zSeg(z)){ const c=seg.replace(/[^\u3400-\u9fff]/g,""); for(let i=0;i<c.length-1;i++) b.add(c.slice(i,i+2)); if(c.length===1) b.add(c); } return b; };
