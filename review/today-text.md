@@ -1,5 +1,776 @@
 # BinBin TEXT proofreading — 2026-12-19
-date: 2026-12-19 | 3 articles | read this WHOLE file, it is the complete job for today
+date: 2026-12-19 | 8 articles | read this WHOLE file, it is the complete job for today
+
+# 2026-12-19  (Ireland national)
+date: 2026-12-19 | rank: 1 | topic: 政治 | main level: B2
+file: articles/2026-12-19.json
+
+## title
+Seanad Votes to End the Triple Lock as President Prepares to Consult the Council of State
+
+## summaries
+- summaryEn: The Seanad voted to end the triple lock, and the President will now decide whether to sign the law.
+- summaryZh: 參議院通過廢除派兵海外的「三重鎖」，總統週二將召開國務委員會。
+- summaryJa: アイルランド上院は海外派兵の「トリプルロック」廃止を可決し、大統領が署名するかを判断する。
+- summaryKo: 아일랜드 상원이 해외 파병 '트리플 락' 폐지 법안을 통과시켰고, 이제 대통령이 서명 여부를 결정한다.
+- summaryEs: El Senado irlandés votó para eliminar el 'triple candado' para enviar tropas al extranjero; ahora decide la presidenta.
+- summaryHi: सीनेट ने विदेश में सैनिक भेजने के 'ट्रिपल लॉक' नियम को खत्म करने के लिए मतदान किया; अब राष्ट्रपति फैसला करेंगी।
+
+## sources
+- TheJournal.ie: https://www.thejournal.ie/council-of-state-president-catherine-connolly-triple-lock-bill-7262962-Dec2026/
+- TheJournal.ie: https://www.thejournal.ie/abolish-triple-lock-7263497-Dec2026/
+
+## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
+
+## level A2
+A2 P1 S1: Ireland's Seanad voted on Friday to end an old rule called the triple lock.
+    zh: 愛爾蘭參議院週五投票廢除一項名為「三重鎖」的舊規定。
+A2 P1 S2: The vote was 33 to 17.
+    zh: 投票結果是33票對17票。
+A2 P2 S1: Under the rule, Irish soldiers can only go on big peace missions abroad with three yeses.
+    zh: 根據這項規定，愛爾蘭士兵只有在得到三個「同意」後，才能出國參加大型維和任務。
+A2 P2 S2: The Government, the Dáil and the United Nations must all agree.
+    zh: 政府、眾議院和聯合國都必須同意。
+A2 P2 S3: The new law removes the United Nations part.
+    zh: 新法律取消了聯合國這一項。
+A2 P3 S1: The Government says other countries should not be able to stop Irish missions.
+    zh: 政府說，其他國家不應該能阻止愛爾蘭的任務。
+A2 P3 S2: Opposition parties are angry.
+    zh: 反對黨很憤怒。
+A2 P3 S3: They say the change hurts Irish neutrality, and they want a public vote.
+    zh: 他們說這項改變損害愛爾蘭的中立，並希望舉行公投。
+A2 P4 S1: Now President Catherine Connolly must decide.
+    zh: 現在總統凱瑟琳·康諾利必須做出決定。
+A2 P4 S2: She will meet her advisers, the Council of State, on Tuesday.
+    zh: 她將在週二與她的顧問團——國務委員會開會。
+A2 P4 S3: She can sign the law or send it to the Supreme Court.
+    zh: 她可以簽署這項法律，或把它送交最高法院。
+A2 P4 S4: She must decide by Christmas Day.
+    zh: 她必須在聖誕節之前做出決定。
+
+## level B1
+B1 P1 S1: The Seanad voted on Friday to end the triple lock, a rule that controls when Irish soldiers can serve abroad.
+    zh: 參議院週五投票廢除「三重鎖」，這是一項規範愛爾蘭士兵何時可以到海外服役的規定。
+B1 P1 S2: Senators passed the new law by 33 votes to 17.
+    zh: 參議員以33票對17票通過了這項新法律。
+B1 P1 S3: The Dáil had already approved it last week by 89 votes to 76.
+    zh: 眾議院上週已經以89票對76票通過。
+B1 P2 S1: Under the triple lock, a group of more than 12 armed Irish soldiers can only join a peace mission abroad if three bodies agree.
+    zh: 根據三重鎖，超過12名武裝愛爾蘭士兵的隊伍，只有在三個機構都同意時，才能加入海外維和任務。
+B1 P2 S2: These are the Government, the Dáil and the United Nations.
+    zh: 這三個機構是政府、眾議院和聯合國。
+B1 P2 S3: The new law removes the need for a United Nations decision.
+    zh: 新法律取消了需要聯合國決定的條件。
+B1 P3 S1: The Government says the change is needed because powerful countries on the UN Security Council can block missions with a veto.
+    zh: 政府說這項改變是必要的，因為聯合國安理會的強國可以用否決權阻擋任務。
+B1 P3 S2: It says Ireland should make its own decisions.
+    zh: 政府說愛爾蘭應該自己做決定。
+B1 P4 S1: Opposition parties strongly disagree.
+    zh: 反對黨強烈反對。
+B1 P4 S2: They say the change damages Ireland's neutrality and that the people should decide in a referendum.
+    zh: 他們說這項改變損害愛爾蘭的中立，應該由人民在公投中決定。
+B1 P4 S3: Opposition members walked out of both houses because the debate was cut short, and 59 changes to the law were never discussed.
+    zh: 反對派議員因為辯論被縮短而退出兩院，而且有59項修正案從未被討論。
+B1 P4 S4: There have also been protests.
+    zh: 也已經出現了抗議活動。
+B1 P5 S1: The law now goes to President Catherine Connolly.
+    zh: 這項法律現在交給總統凱瑟琳·康諾利。
+B1 P5 S2: She will meet the Council of State, a group of senior advisers, on Tuesday afternoon.
+    zh: 她將在週二下午與國務委員會（一群資深顧問）開會。
+B1 P5 S3: After that, she can sign the law or send it to the Supreme Court to check if it follows the Constitution.
+    zh: 之後，她可以簽署法律，或把它送交最高法院，審查它是否符合憲法。
+B1 P5 S4: She has until Christmas Day to decide.
+    zh: 她必須在聖誕節之前做決定。
+B1 P6 S1: As a TD, Ms Connolly supported keeping the triple lock.
+    zh: 擔任國會議員時，康諾利支持保留三重鎖。
+B1 P6 S2: However, a president can only send a law to the court if she has doubts about the Constitution, not because of her own views.
+    zh: 然而，總統只有在對法律是否合憲有疑慮時，才能把法律送交法院，而不能因為個人觀點。
+B1 P6 S3: Tánaiste Simon Harris says he is confident she will sign it.
+    zh: 副總理西蒙·哈里斯說，他有信心她會簽署。
+
+## level B2
+B2 P1 S1: The Seanad has voted to abolish the so-called triple lock, the rule that governs when Irish troops can be deployed on overseas missions.
+    zh: 參議院已投票廢除所謂的三重鎖，這項規定決定愛爾蘭部隊何時可以部署到海外任務。
+B2 P1 S2: The Defence (Amendment) Bill 2026 passed by 33 votes to 17 on Friday, after the Dáil approved it last week by 89 votes to 76.
+    zh: 《2026年國防（修正）法案》週五以33票對17票通過，此前眾議院上週以89票對76票批准。
+B2 P2 S1: Under the current system, more than 12 armed members of the Defence Forces can only be sent abroad with the approval of the Government, the Dáil and the United Nations.
+    zh: 在現行制度下，超過12名武裝的國防軍成員只有在政府、眾議院和聯合國都批准時，才能被派往海外。
+B2 P2 S2: The new legislation removes the requirement for a UN mandate.
+    zh: 新法例取消了需要聯合國授權的要求。
+B2 P3 S1: Ministers argue that the change is necessary because permanent members of the UN Security Council can use their veto to block peacekeeping missions.
+    zh: 部長們主張這項改變是必要的，因為聯合國安理會常任理事國可以用否決權阻擋維和任務。
+B2 P3 S2: In their view, Ireland should not allow other countries to decide where its soldiers serve.
+    zh: 在他們看來，愛爾蘭不應該讓其他國家決定其士兵在哪裡服役。
+B2 P4 S1: Opposition parties have fiercely criticised the plan, accusing the coalition of undermining Irish neutrality and calling for a referendum instead.
+    zh: 反對黨強烈批評這項計畫，指責執政聯盟破壞愛爾蘭的中立，並要求改以公投決定。
+B2 P4 S2: Opposition TDs and senators boycotted the final debates after the Government limited the time for discussion, leaving 59 amendments undebated.
+    zh: 在政府限制討論時間、使59項修正案未經辯論後，反對派眾議員和參議員杯葛了最後的辯論。
+B2 P4 S3: Protests have also been held against the plan.
+    zh: 也已經有人舉行抗議反對這項計畫。
+B2 P5 S1: The Bill has now been sent to President Catherine Connolly, who will convene the Council of State on Tuesday afternoon.
+    zh: 這項法案現已送交總統凱瑟琳·康諾利，她將在週二下午召開國務委員會。
+B2 P5 S2: She can either sign the Bill into law or refer it to the Supreme Court to test whether it is constitutional.
+    zh: 她可以簽署法案使其成為法律，或將其提交最高法院審查是否合憲。
+B2 P5 S3: Under the Constitution, she must make her decision by Christmas Day.
+    zh: 根據憲法，她必須在聖誕節之前做出決定。
+B2 P6 S1: Ms Connolly supported keeping the triple lock when she was an Independent TD.
+    zh: 康諾利擔任獨立派眾議員時支持保留三重鎖。
+B2 P6 S2: However, a president may only refer a Bill if she has doubts about its constitutionality, not because of personal opinions.
+    zh: 然而，總統只有在對法案是否合憲有疑慮時才可提交，不能基於個人意見。
+B2 P6 S3: Irish presidents have referred legislation to the Supreme Court 16 times, and seven of those Bills were found unconstitutional.
+    zh: 愛爾蘭歷任總統曾16次將法例提交最高法院，其中7項法案被裁定違憲。
+B2 P6 S4: Tánaiste Simon Harris says he is confident she will sign it.
+    zh: 副總理西蒙·哈里斯說，他有信心她會簽署。
+
+## level C1
+C1 P1 S1: The Seanad has voted to dismantle the so-called triple lock, the long-standing safeguard governing when Irish troops may be deployed overseas.
+    zh: 參議院已投票廢除所謂的三重鎖，這項長期存在的保障機制規範愛爾蘭部隊何時可以被派駐海外。
+C1 P1 S2: The Defence (Amendment) Bill 2026 cleared the upper house by 33 votes to 17 on Friday, following its passage through the Dáil last week by 89 votes to 76.
+    zh: 《2026年國防（修正）法案》週五以33票對17票在上議院過關，此前該法案上週已以89票對76票在眾議院通過。
+C1 P2 S1: At present, contingents of more than 12 armed personnel can be dispatched abroad only with the backing of the Government, the Dáil and the United Nations.
+    zh: 目前，超過12名武裝人員的分遣隊只有在政府、眾議院和聯合國都支持時，才能被派往海外。
+C1 P2 S2: The legislation scraps the third element: the requirement for a UN mandate.
+    zh: 這項法例廢除了第三個要素：需要聯合國授權的要求。
+C1 P3 S1: The Government contends that Ireland's foreign policy should not be held hostage by permanent members of the UN Security Council, any of which can wield a veto to thwart a peacekeeping mission.
+    zh: 政府主張，愛爾蘭的外交政策不應受制於聯合國安理會常任理事國，因為其中任何一國都能動用否決權阻撓維和任務。
+C1 P4 S1: Opposition parties have been vehement in their criticism, accusing the coalition of eroding Irish neutrality and insisting that such a fundamental change warrants a referendum.
+    zh: 反對黨的批評十分激烈，指責執政聯盟侵蝕愛爾蘭的中立，並堅稱如此根本性的改變應該舉行公投。
+C1 P4 S2: Opposition members boycotted the closing stages in both houses after debate was curtailed, leaving 59 amendments unexamined, and the plan has prompted street protests.
+    zh: 由於辯論被削減，反對派議員杯葛了兩院的最後階段，導致59項修正案未經審議，這項計畫也引發了街頭抗議。
+C1 P5 S1: The Bill now rests with President Catherine Connolly, who is to convene the Council of State on Tuesday afternoon.
+    zh: 這項法案現在交由總統凱瑟琳·康諾利處理，她將在週二下午召開國務委員會。
+C1 P5 S2: She may either sign it into law or refer it to the Supreme Court for a ruling on its constitutionality, and the constitutional deadline for her decision falls on Christmas Day.
+    zh: 她可以簽署使其成為法律，或將其提交最高法院裁定是否合憲，而憲法規定她做決定的期限正好是聖誕節。
+C1 P6 S1: Although Ms Connolly advocated retaining the triple lock during her years as an Independent TD, a referral can only be based on genuine constitutional doubt rather than personal conviction.
+    zh: 雖然康諾利在擔任獨立派眾議員期間主張保留三重鎖，但提交法院只能基於對憲法的真正疑慮，而非個人信念。
+C1 P6 S2: Presidents have made 16 such referrals in 88 years, with seven Bills struck down.
+    zh: 歷任總統在88年間共提交過16次，其中7項法案被判無效。
+C1 P6 S3: Tánaiste Simon Harris has said he is confident she will sign.
+    zh: 副總理西蒙·哈里斯表示，他有信心她會簽署。
+
+## level IELTS
+IELTS P1 S1: The Seanad has approved legislation to abolish the triple lock, a mechanism that has long regulated the overseas deployment of Irish troops.
+    zh: 參議院已通過立法廢除三重鎖，這一機制長期以來規範著愛爾蘭部隊的海外部署。
+IELTS P1 S2: The Defence (Amendment) Bill 2026 was passed by 33 votes to 17 on Friday, having previously secured a majority of 89 to 76 in the Dáil.
+    zh: 《2026年國防（修正）法案》週五以33票對17票通過，此前已在眾議院以89票對76票獲得多數支持。
+IELTS P2 S1: Under the existing framework, the deployment of more than 12 armed personnel is contingent upon approval from three bodies: the Government, the Dáil and the United Nations.
+    zh: 在現行框架下，部署超過12名武裝人員取決於三個機構的批准：政府、眾議院和聯合國。
+IELTS P2 S2: The legislation eliminates the requirement for a UN mandate, thereby leaving the decision entirely in domestic hands.
+    zh: 這項法例取消了聯合國授權的要求，從而讓決定權完全掌握在國內。
+IELTS P3 S1: According to the Government, the reform is necessary because any permanent member of the UN Security Council can currently veto a mission and, consequently, prevent Irish participation.
+    zh: 根據政府的說法，這項改革是必要的，因為目前聯合國安理會任何常任理事國都能否決任務，從而阻止愛爾蘭參與。
+IELTS P4 S1: Nevertheless, opposition parties maintain that the change undermines Ireland's long-standing neutrality and argue that a decision of this significance should be put to the people in a referendum.
+    zh: 然而，反對黨堅稱這項改變損害了愛爾蘭長期的中立，並主張如此重大的決定應交由人民公投。
+IELTS P4 S2: Opposition members boycotted the final stages after the Government restricted the time available for debate, with the result that 59 amendments were not considered, and the proposal has prompted public protests.
+    zh: 在政府限制辯論時間後，反對派議員杯葛了最後階段，結果有59項修正案未被審議，這項提案也引發了公眾抗議。
+IELTS P5 S1: The Bill has been presented to President Catherine Connolly, who will convene the Council of State on Tuesday afternoon.
+    zh: 法案已呈交總統凱瑟琳·康諾利，她將於週二下午召開國務委員會。
+IELTS P5 S2: She may either sign it into law or refer it to the Supreme Court; under the Constitution, her decision must be made by Christmas Day.
+    zh: 她可以簽署使其成為法律，也可以將其提交最高法院；根據憲法，她必須在聖誕節之前做出決定。
+IELTS P6 S1: Although Ms Connolly advocated retaining the triple lock as an Independent TD, a referral must be based on substantial doubts about constitutionality rather than on personal views.
+    zh: 雖然康諾利擔任獨立派眾議員時主張保留三重鎖，但提交法院必須基於對合憲性的實質疑慮，而非個人觀點。
+IELTS P6 S2: Historically, presidents have referred legislation on 16 occasions in 88 years, and seven Bills were found to be unconstitutional.
+    zh: 從歷史上看，歷任總統在88年間曾16次提交法例，其中7項法案被裁定違憲。
+IELTS P6 S3: Tánaiste Simon Harris has expressed confidence that she will sign it.
+    zh: 副總理西蒙·哈里斯表示有信心她會簽署。
+
+## reading questions (file reason/2026-12-19.json)
+Q1 [main]: What is the main idea of the passage?
+   A. The Dáil has rejected a Bill that would have changed the rules on overseas troop deployments.
+   B. President Connolly has already referred the Defence (Amendment) Bill to the Supreme Court.
+   C. The Oireachtas has passed a Bill removing the UN element of the triple lock, and the President must now decide whether to sign it or refer it to the Supreme Court.  <- answer
+   D. The United Nations has asked Ireland to send more troops on overseas missions.
+   explanation: The passage says the Seanad "has approved legislation to abolish the triple lock" after a Dáil majority, and that the Bill "has been presented to President Catherine Connolly", who "may either sign it into law or refer it to the Supreme Court".
+Q2 [infer]: What can be inferred about how the President is likely to make her decision?
+   A. She is expected to rely on whether there are genuine constitutional doubts rather than her earlier political opinion of the triple lock.  <- answer
+   B. She is required to follow the advice of the Council of State.
+   C. She will refer the Bill because she supported the triple lock as a TD.
+   D. She can delay her decision until the opposition holds a referendum.
+   explanation: Although she "advocated retaining the triple lock as an Independent TD", the passage stresses that "a referral must be based on substantial doubts about constitutionality rather than on personal views".
+Q3 [purpose]: Why does the writer mention that presidents have referred legislation "on 16 occasions in 88 years"?
+   A. To show that the Supreme Court usually supports the Government.
+   B. To indicate that a referral would be relatively unusual, though not unprecedented.  <- answer
+   C. To criticise previous presidents for interfering in legislation.
+   D. To prove that the Defence Bill will be found unconstitutional.
+   explanation: The figure "16 occasions in 88 years" places a possible referral in historical context: it happens rarely, yet "seven Bills were found to be unconstitutional", so it is not unheard of.
+
+
+# 2026-12-19-2  (Ireland national)
+date: 2026-12-19 | rank: 2 | topic: 勞資 | main level: B2
+file: articles/2026-12-19-2.json
+
+## title
+Aer Lingus Christmas Strikes Called Off After Deal to Protect 34 Jobs
+
+## summaries
+- summaryEn: Aer Lingus strikes at Christmas are off because 34 workers will keep jobs in the airline.
+- summaryZh: 愛爾蘭航空與工會達成協議，34人免遭裁員，聖誕節罷工暫停。
+- summaryJa: エアリンガスが34人の強制解雇を撤回し、クリスマスのストライキは中止された。
+- summaryKo: 에어링구스가 34명 강제 해고를 철회해 크리스마스 파업이 중단됐다.
+- summaryEs: Se suspenden las huelgas de Aer Lingus en Navidad tras un acuerdo que protege 34 empleos.
+- summaryHi: एयर लिंगस ने 34 कर्मचारियों की जबरन छंटनी वापस ली, इसलिए क्रिसमस की हड़तालें रोक दी गईं।
+
+## sources
+- TheJournal.ie: https://www.thejournal.ie/forsa-aer-lingus-strikes-suspended-after-wrc-talks-7262752-Dec2026/
+- The Irish Times: https://irishtimes.com/business/2026/12/18/forsa-suspends-aer-lingus-strikes
+
+## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
+
+## level A2
+A2 P1 S1: Aer Lingus workers will not go on strike at Christmas.
+    zh: 愛爾蘭航空的員工不會在聖誕節罷工。
+A2 P1 S2: Their union, Fórsa, stopped the strikes on Friday.
+    zh: 他們的工會Fórsa在週五暫停了罷工。
+A2 P2 S1: Cabin crew and office staff planned to strike on 23 December and 26 December.
+    zh: 空服員和辦公室員工原本計畫在12月23日和12月26日罷工。
+A2 P2 S2: This could have stopped thousands of people from flying home for Christmas.
+    zh: 這原本可能讓數千人無法搭機回家過聖誕節。
+A2 P3 S1: The problem was about 34 workers.
+    zh: 問題和34名員工有關。
+A2 P3 S2: Aer Lingus wanted them to lose their jobs in January.
+    zh: 愛爾蘭航空原本要他們在一月失去工作。
+A2 P3 S3: The union said no.
+    zh: 工會表示反對。
+A2 P3 S4: Fórsa said nobody should lose their job like this.
+    zh: Fórsa說，不應該有人這樣失去工作。
+A2 P4 S1: The two sides talked through the night at the Workplace Relations Commission.
+    zh: 雙方在勞資關係委員會談了一整夜。
+A2 P4 S2: Now the 34 workers will get new jobs and training inside the airline.
+    zh: 現在這34名員工將在公司內部得到新工作和培訓。
+A2 P4 S3: Aer Lingus says Christmas travel is now safe.
+    zh: 愛爾蘭航空說聖誕節的旅行現在不受影響了。
+A2 P4 S4: Talks will continue until the end of December.
+    zh: 談判將持續到12月底。
+
+## level B1
+B1 P1 S1: Strikes at Aer Lingus over Christmas have been called off after a breakthrough in talks.
+    zh: 在談判取得突破後，愛爾蘭航空的聖誕節罷工已經取消。
+B1 P1 S2: The union Fórsa suspended the action on Friday.
+    zh: 工會Fórsa在週五暫停了行動。
+B1 P2 S1: Cabin crew and office staff had planned a 12-hour strike on 23 December and a 14-hour strike on St Stephen's Day, 26 December.
+    zh: 空服員和辦公室員工原本計畫在12月23日罷工12小時，並在12月26日聖史蒂芬節罷工14小時。
+B1 P2 S2: The union said this could affect the travel plans of thousands of passengers.
+    zh: 工會說這可能影響數千名旅客的旅行計畫。
+B1 P3 S1: The dispute started because Aer Lingus planned to make 34 workers redundant in January, even if they did not want to leave.
+    zh: 這場糾紛起因於愛爾蘭航空計畫在一月裁掉34名員工，即使他們不想離開。
+B1 P3 S2: Fórsa said no worker should lose their job in this way.
+    zh: Fórsa說不應有任何員工以這種方式失去工作。
+B1 P4 S1: Talks at the Workplace Relations Commission started on Thursday afternoon and finished on Friday morning.
+    zh: 在勞資關係委員會的談判於週四下午開始，週五早上結束。
+B1 P4 S2: Aer Lingus agreed to withdraw the job cuts.
+    zh: 愛爾蘭航空同意撤回裁員。
+B1 P4 S3: Instead, the 34 workers will be offered other jobs and training in the airline, with conditions that are just as good.
+    zh: 這34名員工將改為在公司內獲得其他職位和培訓，條件一樣好。
+B1 P5 S1: Both sides will continue talks, which should finish by the end of December.
+    zh: 雙方將繼續談判，預計在12月底前結束。
+B1 P5 S2: Fórsa called it a positive result, and Aer Lingus said Christmas travel was now protected.
+    zh: Fórsa稱這是正面的結果，愛爾蘭航空則說聖誕節的旅行現在獲得保障。
+
+## level B2
+B2 P1 S1: Industrial action planned at Aer Lingus over the Christmas period has been suspended after what the union Fórsa called a breakthrough at the Workplace Relations Commission (WRC).
+    zh: 在Fórsa工會所稱的勞資關係委員會（WRC）談判突破後，愛爾蘭航空在聖誕期間的勞工行動已被暫停。
+B2 P2 S1: Cabin crew and administrative staff had been due to hold a 12-hour stoppage on 23 December and a 14-hour strike on St Stephen's Day, as well as a work-to-rule.
+    zh: 空服員和行政人員原定在12月23日停工12小時、在聖史蒂芬節罷工14小時，並同時進行依法工作（怠工）。
+B2 P2 S2: Fórsa had warned that the action could disrupt the plans of thousands of passengers.
+    zh: Fórsa曾警告這些行動可能打亂數千名旅客的計畫。
+B2 P3 S1: The dispute centred on the airline's plan to make 34 employees compulsorily redundant in January.
+    zh: 這場糾紛的焦點是該航空公司計畫在一月強制裁減34名員工。
+B2 P3 S2: The union insisted that no member should lose their job against their will.
+    zh: 工會堅持不應有任何成員違背意願地失去工作。
+B2 P4 S1: After talks that ran from Thursday afternoon until Friday morning, Aer Lingus agreed to withdraw its redundancy notice.
+    zh: 經過從週四下午持續到週五早上的談判，愛爾蘭航空同意撤回裁員通知。
+B2 P4 S2: The 34 workers will instead be offered redeployment and retraining within the company on terms that are no less favourable.
+    zh: 這34名員工將改為獲得公司內部的調職和再培訓，條件不會比原來差。
+B2 P5 S1: Both sides will now take part in an intensive process under the WRC, due to finish by the end of December.
+    zh: 雙方現在將在WRC主持下參與密集的協商程序，預計在12月底前完成。
+B2 P5 S2: Fórsa's national secretary, Hazel Nolan, described the result as positive, while Aer Lingus said the agreement means Christmas travel is protected.
+    zh: Fórsa全國秘書海柔·諾蘭形容結果是正面的，愛爾蘭航空則表示這項協議代表聖誕節旅行獲得保障。
+
+## level C1
+C1 P1 S1: Industrial action that threatened to ground Aer Lingus flights over Christmas has been suspended following what the union Fórsa described as a breakthrough at the Workplace Relations Commission (WRC).
+    zh: 一度可能讓愛爾蘭航空聖誕期間航班停飛的勞工行動已被暫停，此前Fórsa工會稱在勞資關係委員會（WRC）取得突破。
+C1 P2 S1: Cabin crew and clerical staff had been poised to stage a 12-hour stoppage on 23 December and a 14-hour strike on St Stephen's Day, alongside a work-to-rule.
+    zh: 空服員和文職人員原本準備在12月23日停工12小時、在聖史蒂芬節罷工14小時，並同時依法怠工。
+C1 P2 S2: The union had cautioned that thousands of passengers could see their festive plans thrown into disarray.
+    zh: 工會曾警告，數千名旅客的節日計畫可能被打亂。
+C1 P3 S1: At the heart of the dispute was the airline's intention to impose compulsory redundancies on 34 employees in January, a move Fórsa vowed to resist.
+    zh: 糾紛的核心是該航空公司打算在一月對34名員工實施強制裁員，Fórsa誓言抵制此舉。
+C1 P4 S1: Following overnight negotiations that concluded on Friday morning, Aer Lingus withdrew its redundancy notice at the WRC's request.
+    zh: 經過週五早上結束的通宵談判，愛爾蘭航空應WRC的要求撤回了裁員通知。
+C1 P4 S2: The affected workers will instead be offered redeployment and retraining within the airline on terms no less favourable than their current ones.
+    zh: 受影響的員工將改為獲得公司內部的調職和再培訓，條件不遜於現有條件。
+C1 P5 S1: Both parties have committed to an intensive WRC process, scheduled to conclude by the end of December.
+    zh: 雙方已承諾參與密集的WRC程序，預定在12月底前完成。
+C1 P5 S2: Fórsa's Hazel Nolan hailed the outcome as positive, while the airline said it had engaged constructively so that Christmas travel could be safeguarded.
+    zh: Fórsa的海柔·諾蘭稱讚這個結果是正面的，而航空公司表示它以建設性態度參與，以保障聖誕節旅行。
+
+## level IELTS
+IELTS P1 S1: Planned industrial action at Aer Lingus over the Christmas period has been suspended following a significant breakthrough in negotiations at the Workplace Relations Commission (WRC).
+    zh: 在勞資關係委員會（WRC）的談判取得重大突破後，愛爾蘭航空聖誕期間計畫中的勞工行動已被暫停。
+IELTS P2 S1: Cabin crew and administrative staff represented by Fórsa had intended to hold a 12-hour stoppage on 23 December and a 14-hour strike on St Stephen's Day, in addition to a work-to-rule.
+    zh: 由Fórsa代表的空服員和行政人員原本打算在12月23日停工12小時、在聖史蒂芬節罷工14小時，並另外依法怠工。
+IELTS P2 S2: Consequently, the travel arrangements of thousands of passengers had been at risk.
+    zh: 因此，數千名旅客的旅行安排曾面臨風險。
+IELTS P3 S1: The dispute originated in the airline's decision to make 34 employees compulsorily redundant in January, which the union regarded as unacceptable.
+    zh: 這場糾紛源於該航空公司決定在一月強制裁減34名員工，工會認為這無法接受。
+IELTS P4 S1: Following negotiations that continued overnight, Aer Lingus agreed to withdraw its redundancy notice.
+    zh: 經過持續一整夜的談判，愛爾蘭航空同意撤回裁員通知。
+IELTS P4 S2: The 34 employees will instead be offered redeployment and retraining within the company on terms that are no less favourable.
+    zh: 這34名員工將改為獲得公司內部的調職和再培訓，條件不會較差。
+IELTS P5 S1: Both parties will now participate in an intensive process under the WRC, which is expected to conclude by the end of December.
+    zh: 雙方現在將參與WRC主持的密集程序，預計在12月底前結束。
+IELTS P5 S2: Fórsa's national secretary, Hazel Nolan, described the outcome as positive, whereas Aer Lingus emphasised that the agreement would safeguard Christmas travel.
+    zh: Fórsa全國秘書海柔·諾蘭形容結果是正面的，而愛爾蘭航空強調這項協議將保障聖誕節旅行。
+
+## reading questions (file reason/2026-12-19.json)
+Q1 [main]: What is the main idea of the passage?
+   A. Aer Lingus cabin crew will strike on St Stephen's Day despite talks at the WRC.
+   B. Aer Lingus has cancelled thousands of Christmas flights because of staff shortages.
+   C. Fórsa has accepted 34 compulsory redundancies in exchange for higher pay.
+   D. Christmas strikes at Aer Lingus have been suspended after the airline withdrew planned compulsory redundancies.  <- answer
+   explanation: The passage opens by saying the industrial action "has been suspended following a significant breakthrough" and explains that "Aer Lingus agreed to withdraw its redundancy notice".
+Q2 [infer]: What can be inferred about the dispute between Aer Lingus and Fórsa?
+   A. It has been fully and permanently resolved.
+   B. It has been eased for now, but further talks are still needed to settle it.  <- answer
+   C. It was mainly about pay rises for cabin crew.
+   D. It will be decided by a court in January.
+   explanation: The strikes were only "suspended", and "both parties will now participate in an intensive process under the WRC, which is expected to conclude by the end of December".
+Q3 [tone]: How would you describe the tone of the passage?
+   A. Neutral and factual, reporting both sides' reactions to the deal.  <- answer
+   B. Strongly critical of the union for threatening Christmas travel.
+   C. Sarcastic about the airline's promises to its staff.
+   D. Alarmed and pessimistic about future travel disruption.
+   explanation: The writer simply reports that Hazel Nolan "described the outcome as positive, whereas Aer Lingus emphasised that the agreement would safeguard Christmas travel", without taking a side.
+
+
+# 2026-12-19-3  (Ireland national)
+date: 2026-12-19 | rank: 3 | topic: 經濟 | main level: B2
+file: articles/2026-12-19-3.json
+
+## title
+Central Bank Warns Prices Will Rise Faster Than Incomes in 2027
+
+## summaries
+- summaryEn: The Central Bank says prices will rise faster than incomes in 2027, so many families will have less to spend.
+- summaryZh: 央行警告2027年物價漲幅將超過收入，多數家庭實質收入下降。
+- summaryJa: 中央銀行は、2027年は物価上昇が所得の伸びを上回り、多くの世帯の実質所得が減ると警告した。
+- summaryKo: 중앙은행은 2027년 물가 상승이 소득 증가를 앞질러 대부분 가구의 실질소득이 줄 것이라고 경고했다.
+- summaryEs: El Banco Central advierte que en 2027 los precios subirán más rápido que los ingresos de los hogares.
+- summaryHi: सेंट्रल बैंक ने चेताया कि 2027 में महँगाई आय से तेज़ बढ़ेगी और ज़्यादातर परिवारों की असली आय घटेगी।
+
+## sources
+- The Irish Times: https://www.irishtimes.com/business/2026/12/18/irish-households-facing-new-income-challenges-in-2027-central-bank-warns/
+- Central Bank of Ireland: https://www.centralbank.ie/publication/quarterly-bulletins/quarterly-bulletin-q4-2026
+
+## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
+
+## level A2
+A2 P1 S1: Ireland's Central Bank says life will get harder for many families next year.
+    zh: 愛爾蘭中央銀行說，明年許多家庭的生活會變得更辛苦。
+A2 P1 S2: Prices will go up faster than people's pay.
+    zh: 物價上漲的速度會比人們的薪水快。
+A2 P2 S1: The bank thinks prices will rise by 3.4% this year and 3.8% in 2027.
+    zh: 銀行認為今年物價會上漲3.4%，2027年上漲3.8%。
+A2 P2 S2: So most homes will be able to buy less with their money.
+    zh: 所以大多數家庭的錢能買到的東西會變少。
+A2 P2 S3: Robert Kelly from the bank says 2027 will be harder than this year.
+    zh: 銀行的羅伯特·凱利說，2027年會比今年更辛苦。
+A2 P3 S1: One big reason is energy.
+    zh: 一個主要原因是能源。
+A2 P3 S2: Oil and gas cost much more because of the war in the Middle East.
+    zh: 因為中東戰爭，石油和天然氣貴了很多。
+A2 P3 S3: Ireland buys most of its fuel from other countries.
+    zh: 愛爾蘭大部分燃料是從其他國家買來的。
+A2 P4 S1: There is some good news.
+    zh: 也有一些好消息。
+A2 P4 S2: Almost 2.9 million people now have jobs, more than ever before.
+    zh: 現在有將近290萬人有工作，比以往任何時候都多。
+A2 P4 S3: But only about 40,000 new homes will be built this year.
+    zh: 但今年只會蓋好大約4萬間新房子。
+A2 P4 S4: The Government wanted 50,000.
+    zh: 政府原本希望有5萬間。
+
+## level B1
+B1 P1 S1: Many Irish households will be able to buy less next year because prices will rise faster than incomes, the Central Bank has warned.
+    zh: 中央銀行警告，明年許多愛爾蘭家庭能買的東西會變少，因為物價上漲會比收入快。
+B1 P2 S1: In its latest report, the bank says inflation will be 3.4% on average this year and will rise to 3.8% in 2027.
+    zh: 在最新報告中，銀行說今年平均通膨率為3.4%，2027年將升至3.8%。
+B1 P2 S2: Its economist Robert Kelly said incomes did better than expected this year, but the picture will change in 2027 and 2028.
+    zh: 該行經濟學家羅伯特·凱利說，今年收入表現比預期好，但2027和2028年情況將會改變。
+B1 P3 S1: The main cause is energy.
+    zh: 主要原因是能源。
+B1 P3 S2: Since the war in the Middle East started, oil prices have gone up by about 48% and gas prices by about 84%.
+    zh: 自從中東戰爭開始，油價上漲約48%，天然氣價格上漲約84%。
+B1 P3 S3: Ireland depends heavily on imported fuel, so these price rises hit hard.
+    zh: 愛爾蘭非常依賴進口燃料，所以這些漲價打擊很大。
+B1 P4 S1: Some news is positive.
+    zh: 有些消息是正面的。
+B1 P4 S2: Nearly 2.9 million people are now working, and the employment rate is the highest on record.
+    zh: 現在有近290萬人在工作，就業率是有紀錄以來最高。
+B1 P4 S3: However, only about 40,000 new homes will be finished this year, below the Government's target of 50,000.
+    zh: 然而，今年只會完成大約4萬間新住宅，低於政府5萬間的目標。
+B1 P5 S1: The bank also said the Government relies too much on tax from a few big companies and should save more.
+    zh: 銀行也說政府太依賴少數大公司的稅收，應該存更多錢。
+
+## level B2
+B2 P1 S1: Irish households face a fresh squeeze on their finances next year, with the Central Bank forecasting that inflation will outpace income growth.
+    zh: 愛爾蘭家庭明年將面臨新的財務壓力，中央銀行預測通膨將超過收入成長。
+B2 P2 S1: In its latest quarterly bulletin, the bank expects inflation to average 3.4% this year before rising to 3.8% in 2027.
+    zh: 在最新一期季報中，銀行預計今年平均通膨為3.4%，2027年將升至3.8%。
+B2 P2 S2: Robert Kelly, its director of economics and statistics, said real incomes had held up better than expected in 2026, but that the picture reverses for 2027 and 2028.
+    zh: 該行經濟與統計處長羅伯特·凱利說，2026年實質收入比預期撐得好，但2027和2028年情況將會逆轉。
+B2 P3 S1: Energy is the main driver.
+    zh: 能源是主要推手。
+B2 P3 S2: Since the conflict in the Middle East began, oil prices have risen by about 48% and gas prices by about 84%, and these costs are now spreading to other parts of the economy.
+    zh: 自中東衝突開始以來，油價上漲約48%，天然氣上漲約84%，這些成本現在正擴散到經濟的其他部分。
+B2 P3 S3: Ireland's heavy reliance on imported fossil fuels makes it particularly exposed.
+    zh: 愛爾蘭高度依賴進口化石燃料，使其特別容易受到衝擊。
+B2 P4 S1: On the positive side, employment reached almost 2.9 million for the first time, and the employment rate rose to a record 75.4%.
+    zh: 正面的是，就業人數首次達到近290萬，就業率升至創紀錄的75.4%。
+B2 P4 S2: However, only around 40,000 homes are expected to be completed this year, well short of the Government's target of 50,000.
+    zh: 然而，今年預計只會完工約4萬間住宅，遠低於政府5萬間的目標。
+B2 P5 S1: The bank also urged the Government to reduce its dependence on corporation tax, which is expected to reach €35 billion this year.
+    zh: 銀行也敦促政府降低對公司稅的依賴，今年公司稅預計將達350億歐元。
+
+## level C1
+C1 P1 S1: Irish households are bracing for a renewed squeeze on their finances, with the Central Bank predicting that inflation will outstrip income growth next year.
+    zh: 愛爾蘭家庭正準備迎接財務再度吃緊，中央銀行預測明年通膨將超過收入成長。
+C1 P2 S1: Its latest quarterly bulletin projects inflation averaging 3.4% this year and climbing to 3.8% in 2027.
+    zh: 最新一期季報預測今年平均通膨為3.4%，2027年攀升至3.8%。
+C1 P2 S2: Robert Kelly, the bank's director of economics and statistics, said that while real incomes proved surprisingly resilient in 2026, the picture reverses for the following two years.
+    zh: 該行經濟與統計處長羅伯特·凱利說，雖然2026年實質收入展現出意外的韌性，但接下來兩年情況將會逆轉。
+C1 P3 S1: The principal culprit is energy.
+    zh: 罪魁禍首主要是能源。
+C1 P3 S2: Oil prices have surged by roughly 48% and gas by around 84% since the Middle East conflict erupted, and these costs are now feeding through into the wider economy.
+    zh: 自中東衝突爆發以來，油價飆升約48%，天然氣上漲約84%，這些成本正逐漸傳導到更廣泛的經濟中。
+C1 P3 S3: Ireland's heavy reliance on imported fossil fuels leaves it acutely vulnerable.
+    zh: 愛爾蘭高度依賴進口化石燃料，使其極易受到衝擊。
+C1 P4 S1: There are brighter spots: employment has approached 2.9 million for the first time, and the employment rate has hit a record 75.4%.
+    zh: 也有亮點：就業人數首次接近290萬，就業率達到創紀錄的75.4%。
+C1 P4 S2: Housing, however, remains a persistent weakness, with completions expected to reach only about 40,000, well below the Government's target of 50,000.
+    zh: 然而，住房仍是持續的弱點，預計完工數只有約4萬間，遠低於政府5萬間的目標。
+C1 P5 S1: The bank also called on ministers to curb the State's dependence on concentrated and potentially temporary corporation tax receipts, forecast to hit €35 billion this year.
+    zh: 銀行也呼籲部長們減少國家對集中且可能只是暫時的公司稅收入的依賴，今年這筆稅收預計將達350億歐元。
+
+## level IELTS
+IELTS P1 S1: Irish households are likely to experience a further decline in purchasing power next year, as the Central Bank forecasts that inflation will exceed income growth.
+    zh: 愛爾蘭家庭明年的購買力可能進一步下降，因為中央銀行預測通膨將超過收入成長。
+IELTS P2 S1: According to its latest quarterly bulletin, inflation is projected to average 3.4% in 2026 and to rise to 3.8% in 2027.
+    zh: 根據最新一期季報，2026年平均通膨預計為3.4%，2027年將升至3.8%。
+IELTS P2 S2: Robert Kelly, the bank's director of economics and statistics, observed that real incomes had held up better than anticipated this year, but that the picture reverses for 2027 and 2028.
+    zh: 該行經濟與統計處長羅伯特·凱利指出，今年實質收入比預期撐得好，但2027和2028年情況將會逆轉。
+IELTS P3 S1: This deterioration is largely attributable to energy costs.
+    zh: 這種惡化主要歸因於能源成本。
+IELTS P3 S2: Since the onset of the Middle East conflict, oil prices have risen by approximately 48% and gas prices by approximately 84%, and these increases are now affecting other sectors.
+    zh: 自中東衝突爆發以來，油價上漲約48%，天然氣價格上漲約84%，這些漲幅正在影響其他產業。
+IELTS P3 S3: Consequently, Ireland's substantial reliance on imported fossil fuels has made it particularly vulnerable.
+    zh: 因此，愛爾蘭對進口化石燃料的大量依賴使其特別脆弱。
+IELTS P4 S1: Nevertheless, the labour market remains strong, with employment approaching 2.9 million and the employment rate reaching a record 75.4%.
+    zh: 儘管如此，勞動市場依然強勁，就業人數接近290萬，就業率達到創紀錄的75.4%。
+IELTS P4 S2: Housing supply, by contrast, is expected to fall considerably short of the Government's target, with approximately 40,000 completions compared with the goal of 50,000.
+    zh: 相比之下，住房供應預計將遠低於政府目標，完工量約4萬間，而目標是5萬間。
+IELTS P5 S1: The bank further recommended that the Government reduce its reliance on corporation tax revenue, which is expected to reach €35 billion this year.
+    zh: 銀行進一步建議政府減少對公司稅收入的依賴，今年這筆收入預計將達350億歐元。
+
+## reading questions (file reason/2026-12-19.json)
+Q1 [main]: What is the main idea of the passage?
+   A. The Central Bank expects energy prices to fall sharply in 2027.
+   B. The Central Bank forecasts that inflation will outpace income growth in 2027, mainly because of energy costs, although employment remains strong.  <- answer
+   C. Irish unemployment is expected to rise to a record level next year.
+   D. The Government has met its housing target thanks to strong corporation tax revenue.
+   explanation: The bank "forecasts that inflation will exceed income growth", the deterioration is "largely attributable to energy costs", yet "the labour market remains strong".
+Q2 [infer]: What can be inferred about the Central Bank's view of corporation tax?
+   A. It considers the revenue too small to matter for the public finances.
+   B. It wants corporation tax rates to be increased immediately.
+   C. It believes the revenue will certainly keep growing.
+   D. It sees heavy dependence on this revenue as a risk to the public finances.  <- answer
+   explanation: The bank "recommended that the Government reduce its reliance on corporation tax revenue", which implies it regards that reliance, around "€35 billion this year", as risky.
+Q3 [purpose]: Why does the writer mention Ireland's "substantial reliance on imported fossil fuels"?
+   A. To explain why Ireland is particularly exposed to the rise in oil and gas prices.  <- answer
+   B. To argue that Ireland should stop importing energy altogether.
+   C. To show that Ireland's inflation is lower than in other countries.
+   D. To praise the Government's energy policy.
+   explanation: After noting oil prices up "approximately 48%" and gas "approximately 84%", the writer says this reliance "has made it particularly vulnerable".
+
+
+# 2026-12-19-4  (Ireland national)
+date: 2026-12-19 | rank: 4 | topic: 經濟 | main level: B2
+file: articles/2026-12-19-4.json
+
+## title
+Foreign Companies Make a Record 335 Investments in Ireland This Year
+
+## summaries
+- summaryEn: Foreign companies made a record 335 investments in Ireland this year, which could create over 17,000 jobs.
+- summaryZh: 外商今年在愛爾蘭投資創紀錄335項，可望創造逾1.7萬個工作。
+- summaryJa: 外国企業による今年のアイルランドへの投資は過去最多の335件で、1万7千人以上の雇用が生まれる見込みだ。
+- summaryKo: 외국 기업들이 올해 아일랜드에 사상 최다인 335건을 투자해 1만 7천 개 이상의 일자리가 생길 수 있다.
+- summaryEs: Las empresas extranjeras hicieron un récord de 335 inversiones en Irlanda este año, que podrían crear más de 17.000 empleos.
+- summaryHi: विदेशी कंपनियों ने इस साल आयरलैंड में रिकॉर्ड 335 निवेश किए, जिनसे 17,000 से ज़्यादा नौकरियाँ बन सकती हैं।
+
+## sources
+- The Irish Times: https://www.irishtimes.com/business/2026/12/17/foreign-direct-investment-hits-record-level-as-ireland-benefits-from-ai-boom/
+
+## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
+
+## level A2
+A2 P1 S1: Foreign companies made a record number of investments in Ireland this year.
+    zh: 外國公司今年在愛爾蘭的投資數量創下紀錄。
+A2 P1 S2: IDA Ireland helps these companies, and it gave its results this week.
+    zh: 愛爾蘭投資發展局協助這些公司，並在本週公布了成果。
+A2 P2 S1: There were 335 new investments.
+    zh: 共有335項新投資。
+A2 P2 S2: This is 4% more than last year.
+    zh: 這比去年多了4%。
+A2 P2 S3: They could create more than 17,000 new jobs.
+    zh: 它們可能創造超過1萬7千個新工作。
+A2 P2 S4: Companies will also spend €3.2 billion on research and new ideas.
+    zh: 公司也將花32億歐元在研究和新點子上。
+A2 P3 S1: Intel will spend €5 billion in Leixlip, Co Kildare.
+    zh: 英特爾將在基爾代爾郡的利克斯利普投入50億歐元。
+A2 P3 S2: Novo Nordisk will spend €432 million in Athlone.
+    zh: 諾和諾德將在阿斯隆投入4.32億歐元。
+A2 P3 S3: OpenAI is opening its European base in Dublin with 250 jobs.
+    zh: OpenAI正在都柏林設立歐洲總部，提供250個工作。
+A2 P4 S1: About 318,000 people now work for these companies.
+    zh: 現在大約有31萬8千人在這些公司工作。
+A2 P4 S2: But jobs in tech companies fell by 1%.
+    zh: 但科技公司的工作減少了1%。
+A2 P4 S3: Some experts worry about an AI bubble.
+    zh: 一些專家擔心AI泡沫。
+A2 P4 S4: If it bursts, Ireland could lose money and jobs.
+    zh: 如果泡沫破裂，愛爾蘭可能失去金錢和工作。
+
+## level B1
+B1 P1 S1: Foreign companies made a record 335 investments in Ireland in 2026, according to IDA Ireland, the State agency that brings international businesses here.
+    zh: 根據負責吸引國際企業來愛爾蘭的國家機構——愛爾蘭投資發展局，外國公司在2026年於愛爾蘭進行了創紀錄的335項投資。
+B1 P2 S1: The number is 4% higher than last year, and 85 of the companies are investing in Ireland for the first time.
+    zh: 這個數字比去年高4%，其中85家公司是首次在愛爾蘭投資。
+B1 P2 S2: Together, the projects could create 17,230 new jobs.
+    zh: 這些項目合計可能創造17,230個新工作。
+B1 P3 S1: Companies also promised a record €3.2 billion for research and development.
+    zh: 公司也承諾投入創紀錄的32億歐元用於研發。
+B1 P3 S2: Big projects included €5 billion from Intel at Leixlip, €432 million from Novo Nordisk in Athlone, and a new European headquarters for OpenAI in Dublin with 250 jobs.
+    zh: 大型項目包括英特爾在利克斯利普的50億歐元、諾和諾德在阿斯隆的4.32億歐元，以及OpenAI在都柏林設立、提供250個工作的歐洲新總部。
+B1 P3 S3: OpenText will also create 400 jobs in Cork and Galway.
+    zh: OpenText也將在科克和高威創造400個工作。
+B1 P4 S1: About 318,000 people work for companies supported by the IDA.
+    zh: 約有31萬8千人在愛爾蘭投資發展局支持的公司工作。
+B1 P4 S2: However, jobs in the tech sector fell by 1%, and in total only 2,344 extra jobs were added this year.
+    zh: 然而，科技業工作減少了1%，整體而言今年只淨增加了2,344個工作。
+B1 P4 S3: IDA chief executive Michael Lohan said new and old investors were both choosing Ireland.
+    zh: 投資發展局執行長麥可·洛漢說，新舊投資者都在選擇愛爾蘭。
+B1 P5 S1: The success is linked to the boom in artificial intelligence.
+    zh: 這項成功與人工智慧熱潮有關。
+B1 P5 S2: But the ESRI has warned that Ireland could be hurt if the AI bubble bursts.
+    zh: 但ESRI警告，如果AI泡沫破裂，愛爾蘭可能受到傷害。
+
+## level B2
+B2 P1 S1: Multinational investment in Ireland reached a record level in 2026, with IDA Ireland supporting 335 investments, up 4% on last year.
+    zh: 跨國企業在愛爾蘭的投資於2026年達到創紀錄水準，愛爾蘭投資發展局支持了335項投資，比去年增加4%。
+B2 P1 S2: These projects have the potential to create 17,230 new jobs, and 85 of them came from companies new to Ireland.
+    zh: 這些項目有可能創造17,230個新工作，其中85項來自首次來愛爾蘭的公司。
+B2 P2 S1: Multinationals also committed an unprecedented €3.2 billion to research, development and innovation across 98 projects, 28% more than the previous year.
+    zh: 跨國企業也在98個項目中承諾投入前所未有的32億歐元於研發與創新，項目數比前一年多28%。
+B2 P3 S1: Major announcements included Intel's €5 billion investment at Leixlip, Novo Nordisk's €432 million expansion in Athlone, and OpenAI's new European headquarters in Dublin, which will have 250 roles.
+    zh: 重大宣布包括英特爾在利克斯利普的50億歐元投資、諾和諾德在阿斯隆的4.32億歐元擴建，以及OpenAI在都柏林、將有250個職位的歐洲新總部。
+B2 P4 S1: Employment in IDA client companies rose to 318,294, although net job creation was a modest 2,344 and employment in the tech sector fell by 1%.
+    zh: 愛爾蘭投資發展局客戶公司的就業人數升至318,294人，不過淨增工作只有2,344個，科技業就業還減少了1%。
+B2 P4 S2: IDA chief executive Michael Lohan said both new investors and established clients were choosing Ireland.
+    zh: 投資發展局執行長麥可·洛漢說，新投資者和既有客戶都在選擇愛爾蘭。
+B2 P5 S1: The strong figures are linked to the global AI boom, but the ESRI has warned that Ireland is heavily exposed if the AI bubble bursts.
+    zh: 這些亮眼數字與全球AI熱潮有關，但ESRI警告，若AI泡沫破裂，愛爾蘭將受到嚴重衝擊。
+B2 P5 S2: Minister for Enterprise Peter Burke also pointed to a heightened threat of cyberattacks across many economies.
+    zh: 企業部長彼得·伯克也指出，許多經濟體面臨更高的網路攻擊威脅。
+
+## level C1
+C1 P1 S1: Foreign direct investment into Ireland hit a record high in 2026, with IDA Ireland backing 335 projects, a 4% increase on the previous year.
+    zh: 2026年外國直接投資愛爾蘭創下新高，愛爾蘭投資發展局支持了335個項目，比前一年增加4%。
+C1 P1 S2: Collectively, they could generate 17,230 jobs, and 85 came from firms setting up in Ireland for the first time.
+    zh: 這些項目合計可創造17,230個工作，其中85個來自首次在愛爾蘭設點的公司。
+C1 P2 S1: Multinationals also pledged an unprecedented €3.2 billion to research, development and innovation across 98 projects, a 28% jump on last year.
+    zh: 跨國企業也承諾在98個項目中投入前所未有的32億歐元於研發與創新，比去年大增28%。
+C1 P3 S1: Among the headline commitments were Intel's €5 billion investment at Leixlip, Novo Nordisk's €432 million expansion in Athlone and OpenAI's decision to establish its European headquarters in Dublin, creating 250 roles.
+    zh: 重點承諾包括英特爾在利克斯利普的50億歐元投資、諾和諾德在阿斯隆的4.32億歐元擴建，以及OpenAI決定在都柏林設立歐洲總部，創造250個職位。
+C1 P4 S1: Yet the headline figures conceal a more muted picture on jobs: net job creation amounted to just 2,344, and employment in the technology sector slipped by 1%.
+    zh: 然而亮眼數字掩蓋了就業面較平淡的情況：淨增工作只有2,344個，科技業就業下滑了1%。
+C1 P4 S2: IDA chief executive Michael Lohan nonetheless said that newcomers and long-standing clients alike were renewing their commitment to Ireland.
+    zh: 儘管如此，投資發展局執行長麥可·洛漢說，新來者和長期客戶都在重申對愛爾蘭的承諾。
+C1 P5 S1: The surge has been fuelled by the global AI boom, leaving Ireland considerably exposed should the bubble burst, as the ESRI has cautioned.
+    zh: 這波激增由全球AI熱潮推動，正如ESRI所警告，若泡沫破裂，愛爾蘭將面臨相當大的風險。
+C1 P5 S2: Minister for Enterprise Peter Burke also warned of a heightened cyber threat across many economies.
+    zh: 企業部長彼得·伯克也警告許多經濟體面臨更高的網路威脅。
+
+## level IELTS
+IELTS P1 S1: Foreign direct investment in Ireland reached a record level in 2026, with IDA Ireland supporting 335 projects, an increase of 4% compared with the previous year.
+    zh: 2026年愛爾蘭的外國直接投資達到創紀錄水準，愛爾蘭投資發展局支持了335個項目，比前一年增加4%。
+IELTS P1 S2: These investments have the potential to create 17,230 jobs, and 85 of them were made by companies entering the Irish market for the first time.
+    zh: 這些投資有可能創造17,230個工作，其中85項由首次進入愛爾蘭市場的公司進行。
+IELTS P2 S1: In addition, multinationals committed a substantial €3.2 billion to research, development and innovation across 98 projects, representing a 28% rise.
+    zh: 此外，跨國企業在98個項目中承諾投入可觀的32億歐元於研發與創新，增加了28%。
+IELTS P3 S1: Significant investments included €5 billion from Intel at Leixlip, €432 million from Novo Nordisk in Athlone and the establishment of OpenAI's European headquarters in Dublin, which will employ 250 people.
+    zh: 重要投資包括英特爾在利克斯利普的50億歐元、諾和諾德在阿斯隆的4.32億歐元，以及OpenAI在都柏林設立歐洲總部，將僱用250人。
+IELTS P4 S1: Nevertheless, the employment figures were less impressive: net job creation amounted to only 2,344, while employment in the technology sector declined by 1%.
+    zh: 然而，就業數字較不亮眼：淨增工作僅2,344個，科技業就業則下降了1%。
+IELTS P4 S2: IDA chief executive Michael Lohan maintained that both new and established investors were demonstrating their commitment to Ireland.
+    zh: 投資發展局執行長麥可·洛漢堅稱，新舊投資者都在展現對愛爾蘭的承諾。
+IELTS P5 S1: This growth is largely attributable to the global boom in artificial intelligence; consequently, the ESRI has warned that Ireland's exposure would be considerable if the AI bubble were to burst.
+    zh: 這波成長主要歸因於全球人工智慧熱潮；因此ESRI警告，若AI泡沫破裂，愛爾蘭的風險將相當大。
+IELTS P5 S2: Minister for Enterprise Peter Burke also highlighted a heightened cyber threat across many economies.
+    zh: 企業部長彼得·伯克也強調許多經濟體面臨更高的網路威脅。
+
+## reading questions (file reason/2026-12-19.json)
+Q1 [main]: What is the main idea of the passage?
+   A. Intel has decided to close its factory at Leixlip.
+   B. Foreign investment in Ireland fell in 2026 because of cyber threats.
+   C. Foreign investment in Ireland hit a record in 2026, although net job creation was modest and there are risks linked to the AI boom.  <- answer
+   D. IDA Ireland has stopped supporting companies entering the Irish market for the first time.
+   explanation: The passage reports "a record level" of 335 projects, but adds that "net job creation amounted to only 2,344" and that the ESRI warned of exposure "if the AI bubble were to burst".
+Q2 [infer]: What can be inferred from the gap between potential and net job figures?
+   A. Many jobs created by new projects were offset by job losses elsewhere, including in technology.  <- answer
+   B. IDA Ireland made an error in counting the 335 projects.
+   C. All 17,230 jobs have already been filled.
+   D. OpenAI's headquarters will employ most of the new workers.
+   explanation: The projects "have the potential to create 17,230 jobs", yet net creation was "only 2,344, while employment in the technology sector declined by 1%", so losses largely cancelled out gains.
+Q3 [tone]: Which best describes the writer's overall tone?
+   A. Entirely celebratory about Ireland's economic future.
+   B. Hostile towards multinational companies.
+   C. Indifferent to the economic figures being reported.
+   D. Balanced, presenting the record results alongside clear warnings.  <- answer
+   explanation: Positive figures such as "a substantial €3.2 billion" are followed by "Nevertheless, the employment figures were less impressive" and the ESRI's warning about "Ireland's exposure".
+
+
+# 2026-12-19-wx  (Ireland national)
+date: 2026-12-19 | rank: 5 | topic: 環境 | main level: B2
+file: articles/2026-12-19-wx.json
+
+## title
+Weather Warning: Strong Winds for Six Western Counties on Saturday Night
+
+## summaries
+- summaryEn: ⚠️ A yellow wind warning covers six western counties from 5pm Saturday to 5am Sunday.
+- summaryZh: ⚠️ 西部六郡週六下午5點起黃色強風警報，至週日清晨5點。
+- summaryJa: ⚠️ 西部6州に土曜午後5時から日曜午前5時まで黄色の強風警報が出ている。
+- summaryKo: ⚠️ 서부 6개 카운티에 토요일 오후 5시부터 일요일 오전 5시까지 황색 강풍 경보가 내려졌다.
+- summaryEs: ⚠️ Aviso amarillo por viento en seis condados del oeste desde las 17:00 del sábado hasta las 5:00 del domingo.
+- summaryHi: ⚠️ पश्चिमी तट की छह काउंटियों में शनिवार शाम 5 बजे से रविवार सुबह 5 बजे तक तेज़ हवा की पीली चेतावनी।
+
+## sources
+- The Irish Times: https://www.irishtimes.com/environment/2026/12/18/met-eireann-issues-strong-wind-warnings-for-western-counties-throughout-weekend/
+- TheJournal.ie: https://www.thejournal.ie/weather-forecast-47-7263187-Dec2026/
+
+## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
+
+## level A2
+A2 P1 S1: Met Éireann has a yellow wind warning for six counties.
+    zh: 愛爾蘭氣象局對六個郡發布了黃色強風警報。
+A2 P1 S2: They are Clare, Donegal, Galway, Kerry, Mayo and Sligo.
+    zh: 它們是克萊爾、多尼戈爾、高威、凱里、梅奧和斯萊戈。
+A2 P2 S1: The warning starts at 5pm on Saturday 19 December.
+    zh: 警報從12月19日星期六下午5點開始。
+A2 P2 S2: It ends at 5am on Sunday.
+    zh: 在星期日早上5點結束。
+A2 P2 S3: Winds from the north will be very strong, mostly near the coast.
+    zh: 北風會非常強，主要在海岸附近。
+A2 P2 S4: The Irish Times says Sunday night may also be windy.
+    zh: 《愛爾蘭時報》說星期日晚上也可能颳大風。
+A2 P3 S1: Bins and other loose things can blow away.
+    zh: 垃圾桶和其他沒固定的東西可能被吹走。
+A2 P3 S2: Driving may be difficult.
+    zh: 開車可能會很困難。
+A2 P3 S3: There may also be heavy showers with hail and thunder.
+    zh: 也可能有夾帶冰雹和雷聲的大陣雨。
+A2 P4 S1: Tie down loose things in your garden.
+    zh: 把花園裡沒固定的東西綁好。
+A2 P4 S2: Stay away from the sea and cliffs.
+    zh: 遠離海邊和懸崖。
+A2 P4 S3: Check Met Éireann's website before you travel.
+    zh: 出門前先查看氣象局的網站。
+A2 P4 S4: Christmas week should be calmer and mild.
+    zh: 聖誕週應該會比較平靜、溫和。
+
+## level B1
+B1 P1 S1: Met Éireann has issued a Status Yellow wind warning for six counties on the west coast: Clare, Donegal, Galway, Kerry, Mayo and Sligo.
+    zh: 愛爾蘭氣象局對西岸六個郡發布了黃色強風警報：克萊爾、多尼戈爾、高威、凱里、梅奧和斯萊戈。
+B1 P2 S1: The warning is in place from 5pm on Saturday 19 December until 5am on Sunday 20 December.
+    zh: 警報從12月19日星期六下午5點持續到12月20日星期日早上5點。
+B1 P2 S2: According to The Irish Times, the alert also covers Sunday night at the same times.
+    zh: 根據《愛爾蘭時報》，警報也在同樣時段涵蓋星期日晚上。
+B1 P2 S3: Strong and gusty northerly winds are expected, especially on the coast and in exposed areas.
+    zh: 預計會有強勁陣風的北風，尤其是在海岸和空曠地區。
+B1 P3 S1: Loose objects may be blown around and travel may be difficult.
+    zh: 沒固定的物品可能被吹走，交通可能會很困難。
+B1 P3 S2: On Saturday there will also be heavy showers, with hail and thunder in places, and heavy rain will spread east overnight.
+    zh: 星期六也會有大陣雨，部分地區有冰雹和雷聲，夜間大雨將向東擴散。
+B1 P3 S3: A warning for small boats is also in place for Sunday.
+    zh: 星期日也有針對小型船隻的警報。
+B1 P4 S1: Safety advice: tie down bins and garden furniture, take care on coastal roads, keep away from cliffs and seafronts, and check Met Éireann's latest updates before you travel.
+    zh: 安全建議：把垃圾桶和花園家具固定好，在沿海道路上小心，遠離懸崖和海濱，出門前查看氣象局的最新消息。
+B1 P5 S1: After the weekend, Christmas week is expected to be calmer and mild, with highs of 11 to 14 degrees on Christmas Eve.
+    zh: 週末過後，聖誕週預計較平靜溫和，平安夜最高氣溫11到14度。
+B1 P5 S2: Met Éireann says it has no plans to name a Storm Chloe for now.
+    zh: 氣象局說目前沒有計畫命名克洛伊風暴。
+
+## level B2
+B2 P1 S1: Met Éireann has issued a Status Yellow wind warning for Clare, Donegal, Galway, Kerry, Mayo and Sligo, covering the entire western seaboard.
+    zh: 愛爾蘭氣象局對克萊爾、多尼戈爾、高威、凱里、梅奧和斯萊戈發布黃色強風警報，涵蓋整個西部沿海。
+B2 P2 S1: The warning is valid from 5pm on Saturday 19 December until 5am on Sunday 20 December, and The Irish Times reports that it also applies to Sunday night at the same times.
+    zh: 警報有效時間為12月19日星期六下午5點至12月20日星期日早上5點，《愛爾蘭時報》報導，週日晚上同一時段也適用。
+B2 P2 S2: Strong northerly winds are forecast, particularly along coasts and in exposed areas, with gusts reaching gale force near the Atlantic.
+    zh: 預計將有強勁北風，特別是沿海和空曠地區，大西洋沿岸陣風可達烈風等級。
+B2 P3 S1: Possible impacts include loose objects being displaced and difficult travelling conditions.
+    zh: 可能的影響包括物品被吹移以及交通困難。
+B2 P3 S2: Saturday will also bring slow-moving heavy showers with a risk of hail and thunder, followed by heavy rain spreading eastwards overnight.
+    zh: 星期六也會有移動緩慢的大陣雨，可能夾帶冰雹和雷聲，夜間接著大雨向東擴散。
+B2 P3 S3: A small craft warning is in force at sea on Sunday.
+    zh: 星期日海上有小型船隻警報。
+B2 P4 S1: People in the affected counties are advised to secure bins and garden furniture, drive with care, stay back from exposed coastal paths and cliffs, and check for updates before travelling.
+    zh: 受影響郡的民眾被建議固定好垃圾桶和花園家具、小心駕駛、遠離空曠的沿海步道和懸崖，並在出行前查看最新消息。
+B2 P5 S1: Sunday should be mainly dry, bright and cool, with highs of 6 to 10 degrees, and a relatively mild Christmas week is expected.
+    zh: 星期日應以乾燥、晴朗、涼爽為主，最高氣溫6到10度，預計聖誕週相對溫和。
+B2 P5 S2: Met Éireann says it currently has no plans to name Storm Chloe.
+    zh: 氣象局說目前沒有計畫命名克洛伊風暴。
+
+## level C1
+C1 P1 S1: Met Éireann has issued a Status Yellow wind warning for the entire western seaboard, covering Clare, Donegal, Galway, Kerry, Mayo and Sligo.
+    zh: 愛爾蘭氣象局對整個西部沿海發布黃色強風警報，涵蓋克萊爾、多尼戈爾、高威、凱里、梅奧和斯萊戈。
+C1 P2 S1: The alert runs from 5pm on Saturday 19 December to 5am on Sunday 20 December and, according to The Irish Times, extends to Sunday night over the same hours.
+    zh: 警報從12月19日星期六下午5點持續到12月20日星期日早上5點，而根據《愛爾蘭時報》，週日晚上同一時段也包括在內。
+C1 P2 S2: Forecasters expect strong, gusty northerly winds, which are likely to reach gale force near Atlantic coasts and on exposed ground.
+    zh: 預報員預計會有強勁陣風的北風，在大西洋沿岸和空曠地帶可能達到烈風等級。
+C1 P3 S1: Loose objects may be displaced and travelling conditions could prove treacherous.
+    zh: 沒固定的物品可能被吹移，交通狀況可能相當危險。
+C1 P3 S2: Saturday will also see sluggish, heavy showers with the potential for hail and thunder, before persistent rain sweeps eastwards overnight.
+    zh: 星期六也會出現移動緩慢的大陣雨，可能夾帶冰雹和雷聲，之後持續的雨在夜間向東席捲。
+C1 P3 S3: Mariners should note that a small craft warning is in force on Sunday.
+    zh: 航海者應注意，星期日有小型船隻警報。
+C1 P4 S1: As a precaution, residents are urged to secure bins and garden furniture, exercise caution on coastal roads, keep well clear of cliffs and seafronts, and monitor updates before setting out.
+    zh: 作為預防措施，居民被呼籲固定好垃圾桶和花園家具、在沿海道路上謹慎行駛、遠離懸崖和海濱，並在出發前留意最新消息。
+C1 P5 S1: Conditions should settle thereafter, with a predominantly mild Christmas week in prospect.
+    zh: 之後天氣應會穩定下來，預計聖誕週以溫和為主。
+C1 P5 S2: Met Éireann says it has no plans at present to name Storm Chloe.
+    zh: 氣象局說目前沒有計畫命名克洛伊風暴。
+
+## level IELTS
+IELTS P1 S1: Met Éireann has issued a Status Yellow wind warning for six counties along the western seaboard: Clare, Donegal, Galway, Kerry, Mayo and Sligo.
+    zh: 愛爾蘭氣象局對西部沿海六個郡發布黃色強風警報：克萊爾、多尼戈爾、高威、凱里、梅奧和斯萊戈。
+IELTS P2 S1: The warning is in effect from 5pm on Saturday 19 December until 5am on Sunday 20 December, and The Irish Times reports that it also applies to Sunday night during the same hours.
+    zh: 警報於12月19日星期六下午5點至12月20日星期日早上5點生效，《愛爾蘭時報》報導，週日晚上同一時段也適用。
+IELTS P2 S2: Strong northerly winds are anticipated, particularly in coastal and exposed areas, where gusts may reach gale force.
+    zh: 預計將有強勁北風，特別是在沿海和空曠地區，陣風可能達到烈風等級。
+IELTS P3 S1: Potential impacts include displaced objects and hazardous travelling conditions.
+    zh: 可能的影響包括物品被吹移以及危險的交通狀況。
+IELTS P3 S2: In addition, heavy showers accompanied by hail and thunder are expected on Saturday, and substantial rainfall will spread eastwards overnight.
+    zh: 此外，預計星期六會有伴隨冰雹和雷聲的大陣雨，夜間大量降雨將向東擴散。
+IELTS P3 S3: A small craft warning is also in force at sea on Sunday.
+    zh: 星期日海上也有小型船隻警報。
+IELTS P4 S1: Residents are advised to take precautions: they should secure bins and garden furniture, drive carefully on coastal roads, avoid cliffs and seafronts, and consult the latest forecasts before travelling.
+    zh: 居民被建議採取預防措施：固定好垃圾桶和花園家具、在沿海道路上小心駕駛、避開懸崖和海濱，並在出行前查閱最新預報。
+IELTS P5 S1: Conditions are expected to improve subsequently, with a relatively mild Christmas week forecast.
+    zh: 天氣預計隨後將改善，預報聖誕週相對溫和。
+IELTS P5 S2: Met Éireann has stated that it currently has no plans to name Storm Chloe.
+    zh: 氣象局表示目前沒有計畫命名克洛伊風暴。
+
 
 # 2026-12-19-tw-1  (region TW)
 date: 2026-12-19 | rank: 1 | topic: 經濟 | main level: B2
