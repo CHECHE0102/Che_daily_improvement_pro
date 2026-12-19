@@ -916,6 +916,26 @@ IELTS P5 S2: The Democratic Progressive Party abstained in protest at the select
 IELTS P5 S3: Earlier, Premier Cho Jung-tai had refused to countersign a KMT law offering NT$20,000, citing concerns about the separation of powers.
     zh: 更早之前，行政院長卓榮泰曾以權力分立為由，拒絕副署國民黨提出的兩萬元普發法案。
 
+## reading questions (file reason/2026-12-19.json)
+Q1 [main]: What is the main development reported in the passage?
+   A. The Cabinet has cancelled the proposed payment.
+   B. The legislature has authorised early funding for a NT$10,000 payment.  <- answer
+   C. The full 2027 budget has been approved.
+   D. Lawmakers have limited payments to low-income households.
+   explanation: The opening reports early funding for the payment. The general budget remains under review, and the proposed payment has no income threshold.
+Q2 [infer]: Why might someone be eligible even if they earn a high income?
+   A. Up to half of each payment is based on salary.
+   B. The income threshold applies only to citizens.
+   C. The proposed eligibility rules are based on status rather than earnings.  <- answer
+   D. High earners are the only group expressly included.
+   explanation: The eligibility paragraph says there is no income threshold and lists groups by citizenship or residence status. It neither describes salary-based amounts nor gives high earners exclusive access.
+Q3 [purpose]: Why does the writer include the numbers of votes in favour, against and abstaining?
+   A. To show that the motion passed while drawing substantial disagreement  <- answer
+   B. To calculate the amount of each payment
+   C. To establish that all lawmakers approved the budget
+   D. To explain how the February holiday date was decided
+   explanation: The tally shows approval alongside votes against and a large number of abstentions. It does not determine the payment amount, settle the overall budget or set the holiday date.
+
 
 # 2026-12-19-tw-2  (region TW)
 date: 2026-12-19 | rank: 2 | topic: 經濟 | main level: B2
@@ -1062,6 +1082,26 @@ IELTS P5 S1: Looking ahead, Yang indicated that any further easing would be incr
     zh: 展望未來，楊金龍表示任何進一步的放寬都將是漸進式的。
 IELTS P5 S2: For households, the most immediate effect is likely to be a modest rise in mortgage repayments, since most home loans in Taiwan have floating rates.
     zh: 對家庭而言，最直接的影響可能是房貸還款小幅增加，因為台灣大多數房貸採浮動利率。
+
+## reading questions (file reason/2026-12-19.json)
+Q1 [main]: Which statement best summarises the passage?
+   A. The central bank lowered rates after a severe slowdown.
+   B. The central bank left its benchmark rate unchanged but tightened every mortgage rule.
+   C. The central bank said it would wait until 2027 to address inflation.
+   D. The central bank raised rates as a precaution against inflation and separately eased some mortgage restrictions.  <- answer
+   explanation: The opening reports a rate increase, the governor describes it as preventive, and a later paragraph reports selective mortgage easing. The rate was neither cut nor held steady.
+Q2 [infer]: What does the governor's description of the rate increase as preventive suggest?
+   A. The bank expects price growth to disappear at once.
+   B. The bank wants to address inflation risk even though it sees price growth as under control.  <- answer
+   C. The bank has abandoned its inflation projections.
+   D. The bank made the decision because mortgage restrictions had already ended.
+   explanation: The governor calls the decision preventive, says inflation is under control and gives forecasts just above the alert level. The passage does not say inflation will disappear or that forecasts were dropped.
+Q3 [purpose]: Why does the writer include the growth figure for the first three quarters?
+   A. To give economic context for the bank's decision  <- answer
+   B. To calculate the cap on loans for luxury homes
+   C. To show that the governor expects a recession
+   D. To explain when the mortgage rules expire
+   explanation: The growth figure appears as background to the rate decision, alongside strong technology demand and higher forecasts. It is not used to calculate loan caps, predict a recession or set an expiry date.
 
 
 # 2026-12-19-tw-3  (region TW)
@@ -1217,3 +1257,23 @@ IELTS P5 S1: The authorities recommend that residents secure loose objects, avoi
     zh: 當局建議居民固定鬆動物品、避免在樹木或不穩固的結構物附近行走，並謹慎駕駛。
 IELTS P5 S2: Since sudden cold can be dangerous for elderly people and those with heart disease, the public is also advised to keep warm and to ensure adequate ventilation when using heaters.
     zh: 由於驟冷對長者和心臟病患者可能有危險，也呼籲民眾注意保暖，使用暖氣機時確保室內充分通風。
+
+## reading questions (file reason/2026-12-19.json)
+Q1 [main]: Which statement best summarises the passage?
+   A. The weather agency ended all advisories as warmer air arrived.
+   B. A wind advisory is in force, and a front is expected to bring colder weather over the weekend.  <- answer
+   C. Only the south is forecast to experience a sharp drop in temperature.
+   D. The passage reports heavy snow across low-lying parts of Taiwan.
+   explanation: The first paragraph describes a wind advisory, and subsequent paragraphs explain the front and colder weather. Advisories remain in effect, and any snow mentioned is limited to high mountains.
+Q2 [infer]: What does the forecast suggest about when people should prepare for the lowest temperatures?
+   A. Temperatures should be lowest on Saturday before the front passes.
+   B. People should expect the coldest weather only after Tuesday.
+   C. The coldest conditions will be confined to Orchid Island.
+   D. People should prepare for the coldest period from Sunday night into Monday morning.  <- answer
+   explanation: The fourth paragraph places the lowest temperatures between Sunday night and Monday morning. Tuesday is expected to bring improvement, and Orchid Island is mentioned in connection with rain.
+Q3 [purpose]: Why does the writer mention active convective clouds near Orchid Island?
+   A. To explain why the wind advisory extends until Sunday
+   B. To explain how snow could form on high mountains
+   C. To explain the risk of brief downpours associated with the Taitung rain advisory  <- answer
+   D. To explain why temperatures will rise from Tuesday
+   explanation: The second paragraph links the clouds to brief heavy rain on Orchid Island. The wind advisory, mountain snow and later warming are discussed separately.
