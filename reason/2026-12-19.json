@@ -190,6 +190,120 @@
     "a": 0,
     "exp": "Introduced by \"Conversely\", Danon \"characterised UNIFIL as a failure, while Hezbollah described the resolution as dangerous\", contrasting with Lebanon's welcome."
    }
-  ]
- }
+  ],
+    "2026-12-19-tw-1": [
+      {
+        "type": "main",
+        "q": "What is the main development reported in the passage?",
+        "opts": [
+          "The Cabinet has cancelled the proposed payment.",
+          "The legislature has authorised early funding for a NT$10,000 payment.",
+          "The full 2027 budget has been approved.",
+          "Lawmakers have limited payments to low-income households."
+        ],
+        "a": 1,
+        "exp": "The opening reports early funding for the payment. The general budget remains under review, and the proposed payment has no income threshold."
+      },
+      {
+        "type": "infer",
+        "q": "Why might someone be eligible even if they earn a high income?",
+        "opts": [
+          "Up to half of each payment is based on salary.",
+          "The income threshold applies only to citizens.",
+          "The proposed eligibility rules are based on status rather than earnings.",
+          "High earners are the only group expressly included."
+        ],
+        "a": 2,
+        "exp": "The eligibility paragraph says there is no income threshold and lists groups by citizenship or residence status. It neither describes salary-based amounts nor gives high earners exclusive access."
+      },
+      {
+        "type": "purpose",
+        "q": "Why does the writer include the numbers of votes in favour, against and abstaining?",
+        "opts": [
+          "To show that the motion passed while drawing substantial disagreement",
+          "To calculate the amount of each payment",
+          "To establish that all lawmakers approved the budget",
+          "To explain how the February holiday date was decided"
+        ],
+        "a": 0,
+        "exp": "The tally shows approval alongside votes against and a large number of abstentions. It does not determine the payment amount, settle the overall budget or set the holiday date."
+      }
+    ],
+    "2026-12-19-tw-2": [
+      {
+        "type": "main",
+        "q": "Which statement best summarises the passage?",
+        "opts": [
+          "The central bank lowered rates after a severe slowdown.",
+          "The central bank left its benchmark rate unchanged but tightened every mortgage rule.",
+          "The central bank said it would wait until 2027 to address inflation.",
+          "The central bank raised rates as a precaution against inflation and separately eased some mortgage restrictions."
+        ],
+        "a": 3,
+        "exp": "The opening reports a rate increase, the governor describes it as preventive, and a later paragraph reports selective mortgage easing. The rate was neither cut nor held steady."
+      },
+      {
+        "type": "infer",
+        "q": "What does the governor's description of the rate increase as preventive suggest?",
+        "opts": [
+          "The bank expects price growth to disappear at once.",
+          "The bank wants to address inflation risk even though it sees price growth as under control.",
+          "The bank has abandoned its inflation projections.",
+          "The bank made the decision because mortgage restrictions had already ended."
+        ],
+        "a": 1,
+        "exp": "The governor calls the decision preventive, says inflation is under control and gives forecasts just above the alert level. The passage does not say inflation will disappear or that forecasts were dropped."
+      },
+      {
+        "type": "purpose",
+        "q": "Why does the writer include the growth figure for the first three quarters?",
+        "opts": [
+          "To give economic context for the bank's decision",
+          "To calculate the cap on loans for luxury homes",
+          "To show that the governor expects a recession",
+          "To explain when the mortgage rules expire"
+        ],
+        "a": 0,
+        "exp": "The growth figure appears as background to the rate decision, alongside strong technology demand and higher forecasts. It is not used to calculate loan caps, predict a recession or set an expiry date."
+      }
+    ],
+    "2026-12-19-tw-3": [
+      {
+        "type": "main",
+        "q": "Which statement best summarises the passage?",
+        "opts": [
+          "The weather agency ended all advisories as warmer air arrived.",
+          "A wind advisory is in force, and a front is expected to bring colder weather over the weekend.",
+          "Only the south is forecast to experience a sharp drop in temperature.",
+          "The passage reports heavy snow across low-lying parts of Taiwan."
+        ],
+        "a": 1,
+        "exp": "The first paragraph describes a wind advisory, and subsequent paragraphs explain the front and colder weather. Advisories remain in effect, and any snow mentioned is limited to high mountains."
+      },
+      {
+        "type": "infer",
+        "q": "What does the forecast suggest about when people should prepare for the lowest temperatures?",
+        "opts": [
+          "Temperatures should be lowest on Saturday before the front passes.",
+          "People should expect the coldest weather only after Tuesday.",
+          "The coldest conditions will be confined to Orchid Island.",
+          "People should prepare for the coldest period from Sunday night into Monday morning."
+        ],
+        "a": 3,
+        "exp": "The fourth paragraph places the lowest temperatures between Sunday night and Monday morning. Tuesday is expected to bring improvement, and Orchid Island is mentioned in connection with rain."
+      },
+      {
+        "type": "purpose",
+        "q": "Why does the writer mention active convective clouds near Orchid Island?",
+        "opts": [
+          "To explain why the wind advisory extends until Sunday",
+          "To explain how snow could form on high mountains",
+          "To explain the risk of brief downpours associated with the Taitung rain advisory",
+          "To explain why temperatures will rise from Tuesday"
+        ],
+        "a": 2,
+        "exp": "The second paragraph links the clouds to brief heavy rain on Orchid Island. The wind advisory, mountain snow and later warming are discussed separately."
+      }
+    ]
+  }
 }
