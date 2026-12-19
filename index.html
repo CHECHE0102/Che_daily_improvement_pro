@@ -4290,7 +4290,7 @@ const BOSS={wAdv:1.25, wDis:0.85, aAdv:0.8, aDis:1.2, eyeEvery:3, eye:1.3, rageA
 const QB={step:.03, cap:5, wrong:.92, block:.8, guardEvery:3, atkSec:10, defSec:7, minWords:4};
 function simulate(m, spellOk){ const it=simGen(m, spellOk); let r=it.next(); while(!r.done) r=it.next(); return r.value; }
 function* simGen(m, spellOk){
-  const s0=stats(), s=m.pDefMul&&m.pDefMul!==1?{...s0, def:Math.round(s0.def*m.pDefMul)}:s0, al=m.wild&&m.lv>=ALLY_LV?todayAlly():null;
+  const s0=typeof hcOver==="function"?hcOver(stats(),m):stats(), s=m.pDefMul&&m.pDefMul!==1?{...s0, def:Math.round(s0.def*m.pDefMul)}:s0, al=m.wild&&m.lv>=ALLY_LV?todayAlly():null;
   let php=s.hp, mhp=m.hp, ahp=al?al.hp:0; const ev=[]; let first=true, mt=0, raged=false, combo=0, pt=0, lastWrong=false, shLeft=s.shield||0;
   const awm=al?elMult(al.wEl,m.el):1, aam=al?elMult(m.el,al.aEl):1;
   const roll=()=>1-BATTLE_RNG.roll+Math.random()*BATTLE_RNG.roll*2, mcrit=()=>Math.random()<BATTLE_RNG.mCrit;
@@ -5282,7 +5282,7 @@ function devPanel(){
     <div class="dev-body">${body}</div>
     <button class="btn" data-act="devexit" style="background:var(--bad)">${T("devExit")}</button></section>`;
 }
-const APP_VERSION="2026.12.116";
+const APP_VERSION="2026.12.121";
 const SUPPORT_ON=false;   // 「贊助開發者」card: hidden until the official release (still shown in developer mode for preview)   // 年份.月份.版號 — bump the build number on every release, reset to 1 each new month
 function devFooter(){
   return `<div class="dev-foot"><button class="ver" data-act="devtap">${T("version")} ${APP_VERSION}</button><div class="muted sm-t copy-foot">© 2026 BinBin daily · All rights reserved</div>
@@ -9007,16 +9007,18 @@ const hcName=c=>T("hcN_"+c.id), hcSet=(c,r)=>T("hcSet_"+c.id+(r|0)), hcJob=(c,r)
 /* level-based stats: base stats + the character's own set at your level (capped by rank until the next job trial), times a small rarity bonus */
 function hcStats(c,g){ g=g||game(); const r=hcRank(c), cap=r+1<c.lv.length?c.lv[r+1]-1:LV_MAX, t=tierOfLv(Math.min(g.lv+(HC_AHEAD[c.id]|0),cap)), q=pl(TIER_LV[t]), b=baseStats(g.lv);   // gear of the tier open at this level, like the hero's shop gear (2026-12-16)
   const aw=(HC_K[c.id]||1)*(1+HC_AW.per[c.id]*hcStar(c.id,g)), sp=HC_SP[c.id]||{};
-  return {hp:Math.round((b.hp+GEAR_H(q))*aw), atk:Math.round((b.atk+GEAR_W(q))*aw), def:Math.round((b.def+GEAR_D(q))*aw), wEl:c.els[0], aEl:c.els[0], els:c.els, crit:sp.crit||c.crit, critX:sp.critX, heal:sp.heal, dodge:sp.dodge, dodgeW:sp.dodgeW, shield:sp.shield, shEvery:sp.shEvery, elK:HC_ELK, capped:g.lv>cap}; }
+  return {hp:Math.round((b.hp+GEAR_H(q))*aw), atk:Math.round((b.atk+GEAR_W(q))*aw), def:Math.round((b.def+GEAR_D(q))*aw), wEl:c.els[0], aEl:c.els[0], els:c.els, crit:sp.crit||c.crit, critX:sp.critX, heal:sp.heal, dodge:sp.dodge, dodgeW:sp.dodgeW, shield:sp.shield, shEvery:sp.shEvery, ovD:sp.ovD, ovK:sp.ovK, elK:HC_ELK, capped:g.lv>cap}; }
 /* specialties (CheChe 2026-12-15): Fionn is the best all-rounder, each other character is better in its own kind of fight */
-const HC_SP={fionn:{shield:1, shEvery:7}, scathach:{crit:.3, critX:1.9}, oisin:{heal:.06}, aoife:{dodge:.08, dodgeW:5}};
+const HC_SP={fionn:{shield:1, shEvery:7, ovD:3, ovK:.86}, scathach:{crit:.3, critX:1.9}, oisin:{heal:.06}, aoife:{dodge:.08, dodgeW:5}};
 /* awakening: once a character is complete, its further pieces are awakening pieces; every star adds a share of all stats */
-const HC_AW={max:5, per:{fionn:.01,scathach:.055,oisin:.042,aoife:.038}, need:{fionn:4,scathach:3,oisin:3,aoife:2}};
+const HC_AW={max:5, per:{fionn:.003,scathach:.055,oisin:.042,aoife:.038}, need:{fionn:4,scathach:3,oisin:3,aoife:2}};
 /* overall strength scale (CheChe 2026-12-16, sim: wild +2 levels, 80% right answers, Lv10-40): fresh / 5★ win = Aoife 68/86%, Oisín 74/90, Scáthach 80/95, Fionn 88/98; hero with shop gear ~62%.
    Fionn and Aoife need little per star because their win rate climbs steeply; Aoife's scale is higher because she has only 2 elements */
 const HC_AHEAD={fionn:4};   // Fionn wears the next tier's strength 4 levels early, so a fresh Fionn never hits the tier-change dip (CheChe 2026-12-18)
 const HC_ELK=.3;   // the auto-picked element gives +15% hit / -10% taken instead of +50% / -33%
 const HC_K={fionn:1.03, scathach:.954, oisin:.905, aoife:1.003};
+/* Fionn is unbeatable around his own level, but against monsters 3+ levels above him his aegis is stretched (CheChe 2026-12-19: +4 fights ~78% like the others at 5 stars) */
+function hcOver(s,m){ const g=game(); if(!s||!s.ovD||!m||!g||!(m.lv>=g.lv+s.ovD)) return s; return {...s, hp:Math.round(s.hp*s.ovK), atk:Math.round(s.atk*s.ovK), def:Math.round(s.def*s.ovK)}; }
 function hcStar(id,g){ g=g||game(); return Math.min(HC_AW.max,((g&&g.hcAw)||{})[id]|0); }
 /* 轉職 for hidden characters: from the next rank's level, pay the fee once and win a trial battle fought as that character */
 const hcNext=c=>{ const r=hcRank(c); return r+1<c.lv.length?r+1:0; };
