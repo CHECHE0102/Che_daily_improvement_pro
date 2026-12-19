@@ -1793,14 +1793,14 @@
    "es": "descuento",
    "ja": "割引（公定歩合）",
    "ko": "재할인",
-   "pt": "desconto",
+   "pt": "taxa de redesconto (discount rate)",
    "en": "discount rate: the interest rate a central bank charges banks",
    "pos": "n.",
    "base": "discount",
    "lvl": "B2",
    "syn": [
     "reduction",
-    "rebate"
+    "bank rate"
    ],
    "ant": [
     "premium"
@@ -3204,10 +3204,10 @@
   "basis": {
    "zh": "基（basis point：基點，0.01%）",
    "hi": "आधार",
-   "es": "básico",
+   "es": "punto básico (basis point)",
    "ja": "ベーシス",
    "ko": "베이시스",
-   "pt": "base",
+   "pt": "ponto-base (basis point)",
    "en": "basis point: one hundredth of one percent",
    "pos": "n.",
    "base": "basis",
@@ -4016,7 +4016,7 @@
    "es": "préstamo-valor",
    "ja": "融資比率",
    "ko": "담보인정비율(LTV)",
-   "pt": "financiamento sobre o valor",
+   "pt": "relação entre o valor do empréstimo e o valor do imóvel (LTV)",
    "en": "the size of a loan compared with the value of the property",
    "pos": "adj.",
    "base": "loan-to-value",

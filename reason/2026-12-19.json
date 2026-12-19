@@ -100,7 +100,7 @@
      "It sees heavy dependence on this revenue as a risk to the public finances."
     ],
     "a": 3,
-    "exp": "The bank \"recommended that the Government reduce its reliance on corporation tax revenue\", which implies it regards that reliance, around \"€35 billion this year\", as risky."
+    "exp": "The bank \"recommended that the Government reduce its reliance on corporation tax revenue\", which implies it sees overreliance as risky. The €35 billion figure is the forecast for corporation tax receipts this year."
    },
    {
     "type": "purpose",
@@ -130,15 +130,15 @@
    },
    {
     "type": "infer",
-    "q": "What can be inferred from the gap between potential and net job figures?",
+    "q": "Why should the potential jobs figure be read separately from the net job figure?",
     "opts": [
-     "Many jobs created by new projects were offset by job losses elsewhere, including in technology.",
+     "The potential figure describes jobs the new projects could create, while the net figure describes actual employment change this year.",
      "IDA Ireland made an error in counting the 335 projects.",
      "All 17,230 jobs have already been filled.",
      "OpenAI's headquarters will employ most of the new workers."
     ],
     "a": 0,
-    "exp": "The projects \"have the potential to create 17,230 jobs\", yet net creation was \"only 2,344, while employment in the technology sector declined by 1%\", so losses largely cancelled out gains."
+    "exp": "The 17,230 figure is potential job creation from the projects. The 2,344 figure is the net change already recorded, so the two cannot be subtracted to estimate job losses."
    },
    {
     "type": "tone",
