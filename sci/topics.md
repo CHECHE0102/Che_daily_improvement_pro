@@ -10,3 +10,4 @@
 2026-12-17 | holiday | Poinsettia red parts are leaves (bracts), named after Joel Poinsett
 2026-12-18 | holiday | Mistletoe has no toe: Old English tan meant twig; it grows on trees, planted by birds
 2026-12-19 | holiday | Gingerbread is not bread: Old French gingebras meant preserved ginger; Elizabeth I's guest-shaped gingerbread
+2026-12-20 | holiday | Carols were first dances: Old French carole meant a ring dance with singing; chorus, joyful
