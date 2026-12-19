@@ -1,0 +1,47 @@
+{
+ "date": "2026-12-19",
+ "article": "2026-12-19-tw-1",
+ "region": "TW",
+ "hosts": ["ting", "hafiz"],
+ "title": "WHO GETS NT$10,000?",
+ "titleZh": "普發一萬元誰能領？",
+ "summaryZh": "立法院同意先動支2357億元預算，普發每人一萬元現金、不設所得門檻，賴總統盼農曆年前入袋。",
+ "lines": [
+  {"who": "A", "scene": 0, "en": "Good news for people in Taiwan. Everyone could get ten thousand Taiwan dollars in cash.",
+   "zh": "台灣人的好消息：每個人都可能拿到一萬元台幣現金。", "key": ["ten", "thousand", "cash"]},
+  {"who": "B", "scene": 1, "en": "Ten thousand? How much is that?",
+   "zh": "一萬元？那是多少錢？", "key": ["thousand"]},
+  {"who": "A", "scene": 1, "en": "About three hundred and two US dollars for each person.",
+   "zh": "大約每人三百零二美元。", "key": ["hundred", "dollars", "person"]},
+  {"who": "B", "scene": 2, "en": "Who pays for all of that?",
+   "zh": "這些錢誰出？", "key": ["pays"]},
+  {"who": "A", "scene": 2, "en": "The government. Lawmakers let it use two hundred and thirty-five point seven billion early, from next year's budget.",
+   "zh": "政府。立委同意先動用明年預算中的兩千三百五十七億元。", "key": ["Lawmakers", "billion", "early"]},
+  {"who": "B", "scene": 3, "en": "Is there an income limit?",
+   "zh": "有沒有所得限制？", "key": ["income", "limit"]},
+  {"who": "A", "scene": 3, "en": "No. It covers citizens, permanent residents, and foreign spouses with residence permits.",
+   "zh": "沒有。國民、永久居留的外國人，還有持居留證的外籍配偶都能領。", "key": ["citizens", "residents", "spouses"]},
+  {"who": "A", "scene": 4, "en": "It was a political battle. One party wanted twenty thousand, but the premier refused.",
+   "zh": "這是一場政治角力。一個政黨原本要兩萬元，但行政院長拒絕了。", "key": ["battle", "twenty", "refused"]},
+  {"who": "B", "scene": 5, "en": "So when does the money arrive?",
+   "zh": "那錢什麼時候會到？", "key": ["when", "arrive"]},
+  {"who": "A", "scene": 5, "en": "President Lai wants it paid before Lunar New Year, on February sixth.",
+   "zh": "賴總統希望在二月六日農曆新年前發下去。", "key": ["Lunar", "New", "Year", "February"]}
+ ],
+ "scenes": [
+  {"t": "place", "flag": "🇹🇼", "name": "TAIWAN", "nameZh": "台灣", "at": "Taiwan"},
+  {"t": "number", "icon": "money", "value": "NT$10,000", "label": "≈ US$302 EACH", "at": "thousand"},
+  {"t": "number", "icon": "government", "value": "NT$235.7bn", "label": "BUDGET USED EARLY", "at": "billion"},
+  {"t": "list", "items": [
+    {"icon": "people", "text": "CITIZENS", "at": "citizens"},
+    {"icon": "key", "text": "PERMANENT RESIDENTS", "at": "residents"},
+    {"icon": "heart", "text": "FOREIGN SPOUSES", "at": "spouses"}
+  ], "at": "citizens"},
+  {"t": "versus", "left": {"icon": "cross", "label": "NT$20,000 WANTED"}, "right": {"icon": "check", "label": "NT$10,000 PASSED"}, "at": "twenty"},
+  {"t": "timeline", "points": [
+    {"when": "DEC 19", "text": "MONEY APPROVED", "at": "money"},
+    {"when": "FEB 6", "text": "LUNAR NEW YEAR", "at": "February"}
+  ], "at": "February"}
+ ],
+ "vocab": [["cash handout", "普發現金"], ["lawmakers", "立法委員"], ["income limit", "所得限制"], ["permanent resident", "永久居民"]]
+}
