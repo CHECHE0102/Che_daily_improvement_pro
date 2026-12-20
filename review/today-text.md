@@ -1,5 +1,717 @@
 # BinBin TEXT proofreading — 2026-12-20
-date: 2026-12-20 | 3 articles | read this WHOLE file, it is the complete job for today
+date: 2026-12-20 | 8 articles | read this WHOLE file, it is the complete job for today
+
+# 2026-12-20  (Ireland national)
+date: 2026-12-20 | rank: 1 | topic: 政治 | main level: B2
+file: articles/2026-12-20.json
+
+## title
+Government TDs Push for a 'Grandfather Clause' to Protect People Close to Citizenship
+
+## summaries
+- summaryEn: Some Government TDs want people who are close to five years in Ireland to keep the old citizenship rule.
+- summaryZh: 執政黨議員施壓，要求入籍新法加入保護快滿五年者的「祖父條款」。
+- summaryJa: 与党議員が、居住5年に近い人を守る「祖父条項」を国籍法改正案に入れるよう求めている。
+- summaryKo: 여당 의원들이 거주 5년을 앞둔 사람들을 보호하는 '조부 조항'을 시민권 개정안에 넣으라고 압박하고 있다.
+- summaryEs: Diputados del Gobierno piden una 'cláusula del abuelo' para que quienes casi cumplen cinco años en Irlanda puedan pedir la ciudadanía con las reglas actuales.
+- summaryHi: सरकारी दलों के सांसद नागरिकता के नए कानून में 'ग्रैंडफादर क्लॉज़' चाहते हैं, ताकि पाँच साल के करीब पहुँचे लोग पुराने नियम से आवेदन कर सकें।
+
+## sources
+- The Irish Times: https://www.irishtimes.com/politics/2026/12/19/coalition-tds-push-for-so-called-grandfather-clause-in-citizenship-reform-bill/
+
+## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
+
+## level A2
+A2 P1 S1: The Government wants to change the rules for Irish citizenship.
+    zh: 政府想修改愛爾蘭公民身分的規定。
+A2 P1 S2: Now some of its own TDs are asking for a change to the plan.
+    zh: 現在，政府自己的一些國會議員要求修改這個計畫。
+A2 P2 S1: Today, people can usually apply for citizenship after five years of living in Ireland.
+    zh: 目前，人們通常在愛爾蘭住滿五年後就可以申請公民身分。
+A2 P2 S2: The new law will make this eight years.
+    zh: 新法律會把年限改成八年。
+A2 P2 S3: People will also need to pass an English or Irish language test and a test about Ireland.
+    zh: 人們還需要通過英語或愛爾蘭語測驗，以及一項關於愛爾蘭的測驗。
+A2 P3 S1: Some TDs from Fine Gael and Fianna Fáil want a special rule.
+    zh: 一些來自統一黨和共和黨的議員想要一條特別規定。
+A2 P3 S2: It is called a 'grandfather clause'.
+    zh: 它叫做「祖父條款」。
+A2 P3 S3: With it, people who are close to five years could still apply after five years.
+    zh: 有了它，快滿五年的人仍然可以在滿五年後申請。
+A2 P3 S4: Big employers want this rule too.
+    zh: 大型雇主也希望有這條規定。
+A2 P4 S1: Many of these people work in hospitals.
+    zh: 這些人當中有很多在醫院工作。
+A2 P4 S2: One TD said it is not fair to change the rules for people who came here legally.
+    zh: 一位議員說，替合法來到這裡的人改變規則是不公平的。
+A2 P5 S1: The Minister for Justice, Jim O'Callaghan, said he will look at the idea.
+    zh: 司法部長吉姆・奧卡拉漢說他會研究這個想法。
+A2 P5 S2: But he said it could be difficult for legal reasons.
+    zh: 但他說，因為法律上的原因，這可能很困難。
+A2 P5 S3: A decision may come in January.
+    zh: 決定可能在一月出爐。
+
+## level B1
+B1 P1 S1: Some TDs from the Government parties are asking for an important change to the new citizenship law.
+    zh: 一些執政黨的國會議員要求對新的公民身分法做一項重要修改。
+B1 P1 S2: They want a 'grandfather clause' to protect people who are already close to becoming Irish citizens.
+    zh: 他們希望加入「祖父條款」，保護那些已經快要成為愛爾蘭公民的人。
+B1 P2 S1: At the moment, most people who want to become Irish citizens must live in Ireland for five years first.
+    zh: 目前，大多數想成為愛爾蘭公民的人必須先在愛爾蘭住滿五年。
+B1 P2 S2: The new Bill will raise this to eight years.
+    zh: 新法案會把年限提高到八年。
+B1 P2 S3: It will also add new tests of English or Irish and of knowledge about Irish society.
+    zh: 它也會新增英語或愛爾蘭語測驗，以及愛爾蘭社會知識的測驗。
+B1 P3 S1: A grandfather clause would allow people who are close to five years of residence to apply when they reach five years, instead of waiting three more years.
+    zh: 祖父條款將讓居住快滿五年的人在滿五年時就能申請，而不必再等三年。
+B1 P3 S2: Large employers have also said they want this kind of protection for their workers.
+    zh: 大型雇主也表示，他們希望員工得到這樣的保障。
+B1 P4 S1: Fine Gael TD James Geoghegan said people can support the reforms and still respect the fair hopes of people who followed the rules and built their lives here.
+    zh: 統一黨議員詹姆斯・蓋根說，人們可以支持改革，同時尊重那些守規矩、在這裡建立生活的人的合理期望。
+B1 P4 S2: His party colleague Barry Ward said he did not mind a citizenship test, but changing the rules for people who came legally and work here would be unfair.
+    zh: 他的同黨同事貝瑞・沃德說他不介意入籍測驗，但對合法來此工作的人改變規則是不公平的。
+B1 P4 S3: Naoise Ó Muiri said many health workers at Beaumont and Mater hospitals live in his area.
+    zh: 納伊施・奧穆里說，他的選區住著許多在博蒙特醫院和梅特醫院工作的醫護人員。
+B1 P5 S1: The Minister for Justice, Jim O'Callaghan, said he would look at the idea, but he warned that there are legal problems and it would be difficult.
+    zh: 司法部長吉姆・奧卡拉漢說他會研究這個想法，但警告這有法律問題，而且會很困難。
+B1 P5 S2: One problem is about people who came from Ukraine because of the war.
+    zh: 其中一個問題與因戰爭從烏克蘭來的人有關。
+B1 P5 S3: The Department of Justice does not want their time in Ireland so far to count towards citizenship, and it may be hard to leave them out of a grandfather clause.
+    zh: 司法部不希望他們到目前為止在愛爾蘭的時間計入入籍年資，而要把他們排除在祖父條款之外可能很難。
+B1 P6 S1: A Government source said most people in the Coalition do not support the clause.
+    zh: 一位政府消息人士說，聯合政府中大多數人並不支持這項條款。
+B1 P6 S2: However, a senior Coalition figure said a solution could be found in January.
+    zh: 不過，一位聯合政府高層人士說，一月時可能會找到解決辦法。
+
+## level B2
+B2 P1 S1: Government backbenchers are putting pressure on the Coalition to add a so-called 'grandfather clause' to the Bill that will overhaul Ireland's citizenship rules, and several large employers have made the same request.
+    zh: 執政黨後座議員正向聯合政府施壓，要求在全面改革愛爾蘭入籍規定的法案中加入所謂的「祖父條款」，幾家大型雇主也提出了同樣的要求。
+B2 P2 S1: The Irish Nationality and Citizenship (Amendment) Bill 2026 would increase the qualifying period of residence for naturalisation from five years to eight.
+    zh: 《2026年愛爾蘭國籍與公民身分（修正）法案》將把歸化所需的居住年限從五年提高到八年。
+B2 P2 S2: Applicants would also have to show they can speak English or Irish and pass a test of civic knowledge.
+    zh: 申請人還必須證明自己會說英語或愛爾蘭語，並通過公民知識測驗。
+B2 P3 S1: Under a grandfather clause, people who are approaching five years of residence when the law changes would be allowed to apply once they reach the five-year mark, rather than having to wait for the new eight-year requirement.
+    zh: 根據祖父條款，在法律變更時居住接近五年的人，一旦滿五年就能申請，而不必符合新的八年規定。
+B2 P4 S1: Fine Gael TD James Geoghegan said there was no contradiction between supporting the reforms and honouring the reasonable expectations of people who had followed the rules and settled here.
+    zh: 統一黨議員詹姆斯・蓋根說，支持改革與尊重那些守規矩、在此定居者的合理期望並不矛盾。
+B2 P4 S2: His colleague Barry Ward said he had no objection to a citizenship test, but argued that moving the goalposts for people who arrived legally and contribute to the economy would be unfair.
+    zh: 他的同事貝瑞・沃德說他不反對入籍測驗，但認為對合法來此、為經濟做出貢獻的人臨時改變規則是不公平的。
+B2 P4 S3: Fianna Fáil TD Shay Brennan called for a fair transition for those only weeks or months from qualifying.
+    zh: 共和黨議員謝伊・布倫南呼籲，為那些只差幾週或幾個月就符合資格的人提供公平的過渡安排。
+B2 P5 S1: Minister for Justice Jim O'Callaghan has said he will examine the proposal but warned that there are legal issues and that it would be difficult to deliver.
+    zh: 司法部長吉姆・奧卡拉漢表示會研究這項提案，但警告其中有法律問題，而且難以落實。
+B2 P5 S2: His department also wants the Bill to make clear that people who fled the war in Ukraine cannot count their time in Ireland so far towards citizenship, and excluding them from any grandfather clause could prove complicated.
+    zh: 他的部門也希望法案明確規定，因烏克蘭戰爭逃來的人不能把目前在愛爾蘭的時間計入入籍年資，而要把他們排除在祖父條款之外可能會很複雜。
+B2 P6 S1: A Government source insisted that those pushing for the change do not represent the majority view in the Coalition.
+    zh: 一位政府消息人士堅稱，推動這項修改的人並不代表聯合政府的多數意見。
+B2 P6 S2: However, a senior Coalition figure suggested that a compromise could be reached in January.
+    zh: 不過，一位聯合政府高層人士表示，一月可能會達成妥協。
+
+## level C1
+C1 P1 S1: Pressure is mounting within the Government's own ranks for a so-called 'grandfather clause' to be written into the Bill overhauling Ireland's citizenship regime, with a number of large employers also lending their weight to the demand.
+    zh: 政府內部要求在全面改革愛爾蘭入籍制度的法案中寫入所謂「祖父條款」的壓力正不斷升高，多家大型雇主也為這項訴求助陣。
+C1 P2 S1: The Irish Nationality and Citizenship (Amendment) Bill 2026 would lengthen the period of reckonable residence required for naturalisation from five years to eight, while introducing proficiency requirements in English or Irish alongside a test of civic knowledge.
+    zh: 《2026年愛爾蘭國籍與公民身分（修正）法案》將把歸化所需的可計算居住年限從五年延長到八年，同時引入英語或愛爾蘭語能力要求以及公民知識測驗。
+C1 P3 S1: A grandfather provision would shield those on the cusp of qualifying, permitting anyone nearing five years' residence when the legislation takes effect to apply as soon as they cross that threshold, rather than being obliged to wait for the new eight-year requirement.
+    zh: 祖父條款將保護那些即將符合資格的人，讓在法律生效時居住接近五年的人一跨過門檻就能申請，而不必被迫等待新的八年規定。
+C1 P4 S1: Fine Gael TD James Geoghegan maintained that endorsing the reforms was entirely compatible with honouring the legitimate expectations of people who had abided by the rules and put down roots here.
+    zh: 統一黨議員詹姆斯・蓋根堅持認為，支持改革與尊重那些遵守規則、在此紮根者的正當期望完全不衝突。
+C1 P4 S2: His party colleague Barry Ward voiced no objection to a citizenship test, but contended that shifting the goalposts for those who arrived lawfully and contribute to the economy would be inequitable.
+    zh: 他的同黨同事貝瑞・沃德表示不反對入籍測驗，但主張對合法來此並為經濟做出貢獻的人臨時改變規則有失公平。
+C1 P4 S3: Naoise Ó Muiri pointed to the many healthcare workers at the Beaumont and Mater hospitals who live in his constituency.
+    zh: 納伊施・奧穆里則提到，他的選區住著許多在博蒙特醫院和梅特醫院工作的醫護人員。
+C1 P5 S1: Minister for Justice Jim O'Callaghan has undertaken to examine the idea, while cautioning that it raises legal complications and would be difficult to achieve.
+    zh: 司法部長吉姆・奧卡拉漢已承諾研究這個構想，同時提醒這會引發法律上的複雜問題，而且難以實現。
+C1 P5 S2: A further wrinkle concerns people who fled the war in Ukraine: his department wants the Bill to stipulate that their time in Ireland to date cannot count towards citizenship, and carving them out of any grandfather exemption may prove fraught.
+    zh: 另一個棘手之處涉及逃離烏克蘭戰爭的人：他的部門希望法案明訂這些人至今在愛爾蘭的時間不能計入入籍年資，而要把他們從任何祖父豁免中切割出來，可能會困難重重。
+C1 P6 S1: A Government source insisted that the dissenting voices do not reflect the prevailing view within the Coalition, although a senior figure signalled that a resolution could be found in January.
+    zh: 一位政府消息人士堅稱，這些反對的聲音並不代表聯合政府內的主流看法，不過一位高層人士暗示，一月可能會找到解決方案。
+
+## level IELTS
+IELTS P1 S1: Government backbenchers are exerting considerable pressure on the Coalition to incorporate a so-called 'grandfather clause' into the Bill reforming Ireland's citizenship framework, and several major employers have expressed comparable concerns.
+    zh: 執政黨後座議員正對聯合政府施加相當大的壓力，要求在改革愛爾蘭入籍架構的法案中納入所謂的「祖父條款」，數家大型雇主也表達了類似的關切。
+IELTS P2 S1: The Irish Nationality and Citizenship (Amendment) Bill 2026 would extend the qualifying period of reckonable residence for naturalisation from five to eight years.
+    zh: 《2026年愛爾蘭國籍與公民身分（修正）法案》將把歸化所需的可計算居住年限從五年延長到八年。
+IELTS P2 S2: In addition, applicants would be required to demonstrate proficiency in English or Irish and to pass an assessment of civic knowledge.
+    zh: 此外，申請人必須證明具備英語或愛爾蘭語能力，並通過公民知識評量。
+IELTS P3 S1: A grandfather clause would essentially protect those approaching eligibility: individuals close to five years of residence at the point the legislation is enacted would be entitled to apply upon reaching that threshold, rather than being subject to the new eight-year requirement.
+    zh: 祖父條款基本上會保護那些即將符合資格的人：在法律頒布時居住接近五年的人，達到該門檻時就有權申請，而不受新的八年規定約束。
+IELTS P4 S1: Fine Gael TD James Geoghegan argued that supporting the reforms was entirely consistent with respecting the legitimate expectations of people who had complied with the rules and established their lives in Ireland.
+    zh: 統一黨議員詹姆斯・蓋根主張，支持改革與尊重那些遵守規則、在愛爾蘭建立生活者的正當期望完全一致。
+IELTS P4 S2: Similarly, his colleague Barry Ward accepted the principle of a citizenship test but maintained that altering the conditions retrospectively for those who had arrived lawfully and contributed to the economy would be fundamentally unfair.
+    zh: 同樣地，他的同事貝瑞・沃德接受入籍測驗的原則，但堅稱對合法來此並為經濟做出貢獻的人追溯性地改變條件，根本上是不公平的。
+IELTS P4 S3: Fianna Fáil TD Shay Brennan advocated an equitable transition for applicants only weeks or months away from qualifying.
+    zh: 共和黨議員謝伊・布倫南主張，為那些只差幾週或幾個月就符合資格的申請人提供公平的過渡安排。
+IELTS P5 S1: Minister for Justice Jim O'Callaghan has indicated that he will consider the proposal; nevertheless, he has emphasised that it presents legal difficulties and would be challenging to implement.
+    zh: 司法部長吉姆・奧卡拉漢表示會考慮這項提案；然而他強調，這會帶來法律上的困難，而且難以執行。
+IELTS P5 S2: The issue is further complicated by the situation of people who fled the war in Ukraine, since the department intends the Bill to clarify that their residence to date cannot count towards citizenship, and excluding them from a grandfather exemption may be legally problematic.
+    zh: 逃離烏克蘭戰爭者的處境使問題更加複雜，因為司法部打算在法案中明確規定，這些人至今的居住時間不能計入入籍年資，而把他們排除在祖父豁免之外在法律上可能有問題。
+IELTS P6 S1: Consequently, the outcome remains uncertain.
+    zh: 因此，結果仍不確定。
+IELTS P6 S2: A Government source asserted that the clause's supporters do not represent the majority position within the Coalition, whereas a senior Coalition figure suggested that a resolution could potentially be identified in January.
+    zh: 一位政府消息人士聲稱，這項條款的支持者並不代表聯合政府內的多數立場，而一位聯合政府高層人士則表示，一月有可能找到解決方案。
+
+## reading questions (file reason/2026-12-20.json)
+Q1 [main]: What is the main idea of the passage?
+   A. The Minister for Justice has agreed to add a grandfather clause to the citizenship Bill.
+   B. Government TDs and employers are pressing for a grandfather clause in the citizenship Bill, but whether one will be added is still unclear.  <- answer
+   C. The citizenship Bill would reduce the residence requirement for naturalisation from eight years to five.
+   D. People who fled the war in Ukraine will be able to count their residence towards Irish citizenship.
+   explanation: The passage opens by saying backbenchers are "exerting considerable pressure on the Coalition to incorporate a so-called 'grandfather clause'" and ends: "Consequently, the outcome remains uncertain."
+Q2 [infer]: What can be inferred about why a grandfather clause could be legally risky for the Government?
+   A. It would require a referendum to change the Constitution.
+   B. Employers have threatened to take legal action against the Bill.
+   C. It could be seen as unequal treatment if it protected some long-term residents but not people from Ukraine whose residence will not count.  <- answer
+   D. The Bill has already been passed, so it can no longer be amended.
+   explanation: The passage says the department intends that Ukrainians' "residence to date cannot count towards citizenship, and excluding them from a grandfather exemption may be legally problematic", which suggests a fairness or equality problem.
+Q3 [tone]: Which best describes the writer's tone?
+   A. Neutral and balanced, reporting arguments from supporters, the Minister and a Government source.  <- answer
+   B. Strongly critical of the Minister for Justice.
+   C. Enthusiastic about the proposed citizenship test.
+   D. Sarcastic about the concerns of backbench TDs.
+   explanation: The writer reports what each side says ("argued", "has indicated that he will consider", "A Government source asserted") without adding personal judgement, and concludes only that "the outcome remains uncertain".
+
+
+# 2026-12-20-2  (Ireland national)
+date: 2026-12-20 | rank: 2 | topic: 社會 | main level: B2
+file: articles/2026-12-20-2.json
+
+## title
+President Says Migrant Workers Are 'Deeply Valued' and Must Not Be Seen as Easy to Exploit
+
+## summaries
+- summaryEn: Ireland's President said migrants are very important and should not be treated badly at work.
+- summaryZh: 康諾利總統說移民深受重視，「移工可被剝削」的觀念必須被挑戰。
+- summaryJa: コノリー大統領は、移民は深く大切にされており、「移民労働者は搾取できる」という見方は改めるべきだと述べた。
+- summaryKo: 코널리 대통령은 이주민이 매우 소중하며 이주 노동자를 착취해도 된다는 인식에 맞서야 한다고 말했다.
+- summaryEs: La presidenta Catherine Connolly dijo que los migrantes son muy valorados y que hay que rechazar la idea de que se puede explotar a los trabajadores migrantes.
+- summaryHi: राष्ट्रपति कैथरीन कॉनली ने कहा कि प्रवासी बहुत मूल्यवान हैं और यह सोच बदलनी चाहिए कि प्रवासी मज़दूरों का शोषण किया जा सकता है।
+
+## sources
+- The Irish Times: https://www.irishtimes.com/ireland/2026/12/18/perception-that-migrant-workers-are-exploitable-must-be-challenged-says-president/
+- BreakingNews.ie: https://www.breakingnews.ie/ireland/perception-that-migrant-workers-are-exploitable-must-be-challenged-says-president-1781604128.html
+
+## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
+
+## level A2
+A2 P1 S1: President Catherine Connolly spoke at an event in Dublin.
+    zh: 凱瑟琳・康諾利總統在都柏林的一場活動上發表談話。
+A2 P1 S2: It was the 25th birthday of the Migrant Rights Centre Ireland, a group that helps migrant workers.
+    zh: 那天是愛爾蘭移民權利中心成立25週年，這是一個幫助移工的團體。
+A2 P2 S1: She said migrants in Ireland are very important to the country.
+    zh: 她說，在愛爾蘭的移民對這個國家非常重要。
+A2 P2 S2: More than one in five people living in Ireland were born in another country.
+    zh: 住在愛爾蘭的人當中，超過五分之一是在其他國家出生的。
+A2 P3 S1: Some people think it is OK to treat migrant workers badly.
+    zh: 有些人認為苛待移工沒關係。
+A2 P3 S2: The President said people must challenge the idea that migrant workers can be treated badly.
+    zh: 總統說，人們必須挑戰「移工可以被苛待」的想法。
+A2 P3 S3: The group has worked against bad treatment of workers on farms, on fishing boats and in homes.
+    zh: 這個團體一直在對抗農場、漁船和家庭中對工人的不當對待。
+A2 P4 S1: The President also said Ireland knows a lot about emigration.
+    zh: 總統也說，愛爾蘭很了解移居國外是怎麼一回事。
+A2 P4 S2: Almost every Irish family has someone who left to find work.
+    zh: 幾乎每個愛爾蘭家庭都有人為了找工作而離開。
+A2 P4 S3: She said Ireland needs migrant workers but often makes life hard for them.
+    zh: 她說，愛爾蘭需要移工，卻常常讓他們的生活很辛苦。
+
+## level B1
+B1 P1 S1: President Catherine Connolly has said that migrants in Ireland are 'deeply valued' and that they are the backbone of many communities.
+    zh: 凱瑟琳・康諾利總統表示，在愛爾蘭的移民「深受重視」，而且他們是許多社區的支柱。
+B1 P2 S1: She was speaking in Dublin at an event to mark 25 years of the Migrant Rights Centre Ireland (MRCI), a group that supports migrant workers.
+    zh: 她是在都柏林一場紀念愛爾蘭移民權利中心（MRCI）成立25週年的活動上發表談話，這是一個支持移工的團體。
+B1 P2 S2: She praised its campaigns against the exploitation of workers in farming, fishing and domestic work.
+    zh: 她讚揚該中心反對農業、漁業和家務工作中剝削勞工的倡議活動。
+B1 P3 S1: The President said the idea that migrant workers can be exploited must be challenged.
+    zh: 總統說，「移工可以被剝削」的想法必須受到挑戰。
+B1 P3 S2: She also said people should question the popular view that borders should be closed and that whole groups of people are a problem.
+    zh: 她也說，人們應該質疑那種主張關閉邊境、把整群人視為問題的流行觀點。
+B1 P4 S1: She said Ireland understands emigration well, because almost every family has had someone who left the country to find opportunities.
+    zh: 她說愛爾蘭很了解移居海外，因為幾乎每個家庭都有人曾為了尋找機會而離開這個國家。
+B1 P4 S2: She added that today more than one in five people living in Ireland were born abroad, and that they support important services and economic growth.
+    zh: 她補充說，如今住在愛爾蘭的人當中超過五分之一是在國外出生的，他們支撐著重要的服務和經濟成長。
+B1 P5 S1: According to the President, the world allows trade and money to move freely more easily than people.
+    zh: 總統認為，這個世界讓貿易和資金比人更容易自由流動。
+B1 P5 S2: She said Ireland brings in migrants to fill gaps in the workforce but then makes their lives difficult, which can lead to discrimination.
+    zh: 她說，愛爾蘭引進移民來填補勞動力缺口，之後卻讓他們的生活變得困難，這可能導致歧視。
+B1 P5 S3: She did not talk directly about the Government's plan to make Irish citizenship harder to get.
+    zh: 她沒有直接談到政府讓愛爾蘭公民身分更難取得的計畫。
+
+## level B2
+B2 P1 S1: President Catherine Connolly has said that migrants in Ireland are 'deeply valued', describing them as the backbone of communities across the country.
+    zh: 凱瑟琳・康諾利總統表示，在愛爾蘭的移民「深受重視」，並形容他們是全國各地社區的支柱。
+B2 P2 S1: Speaking in Dublin at an event marking the 25th anniversary of the Migrant Rights Centre Ireland (MRCI), she praised the organisation's campaigns against the exploitation of workers in agriculture, fisheries and domestic work, saying its successes came from years of sustained effort.
+    zh: 她在都柏林一場紀念愛爾蘭移民權利中心（MRCI）成立25週年的活動上致詞，讚揚該組織反對農業、漁業和家務工作中剝削勞工的倡議，並說這些成果來自多年持續不懈的努力。
+B2 P3 S1: The President said the perception that migrant workers are exploitable must be challenged.
+    zh: 總統說，「移工可被剝削」的觀念必須受到挑戰。
+B2 P3 S2: She also urged people to question the dominant narrative that favours closing borders and treats entire groups as a problem.
+    zh: 她也呼籲人們質疑那種主張關閉邊境、把整個群體當成問題的主流論述。
+B2 P4 S1: She noted that Ireland has a particular understanding of emigration, since nearly every family has had a relative who left for lack of opportunities.
+    zh: 她指出，愛爾蘭對移居海外有特別的理解，因為幾乎每個家庭都有親人因缺乏機會而離開。
+B2 P4 S2: More than one in five people living in Ireland today were born abroad, she said, and they support essential services and economic growth.
+    zh: 她說，如今住在愛爾蘭的人當中超過五分之一是在國外出生的，他們支撐著基本服務和經濟成長。
+B2 P5 S1: She argued that the global system allows trade and capital to move more freely than people, and that Ireland recruits migrants to fill labour shortages while making life difficult for them, which encourages discrimination and exploitation.
+    zh: 她認為，全球體系讓貿易和資本比人更能自由流動，而愛爾蘭一方面招募移民填補勞動力短缺，一方面卻讓他們生活困難，助長了歧視與剝削。
+B2 P5 S2: She did not refer directly to the Government's Bill to tighten citizenship rules.
+    zh: 她沒有直接提到政府收緊入籍規定的法案。
+
+## level C1
+C1 P1 S1: President Catherine Connolly has declared that migrants in Ireland are 'deeply valued', characterising them as the backbone of communities nationwide.
+    zh: 凱瑟琳・康諾利總統宣稱，在愛爾蘭的移民「深受重視」，並形容他們是全國各地社區的支柱。
+C1 P2 S1: Addressing an event in Dublin to mark the 25th anniversary of the Migrant Rights Centre Ireland (MRCI), she commended the organisation's campaigns against the exploitation of workers in agriculture, fisheries and domestic employment, attributing its achievements to persistent, long-term effort.
+    zh: 她在都柏林一場紀念愛爾蘭移民權利中心（MRCI）成立25週年的活動上致詞，讚揚該組織反對農業、漁業和家務僱傭中剝削勞工的倡議，並將其成就歸功於長期堅持不懈的努力。
+C1 P3 S1: The President insisted that the perception of migrant workers as exploitable must be confronted, and called for scrutiny of the prevailing narrative that champions closed borders and casts entire groups as inherently problematic.
+    zh: 總統堅持認為，把移工視為可剝削對象的觀念必須正面迎擊，並呼籲仔細檢視那種鼓吹封閉邊境、把整個群體描繪成本質上有問題的主流論述。
+C1 P4 S1: She observed that Ireland possesses a distinctive grasp of emigration, given that scarcely a family has escaped losing a relative to a lack of opportunity at home.
+    zh: 她指出，愛爾蘭對移居海外有獨特的體會，因為幾乎沒有哪個家庭不曾因國內缺乏機會而失去一位親人。
+C1 P4 S2: More than one in five residents were born overseas, she noted, and they underpin essential services and economic growth.
+    zh: 她提到，超過五分之一的居民在海外出生，他們支撐著基本服務和經濟成長。
+C1 P5 S1: In her view, the global order privileges the free movement of trade and capital over that of people, while Ireland recruits migrants to plug labour shortages yet renders their lives arduous, thereby fostering discrimination and exploitation.
+    zh: 在她看來，全球秩序讓貿易和資本的自由流動優先於人的自由流動，而愛爾蘭一邊招募移民填補勞動力缺口，一邊卻讓他們生活艱難，從而助長了歧視和剝削。
+C1 P5 S2: Notably, she refrained from any explicit reference to the Government's Bill tightening the path to citizenship.
+    zh: 值得注意的是，她刻意沒有明確提及政府收緊入籍途徑的法案。
+
+## level IELTS
+IELTS P1 S1: President Catherine Connolly has stated that migrants in Ireland are 'deeply valued', describing them as constituting the backbone of communities throughout the country.
+    zh: 凱瑟琳・康諾利總統表示，在愛爾蘭的移民「深受重視」，並形容他們構成了全國各地社區的支柱。
+IELTS P2 S1: Speaking at an event in Dublin commemorating the 25th anniversary of the Migrant Rights Centre Ireland (MRCI), she acknowledged the organisation's campaigns against the exploitation of workers in agriculture, fisheries and domestic labour, attributing its success to sustained and consistent effort.
+    zh: 她在都柏林一場紀念愛爾蘭移民權利中心（MRCI）成立25週年的活動上致詞，肯定該組織反對農業、漁業和家務勞動中剝削勞工的倡議，並將其成功歸因於持續一貫的努力。
+IELTS P3 S1: The President emphasised that the perception of migrant workers as exploitable must be challenged.
+    zh: 總統強調，把移工視為可剝削對象的觀念必須受到挑戰。
+IELTS P3 S2: Furthermore, she encouraged critical examination of the dominant narrative, which advocates closing borders and portrays entire groups as problematic.
+    zh: 此外，她鼓勵人們批判性地檢視主流論述，這種論述主張關閉邊境，並把整個群體描繪成問題。
+IELTS P4 S1: She highlighted that Ireland has a particular understanding of emigration, as almost every family has experienced the departure of a relative due to insufficient opportunities.
+    zh: 她強調，愛爾蘭對移居海外有特別的理解，因為幾乎每個家庭都經歷過親人因機會不足而離開。
+IELTS P4 S2: Moreover, she pointed out that over one in five people resident in Ireland were born abroad and that they contribute substantially to essential services and economic growth.
+    zh: 此外，她指出，住在愛爾蘭的人當中超過五分之一是在國外出生的，他們對基本服務和經濟成長有重大貢獻。
+IELTS P5 S1: She contended that the global system facilitates the movement of trade and capital far more readily than that of people.
+    zh: 她主張，全球體系讓貿易和資本的流動遠比人的流動容易。
+IELTS P5 S2: Consequently, Ireland recruits migrants to address labour shortages while simultaneously making their lives difficult, a contradiction that fosters discrimination and exploitation.
+    zh: 因此，愛爾蘭一方面招募移民來解決勞動力短缺，一方面卻同時讓他們生活困難，這種矛盾助長了歧視和剝削。
+IELTS P5 S3: Nevertheless, she did not explicitly address the Government's proposed legislation to restrict access to citizenship.
+    zh: 然而，她並未明確談及政府提出的限制入籍途徑的立法。
+
+## reading questions (file reason/2026-12-20.json)
+Q1 [main]: What is the main point of the passage?
+   A. The President announced new Government legislation on citizenship.
+   B. The Migrant Rights Centre Ireland is celebrating 25 years by closing its campaigns.
+   C. Most people living in Ireland were born abroad.
+   D. At an MRCI anniversary event, the President praised migrants' contribution and argued that the idea of migrant workers as exploitable must be challenged.  <- answer
+   explanation: She said migrants are "'deeply valued'" and "the backbone of communities", and "emphasised that the perception of migrant workers as exploitable must be challenged".
+Q2 [infer]: Why does the President most likely mention Ireland's own history of emigration?
+   A. To encourage Irish people to emigrate for better opportunities.
+   B. To suggest that Irish people should understand and sympathise with migrants' experiences.  <- answer
+   C. To argue that Ireland should recruit fewer workers from abroad.
+   D. To explain why the population of Ireland is falling.
+   explanation: She "highlighted that Ireland has a particular understanding of emigration, as almost every family has experienced the departure of a relative", implying a shared experience that should foster empathy for migrants.
+Q3 [purpose]: Why does the writer include the final sentence about the Government's proposed legislation?
+   A. To show that the President strongly opposed the citizenship Bill.
+   B. To explain that the event was organised by the Government.
+   C. To point out that, despite her comments on migration, she did not directly comment on the citizenship Bill.  <- answer
+   D. To announce that the citizenship Bill has been withdrawn.
+   explanation: The passage ends: "Nevertheless, she did not explicitly address the Government's proposed legislation to restrict access to citizenship", noting a topical issue she left out.
+
+
+# 2026-12-20-3  (Ireland national)
+date: 2026-12-20 | rank: 3 | topic: 健康 | main level: B2
+file: articles/2026-12-20-3.json
+
+## title
+Five Public Service IT Projects Given 'Red' Warning Over Delays and Staff Shortages
+
+## summaries
+- summaryEn: Five important computer projects for health and schools are late and do not have enough staff.
+- summaryZh: 五個公共服務IT專案因延誤和人手不足被列為「紅色」警示。
+- summaryJa: 保健・教育分野を中心に、公共サービスのIT事業5件が遅れと人手不足で「レッド」警告を受けた。
+- summaryKo: 보건·교육 분야를 중심으로 공공서비스 IT 사업 5건이 지연과 인력 부족으로 '레드' 경고를 받았다.
+- summaryEs: Cinco proyectos informáticos de servicios públicos, sobre todo de salud y educación, reciben un aviso 'rojo' por retrasos y falta de personal.
+- summaryHi: देरी और कर्मचारियों की कमी के कारण पाँच सरकारी आईटी परियोजनाओं को 'रेड' चेतावनी दी गई है, ज़्यादातर स्वास्थ्य और शिक्षा में।
+
+## sources
+- The Irish Times: https://www.irishtimes.com/health/2026/12/19/it-systems-for-bodies-essential-to-delivery-of-effective-public-services-assigned-red-warning-status/
+
+## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
+
+## level A2
+A2 P1 S1: Five computer projects for public services in Ireland have a 'red' warning.
+    zh: 愛爾蘭五個公共服務的電腦專案被列為「紅色」警示。
+A2 P1 S2: Most of them are in health and education.
+    zh: 其中大多數屬於衛生和教育領域。
+A2 P2 S1: They got the warning because they are late and do not have enough staff.
+    zh: 它們被警示是因為進度落後，而且人手不足。
+A2 P2 S2: Experts checked the projects and wrote reports.
+    zh: 專家檢查了這些專案並寫了報告。
+A2 P3 S1: One HSE project is for home care and nursing homes.
+    zh: 其中一個HSE專案是為居家照護和護理之家而設。
+A2 P3 S2: It has no full-time manager, and the HSE says it needs 30 more workers.
+    zh: 它沒有全職經理，HSE說還需要30名員工。
+A2 P3 S3: The experts said work on it should stop.
+    zh: 專家說這個專案應該停工。
+A2 P4 S1: Another HSE project is a pay system for 37 health groups.
+    zh: 另一個HSE專案是給37個醫療團體使用的薪資系統。
+A2 P4 S2: It will now finish in 2030, about 20 months late.
+    zh: 它現在要到2030年才會完成，大約晚了20個月。
+A2 P4 S3: A new pay system for school staff is also late, and this has cost a lot of money.
+    zh: 一套新的學校員工薪資系統也延誤了，這已經花掉很多錢。
+A2 P5 S1: John Brady, who leads the Dáil's Public Accounts Committee, said the news is very worrying.
+    zh: 國會公共帳目委員會主席約翰・布雷迪說，這個消息非常令人擔憂。
+
+## level B1
+B1 P1 S1: Five IT projects that are very important for public services have been given a 'red' warning status.
+    zh: 五個對公共服務非常重要的IT專案被列為「紅色」警示狀態。
+B1 P1 S2: Most of the projects are in health and education.
+    zh: 這些專案大多屬於衛生和教育領域。
+B1 P2 S1: The projects got the warning because of delays and because they do not have enough staff and resources.
+    zh: 這些專案被警示是因為進度延誤，而且人力和資源不足。
+B1 P2 S2: Groups of experts checked the projects and wrote reports, and the Department of Public Expenditure told the Dáil's Public Accounts Committee about them.
+    zh: 專家小組檢查了這些專案並撰寫報告，公共支出部也向國會的公共帳目委員會報告了相關情況。
+B1 P3 S1: One HSE system is for the Home Support Service and the Nursing Homes Support Scheme.
+    zh: 其中一個HSE系統是為居家支援服務和護理之家支援計畫而設。
+B1 P3 S2: Its part-time manager left in July 2024 and was never replaced.
+    zh: 它的兼職經理在2024年7月離職後一直沒有人遞補。
+B1 P3 S3: The HSE says it needs 30 more staff, and the experts said work should stop.
+    zh: HSE說還需要30名員工，專家則表示應該停工。
+B1 P3 S4: The HSE says the problem is a long buying process, which should end early next year.
+    zh: HSE說問題出在漫長的採購程序，預計明年初結束。
+B1 P4 S1: Another HSE project, a pay and HR system for 37 voluntary health organisations, is now expected in 2030, about 20 months late.
+    zh: 另一個HSE專案是供37個志願醫療機構使用的薪資與人資系統，現在預計要到2030年才完成，大約晚了20個月。
+B1 P4 S2: A new system to pay school staff and pensions missed its 2026 start dates, which added a lot of cost.
+    zh: 一套支付學校員工薪資和退休金的新系統錯過了2026年的啟用日期，增加了大量成本。
+B1 P5 S1: The committee chairman, John Brady of Sinn Féin, said the problems were deeply worrying and that the projects must move forward.
+    zh: 委員會主席、新芬黨的約翰・布雷迪說，這些問題非常令人擔憂，專案必須繼續推進。
+
+## level B2
+B2 P1 S1: Five technology projects described as essential to the delivery of public services have been assigned a 'red' warning status, mainly in the health and education sectors.
+    zh: 五個被形容為提供公共服務不可或缺的科技專案被列為「紅色」警示狀態，主要集中在衛生和教育部門。
+B2 P2 S1: The projects were flagged because of resourcing difficulties and delays, according to checkpoint reports by peer review groups.
+    zh: 根據同儕審查小組的檢查點報告，這些專案因資源困難和延誤而被標記。
+B2 P2 S2: The Department of Public Expenditure outlined the findings to the Dáil's Public Accounts Committee (PAC).
+    zh: 公共支出部向國會公共帳目委員會（PAC）說明了這些調查結果。
+B2 P3 S1: In one case, reviewers recommended stopping work on a HSE system meant to support home care and the Nursing Homes Support Scheme.
+    zh: 在其中一個案例中，審查人員建議停止一套用來支援居家照護和護理之家支援計畫的HSE系統。
+B2 P3 S2: The project has had no dedicated programme manager since July 2024, and the HSE says it needs 30 extra staff, 11 of them in critical roles.
+    zh: 這個專案自2024年7月以來就沒有專職的計畫經理，HSE說需要再增加30名員工，其中11人擔任關鍵職務。
+B2 P3 S3: The HSE blamed a lengthy procurement process, which it expects to finish early next year.
+    zh: HSE把問題歸咎於冗長的採購程序，預計明年初完成。
+B2 P4 S1: A separate HSE payroll and HR system for 37 voluntary healthcare providers is now due in the third quarter of 2030, around 20 months behind schedule.
+    zh: 另一套供37個志願醫療機構使用的HSE薪資與人資系統，現在預定在2030年第三季完成，比原定進度晚了約20個月。
+B2 P4 S2: A new payroll system for school staff and retirees also missed its 2026 go-live dates, adding significant costs.
+    zh: 一套為學校員工和退休人員設計的新薪資系統也錯過了2026年的上線日期，增加了可觀的成本。
+B2 P5 S1: PAC chairman John Brady said it was deeply concerning that so many projects were in difficulty, adding that they must be progressed.
+    zh: 公共帳目委員會主席約翰・布雷迪說，這麼多專案陷入困境令人深感憂慮，並補充說這些專案必須繼續推動。
+
+## level C1
+C1 P1 S1: Five technology programmes deemed essential to the delivery of public services have been placed on 'red' alert, predominantly within the health and education sectors.
+    zh: 五個被視為提供公共服務不可或缺的科技計畫被列入「紅色」警戒，主要集中在衛生和教育部門。
+C1 P2 S1: The programmes were flagged owing to resourcing shortfalls and protracted delays, as identified in checkpoint reports compiled by peer review groups.
+    zh: 根據同儕審查小組彙編的檢查點報告，這些計畫因資源短缺和曠日持久的延誤而被標記。
+C1 P2 S2: The Department of Public Expenditure relayed the findings to the Dáil's Public Accounts Committee (PAC).
+    zh: 公共支出部將這些調查結果轉達給國會公共帳目委員會（PAC）。
+C1 P3 S1: Most strikingly, reviewers urged a halt to a HSE system underpinning home care and the Nursing Homes Support Scheme, which has lacked a dedicated programme manager since July 2024.
+    zh: 最引人注目的是，審查人員力促暫停一套支撐居家照護和護理之家支援計畫的HSE系統，該系統自2024年7月以來就缺少專職計畫經理。
+C1 P3 S2: The HSE maintains it requires 30 additional staff, 11 in critical posts, and attributes the setback to a drawn-out procurement process slated to conclude early next year.
+    zh: HSE堅稱需要額外30名員工，其中11人擔任關鍵職位，並把這次挫折歸因於預定明年初結束、拖延已久的採購程序。
+C1 P4 S1: Elsewhere, a HSE payroll and HR platform for 37 voluntary healthcare providers has slipped to the third quarter of 2030, some 20 months behind schedule, while a payroll system for school staff and retirees overshot its 2026 go-live dates, incurring substantial additional costs.
+    zh: 此外，一個供37個志願醫療機構使用的HSE薪資與人資平台已延後到2030年第三季，比原定進度晚了約20個月；而一套為學校員工和退休人員設計的薪資系統則超過了2026年的上線日期，產生大量額外成本。
+C1 P5 S1: PAC chairman John Brady described the litany of troubled projects as deeply concerning, insisting they must be driven forward.
+    zh: 公共帳目委員會主席約翰・布雷迪形容這一連串出問題的專案令人深感憂慮，並堅持必須推動它們前進。
+
+## level IELTS
+IELTS P1 S1: Five technology projects considered essential to the effective delivery of public services have been assigned a 'red' warning status, the majority of which are located in the health and education sectors.
+    zh: 五個被認為對有效提供公共服務不可或缺的科技專案被列為「紅色」警示狀態，其中大多數位於衛生和教育部門。
+IELTS P2 S1: These projects were identified as high-risk as a consequence of significant resourcing difficulties and substantial delays, according to checkpoint reports produced by peer review groups.
+    zh: 根據同儕審查小組提出的檢查點報告，這些專案由於嚴重的資源困難和大幅延誤而被認定為高風險。
+IELTS P2 S2: The Department of Public Expenditure subsequently presented these findings to the Dáil's Public Accounts Committee (PAC).
+    zh: 公共支出部隨後向國會公共帳目委員會（PAC）提交了這些調查結果。
+IELTS P3 S1: In the most serious case, reviewers recommended suspending work on a HSE system designed to support home care and the Nursing Homes Support Scheme, which has operated without a dedicated programme manager since July 2024.
+    zh: 在最嚴重的案例中，審查人員建議暫停一套旨在支援居家照護和護理之家支援計畫的HSE系統，該系統自2024年7月以來一直在沒有專職計畫經理的情況下運作。
+IELTS P3 S2: The HSE estimates that 30 additional staff are required, 11 of them in critical positions, and attributes the difficulties primarily to a prolonged procurement process that is expected to conclude early next year.
+    zh: HSE估計還需要30名額外員工，其中11人擔任關鍵職位，並將困難主要歸因於一個預計明年初結束的冗長採購程序。
+IELTS P4 S1: Furthermore, a HSE payroll and HR system for 37 voluntary healthcare providers is now scheduled for completion in the third quarter of 2030, approximately 20 months later than originally approved.
+    zh: 此外，一套供37個志願醫療機構使用的HSE薪資與人資系統，現在預定在2030年第三季完成，比原先核准的時間晚了大約20個月。
+IELTS P4 S2: Similarly, a payroll system for school staff and retirees failed to meet its 2026 go-live dates, thereby generating considerable additional expenditure.
+    zh: 同樣地，一套為學校員工和退休人員設計的薪資系統未能趕上2026年的上線日期，因而產生了相當多的額外支出。
+IELTS P5 S1: PAC chairman John Brady characterised the situation as deeply concerning and emphasised that these projects must nevertheless be progressed.
+    zh: 公共帳目委員會主席約翰・布雷迪形容情況令人深感憂慮，並強調儘管如此，這些專案仍必須繼續推進。
+
+## reading questions (file reason/2026-12-20.json)
+Q1 [main]: What is the passage mainly about?
+   A. Five important public-sector IT projects have been rated 'red' because of staff shortages and delays.  <- answer
+   B. The HSE has finished building a new home care system.
+   C. The Public Accounts Committee has cancelled all public service technology projects.
+   D. School staff will receive higher pay because of a new payroll system.
+   explanation: The passage opens: "Five technology projects considered essential ... have been assigned a 'red' warning status", and says they were "high-risk as a consequence of significant resourcing difficulties and substantial delays".
+Q2 [infer]: What can be inferred about the HSE's home care system project?
+   A. It is the only project that is on schedule.
+   B. It is being managed by 30 staff who were recently hired.
+   C. Its problems are unlikely to improve until the procurement process is completed.  <- answer
+   D. It was completed in July 2024.
+   explanation: It "has operated without a dedicated programme manager since July 2024", needs "30 additional staff", and the HSE blames "a prolonged procurement process that is expected to conclude early next year".
+Q3 [tone]: How does PAC chairman John Brady view the situation?
+   A. He thinks the problems are minor and will solve themselves.
+   B. He is relieved that the projects have been suspended.
+   C. He believes the projects should be abandoned.
+   D. He is worried but believes the projects must still go ahead.  <- answer
+   explanation: He "characterised the situation as deeply concerning and emphasised that these projects must nevertheless be progressed".
+
+
+# 2026-12-20-4  (Ireland national)
+date: 2026-12-20 | rank: 4 | topic: 住房 | main level: B2
+file: articles/2026-12-20-4.json
+
+## title
+Homes Now Take Twice as Long to Build, Which Could Drag Out the Housing Crisis
+
+## summaries
+- summaryEn: Building a home in Ireland now takes about twice as long as before.
+- summaryZh: BPFI報告：蓋一棟房子的時間已比過去多一倍，住房危機恐延長。
+- summaryJa: BPFIの報告によると、住宅の建設期間がかつての約2倍に延び、住宅危機が長引くおそれがある。
+- summaryKo: BPFI 보고서에 따르면 집 한 채를 짓는 데 예전보다 약 두 배가 걸려 주택 위기가 길어질 수 있다.
+- summaryEs: Según la BPFI, construir una vivienda en Irlanda tarda ahora el doble que antes, lo que podría alargar la crisis de la vivienda.
+- summaryHi: BPFI की रिपोर्ट के अनुसार अब घर बनाने में पहले से लगभग दोगुना समय लगता है, जिससे आवास संकट लंबा खिंच सकता है।
+
+## sources
+- The Irish Times: https://www.irishtimes.com/business/2026/12/17/longer-construction-times-exacerbate-housing-crisis-as-prices-keep-rising/
+- Irish Examiner: https://www.irishexaminer.com/business/economy/arid-41951212.html
+
+## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
+
+## level A2
+A2 P1 S1: It now takes much longer to build a home in Ireland.
+    zh: 現在在愛爾蘭蓋一棟房子要花更久的時間。
+A2 P1 S2: This could make the housing crisis last longer, says a report from Banking and Payments Federation Ireland (BPFI).
+    zh: 愛爾蘭銀行與支付聯合會（BPFI）的一份報告說，這可能讓住房危機持續更久。
+A2 P2 S1: In the past, most homes were ready 12 to 18 months after work started.
+    zh: 過去，大多數房子在開工後12到18個月就能完工。
+A2 P2 S2: Now building takes about twice as long.
+    zh: 現在蓋房子要花大約兩倍的時間。
+A2 P2 S3: A one-off house takes about 25 months, and apartments take about 23 months.
+    zh: 一棟獨立住宅大約要25個月，公寓大約要23個月。
+A2 P3 S1: There is some good news.
+    zh: 也有一些好消息。
+A2 P3 S2: Almost 39,000 new homes were finished in the 12 months to September.
+    zh: 在截至9月的12個月裡，將近3萬9千戶新房完工。
+A2 P3 S3: That is 18% more than the year before.
+    zh: 這比前一年多了18%。
+A2 P4 S1: But few people are moving home.
+    zh: 但是很少人搬家。
+A2 P4 S2: Many people have lived in the same place for more than ten years.
+    zh: 很多人已經在同一個地方住了十年以上。
+A2 P4 S3: One in five people say they do not have enough money to move.
+    zh: 每五個人中就有一人說自己沒有足夠的錢搬家。
+A2 P4 S4: House prices are still going up.
+    zh: 房價仍在上漲。
+
+## level B1
+B1 P1 S1: Building a new home in Ireland now takes about twice as long as it used to, and this could make the housing crisis last longer, according to a new report from Banking and Payments Federation Ireland (BPFI).
+    zh: 根據愛爾蘭銀行與支付聯合會（BPFI）的一份新報告，現在在愛爾蘭蓋一棟新房子的時間大約是過去的兩倍，這可能讓住房危機持續得更久。
+B1 P2 S1: In the past, homes were usually finished 12 to 18 months after building started.
+    zh: 過去，房屋通常在開工後12到18個月完工。
+B1 P2 S2: Now one-off houses take about 25 months instead of 13, houses in estates take 22 months instead of 11, and apartments take 23 months instead of 10.
+    zh: 現在獨立住宅大約要25個月而不是13個月，社區住宅要22個月而不是11個月，公寓則要23個月而不是10個月。
+B1 P3 S1: The report says there are several reasons, including more building work happening at the same time, a lack of skilled workers and delays in connecting homes to water and electricity.
+    zh: 報告說原因有好幾個，包括同時進行的工程更多、缺乏技術工人，以及房屋接通水電的延誤。
+B1 P4 S1: There is some good news.
+    zh: 也有一些好消息。
+B1 P4 S2: Almost 39,000 new homes were finished in the 12 months to September, an increase of 18%.
+    zh: 在截至9月的12個月裡，將近3萬9千戶新房完工，增加了18%。
+B1 P4 S3: More building work has also started than a year earlier.
+    zh: 開工的工程也比一年前更多。
+B1 P5 S1: However, people are moving home less.
+    zh: 不過，人們搬家的次數變少了。
+B1 P5 S2: Only 18% of mortgages were for people moving house, the lowest level since 2003.
+    zh: 只有18%的房貸是給換屋的人，是2003年以來的最低水準。
+B1 P5 S3: In a survey, one in five people said they could not afford to move, and BPFI said rising prices may be part of the reason.
+    zh: 在一項調查中，每五人就有一人說自己負擔不起搬家，BPFI說房價上漲可能是部分原因。
+
+## level B2
+B2 P1 S1: Ireland's housing crisis could be prolonged by construction times that have doubled compared with historic norms, according to the latest housing market monitor from Banking and Payments Federation Ireland (BPFI).
+    zh: 根據愛爾蘭銀行與支付聯合會（BPFI）最新的住房市場監測報告，建築工期比歷史常態增加了一倍，可能使愛爾蘭的住房危機延長。
+B2 P2 S1: Homes were traditionally completed 12 to 18 months after work began.
+    zh: 過去房屋通常在開工後12到18個月完工。
+B2 P2 S2: Today, average build times have risen from 13 to 25 months for one-off houses, from 11 to 22 months for estate homes, and from 10 to 23 months for apartments.
+    zh: 如今，獨立住宅的平均工期從13個月增加到25個月，社區住宅從11個月增加到22個月，公寓則從10個月增加到23個月。
+B2 P3 S1: BPFI points to several possible causes, including the surge in building activity after a jump in commencements in 2024, shortages of skilled labour, and delays in connecting new homes to utilities.
+    zh: BPFI指出幾個可能的原因，包括2024年開工數激增後建築活動大增、技術勞工短缺，以及新房接通公用設施的延誤。
+B2 P4 S1: On the positive side, almost 39,000 new homes were completed in the 12 months to September, up 18% on the previous year, while housing starts are significantly higher than a year ago.
+    zh: 好的一面是，在截至9月的12個月裡，將近3萬9千戶新房完工，比前一年增加18%，而住宅開工數也明顯高於一年前。
+B2 P5 S1: However, the report highlights a low level of residential mobility.
+    zh: 不過，報告也強調居民遷移率偏低。
+B2 P5 S2: Mortgages for people moving home made up just 18% of all loans in the third quarter, the lowest share since records began in 2003, and one in five survey respondents said they could not afford to move.
+    zh: 第三季換屋者的房貸只占所有貸款的18%，是2003年開始記錄以來的最低比例，而且每五名受訪者中就有一人說負擔不起搬家。
+B2 P5 S3: BPFI suggests that rising prices may be a key reason.
+    zh: BPFI認為，房價上漲可能是主要原因。
+
+## level C1
+C1 P1 S1: Ireland's housing crisis risks being drawn out by construction timelines that have doubled relative to historic norms, according to the latest housing market monitor from Banking and Payments Federation Ireland (BPFI).
+    zh: 根據愛爾蘭銀行與支付聯合會（BPFI）最新的住房市場監測報告，建築工期比歷史常態翻了一倍，愛爾蘭的住房危機恐怕會因此拖得更久。
+C1 P2 S1: Whereas homes were customarily completed within 12 to 18 months of breaking ground, average build times have since ballooned from 13 to 25 months for one-off houses, from 11 to 22 months for estate homes and from 10 to 23 months for apartments.
+    zh: 過去房屋通常在動工後12到18個月內完工，如今平均工期卻大幅膨脹：獨立住宅從13個月增至25個月，社區住宅從11個月增至22個月，公寓則從10個月增至23個月。
+C1 P3 S1: BPFI attributes the slowdown to a confluence of factors, among them the sheer volume of work under way following a spike in commencements in 2024, a dearth of skilled labour and bottlenecks in connecting new dwellings to utilities.
+    zh: BPFI將工期放緩歸因於多重因素的匯聚，其中包括2024年開工數暴增後進行中的工程數量龐大、技術勞工嚴重不足，以及新住宅接通公用設施時的瓶頸。
+C1 P4 S1: Not all the news is bleak: almost 39,000 homes were completed in the 12 months to September, an 18% increase year on year, and housing starts comfortably outstrip last year's levels.
+    zh: 消息並非全然悲觀：在截至9月的12個月裡，將近3萬9千戶住宅完工，年增18%，而住宅開工數也明顯超過去年的水準。
+C1 P5 S1: Nonetheless, the report underscores strikingly low residential mobility.
+    zh: 儘管如此，報告凸顯了居民遷移率異常偏低。
+C1 P5 S2: Mortgages for movers accounted for a mere 18% of drawdowns in the third quarter, the lowest proportion since records began in 2003, while one in five survey respondents said moving was beyond their means.
+    zh: 第三季換屋者的房貸僅占撥款總額的18%，是2003年有紀錄以來的最低比例；同時每五名受訪者中就有一人表示搬家超出自己的經濟能力。
+C1 P5 S3: BPFI suggests escalating prices may lie at the root of this inertia.
+    zh: BPFI認為，不斷攀升的房價可能是這種停滯的根源。
+
+## level IELTS
+IELTS P1 S1: The duration of Ireland's housing crisis may be extended by construction timelines that have approximately doubled in comparison with historic norms, according to the most recent housing market monitor published by Banking and Payments Federation Ireland (BPFI).
+    zh: 根據愛爾蘭銀行與支付聯合會（BPFI）最新發布的住房市場監測報告，建築工期與歷史常態相比大約增加了一倍，可能使愛爾蘭住房危機持續的時間延長。
+IELTS P2 S1: Historically, dwellings were generally completed within 12 to 18 months of commencement.
+    zh: 過去，住宅一般在開工後12到18個月內完工。
+IELTS P2 S2: However, average build times have now increased from 13 to 25 months for one-off houses, from 11 to 22 months for estate housing, and from 10 to 23 months for apartments.
+    zh: 然而，如今獨立住宅的平均工期已從13個月增加到25個月，社區住宅從11個月增加到22個月，公寓則從10個月增加到23個月。
+IELTS P3 S1: BPFI identifies several potential contributing factors, including the substantial volume of construction activity resulting from a surge in commencements in 2024, a persistent shortage of skilled labour, and delays in connecting new homes to essential utilities.
+    zh: BPFI指出幾個可能的促成因素，包括2024年開工數激增所帶來的大量建築活動、技術勞工持續短缺，以及新房接通基本公用設施的延誤。
+IELTS P4 S1: Nevertheless, there are some encouraging indicators: almost 39,000 new homes were completed in the 12 months to September, representing an 18% increase on the previous year, and commencements are considerably higher than twelve months earlier.
+    zh: 儘管如此，仍有一些令人鼓舞的指標：在截至9月的12個月裡，將近3萬9千戶新房完工，比前一年增加18%，而開工數也比十二個月前高出許多。
+IELTS P5 S1: The report also draws attention to a notably low level of residential mobility.
+    zh: 報告也提醒人們注意居民遷移率明顯偏低。
+IELTS P5 S2: Mortgages for people moving home constituted only 18% of drawdowns in the third quarter, the lowest proportion since data collection began in 2003, and one in five survey respondents stated that they could not afford to relocate.
+    zh: 第三季換屋者的房貸僅占撥款的18%，是2003年開始蒐集資料以來的最低比例，而且每五名受訪者中就有一人表示無力搬遷。
+IELTS P5 S3: Consequently, BPFI suggests that rising property prices may be a significant underlying cause.
+    zh: 因此，BPFI認為房價上漲可能是一個重要的根本原因。
+
+## reading questions (file reason/2026-12-20.json)
+Q1 [main]: What is the main idea of the passage?
+   A. House prices in Ireland have fallen for the first time since 2003.
+   B. Building times for homes have roughly doubled, which may lengthen the housing crisis, although completions are rising.  <- answer
+   C. Apartments are now built faster than one-off houses.
+   D. The BPFI recommends that people move home more often.
+   explanation: The passage says the crisis "may be extended by construction timelines that have approximately doubled" and also notes "some encouraging indicators: almost 39,000 new homes were completed".
+Q2 [infer]: What does the low number of mortgages for people moving home suggest, according to the passage?
+   A. Many homeowners may be unable to afford a more expensive home, partly because of rising prices.  <- answer
+   B. Most people are happy with their current homes and do not want to move.
+   C. Banks have stopped lending to people who already own a home.
+   D. New homes are being built too quickly for buyers to keep up.
+   explanation: Movers made up "only 18% of drawdowns", "one in five survey respondents stated that they could not afford to relocate", and BPFI suggests "rising property prices may be a significant underlying cause".
+Q3 [purpose]: Why does the writer include the paragraph beginning "Nevertheless, there are some encouraging indicators"?
+   A. To prove that the housing crisis is over.
+   B. To criticise the BPFI's report as too negative.
+   C. To balance the negative news about build times with some positive figures.  <- answer
+   D. To explain the causes of longer construction times.
+   explanation: After describing longer build times, the writer adds that completions rose "18%" and "commencements are considerably higher", offering a positive contrast.
+
+
+# 2026-12-20-wx  (Ireland national)
+date: 2026-12-20 | rank: 5 | topic: 環境 | main level: B2
+file: articles/2026-12-20-wx.json
+
+## title
+Weather Warning: Strong Winds for Cork and Waterford Until 9am Sunday
+
+## summaries
+- summaryEn: ⚠️ Strong winds are expected in Cork and Waterford until 9am on Sunday.
+- summaryZh: ⚠️ 科克和沃特福德黃色強風警報持續到週日上午9點，週一有陣雨和冰雹。
+- summaryJa: ⚠️ コークとウォーターフォードに日曜午前9時まで強風の黄色警報。月曜はにわか雨やひょうの恐れ。
+- summaryKo: ⚠️ 코크와 워터퍼드에 일요일 오전 9시까지 강풍 황색 경보. 월요일엔 소나기와 우박 가능성.
+- summaryEs: ⚠️ Aviso amarillo por viento en Cork y Waterford hasta las 9 del domingo; el lunes habrá chubascos y posible granizo.
+- summaryHi: ⚠️ कॉर्क और वॉटरफ़ोर्ड के लिए तेज़ हवा की पीली चेतावनी रविवार सुबह 9 बजे तक है; सोमवार को बौछारें और ओले पड़ सकते हैं।
+
+## sources
+- Met Éireann: https://www.met.ie/warnings/today/cork
+- RTÉ News: https://rte.ie/news/ireland/2026/1219/1603462-yellow-wind-warning
+
+## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
+
+## level A2
+A2 P1 S1: There is a yellow wind warning for Cork and Waterford.
+    zh: 科克郡和沃特福德郡發布了黃色強風警報。
+A2 P1 S2: It started at 9pm on Saturday and ends at 9am on Sunday.
+    zh: 警報從週六晚上9點開始，到週日上午9點結束。
+A2 P2 S1: Met Éireann says there will be strong winds from the northwest.
+    zh: 愛爾蘭氣象局說，會有來自西北方的強風。
+A2 P2 S2: Things may blow around, and some trees or branches may fall.
+    zh: 東西可能會被吹走，一些樹木或樹枝可能會倒下。
+A2 P2 S3: Driving and cycling may be difficult.
+    zh: 開車和騎自行車可能會很困難。
+A2 P3 S1: A wind warning for Clare, Donegal, Galway, Kerry, Mayo and Sligo ended at 5am on Sunday.
+    zh: 克萊爾、多尼戈爾、戈爾韋、凱里、梅奧和斯萊戈的強風警報已在週日清晨5點結束。
+A2 P4 S1: Sunday will be mostly dry and cold, with less wind.
+    zh: 週日大致乾燥、寒冷，風會變小。
+A2 P4 S2: Rain will come at night.
+    zh: 晚上會下雨。
+A2 P4 S3: On Monday there will be showers, and some may bring hail and thunder.
+    zh: 週一會有陣雨，有些可能帶來冰雹和雷聲。
+A2 P5 S1: In strong wind, drive slowly, look out for fallen trees and stay away from the sea.
+    zh: 颳強風時，開車要慢，留意倒下的樹木，並遠離海邊。
+
+## level B1
+B1 P1 S1: A Status Yellow wind warning from Met Éireann is in place for Cork and Waterford until 9am on Sunday.
+    zh: 愛爾蘭氣象局對科克和沃特福德發布的黃色強風警報持續到週日上午9點。
+B1 P1 S2: It began at 9pm on Saturday.
+    zh: 警報從週六晚上9點開始。
+B1 P2 S1: Strong and gusty northwesterly winds are expected.
+    zh: 預計會有強勁、陣陣的西北風。
+B1 P2 S2: Met Éireann says loose objects may be blown around, driving and cycling may be difficult, and some trees or branches may fall.
+    zh: 氣象局說，鬆散的物品可能被吹走，開車和騎自行車可能會很困難，一些樹木或樹枝可能倒下。
+B1 P3 S1: A separate yellow wind warning for Clare, Donegal, Galway, Kerry, Mayo and Sligo ended at 5am on Sunday.
+    zh: 另一項針對克萊爾、多尼戈爾、戈爾韋、凱里、梅奧和斯萊戈的黃色強風警報已在週日清晨5點結束。
+B1 P3 S2: There was also a marine warning for gales off the west and north coasts on Saturday.
+    zh: 週六西部和北部外海還發布了強風海上警報。
+B1 P4 S1: After the warning ends, Sunday should be mainly dry, bright and cool, with highs of 6 to 9 degrees and the wind easing.
+    zh: 警報結束後，週日應該大致乾燥、晴朗且涼爽，最高氣溫6到9度，風勢減弱。
+B1 P4 S2: Rain will spread from the west on Sunday night, with a touch of frost in some places.
+    zh: 週日晚上雨會從西部擴散，有些地方會有輕微霜凍。
+B1 P4 S3: Monday will bring sunny spells and showers, and some showers may be heavy, with hail and possibly thunder.
+    zh: 週一會有晴時多雲和陣雨，有些陣雨可能很大，並伴隨冰雹，也可能打雷。
+B1 P5 S1: In strong winds, drivers and cyclists should slow down and watch out for fallen branches, and people should stay away from exposed coasts.
+    zh: 颳強風時，駕駛人和自行車騎士應該放慢速度並留意掉落的樹枝，民眾也應該遠離空曠的海岸。
+
+## level B2
+B2 P1 S1: Met Éireann's Status Yellow wind warning for Cork and Waterford remains in force until 9am on Sunday, having come into effect at 9pm on Saturday.
+    zh: 愛爾蘭氣象局對科克和沃特福德發布的黃色強風警報持續生效到週日上午9點，該警報於週六晚上9點開始生效。
+B2 P2 S1: Strong, gusty northwesterly winds are forecast, and the forecaster has warned of displaced loose objects, difficult driving and cycling conditions, and some fallen trees or branches.
+    zh: 預報會有強勁、陣陣的西北風，氣象局警告鬆散物品可能被吹走、開車和騎車的路況困難，還可能有樹木或樹枝倒下。
+B2 P3 S1: A separate yellow wind warning for Clare, Donegal, Galway, Kerry, Mayo and Sligo, where large coastal waves were also possible, expired at 5am on Sunday.
+    zh: 另一項針對克萊爾、多尼戈爾、戈爾韋、凱里、梅奧和斯萊戈的黃色強風警報已在週日清晨5點到期，這些地方也可能出現大浪。
+B2 P3 S2: A marine gale warning covered western and northern coasts on Saturday.
+    zh: 週六西部和北部海岸還有一項海上強風警報。
+B2 P4 S1: Once the warning lifts, Sunday is expected to be mainly dry, bright and cool, with highs of 6 to 9 degrees and winds easing.
+    zh: 警報解除後，週日預計大致乾燥、晴朗且涼爽，最高氣溫6到9度，風勢減弱。
+B2 P4 S2: Rain will spread from the west on Sunday night, with a touch of frost in the midlands and east.
+    zh: 週日晚上雨會從西部擴散，中部和東部會有輕微霜凍。
+B2 P4 S3: Monday will bring sunny spells and showers, some of them heavy, with a chance of hail and isolated thunder.
+    zh: 週一會有晴時多雲和陣雨，部分陣雨會很大，並可能出現冰雹和局部雷雨。
+B2 P5 S1: Drivers and cyclists are advised to slow down and watch for debris, and people should avoid exposed coastal areas while winds remain strong.
+    zh: 建議駕駛人和自行車騎士放慢速度、留意散落物，而在強風持續期間，民眾應避開空曠的沿海地區。
+
+## level C1
+C1 P1 S1: A Status Yellow wind warning issued by Met Éireann for Cork and Waterford remains in force until 9am on Sunday, having taken effect at 9pm on Saturday.
+    zh: 愛爾蘭氣象局對科克和沃特福德發布的黃色強風警報持續生效到週日上午9點，該警報自週六晚上9點起生效。
+C1 P2 S1: Blustery northwesterly winds are forecast, and the forecaster has cautioned that loose objects may be dislodged, that conditions will be treacherous for motorists and cyclists, and that some trees or branches could come down.
+    zh: 預報會有陣陣狂風般的西北風，氣象局提醒，鬆散物品可能被吹落，對駕駛人和自行車騎士而言路況會很危險，還可能有樹木或樹枝倒下。
+C1 P3 S1: A parallel warning for Clare, Donegal, Galway, Kerry, Mayo and Sligo, where large coastal swells were also anticipated, lapsed at 5am on Sunday, while a marine gale warning applied along western and northern coasts on Saturday.
+    zh: 另一項同時發布、針對克萊爾、多尼戈爾、戈爾韋、凱里、梅奧和斯萊戈的警報已在週日清晨5點失效，這些地方原本也預計會有大浪；週六西部和北部沿海則有海上強風警報。
+C1 P4 S1: Once the warning lifts, Sunday should turn largely dry, bright and crisp, with highs of 6 to 9 degrees and winds abating.
+    zh: 警報解除後，週日應會轉為大致乾燥、晴朗而清冷，最高氣溫6到9度，風勢減緩。
+C1 P4 S2: Rain will sweep in from the west overnight, with a touch of frost in the midlands and east, before Monday brings sunny spells and showers, some of them heavy, with the prospect of hail and isolated thunder.
+    zh: 雨會在夜間從西部席捲而來，中部和東部會有輕微霜凍，接著週一會有晴時多雲和陣雨，部分陣雨很大，並可能出現冰雹和局部雷雨。
+C1 P5 S1: Motorists and cyclists are urged to exercise caution and remain alert to debris, and the public should steer clear of exposed coastal areas while the winds persist.
+    zh: 呼籲駕駛人和自行車騎士務必小心並留意散落物，而在強風持續期間，民眾應遠離空曠的沿海地區。
+
+## level IELTS
+IELTS P1 S1: A Status Yellow wind warning issued by Met Éireann for counties Cork and Waterford will remain in effect until 9am on Sunday, having commenced at 9pm on Saturday.
+    zh: 愛爾蘭氣象局對科克郡和沃特福德郡發布的黃色強風警報將持續生效到週日上午9點，該警報自週六晚上9點開始。
+IELTS P2 S1: Strong and gusty northwesterly winds are anticipated, and the national forecaster has indicated that the potential impacts include the displacement of loose objects, hazardous conditions for drivers and cyclists, and some fallen trees or branches.
+    zh: 預計會有強勁、陣陣的西北風，國家氣象局指出，可能的影響包括鬆散物品被吹走、駕駛人和自行車騎士面臨危險路況，以及一些樹木或樹枝倒下。
+IELTS P3 S1: A comparable warning for Clare, Donegal, Galway, Kerry, Mayo and Sligo, where substantial coastal waves were also possible, expired at 5am on Sunday.
+    zh: 另一項針對克萊爾、多尼戈爾、戈爾韋、凱里、梅奧和斯萊戈的類似警報已於週日清晨5點到期，這些地方也可能出現大浪。
+IELTS P3 S2: In addition, a marine gale warning was in operation along western and northern coasts on Saturday.
+    zh: 此外，週六西部和北部沿海還實施了海上強風警報。
+IELTS P4 S1: Following the expiry of the warning, Sunday is expected to be predominantly dry, bright and cool, with maximum temperatures of 6 to 9 degrees and gradually diminishing winds.
+    zh: 警報到期後，週日預計以乾燥、晴朗和涼爽為主，最高氣溫6到9度，風勢逐漸減弱。
+IELTS P4 S2: Rain is forecast to spread from the west on Sunday night, accompanied by a touch of frost in the midlands and east.
+    zh: 預報週日晚上雨會從西部擴散，中部和東部伴隨輕微霜凍。
+IELTS P4 S3: Subsequently, Monday will feature sunny spells and showers, some of which may be heavy, with a possibility of hail and isolated thunder.
+    zh: 隨後，週一會有晴時多雲和陣雨，部分陣雨可能很大，並有可能出現冰雹和局部雷雨。
+IELTS P5 S1: Consequently, drivers and cyclists are advised to reduce their speed and remain vigilant for debris, and the public should avoid exposed coastal locations while strong winds persist.
+    zh: 因此，建議駕駛人和自行車騎士減速並對散落物保持警覺，而在強風持續期間，民眾應避開空曠的沿海地點。
+
 
 # 2026-12-20-tw-1  (region TW)
 date: 2026-12-20 | rank: 1 | topic: 政治 | main level: B2
