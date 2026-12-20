@@ -1,0 +1,195 @@
+{
+ "date": "2026-12-20",
+ "items": {
+  "2026-12-20": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "The Minister for Justice has agreed to add a grandfather clause to the citizenship Bill.",
+     "Government TDs and employers are pressing for a grandfather clause in the citizenship Bill, but whether one will be added is still unclear.",
+     "The citizenship Bill would reduce the residence requirement for naturalisation from eight years to five.",
+     "People who fled the war in Ukraine will be able to count their residence towards Irish citizenship."
+    ],
+    "a": 1,
+    "exp": "The passage opens by saying backbenchers are \"exerting considerable pressure on the Coalition to incorporate a so-called 'grandfather clause'\" and ends: \"Consequently, the outcome remains uncertain.\""
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about why a grandfather clause could be legally risky for the Government?",
+    "opts": [
+     "It would require a referendum to change the Constitution.",
+     "Employers have threatened to take legal action against the Bill.",
+     "It could be seen as unequal treatment if it protected some long-term residents but not people from Ukraine whose residence will not count.",
+     "The Bill has already been passed, so it can no longer be amended."
+    ],
+    "a": 2,
+    "exp": "The passage says the department intends that Ukrainians' \"residence to date cannot count towards citizenship, and excluding them from a grandfather exemption may be legally problematic\", which suggests a fairness or equality problem."
+   },
+   {
+    "type": "tone",
+    "q": "Which best describes the writer's tone?",
+    "opts": [
+     "Neutral and balanced, reporting arguments from supporters, the Minister and a Government source.",
+     "Strongly critical of the Minister for Justice.",
+     "Enthusiastic about the proposed citizenship test.",
+     "Sarcastic about the concerns of backbench TDs."
+    ],
+    "a": 0,
+    "exp": "The writer reports what each side says (\"argued\", \"has indicated that he will consider\", \"A Government source asserted\") without adding personal judgement, and concludes only that \"the outcome remains uncertain\"."
+   }
+  ],
+  "2026-12-20-2": [
+   {
+    "type": "main",
+    "q": "What is the main point of the passage?",
+    "opts": [
+     "The President announced new Government legislation on citizenship.",
+     "The Migrant Rights Centre Ireland is celebrating 25 years by closing its campaigns.",
+     "Most people living in Ireland were born abroad.",
+     "At an MRCI anniversary event, the President praised migrants' contribution and argued that the idea of migrant workers as exploitable must be challenged."
+    ],
+    "a": 3,
+    "exp": "She said migrants are \"'deeply valued'\" and \"the backbone of communities\", and \"emphasised that the perception of migrant workers as exploitable must be challenged\"."
+   },
+   {
+    "type": "infer",
+    "q": "Why does the President most likely mention Ireland's own history of emigration?",
+    "opts": [
+     "To encourage Irish people to emigrate for better opportunities.",
+     "To suggest that Irish people should understand and sympathise with migrants' experiences.",
+     "To argue that Ireland should recruit fewer workers from abroad.",
+     "To explain why the population of Ireland is falling."
+    ],
+    "a": 1,
+    "exp": "She \"highlighted that Ireland has a particular understanding of emigration, as almost every family has experienced the departure of a relative\", implying a shared experience that should foster empathy for migrants."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer include the final sentence about the Government's proposed legislation?",
+    "opts": [
+     "To show that the President strongly opposed the citizenship Bill.",
+     "To explain that the event was organised by the Government.",
+     "To point out that, despite her comments on migration, she did not directly comment on the citizenship Bill.",
+     "To announce that the citizenship Bill has been withdrawn."
+    ],
+    "a": 2,
+    "exp": "The passage ends: \"Nevertheless, she did not explicitly address the Government's proposed legislation to restrict access to citizenship\", noting a topical issue she left out."
+   }
+  ],
+  "2026-12-20-3": [
+   {
+    "type": "main",
+    "q": "What is the passage mainly about?",
+    "opts": [
+     "Five important public-sector IT projects have been rated 'red' because of staff shortages and delays.",
+     "The HSE has finished building a new home care system.",
+     "The Public Accounts Committee has cancelled all public service technology projects.",
+     "School staff will receive higher pay because of a new payroll system."
+    ],
+    "a": 0,
+    "exp": "The passage opens: \"Five technology projects considered essential ... have been assigned a 'red' warning status\", and says they were \"high-risk as a consequence of significant resourcing difficulties and substantial delays\"."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about the HSE's home care system project?",
+    "opts": [
+     "It is the only project that is on schedule.",
+     "It is being managed by 30 staff who were recently hired.",
+     "Its problems are unlikely to improve until the procurement process is completed.",
+     "It was completed in July 2024."
+    ],
+    "a": 2,
+    "exp": "It \"has operated without a dedicated programme manager since July 2024\", needs \"30 additional staff\", and the HSE blames \"a prolonged procurement process that is expected to conclude early next year\"."
+   },
+   {
+    "type": "tone",
+    "q": "How does PAC chairman John Brady view the situation?",
+    "opts": [
+     "He thinks the problems are minor and will solve themselves.",
+     "He is relieved that the projects have been suspended.",
+     "He believes the projects should be abandoned.",
+     "He is worried but believes the projects must still go ahead."
+    ],
+    "a": 3,
+    "exp": "He \"characterised the situation as deeply concerning and emphasised that these projects must nevertheless be progressed\"."
+   }
+  ],
+  "2026-12-20-4": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "House prices in Ireland have fallen for the first time since 2003.",
+     "Building times for homes have roughly doubled, which may lengthen the housing crisis, although completions are rising.",
+     "Apartments are now built faster than one-off houses.",
+     "The BPFI recommends that people move home more often."
+    ],
+    "a": 1,
+    "exp": "The passage says the crisis \"may be extended by construction timelines that have approximately doubled\" and also notes \"some encouraging indicators: almost 39,000 new homes were completed\"."
+   },
+   {
+    "type": "infer",
+    "q": "What does the low number of mortgages for people moving home suggest, according to the passage?",
+    "opts": [
+     "Many homeowners may be unable to afford a more expensive home, partly because of rising prices.",
+     "Most people are happy with their current homes and do not want to move.",
+     "Banks have stopped lending to people who already own a home.",
+     "New homes are being built too quickly for buyers to keep up."
+    ],
+    "a": 0,
+    "exp": "Movers made up \"only 18% of drawdowns\", \"one in five survey respondents stated that they could not afford to relocate\", and BPFI suggests \"rising property prices may be a significant underlying cause\"."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer include the paragraph beginning \"Nevertheless, there are some encouraging indicators\"?",
+    "opts": [
+     "To prove that the housing crisis is over.",
+     "To criticise the BPFI's report as too negative.",
+     "To balance the negative news about build times with some positive figures.",
+     "To explain the causes of longer construction times."
+    ],
+    "a": 2,
+    "exp": "After describing longer build times, the writer adds that completions rose \"18%\" and \"commencements are considerably higher\", offering a positive contrast."
+   }
+  ],
+  "2026-12-20-world": [
+   {
+    "type": "main",
+    "q": "What is the main point of the passage?",
+    "opts": [
+     "Catherine Pollard has been elected as the new UN Secretary-General for a ten-year term.",
+     "António Guterres has agreed to stay on as Secretary-General for another year.",
+     "The General Assembly has rejected all seven candidates for Secretary-General.",
+     "Because the Security Council cannot agree on a new Secretary-General, it plans to appoint a caretaker leader."
+    ],
+    "a": 3,
+    "exp": "The passage says the Security Council \"has decided to appoint a caretaker to lead the United Nations, having been unable to reach agreement on a new secretary-general\"."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about the caretaker's role?",
+    "opts": [
+     "It is intended to be limited and temporary rather than a full leadership role.",
+     "The caretaker will have more power than a normal Secretary-General.",
+     "The caretaker will choose the next Secretary-General.",
+     "The role will last at least ten years."
+    ],
+    "a": 0,
+    "exp": "Her term \"would initially last two months, subject to extension, and she would not be expected to make appointments or undertake diplomatic initiatives\"."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer mention that this is \"the first instance since 1961\"?",
+    "opts": [
+     "To show that the UN changes its leader every year.",
+     "To emphasise how unusual the council's failure to choose a leader is.",
+     "To explain why Catherine Pollard joined the UN.",
+     "To suggest that the 1961 election was unfair."
+    ],
+    "a": 1,
+    "exp": "The final sentence says \"this represents the first instance since 1961 in which the council has failed to select a secretary-general\", highlighting that the situation is rare."
+   }
+  ]
+ }
+}
