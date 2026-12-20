@@ -1,0 +1,38 @@
+{
+ "date": "2026-12-20",
+ "article": "2026-12-20",
+ "region": "IE",
+ "hosts": ["conor", "camila"],
+ "title": "SAFE AT FIVE YEARS?",
+ "titleZh": "快滿五年的人能過關嗎？",
+ "summaryZh": "執政黨議員施壓，要求入籍新法加入保護快滿五年者的「祖父條款」。",
+ "lines": [
+  {"who": "A", "scene": 0, "en": "Ireland plans to make people wait eight years for citizenship, not five.",
+   "zh": "愛爾蘭打算讓大家等八年、而不是五年，才能申請入籍。", "key": ["eight", "five", "citizenship"]},
+  {"who": "B", "scene": 1, "en": "But what about people who are almost at five years?",
+   "zh": "那快要滿五年的人怎麼辦？", "key": ["almost", "five"]},
+  {"who": "A", "scene": 1, "en": "That's the big question. Some Government TDs want a grandfather clause.",
+   "zh": "這就是大問題。有些執政黨議員想加入「祖父條款」。", "key": ["grandfather", "clause"]},
+  {"who": "B", "scene": 2, "en": "A grandfather clause? What does that mean?",
+   "zh": "祖父條款？那是什麼意思？", "key": ["mean"]},
+  {"who": "A", "scene": 2, "en": "People close to five years could still apply at five, not wait three more years.",
+   "zh": "快滿五年的人，滿五年時仍可申請，不用再多等三年。", "key": ["close", "apply", "three"]},
+  {"who": "A", "scene": 3, "en": "Big employers want it too. Many of these workers are in hospitals.",
+   "zh": "大企業也希望這樣。這些人當中很多在醫院工作。", "key": ["employers", "hospitals"]},
+  {"who": "A", "scene": 4, "en": "One TD said changing the rules for people who came legally is unfair.",
+   "zh": "一位議員說，為合法來的人改規則並不公平。", "key": ["legally", "unfair"]},
+  {"who": "B", "scene": 5, "en": "So will the Minister agree?",
+   "zh": "那部長會同意嗎？", "key": ["Minister", "agree"]},
+  {"who": "A", "scene": 5, "en": "He will look at it, but he says there are legal problems. A decision may come in January.",
+   "zh": "他會研究，但他說有法律上的問題。一月可能會有決定。", "key": ["legal", "problems", "January"]}
+ ],
+ "scenes": [
+  {"t": "trend", "from": "5", "to": "8", "fromLabel": "YEARS NOW", "toLabel": "YEARS UNDER NEW BILL", "dir": "up", "at": "eight"},
+  {"t": "icon", "icon": "law", "stamp": "?", "note": "祖父條款", "anim": "pulse", "at": "grandfather"},
+  {"t": "versus", "left": {"icon": "check", "label": "APPLY AT 5"}, "right": {"icon": "clock", "label": "WAIT TO 8"}, "at": "close"},
+  {"t": "list", "items": [{"icon": "briefcase", "text": "BIG EMPLOYERS", "at": "employers"}, {"icon": "hospital", "text": "HOSPITAL STAFF", "at": "hospitals"}], "at": "employers"},
+  {"t": "quote", "text": "Changing the rules for people who came legally would be unfair.", "who": "BARRY WARD TD", "icon": "person", "at": "unfair"},
+  {"t": "timeline", "points": [{"when": "NOW", "text": "MINISTER LOOKS", "at": "look"}, {"when": "BUT", "text": "LEGAL PROBLEMS", "at": "legal"}, {"when": "JANUARY", "text": "DECISION?", "at": "January"}], "at": "Minister"}
+ ],
+ "vocab": [["citizenship", "公民身分、國籍"], ["grandfather clause", "祖父條款（舊規保護）"], ["legally", "合法地"], ["employer", "雇主"]]
+}
