@@ -848,6 +848,26 @@ IELTS P4 S2: One told the Central News Agency that export policy remained unchan
 IELTS P5 S1: For his part, Trump said Taiwan had hardly featured in his talks with Xi, which followed the G20 summit in Florida, but maintained that the US wished to see peace between the two sides.
     zh: 川普本人則表示，在佛州二十國集團峰會之後與習近平的會談中幾乎沒有談到台灣，但他堅持美國希望看到兩岸和平。
 
+## reading questions (file reason/2026-12-20.json)
+Q1 [main]: Which statement best captures the passage?
+   A. Taiwan challenged Trump's description of its chips, and US officials said their chip export policy was unchanged.  <- answer
+   B. Taiwan announced tighter controls on chip exports after US officials changed their policy.
+   C. Taiwan and the United States issued a joint statement endorsing Trump's description of the chips.
+   D. The United States announced that American chip designers would stop relying on Taiwanese factories.
+   explanation: Taiwan's foreign ministry defended the made-in-Taiwan label, and a US official said export policy had not changed.
+Q2 [infer]: Why is the origin of the chips especially important to Taiwan, according to the passage?
+   A. The label sets the prices that Taiwanese factories charge.
+   B. The label helps Taiwan decide which countries may buy American-designed chips.
+   C. The label reflects Taiwan's technological reputation and its contribution to global supply chains.  <- answer
+   D. The label determines whether Washington can apply its export rules.
+   explanation: The ministry linked the label to technical excellence, quality and reliability, and said it would keep explaining Taiwan's role in high-tech supply chains.
+Q3 [purpose]: Why does the writer include the US official's remarks to the Central News Agency?
+   A. To explain when Washington first introduced chip export controls.
+   B. To distinguish Trump's description of the chips from Washington's stated policy.  <- answer
+   C. To show that the official repeated China's account of Trump's talks with Xi.
+   D. To explain how the chips used in data centres are made.
+   explanation: The official said chip export policy was unchanged and that the US did not support unilateral changes to the status quo. This clarifies the policy after Trump's remarks.
+
 
 # 2026-12-20-tw-2  (region TW)
 date: 2026-12-20 | rank: 2 | topic: 健康 | main level: B2
@@ -984,6 +1004,26 @@ IELTS P4 S2: Although Taiwan has never confirmed a case, MERS has a high mortali
     zh: 雖然台灣從未確診過病例，但MERS的死亡率很高：自2012年以來全球紀錄的2,646個病例中，有966人死亡。
 IELTS P5 S1: Travellers are therefore urged to observe strict hand and respiratory hygiene, avoid contact with camels, and refrain from consuming raw camel meat or unpasteurised milk.
     zh: 因此，當局呼籲旅客嚴格遵守手部與呼吸道衛生、避免接觸駱駝，並避免食用生駱駝肉或未經巴氏殺菌的奶。
+
+## reading questions (file reason/2026-12-20.json)
+Q1 [main]: What is the passage mainly about?
+   A. Taiwan's decision to raise all of China to the highest travel advisory level.
+   B. A change in how the World Health Organization counts cases in Taiwan.
+   C. Taiwan lifting a travel notice after all three patients recovered.
+   D. Taiwan issuing a Level 1 travel health notice after three MERS cases were confirmed in Xinjiang.  <- answer
+   explanation: The opening reports three cases in Xinjiang, including one death, and identifies Taiwan's response as a Level 1 travel health notice.
+Q2 [infer]: What does the CDC's request for the patients' travel histories suggest?
+   A. The CDC was still seeking information about where or how the patients may have become infected.  <- answer
+   B. The CDC had confirmed that the patients became infected in Taiwan.
+   C. The CDC knew all three patients had followed the same itinerary.
+   D. The CDC had finished investigating and needed records only for its archive.
+   explanation: The passage says the CDC asked about both the patients' movements and the likely source of infection, indicating it was still looking for answers.
+Q3 [purpose]: Why does the passage contrast Level 1 with Level 3?
+   A. To show how MERS cases are classified by severity.
+   B. To explain why travellers should follow a Level 3 warning in Xinjiang.
+   C. To help readers understand that the Xinjiang notice calls for routine precautions.  <- answer
+   D. To argue that Taiwan should replace its three-tier system.
+   explanation: The contrast explains what the advisory means in practice. Level 1 calls for routine precautions, while Level 3 discourages non-essential travel.
 
 
 # 2026-12-20-tw-3  (region TW)
@@ -1127,3 +1167,23 @@ IELTS P5 S1: The public is advised to dress warmly, carry rain gear and avoid co
     zh: 當局建議民眾穿著保暖、攜帶雨具，並避開海邊和登山步道。
 IELTS P5 S2: Conditions are expected to improve from Tuesday, although a further cold air mass may affect Taiwan around Christmas.
     zh: 天氣預計從星期二開始好轉，不過聖誕節前後可能還會有另一波冷氣團影響台灣。
+
+## reading questions (file reason/2026-12-20.json)
+Q1 [main]: What is the passage mainly about?
+   A. Rain and wind advisories issued as a cold air mass brings hazardous weather to Taiwan.  <- answer
+   B. A single wind advisory covering only Penghu as temperatures rise in northern Taiwan.
+   C. A cold air mass expected to arrive for the first time on Christmas Day.
+   D. Taiwan's decision to extend a nationwide rain advisory until Tuesday.
+   explanation: The opening links both advisories to a cold air mass, and the rest of the passage gives their timing, affected areas and conditions.
+Q2 [infer]: What can be inferred about the weather on and after Tuesday?
+   A. The orange wind alert in Penghu is expected to last through Christmas.
+   B. The next spell of cold weather will definitely start on Tuesday.
+   C. The improvement expected from Tuesday may be temporary.  <- answer
+   D. The forecast rules out another surge of colder air around Christmas.
+   explanation: Forecasters expect the current cold air to weaken from Tuesday, but they say another cold air mass may arrive around Christmas.
+Q3 [purpose]: Why does the passage give separate wind figures for Penghu?
+   A. To show why the rain advisory in Yilan lasts until noon.
+   B. To illustrate why Penghu has a more severe wind alert than the other areas mentioned.  <- answer
+   C. To show that the five-metre waves were observed in Penghu.
+   D. To suggest that the yellow alerts across Taiwan all have the same wind figures as Penghu.
+   explanation: Penghu is on orange alert, with higher forecast wind and gust strengths than those listed for the areas under yellow alert.
