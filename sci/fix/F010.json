@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-20",
+ "time": "16:00",
+ "topic": "How to say...? vs How do you say...? (opening test B: act out the mix-up)",
+ "kind": "english",
+ "chip": "別再說錯",
+ "music": "pzLofi",
+ "sources": [
+  "https://dictionary.cambridge.org/grammar/british-grammar/questions"
+ ],
+ "lines": [
+  {
+   "en": "How to say this in English? How to say? Is that a question?",
+   "zh": "「How to say this？」……同事一臉問號：這是<b>問句</b>嗎？",
+   "key": [
+    "question"
+   ],
+   "art": "(t, L, H) => { const u = H.pop(t, H.wt(L, 'question') - .1); return H.spot(1) + H.at(320, H.CY + 200, 0.62, H.person(t, {shirt:'var(--sky)', hair:'#2B2B2B', mouth:'smile', wave:true})) + H.at(770, H.CY + 200, 0.62, H.person(t, {shirt:'#E8A33D', hair:'#7A4A2A', mouth:'o'})) + H.bubble('How to say this?', 400, H.CY - 340, 1, 60) + H.pill('a question??', 770, H.CY - 100, u, 60, '#fff'); }"
+  },
+  {
+   "en": "How to say is not a full question. Ask: How do you say this?",
+   "zh": "How to say 不是完整問句，要問 <b>How do you say…?</b>",
+   "key": [
+    "do"
+   ],
+   "art": "(t, L, H) => { const u = H.cl((t - .2) / .5, 0, 1); return H.spot(1) + H.pill('How to say this?', H.C, H.CY - 280, 1, 76, '#fff') + H.cross(H.C, H.CY - 280, 100, u) + H.pill('How do you say this?', H.C, H.CY - 40, H.pop(t, H.wt(L, 'do') - .2), 72) + H.tick(H.C + 410, H.CY - 40, H.pop(t, H.wt(L, 'do') + .3) * .7); }"
+  },
+  {
+   "en": "Or ask: What's this called in English?",
+   "zh": "也可以問 <b>What's this called in English?</b>",
+   "key": [
+    "called"
+   ],
+   "art": "(t, L, H) => { return H.spot(1) + H.pill(\"What's this called\", H.C, H.CY - 260, H.pop(t, .1), 76) + H.pill('in English?', H.C, H.CY - 60, H.pop(t, H.wt(L, 'called') - .1), 76, '#fff'); }"
+  },
+  {
+   "en": "Follow for the next one!",
+   "zh": "<b>追蹤</b>，下一個更好用！",
+   "key": [
+    "Follow"
+   ],
+   "art": "(t, L, H) => { return H.spot(1) + H.at(540, H.CY + 150, 0.8, H.person(t, {shirt:'#E8A33D', hair:'#7A4A2A', mouth:'smile', wave:true})) + H.bubble('Follow for the next one!', H.C, H.CY - 330, H.pop(t, .1), 64); }"
+  }
+ ],
+ "outro": {
+  "en": "Play a daily English quiz at binbindaily.com!",
+  "zh": "每天來 <b>binbindaily.com</b> 玩英文題！",
+  "key": [
+   "binbindaily"
+  ],
+  "art": "(t, L, H) => { const s = H.pop(t, 0, .5), u = H.fade(t, .3, .4); return H.spot(1) + H.at(H.C, H.CY - 170, .62 * s, H.phone(1, `<rect x='-150' y='-300' width='300' height='70' rx='20' fill='#14473A'/><rect x='-150' y='-190' width='300' height='110' rx='22' fill='#fff' stroke='#1B2421' stroke-width='6'/><rect x='-150' y='-50' width='300' height='90' rx='22' fill='#F2C230'/><rect x='-150' y='70' width='300' height='90' rx='22' fill='#fff' stroke='#1B2421' stroke-width='6'/><rect x='-150' y='190' width='300' height='90' rx='22' fill='#fff' stroke='#1B2421' stroke-width='6'/>`)) + `<g opacity='${u}'>${H.text('binbindaily.com', H.C, H.CY + 330, 92)}</g>`; }"
+ },
+ "caption": "🤔 想問「這個英文怎麼說？」你會說 How to say this in English? 嗎？\n\nHow to say… 不是完整的問句！問人要說：\n✅ How do you say this in English?\n✅ What's this called in English?\n\n📌 今天學到：\nHow do you say 「垃圾桶」 in English? 垃圾桶英文怎麼說？\n\n你以前也這樣問過嗎？留言告訴我們 👇",
+ "yt_title": "「這個英文怎麼說」不是 How to say！要這樣問才對 🤔 #Shorts",
+ "hashtags": "#英文 #英文學習 #常見錯誤 #英文口說 #打工度假 #遊學 #LearnEnglish #BinBinDaily"
+}
