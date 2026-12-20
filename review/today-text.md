@@ -28,8 +28,8 @@ A2 P1 S2: Now some of its own TDs are asking for a change to the plan.
     zh: 現在，政府自己的一些國會議員要求修改這個計畫。
 A2 P2 S1: Today, people can usually apply for citizenship after five years of living in Ireland.
     zh: 目前，人們通常在愛爾蘭住滿五年後就可以申請公民身分。
-A2 P2 S2: The new law will make this eight years.
-    zh: 新法律會把年限改成八年。
+A2 P2 S2: A new plan for the law would make this eight years.
+    zh: 新的法案打算把年限改成八年。
 A2 P2 S3: People will also need to pass an English or Irish language test and a test about Ireland.
     zh: 人們還需要通過英語或愛爾蘭語測驗，以及一項關於愛爾蘭的測驗。
 A2 P3 S1: Some TDs from Fine Gael and Fianna Fáil want a special rule.
@@ -125,7 +125,7 @@ C1 P5 S1: Minister for Justice Jim O'Callaghan has undertaken to examine the ide
 C1 P5 S2: A further wrinkle concerns people who fled the war in Ukraine: his department wants the Bill to stipulate that their time in Ireland to date cannot count towards citizenship, and carving them out of any grandfather exemption may prove fraught.
     zh: 另一個棘手之處涉及逃離烏克蘭戰爭的人：他的部門希望法案明訂這些人至今在愛爾蘭的時間不能計入入籍年資，而要把他們從任何祖父豁免中切割出來，可能會困難重重。
 C1 P6 S1: A Government source insisted that the dissenting voices do not reflect the prevailing view within the Coalition, although a senior figure signalled that a resolution could be found in January.
-    zh: 一位政府消息人士堅稱，這些反對的聲音並不代表聯合政府內的主流看法，不過一位高層人士暗示，一月可能會找到解決方案。
+    zh: 一位政府消息人士堅稱，這些支持加入祖父條款的不同聲音並不代表聯合政府內的主流看法，不過一位高層人士暗示，一月可能會找到解決方案。
 
 ## level IELTS
 IELTS P1 S1: Government backbenchers are exerting considerable pressure on the Coalition to incorporate a so-called 'grandfather clause' into the Bill reforming Ireland's citizenship framework, and several major employers have expressed comparable concerns.
@@ -262,8 +262,8 @@ C1 P2 S1: Addressing an event in Dublin to mark the 25th anniversary of the Migr
     zh: 她在都柏林一場紀念愛爾蘭移民權利中心（MRCI）成立25週年的活動上致詞，讚揚該組織反對農業、漁業和家務僱傭中剝削勞工的倡議，並將其成就歸功於長期堅持不懈的努力。
 C1 P3 S1: The President insisted that the perception of migrant workers as exploitable must be confronted, and called for scrutiny of the prevailing narrative that champions closed borders and casts entire groups as inherently problematic.
     zh: 總統堅持認為，把移工視為可剝削對象的觀念必須正面迎擊，並呼籲仔細檢視那種鼓吹封閉邊境、把整個群體描繪成本質上有問題的主流論述。
-C1 P4 S1: She observed that Ireland possesses a distinctive grasp of emigration, given that scarcely a family has escaped losing a relative to a lack of opportunity at home.
-    zh: 她指出，愛爾蘭對移居海外有獨特的體會，因為幾乎沒有哪個家庭不曾因國內缺乏機會而失去一位親人。
+C1 P4 S1: She observed that Ireland possesses a distinctive grasp of emigration, given that scarcely a family has escaped losing a relative to emigration for want of opportunity at home.
+    zh: 她指出，愛爾蘭對移居海外有獨特的體會，因為幾乎沒有哪個家庭不曾有親人因國內缺乏機會而移居海外。
 C1 P4 S2: More than one in five residents were born overseas, she noted, and they underpin essential services and economic growth.
     zh: 她提到，超過五分之一的居民在海外出生，他們支撐著基本服務和經濟成長。
 C1 P5 S1: In her view, the global order privileges the free movement of trade and capital over that of people, while Ireland recruits migrants to plug labour shortages yet renders their lives arduous, thereby fostering discrimination and exploitation.
@@ -388,7 +388,7 @@ B2 P2 S1: The projects were flagged because of resourcing difficulties and delay
 B2 P2 S2: The Department of Public Expenditure outlined the findings to the Dáil's Public Accounts Committee (PAC).
     zh: 公共支出部向國會公共帳目委員會（PAC）說明了這些調查結果。
 B2 P3 S1: In one case, reviewers recommended stopping work on a HSE system meant to support home care and the Nursing Homes Support Scheme.
-    zh: 在其中一個案例中，審查人員建議停止一套用來支援居家照護和護理之家支援計畫的HSE系統。
+    zh: 在其中一個案例中，審查人員建議停止開發這套支援居家照護和護理之家支援計畫的HSE系統。
 B2 P3 S2: The project has had no dedicated programme manager since July 2024, and the HSE says it needs 30 extra staff, 11 of them in critical roles.
     zh: 這個專案自2024年7月以來就沒有專職的計畫經理，HSE說需要再增加30名員工，其中11人擔任關鍵職務。
 B2 P3 S3: The HSE blamed a lengthy procurement process, which it expects to finish early next year.
@@ -424,7 +424,7 @@ IELTS P2 S1: These projects were identified as high-risk as a consequence of sig
 IELTS P2 S2: The Department of Public Expenditure subsequently presented these findings to the Dáil's Public Accounts Committee (PAC).
     zh: 公共支出部隨後向國會公共帳目委員會（PAC）提交了這些調查結果。
 IELTS P3 S1: In the most serious case, reviewers recommended suspending work on a HSE system designed to support home care and the Nursing Homes Support Scheme, which has operated without a dedicated programme manager since July 2024.
-    zh: 在最嚴重的案例中，審查人員建議暫停一套旨在支援居家照護和護理之家支援計畫的HSE系統，該系統自2024年7月以來一直在沒有專職計畫經理的情況下運作。
+    zh: 在最嚴重的案例中，審查人員建議暫停開發這套支援居家照護和護理之家支援計畫的HSE系統。這項專案自2024年7月以來一直沒有專職計畫經理。
 IELTS P3 S2: The HSE estimates that 30 additional staff are required, 11 of them in critical positions, and attributes the difficulties primarily to a prolonged procurement process that is expected to conclude early next year.
     zh: HSE估計還需要30名額外員工，其中11人擔任關鍵職位，並將困難主要歸因於一個預計明年初結束的冗長採購程序。
 IELTS P4 S1: Furthermore, a HSE payroll and HR system for 37 voluntary healthcare providers is now scheduled for completion in the third quarter of 2030, approximately 20 months later than originally approved.
@@ -583,7 +583,7 @@ Q1 [main]: What is the main idea of the passage?
    C. Apartments are now built faster than one-off houses.
    D. The BPFI recommends that people move home more often.
    explanation: The passage says the crisis "may be extended by construction timelines that have approximately doubled" and also notes "some encouraging indicators: almost 39,000 new homes were completed".
-Q2 [infer]: What does the low number of mortgages for people moving home suggest, according to the passage?
+Q2 [infer]: What does the low share of mortgages for people moving home suggest, according to the passage?
    A. Many homeowners may be unable to afford a more expensive home, partly because of rising prices.  <- answer
    B. Most people are happy with their current homes and do not want to move.
    C. Banks have stopped lending to people who already own a home.
@@ -620,7 +620,7 @@ Weather Warning: Strong Winds for Cork and Waterford Until 9am Sunday
 
 ## level A2
 A2 P1 S1: There is a yellow wind warning for Cork and Waterford.
-    zh: 科克郡和沃特福德郡發布了黃色強風警報。
+    zh: 科克郡和沃特福德郡目前有黃色強風警報。
 A2 P1 S2: It started at 9pm on Saturday and ends at 9am on Sunday.
     zh: 警報從週六晚上9點開始，到週日上午9點結束。
 A2 P2 S1: Met Éireann says there will be strong winds from the northwest.
@@ -676,7 +676,7 @@ B2 P4 S1: Once the warning lifts, Sunday is expected to be mainly dry, bright an
 B2 P4 S2: Rain will spread from the west on Sunday night, with a touch of frost in the midlands and east.
     zh: 週日晚上雨會從西部擴散，中部和東部會有輕微霜凍。
 B2 P4 S3: Monday will bring sunny spells and showers, some of them heavy, with a chance of hail and isolated thunder.
-    zh: 週一會有晴時多雲和陣雨，部分陣雨會很大，並可能出現冰雹和局部雷雨。
+    zh: 週一天氣間歇放晴並有陣雨，部分陣雨會很大，並可能出現冰雹和局部雷雨。
 B2 P5 S1: Drivers and cyclists are advised to slow down and watch for debris, and people should avoid exposed coastal areas while winds remain strong.
     zh: 建議駕駛人和自行車騎士放慢速度、留意散落物，而在強風持續期間，民眾應避開空曠的沿海地區。
 
@@ -755,8 +755,8 @@ A2 P3 S1: Later, a US official spoke to reporters.
     zh: 後來，一名美國官員對記者發表談話。
 A2 P3 S2: The official said US rules for selling chips have not changed.
     zh: 這名官員說，美國出售晶片的規定沒有改變。
-A2 P3 S3: The US also does not want anyone to change the situation between Taiwan and China.
-    zh: 美國也不希望任何人改變台灣和中國之間的現狀。
+A2 P3 S3: The US also does not want either side to change the situation between Taiwan and China on its own.
+    zh: 美國也不希望台灣或中國單方面改變現狀。
 A2 P4 S1: Trump also met Chinese leader Xi Jinping this month.
     zh: 川普這個月也和中國領導人習近平見了面。
 A2 P4 S2: Trump said they almost did not talk about Taiwan at dinner.
@@ -938,12 +938,12 @@ B1 P3 S2: It asks travellers to take normal care, such as washing their hands an
     zh: 它請旅客採取一般的防護措施，例如洗手和咳嗽時遮住口鼻。
 B1 P3 S3: Level 3 would mean people should avoid going there unless they really need to.
     zh: 如果是第三級，就表示除非真的必要，民眾應避免前往。
-B1 P4 S1: According to the CDC, China last reported a MERS case in 2015.
-    zh: 根據疾管署的說法，中國上一次通報MERS病例是在2015年。
+B1 P4 S1: According to the CDC, before these three cases China last reported a MERS case in 2015.
+    zh: 根據疾管署的說法，在這三個病例之前，中國上一次通報MERS病例是在2015年。
 B1 P4 S2: Taiwan has never had a local or imported case.
     zh: 台灣從來沒有出現過本土或境外移入病例。
-B1 P4 S3: Since 2012, the disease has killed about 36 percent of the people it has infected, most of them in Saudi Arabia.
-    zh: 自2012年以來，這種疾病造成約百分之三十六的感染者死亡，其中大多數在沙烏地阿拉伯。
+B1 P4 S3: Since 2012, about 36 percent of people with reported cases have died, and most cases were in Saudi Arabia.
+    zh: 自2012年以來，通報病例中約有百分之三十六的人死亡，大多數病例出現在沙烏地阿拉伯。
 B1 P5 S1: The CDC advised people not to touch camels and not to eat raw camel meat or drink unpasteurised milk.
     zh: 疾管署建議民眾不要接觸駱駝，也不要吃生的駱駝肉或喝未經巴氏殺菌的奶。
 B1 P5 S2: Symptoms can appear between two and 14 days after infection.
@@ -956,15 +956,15 @@ B2 P2 S1: According to Chinese authorities, the patients, a man and two women ag
     zh: 根據中國當局的說法，這些病人是一男兩女，年齡54至83歲，從11月底起出現不明原因肺炎，並於週四確診感染MERS。
 B2 P2 S2: One has died, one has recovered and the third is improving, while their close contacts have shown no signs of illness.
     zh: 一人已經死亡，一人已經康復，第三人病情好轉，而他們的密切接觸者都沒有出現發病跡象。
-B2 P3 S1: CDC spokeswoman Tseng Shu-hui said it was the first case China had publicly reported since 2015, when a South Korean man travelled to Guangdong.
-    zh: 疾管署發言人曾淑慧說，這是中國自2015年以來首次公開通報的病例；2015年那次是一名南韓男子前往廣東。
+B2 P3 S1: CDC spokeswoman Tseng Shu-hui said these were the first cases China had publicly reported since 2015, when a South Korean man travelled to Guangdong.
+    zh: 疾管署發言人曾淑慧說，這些是中國自2015年以來首次公開通報的病例；2015年那次是一名南韓男子前往廣東。
 B2 P3 S2: The CDC has contacted Chinese health officials under a cross-strait cooperation agreement to ask about the patients' travel history and the source of infection.
     zh: 疾管署已依據兩岸合作協議聯繫中國衛生官員，詢問病人的旅遊史和感染源。
 B2 P4 S1: A Level 1 notice is the lowest of three tiers and simply asks travellers to take routine precautions, while Level 3 advises against non-essential travel.
     zh: 第一級通知是三個等級中最低的一級，只要求旅客採取一般防護措施；第三級則建議避免非必要旅遊。
 B2 P4 S2: Taiwan has never recorded a MERS case, but the virus is dangerous: the World Health Organization has counted 2,646 cases and 966 deaths since 2012, most of them in Saudi Arabia.
     zh: 台灣從未出現MERS病例，但這種病毒很危險：世界衛生組織統計，自2012年以來共有2,646個病例、966人死亡，大多數發生在沙烏地阿拉伯。
-B2 P5 S1: Travellers are urged to wash their hands often, cover coughs and sneezes, avoid contact with camels and not to consume raw camel meat or unpasteurised milk.
+B2 P5 S1: Travellers are urged to wash their hands often, cover coughs and sneezes, avoid contact with camels and not consume raw camel meat or unpasteurised milk.
     zh: 當局呼籲旅客勤洗手、咳嗽和打噴嚏時遮住口鼻、避免接觸駱駝，並且不要食用生駱駝肉或未經巴氏殺菌的奶。
 B2 P5 S2: The incubation period ranges from two to 14 days.
     zh: 潛伏期為2到14天。
@@ -994,8 +994,8 @@ IELTS P2 S1: The patients, one man and two women aged between 54 and 83, reporte
     zh: 據報導，這些病人是一男兩女，年齡在54至83歲之間，自11月底起出現不明原因肺炎，並於週四確診。
 IELTS P2 S2: One has died, another has made a full recovery and the third is said to be improving, while close contacts have so far shown no abnormalities.
     zh: 一人已經死亡，另一人已完全康復，第三人據說正在好轉，而密切接觸者至今沒有出現異常。
-IELTS P3 S1: The CDC noted that this was the first MERS case China had publicly disclosed since 2015.
-    zh: 疾管署指出，這是中國自2015年以來首次公開揭露MERS病例。
+IELTS P3 S1: The CDC noted that these were the first MERS cases China had publicly disclosed since 2015.
+    zh: 疾管署指出，這些是中國自2015年以來首次公開揭露的MERS病例。
 IELTS P3 S2: It has formally requested further information from Beijing, under a cross-strait health cooperation agreement, on the patients' travel histories and the likely source of infection.
     zh: 疾管署已依據兩岸衛生合作協議，正式要求北京提供更多關於病人旅遊史及可能感染源的資訊。
 IELTS P4 S1: Under Taiwan's three-tier system, a Level 1 notice merely recommends routine precautions, whereas Level 3 discourages all non-essential travel.
@@ -1115,8 +1115,8 @@ B2 P2 S2: The CWA warned of possible landslides, falling rocks and flash floods 
     zh: 氣象署提醒山區可能發生坍方、落石和山洪暴發。
 B2 P3 S1: The strong wind advisory applies to 15 counties and cities until 11 pm on Sunday.
     zh: 陸上強風特報適用於15個縣市，持續到星期天晚上11點。
-B2 P3 S2: Penghu is on orange alert, with average winds of Beaufort force 9 or gusts of force 11 possible, while 14 others, including New Taipei, Taoyuan, Taichung, Tainan, Pingtung, Yilan, Hualien, Taitung and Lienchiang, are on yellow alert for winds of force 6 or gusts of force 8.
-    zh: 澎湖為橙色燈號，可能出現平均9級風或11級陣風；包括新北、桃園、台中、台南、屏東、宜蘭、花蓮、台東和連江在內的另外14個縣市為黃色燈號，可能有6級風或8級陣風。
+B2 P3 S2: Penghu is on orange alert, with average winds of Beaufort force 9 or above, or gusts of force 11 or above, possible, while 14 others, including New Taipei, Taoyuan, Taichung, Tainan, Pingtung, Yilan, Hualien, Taitung and Lienchiang, are on yellow alert for winds of force 6 or gusts of force 8.
+    zh: 澎湖為橙色燈號，可能出現平均9級以上強風或11級以上陣風；包括新北、桃園、台中、台南、屏東、宜蘭、花蓮、台東和連江在內的另外14個縣市為黃色燈號，可能有6級風或8級陣風。
 B2 P4 S1: Taipei is expected to reach highs of only 15 to 16 degrees Celsius, and lows of around 11 degrees are forecast for Monday morning from Tainan northwards and in Yilan, with exposed areas possibly dipping below 10 degrees.
     zh: 台北預計高溫只有攝氏15到16度，星期一清晨台南以北及宜蘭低溫約11度，空曠地區可能降到10度以下。
 B2 P4 S2: Waves of five to five and a half metres were observed at Fugui Cape on the north coast, and coastal areas in the north and east are on alert for swells.
@@ -1128,7 +1128,7 @@ B2 P5 S2: The cold air is expected to weaken from Tuesday, although forecasters 
 
 ## level C1
 C1 P1 S1: Taiwan is bracing for a blustery, rain-soaked Sunday as a continental cold air mass pushes south across the island, prompting the Central Weather Administration (CWA) to issue both a heavy rain advisory and a land strong wind advisory.
-    zh: 隨著大陸冷氣團南下壟罩全台，台灣正準備迎接一個風雨交加的星期天，中央氣象署也因此同時發布大雨特報和陸上強風特報。
+    zh: 隨著大陸冷氣團南下籠罩全台，台灣正準備迎接一個風雨交加的星期天，中央氣象署也因此同時發布大雨特報和陸上強風特報。
 C1 P2 S1: Heavy rain is forecast until midday for northern Taiwan, the Taichung mountains and Yilan's Toucheng Township, where the CWA has warned of landslides, rockfalls and flash flooding on mountain slopes.
     zh: 北部地區、台中山區和宜蘭頭城鎮預計中午前會有大雨，氣象署提醒山坡地可能發生坍方、落石和山洪。
 C1 P3 S1: The wind advisory, which remains in force until 11 pm, covers 15 counties and cities.
@@ -1155,8 +1155,8 @@ IELTS P2 S2: The agency has cautioned that intense downpours could trigger lands
     zh: 氣象署提醒，強降雨可能在山區引發坍方、落石和山洪暴發。
 IELTS P3 S1: Meanwhile, the strong wind advisory affects 15 counties and cities until 11 pm.
     zh: 與此同時，強風特報影響15個縣市，持續到晚上11點。
-IELTS P3 S2: Penghu has been placed on orange alert, with sustained winds of Beaufort force 9 or gusts of force 11 anticipated, while 14 other areas, among them New Taipei, Taichung, Tainan, Yilan, Hualien, Taitung and Lienchiang, are on yellow alert.
-    zh: 澎湖被列為橙色燈號，預計會有9級持續風或11級陣風；另外14個地區，包括新北、台中、台南、宜蘭、花蓮、台東和連江，則為黃色燈號。
+IELTS P3 S2: Penghu has been placed on orange alert, with average winds of Beaufort force 9 or above, or gusts of force 11 or above, possible, while 14 other areas, among them New Taipei, Taichung, Tainan, Yilan, Hualien, Taitung and Lienchiang, are on yellow alert.
+    zh: 澎湖被列為橙色燈號，可能出現平均9級以上強風或11級以上陣風；另外14個地區，包括新北、台中、台南、宜蘭、花蓮、台東和連江，則為黃色燈號。
 IELTS P4 S1: Temperatures have fallen considerably.
     zh: 氣溫已大幅下降。
 IELTS P4 S2: Daytime highs in Taipei are forecast to peak at around 15 to 16 degrees Celsius, and on Monday morning the mercury could drop to 11 degrees from Tainan northwards, possibly below 10 degrees in exposed locations.
