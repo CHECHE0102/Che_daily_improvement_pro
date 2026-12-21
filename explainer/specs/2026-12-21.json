@@ -1,0 +1,50 @@
+{
+ "date": "2026-12-21",
+ "article": "2026-12-21-tw-1",
+ "region": "TW",
+ "hosts": ["jay", "priya"],
+ "title": "WHY LIMIT CHINA TRIPS?",
+ "titleZh": "台灣為何限科技人赴中？",
+ "summaryZh": "美國將10家台企列入黑名單，經濟部擬將10類技術列為核心關鍵技術，相關人員赴中須先登記並取得許可。",
+ "lines": [
+  {"who": "A", "scene": 0, "en": "Taiwan plans to limit China trips for some of its top tech workers.",
+   "zh": "台灣打算限制部分頂尖科技人員去中國。", "key": ["limit", "trips", "tech"]},
+  {"who": "B", "scene": 1, "en": "Wait, why? What happened?",
+   "zh": "等等，為什麼？發生什麼事？", "key": ["why"]},
+  {"who": "A", "scene": 1, "en": "On December eighteenth, America blacklisted ten Taiwanese companies.",
+   "zh": "12月18日，美國把10家台灣公司列入黑名單。", "key": ["blacklisted", "ten"]},
+  {"who": "A", "scene": 2, "en": "They were accused of sending advanced chips and servers to banned buyers.",
+   "zh": "他們被指控把先進晶片和伺服器賣給被禁止的買家。", "key": ["accused", "chips", "banned"]},
+  {"who": "B", "scene": 3, "en": "So which workers are affected?",
+   "zh": "那哪些人會受影響？", "key": ["workers", "affected"]},
+  {"who": "A", "scene": 3, "en": "People working on ten key technologies, like advanced chips, AI chip design, drones and powerful batteries.",
+   "zh": "從事十類關鍵技術的人，像是先進晶片、AI晶片設計、無人機和高能量電池。", "key": ["key", "technologies", "drones"]},
+  {"who": "B", "scene": 4, "en": "Can they still visit China?",
+   "zh": "他們還能去中國嗎？", "key": ["visit", "China"]},
+  {"who": "A", "scene": 4, "en": "Yes, but first they must register and get official permission.",
+   "zh": "可以，但要先登記並取得官方許可。", "key": ["register", "permission"]},
+  {"who": "A", "scene": 5, "en": "Taiwan's reputation as a trusted partner may be worth as much as the technology itself.",
+   "zh": "台灣作為可信賴夥伴的名聲，可能和技術本身一樣值錢。", "key": ["reputation", "trusted", "partner"]},
+  {"who": "B", "scene": 6, "en": "So what happens next?",
+   "zh": "那接下來呢？", "key": ["next"]},
+  {"who": "A", "scene": 6, "en": "The science council must approve the plan. Taiwan also promised to work with Washington and check export papers.",
+   "zh": "國科會必須先核准這個計畫。台灣也承諾和美國合作，檢查出口文件。", "key": ["approve", "Washington", "export"]}
+ ],
+ "scenes": [
+  {"t": "place", "flag": "🇹🇼", "name": "TAIWAN", "nameZh": "台灣", "at": "Taiwan"},
+  {"t": "number", "icon": "factory", "value": "10", "label": "TAIWAN FIRMS BLACKLISTED", "at": "ten"},
+  {"t": "flow", "from": "factory", "to": "cross", "item": "bolt", "label": "CHIPS TO BANNED BUYERS", "blocked": true, "stamp": "BANNED!", "at": "chips"},
+  {"t": "list", "items": [
+    {"icon": "factory", "text": "ADVANCED CHIPS", "at": "advanced"},
+    {"icon": "phone", "text": "AI CHIP DESIGN", "at": "design"},
+    {"icon": "battery", "text": "DRONES & BATTERIES", "at": "batteries"}
+  ], "at": "technologies"},
+  {"t": "versus", "left": {"icon": "plane", "label": "FREE TRAVEL"}, "right": {"icon": "check", "label": "PERMIT FIRST"}, "at": "permission"},
+  {"t": "icon", "icon": "heart", "stamp": "TRUST", "note": "可信賴的供應鏈夥伴", "anim": "pulse", "at": "trusted"},
+  {"t": "timeline", "points": [
+    {"when": "NEXT", "text": "COUNCIL APPROVAL", "at": "approve"},
+    {"when": "ALSO", "text": "CHECKS WITH US", "at": "Washington"}
+  ], "at": "approve"}
+ ],
+ "vocab": [["blacklist", "列入黑名單"], ["accused of", "被指控"], ["permission", "許可"], ["reputation", "名聲、信譽"]]
+}
