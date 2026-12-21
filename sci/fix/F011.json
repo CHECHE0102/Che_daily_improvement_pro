@@ -1,0 +1,58 @@
+{
+ "date": "2026-12-21",
+ "time": "16:00",
+ "topic": "My phone has no electricity → My phone is dead / My battery is low (opening B: act out the mix-up)",
+ "kind": "english",
+ "chip": "別再說錯",
+ "music": "pzLofi",
+ "sources": [
+  "https://dictionary.cambridge.org/dictionary/english/dead",
+  "https://dictionary.cambridge.org/dictionary/english/charge"
+ ],
+ "lines": [
+  {
+   "en": "Oh no! My phone has no electricity! No electricity? Is there a power cut?",
+   "zh": "「My phone has no electricity!」朋友嚇到：<b>停電</b>了嗎？",
+   "key": [
+    "power"
+   ],
+   "art": "(t, L, H) => { const u = H.pop(t, H.wt(L, 'power') - .1); return H.spot(1) + H.at(320, H.CY + 200, 0.62, H.person(t, {shirt:'var(--sky)', hair:'#2B2B2B', mouth:'o', wave:true})) + H.at(770, H.CY + 200, 0.62, H.person(t, {shirt:'#E8A33D', hair:'#7A4A2A', mouth:'o'})) + H.bubble('My phone has no electricity!', H.C, H.CY - 340, 1, 52) + H.pill('a power cut??', 740, H.CY - 100, u, 60, '#fff'); }"
+  },
+  {
+   "en": "Don't say no electricity. Say: My phone is dead.",
+   "zh": "手機沒電不說 no electricity，要說 <b>My phone is dead.</b>",
+   "key": [
+    "dead"
+   ],
+   "art": "(t, L, H) => { const u = H.cl((t - .2) / .5, 0, 1); return H.spot(1) + H.pill('no electricity', H.C, H.CY - 300, 1, 72, '#fff') + H.cross(H.C, H.CY - 300, 90, u) + H.at(H.C, H.CY + 10, .42 * H.pop(t, .3), H.phone(1, \"<rect x='-110' y='-60' width='200' height='120' rx='18' fill='none' stroke='#1B2421' stroke-width='12'/><rect x='92' y='-24' width='24' height='48' rx='6' fill='#1B2421'/><rect x='-92' y='-42' width='28' height='84' rx='6' fill='#E0533D'/>\")) + H.pill('My phone is dead.', H.C, H.CY + 300, H.pop(t, H.wt(L, 'dead') - .2), 72) ; }"
+  },
+  {
+   "en": "Almost dead? My battery is low. Can I charge my phone here?",
+   "zh": "快沒電：<b>My battery is low.</b> 想充電：<b>Can I charge my phone here?</b>",
+   "key": [
+    "low",
+    "charge"
+   ],
+   "art": "(t, L, H) => { return H.spot(1) + H.pill('My battery is low.', H.C, H.CY - 260, H.pop(t, H.wt(L, 'low') - .2), 72) + H.pill('Can I charge', H.C, H.CY - 40, H.pop(t, H.wt(L, 'charge') - .2), 72, '#fff') + H.pill('my phone here?', H.C, H.CY + 110, H.pop(t, H.wt(L, 'charge')), 72, '#fff'); }"
+  },
+  {
+   "en": "Follow for the next one!",
+   "zh": "<b>追蹤</b>，下一個更好用！",
+   "key": [
+    "Follow"
+   ],
+   "art": "(t, L, H) => { return H.spot(1) + H.at(540, H.CY + 150, 0.8, H.person(t, {shirt:'#E8A33D', hair:'#7A4A2A', mouth:'smile', wave:true})) + H.bubble('Follow for the next one!', H.C, H.CY - 330, H.pop(t, .1), 64); }"
+  }
+ ],
+ "outro": {
+  "en": "Play a daily English quiz at binbindaily.com!",
+  "zh": "每天來 <b>binbindaily.com</b> 玩英文題！",
+  "key": [
+   "binbindaily"
+  ],
+  "art": "(t, L, H) => { const s = H.pop(t, 0, .5), u = H.fade(t, .3, .4); return H.spot(1) + H.at(H.C, H.CY - 170, .62 * s, H.phone(1, `<rect x='-150' y='-300' width='300' height='70' rx='20' fill='#14473A'/><rect x='-150' y='-190' width='300' height='110' rx='22' fill='#fff' stroke='#1B2421' stroke-width='6'/><rect x='-150' y='-50' width='300' height='90' rx='22' fill='#F2C230'/><rect x='-150' y='70' width='300' height='90' rx='22' fill='#fff' stroke='#1B2421' stroke-width='6'/><rect x='-150' y='190' width='300' height='90' rx='22' fill='#fff' stroke='#1B2421' stroke-width='6'/>`)) + `<g opacity='${u}'>${H.text('binbindaily.com', H.C, H.CY + 330, 92)}</g>`; }"
+ },
+ "caption": "📱 手機沒電了，英文你會說 My phone has no electricity 嗎？\n\n這是中文直翻！英文要這樣說：\n✅ My phone is dead. 我手機沒電了\n✅ My battery is low. 我快沒電了\n✅ Can I charge my phone here? 我可以在這裡充電嗎？\n\n你還有哪句中文直翻的英文？留言告訴我們 👇",
+ "yt_title": "手機沒電不是 no electricity！英文要說 My phone is dead 📱 #Shorts",
+ "hashtags": "#英文 #英文學習 #常見錯誤 #英文口說 #打工度假 #遊學 #LearnEnglish #BinBinDaily"
+}
