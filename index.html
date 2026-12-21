@@ -4847,7 +4847,7 @@ function devStatsHtml(){
   const errHtml=devErrWatchHtml(X);
   if(!X) return `<div class="ds"><p class="muted sm-t">${T("dsNoSum")}</p>${reloadBtn}${errHtml}</div>`;
   const P=Array.isArray(X.players)?X.players:[];
-  const rows=P.map(u=>`<tr><td><b>${esc(u.nick||u.name||"–")}</b>${u.nick&&u.name?`<br><span class="muted">${esc(u.name)}</span>`:""}</td><td>${num(u.lv)}</td><td>${num(u.gold)}</td><td>${num(u.days)}</td><td>${num(u.conq)}</td><td>${esc(u.region||"–")}</td><td>${esc(u.last||"–")}</td></tr>`).join("");
+  const rows=P.map(u=>`<tr><td><b>${esc(u.nick||u.name||"–")}</b>${u.nick&&u.name?`<br><span class="muted">${esc(u.name)}</span>`:""}</td><td>${num(u.lv)}</td><td>${num(u.gold)}</td><td>${u.login==null?"–":num(u.login)}</td><td>${num(u.days)}</td><td>${num(u.conq)}</td><td>${esc(u.region||"–")}</td><td>${esc(u.last||"–")}</td></tr>`).join("");
   return `<div class="ds">
     <p class="muted sm-t">${T("dsAsOf",{t:new Date(+X.at||0).toLocaleString([], {month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit"})})}</p>
     <div class="eyebrow">${T("dsSys")}</div>
@@ -4862,7 +4862,7 @@ function devStatsHtml(){
     <div class="eyebrow">${T("dsRegions")}</div>
     ${regs.length?`<table class="ds-t"><tr><th>${T("dsRegion")}</th><th>${T("dsLast")}</th><th></th></tr>${regs.map(([k,v])=>`<tr><td>${esc(regionLabel(k))} <span class="muted">${esc(k)}</span></td><td>${esc(v)}</td><td>${String(v)>=since(6)?"🟢":"⚪"}</td></tr>`).join("")}</table>`:`<p class="muted sm-t">–</p>`}
     <div class="eyebrow">${T("dsPlayers",{n:num(X.users)})} · ${T("dsRecent100")}</div>
-    <div class="ds-scroll"><table class="ds-t"><tr><th>${T("nick")}</th><th>Lv</th><th>${T("gold")}</th><th>${T("dsD")}</th><th>${T("dsC")}</th><th>${T("dsRegion")}</th><th>${T("dsLast")}</th></tr>${rows}</table></div>
+    <div class="ds-scroll"><table class="ds-t"><tr><th>${T("nick")}</th><th>Lv</th><th>${T("gold")}</th><th>${T("dsLoginN")}</th><th>${T("dsReadN")}</th><th>${T("dsC")}</th><th>${T("dsRegion")}</th><th>${T("dsLast")}</th></tr>${rows}</table></div>
     ${reloadBtn}</div>`;
 }
 // 新玩家漏斗: of the devices that first opened BinBin in the last 30 days, how many reached each step
@@ -5131,7 +5131,7 @@ function devPanel(){
     <div class="dev-body">${body}</div>
     <button class="btn" data-act="devexit" style="background:var(--bad)">${T("devExit")}</button></section>`;
 }
-const APP_VERSION="2026.12.130";
+const APP_VERSION="2026.12.131";
 const SUPPORT_ON=false;   // 「贊助開發者」card: hidden until the official release (still shown in developer mode for preview)   // 年份.月份.版號 — bump the build number on every release, reset to 1 each new month
 function devFooter(){
   return `<div class="dev-foot"><button class="ver" data-act="devtap">${T("version")} ${APP_VERSION}</button><div class="muted sm-t copy-foot">© 2026 BinBin daily · All rights reserved</div>
@@ -13473,6 +13473,13 @@ Object.assign(STR.hi,{"dsFresh": "अभी गिनें", "dsNoSum": "अभ
 Object.assign(STR.es,{"dsFresh": "Recalcular ahora", "dsNoSum": "Aún no hay datos", "dsAsOf": "A las {t}", "dsRecent100": "Los 100 más recientes", "fnTitle": "Embudo de nuevos jugadores", "fn_open": "Primera visita", "fn_intro": "Terminó la intro", "fn_read": "Leyó la primera noticia", "fn_quiz": "Primer test", "fn_signin": "Inició sesión", "fn_back": "Volvió otro día", "fn_d7": "Sigue tras 7 días", "fnIntroStop": "La intro se detuvo en:", "fnStep": "página {n}", "fnNote": "Solo dispositivos que aceptaron estadísticas.", "ewTitle": "Vigilancia de errores", "ew24": "{n} errores en las últimas 24 horas", "ewTurnOn": "Alertas de errores a este móvil", "ewOn": "Este móvil recibe alertas", "ewNote": "Un error nuevo envía una notificación (como mucho una por hora)."});
 Object.assign(STR.ja,{"dsFresh": "今すぐ再計算", "dsNoSum": "まだ集計がありません", "dsAsOf": "{t} 時点", "dsRecent100": "最近の 100 人", "fnTitle": "新規プレイヤーの流れ", "fn_open": "初回起動", "fn_intro": "チュートリアル完了", "fn_read": "初めての記事", "fn_quiz": "初めてのテスト", "fn_signin": "ログイン", "fn_back": "別の日に戻った", "fn_d7": "7日後も継続", "fnIntroStop": "チュートリアルの離脱：", "fnStep": "{n} ページ目", "fnNote": "統計に同意した端末のみ。", "ewTitle": "エラー監視", "ew24": "過去24時間のエラー {n} 件", "ewTurnOn": "エラー通知をこの端末に", "ewOn": "この端末に通知されます", "ewNote": "新しい種類のエラーで通知します（1時間に1回まで）。"});
 Object.assign(STR.ko,{"dsFresh": "지금 다시 계산", "dsNoSum": "아직 통계가 없어요", "dsAsOf": "{t} 기준", "dsRecent100": "최근 활동 100명", "fnTitle": "신규 플레이어 퍼널", "fn_open": "처음 열기", "fn_intro": "튜토리얼 완료", "fn_read": "첫 기사 읽기", "fn_quiz": "첫 퀴즈", "fn_signin": "로그인", "fn_back": "다른 날 다시 옴", "fn_d7": "7일 후에도", "fnIntroStop": "튜토리얼 이탈:", "fnStep": "{n}페이지", "fnNote": "통계에 동의한 기기만.", "ewTitle": "오류 감시", "ew24": "최근 24시간 오류 {n}건", "ewTurnOn": "오류 알림을 이 폰으로", "ewOn": "이 폰이 알림을 받아요", "ewNote": "새로운 오류가 생기면 알림 (1시간에 최대 1번)."});
+Object.assign(STR.zh,{"dsLoginN": "登入", "dsReadN": "閱讀"});
+Object.assign(STR.en,{"dsLoginN": "Logins", "dsReadN": "Read"});
+Object.assign(STR.hi,{"dsLoginN": "लॉगिन", "dsReadN": "पढ़ा"});
+Object.assign(STR.es,{"dsLoginN": "Accesos", "dsReadN": "Lectura"});
+Object.assign(STR.ja,{"dsLoginN": "ログイン", "dsReadN": "読んだ"});
+Object.assign(STR.ko,{"dsLoginN": "로그인", "dsReadN": "읽음"});
+STR.pt=Object.assign(STR.pt||{},{"dsLoginN": "Acessos", "dsReadN": "Leitura"});
 Object.assign(STR.zh,{"dtTest": "遊戲測試", "dtWatch": "遊戲監控", "dtRun": "網站營運", "dtPlayers": "玩家", "dtTestSub": "只改這台手機上的測試存檔，不影響真正的玩家。", "dtWatchSub": "全部玩家的統計、留存、新玩家漏斗和錯誤。", "dtRunSub": "會影響所有玩家：維護模式、公告、功能開放和廣場公告板。", "dtPlayersSub": "玩家的意見回饋和檢舉、防作弊、會員申請、贊助徽章。"});
 Object.assign(STR.en,{"dtTest": "Test", "dtWatch": "Monitor", "dtRun": "Site", "dtPlayers": "Players", "dtTestSub": "Only changes the test save on this phone; real players are not affected.", "dtWatchSub": "Stats for all players: retention, new-player funnel and errors.", "dtRunSub": "Affects every player: maintenance, announcements, feature access, plaza board.", "dtPlayersSub": "Player feedback and reports, anti-cheat, member requests, supporter badges."});
 Object.assign(STR.hi,{"dtTest": "टेस्ट", "dtWatch": "निगरानी", "dtRun": "साइट", "dtPlayers": "खिलाड़ी", "dtTestSub": "सिर्फ़ इस फ़ोन का टेस्ट सेव बदलता है।", "dtWatchSub": "सभी खिलाड़ियों के आँकड़े और त्रुटियाँ।", "dtRunSub": "सभी खिलाड़ियों पर असर: रखरखाव, घोषणा।", "dtPlayersSub": "प्रतिक्रिया, शिकायतें, एंटी-चीट।"});

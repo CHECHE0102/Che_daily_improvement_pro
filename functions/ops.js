@@ -76,9 +76,9 @@ export async function runStats(db, now = new Date()) {
     rs.forEach(d => { const x = d.data(); if (x.state !== "done") { if (Date.now() - (x.created || 0) < 3600e3) rooms++; return; } [x.host, x.guest].filter(Boolean).forEach(u => c[u] = (c[u] || 0) + 1); });
     for (const [u, n] of Object.entries(c)) bump(u, "coop", n); } catch (e) {}
   const games = Object.fromEntries(Object.entries(per).map(([k, m]) => [k, { players: Object.keys(m).length, plays: Object.values(m).reduce((a, b) => a + b, 0) }]));
-  // the 100 most recently active players for the table (the panel no longer downloads everyone)
+  // the 100 most recently active players for the table (login = login days like ulDays: Irish days opened (vd) or claimed stamps (n); days = reading days) (the panel no longer downloads everyone)
   const players = users.slice().sort((a, b) => String(b.updatedAt || "").localeCompare(String(a.updatedAt || ""))).slice(0, 100).map(u => { const g = u.game || {};
-    return { nick: String(g.nick || "").slice(0, 16), name: String(u.name || "").slice(0, 40), lv: +g.lv || 1, gold: +g.gold || 0, days: Object.keys(u.days || {}).length, conq: Object.keys(g.conq || {}).length, region: String(u.region || "").slice(0, 8), last: day(u.updatedAt) }; });
+    return { nick: String(g.nick || "").slice(0, 16), name: String(u.name || "").slice(0, 40), lv: +g.lv || 1, gold: +g.gold || 0, login: Math.max(+((g.login || {}).vd) || 0, +((g.login || {}).n) || 0), days: Object.keys(u.days || {}).length, conq: Object.keys(g.conq || {}).length, region: String(u.region || "").slice(0, 8), last: day(u.updatedAt) }; });
   const act = (await db.collection("act").get()).docs.map(d => d.data());
   let errors24 = null; try { errors24 = (await db.collection("errors").where("at", ">", now.getTime() - DAY).count().get()).data().count; } catch (e) {}
   // who has news notifications on (admin panel only: stats/summary is admin-read). No endpoints or keys leave the push docs.
