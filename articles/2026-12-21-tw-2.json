@@ -134,7 +134,7 @@
    "paragraphs": [
     "Taiwan's retreat from nuclear power appears to be reversing after state-run Taipower formally applied to bring the Kuosheng Nuclear Power Plant in New Taipei back into service.",
     "On December 18, the utility submitted a restart plan to the Nuclear Safety Commission alongside a request to renew the plant's operating licence. The plan sets out the facility's current status and timetable, staffing and training, refurbishment and maintenance, operating procedures and quality assurance. Kuosheng's two 985-megawatt reactors were taken offline in 2021 and 2023 once their 40-year licences expired.",
-    "The application reflects a marked shift in public sentiment. Taiwan became nuclear-free in May 2025, yet legislators subsequently amended the law to permit 20-year licence renewals, and a referendum in late November endorsed nuclear power by 7.43 million votes to 4.55 million. Advocates argue that reactors would ease pressure from soaring AI-driven electricity demand and curb dependence on imported liquefied natural gas.",
+    "The application reflects a marked shift in public sentiment. In May 2025, just before Taiwan's last operating reactor shut down, legislators amended the law to permit 20-year licence renewals, and a referendum in late November endorsed nuclear power by 7.43 million votes to 4.55 million. Advocates argue that reactors would ease pressure from soaring AI-driven electricity demand and curb dependence on imported liquefied natural gas.",
     "The commission will conduct a procedural review before a substantive technical assessment involving external experts and on-site verification. Approval would not, however, permit an immediate restart: Taipower must complete inspections and obtain a renewed licence. A comparable plan for the Maanshan plant in Pingtung has already been approved."
    ],
    "sentZh": [
@@ -148,7 +148,7 @@
     ],
     [
      "這項申請反映出民意明顯轉變。",
-     "台灣在2025年5月成為非核家園，但立法委員隨後修法允許執照延長20年，而11月底的公投以743萬票對455萬票支持核電。",
+     "2025年5月，立法委員在台灣最後一部運轉中的核能機組停機前修法，允許執照延長20年，而11月底的公投以743萬票對455萬票支持核電。",
      "支持者認為，反應爐將減輕AI帶動的用電需求飆升所造成的壓力，並減少對進口液化天然氣的依賴。"
     ],
     [
@@ -161,7 +161,7 @@
   "IELTS": {
    "paragraphs": [
     "Taiwan's energy policy has undergone a notable reversal, with state-owned Taipower formally seeking permission to recommission the Kuosheng Nuclear Power Plant in New Taipei, little more than eighteen months after the island abandoned nuclear generation altogether.",
-    "The utility submitted its restart plan to the Nuclear Safety Commission on December 18, together with an application to renew the plant's operating licence. The document addresses the facility's current condition, staffing and training, refurbishment and maintenance, operating procedures and quality assurance. Kuosheng's twin 985-megawatt reactors were decommissioned in 2021 and 2023 upon reaching their 40-year limit.",
+    "The utility submitted its restart plan to the Nuclear Safety Commission on December 18, together with an application to renew the plant's operating licence. The document addresses the facility's current condition, staffing and training, refurbishment and maintenance, operating procedures and quality assurance. Kuosheng's twin 985-megawatt reactors were taken offline in July 2021 and March 2023, respectively.",
     "This initiative is underpinned by a significant shift in public attitudes. Following legislation permitting 20-year licence extensions, voters endorsed nuclear power in a referendum in late November by a margin of 7.43 million to 4.55 million. Proponents maintain that nuclear energy could alleviate the strain imposed by escalating AI-related electricity consumption while reducing reliance on imported gas.",
     "Nevertheless, the path to restart remains lengthy. The commission will undertake a procedural review, followed by a rigorous technical evaluation incorporating on-site verification by independent experts, and Taipower must complete comprehensive inspections before a renewed licence can be issued. A comparable plan for the Maanshan plant has already been approved, suggesting the process, though demanding, is far from insurmountable."
    ],
@@ -172,7 +172,7 @@
     [
      "這家公用事業公司於12月18日向核能安全委員會提交再運轉計畫，並一併申請更新電廠的運轉執照。",
      "這份文件涵蓋設施現況、人力配置與訓練、整修與保養、運轉程序以及品質保證。",
-     "國聖的兩座985百萬瓦反應爐在達到40年年限時，分別於2021年和2023年除役停機。"
+     "國聖的兩座985百萬瓦反應爐分別於2021年7月和2023年3月停機。"
     ],
     [
      "這項行動的背後是民眾態度的重大轉變。",
@@ -3941,7 +3941,7 @@
   },
   "nuclear-free": {
    "zh": "非核的；無核的",
-   "hi": "परमाणु-मुक्त",
+   "hi": "परमाणु ऊर्जा से मुक्त",
    "es": "libre de energía nuclear",
    "ja": "脱原発の；非核の",
    "ko": "원전 없는; 비핵의",
@@ -6361,7 +6361,7 @@
    "es": "retirado (take offline: desconectar)",
    "ja": "（take offline）停止させた",
    "ko": "(take offline) 가동을 멈췄다",
-   "pt": "retirado (take offline: desligar)",
+   "pt": "desligado; retirado de operação (taken offline)",
    "en": "(taken offline) stopped from working",
    "pos": "v.",
    "base": "take",
@@ -6905,7 +6905,7 @@
     "service company"
    ],
    "zh": "公用事業公司",
-   "pt": "de serviços públicos (utility poles: postes)"
+   "pt": "concessionária de serviços públicos (água ou energia)"
   },
   "verification": {
    "zh": "查核；驗證",

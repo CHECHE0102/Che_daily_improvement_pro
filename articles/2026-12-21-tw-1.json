@@ -7,7 +7,7 @@
  "title": "Taiwan Plans China Travel Curbs for Key Tech Staff After US Blacklist",
  "level": "B2",
  "summaryZh": "美將10家台企列黑名單，經濟部擬限關鍵技術人員赴中",
- "summaryHi": "अमेरिका ने 10 ताइवानी कंपनियों को ब्लैकलिस्ट किया; ताइवान प्रमुख तकनीकी कर्मचारियों की चीन यात्रा पर रोक की योजना बना रहा है",
+ "summaryHi": "अमेरिका ने 10 ताइवानी कंपनियों को ब्लैकलिस्ट किया; ताइवान प्रमुख तकनीकी कर्मचारियों के लिए चीन जाने से पहले सरकारी अनुमति लेने की शर्त लगाने की योजना बना रहा है",
  "summaryEs": "Tras la lista negra de EE. UU. contra 10 empresas taiwanesas, Taiwán prepara limitar los viajes a China del personal tecnológico clave",
  "summaryJa": "米国が台湾企業10社をブラックリストに、台湾は重要技術者の中国渡航制限へ",
  "summaryKo": "미국, 대만 기업 10곳 블랙리스트 등재…대만, 핵심 기술 인력 중국 방문 제한 추진",
@@ -53,7 +53,7 @@
      "這則消息是在美國採取一項行動之後出現的。",
      "12月18日，美國把47家公司和個人列入一份特別名單。",
      "其中10家是台灣的公司。",
-     "美國說它們把先進晶片和伺服器賣給了不該買的人。"
+     "美國說它們把先進晶片和伺服器轉給了不該拿到的人。"
     ],
     [
      "台灣經濟部說，會和美國合作。",
@@ -125,7 +125,7 @@
   "C1": {
    "paragraphs": [
     "Taiwan is preparing to restrict travel to China by personnel working on its most strategically sensitive technologies, a measure that underlines growing anxiety over the security of the island's semiconductor supply chain.",
-    "The Ministry of Economic Affairs has submitted 10 technology categories for designation as national core key technologies, ranging from sub-14-nanometre chip fabrication and heterogeneous integration packaging to AI-chip design, drone flight control and high-energy-density battery cells. Once designated, project leaders and staff with access to confidential technical information would have to register and obtain government clearance before visiting China. The National Science and Technology Council, which reviews the list on a rolling basis, has yet to announce a decision.",
+    "The Ministry of Economic Affairs has submitted 10 technology categories for designation as national core key technologies, ranging from sub-14-nanometre chip fabrication and heterogeneous integration packaging to AI-chip design, drone flight control and high-energy-density battery cells. Once the technologies are designated, project leaders and staff with access to confidential technical information would have to register and obtain government clearance before visiting China. The National Science and Technology Council, which reviews the list on a rolling basis, has yet to announce a decision.",
     "The timing is no coincidence. On December 18, the US Bureau of Industry and Security added 47 entities across 12 countries and territories to its Entity List, among them 10 Taiwanese companies and two individuals allegedly involved in diverting advanced semiconductors and servers to unauthorised end users.",
     "In response, the ministry pledged to cooperate fully with Washington, scrutinise export records and reinforce enforcement. Industry representatives have urged broader screening of technology staff, and academics noted that while Taiwan itself was not the target, its standing as a dependable partner in non-Chinese supply chains is at stake."
    ],
@@ -135,7 +135,7 @@
     ],
     [
      "經濟部已提出10個技術類別，申請列為國家核心關鍵技術，範圍從14奈米以下的晶片製造、異質整合封裝，到AI晶片設計、無人機飛行控制以及高能量密度電芯。",
-     "一旦獲得指定，能接觸機密技術資訊的計畫主持人和人員就必須登記，並在赴中國前取得政府許可。",
+     "一旦相關技術獲得指定，能接觸機密技術資訊的計畫主持人和人員就必須登記，並在赴中國前取得政府許可。",
      "以滾動方式審查清單的國家科學及技術委員會尚未公布決定。"
     ],
     [
@@ -3023,7 +3023,7 @@
    "base": "high-energy",
    "lvl": "B2",
    "syn": [
-    "powerful"
+    "storing or using a lot of energy"
    ],
    "ant": [
     "low-energy"
@@ -3046,7 +3046,7 @@
    "lvl": "C1",
    "syn": [
     "compact",
-    "powerful"
+    "storing a lot of energy for its size"
    ],
    "ant": [],
    "ex": "High-energy-density cells are used in drones.",
@@ -4654,7 +4654,7 @@
     "in excess of"
    ],
    "zh": "超過",
-   "pt": "por causa de"
+   "pt": "mais de"
   },
   "packaging": {
    "pos": "n.",
@@ -6617,7 +6617,7 @@
    "base": "strategically",
    "lvl": "C1",
    "syn": [
-    "tactically",
+    "in terms of long-term strategy",
     "critically"
    ],
    "ant": [],
@@ -7262,7 +7262,7 @@
    "ja": "積み替え",
    "ko": "환적",
    "pt": "transbordo",
-   "en": "moving goods through another place to hide where they go",
+   "en": "moving goods through a middle stop on the way to where they are going",
    "pos": "n.",
    "base": "transshipment",
    "lvl": "C2",
