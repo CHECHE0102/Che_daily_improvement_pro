@@ -12,3 +12,4 @@
 2026-12-19 | holiday | Gingerbread is not bread: Old French gingebras meant preserved ginger; Elizabeth I's guest-shaped gingerbread
 2026-12-20 | holiday | Carols were first dances: Old French carole meant a ring dance with singing; chorus, joyful
 2026-12-21 | holiday | Solstice means the sun stands still (Latin sol + sistere); Newgrange lights up at winter solstice sunrise
+2026-12-22 | holiday | Santa Claus comes from Dutch Sinterklaas (Saint Nicholas); first printed in a New York newspaper in 1773
