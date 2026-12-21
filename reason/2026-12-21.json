@@ -1,195 +1,309 @@
 {
- "date": "2026-12-21",
- "items": {
-  "2026-12-21": [
-   {
-    "type": "main",
-    "q": "What is the main idea of the passage?",
-    "opts": [
-     "Evictions have stopped being the main cause of family homelessness in Dublin.",
-     "Families in Dublin's emergency accommodation are staying longer, mainly because large homes are scarce, even as single-person homelessness begins to fall.",
-     "Dublin City Council's right-sizing scheme has solved the shortage of family homes.",
-     "The number of people homeless nationally has fallen below 18,000."
+  "date": "2026-12-21",
+  "items": {
+    "2026-12-21": [
+      {
+        "type": "main",
+        "q": "What is the main idea of the passage?",
+        "opts": [
+          "Evictions have stopped being the main cause of family homelessness in Dublin.",
+          "Families in Dublin's emergency accommodation are staying longer, mainly because large homes are scarce, even as single-person homelessness begins to fall.",
+          "Dublin City Council's right-sizing scheme has solved the shortage of family homes.",
+          "The number of people homeless nationally has fallen below 18,000."
+        ],
+        "a": 1,
+        "exp": "The passage reports that \"approximately 37% of families in emergency accommodation had been waiting more than two years\" and that \"the duration of stays in emergency accommodation is lengthening\", while \"the number of single people presenting as homeless has started to decline.\""
+      },
+      {
+        "type": "infer",
+        "q": "What can be inferred about the fall in single people presenting as homeless?",
+        "opts": [
+          "It is mainly the result of the right-sizing scheme.",
+          "It shows that evictions have become less common.",
+          "It is linked to fewer people passing through IPAS, so a smaller share arrive in homelessness from that system.",
+          "It means that families now leave emergency accommodation more quickly."
+        ],
+        "a": 2,
+        "exp": "Ms Hayes \"identified a direct correlation between this trend and the reduced number of people entering International Protection Accommodation Services (IPAS)\"; those leaving IPAS made up \"19% of single adults presenting as homeless this year, compared with 25% in the previous year.\""
+      },
+      {
+        "type": "tone",
+        "q": "Which best describes Ms Hayes's attitude towards the prospects for families currently in homeless services?",
+        "opts": [
+          "Realistic and cautious",
+          "Openly optimistic",
+          "Indifferent",
+          "Angry and accusatory"
+        ],
+        "a": 0,
+        "exp": "Although the right-sizing response \"has been positive\", she \"acknowledged that expanding the supply of suitable homes would inevitably take time, and that families currently in homeless services are unlikely to feel optimistic.\""
+      }
     ],
-    "a": 1,
-    "exp": "The passage reports that \"approximately 37% of families in emergency accommodation had been waiting more than two years\" and that \"the duration of stays in emergency accommodation is lengthening\", while \"the number of single people presenting as homeless has started to decline.\""
-   },
-   {
-    "type": "infer",
-    "q": "What can be inferred about the fall in single people presenting as homeless?",
-    "opts": [
-     "It is mainly the result of the right-sizing scheme.",
-     "It shows that evictions have become less common.",
-     "It is linked to fewer people passing through IPAS, so a smaller share arrive in homelessness from that system.",
-     "It means that families now leave emergency accommodation more quickly."
+    "2026-12-21-2": [
+      {
+        "type": "main",
+        "q": "What is the main idea of the passage?",
+        "opts": [
+          "Most people in Ireland now drink non-alcoholic alternatives every week.",
+          "Smoking has become more common among young people with less education.",
+          "A national survey finds drinking and smoking have fallen considerably over the past decade, though some concerns, such as antibiotic use, remain.",
+          "Self-rated health in Ireland has reached its highest level since 2015."
+        ],
+        "a": 2,
+        "exp": "The passage opens: \"Alcohol consumption and smoking have decreased considerably in Ireland over the past decade\", and ends with the Chief Medical Officer \"identifying antibiotic use as a key priority for future action.\""
+      },
+      {
+        "type": "infer",
+        "q": "What can be inferred about self-rated health in Ireland?",
+        "opts": [
+          "It has improved steadily every year since 2015.",
+          "It improved slightly since 2023 but has not returned to its 2015 level.",
+          "It fell sharply between 2023 and 2026.",
+          "It is now higher than in 2015 because fewer people smoke."
+        ],
+        "a": 1,
+        "exp": "The survey found \"81% of people perceive their health as good or very good, a marginal improvement on 2023 but below the 85% recorded in 2015.\""
+      },
+      {
+        "type": "purpose",
+        "q": "Why does the writer mention that 42% of smokers tried to quit in the past year?",
+        "opts": [
+          "To show that smoking has become more fashionable",
+          "To explain why e-cigarette use is highest among young people",
+          "To argue that the survey's figures are unreliable",
+          "To show that, despite smoking being more common among some groups, many smokers are trying to stop"
+        ],
+        "a": 3,
+        "exp": "After noting that smoking \"is more prevalent among individuals with lower levels of educational attainment\", the writer adds \"nevertheless, 42% of smokers have attempted to quit within the past year.\""
+      }
     ],
-    "a": 2,
-    "exp": "Ms Hayes \"identified a direct correlation between this trend and the reduced number of people entering International Protection Accommodation Services (IPAS)\"; those leaving IPAS made up \"19% of single adults presenting as homeless this year, compared with 25% in the previous year.\""
-   },
-   {
-    "type": "tone",
-    "q": "Which best describes Ms Hayes's attitude towards the prospects for families currently in homeless services?",
-    "opts": [
-     "Realistic and cautious",
-     "Openly optimistic",
-     "Indifferent",
-     "Angry and accusatory"
+    "2026-12-21-3": [
+      {
+        "type": "main",
+        "q": "What is the main idea of the passage?",
+        "opts": [
+          "Dublin Airport handled about 106,000 passengers on its busiest day before Christmas, with heavy traffic expected throughout the holiday period.",
+          "Dublin Airport will stay open for flights on Christmas Day for the first time.",
+          "Most passengers at Dublin Airport this Christmas are tourists visiting Ireland.",
+          "The airport's busiest day of the year will be 28 December."
+        ],
+        "a": 0,
+        "exp": "The passage reports the airport \"was expected to accommodate approximately 106,000 passengers on Sunday, its busiest day prior to Christmas\" and that \"Demand is expected to remain substantial thereafter.\""
+      },
+      {
+        "type": "infer",
+        "q": "What can be inferred about the 12 days before Christmas?",
+        "opts": [
+          "More passengers will leave Ireland than arrive.",
+          "Slightly fewer than half of the passengers will be arrivals.",
+          "Almost all passengers will be returning emigrants.",
+          "Sunday will be busier than every other day by more than 20,000 passengers."
+        ],
+        "a": 1,
+        "exp": "daa \"anticipates almost 1.1 million passengers during the 12 days preceding Christmas, approximately 526,000 of whom will be arrivals\" — a little under half."
+      },
+      {
+        "type": "purpose",
+        "q": "Why does the writer mention the reunions and the schools, choirs and performers?",
+        "opts": [
+          "To criticise the airport for overcrowding",
+          "To explain why flights were delayed",
+          "To convey the festive, emotional atmosphere at the airport",
+          "To show that the airport needed extra staff"
+        ],
+        "a": 2,
+        "exp": "The writer describes how the arrivals halls \"witnessed emotional reunions\" while \"more than 45 schools, choirs and local performers have been providing entertainment for passengers\", which conveys the holiday atmosphere."
+      }
     ],
-    "a": 0,
-    "exp": "Although the right-sizing response \"has been positive\", she \"acknowledged that expanding the supply of suitable homes would inevitably take time, and that families currently in homeless services are unlikely to feel optimistic.\""
-   }
-  ],
-  "2026-12-21-2": [
-   {
-    "type": "main",
-    "q": "What is the main idea of the passage?",
-    "opts": [
-     "Most people in Ireland now drink non-alcoholic alternatives every week.",
-     "Smoking has become more common among young people with less education.",
-     "A national survey finds drinking and smoking have fallen considerably over the past decade, though some concerns, such as antibiotic use, remain.",
-     "Self-rated health in Ireland has reached its highest level since 2015."
+    "2026-12-21-4": [
+      {
+        "type": "main",
+        "q": "What is the main idea of the passage?",
+        "opts": [
+          "Ireland joined the European Southern Observatory in 2029.",
+          "The Extremely Large Telescope has already taken its first image of a galaxy.",
+          "The ELT's dome is the largest building in Europe.",
+          "The world's largest telescope, overseen by an organisation led by an Irish astronomer, is over 80% complete and on schedule."
+        ],
+        "a": 3,
+        "exp": "The passage states that the telescope \"is now more than 80% complete, according to the Irish astronomer who is leading its construction\", and that it \"is on schedule to obtain its first image of a star or galaxy in approximately March 2029.\""
+      },
+      {
+        "type": "infer",
+        "q": "What can be inferred about the project's progress during this year?",
+        "opts": [
+          "Construction advanced by roughly ten percentage points since January.",
+          "Construction slowed down after January.",
+          "The first image was moved forward from 2029.",
+          "Most of the work was completed this year."
+        ],
+        "a": 0,
+        "exp": "\"In January, construction was approximately 70% complete\", and it is \"now more than 80% complete\" — an increase of about ten percentage points."
+      },
+      {
+        "type": "tone",
+        "q": "Which best describes the tone of the passage?",
+        "opts": [
+          "Sceptical and critical",
+          "Informative and positive",
+          "Worried and urgent",
+          "Humorous and casual"
+        ],
+        "a": 1,
+        "exp": "The passage factually describes the telescope's size and progress, noting that it \"will collect approximately 100 million times more light than the human eye\" and \"is on schedule\", with no criticism or alarm."
+      }
     ],
-    "a": 2,
-    "exp": "The passage opens: \"Alcohol consumption and smoking have decreased considerably in Ireland over the past decade\", and ends with the Chief Medical Officer \"identifying antibiotic use as a key priority for future action.\""
-   },
-   {
-    "type": "infer",
-    "q": "What can be inferred about self-rated health in Ireland?",
-    "opts": [
-     "It has improved steadily every year since 2015.",
-     "It improved slightly since 2023 but has not returned to its 2015 level.",
-     "It fell sharply between 2023 and 2026.",
-     "It is now higher than in 2015 because fewer people smoke."
+    "2026-12-21-world": [
+      {
+        "type": "main",
+        "q": "What is the main idea of the passage?",
+        "opts": [
+          "French students protested about teacher shortages in December.",
+          "The French government agreed to raise the minimum wage by €100 a month.",
+          "Cost-of-living protests across France on a busy pre-Christmas shopping day led to hundreds of arrests, despite most gatherings being peaceful.",
+          "Protesters in Paris were allowed to march through the city centre."
+        ],
+        "a": 2,
+        "exp": "\"French police arrested hundreds of people and deployed tear gas on Saturday as protests concerning the cost of living took place in cities across France\"; \"The majority of gatherings were peaceful.\""
+      },
+      {
+        "type": "infer",
+        "q": "What can be inferred about the gap between the CFDT and the government on the minimum wage?",
+        "opts": [
+          "The government's increase is roughly a quarter of what the union is demanding.",
+          "The government has met the union's demand in full.",
+          "The union is asking for a smaller increase than the government offered.",
+          "The two sides have agreed to wait until next year."
+        ],
+        "a": 0,
+        "exp": "\"The CFDT union is demanding a €100 increase in the monthly minimum wage, whereas the government has implemented an increase of €24 a month\" — about a quarter of the demand."
+      },
+      {
+        "type": "purpose",
+        "q": "Why does the writer mention the riots of 17 October?",
+        "opts": [
+          "To show that the protests began on that date",
+          "To explain why the authorities banned marches in central areas of several cities",
+          "To suggest that Saturday's protests were more violent",
+          "To praise the police for their handling of those riots"
+        ],
+        "a": 1,
+        "exp": "The authorities prohibited marches \"on the grounds that violence and looting similar to the riots of 17 October might recur.\""
+      }
     ],
-    "a": 1,
-    "exp": "The survey found \"81% of people perceive their health as good or very good, a marginal improvement on 2023 but below the 85% recorded in 2015.\""
-   },
-   {
-    "type": "purpose",
-    "q": "Why does the writer mention that 42% of smokers tried to quit in the past year?",
-    "opts": [
-     "To show that smoking has become more fashionable",
-     "To explain why e-cigarette use is highest among young people",
-     "To argue that the survey's figures are unreliable",
-     "To show that, despite smoking being more common among some groups, many smokers are trying to stop"
+    "2026-12-21-tw-1": [
+      {
+        "type": "main",
+        "q": "What is the passage mainly about?",
+        "opts": [
+          "Taiwan is considering a requirement for certain technology workers to get permission before travelling to China.",
+          "Taiwan has already banned all semiconductor workers from travelling abroad.",
+          "The US has asked Taiwan to lift travel restrictions on engineers.",
+          "Taiwan is transferring responsibility for chip exports to foreign governments."
+        ],
+        "a": 0,
+        "exp": "The passage describes a proposal to designate sensitive technologies and explains how that designation would affect travel to China for certain workers."
+      },
+      {
+        "type": "infer",
+        "q": "Why is a decision by the National Science and Technology Council important?",
+        "opts": [
+          "It would decide which Taiwanese companies could trade with each other.",
+          "It would determine whether the proposed categories fall under the rules requiring registration and travel approval.",
+          "It would set the number of staff that each semiconductor company must employ.",
+          "It would determine whether the United States could keep its own restrictions in place."
+        ],
+        "a": 1,
+        "exp": "The proposed categories are still under review. The travel requirements would apply to covered personnel once the categories are designated."
+      },
+      {
+        "type": "purpose",
+        "q": "Why does the writer mention the recent US Entity List additions?",
+        "opts": [
+          "To show who will review Taiwan's proposal.",
+          "To explain that the US has already approved Taiwan's travel plan.",
+          "To provide context for Taiwan's efforts to better protect its technology supply chain.",
+          "To suggest that the proposal applies to workers in every country on the list."
+        ],
+        "a": 2,
+        "exp": "The US action is presented as recent context for the proposal, alongside Taiwan's pledge to investigate export records and strengthen enforcement."
+      }
     ],
-    "a": 3,
-    "exp": "After noting that smoking \"is more prevalent among individuals with lower levels of educational attainment\", the writer adds \"nevertheless, 42% of smokers have attempted to quit within the past year.\""
-   }
-  ],
-  "2026-12-21-3": [
-   {
-    "type": "main",
-    "q": "What is the main idea of the passage?",
-    "opts": [
-     "Dublin Airport handled about 106,000 passengers on its busiest day before Christmas, with heavy traffic expected throughout the holiday period.",
-     "Dublin Airport will stay open for flights on Christmas Day for the first time.",
-     "Most passengers at Dublin Airport this Christmas are tourists visiting Ireland.",
-     "The airport's busiest day of the year will be 28 December."
+    "2026-12-21-tw-2": [
+      {
+        "type": "main",
+        "q": "Which statement best captures the passage?",
+        "opts": [
+          "The commission has approved an immediate restart of Kuosheng.",
+          "Taiwan plans to replace Kuosheng with a power plant that runs on gas.",
+          "Taipower has applied to restart Kuosheng, and further reviews and a renewed licence are required.",
+          "Taipower has withdrawn its restart plan after completing an inspection."
+        ],
+        "a": 2,
+        "exp": "The opening describes Taipower's application, and the final paragraphs explain the steps that still stand between the application and a restart."
+      },
+      {
+        "type": "infer",
+        "q": "If the commission approves the restart plan, what can readers infer?",
+        "opts": [
+          "The reactors may operate while the commission decides whether to renew the licence.",
+          "Approval itself will renew the plant's licence.",
+          "The existing approval for Maanshan will automatically apply to Kuosheng.",
+          "The reactors still cannot operate until the required inspections are completed and a renewed licence is issued."
+        ],
+        "a": 3,
+        "exp": "The passage explicitly separates plan approval from permission to restart and identifies inspections and licence renewal as further requirements."
+      },
+      {
+        "type": "purpose",
+        "q": "Why does the passage mention growing demand for electricity from AI?",
+        "opts": [
+          "To explain one argument supporters make for bringing nuclear power back.",
+          "To prove that the commission's technical review has already finished.",
+          "To explain why Kuosheng's two reactors originally shut down.",
+          "To show that new nuclear licences are issued only to AI companies."
+        ],
+        "a": 0,
+        "exp": "Supporters argue that nuclear generation could help meet growing electricity demand, including demand from AI."
+      }
     ],
-    "a": 0,
-    "exp": "The passage reports the airport \"was expected to accommodate approximately 106,000 passengers on Sunday, its busiest day prior to Christmas\" and that \"Demand is expected to remain substantial thereafter.\""
-   },
-   {
-    "type": "infer",
-    "q": "What can be inferred about the 12 days before Christmas?",
-    "opts": [
-     "More passengers will leave Ireland than arrive.",
-     "Slightly fewer than half of the passengers will be arrivals.",
-     "Almost all passengers will be returning emigrants.",
-     "Sunday will be busier than every other day by more than 20,000 passengers."
-    ],
-    "a": 1,
-    "exp": "daa \"anticipates almost 1.1 million passengers during the 12 days preceding Christmas, approximately 526,000 of whom will be arrivals\" — a little under half."
-   },
-   {
-    "type": "purpose",
-    "q": "Why does the writer mention the reunions and the schools, choirs and performers?",
-    "opts": [
-     "To criticise the airport for overcrowding",
-     "To explain why flights were delayed",
-     "To convey the festive, emotional atmosphere at the airport",
-     "To show that the airport needed extra staff"
-    ],
-    "a": 2,
-    "exp": "The writer describes how the arrivals halls \"witnessed emotional reunions\" while \"more than 45 schools, choirs and local performers have been providing entertainment for passengers\", which conveys the holiday atmosphere."
-   }
-  ],
-  "2026-12-21-4": [
-   {
-    "type": "main",
-    "q": "What is the main idea of the passage?",
-    "opts": [
-     "Ireland joined the European Southern Observatory in 2029.",
-     "The Extremely Large Telescope has already taken its first image of a galaxy.",
-     "The ELT's dome is the largest building in Europe.",
-     "The world's largest telescope, overseen by an organisation led by an Irish astronomer, is over 80% complete and on schedule."
-    ],
-    "a": 3,
-    "exp": "The passage states that the telescope \"is now more than 80% complete, according to the Irish astronomer who is leading its construction\", and that it \"is on schedule to obtain its first image of a star or galaxy in approximately March 2029.\""
-   },
-   {
-    "type": "infer",
-    "q": "What can be inferred about the project's progress during this year?",
-    "opts": [
-     "Construction advanced by roughly ten percentage points since January.",
-     "Construction slowed down after January.",
-     "The first image was moved forward from 2029.",
-     "Most of the work was completed this year."
-    ],
-    "a": 0,
-    "exp": "\"In January, construction was approximately 70% complete\", and it is \"now more than 80% complete\" — an increase of about ten percentage points."
-   },
-   {
-    "type": "tone",
-    "q": "Which best describes the tone of the passage?",
-    "opts": [
-     "Sceptical and critical",
-     "Informative and positive",
-     "Worried and urgent",
-     "Humorous and casual"
-    ],
-    "a": 1,
-    "exp": "The passage factually describes the telescope's size and progress, noting that it \"will collect approximately 100 million times more light than the human eye\" and \"is on schedule\", with no criticism or alarm."
-   }
-  ],
-  "2026-12-21-world": [
-   {
-    "type": "main",
-    "q": "What is the main idea of the passage?",
-    "opts": [
-     "French students protested about teacher shortages in December.",
-     "The French government agreed to raise the minimum wage by €100 a month.",
-     "Cost-of-living protests across France on a busy pre-Christmas shopping day led to hundreds of arrests, despite most gatherings being peaceful.",
-     "Protesters in Paris were allowed to march through the city centre."
-    ],
-    "a": 2,
-    "exp": "\"French police arrested hundreds of people and deployed tear gas on Saturday as protests concerning the cost of living took place in cities across France\"; \"The majority of gatherings were peaceful.\""
-   },
-   {
-    "type": "infer",
-    "q": "What can be inferred about the gap between the CFDT and the government on the minimum wage?",
-    "opts": [
-     "The government's increase is roughly a quarter of what the union is demanding.",
-     "The government has met the union's demand in full.",
-     "The union is asking for a smaller increase than the government offered.",
-     "The two sides have agreed to wait until next year."
-    ],
-    "a": 0,
-    "exp": "\"The CFDT union is demanding a €100 increase in the monthly minimum wage, whereas the government has implemented an increase of €24 a month\" — about a quarter of the demand."
-   },
-   {
-    "type": "purpose",
-    "q": "Why does the writer mention the riots of 17 October?",
-    "opts": [
-     "To show that the protests began on that date",
-     "To explain why the authorities banned marches in central areas of several cities",
-     "To suggest that Saturday's protests were more violent",
-     "To praise the police for their handling of those riots"
-    ],
-    "a": 1,
-    "exp": "The authorities prohibited marches \"on the grounds that violence and looting similar to the riots of 17 October might recur.\""
-   }
-  ]
- }
+    "2026-12-21-tw-3": [
+      {
+        "type": "main",
+        "q": "What is the central focus of the passage?",
+        "opts": [
+          "Taiwan's weather agency has issued strong wind and low-temperature alerts as cold air continues to affect the island.",
+          "Officials expect Taiwan to remain under a single unchanged alert through the weekend.",
+          "Taiwan has cancelled all weather alerts because temperatures have recovered.",
+          "Authorities have issued a warning about how to use gas water heaters, with no weather advisory in place."
+        ],
+        "a": 0,
+        "exp": "The article opens with the strong wind advisory, then explains the low-temperature alert, precautions and the outlook."
+      },
+      {
+        "type": "infer",
+        "q": "What does the forecast suggest about the expected warming from Tuesday?",
+        "opts": [
+          "It is likely to continue uninterrupted through the weekend.",
+          "It may be temporary because another front is expected on Friday.",
+          "It will arrive only after another cold air mass passes at the weekend.",
+          "It rules out a stronger cold spell later in the week."
+        ],
+        "a": 1,
+        "exp": "The final paragraph forecasts a gradual recovery from Tuesday while noting that Friday's front may be followed by a stronger cold spell."
+      },
+      {
+        "type": "purpose",
+        "q": "Why does the writer include advice from the National Fire Agency?",
+        "opts": [
+          "To show how the CWA measures gust speeds.",
+          "To explain why some counties are excluded from the wind advisory.",
+          "To address indoor safety risks as people use heating during the cold spell.",
+          "To suggest that wind is the main cause of home heating accidents."
+        ],
+        "a": 2,
+        "exp": "The passage shifts from outdoor wind precautions to safe heater placement and ventilation, giving readers relevant advice for the cold spell."
+      }
+    ]
+  }
 }
