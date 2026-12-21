@@ -1,0 +1,51 @@
+name: BinBin 小知識 short preview (電子學 etc.)
+# Builds a voiced preview of an episode in edu/specs/ (format: tools/edu_short/SPEC.md) and pushes
+# video + meta to branch edu-preview. Nothing is posted: publishing is decided per series by CheChe.
+on:
+  workflow_dispatch:
+    inputs:
+      spec:
+        description: 'Episode file, e.g. edu/specs/ep01.js'
+        required: true
+  push:
+    branches: ['claude/**']
+    paths: ['edu/specs/**', 'tools/edu_short/**', '.github/workflows/edu-short.yml']
+permissions:
+  contents: write
+concurrency:
+  group: edu-short-${{ github.ref_name }}
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Which episode
+        id: ep
+        run: |
+          F="${{ github.event.inputs.spec }}"
+          [ -n "$F" ] || F=$(git diff --name-only HEAD~1 HEAD -- edu/specs | grep -E '\.(js|json)$' | tail -1)
+          [ -n "$F" ] || F=$(ls edu/specs/* | sort | tail -1)
+          echo "file=$F" >> $GITHUB_OUTPUT; echo "name=$(basename "$F" | sed 's/\.[a-z]*$//')" >> $GITHUB_OUTPUT
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-cjk >/dev/null
+          pip install -q "edge-tts>=7,<8"
+          mkdir -p /tmp/pw && cd /tmp/pw && npm init -y >/dev/null && npm i -s playwright@1.49.1 && npx playwright install --with-deps chromium >/dev/null
+      - name: Build
+        env:
+          NODE_PATH: /tmp/pw/node_modules
+        run: python tools/edu_short/build.py "${{ steps.ep.outputs.file }}" out
+      - name: Preview branch
+        run: |
+          N=${{ steps.ep.outputs.name }}
+          git clone -q --depth 1 -b edu-preview "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" /tmp/pv 2>/dev/null || { mkdir -p /tmp/pv && cd /tmp/pv && git init -q -b edu-preview && git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}"; }
+          cp out/video.mp4 /tmp/pv/$N.mp4 && cp out/meta.json /tmp/pv/$N.json && cd /tmp/pv
+          git config user.name "CHECHE0102"; git config user.email "CHECHE0102@users.noreply.github.com"
+          git add -A && git commit -qm "小知識 preview $N" && git push -q origin HEAD:edu-preview

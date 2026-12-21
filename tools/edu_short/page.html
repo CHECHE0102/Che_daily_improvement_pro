@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<!-- BinBin 小知識 (electronics etc.) explainer short. render.js calls setup(tl, arts, meta) once, then setT(seconds) per frame.
+     Layout (1080x1920): header y70-150, formula y180-390, title y420-530, diagram y560-1320, subtitle y1340-1500, note y1515.
+     Below ~1560 and the right edge are covered by the IG/YouTube buttons, so nothing important goes there. -->
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@500;700;900&family=Noto+Serif:ital,wght@1,500;1,700&display=block" rel="stylesheet">
+<style>
+:root{--bg:#F4EEE1;--ink:#17352C;--ink2:#4C625A;--dim:rgba(23,53,44,.22);--teal:#2A7F86;--gold:#C98A12;--gorse:#F0BE45;--red:#C8553D;--green:#2F8F5B;--card:#FFFDF7;--line:#17352C}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg)}
+body{font-family:'Noto Sans TC',sans-serif;position:relative;color:var(--ink)}
+#stage{position:absolute;inset:0}
+#head{position:absolute;top:70px;left:56px;right:56px;height:80px;display:flex;align-items:center;gap:16px;font-weight:900;font-size:38px;letter-spacing:2px}
+#head img{width:72px;height:72px;border-radius:50%;background:#fff;object-fit:cover;border:4px solid var(--ink)}
+#head .s{color:var(--ink2);font-weight:700}
+#head .ep{margin-left:auto;background:var(--ink);color:var(--gorse);border-radius:40px;padding:6px 24px;font-size:34px}
+#eq{position:absolute;top:180px;left:40px;right:40px;height:210px;display:flex;align-items:center;justify-content:center;font-family:'Noto Serif',serif;font-style:italic;font-weight:500;font-size:58px;white-space:nowrap;gap:10px}
+#eq .t{transition:none;color:var(--dim);display:inline-flex;align-items:center}
+#eq .t.on{color:var(--c,var(--ink))}
+#eq .op{color:var(--ink2);font-style:normal;margin:0 6px}
+.fr{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;margin:0 6px}
+.fr>span{padding:0 10px;line-height:1.15}
+.fr>span+span{border-top:4px solid currentColor}
+sub{font-size:62%;vertical-align:-.3em;font-style:italic}
+#title{position:absolute;top:420px;left:56px;right:56px;height:110px;display:flex;align-items:center;gap:22px}
+#title .n{font-family:'Noto Serif',serif;font-style:italic;font-weight:700;color:var(--teal);font-size:86px;min-width:60px}
+#title .h{font-weight:900;font-size:76px;letter-spacing:2px}
+#title .tag{margin-left:auto;color:var(--teal);font-weight:900;font-size:44px}
+#sub{position:absolute;top:1340px;left:70px;right:70px;min-height:150px;display:flex;align-items:center;justify-content:center}
+#sub div{background:var(--ink);color:#fff;border-radius:22px;padding:18px 34px;font-weight:700;font-size:46px;line-height:1.42;text-align:center;max-width:940px}
+#sub b{color:var(--gorse);font-weight:900}
+#note{position:absolute;top:1515px;left:60px;right:60px;font-size:26px;color:var(--ink2);font-weight:500}
+svg text{font-family:'Noto Sans TC',sans-serif;font-weight:900}
+svg .m{font-family:'Noto Serif',serif;font-style:italic;font-weight:700}
+</style></head>
+<body>
+<svg id="stage" width="1080" height="1920" viewBox="0 0 1080 1920"></svg>
+<div id="head"><img src="binbin-head.webp"><span>BinBin 小知識</span><span class="s" id="series">｜電子學</span><span class="ep" id="ep">EP01</span></div>
+<div id="eq"></div>
+<div id="title"><span class="n" id="tn"></span><span class="h" id="th"></span><span class="tag" id="tt"></span></div>
+<div id="sub"><div id="subT"></div></div>
+<div id="note"></div>
+<script>
+// ================= helpers for scene art (H.*), see SPEC.md =================
+const H = {};
+H.ease = x => x <= 0 ? 0 : x >= 1 ? 1 : 1 - Math.pow(1 - x, 3);
+H.back = x => { if (x <= 0) return 0; if (x >= 1) return 1; const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2); };
+H.cl = (x, a, b) => Math.max(a, Math.min(b, x));
+H.lerp = (a, b, u) => a + (b - a) * u;
+H.pop = (t, at, d = .35) => H.back((t - at) / d);
+H.fade = (t, at, d = .3) => H.ease((t - at) / d);
+H.at = (x, y, s, inner) => (s <= 0 ? '' : `<g transform="translate(${x},${y}) scale(${s})">${inner}</g>`);
+H.op = (o, inner) => (o <= 0 ? '' : `<g opacity="${H.cl(o, 0, 1)}">${inner}</g>`);
+// scene-local time (s) when the phrase is spoken in this line's narration (n = which occurrence)
+H.wt = (L, phrase, n = 0) => { let i = -1; for (let k = 0; k <= n; k++) { const j = L.say.indexOf(phrase, i + 1); if (j < 0) break; i = j; } return i < 0 ? 0 : L.ct[i] - L.start; };
+// math label: "R_i", "A_vo", "v_s" -> italic letter + subscript. Plain text after a space.
+H.math = s => s.replace(/([A-Za-z])_([A-Za-z0-9]+)/g, '<tspan>$1</tspan><tspan font-size="66%" dy="0.3em">$2</tspan><tspan dy="-0.3em"></tspan>');
+H.t = (txt, x, y, size, fill = 'var(--ink)', anchor = 'middle', cls = '') => `<text x="${x}" y="${y}" font-size="${size}" text-anchor="${anchor}" fill="${fill}" class="${cls}">${txt}</text>`;
+H.mt = (txt, x, y, size, fill = 'var(--ink)', anchor = 'middle') => H.t(H.math(txt), x, y, size, fill, anchor, 'm');
+H.chip = (txt, x, y, s, size = 44, bg = 'var(--ink)', fg = '#fff') => { const w = [...txt.replace(/<[^>]+>/g, '')].reduce((a, c) => a + (c.charCodeAt(0) > 255 ? 1 : .56), 0) * size + size * 1.1; return H.at(x, y, s, `<rect x="${-w / 2}" y="${-size * .95}" width="${w}" height="${size * 1.4}" rx="${size * .45}" fill="${bg}"/><text x="0" y="${size * .1}" font-size="${size}" text-anchor="middle" fill="${fg}">${txt}</text>`); };
+H.wire = (pts, col = 'var(--line)', w = 7) => `<polyline points="${pts.map(p => p.join(',')).join(' ')}" fill="none" stroke="${col}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"/>`;
+H.dot = (x, y, col = 'var(--line)') => `<circle cx="${x}" cy="${y}" r="11" fill="#fff" stroke="${col}" stroke-width="6"/>`;
+// resistor from (x1,y1) to (x2,y2) (horizontal or vertical), zigzag body of length `body` in the middle; squash 0..1 flattens the zigzag into a wire
+H.res = (x1, y1, x2, y2, col = 'var(--line)', body = 110, squash = 1) => {
+  const L = Math.hypot(x2 - x1, y2 - y1), ux = (x2 - x1) / L, uy = (y2 - y1) / L, a = (L - body) / 2, amp = 24 * squash, n = 6; let d = `M${x1} ${y1} L${x1 + ux * a} ${y1 + uy * a}`;
+  for (let k = 0; k < n; k++) { const s = a + body * (k + .5) / n, sg = k % 2 ? -1 : 1; d += ` L${x1 + ux * s - uy * amp * sg} ${y1 + uy * s + ux * amp * sg}`; }
+  d += ` L${x1 + ux * (a + body)} ${y1 + uy * (a + body)} L${x2} ${y2}`; return `<path d="${d}" fill="none" stroke="${col}" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>`; };
+H.vsrc = (x, y, r = 54, col = 'var(--line)') => `<circle cx="${x}" cy="${y}" r="${r}" fill="var(--card)" stroke="${col}" stroke-width="7"/><path d="M${x - r * .55} ${y} q${r * .275} ${-r * .6} ${r * .55} 0 t${r * .55} 0" fill="none" stroke="${col}" stroke-width="7" stroke-linecap="round"/>`;
+H.dep = (x, y, h = 62, col = 'var(--line)', fill = 'var(--card)') => `<path d="M${x} ${y - h} L${x + h} ${y} L${x} ${y + h} L${x - h} ${y}Z" fill="${fill}" stroke="${col}" stroke-width="7" stroke-linejoin="round"/>${H.t('+', x, y - h * .28, 40, col)}${H.t('−', x, y + h * .62, 40, col)}`;
+H.gnd = (x, y, col = 'var(--line)') => `<path d="M${x} ${y} v24 M${x - 34} ${y + 24} h68 M${x - 22} ${y + 38} h44 M${x - 10} ${y + 52} h20" stroke="${col}" stroke-width="6" stroke-linecap="round"/>`;
+H.box = (x, y, w, h, col = 'var(--ink2)') => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="26" fill="none" stroke="${col}" stroke-width="5" stroke-dasharray="16 12"/>`;
+H.glow = (x, y, w, h, col, o = 1) => (o <= 0 ? '' : `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="22" fill="${col}" opacity="${.16 * H.cl(o, 0, 1)}"/>`);
+H.arrow = (x1, y1, x2, y2, u = 1, col = 'var(--ink)', w = 9) => { if (u <= 0) return ''; const x = H.lerp(x1, x2, u), y = H.lerp(y1, y2, u), a = Math.atan2(y2 - y1, x2 - x1) * 180 / Math.PI; return `<path d="M${x1} ${y1} L${x} ${y}" stroke="${col}" stroke-width="${w}" stroke-linecap="round"/><path transform="translate(${x},${y}) rotate(${a})" d="M6 0 L-22 -18 L-22 18Z" fill="${col}"/>`; };
+H.cross = (x, y, r, u, col = 'var(--red)') => (u <= 0 ? '' : `<path d="M${x - r} ${y - r} l${2 * r * H.cl(u * 2, 0, 1)} ${2 * r * H.cl(u * 2, 0, 1)}" stroke="${col}" stroke-width="16" stroke-linecap="round"/>` + (u > .5 ? `<path d="M${x + r} ${y - r} l${-2 * r * H.cl(u * 2 - 1, 0, 1)} ${2 * r * H.cl(u * 2 - 1, 0, 1)}" stroke="${col}" stroke-width="16" stroke-linecap="round"/>` : ''));
+H.tick = (x, y, s) => H.at(x, y, s, `<circle r="46" fill="var(--green)"/><path d="M-21 2 L-6 17 L23 -15" fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>`);
+H.sine = (x, y, w, a, ph = 0, col = 'var(--teal)', cyc = 2) => { let d = ''; for (let k = 0; k <= 60; k++) { const u = k / 60; d += (k ? ' L' : 'M') + (x + u * w).toFixed(1) + ' ' + (y - a * Math.sin(u * cyc * 2 * Math.PI + ph)).toFixed(1); } return `<path d="${d}" fill="none" stroke="${col}" stroke-width="8" stroke-linecap="round"/>`; };
+H.count = (a, b, u, dec = 0) => (H.lerp(a, b, H.ease(u))).toFixed(dec);
+H.endCard = (t, L, sub2) => `<circle cx="540" cy="900" r="${210 * H.pop(t, .1, .5)}" fill="var(--ink)"/>` + (t > .3 ? `<image href="binbin-head.webp" x="${540 - 170 * H.pop(t, .3, .5)}" y="${900 - 170 * H.pop(t, .3, .5)}" width="${340 * H.pop(t, .3, .5)}" height="${340 * H.pop(t, .3, .5)}"/>` : '') +
+  H.op(H.fade(t, .7), H.t('BinBin 小知識', 540, 1200, 84)) + H.op(H.fade(t, 1.1), H.t(sub2 || '一集一個考點', 540, 1280, 46, 'var(--teal)'));
+
+// ---- voltage-amplifier chain (Sedra/Smith style model): source+Rs | Ri, dependent source Avo·vi, Ro | RL
+// o: {src, amp, load: 0..1 visibility; hi: {rs,ri,dep,ro,rl: colour}; val: {vs,rs,ri,ro,rl}: strings; ri: label override; roSquash 0..1}
+H.ampChain = (o = {}) => {
+  const Y1 = 760, Y2 = 1160, hi = o.hi || {}, v = o.val || {}, c = k => hi[k] || 'var(--line)'; let s = '';
+  const amp = o.amp ?? 1, src = o.src ?? 0, load = o.load ?? 0;
+  // highlight boxes (behind)
+  if (o.glow) for (const [k, col, u] of o.glow) { const b = { rs: [150, 690, 190, 120], ri: [395, 860, 165, 210], dep: [540, 880, 180, 270], ro: [640, 690, 170, 120], rl: [880, 860, 160, 210], in: [130, 680, 450, 500], out: [620, 680, 440, 500] }[k]; if (b) s += H.glow(...b, col, u); }
+  if (src > 0) s += H.op(src, H.vsrc(120, 960, 54, c('vs')) + H.wire([[120, 906], [120, Y1], [160, Y1]]) + H.res(160, Y1, 340, Y1, c('rs'), 110) + H.wire([[340, Y1], [360, Y1]]) + H.wire([[120, 1014], [120, Y2], [360, Y2]]) +
+    H.mt('v_s', 196, 975, 46, c('vs'), 'start') + H.mt('R_s', 250, 720, 46, c('rs')) + (v.rs ? H.t(v.rs, 250, 830, 38, c('rs')) : '') + (v.vs ? H.t(v.vs, 196, 1035, 38, c('vs'), 'start') : '') + H.gnd(120, Y2));
+  if (amp > 0) s += H.op(amp, H.box(360, 690, 460, 540) + H.t('放大器', 590, 672, 36, 'var(--ink2)') +
+    H.wire([[360, Y1], [450, Y1]]) + H.res(450, Y1, 450, Y2, c('ri'), 110) + H.wire([[450, Y2], [360, Y2]]) +
+    H.mt(o.riLabel || 'R_i', 482, 950, 46, c('ri'), 'start') + (v.ri ? H.t(v.ri, 482, 1005, 36, c('ri'), 'start') : '') +
+    H.t('+', 382, 815, 40, 'var(--ink2)') + H.t('−', 382, 1125, 40, 'var(--ink2)') + H.mt('v_i', 398, 975, 42, 'var(--ink2)') +
+    H.wire([[640, 898], [640, Y1], [665, Y1]]) + H.res(665, Y1, 800, Y1, c('ro'), 100, o.roSquash ?? 1) + H.wire([[800, Y1], [820, Y1]]) + H.dep(640, 960, 62, c('dep')) + H.wire([[640, 1022], [640, Y2], [820, Y2]]) +
+    H.mt(o.depLabel || 'A_vo·v_i', 640, 1098, 40, c('dep')) + H.mt(o.roLabel || 'R_o', 732, 720, 46, c('ro')) + (v.ro ? H.t(v.ro, 732, 830, 36, c('ro')) : '') +
+    H.dot(360, Y1) + H.dot(360, Y2) + H.dot(820, Y1) + H.dot(820, Y2));
+  if (load > 0) s += H.op(load, H.wire([[820, Y1], [940, Y1]]) + H.res(940, Y1, 940, Y2, c('rl'), 110) + H.wire([[940, Y2], [820, Y2]]) +
+    H.mt('R_L', 972, 950, 46, c('rl'), 'start') + (v.rl ? H.t(v.rl, 972, 1005, 36, c('rl'), 'start') : '') + H.mt('v_o', 868, 975, 42, 'var(--ink2)') + H.t('+', 852, 815, 40, 'var(--ink2)') + H.t('−', 852, 1125, 40, 'var(--ink2)'));
+  return s;
+};
+
+// ================= timeline / drawing =================
+let TL, ARTS = [], META;
+const $ = id => document.getElementById(id);
+function setup(tl, arts, meta) {
+  TL = tl; META = meta; ARTS = arts.map((a, i) => { try { return eval('(' + a + ')'); } catch (e) { throw new Error('line ' + i + ' art does not parse: ' + e.message); } });
+  $('series').textContent = '｜' + (meta.series || '電子學'); $('ep').textContent = meta.ep || ''; $('note').textContent = meta.note || '';
+  $('eq').innerHTML = meta.eq || ''; [...$('eq').querySelectorAll('[data-k]')].forEach(e => { e.classList.add('t'); if (meta.eqc && meta.eqc[e.dataset.k]) e.style.setProperty('--c', meta.eqc[e.dataset.k]); });
+}
+let lastLine = -1;
+function setT(T) {
+  let i = TL.lines.findIndex(l => T < l.end); if (i < 0) i = TL.lines.length - 1; const L = TL.lines[i], t = T - L.start;
+  if (i !== lastLine) {
+    lastLine = i; $('subT').innerHTML = L.sub.replace(/\n/g, '<br>'); $('tn').textContent = L.num || ''; $('th').textContent = L.title || ''; $('tt').textContent = L.tag || '';
+    $('eq').style.visibility = L.eq === 'hide' ? 'hidden' : 'visible';
+    const on = L.eq === 'all' ? null : new Set(Array.isArray(L.eq) ? L.eq : []);
+    [...$('eq').querySelectorAll('[data-k]')].forEach(e => e.classList.toggle('on', on === null || on.has(e.dataset.k)));
+  }
+  $('stage').innerHTML = ARTS[i](t, L, H);
+}
+// layout check: subtitle must fit in 3 lines, title must not overflow, formula must fit
+function check() {
+  const p = []; const sb = $('subT').getBoundingClientRect(); if (sb.height > 46 * 1.42 * 3 + 40) p.push('subtitle over 3 lines');
+  const tt = $('title'); if (tt.scrollWidth > tt.clientWidth + 2) p.push('title too wide');
+  const eq = $('eq'); if (eq.scrollWidth > eq.clientWidth + 2) p.push('formula too wide');
+  return p;
+}
+</script>
+</body></html>
