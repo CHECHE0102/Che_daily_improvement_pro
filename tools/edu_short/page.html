@@ -24,12 +24,13 @@ body{font-family:'Noto Sans TC',sans-serif;position:relative;color:var(--ink)}
 sub{font-size:62%;vertical-align:-.3em;font-style:italic}
 #title{position:absolute;top:420px;left:56px;right:56px;height:110px;display:flex;align-items:center;gap:22px}
 #title .n{font-family:'Noto Serif',serif;font-style:italic;font-weight:700;color:var(--teal);font-size:86px;min-width:60px}
-#title .h{font-weight:900;font-size:76px;letter-spacing:2px}
-#title .tag{margin-left:auto;color:var(--teal);font-weight:900;font-size:44px}
-#sub{position:absolute;top:1340px;left:70px;right:70px;min-height:150px;display:flex;align-items:center;justify-content:center}
-#sub div{background:var(--ink);color:#fff;border-radius:22px;padding:18px 34px;font-weight:700;font-size:46px;line-height:1.42;text-align:center;max-width:940px}
+#title .h{font-weight:900;font-size:76px;letter-spacing:1px;white-space:nowrap}
+#title .tag{margin-left:auto;color:var(--teal);font-weight:900;font-size:44px;white-space:nowrap}
+#sub{position:absolute;top:1310px;left:60px;right:60px;display:flex;flex-direction:column;align-items:center}
+#subT{background:var(--ink);color:#fff;border-radius:22px;padding:18px 34px;font-weight:700;font-size:46px;line-height:1.42;text-align:center;max-width:940px}
 #sub b{color:var(--gorse);font-weight:900}
-#note{position:absolute;top:1515px;left:60px;right:60px;font-size:26px;color:var(--ink2);font-weight:500}
+#sub .zh{font-size:32px;font-weight:500;color:#CFE6DF;margin-top:6px;line-height:1.35}
+#note{margin-top:14px;align-self:stretch;font-size:26px;color:var(--ink2);font-weight:500}
 svg text{font-family:'Noto Sans TC',sans-serif;font-weight:900}
 svg .m{font-family:'Noto Serif',serif;font-style:italic;font-weight:700}
 </style></head>
@@ -38,8 +39,7 @@ svg .m{font-family:'Noto Serif',serif;font-style:italic;font-weight:700}
 <div id="head"><img src="binbin-head.webp"><span>BinBin 小知識</span><span class="s" id="series">｜電子學</span><span class="ep" id="ep">EP01</span></div>
 <div id="eq"></div>
 <div id="title"><span class="n" id="tn"></span><span class="h" id="th"></span><span class="tag" id="tt"></span></div>
-<div id="sub"><div id="subT"></div></div>
-<div id="note"></div>
+<div id="sub"><div id="subT"></div><div id="note"></div></div>
 <script>
 // ================= helpers for scene art (H.*), see SPEC.md =================
 const H = {};
@@ -76,7 +76,7 @@ H.tick = (x, y, s) => H.at(x, y, s, `<circle r="46" fill="var(--green)"/><path d
 H.sine = (x, y, w, a, ph = 0, col = 'var(--teal)', cyc = 2) => { let d = ''; for (let k = 0; k <= 60; k++) { const u = k / 60; d += (k ? ' L' : 'M') + (x + u * w).toFixed(1) + ' ' + (y - a * Math.sin(u * cyc * 2 * Math.PI + ph)).toFixed(1); } return `<path d="${d}" fill="none" stroke="${col}" stroke-width="8" stroke-linecap="round"/>`; };
 H.count = (a, b, u, dec = 0) => (H.lerp(a, b, H.ease(u))).toFixed(dec);
 H.endCard = (t, L, sub2) => `<circle cx="540" cy="900" r="${210 * H.pop(t, .1, .5)}" fill="var(--ink)"/>` + (t > .3 ? `<image href="binbin-head.webp" x="${540 - 170 * H.pop(t, .3, .5)}" y="${900 - 170 * H.pop(t, .3, .5)}" width="${340 * H.pop(t, .3, .5)}" height="${340 * H.pop(t, .3, .5)}"/>` : '') +
-  H.op(H.fade(t, .7), H.t('BinBin 小知識', 540, 1200, 84)) + H.op(H.fade(t, 1.1), H.t(sub2 || '一集一個考點', 540, 1280, 46, 'var(--teal)'));
+  H.op(H.fade(t, .7), H.t('BinBin 小知識', 540, 1200, 84)) + H.op(H.fade(t, 1.1), H.t(sub2 || 'One exam point at a time', 540, 1280, 46, 'var(--teal)'));
 
 // ---- voltage-amplifier chain (Sedra/Smith style model): source+Rs | Ri, dependent source Avo·vi, Ro | RL
 // o: {src, amp, load: 0..1 visibility; hi: {rs,ri,dep,ro,rl: colour}; val: {vs,rs,ri,ro,rl}: strings; ri: label override; roSquash 0..1}
@@ -87,7 +87,7 @@ H.ampChain = (o = {}) => {
   if (o.glow) for (const [k, col, u] of o.glow) { const b = { rs: [150, 690, 190, 120], ri: [395, 860, 165, 210], dep: [540, 880, 180, 270], ro: [640, 690, 170, 120], rl: [880, 860, 160, 210], in: [130, 680, 450, 500], out: [620, 680, 440, 500] }[k]; if (b) s += H.glow(...b, col, u); }
   if (src > 0) s += H.op(src, H.vsrc(120, 960, 54, c('vs')) + H.wire([[120, 906], [120, Y1], [160, Y1]]) + H.res(160, Y1, 340, Y1, c('rs'), 110) + H.wire([[340, Y1], [360, Y1]]) + H.wire([[120, 1014], [120, Y2], [360, Y2]]) +
     H.mt('v_s', 196, 975, 46, c('vs'), 'start') + H.mt('R_s', 250, 720, 46, c('rs')) + (v.rs ? H.t(v.rs, 250, 830, 38, c('rs')) : '') + (v.vs ? H.t(v.vs, 196, 1035, 38, c('vs'), 'start') : '') + H.gnd(120, Y2));
-  if (amp > 0) s += H.op(amp, H.box(360, 690, 460, 540) + H.t('放大器', 590, 672, 36, 'var(--ink2)') +
+  if (amp > 0) s += H.op(amp, H.box(360, 690, 460, 540) + H.t(o.boxLabel || 'amplifier', 590, 672, 36, 'var(--ink2)') +
     H.wire([[360, Y1], [450, Y1]]) + H.res(450, Y1, 450, Y2, c('ri'), 110) + H.wire([[450, Y2], [360, Y2]]) +
     H.mt(o.riLabel || 'R_i', 482, 950, 46, c('ri'), 'start') + (v.ri ? H.t(v.ri, 482, 1005, 36, c('ri'), 'start') : '') +
     H.t('+', 382, 815, 40, 'var(--ink2)') + H.t('−', 382, 1125, 40, 'var(--ink2)') + H.mt('v_i', 398, 975, 42, 'var(--ink2)') +
@@ -111,7 +111,7 @@ let lastLine = -1;
 function setT(T) {
   let i = TL.lines.findIndex(l => T < l.end); if (i < 0) i = TL.lines.length - 1; const L = TL.lines[i], t = T - L.start;
   if (i !== lastLine) {
-    lastLine = i; $('subT').innerHTML = L.sub.replace(/\n/g, '<br>'); $('tn').textContent = L.num || ''; $('th').textContent = L.title || ''; $('tt').textContent = L.tag || '';
+    lastLine = i; $('subT').innerHTML = L.sub.replace(/\n/g, '<br>') + (L.zh ? '<div class="zh">' + L.zh + '</div>' : ''); $('tn').textContent = L.num || ''; $('th').textContent = L.title || ''; $('tt').textContent = L.tag || ''; for (let fs = 76; fs >= 44; fs -= 4) { $('th').style.fontSize = fs + 'px'; if ($('title').scrollWidth <= $('title').clientWidth) break; }
     $('eq').style.visibility = L.eq === 'hide' ? 'hidden' : 'visible';
     const on = L.eq === 'all' ? null : new Set(Array.isArray(L.eq) ? L.eq : []);
     [...$('eq').querySelectorAll('[data-k]')].forEach(e => e.classList.toggle('on', on === null || on.has(e.dataset.k)));
@@ -120,7 +120,7 @@ function setT(T) {
 }
 // layout check: subtitle must fit in 3 lines, title must not overflow, formula must fit
 function check() {
-  const p = []; const sb = $('subT').getBoundingClientRect(); if (sb.height > 46 * 1.42 * 3 + 40) p.push('subtitle over 3 lines');
+  const p = []; const sb = $('subT').getBoundingClientRect(); if (sb.height > 46 * 1.42 * 3 + 40 + 50) p.push('subtitle over 3 lines');
   const tt = $('title'); if (tt.scrollWidth > tt.clientWidth + 2) p.push('title too wide');
   const eq = $('eq'); if (eq.scrollWidth > eq.clientWidth + 2) p.push('formula too wide');
   return p;

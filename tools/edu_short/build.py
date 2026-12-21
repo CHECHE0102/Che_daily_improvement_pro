@@ -34,7 +34,7 @@ if not 3 <= len(lines) <= 16: bad("need 3-16 lines")
 for i, l in enumerate(lines):
     for k in ("say", "sub", "art"):
         if not l.get(k): bad(f"line {i} has no {k}")
-    if len(l["say"]) > 70: bad(f"line {i} narration is over 70 characters")
+    if len(l["say"]) > spec.get("max_say", 220): bad(f"line {i} narration is too long")
 
 AUD = os.path.join(OUT, "audio"); os.makedirs(AUD, exist_ok=True)
 
@@ -76,7 +76,7 @@ def char_times(text, words, d):
 
 
 if FAKE:
-    D = [len(l["say"]) / 4.8 + .3 for l in lines]; WB = [[] for _ in lines]
+    D = [len(l["say"]) / (14.5 if VOICE.startswith("en") else 4.8) + .3 for l in lines]; WB = [[] for _ in lines]
 else:
     async def allv(): return [await say(i, l["say"]) for i, l in enumerate(lines)]
     WB = asyncio.run(allv()); D = [dur(os.path.join(AUD, f"{i}.mp3")) for i in range(len(lines))]
@@ -85,7 +85,7 @@ LEAD, GAP, END = .4, .35, 1.2
 t, TL, starts = LEAD, [], []
 for i, l in enumerate(lines):
     ct = [round(t + x, 3) for x in char_times(l["say"], WB[i], D[i])]
-    TL.append({"start": round(t, 3), "end": round(t + D[i] + GAP, 3), "dur": round(D[i], 3), "say": l["say"], "ct": ct, "sub": l["sub"],
+    TL.append({"start": round(t, 3), "end": round(t + D[i] + GAP, 3), "dur": round(D[i], 3), "say": l["say"], "ct": ct, "sub": l["sub"], "zh": l.get("zh", ""),
                "num": l.get("num", ""), "title": l.get("title", ""), "tag": l.get("tag", ""), "eq": l.get("eq", [])})
     starts.append(t); t += D[i] + GAP
 TL[-1]["end"] += END; total = t + END
