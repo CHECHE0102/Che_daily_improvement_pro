@@ -737,6 +737,26 @@ IELTS P4 S1: The ministry has pledged to collaborate with Washington, examine ex
 IELTS P4 S2: Nevertheless, analysts caution that illicit transshipment and employee misconduct pose a persistent threat to Taiwan's reputation as a trustworthy supply-chain partner, which is arguably as valuable as the technology itself.
     zh: 然而分析人士提醒，非法轉運和員工不當行為對台灣作為可信賴供應鏈夥伴的聲譽構成持續威脅，而這份聲譽或許可說與技術本身同樣寶貴。
 
+## reading questions (file reason/2026-12-21.json)
+Q1 [main]: What is the passage mainly about?
+   A. Taiwan is considering a requirement for certain technology workers to get permission before travelling to China.  <- answer
+   B. Taiwan has already banned all semiconductor workers from travelling abroad.
+   C. The US has asked Taiwan to lift travel restrictions on engineers.
+   D. Taiwan is transferring responsibility for chip exports to foreign governments.
+   explanation: The passage describes a proposal to designate sensitive technologies and explains how that designation would affect travel to China for certain workers.
+Q2 [infer]: Why is a decision by the National Science and Technology Council important?
+   A. It would decide which Taiwanese companies could trade with each other.
+   B. It would determine whether the proposed categories fall under the rules requiring registration and travel approval.  <- answer
+   C. It would set the number of staff that each semiconductor company must employ.
+   D. It would determine whether the United States could keep its own restrictions in place.
+   explanation: The proposed categories are still under review. The travel requirements would apply to covered personnel once the categories are designated.
+Q3 [purpose]: Why does the writer mention the recent US Entity List additions?
+   A. To show who will review Taiwan's proposal.
+   B. To explain that the US has already approved Taiwan's travel plan.
+   C. To provide context for Taiwan's efforts to better protect its technology supply chain.  <- answer
+   D. To suggest that the proposal applies to workers in every country on the list.
+   explanation: The US action is presented as recent context for the proposal, alongside Taiwan's pledge to investigate export records and strengthen enforcement.
+
 
 # 2026-12-21-tw-2  (region TW)
 date: 2026-12-21 | rank: 2 | topic: 經濟 | main level: B2
@@ -886,6 +906,26 @@ IELTS P4 S2: The commission will undertake a procedural review, followed by a ri
 IELTS P4 S3: A comparable plan for the Maanshan plant has already been approved, suggesting the process, though demanding, is far from insurmountable.
     zh: 馬鞍山電廠的類似計畫已經獲准，顯示這個過程雖然艱鉅，但絕非無法克服。
 
+## reading questions (file reason/2026-12-21.json)
+Q1 [main]: Which statement best captures the passage?
+   A. The commission has approved an immediate restart of Kuosheng.
+   B. Taiwan plans to replace Kuosheng with a power plant that runs on gas.
+   C. Taipower has applied to restart Kuosheng, and further reviews and a renewed licence are required.  <- answer
+   D. Taipower has withdrawn its restart plan after completing an inspection.
+   explanation: The opening describes Taipower's application, and the final paragraphs explain the steps that still stand between the application and a restart.
+Q2 [infer]: If the commission approves the restart plan, what can readers infer?
+   A. The reactors may operate while the commission decides whether to renew the licence.
+   B. Approval itself will renew the plant's licence.
+   C. The existing approval for Maanshan will automatically apply to Kuosheng.
+   D. The reactors still cannot operate until the required inspections are completed and a renewed licence is issued.  <- answer
+   explanation: The passage explicitly separates plan approval from permission to restart and identifies inspections and licence renewal as further requirements.
+Q3 [purpose]: Why does the passage mention growing demand for electricity from AI?
+   A. To explain one argument supporters make for bringing nuclear power back.  <- answer
+   B. To prove that the commission's technical review has already finished.
+   C. To explain why Kuosheng's two reactors originally shut down.
+   D. To show that new nuclear licences are issued only to AI companies.
+   explanation: Supporters argue that nuclear generation could help meet growing electricity demand, including demand from AI.
+
 
 # 2026-12-21-tw-3  (region TW)
 date: 2026-12-21 | rank: 3 | topic: 環境 | main level: B2
@@ -1015,3 +1055,23 @@ IELTS P4 S2: In addition, the National Fire Agency has emphasised the importance
     zh: 此外，消防署強調電暖器要遠離易燃物品，使用燃氣熱水器時要確保充分通風，因為一氧化碳中毒仍是冬季反覆出現的危險。
 IELTS P5 S1: Although temperatures are forecast to recover gradually from Tuesday, meteorologists anticipate another front on Friday, which may herald an even more intense cold spell at the weekend.
     zh: 雖然預報氣溫將從星期二起逐漸回升，但氣象人員預計星期五將有另一道鋒面，可能預示週末會出現更強烈的寒流。
+
+## reading questions (file reason/2026-12-21.json)
+Q1 [main]: What is the central focus of the passage?
+   A. Taiwan's weather agency has issued strong wind and low-temperature alerts as cold air continues to affect the island.  <- answer
+   B. Officials expect Taiwan to remain under a single unchanged alert through the weekend.
+   C. Taiwan has cancelled all weather alerts because temperatures have recovered.
+   D. Authorities have issued a warning about how to use gas water heaters, with no weather advisory in place.
+   explanation: The article opens with the strong wind advisory, then explains the low-temperature alert, precautions and the outlook.
+Q2 [infer]: What does the forecast suggest about the expected warming from Tuesday?
+   A. It is likely to continue uninterrupted through the weekend.
+   B. It may be temporary because another front is expected on Friday.  <- answer
+   C. It will arrive only after another cold air mass passes at the weekend.
+   D. It rules out a stronger cold spell later in the week.
+   explanation: The final paragraph forecasts a gradual recovery from Tuesday while noting that Friday's front may be followed by a stronger cold spell.
+Q3 [purpose]: Why does the writer include advice from the National Fire Agency?
+   A. To show how the CWA measures gust speeds.
+   B. To explain why some counties are excluded from the wind advisory.
+   C. To address indoor safety risks as people use heating during the cold spell.  <- answer
+   D. To suggest that wind is the main cause of home heating accidents.
+   explanation: The passage shifts from outdoor wind precautions to safe heater placement and ventilation, giving readers relevant advice for the cold spell.
