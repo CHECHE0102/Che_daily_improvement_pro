@@ -41,11 +41,11 @@ jobs:
       - name: Build
         env:
           NODE_PATH: /tmp/pw/node_modules
-        run: python tools/edu_short/build.py "${{ steps.ep.outputs.file }}" out
+        run: python tools/edu_short/build.py "${{ steps.ep.outputs.file }}" out && python -c "import json;t=json.load(open('out/tl.json'));print([round(l['ct'][len(l['ct'])//2]-l['start'],2) for l in t['lines']])"
       - name: Preview branch
         run: |
           N=${{ steps.ep.outputs.name }}
           git clone -q --depth 1 -b edu-preview "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" /tmp/pv 2>/dev/null || { mkdir -p /tmp/pv && cd /tmp/pv && git init -q -b edu-preview && git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}"; }
-          cp out/video.mp4 /tmp/pv/$N.mp4 && cp out/meta.json /tmp/pv/$N.json && cd /tmp/pv
+          cp "$GITHUB_WORKSPACE/out/video.mp4" /tmp/pv/$N.mp4 && cp "$GITHUB_WORKSPACE/out/meta.json" /tmp/pv/$N.json && cd /tmp/pv
           git config user.name "CHECHE0102"; git config user.email "CHECHE0102@users.noreply.github.com"
           git add -A && git commit -qm "小知識 preview $N" && git push -q origin HEAD:edu-preview
