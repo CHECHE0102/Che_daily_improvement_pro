@@ -100,7 +100,7 @@ B2 P4 S2: Ms Hayes said domestic violence has also become an increasingly signif
 B2 P4 S3: Nationally, 18,185 people are homeless, almost 6,000 of them children.
     zh: 全國有18,185人無家可歸，其中將近6,000人是兒童。
 B2 P5 S1: In contrast, new presentations by single people have started to fall.
-    zh: 相較之下，單身人士新求助的案例已開始減少。
+    zh: 相較之下，單獨求助的成年人新增個案已開始減少。
 B2 P5 S2: Ms Hayes described a direct link between this decline and the reduced number of people entering International Protection Accommodation Services (IPAS).
     zh: 海斯女士指出，這種下降與進入國際保護收容服務（IPAS）的人數減少直接相關。
 B2 P5 S3: People leaving IPAS after being granted permission to remain accounted for 19% of single adults presenting as homeless this year, compared with 25% the previous year.
@@ -163,7 +163,7 @@ IELTS P6 S2: Although the response has been positive, Ms Hayes acknowledged that
 ## reading questions (file reason/2026-12-21.json)
 Q1 [main]: What is the main idea of the passage?
    A. Evictions have stopped being the main cause of family homelessness in Dublin.
-   B. Families in Dublin's emergency accommodation are staying longer, mainly because large homes are scarce, even as single-person homelessness begins to fall.  <- answer
+   B. Families in Dublin's emergency accommodation are staying longer, mainly because large homes are scarce, even as new presentations by single people begin to fall.  <- answer
    C. Dublin City Council's right-sizing scheme has solved the shortage of family homes.
    D. The number of people homeless nationally has fallen below 18,000.
    explanation: The passage reports that "approximately 37% of families in emergency accommodation had been waiting more than two years" and that "the duration of stays in emergency accommodation is lengthening", while "the number of single people presenting as homeless has started to decline."
@@ -241,7 +241,7 @@ B1 P3 S1: Only 16% of people now smoke, and there are almost twice as many forme
     zh: 現在只有16%的人抽菸，已戒菸者的人數幾乎是吸菸者的兩倍。
 B1 P3 S2: In the last year, 42% of smokers tried to stop.
     zh: 過去一年，42%的吸菸者曾嘗試戒菸。
-B1 P3 S3: However, e-cigarettes are popular with young people: 18% of 15 to 24-year-olds use them.
+B1 P3 S3: However, e-cigarettes are popular with young people: 18% of 15- to 24-year-olds use them.
     zh: 不過，電子菸很受年輕人歡迎：15至24歲的人中有18%使用電子菸。
 B1 P4 S1: Most people, 81%, say their health is good or very good.
     zh: 大多數人（81%）說自己的健康狀況良好或非常好。
@@ -280,7 +280,7 @@ C1 P1 S2: The survey canvassed around 7,500 people aged 15 and over.
 C1 P2 S1: Some 68% of respondents had consumed alcohol in the preceding 12 months, a drop of nine percentage points since 2015.
     zh: 約68%的受訪者在之前12個月內喝過酒，自2015年以來下降了9個百分點。
 C1 P2 S2: Roughly a third drink at least weekly, while 28% have embraced non-alcoholic versions of beer, wine, cider or spirits, chiefly because they need to drive.
-    zh: 大約三分之一的人至少每週喝酒，而有28%的人已欣然改喝無酒精版本的啤酒、葡萄酒、蘋果酒或烈酒，主要是因為需要開車。
+    zh: 大約三分之一的人至少每週喝酒，而有28%的人會飲用無酒精版本的啤酒、葡萄酒、蘋果酒或烈酒，主要是因為需要開車。
 C1 P3 S1: Current smokers now account for 16% of the population, and former smokers outnumber them by almost two to one.
     zh: 目前吸菸者占人口的16%，而已戒菸者的人數幾乎是他們的兩倍。
 C1 P3 S2: Smoking remains more prevalent among those with lower educational attainment, although 42% of smokers have attempted to quit in the past year.
@@ -377,8 +377,8 @@ A2 P4 S1: The airport will close on Christmas Day.
     zh: 機場在聖誕節當天將關閉。
 A2 P4 S2: It is the only day of the year with no passenger flights.
     zh: 那是一年中唯一沒有客運航班的日子。
-A2 P4 S3: The last flight on Christmas Eve leaves for Moldova at 11.20pm.
-    zh: 平安夜的最後一班飛機在晚上11點20分飛往摩爾多瓦。
+A2 P4 S3: The last flight to leave on Christmas Eve leaves for Moldova at 11.20pm.
+    zh: 平安夜最後一班起飛的班機在晚上11點20分飛往摩爾多瓦。
 A2 P4 S4: The airport will be busy again from 26 December.
     zh: 從12月26日起，機場將再度忙碌。
 
@@ -452,13 +452,13 @@ IELTS P5 S1: Demand is expected to remain substantial thereafter, with approxima
 
 ## reading questions (file reason/2026-12-21.json)
 Q1 [main]: What is the main idea of the passage?
-   A. Dublin Airport handled about 106,000 passengers on its busiest day before Christmas, with heavy traffic expected throughout the holiday period.  <- answer
+   A. Dublin Airport was expected to handle about 106,000 passengers on its busiest day before Christmas, with heavy traffic expected throughout the holiday period.  <- answer
    B. Dublin Airport will stay open for flights on Christmas Day for the first time.
    C. Most passengers at Dublin Airport this Christmas are tourists visiting Ireland.
    D. The airport's busiest day of the year will be 28 December.
    explanation: The passage reports the airport "was expected to accommodate approximately 106,000 passengers on Sunday, its busiest day prior to Christmas" and that "Demand is expected to remain substantial thereafter."
 Q2 [infer]: What can be inferred about the 12 days before Christmas?
-   A. More passengers will leave Ireland than arrive.
+   A. More than three quarters of passengers will be departing.
    B. Slightly fewer than half of the passengers will be arrivals.  <- answer
    C. Almost all passengers will be returning emigrants.
    D. Sunday will be busier than every other day by more than 20,000 passengers.
@@ -582,8 +582,8 @@ IELTS P3 S2: In an interview with RTÉ, Professor Ray stated that the telescope'
     zh: 雷教授接受RTÉ訪問時表示，望遠鏡的圓頂比倫敦的皇家阿爾伯特音樂廳還大，也比羅馬聖伯多祿大殿的圓頂大得多。
 IELTS P4 S1: Its primary mirror, which measures approximately 39 metres in diameter, consists of 798 hexagonal segments; consequently, the telescope will collect approximately 100 million times more light than the human eye.
     zh: 它的主鏡直徑約39公尺，由798片六角形鏡片組成；因此，這座望遠鏡收集的光將是人眼的約一億倍。
-IELTS P5 S1: According to Professor Ray, the project is on schedule to obtain its first image of a star or galaxy in approximately March 2029.
-    zh: 據雷教授表示，這項計畫按時程進行，預計在2029年3月左右取得第一張恆星或星系的影像。
+IELTS P5 S1: According to Professor Ray, the project is on schedule to obtain its first test image of a star or galaxy in approximately March 2029.
+    zh: 據雷教授表示，這項計畫按時程進行，預計在2029年3月左右取得第一張恆星或星系的測試影像。
 IELTS P5 S2: In January, construction was approximately 70% complete.
     zh: 今年一月時，工程約完成了70%。
 
@@ -593,7 +593,7 @@ Q1 [main]: What is the main idea of the passage?
    B. The Extremely Large Telescope has already taken its first image of a galaxy.
    C. The ELT's dome is the largest building in Europe.
    D. The world's largest telescope, overseen by an organisation led by an Irish astronomer, is over 80% complete and on schedule.  <- answer
-   explanation: The passage states that the telescope "is now more than 80% complete, according to the Irish astronomer who is leading its construction", and that it "is on schedule to obtain its first image of a star or galaxy in approximately March 2029."
+   explanation: The passage states that the telescope "is now more than 80% complete, according to the Irish astronomer who is leading its construction", and that it "is on schedule to obtain its first test image of a star or galaxy in approximately March 2029."
 Q2 [infer]: What can be inferred about the project's progress during this year?
    A. Construction advanced by roughly ten percentage points since January.  <- answer
    B. Construction slowed down after January.
@@ -621,7 +621,7 @@ Taiwan Plans China Travel Curbs for Key Tech Staff After US Blacklist
 - summaryJa: 米国が台湾企業10社をブラックリストに、台湾は重要技術者の中国渡航制限へ
 - summaryKo: 미국, 대만 기업 10곳 블랙리스트 등재…대만, 핵심 기술 인력 중국 방문 제한 추진
 - summaryEs: Tras la lista negra de EE. UU. contra 10 empresas taiwanesas, Taiwán prepara limitar los viajes a China del personal tecnológico clave
-- summaryHi: अमेरिका ने 10 ताइवानी कंपनियों को ब्लैकलिस्ट किया; ताइवान प्रमुख तकनीकी कर्मचारियों की चीन यात्रा पर रोक की योजना बना रहा है
+- summaryHi: अमेरिका ने 10 ताइवानी कंपनियों को ब्लैकलिस्ट किया; ताइवान प्रमुख तकनीकी कर्मचारियों के लिए चीन जाने से पहले सरकारी अनुमति लेने की शर्त लगाने की योजना बना रहा है
 
 ## sources
 - Taipei Times: https://www.taipeitimes.com/News/front/archives/2026/12/21/2003869824
@@ -649,7 +649,7 @@ A2 P3 S2: On December 18, the US put 47 companies and people on a special list.
 A2 P3 S3: Ten of them are companies from Taiwan.
     zh: 其中10家是台灣的公司。
 A2 P3 S4: The US says they sent advanced chips and servers to the wrong buyers.
-    zh: 美國說它們把先進晶片和伺服器賣給了不該買的人。
+    zh: 美國說它們把先進晶片和伺服器轉給了不該拿到的人。
 A2 P4 S1: Taiwan's ministry said it will work with the US.
     zh: 台灣經濟部說，會和美國合作。
 A2 P4 S2: It will check export records and make its rules stronger.
@@ -708,8 +708,8 @@ C1 P1 S1: Taiwan is preparing to restrict travel to China by personnel working o
     zh: 台灣正準備限制從事戰略上最敏感技術的人員赴中國，這項措施凸顯外界對台灣半導體供應鏈安全日益升高的憂慮。
 C1 P2 S1: The Ministry of Economic Affairs has submitted 10 technology categories for designation as national core key technologies, ranging from sub-14-nanometre chip fabrication and heterogeneous integration packaging to AI-chip design, drone flight control and high-energy-density battery cells.
     zh: 經濟部已提出10個技術類別，申請列為國家核心關鍵技術，範圍從14奈米以下的晶片製造、異質整合封裝，到AI晶片設計、無人機飛行控制以及高能量密度電芯。
-C1 P2 S2: Once designated, project leaders and staff with access to confidential technical information would have to register and obtain government clearance before visiting China.
-    zh: 一旦獲得指定，能接觸機密技術資訊的計畫主持人和人員就必須登記，並在赴中國前取得政府許可。
+C1 P2 S2: Once the technologies are designated, project leaders and staff with access to confidential technical information would have to register and obtain government clearance before visiting China.
+    zh: 一旦相關技術獲得指定，能接觸機密技術資訊的計畫主持人和人員就必須登記，並在赴中國前取得政府許可。
 C1 P2 S3: The National Science and Technology Council, which reviews the list on a rolling basis, has yet to announce a decision.
     zh: 以滾動方式審查清單的國家科學及技術委員會尚未公布決定。
 C1 P3 S1: The timing is no coincidence.
@@ -873,8 +873,8 @@ C1 P2 S3: Kuosheng's two 985-megawatt reactors were taken offline in 2021 and 20
     zh: 國聖的兩座985百萬瓦反應爐在40年執照到期後，於2021年和2023年停止運轉。
 C1 P3 S1: The application reflects a marked shift in public sentiment.
     zh: 這項申請反映出民意明顯轉變。
-C1 P3 S2: Taiwan became nuclear-free in May 2025, yet legislators subsequently amended the law to permit 20-year licence renewals, and a referendum in late November endorsed nuclear power by 7.43 million votes to 4.55 million.
-    zh: 台灣在2025年5月成為非核家園，但立法委員隨後修法允許執照延長20年，而11月底的公投以743萬票對455萬票支持核電。
+C1 P3 S2: In May 2025, just before Taiwan's last operating reactor shut down, legislators amended the law to permit 20-year licence renewals, and a referendum in late November endorsed nuclear power by 7.43 million votes to 4.55 million.
+    zh: 2025年5月，立法委員在台灣最後一部運轉中的核能機組停機前修法，允許執照延長20年，而11月底的公投以743萬票對455萬票支持核電。
 C1 P3 S3: Advocates argue that reactors would ease pressure from soaring AI-driven electricity demand and curb dependence on imported liquefied natural gas.
     zh: 支持者認為，反應爐將減輕AI帶動的用電需求飆升所造成的壓力，並減少對進口液化天然氣的依賴。
 C1 P4 S1: The commission will conduct a procedural review before a substantive technical assessment involving external experts and on-site verification.
@@ -891,8 +891,8 @@ IELTS P2 S1: The utility submitted its restart plan to the Nuclear Safety Commis
     zh: 這家公用事業公司於12月18日向核能安全委員會提交再運轉計畫，並一併申請更新電廠的運轉執照。
 IELTS P2 S2: The document addresses the facility's current condition, staffing and training, refurbishment and maintenance, operating procedures and quality assurance.
     zh: 這份文件涵蓋設施現況、人力配置與訓練、整修與保養、運轉程序以及品質保證。
-IELTS P2 S3: Kuosheng's twin 985-megawatt reactors were decommissioned in 2021 and 2023 upon reaching their 40-year limit.
-    zh: 國聖的兩座985百萬瓦反應爐在達到40年年限時，分別於2021年和2023年除役停機。
+IELTS P2 S3: Kuosheng's twin 985-megawatt reactors were taken offline in July 2021 and March 2023, respectively.
+    zh: 國聖的兩座985百萬瓦反應爐分別於2021年7月和2023年3月停機。
 IELTS P3 S1: This initiative is underpinned by a significant shift in public attitudes.
     zh: 這項行動的背後是民眾態度的重大轉變。
 IELTS P3 S2: Following legislation permitting 20-year licence extensions, voters endorsed nuclear power in a referendum in late November by a margin of 7.43 million to 4.55 million.
@@ -993,7 +993,7 @@ B1 P3 S3: Taipei will see highs of only 16°C, with light rain in the north and 
     zh: 台北最高溫只有攝氏16度，北部和東北部會有小雨。
 B1 P4 S1: Officials advise people to watch out for falling trees and loose objects, secure things outdoors, drive slowly and expect transport delays.
     zh: 官方建議民眾注意掉落的樹木和鬆動的物品、固定戶外物品、放慢車速並預期交通延誤。
-B1 P4 S2: The fire agency reminds people to keep heaters at least one metre from anything that can burn and to open windows when using gas heaters.
+B1 P4 S2: The fire agency reminds people to keep heaters at least one metre from anything that can burn and to open windows when using gas water heaters.
     zh: 消防署提醒民眾，電暖器要與任何可燃物保持至少一公尺距離，使用燃氣熱水器時要打開窗戶。
 B1 P5 S1: Temperatures should rise from Tuesday to Thursday.
     zh: 星期二到星期四氣溫應會回升。
