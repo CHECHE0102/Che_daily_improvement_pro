@@ -68,7 +68,7 @@ module.exports = {
         const val = { rs: '10 kΩ', ri: '40 kΩ', vs: '10 mV' }; if (t > a) val.ro = '1 kΩ'; if (t > b) val.rl = '4 kΩ';
         return H.ampChain({ amp: 1, src: 1, load: 1, depLabel: '100·v_i', val, hi: { ro: 'var(--red)', rl: 'var(--red)' }, glow: [['out', 'var(--red)', 1]] }) +
           H.chip(H.math('v_i') + ' = 8 mV', 330, 615, 1, 42, 'var(--teal)') +
-          H.chip(H.math('v_o') + ' = ' + (t > c ? H.count(800, 640, (t - c) / .7, 0) : '800') + ' mV', 800, 615, H.pop(t, a), 44, 'var(--red)') +
+          (t < c ? H.chip(H.math('v_o') + ' = ?', 800, 615, H.pop(t, a), 44, 'var(--red)') : H.chip(H.math('v_o') + ' = 640 mV', 800, 615, H.pop(t, c), 44, 'var(--red)')) +
           H.chip('overall gain = 64', 640, 1272, H.pop(t, g), 48, 'var(--ink)', 'var(--gorse)');
       } },
     { num: '=', title: 'Overall gain', tag: 'two dividers', eq: 'all',
