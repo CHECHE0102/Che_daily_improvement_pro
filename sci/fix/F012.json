@@ -1,0 +1,58 @@
+{
+ "date": "2026-12-22",
+ "time": "16:00",
+ "topic": "I'm come from Taiwan → I'm from Taiwan / I come from Taiwan (opening B)",
+ "kind": "english",
+ "chip": "別再說錯",
+ "music": "pzLofi",
+ "sources": [
+  "https://dictionary.cambridge.org/grammar/british-grammar/questions-wh-questions"
+ ],
+ "lines": [
+  {
+   "en": "Hi! I'm come from Taiwan. Wait... I'm come? That sounds wrong.",
+   "zh": "「Hi! I'm come from Taiwan.」……聽起來<b>怪怪的</b>？",
+   "key": [
+    "wrong"
+   ],
+   "art": "(t, L, H) => { const u = H.pop(t, H.wt(L, 'wrong') - .1); return H.spot(1) + H.at(320, H.CY + 200, 0.62, H.person(t, {shirt:'var(--sky)', hair:'#2B2B2B', mouth:'smile', wave:true})) + H.at(770, H.CY + 200, 0.62, H.person(t, {shirt:'#E8A33D', hair:'#7A4A2A', mouth:'o'})) + H.bubble(\"I'm come from Taiwan.\", H.C, H.CY - 340, 1, 56) + H.pill(\"I'm come??\", 740, H.CY - 100, u, 60, '#fff'); }"
+  },
+  {
+   "en": "Don't put am and come together. Say: I'm from Taiwan. Or: I come from Taiwan.",
+   "zh": "am 和 come 不能放一起：<b>I'm from Taiwan.</b> 或 <b>I come from Taiwan.</b>",
+   "key": [
+    "together",
+    "Or"
+   ],
+   "art": "(t, L, H) => { const u = H.cl((t - .15) / .4, 0, 1); return H.spot(1) + H.pill(\"I'm come from\", H.C, H.CY - 320, 1, 72, '#fff') + H.cross(H.C, H.CY - 320, 90, u) + H.pill(\"I'm from Taiwan.\", H.C, H.CY - 80, H.pop(t, H.wt(L, 'together') + .2), 72) + H.tick(H.C + 400, H.CY - 80, H.pop(t, H.wt(L, 'together') + .5) * .7) + H.pill('I come from Taiwan.', H.C, H.CY + 120, H.pop(t, H.wt(L, 'Or') - .1), 72) + H.tick(H.C + 440, H.CY + 120, H.pop(t, H.wt(L, 'Or') + .3) * .7); }"
+  },
+  {
+   "en": "Asking someone else? Where are you from?",
+   "zh": "問別人從哪裡來：<b>Where are you from?</b>",
+   "key": [
+    "Where"
+   ],
+   "art": "(t, L, H) => { return H.spot(1) + H.at(540, H.CY + 180, 0.7, H.person(t, {shirt:'#E8A33D', hair:'#7A4A2A', mouth:'smile', wave:true})) + H.bubble('Where are you from?', H.C, H.CY - 320, H.pop(t, H.wt(L, 'Where') - .2), 64); }"
+  },
+  {
+   "en": "Follow for the next one!",
+   "zh": "<b>追蹤</b>，下一個更好用！",
+   "key": [
+    "Follow"
+   ],
+   "art": "(t, L, H) => { return H.spot(1) + H.at(540, H.CY + 150, 0.8, H.person(t, {shirt:'#E8A33D', hair:'#7A4A2A', mouth:'smile', wave:true})) + H.bubble('Follow for the next one!', H.C, H.CY - 330, H.pop(t, .1), 64); }"
+  }
+ ],
+ "outro": {
+  "en": "Tap the first link on our channel page to play a daily English quiz!",
+  "zh": "點<b>頻道首頁第一個連結</b>，每天玩英文題！",
+  "key": [
+   "first",
+   "link"
+  ],
+  "art": "(t, L, H) => { const s = H.pop(t, 0, .5), u = H.fade(t, .3, .4), v = H.pop(t, H.wt(L, 'link') - .1); return H.spot(1) + H.at(H.C, H.CY - 200, .56 * s, H.phone(1, `<rect x='-150' y='-300' width='300' height='70' rx='20' fill='#14473A'/><rect x='-150' y='-190' width='300' height='110' rx='22' fill='#fff' stroke='#1B2421' stroke-width='6'/><rect x='-150' y='-50' width='300' height='90' rx='22' fill='#F2C230'/><rect x='-150' y='70' width='300' height='90' rx='22' fill='#fff' stroke='#1B2421' stroke-width='6'/><rect x='-150' y='190' width='300' height='90' rx='22' fill='#fff' stroke='#1B2421' stroke-width='6'/>`)) + H.pill('🔗 binbindaily.com', H.C, H.CY + 290, v, 72) + `<g opacity='${u}'>${H.text('Channel page → first link', H.C, H.CY + 450, 52)}</g>`; }"
+ },
+ "caption": "👋 自我介紹時你會說 I'm come from Taiwan 嗎？\n\nam 和 come 不能放在一起！要這樣說：\n✅ I'm from Taiwan.\n✅ I come from Taiwan.\n❌ I'm come from Taiwan.\n\n問別人從哪裡來：\n✅ Where are you from?\n\n想每天玩一題英文？點頻道首頁的 binbindaily.com 👆",
+ "yt_title": "自我介紹別再說 I'm come from Taiwan！少一個字才對 👋 #Shorts",
+ "hashtags": "#英文 #英文學習 #常見錯誤 #英文口說 #打工度假 #遊學 #LearnEnglish #BinBinDaily"
+}
