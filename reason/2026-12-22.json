@@ -1,0 +1,195 @@
+{
+ "date": "2026-12-22",
+ "items": {
+  "2026-12-22": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "The Supreme Court has ruled that the Defence (Amendment) Bill 2026 is unconstitutional.",
+     "The President is consulting the Council of State before deciding whether to sign the contentious triple lock bill or refer it to the Supreme Court.",
+     "The Government has agreed to hold a referendum on Irish neutrality.",
+     "The Council of State has the power to block the triple lock bill."
+    ],
+    "a": 1,
+    "exp": "The passage opens by saying the President \"is scheduled to convene the Council of State ... in order to obtain advice regarding the constitutionality of a highly contentious defence bill\" and later that she must decide \"whether to sign the bill into law or refer it to the Supreme Court under Article 26\"."
+   },
+   {
+    "type": "infer",
+    "q": "Why might some opponents of the bill hesitate to want it referred to the Supreme Court?",
+    "opts": [
+     "Because the Council of State's advice would then become legally binding.",
+     "Because a referral would delay the bill beyond Christmas Day.",
+     "Because if the court upheld the bill, it could never again be challenged on constitutional grounds.",
+     "Because the Supreme Court has no power to examine defence legislation."
+    ],
+    "a": 2,
+    "exp": "The passage states that \"should the court uphold the bill, it would be permanently protected from subsequent constitutional challenges\", and People Before Profit \"has expressed apprehension about conferring lasting legal immunity on the law\"."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer list the positions of the different opposition parties in the final paragraph?",
+    "opts": [
+     "To show that the opposition is united in demanding a referral.",
+     "To argue that the bill should be put to a referendum.",
+     "To criticise the Government for ignoring the opposition.",
+     "To show that opponents of the bill disagree about what the President should do."
+    ],
+    "a": 3,
+    "exp": "The paragraph begins \"Opposition parties have adopted divergent positions\", then contrasts Aontú, which \"has advocated a referral\", with the Social Democrats and Greens, who \"acknowledge that its unconstitutionality is not self-evident\", and Labour, which \"will defer to the President\"."
+   }
+  ],
+  "2026-12-22-2": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "A survey finds that fear about the future among young people in Ireland has reached a new high, driven by housing and living costs, with many considering emigration.",
+     "Most young people in Ireland have already emigrated because of the housing crisis.",
+     "The Government has agreed to abolish sub-minimum wage rates for young workers.",
+     "Young people in cities are more worried about the future than those in rural areas."
+    ],
+    "a": 0,
+    "exp": "The survey \"found that 85% of respondents are fearful about their prospects\", \"the highest proportion recorded\", with concerns \"attributable to ... the housing shortage, the escalating cost of living\", and \"Emigration continues to be perceived as a viable alternative.\""
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about the general population's interest in relocating abroad?",
+    "opts": [
+     "It is higher than that of young urban people.",
+     "It is less than about 32%, since young urban people's figure of 63% is more than double it.",
+     "It has risen sharply in the last six months.",
+     "It was not measured in the survey."
+    ],
+    "a": 1,
+    "exp": "The passage says the 63% figure for urban 18 to 24-year-olds is \"more than double that of the general population\", which means the general population's figure must be below roughly a third."
+   },
+   {
+    "type": "tone",
+    "q": "Which best describes Kathryn Walsh's attitude towards young people moving abroad?",
+    "opts": [
+     "Enthusiastic and fully supportive",
+     "Dismissive and indifferent",
+     "Fearful and alarmist",
+     "Balanced but concerned that it is being forced by economic necessity"
+    ],
+    "a": 3,
+    "exp": "She accepts that \"living abroad may constitute a valuable opportunity\" but argues \"that it ought to be a matter of choice rather than economic necessity.\""
+   }
+  ],
+  "2026-12-22-3": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "Storm Chandra was the most damaging storm in Irish history.",
+     "Climate change had no clear effect on Ireland's weather in 2026.",
+     "A Maynooth University report warns that Ireland is not prepared for more frequent and severe extreme weather, much of it made more likely by climate change.",
+     "Ireland's 2026 summer drought was caused entirely by human activity."
+    ],
+    "a": 2,
+    "exp": "The report finds \"Ireland remains inadequately prepared for the increasing frequency and severity of extreme weather events\", and that several events \"would have been highly improbable, or indeed impossible, in a pre-industrial climate\"."
+   },
+   {
+    "type": "infer",
+    "q": "What does the passage suggest about the scientists' findings on the summer drought?",
+    "opts": [
+     "Climate change made the drought conditions more likely, but they could not prove that the lack of rain itself was caused by people.",
+     "They proved that human activity caused the shortage of rain.",
+     "They found that the drought was impossible without climate change.",
+     "They concluded that the drought was unrelated to temperatures."
+    ],
+    "a": 0,
+    "exp": "\"Summer drought conditions were approximately eight times more probable, although the deficit in rainfall itself could not be clearly attributed to human activity.\""
+   },
+   {
+    "type": "tone",
+    "q": "Which best describes the tone of the scientists quoted in the final paragraph?",
+    "opts": [
+     "Relaxed and reassuring",
+     "Urgent and warning",
+     "Uncertain and confused",
+     "Humorous and ironic"
+    ],
+    "a": 1,
+    "exp": "Professor Thorne \"stated that Ireland is not ready\", warning that 2027 is \"projected to be the warmest year on record globally by a considerable margin\", and Dr Bergin calls for \"a substantial and immediate reduction in fossil fuel consumption.\""
+   }
+  ],
+  "2026-12-22-4": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "The UK government has rejected any new funding for Northern Ireland.",
+     "Public sector workers in Northern Ireland have received their April pay rise.",
+     "An Assembly election has been called because of the budget dispute.",
+     "Northern Ireland's Finance Minister says a budget deal with the UK government is close, though others urge caution and conditions remain."
+    ],
+    "a": 3,
+    "exp": "Mr O'Dowd \"has asserted that prolonged negotiations ... have reached a conclusion\", yet the Northern Ireland Office stressed that \"nothing is agreed until everything is agreed\" and the offer \"is contingent upon the Executive generating £250 million in 2027-28 and £350 million in 2028-29.\""
+   },
+   {
+    "type": "infer",
+    "q": "Why might the multi-year nature of the deal be a concern?",
+    "opts": [
+     "Because the UK government may cancel it after one year.",
+     "Because departments have already spent the money.",
+     "Because a new Executive formed after the May Assembly election may have to honour commitments it did not make.",
+     "Because the deal only covers health and education."
+    ],
+    "a": 2,
+    "exp": "The passage notes \"A further concern is the multi-year nature of the commitment, given that an Assembly election is scheduled for May\", implying a future administration would be bound by the terms."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer mention that departments are limited to 95% of the previous year's allocation?",
+    "opts": [
+     "To show the pressure caused by the lack of an agreed budget.",
+     "To prove that departments are overspending.",
+     "To argue that the UK government's offer is too generous.",
+     "To explain why the Assembly election was moved to May."
+    ],
+    "a": 0,
+    "exp": "After saying \"the region has operated without an agreed budget\", the writer explains that departments \"have been constrained to contingency expenditure of up to 95% ... and are projected to deplete their funds early in the new year.\""
+   }
+  ],
+  "2026-12-22-world": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "The Ebola outbreak in Congo has been brought fully under control.",
+     "The WHO chief says Ebola is still spreading in conflict zones of eastern Congo and calls for humanitarian truces to stop it.",
+     "The M23 rebels have agreed to a six-month ceasefire.",
+     "A new Ebola vaccine has been approved for use in Kinshasa."
+    ],
+    "a": 1,
+    "exp": "Tedros said transmission \"persists in conflict zones\" and \"reiterated his appeal to the UN Security Council for humanitarian truces of no less than six months\", stating \"We need peace to stop Ebola.\""
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about the effect of the November attacks on the outbreak?",
+    "opts": [
+     "They had little effect, as contact tracing continued normally.",
+     "They mainly affected Kinshasa.",
+     "They made the outbreak worse, partly because fleeing patients and contacts could no longer be traced.",
+     "They led to the closure of all vaccine trial sites."
+    ],
+    "a": 2,
+    "exp": "\"Cases doubled and fatalities tripled following two attacks in November\", and \"a number of patients and roughly 1,000 high-risk contacts fled, thereby severely compromising contact tracing.\""
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer mention that six in ten deaths occur outside treatment centres?",
+    "opts": [
+     "To praise the quality of local hospitals.",
+     "To show that the vaccine trials have failed.",
+     "To suggest that the death toll figures are unreliable.",
+     "To highlight that many deaths happen where patients cannot get the timely treatment that greatly improves survival."
+    ],
+    "a": 3,
+    "exp": "The writer contrasts \"survival rates can reach 80% with timely treatment\" with the fact that \"six in ten deaths occur outside treatment centres\", stressing the importance of access to care."
+   }
+  ]
+ }
+}
