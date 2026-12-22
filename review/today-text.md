@@ -31,20 +31,20 @@ A2 P1 S3: The meeting is at 2.30pm at her home in Dublin, Áras an Uachtaráin.
     zh: 會議在下午2點30分於她在都柏林的官邸——總統府舉行。
 A2 P2 S1: They will talk about a new law on the army.
     zh: 他們將討論一項關於軍隊的新法律。
-A2 P2 S2: At the moment, Irish soldiers can only go on missions abroad if three groups say yes.
-    zh: 目前，愛爾蘭士兵只有在三方都同意時，才能到國外執行任務。
+A2 P2 S2: At the moment, more than 12 Irish soldiers can only go on missions abroad if three groups say yes.
+    zh: 目前，超過12名愛爾蘭士兵只有在三方都同意時，才能到國外執行任務。
 A2 P2 S3: These are the Government, the Dáil and the United Nations.
     zh: 這三方是政府、眾議院和聯合國。
 A2 P2 S4: People call this rule the triple lock.
     zh: 人們把這條規定叫做「三重鎖」。
-A2 P3 S1: The new law ends the need for a yes from the United Nations.
-    zh: 新法律取消了需要聯合國同意的規定。
+A2 P3 S1: The new law would end the need for a yes from the United Nations.
+    zh: 新法律將取消需要聯合國同意的規定。
 A2 P3 S2: The Government says one big country can stop a mission at the United Nations.
     zh: 政府說，一個大國就能在聯合國阻止一項任務。
 A2 P3 S3: Many opposition parties are against the new law.
     zh: 許多反對黨反對這項新法律。
 A2 P4 S1: By Christmas Day, she must decide to sign the law or send it to the Supreme Court.
-    zh: 在聖誕節前，她必須決定簽署這項法律，或把它送交最高法院。
+    zh: 她最遲必須在聖誕節當天決定簽署這項法律，或把它送交最高法院。
 A2 P4 S2: The court will then say if the law agrees with the Constitution.
     zh: 法院接著會判斷這項法律是否符合憲法。
 A2 P4 S3: Some parties want her to send it to the court, but others do not.
@@ -59,8 +59,8 @@ B1 P2 S1: The law, called the Defence (Amendment) Bill 2026, would remove part o
     zh: 這項名為《2026年國防（修正）法案》的法律，將取消被稱為「三重鎖」的規定中的一部分。
 B1 P2 S2: Under this rule, more than 12 Irish soldiers can only be sent overseas if the Government, the Dáil and the United Nations all agree.
     zh: 根據這項規定，超過12名愛爾蘭士兵要派往海外，必須經政府、眾議院和聯合國都同意。
-B1 P2 S3: The new law removes the need for a United Nations mandate.
-    zh: 新法律取消了需要聯合國授權的條件。
+B1 P2 S3: The new law would remove the need for a United Nations mandate.
+    zh: 新法律將取消需要聯合國授權的條件。
 B1 P3 S1: The Government says the change is necessary because one permanent member of the UN Security Council can block a peacekeeping mission with a veto.
     zh: 政府說這項改變是必要的，因為聯合國安理會的一個常任理事國可以用否決權阻止維和任務。
 B1 P3 S2: Critics say the change weakens Irish neutrality.
@@ -104,9 +104,9 @@ B2 P4 S1: The Council of State is made up of the Taoiseach, former taoisigh, sen
 B2 P4 S2: She must consult the council before referring a bill to the Supreme Court, but she is not bound by its advice.
     zh: 她在把法案提交最高法院之前必須諮詢委員會，但不受其建議約束。
 B2 P5 S1: The President has until Christmas Day to decide whether to sign the bill into law or refer it to the Supreme Court under Article 26 of the Constitution.
-    zh: 總統必須在聖誕節前決定，是簽署法案使其成為法律，還是依憲法第26條將其提交最高法院。
+    zh: 總統最遲必須在聖誕節當天決定，是簽署法案使其成為法律，還是依憲法第26條將其提交最高法院。
 B2 P5 S2: If the court upholds a referred bill, it can never be challenged in the courts again.
-    zh: 如果法院維持被提交的法案，它就再也不能在法院受到質疑。
+    zh: 如果法院裁定送審的法案合憲，日後就再也不能在法院對它提出質疑。
 B2 P6 S1: Opposition parties are split on what she should do.
     zh: 反對黨對她該怎麼做意見分裂。
 B2 P6 S2: Aontú leader Peadar Tóibín believes the bill should be referred, while the Social Democrats and the Green Party, despite opposing the law, say it is not obviously unconstitutional.
@@ -177,7 +177,7 @@ Q1 [main]: What is the main idea of the passage?
    C. The Government has agreed to hold a referendum on Irish neutrality.
    D. The Council of State has the power to block the triple lock bill.
    explanation: The passage opens by saying the President "is scheduled to convene the Council of State ... in order to obtain advice regarding the constitutionality of a highly contentious defence bill" and later that she must decide "whether to sign the bill into law or refer it to the Supreme Court under Article 26".
-Q2 [infer]: Why might some opponents of the bill hesitate to want it referred to the Supreme Court?
+Q2 [infer]: Why might some opponents of the bill not want it referred to the Supreme Court?
    A. Because the Council of State's advice would then become legally binding.
    B. Because a referral would delay the bill beyond Christmas Day.
    C. Because if the court upheld the bill, it could never again be challenged on constitutional grounds.  <- answer
@@ -199,7 +199,7 @@ file: articles/2026-12-22-2.json
 85% of Young People in Ireland Fear for Their Future, Poll Finds
 
 ## summaries
-- summaryEn: A poll says 85% of young people in Ireland are afraid about their future.
+- summaryEn: A poll says 85% of young people in Ireland are worried about their future.
 - summaryZh: 民調：85%愛爾蘭年輕人擔憂未來，創新高。
 - summaryJa: 世論調査で、アイルランドの若者の85%が将来に不安を感じていると分かり、過去最高となった。
 - summaryKo: 여론조사에서 아일랜드 젊은이의 85%가 미래를 두려워하는 것으로 나타나 최고치를 기록했다.
@@ -283,7 +283,7 @@ B2 P2 S2: Some 82% of respondents believe the housing crisis hits their age grou
     zh: 約82%的受訪者認為住房危機對他們這個年齡層的打擊比其他人更大，而83%的人對整體成本上漲也有同樣的感受。
 B2 P3 S1: Emigration remains on many young minds.
     zh: 移居國外仍是許多年輕人心中的念頭。
-B2 P3 S2: Among 18 to 34-year-olds living in rural areas, 86% think they could enjoy a better standard of living abroad.
+B2 P3 S2: Among 18- to 34-year-olds living in rural areas, 86% think they could enjoy a better standard of living abroad.
     zh: 在住在鄉村地區的18至34歲者中，86%認為他們在國外能享有更好的生活水準。
 B2 P3 S3: In towns and cities, 63% of those aged 18 to 24 said they would seriously consider leaving.
     zh: 在城鎮和城市，18至24歲的人中有63%說他們會認真考慮離開。
@@ -292,7 +292,7 @@ B2 P3 S4: Although this is slightly lower than six months ago, it is more than t
 B2 P4 S1: Kathryn Walsh, director of policy and advocacy at the NYCI, said the findings show that a growing number of young people are thinking about leaving the country.
     zh: NYCI政策與倡議主任凱瑟琳・沃爾什說，調查結果顯示越來越多年輕人在考慮離開這個國家。
 B2 P4 S2: She said moving abroad can be a wonderful opportunity when it is a choice rather than a necessity.
-    zh: 她說，當出國是一種選擇而非不得不然時，它可以是很棒的機會。
+    zh: 她說，如果移居海外是出於自願而非不得不然，它可以是很棒的機會。
 B2 P4 S3: The council is again calling on the Government to abolish lower minimum pay rates for young workers, improve access to secure employment and expand supported housing for young people at risk of homelessness.
     zh: 委員會再次呼籲政府廢除年輕勞工較低的最低工資標準、改善取得穩定工作的管道，並為有無家可歸風險的年輕人擴大支援型住房。
 
@@ -333,10 +333,10 @@ IELTS P2 S2: 82% of respondents maintain that the housing crisis disproportionat
     zh: 82%的受訪者堅稱住房危機不成比例地影響他們這個年齡族群，而83%的人對整體成本上漲也表達了相同看法。
 IELTS P3 S1: Emigration continues to be perceived as a viable alternative.
     zh: 移居國外仍被視為一個可行的替代選擇。
-IELTS P3 S2: Among 18 to 34-year-olds residing in rural areas, 86% believe that a superior standard of living could be attained abroad.
+IELTS P3 S2: Among 18- to 34-year-olds residing in rural areas, 86% believe that a superior standard of living could be attained abroad.
     zh: 在居住於鄉村地區的18至34歲者中，86%相信在國外可以達到更好的生活水準。
-IELTS P3 S3: Furthermore, 63% of 18 to 24-year-olds in urban areas indicated that they would seriously consider relocating, a figure marginally lower than six months previously but nevertheless more than double that of the general population.
-    zh: 此外，城市地區18至24歲的人中有63%表示會認真考慮遷居，這個數字比六個月前略低，但仍是一般民眾的兩倍以上。
+IELTS P3 S3: Furthermore, 63% of 18- to 24-year-olds in urban areas indicated that they would seriously consider relocating, a figure marginally lower than six months previously but nevertheless more than double that of the general population.
+    zh: 此外，城市地區18至24歲的人中有63%表示會認真考慮移居海外，這個數字比六個月前略低，但仍是一般民眾的兩倍以上。
 IELTS P4 S1: Kathryn Walsh, director of policy and advocacy at the NYCI, contended that the findings demonstrate a growing inclination among young people to leave.
     zh: NYCI政策與倡議主任凱瑟琳・沃爾什主張，調查結果顯示年輕人離開的意向日益增加。
 IELTS P4 S2: Although living abroad may constitute a valuable opportunity, she argued that it ought to be a matter of choice rather than economic necessity.
@@ -395,8 +395,8 @@ A2 P1 S3: Met Éireann and other groups helped them.
     zh: 愛爾蘭氣象局和其他團體協助了他們。
 A2 P2 S1: This year had many extreme events.
     zh: 今年發生了許多極端事件。
-A2 P2 S2: In January, Storm Chandra brought a week of heavy rain.
-    zh: 一月時，風暴錢德拉帶來了一整週的大雨。
+A2 P2 S2: In January, there was a week of heavy rain up to the day Storm Chandra came.
+    zh: 一月時，大雨連下了一整週，直到風暴錢德拉來襲那天。
 A2 P2 S3: There were bad floods in towns like Enniscorthy.
     zh: 恩尼斯科西等城鎮發生了嚴重水災。
 A2 P3 S1: The summer was the warmest on record.
@@ -423,8 +423,8 @@ B1 P1 S3: The work was supported by Met Éireann, Teagasc and the World Weather 
     zh: 這項研究獲得愛爾蘭氣象局、愛爾蘭農業與食品發展局及「世界天氣歸因」組織的支持。
 B1 P2 S1: The year started badly.
     zh: 這一年一開始就很糟。
-B1 P2 S2: In January, Storm Chandra brought a week of heavy rain, and rivers flooded homes and businesses in places such as Enniscorthy in Co Wexford.
-    zh: 一月時，風暴錢德拉帶來一整週的大雨，河水淹沒了韋克斯福德郡恩尼斯科西等地的住家和商店。
+B1 P2 S2: In January, a week of heavy rain ended with Storm Chandra, and rivers flooded homes and businesses in places such as Enniscorthy in Co Wexford.
+    zh: 一月時，大雨連下一週，直到風暴錢德拉來襲，河水淹沒了韋克斯福德郡恩尼斯科西等地的住家和商店。
 B1 P3 S1: The report says that climate change made Ireland's warmest summer on record about 40 times more likely.
     zh: 報告指出，氣候變遷讓愛爾蘭有紀錄以來最溫暖的夏天發生的可能性提高了約40倍。
 B1 P3 S2: The sea south of Ireland, called the Celtic Sea, had a heatwave that lasted a record 60 days.
@@ -445,8 +445,8 @@ B2 P1 S1: Ireland is not prepared for increasingly frequent and severe weather e
     zh: 根據梅努斯大學氣候研究人員的一份年終報告，愛爾蘭並未準備好面對日益頻繁且嚴重的極端天氣。
 B2 P1 S2: The study, carried out with support from Met Éireann, Teagasc and World Weather Attribution, examined what it called an exceptional year for Irish weather.
     zh: 這項研究在愛爾蘭氣象局、愛爾蘭農業與食品發展局及「世界天氣歸因」的支持下進行，檢視了他們所說愛爾蘭天氣異常的一年。
-B2 P2 S1: In January, Storm Chandra delivered a week of persistent heavy rain, causing severe flooding that devastated homes and businesses in towns including Enniscorthy.
-    zh: 一月時，風暴錢德拉帶來持續一週的大雨，造成嚴重水災，重創恩尼斯科西等城鎮的住家和商家。
+B2 P2 S1: In January, a week of persistent heavy rain, up to and including the day Storm Chandra struck, caused severe flooding that devastated homes and businesses in towns including Enniscorthy.
+    zh: 一月時，直到風暴錢德拉來襲當天為止持續一週的大雨，造成嚴重水災，重創恩尼斯科西等城鎮的住家和商家。
 B2 P3 S1: According to the researchers, several events in 2026 would have been unlikely or even impossible in the pre-industrial climate, which was about 1.4C cooler.
     zh: 研究人員表示，2026年的幾起事件在氣溫約低1.4°C的工業化前氣候中不太可能、甚至不可能發生。
 B2 P3 S2: Ireland's warmest summer on record was made around 40 times more likely by climate change, while a record 60-day marine heatwave in the Celtic Sea would have been all but impossible without it.
@@ -465,8 +465,8 @@ C1 P1 S1: Ireland is ill-equipped to cope with the escalating frequency and inte
     zh: 梅努斯大學的氣候科學家在一份年終評估中警告，愛爾蘭沒有能力應付頻率與強度不斷升高的極端天氣。
 C1 P1 S2: The research, backed by Met Éireann, Teagasc and World Weather Attribution, characterises 2026 as a year of exceptional climatic extremes.
     zh: 這項由愛爾蘭氣象局、愛爾蘭農業與食品發展局及「世界天氣歸因」支持的研究，將2026年定性為氣候極端異常的一年。
-C1 P2 S1: The year opened with Storm Chandra, whose relentless week-long downpours triggered severe flooding that wreaked havoc on homes and businesses in towns such as Enniscorthy.
-    zh: 這一年以風暴錢德拉揭開序幕，其長達一週、毫不停歇的傾盆大雨引發嚴重水災，對恩尼斯科西等城鎮的住家和商家造成重創。
+C1 P2 S1: The year opened with a relentless week of downpours culminating in Storm Chandra, which triggered severe flooding that wreaked havoc on homes and businesses in towns such as Enniscorthy.
+    zh: 這一年以長達一週、毫不停歇的傾盆大雨揭開序幕，大雨在風暴錢德拉來襲時達到高峰，引發嚴重水災，對恩尼斯科西等城鎮的住家和商家造成重創。
 C1 P3 S1: The researchers contend that a number of this year's events would have been improbable, or outright impossible, in a pre-industrial climate roughly 1.4C cooler than today's.
     zh: 研究人員主張，今年的多起事件若發生在比現今約低1.4°C的工業化前氣候中，將是不太可能甚至完全不可能的。
 C1 P3 S2: Climate change rendered Ireland's record-breaking summer approximately 40 times more likely, they found, while an unprecedented 60-day marine heatwave in the Celtic Sea would have been all but inconceivable without it.
@@ -485,8 +485,8 @@ IELTS P1 S1: According to a year-end report by climate researchers at Maynooth U
     zh: 根據梅努斯大學氣候研究人員的年終報告，面對極端天氣事件日益增加的頻率與嚴重性，愛爾蘭的準備仍然不足。
 IELTS P1 S2: The study, conducted with the support of Met Éireann, Teagasc and World Weather Attribution, characterises 2026 as a year of exceptional climatic extremes.
     zh: 這項在愛爾蘭氣象局、愛爾蘭農業與食品發展局及「世界天氣歸因」支持下進行的研究，將2026年定性為氣候極端異常的一年。
-IELTS P2 S1: Most notably, Storm Chandra produced a week of sustained heavy rainfall in January, resulting in severe flooding that caused substantial damage to homes and businesses in towns such as Enniscorthy.
-    zh: 最值得注意的是，風暴錢德拉在一月帶來持續一週的大量降雨，造成嚴重水災，使恩尼斯科西等城鎮的住家和商家蒙受重大損失。
+IELTS P2 S1: Most notably, a week of sustained heavy rainfall in January, culminating in Storm Chandra, resulted in severe flooding that caused substantial damage to homes and businesses in towns such as Enniscorthy.
+    zh: 最值得注意的是，一月持續一週的大量降雨在風暴錢德拉來襲時達到高峰，造成嚴重水災，使恩尼斯科西等城鎮的住家和商家蒙受重大損失。
 IELTS P3 S1: The researchers maintain that several of the year's events would have been highly improbable, or indeed impossible, in a pre-industrial climate approximately 1.4C cooler than at present.
     zh: 研究人員堅稱，今年的幾起事件若發生在比現今約低1.4°C的工業化前氣候中，將極不可能、甚至根本不可能。
 IELTS P3 S2: Their analysis indicates that climate change made Ireland's warmest summer on record roughly 40 times more likely, whereas an unprecedented 60-day marine heatwave in the Celtic Sea would have been virtually impossible in its absence.
@@ -544,8 +544,8 @@ A2 P1 S1: Northern Ireland has its own government at Stormont in Belfast.
     zh: 北愛爾蘭在貝爾法斯特的斯托蒙特有自己的政府。
 A2 P1 S2: It has had no agreed budget since April.
     zh: 自四月以來，它一直沒有通過的預算。
-A2 P1 S3: Now the Finance Minister, John O'Dowd, says talks with the UK government have ended with a deal.
-    zh: 現在財政部長約翰·奧多德表示，與英國政府的談判已經達成協議。
+A2 P1 S3: Now the Finance Minister, John O'Dowd, says talks with the UK government have ended.
+    zh: 現在財政部長約翰·奧多德表示，與英國政府的談判已經結束。
 A2 P2 S1: He will show the budget plan to other ministers on Tuesday.
     zh: 他將在星期二把預算計畫交給其他部長。
 A2 P2 S2: But the UK government says nothing is agreed yet.
@@ -573,7 +573,7 @@ B1 P1 S1: Northern Ireland's Finance Minister, John O'Dowd, says long talks with
 B1 P1 S2: Stormont is the devolved government of Northern Ireland, and it makes decisions on areas such as health and education.
     zh: 斯托蒙特是北愛爾蘭的地方自治政府，負責健康和教育等領域的決策。
 B1 P2 S1: Mr O'Dowd said he would bring a budget paper to the other ministers in the Executive on Tuesday.
-    zh: 奧多德先生說，他將在星期二把一份預算文件交給行政院的其他部長。
+    zh: 奧多德先生說，他將在星期二把一份預算文件交給北愛爾蘭行政當局的其他部長。
 B1 P2 S2: However, the UK government was more careful.
     zh: 不過，英國政府的態度比較謹慎。
 B1 P2 S3: It said it had made a fair offer of £1.5 billion over three years, but that nothing is agreed until everything is agreed.
@@ -582,8 +582,8 @@ B1 P2 S4: Deputy First Minister Emma Little-Pengelly of the DUP said it was too 
     zh: 民主統一黨的副首席部長艾瑪·利特爾－彭格利說，現在說談判結束還太早。
 B1 P3 S1: Northern Ireland has had no agreed budget since the financial year started in April.
     zh: 自從四月財政年度開始以來，北愛爾蘭一直沒有通過的預算。
-B1 P3 S2: Departments can spend only up to 95% of what they spent last year, and they are expected to run out of money in the new year.
-    zh: 各部門最多只能花去年支出的95%，預計在新年就會把錢用完。
+B1 P3 S2: Departments can spend only up to 95% of last year's budget, and they are expected to run out of money in the new year.
+    zh: 各部門最多只能花去年預算的95%，預計在新年就會把錢用完。
 B1 P3 S3: Tens of thousands of public workers have not received their April pay rise, and they are planning strikes.
     zh: 數以萬計的公共部門員工還沒拿到四月的加薪，他們正計劃罷工。
 B1 P3 S4: Mr O'Dowd says the deal would allow the pay rises.
@@ -603,7 +603,7 @@ B2 P1 S1: Northern Ireland's Finance Minister, John O'Dowd, says lengthy negotia
 B2 P1 S2: Stormont is the home of Northern Ireland's devolved government, which controls public services such as health and education.
     zh: 斯托蒙特是北愛爾蘭地方自治政府的所在地，掌管健康和教育等公共服務。
 B2 P2 S1: Mr O'Dowd said he would present a budget paper to the Executive on Tuesday and ask ministers to support it.
-    zh: 奧多德先生說，他將在星期二向行政院提交預算文件，並請各部長支持。
+    zh: 奧多德先生說，他將在星期二向北愛爾蘭行政當局提交預算文件，並請各部長支持。
 B2 P2 S2: The UK government, however, was more cautious.
     zh: 然而，英國政府態度較為謹慎。
 B2 P2 S3: The Northern Ireland Office said it had made a fair and significant offer of £1.5 billion over three years, adding that nothing is agreed until everything is agreed.
@@ -621,7 +621,7 @@ B2 P3 S4: Mr O'Dowd says the deal would make those increases possible.
 B2 P4 S1: The revised offer includes an extra £800 million this year, £500 million next year and £200 million the year after.
     zh: 修訂後的方案包括今年額外提供8億英鎊，明年5億英鎊，後年2億英鎊。
 B2 P4 S2: However, the UK wants the Executive to raise £250 million in 2027-28 and £350 million in 2028-29.
-    zh: 不過，英國希望行政院在2027至28年度籌措2.5億英鎊，在2028至29年度籌措3.5億英鎊。
+    zh: 不過，英國希望北愛爾蘭行政當局在2027至28年度籌措2.5億英鎊，在2028至29年度籌措3.5億英鎊。
 B2 P4 S3: Earlier suggestions included higher tuition fees, rates and public transport fares.
     zh: 先前的建議包括提高學費、地方稅和公共交通車資。
 B2 P4 S4: A three-year commitment is also a concern, with an Assembly election due in May.
@@ -633,7 +633,7 @@ C1 P1 S1: Northern Ireland's Finance Minister, John O'Dowd, has declared that pr
 C1 P1 S2: Stormont houses the region's devolved administration, which oversees public services including health and education.
     zh: 斯托蒙特是該地區地方自治政府的所在地，負責監管包括健康和教育在內的公共服務。
 C1 P2 S1: Mr O'Dowd intends to table a budget paper at the Executive on Tuesday and urge colleagues to endorse it.
-    zh: 奧多德先生打算在星期二向行政院提出預算文件，並敦促同僚予以認可。
+    zh: 奧多德先生打算在星期二向北愛爾蘭行政當局提出預算文件，並敦促同僚予以認可。
 C1 P2 S2: London, however, struck a more guarded tone.
     zh: 然而，倫敦方面語氣較為保留。
 C1 P2 S3: The Northern Ireland Office described its £1.5 billion package over three years as a fair and significant offer, while stressing that nothing is agreed until everything is agreed.
@@ -651,7 +651,7 @@ C1 P3 S4: Mr O'Dowd insists the deal would unlock those increases.
 C1 P4 S1: Under the reprofiled offer, an extra £800 million would be front-loaded into this year, followed by £500 million and then £200 million.
     zh: 根據重新安排撥款時程的方案，額外的8億英鎊將集中在今年撥付，接著是5億英鎊，然後是2億英鎊。
 C1 P4 S2: In return, the Executive would be expected to generate £250 million in 2027-28 and £350 million in 2028-29, with earlier proposals floating higher tuition fees, rates and public transport fares.
-    zh: 作為交換，行政院預計須在2027至28年度籌措2.5億英鎊，在2028至29年度籌措3.5億英鎊，先前的提案曾提出提高學費、地方稅和公共交通車資。
+    zh: 作為交換，北愛爾蘭行政當局預計須在2027至28年度籌措2.5億英鎊，在2028至29年度籌措3.5億英鎊，先前的提案曾提出提高學費、地方稅和公共交通車資。
 C1 P4 S3: The multi-year commitment remains a sticking point, given that an Assembly election looms in May.
     zh: 由於議會選舉將在五月到來，多年期的承諾仍然是一個爭議點。
 
@@ -661,7 +661,7 @@ IELTS P1 S1: Northern Ireland's Finance Minister, John O'Dowd, has asserted that
 IELTS P1 S2: Stormont is the seat of the region's devolved administration, which bears responsibility for substantial public services, including health and education.
     zh: 斯托蒙特是該地區地方自治政府的所在地，負責包括健康和教育在內的大量公共服務。
 IELTS P2 S1: Mr O'Dowd intends to present a budget paper to the Executive on Tuesday and to seek ministers' endorsement of its recommendations.
-    zh: 奧多德先生打算在星期二向行政院提交預算文件，並尋求部長們認可其中的建議。
+    zh: 奧多德先生打算在星期二向北愛爾蘭行政當局提交預算文件，並尋求部長們認可其中的建議。
 IELTS P2 S2: Nevertheless, the UK government adopted a considerably more cautious position.
     zh: 然而，英國政府採取了明顯更為謹慎的立場。
 IELTS P2 S3: The Northern Ireland Office characterised its £1.5 billion package over three years as a fair and significant offer, while emphasising that nothing is agreed until everything is agreed.
@@ -679,7 +679,7 @@ IELTS P3 S4: According to Mr O'Dowd, the agreement would enable these increases 
 IELTS P4 S1: The revised offer comprises an additional £800 million in the current year, £500 million in the following year and £200 million thereafter.
     zh: 修訂後的方案包括今年額外的8億英鎊、明年的5億英鎊，以及此後的2億英鎊。
 IELTS P4 S2: However, it is contingent upon the Executive generating £250 million in 2027-28 and £350 million in 2028-29.
-    zh: 然而，這取決於行政院能否在2027至28年度籌措2.5億英鎊，並在2028至29年度籌措3.5億英鎊。
+    zh: 然而，這取決於北愛爾蘭行政當局能否在2027至28年度籌措2.5億英鎊，並在2028至29年度籌措3.5億英鎊。
 IELTS P4 S3: A further concern is the multi-year nature of the commitment, given that an Assembly election is scheduled for May.
     zh: 另一個擔憂是這項承諾的多年期性質，因為議會選舉預定在五月舉行。
 
