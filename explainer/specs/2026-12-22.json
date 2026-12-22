@@ -1,0 +1,214 @@
+{
+ "date": "2026-12-22",
+ "article": "2026-12-22",
+ "region": "IE",
+ "hosts": [
+  "niamh",
+  "luca"
+ ],
+ "title": "WHY UNLOCK THE ARMY?",
+ "titleZh": "三重鎖要拆掉嗎？",
+ "summaryZh": "總統今天召開國務委員會，決定是否將取消聯合國授權的三重鎖法案送交最高法院。",
+ "lines": [
+  {
+   "who": "A",
+   "scene": 0,
+   "en": "Ireland's President faces a big decision before Christmas.",
+   "zh": "愛爾蘭總統在聖誕節前要做一個重大決定。",
+   "key": [
+    "President",
+    "decision"
+   ]
+  },
+  {
+   "who": "B",
+   "scene": 1,
+   "en": "About what?",
+   "zh": "什麼決定？",
+   "key": [
+    "what"
+   ]
+  },
+  {
+   "who": "A",
+   "scene": 1,
+   "en": "A defence law. Now, over twelve Irish soldiers can only go abroad if the Government, the Dáil and the UN agree.",
+   "zh": "一項國防法。目前超過 12 名愛爾蘭士兵要出國，必須政府、眾議院和聯合國都同意。",
+   "key": [
+    "soldiers",
+    "abroad"
+   ]
+  },
+  {
+   "who": "A",
+   "scene": 1,
+   "en": "People call this the triple lock.",
+   "zh": "大家把這叫做「三重鎖」。",
+   "key": [
+    "triple",
+    "lock"
+   ]
+  },
+  {
+   "who": "B",
+   "scene": 2,
+   "en": "What does the new law change?",
+   "zh": "那新法律改了什麼？",
+   "key": [
+    "change"
+   ]
+  },
+  {
+   "who": "A",
+   "scene": 2,
+   "en": "It drops the UN part. The Government says one big country can block missions with a veto. Critics say it weakens Irish neutrality.",
+   "zh": "它拿掉聯合國這一關。政府說一個大國就能用否決權擋下任務；批評者說這削弱了愛爾蘭的中立。",
+   "key": [
+    "veto",
+    "neutrality"
+   ]
+  },
+  {
+   "who": "A",
+   "scene": 3,
+   "en": "The Dáil passed it, eighty nine votes to seventy six.",
+   "zh": "眾議院以 89 票對 76 票通過。",
+   "key": [
+    "passed",
+    "votes"
+   ]
+  },
+  {
+   "who": "B",
+   "scene": 4,
+   "en": "So what happens next?",
+   "zh": "那接下來呢？",
+   "key": [
+    "next"
+   ]
+  },
+  {
+   "who": "A",
+   "scene": 4,
+   "en": "Today she meets her advisers. By Christmas Day, she must sign the law or send it to the Supreme Court.",
+   "zh": "她今天會見顧問團。聖誕節前，她必須簽署法律，或送交最高法院。",
+   "key": [
+    "sign",
+    "Supreme",
+    "Court"
+   ]
+  },
+  {
+   "who": "A",
+   "scene": 5,
+   "en": "If the court says it is constitutional, nobody can challenge it again.",
+   "zh": "如果法院判定合憲，以後就再也沒有人能挑戰它。",
+   "key": [
+    "constitutional",
+    "challenge"
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "t": "icon",
+   "icon": "law",
+   "stamp": "SIGN?",
+   "note": "總統要決定簽不簽",
+   "anim": "pulse",
+   "at": "decision"
+  },
+  {
+   "t": "list",
+   "items": [
+    {
+     "icon": "government",
+     "text": "THE GOVERNMENT",
+     "at": "Government"
+    },
+    {
+     "icon": "ballot",
+     "text": "THE DÁIL",
+     "at": "Dáil"
+    },
+    {
+     "icon": "globe",
+     "text": "THE UN",
+     "at": "UN"
+    }
+   ],
+   "at": "soldiers"
+  },
+  {
+   "t": "versus",
+   "left": {
+    "icon": "globe",
+    "label": "NO UN VETO"
+   },
+   "right": {
+    "icon": "heart",
+    "label": "KEEP NEUTRALITY"
+   },
+   "at": "veto"
+  },
+  {
+   "t": "compare",
+   "items": [
+    {
+     "label": "YES",
+     "value": 89,
+     "text": "89"
+    },
+    {
+     "label": "NO",
+     "value": 76,
+     "text": "76"
+    }
+   ],
+   "highlight": 0,
+   "at": "passed"
+  },
+  {
+   "t": "timeline",
+   "points": [
+    {
+     "when": "TODAY",
+     "text": "MEETS ADVISERS",
+     "at": "Today"
+    },
+    {
+     "when": "DEC 25",
+     "text": "SIGN OR COURT",
+     "at": "Christmas"
+    }
+   ],
+   "at": "Today"
+  },
+  {
+   "t": "icon",
+   "icon": "law",
+   "stamp": "FINAL",
+   "note": "合憲就不能再挑戰",
+   "anim": "shake",
+   "at": "constitutional"
+  }
+ ],
+ "vocab": [
+  [
+   "defence",
+   "國防"
+  ],
+  [
+   "veto",
+   "否決權"
+  ],
+  [
+   "neutrality",
+   "中立"
+  ],
+  [
+   "constitutional",
+   "合憲的"
+  ]
+ ]
+}
