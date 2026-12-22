@@ -1,1077 +1,704 @@
-# BinBin TEXT proofreading — 2026-12-21
-date: 2026-12-21 | 7 articles | read this WHOLE file, it is the complete job for today
+# BinBin TEXT proofreading — 2026-12-22
+date: 2026-12-22 | 4 articles | read this WHOLE file, it is the complete job for today
 
-# 2026-12-21  (Ireland national)
-date: 2026-12-21 | rank: 1 | topic: 住房 | main level: B2
-file: articles/2026-12-21.json
+# 2026-12-22  (Ireland national)
+date: 2026-12-22 | rank: 1 | topic: 政治 | main level: B2
+file: articles/2026-12-22.json
 
 ## title
-More Than a Third of Homeless Families in Dublin Have Waited Over Two Years for a Home
+President Meets Council of State Today to Decide on Triple Lock Bill
 
 ## summaries
-- summaryEn: Over a third of homeless families in Dublin have waited more than two years for a home.
-- summaryZh: 都柏林逾三分之一無家可歸家庭已在緊急收容處所住超過兩年。
-- summaryJa: ダブリンのホームレス家庭の3分の1以上が、2年以上緊急宿泊施設で暮らしている。
-- summaryKo: 더블린 노숙 가정의 3분의 1 이상이 2년 넘게 긴급 숙소에서 지내고 있다.
-- summaryEs: Más de un tercio de las familias sin hogar de Dublín llevan más de dos años en alojamiento de emergencia.
-- summaryHi: डबलिन में आपातकालीन आवास में रह रहे एक-तिहाई से अधिक परिवार दो साल से ज़्यादा समय से घर का इंतज़ार कर रहे हैं।
+- summaryEn: The President meets her advisers today to decide what to do with the new triple lock law.
+- summaryZh: 總統今天召開國務委員會，決定是否將三重鎖法案送交最高法院。
+- summaryJa: 大統領は今日、国家評議会に諮り、「トリプルロック」廃止法案を最高裁に付託するか判断する。
+- summaryKo: 대통령이 오늘 국가평의회를 열어 '트리플 락' 폐지 법안을 대법원에 회부할지 결정한다.
+- summaryEs: La presidenta consulta hoy al Consejo de Estado antes de decidir si envía al Tribunal Supremo la ley que elimina el «triple bloqueo».
+- summaryHi: राष्ट्रपति आज काउंसिल ऑफ़ स्टेट से सलाह लेंगी कि ट्रिपल लॉक विधेयक सुप्रीम कोर्ट भेजा जाए या नहीं।
 
 ## sources
-- RTÉ News: https://www.rte.ie/news/2026/1220/1603547-ipas-homelessness/
-- TheJournal.ie: https://www.thejournal.ie/dublin-family-homelessness-crisis-7264984-Dec2026/
+- The Irish Times: https://www.irishtimes.com/politics/2026/12/21/opposition-divided-on-whether-president-should-refer-triple-lock-bill-to-supreme-court/
+- RTÉ News: https://www.rte.ie/news/politics/2026/1218/1603360-triple-lock-ireland/
 
 ## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
 
 ## level A2
-A2 P1 S1: Many families in Dublin have no home of their own.
-    zh: 都柏林有許多家庭沒有自己的家。
-A2 P1 S2: They live in emergency accommodation, such as hotels and hostels.
-    zh: 他們住在緊急收容處所，例如飯店和收容所。
-A2 P1 S3: Now, about 37% of these families have waited there for more than two years.
-    zh: 現在，這些家庭中約有37%已經在那裡等了兩年以上。
-A2 P2 S1: Mary Hayes runs the Dublin Region Homeless Executive.
-    zh: 瑪麗・海斯主管都柏林地區遊民服務署。
-A2 P2 S2: She spoke on RTÉ radio on Sunday.
-    zh: 她週日在愛爾蘭廣播電視台的廣播節目中發言。
-A2 P2 S3: She said big families have the biggest problem.
-    zh: 她說，大家庭的問題最嚴重。
-A2 P2 S4: There are not many homes with three or four bedrooms, and many people want them.
-    zh: 有三或四間臥室的房子不多，而很多人都想要。
-A2 P3 S1: The main reason families lose their homes is eviction.
-    zh: 家庭失去住所的主要原因是被房東趕走。
-A2 P3 S2: This is about 41% of cases this year.
-    zh: 這約占今年案例的41%。
-A2 P3 S3: Across Ireland, 18,185 people are homeless, including almost 6,000 children.
-    zh: 全愛爾蘭有18,185人無家可歸，其中包括將近6,000名兒童。
-A2 P4 S1: There is some good news.
-    zh: 也有一些好消息。
-A2 P4 S2: Fewer single people are becoming homeless.
-    zh: 變成無家可歸的單身人士變少了。
-A2 P4 S3: Ms Hayes says this is because fewer people are coming into IPAS centres for asylum seekers.
-    zh: 海斯女士說，這是因為進入IPAS尋求庇護者收容中心的人變少了。
+A2 P1 S1: Today the President of Ireland, Catherine Connolly, will meet a special group of advisers.
+    zh: 今天，愛爾蘭總統凱瑟琳·康諾利將會見一個特別的顧問團體。
+A2 P1 S2: This group is called the Council of State.
+    zh: 這個團體叫做國務委員會。
+A2 P1 S3: The meeting is at 2.30pm at her home in Dublin, Áras an Uachtaráin.
+    zh: 會議在下午2點30分於她在都柏林的官邸——總統府舉行。
+A2 P2 S1: They will talk about a new law on the army.
+    zh: 他們將討論一項關於軍隊的新法律。
+A2 P2 S2: At the moment, Irish soldiers can only go on missions abroad if three groups say yes.
+    zh: 目前，愛爾蘭士兵只有在三方都同意時，才能到國外執行任務。
+A2 P2 S3: These are the Government, the Dáil and the United Nations.
+    zh: 這三方是政府、眾議院和聯合國。
+A2 P2 S4: People call this rule the triple lock.
+    zh: 人們把這條規定叫做「三重鎖」。
+A2 P3 S1: The new law ends the need for a yes from the United Nations.
+    zh: 新法律取消了需要聯合國同意的規定。
+A2 P3 S2: The Government says one big country can stop a mission at the United Nations.
+    zh: 政府說，一個大國就能在聯合國阻止一項任務。
+A2 P3 S3: Many opposition parties are against the new law.
+    zh: 許多反對黨反對這項新法律。
+A2 P4 S1: By Christmas Day, she must decide to sign the law or send it to the Supreme Court.
+    zh: 在聖誕節前，她必須決定簽署這項法律，或把它送交最高法院。
+A2 P4 S2: The court will then say if the law agrees with the Constitution.
+    zh: 法院接著會判斷這項法律是否符合憲法。
+A2 P4 S3: Some parties want her to send it to the court, but others do not.
+    zh: 有些政黨希望她把法案送交法院，但其他政黨不希望。
 
 ## level B1
-B1 P1 S1: More than a third of homeless families in Dublin have been living in emergency accommodation for over two years, according to the head of the city's homeless service.
-    zh: 據都柏林市遊民服務的負責人表示，該市超過三分之一的無家可歸家庭已在緊急收容處所住了兩年以上。
-B1 P2 S1: Mary Hayes, chief executive of the Dublin Region Homeless Executive, told RTÉ's This Week programme on Sunday that about 37% of families in emergency accommodation have waited more than two years for a home.
-    zh: 都柏林地區遊民服務署執行長瑪麗・海斯週日在RTÉ的《This Week》節目中表示，住在緊急收容處所的家庭中約有37%已等候住處超過兩年。
-B1 P2 S2: She said this number is still growing.
-    zh: 她說，這個數字仍在增加。
-B1 P3 S1: Large families find it hardest to move on.
-    zh: 大家庭最難搬出去。
-B1 P3 S2: Homes with three or four bedrooms are in high demand, but there are very few of them.
-    zh: 三房或四房的住宅需求很高，但數量非常少。
-B1 P4 S1: The biggest reason families become homeless in Dublin is that their landlord ends their tenancy.
-    zh: 在都柏林，家庭變成無家可歸的最大原因是房東終止租約。
-B1 P4 S2: Notices to leave and evictions caused about 41% of new cases this year.
-    zh: 今年約41%的新案例是因為遷出通知和驅逐造成的。
-B1 P4 S3: Ms Hayes said domestic violence is also becoming a bigger reason.
-    zh: 海斯女士說，家庭暴力也正成為越來越重要的原因。
-B1 P4 S4: Across the country, 18,185 people are homeless, including almost 6,000 children.
-    zh: 全國有18,185人無家可歸，其中包括將近6,000名兒童。
-B1 P5 S1: However, the number of single people who become homeless is now falling.
-    zh: 不過，變成無家可歸的單身人士數量正在下降。
-B1 P5 S2: Ms Hayes linked this to the lower number of people arriving in International Protection Accommodation Services (IPAS) centres.
-    zh: 海斯女士認為這與進入國際保護收容服務（IPAS）中心的人數減少有關。
-B1 P5 S3: People leaving IPAS after getting permission to stay in Ireland made up 19% of single adults who became homeless this year, down from 25%.
-    zh: 在今年無家可歸的單身成年人中，獲准留在愛爾蘭後離開IPAS的人占19%，低於先前的25%。
-B1 P6 S1: To free up larger homes, Dublin City Council is asking older people living in big houses to move to smaller, newer and warmer homes.
-    zh: 為了騰出較大的住宅，都柏林市議會鼓勵住在大房子的長者搬到較小、較新且較溫暖的住所。
-B1 P6 S2: Those who move get a €2,000 credit.
-    zh: 搬家的人可獲得2,000歐元的補助。
-B1 P6 S3: Ms Hayes said older people have reacted well, but building more homes will take time.
-    zh: 海斯女士說，長者們反應良好，但興建更多住宅需要時間。
-B1 P6 S4: She admitted that many homeless families today do not feel much hope.
-    zh: 她承認，如今許多無家可歸的家庭感受不到什麼希望。
+B1 P1 S1: President Catherine Connolly will meet the Council of State this afternoon to get advice on a controversial new defence law.
+    zh: 凱瑟琳·康諾利總統今天下午將會見國務委員會，就一項有爭議的國防新法聽取建議。
+B1 P1 S2: The meeting begins at 2.30pm at Áras an Uachtaráin, the official home of the President in Dublin.
+    zh: 會議下午2點30分在總統位於都柏林的官邸——總統府開始。
+B1 P2 S1: The law, called the Defence (Amendment) Bill 2026, would remove part of a rule known as the triple lock.
+    zh: 這項名為《2026年國防（修正）法案》的法律，將取消被稱為「三重鎖」的規定中的一部分。
+B1 P2 S2: Under this rule, more than 12 Irish soldiers can only be sent overseas if the Government, the Dáil and the United Nations all agree.
+    zh: 根據這項規定，超過12名愛爾蘭士兵要派往海外，必須經政府、眾議院和聯合國都同意。
+B1 P2 S3: The new law removes the need for a United Nations mandate.
+    zh: 新法律取消了需要聯合國授權的條件。
+B1 P3 S1: The Government says the change is necessary because one permanent member of the UN Security Council can block a peacekeeping mission with a veto.
+    zh: 政府說這項改變是必要的，因為聯合國安理會的一個常任理事國可以用否決權阻止維和任務。
+B1 P3 S2: Critics say the change weakens Irish neutrality.
+    zh: 批評者說，這項改變削弱了愛爾蘭的中立。
+B1 P3 S3: The Dáil passed the bill by 89 votes to 76, and the Seanad approved it by 33 votes to 17 last Friday.
+    zh: 眾議院以89票對76票通過了法案，參議院則在上週五以33票對17票批准了它。
+B1 P4 S1: The Council of State includes the Taoiseach, former taoisigh, the Chief Justice and seven people chosen by the President.
+    zh: 國務委員會包括總理、前總理們、首席大法官，以及七名由總統挑選的人。
+B1 P4 S2: The President must listen to its advice, but she does not have to follow it.
+    zh: 總統必須聽取委員會的建議，但不一定要照做。
+B1 P5 S1: By Christmas Day, she must decide whether to sign the bill or send it to the Supreme Court to check if it agrees with the Constitution.
+    zh: 在聖誕節前，她必須決定是簽署法案，還是把它送交最高法院，檢查它是否符合憲法。
+B1 P5 S2: If the court says the law is constitutional, nobody can challenge it in court again.
+    zh: 如果法院判定這項法律合憲，就再也沒有人能在法院對它提出質疑。
+B1 P6 S1: Opposition parties are divided.
+    zh: 反對黨意見分歧。
+B1 P6 S2: Aontú says the President should send the bill to the court.
+    zh: Aontú黨說總統應該把法案送交法院。
+B1 P6 S3: The Social Democrats and the Greens oppose the law, but they say it is not clearly unconstitutional.
+    zh: 社會民主黨和綠黨反對這項法律，但他們說它並不明顯違憲。
+B1 P6 S4: People Before Profit is worried that a court decision could protect the law from future challenges.
+    zh: 人民先於利潤黨擔心，法院的裁決可能使這項法律免於日後的質疑。
+B1 P6 S5: Independent Ireland wants a referendum, but the Government has ruled this out.
+    zh: 愛爾蘭獨立黨希望舉行公投，但政府已經排除了這個做法。
 
 ## level B2
-B2 P1 S1: More than a third of families in emergency accommodation in Dublin have been there for over two years, the head of the capital's homeless service has said.
-    zh: 首都遊民服務的負責人表示，都柏林住在緊急收容處所的家庭中，超過三分之一已在那裡住了兩年以上。
-B2 P2 S1: Speaking on RTÉ's This Week programme on Sunday, Mary Hayes, chief executive of the Dublin Region Homeless Executive, said around 37% of families in emergency accommodation had been waiting more than two years for a home, and that the proportion was continuing to rise.
-    zh: 都柏林地區遊民服務署執行長瑪麗・海斯週日在RTÉ的《This Week》節目中表示，住在緊急收容處所的家庭約有37%已等候住處超過兩年，而且這個比例還在持續上升。
-B2 P3 S1: Families who need three- or four-bedroom homes are the most difficult to house, she explained, because demand for such properties is high and supply is limited.
-    zh: 她解釋，需要三房或四房住宅的家庭最難安置，因為這類房屋需求高而供應有限。
-B2 P3 S2: As a result, many families are staying in emergency accommodation for longer.
-    zh: 因此，許多家庭待在緊急收容處所的時間變得更長。
-B2 P4 S1: Notices of termination and evictions remain the main cause of family homelessness in Dublin, accounting for around 41% of cases this year.
-    zh: 終止租約通知和驅逐仍是都柏林家庭無家可歸的主因，約占今年案例的41%。
-B2 P4 S2: Ms Hayes said domestic violence has also become an increasingly significant factor.
-    zh: 海斯女士說，家庭暴力也已成為越來越重要的因素。
-B2 P4 S3: Nationally, 18,185 people are homeless, almost 6,000 of them children.
-    zh: 全國有18,185人無家可歸，其中將近6,000人是兒童。
-B2 P5 S1: In contrast, new presentations by single people have started to fall.
-    zh: 相較之下，單獨求助的成年人新增個案已開始減少。
-B2 P5 S2: Ms Hayes described a direct link between this decline and the reduced number of people entering International Protection Accommodation Services (IPAS).
-    zh: 海斯女士指出，這種下降與進入國際保護收容服務（IPAS）的人數減少直接相關。
-B2 P5 S3: People leaving IPAS after being granted permission to remain accounted for 19% of single adults presenting as homeless this year, compared with 25% the previous year.
-    zh: 在今年以無家可歸身分求助的單身成年人中，獲准留居後離開IPAS的人占19%，前一年則為25%。
-B2 P6 S1: Dublin City Council's right-sizing scheme encourages older residents in large homes to move to smaller, more energy-efficient properties, freeing up family homes.
-    zh: 都柏林市議會的「換屋」方案鼓勵住在大房子的年長居民搬到較小、更節能的住所，以騰出家庭住宅。
-B2 P6 S2: Participants receive a €2,000 credit.
-    zh: 參與者可獲得2,000歐元的補助。
-B2 P6 S3: While older households have responded positively, Ms Hayes warned that delivering more housing will take time, and admitted that families in homeless services today are unlikely to feel hopeful.
-    zh: 雖然年長住戶反應正面，但海斯女士警告，提供更多住房需要時間，並承認如今在遊民服務中的家庭不太可能抱有希望。
+B2 P1 S1: President Catherine Connolly will meet the Council of State at 2.30pm today at Áras an Uachtaráin to hear its views on whether a contested defence bill is compatible with the Constitution.
+    zh: 凱瑟琳·康諾利總統將於今天下午2點30分在總統府會見國務委員會，聽取委員們對一項具爭議的國防法案是否符合憲法的看法。
+B2 P2 S1: The Defence (Amendment) Bill 2026 would scrap the UN element of the so-called triple lock.
+    zh: 《2026年國防（修正）法案》將廢除所謂「三重鎖」中的聯合國部分。
+B2 P2 S2: At present, a group of more than 12 Irish troops can be deployed overseas only with the approval of the Government and the Dáil, and with a mandate from the United Nations.
+    zh: 目前，一支超過12人的愛爾蘭部隊必須經政府和眾議院批准，並取得聯合國授權，才能被派往海外。
+B2 P2 S3: The bill passed the Dáil by 89 votes to 76 and cleared the Seanad by 33 votes to 17 on Friday.
+    zh: 這項法案在眾議院以89票對76票通過，並於週五在參議院以33票對17票過關。
+B2 P3 S1: The Government argues that the current system allows a single permanent member of the UN Security Council to block Irish participation in peacekeeping missions by using its veto.
+    zh: 政府主張，現行制度讓聯合國安理會的單一常任理事國可以動用否決權，阻止愛爾蘭參與維和任務。
+B2 P3 S2: Opponents claim the change undermines long-standing Irish neutrality.
+    zh: 反對者則聲稱，這項改變削弱了愛爾蘭長期以來的中立。
+B2 P4 S1: The Council of State is made up of the Taoiseach, former taoisigh, senior judges including the Chief Justice, and seven members appointed by the President.
+    zh: 國務委員會由總理、前總理們、包括首席大法官在內的資深法官，以及七名由總統任命的成員組成。
+B2 P4 S2: She must consult the council before referring a bill to the Supreme Court, but she is not bound by its advice.
+    zh: 她在把法案提交最高法院之前必須諮詢委員會，但不受其建議約束。
+B2 P5 S1: The President has until Christmas Day to decide whether to sign the bill into law or refer it to the Supreme Court under Article 26 of the Constitution.
+    zh: 總統必須在聖誕節前決定，是簽署法案使其成為法律，還是依憲法第26條將其提交最高法院。
+B2 P5 S2: If the court upholds a referred bill, it can never be challenged in the courts again.
+    zh: 如果法院維持被提交的法案，它就再也不能在法院受到質疑。
+B2 P6 S1: Opposition parties are split on what she should do.
+    zh: 反對黨對她該怎麼做意見分裂。
+B2 P6 S2: Aontú leader Peadar Tóibín believes the bill should be referred, while the Social Democrats and the Green Party, despite opposing the law, say it is not obviously unconstitutional.
+    zh: Aontú黨黨魁佩達·托賓認為應該提交法案，而社會民主黨和綠黨雖然反對這項法律，卻說它並不明顯違憲。
+B2 P6 S3: People Before Profit fears a referral could give the law permanent protection.
+    zh: 人民先於利潤黨擔心，提交法院可能讓這項法律獲得永久保護。
+B2 P6 S4: Labour says it will trust the President, and Sinn Féin says it does not comment on her work.
+    zh: 工黨說會信任總統，新芬黨則說不評論總統的工作。
+B2 P6 S5: Independent Ireland has called for a referendum, which the Government has ruled out.
+    zh: 愛爾蘭獨立黨呼籲舉行公投，但政府已排除這個選項。
 
 ## level C1
-C1 P1 S1: More than a third of families housed in emergency accommodation in Dublin have languished there for upwards of two years, according to the head of the capital's homeless service.
-    zh: 據首都遊民服務負責人表示，都柏林住在緊急收容處所的家庭中，超過三分之一已苦苦滯留兩年以上。
-C1 P2 S1: Appearing on RTÉ's This Week programme on Sunday, Mary Hayes, chief executive of the Dublin Region Homeless Executive, said roughly 37% of families in emergency accommodation had been waiting more than two years for a permanent home, a share she said was still climbing.
-    zh: 都柏林地區遊民服務署執行長瑪麗・海斯週日上RTÉ的《This Week》節目時表示，住在緊急收容處所的家庭約有37%已等待永久住所超過兩年，她說這個比例仍在攀升。
-C1 P3 S1: Families requiring three- or four-bedroom homes are the hardest to place, she noted, as such properties are both in fierce demand and in short supply.
-    zh: 她指出，需要三房或四房住宅的家庭最難安置，因為這類房屋既需求殷切又供應短缺。
-C1 P3 S2: This bottleneck is prolonging stays in emergency accommodation.
-    zh: 這個瓶頸正延長家庭待在緊急收容處所的時間。
-C1 P4 S1: Notices of termination and evictions remain the chief driver of family homelessness in the capital, underlying some 41% of cases this year, while domestic violence has emerged as an increasingly prominent factor.
-    zh: 終止租約通知和驅逐仍是首都家庭無家可歸的主要推手，構成今年約41%案例的原因，而家庭暴力也已成為日益突出的因素。
-C1 P4 S2: Nationwide, 18,185 people are homeless, almost 6,000 of whom are children.
-    zh: 全國有18,185人無家可歸，其中將近6,000人是兒童。
-C1 P5 S1: By contrast, presentations by single people have begun to taper off.
-    zh: 相較之下，單身人士的求助案例已開始逐漸減少。
-C1 P5 S2: Ms Hayes pointed to a direct correlation between this trend and the dwindling number of arrivals into International Protection Accommodation Services (IPAS).
-    zh: 海斯女士指出，這個趨勢與進入國際保護收容服務（IPAS）的人數日漸減少直接相關。
-C1 P5 S3: Those leaving IPAS after securing permission to remain accounted for 19% of single adults presenting as homeless this year, down from 25% the year before.
-    zh: 在今年以無家可歸身分求助的單身成年人中，取得留居許可後離開IPAS的人占19%，低於前一年的25%。
-C1 P6 S1: Meanwhile, Dublin City Council's right-sizing initiative offers older residents of large homes a €2,000 credit to relocate to smaller, more energy-efficient dwellings, thereby freeing up family-sized properties.
-    zh: 與此同時，都柏林市議會的「換屋」計畫提供大房子的年長居民2,000歐元補助，讓他們搬到較小、更節能的住所，從而騰出適合家庭的住宅。
-C1 P6 S2: Although uptake has been encouraging, Ms Hayes cautioned that bolstering supply would take time, conceding that families currently in homeless services are unlikely to feel much hope.
-    zh: 雖然參與情況令人鼓舞，但海斯女士提醒，增加供應需要時間，並承認目前在遊民服務中的家庭恐怕感受不到多少希望。
+C1 P1 S1: President Catherine Connolly will convene the Council of State at Áras an Uachtaráin at 2.30pm today to seek counsel on whether a fiercely contested defence bill passes constitutional muster.
+    zh: 凱瑟琳·康諾利總統今天下午2點30分將在總統府召集國務委員會，徵詢一項激烈爭議的國防法案是否合乎憲法標準。
+C1 P2 S1: The Defence (Amendment) Bill 2026 would dismantle the UN pillar of the triple lock, the long-established mechanism under which deployments of more than 12 Irish troops abroad require the consent of the Government, the Dáil and a United Nations mandate.
+    zh: 《2026年國防（修正）法案》將拆除「三重鎖」中的聯合國支柱；這個由來已久的機制規定，派遣超過12名愛爾蘭士兵出國，須取得政府、眾議院同意以及聯合國授權。
+C1 P2 S2: The legislation cleared the Dáil by 89 votes to 76 and was approved by the Seanad, by 33 votes to 17, on Friday.
+    zh: 該法案在眾議院以89票對76票通過，並於週五獲參議院以33票對17票批准。
+C1 P3 S1: Ministers contend that the existing arrangement effectively hands a veto over Irish peacekeeping to any one of the five permanent members of the UN Security Council.
+    zh: 部長們主張，現行安排實際上把愛爾蘭維和行動的否決權交給了聯合國安理會五個常任理事國中的任何一國。
+C1 P3 S2: Critics counter that scrapping the requirement erodes a cornerstone of Irish neutrality.
+    zh: 批評者反駁說，廢除這項要求會侵蝕愛爾蘭中立的基石。
+C1 P4 S1: Comprising the Taoiseach, former holders of that office, the Chief Justice and seven presidential appointees, the council must be consulted before any referral, although its advice is in no way binding on the President.
+    zh: 委員會由總理、曾任此職者、首席大法官和七名總統任命者組成；任何提交之前都必須諮詢它，儘管它的建議對總統毫無約束力。
+C1 P5 S1: She has until Christmas Day to determine whether to sign the bill or refer it to the Supreme Court under Article 26.
+    zh: 她必須在聖誕節前決定簽署法案，或依第26條將其提交最高法院。
+C1 P5 S2: Crucially, a bill upheld following such a referral becomes immune from any future constitutional challenge.
+    zh: 關鍵在於，經過這種提交而被維持的法案，將免受日後任何憲法質疑。
+C1 P6 S1: The opposition is far from united.
+    zh: 反對陣營遠非團結一致。
+C1 P6 S2: Aontú leader Peadar Tóibín has urged a referral, whereas the Social Democrats and the Greens, while staunchly opposed to the bill, concede it is not manifestly unconstitutional.
+    zh: Aontú黨黨魁佩達·托賓已敦促提交法院，而社會民主黨和綠黨雖堅決反對該法案，卻承認它並非明顯違憲。
+C1 P6 S3: People Before Profit has voiced concern about granting the law permanent immunity, Labour has deferred to the judgment of the President and Sinn Féin has declined to comment.
+    zh: 人民先於利潤黨對讓這項法律獲得永久豁免表示擔憂，工黨表示尊重總統的判斷，新芬黨則拒絕評論。
+C1 P6 S4: Independent Ireland continues to press for a referendum, an option the Government has ruled out.
+    zh: 愛爾蘭獨立黨持續力促舉行公投，而政府已排除這個選項。
 
 ## level IELTS
-IELTS P1 S1: More than one third of families in emergency accommodation in Dublin have remained there for over two years, according to the chief executive of the capital's homeless service.
-    zh: 據首都遊民服務執行長表示，都柏林住在緊急收容處所的家庭中，超過三分之一已在那裡住了兩年以上。
-IELTS P2 S1: In an interview on RTÉ's This Week programme on Sunday, Mary Hayes of the Dublin Region Homeless Executive stated that approximately 37% of families in emergency accommodation had been waiting more than two years for a home, and that this proportion was continuing to increase.
-    zh: 都柏林地區遊民服務署的瑪麗・海斯週日接受RTÉ《This Week》節目訪問時表示，住在緊急收容處所的家庭約有37%已等待住處超過兩年，而且這個比例持續增加。
-IELTS P3 S1: She explained that families requiring three- or four-bedroom homes are particularly difficult to accommodate, since demand for such properties is substantial while supply remains limited.
-    zh: 她解釋，需要三房或四房住宅的家庭特別難以安置，因為這類房屋需求龐大，而供應依然有限。
-IELTS P3 S2: Consequently, the duration of stays in emergency accommodation is lengthening.
-    zh: 因此，待在緊急收容處所的時間正在拉長。
-IELTS P4 S1: Notices of termination and evictions continue to be the principal cause of family homelessness in Dublin, accounting for approximately 41% of cases this year, and domestic violence has become an increasingly significant factor.
-    zh: 終止租約通知和驅逐仍是都柏林家庭無家可歸的主要原因，約占今年案例的41%，而家庭暴力也已成為日益重要的因素。
-IELTS P4 S2: At a national level, 18,185 people are homeless, including almost 6,000 children.
-    zh: 在全國層面，有18,185人無家可歸，其中包括將近6,000名兒童。
-IELTS P5 S1: Conversely, the number of single people presenting as homeless has started to decline.
-    zh: 相反地，以無家可歸身分求助的單身人士數量已開始下降。
-IELTS P5 S2: Ms Hayes identified a direct correlation between this trend and the reduced number of people entering International Protection Accommodation Services (IPAS).
-    zh: 海斯女士認為，這個趨勢與進入國際保護收容服務（IPAS）的人數減少直接相關。
-IELTS P5 S3: Individuals leaving IPAS after being granted permission to remain constituted 19% of single adults presenting as homeless this year, compared with 25% in the previous year.
-    zh: 在今年以無家可歸身分求助的單身成年人中，獲准留居後離開IPAS的人占19%，前一年則為25%。
-IELTS P6 S1: In addition, Dublin City Council's right-sizing scheme provides older residents of large homes with a €2,000 credit to move to smaller, more energy-efficient properties, thereby making family homes available.
-    zh: 此外，都柏林市議會的「換屋」方案提供大房子的年長居民2,000歐元補助，讓他們搬到較小、更節能的住所，從而讓家庭住宅得以釋出。
-IELTS P6 S2: Although the response has been positive, Ms Hayes acknowledged that expanding the supply of suitable homes would inevitably take time, and that families currently in homeless services are unlikely to feel optimistic.
-    zh: 雖然反應正面，但海斯女士承認，擴大合適住宅的供應勢必需要時間，而且目前在遊民服務中的家庭不太可能感到樂觀。
+IELTS P1 S1: President Catherine Connolly is scheduled to convene the Council of State at Áras an Uachtaráin at 2.30pm today in order to obtain advice regarding the constitutionality of a highly contentious defence bill.
+    zh: 凱瑟琳·康諾利總統預定今天下午2點30分在總統府召集國務委員會，就一項極具爭議的國防法案是否合憲徵求意見。
+IELTS P2 S1: The Defence (Amendment) Bill 2026 would eliminate the United Nations component of the triple lock, a mechanism whereby the deployment of more than 12 Irish troops overseas is contingent upon approval from the Government and the Dáil, as well as a UN mandate.
+    zh: 《2026年國防（修正）法案》將取消「三重鎖」中的聯合國要素；根據此機制，派遣超過12名愛爾蘭士兵到海外，須取決於政府和眾議院的批准以及聯合國的授權。
+IELTS P2 S2: The legislation was passed by the Dáil by 89 votes to 76 and subsequently approved by the Seanad by 33 votes to 17.
+    zh: 該法案在眾議院以89票對76票通過，隨後獲參議院以33票對17票批准。
+IELTS P3 S1: According to the Government, the existing framework effectively enables any permanent member of the UN Security Council to obstruct Irish participation in peacekeeping operations through its veto.
+    zh: 政府表示，現行架構實際上使聯合國安理會任何一個常任理事國都能透過否決權阻礙愛爾蘭參與維和行動。
+IELTS P3 S2: Opponents, however, maintain that the reform substantially undermines the principle of Irish neutrality.
+    zh: 然而，反對者堅稱這項改革大幅削弱了愛爾蘭的中立原則。
+IELTS P4 S1: The council, which comprises the Taoiseach, former taoisigh, the Chief Justice and seven presidential nominees, must be consulted prior to any referral; nevertheless, its recommendations are not legally binding.
+    zh: 由總理、前總理們、首席大法官和七名總統提名人組成的委員會，必須在任何提交之前接受諮詢；然而，其建議並不具法律約束力。
+IELTS P5 S1: The President is required to decide by Christmas Day whether to sign the bill into law or refer it to the Supreme Court under Article 26 of the Constitution.
+    zh: 總統必須在聖誕節前決定，是簽署法案使其成為法律，還是依憲法第26條將其提交最高法院。
+IELTS P5 S2: Consequently, should the court uphold the bill, it would be permanently protected from subsequent constitutional challenges.
+    zh: 因此，若法院維持該法案，它將永久免受日後的憲法質疑。
+IELTS P6 S1: Opposition parties have adopted divergent positions.
+    zh: 各反對黨採取了分歧的立場。
+IELTS P6 S2: Aontú has advocated a referral, whereas the Social Democrats and the Green Party, notwithstanding their opposition to the bill, acknowledge that its unconstitutionality is not self-evident.
+    zh: Aontú黨主張提交法院，而社會民主黨和綠黨儘管反對該法案，卻承認它的違憲性並非不言而喻。
+IELTS P6 S3: People Before Profit has expressed apprehension about conferring lasting legal immunity on the law, while Labour has indicated that it will defer to the President.
+    zh: 人民先於利潤黨對賦予這項法律持久的法律豁免表示憂慮，工黨則表示將尊重總統的決定。
+IELTS P6 S4: Independent Ireland has called for a referendum, a proposal the Government has rejected.
+    zh: 愛爾蘭獨立黨呼籲舉行公投，但政府已拒絕這項提議。
 
-## reading questions (file reason/2026-12-21.json)
+## reading questions (file reason/2026-12-22.json)
 Q1 [main]: What is the main idea of the passage?
-   A. Evictions have stopped being the main cause of family homelessness in Dublin.
-   B. Families in Dublin's emergency accommodation are staying longer, mainly because large homes are scarce, even as new presentations by single people begin to fall.  <- answer
-   C. Dublin City Council's right-sizing scheme has solved the shortage of family homes.
-   D. The number of people homeless nationally has fallen below 18,000.
-   explanation: The passage reports that "approximately 37% of families in emergency accommodation had been waiting more than two years" and that "the duration of stays in emergency accommodation is lengthening", while "the number of single people presenting as homeless has started to decline."
-Q2 [infer]: What can be inferred about the fall in single people presenting as homeless?
-   A. It is mainly the result of the right-sizing scheme.
-   B. It shows that evictions have become less common.
-   C. It is linked to fewer people passing through IPAS, so a smaller share arrive in homelessness from that system.  <- answer
-   D. It means that families now leave emergency accommodation more quickly.
-   explanation: Ms Hayes "identified a direct correlation between this trend and the reduced number of people entering International Protection Accommodation Services (IPAS)"; those leaving IPAS made up "19% of single adults presenting as homeless this year, compared with 25% in the previous year."
-Q3 [tone]: Which best describes Ms Hayes's attitude towards the prospects for families currently in homeless services?
-   A. Realistic and cautious  <- answer
-   B. Openly optimistic
-   C. Indifferent
-   D. Angry and accusatory
-   explanation: Although the right-sizing response "has been positive", she "acknowledged that expanding the supply of suitable homes would inevitably take time, and that families currently in homeless services are unlikely to feel optimistic."
+   A. The Supreme Court has ruled that the Defence (Amendment) Bill 2026 is unconstitutional.
+   B. The President is consulting the Council of State before deciding whether to sign the contentious triple lock bill or refer it to the Supreme Court.  <- answer
+   C. The Government has agreed to hold a referendum on Irish neutrality.
+   D. The Council of State has the power to block the triple lock bill.
+   explanation: The passage opens by saying the President "is scheduled to convene the Council of State ... in order to obtain advice regarding the constitutionality of a highly contentious defence bill" and later that she must decide "whether to sign the bill into law or refer it to the Supreme Court under Article 26".
+Q2 [infer]: Why might some opponents of the bill hesitate to want it referred to the Supreme Court?
+   A. Because the Council of State's advice would then become legally binding.
+   B. Because a referral would delay the bill beyond Christmas Day.
+   C. Because if the court upheld the bill, it could never again be challenged on constitutional grounds.  <- answer
+   D. Because the Supreme Court has no power to examine defence legislation.
+   explanation: The passage states that "should the court uphold the bill, it would be permanently protected from subsequent constitutional challenges", and People Before Profit "has expressed apprehension about conferring lasting legal immunity on the law".
+Q3 [purpose]: Why does the writer list the positions of the different opposition parties in the final paragraph?
+   A. To show that the opposition is united in demanding a referral.
+   B. To argue that the bill should be put to a referendum.
+   C. To criticise the Government for ignoring the opposition.
+   D. To show that opponents of the bill disagree about what the President should do.  <- answer
+   explanation: The paragraph begins "Opposition parties have adopted divergent positions", then contrasts Aontú, which "has advocated a referral", with the Social Democrats and Greens, who "acknowledge that its unconstitutionality is not self-evident", and Labour, which "will defer to the President".
 
 
-# 2026-12-21-2  (Ireland national)
-date: 2026-12-21 | rank: 2 | topic: 健康 | main level: B2
-file: articles/2026-12-21-2.json
+# 2026-12-22-2  (Ireland national)
+date: 2026-12-22 | rank: 2 | topic: 社會 | main level: B2
+file: articles/2026-12-22-2.json
 
 ## title
-Fewer People in Ireland Are Drinking and Smoking, National Health Survey Finds
+85% of Young People in Ireland Fear for Their Future, Poll Finds
 
 ## summaries
-- summaryEn: A health survey shows fewer people in Ireland drink and smoke than ten years ago.
-- summaryZh: 愛爾蘭全國健康調查：喝酒和抽菸的人比十年前減少。
-- summaryJa: 全国健康調査で、アイルランドの飲酒と喫煙が10年前より減ったことが分かった。
-- summaryKo: 전국 건강 조사에서 아일랜드의 음주와 흡연이 10년 전보다 줄어든 것으로 나타났다.
-- summaryEs: Una encuesta nacional de salud revela que en Irlanda se bebe y se fuma menos que hace diez años.
-- summaryHi: राष्ट्रीय स्वास्थ्य सर्वेक्षण के अनुसार आयरलैंड में शराब पीने और धूम्रपान करने वाले लोग दस साल पहले से कम हैं।
+- summaryEn: A poll says 85% of young people in Ireland are afraid about their future.
+- summaryZh: 民調：85%愛爾蘭年輕人擔憂未來，創新高。
+- summaryJa: 世論調査で、アイルランドの若者の85%が将来に不安を感じていると分かり、過去最高となった。
+- summaryKo: 여론조사에서 아일랜드 젊은이의 85%가 미래를 두려워하는 것으로 나타나 최고치를 기록했다.
+- summaryEs: Una encuesta revela que el 85% de los jóvenes en Irlanda teme por su futuro, la cifra más alta hasta ahora.
+- summaryHi: एक सर्वेक्षण के अनुसार आयरलैंड के 85% युवा अपने भविष्य को लेकर डरे हुए हैं, जो अब तक का सबसे ऊँचा स्तर है।
 
 ## sources
-- The Irish Times: https://www.irishtimes.com/health/2026/12/20/sharp-reduction-in-smoking-and-alcohol-consumption-according-to-healthy-ireland-survey/
-- RTÉ News: https://www.rte.ie/news/health/2026/1220/1603563-healthy-ireland-survey/
+- The Irish Times: https://www.irishtimes.com/ireland/social-affairs/2026/12/21/85-of-young-people-in-ireland-fearful-about-their-future-poll-finds/
+- BreakingNews.ie: https://www.breakingnews.ie/ireland/85-of-young-people-in-ireland-fearful-about-their-future-poll-finds-1876747336.html
 
 ## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
 
 ## level A2
-A2 P1 S1: A new health survey says fewer people in Ireland drink alcohol now.
-    zh: 一項新的健康調查顯示，現在愛爾蘭喝酒的人變少了。
-A2 P1 S2: The Department of Health asked about 7,500 people aged 15 and over.
-    zh: 衛生部詢問了約7,500名15歲以上的民眾。
-A2 P2 S1: This year, 68% of people had a drink in the last 12 months.
-    zh: 今年，68%的人在過去12個月內喝過酒。
-A2 P2 S2: In 2015, the number was 77%.
-    zh: 在2015年，這個數字是77%。
-A2 P2 S3: About 28% of people now drink alcohol-free beer or wine.
-    zh: 現在約有28%的人喝無酒精啤酒或葡萄酒。
-A2 P2 S4: Most of them do this because they need to drive.
-    zh: 他們大多是因為需要開車才這麼做。
-A2 P3 S1: Smoking is going down too.
-    zh: 抽菸的人也在減少。
-A2 P3 S2: Only 16% of people smoke.
-    zh: 只有16%的人抽菸。
-A2 P3 S3: There are almost twice as many ex-smokers as smokers.
-    zh: 已戒菸的人數幾乎是吸菸者的兩倍。
-A2 P4 S1: Most people, 81%, say their health is good or very good.
-    zh: 大多數人（81%）說自己的健康狀況良好或非常好。
-A2 P4 S2: The Chief Medical Officer, Mary Horgan, said she was very happy with the results.
-    zh: 首席醫療官瑪麗・霍根說，她對結果非常滿意。
+A2 P1 S1: A new poll asked young people in Ireland about their future.
+    zh: 一項新的民調詢問愛爾蘭年輕人對未來的看法。
+A2 P1 S2: The poll was done by Red C for the National Youth Council of Ireland.
+    zh: 這項民調由Red C為愛爾蘭全國青年委員會進行。
+A2 P1 S3: 85% of young people said they are afraid about their future.
+    zh: 85%的年輕人說他們對未來感到害怕。
+A2 P1 S4: This is 8 points higher than six months ago.
+    zh: 這比六個月前高了8個百分點。
+A2 P2 S1: Many young people worry about housing and prices.
+    zh: 許多年輕人擔心住房和物價。
+A2 P2 S2: 82% said the housing crisis hurts their age group most.
+    zh: 82%的人說住房危機對他們這個年齡層的傷害最大。
+A2 P2 S3: 83% said the same about the rising cost of living.
+    zh: 83%的人對不斷上升的生活成本也有同樣的看法。
+A2 P3 S1: Many young people think life could be better in another country.
+    zh: 許多年輕人認為在其他國家生活可能會更好。
+A2 P3 S2: In the countryside, 86% of people aged 18 to 34 think this.
+    zh: 在鄉間，18到34歲的人當中有86%這麼想。
+A2 P3 S3: In towns and cities, 63% of people aged 18 to 24 would really think about leaving Ireland.
+    zh: 在城鎮和城市，18到24歲的人當中有63%會認真考慮離開愛爾蘭。
+A2 P4 S1: The youth council wants the Government to help.
+    zh: 青年委員會希望政府提供幫助。
+A2 P4 S2: It wants fair pay for young workers, safe jobs and more homes for young people who could become homeless.
+    zh: 它希望年輕勞工得到公平的薪資、穩定的工作，並為可能無家可歸的年輕人提供更多住所。
 
 ## level B1
-B1 P1 S1: Fewer people in Ireland are drinking alcohol and smoking than ten years ago, according to the Healthy Ireland survey for 2026.
-    zh: 根據2026年「健康愛爾蘭」調查，愛爾蘭喝酒和抽菸的人比十年前少。
-B1 P1 S2: The Department of Health published the survey on Sunday after asking about 7,500 people aged 15 and over about their health.
-    zh: 衛生部在詢問約7,500名15歲以上民眾的健康狀況後，於週日公布了這項調查。
-B1 P2 S1: The survey found that 68% of people had an alcoholic drink in the past 12 months, down from 77% in 2015.
-    zh: 調查發現，68%的人在過去12個月內喝過含酒精飲料，低於2015年的77%。
-B1 P2 S2: About a third drink at least once a week.
-    zh: 約三分之一的人至少每週喝一次。
-B1 P2 S3: More people are also choosing alcohol-free beer, wine or cider: 28% now drink them, most often because they have to drive.
-    zh: 也有更多人選擇無酒精的啤酒、葡萄酒或蘋果酒：現在有28%的人會喝，最常見的原因是必須開車。
-B1 P3 S1: Only 16% of people now smoke, and there are almost twice as many former smokers as smokers.
-    zh: 現在只有16%的人抽菸，已戒菸者的人數幾乎是吸菸者的兩倍。
-B1 P3 S2: In the last year, 42% of smokers tried to stop.
-    zh: 過去一年，42%的吸菸者曾嘗試戒菸。
-B1 P3 S3: However, e-cigarettes are popular with young people: 18% of 15- to 24-year-olds use them.
-    zh: 不過，電子菸很受年輕人歡迎：15至24歲的人中有18%使用電子菸。
-B1 P4 S1: Most people, 81%, say their health is good or very good.
-    zh: 大多數人（81%）說自己的健康狀況良好或非常好。
-B1 P4 S2: About three in four people visited a GP last year, and 43% took antibiotics.
-    zh: 去年約四分之三的人看過家庭醫師，43%的人服用過抗生素。
-B1 P5 S1: Chief Medical Officer Mary Horgan said she was delighted that many results were moving in the right direction, but she said antibiotic use is an area to work on.
-    zh: 首席醫療官瑪麗・霍根說，她很高興許多結果都朝正確方向發展，但她表示抗生素的使用是需要改進的地方。
+B1 P1 S1: A new national poll shows that young people in Ireland are more worried about their future than before.
+    zh: 一項新的全國民調顯示，愛爾蘭年輕人比以前更擔心自己的未來。
+B1 P1 S2: The research was carried out by Red C for the National Youth Council of Ireland (NYCI).
+    zh: 這項研究由Red C為愛爾蘭全國青年委員會（NYCI）進行。
+B1 P1 S3: It found that 85% of young people are fearful about the years ahead.
+    zh: 研究發現，85%的年輕人對未來幾年感到害怕。
+B1 P1 S4: This is eight points higher than six months ago, and it is the highest figure in the council's recent surveys.
+    zh: 這比六個月前高了八個百分點，也是該委員會近期調查中最高的數字。
+B1 P2 S1: Housing and money are the main worries.
+    zh: 住房和金錢是主要的擔憂。
+B1 P2 S2: Some 82% said the housing crisis affects their age group more than other groups.
+    zh: 約82%的人說，住房危機對他們這個年齡層的影響比其他群體更大。
+B1 P2 S3: 83% said the same about higher prices in general.
+    zh: 83%的人對整體物價上漲也有同樣的看法。
+B1 P2 S4: Young people are also worried about finding good jobs when they start working.
+    zh: 年輕人也擔心剛開始工作時能否找到好工作。
+B1 P3 S1: Many young people believe they could have a better life abroad.
+    zh: 許多年輕人相信他們在國外能過更好的生活。
+B1 P3 S2: Among people aged 18 to 34 who live in rural areas, 86% think so.
+    zh: 在住在鄉村地區的18到34歲民眾中，有86%這麼認為。
+B1 P3 S3: In towns and cities, 63% of people aged 18 to 24 said they would seriously think about moving away.
+    zh: 在城鎮和城市，18到24歲的人中有63%說他們會認真考慮搬走。
+B1 P3 S4: This is a little lower than six months ago, but it is more than double the figure for the whole population.
+    zh: 這比六個月前略低，但仍是全體人口數字的兩倍以上。
+B1 P4 S1: Kathryn Walsh from the NYCI said more and more young people are thinking about leaving.
+    zh: NYCI的凱瑟琳・沃爾什說，越來越多年輕人在考慮離開。
+B1 P4 S2: She said moving abroad can be a great experience, but only if people choose it and are not forced to go.
+    zh: 她說出國可以是很棒的經歷，但前提是人們自己選擇，而不是被迫離開。
+B1 P4 S3: The council wants the Government to end lower pay rates for young workers, help them find secure jobs and provide more supported housing for young people at risk of homelessness.
+    zh: 委員會希望政府取消年輕勞工較低的工資標準，幫助他們找到穩定的工作，並為有無家可歸風險的年輕人提供更多支援型住房。
 
 ## level B2
-B2 P1 S1: Alcohol consumption and smoking have fallen significantly in Ireland over the past decade, according to the Healthy Ireland 2026 survey published by the Department of Health on Sunday.
-    zh: 根據衛生部週日公布的2026年「健康愛爾蘭」調查，過去十年愛爾蘭的飲酒量和吸菸率都大幅下降。
-B2 P1 S2: Around 7,500 people aged 15 and over took part.
-    zh: 約7,500名15歲以上民眾參與了調查。
-B2 P2 S1: The survey found that 68% of people had consumed alcohol in the previous 12 months, nine percentage points lower than in 2015.
-    zh: 調查發現，68%的人在過去12個月內喝過酒，比2015年低了9個百分點。
-B2 P2 S2: About a third drink at least weekly, while 28% now drink non-alcoholic versions of beer, wine, cider or spirits, mainly because they need to drive.
-    zh: 約三分之一的人至少每週喝酒，而現在有28%的人會喝無酒精版本的啤酒、葡萄酒、蘋果酒或烈酒，主要是因為需要開車。
-B2 P3 S1: Some 16% of people are current smokers, and former smokers now outnumber smokers by almost two to one.
-    zh: 約16%的人目前抽菸，而已戒菸者的人數現在幾乎是吸菸者的兩倍。
-B2 P3 S2: Smoking is more common among people with lower levels of education, and 42% of smokers have tried to quit in the past year.
-    zh: 教育程度較低的人抽菸較普遍，而過去一年有42%的吸菸者曾嘗試戒菸。
-B2 P3 S3: E-cigarette use is highest among 15 to 24-year-olds, at 18%.
-    zh: 電子菸使用率在15至24歲族群中最高，達18%。
-B2 P4 S1: Overall, 81% of people rate their health as good or very good, slightly up on 2023 but below the 85% recorded in 2015.
-    zh: 整體而言，81%的人認為自己的健康良好或非常好，比2023年略為上升，但低於2015年記錄的85%。
-B2 P4 S2: Some 43% took an antibiotic in the past year.
-    zh: 約43%的人在過去一年服用過抗生素。
-B2 P5 S1: Chief Medical Officer Professor Mary Horgan welcomed the encouraging progress on smoking and alcohol, while identifying antibiotic use as a clear priority.
-    zh: 首席醫療官瑪麗・霍根教授對吸菸和飲酒方面令人鼓舞的進展表示歡迎，同時將抗生素使用列為明確的優先事項。
+B2 P1 S1: Young people in Ireland are becoming increasingly anxious about the future, according to a new national poll.
+    zh: 根據一項新的全國民調，愛爾蘭年輕人對未來越來越焦慮。
+B2 P1 S2: The survey, carried out by Red C for the National Youth Council of Ireland (NYCI), found that 85% of respondents are fearful about their future.
+    zh: 這項由Red C為愛爾蘭全國青年委員會（NYCI）進行的調查發現，85%的受訪者對自己的未來感到害怕。
+B2 P1 S3: That is eight percentage points higher than six months ago and the highest level recorded in the council's recent research.
+    zh: 這比六個月前高出八個百分點，也是該委員會近期研究中記錄到的最高水準。
+B2 P2 S1: Housing, the cost of living and the jobs market for graduates appear to be driving these concerns.
+    zh: 住房、生活成本以及畢業生的就業市場，似乎是造成這些擔憂的原因。
+B2 P2 S2: Some 82% of respondents believe the housing crisis hits their age group harder than others, while 83% feel the same way about rising costs in general.
+    zh: 約82%的受訪者認為住房危機對他們這個年齡層的打擊比其他人更大，而83%的人對整體成本上漲也有同樣的感受。
+B2 P3 S1: Emigration remains on many young minds.
+    zh: 移居國外仍是許多年輕人心中的念頭。
+B2 P3 S2: Among 18 to 34-year-olds living in rural areas, 86% think they could enjoy a better standard of living abroad.
+    zh: 在住在鄉村地區的18至34歲者中，86%認為他們在國外能享有更好的生活水準。
+B2 P3 S3: In towns and cities, 63% of those aged 18 to 24 said they would seriously consider leaving.
+    zh: 在城鎮和城市，18至24歲的人中有63%說他們會認真考慮離開。
+B2 P3 S4: Although this is slightly lower than six months ago, it is more than twice the rate among the general population.
+    zh: 雖然這比六個月前略低，但仍是一般民眾比率的兩倍以上。
+B2 P4 S1: Kathryn Walsh, director of policy and advocacy at the NYCI, said the findings show that a growing number of young people are thinking about leaving the country.
+    zh: NYCI政策與倡議主任凱瑟琳・沃爾什說，調查結果顯示越來越多年輕人在考慮離開這個國家。
+B2 P4 S2: She said moving abroad can be a wonderful opportunity when it is a choice rather than a necessity.
+    zh: 她說，當出國是一種選擇而非不得不然時，它可以是很棒的機會。
+B2 P4 S3: The council is again calling on the Government to abolish lower minimum pay rates for young workers, improve access to secure employment and expand supported housing for young people at risk of homelessness.
+    zh: 委員會再次呼籲政府廢除年輕勞工較低的最低工資標準、改善取得穩定工作的管道，並為有無家可歸風險的年輕人擴大支援型住房。
 
 ## level C1
-C1 P1 S1: Drinking and smoking have declined markedly in Ireland over the past decade, according to the Healthy Ireland 2026 survey, which the Department of Health released on Sunday.
-    zh: 根據衛生部週日發布的2026年「健康愛爾蘭」調查，過去十年愛爾蘭的飲酒和吸菸都顯著減少。
-C1 P1 S2: The survey canvassed around 7,500 people aged 15 and over.
-    zh: 這項調查訪問了約7,500名15歲以上的民眾。
-C1 P2 S1: Some 68% of respondents had consumed alcohol in the preceding 12 months, a drop of nine percentage points since 2015.
-    zh: 約68%的受訪者在之前12個月內喝過酒，自2015年以來下降了9個百分點。
-C1 P2 S2: Roughly a third drink at least weekly, while 28% have embraced non-alcoholic versions of beer, wine, cider or spirits, chiefly because they need to drive.
-    zh: 大約三分之一的人至少每週喝酒，而有28%的人會飲用無酒精版本的啤酒、葡萄酒、蘋果酒或烈酒，主要是因為需要開車。
-C1 P3 S1: Current smokers now account for 16% of the population, and former smokers outnumber them by almost two to one.
-    zh: 目前吸菸者占人口的16%，而已戒菸者的人數幾乎是他們的兩倍。
-C1 P3 S2: Smoking remains more prevalent among those with lower educational attainment, although 42% of smokers have attempted to quit in the past year.
-    zh: 在教育程度較低的人群中，吸菸仍較為普遍，不過有42%的吸菸者在過去一年曾嘗試戒菸。
-C1 P3 S3: Vaping, however, is most widespread among 15 to 24-year-olds, at 18%.
-    zh: 然而，吸電子菸在15至24歲族群中最為普遍，達18%。
-C1 P4 S1: Overall, 81% of people rate their health as good or very good, a marginal improvement on 2023 but short of the 85% recorded in 2015.
-    zh: 整體而言，81%的人認為自己的健康良好或非常好，比2023年略有改善，但未達2015年記錄的85%。
-C1 P4 S2: Meanwhile, 43% took antibiotics in the past year.
-    zh: 與此同時，43%的人在過去一年服用過抗生素。
-C1 P5 S1: Chief Medical Officer Professor Mary Horgan hailed the encouraging progress on smoking and alcohol, while singling out antibiotic use as a pressing priority.
-    zh: 首席醫療官瑪麗・霍根教授讚揚吸菸和飲酒方面令人鼓舞的進展，同時特別指出抗生素使用是迫切的優先事項。
+C1 P1 S1: Anxiety about the future has reached a new high among Ireland's young people, a nationally representative poll suggests.
+    zh: 一項具全國代表性的民調顯示，愛爾蘭年輕人對未來的焦慮已創新高。
+C1 P1 S2: The research, conducted by Red C on behalf of the National Youth Council of Ireland (NYCI), found that 85% of respondents are fearful about what lies ahead.
+    zh: 這項由Red C代表愛爾蘭全國青年委員會（NYCI）進行的研究發現，85%的受訪者對未來感到害怕。
+C1 P1 S3: The figure has climbed eight percentage points in just six months and is the highest the council has recorded in its recent surveys.
+    zh: 這個數字在短短六個月內攀升了八個百分點，是該委員會近期調查中記錄到的最高值。
+C1 P2 S1: The housing shortage, the soaring cost of living and a tight market for graduate and entry-level jobs all seem to be fuelling this unease.
+    zh: 住房短缺、飆升的生活成本，以及畢業生和初階職缺的緊縮市場，似乎都在加劇這種不安。
+C1 P2 S2: Some 82% of those polled believe the housing crisis bears down disproportionately on their generation, and 83% say the same of rising prices more broadly.
+    zh: 約82%的受訪者認為住房危機不成比例地重壓在他們這一代身上，83%的人對更廣泛的物價上漲也這麼說。
+C1 P3 S1: The lure of emigration has not faded.
+    zh: 移居國外的吸引力並未消退。
+C1 P3 S2: Among 18 to 34-year-olds in rural areas, 86% believe they could secure a better standard of living overseas.
+    zh: 在鄉村地區的18至34歲者中，86%相信他們在海外能獲得更好的生活水準。
+C1 P3 S3: In towns and cities, 63% of 18 to 24-year-olds said they would seriously contemplate moving away, a marginal dip on six months earlier but still more than double the figure for the population at large.
+    zh: 在城鎮和城市，18至24歲的人中有63%說他們會認真考慮搬走，比六個月前略微下降，但仍是全體民眾數字的兩倍以上。
+C1 P4 S1: Kathryn Walsh, the NYCI's director of policy and advocacy, said the polling made clear that ever more young people are weighing up departure.
+    zh: NYCI政策與倡議主任凱瑟琳・沃爾什說，民調清楚顯示越來越多年輕人在權衡是否離開。
+C1 P4 S2: While a spell abroad can be a wonderful opportunity, she argued, it should be a matter of choice rather than necessity.
+    zh: 她認為，在國外待一段時間可以是很棒的機會，但這應該是出於選擇，而非出於必要。
+C1 P4 S3: The council has renewed its call for the Government to scrap sub-minimum pay rates for young workers, widen access to secure employment and expand supported accommodation for young people at risk of homelessness.
+    zh: 委員會再次呼籲政府取消年輕勞工低於最低標準的工資、擴大取得穩定工作的管道，並為有無家可歸風險的年輕人擴充支援型住處。
 
 ## level IELTS
-IELTS P1 S1: Alcohol consumption and smoking have decreased considerably in Ireland over the past decade, according to the Healthy Ireland 2026 survey, which was published by the Department of Health on Sunday.
-    zh: 根據衛生部週日公布的2026年「健康愛爾蘭」調查，過去十年愛爾蘭的飲酒量和吸菸率都大幅降低。
-IELTS P1 S2: Approximately 7,500 people aged 15 and over participated.
-    zh: 約7,500名15歲以上的民眾參與了調查。
-IELTS P2 S1: The data indicate that 68% of respondents had consumed alcohol in the previous 12 months, representing a decline of nine percentage points since 2015.
-    zh: 數據顯示，68%的受訪者在過去12個月內喝過酒，相當於自2015年以來下降了9個百分點。
-IELTS P2 S2: Approximately one third drink at least once a week, whereas 28% now consume non-alcoholic alternatives, predominantly because they are required to drive.
-    zh: 大約三分之一的人至少每週喝一次酒，而有28%的人現在飲用無酒精替代品，主要是因為他們需要開車。
-IELTS P3 S1: Current smokers constitute 16% of the population, and former smokers outnumber them by almost two to one.
-    zh: 目前吸菸者占人口的16%，而已戒菸者的人數幾乎是他們的兩倍。
-IELTS P3 S2: Smoking is more prevalent among individuals with lower levels of educational attainment; nevertheless, 42% of smokers have attempted to quit within the past year.
-    zh: 吸菸在教育程度較低的人群中較為普遍；儘管如此，有42%的吸菸者在過去一年內曾嘗試戒菸。
-IELTS P3 S3: E-cigarette use, by contrast, is most common among those aged 15 to 24, at 18%.
-    zh: 相較之下，電子菸的使用在15至24歲族群中最為常見，達18%。
-IELTS P4 S1: Overall, 81% of people perceive their health as good or very good, a marginal improvement on 2023 but below the 85% recorded in 2015.
-    zh: 整體而言，81%的人認為自己的健康良好或非常好，比2023年略有改善，但低於2015年記錄的85%。
-IELTS P4 S2: In addition, 43% reported taking antibiotics in the past year.
-    zh: 此外，43%的人表示在過去一年服用過抗生素。
-IELTS P5 S1: Chief Medical Officer Professor Mary Horgan welcomed the substantial progress on smoking and alcohol, while identifying antibiotic use as a key priority for future action.
-    zh: 首席醫療官瑪麗・霍根教授對吸菸和飲酒方面的顯著進展表示歡迎，同時將抗生素使用列為未來行動的關鍵優先事項。
+IELTS P1 S1: A nationally representative survey indicates that apprehension about the future among young people in Ireland has intensified.
+    zh: 一項具全國代表性的調查顯示，愛爾蘭年輕人對未來的憂慮已經加劇。
+IELTS P1 S2: The research, conducted by Red C on behalf of the National Youth Council of Ireland (NYCI), found that 85% of respondents are fearful about their prospects.
+    zh: 這項由Red C代表愛爾蘭全國青年委員會（NYCI）進行的研究發現，85%的受訪者對自己的前景感到害怕。
+IELTS P1 S3: This represents an increase of eight percentage points within six months and constitutes the highest proportion recorded in the organisation's recent surveys.
+    zh: 這代表六個月內增加了八個百分點，也是該組織近期調查中記錄到的最高比例。
+IELTS P2 S1: The data suggest that these concerns are attributable to interrelated factors, notably the housing shortage, the escalating cost of living and a competitive labour market for graduates.
+    zh: 數據顯示，這些擔憂可歸因於相互關聯的因素，特別是住房短缺、不斷上升的生活成本，以及競爭激烈的畢業生勞動市場。
+IELTS P2 S2: 82% of respondents maintain that the housing crisis disproportionately affects their age cohort, while 83% express the same view regarding rising costs in general.
+    zh: 82%的受訪者堅稱住房危機不成比例地影響他們這個年齡族群，而83%的人對整體成本上漲也表達了相同看法。
+IELTS P3 S1: Emigration continues to be perceived as a viable alternative.
+    zh: 移居國外仍被視為一個可行的替代選擇。
+IELTS P3 S2: Among 18 to 34-year-olds residing in rural areas, 86% believe that a superior standard of living could be attained abroad.
+    zh: 在居住於鄉村地區的18至34歲者中，86%相信在國外可以達到更好的生活水準。
+IELTS P3 S3: Furthermore, 63% of 18 to 24-year-olds in urban areas indicated that they would seriously consider relocating, a figure marginally lower than six months previously but nevertheless more than double that of the general population.
+    zh: 此外，城市地區18至24歲的人中有63%表示會認真考慮遷居，這個數字比六個月前略低，但仍是一般民眾的兩倍以上。
+IELTS P4 S1: Kathryn Walsh, director of policy and advocacy at the NYCI, contended that the findings demonstrate a growing inclination among young people to leave.
+    zh: NYCI政策與倡議主任凱瑟琳・沃爾什主張，調查結果顯示年輕人離開的意向日益增加。
+IELTS P4 S2: Although living abroad may constitute a valuable opportunity, she argued that it ought to be a matter of choice rather than economic necessity.
+    zh: 她認為，雖然在國外生活可能是寶貴的機會，但這應該是出於選擇，而不是經濟上的不得不然。
+IELTS P4 S3: The council has reiterated its demand that the Government abolish sub-minimum wage rates for young workers, enhance access to secure employment and expand supported housing for young people at risk of homelessness.
+    zh: 委員會重申要求，希望政府廢除年輕勞工低於最低標準的工資、提升取得穩定工作的管道，並為有無家可歸風險的年輕人擴大支援型住房。
 
-## reading questions (file reason/2026-12-21.json)
+## reading questions (file reason/2026-12-22.json)
 Q1 [main]: What is the main idea of the passage?
-   A. Most people in Ireland now drink non-alcoholic alternatives every week.
-   B. Smoking has become more common among young people with less education.
-   C. A national survey finds drinking and smoking have fallen considerably over the past decade, though some concerns, such as antibiotic use, remain.  <- answer
-   D. Self-rated health in Ireland has reached its highest level since 2015.
-   explanation: The passage opens: "Alcohol consumption and smoking have decreased considerably in Ireland over the past decade", and ends with the Chief Medical Officer "identifying antibiotic use as a key priority for future action."
-Q2 [infer]: What can be inferred about self-rated health in Ireland?
-   A. It has improved steadily every year since 2015.
-   B. It improved slightly since 2023 but has not returned to its 2015 level.  <- answer
-   C. It fell sharply between 2023 and 2026.
-   D. It is now higher than in 2015 because fewer people smoke.
-   explanation: The survey found "81% of people perceive their health as good or very good, a marginal improvement on 2023 but below the 85% recorded in 2015."
-Q3 [purpose]: Why does the writer mention that 42% of smokers tried to quit in the past year?
-   A. To show that smoking has become more fashionable
-   B. To explain why e-cigarette use is highest among young people
-   C. To argue that the survey's figures are unreliable
-   D. To show that, despite smoking being more common among some groups, many smokers are trying to stop  <- answer
-   explanation: After noting that smoking "is more prevalent among individuals with lower levels of educational attainment", the writer adds "nevertheless, 42% of smokers have attempted to quit within the past year."
+   A. A survey finds that fear about the future among young people in Ireland has reached a new high, driven by housing and living costs, with many considering emigration.  <- answer
+   B. Most young people in Ireland have already emigrated because of the housing crisis.
+   C. The Government has agreed to abolish sub-minimum wage rates for young workers.
+   D. Young people in cities are more worried about the future than those in rural areas.
+   explanation: The survey "found that 85% of respondents are fearful about their prospects", "the highest proportion recorded", with concerns "attributable to ... the housing shortage, the escalating cost of living", and "Emigration continues to be perceived as a viable alternative."
+Q2 [infer]: What can be inferred about the general population's interest in relocating abroad?
+   A. It is higher than that of young urban people.
+   B. It is less than about 32%, since young urban people's figure of 63% is more than double it.  <- answer
+   C. It has risen sharply in the last six months.
+   D. It was not measured in the survey.
+   explanation: The passage says the 63% figure for urban 18 to 24-year-olds is "more than double that of the general population", which means the general population's figure must be below roughly a third.
+Q3 [tone]: Which best describes Kathryn Walsh's attitude towards young people moving abroad?
+   A. Enthusiastic and fully supportive
+   B. Dismissive and indifferent
+   C. Fearful and alarmist
+   D. Balanced but concerned that it is being forced by economic necessity  <- answer
+   explanation: She accepts that "living abroad may constitute a valuable opportunity" but argues "that it ought to be a matter of choice rather than economic necessity."
 
 
-# 2026-12-21-3  (Ireland national)
-date: 2026-12-21 | rank: 3 | topic: 觀光 | main level: B2
-file: articles/2026-12-21-3.json
+# 2026-12-22-3  (Ireland national)
+date: 2026-12-22 | rank: 3 | topic: 環境 | main level: B2
+file: articles/2026-12-22-3.json
 
 ## title
-Dublin Airport Has Its Busiest Day Before Christmas as Emigrants Fly Home
+Ireland Is Not Ready for More Extreme Weather, Climate Scientists Warn
 
 ## summaries
-- summaryEn: Dublin Airport had its busiest day before Christmas as many people flew home.
-- summaryZh: 都柏林機場迎來聖誕前最忙一天，約10.6萬旅客進出。
-- summaryJa: ダブリン空港はクリスマス前で最も混雑する日を迎え、約10万6千人が利用した。
-- summaryKo: 더블린 공항이 성탄절 전 가장 붐비는 날을 맞아 약 10만 6천 명이 이용했다.
-- summaryEs: El aeropuerto de Dublín vivió su día más ajetreado antes de Navidad, con unos 106.000 pasajeros.
-- summaryHi: क्रिसमस से पहले डबलिन हवाई अड्डे का सबसे व्यस्त दिन रहा, लगभग 1,06,000 यात्री आए-गए।
+- summaryEn: Scientists say Ireland is not ready for more extreme weather caused by climate change.
+- summaryZh: 梅努斯大學報告：2026年極端天氣頻傳，愛爾蘭仍未做好準備。
+- summaryJa: メイヌース大学の報告書は、極端な天候が増える中、アイルランドは備えができていないと警告した。
+- summaryKo: 메이누스 대학 보고서는 극한 날씨가 잦아지는데 아일랜드는 대비가 되어 있지 않다고 경고했다.
+- summaryEs: Un informe de la Universidad de Maynooth advierte que Irlanda no está preparada para un clima cada vez más extremo.
+- summaryHi: मेनूथ विश्वविद्यालय की रिपोर्ट: 2026 में चरम मौसम की घटनाएँ बढ़ीं, लेकिन आयरलैंड अभी तैयार नहीं है।
 
 ## sources
-- RTÉ News: https://www.rte.ie/news/dublin/2026/1220/1603552-dublin-airport-passengers/
-- daa via Routes Online: https://www.routesonline.com/airports/2412/dublin-airport/news/299667408/dublin-airport-set-to-welcome-almost-11-million-passengers-this-christmas/
+- RTÉ News: https://www.rte.ie/news/2026/1221/1603594-climate-extremes/
+- Irish Examiner: https://www.irishexaminer.com/news/arid-41952697.html
 
 ## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
 
 ## level A2
-A2 P1 S1: Sunday was the busiest day before Christmas at Dublin Airport.
-    zh: 週日是都柏林機場聖誕節前最繁忙的一天。
-A2 P1 S2: About 106,000 passengers arrived or left on that day.
-    zh: 那天約有106,000名旅客抵達或離開。
-A2 P2 S1: Many Irish people who live abroad flew home for Christmas.
-    zh: 許多住在國外的愛爾蘭人搭機回家過聖誕節。
-A2 P2 S2: Their families waited for them in the arrivals halls.
-    zh: 他們的家人在入境大廳等他們。
-A2 P2 S3: Schools and choirs sang songs there.
-    zh: 學校和合唱團在那裡唱歌。
-A2 P3 S1: Almost 1.1 million passengers will use the airport in the 12 days before Christmas.
-    zh: 在聖誕節前的12天裡，將有將近110萬名旅客使用這座機場。
-A2 P3 S2: Wednesday, 23 December, will also be very busy.
-    zh: 12月23日星期三也會非常忙碌。
-A2 P4 S1: The airport will close on Christmas Day.
-    zh: 機場在聖誕節當天將關閉。
-A2 P4 S2: It is the only day of the year with no passenger flights.
-    zh: 那是一年中唯一沒有客運航班的日子。
-A2 P4 S3: The last flight to leave on Christmas Eve leaves for Moldova at 11.20pm.
-    zh: 平安夜最後一班起飛的班機在晚上11點20分飛往摩爾多瓦。
-A2 P4 S4: The airport will be busy again from 26 December.
-    zh: 從12月26日起，機場將再度忙碌。
+A2 P1 S1: Scientists at Maynooth University say Ireland is not ready for extreme weather.
+    zh: 梅努斯大學的科學家說，愛爾蘭還沒準備好面對極端天氣。
+A2 P1 S2: They wrote a new report about the weather in 2026.
+    zh: 他們寫了一份關於2026年天氣的新報告。
+A2 P1 S3: Met Éireann and other groups helped them.
+    zh: 愛爾蘭氣象局和其他團體協助了他們。
+A2 P2 S1: This year had many extreme events.
+    zh: 今年發生了許多極端事件。
+A2 P2 S2: In January, Storm Chandra brought a week of heavy rain.
+    zh: 一月時，風暴錢德拉帶來了一整週的大雨。
+A2 P2 S3: There were bad floods in towns like Enniscorthy.
+    zh: 恩尼斯科西等城鎮發生了嚴重水災。
+A2 P3 S1: The summer was the warmest on record.
+    zh: 今年夏天是有紀錄以來最溫暖的。
+A2 P3 S2: The scientists say climate change made this about 40 times more likely.
+    zh: 科學家說，氣候變遷讓這種情況的可能性增加了約40倍。
+A2 P3 S3: The sea near Ireland was also very hot for 60 days.
+    zh: 愛爾蘭附近的海水也連續60天非常熱。
+A2 P4 S1: Professor Peter Thorne leads the project.
+    zh: 彼得·索恩教授領導這個計畫。
+A2 P4 S2: He says Ireland is not prepared.
+    zh: 他說愛爾蘭還沒有準備好。
+A2 P4 S3: He says 2027 will probably be the hottest year in the world.
+    zh: 他說2027年可能會是全世界最熱的一年。
+A2 P4 S4: Doctor Claire Bergin says people must use less coal, oil and gas, starting now.
+    zh: 克萊兒·貝金博士說，人們必須從現在開始少用煤、石油和天然氣。
 
 ## level B1
-B1 P1 S1: Sunday was expected to be the busiest day before Christmas at Dublin Airport, with about 106,000 passengers arriving and leaving through its two terminals.
-    zh: 週日預計是都柏林機場聖誕節前最繁忙的一天，約有106,000名旅客經由兩座航廈抵達和離開。
-B1 P2 S1: Many Irish people living abroad flew home to spend Christmas with their families.
-    zh: 許多住在國外的愛爾蘭人搭機回家，和家人一起過聖誕節。
-B1 P2 S2: In the arrivals halls, families waited with signs and hugs, and more than 45 schools, choirs and local performers are singing for travellers in the days before Christmas.
-    zh: 在入境大廳，家人們拿著牌子、帶著擁抱等候，而在聖誕節前的這些天，有超過45所學校、合唱團和當地表演者為旅客獻唱。
-B1 P3 S1: The airport operator, daa, expects almost 1.1 million passengers in the 12 days up to Christmas Eve, including about 526,000 arrivals.
-    zh: 機場營運商daa預計，到平安夜為止的12天內將有將近110萬名旅客，其中約526,000人是入境旅客。
-B1 P3 S2: Wednesday, 23 December, should be almost as busy as Sunday, with around 105,000 passengers.
-    zh: 12月23日星期三應該幾乎和週日一樣忙碌，約有105,000名旅客。
-B1 P4 S1: Dublin Airport closes on Christmas Day, which is the only day of the year with no passenger flights.
-    zh: 都柏林機場在聖誕節當天關閉，那是一年中唯一沒有客運航班的日子。
-B1 P4 S2: A small team, including airport police and firefighters, will still work that day.
-    zh: 包括機場警察和消防員在內的一小組人員當天仍會上班。
-B1 P4 S3: The last flight on Christmas Eve leaves for Chisinau in Moldova at 11.20pm.
-    zh: 平安夜的最後一班飛機在晚上11點20分飛往摩爾多瓦的基希訥烏。
-B1 P5 S1: After Christmas, the airport will be busy again, with about 100,000 passengers a day until 2 January.
-    zh: 聖誕節過後，機場將再度忙碌，直到1月2日每天約有100,000名旅客。
+B1 P1 S1: Climate scientists at Maynooth University say Ireland is not prepared for extreme weather.
+    zh: 梅努斯大學的氣候科學家表示，愛爾蘭尚未準備好面對極端天氣。
+B1 P1 S2: Their new end-of-year report looks back at a year of unusual weather in 2026.
+    zh: 他們新的年終報告回顧了2026年不尋常的天氣。
+B1 P1 S3: The work was supported by Met Éireann, Teagasc and the World Weather Attribution group.
+    zh: 這項研究獲得愛爾蘭氣象局、愛爾蘭農業與食品發展局及「世界天氣歸因」組織的支持。
+B1 P2 S1: The year started badly.
+    zh: 這一年一開始就很糟。
+B1 P2 S2: In January, Storm Chandra brought a week of heavy rain, and rivers flooded homes and businesses in places such as Enniscorthy in Co Wexford.
+    zh: 一月時，風暴錢德拉帶來一整週的大雨，河水淹沒了韋克斯福德郡恩尼斯科西等地的住家和商店。
+B1 P3 S1: The report says that climate change made Ireland's warmest summer on record about 40 times more likely.
+    zh: 報告指出，氣候變遷讓愛爾蘭有紀錄以來最溫暖的夏天發生的可能性提高了約40倍。
+B1 P3 S2: The sea south of Ireland, called the Celtic Sea, had a heatwave that lasted a record 60 days.
+    zh: 愛爾蘭南方的凱爾特海出現熱浪，持續了創紀錄的60天。
+B1 P3 S3: The scientists say this would have been almost impossible in the past, when the world was about 1.4C cooler.
+    zh: 科學家說，在過去全球氣溫約低1.4°C的年代，這幾乎不可能發生。
+B1 P3 S4: Dry summer weather was also about eight times more likely, although the low rainfall itself was not clearly linked to people.
+    zh: 乾燥的夏季天氣出現的可能性也高了約8倍，不過降雨偏少本身並未明確與人類活動有關。
+B1 P4 S1: Professor Peter Thorne, who leads the project, says Ireland is not ready.
+    zh: 領導這個計畫的彼得·索恩教授說，愛爾蘭還沒準備好。
+B1 P4 S2: He warns that 2027 is expected to be the warmest year ever recorded around the world.
+    zh: 他警告，2027年預計將成為全球有紀錄以來最溫暖的一年。
+B1 P4 S3: Doctor Claire Bergin says the country must adapt to new extremes and also cut its use of fossil fuels, starting today.
+    zh: 克萊兒·貝金博士說，這個國家必須適應新的極端天氣，同時從今天開始減少使用化石燃料。
 
 ## level B2
-B2 P1 S1: Dublin Airport was expected to handle around 106,000 passengers on Sunday, its busiest day in the run-up to Christmas, as thousands of people living abroad returned home for the holidays.
-    zh: 週日是都柏林機場聖誕節前夕最繁忙的一天，預計處理約106,000名旅客，數以千計住在國外的人返鄉過節。
-B2 P2 S1: There were emotional scenes in the arrivals halls as families welcomed loved ones, while more than 45 schools, choirs and local performers have been entertaining travellers in both terminals.
-    zh: 家人迎接摯愛的親人時，入境大廳出現了感人的場面，同時有超過45所學校、合唱團和當地表演者在兩座航廈為旅客表演。
-B2 P3 S1: The airport operator, daa, expects almost 1.1 million passengers in the 12 days leading up to Christmas, including around 526,000 arrivals.
-    zh: 機場營運商daa預計，在聖誕節前的12天內將有將近110萬名旅客，其中約526,000人是入境旅客。
-B2 P3 S2: Wednesday, 23 December, is forecast to be almost as busy, with about 105,000 passengers.
-    zh: 預計12月23日星期三也幾乎一樣忙碌，約有105,000名旅客。
-B2 P4 S1: The airport will close on Christmas Day, the only day of the year with no scheduled passenger flights, although a skeleton staff including airport police and fire and rescue crews will remain on duty.
-    zh: 機場將在聖誕節當天關閉，這是一年中唯一沒有定期客運航班的日子，不過包括機場警察和消防救援人員在內的最少人力仍會值勤。
-B2 P4 S2: The final departure on Christmas Eve is a flight to Chisinau, Moldova, at 11.20pm.
-    zh: 平安夜的最後一班離境航班是晚上11點20分飛往摩爾多瓦基希訥烏的班機。
-B2 P5 S1: Demand will stay high afterwards, with about 100,000 passengers a day expected between St Stephen's Day and 2 January, peaking at around 104,000 on 28 December.
-    zh: 之後需求仍將維持高檔，預計從聖斯德望日（12月26日）到1月2日每天約有100,000名旅客，並在12月28日達到約104,000人的高峰。
+B2 P1 S1: Ireland is not prepared for increasingly frequent and severe weather extremes, according to a year-end report from climate researchers at Maynooth University.
+    zh: 根據梅努斯大學氣候研究人員的一份年終報告，愛爾蘭並未準備好面對日益頻繁且嚴重的極端天氣。
+B2 P1 S2: The study, carried out with support from Met Éireann, Teagasc and World Weather Attribution, examined what it called an exceptional year for Irish weather.
+    zh: 這項研究在愛爾蘭氣象局、愛爾蘭農業與食品發展局及「世界天氣歸因」的支持下進行，檢視了他們所說愛爾蘭天氣異常的一年。
+B2 P2 S1: In January, Storm Chandra delivered a week of persistent heavy rain, causing severe flooding that devastated homes and businesses in towns including Enniscorthy.
+    zh: 一月時，風暴錢德拉帶來持續一週的大雨，造成嚴重水災，重創恩尼斯科西等城鎮的住家和商家。
+B2 P3 S1: According to the researchers, several events in 2026 would have been unlikely or even impossible in the pre-industrial climate, which was about 1.4C cooler.
+    zh: 研究人員表示，2026年的幾起事件在氣溫約低1.4°C的工業化前氣候中不太可能、甚至不可能發生。
+B2 P3 S2: Ireland's warmest summer on record was made around 40 times more likely by climate change, while a record 60-day marine heatwave in the Celtic Sea would have been all but impossible without it.
+    zh: 氣候變遷讓愛爾蘭有紀錄以來最溫暖的夏天發生的可能性提高約40倍，而凱爾特海創紀錄、長達60天的海洋熱浪若沒有氣候變遷幾乎不可能出現。
+B2 P3 S3: Drought conditions in summer were about eight times more likely, although the report found no clear human link to the low rainfall itself.
+    zh: 夏季的乾旱狀況發生機率約高出8倍，不過報告並未發現降雨偏少本身與人類有明確關聯。
+B2 P4 S1: Professor Peter Thorne, the project's principal investigator, said bluntly that Ireland is not ready.
+    zh: 該計畫的首席研究員彼得·索恩教授直言，愛爾蘭還沒準備好。
+B2 P4 S2: He noted that 2027 is expected to be the warmest year on record globally by a substantial margin, partly because of El Niño.
+    zh: 他指出，部分由於聖嬰現象，2027年預計將以相當大的差距成為全球有紀錄以來最溫暖的一年。
+B2 P4 S3: His colleague, Doctor Claire Bergin, said the country must adapt to these new extremes and sharply reduce its use of fossil fuels, starting immediately.
+    zh: 他的同事克萊兒·貝金博士說，國家必須適應這些新的極端天氣，並立即大幅減少化石燃料的使用。
 
 ## level C1
-C1 P1 S1: Dublin Airport braced for around 106,000 passengers on Sunday, its busiest day in the run-up to Christmas, as a wave of emigrants and other travellers flocked home for the festive season.
-    zh: 都柏林機場週日嚴陣以待，迎接約106,000名旅客，這是聖誕節前夕最繁忙的一天，大批移居海外者和其他旅客紛紛返鄉過節。
-C1 P2 S1: The arrivals halls witnessed emotional reunions as families greeted loved ones, while more than 45 schools, choirs and local performers have been serenading passengers across both terminals.
-    zh: 家人迎接摯愛的親人時，入境大廳上演了感人的團聚，同時有超過45所學校、合唱團和當地表演者在兩座航廈為旅客獻唱。
-C1 P3 S1: Airport operator daa anticipates almost 1.1 million passengers in the 12 days preceding Christmas, around 526,000 of them arrivals.
-    zh: 機場營運商daa預期，在聖誕節前的12天內將有將近110萬名旅客，其中約526,000人是入境旅客。
-C1 P3 S2: Wednesday, 23 December, is projected to be scarcely less hectic, with roughly 105,000 passengers.
-    zh: 預計12月23日星期三的忙亂程度幾乎不相上下，約有105,000名旅客。
-C1 P4 S1: The airport will shut on Christmas Day, the sole day of the year without scheduled passenger flights, though a skeleton crew of airport police and fire and rescue personnel will remain on duty.
-    zh: 機場將在聖誕節當天關閉，這是一年中唯一沒有定期客運航班的日子，不過由機場警察和消防救援人員組成的最少人力仍將值勤。
-C1 P4 S2: The final departure on Christmas Eve is bound for Chisinau, Moldova, at 11.20pm.
-    zh: 平安夜的最後一班離境航班將於晚上11點20分飛往摩爾多瓦的基希訥烏。
-C1 P5 S1: The respite will be brief: around 100,000 passengers a day are expected between St Stephen's Day and 2 January, with traffic peaking at about 104,000 on 28 December.
-    zh: 喘息時間很短暫：預計從聖斯德望日到1月2日每天約有100,000名旅客，客流量將在12月28日達到約104,000人的高峰。
+C1 P1 S1: Ireland is ill-equipped to cope with the escalating frequency and intensity of extreme weather, climate scientists at Maynooth University have warned in a year-end assessment.
+    zh: 梅努斯大學的氣候科學家在一份年終評估中警告，愛爾蘭沒有能力應付頻率與強度不斷升高的極端天氣。
+C1 P1 S2: The research, backed by Met Éireann, Teagasc and World Weather Attribution, characterises 2026 as a year of exceptional climatic extremes.
+    zh: 這項由愛爾蘭氣象局、愛爾蘭農業與食品發展局及「世界天氣歸因」支持的研究，將2026年定性為氣候極端異常的一年。
+C1 P2 S1: The year opened with Storm Chandra, whose relentless week-long downpours triggered severe flooding that wreaked havoc on homes and businesses in towns such as Enniscorthy.
+    zh: 這一年以風暴錢德拉揭開序幕，其長達一週、毫不停歇的傾盆大雨引發嚴重水災，對恩尼斯科西等城鎮的住家和商家造成重創。
+C1 P3 S1: The researchers contend that a number of this year's events would have been improbable, or outright impossible, in a pre-industrial climate roughly 1.4C cooler than today's.
+    zh: 研究人員主張，今年的多起事件若發生在比現今約低1.4°C的工業化前氣候中，將是不太可能甚至完全不可能的。
+C1 P3 S2: Climate change rendered Ireland's record-breaking summer approximately 40 times more likely, they found, while an unprecedented 60-day marine heatwave in the Celtic Sea would have been all but inconceivable without it.
+    zh: 他們發現，氣候變遷使愛爾蘭破紀錄的夏天發生機率提高約40倍，而凱爾特海前所未有、長達60天的海洋熱浪若沒有氣候變遷幾乎無法想像。
+C1 P3 S3: Summer drought conditions were roughly eight times more likely, although the meagre rainfall itself bore no clear human fingerprint.
+    zh: 夏季乾旱狀況的發生機率約高出8倍，不過稀少的降雨本身並沒有明顯的人為痕跡。
+C1 P4 S1: Professor Peter Thorne, who heads the project, was unequivocal that the country is not ready.
+    zh: 領導該計畫的彼得·索恩教授明確表示，國家還沒準備好。
+C1 P4 S2: He cautioned that 2027 looks set to eclipse every previous year as the warmest on record worldwide, with El Niño adding to the heat.
+    zh: 他告誡，2027年看來將超越以往每一年，成為全球有紀錄以來最溫暖的一年，聖嬰現象也會加劇高溫。
+C1 P4 S3: Doctor Claire Bergin argued that Ireland must both adapt to the new extremes and curb its dependence on fossil fuels without delay.
+    zh: 克萊兒·貝金博士主張，愛爾蘭必須既適應新的極端天氣，又要立即抑制對化石燃料的依賴。
 
 ## level IELTS
-IELTS P1 S1: Dublin Airport was expected to accommodate approximately 106,000 passengers on Sunday, its busiest day prior to Christmas, as a substantial number of people living abroad returned home for the holidays.
-    zh: 都柏林機場週日預計接待約106,000名旅客，這是聖誕節前最繁忙的一天，因為大量住在國外的人返鄉過節。
-IELTS P2 S1: The arrivals halls witnessed emotional reunions between families and their relatives, while more than 45 schools, choirs and local performers have been providing entertainment for passengers in both terminals.
-    zh: 入境大廳見證了家人與親戚之間感人的團聚，同時有超過45所學校、合唱團和當地表演者在兩座航廈為旅客提供娛樂表演。
-IELTS P3 S1: The airport operator, daa, anticipates almost 1.1 million passengers during the 12 days preceding Christmas, approximately 526,000 of whom will be arrivals.
-    zh: 機場營運商daa預期，在聖誕節前的12天內將有將近110萬名旅客，其中約526,000人是入境旅客。
-IELTS P3 S2: Wednesday, 23 December, is projected to be similarly busy, with an estimated 105,000 passengers.
-    zh: 預計12月23日星期三同樣忙碌，估計有105,000名旅客。
-IELTS P4 S1: The airport will close on Christmas Day, the only day of the year on which no scheduled passenger flights operate; nevertheless, a minimal team of airport police and fire and rescue personnel will remain on duty.
-    zh: 機場將在聖誕節當天關閉，這是一年中唯一沒有定期客運航班營運的日子；儘管如此，由機場警察和消防救援人員組成的最少人力仍將值勤。
-IELTS P4 S2: The final departure on Christmas Eve is a flight to Chisinau, Moldova, at 11.20pm.
-    zh: 平安夜的最後一班離境航班是晚上11點20分飛往摩爾多瓦基希訥烏的班機。
-IELTS P5 S1: Demand is expected to remain substantial thereafter, with approximately 100,000 passengers per day anticipated between St Stephen's Day and 2 January, reaching a peak of around 104,000 on 28 December.
-    zh: 預計此後需求仍將相當可觀，從聖斯德望日到1月2日每天預計約有100,000名旅客，並在12月28日達到約104,000人的高峰。
+IELTS P1 S1: According to a year-end report by climate researchers at Maynooth University, Ireland remains inadequately prepared for the increasing frequency and severity of extreme weather events.
+    zh: 根據梅努斯大學氣候研究人員的年終報告，面對極端天氣事件日益增加的頻率與嚴重性，愛爾蘭的準備仍然不足。
+IELTS P1 S2: The study, conducted with the support of Met Éireann, Teagasc and World Weather Attribution, characterises 2026 as a year of exceptional climatic extremes.
+    zh: 這項在愛爾蘭氣象局、愛爾蘭農業與食品發展局及「世界天氣歸因」支持下進行的研究，將2026年定性為氣候極端異常的一年。
+IELTS P2 S1: Most notably, Storm Chandra produced a week of sustained heavy rainfall in January, resulting in severe flooding that caused substantial damage to homes and businesses in towns such as Enniscorthy.
+    zh: 最值得注意的是，風暴錢德拉在一月帶來持續一週的大量降雨，造成嚴重水災，使恩尼斯科西等城鎮的住家和商家蒙受重大損失。
+IELTS P3 S1: The researchers maintain that several of the year's events would have been highly improbable, or indeed impossible, in a pre-industrial climate approximately 1.4C cooler than at present.
+    zh: 研究人員堅稱，今年的幾起事件若發生在比現今約低1.4°C的工業化前氣候中，將極不可能、甚至根本不可能。
+IELTS P3 S2: Their analysis indicates that climate change made Ireland's warmest summer on record roughly 40 times more likely, whereas an unprecedented 60-day marine heatwave in the Celtic Sea would have been virtually impossible in its absence.
+    zh: 他們的分析顯示，氣候變遷使愛爾蘭有紀錄以來最溫暖的夏天發生機率提高約40倍，而凱爾特海前所未有、長達60天的海洋熱浪若沒有氣候變遷則幾乎不可能發生。
+IELTS P3 S3: Summer drought conditions were approximately eight times more probable, although the deficit in rainfall itself could not be clearly attributed to human activity.
+    zh: 夏季乾旱狀況發生的機率約高出8倍，不過降雨不足本身無法明確歸因於人類活動。
+IELTS P4 S1: Professor Peter Thorne, the principal investigator, stated that Ireland is not ready, noting that 2027 is projected to be the warmest year on record globally by a considerable margin, partly as a consequence of El Niño.
+    zh: 計畫主持人彼得·索恩教授表示愛爾蘭還沒準備好，並指出部分由於聖嬰現象，2027年預計將以相當大的差距成為全球有紀錄以來最溫暖的一年。
+IELTS P4 S2: Meanwhile, Doctor Claire Bergin contends that adaptation must be accompanied by a substantial and immediate reduction in fossil fuel consumption.
+    zh: 另一方面，克萊兒·貝金博士主張，調適必須伴隨著立即且大幅地減少化石燃料消耗。
 
-## reading questions (file reason/2026-12-21.json)
+## reading questions (file reason/2026-12-22.json)
 Q1 [main]: What is the main idea of the passage?
-   A. Dublin Airport was expected to handle about 106,000 passengers on its busiest day before Christmas, with heavy traffic expected throughout the holiday period.  <- answer
-   B. Dublin Airport will stay open for flights on Christmas Day for the first time.
-   C. Most passengers at Dublin Airport this Christmas are tourists visiting Ireland.
-   D. The airport's busiest day of the year will be 28 December.
-   explanation: The passage reports the airport "was expected to accommodate approximately 106,000 passengers on Sunday, its busiest day prior to Christmas" and that "Demand is expected to remain substantial thereafter."
-Q2 [infer]: What can be inferred about the 12 days before Christmas?
-   A. More than three quarters of passengers will be departing.
-   B. Slightly fewer than half of the passengers will be arrivals.  <- answer
-   C. Almost all passengers will be returning emigrants.
-   D. Sunday will be busier than every other day by more than 20,000 passengers.
-   explanation: daa "anticipates almost 1.1 million passengers during the 12 days preceding Christmas, approximately 526,000 of whom will be arrivals" — a little under half.
-Q3 [purpose]: Why does the writer mention the reunions and the schools, choirs and performers?
-   A. To criticise the airport for overcrowding
-   B. To explain why flights were delayed
-   C. To convey the festive, emotional atmosphere at the airport  <- answer
-   D. To show that the airport needed extra staff
-   explanation: The writer describes how the arrivals halls "witnessed emotional reunions" while "more than 45 schools, choirs and local performers have been providing entertainment for passengers", which conveys the holiday atmosphere.
+   A. Storm Chandra was the most damaging storm in Irish history.
+   B. Climate change had no clear effect on Ireland's weather in 2026.
+   C. A Maynooth University report warns that Ireland is not prepared for more frequent and severe extreme weather, much of it made more likely by climate change.  <- answer
+   D. Ireland's 2026 summer drought was caused entirely by human activity.
+   explanation: The report finds "Ireland remains inadequately prepared for the increasing frequency and severity of extreme weather events", and that several events "would have been highly improbable, or indeed impossible, in a pre-industrial climate".
+Q2 [infer]: What does the passage suggest about the scientists' findings on the summer drought?
+   A. Climate change made the drought conditions more likely, but they could not prove that the lack of rain itself was caused by people.  <- answer
+   B. They proved that human activity caused the shortage of rain.
+   C. They found that the drought was impossible without climate change.
+   D. They concluded that the drought was unrelated to temperatures.
+   explanation: "Summer drought conditions were approximately eight times more probable, although the deficit in rainfall itself could not be clearly attributed to human activity."
+Q3 [tone]: Which best describes the tone of the scientists quoted in the final paragraph?
+   A. Relaxed and reassuring
+   B. Urgent and warning  <- answer
+   C. Uncertain and confused
+   D. Humorous and ironic
+   explanation: Professor Thorne "stated that Ireland is not ready", warning that 2027 is "projected to be the warmest year on record globally by a considerable margin", and Dr Bergin calls for "a substantial and immediate reduction in fossil fuel consumption."
 
 
-# 2026-12-21-4  (Ireland national)
-date: 2026-12-21 | rank: 4 | topic: 科技 | main level: B2
-file: articles/2026-12-21-4.json
+# 2026-12-22-4  (Ireland national)
+date: 2026-12-22 | rank: 4 | topic: 經濟 | main level: B2
+file: articles/2026-12-22-4.json
 
 ## title
-World's Largest Telescope Is Over 80% Built, Says Irish Astronomer Leading the Project
+Northern Ireland Budget Deal Close After Nine-Month Stand-off, Finance Minister Says
 
 ## summaries
-- summaryEn: An Irish scientist says the world's biggest telescope in Chile is over 80% built.
-- summaryZh: 愛爾蘭天文學家：智利的全球最大望遠鏡已完成逾八成。
-- summaryJa: アイルランド人天文学者によると、チリで建設中の世界最大の望遠鏡は8割以上完成した。
-- summaryKo: 아일랜드 천문학자는 칠레에 짓고 있는 세계 최대 망원경이 80% 이상 완성됐다고 밝혔다.
-- summaryEs: Un astrónomo irlandés dice que el telescopio más grande del mundo, en Chile, está construido en más de un 80%.
-- summaryHi: आयरिश खगोलशास्त्री के अनुसार चिली में बन रही दुनिया की सबसे बड़ी दूरबीन 80% से अधिक तैयार है।
+- summaryEn: Northern Ireland's finance minister says budget talks with the UK are finished, but the UK says nothing is agreed yet.
+- summaryZh: 北愛財長稱預算談判已有結論，英國政府則說尚未定案。
+- summaryJa: 北アイルランドの財務相は予算交渉がまとまったと述べたが、英国政府はまだ何も決まっていないとしている。
+- summaryKo: 북아일랜드 재무장관은 예산 협상이 마무리됐다고 밝혔지만, 영국 정부는 아직 합의된 것이 없다고 했다.
+- summaryEs: El ministro de Finanzas de Irlanda del Norte dice que las negociaciones del presupuesto han concluido, pero Londres afirma que aún no hay nada cerrado.
+- summaryHi: उत्तरी आयरलैंड के वित्त मंत्री ने कहा कि बजट वार्ता पूरी हो गई है, लेकिन ब्रिटिश सरकार का कहना है कि अभी कुछ तय नहीं हुआ।
 
 ## sources
-- RTÉ News: https://www.rte.ie/news/ireland/2026/1220/1603560-largest-telescope-done-irish-man/
+- The Irish Times: https://www.irishtimes.com/politics/2026/12/21/progress-on-stormont-budget-after-months-of-negotiation-minister-says/
 
 ## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
 
 ## level A2
-A2 P1 S1: Scientists are building the biggest telescope in the world.
-    zh: 科學家們正在建造世界上最大的望遠鏡。
-A2 P1 S2: It is called the Extremely Large Telescope, or ELT.
-    zh: 它叫做「極大望遠鏡」，簡稱ELT。
-A2 P1 S3: It is high in the Andes mountains in Chile.
-    zh: 它位於智利安地斯山脈的高處。
-A2 P2 S1: An Irish scientist, Tom Ray, leads the group that is building it.
-    zh: 一位愛爾蘭科學家湯姆・雷領導建造它的組織。
-A2 P2 S2: He lives and works in Dublin.
-    zh: 他在都柏林生活和工作。
-A2 P2 S3: He says the telescope is now more than 80% finished.
-    zh: 他說，這座望遠鏡現在已完成超過80%。
-A2 P3 S1: The building around the telescope is very big.
-    zh: 望遠鏡外面的建築非常大。
-A2 P3 S2: Professor Ray says it is bigger than the Royal Albert Hall in London.
-    zh: 雷教授說，它比倫敦的皇家阿爾伯特音樂廳還大。
-A2 P3 S3: The main mirror is about 39 metres wide.
-    zh: 主鏡的寬度約39公尺。
-A2 P4 S1: The telescope should take its first picture of a star or a galaxy in about March 2029.
-    zh: 這座望遠鏡預計在2029年3月左右拍下第一張恆星或星系的照片。
+A2 P1 S1: Northern Ireland has its own government at Stormont in Belfast.
+    zh: 北愛爾蘭在貝爾法斯特的斯托蒙特有自己的政府。
+A2 P1 S2: It has had no agreed budget since April.
+    zh: 自四月以來，它一直沒有通過的預算。
+A2 P1 S3: Now the Finance Minister, John O'Dowd, says talks with the UK government have ended with a deal.
+    zh: 現在財政部長約翰·奧多德表示，與英國政府的談判已經達成協議。
+A2 P2 S1: He will show the budget plan to other ministers on Tuesday.
+    zh: 他將在星期二把預算計畫交給其他部長。
+A2 P2 S2: But the UK government says nothing is agreed yet.
+    zh: 但英國政府說目前還沒有任何事情達成一致。
+A2 P2 S3: The deputy First Minister, Emma Little-Pengelly, also says it is too early to say the talks are over.
+    zh: 副首席部長艾瑪·利特爾－彭格利也說，現在說談判結束還太早。
+A2 P3 S1: Without a budget, government departments can only spend 95% of last year's money.
+    zh: 沒有預算，政府部門只能花去年資金的95%。
+A2 P3 S2: They may run out of money early in the new year.
+    zh: 它們可能在新年初就把錢用完。
+A2 P3 S3: Many public workers did not get a pay rise in April.
+    zh: 許多公共部門員工四月沒有拿到加薪。
+A2 P3 S4: Some plan to strike.
+    zh: 有些人打算罷工。
+A2 P4 S1: The UK offered £1.5 billion over three years.
+    zh: 英國提出在三年內提供15億英鎊。
+A2 P4 S2: Mr O'Dowd says the deal would pay for the pay rises.
+    zh: 奧多德先生說，這項協議將能支付加薪。
+A2 P4 S3: But Northern Ireland may also need to find more money itself, for example from fees or fares.
+    zh: 但北愛爾蘭可能也需要自己籌更多錢，例如透過收費或車資。
 
 ## level B1
-B1 P1 S1: The world's largest telescope is now more than 80% built, according to the Irish scientist who is leading the project.
-    zh: 據領導這項計畫的愛爾蘭科學家表示，世界上最大的望遠鏡現在已建造完成超過80%。
-B1 P2 S1: Tom Ray, a professor of astrophysics at the Dublin Institute for Advanced Studies, is president of the council of the European Southern Observatory (ESO), the group of countries building the Extremely Large Telescope (ELT).
-    zh: 湯姆・雷是都柏林高等研究院的天體物理學教授，也是歐洲南方天文台（ESO）理事會主席，ESO是正在建造極大望遠鏡（ELT）的國家組織。
-B1 P2 S2: He is the first Irish person to have this job.
-    zh: 他是第一位擔任這個職位的愛爾蘭人。
-B1 P2 S3: Ireland joined ESO in 2018.
-    zh: 愛爾蘭於2018年加入ESO。
-B1 P3 S1: The ELT is high in the Andes mountains in Chile.
-    zh: ELT位於智利安地斯山脈的高處。
-B1 P3 S2: Professor Ray told RTÉ that the dome which protects the telescope is bigger than the Royal Albert Hall in London and much bigger than the dome of St Peter's Basilica in Rome.
-    zh: 雷教授告訴RTÉ，保護望遠鏡的圓頂比倫敦的皇家阿爾伯特音樂廳還大，也比羅馬聖伯多祿大殿的圓頂大得多。
-B1 P4 S1: Its main mirror is about 39 metres wide and is made of 798 smaller mirrors.
-    zh: 它的主鏡寬約39公尺，由798面較小的鏡子組成。
-B1 P4 S2: The telescope will collect about 100 million times more light than the human eye.
-    zh: 這座望遠鏡收集的光將是人眼的約一億倍。
-B1 P5 S1: Professor Ray said the project is on track to take its first picture of a star or galaxy in about March 2029.
-    zh: 雷教授說，這項計畫按進度進行，預計在2029年3月左右拍下第一張恆星或星系的照片。
+B1 P1 S1: Northern Ireland's Finance Minister, John O'Dowd, says long talks with the UK government about a budget for Stormont have reached a conclusion.
+    zh: 北愛爾蘭財政部長約翰·奧多德表示，與英國政府就斯托蒙特預算進行的長期談判已經有了結論。
+B1 P1 S2: Stormont is the devolved government of Northern Ireland, and it makes decisions on areas such as health and education.
+    zh: 斯托蒙特是北愛爾蘭的地方自治政府，負責健康和教育等領域的決策。
+B1 P2 S1: Mr O'Dowd said he would bring a budget paper to the other ministers in the Executive on Tuesday.
+    zh: 奧多德先生說，他將在星期二把一份預算文件交給行政院的其他部長。
+B1 P2 S2: However, the UK government was more careful.
+    zh: 不過，英國政府的態度比較謹慎。
+B1 P2 S3: It said it had made a fair offer of £1.5 billion over three years, but that nothing is agreed until everything is agreed.
+    zh: 它說已經提出在三年內提供15億英鎊的公平方案，但在所有事情都談妥之前，什麼都不算定案。
+B1 P2 S4: Deputy First Minister Emma Little-Pengelly of the DUP said it was too early to say the talks were over.
+    zh: 民主統一黨的副首席部長艾瑪·利特爾－彭格利說，現在說談判結束還太早。
+B1 P3 S1: Northern Ireland has had no agreed budget since the financial year started in April.
+    zh: 自從四月財政年度開始以來，北愛爾蘭一直沒有通過的預算。
+B1 P3 S2: Departments can spend only up to 95% of what they spent last year, and they are expected to run out of money in the new year.
+    zh: 各部門最多只能花去年支出的95%，預計在新年就會把錢用完。
+B1 P3 S3: Tens of thousands of public workers have not received their April pay rise, and they are planning strikes.
+    zh: 數以萬計的公共部門員工還沒拿到四月的加薪，他們正計劃罷工。
+B1 P3 S4: Mr O'Dowd says the deal would allow the pay rises.
+    zh: 奧多德先生說，這項協議將使加薪得以實現。
+B1 P4 S1: Under the new plan, the UK would give an extra £800 million this year, £500 million next year and £200 million the year after.
+    zh: 根據新計畫，英國今年將額外提供8億英鎊，明年5億英鎊，後年2億英鎊。
+B1 P4 S2: But it wants Northern Ireland to raise £250 million in 2027-28 and £350 million in 2028-29.
+    zh: 但它希望北愛爾蘭在2027至28年度自行籌措2.5億英鎊，在2028至29年度籌措3.5億英鎊。
+B1 P4 S3: Earlier ideas included higher university fees and public transport fares.
+    zh: 先前的構想包括提高大學學費和公共交通車資。
+B1 P4 S4: Some people are worried about a three-year deal because there is an election in May.
+    zh: 有些人擔心這份三年期協議，因為五月將舉行選舉。
 
 ## level B2
-B2 P1 S1: The world's largest telescope is now more than 80% complete, according to the Irish astronomer leading its construction.
-    zh: 據領導建造工程的愛爾蘭天文學家表示，世界上最大的望遠鏡現在已完成超過80%。
-B2 P2 S1: Tom Ray, professor of astrophysics at the Dublin Institute for Advanced Studies, is president of the council of the European Southern Observatory (ESO), the intergovernmental organisation building the Extremely Large Telescope (ELT).
-    zh: 湯姆・雷是都柏林高等研究院的天體物理學教授，也是歐洲南方天文台（ESO）理事會主席，ESO是建造極大望遠鏡（ELT）的政府間組織。
-B2 P2 S2: He is the first Irish national to hold the role; Ireland joined ESO in 2018.
-    zh: 他是第一位擔任此職的愛爾蘭公民；愛爾蘭於2018年加入ESO。
-B2 P3 S1: The ELT is under construction high in the Andes mountains in northern Chile.
-    zh: ELT正在智利北部安地斯山脈的高處興建。
-B2 P3 S2: Speaking to RTÉ, Professor Ray said the telescope's dome is bigger than the Royal Albert Hall in London and much bigger than the dome of St Peter's Basilica in Rome.
-    zh: 雷教授接受RTÉ訪問時說，望遠鏡的圓頂比倫敦的皇家阿爾伯特音樂廳還大，也比羅馬聖伯多祿大殿的圓頂大得多。
-B2 P4 S1: Its primary mirror, about 39 metres across, is made up of 798 hexagonal segments, and the telescope will gather around 100 million times more light than the human eye.
-    zh: 它的主鏡寬約39公尺，由798片六角形鏡片組成，望遠鏡收集的光將是人眼的約一億倍。
-B2 P5 S1: Professor Ray said the project is on track to capture its first image of a star or galaxy in about March 2029.
-    zh: 雷教授說，這項計畫按進度進行，預計在2029年3月左右拍下第一張恆星或星系的影像。
-B2 P5 S2: In January, the telescope was about 70% built.
-    zh: 今年一月時，望遠鏡約完成了70%。
+B2 P1 S1: Northern Ireland's Finance Minister, John O'Dowd, says lengthy negotiations with the UK government over a Stormont budget have reached a conclusion.
+    zh: 北愛爾蘭財政部長約翰·奧多德表示，與英國政府就斯托蒙特預算進行的冗長談判已經有了結論。
+B2 P1 S2: Stormont is the home of Northern Ireland's devolved government, which controls public services such as health and education.
+    zh: 斯托蒙特是北愛爾蘭地方自治政府的所在地，掌管健康和教育等公共服務。
+B2 P2 S1: Mr O'Dowd said he would present a budget paper to the Executive on Tuesday and ask ministers to support it.
+    zh: 奧多德先生說，他將在星期二向行政院提交預算文件，並請各部長支持。
+B2 P2 S2: The UK government, however, was more cautious.
+    zh: 然而，英國政府態度較為謹慎。
+B2 P2 S3: The Northern Ireland Office said it had made a fair and significant offer of £1.5 billion over three years, adding that nothing is agreed until everything is agreed.
+    zh: 北愛爾蘭事務部表示，它已提出三年共15億英鎊、公平且可觀的方案，並補充說在所有事情談妥之前，什麼都不算定案。
+B2 P2 S4: The DUP's deputy First Minister, Emma Little-Pengelly, said it was premature to claim the talks had concluded.
+    zh: 民主統一黨的副首席部長艾瑪·利特爾－彭格利說，現在宣稱談判已經結束還為時過早。
+B2 P3 S1: The region has had no agreed budget since the financial year began in April.
+    zh: 自從四月財政年度開始以來，該地區一直沒有通過的預算。
+B2 P3 S2: Departments are operating under contingency arrangements that allow them to spend up to 95% of last year's budget, and they are predicted to run out of funds in the new year.
+    zh: 各部門在應急安排下運作，最多只能花去年預算的95%，預計在新年就會用完資金。
+B2 P3 S3: Tens of thousands of public sector workers are still waiting for their April pay rise and plan to take industrial action.
+    zh: 數以萬計的公共部門員工仍在等待四月的加薪，並計劃採取勞工抗爭行動。
+B2 P3 S4: Mr O'Dowd says the deal would make those increases possible.
+    zh: 奧多德先生說，這項協議將使這些加薪成為可能。
+B2 P4 S1: The revised offer includes an extra £800 million this year, £500 million next year and £200 million the year after.
+    zh: 修訂後的方案包括今年額外提供8億英鎊，明年5億英鎊，後年2億英鎊。
+B2 P4 S2: However, the UK wants the Executive to raise £250 million in 2027-28 and £350 million in 2028-29.
+    zh: 不過，英國希望行政院在2027至28年度籌措2.5億英鎊，在2028至29年度籌措3.5億英鎊。
+B2 P4 S3: Earlier suggestions included higher tuition fees, rates and public transport fares.
+    zh: 先前的建議包括提高學費、地方稅和公共交通車資。
+B2 P4 S4: A three-year commitment is also a concern, with an Assembly election due in May.
+    zh: 由於五月將舉行議會選舉，三年期的承諾也是一個令人擔憂之處。
 
 ## level C1
-C1 P1 S1: The world's largest telescope is now more than 80% complete, according to the Irish astronomer spearheading its construction.
-    zh: 據帶頭推動建造工程的愛爾蘭天文學家表示，世界上最大的望遠鏡現在已完成超過80%。
-C1 P2 S1: Tom Ray, professor of astrophysics at the Dublin Institute for Advanced Studies, presides over the council of the European Southern Observatory (ESO), the intergovernmental body behind the Extremely Large Telescope (ELT).
-    zh: 都柏林高等研究院天體物理學教授湯姆・雷主持歐洲南方天文台（ESO）理事會，ESO是極大望遠鏡（ELT）背後的政府間機構。
-C1 P2 S2: He is the first Irish national to hold the post, Ireland having joined ESO in 2018.
-    zh: 他是第一位擔任此職的愛爾蘭公民，愛爾蘭於2018年加入ESO。
-C1 P3 S1: The ELT is taking shape high in the Andes in northern Chile.
-    zh: ELT正在智利北部的安地斯山脈高處逐漸成形。
-C1 P3 S2: Speaking to RTÉ, Professor Ray said the telescope's dome dwarfs the Royal Albert Hall in London and is considerably larger than the dome of St Peter's Basilica in Rome.
-    zh: 雷教授接受RTÉ訪問時說，望遠鏡的圓頂讓倫敦的皇家阿爾伯特音樂廳相形見絀，也比羅馬聖伯多祿大殿的圓頂大上許多。
-C1 P4 S1: Its primary mirror, spanning some 39 metres, comprises 798 hexagonal segments, enabling the instrument to harvest roughly 100 million times more light than the naked eye.
-    zh: 它的主鏡跨度約39公尺，由798片六角形鏡片組成，使這台儀器收集的光約為肉眼的一億倍。
-C1 P5 S1: Professor Ray said the project remains on course to capture its first image of a star or galaxy in about March 2029.
-    zh: 雷教授說，這項計畫仍按進度推進，預計在2029年3月左右拍下第一張恆星或星系的影像。
-C1 P5 S2: Back in January, construction stood at roughly 70%.
-    zh: 早在今年一月時，工程進度約為70%。
+C1 P1 S1: Northern Ireland's Finance Minister, John O'Dowd, has declared that protracted negotiations with the UK government over a Stormont budget have reached a conclusion.
+    zh: 北愛爾蘭財政部長約翰·奧多德宣稱，與英國政府就斯托蒙特預算進行的曠日持久談判已經有了結論。
+C1 P1 S2: Stormont houses the region's devolved administration, which oversees public services including health and education.
+    zh: 斯托蒙特是該地區地方自治政府的所在地，負責監管包括健康和教育在內的公共服務。
+C1 P2 S1: Mr O'Dowd intends to table a budget paper at the Executive on Tuesday and urge colleagues to endorse it.
+    zh: 奧多德先生打算在星期二向行政院提出預算文件，並敦促同僚予以認可。
+C1 P2 S2: London, however, struck a more guarded tone.
+    zh: 然而，倫敦方面語氣較為保留。
+C1 P2 S3: The Northern Ireland Office described its £1.5 billion package over three years as a fair and significant offer, while stressing that nothing is agreed until everything is agreed.
+    zh: 北愛爾蘭事務部形容其三年共15億英鎊的方案公平且可觀，同時強調在所有事情談妥之前，什麼都不算定案。
+C1 P2 S4: The DUP's deputy First Minister, Emma Little-Pengelly, said it was premature to suggest the talks had concluded.
+    zh: 民主統一黨的副首席部長艾瑪·利特爾－彭格利說，現在暗示談判已經結束還為時過早。
+C1 P3 S1: The impasse has left the region without an agreed budget since the financial year began in April.
+    zh: 這個僵局使該地區自四月財政年度開始以來一直沒有通過的預算。
+C1 P3 S2: Departments have been confined to contingency spending of up to 95% of last year's allocation and are forecast to exhaust their funds early in the new year.
+    zh: 各部門被限制在最多去年撥款95%的應急支出，預計會在新年初耗盡資金。
+C1 P3 S3: Meanwhile, tens of thousands of public sector workers are still awaiting their April pay award and are poised to take industrial action.
+    zh: 與此同時，數以萬計的公共部門員工仍在等待四月的調薪，並準備採取勞工抗爭行動。
+C1 P3 S4: Mr O'Dowd insists the deal would unlock those increases.
+    zh: 奧多德先生堅稱，這項協議將釋出這些加薪所需的資金。
+C1 P4 S1: Under the reprofiled offer, an extra £800 million would be front-loaded into this year, followed by £500 million and then £200 million.
+    zh: 根據重新安排撥款時程的方案，額外的8億英鎊將集中在今年撥付，接著是5億英鎊，然後是2億英鎊。
+C1 P4 S2: In return, the Executive would be expected to generate £250 million in 2027-28 and £350 million in 2028-29, with earlier proposals floating higher tuition fees, rates and public transport fares.
+    zh: 作為交換，行政院預計須在2027至28年度籌措2.5億英鎊，在2028至29年度籌措3.5億英鎊，先前的提案曾提出提高學費、地方稅和公共交通車資。
+C1 P4 S3: The multi-year commitment remains a sticking point, given that an Assembly election looms in May.
+    zh: 由於議會選舉將在五月到來，多年期的承諾仍然是一個爭議點。
 
 ## level IELTS
-IELTS P1 S1: The world's largest telescope is now more than 80% complete, according to the Irish astronomer who is leading its construction.
-    zh: 據領導建造工程的愛爾蘭天文學家表示，世界上最大的望遠鏡現在已完成超過80%。
-IELTS P2 S1: Tom Ray, professor of astrophysics at the Dublin Institute for Advanced Studies, is president of the council of the European Southern Observatory (ESO), the intergovernmental organisation responsible for the Extremely Large Telescope (ELT).
-    zh: 湯姆・雷是都柏林高等研究院的天體物理學教授，也是歐洲南方天文台（ESO）理事會主席，ESO是負責極大望遠鏡（ELT）的政府間組織。
-IELTS P2 S2: He is the first Irish national to hold this position, Ireland having become a member of ESO in 2018.
-    zh: 他是第一位擔任此職位的愛爾蘭公民，愛爾蘭於2018年成為ESO的成員。
-IELTS P3 S1: The ELT is being constructed at high altitude in the Andes in northern Chile.
-    zh: ELT正在智利北部安地斯山脈的高海拔處興建。
-IELTS P3 S2: In an interview with RTÉ, Professor Ray stated that the telescope's dome is larger than the Royal Albert Hall in London and substantially larger than the dome of St Peter's Basilica in Rome.
-    zh: 雷教授接受RTÉ訪問時表示，望遠鏡的圓頂比倫敦的皇家阿爾伯特音樂廳還大，也比羅馬聖伯多祿大殿的圓頂大得多。
-IELTS P4 S1: Its primary mirror, which measures approximately 39 metres in diameter, consists of 798 hexagonal segments; consequently, the telescope will collect approximately 100 million times more light than the human eye.
-    zh: 它的主鏡直徑約39公尺，由798片六角形鏡片組成；因此，這座望遠鏡收集的光將是人眼的約一億倍。
-IELTS P5 S1: According to Professor Ray, the project is on schedule to obtain its first test image of a star or galaxy in approximately March 2029.
-    zh: 據雷教授表示，這項計畫按時程進行，預計在2029年3月左右取得第一張恆星或星系的測試影像。
-IELTS P5 S2: In January, construction was approximately 70% complete.
-    zh: 今年一月時，工程約完成了70%。
+IELTS P1 S1: Northern Ireland's Finance Minister, John O'Dowd, has asserted that prolonged negotiations with the UK government regarding a Stormont budget have reached a conclusion.
+    zh: 北愛爾蘭財政部長約翰·奧多德斷言，與英國政府就斯托蒙特預算進行的長期談判已經有了結論。
+IELTS P1 S2: Stormont is the seat of the region's devolved administration, which bears responsibility for substantial public services, including health and education.
+    zh: 斯托蒙特是該地區地方自治政府的所在地，負責包括健康和教育在內的大量公共服務。
+IELTS P2 S1: Mr O'Dowd intends to present a budget paper to the Executive on Tuesday and to seek ministers' endorsement of its recommendations.
+    zh: 奧多德先生打算在星期二向行政院提交預算文件，並尋求部長們認可其中的建議。
+IELTS P2 S2: Nevertheless, the UK government adopted a considerably more cautious position.
+    zh: 然而，英國政府採取了明顯更為謹慎的立場。
+IELTS P2 S3: The Northern Ireland Office characterised its £1.5 billion package over three years as a fair and significant offer, while emphasising that nothing is agreed until everything is agreed.
+    zh: 北愛爾蘭事務部把其三年共15億英鎊的方案描述為公平且可觀的提議，同時強調在所有事情談妥之前，什麼都不算定案。
+IELTS P2 S4: Similarly, the DUP's deputy First Minister, Emma Little-Pengelly, maintained that it was premature to suggest the negotiations had concluded.
+    zh: 同樣地，民主統一黨的副首席部長艾瑪·利特爾－彭格利堅持認為，現在暗示談判已經結束還為時過早。
+IELTS P3 S1: Consequently, the region has operated without an agreed budget since the commencement of the financial year in April.
+    zh: 因此，自四月財政年度開始以來，該地區一直在沒有通過預算的情況下運作。
+IELTS P3 S2: Departments have been constrained to contingency expenditure of up to 95% of the previous year's allocation and are projected to deplete their funds early in the new year.
+    zh: 各部門的應急支出被限制在前一年撥款的95%以內，預計會在新年初耗盡資金。
+IELTS P3 S3: Furthermore, tens of thousands of public sector employees have not received their April pay increase and are contemplating industrial action.
+    zh: 此外，數以萬計的公共部門雇員還沒有拿到四月的加薪，正考慮採取勞工抗爭行動。
+IELTS P3 S4: According to Mr O'Dowd, the agreement would enable these increases to be paid.
+    zh: 根據奧多德先生的說法，這項協議將使這些加薪得以支付。
+IELTS P4 S1: The revised offer comprises an additional £800 million in the current year, £500 million in the following year and £200 million thereafter.
+    zh: 修訂後的方案包括今年額外的8億英鎊、明年的5億英鎊，以及此後的2億英鎊。
+IELTS P4 S2: However, it is contingent upon the Executive generating £250 million in 2027-28 and £350 million in 2028-29.
+    zh: 然而，這取決於行政院能否在2027至28年度籌措2.5億英鎊，並在2028至29年度籌措3.5億英鎊。
+IELTS P4 S3: A further concern is the multi-year nature of the commitment, given that an Assembly election is scheduled for May.
+    zh: 另一個擔憂是這項承諾的多年期性質，因為議會選舉預定在五月舉行。
 
-## reading questions (file reason/2026-12-21.json)
+## reading questions (file reason/2026-12-22.json)
 Q1 [main]: What is the main idea of the passage?
-   A. Ireland joined the European Southern Observatory in 2029.
-   B. The Extremely Large Telescope has already taken its first image of a galaxy.
-   C. The ELT's dome is the largest building in Europe.
-   D. The world's largest telescope, overseen by an organisation led by an Irish astronomer, is over 80% complete and on schedule.  <- answer
-   explanation: The passage states that the telescope "is now more than 80% complete, according to the Irish astronomer who is leading its construction", and that it "is on schedule to obtain its first test image of a star or galaxy in approximately March 2029."
-Q2 [infer]: What can be inferred about the project's progress during this year?
-   A. Construction advanced by roughly ten percentage points since January.  <- answer
-   B. Construction slowed down after January.
-   C. The first image was moved forward from 2029.
-   D. Most of the work was completed this year.
-   explanation: "In January, construction was approximately 70% complete", and it is "now more than 80% complete" — an increase of about ten percentage points.
-Q3 [tone]: Which best describes the tone of the passage?
-   A. Sceptical and critical
-   B. Informative and positive  <- answer
-   C. Worried and urgent
-   D. Humorous and casual
-   explanation: The passage factually describes the telescope's size and progress, noting that it "will collect approximately 100 million times more light than the human eye" and "is on schedule", with no criticism or alarm.
-
-
-# 2026-12-21-tw-1  (region TW)
-date: 2026-12-21 | rank: 1 | topic: 科技 | main level: B2
-file: articles/2026-12-21-tw-1.json
-
-## title
-Taiwan Plans China Travel Curbs for Key Tech Staff After US Blacklist
-
-## summaries
-- summaryEn: After the US blacklisted 10 Taiwanese firms, Taiwan plans to make key tech staff get approval before travelling to China
-- summaryZh: 美將10家台企列黑名單，經濟部擬限關鍵技術人員赴中
-- summaryJa: 米国が台湾企業10社をブラックリストに、台湾は重要技術者の中国渡航制限へ
-- summaryKo: 미국, 대만 기업 10곳 블랙리스트 등재…대만, 핵심 기술 인력 중국 방문 제한 추진
-- summaryEs: Tras la lista negra de EE. UU. contra 10 empresas taiwanesas, Taiwán prepara limitar los viajes a China del personal tecnológico clave
-- summaryHi: अमेरिका ने 10 ताइवानी कंपनियों को ब्लैकलिस्ट किया; ताइवान प्रमुख तकनीकी कर्मचारियों के लिए चीन जाने से पहले सरकारी अनुमति लेने की शर्त लगाने की योजना बना रहा है
-
-## sources
-- Taipei Times: https://www.taipeitimes.com/News/front/archives/2026/12/21/2003869824
-- CommonWealth Magazine: https://english.cw.com.tw/article/article.action?id=5211
-
-## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
-
-## level A2
-A2 P1 S1: Taiwan makes many of the world's best computer chips.
-    zh: 台灣製造許多世界上最好的電腦晶片。
-A2 P1 S2: Now the government wants to protect this important work.
-    zh: 現在政府想要保護這項重要的工作。
-A2 P1 S3: Some tech workers may soon need permission before they travel to China.
-    zh: 一些科技業員工可能很快就需要先取得許可，才能前往中國。
-A2 P2 S1: The Ministry of Economic Affairs has picked 10 kinds of technology.
-    zh: 經濟部挑選了10類技術。
-A2 P2 S2: They include advanced chips, chips for AI, drone systems and strong batteries.
-    zh: 其中包括先進晶片、AI晶片、無人機系統和高效能電池。
-A2 P2 S3: People who know secret information about these may need the government to say yes before a trip to China.
-    zh: 知道這些技術機密資訊的人，去中國之前可能需要政府同意。
-A2 P3 S1: This news comes after a step by the United States.
-    zh: 這則消息是在美國採取一項行動之後出現的。
-A2 P3 S2: On December 18, the US put 47 companies and people on a special list.
-    zh: 12月18日，美國把47家公司和個人列入一份特別名單。
-A2 P3 S3: Ten of them are companies from Taiwan.
-    zh: 其中10家是台灣的公司。
-A2 P3 S4: The US says they sent advanced chips and servers to the wrong buyers.
-    zh: 美國說它們把先進晶片和伺服器轉給了不該拿到的人。
-A2 P4 S1: Taiwan's ministry said it will work with the US.
-    zh: 台灣經濟部說，會和美國合作。
-A2 P4 S2: It will check export records and make its rules stronger.
-    zh: 它會檢查出口紀錄，並讓規定更嚴格。
-A2 P4 S3: A science council must still look at the list of 10 technologies.
-    zh: 一個科學委員會仍須審查這份10項技術的清單。
-
-## level B1
-B1 P1 S1: Taiwan's government is planning new travel rules for some of its most important technology workers.
-    zh: 台灣政府正在為一些最重要的科技工作者規劃新的出行規定。
-B1 P1 S2: Under the plan, staff who work on 10 key technologies would need government approval before they travel to China.
-    zh: 根據這項計畫，從事10項關鍵技術的員工在前往中國之前，需要先獲得政府核准。
-B1 P2 S1: The Ministry of Economic Affairs has sent the list to the National Science and Technology Council for review.
-    zh: 經濟部已將這份清單送交國家科學及技術委員會審查。
-B1 P2 S2: It includes chip production below 14 nanometres, advanced packaging, AI chip design, drone flight control systems and high-energy batteries.
-    zh: 清單包括14奈米以下的晶片製造、先進封裝、AI晶片設計、無人機飛行控制系統以及高能量電池。
-B1 P2 S3: Only people who can see secret technical information would be affected.
-    zh: 只有能接觸到機密技術資訊的人才會受到影響。
-B1 P3 S1: The plan follows action from Washington.
-    zh: 這項計畫是在華府採取行動之後推出的。
-B1 P3 S2: On December 18, the US Commerce Department added 47 companies and people from 12 places to its Entity List.
-    zh: 12月18日，美國商務部把來自12個地方的47家公司和個人列入「實體清單」。
-B1 P3 S3: Ten of them are Taiwanese companies.
-    zh: 其中10家是台灣公司。
-B1 P3 S4: The US says they helped send advanced chips and servers to buyers who were not allowed to have them.
-    zh: 美方表示，這些公司協助把先進晶片和伺服器送到無權取得的買家手中。
-B1 P4 S1: Taiwan's ministry said it would cooperate with the US, check export records and strengthen enforcement.
-    zh: 台灣經濟部表示，將與美國合作、檢查出口紀錄並加強執法。
-B1 P4 S2: Experts said Taiwan was not the main target, but its reputation as a trusted supply-chain partner matters a lot.
-    zh: 專家表示，台灣並非主要目標，但台灣作為值得信賴的供應鏈夥伴的聲譽非常重要。
-
-## level B2
-B2 P1 S1: Engineers working on Taiwan's most sensitive technologies may soon need official permission before travelling to China, as the government moves to tighten protection of its chip industry.
-    zh: 從事台灣最敏感技術的工程師，可能很快就必須取得官方許可才能前往中國，因為政府正著手加強保護晶片產業。
-B2 P2 S1: The Ministry of Economic Affairs has asked for 10 categories to be named national core key technologies.
-    zh: 經濟部已申請將10個類別列為國家核心關鍵技術。
-B2 P2 S2: They include chipmaking processes below 14 nanometres, advanced packaging, gallium nitride and silicon carbide chips, AI chip design, chiplet connections, AI chip substrates, drone flight control and high-energy batteries.
-    zh: 其中包括14奈米以下的晶片製程、先進封裝、氮化鎵與碳化矽晶片、AI晶片設計、小晶片互連、AI晶片基板、無人機飛行控制和高能量電池。
-B2 P2 S3: The National Science and Technology Council is still reviewing the request, and no date has been set.
-    zh: 國家科學及技術委員會仍在審查這項申請，目前尚未訂出日期。
-B2 P3 S1: Under existing rules, project leaders and key staff with access to confidential technical data must register if their work involves such technologies.
-    zh: 根據現行規定，能接觸機密技術資料的計畫主持人和關鍵人員，若工作涉及這類技術就必須登記。
-B2 P3 S2: They then need approval for any trip to China.
-    zh: 之後他們每次前往中國都需要獲得核准。
-B2 P4 S1: The move comes days after the US Bureau of Industry and Security added 47 companies and individuals from 12 countries and territories to its Entity List on December 18.
-    zh: 此舉出現在美國商務部產業與安全局12月18日將來自12個國家和地區的47家公司及個人列入實體清單的幾天之後。
-B2 P4 S2: Ten Taiwanese firms and two people were named, accused of diverting advanced semiconductors and servers to unauthorised users.
-    zh: 共有10家台灣企業和兩名個人被點名，被控將先進半導體和伺服器轉給未經授權的使用者。
-B2 P5 S1: The ministry promised to cooperate with Washington, investigate export records and step up enforcement.
-    zh: 經濟部承諾與華府合作、調查出口紀錄並加強執法。
-B2 P5 S2: Industry figures have called for wider screening of high-risk staff, while observers warned that smuggling and employee misconduct could damage Taiwan's image as a reliable supply-chain partner.
-    zh: 業界人士呼籲對高風險員工進行更廣泛的審查，觀察人士則警告，走私和員工不當行為可能損害台灣作為可靠供應鏈夥伴的形象。
-
-## level C1
-C1 P1 S1: Taiwan is preparing to restrict travel to China by personnel working on its most strategically sensitive technologies, a measure that underlines growing anxiety over the security of the island's semiconductor supply chain.
-    zh: 台灣正準備限制從事戰略上最敏感技術的人員赴中國，這項措施凸顯外界對台灣半導體供應鏈安全日益升高的憂慮。
-C1 P2 S1: The Ministry of Economic Affairs has submitted 10 technology categories for designation as national core key technologies, ranging from sub-14-nanometre chip fabrication and heterogeneous integration packaging to AI-chip design, drone flight control and high-energy-density battery cells.
-    zh: 經濟部已提出10個技術類別，申請列為國家核心關鍵技術，範圍從14奈米以下的晶片製造、異質整合封裝，到AI晶片設計、無人機飛行控制以及高能量密度電芯。
-C1 P2 S2: Once the technologies are designated, project leaders and staff with access to confidential technical information would have to register and obtain government clearance before visiting China.
-    zh: 一旦相關技術獲得指定，能接觸機密技術資訊的計畫主持人和人員就必須登記，並在赴中國前取得政府許可。
-C1 P2 S3: The National Science and Technology Council, which reviews the list on a rolling basis, has yet to announce a decision.
-    zh: 以滾動方式審查清單的國家科學及技術委員會尚未公布決定。
-C1 P3 S1: The timing is no coincidence.
-    zh: 這個時機並非巧合。
-C1 P3 S2: On December 18, the US Bureau of Industry and Security added 47 entities across 12 countries and territories to its Entity List, among them 10 Taiwanese companies and two individuals allegedly involved in diverting advanced semiconductors and servers to unauthorised end users.
-    zh: 12月18日，美國商務部產業與安全局將12個國家和地區的47個實體列入實體清單，其中包括10家台灣公司和兩名據稱涉及將先進半導體和伺服器轉給未經授權最終用戶的個人。
-C1 P4 S1: In response, the ministry pledged to cooperate fully with Washington, scrutinise export records and reinforce enforcement.
-    zh: 對此，經濟部承諾將全力與華府合作、仔細審查出口紀錄並強化執法。
-C1 P4 S2: Industry representatives have urged broader screening of technology staff, and academics noted that while Taiwan itself was not the target, its standing as a dependable partner in non-Chinese supply chains is at stake.
-    zh: 業界代表敦促對科技人員進行更廣泛的審查，學者則指出，雖然台灣本身並非目標，但台灣作為非中國供應鏈中可靠夥伴的地位已岌岌可危。
-
-## level IELTS
-IELTS P1 S1: Taiwan's government has signalled its intention to impose travel restrictions on engineers and researchers engaged in its most critical technologies, a development that reflects mounting pressure to safeguard the island's pivotal role in global semiconductor production.
-    zh: 台灣政府已表明有意對從事最關鍵技術的工程師和研究人員實施出行限制，這一發展反映出保護台灣在全球半導體生產中關鍵地位的壓力日益增加。
-IELTS P2 S1: According to the Ministry of Economic Affairs, 10 categories have been put forward for designation as national core key technologies, encompassing advanced chip fabrication below 14 nanometres, sophisticated packaging techniques, AI-chip design, drone flight control systems and high-energy-density batteries.
-    zh: 據經濟部表示，已有10個類別被提出申請列為國家核心關鍵技術，涵蓋14奈米以下的先進晶片製造、精密封裝技術、AI晶片設計、無人機飛行控制系統以及高能量密度電池。
-IELTS P2 S2: Should the National Science and Technology Council approve the proposal, personnel with access to classified technical data would be obliged to register and secure official authorisation prior to any visit to China.
-    zh: 若國家科學及技術委員會批准該提案，能接觸機密技術資料的人員將有義務登記，並在任何赴中國行程之前取得官方授權。
-IELTS P3 S1: The proposal follows closely on the heels of a decision by the US Bureau of Industry and Security, which on December 18 blacklisted 47 entities in 12 jurisdictions.
-    zh: 該提案緊接在美國商務部產業與安全局的一項決定之後提出；該局於12月18日將12個司法管轄區的47個實體列入黑名單。
-IELTS P3 S2: Ten Taiwanese companies and two individuals were among those accused of channelling advanced semiconductors and servers to prohibited end users.
-    zh: 10家台灣公司和兩名個人名列其中，被控將先進半導體和伺服器輸送給被禁止的最終用戶。
-IELTS P4 S1: The ministry has pledged to collaborate with Washington, examine export documentation and tighten enforcement.
-    zh: 經濟部已承諾與華府合作、檢視出口文件並收緊執法。
-IELTS P4 S2: Nevertheless, analysts caution that illicit transshipment and employee misconduct pose a persistent threat to Taiwan's reputation as a trustworthy supply-chain partner, which is arguably as valuable as the technology itself.
-    zh: 然而分析人士提醒，非法轉運和員工不當行為對台灣作為可信賴供應鏈夥伴的聲譽構成持續威脅，而這份聲譽或許可說與技術本身同樣寶貴。
-
-## reading questions (file reason/2026-12-21.json)
-Q1 [main]: What is the passage mainly about?
-   A. Taiwan is considering a requirement for certain technology workers to get permission before travelling to China.  <- answer
-   B. Taiwan has already banned all semiconductor workers from travelling abroad.
-   C. The US has asked Taiwan to lift travel restrictions on engineers.
-   D. Taiwan is transferring responsibility for chip exports to foreign governments.
-   explanation: The passage describes a proposal to designate sensitive technologies and explains how that designation would affect travel to China for certain workers.
-Q2 [infer]: Why is a decision by the National Science and Technology Council important?
-   A. It would decide which Taiwanese companies could trade with each other.
-   B. It would determine whether the proposed categories fall under the rules requiring registration and travel approval.  <- answer
-   C. It would set the number of staff that each semiconductor company must employ.
-   D. It would determine whether the United States could keep its own restrictions in place.
-   explanation: The proposed categories are still under review. The travel requirements would apply to covered personnel once the categories are designated.
-Q3 [purpose]: Why does the writer mention the recent US Entity List additions?
-   A. To show who will review Taiwan's proposal.
-   B. To explain that the US has already approved Taiwan's travel plan.
-   C. To provide context for Taiwan's efforts to better protect its technology supply chain.  <- answer
-   D. To suggest that the proposal applies to workers in every country on the list.
-   explanation: The US action is presented as recent context for the proposal, alongside Taiwan's pledge to investigate export records and strengthen enforcement.
-
-
-# 2026-12-21-tw-2  (region TW)
-date: 2026-12-21 | rank: 2 | topic: 經濟 | main level: B2
-file: articles/2026-12-21-tw-2.json
-
-## title
-Taipower Applies to Restart Kuosheng Nuclear Power Plant
-
-## summaries
-- summaryEn: Taipower has asked the nuclear regulator to let it restart the Kuosheng plant, shut since 2023
-- summaryZh: 台電提交核二廠再運轉計畫，核安會展開審查
-- summaryJa: 台電が第二原発の再稼働計画を提出、原子力安全委が審査へ
-- summaryKo: 대만전력, 제2원전 재가동 계획 제출…원자력안전위 심사 착수
-- summaryEs: Taipower pide reactivar la central nuclear de Kuosheng y el regulador inicia la revisión
-- summaryHi: ताइपावर ने कुओशेंग परमाणु संयंत्र दोबारा चालू करने की योजना जमा की, सुरक्षा आयोग समीक्षा करेगा
-
-## sources
-- Focus Taiwan (CNA): https://focustaiwan.tw/business/202612180015
-- World Nuclear News: https://www.world-nuclear-news.org/articles/taipower-applies-to-restart-second-nuclear-power-plant
-- TaiwanPlus: https://www.taiwanplus.com/news/newscasts/heres-what-happened/261219007/taiwan-reviews-nuclear-restart-plan-dec-20-2026
-
-## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
-
-## level A2
-A2 P1 S1: Taiwan's power company, Taipower, wants to use an old nuclear power plant again.
-    zh: 台灣的電力公司台電想要再次使用一座舊的核能發電廠。
-A2 P1 S2: On December 18, it sent a plan to the country's nuclear safety office.
-    zh: 12月18日，它把一份計畫送到國家的核能安全機關。
-A2 P2 S1: The plant is called Kuosheng.
-    zh: 這座電廠叫國聖。
-A2 P2 S2: It is in New Taipei and has two reactors.
-    zh: 它位於新北，有兩座反應爐。
-A2 P2 S3: They stopped working in 2021 and 2023 after 40 years.
-    zh: 它們在運轉40年後，分別於2021年和2023年停止運作。
-A2 P2 S4: Since May 2025, Taiwan has had no working nuclear power.
-    zh: 從2025年5月起，台灣就沒有運轉中的核電了。
-A2 P3 S1: Many people now want nuclear power back.
-    zh: 現在許多人希望核電回來。
-A2 P3 S2: In a vote in November, 7.43 million people said yes and 4.55 million said no.
-    zh: 在11月的一次投票中，743萬人投同意，455萬人投不同意。
-A2 P3 S3: Taiwan also needs more electricity for AI and factories.
-    zh: 台灣也需要更多電力供AI和工廠使用。
-A2 P4 S1: The safety office will now check the plan.
-    zh: 安全機關現在會審查這份計畫。
-A2 P4 S2: Experts will visit the plant.
-    zh: 專家會到電廠訪查。
-A2 P4 S3: The plant cannot start again quickly.
-    zh: 這座電廠無法很快重新啟動。
-A2 P4 S4: It needs many safety checks and a new licence first.
-    zh: 它必須先通過許多安全檢查並取得新執照。
-A2 P4 S5: The office has already said yes to a plan for another plant in the south, Maanshan.
-    zh: 該機關已經同意了南部另一座電廠馬鞍山的計畫。
-
-## level B1
-B1 P1 S1: Taiwan's state power company, Taipower, has asked for permission to restart the Kuosheng Nuclear Power Plant in New Taipei.
-    zh: 台灣的國營電力公司台電已申請許可，要重新啟動位於新北的國聖核能發電廠。
-B1 P1 S2: On December 18, it sent a restart plan and a request to renew the plant's operating licence to the Nuclear Safety Commission.
-    zh: 12月18日，台電向核能安全委員會提交了再運轉計畫，以及更新電廠運轉執照的申請。
-B1 P2 S1: Kuosheng has two reactors of 985 megawatts each.
-    zh: 國聖有兩座各985百萬瓦的反應爐。
-B1 P2 S2: They were shut down in 2021 and 2023 after 40 years of use.
-    zh: 它們在使用40年後，於2021年和2023年停機。
-B1 P2 S3: Taiwan became nuclear-free in May 2025, when its last reactor stopped.
-    zh: 2025年5月最後一座反應爐停機後，台灣成為非核家園。
-B1 P3 S1: Since then, opinions have changed.
-    zh: 從那時起，民意已經改變。
-B1 P3 S2: In 2025, lawmakers changed the law so that plants can get 20 more years.
-    zh: 2025年，立法委員修改法律，讓電廠可以再延長20年。
-B1 P3 S3: In a national referendum in late November, 7.43 million voters supported nuclear power and 4.55 million were against it.
-    zh: 在11月底的全國公投中，743萬名選民支持核電，455萬人反對。
-B1 P3 S4: Demand for electricity is also rising because of AI.
-    zh: 由於AI的發展，電力需求也在上升。
-B1 P4 S1: The commission will first check that the documents are complete, then a team of outside experts will study the plan and visit the plant.
-    zh: 委員會會先確認文件是否齊全，然後由外部專家組成的團隊研究計畫並到電廠訪查。
-B1 P4 S2: Approval would not mean an immediate restart.
-    zh: 核准並不代表電廠會立即重新啟動。
-B1 P4 S3: Taipower must finish repairs and safety inspections and get a new licence.
-    zh: 台電必須完成維修和安全檢查，並取得新執照。
-B1 P4 S4: The commission has already approved a restart plan for the Maanshan plant in Pingtung.
-    zh: 委員會已經核准了屏東馬鞍山電廠的再運轉計畫。
-
-## level B2
-B2 P1 S1: Taiwan has taken another step towards bringing back nuclear power after state-run Taipower applied to restart the Kuosheng Nuclear Power Plant in New Taipei.
-    zh: 國營的台電申請重新啟動位於新北的國聖核能發電廠，台灣在恢復核電的路上又邁出了一步。
-B2 P2 S1: On December 18, the company submitted a restart plan to the Nuclear Safety Commission and asked for the plant's operating licence to be renewed.
-    zh: 12月18日，台電向核能安全委員會提交再運轉計畫，並申請更新電廠的運轉執照。
-B2 P2 S2: The plan covers the plant's current condition and schedule, staff training, repairs and maintenance, operating procedures and quality checks.
-    zh: 計畫內容涵蓋電廠現況與時程、人員訓練、維修與保養、運轉程序以及品質檢查。
-B2 P2 S3: Kuosheng's two 985-megawatt reactors were shut down in 2021 and 2023 after reaching their 40-year limit.
-    zh: 國聖的兩座985百萬瓦反應爐在達到40年年限後，於2021年和2023年停機。
-B2 P3 S1: Taiwan went nuclear-free in May 2025, but the mood has since shifted.
-    zh: 台灣在2025年5月成為非核家園，但此後風向已經轉變。
-B2 P3 S2: Lawmakers changed the law to allow 20-year licence extensions, and in a referendum in late November, voters backed nuclear power by 7.43 million to 4.55 million.
-    zh: 立法委員修法允許執照延長20年，而在11月底的公投中，選民以743萬票對455萬票支持核電。
-B2 P3 S3: Supporters say reactors could help meet rising electricity demand from AI and reduce reliance on imported gas.
-    zh: 支持者表示，反應爐可以幫助滿足AI帶來的用電需求成長，並減少對進口天然氣的依賴。
-B2 P4 S1: The commission will carry out a procedural review followed by a detailed technical review, including on-site checks by outside experts.
-    zh: 委員會將先進行程序審查，接著進行詳細的技術審查，包括外部專家的現場檢查。
-B2 P4 S2: Even if the plan is approved, the reactors cannot restart until inspections are finished and a new licence is issued.
-    zh: 即使計畫獲准，反應爐也要等檢查完成並核發新執照後才能重新啟動。
-B2 P5 S1: Premier Cho Jung-tai has said nuclear power could be reconsidered if plants pass safety checks.
-    zh: 行政院長卓榮泰曾表示，如果電廠通過安全檢查，核電可以重新考慮。
-B2 P5 S2: The commission has already approved a similar plan for the Maanshan plant in Pingtung County.
-    zh: 委員會已經核准了屏東縣馬鞍山電廠的類似計畫。
-
-## level C1
-C1 P1 S1: Taiwan's retreat from nuclear power appears to be reversing after state-run Taipower formally applied to bring the Kuosheng Nuclear Power Plant in New Taipei back into service.
-    zh: 國營的台電正式申請讓新北的國聖核能發電廠恢復運轉，台灣的去核進程似乎正在逆轉。
-C1 P2 S1: On December 18, the utility submitted a restart plan to the Nuclear Safety Commission alongside a request to renew the plant's operating licence.
-    zh: 12月18日，這家公用事業公司向核能安全委員會提交再運轉計畫，同時申請更新電廠的運轉執照。
-C1 P2 S2: The plan sets out the facility's current status and timetable, staffing and training, refurbishment and maintenance, operating procedures and quality assurance.
-    zh: 計畫列出了設施的現況與時程、人力配置與訓練、整修與保養、運轉程序以及品質保證。
-C1 P2 S3: Kuosheng's two 985-megawatt reactors were taken offline in 2021 and 2023 once their 40-year licences expired.
-    zh: 國聖的兩座985百萬瓦反應爐在40年執照到期後，於2021年和2023年停止運轉。
-C1 P3 S1: The application reflects a marked shift in public sentiment.
-    zh: 這項申請反映出民意明顯轉變。
-C1 P3 S2: In May 2025, just before Taiwan's last operating reactor shut down, legislators amended the law to permit 20-year licence renewals, and a referendum in late November endorsed nuclear power by 7.43 million votes to 4.55 million.
-    zh: 2025年5月，立法委員在台灣最後一部運轉中的核能機組停機前修法，允許執照延長20年，而11月底的公投以743萬票對455萬票支持核電。
-C1 P3 S3: Advocates argue that reactors would ease pressure from soaring AI-driven electricity demand and curb dependence on imported liquefied natural gas.
-    zh: 支持者認為，反應爐將減輕AI帶動的用電需求飆升所造成的壓力，並減少對進口液化天然氣的依賴。
-C1 P4 S1: The commission will conduct a procedural review before a substantive technical assessment involving external experts and on-site verification.
-    zh: 委員會將先進行程序審查，再進行由外部專家參與並包含現場查核的實質技術評估。
-C1 P4 S2: Approval would not, however, permit an immediate restart: Taipower must complete inspections and obtain a renewed licence.
-    zh: 不過，核准並不代表可以立即重啟：台電必須完成檢查並取得換發的執照。
-C1 P4 S3: A comparable plan for the Maanshan plant in Pingtung has already been approved.
-    zh: 屏東馬鞍山電廠的類似計畫已經獲得核准。
-
-## level IELTS
-IELTS P1 S1: Taiwan's energy policy has undergone a notable reversal, with state-owned Taipower formally seeking permission to recommission the Kuosheng Nuclear Power Plant in New Taipei, little more than eighteen months after the island abandoned nuclear generation altogether.
-    zh: 台灣的能源政策出現明顯逆轉：在全島完全放棄核能發電僅一年半多之後，國營的台電正式申請讓新北的國聖核能發電廠重新運轉。
-IELTS P2 S1: The utility submitted its restart plan to the Nuclear Safety Commission on December 18, together with an application to renew the plant's operating licence.
-    zh: 這家公用事業公司於12月18日向核能安全委員會提交再運轉計畫，並一併申請更新電廠的運轉執照。
-IELTS P2 S2: The document addresses the facility's current condition, staffing and training, refurbishment and maintenance, operating procedures and quality assurance.
-    zh: 這份文件涵蓋設施現況、人力配置與訓練、整修與保養、運轉程序以及品質保證。
-IELTS P2 S3: Kuosheng's twin 985-megawatt reactors were taken offline in July 2021 and March 2023, respectively.
-    zh: 國聖的兩座985百萬瓦反應爐分別於2021年7月和2023年3月停機。
-IELTS P3 S1: This initiative is underpinned by a significant shift in public attitudes.
-    zh: 這項行動的背後是民眾態度的重大轉變。
-IELTS P3 S2: Following legislation permitting 20-year licence extensions, voters endorsed nuclear power in a referendum in late November by a margin of 7.43 million to 4.55 million.
-    zh: 在立法允許執照延長20年之後，選民於11月底的公投中以743萬票對455萬票的差距支持核電。
-IELTS P3 S3: Proponents maintain that nuclear energy could alleviate the strain imposed by escalating AI-related electricity consumption while reducing reliance on imported gas.
-    zh: 支持者主張，核能可以緩解AI相關用電量不斷攀升所帶來的壓力，同時減少對進口天然氣的依賴。
-IELTS P4 S1: Nevertheless, the path to restart remains lengthy.
-    zh: 然而，重啟之路仍然漫長。
-IELTS P4 S2: The commission will undertake a procedural review, followed by a rigorous technical evaluation incorporating on-site verification by independent experts, and Taipower must complete comprehensive inspections before a renewed licence can be issued.
-    zh: 委員會將進行程序審查，接著是包含獨立專家現場查核的嚴格技術評估，而台電也必須完成全面檢查，才能獲發換發的執照。
-IELTS P4 S3: A comparable plan for the Maanshan plant has already been approved, suggesting the process, though demanding, is far from insurmountable.
-    zh: 馬鞍山電廠的類似計畫已經獲准，顯示這個過程雖然艱鉅，但絕非無法克服。
-
-## reading questions (file reason/2026-12-21.json)
-Q1 [main]: Which statement best captures the passage?
-   A. The commission has approved an immediate restart of Kuosheng.
-   B. Taiwan plans to replace Kuosheng with a power plant that runs on gas.
-   C. Taipower has applied to restart Kuosheng, and further reviews and a renewed licence are required.  <- answer
-   D. Taipower has withdrawn its restart plan after completing an inspection.
-   explanation: The opening describes Taipower's application, and the final paragraphs explain the steps that still stand between the application and a restart.
-Q2 [infer]: If the commission approves the restart plan, what can readers infer?
-   A. The reactors may operate while the commission decides whether to renew the licence.
-   B. Approval itself will renew the plant's licence.
-   C. The existing approval for Maanshan will automatically apply to Kuosheng.
-   D. The reactors still cannot operate until the required inspections are completed and a renewed licence is issued.  <- answer
-   explanation: The passage explicitly separates plan approval from permission to restart and identifies inspections and licence renewal as further requirements.
-Q3 [purpose]: Why does the passage mention growing demand for electricity from AI?
-   A. To explain one argument supporters make for bringing nuclear power back.  <- answer
-   B. To prove that the commission's technical review has already finished.
-   C. To explain why Kuosheng's two reactors originally shut down.
-   D. To show that new nuclear licences are issued only to AI companies.
-   explanation: Supporters argue that nuclear generation could help meet growing electricity demand, including demand from AI.
-
-
-# 2026-12-21-tw-3  (region TW)
-date: 2026-12-21 | rank: 3 | topic: 環境 | main level: B2
-file: articles/2026-12-21-tw-3.json
-
-## title
-Strong Wind Advisory for 12 Areas as Cold Air Keeps Taiwan Chilly
-
-## summaries
-- summaryEn: ⚠️ Strong wind advisory for 12 areas until Tuesday night, with lows of 8–10°C in the north
-- summaryZh: ⚠️ 12縣市強風特報至22日晚，北部低溫約8至10度
-- summaryJa: ⚠️ 12県市に強風特報（22日夜まで）、北部は8〜10度の冷え込み
-- summaryKo: ⚠️ 12개 시·현 강풍 특보 22일 밤까지…북부 8~10도 추위
-- summaryEs: ⚠️ Aviso por viento fuerte en 12 zonas hasta el martes por la noche; el norte baja a 8–10 °C
-- summaryHi: ⚠️ 12 क्षेत्रों में 22 दिसंबर रात तक तेज़ हवा की चेतावनी, उत्तर में 8–10°C तक ठंड
-
-## sources
-- CTi News: https://ctinews.com/news/items/89xpXopdxe
-- Focus Taiwan (CNA): https://focustaiwan.tw/society/202612200004
-- Taipei Times: https://www.taipeitimes.com/News/taiwan/archives/2026/12/21/2003869835
-- yam News: https://n.yam.com/Article/20261221161567
-
-## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
-
-## level A2
-A2 P1 S1: Taiwan's weather office has a strong wind warning for 12 areas.
-    zh: 台灣的氣象單位對12個地區發布了強風警報。
-A2 P1 S2: It started on Monday morning, December 21, and lasts until Tuesday night.
-    zh: 它從12月21日星期一早上開始，持續到星期二晚上。
-A2 P2 S1: The areas include Taoyuan, Hsinchu, Miaoli, Taichung, Changhua, Yunlin, Chiayi, Pingtung, Taitung, Penghu and Matsu.
-    zh: 這些地區包括桃園、新竹、苗栗、台中、彰化、雲林、嘉義、屏東、台東、澎湖和馬祖。
-A2 P2 S2: Strong gusts of wind may come.
-    zh: 可能會出現強陣風。
-A2 P2 S3: The wind can knock down trees and blow things into the street.
-    zh: 強風可能吹倒樹木，並把東西吹到街上。
-A2 P3 S1: It is also very cold.
-    zh: 天氣也非常冷。
-A2 P3 S2: Parts of New Taipei, Taoyuan and Hsinchu may stay at about 10°C.
-    zh: 新北、桃園和新竹的部分地區氣溫可能維持在攝氏10度左右。
-A2 P3 S3: Some places in the north may go down to 8°C.
-    zh: 北部有些地方可能降到攝氏8度。
-A2 P3 S4: In Taipei it will be 13 to 16°C, with some rain.
-    zh: 台北的氣溫將在攝氏13到16度之間，還會下一些雨。
-A2 P4 S1: The weather office says: be careful outside, tie down things on balconies, drive slowly and check for travel delays.
-    zh: 氣象單位說：在外面要小心、把陽台上的東西綁好、開車慢一點，並注意交通延誤。
-A2 P4 S2: Firefighters say keep heaters away from clothes and turn them off at night.
-    zh: 消防員說，電暖器要遠離衣物，晚上要關掉。
-A2 P4 S3: It will get warmer from Tuesday, but more cold air may come on Saturday.
-    zh: 從星期二開始會變暖，但星期六可能有更多冷空氣到來。
-
-## level B1
-B1 P1 S1: The Central Weather Administration has issued a strong wind advisory for 12 cities and counties as a cold air mass continues to affect Taiwan.
-    zh: 隨著冷氣團持續影響台灣，中央氣象署對12個縣市發布了陸上強風特報。
-B1 P1 S2: The advisory runs from Monday morning, December 21, until Tuesday night.
-    zh: 特報從12月21日星期一早上持續到星期二晚上。
-B1 P2 S1: It covers parts of Taoyuan, Hsinchu City and County, Miaoli, Taichung, Changhua, Yunlin, Chiayi County, Pingtung, Taitung, Penghu and Lienchiang (Matsu).
-    zh: 範圍包括桃園、新竹市和新竹縣、苗栗、台中、彰化、雲林、嘉義縣、屏東、台東、澎湖和連江（馬祖）的部分地區。
-B1 P2 S2: Winds may reach level 6 on the Beaufort scale, with gusts of level 8 or more.
-    zh: 風力可能達到蒲福風級6級，陣風可達8級以上。
-B1 P3 S1: A low-temperature alert is also in place.
-    zh: 低溫特報也同時生效。
-B1 P3 S2: Parts of New Taipei, Taoyuan and Hsinchu could stay at around 10°C from early morning until late morning.
-    zh: 新北、桃園和新竹的部分地區從清晨到上午稍晚可能維持在攝氏10度左右。
-B1 P3 S3: Taipei will see highs of only 16°C, with light rain in the north and northeast.
-    zh: 台北最高溫只有攝氏16度，北部和東北部會有小雨。
-B1 P4 S1: Officials advise people to watch out for falling trees and loose objects, secure things outdoors, drive slowly and expect transport delays.
-    zh: 官方建議民眾注意掉落的樹木和鬆動的物品、固定戶外物品、放慢車速並預期交通延誤。
-B1 P4 S2: The fire agency reminds people to keep heaters at least one metre from anything that can burn and to open windows when using gas water heaters.
-    zh: 消防署提醒民眾，電暖器要與任何可燃物保持至少一公尺距離，使用燃氣熱水器時要打開窗戶。
-B1 P5 S1: Temperatures should rise from Tuesday to Thursday.
-    zh: 星期二到星期四氣溫應會回升。
-B1 P5 S2: Another front arrives on Friday, and a possibly stronger cold air mass may follow from Saturday.
-    zh: 星期五另一道鋒面到來，從星期六起可能有更強的冷氣團接續報到。
-
-## level B2
-B2 P1 S1: Taiwan's Central Weather Administration (CWA) has put 12 cities and counties under a strong wind advisory as the first continental cold air mass of the winter keeps temperatures low across the island.
-    zh: 台灣中央氣象署對12個縣市發布陸上強風特報，因為今冬第一波大陸冷氣團讓全島氣溫持續偏低。
-B2 P2 S1: The advisory took effect on Monday morning, December 21, and is expected to remain in force until Tuesday night.
-    zh: 特報於12月21日星期一早上生效，預計持續到星期二晚上。
-B2 P2 S2: It covers parts of Taoyuan, Hsinchu City and County, Miaoli, Taichung, Changhua, Yunlin, Chiayi County, Pingtung, Taitung, Penghu and Lienchiang.
-    zh: 範圍包括桃園、新竹市和新竹縣、苗栗、台中、彰化、雲林、嘉義縣、屏東、台東、澎湖和連江的部分地區。
-B2 P2 S3: Average winds could reach Beaufort force 6, with gusts of force 8 or stronger.
-    zh: 平均風力可能達到蒲福風級6級，陣風可達8級或更強。
-B2 P3 S1: A low-temperature alert is also in effect for parts of New Taipei, Taoyuan and Hsinchu, where temperatures may stay near 10°C through the morning.
-    zh: 新北、桃園和新竹部分地區也發布了低溫特報，整個上午氣溫可能接近攝氏10度。
-B2 P3 S2: Some lowland areas north of Miaoli could drop to around 8°C, and scattered showers are forecast for the north and northeast.
-    zh: 苗栗以北的部分平地可能降到攝氏8度左右，北部和東北部預報有零星陣雨。
-B2 P4 S1: The CWA has urged people to beware of falling trees, weak structures and loose objects, to secure items outdoors, to drive slowly and to allow for transport delays.
-    zh: 氣象署呼籲民眾當心倒塌的樹木、不牢固的建物和鬆動的物品，固定戶外物品、放慢車速，並預留交通延誤的時間。
-B2 P4 S2: The National Fire Agency has warned residents to keep heaters away from flammable materials, never to dry clothes on them and to ensure good ventilation when using gas water heaters.
-    zh: 消防署警告民眾，電暖器要遠離易燃物品，絕對不要在上面烘衣服，使用燃氣熱水器時要確保通風良好。
-B2 P5 S1: Temperatures should gradually recover from Tuesday, but another front is due on Friday, possibly followed by an even stronger cold air mass at the weekend.
-    zh: 氣溫應從星期二起逐漸回升，但星期五將有另一道鋒面，週末可能接著出現更強的冷氣團。
-
-## level C1
-C1 P1 S1: Twelve cities and counties across Taiwan are under a strong wind advisory as the winter's first continental cold air mass continues to grip the island, the Central Weather Administration (CWA) said on Monday.
-    zh: 中央氣象署星期一表示，隨著今冬第一波大陸冷氣團持續籠罩全島，台灣有12個縣市處於陸上強風特報之下。
-C1 P2 S1: The advisory, in force from Monday morning, December 21, until Tuesday night, covers parts of Taoyuan, Hsinchu City and County, Miaoli, Taichung, Changhua, Yunlin, Chiayi County, Pingtung, Taitung, Penghu and Lienchiang.
-    zh: 特報自12月21日星期一早上起生效至星期二晚上，範圍涵蓋桃園、新竹市和新竹縣、苗栗、台中、彰化、雲林、嘉義縣、屏東、台東、澎湖和連江的部分地區。
-C1 P2 S2: Sustained winds could reach Beaufort force 6, with gusts of force 8 or above, particularly along exposed coasts and on the outlying islands.
-    zh: 持續風力可能達到蒲福風級6級，陣風可達8級以上，尤其是在空曠的海岸和離島。
-C1 P3 S1: Meanwhile, an orange low-temperature alert remains in place for parts of New Taipei, Taoyuan and Hsinchu, where readings may hover around 10°C well into the morning.
-    zh: 同時，新北、桃園和新竹部分地區仍有橙色低溫特報，氣溫可能直到上午都在攝氏10度上下徘徊。
-C1 P3 S2: Some lowland areas north of Miaoli could dip to about 8°C, while intermittent showers are expected in the north and northeast.
-    zh: 苗栗以北的部分平地可能降到約攝氏8度，北部和東北部則預計會有間歇性陣雨。
-C1 P4 S1: The CWA has advised the public to beware of falling trees and unstable structures, secure outdoor items, reduce driving speeds and anticipate transport disruption.
-    zh: 氣象署建議民眾當心倒塌的樹木和不穩固的建物、固定戶外物品、降低車速，並預期交通會受到影響。
-C1 P4 S2: With heater use rising, the National Fire Agency has urged residents to keep appliances at least one metre from flammable materials and to ventilate rooms properly when using gas water heaters, citing dozens of carbon monoxide poisoning cases since 2024.
-    zh: 隨著電暖器使用增加，消防署敦促民眾讓電器與易燃物品保持至少一公尺距離，並在使用燃氣熱水器時讓室內充分通風，並指出自2024年以來已發生數十起一氧化碳中毒事件。
-C1 P5 S1: A gradual warming is forecast from Tuesday, although another front is due on Friday and a potentially stronger cold air mass could arrive over the weekend.
-    zh: 預計從星期二起氣溫逐漸回暖，不過星期五將有另一道鋒面，週末可能有更強的冷氣團報到。
-
-## level IELTS
-IELTS P1 S1: A strong wind advisory has been issued for 12 cities and counties across Taiwan as the season's first continental cold air mass persists, bringing blustery conditions and unusually low temperatures to much of the island.
-    zh: 隨著本季第一波大陸冷氣團持續影響，台灣12個縣市已被發布陸上強風特報，全島大部分地區出現強風和異常低溫。
-IELTS P2 S1: According to the Central Weather Administration (CWA), the advisory came into effect on Monday morning, December 21, and is scheduled to remain in force until Tuesday night.
-    zh: 根據中央氣象署，特報自12月21日星期一早上起生效，預定持續至星期二晚上。
-IELTS P2 S2: Affected areas include parts of Taoyuan, Hsinchu, Miaoli, Taichung, Changhua, Yunlin, Chiayi County, Pingtung, Taitung, Penghu and Lienchiang, where sustained winds may attain Beaufort force 6 and gusts could exceed force 8.
-    zh: 受影響地區包括桃園、新竹、苗栗、台中、彰化、雲林、嘉義縣、屏東、台東、澎湖和連江的部分地區，持續風力可能達到蒲福風級6級，陣風可能超過8級。
-IELTS P3 S1: Concurrently, an orange low-temperature alert is in effect for parts of New Taipei, Taoyuan and Hsinchu, with readings expected to linger around 10°C throughout the morning.
-    zh: 與此同時，新北、桃園和新竹部分地區發布了橙色低溫特報，預計整個上午氣溫都會停留在攝氏10度左右。
-IELTS P3 S2: Certain lowland districts north of Miaoli may experience temperatures as low as 8°C.
-    zh: 苗栗以北某些平地地區的氣溫可能低至攝氏8度。
-IELTS P4 S1: Residents have been urged to exercise caution outdoors, given the risk posed by falling trees and unsecured objects, and motorists are advised to reduce speed and anticipate delays.
-    zh: 由於倒塌樹木和未固定物品帶來的風險，民眾被呼籲在戶外要格外小心，駕駛人也被建議減速並預期延誤。
-IELTS P4 S2: In addition, the National Fire Agency has emphasised the importance of keeping heaters away from flammable materials and ensuring adequate ventilation when operating gas water heaters, as carbon monoxide poisoning remains a recurrent winter hazard.
-    zh: 此外，消防署強調電暖器要遠離易燃物品，使用燃氣熱水器時要確保充分通風，因為一氧化碳中毒仍是冬季反覆出現的危險。
-IELTS P5 S1: Although temperatures are forecast to recover gradually from Tuesday, meteorologists anticipate another front on Friday, which may herald an even more intense cold spell at the weekend.
-    zh: 雖然預報氣溫將從星期二起逐漸回升，但氣象人員預計星期五將有另一道鋒面，可能預示週末會出現更強烈的寒流。
-
-## reading questions (file reason/2026-12-21.json)
-Q1 [main]: What is the central focus of the passage?
-   A. Taiwan's weather agency has issued strong wind and low-temperature alerts as cold air continues to affect the island.  <- answer
-   B. Officials expect Taiwan to remain under a single unchanged alert through the weekend.
-   C. Taiwan has cancelled all weather alerts because temperatures have recovered.
-   D. Authorities have issued a warning about how to use gas water heaters, with no weather advisory in place.
-   explanation: The article opens with the strong wind advisory, then explains the low-temperature alert, precautions and the outlook.
-Q2 [infer]: What does the forecast suggest about the expected warming from Tuesday?
-   A. It is likely to continue uninterrupted through the weekend.
-   B. It may be temporary because another front is expected on Friday.  <- answer
-   C. It will arrive only after another cold air mass passes at the weekend.
-   D. It rules out a stronger cold spell later in the week.
-   explanation: The final paragraph forecasts a gradual recovery from Tuesday while noting that Friday's front may be followed by a stronger cold spell.
-Q3 [purpose]: Why does the writer include advice from the National Fire Agency?
-   A. To show how the CWA measures gust speeds.
-   B. To explain why some counties are excluded from the wind advisory.
-   C. To address indoor safety risks as people use heating during the cold spell.  <- answer
-   D. To suggest that wind is the main cause of home heating accidents.
-   explanation: The passage shifts from outdoor wind precautions to safe heater placement and ventilation, giving readers relevant advice for the cold spell.
+   A. The UK government has rejected any new funding for Northern Ireland.
+   B. Public sector workers in Northern Ireland have received their April pay rise.
+   C. An Assembly election has been called because of the budget dispute.
+   D. Northern Ireland's Finance Minister says a budget deal with the UK government is close, though others urge caution and conditions remain.  <- answer
+   explanation: Mr O'Dowd "has asserted that prolonged negotiations ... have reached a conclusion", yet the Northern Ireland Office stressed that "nothing is agreed until everything is agreed" and the offer "is contingent upon the Executive generating £250 million in 2027-28 and £350 million in 2028-29."
+Q2 [infer]: Why might the multi-year nature of the deal be a concern?
+   A. Because the UK government may cancel it after one year.
+   B. Because departments have already spent the money.
+   C. Because a new Executive formed after the May Assembly election may have to honour commitments it did not make.  <- answer
+   D. Because the deal only covers health and education.
+   explanation: The passage notes "A further concern is the multi-year nature of the commitment, given that an Assembly election is scheduled for May", implying a future administration would be bound by the terms.
+Q3 [purpose]: Why does the writer mention that departments are limited to 95% of the previous year's allocation?
+   A. To show the pressure caused by the lack of an agreed budget.  <- answer
+   B. To prove that departments are overspending.
+   C. To argue that the UK government's offer is too generous.
+   D. To explain why the Assembly election was moved to May.
+   explanation: After saying "the region has operated without an agreed budget", the writer explains that departments "have been constrained to contingency expenditure of up to 95% ... and are projected to deplete their funds early in the new year."
