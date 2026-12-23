@@ -12,7 +12,7 @@
  "summaryJa": "金門の新県長就任を前に、市民団体が「金門・廈門の同城化」は台湾の安全を脅かすと警告",
  "summaryKo": "진먼 새 현장 취임 앞두고 대만 시민단체 \"진먼-샤먼 동일 도시화는 안보 위협\" 경고",
  "summaryPt": "Antes da posse do novo chefe de Kinmen, grupos cívicos de Taiwan alertam que integrá-la a Xiamen ameaça a segurança",
- "summaryEn": "Before Kinmen's new commissioner takes office, civic groups warn that Beijing's plan to merge it with Xiamen could hurt Taiwan's security",
+ "summaryEn": "Before Kinmen's new commissioner takes office, civic groups warn that Beijing's plan for closer integration between Kinmen and Xiamen could hurt Taiwan's security",
  "sources": [
   {
    "name": "Taipei Times",
@@ -33,7 +33,7 @@
     "China wants Kinmen and Xiamen to work together like one city. Some groups in Taiwan are worried about this. On Tuesday, they said it could be bad for Taiwan's safety.",
     "Last month, Chen went to Beijing and met a top Chinese official. She asked for more Chinese tourists to visit Kinmen. She also asked China not to put taxes on things from Kinmen.",
     "China is building a big new airport in Xiamen. It will open on January 21. China says there is space there for a Kinmen building. It also plans a bridge between Kinmen and Xiamen.",
-    "The groups say Taiwan's government must agree to any deals first."
+    "The groups say Taiwan's government must first approve any deals that involve the use of public authority."
    ],
    "sentZh": [
     [
@@ -58,7 +58,7 @@
      "中國也計畫在金門和廈門之間建一座橋。"
     ],
     [
-     "這些團體說，任何協議都必須先經過台灣政府同意。"
+     "這些團體說，任何涉及公權力的協議都必須先經台灣政府核准。"
     ]
    ]
   },
@@ -128,7 +128,7 @@
   },
   "C1": {
    "paragraphs": [
-    "As Kinmen prepares to swear in a new county commissioner on Friday, Taiwanese civic groups have sounded the alarm over Beijing's campaign to fuse the island group with neighbouring Xiamen into what it calls a single city. They argue the initiative could expose Taiwan to significant national security vulnerabilities.",
+    "As Kinmen prepares to swear in a new county commissioner on Friday, Taiwanese civic groups have sounded the alarm over Beijing's campaign to integrate the island group and neighbouring Xiamen into what it calls a shared urban area. They argue the initiative could expose Taiwan to significant national security vulnerabilities.",
     "The commissioner-elect, Kuomintang legislator Chen Yu-chen, has drawn particular criticism. Lai Chung-chiang of the Economic Democracy Union contended that Beijing would probably exploit her leadership to accelerate integration, and accused her of using a loophole to visit China before taking office, since legislators, unlike local government heads, require no official approval.",
     "During that trip on November 30, Chen and KMT Deputy Chairman Chang Jung-kung met Song Tao, who directs China's Taiwan Affairs Office. She sought an increase in Chinese tourism to Kinmen and tax-free access for the island's goods.",
     "Physical infrastructure is reinforcing these anxieties. Xiamen's Xiang'an International Airport is scheduled to open on January 21, and a Chinese spokesman revealed that land had been set aside for a dedicated Kinmen terminal, while the planned bridge between Kinmen and Xiamen incorporates a connection point for a future link.",
@@ -136,7 +136,7 @@
    ],
    "sentZh": [
     [
-     "金門準備在週五讓新任縣長宣誓就職之際，台灣公民團體對北京把這片島群與鄰近廈門融合成所謂「單一城市」的行動發出警訊。",
+     "金門準備在週五讓新任縣長宣誓就職之際，台灣公民團體對北京把金門群島與鄰近廈門整合成所謂「同城生活圈」的行動發出警訊。",
      "他們認為這項倡議可能讓台灣暴露於重大的國安弱點之下。"
     ],
     [
@@ -1855,7 +1855,7 @@
    "hi": "आयुक्त (काउंटी प्रमुख)",
    "es": "comisionado (jefe del condado)",
    "ja": "県長",
-   "ko": "현장",
+   "ko": "현장(현의 행정 책임자)",
    "pt": "comissário (chefe do condado)",
    "en": "the elected head of a Taiwanese county",
    "pos": "n.",
@@ -1877,7 +1877,7 @@
    "hi": "निर्वाचित आयुक्त",
    "es": "comisionado electo",
    "ja": "次期県長",
-   "ko": "당선 현장",
+   "ko": "현장 당선인",
    "pt": "comissário eleito",
    "en": "person elected as commissioner but not yet in office",
    "pos": "n.",
@@ -4714,7 +4714,7 @@
    "ant": [],
    "ex": "The park was built with children in mind.",
    "col": [
-    "with in mind",
+    "with something in mind",
     "keep in mind"
    ]
   },
@@ -6021,10 +6021,10 @@
   "same-city": {
    "zh": "同城的",
    "hi": "एक-शहर",
-   "es": "de misma ciudad",
+   "es": "como parte de una misma ciudad",
    "ja": "同城の",
    "ko": "동일 도시의",
-   "pt": "de mesma cidade",
+   "pt": "como parte de uma única cidade",
    "en": "treated as if part of one city",
    "pos": "adj.",
    "base": "same-city",
@@ -6390,7 +6390,7 @@
    "es": "hizo sonar",
    "ja": "鳴らした",
    "ko": "울렸다",
-   "pt": "soou",
+   "pt": "deu o alerta (sounded the alarm)",
    "en": "gave a warning (sounded the alarm)",
    "pos": "v.",
    "base": "sound",
@@ -6498,13 +6498,13 @@
    ]
   },
   "swear": {
-   "zh": "宣誓（就職）",
+   "zh": "使宣誓就職（swear in）",
    "hi": "शपथ दिलाना",
    "es": "juramentar",
    "ja": "宣誓させる",
-   "ko": "선서하다",
+   "ko": "선서하게 하다",
    "pt": "empossar",
-   "en": "to make someone promise officially when starting a job",
+   "en": "(swear in) to have someone take an official oath when they start a job",
    "pos": "v.",
    "base": "swear",
    "lvl": "B2",
