@@ -913,6 +913,26 @@ IELTS P5 S1: Arguably, this distinction reflects Taiwan's delicate position: it 
 IELTS P5 S2: How strictly the rules are enforced will determine their real impact.
     zh: 這些規定執行得多嚴格，將決定其真正的影響。
 
+## reading questions (file reason/2026-12-23.json)
+Q1 [main]: What does the passage mainly report?
+   A. Taiwan has stopped making advanced chips for US companies.
+   B. The US Congress passed tighter AI chip export controls, and Taiwan's ministry said local firms would work with customers to comply.  <- answer
+   C. Taiwan's government wrote a new law to replace US export controls.
+   D. The US president rejected a package of AI chip export controls.
+   explanation: The opening reports the votes in Congress, and the later paragraphs describe the Taiwanese ministry's response.
+Q2 [infer]: What does the ministry's description of contract manufacturing suggest about compliance?
+   A. Taiwanese manufacturers would need to coordinate with the clients whose designs they produce.  <- answer
+   B. Taiwanese manufacturers would be exempt from all export controls.
+   C. Taiwanese manufacturers would take over sales from their clients.
+   D. Taiwanese manufacturers would have to design all the chips themselves.
+   explanation: The ministry says local companies make chips to customers' designs and would work with those customers to comply.
+Q3 [purpose]: Why does the article mention the story's prominence in Taiwanese newspapers?
+   A. To explain how the US Congress scheduled its votes.
+   B. To argue that the newspapers were responsible for the legislation.
+   C. To show that the ministry had already published enforcement figures.
+   D. To illustrate how closely the issue is being followed in Taiwan.  <- answer
+   explanation: The article points to front-page coverage and then explains why the legislation matters to Taiwan's semiconductor industry.
+
 
 # 2026-12-23-tw-2  (region TW)
 date: 2026-12-23 | rank: 2 | topic: 政治 | main level: B2
@@ -1055,3 +1075,23 @@ IELTS P5 S1: Critics argue that any agreement involving public authority require
     zh: 批評者認為，任何涉及公權力的協議都需經陸委會和行政院核准。
 IELTS P5 S2: Ultimately, the issue highlights a fundamental tension between local economic aspirations and national security priorities.
     zh: 歸根結底，這個議題凸顯了地方經濟期望與國家安全優先事項之間的根本矛盾。
+
+## reading questions (file reason/2026-12-23.json)
+Q1 [main]: What is the passage mainly about?
+   A. Taiwanese civic groups warn of security risks from plans to integrate Kinmen and Xiamen more closely.  <- answer
+   B. Kinmen has already merged its local government with Xiamen's.
+   C. A new airport in Kinmen has opened to Chinese tourists.
+   D. The Mainland Affairs Council has approved every proposal raised by Kinmen's incoming commissioner.
+   explanation: The opening presents the groups' security concerns, and the later paragraphs describe the political and infrastructure developments behind them.
+Q2 [infer]: What do the airport and bridge plans suggest about the proposed integration?
+   A. The plans concern only tax policy.
+   B. The two local governments have already signed a binding deal.
+   C. The proposed closer ties could involve new transport connections.  <- answer
+   D. The infrastructure is intended to end tourism between Kinmen and Xiamen.
+   explanation: The passage describes land reserved for a Kinmen terminal and a proposed bridge with a provision for a future connection. Both concern transport links.
+Q3 [purpose]: Why does the writer include the critics' comments about approval from Taiwanese authorities?
+   A. To say that those authorities had already endorsed integration.
+   B. To explain the oversight that critics say should apply to agreements involving public authority.  <- answer
+   C. To suggest that the airport operator can approve political agreements.
+   D. To explain how Kinmen's commissioner is elected.
+   explanation: The critics say that agreements involving public authority require clearance from the Mainland Affairs Council and the Executive Yuan.
