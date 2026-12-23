@@ -213,10 +213,10 @@ date: 2026-12-23 | rank: 2 | topic: 政治 | main level: B2
 file: articles/2026-12-23-2.json
 
 ## title
-Record Number of EU Prisoners to Be Deported from Ireland and Banned from Returning
+Record Number of EU Prisoners to Be Deported from Ireland and Possibly Banned from Returning
 
 ## summaries
-- summaryEn: Ireland is sending a record number of EU prisoners home and banning them from coming back.
+- summaryEn: Ireland is sending a record number of EU prisoners home and may ban them from coming back.
 - summaryZh: 愛爾蘭將遣返創紀錄人數的歐盟籍囚犯，並禁止其多年內入境。
 - summaryJa: アイルランドは過去最多のEU出身受刑者を国外退去させ、数年間の再入国を禁止する。
 - summaryKo: 아일랜드가 사상 최다의 EU 출신 수감자를 추방하고 수년간 재입국을 금지한다.
@@ -231,8 +231,8 @@ Record Number of EU Prisoners to Be Deported from Ireland and Banned from Return
 ## level A2
 A2 P1 S1: Ireland is sending more foreign prisoners home than ever before.
     zh: 愛爾蘭遣送回國的外國囚犯比以往任何時候都多。
-A2 P1 S2: These prisoners come from other EU countries.
-    zh: 這些囚犯來自其他歐盟國家。
+A2 P1 S2: These prisoners come from other EU countries or Iceland, Liechtenstein, Norway or Switzerland.
+    zh: 這些囚犯來自其他歐盟國家，或冰島、列支敦斯登、挪威與瑞士。
 A2 P1 S3: They are in Irish prisons for serious crimes.
     zh: 他們因重罪在愛爾蘭坐牢。
 A2 P2 S1: This year, 161 of these prisoners were sent out of Ireland.
@@ -341,7 +341,7 @@ IELTS P4 S2: According to his department, the Minister intends to remove individ
 ## reading questions (file reason/2026-12-23.json)
 Q1 [main]: What is the main idea of the passage?
    A. Ireland is leaving the EU's free movement rules.
-   B. Ireland is deporting a record number of convicted prisoners from other European countries and banning them from returning.  <- answer
+   B. Ireland is deporting a record number of convicted prisoners from other European countries who may then be barred from returning.  <- answer
    C. The Garda National Immigration Bureau has been criticised for its handling of deportations.
    D. A new law passed in 2025 allows Ireland to deport EU citizens for the first time.
    explanation: The passage begins: "The State is preparing to deport an unprecedented number of prisoners from other European countries and to prohibit them from re-entering Ireland for a substantial period."
@@ -390,10 +390,10 @@ A2 P2 S2: After that, her pharmacist can give her a new prescription each month 
     zh: 之後，她的藥師可以在四年半內每個月為她開新的處方。
 A2 P3 S1: The service is for the pill, the patch and the ring.
     zh: 這項服務適用於避孕藥、避孕貼片和避孕環。
-A2 P3 S2: It is part of the free contraception scheme.
-    zh: 它是免費避孕方案的一部分。
-A2 P3 S3: This scheme is for people aged 17 to 54.
-    zh: 這個方案適用於17到54歲的人。
+A2 P3 S2: It is for eligible women aged 17 to 54.
+    zh: 它適用於符合資格的17至54歲女性。
+A2 P3 S3: It is free only for people who qualify for the Free Contraception Scheme.
+    zh: 只有符合免費避孕方案資格的人才能免費使用。
 A2 P4 S1: Health Minister Jennifer Carroll MacNeill signed the new rules.
     zh: 衛生部長珍妮佛・卡羅爾・麥克尼爾簽署了新規定。
 A2 P4 S2: The service was meant to start by the end of 2026.
@@ -416,10 +416,10 @@ B1 P2 S3: After that, her pharmacist can renew her prescription every month for 
     zh: 之後，她的藥師可以在接下來的四年半內每個月為她續開處方。
 B1 P3 S1: The service covers the contraceptive pill, the patch and the vaginal ring.
     zh: 這項服務涵蓋避孕藥、避孕貼片和陰道避孕環。
-B1 P3 S2: It is part of the free contraception scheme for people aged 17 to 54.
-    zh: 它是17到54歲免費避孕方案的一部分。
-B1 P3 S3: The Minister raised the top age of the scheme from 35.
-    zh: 部長把方案的最高年齡從35歲提高。
+B1 P3 S2: The pharmacy service is open to eligible women aged 17 to 54.
+    zh: 藥局服務開放給符合資格的17至54歲女性。
+B1 P3 S3: But it is free only for those who qualify under the Free Contraception Scheme.
+    zh: 但只有符合免費避孕方案資格者才可免費使用。
 B1 P4 S1: The plan is later than expected, because it was supposed to start by the end of 2026.
     zh: 這項計畫比預期晚，因為原本應該在2026年底前開始。
 B1 P4 S2: Training for pharmacists will begin in January.
@@ -436,8 +436,8 @@ B2 P2 S2: Under the scheme, a woman will have an initial consultation with her G
     zh: 根據這項方案，女性先與家庭醫師進行初次諮詢，之後藥師可在接下來的四年半內每月為她續開處方。
 B2 P3 S1: The service applies to oral contraceptive pills, contraceptive patches and vaginal rings, prescribed under approved clinical guidelines.
     zh: 這項服務適用於依核准的臨床指引所開立的口服避孕藥、避孕貼片和陰道避孕環。
-B2 P3 S2: It forms part of the free contraception scheme for people aged 17 to 54, after the Minister raised the upper age limit from 35.
-    zh: 它是17至54歲免費避孕方案的一部分，部長先前已把年齡上限從35歲提高。
+B2 P3 S2: The pharmacy service is available to eligible women aged 17 to 54, but only those who qualify under the Free Contraception Scheme receive it free of charge.
+    zh: 藥局服務適用於符合資格的17至54歲女性，但只有符合免費避孕方案資格者才可免費使用。
 B2 P3 S3: Eligibility also depends on the type of contraception and clinical criteria.
     zh: 資格也取決於避孕方式的種類和臨床標準。
 B2 P4 S1: The legislation was passed by the Dáil and Seanad in July, and the service had originally been due to start by the end of 2026.
@@ -456,8 +456,8 @@ C1 P2 S2: Under the arrangement, a woman will attend an initial consultation wit
     zh: 依此安排，女性先與家庭醫師進行初次諮詢，之後藥師可在接下來的四年半內按月為她續開處方。
 C1 P3 S1: The service extends to oral contraceptive pills, patches and vaginal rings, dispensed in line with approved clinical protocols.
     zh: 這項服務涵蓋依核准臨床規程配發的口服避孕藥、貼片和陰道避孕環。
-C1 P3 S2: It sits within the free contraception scheme for those aged 17 to 54, the Minister having raised the upper age threshold from 35.
-    zh: 它屬於17至54歲的免費避孕方案，部長已將年齡上限門檻從35歲調高。
+C1 P3 S2: The pharmacy service is available to eligible women aged 17 to 54, with free access for those who qualify under the Free Contraception Scheme.
+    zh: 藥局服務適用於符合資格的17至54歲女性，符合免費避孕方案資格者可免費使用。
 C1 P3 S3: Eligibility will also hinge on the form of contraception and the relevant clinical criteria.
     zh: 資格也將取決於避孕方式和相關臨床標準。
 C1 P4 S1: Although the enabling legislation cleared the Oireachtas in July, the service had initially been due to launch by the close of 2026.
@@ -476,8 +476,8 @@ IELTS P2 S2: Under this arrangement, a woman will undergo an initial consultatio
     zh: 依此安排，女性須先與家庭醫師進行初次諮詢，之後藥師可在隨後四年半內每月為她續開處方。
 IELTS P3 S1: The service encompasses oral contraceptive pills, patches and vaginal rings, prescribed in accordance with approved clinical protocols.
     zh: 這項服務包含依核准臨床規程開立的口服避孕藥、貼片和陰道避孕環。
-IELTS P3 S2: It operates within the free contraception scheme for individuals aged 17 to 54, the Minister having extended the upper age limit from 35.
-    zh: 它在17至54歲的免費避孕方案內運作，部長已將年齡上限從35歲延長。
+IELTS P3 S2: The pharmacy service is available to eligible women aged 17 to 54; it is free for those who qualify under the Free Contraception Scheme, while others pay a consultation fee.
+    zh: 藥局服務適用於符合資格的17至54歲女性；符合免費避孕方案資格者可免費使用，其餘人士須支付諮詢費。
 IELTS P3 S3: Nevertheless, eligibility remains contingent upon the type of contraception and the relevant clinical criteria.
     zh: 然而，資格仍取決於避孕方式的種類和相關臨床標準。
 IELTS P4 S1: Although the legislation was enacted by the Oireachtas in July, the service had originally been scheduled to commence by the end of 2026.
@@ -529,8 +529,8 @@ Nearly 30% More Drivers Caught Speeding in the Week Before Christmas
 ## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
 
 ## level A2
-A2 P1 S1: More drivers are driving too fast this Christmas.
-    zh: 今年聖誕節有更多駕駛人開太快。
+A2 P1 S1: Gardaí caught more drivers speeding this Christmas.
+    zh: 今年聖誕節警方抓到更多超速駕駛人。
 A2 P1 S2: Gardaí caught 6,960 speeding drivers in one week.
     zh: 警方在一週內抓到6,960名超速駕駛人。
 A2 P1 S3: That is about 30% more than in the same week last year.
@@ -613,8 +613,8 @@ C1 P4 S3: Gardaí are imploring the public to leave the car at home, opt for tax
 ## level IELTS
 IELTS P1 S1: The number of motorists detected speeding in the week preceding Christmas rose by almost 30% compared with the corresponding period last year, according to recent figures from An Garda Síochána.
     zh: 根據愛爾蘭警方近期數據，聖誕節前一週被查獲超速的駕駛人比去年同期增加近30%。
-IELTS P2 S1: Gardaí recorded 6,960 speeding offences between 14 and 20 December, representing a 29.1% increase on the 5,393 detected a year earlier.
-    zh: 警方在12月14日至20日期間記錄了6,960起超速違規，比一年前查獲的5,393起增加29.1%。
+IELTS P2 S1: Gardaí caught 6,960 drivers speeding between 14 and 20 December, representing a 29.1% increase on the 5,393 detected a year earlier.
+    zh: 警方在12月14日至20日期間抓到6,960名超速駕駛人，比一年前查獲的5,393起增加29.1%。
 IELTS P2 S2: Since the commencement of the force's seasonal road safety operation on 1 December, in excess of 20,500 drivers have been caught exceeding the speed limit.
     zh: 自警方的季節性道路安全行動於12月1日開始以來，已有超過20,500名駕駛人被抓到超過速限。
 IELTS P3 S1: Detections for driving under the influence of alcohol or drugs also increased substantially, with 236 motorists identified in the past week, an increase of 39%.
@@ -630,7 +630,7 @@ IELTS P4 S3: Consequently, Gardaí are urging the public to leave their cars at 
 
 ## reading questions (file reason/2026-12-23.json)
 Q1 [main]: What is the main idea of the passage?
-   A. Garda figures show a sharp rise in speeding and other driving offences in the week before Christmas, prompting safety warnings.  <- answer
+   A. Garda figures show a sharp rise in detections of speeding and impaired driving in the week before Christmas, prompting safety warnings.  <- answer
    B. Road deaths in Ireland have risen sharply compared with 2025.
    C. Gardaí plan to lower the motorway speed limit in Co Louth.
    D. Mobile phone use while driving has become the most common offence.
@@ -716,7 +716,7 @@ B1 P4 S3: People walking on piers, cliffs or beaches in open, windy places shoul
 
 ## level B2
 B2 P1 S1: Met Éireann has issued a Status Yellow marine gale warning for coastal waters off the north-west and north of the island, stretching from Erris Head in Co Mayo to Bloody Foreland in Co Donegal and on to Fair Head in Co Antrim.
-    zh: 愛爾蘭氣象局已對本島西北部和北部外的沿海水域發布黃色海上強風警報，範圍從梅奧郡的厄里斯岬延伸到多尼戈爾郡的布拉迪福爾蘭，再到安特里姆郡的費爾岬。
+    zh: 愛爾蘭氣象局已對愛爾蘭島西北部和北部外海發布黃色海上強風警報，範圍從梅奧郡的厄里斯岬延伸到多尼戈爾郡的布拉迪福爾蘭，再到安特里姆郡的費爾岬。
 B2 P2 S1: The warning is valid from 05:00 until 22:00 on Wednesday, with southwest winds expected to reach gale force 8 at times, bringing rough seas.
     zh: 警報有效時間為星期三05:00至22:00，預計西南風有時會達到8級強風，帶來洶湧的海況。
 B2 P3 S1: In addition, a small craft warning covers all Irish coasts until 23:59 on Wednesday.
@@ -768,7 +768,7 @@ date: 2026-12-23 | rank: 1 | topic: 科技 | main level: B2
 file: articles/2026-12-23-tw-1.json
 
 ## title
-US Passes Toughest-Ever AI Chip Export Rules; Taiwan Firms Pledge to Comply
+US Congress Passes Tough AI Chip Export Bill; Taiwan Says Firms Will Work With Customers to Comply
 
 ## summaries
 - summaryEn: The US Congress passed its toughest-ever AI chip export controls; Taiwan says its chipmakers will work with customers to comply
@@ -798,12 +798,12 @@ A2 P2 S2: These chips are very powerful.
     zh: 這些晶片非常強大。
 A2 P2 S3: The US does not want them to go to China without permission.
     zh: 美國不希望它們在未經許可的情況下流入中國。
-A2 P3 S1: The new rules make it harder to sell these chips to China.
-    zh: 新規定讓這些晶片更難賣到中國。
-A2 P3 S2: Companies must also follow where the chips go.
-    zh: 企業也必須追蹤晶片的去向。
-A2 P3 S3: The US wants its friends to stop selling chip-making machines to China, too.
-    zh: 美國也希望盟友停止向中國出售製造晶片的機器。
+A2 P3 S1: The bill would make it harder to sell these chips to China.
+    zh: 這項法案將讓這些晶片更難賣到中國。
+A2 P3 S2: The bill would also require companies to track where the chips go.
+    zh: 法案也將要求企業追蹤晶片的去向。
+A2 P3 S3: The US wants its friends to restrict sales of chip-making machines to China, too.
+    zh: 美國也希望盟友限制向中國出售製造晶片的機器。
 A2 P4 S1: Many of these chips are made in Taiwan.
     zh: 這些晶片很多是在台灣製造的。
 A2 P4 S2: On Tuesday, Taiwan's Ministry of Economic Affairs said Taiwanese companies will follow the new rules.
@@ -818,8 +818,8 @@ A2 P5 S3: They do not sell the finished chips themselves.
     zh: 它們本身並不銷售成品晶片。
 
 ## level B1
-B1 P1 S1: The US Congress has passed a new law to control the export of powerful computer chips, especially the advanced chips used for artificial intelligence (AI).
-    zh: 美國國會通過一項新法律，管制高效能電腦晶片的出口，特別是用於人工智慧（AI）的先進晶片。
+B1 P1 S1: The US Congress has passed a bill to control the export of powerful computer chips, especially the advanced chips used for artificial intelligence (AI).
+    zh: 美國國會通過一項法案，管制高效能電腦晶片的出口，特別是用於人工智慧（AI）的先進晶片。
 B1 P1 S2: The Senate approved it on Sunday and the House of Representatives on Monday.
     zh: 參議院在週日通過，眾議院在週一通過。
 B1 P1 S3: It now waits for President Donald Trump's signature.
@@ -942,7 +942,7 @@ file: articles/2026-12-23-tw-2.json
 Civic Groups Warn Kinmen-Xiamen Integration Could Threaten Taiwan's Security
 
 ## summaries
-- summaryEn: Before Kinmen's new commissioner takes office, civic groups warn that Beijing's plan to merge it with Xiamen could hurt Taiwan's security
+- summaryEn: Before Kinmen's new commissioner takes office, civic groups warn that Beijing's plan for closer integration between Kinmen and Xiamen could hurt Taiwan's security
 - summaryZh: 新任金門縣長就職前，公民團體憂金廈同城化危及國安
 - summaryJa: 金門の新県長就任を前に、市民団体が「金門・廈門の同城化」は台湾の安全を脅かすと警告
 - summaryKo: 진먼 새 현장 취임 앞두고 대만 시민단체 "진먼-샤먼 동일 도시화는 안보 위협" 경고
@@ -981,8 +981,8 @@ A2 P4 S3: China says there is space there for a Kinmen building.
     zh: 中國說那裡留有空間給金門的建築。
 A2 P4 S4: It also plans a bridge between Kinmen and Xiamen.
     zh: 中國也計畫在金門和廈門之間建一座橋。
-A2 P5 S1: The groups say Taiwan's government must agree to any deals first.
-    zh: 這些團體說，任何協議都必須先經過台灣政府同意。
+A2 P5 S1: The groups say Taiwan's government must first approve any deals that involve the use of public authority.
+    zh: 這些團體說，任何涉及公權力的協議都必須先經台灣政府核准。
 
 ## level B1
 B1 P1 S1: Kinmen is a group of islands controlled by Taiwan, but it lies only a few kilometres from the Chinese city of Xiamen.
@@ -1033,8 +1033,8 @@ B2 P5 S2: Chang Hung-lin of Citizen Congress Watch added that residents would no
     zh: 公民監督國會聯盟的張宏林補充說，居民不會接受偏向北京的縣長。
 
 ## level C1
-C1 P1 S1: As Kinmen prepares to swear in a new county commissioner on Friday, Taiwanese civic groups have sounded the alarm over Beijing's campaign to fuse the island group with neighbouring Xiamen into what it calls a single city.
-    zh: 金門準備在週五讓新任縣長宣誓就職之際，台灣公民團體對北京把這片島群與鄰近廈門融合成所謂「單一城市」的行動發出警訊。
+C1 P1 S1: As Kinmen prepares to swear in a new county commissioner on Friday, Taiwanese civic groups have sounded the alarm over Beijing's campaign to integrate the island group and neighbouring Xiamen into what it calls a shared urban area.
+    zh: 金門準備在週五讓新任縣長宣誓就職之際，台灣公民團體對北京把金門群島與鄰近廈門整合成所謂「同城生活圈」的行動發出警訊。
 C1 P1 S2: They argue the initiative could expose Taiwan to significant national security vulnerabilities.
     zh: 他們認為這項倡議可能讓台灣暴露於重大的國安弱點之下。
 C1 P2 S1: The commissioner-elect, Kuomintang legislator Chen Yu-chen, has drawn particular criticism.
