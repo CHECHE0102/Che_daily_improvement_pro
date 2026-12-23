@@ -1,0 +1,195 @@
+{
+ "date": "2026-12-23",
+ "items": {
+  "2026-12-23": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "The Government has increased Housing Assistance Payment rates to end family homelessness.",
+     "Charities have rejected the Government's new homelessness strategy as a waste of money.",
+     "The Government has published a homelessness framework focused on early prevention, which charities welcomed while criticising one gap.",
+     "Spending on emergency accommodation has fallen sharply since 2020."
+    ],
+    "a": 2,
+    "exp": "The passage opens with \"a national framework intended to address homelessness preventatively\" and ends noting that \"charities broadly welcomed the strategy\" although Focus Ireland criticised \"the absence of any explicit commitment to increase Housing Assistance Payment (HAP) rates\"."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about the 161 measures in the strategy?",
+    "opts": [
+     "Most of them are not actually new.",
+     "All of them will begin in 2027.",
+     "They were designed by Focus Ireland.",
+     "They will replace the €100 million property fund."
+    ],
+    "a": 0,
+    "exp": "The passage says \"a substantial proportion of these are pre-existing: 73 are already in operation and 57 had previously been committed to, meaning that only 31 constitute genuinely new initiatives\"."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer mention the new legislation allowing landlords to reset rents between tenancies?",
+    "opts": [
+     "To show that the Government has already solved the problem of rising rents.",
+     "To praise landlords for supporting the new framework.",
+     "To explain why maternity hospitals can now refer women to local authorities.",
+     "To explain why Focus Ireland believes the current HAP limits are an even bigger problem."
+    ],
+    "a": 3,
+    "exp": "Focus Ireland argues that existing limits are \"trapping hundreds of families in prolonged homelessness, a difficulty exacerbated by new legislation enabling landlords to reset rents to market levels between tenancies\"."
+   }
+  ],
+  "2026-12-23-2": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "Ireland is leaving the EU's free movement rules.",
+     "Ireland is deporting a record number of convicted prisoners from other European countries and banning them from returning.",
+     "The Garda National Immigration Bureau has been criticised for its handling of deportations.",
+     "A new law passed in 2025 allows Ireland to deport EU citizens for the first time."
+    ],
+    "a": 1,
+    "exp": "The passage begins: \"The State is preparing to deport an unprecedented number of prisoners from other European countries and to prohibit them from re-entering Ireland for a substantial period.\""
+   },
+   {
+    "type": "infer",
+    "q": "What does the passage suggest caused the sharp rise in removals?",
+    "opts": [
+     "A large increase in the number of EU prisoners in Irish jails.",
+     "New EU regulations introduced in 2026.",
+     "Pressure from other EU member states.",
+     "A change in how strongly existing rules are enforced under the current Justice Minister."
+    ],
+    "a": 3,
+    "exp": "The passage says \"the relevant regulations date from 2015, they were applied only sparingly until Justice Minister Jim O'Callaghan took office in early 2025\"."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer give the figures for 2024, 2025 and 2026?",
+    "opts": [
+     "To show how quickly the number of removals has grown.",
+     "To prove that crime by EU nationals has fallen.",
+     "To compare Ireland with Norway and Switzerland.",
+     "To show that the policy has failed to meet its targets."
+    ],
+    "a": 0,
+    "exp": "The writer notes 220 removal orders, \"a tenfold increase on 2024\", and that \"161 inmates have been removed this year, compared with 56 in 2025 and only 19 in 2024\"."
+   }
+  ],
+  "2026-12-23-3": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "GPs will no longer be involved in prescribing contraception.",
+     "The free contraception scheme has been cancelled for women over 35.",
+     "Pharmacists have been training for the new service since July.",
+     "From February 2027, pharmacists will be able to renew contraception prescriptions after an initial GP consultation."
+    ],
+    "a": 3,
+    "exp": "The passage states that \"Pharmacists are to be granted the authority to renew contraception prescriptions\" with \"the new service anticipated to commence during February 2027\", and that a woman \"will undergo an initial consultation with her GP\" first."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about the timing of the new service?",
+    "opts": [
+     "It will begin earlier than originally planned.",
+     "It was delayed because the Oireachtas rejected the legislation.",
+     "It is starting a little later than first intended.",
+     "It has already started in some pharmacies."
+    ],
+    "a": 2,
+    "exp": "The passage says \"the service had originally been scheduled to commence by the end of 2026\" but is now \"anticipated to commence during February 2027\"."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer include the sentence beginning \"Nevertheless, eligibility remains contingent...\"?",
+    "opts": [
+     "To suggest that the scheme will only be available to women under 35.",
+     "To point out that not every woman or every type of contraception will automatically qualify.",
+     "To criticise the Minister for extending the age limit.",
+     "To explain why pharmacists need extra training."
+    ],
+    "a": 1,
+    "exp": "After describing the age range of 17 to 54, the writer adds \"Nevertheless, eligibility remains contingent upon the type of contraception and the relevant clinical criteria\", which limits the scheme."
+   }
+  ],
+  "2026-12-23-4": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "Garda figures show a sharp rise in speeding and other driving offences in the week before Christmas, prompting safety warnings.",
+     "Road deaths in Ireland have risen sharply compared with 2025.",
+     "Gardaí plan to lower the motorway speed limit in Co Louth.",
+     "Mobile phone use while driving has become the most common offence."
+    ],
+    "a": 0,
+    "exp": "The passage reports that speeding \"rose by almost 30%\", drink- and drug-driving detections \"also increased substantially\", and \"Gardaí are urging the public to leave their cars at home\"."
+   },
+   {
+    "type": "infer",
+    "q": "What does the final advice suggest Gardaí are particularly concerned about?",
+    "opts": [
+     "Drivers using taxis too often over Christmas.",
+     "Drivers who may still be affected by alcohol the morning after drinking.",
+     "A shortage of public transport during the holidays.",
+     "Cars being seized without good reason."
+    ],
+    "a": 1,
+    "exp": "Gardaí urge people to \"refrain from driving the following morning if they may remain impaired\", implying worry about drivers still under the influence the next day."
+   },
+   {
+    "type": "tone",
+    "q": "Which best describes the tone of the passage?",
+    "opts": [
+     "Humorous and light-hearted",
+     "Angry and accusatory",
+     "Factual and cautionary",
+     "Optimistic and celebratory"
+    ],
+    "a": 2,
+    "exp": "The passage is mostly statistics (\"6,960 speeding offences\", \"a 29.1% increase\") and ends with a warning: \"Gardaí are urging the public to leave their cars at home\"."
+   }
+  ],
+  "2026-12-23-world": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "President Trump has signed a law banning all chip exports from the US.",
+     "Nvidia has agreed to stop selling chips to the Netherlands and Japan.",
+     "Congress has passed a bill restricting AI chip exports to China, provoking warnings from China and objections from the Netherlands.",
+     "The US and China have signed a new trade truce on AI technology."
+    ],
+    "a": 2,
+    "exp": "The passage opens: \"China has warned that it will implement countermeasures after the United States Congress approved comprehensive legislation restricting the export of advanced artificial intelligence (AI) chips\", and later the Dutch minister calls it \"unnecessary and ill-advised\"."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about the bill's support in Congress?",
+    "opts": [
+     "It had very strong support from both major parties.",
+     "It passed only narrowly in the House.",
+     "Most Democrats opposed it.",
+     "The Senate rejected it before the House approved it."
+    ],
+    "a": 0,
+    "exp": "It \"was passed unanimously by the Senate\" and approved by the House \"by 331 votes to none\", and \"Supporters of the bill, drawn from both major US parties\" back it."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer mention the US-China trade truce in the last sentence?",
+    "opts": [
+     "To show that the bill has already ended the trade dispute.",
+     "To explain why the Senate voted unanimously.",
+     "To argue that the Netherlands supports China.",
+     "To point out a possible wider consequence of the dispute."
+    ],
+    "a": 3,
+    "exp": "The passage ends: \"the dispute could complicate efforts to extend the existing US-China trade truce\", highlighting a broader effect."
+   }
+  ]
+ }
+}
