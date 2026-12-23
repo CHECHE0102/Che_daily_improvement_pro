@@ -1,5 +1,767 @@
 # BinBin TEXT proofreading — 2026-12-23
-date: 2026-12-23 | 2 articles | read this WHOLE file, it is the complete job for today
+date: 2026-12-23 | 7 articles | read this WHOLE file, it is the complete job for today
+
+# 2026-12-23  (Ireland national)
+date: 2026-12-23 | rank: 1 | topic: 住房 | main level: B2
+file: articles/2026-12-23.json
+
+## title
+New Government Plan Aims to Stop Homelessness Before It Starts
+
+## summaries
+- summaryEn: The Government has a new plan to help people before they lose their homes.
+- summaryZh: 政府公布防範遊民新框架，盼在民眾失去住所前及早介入。
+- summaryJa: 政府はホームレス化を防ぐ新たな国家計画を発表し、住まいを失う前の早期支援を目指す。
+- summaryKo: 정부가 노숙을 예방하는 새 국가 계획을 발표해 집을 잃기 전에 일찍 돕겠다고 밝혔다.
+- summaryEs: El Gobierno publica un plan nacional para prevenir el sinhogarismo y ayudar a la gente antes de perder su casa.
+- summaryHi: सरकार ने बेघरी रोकने की नई राष्ट्रीय योजना जारी की, ताकि लोगों के घर खोने से पहले ही मदद की जा सके।
+
+## sources
+- RTÉ News: https://www.rte.ie/news/ireland/2026/1222/1603727-government-homelessness-framework/
+- TheJournal.ie: https://www.thejournal.ie/national-homelessness-prevention-framework-7266608-Dec2026/
+- Irish Examiner: https://www.irishexaminer.com/news/arid-41952667.html
+
+## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
+
+## level A2
+A2 P1 S1: The Government has a new plan to stop homelessness.
+    zh: 政府有一項防止遊民問題的新計畫。
+A2 P1 S2: It wants to help people before they lose their homes.
+    zh: 它希望在人們失去住所之前就幫助他們。
+A2 P1 S3: The plan has 161 steps.
+    zh: 這項計畫有161個步驟。
+A2 P1 S4: Only 31 of these steps are new.
+    zh: 其中只有31個是新的。
+A2 P2 S1: Many people now live in emergency housing, like hotels and hostels.
+    zh: 現在很多人住在緊急住所，例如旅館和收容所。
+A2 P2 S2: This costs a lot of money.
+    zh: 這要花很多錢。
+A2 P2 S3: Last year it cost €420 million.
+    zh: 去年花了4.2億歐元。
+A2 P2 S4: In 2020 it cost €171 million.
+    zh: 2020年則花了1.71億歐元。
+A2 P3 S1: Under the plan, there will be more help for renters in every part of the country.
+    zh: 根據這項計畫，全國各地的租屋者都會得到更多幫助。
+A2 P3 S2: Workers will help people who cannot pay their rent.
+    zh: 工作人員會幫助付不出房租的人。
+A2 P3 S3: They will also help people talk to their landlords.
+    zh: 他們也會幫助人們和房東溝通。
+A2 P4 S1: Housing Minister James Browne said homelessness must not become normal in Ireland.
+    zh: 住房部長詹姆斯・布朗說，在愛爾蘭，無家可歸絕不能變成常態。
+A2 P5 S1: The charity Focus Ireland said the plan is a good step.
+    zh: 慈善機構Focus Ireland說，這項計畫是好的一步。
+A2 P5 S2: But it is not happy about HAP.
+    zh: 但它對HAP並不滿意。
+A2 P5 S3: HAP is money that helps people pay rent.
+    zh: HAP是幫助人們付房租的補助金。
+A2 P5 S4: The charity says HAP is too low for today's rents.
+    zh: 這個機構說，以現在的房租來看，HAP太低了。
+
+## level B1
+B1 P1 S1: The Government has published a new national plan to prevent homelessness.
+    zh: 政府公布了一項防止無家可歸的新全國計畫。
+B1 P1 S2: The idea is to find people who are at risk early and help them before they have to move into emergency accommodation.
+    zh: 這個想法是及早找出有風險的人，在他們必須搬進緊急住所之前就幫助他們。
+B1 P2 S1: The plan includes 161 measures across different government departments.
+    zh: 這項計畫包含橫跨不同政府部門的161項措施。
+B1 P2 S2: However, most of them are not new.
+    zh: 不過，大部分都不是新的。
+B1 P2 S3: 73 are already in place and 57 were promised before, so only 31 are completely new.
+    zh: 有73項已經在實施，57項之前就承諾過，所以只有31項是全新的。
+B1 P2 S4: These new measures should start during 2027.
+    zh: 這些新措施預計在2027年開始。
+B1 P3 S1: The Government says it is better and cheaper to help people stay in their homes.
+    zh: 政府說，幫助人們留在家中比較好，也比較便宜。
+B1 P3 S2: Emergency accommodation is very expensive.
+    zh: 緊急住所非常昂貴。
+B1 P3 S3: Last year the State spent €420 million on it, compared with €171 million in 2020.
+    zh: 國家去年在這方面花了4.2億歐元，2020年則是1.71億歐元。
+B1 P3 S4: There will also be €593 million for homeless services next year and €100 million to buy second-hand homes for families who have been in emergency accommodation the longest.
+    zh: 明年還將撥出5.93億歐元給遊民服務，並用1億歐元購買二手房屋，提供給在緊急住所住最久的家庭。
+B1 P4 S1: Every local authority area will get more tenancy support.
+    zh: 每個地方政府轄區都會得到更多租屋支援。
+B1 P4 S2: This means help with rent arrears, money management and talks with landlords.
+    zh: 這包括協助處理欠租、理財，以及與房東的溝通。
+B1 P4 S3: The plan also gives extra attention to groups at high risk, such as young people leaving State care, people leaving prison, older people who rent and single-parent families.
+    zh: 計畫也特別關注高風險族群，例如離開國家照護的年輕人、出獄者、租屋的長者以及單親家庭。
+B1 P5 S1: Housing Minister James Browne said homelessness 'cannot and will not be normalised' in Ireland.
+    zh: 住房部長詹姆斯・布朗說，在愛爾蘭，無家可歸「不能也不會被常態化」。
+B1 P5 S2: He said the State must act much more quickly.
+    zh: 他說國家必須更快採取行動。
+B1 P6 S1: Charities welcomed the plan, but Focus Ireland was disappointed that it does not raise the Housing Assistance Payment (HAP).
+    zh: 慈善團體歡迎這項計畫，但Focus Ireland對計畫沒有提高住房補助金（HAP）感到失望。
+B1 P6 S2: HAP helps people on low incomes pay rent to private landlords.
+    zh: HAP幫助低收入者向私人房東支付房租。
+B1 P6 S3: Focus Ireland says the current limits are too low for today's rents and keep hundreds of families stuck in homelessness.
+    zh: Focus Ireland說，目前的上限以現今房租來看太低，讓數百個家庭困在無家可歸的狀態。
+B1 P6 S4: The Government says it will review the HAP limits, but it has not given a date.
+    zh: 政府說會檢討HAP的上限，但尚未給出日期。
+
+## level B2
+B2 P1 S1: The Government has published a national framework designed to prevent homelessness by identifying people at risk and supporting them before they end up in emergency accommodation.
+    zh: 政府公布了一套全國性框架，目的是透過找出有風險的人，並在他們落入緊急住所之前提供支援，來防止無家可歸。
+B2 P2 S1: The strategy brings together 161 measures across Government departments and public bodies.
+    zh: 這項策略匯集了各政府部門和公共機構的161項措施。
+B2 P2 S2: According to the Department of Housing, 73 of these are already in place and 57 had previously been committed to, leaving 31 genuinely new measures, which are due to be rolled out during 2027.
+    zh: 根據住房部的說法，其中73項已經實施，57項先前已承諾，剩下31項是真正的新措施，預計在2027年推行。
+B2 P2 S3: A new delivery group will oversee the plan and report back to Government after 12 months.
+    zh: 一個新的執行小組將監督這項計畫，並在12個月後向政府報告。
+B2 P3 S1: The framework argues that early intervention is both more humane and more cost-effective than relying on emergency accommodation.
+    zh: 這套框架主張，及早介入比依賴緊急住所更人道，也更符合成本效益。
+B2 P3 S2: Spending on emergency accommodation reached €420 million last year, up from €171 million in 2020.
+    zh: 緊急住所的支出去年達到4.2億歐元，高於2020年的1.71億歐元。
+B2 P3 S3: Alongside the plan, €593 million has been allocated to homeless services for 2027, and a separate €100 million fund will buy second-hand properties, mainly for families who have spent the longest time in emergency accommodation.
+    zh: 除了這項計畫，2027年已撥出5.93億歐元給遊民服務，另有一筆1億歐元的基金將購買二手房產，主要提供給在緊急住所待最久的家庭。
+B2 P4 S1: Tenancy support services will be expanded in every local authority region, covering rent arrears, budgeting and mediation with landlords.
+    zh: 每個地方政府區域的租屋支援服務都將擴大，涵蓋欠租、預算規劃以及與房東的調解。
+B2 P4 S2: The plan also targets groups at heightened risk, including young people leaving State care, prison leavers, victims of domestic violence and older private renters.
+    zh: 計畫也鎖定風險較高的族群，包括離開國家照護的年輕人、出獄者、家暴受害者以及年長的私人租屋者。
+B2 P4 S3: One new measure will link maternity hospitals with local councils to help pregnant women at risk of losing their homes.
+    zh: 其中一項新措施將讓產科醫院與地方議會合作，幫助有失去住所風險的孕婦。
+B2 P5 S1: Housing Minister James Browne said homelessness 'cannot and will not be normalised' and that the State must intervene far more quickly.
+    zh: 住房部長詹姆斯・布朗說，無家可歸「不能也不會被常態化」，國家必須更迅速地介入。
+B2 P6 S1: Focus Ireland described the framework as an important step but said it was 'extremely disappointing' that it contains no clear commitment to raise Housing Assistance Payment (HAP) rates.
+    zh: Focus Ireland形容這套框架是重要的一步，但表示框架中沒有明確承諾提高住房補助金（HAP）的金額，「極其令人失望」。
+B2 P6 S2: The charity argues that the current limits are trapping hundreds of families in long-term homelessness, especially as new rules allow landlords to reset rents to market levels between tenancies.
+    zh: 該慈善機構認為，目前的上限正讓數百個家庭陷入長期無家可歸，尤其是新規定允許房東在兩份租約之間把租金重設為市場水準。
+B2 P6 S3: The Government has said it will review HAP limits, but no timeline has been given.
+    zh: 政府表示會檢討HAP的上限，但尚未提出時間表。
+
+## level C1
+C1 P1 S1: The Government has unveiled a national framework aimed at tackling homelessness at its roots, by pinpointing households at risk and intervening before they are forced into emergency accommodation.
+    zh: 政府公布了一套全國性框架，旨在從根源處理無家可歸問題，精確找出有風險的家庭，並在他們被迫住進緊急住所之前介入。
+C1 P2 S1: The strategy draws together 161 measures spanning Government departments and public bodies.
+    zh: 這項策略匯集了橫跨政府部門和公共機構的161項措施。
+C1 P2 S2: Critics were quick to note, however, that the bulk of these are not novel: 73 are already operating and 57 had been pledged previously, leaving just 31 fresh initiatives, which are slated for 2027.
+    zh: 不過批評者很快指出，其中大部分並不新穎：73項已在運作，57項先前已承諾，只剩31項新措施，預定於2027年推行。
+C1 P2 S3: A dedicated delivery group will oversee implementation and report to Government after a year.
+    zh: 一個專責執行小組將監督落實情況，並在一年後向政府報告。
+C1 P3 S1: The framework contends that prevention is not only more humane but also far more economical than an ever-growing reliance on emergency beds.
+    zh: 這套框架主張，預防不僅更人道，也遠比日益依賴緊急床位更經濟。
+C1 P3 S2: Expenditure on such accommodation soared to €420 million last year, from €171 million in 2020.
+    zh: 此類住所的支出去年飆升至4.2億歐元，2020年則為1.71億歐元。
+C1 P3 S3: Alongside the plan, €593 million has been earmarked for homeless services in 2027, while a separate €100 million fund will purchase second-hand homes, chiefly for families who have languished longest in emergency accommodation.
+    zh: 除了這項計畫，2027年已指定5.93億歐元用於遊民服務，另有一筆1億歐元的基金將購買二手住宅，主要提供給在緊急住所苦候最久的家庭。
+C1 P4 S1: Tenancy sustainment services are to be bolstered in every local authority region, offering help with arrears, budgeting and mediation with landlords.
+    zh: 每個地方政府區域的租約維持服務都將加強，協助處理欠款、預算規劃及與房東的調解。
+C1 P4 S2: Particular attention will be paid to groups deemed especially vulnerable, among them young people leaving State care, former prisoners, survivors of domestic violence and older tenants in the private market.
+    zh: 特別關注被視為尤其弱勢的族群，包括離開國家照護的年輕人、前受刑人、家暴倖存者以及私人租屋市場中的年長房客。
+C1 P4 S3: In one novel step, maternity hospitals will be able to refer pregnant women facing the loss of their homes directly to local authorities.
+    zh: 一項新做法是，產科醫院將能把面臨失去住所的孕婦直接轉介給地方政府。
+C1 P5 S1: Housing Minister James Browne insisted that homelessness 'cannot and will not be normalised', arguing that the State must step in far more swiftly.
+    zh: 住房部長詹姆斯・布朗堅稱，無家可歸「不能也不會被常態化」，並主張國家必須更迅速地介入。
+C1 P6 S1: While charities broadly welcomed the strategy, Focus Ireland voiced serious disappointment that it stops short of any firm commitment to raise Housing Assistance Payment (HAP) rates.
+    zh: 雖然慈善團體大致歡迎這項策略，Focus Ireland卻對其未明確承諾提高住房補助金（HAP）金額表達強烈失望。
+C1 P6 S2: The charity maintains that the existing caps are trapping hundreds of families in protracted homelessness, a problem compounded by new rules permitting landlords to reset rents to market levels between tenancies.
+    zh: 該機構堅稱，現有上限正讓數百個家庭陷入曠日持久的無家可歸，而新規允許房東在租約之間將租金重設為市場水準，更使問題惡化。
+C1 P6 S3: The Government has promised to review the limits but has yet to set a timeline.
+    zh: 政府已承諾檢討上限，但尚未訂出時間表。
+
+## level IELTS
+IELTS P1 S1: The Government has published a national framework intended to address homelessness preventatively, by identifying households at risk and intervening before they become reliant upon emergency accommodation.
+    zh: 政府公布了一套全國性框架，旨在以預防方式處理無家可歸問題，找出有風險的家庭，並在他們依賴緊急住所之前介入。
+IELTS P2 S1: The strategy consolidates 161 measures across Government departments and public bodies.
+    zh: 這項策略整合了各政府部門和公共機構的161項措施。
+IELTS P2 S2: Nevertheless, a substantial proportion of these are pre-existing: 73 are already in operation and 57 had previously been committed to, meaning that only 31 constitute genuinely new initiatives, which are scheduled for implementation in 2027.
+    zh: 然而，其中相當大的比例是既有措施：73項已在實施，57項先前已承諾，代表只有31項是真正的新舉措，預定於2027年實施。
+IELTS P2 S3: A dedicated delivery group will monitor progress and report to Government after twelve months.
+    zh: 一個專責執行小組將監督進度，並在十二個月後向政府報告。
+IELTS P3 S1: The framework contends that early intervention is both more humane and considerably more cost-effective than continued dependence on emergency provision.
+    zh: 這套框架主張，及早介入比持續依賴緊急安置更人道，也明顯更具成本效益。
+IELTS P3 S2: Expenditure in this area rose to €420 million last year, compared with €171 million in 2020, an increase of roughly 146%.
+    zh: 這方面的支出去年升至4.2億歐元，2020年為1.71億歐元，增幅約146%。
+IELTS P3 S3: In parallel, €593 million has been allocated to homeless services for 2027, and a separate €100 million fund will acquire second-hand properties, primarily for families who have remained in emergency accommodation for the longest periods.
+    zh: 同時，2027年已撥出5.93億歐元給遊民服務，另有一筆1億歐元的基金將收購二手房產，主要提供給在緊急住所停留最久的家庭。
+IELTS P4 S1: Tenancy sustainment services are to be expanded in every local authority region, encompassing assistance with rent arrears, financial management and mediation with landlords.
+    zh: 每個地方政府區域的租約維持服務都將擴大，涵蓋協助處理欠租、財務管理及與房東的調解。
+IELTS P4 S2: The framework also prioritises groups identified as particularly vulnerable, including young people leaving State care, individuals released from prison, survivors of domestic violence and older private tenants.
+    zh: 這套框架也優先照顧被認定為特別弱勢的族群，包括離開國家照護的年輕人、出獄者、家暴倖存者以及年長的私人租屋者。
+IELTS P4 S3: Notably, maternity hospitals will be able to refer pregnant women at risk of homelessness directly to local authorities.
+    zh: 值得注意的是，產科醫院將能把有無家可歸風險的孕婦直接轉介給地方政府。
+IELTS P5 S1: Housing Minister James Browne asserted that homelessness 'cannot and will not be normalised', emphasising that the State must intervene considerably more promptly.
+    zh: 住房部長詹姆斯・布朗聲稱，無家可歸「不能也不會被常態化」，並強調國家必須更迅速地介入。
+IELTS P6 S1: Although charities broadly welcomed the strategy, Focus Ireland expressed serious disappointment at the absence of any explicit commitment to increase Housing Assistance Payment (HAP) rates.
+    zh: 雖然慈善團體大致歡迎這項策略，Focus Ireland對其缺乏任何明確承諾提高住房補助金（HAP）金額表示強烈失望。
+IELTS P6 S2: The organisation argues that existing limits are trapping hundreds of families in prolonged homelessness, a difficulty exacerbated by new legislation enabling landlords to reset rents to market levels between tenancies.
+    zh: 該組織認為，現有上限正使數百個家庭陷入長期無家可歸，而新法允許房東在租約之間將租金重設為市場水準，使困境更加惡化。
+IELTS P6 S3: The Government has undertaken to review the limits, although no timeline for this review has yet been specified.
+    zh: 政府已承諾檢討上限，但尚未訂定這項檢討的時間表。
+
+## reading questions (file reason/2026-12-23.json)
+Q1 [main]: What is the main idea of the passage?
+   A. The Government has increased Housing Assistance Payment rates to end family homelessness.
+   B. Charities have rejected the Government's new homelessness strategy as a waste of money.
+   C. The Government has published a homelessness framework focused on early prevention, which charities welcomed while criticising one gap.  <- answer
+   D. Spending on emergency accommodation has fallen sharply since 2020.
+   explanation: The passage opens with "a national framework intended to address homelessness preventatively" and ends noting that "charities broadly welcomed the strategy" although Focus Ireland criticised "the absence of any explicit commitment to increase Housing Assistance Payment (HAP) rates".
+Q2 [infer]: What can be inferred about the 161 measures in the strategy?
+   A. Most of them are not actually new.  <- answer
+   B. All of them will begin in 2027.
+   C. They were designed by Focus Ireland.
+   D. They will replace the €100 million property fund.
+   explanation: The passage says "a substantial proportion of these are pre-existing: 73 are already in operation and 57 had previously been committed to, meaning that only 31 constitute genuinely new initiatives".
+Q3 [purpose]: Why does the writer mention the new legislation allowing landlords to reset rents between tenancies?
+   A. To show that the Government has already solved the problem of rising rents.
+   B. To praise landlords for supporting the new framework.
+   C. To explain why maternity hospitals can now refer women to local authorities.
+   D. To explain why Focus Ireland believes the current HAP limits are an even bigger problem.  <- answer
+   explanation: Focus Ireland argues that existing limits are "trapping hundreds of families in prolonged homelessness, a difficulty exacerbated by new legislation enabling landlords to reset rents to market levels between tenancies".
+
+
+# 2026-12-23-2  (Ireland national)
+date: 2026-12-23 | rank: 2 | topic: 政治 | main level: B2
+file: articles/2026-12-23-2.json
+
+## title
+Record Number of EU Prisoners to Be Deported from Ireland and Banned from Returning
+
+## summaries
+- summaryEn: Ireland is sending a record number of EU prisoners home and banning them from coming back.
+- summaryZh: 愛爾蘭將遣返創紀錄人數的歐盟籍囚犯，並禁止其多年內入境。
+- summaryJa: アイルランドは過去最多のEU出身受刑者を国外退去させ、数年間の再入国を禁止する。
+- summaryKo: 아일랜드가 사상 최다의 EU 출신 수감자를 추방하고 수년간 재입국을 금지한다.
+- summaryEs: Irlanda deportará a un número récord de presos de la UE y les prohibirá volver durante años.
+- summaryHi: आयरलैंड रिकॉर्ड संख्या में यूरोपीय संघ के कैदियों को देश से निकालेगा और उन्हें वर्षों तक लौटने से रोकेगा।
+
+## sources
+- The Irish Times: https://www.irishtimes.com/crime-law/2026/12/22/record-number-of-eu-citizens-in-irish-jails-to-be-deported-and-banned-from-republic/
+
+## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
+
+## level A2
+A2 P1 S1: Ireland is sending more foreign prisoners home than ever before.
+    zh: 愛爾蘭遣送回國的外國囚犯比以往任何時候都多。
+A2 P1 S2: These prisoners come from other EU countries.
+    zh: 這些囚犯來自其他歐盟國家。
+A2 P1 S3: They are in Irish prisons for serious crimes.
+    zh: 他們因重罪在愛爾蘭坐牢。
+A2 P2 S1: This year, 161 of these prisoners were sent out of Ireland.
+    zh: 今年有161名這類囚犯被送出愛爾蘭。
+A2 P2 S2: In 2025 the number was 56.
+    zh: 2025年的人數是56人。
+A2 P2 S3: In 2024 it was only 19.
+    zh: 2024年只有19人。
+A2 P3 S1: The prisoners usually leave on the day they finish their time in prison.
+    zh: 這些囚犯通常在刑期結束當天離開。
+A2 P3 S2: Gardaí often travel with them on the plane.
+    zh: 警察經常陪同他們搭飛機。
+A2 P3 S3: After that, they can be banned from coming back to Ireland for up to 10 years.
+    zh: 之後，他們可能被禁止回到愛爾蘭長達10年。
+A2 P4 S1: Justice Minister Jim O'Callaghan wants to remove people who are a danger to the public.
+    zh: 司法部長吉姆・歐卡拉漢希望把對大眾有危險的人送走。
+A2 P4 S2: The Government says this helps people trust the immigration system.
+    zh: 政府說，這能幫助人們信任移民制度。
+
+## level B1
+B1 P1 S1: Ireland is deporting a record number of prisoners from other European countries.
+    zh: 愛爾蘭正在遣返創紀錄人數的其他歐洲國家囚犯。
+B1 P1 S2: These are people from EU countries, and from Iceland, Liechtenstein, Norway and Switzerland, who are in Irish prisons for serious crimes.
+    zh: 這些人來自歐盟國家，以及冰島、列支敦斯登、挪威和瑞士，因重罪在愛爾蘭坐牢。
+B1 P2 S1: So far this year, the Minister for Justice has signed 220 removal orders for prisoners.
+    zh: 今年到目前為止，司法部長已簽署220份囚犯遣返令。
+B1 P2 S2: This is ten times more than in 2024.
+    zh: 這是2024年的十倍。
+B1 P2 S3: 161 prisoners have already left Ireland this year, compared with 56 in 2025 and 19 in 2024.
+    zh: 今年已有161名囚犯離開愛爾蘭，2025年是56人，2024年是19人。
+B1 P2 S4: Up to 200 more prisoners are on the list.
+    zh: 名單上還有最多200名囚犯。
+B1 P3 S1: The prisoners are usually removed on the day they are released, or just before.
+    zh: 這些囚犯通常在獲釋當天或前不久被遣返。
+B1 P3 S2: Gardaí often travel with them on the flight.
+    zh: 警察經常陪同他們搭機。
+B1 P3 S3: After they leave, they can be banned from returning to Ireland for up to 10 years.
+    zh: 離開後，他們可能被禁止返回愛爾蘭長達10年。
+B1 P4 S1: The law that allows this is from 2015, but it was not used much before 2025.
+    zh: 允許這麼做的法律始於2015年，但在2025年以前很少使用。
+B1 P4 S2: Justice Minister Jim O'Callaghan wants to remove people who are involved in crime or who are a danger to the public.
+    zh: 司法部長吉姆・歐卡拉漢希望把涉及犯罪或對大眾構成危險的人送走。
+B1 P4 S3: His department says strong rules help the public trust the immigration system.
+    zh: 他的部門說，嚴格的規定能幫助大眾信任移民制度。
+
+## level B2
+B2 P1 S1: The State is preparing to deport a record number of prisoners from other European countries and to ban them from returning to Ireland for years.
+    zh: 國家正準備遣返創紀錄人數的其他歐洲國家囚犯，並禁止他們多年內返回愛爾蘭。
+B2 P1 S2: The policy covers citizens of the other 26 EU member states, as well as Iceland, Liechtenstein, Norway and Switzerland, who have been convicted of serious offences.
+    zh: 這項政策涵蓋其他26個歐盟會員國的公民，以及冰島、列支敦斯登、挪威和瑞士的公民，且須是被判重罪者。
+B2 P2 S1: So far in 2026, 220 removal orders have been signed for prisoners, a tenfold increase on 2024.
+    zh: 2026年至今已簽署220份囚犯遣返令，是2024年的十倍。
+B2 P2 S2: A total of 161 prisoners have been removed this year, up from 56 last year and just 19 in 2024.
+    zh: 今年共有161名囚犯被遣返，去年是56人，2024年僅19人。
+B2 P2 S3: Security sources say up to 200 people currently in Irish jails have been identified for deportation.
+    zh: 安全消息人士說，目前在愛爾蘭監獄中多達200人已被列為遣返對象。
+B2 P3 S1: Removal usually takes place on or shortly before a prisoner's release date, and officers from the Garda National Immigration Bureau often escort them on flights.
+    zh: 遣返通常在囚犯獲釋當天或前不久進行，愛爾蘭警察國家移民局的警員經常押送他們搭機。
+B2 P3 S2: Exclusion orders of up to 10 years can then prevent them from coming back.
+    zh: 之後，最長10年的禁止入境令可阻止他們回來。
+B2 P4 S1: The rules date from 2015 but were used sparingly until Justice Minister Jim O'Callaghan took office in early 2025.
+    zh: 這些規定始於2015年，但在司法部長吉姆・歐卡拉漢於2025年初上任前很少動用。
+B2 P4 S2: His department says he wants to remove people involved in criminality or who pose a threat to public safety, and that effective enforcement is essential to maintaining public confidence in the immigration system.
+    zh: 他的部門說，他希望把涉及犯罪活動或對公共安全構成威脅的人送走，而有效的執法對維持大眾對移民制度的信心至關重要。
+
+## level C1
+C1 P1 S1: The State is poised to deport an unprecedented number of prisoners from elsewhere in Europe and bar them from re-entering Ireland for years.
+    zh: 國家即將遣返前所未有人數的其他歐洲國家囚犯，並禁止他們多年內再次入境愛爾蘭。
+C1 P1 S2: The policy applies to nationals of the other 26 EU member states, along with Iceland, Liechtenstein, Norway and Switzerland, who have been convicted of serious crimes.
+    zh: 這項政策適用於其他26個歐盟會員國的國民，以及冰島、列支敦斯登、挪威和瑞士的國民，且須是被判重罪者。
+C1 P2 S1: Some 220 removal orders have been signed for prisoners so far in 2026, a tenfold rise on 2024.
+    zh: 2026年至今已簽署約220份囚犯遣返令，是2024年的十倍。
+C1 P2 S2: In all, 161 inmates have been expelled this year, up from 56 last year and a mere 19 in 2024.
+    zh: 今年總共有161名受刑人被驅逐，去年為56人，2024年僅區區19人。
+C1 P2 S3: According to security sources, as many as 200 people now behind bars have been earmarked for deportation.
+    zh: 據安全消息人士透露，目前在押者中多達200人已被指定遣返。
+C1 P3 S1: Removals typically coincide with, or slightly precede, an inmate's release, and officers from the Garda National Immigration Bureau routinely escort deportees on flights.
+    zh: 遣返通常與受刑人獲釋同時或稍早進行，愛爾蘭警察國家移民局的警員經常押送被遣返者搭機。
+C1 P3 S2: Exclusion orders lasting up to a decade can then prevent their return.
+    zh: 之後，最長達十年的禁止入境令可阻止他們返回。
+C1 P4 S1: Although the regulations have been in force since 2015, they were invoked only sparingly until Justice Minister Jim O'Callaghan assumed office in early 2025.
+    zh: 雖然這些規定自2015年起就已生效，但在司法部長吉姆・歐卡拉漢於2025年初就任前，只是偶爾援用。
+C1 P4 S2: His department says he is determined to remove those engaged in criminality or posing a threat to public safety, and that robust enforcement is vital to sustaining public confidence in the immigration system.
+    zh: 他的部門說，他決心把從事犯罪活動或威脅公共安全的人送走，而強而有力的執法對維持大眾對移民制度的信心至關重要。
+
+## level IELTS
+IELTS P1 S1: The State is preparing to deport an unprecedented number of prisoners from other European countries and to prohibit them from re-entering Ireland for a substantial period.
+    zh: 國家正準備遣返前所未有人數的其他歐洲國家囚犯，並在相當長的時間內禁止他們再次入境愛爾蘭。
+IELTS P1 S2: The policy applies to nationals of the remaining 26 EU member states, together with Iceland, Liechtenstein, Norway and Switzerland, who have been convicted of serious offences.
+    zh: 這項政策適用於其餘26個歐盟會員國的國民，以及冰島、列支敦斯登、挪威和瑞士的國民，且須是被判重罪者。
+IELTS P2 S1: To date in 2026, 220 removal orders have been issued in respect of prisoners, representing a tenfold increase on 2024.
+    zh: 2026年至今，已就囚犯發出220份遣返令，是2024年的十倍。
+IELTS P2 S2: In total, 161 inmates have been removed this year, compared with 56 in 2025 and only 19 in 2024.
+    zh: 今年總共有161名受刑人被遣返，2025年為56人，2024年僅19人。
+IELTS P2 S3: Security sources indicate that up to 200 individuals currently in custody have been identified for deportation.
+    zh: 安全消息人士指出，目前在押者中多達200人已被列為遣返對象。
+IELTS P3 S1: Removal generally occurs on, or immediately prior to, a prisoner's release date, and officers from the Garda National Immigration Bureau frequently accompany deportees on flights.
+    zh: 遣返通常在囚犯獲釋當天或即將獲釋時進行，愛爾蘭警察國家移民局的警員經常陪同被遣返者搭機。
+IELTS P3 S2: Exclusion orders of up to ten years may subsequently prevent their return.
+    zh: 其後，最長十年的禁止入境令可阻止他們返回。
+IELTS P4 S1: Although the relevant regulations date from 2015, they were applied only sparingly until Justice Minister Jim O'Callaghan took office in early 2025.
+    zh: 雖然相關規定始於2015年，但在司法部長吉姆・歐卡拉漢於2025年初上任前，只是有節制地使用。
+IELTS P4 S2: According to his department, the Minister intends to remove individuals involved in criminality or who pose a threat to public safety, and it maintains that effective enforcement is essential to sustaining public confidence in the immigration system.
+    zh: 據他的部門表示，部長打算將涉及犯罪活動或對公共安全構成威脅的人遣送出境，並堅稱有效執法對維持大眾對移民制度的信心至關重要。
+
+## reading questions (file reason/2026-12-23.json)
+Q1 [main]: What is the main idea of the passage?
+   A. Ireland is leaving the EU's free movement rules.
+   B. Ireland is deporting a record number of convicted prisoners from other European countries and banning them from returning.  <- answer
+   C. The Garda National Immigration Bureau has been criticised for its handling of deportations.
+   D. A new law passed in 2025 allows Ireland to deport EU citizens for the first time.
+   explanation: The passage begins: "The State is preparing to deport an unprecedented number of prisoners from other European countries and to prohibit them from re-entering Ireland for a substantial period."
+Q2 [infer]: What does the passage suggest caused the sharp rise in removals?
+   A. A large increase in the number of EU prisoners in Irish jails.
+   B. New EU regulations introduced in 2026.
+   C. Pressure from other EU member states.
+   D. A change in how strongly existing rules are enforced under the current Justice Minister.  <- answer
+   explanation: The passage says "the relevant regulations date from 2015, they were applied only sparingly until Justice Minister Jim O'Callaghan took office in early 2025".
+Q3 [purpose]: Why does the writer give the figures for 2024, 2025 and 2026?
+   A. To show how quickly the number of removals has grown.  <- answer
+   B. To prove that crime by EU nationals has fallen.
+   C. To compare Ireland with Norway and Switzerland.
+   D. To show that the policy has failed to meet its targets.
+   explanation: The writer notes 220 removal orders, "a tenfold increase on 2024", and that "161 inmates have been removed this year, compared with 56 in 2025 and only 19 in 2024".
+
+
+# 2026-12-23-3  (Ireland national)
+date: 2026-12-23 | rank: 3 | topic: 健康 | main level: B2
+file: articles/2026-12-23-3.json
+
+## title
+Pharmacists Will Be Able to Renew Contraception Prescriptions from February
+
+## summaries
+- summaryEn: From February 2027, pharmacists can renew contraception prescriptions without a new GP visit.
+- summaryZh: 明年二月起，藥師可續開避孕處方，女性不必每次看家醫。
+- summaryJa: 2027年2月から薬剤師が避妊薬の処方を更新でき、毎回かかりつけ医に行く必要がなくなる。
+- summaryKo: 2027년 2월부터 약사가 피임약 처방을 갱신할 수 있어 매번 일반의를 찾을 필요가 없다.
+- summaryEs: Desde febrero de 2027, los farmacéuticos podrán renovar recetas de anticonceptivos sin volver al médico de cabecera.
+- summaryHi: फ़रवरी 2027 से फ़ार्मासिस्ट गर्भनिरोधक के पर्चे दोबारा दे सकेंगे, महिलाओं को हर बार GP के पास नहीं जाना होगा।
+
+## sources
+- The Irish Times: https://www.irishtimes.com/ireland/2026/12/22/repeat-contraception-prescription-available-in-pharmacies-from-mid-february-2027/
+
+## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
+
+## level A2
+A2 P1 S1: From February 2027, women in Ireland can get more of their contraceptive pills from a pharmacist.
+    zh: 從2027年2月起，愛爾蘭女性可以從藥師那裡拿到更多避孕藥。
+A2 P1 S2: They will not need to see a GP every time.
+    zh: 她們不必每次都去看家庭醫師。
+A2 P2 S1: A woman will see her GP the first time.
+    zh: 女性第一次要先看家庭醫師。
+A2 P2 S2: After that, her pharmacist can give her a new prescription each month for four and a half years.
+    zh: 之後，她的藥師可以在四年半內每個月為她開新的處方。
+A2 P3 S1: The service is for the pill, the patch and the ring.
+    zh: 這項服務適用於避孕藥、避孕貼片和避孕環。
+A2 P3 S2: It is part of the free contraception scheme.
+    zh: 它是免費避孕方案的一部分。
+A2 P3 S3: This scheme is for people aged 17 to 54.
+    zh: 這個方案適用於17到54歲的人。
+A2 P4 S1: Health Minister Jennifer Carroll MacNeill signed the new rules.
+    zh: 衛生部長珍妮佛・卡羅爾・麥克尼爾簽署了新規定。
+A2 P4 S2: The service was meant to start by the end of 2026.
+    zh: 這項服務原本應該在2026年底前開始。
+A2 P4 S3: Training for pharmacists will start in January.
+    zh: 藥師的培訓將在一月開始。
+A2 P5 S1: The Minister said it is very important that women can get contraception quickly and easily.
+    zh: 部長說，讓女性能快速又方便地取得避孕措施非常重要。
+
+## level B1
+B1 P1 S1: Pharmacists in Ireland will soon be able to renew prescriptions for contraception, so women will not need to go back to their GP each time.
+    zh: 愛爾蘭的藥師很快就能為避孕處方續期，女性不必每次都回去看家庭醫師。
+B1 P1 S2: The new service should start during February 2027.
+    zh: 新服務預計在2027年2月開始。
+B1 P2 S1: Health Minister Jennifer Carroll MacNeill has signed the rules for the new Contraception Prescribing Service in local pharmacies.
+    zh: 衛生部長珍妮佛・卡羅爾・麥克尼爾已簽署地方藥局新「避孕處方服務」的規定。
+B1 P2 S2: A woman will first have an appointment with her GP.
+    zh: 女性要先預約看家庭醫師。
+B1 P2 S3: After that, her pharmacist can renew her prescription every month for the next four and a half years.
+    zh: 之後，她的藥師可以在接下來的四年半內每個月為她續開處方。
+B1 P3 S1: The service covers the contraceptive pill, the patch and the vaginal ring.
+    zh: 這項服務涵蓋避孕藥、避孕貼片和陰道避孕環。
+B1 P3 S2: It is part of the free contraception scheme for people aged 17 to 54.
+    zh: 它是17到54歲免費避孕方案的一部分。
+B1 P3 S3: The Minister raised the top age of the scheme from 35.
+    zh: 部長把方案的最高年齡從35歲提高。
+B1 P4 S1: The plan is later than expected, because it was supposed to start by the end of 2026.
+    zh: 這項計畫比預期晚，因為原本應該在2026年底前開始。
+B1 P4 S2: Training for pharmacists will begin in January.
+    zh: 藥師的培訓將在一月開始。
+B1 P4 S3: The Minister said women must be able to get contraception in a quick and convenient way.
+    zh: 部長說，女性必須能以快速又方便的方式取得避孕措施。
+
+## level B2
+B2 P1 S1: Pharmacists will be allowed to renew contraception prescriptions without women needing a repeat visit to their GP, with the new service expected to begin during February 2027.
+    zh: 藥師將獲准為避孕處方續期，女性不需要再回診找家庭醫師，新服務預計在2027年2月開始。
+B2 P2 S1: Minister for Health Jennifer Carroll MacNeill has signed the regulations for the Contraception Prescribing Service, which will operate in community pharmacies.
+    zh: 衛生部長珍妮佛・卡羅爾・麥克尼爾已簽署「避孕處方服務」的法規，這項服務將在社區藥局運作。
+B2 P2 S2: Under the scheme, a woman will have an initial consultation with her GP, after which her pharmacist can renew the prescription monthly for the following four and a half years.
+    zh: 根據這項方案，女性先與家庭醫師進行初次諮詢，之後藥師可在接下來的四年半內每月為她續開處方。
+B2 P3 S1: The service applies to oral contraceptive pills, contraceptive patches and vaginal rings, prescribed under approved clinical guidelines.
+    zh: 這項服務適用於依核准的臨床指引所開立的口服避孕藥、避孕貼片和陰道避孕環。
+B2 P3 S2: It forms part of the free contraception scheme for people aged 17 to 54, after the Minister raised the upper age limit from 35.
+    zh: 它是17至54歲免費避孕方案的一部分，部長先前已把年齡上限從35歲提高。
+B2 P3 S3: Eligibility also depends on the type of contraception and clinical criteria.
+    zh: 資格也取決於避孕方式的種類和臨床標準。
+B2 P4 S1: The legislation was passed by the Dáil and Seanad in July, and the service had originally been due to start by the end of 2026.
+    zh: 相關立法已於七月在眾議院和參議院通過，這項服務原本預定在2026年底前開始。
+B2 P4 S2: Training for pharmacists is expected to begin early next month.
+    zh: 藥師培訓預計下個月初展開。
+B2 P4 S3: The Minister said it was very important that women could access contraception in a timely and convenient way.
+    zh: 部長說，讓女性能及時且方便地取得避孕措施非常重要。
+
+## level C1
+C1 P1 S1: Pharmacists are set to gain the power to renew contraception prescriptions, sparing women the need for repeat trips to their GP, with the new service expected to come into effect during February 2027.
+    zh: 藥師即將獲得為避孕處方續期的權力，讓女性免去反覆回診家庭醫師的麻煩，新服務預計在2027年2月生效。
+C1 P2 S1: Minister for Health Jennifer Carroll MacNeill has signed the regulations underpinning the Contraception Prescribing Service, to be offered in community pharmacies.
+    zh: 衛生部長珍妮佛・卡羅爾・麥克尼爾已簽署作為「避孕處方服務」基礎的法規，該服務將在社區藥局提供。
+C1 P2 S2: Under the arrangement, a woman will attend an initial consultation with her GP, after which her pharmacist may renew the prescription on a monthly basis for a further four and a half years.
+    zh: 依此安排，女性先與家庭醫師進行初次諮詢，之後藥師可在接下來的四年半內按月為她續開處方。
+C1 P3 S1: The service extends to oral contraceptive pills, patches and vaginal rings, dispensed in line with approved clinical protocols.
+    zh: 這項服務涵蓋依核准臨床規程配發的口服避孕藥、貼片和陰道避孕環。
+C1 P3 S2: It sits within the free contraception scheme for those aged 17 to 54, the Minister having raised the upper age threshold from 35.
+    zh: 它屬於17至54歲的免費避孕方案，部長已將年齡上限門檻從35歲調高。
+C1 P3 S3: Eligibility will also hinge on the form of contraception and the relevant clinical criteria.
+    zh: 資格也將取決於避孕方式和相關臨床標準。
+C1 P4 S1: Although the enabling legislation cleared the Oireachtas in July, the service had initially been due to launch by the close of 2026.
+    zh: 雖然授權立法已於七月在國會通過，但這項服務原本預定在2026年底推出。
+C1 P4 S2: Training for pharmacists is expected to get under way early next month.
+    zh: 藥師培訓預計下個月初展開。
+C1 P4 S3: The Minister said it was vital that women could obtain contraception promptly and conveniently, expressing hope that the measure would make a tangible difference nationwide.
+    zh: 部長說，讓女性能迅速且方便地取得避孕措施至關重要，並希望這項措施能在全國帶來實質改變。
+
+## level IELTS
+IELTS P1 S1: Pharmacists are to be granted the authority to renew contraception prescriptions, thereby removing the requirement for women to return repeatedly to their GP, with the new service anticipated to commence during February 2027.
+    zh: 藥師將被授權為避孕處方續期，從而免除女性反覆回診家庭醫師的必要，新服務預計於2027年2月開始實施。
+IELTS P2 S1: Minister for Health Jennifer Carroll MacNeill has signed the regulations governing the Contraception Prescribing Service, which will be delivered through community pharmacies.
+    zh: 衛生部長珍妮佛・卡羅爾・麥克尼爾已簽署規範「避孕處方服務」的法規，該服務將透過社區藥局提供。
+IELTS P2 S2: Under this arrangement, a woman will undergo an initial consultation with her GP, following which her pharmacist may renew the prescription monthly for a subsequent period of four and a half years.
+    zh: 依此安排，女性須先與家庭醫師進行初次諮詢，之後藥師可在隨後四年半內每月為她續開處方。
+IELTS P3 S1: The service encompasses oral contraceptive pills, patches and vaginal rings, prescribed in accordance with approved clinical protocols.
+    zh: 這項服務包含依核准臨床規程開立的口服避孕藥、貼片和陰道避孕環。
+IELTS P3 S2: It operates within the free contraception scheme for individuals aged 17 to 54, the Minister having extended the upper age limit from 35.
+    zh: 它在17至54歲的免費避孕方案內運作，部長已將年齡上限從35歲延長。
+IELTS P3 S3: Nevertheless, eligibility remains contingent upon the type of contraception and the relevant clinical criteria.
+    zh: 然而，資格仍取決於避孕方式的種類和相關臨床標準。
+IELTS P4 S1: Although the legislation was enacted by the Oireachtas in July, the service had originally been scheduled to commence by the end of 2026.
+    zh: 雖然相關立法已於七月經國會通過，但這項服務原定於2026年底前開始。
+IELTS P4 S2: Pharmacist training is expected to begin early next month.
+    zh: 藥師培訓預計下個月初展開。
+IELTS P4 S3: The Minister emphasised the importance of ensuring that women can access contraception in a timely and convenient manner.
+    zh: 部長強調，確保女性能及時且方便地取得避孕措施十分重要。
+
+## reading questions (file reason/2026-12-23.json)
+Q1 [main]: What is the main idea of the passage?
+   A. GPs will no longer be involved in prescribing contraception.
+   B. The free contraception scheme has been cancelled for women over 35.
+   C. Pharmacists have been training for the new service since July.
+   D. From February 2027, pharmacists will be able to renew contraception prescriptions after an initial GP consultation.  <- answer
+   explanation: The passage states that "Pharmacists are to be granted the authority to renew contraception prescriptions" with "the new service anticipated to commence during February 2027", and that a woman "will undergo an initial consultation with her GP" first.
+Q2 [infer]: What can be inferred about the timing of the new service?
+   A. It will begin earlier than originally planned.
+   B. It was delayed because the Oireachtas rejected the legislation.
+   C. It is starting a little later than first intended.  <- answer
+   D. It has already started in some pharmacies.
+   explanation: The passage says "the service had originally been scheduled to commence by the end of 2026" but is now "anticipated to commence during February 2027".
+Q3 [purpose]: Why does the writer include the sentence beginning "Nevertheless, eligibility remains contingent..."?
+   A. To suggest that the scheme will only be available to women under 35.
+   B. To point out that not every woman or every type of contraception will automatically qualify.  <- answer
+   C. To criticise the Minister for extending the age limit.
+   D. To explain why pharmacists need extra training.
+   explanation: After describing the age range of 17 to 54, the writer adds "Nevertheless, eligibility remains contingent upon the type of contraception and the relevant clinical criteria", which limits the scheme.
+
+
+# 2026-12-23-4  (Ireland national)
+date: 2026-12-23 | rank: 4 | topic: 社會 | main level: B2
+file: articles/2026-12-23-4.json
+
+## title
+Nearly 30% More Drivers Caught Speeding in the Week Before Christmas
+
+## summaries
+- summaryEn: Police caught almost 30% more speeding drivers before Christmas than last year.
+- summaryZh: 聖誕前一週超速被抓人數比去年增近三成，警方呼籲勿酒駕。
+- summaryJa: クリスマス前の1週間でスピード違反で摘発された運転者が前年より約3割増えた。
+- summaryKo: 성탄절 전 일주일간 과속으로 적발된 운전자가 작년보다 30% 가까이 늘었다.
+- summaryEs: En la semana previa a Navidad, casi un 30% más de conductores fueron multados por exceso de velocidad.
+- summaryHi: क्रिसमस से पहले के हफ़्ते में तेज़ रफ़्तार से पकड़े गए ड्राइवर पिछले साल से लगभग 30% ज़्यादा रहे।
+
+## sources
+- The Irish Times: https://www.irishtimes.com/ireland/2026/12/22/number-of-drivers-caught-speeding-in-week-before-christmas-up-nearly-30-on-last-year/
+
+## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
+
+## level A2
+A2 P1 S1: More drivers are driving too fast this Christmas.
+    zh: 今年聖誕節有更多駕駛人開太快。
+A2 P1 S2: Gardaí caught 6,960 speeding drivers in one week.
+    zh: 警方在一週內抓到6,960名超速駕駛人。
+A2 P1 S3: That is about 30% more than in the same week last year.
+    zh: 這比去年同一週多了約30%。
+A2 P1 S4: Since 1 December, Gardaí have caught more than 20,500 speeding drivers.
+    zh: 自12月1日以來，警方已抓到超過20,500名超速駕駛人。
+A2 P2 S1: Gardaí also caught 236 people driving after drinking alcohol or taking drugs.
+    zh: 警方也抓到236名酒後或吸毒後開車的人。
+A2 P2 S2: That is 39% more than last year.
+    zh: 這比去年多了39%。
+A2 P2 S3: They also took more than 690 cars off the road.
+    zh: 他們也讓超過690輛車停駛。
+A2 P3 S1: One driver was going at 186 kilometres an hour on a motorway.
+    zh: 有一名駕駛人在高速公路上以每小時186公里的速度行駛。
+A2 P3 S2: The limit there is 120.
+    zh: 那裡的速限是120。
+A2 P4 S1: 174 people have died on Irish roads this year.
+    zh: 今年已有174人在愛爾蘭道路上喪生。
+A2 P4 S2: Gardaí ask people not to drive after drinking.
+    zh: 警方呼籲大家喝酒後不要開車。
+A2 P4 S3: They should take a taxi, a bus or a train home.
+    zh: 他們應該搭計程車、公車或火車回家。
+
+## level B1
+B1 P1 S1: The number of drivers caught speeding in the week before Christmas was almost 30% higher than last year, new Garda figures show.
+    zh: 警方新數據顯示，聖誕節前一週被抓到超速的駕駛人比去年多了將近30%。
+B1 P2 S1: In the week from 14 to 20 December, Gardaí caught 6,960 drivers going too fast, compared with 5,393 in the same week in 2025.
+    zh: 在12月14日至20日這一週，警方抓到6,960名開太快的駕駛人，2025年同一週則是5,393人。
+B1 P2 S2: Since the Christmas road safety campaign began on 1 December, more than 20,500 drivers have been caught speeding.
+    zh: 自12月1日聖誕道路安全行動開始以來，已有超過20,500名駕駛人被抓到超速。
+B1 P3 S1: Drink and drug driving also rose sharply.
+    zh: 酒駕和毒駕也大幅增加。
+B1 P3 S2: 236 drivers were caught under the influence of alcohol or drugs in the past week, 39% more than last year.
+    zh: 過去一週有236名駕駛人被抓到在酒精或毒品影響下開車，比去年多39%。
+B1 P3 S3: Gardaí also seized more than 690 vehicles and gave 462 fines to drivers using a phone.
+    zh: 警方也扣押了超過690輛車，並對開車使用手機的駕駛人開出462張罰單。
+B1 P4 S1: One driver was caught doing 186 kilometres an hour in a 120 zone on a motorway in Co Louth.
+    zh: 有一名駕駛人在勞斯郡的高速公路上，在速限120的路段以每小時186公里行駛。
+B1 P4 S2: So far this year, 174 people have died on Irish roads, slightly lower than the 181 at this time last year.
+    zh: 今年至今已有174人在愛爾蘭道路上喪生，略低於去年同期的181人。
+B1 P4 S3: Gardaí are asking people to leave the car at home and use taxis or public transport after a night out, and not to drive the next morning if they may still be over the limit.
+    zh: 警方呼籲民眾出門玩樂後把車留在家裡，改搭計程車或大眾運輸；如果隔天早上可能仍超過標準，也不要開車。
+
+## level B2
+B2 P1 S1: The number of drivers caught speeding in the final week before Christmas was nearly 30% higher than in the same period last year, according to new figures from An Garda Síochána.
+    zh: 根據愛爾蘭警方的新數據，聖誕節前最後一週被抓到超速的駕駛人比去年同期多了近30%。
+B2 P2 S1: Gardaí detected 6,960 speeding drivers between 14 and 20 December, up 29.1% on the 5,393 caught a year earlier.
+    zh: 警方在12月14日至20日期間查獲6,960名超速駕駛人，比一年前的5,393人增加29.1%。
+B2 P2 S2: More than 20,500 drivers have been caught speeding since the force's Christmas road safety operation began on 1 December.
+    zh: 自警方的聖誕道路安全行動於12月1日開始以來，已有超過20,500名駕駛人被抓到超速。
+B2 P3 S1: Drink and drug driving detections also rose sharply, with 236 motorists caught under the influence in the past week, a 39% increase.
+    zh: 酒駕和毒駕的查獲數也大幅上升，過去一週有236名駕駛人被抓到在酒精或藥物影響下開車，增加39%。
+B2 P3 S2: Over the same period, more than 690 vehicles were seized and 462 fines were issued for using a mobile phone while driving.
+    zh: 同一期間，超過690輛車被扣押，並有462張罰單開給開車時使用手機的人。
+B2 P4 S1: Among the most serious cases, one driver was recorded travelling at 186 kilometres an hour on a motorway in Co Louth, where the limit is 120.
+    zh: 在最嚴重的案例中，一名駕駛人在勞斯郡的高速公路上被測得時速186公里，而當地速限是120。
+B2 P4 S2: So far this year, 174 people have died on Irish roads, slightly fewer than the 181 at the same point in 2025.
+    zh: 今年至今已有174人在愛爾蘭道路上喪生，略少於2025年同期的181人。
+B2 P4 S3: Gardaí are urging people to leave the car at home, use taxis or public transport, and avoid driving the morning after a night out if they could still be impaired.
+    zh: 警方呼籲民眾把車留在家裡，改搭計程車或大眾運輸，並且在夜間外出後，如果隔天早上狀態可能仍受影響，就避免開車。
+
+## level C1
+C1 P1 S1: The number of motorists caught speeding in the run-up to Christmas has surged by almost 30% on last year, according to fresh figures from An Garda Síochána.
+    zh: 根據愛爾蘭警方最新數據，聖誕節前夕被抓到超速的駕駛人比去年激增近30%。
+C1 P2 S1: Gardaí detected 6,960 speeding drivers between 14 and 20 December, a 29.1% jump on the 5,393 recorded a year earlier.
+    zh: 警方在12月14日至20日期間查獲6,960名超速駕駛人，比一年前記錄的5,393人跳升29.1%。
+C1 P2 S2: Since the force launched its festive road safety crackdown on 1 December, upwards of 20,500 drivers have been caught exceeding the limit.
+    zh: 自警方於12月1日展開節慶道路安全取締行動以來，已有超過20,500名駕駛人被抓到超過速限。
+C1 P3 S1: Detections for drink and drug driving also climbed steeply, with 236 motorists found to be under the influence in the past week alone, a 39% rise.
+    zh: 酒駕和毒駕的查獲數也急劇攀升，光是過去一週就有236名駕駛人被發現受酒精或藥物影響，增加39%。
+C1 P3 S2: In the same period, more than 690 vehicles were seized and 462 penalties were handed out for using a mobile phone behind the wheel.
+    zh: 同一期間，超過690輛車遭扣押，並有462張罰單開給開車時使用手機的人。
+C1 P4 S1: In one of the most flagrant cases, a driver was clocked at 186 kilometres an hour on a motorway in Co Louth, where the limit is 120.
+    zh: 在最明目張膽的案例之一中，一名駕駛人在勞斯郡的高速公路上被測得時速186公里，而當地速限是120。
+C1 P4 S2: To date, 174 people have lost their lives on Irish roads this year, marginally below the 181 recorded at this stage of 2025.
+    zh: 今年迄今已有174人在愛爾蘭道路上喪生，略低於2025年同期記錄的181人。
+C1 P4 S3: Gardaí are imploring the public to leave the car at home, opt for taxis or public transport, and refrain from driving the following morning if they might still be impaired.
+    zh: 警方懇求大眾把車留在家裡，選擇計程車或大眾運輸，並在隔天早上若可能仍受影響時避免開車。
+
+## level IELTS
+IELTS P1 S1: The number of motorists detected speeding in the week preceding Christmas rose by almost 30% compared with the corresponding period last year, according to recent figures from An Garda Síochána.
+    zh: 根據愛爾蘭警方近期數據，聖誕節前一週被查獲超速的駕駛人比去年同期增加近30%。
+IELTS P2 S1: Gardaí recorded 6,960 speeding offences between 14 and 20 December, representing a 29.1% increase on the 5,393 detected a year earlier.
+    zh: 警方在12月14日至20日期間記錄了6,960起超速違規，比一年前查獲的5,393起增加29.1%。
+IELTS P2 S2: Since the commencement of the force's seasonal road safety operation on 1 December, in excess of 20,500 drivers have been caught exceeding the speed limit.
+    zh: 自警方的季節性道路安全行動於12月1日開始以來，已有超過20,500名駕駛人被抓到超過速限。
+IELTS P3 S1: Detections for driving under the influence of alcohol or drugs also increased substantially, with 236 motorists identified in the past week, an increase of 39%.
+    zh: 酒駕或毒駕的查獲數也大幅增加，過去一週有236名駕駛人被查出，增加39%。
+IELTS P3 S2: During the same period, more than 690 vehicles were seized and 462 fines were imposed for mobile phone use while driving.
+    zh: 同一期間，超過690輛車遭扣押，並對開車時使用手機開出462張罰單。
+IELTS P4 S1: In one particularly serious instance, a driver was recorded travelling at 186 kilometres an hour on a motorway in Co Louth, where the limit is 120.
+    zh: 在一個特別嚴重的案例中，一名駕駛人在勞斯郡的高速公路上被記錄以時速186公里行駛，而當地速限是120。
+IELTS P4 S2: To date, 174 people have died on Irish roads this year, marginally fewer than the 181 recorded at the equivalent point in 2025.
+    zh: 今年迄今已有174人在愛爾蘭道路上喪生，略少於2025年同期記錄的181人。
+IELTS P4 S3: Consequently, Gardaí are urging the public to leave their cars at home, make use of taxis or public transport, and refrain from driving the following morning if they may remain impaired.
+    zh: 因此，警方呼籲大眾把車留在家裡，利用計程車或大眾運輸，並在隔天早上可能仍受影響時避免開車。
+
+## reading questions (file reason/2026-12-23.json)
+Q1 [main]: What is the main idea of the passage?
+   A. Garda figures show a sharp rise in speeding and other driving offences in the week before Christmas, prompting safety warnings.  <- answer
+   B. Road deaths in Ireland have risen sharply compared with 2025.
+   C. Gardaí plan to lower the motorway speed limit in Co Louth.
+   D. Mobile phone use while driving has become the most common offence.
+   explanation: The passage reports that speeding "rose by almost 30%", drink- and drug-driving detections "also increased substantially", and "Gardaí are urging the public to leave their cars at home".
+Q2 [infer]: What does the final advice suggest Gardaí are particularly concerned about?
+   A. Drivers using taxis too often over Christmas.
+   B. Drivers who may still be affected by alcohol the morning after drinking.  <- answer
+   C. A shortage of public transport during the holidays.
+   D. Cars being seized without good reason.
+   explanation: Gardaí urge people to "refrain from driving the following morning if they may remain impaired", implying worry about drivers still under the influence the next day.
+Q3 [tone]: Which best describes the tone of the passage?
+   A. Humorous and light-hearted
+   B. Angry and accusatory
+   C. Factual and cautionary  <- answer
+   D. Optimistic and celebratory
+   explanation: The passage is mostly statistics ("6,960 speeding offences", "a 29.1% increase") and ends with a warning: "Gardaí are urging the public to leave their cars at home".
+
+
+# 2026-12-23-wx  (Ireland national)
+date: 2026-12-23 | rank: 5 | topic: 環境 | main level: B2
+file: articles/2026-12-23-wx.json
+
+## title
+Weather Bulletin: Gale Warning Off the North-West Coast, Small Craft Warning for All Coasts
+
+## summaries
+- summaryEn: ⚠️ A yellow gale warning is in place at sea off the north-west and north coasts on Wednesday.
+- summaryZh: ⚠️ 西北及北部海域發布黃色強風警報，全島沿海小船警報至週三深夜。
+- summaryJa: ⚠️ 北西・北部の海域に黄色の強風警報、全沿岸に小型船警報が水曜深夜まで発令。
+- summaryKo: ⚠️ 북서부·북부 해역에 황색 강풍 경보, 모든 해안에 소형 선박 경보가 수요일 밤까지 발령됐다.
+- summaryEs: ⚠️ Aviso amarillo de temporal en el mar del noroeste y norte, y aviso para embarcaciones pequeñas en todas las costas hasta el miércoles por la noche.
+- summaryHi: ⚠️ उत्तर-पश्चिमी और उत्तरी समुद्र के लिए पीली आँधी चेतावनी, सभी तटों पर छोटी नावों के लिए बुधवार रात तक चेतावनी।
+
+## sources
+- Met Éireann: https://www.met.ie/warnings/tomorrow
+- RTÉ Weather: https://www.rte.ie/weather/
+
+## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
+
+## level A2
+A2 P1 S1: Met Éireann has a Yellow gale warning for the sea today.
+    zh: 愛爾蘭氣象局今天對海上發布了黃色強風警報。
+A2 P1 S2: It is for the sea off the north-west and north coasts, from Mayo to Donegal and on to Antrim.
+    zh: 範圍是西北部和北部沿海的海域，從梅奧到多尼戈爾，再延伸到安特里姆。
+A2 P2 S1: The warning starts at five o'clock on Wednesday morning.
+    zh: 警報從星期三早上五點開始。
+A2 P2 S2: It ends at ten o'clock on Wednesday night.
+    zh: 在星期三晚上十點結束。
+A2 P2 S3: The wind will be very strong at times, up to gale force 8.
+    zh: 風有時會非常強，最高可達8級強風。
+A2 P2 S4: The sea will be rough.
+    zh: 海面會很洶湧。
+A2 P3 S1: There is also a small craft warning for all the coasts of Ireland until midnight tonight.
+    zh: 全愛爾蘭沿海也有小船警報，直到今晚午夜。
+A2 P3 S2: This means the sea is not safe for small boats.
+    zh: 這表示海上對小船不安全。
+A2 P4 S1: There are no weather warnings on land.
+    zh: 陸地上沒有天氣警報。
+A2 P4 S2: People should check the Met Éireann website before they go to sea or walk near the coast.
+    zh: 人們出海或在海邊散步前，應該先查看愛爾蘭氣象局的網站。
+
+## level B1
+B1 P1 S1: Met Éireann has issued a Status Yellow marine gale warning for the sea off the north-west and north of the island.
+    zh: 愛爾蘭氣象局已對本島西北部和北部外海發布黃色海上強風警報。
+B1 P1 S2: It covers the waters from Erris Head in Co Mayo to Bloody Foreland in Co Donegal and on to Fair Head in Co Antrim.
+    zh: 範圍從梅奧郡的厄里斯岬到多尼戈爾郡的布拉迪福爾蘭，再到安特里姆郡的費爾岬。
+B1 P2 S1: The warning is in force from five o'clock on Wednesday morning until ten o'clock on Wednesday night.
+    zh: 警報從星期三早上五點生效，到星期三晚上十點為止。
+B1 P2 S2: Southwest winds will reach gale force 8 at times, and the sea will be rough.
+    zh: 西南風有時會達到8級強風，海面會很洶湧。
+B1 P3 S1: A separate small craft warning is in place for all coasts of Ireland until 23:59 on Wednesday.
+    zh: 另外，全愛爾蘭沿海都有小船警報，直到星期三23:59。
+B1 P3 S2: South to southwest winds, later turning west to southwest, will reach force 6 or higher.
+    zh: 南到西南風，之後轉為西到西南風，將達到6級或以上。
+B1 P3 S3: This is dangerous for small boats.
+    zh: 這對小船很危險。
+B1 P4 S1: There are no weather warnings on land at the moment.
+    zh: 目前陸地上沒有天氣警報。
+B1 P4 S2: Fishermen, sailors and anyone planning to go out on the water should check the latest forecasts and warnings on the Met Éireann website.
+    zh: 漁民、水手以及任何打算出海的人，都應該在愛爾蘭氣象局網站查看最新預報和警報。
+B1 P4 S3: People walking on piers, cliffs or beaches in open, windy places should also take care.
+    zh: 在空曠多風處的碼頭、懸崖或海灘散步的人也應該小心。
+
+## level B2
+B2 P1 S1: Met Éireann has issued a Status Yellow marine gale warning for coastal waters off the north-west and north of the island, stretching from Erris Head in Co Mayo to Bloody Foreland in Co Donegal and on to Fair Head in Co Antrim.
+    zh: 愛爾蘭氣象局已對本島西北部和北部外的沿海水域發布黃色海上強風警報，範圍從梅奧郡的厄里斯岬延伸到多尼戈爾郡的布拉迪福爾蘭，再到安特里姆郡的費爾岬。
+B2 P2 S1: The warning is valid from 05:00 until 22:00 on Wednesday, with southwest winds expected to reach gale force 8 at times, bringing rough seas.
+    zh: 警報有效時間為星期三05:00至22:00，預計西南風有時會達到8級強風，帶來洶湧的海況。
+B2 P3 S1: In addition, a small craft warning covers all Irish coasts until 23:59 on Wednesday.
+    zh: 此外，全愛爾蘭沿海都有小船警報，直到星期三23:59。
+B2 P3 S2: South to southwest winds, veering west to southwest, will reach force 6 or higher, conditions that can be hazardous for smaller vessels.
+    zh: 南到西南風轉為西到西南風，將達到6級或以上，這樣的狀況對較小的船隻可能很危險。
+B2 P4 S1: No weather warnings are currently in place on land.
+    zh: 目前陸地上沒有天氣警報。
+B2 P4 S2: Anyone planning to go to sea, including fishing crews and leisure sailors, is advised to monitor the latest Met Éireann forecasts and warnings.
+    zh: 任何打算出海的人，包括漁船船員和休閒航海者，都被建議密切注意愛爾蘭氣象局的最新預報和警報。
+B2 P4 S3: People visiting exposed piers, cliffs and beaches should also take extra care, as strong gusts and large waves can be dangerous near the shore.
+    zh: 前往無遮蔽碼頭、懸崖和海灘的人也應格外小心，因為強陣風和大浪在岸邊可能很危險。
+
+## level C1
+C1 P1 S1: Met Éireann has issued a Status Yellow marine gale warning for the waters off the north-west and north of the island, extending from Erris Head in Co Mayo to Bloody Foreland in Co Donegal and onwards to Fair Head in Co Antrim.
+    zh: 愛爾蘭氣象局已對本島西北部和北部外海發布黃色海上強風警報，範圍從梅奧郡的厄里斯岬延伸至多尼戈爾郡的布拉迪福爾蘭，並一路到安特里姆郡的費爾岬。
+C1 P2 S1: The alert is in effect from 05:00 until 22:00 on Wednesday, with southwesterly winds forecast to reach gale force 8 at times, whipping up rough seas.
+    zh: 警報於星期三05:00至22:00生效，預報西南風有時會達到8級強風，掀起洶湧海浪。
+C1 P3 S1: A small craft warning also remains in force for every Irish coast until 23:59 on Wednesday.
+    zh: 全愛爾蘭沿海的小船警報也持續生效到星期三23:59。
+C1 P3 S2: South to southwest winds, veering west to southwest, are set to reach force 6 or above, which can prove perilous for smaller vessels.
+    zh: 南到西南風轉為西到西南風，預計將達到6級或以上，對較小的船隻可能十分危險。
+C1 P4 S1: There are currently no weather warnings in place on land.
+    zh: 目前陸地上沒有天氣警報。
+C1 P4 S2: Fishing crews, recreational sailors and anyone contemplating a trip to sea are urged to keep a close eye on the latest Met Éireann forecasts and warnings.
+    zh: 漁船船員、休閒航海者以及任何考慮出海的人，都被呼籲密切留意愛爾蘭氣象局的最新預報和警報。
+C1 P4 S3: Those venturing onto exposed piers, cliffs or beaches should likewise exercise caution, since sudden gusts and heavy swells can be treacherous close to the shore.
+    zh: 冒險前往無遮蔽碼頭、懸崖或海灘的人也應謹慎，因為突如其來的陣風和大浪在靠近岸邊處可能非常危險。
+
+## level IELTS
+IELTS P1 S1: Met Éireann has issued a Status Yellow marine gale warning for the coastal waters off the north-west and north of the island, extending from Erris Head in Co Mayo to Bloody Foreland in Co Donegal and subsequently to Fair Head in Co Antrim.
+    zh: 愛爾蘭氣象局已對本島西北部和北部外的沿海水域發布黃色海上強風警報，範圍從梅奧郡的厄里斯岬延伸至多尼戈爾郡的布拉迪福爾蘭，再到安特里姆郡的費爾岬。
+IELTS P2 S1: The warning is valid from 05:00 until 22:00 on Wednesday, during which southwesterly winds are anticipated to reach gale force 8 intermittently, generating rough sea conditions.
+    zh: 警報有效時間為星期三05:00至22:00，期間預計西南風會間歇性達到8級強風，造成洶湧的海況。
+IELTS P3 S1: Furthermore, a small craft warning remains in effect for all Irish coasts until 23:59 on Wednesday.
+    zh: 此外，全愛爾蘭沿海的小船警報仍持續生效到星期三23:59。
+IELTS P3 S2: South to southwest winds, veering west to southwest, are expected to attain force 6 or higher, conditions that pose a substantial risk to smaller vessels.
+    zh: 南到西南風轉為西到西南風，預計將達到6級或以上，這樣的狀況對較小船隻構成相當大的風險。
+IELTS P4 S1: At present, no weather warnings are in operation on land.
+    zh: 目前陸地上沒有發布任何天氣警報。
+IELTS P4 S2: Nevertheless, fishing crews, recreational sailors and any individuals intending to go to sea are advised to monitor the latest Met Éireann forecasts and warnings.
+    zh: 儘管如此，漁船船員、休閒航海者以及任何打算出海的人，都被建議密切注意愛爾蘭氣象局的最新預報和警報。
+IELTS P4 S3: Those visiting exposed piers, cliffs or beaches should likewise exercise considerable caution, since sudden gusts and substantial waves can be hazardous in close proximity to the shore.
+    zh: 前往無遮蔽碼頭、懸崖或海灘的人也應格外謹慎，因為突如其來的陣風和大浪在靠近岸邊處可能很危險。
+
 
 # 2026-12-23-tw-1  (region TW)
 date: 2026-12-23 | rank: 1 | topic: 科技 | main level: B2
