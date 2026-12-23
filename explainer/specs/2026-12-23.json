@@ -1,0 +1,47 @@
+{
+ "date": "2026-12-23",
+ "article": "2026-12-23-tw-1",
+ "region": "TW",
+ "hosts": ["ting", "arjun"],
+ "title": "WHY TRACK AI CHIPS?",
+ "titleZh": "美國為何要追蹤AI晶片？",
+ "summaryZh": "美國國會通過史上最嚴AI晶片出口管制，經濟部表示台廠將配合客戶遵守新規，台股當天下跌2.16%。",
+ "lines": [
+  {"who": "A", "scene": 0, "en": "Big news for Taiwan. America just passed its toughest rules yet on AI chips.",
+   "zh": "今天台灣的大新聞：美國通過了史上最嚴格的AI晶片規定。", "key": ["toughest", "rules", "chips"]},
+  {"who": "B", "scene": 1, "en": "Wait, what do the rules do?",
+   "zh": "等等，這些規定要做什麼？", "key": ["rules"]},
+  {"who": "A", "scene": 1, "en": "They make it harder to send advanced chips to China without permission.",
+   "zh": "它們讓先進晶片在沒有許可下更難送到中國。", "key": ["harder", "permission"]},
+  {"who": "A", "scene": 2, "en": "Companies must also track where their chips go after sale.",
+   "zh": "公司也必須追蹤晶片賣出後流向哪裡。", "key": ["track"]},
+  {"who": "B", "scene": 3, "en": "Why does Taiwan care so much?",
+   "zh": "為什麼台灣這麼在意？", "key": ["care"]},
+  {"who": "A", "scene": 3, "en": "Taiwan makes most of the world's advanced chips. On Tuesday, its stock market fell two point one six percent.",
+   "zh": "全世界大部分先進晶片是台灣做的。週二台股下跌了2.16%。", "key": ["most", "fell", "percent"]},
+  {"who": "B", "scene": 4, "en": "So will Taiwanese companies follow the rules?",
+   "zh": "那台灣公司會遵守這些規定嗎？", "key": ["follow"]},
+  {"who": "A", "scene": 4, "en": "Yes. The ministry says they will work with their customers to comply.",
+   "zh": "會。經濟部說台廠會和客戶合作來遵守規定。", "key": ["customers", "comply"]},
+  {"who": "A", "scene": 5, "en": "They mostly make chips from customers' designs. They don't sell finished chips.",
+   "zh": "台廠主要是照客戶的設計做晶片，並不自己賣成品晶片。", "key": ["designs", "finished"]},
+  {"who": "B", "scene": 6, "en": "So what happens next?",
+   "zh": "那接下來呢？", "key": ["next"]},
+  {"who": "A", "scene": 6, "en": "Now President Trump needs to sign it. Then it becomes law.",
+   "zh": "現在要等川普總統簽署，之後就正式成為法律。", "key": ["sign", "law"]}
+ ],
+ "scenes": [
+  {"t": "place", "flag": "🇹🇼", "name": "TAIWAN", "nameZh": "台灣", "at": "Taiwan"},
+  {"t": "flow", "from": "factory", "to": "cross", "item": "bolt", "label": "AI CHIPS TO CHINA", "blocked": true, "stamp": "PERMIT?", "at": "harder"},
+  {"t": "icon", "icon": "globe", "stamp": "TRACK", "note": "追蹤晶片流向", "anim": "spin", "at": "track"},
+  {"t": "number", "icon": "chart", "value": "-2.16%", "label": "TAIWAN STOCKS ON TUESDAY", "at": "fell"},
+  {"t": "icon", "icon": "check", "stamp": "COMPLY", "note": "台廠配合客戶遵守", "anim": "pulse", "at": "comply"},
+  {"t": "versus", "left": {"icon": "factory", "label": "MAKE TO DESIGN"}, "right": {"icon": "cart", "label": "NO DIRECT SALES"}, "at": "designs"},
+  {"t": "timeline", "points": [
+    {"when": "DONE", "text": "CONGRESS PASSED", "at": "Now"},
+    {"when": "NEXT", "text": "TRUMP SIGNS", "at": "sign"},
+    {"when": "THEN", "text": "BECOMES LAW", "at": "law"}
+  ], "at": "sign"}
+ ],
+ "vocab": [["export", "出口"], ["permission", "許可"], ["comply", "遵守"], ["customer", "客戶"]]
+}
