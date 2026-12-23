@@ -1,0 +1,58 @@
+{
+ "date": "2026-12-23",
+ "time": "16:00",
+ "topic": "I have a question want to ask you → I have a question for you / Can I ask you something? (opening B)",
+ "kind": "english",
+ "chip": "別再說錯",
+ "music": "pzLofi",
+ "sources": [
+  "https://dictionary.cambridge.org/dictionary/english/question"
+ ],
+ "lines": [
+  {
+   "en": "Excuse me, I have a question want to ask you. Hmm, that sounds a bit off.",
+   "zh": "「I have a question want to ask you.」……好像<b>怪怪的</b>？",
+   "key": [
+    "off"
+   ],
+   "art": "(t, L, H) => { const u = H.pop(t, H.wt(L, 'off') - .1); return H.spot(1) + H.at(320, H.CY + 200, 0.62, H.person(t, {shirt:'var(--sky)', hair:'#2B2B2B', mouth:'smile', wave:true})) + H.at(770, H.CY + 200, 0.62, H.person(t, {shirt:'#E8A33D', hair:'#7A4A2A', mouth:'o'})) + H.bubble('I have a question want to ask you.', H.C, H.CY - 340, 1, 46) + H.pill('??', 760, H.CY - 70, u, 64, '#fff'); }"
+  },
+  {
+   "en": "Two verbs in a row don't work here. Say: I have a question for you.",
+   "zh": "一句裡不能直接接兩個動詞，要說 <b>I have a question for you.</b>",
+   "key": [
+    "row",
+    "for"
+   ],
+   "art": "(t, L, H) => { const u = H.cl((t - .15) / .4, 0, 1); return H.spot(1) + H.pill('a question want to ask', H.C, H.CY - 300, 1, 64, '#fff') + H.cross(H.C, H.CY - 300, 90, u) + H.pill('I have a question for you.', H.C, H.CY - 40, H.pop(t, H.wt(L, 'for') - .2), 56) ; }"
+  },
+  {
+   "en": "Or simply ask: Can I ask you something?",
+   "zh": "或簡單問：<b>Can I ask you something?</b>",
+   "key": [
+    "something"
+   ],
+   "art": "(t, L, H) => { return H.spot(1) + H.at(540, H.CY + 180, 0.7, H.person(t, {shirt:'var(--sky)', hair:'#2B2B2B', mouth:'smile', wave:true})) + H.bubble('Can I ask you something?', H.C, H.CY - 320, H.pop(t, .1), 60); }"
+  },
+  {
+   "en": "Follow for the next one!",
+   "zh": "<b>追蹤</b>，下一個更好用！",
+   "key": [
+    "Follow"
+   ],
+   "art": "(t, L, H) => { return H.spot(1) + H.at(540, H.CY + 150, 0.8, H.person(t, {shirt:'#E8A33D', hair:'#7A4A2A', mouth:'smile', wave:true})) + H.bubble('Follow for the next one!', H.C, H.CY - 330, H.pop(t, .1), 64); }"
+  }
+ ],
+ "outro": {
+  "en": "Tap the first link on our channel page to play a daily English quiz!",
+  "zh": "點<b>頻道首頁第一個連結</b>，每天玩英文題！",
+  "key": [
+   "first",
+   "link"
+  ],
+  "art": "(t, L, H) => { const s = H.pop(t, 0, .5), u = H.fade(t, .3, .4), v = H.pop(t, H.wt(L, 'link') - .1); return H.spot(1) + H.at(H.C, H.CY - 200, .56 * s, H.phone(1, `<rect x='-150' y='-300' width='300' height='70' rx='20' fill='#14473A'/><rect x='-150' y='-190' width='300' height='110' rx='22' fill='#fff' stroke='#1B2421' stroke-width='6'/><rect x='-150' y='-50' width='300' height='90' rx='22' fill='#F2C230'/><rect x='-150' y='70' width='300' height='90' rx='22' fill='#fff' stroke='#1B2421' stroke-width='6'/><rect x='-150' y='190' width='300' height='90' rx='22' fill='#fff' stroke='#1B2421' stroke-width='6'/>`)) + H.pill('🔗 binbindaily.com', H.C, H.CY + 290, v, 72) + `<g opacity='${u}'>${H.text('Channel page → first link', H.C, H.CY + 450, 52)}</g>`; }"
+ },
+ "caption": "🙋 想問同事問題，你會說 I have a question want to ask you 嗎？\n\n這是中文「我有問題想問你」直翻，英文一個句子不能直接接兩個動詞！要這樣說：\n✅ I have a question for you.\n✅ Can I ask you something?\n✅ Can I ask you a question?\n\n想每天玩一題英文？點頻道首頁的 binbindaily.com 👆",
+ "yt_title": "「我有問題想問你」不是 I have a question want to ask you！🙋 #Shorts",
+ "hashtags": "#英文 #英文學習 #常見錯誤 #英文口說 #打工度假 #遊學 #LearnEnglish #BinBinDaily"
+}
