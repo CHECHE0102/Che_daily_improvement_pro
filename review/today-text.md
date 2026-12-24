@@ -843,6 +843,26 @@ IELTS P5 S1: With a budget of NT$235.7 billion, the scheme represents a substant
 IELTS P5 S2: Significantly, the legislature approved the early release of funds last Friday, even though the full central government budget has yet to be passed.
     zh: 值得注意的是，儘管中央政府總預算尚未通過，立法院上週五仍同意提前撥付經費。
 
+## reading questions (file reason/2026-12-24.json)
+Q1 [main]: What is the passage mainly about?
+   A. A timetable for Taiwan's cash handout, including when and how eligible people can receive it.  <- answer
+   B. The decision to replace Taiwan's cash handout with a tax reduction.
+   C. A plan to begin ATM withdrawals before the first bank payments.
+   D. The legislature's rejection of the budget for the handout.
+   explanation: The passage describes the first bank payments, registration dates, later ATM withdrawals and eligibility.
+Q2 [infer]: What does the earlier registration window mean for residents of remote areas?
+   A. They will only be able to receive the payment at ATMs.
+   B. They will always be paid before other recipients.
+   C. They can register sooner, but doing so does not guarantee an earlier payment.  <- answer
+   D. They must wait until the general registration window to apply.
+   explanation: The passage distinguishes the earlier registration date from payment timing and says early registration does not mean early payment.
+Q3 [purpose]: Why does the passage explain the timing of the Lunar New Year holiday?
+   A. To explain why eligibility changes during the holiday.
+   B. To put the planned bank payments and the later start for ATM withdrawals in context.  <- answer
+   C. To show that the full budget was passed during the holiday.
+   D. To explain why foreign permanent residents must wait until February to register.
+   explanation: Officials expect many recipients to be paid before the break, but they scheduled ATM withdrawals later to avoid holiday congestion.
+
 
 # 2026-12-24-tw-2  (region TW)
 date: 2026-12-24 | rank: 2 | topic: 健康 | main level: B2
@@ -989,6 +1009,26 @@ IELTS P5 S1: Finally, doctors are now required to inform patients with major ill
     zh: 最後，醫師現在必須在罹患重大疾病或失智的病人仍能做決定時，告知他們預立醫療照護諮商的資訊。
 IELTS P5 S2: Although the effective date remains unclear, the reform marks a notable shift towards patient-centred care.
     zh: 雖然生效日期仍不明確，這項改革標誌著邁向以病人為中心之照護的重要轉變。
+
+## reading questions (file reason/2026-12-24.json)
+Q1 [main]: What is the central change described in the passage?
+   A. Hospitals must obtain a relative's permission for every advance medical decision.
+   B. The law replaces advance care planning with decisions that patients can make only while critically ill.
+   C. Doctors are to be required to honour qualifying advance medical decisions instead of merely being permitted to do so.  <- answer
+   D. Patients in a minimally conscious state are excluded from the law.
+   explanation: The article explains that the amendment changes permission to an obligation and lists related changes.
+Q2 [infer]: What follows if a hospital is unable to carry out an advance decision for professional reasons?
+   A. Relatives become responsible for changing the decision.
+   B. All advance decisions must be withdrawn at that hospital.
+   C. The patient automatically loses the protection of the law.
+   D. The hospital must help arrange a transfer to another institution.  <- answer
+   explanation: The passage describes help with a transfer as an obligation where the hospital cannot carry out the decision.
+Q3 [purpose]: Why does the writer draw attention to the words 'may' and 'shall'?
+   A. To show how a small wording change turns permission into a duty.  <- answer
+   B. To explain why the amendments have already taken effect.
+   C. To show which medical conditions are covered by the law.
+   D. To explain how a patient can choose a different hospital.
+   explanation: The contrast makes clear that the previous wording allowed clinicians to act, while the amended wording requires it.
 
 
 # 2026-12-24-tw-3  (region TW)
@@ -1139,3 +1179,23 @@ IELTS P5 S1: Authorities recommend that people guard against falling trees and f
     zh: 當局建議民眾提防倒樹和飛落的雜物，固定戶外物品，並謹慎駕駛。
 IELTS P5 S2: Although temperatures should recover on Monday, another wave of cold air is forecast for December 31, so residents would be wise to keep warm clothing at hand.
     zh: 雖然週一氣溫應會回升，但預報12月31日還有另一波冷空氣，因此民眾最好把保暖衣物準備在身邊。
+
+## reading questions (file reason/2026-12-24.json)
+Q1 [main]: Which statement best captures the passage?
+   A. A rain advisory is the only weather warning expected over the long weekend.
+   B. A strong cold air mass is expected to bring lower temperatures, and the wind advisory will cover more areas on Friday.  <- answer
+   C. The weather agency expects temperatures to rise throughout the long weekend.
+   D. The weather agency expects equally low daytime highs in every part of Taiwan.
+   explanation: The passage says the wind advisory will expand on Friday and describes the cold air and weekend outlook.
+Q2 [infer]: What does the forecast suggest about the improvement expected on Monday?
+   A. The weather is expected to worsen continuously until the end of the month.
+   B. It means there is no chance of another cold spell this year.
+   C. Any improvement will begin only after December 31.
+   D. The improvement may be temporary because another cold air mass is forecast.  <- answer
+   explanation: The final paragraph forecasts a recovery on Monday but says another cold air mass is expected on December 31.
+Q3 [purpose]: Why does the report include advice about securing outdoor objects?
+   A. To explain how the agency estimates the chance of snow.
+   B. To compare weekend temperatures in northern and southern Taiwan.
+   C. To give readers a practical response to hazards from strong winds.  <- answer
+   D. To explain why the heavy rain advisory focused on Lanyu.
+   explanation: The advice appears alongside warnings about falling trees and loose or flying objects, connecting the forecast to precautions.
