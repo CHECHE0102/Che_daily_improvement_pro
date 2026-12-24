@@ -142,7 +142,7 @@
    "paragraphs": [
     "A strong continental cold air mass is set to sweep across Taiwan from Friday, prompting the Central Weather Administration (CWA) to issue strong wind advisories and warn of a bitterly cold long weekend. Already on Thursday, gusts of force 8 or more are possible around Lanyu, Green Island, New Taipei, Pingtung and Penghu, while a heavy rain advisory covered Taitung County until 11 am.",
     "Once the northeasterly winds strengthen on Friday morning, the advisory will be extended to 15 cities and counties, encompassing much of the west coast as well as the east and outlying islands.",
-    "According to CWA forecaster Chang Cheng-chuan, temperatures will drop progressively from north to south on Friday. Daytime highs over the weekend are forecast to reach only 12 to 13 degrees Celsius in the north and northeast, rising to 17 to 19 degrees in the south. The coldest spell is expected early on Sunday, when lowland areas from central Taiwan northwards could see lows of 9 to 11 degrees.",
+    "According to CWA forecaster Chang Cheng-chuan, temperatures will drop progressively from north to south on Friday. Daytime highs over the weekend are forecast to reach only 12 to 13 degrees Celsius in the north and northeast, rising to 17 to 19 degrees in the south. The coldest spell is expected early on Sunday, when lowland areas north of central Taiwan and in the northeast could see lows of 9 to 11 degrees.",
     "Snow is possible at altitudes above 2,000 metres in the north and 3,000 metres elsewhere, and long swells are likely along the east coast on Sunday. Independent meteorologist Daniel Wu cautioned that low-lying parts of Hsinchu and Miaoli could dip below 6 degrees.",
     "The CWA advises residents to watch for falling trees and loose objects such as tin sheds, to secure outdoor belongings and to allow extra time for travel. Conditions should ease on Monday, though another bout of cold air is forecast for December 31."
    ],
@@ -157,7 +157,7 @@
     [
      "根據氣象署預報員張承傳的說法，週五氣溫將由北往南逐步下降。",
      "週末白天高溫在北部和東北部預估只有攝氏12到13度，南部則為17到19度。",
-     "最冷的時段預計在週日清晨，中部以北的平地低溫可能只有9到11度。"
+     "最冷的時段預計在週日清晨，中部以北及東北部的平地低溫可能只有9到11度。"
     ],
     [
      "北部海拔2000公尺以上、其他地區3000公尺以上可能降雪，週日東部沿海很可能出現長浪。",
@@ -173,7 +173,7 @@
    "paragraphs": [
     "Taiwan is bracing for a sharp drop in temperatures as a strong continental cold air mass moves south from Friday. In response, the Central Weather Administration (CWA) has issued strong wind advisories, which will cover 15 cities and counties once the northeasterly winds intensify on Friday morning.",
     "Even before the cold air arrives, conditions are unsettled. On Thursday, average winds of force 6 and gusts of force 8 or above are possible around Lanyu, Green Island, New Taipei, Pingtung and parts of Penghu. In addition, a heavy rain advisory was in force for Taitung County until 11 am.",
-    "The most noticeable impact, however, will be the cold. CWA forecaster Chang Cheng-chuan said daytime highs on Saturday and Sunday would struggle to exceed 12 to 13 degrees Celsius in the north and northeast. Lows early on Sunday are projected to fall to between 9 and 11 degrees in many lowland areas, and independent meteorologist Daniel Wu suggested that parts of Hsinchu and Miaoli could drop below 6 degrees.",
+    "The most noticeable impact, however, will be the cold. CWA forecaster Chang Cheng-chuan said daytime highs on Saturday and Sunday would struggle to exceed 12 to 13 degrees Celsius in the north and northeast. Lows early on Sunday are projected to fall to between 9 and 11 degrees in lowland areas north of central Taiwan and in the northeast, and independent meteorologist Daniel Wu suggested that parts of Hsinchu and Miaoli could drop below 6 degrees.",
     "Mountain areas above 2,000 metres in the north may see snow, which could make mountain roads hazardous. Meanwhile, long swells are expected along the east coast on Sunday, posing a risk to anyone near the shore.",
     "Authorities recommend that people guard against falling trees and flying debris, secure outdoor objects and drive with caution. Although temperatures should recover on Monday, another wave of cold air is forecast for December 31, so residents would be wise to keep warm clothing at hand."
    ],
@@ -190,7 +190,7 @@
     [
      "不過，最明顯的影響將是寒冷。",
      "氣象署預報員張承傳表示，週六和週日北部和東北部白天高溫很難超過攝氏12到13度。",
-     "週日清晨許多平地的低溫預估會降到9到11度之間，氣象專家吳德榮也表示新竹和苗栗部分地區可能低於6度。"
+     "週日清晨中部以北及東北部平地的低溫預估會降到9到11度之間，氣象專家吳德榮也表示新竹和苗栗部分地區可能低於6度。"
     ],
     [
      "北部海拔2000公尺以上的山區可能下雪，可能使山路變得危險。",
@@ -2836,7 +2836,7 @@
     "severe"
    ],
    "zh": "大量的；猛烈的",
-   "pt": "pesado"
+   "pt": "forte; intenso (chuva forte)"
   },
   "high": {
    "ant": [
@@ -3816,26 +3816,25 @@
    ]
   },
   "moves": {
-   "pos": "n.",
+   "pos": "v.",
    "base": "move",
    "lvl": "B1",
-   "zh": "變動；走勢",
-   "hi": "चाल; उतार-चढ़ाव",
-   "es": "movimientos",
-   "ja": "動き",
-   "ko": "움직임",
-   "pt": "movimentos",
-   "en": "changes in price or level",
+   "zh": "移動",
+   "hi": "आगे बढ़ना",
+   "es": "se desplaza",
+   "ja": "移動する",
+   "ko": "이동하다",
+   "pt": "desloca-se; avança",
+   "en": "goes from one place to another",
    "syn": [
-    "movements",
-    "changes",
-    "swings"
+    "travels",
+    "shifts"
    ],
    "ant": [],
-   "ex": "Traders watch the market's daily moves.",
+   "ex": "The cold air moves south.",
    "col": [
-    "price moves",
-    "sharp moves"
+    "moves south",
+    "moves away"
    ]
   },
   "much": {
@@ -4291,7 +4290,7 @@
     "in excess of"
    ],
    "zh": "超過",
-   "pt": "por causa de"
+   "pt": "mais de; acima de"
   },
   "parts": {
    "ant": [
@@ -4711,29 +4710,27 @@
    "pt": "chuva"
   },
   "reach": {
-   "ant": [
-    "miss"
-   ],
+   "ant": [],
    "base": "reach",
    "col": [
-    "reach a page",
-    "hard to reach"
+    "reach 30 degrees",
+    "reach the coast"
    ],
-   "en": "to get to",
-   "es": "acceder a",
-   "ex": "I could not reach the website.",
+   "en": "to get to (a level or place)",
+   "es": "alcanzar; llegar a",
+   "ex": "Temperatures could reach 10 degrees.",
    "hi": "पहुँचना",
-   "ja": "たどり着く",
-   "ko": "접근하다",
+   "ja": "達する；到達する",
+   "ko": "도달하다",
    "lvl": "A2",
    "pos": "v.",
-   "pt": "acessar",
+   "pt": "atingir; chegar a",
    "syn": [
-    "access",
     "get to",
-    "find"
+    "hit",
+    "arrive at"
    ],
-   "zh": "取得；連上"
+   "zh": "達到；抵達"
   },
   "recommend": {
    "zh": "建議",
