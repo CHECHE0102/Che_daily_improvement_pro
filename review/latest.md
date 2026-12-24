@@ -19,6 +19,6 @@ Paths are files on the main branch of GitHub repo CHECHE0102/Che_daily_improveme
 - 2026-12-24-tw-3 (region TW, 環境): Weather Bulletin: Strong Wind Advisories and a Strong Cold Air Mass Bring a Chilly Long Weekend
   - review/2026-12-24/2026-12-24-tw-3.md
 
-## WORDS job: 169 new glossary entries today, in 2 part(s)
+## WORDS job: 175 new glossary entries today, in 2 part(s)
 - review/2026-12-24/words-new-1.md
 - review/2026-12-24/words-new-2.md

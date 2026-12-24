@@ -40,8 +40,8 @@ A2 P2 S4: The Dáil must vote yes.
     zh: 眾議院必須投票贊成。
 A2 P2 S5: The United Nations must also agree.
     zh: 聯合國也必須同意。
-A2 P3 S1: The new law removes the United Nations part.
-    zh: 新法律取消了聯合國這一項。
+A2 P3 S1: The new law would remove the United Nations part.
+    zh: 新法律將取消聯合國這一項。
 A2 P3 S2: Many opposition parties are against this change.
     zh: 許多反對黨反對這項改變。
 A2 P3 S3: They say it is bad for Irish neutrality.
@@ -68,8 +68,8 @@ B1 P2 S3: Under the triple lock, Ireland can only send more than 12 soldiers on 
     zh: 根據三重鎖，愛爾蘭只有在三件事都成立時，才能派超過12名士兵出國執行任務。
 B1 P2 S4: The Government must agree, the Dáil must vote for it, and the United Nations must give a mandate, usually through the Security Council.
     zh: 政府必須同意、眾議院必須投票通過，而且聯合國必須給予授權，通常是透過安理會。
-B1 P3 S1: The new law removes the need for a UN mandate.
-    zh: 新法律取消了需要聯合國授權的規定。
+B1 P3 S1: The new law would remove the need for a UN mandate.
+    zh: 新法律將取消需要聯合國授權的規定。
 B1 P3 S2: Instead, missions would have to follow the UN Charter.
     zh: 改為任務必須遵守《聯合國憲章》。
 B1 P3 S3: The Government says this means one of the five permanent members of the Security Council could no longer block a mission.
@@ -106,8 +106,8 @@ B2 P1 S1: President Catherine Connolly has referred a key section of the Governm
     zh: 康諾利總統已將政府廢除「三重鎖」法案中的一項關鍵條文提交最高法院，請法官裁定它是否與憲法相容。
 B2 P1 S2: Her decision on Wednesday came a day after she consulted the Council of State, the body that advises the President.
     zh: 她在週三作出這項決定，就在她諮詢為總統提供建議的國務委員會的隔天。
-B2 P2 S1: Under the triple lock, deploying more than 12 members of the Defence Forces overseas requires a Government decision, approval by the Dáil and a United Nations mandate, usually from the Security Council.
-    zh: 根據三重鎖，派遣超過12名國防軍成員到海外，需要政府決定、眾議院批准以及聯合國授權，通常來自安理會。
+B2 P2 S1: Under the triple lock, deploying more than 12 members of the Defence Forces overseas on peacekeeping missions requires a Government decision, approval by the Dáil and a United Nations mandate, usually from the Security Council.
+    zh: 根據三重鎖，派遣超過12名國防軍成員到海外執行維和任務，需要政府決定、眾議院批准以及聯合國授權，通常來自安理會。
 B2 P2 S2: The Defence (Amendment) Bill 2026 would remove the UN requirement and replace it with a rule that missions must be in line with the UN Charter.
     zh: 《2026年國防（修正）法案》將取消聯合國這項要求，改為規定任務必須符合《聯合國憲章》。
 B2 P3 S1: The Government argues that the current system lets any one of the five permanent members of the Security Council veto Irish participation in peacekeeping.
@@ -138,8 +138,8 @@ C1 P1 S1: President Catherine Connolly has referred a pivotal section of the Gov
     zh: 康諾利總統已將政府廢除「三重鎖」的立法中一項關鍵條文提交最高法院，請法官判定它是否牴觸憲法。
 C1 P1 S2: The move, announced on Wednesday, followed her consultation with the Council of State the previous day and, according to several commentators, caught many by surprise.
     zh: 此舉於週三宣布，緊接在她前一天諮詢國務委員會之後；據多位評論員表示，這讓許多人措手不及。
-C1 P2 S1: The triple lock stipulates that more than 12 members of the Defence Forces may be dispatched overseas only with a Government decision, Dáil approval and a United Nations mandate, typically from the Security Council.
-    zh: 三重鎖規定，只有在政府決定、眾議院批准以及聯合國授權（通常來自安理會）的情況下，才能派遣超過12名國防軍成員到海外。
+C1 P2 S1: The triple lock stipulates that more than 12 members of the Defence Forces may be dispatched overseas on peacekeeping missions only with a Government decision, Dáil approval and a United Nations mandate, typically from the Security Council.
+    zh: 三重鎖規定，只有在政府決定、眾議院批准以及聯合國授權（通常來自安理會）的情況下，才能派遣超過12名國防軍成員到海外執行維和任務。
 C1 P2 S2: The Defence (Amendment) Bill 2026 would dispense with the UN mandate, requiring instead that deployments accord with the UN Charter.
     zh: 《2026年國防（修正）法案》將免除聯合國授權，改為要求部署須符合《聯合國憲章》。
 C1 P3 S1: Ministers contend that the existing arrangement hands any of the five permanent members of the Security Council an effective veto over Irish peacekeeping.
@@ -170,8 +170,8 @@ IELTS P1 S1: President Catherine Connolly has referred a central provision of th
     zh: 康諾利總統已將政府廢除「三重鎖」法案中的一項核心條文提交最高法院，法院現在必須判定它是否與憲法一致。
 IELTS P1 S2: This decision, announced on Wednesday, was taken subsequent to her consultation with the Council of State on the preceding day.
     zh: 這項於週三宣布的決定，是在她前一天諮詢國務委員會之後作出的。
-IELTS P2 S1: Under the current framework, the deployment of more than 12 Defence Forces personnel overseas is contingent upon three conditions: a Government decision, the approval of the Dáil and a United Nations mandate, ordinarily granted by the Security Council.
-    zh: 在現行架構下，派遣超過12名國防軍人員到海外取決於三個條件：政府決定、眾議院批准，以及通常由安理會授予的聯合國授權。
+IELTS P2 S1: Under the current framework, the deployment of more than 12 Defence Forces personnel overseas on peacekeeping missions is contingent upon three conditions: a Government decision, the approval of the Dáil and a United Nations mandate, ordinarily granted by the Security Council.
+    zh: 在現行架構下，派遣超過12名國防軍人員到海外執行維和任務取決於三個條件：政府決定、眾議院批准，以及通常由安理會授予的聯合國授權。
 IELTS P2 S2: The Defence (Amendment) Bill 2026 would eliminate the third condition, stipulating instead that missions must comply with the UN Charter.
     zh: 《2026年國防（修正）法案》將取消第三個條件，改為規定任務必須遵守《聯合國憲章》。
 IELTS P3 S1: The Government maintains that the existing system effectively permits any of the five permanent members of the Security Council to veto Irish participation in peacekeeping operations.
@@ -205,7 +205,7 @@ Q1 [main]: What is the main idea of the passage?
    D. The Government has withdrawn the Defence (Amendment) Bill 2026 after opposition protests.
    explanation: The passage opens by stating that the President "has referred a central provision of the Government's bill to abolish the 'triple lock' to the Supreme Court, which must now determine whether it is consistent with the Constitution".
 Q2 [infer]: What can be inferred about the consequences of the court's decision?
-   A. If section 21 is upheld, opponents will lose the chance to challenge it in court later.  <- answer
+   A. If section 21 is upheld, opponents will lose the chance to challenge its constitutionality in court later.  <- answer
    B. If section 21 is upheld, a referendum on neutrality will automatically follow.
    C. The court is more likely to strike the provision down because most past referrals failed.
    D. The Attorney General will argue that the provision is unconstitutional.
@@ -378,7 +378,7 @@ Q2 [infer]: Why does the passage suggest that electricity prices in Ireland depe
    D. Because gas generates about half of Ireland's electricity, so changes in gas costs feed into electricity bills.  <- answer
    explanation: The passage states: "Since gas generates approximately half of the electricity in Ireland, and EU gas reserves are lower than usual, prices remain vulnerable to sudden spikes."
 Q3 [purpose]: Why does the writer mention that arrears peaked in May?
-   A. To show that arrears tend to rise after customers receive their winter bills.  <- answer
+   A. To put October's figure in context by comparing it with the May peak, after winter bills arrived.  <- answer
    B. To prove that the October figure is the highest ever recorded.
    C. To suggest that arrears have now disappeared.
    D. To explain why Flogas is raising prices in January.
@@ -393,7 +393,7 @@ file: articles/2026-12-24-3.json
 State Seeks Builders for 1,500 New Student Beds in Dublin and Galway
 
 ## summaries
-- summaryEn: The State wants private builders to make over 1,500 student beds.
+- summaryEn: The State wants private builders to provide more than 1,500 student beds.
 - summaryZh: 政府徵求私人開發商，在都柏林和高威興建逾1,500張學生床位。
 - summaryJa: 政府はダブリンとゴールウェイで1,500床超の学生寮を建てる民間業者を募っている。
 - summaryKo: 정부가 더블린과 골웨이에 1,500개 넘는 학생 기숙사 침대를 지을 민간 개발업체를 찾고 있다.
@@ -621,7 +621,7 @@ B2 P2 S1: Mr Lawless wants to replace what he called "piecemeal" top-ups for spe
     zh: 勞利斯先生想以單一且較大的核心經費分配，取代他所說的針對特定課程的「零碎」追加撥款。
 B2 P2 S2: In return, universities would be expected to meet targets set each year with the Higher Education Authority, with healthcare places, AI and construction skills among the early priorities.
     zh: 作為回報，大學將被期望達成每年與高等教育局共同設定的目標，醫療名額、AI和建築技能是初期的優先事項。
-B2 P3 S1: The proposals would also give universities more autonomy, including the power to manage staff numbers, such as early retirements, without Government approval, and to work more closely with industry.
+B2 P3 S1: The proposals would also give universities more autonomy, including the power to manage staff numbers, for instance by offering early retirement, without Government approval, and to work more closely with industry.
     zh: 這些提案也會給大學更多自主權，包括不需政府批准就能管理員工人數（例如提前退休），以及與產業更密切合作。
 B2 P3 S2: Mr Lawless said he would not mandate redundancies and that safeguards for the humanities would be necessary.
     zh: 勞利斯先生說他不會強制裁員，並表示必須為人文學科設立保障措施。
@@ -728,12 +728,12 @@ A2 P3 S2: The government hopes that about 60% of people will get the money befor
     zh: 政府希望大約六成的人能在過年前拿到錢。
 A2 P3 S3: People can also take the money from a cash machine, but only from February 15.
     zh: 民眾也可以到提款機領錢，但要等到2月15日才開始。
-A2 P4 S1: Taiwanese people with a home address in Taiwan can get the money.
+A2 P4 S1: Taiwanese people who are officially registered as living in Taiwan can get the money.
     zh: 在台灣有戶籍的台灣人可以領這筆錢。
 A2 P4 S2: Some other people can get it too, like foreigners who can live in Taiwan forever.
     zh: 其他一些人也可以領，例如可以永久住在台灣的外國人。
-A2 P4 S3: But foreigners with only a normal resident card cannot get it.
-    zh: 但只持有一般居留證的外國人不能領。
+A2 P4 S3: But most other foreigners with only a normal resident card cannot get it.
+    zh: 但其他大多數只持有一般居留證的外國人不能領。
 A2 P5 S1: The plan will cost about 235.7 billion Taiwan dollars.
     zh: 這項計畫將花費大約2357億元新台幣。
 A2 P5 S2: It is a big plan for the whole country.
@@ -784,8 +784,8 @@ B2 P4 S1: The handout covers Taiwanese nationals with household registration, as
     zh: 普發對象包括有戶籍的台灣國民，以及沒有戶籍但持有居留證的國民。
 B2 P4 S2: Foreign nationals with permanent residence and spouses of Taiwanese citizens from China, Hong Kong, Macau and other countries who hold residence permits are also eligible.
     zh: 擁有永久居留的外國人，以及來自中國、香港、澳門和其他國家並持有居留證的台灣人配偶也符合資格。
-B2 P4 S3: Foreigners who hold only an Alien Residence Certificate are not.
-    zh: 只持有外僑居留證的外國人則不符合資格。
+B2 P4 S3: Other foreigners who hold only an Alien Residence Certificate are not.
+    zh: 其他只持有外僑居留證的外國人則不符合資格。
 B2 P5 S1: The scheme has a budget of NT$235.7 billion.
     zh: 這項計畫的預算為新台幣2357億元。
 B2 P5 S2: The legislature approved the early release of the funds last Friday, even though the full central government budget has not yet been passed.
@@ -800,16 +800,16 @@ C1 P2 S1: Preregistration for the general public opens on January 20, while resi
     zh: 一般民眾的預登記於1月20日開放，偏遠地區居民則可從1月8日起登記。
 C1 P2 S2: Chang was careful to add, however, that this earlier window would not translate into earlier payment.
     zh: 不過張惇涵特別補充，較早的登記期並不會換來較早的撥款。
-C1 P3 S1: The timing is clearly designed around the Lunar New Year, which begins on February 4.
-    zh: 這個時程顯然是配合2月4日開始的農曆新年而設計的。
+C1 P3 S1: The timing is clearly designed around the Lunar New Year holiday, which begins on February 4.
+    zh: 這個時程顯然是配合2月4日開始的農曆春節假期而設計的。
 C1 P3 S2: Officials anticipate that close to 60 percent of recipients will be paid before the holiday.
     zh: 官員預期將近六成的領取者會在過年前拿到錢。
 C1 P3 S3: Those who opt to withdraw the money from ATMs, by contrast, must wait until February 15, a delay Finance Minister Chuang Tsui-yun attributed to the need to prevent congestion at machines during the festive period.
     zh: 相較之下，選擇到提款機領錢的人必須等到2月15日；財政部長莊翠雲表示，延後是為了避免節日期間提款機前大排長龍。
-C1 P4 S1: Eligibility extends beyond citizens with household registration to nationals without it who hold residence permits, foreign permanent residents and spouses from China, Hong Kong, Macau and elsewhere who hold residence permits.
-    zh: 領取資格不只限於有戶籍的國民，也包括沒有戶籍但持有居留證的國民、外籍永久居留者，以及來自中國、香港、澳門和其他地方並持有居留證的配偶。
-C1 P4 S2: Holders of a standard Alien Residence Certificate, however, are excluded.
-    zh: 然而，持一般外僑居留證者被排除在外。
+C1 P4 S1: Eligibility extends beyond citizens with household registration to nationals without it who hold residence permits, foreign permanent residents and spouses of Taiwanese citizens from China, Hong Kong, Macau and elsewhere who hold residence permits.
+    zh: 領取資格不只限於有戶籍的國民，也包括沒有戶籍但持有居留證的國民、外籍永久居留者，以及來自中國、香港、澳門和其他地方並持有居留證的台灣人配偶。
+C1 P4 S2: Other holders of a standard Alien Residence Certificate, however, are excluded.
+    zh: 然而，其他僅持一般外僑居留證者被排除在外。
 C1 P5 S1: The programme carries a price tag of NT$235.7 billion.
     zh: 這項計畫的花費高達新台幣2357億元。
 C1 P5 S2: Notably, lawmakers voted last Friday to release the money ahead of the central government budget, which has yet to be passed.
@@ -836,8 +836,8 @@ IELTS P4 S1: The eligibility criteria are relatively broad.
     zh: 領取資格的標準相對寬鬆。
 IELTS P4 S2: Nationals with household registration qualify, and so do nationals without it who hold residence permits, foreign permanent residents and spouses of Taiwanese citizens with residence permits.
     zh: 有戶籍的國民符合資格，沒有戶籍但持有居留證的國民、外籍永久居留者，以及持有居留證的台灣人配偶也一樣。
-IELTS P4 S3: Nevertheless, foreigners who hold only an Alien Residence Certificate are excluded, which means that many foreign workers and international students will not benefit.
-    zh: 然而，只持有外僑居留證的外國人被排除在外，這意味著許多外籍勞工和國際學生將無法受惠。
+IELTS P4 S3: Nevertheless, other foreigners who hold only an Alien Residence Certificate are excluded, which means that many foreign workers and international students will not benefit.
+    zh: 然而，其他只持有外僑居留證的外國人被排除在外，這意味著許多外籍勞工和國際學生將無法受惠。
 IELTS P5 S1: With a budget of NT$235.7 billion, the scheme represents a substantial public expense.
     zh: 這項計畫預算達新台幣2357億元，是一筆相當可觀的公共支出。
 IELTS P5 S2: Significantly, the legislature approved the early release of funds last Friday, even though the full central government budget has yet to be passed.
@@ -899,8 +899,8 @@ A2 P3 S1: On Tuesday, Taiwan's lawmakers changed the law.
     zh: 週二，台灣的立法委員修改了法律。
 A2 P3 S2: Before, doctors could follow these wishes, but they did not have to.
     zh: 以前，醫生可以遵照這些意願，但不是一定要。
-A2 P3 S3: Now, doctors must follow them.
-    zh: 現在，醫生必須遵照。
+A2 P3 S3: Under the new law, doctors must follow them.
+    zh: 根據新法律，醫生必須遵照。
 A2 P4 S1: Family members also cannot change the patient's decision.
     zh: 家人也不能更改病人的決定。
 A2 P4 S2: If a hospital cannot do what the patient wants, it must help the patient move to another hospital.
@@ -921,8 +921,8 @@ B1 P2 S1: In an advance decision, a person can refuse treatment that keeps them 
     zh: 在預立醫療決定中，一個人可以拒絕維持生命的治療，以及人工營養和流體餵養。
 B1 P2 S2: Under the old law, doctors were allowed to follow these decisions but did not have to.
     zh: 依照舊法，醫生可以遵照這些決定，但不是一定要。
-B1 P2 S3: Now they must follow them.
-    zh: 現在他們必須遵照。
+B1 P2 S3: Under the new law, they must follow them.
+    zh: 根據新法律，他們必須遵照。
 B1 P3 S1: The changes also stop family members from cancelling or changing a patient's decision.
     zh: 修法也禁止家屬撤回或更改病人的決定。
 B1 P3 S2: If a hospital or doctor cannot carry out the decision, they must help the patient move to another hospital.
@@ -941,8 +941,8 @@ B1 P5 S3: It is still unclear when the changes will take effect.
 ## level B2
 B2 P1 S1: Doctors in Taiwan will be legally required to respect patients' wishes about end-of-life care, after the Legislative Yuan passed amendments to the Patient Right to Autonomy Act on Tuesday.
     zh: 立法院週二通過《病人自主權利法》修正案後，台灣的醫師將依法必須尊重病人對臨終照護的意願。
-B2 P2 S1: The act lets people make an advance medical decision while they are still able to, setting out whether they want life-sustaining treatment, artificial nutrition and hydration if they later fall seriously ill.
-    zh: 這部法律讓民眾在仍有能力時預立醫療決定，說明日後若病重，是否要接受維持生命治療、人工營養及流體餵養。
+B2 P2 S1: The act lets people make an advance medical decision while they are still able to, setting out whether they want life-sustaining treatment, artificial nutrition and hydration if they later meet one of the clinical conditions listed in the law.
+    zh: 這部法律讓民眾在仍有能力時預立醫療決定，說明日後若符合法律所列的臨床條件，是否要接受維持生命治療、人工營養及流體餵養。
 B2 P2 S2: Until now, the law said medical institutions and doctors "may" stop or withhold such treatment in line with the decision.
     zh: 到目前為止，法律規定醫療機構和醫師「得」依照決定終止或不施行這類治療。
 B2 P2 S3: The amendment replaces "may" with "shall", removing the choice.
@@ -953,8 +953,8 @@ B2 P3 S2: Where a hospital or doctor cannot carry out a decision for professiona
     zh: 若醫院或醫師因專業或實務上的原因無法執行決定，就必須協助病人轉到其他機構。
 B2 P4 S1: The list of qualifying conditions, which already includes terminal illness, irreversible coma, a permanent vegetative state and severe dementia, has been extended to patients in a minimally conscious state.
     zh: 適用的臨床條件原本包括末期病人、不可逆轉的昏迷、永久植物人狀態和極重度失智，現在擴大到極重度意識障礙的病人。
-B2 P4 S2: Those who carry out advance decisions will face no criminal, civil or administrative liability.
-    zh: 執行預立醫療決定的人不必負刑事、民事或行政責任。
+B2 P4 S2: Medical institutions and doctors who carry out advance decisions in accordance with the law will face no criminal, civil or administrative liability.
+    zh: 依法執行預立醫療決定的醫療機構及醫師不必負刑事、民事或行政責任。
 B2 P5 S1: Doctors must also inform patients diagnosed with serious illness or dementia, while they can still make decisions, that they can receive advance care planning and make an advance decision.
     zh: 醫師也必須在被診斷出重大疾病或失智的病人仍能做決定時，告知他們可以接受預立醫療照護諮商並做預立醫療決定。
 B2 P5 S2: It is not yet clear when the amendments will take effect.
@@ -965,8 +965,8 @@ C1 P1 S1: Taiwan has tightened its landmark patient autonomy law, making it mand
     zh: 台灣收緊了具有里程碑意義的病人自主法，規定醫師必須尊重病人對臨終照護的預立決定。
 C1 P1 S2: The Legislative Yuan passed the amendments to the Patient Right to Autonomy Act on Tuesday, following cross-party negotiations in August.
     zh: 在8月的朝野協商之後，立法院週二通過了《病人自主權利法》修正案。
-C1 P2 S1: Under the act, people can specify in advance whether they wish to receive life-sustaining treatment, artificial nutrition and hydration should they become critically ill.
-    zh: 依照這部法律，民眾可以預先表明，若日後病危，是否希望接受維持生命治療、人工營養及流體餵養。
+C1 P2 S1: Under the act, people can specify in advance whether they wish to receive life-sustaining treatment, artificial nutrition and hydration should they later meet one of the qualifying clinical conditions.
+    zh: 依照這部法律，民眾可以預先表明，若日後符合適用的臨床條件，是否希望接受維持生命治療、人工營養及流體餵養。
 C1 P2 S2: The previous wording, however, merely stated that doctors "may" withdraw or withhold such treatment, leaving considerable room for discretion.
     zh: 然而，原本的條文只寫醫師「得」撤除或不施行這類治療，留下相當大的裁量空間。
 C1 P2 S3: By changing "may" to "shall", lawmakers have turned a permission into an obligation.
@@ -1003,8 +1003,8 @@ IELTS P3 S3: If a hospital cannot comply for professional or practical reasons, 
     zh: 如果醫院因專業或實務原因無法配合，就必須協助病人轉到其他機構。
 IELTS P4 S1: The scope of the law has also been widened to cover patients in a minimally conscious state, alongside those with terminal illness, irreversible coma, a permanent vegetative state or severe dementia.
     zh: 這部法律的適用範圍也擴大到極重度意識障礙的病人，與末期病人、不可逆轉的昏迷、永久植物人狀態或極重度失智者並列。
-IELTS P4 S2: Furthermore, medical staff who implement advance decisions are protected from criminal, civil and administrative liability.
-    zh: 此外，執行預立醫療決定的醫療人員受到保護，不必負刑事、民事和行政責任。
+IELTS P4 S2: Furthermore, medical institutions and doctors who implement advance decisions in accordance with the law are protected from criminal, civil and administrative liability.
+    zh: 此外，依法執行預立醫療決定的醫療機構及醫師受到保護，不必負刑事、民事和行政責任。
 IELTS P5 S1: Finally, doctors are now required to inform patients with major illnesses or dementia, while they remain capable of making decisions, about advance care planning.
     zh: 最後，醫師現在必須在罹患重大疾病或失智的病人仍能做決定時，告知他們預立醫療照護諮商的資訊。
 IELTS P5 S2: Although the effective date remains unclear, the reform marks a notable shift towards patient-centred care.
@@ -1143,8 +1143,8 @@ C1 P3 S1: According to CWA forecaster Chang Cheng-chuan, temperatures will drop 
     zh: 根據氣象署預報員張承傳的說法，週五氣溫將由北往南逐步下降。
 C1 P3 S2: Daytime highs over the weekend are forecast to reach only 12 to 13 degrees Celsius in the north and northeast, rising to 17 to 19 degrees in the south.
     zh: 週末白天高溫在北部和東北部預估只有攝氏12到13度，南部則為17到19度。
-C1 P3 S3: The coldest spell is expected early on Sunday, when lowland areas from central Taiwan northwards could see lows of 9 to 11 degrees.
-    zh: 最冷的時段預計在週日清晨，中部以北的平地低溫可能只有9到11度。
+C1 P3 S3: The coldest spell is expected early on Sunday, when lowland areas north of central Taiwan and in the northeast could see lows of 9 to 11 degrees.
+    zh: 最冷的時段預計在週日清晨，中部以北及東北部的平地低溫可能只有9到11度。
 C1 P4 S1: Snow is possible at altitudes above 2,000 metres in the north and 3,000 metres elsewhere, and long swells are likely along the east coast on Sunday.
     zh: 北部海拔2000公尺以上、其他地區3000公尺以上可能降雪，週日東部沿海很可能出現長浪。
 C1 P4 S2: Independent meteorologist Daniel Wu cautioned that low-lying parts of Hsinchu and Miaoli could dip below 6 degrees.
@@ -1169,8 +1169,8 @@ IELTS P3 S1: The most noticeable impact, however, will be the cold.
     zh: 不過，最明顯的影響將是寒冷。
 IELTS P3 S2: CWA forecaster Chang Cheng-chuan said daytime highs on Saturday and Sunday would struggle to exceed 12 to 13 degrees Celsius in the north and northeast.
     zh: 氣象署預報員張承傳表示，週六和週日北部和東北部白天高溫很難超過攝氏12到13度。
-IELTS P3 S3: Lows early on Sunday are projected to fall to between 9 and 11 degrees in many lowland areas, and independent meteorologist Daniel Wu suggested that parts of Hsinchu and Miaoli could drop below 6 degrees.
-    zh: 週日清晨許多平地的低溫預估會降到9到11度之間，氣象專家吳德榮也表示新竹和苗栗部分地區可能低於6度。
+IELTS P3 S3: Lows early on Sunday are projected to fall to between 9 and 11 degrees in lowland areas north of central Taiwan and in the northeast, and independent meteorologist Daniel Wu suggested that parts of Hsinchu and Miaoli could drop below 6 degrees.
+    zh: 週日清晨中部以北及東北部平地的低溫預估會降到9到11度之間，氣象專家吳德榮也表示新竹和苗栗部分地區可能低於6度。
 IELTS P4 S1: Mountain areas above 2,000 metres in the north may see snow, which could make mountain roads hazardous.
     zh: 北部海拔2000公尺以上的山區可能下雪，可能使山路變得危險。
 IELTS P4 S2: Meanwhile, long swells are expected along the east coast on Sunday, posing a risk to anyone near the shore.
