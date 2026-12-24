@@ -1,0 +1,195 @@
+{
+ "date": "2026-12-24",
+ "items": {
+  "2026-12-24": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "The Supreme Court has struck down the Government's plan to abolish the triple lock.",
+     "The Dáil has voted to hold a referendum on Irish neutrality.",
+     "The President has asked the Supreme Court to decide whether a key part of the triple lock bill is constitutional.",
+     "The Government has withdrawn the Defence (Amendment) Bill 2026 after opposition protests."
+    ],
+    "a": 2,
+    "exp": "The passage opens by stating that the President \"has referred a central provision of the Government's bill to abolish the 'triple lock' to the Supreme Court, which must now determine whether it is consistent with the Constitution\"."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about the consequences of the court's decision?",
+    "opts": [
+     "If section 21 is upheld, opponents will lose the chance to challenge it in court later.",
+     "If section 21 is upheld, a referendum on neutrality will automatically follow.",
+     "The court is more likely to strike the provision down because most past referrals failed.",
+     "The Attorney General will argue that the provision is unconstitutional."
+    ],
+    "a": 0,
+    "exp": "The passage says \"should the provision be upheld, it would be permanently protected from subsequent constitutional challenges\", so a favourable ruling would close off future legal challenges. Past results were mixed (\"nine bills were upheld and seven were found unconstitutional\")."
+   },
+   {
+    "type": "tone",
+    "q": "How does the writer present the President's decision?",
+    "opts": [
+     "As a reckless move that will damage Ireland's relations with the UN.",
+     "As a victory for the Government's position on peacekeeping.",
+     "As a predictable formality with no real legal significance.",
+     "In a largely neutral, factual way, while noting that it is rare and that she had opposed abolition as a TD."
+    ],
+    "a": 3,
+    "exp": "The writer reports facts without judgement, adding context such as \"This represents only the 17th referral in the history of the State\" and \"Notably, Ms Connolly had opposed abolition during her time as a TD\"."
+   }
+  ],
+  "2026-12-24-2": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "Irish households now pay less for electricity than the European average.",
+     "The number of households behind on energy bills has risen, and prices are likely to stay under pressure.",
+     "The CRU has ordered suppliers to cancel customers' electricity debts.",
+     "Gas arrears have fallen while electricity arrears have risen."
+    ],
+    "a": 1,
+    "exp": "The passage reports that \"Approximately 320,000 households are currently in arrears\", a \"year-on-year increase of approximately 6%\", and ends by warning that \"prices remain vulnerable to sudden spikes\"."
+   },
+   {
+    "type": "infer",
+    "q": "Why does the passage suggest that electricity prices in Ireland depend heavily on gas?",
+    "opts": [
+     "Because Flogas is the only supplier of electricity in Ireland.",
+     "Because gas arrears are higher than electricity arrears.",
+     "Because the EU sets a single price for gas and electricity.",
+     "Because gas generates about half of Ireland's electricity, so changes in gas costs feed into electricity bills."
+    ],
+    "a": 3,
+    "exp": "The passage states: \"Since gas generates approximately half of the electricity in Ireland, and EU gas reserves are lower than usual, prices remain vulnerable to sudden spikes.\""
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer mention that arrears peaked in May?",
+    "opts": [
+     "To show that arrears tend to rise after customers receive their winter bills.",
+     "To prove that the October figure is the highest ever recorded.",
+     "To suggest that arrears have now disappeared.",
+     "To explain why Flogas is raising prices in January."
+    ],
+    "a": 0,
+    "exp": "The passage notes that arrears \"reached their highest level in May, at 328,273, when numerous customers had received their final winter bills\", linking the peak to winter bills."
+   }
+  ],
+  "2026-12-24-3": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "Universities in Dublin and Galway have finished building 1,531 new student beds.",
+     "Students are being told to live with their parents to save money.",
+     "The State will pay the full cost of new student housing on three campuses.",
+     "The State is inviting private developers to build over 1,500 student beds, as many students struggle to find housing."
+    ],
+    "a": 3,
+    "exp": "The passage opens by saying \"The State is seeking private developers to construct more than 1,500 additional student beds in Dublin and Galway\", and later describes \"the severity of the situation\" shown by a student survey."
+   },
+   {
+    "type": "infer",
+    "q": "Why does the State want universities to partner with private developers?",
+    "opts": [
+     "Because universities have no land available for building.",
+     "Because rising building costs have made it hard for universities to build on their own at affordable rents.",
+     "Because the survey showed that students prefer private landlords.",
+     "Because the e-tenders platform only accepts private companies."
+    ],
+    "a": 1,
+    "exp": "The passage explains that \"Escalating construction costs have stalled numerous on-campus developments, since universities are unable to build while maintaining affordable rents\", and the State \"will not provide any direct financial investment\" but \"aims to facilitate partnerships\"."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer include details from the student survey?",
+    "opts": [
+     "To argue that the beds should be built in Cork instead.",
+     "To show that most students already live in student accommodation.",
+     "To illustrate how serious the student accommodation shortage is.",
+     "To criticise the minister for starting the process too late."
+    ],
+    "a": 2,
+    "exp": "The writer introduces the survey with \"The severity of the situation was illustrated by a survey\", noting that only 19% live in student accommodation and some students were \"sleeping in cars, tents or emergency homeless accommodation\"."
+   }
+  ],
+  "2026-12-24-4": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "The minister is planning a new funding model that links extra university money to national priorities such as AI.",
+     "The Government has cut university funding by €250 million.",
+     "Universities will be forced to make staff redundant to fund AI courses.",
+     "The humanities will lose all State funding under the new plan."
+    ],
+    "a": 0,
+    "exp": "The passage begins: \"Universities may be allocated additional funding if they deliver on 'national priorities', such as courses in artificial intelligence (AI), according to proposals being developed by Minister for Higher Education James Lawless.\""
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about the 2022 funding commitment?",
+    "opts": [
+     "It has been fully delivered ahead of schedule.",
+     "It was replaced by the new public pay agreement.",
+     "It has not been fully met, since this year's allocation was well below the promised amount.",
+     "It was intended only for healthcare places."
+    ],
+    "a": 2,
+    "exp": "The passage says \"Although a 2022 plan committed an additional €25 million per year, only €10 million was allocated this year\", showing the promise was not kept in full."
+   },
+   {
+    "type": "tone",
+    "q": "How does the minister's position on the humanities come across?",
+    "opts": [
+     "Dismissive, as he sees them as less important than AI.",
+     "Reassuring, as he says safeguards for them would be essential.",
+     "Uncertain, as he refuses to comment on them.",
+     "Hostile, as he plans to close humanities departments."
+    ],
+    "a": 1,
+    "exp": "The passage reports that \"the minister stated that he would not mandate redundancies and that safeguards for the humanities would be essential\"."
+   }
+  ],
+  "2026-12-24-world": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "Russia and Ukraine have signed a permanent peace agreement.",
+     "A temporary Christmas truce between Russia and Ukraine has begun, though doubts remain about whether it will hold or be extended.",
+     "Ukraine has rejected Russia's offer of a holiday ceasefire.",
+     "The UN has taken control of the ceasefire in Ukraine."
+    ],
+    "a": 1,
+    "exp": "The passage says \"A 48-hour Christmas truce between Russia and Ukraine took effect late on Wednesday\", but notes Russian observance \"would be contingent upon Ukrainian compliance\" and Zelensky \"expressed doubt that Moscow would accept\" an extension."
+   },
+   {
+    "type": "infer",
+    "q": "Why are the later truce dates in January likely to be significant?",
+    "opts": [
+     "Because Ukraine asked for a pause on New Year's Day only.",
+     "Because the US elections take place in early January.",
+     "Because the UN Secretary-General leaves office on 8 January.",
+     "Because 6 to 8 January is when Orthodox Christians celebrate Christmas."
+    ],
+    "a": 3,
+    "exp": "The passage states that subsequent truces are scheduled \"from 6 to 8 January, when Orthodox Christians celebrate Christmas\"."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer mention the strikes on Kyiv just before the truce?",
+    "opts": [
+     "To prove that Ukraine broke the truce first.",
+     "To show that the truce had already been cancelled.",
+     "To highlight the contrast between the violence before the pause and the hope for a ceasefire.",
+     "To explain why the US President opposed the truce."
+    ],
+    "a": 2,
+    "exp": "The writer notes that \"The pause was preceded by almost a full day of Russian missile and drone strikes on Kyiv and other cities\", which \"resulted in more than a dozen fatalities\", contrasting with the hope expressed for \"a sustainable ceasefire\"."
+   }
+  ]
+ }
+}
