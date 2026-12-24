@@ -15,3 +15,4 @@
 2026-12-22 | holiday | Santa Claus comes from Dutch Sinterklaas (Saint Nicholas); first printed in a New York newspaper in 1773
 2026-12-23 | holiday | Why the turkey bird is named after Turkey (mix-up with guinea fowl sold by Turkish traders); in Turkey it is hindi, in French dinde
 2026-12-24 | holiday | Why it is called Christmas Eve: eve is an old short form of evening (Old English aefen, even); church day began at sunset; Irish candle in the window; Halloween = All Hallows' Even
+2026-12-25 | holiday | Why plum pudding has no plums: plum once meant any dried fruit; prunes replaced by raisins but the name stayed; plum cake too; pudding set alight with brandy
