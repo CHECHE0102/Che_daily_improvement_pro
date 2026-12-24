@@ -1,0 +1,58 @@
+{
+ "date": "2026-12-24",
+ "time": "16:00",
+ "topic": "I forgot my keys at home → I left my keys at home (forget vs leave with a place; opening B)",
+ "kind": "english",
+ "chip": "別再說錯",
+ "music": "pzLofi",
+ "sources": [
+  "https://dictionary.cambridge.org/grammar/british-grammar/forget-or-leave"
+ ],
+ "lines": [
+  {
+   "en": "Oh no! I forgot my keys at home! Wait, forgot at home? Something's not right.",
+   "zh": "「I forgot my keys at home!」……forgot 加地點，<b>怪怪的</b>？",
+   "key": [
+    "right"
+   ],
+   "art": "(t, L, H) => { const u = H.pop(t, H.wt(L, 'right') - .1); return H.spot(1) + H.at(320, H.CY + 200, 0.62, H.person(t, {shirt:'var(--sky)', hair:'#2B2B2B', mouth:'o', wave:true})) + H.at(770, H.CY + 200, 0.62, H.person(t, {shirt:'#E8A33D', hair:'#7A4A2A', mouth:'o'})) + H.bubble('I forgot my keys at home!', H.C, H.CY - 340, 1, 52) + H.pill('forgot … at home??', 700, H.CY - 100, u, 56, '#fff'); }"
+  },
+  {
+   "en": "When you say the place, use leave. I left my keys at home.",
+   "zh": "有說地點就用 leave：<b>I left my keys at home.</b>",
+   "key": [
+    "leave",
+    "left"
+   ],
+   "art": "(t, L, H) => { const u = H.cl((t - .15) / .4, 0, 1); return H.spot(1) + H.pill('forgot … at home', H.C, H.CY - 300, 1, 66, '#fff') + H.cross(H.C, H.CY - 300, 90, u) + H.pill('I left my keys at home.', H.C, H.CY - 40, H.pop(t, H.wt(L, 'left') - .2), 60); }"
+  },
+  {
+   "en": "No place? Then forget is fine. I forgot my keys.",
+   "zh": "沒說地點，用 forget 就可以：<b>I forgot my keys.</b>",
+   "key": [
+    "fine"
+   ],
+   "art": "(t, L, H) => { return H.spot(1) + H.pill('I forgot my keys.', H.C, H.CY - 200, H.pop(t, H.wt(L, 'fine') - .2), 66) + H.tick(H.C + 390, H.CY - 200, H.pop(t, H.wt(L, 'fine') + .2) * .7); }"
+  },
+  {
+   "en": "Follow for the next one!",
+   "zh": "<b>追蹤</b>，下一個更好用！",
+   "key": [
+    "Follow"
+   ],
+   "art": "(t, L, H) => { return H.spot(1) + H.at(540, H.CY + 150, 0.8, H.person(t, {shirt:'#E8A33D', hair:'#7A4A2A', mouth:'smile', wave:true})) + H.bubble('Follow for the next one!', H.C, H.CY - 330, H.pop(t, .1), 64); }"
+  }
+ ],
+ "outro": {
+  "en": "Tap the first link on our channel page to play a daily English quiz!",
+  "zh": "點<b>頻道首頁第一個連結</b>，每天玩英文題！",
+  "key": [
+   "first",
+   "link"
+  ],
+  "art": "(t, L, H) => { const s = H.pop(t, 0, .5), u = H.fade(t, .3, .4), v = H.pop(t, H.wt(L, 'link') - .1); return H.spot(1) + H.at(H.C, H.CY - 200, .56 * s, H.phone(1, `<rect x='-150' y='-300' width='300' height='70' rx='20' fill='#14473A'/><rect x='-150' y='-190' width='300' height='110' rx='22' fill='#fff' stroke='#1B2421' stroke-width='6'/><rect x='-150' y='-50' width='300' height='90' rx='22' fill='#F2C230'/><rect x='-150' y='70' width='300' height='90' rx='22' fill='#fff' stroke='#1B2421' stroke-width='6'/><rect x='-150' y='190' width='300' height='90' rx='22' fill='#fff' stroke='#1B2421' stroke-width='6'/>`)) + H.pill('🔗 binbindaily.com', H.C, H.CY + 290, v, 72) + `<g opacity='${u}'>${H.text('Channel page → first link', H.C, H.CY + 450, 52)}</g>`; }"
+ },
+ "caption": "🔑 鑰匙忘在家，你會說 I forgot my keys at home 嗎？\n\n說出「忘在哪裡」的時候，英文用 leave，不用 forget！\n✅ I left my keys at home. 我把鑰匙忘在家裡\n✅ I forgot my keys. 我忘了帶鑰匙（沒說地點可以用 forget）\n❌ I forgot my keys at home.\n\n想每天玩一題英文？點頻道首頁的 binbindaily.com 👆",
+ "yt_title": "鑰匙忘在家不是 I forgot my keys at home！要用這個字 🔑 #Shorts",
+ "hashtags": "#英文 #英文學習 #常見錯誤 #英文口說 #打工度假 #遊學 #LearnEnglish #BinBinDaily"
+}
