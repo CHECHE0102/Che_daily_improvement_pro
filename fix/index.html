@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>BinBin 別再說錯 · 一題英文</title>
+<meta name="description" content="BinBin 別再說錯：一分鐘一題，常見英文錯誤馬上改。">
+<meta name="theme-color" content="#123A31">
+<link rel="icon" href="../icon-192.png">
+<style>
+:root{--bg:#123A31;--card:#FFFFFF;--ink:#18221F;--muted:#5B6A66;--gorse:#F2C230;--good:#2E8B57;--good-soft:#DDF1E4;--bad:#C0443B;--bad-soft:#F7DEDB;
+  --f:system-ui,-apple-system,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:#fff;font-family:var(--f);-webkit-tap-highlight-color:transparent}
+main{max-width:460px;margin:0 auto;padding:20px 16px calc(28px + env(safe-area-inset-bottom));min-height:100svh;display:flex;flex-direction:column;gap:14px}
+.top{display:flex;align-items:center;justify-content:space-between}
+.chip{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.1);border-radius:999px;padding:5px 12px 5px 5px;font-weight:700;font-size:15px}
+.chip img{width:30px;height:30px;border-radius:50%;object-fit:cover;background:#fff}
+.lang{background:none;border:1px solid rgba(255,255,255,.35);color:#fff;border-radius:999px;padding:6px 12px;font:inherit;font-size:14px}
+.card{background:var(--card);color:var(--ink);border-radius:18px;padding:20px 18px;box-shadow:0 6px 24px rgba(0,0,0,.18)}
+.scene{font-size:18px;font-weight:700;line-height:1.45;margin:0 0 16px}
+.opts{display:flex;flex-direction:column;gap:10px}
+.opt{display:flex;align-items:center;gap:10px;width:100%;text-align:left;font:inherit;font-size:18px;font-weight:600;color:var(--ink);background:#fff;border:2px solid #D3DCD8;border-radius:14px;padding:14px;cursor:pointer;touch-action:manipulation}
+.opt .mk{flex:none;width:28px;height:28px;border-radius:50%;border:2px solid #C7D1CD;display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:800}
+.opt.ok{border-color:var(--good);background:var(--good-soft)}
+.opt.ok .mk{border-color:var(--good);background:var(--good);color:#fff}
+.opt.no{border-color:var(--bad);background:var(--bad-soft)}
+.opt.no .mk{border-color:var(--bad);background:var(--bad);color:#fff}
+.opt:disabled{cursor:default}
+.res{margin-top:16px;display:none}
+.res.show{display:block}
+.res h2{margin:0 0 6px;font-size:20px}
+.res p{margin:0;font-size:16px;line-height:1.6;color:var(--ink)}
+.btns{display:flex;flex-direction:column;gap:10px}
+[hidden]{display:none!important}
+.btn{display:block;text-align:center;text-decoration:none;font:inherit;font-size:17px;font-weight:800;border-radius:14px;padding:15px;border:0;cursor:pointer;touch-action:manipulation}
+.btn.main{background:var(--gorse);color:#18221F}
+.btn.sub{background:rgba(255,255,255,.12);color:#fff}
+.note{font-size:13px;color:rgba(255,255,255,.7);text-align:center;margin:0}
+.count{font-size:13px;color:var(--muted);margin:0 0 6px}
+</style>
+</head>
+<body>
+<main>
+  <div class="top"><span class="chip"><img src="../assets/binbin-head.webp" alt="">BinBin <span id="tag">別再說錯</span></span><button class="lang" id="lang" type="button">EN</button></div>
+  <section class="card" aria-live="polite">
+    <p class="count" id="count"></p>
+    <p class="scene" id="scene"></p>
+    <div class="opts" id="opts" role="group"></div>
+    <div class="res" id="res"><h2 id="resT"></h2><p id="why"></p></div>
+  </section>
+  <div class="btns">
+    <button class="btn main" id="next" type="button" hidden></button>
+    <a class="btn sub" id="play" href="../"></a>
+  </div>
+  <p class="note" id="note"></p>
+</main>
+<script>
+(function(){
+  const P=new URLSearchParams(location.search);
+  const SRC=(P.get("src")||"fix").replace(/[^a-z0-9-]/gi,"").slice(0,20)||"fix";
+  let L=P.get("lang")||((navigator.languages||[navigator.language||""]).some(l=>/^zh/i.test(l))?"zh":"en");
+  if(L!=="zh") L="en";
+  const TX={
+    zh:{tag:"別再說錯",count:(i,n)=>`第 ${i} 題，共 ${n} 題`,ok:"答對了！",no:"差一點！",play:"每天玩英文題 → BinBin",next:"再來一題",done:"全部答完了！",note:"不用註冊，直接玩。",lang:"EN"},
+    en:{tag:"Fix it!",count:(i,n)=>`Question ${i} of ${n}`,ok:"Correct!",no:"Not quite!",play:"Play a daily English quiz → BinBin",next:"Next question",done:"You've done them all!",note:"No sign-up needed.",lang:"中文"}
+  };
+  const $=id=>document.getElementById(id);
+  let Q=[],order=[],pos=0;
+  const today=new Date().toLocaleDateString("en-CA",{timeZone:"Europe/Dublin"});
+  function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+  function texts(){const t=TX[L];document.documentElement.lang=L==="zh"?"zh-Hant":"en";$("tag").textContent=t.tag;$("lang").textContent=t.lang;$("play").textContent=t.play;$("note").textContent=t.note;
+    const u=new URL("../",location.href);u.searchParams.set("src",SRC);$("play").href=u.pathname+u.search}
+  function show(){
+    const t=TX[L],q=Q[order[pos]];
+    $("count").textContent=t.count(pos+1,order.length);
+    $("scene").textContent=q.scene[L];
+    $("res").classList.remove("show");$("next").hidden=true;
+    const box=$("opts");box.innerHTML="";
+    shuffle(q.opts.map((s,i)=>i)).forEach((i,k)=>{
+      const b=document.createElement("button");b.type="button";b.className="opt";
+      b.innerHTML=`<span class="mk" aria-hidden="true">${"AB"[k]}</span><span></span>`;b.lastChild.textContent=q.opts[i];
+      b.onclick=()=>answer(i,b);box.appendChild(b)});
+  }
+  function answer(i,btn){
+    const t=TX[L],q=Q[order[pos]],good=i===q.ok;
+    [...$("opts").children].forEach(b=>b.disabled=true);
+    [...$("opts").children].forEach(b=>{if(b.lastChild.textContent===q.opts[q.ok]){b.classList.add("ok");b.firstChild.textContent="✓"}});
+    if(!good){btn.classList.add("no");btn.firstChild.textContent="✗"}
+    $("resT").textContent=good?t.ok:t.no;$("resT").style.color=good?"var(--good)":"var(--bad)";
+    $("why").textContent=q.why[L];$("res").classList.add("show");
+    $("next").textContent=pos+1<order.length?t.next:t.done;$("next").disabled=pos+1>=order.length;
+    $("next").hidden=pos+1>=order.length;
+  }
+  $("next").onclick=()=>{if(pos+1<order.length){pos++;show();scrollTo(0,0)}};
+  $("lang").onclick=()=>{L=L==="zh"?"en":"zh";texts();if(Q.length)show();};
+  texts();
+  fetch("questions.json",{cache:"no-cache"}).then(r=>r.json()).then(all=>{
+    Q=all.filter(q=>q.date<=today).sort((a,b)=>b.date.localeCompare(a.date));
+    if(!Q.length) Q=all;
+    const want=(P.get("id")||"").toUpperCase();
+    let first=Math.max(0,Q.findIndex(q=>q.id===want));
+    order=[first,...Q.map((q,i)=>i).filter(i=>i!==first)];
+    show();
+  }).catch(()=>{$("scene").textContent=L==="zh"?"題目載入失敗，請重新整理。":"Couldn't load the question. Please refresh."});
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+name: Preview fix quiz (Cloudflare preview, not production)
+# Trial-only: deploys THIS branch to a Cloudflare Pages *preview* alias (fix-quiz.binbin-daily.pages.dev).
+# Production stays on main. Remove this file before merging the PR.
+on:
+  push:
+    branches: ['claude/fix-quiz-entry']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: preview-fix-quiz
+  cancel-in-progress: true
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Deploy this branch as a Cloudflare Pages preview
+        run: |
+          mkdir -p /tmp/site
+          rsync -a --exclude .git --exclude .github --exclude tools --exclude functions --exclude art-requests ./ /tmp/site/
+          npx -y wrangler@3 pages deploy /tmp/site --project-name=binbin-daily --branch=fix-quiz --commit-dirty=true
