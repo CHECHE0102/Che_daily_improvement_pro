@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-24",
+ "article": "2026-12-24-2",
+ "region": "IE",
+ "hosts": ["niamh", "tunde"],
+ "title": "WHY CAN'T WE PAY?",
+ "titleZh": "為什麼繳不出電費？",
+ "summaryZh": "近32萬戶家庭拖欠電費，約每七戶一戶，平均欠505歐元；電價持續上漲，Flogas一月中再漲14%。",
+ "lines": [
+  {"who": "A", "scene": 0, "en": "Almost three hundred and twenty thousand Irish homes are behind on their electricity bills.",
+   "zh": "愛爾蘭將近 32 萬戶家庭拖欠電費。", "key": ["thousand", "behind", "bills"]},
+  {"who": "B", "scene": 1, "en": "That many? What share is that?", "zh": "這麼多？佔多少比例？", "key": ["share"]},
+  {"who": "A", "scene": 1, "en": "About one in seven. That's six percent more than last year.",
+   "zh": "大約每七戶就有一戶，比去年多了 6%。", "key": ["seven", "six", "percent"]},
+  {"who": "B", "scene": 2, "en": "How much do they owe?", "zh": "他們欠多少錢？", "key": ["owe"]},
+  {"who": "A", "scene": 2, "en": "Five hundred and five euro on average. Gas customers owe about one hundred and eighty-eight.",
+   "zh": "平均欠 505 歐元。瓦斯用戶平均欠大約 188 歐元。", "key": ["average", "Gas"]},
+  {"who": "B", "scene": 3, "en": "Why are bills so hard to pay?", "zh": "為什麼帳單這麼難繳？", "key": ["hard", "pay"]},
+  {"who": "A", "scene": 3, "en": "Prices rose eight to eleven percent this summer, linked to the war between the US and Iran.",
+   "zh": "今年夏天電價漲了 8% 到 11%，和美伊戰爭有關。", "key": ["rose", "war"]},
+  {"who": "A", "scene": 3, "en": "Gas makes about half of Ireland's electricity, and EU gas storage is low.",
+   "zh": "愛爾蘭大約一半的電靠天然氣發電，而歐盟的天然氣存量偏低。", "key": ["half", "storage", "low"]},
+  {"who": "A", "scene": 4, "en": "Irish homes already pay the highest electricity prices in the EU.",
+   "zh": "愛爾蘭家庭的電價本來就是歐盟最高。", "key": ["highest", "prices"]},
+  {"who": "B", "scene": 5, "en": "So what happens next?", "zh": "那接下來呢？", "key": ["next"]},
+  {"who": "A", "scene": 5, "en": "Flogas will raise electricity and gas prices by fourteen percent from mid-January.",
+   "zh": "Flogas 從一月中起，電費和瓦斯費要漲 14%。", "key": ["raise", "fourteen", "percent"]}
+ ],
+ "scenes": [
+  {"t": "number", "icon": "bolt", "value": "320,000", "label": "HOMES BEHIND ON BILLS", "at": "thousand"},
+  {"t": "grid", "icon": "house", "label": "1 IN 7 HOMES", "n": 14, "at": "seven"},
+  {"t": "compare", "items": [{"label": "ELECTRICITY", "value": 505, "text": "€505"}, {"label": "GAS", "value": 188, "text": "€188"}], "highlight": 0, "at": "average"},
+  {"t": "list", "items": [
+    {"icon": "up", "text": "SUMMER: +8–11%", "at": "rose"},
+    {"icon": "fire", "text": "GAS MAKES HALF", "at": "half"},
+    {"icon": "warning", "text": "EU STORAGE LOW", "at": "storage"}], "at": "rose"},
+  {"t": "price", "icon": "euro", "amount": "€1,650", "unit": "/YEAR", "note": "歐盟最貴，比平均高38%", "at": "highest"},
+  {"t": "number", "icon": "calendar", "value": "+14%", "label": "FLOGAS FROM MID-JAN", "at": "fourteen"}
+ ],
+ "vocab": [["behind on bills", "拖欠帳單"], ["owe", "欠（錢）"], ["on average", "平均"], ["storage", "儲存量"]]
+}
