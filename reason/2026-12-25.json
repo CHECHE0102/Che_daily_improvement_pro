@@ -1,195 +1,309 @@
 {
- "date": "2026-12-25",
- "items": {
-  "2026-12-25": [
-   {
-    "type": "main",
-    "q": "What is the main idea of the passage?",
-    "opts": [
-     "A Galway resident with dual citizenship has been jailed in Russia over online messages critical of the war in Ukraine.",
-     "An Irish engineering firm has been accused by Russia of supporting terrorism.",
-     "The Irish Government has secured the release of a citizen detained in Chelyabinsk.",
-     "A Ukrainian woman has been convicted in Russia for posting messages in a Telegram chat."
+  "date": "2026-12-25",
+  "items": {
+    "2026-12-25": [
+      {
+        "type": "main",
+        "q": "What is the main idea of the passage?",
+        "opts": [
+          "A Galway resident with dual citizenship has been jailed in Russia over online messages critical of the war in Ukraine.",
+          "An Irish engineering firm has been accused by Russia of supporting terrorism.",
+          "The Irish Government has secured the release of a citizen detained in Chelyabinsk.",
+          "A Ukrainian woman has been convicted in Russia for posting messages in a Telegram chat."
+        ],
+        "a": 0,
+        "exp": "The passage opens by reporting that a \"Russian-born resident of Co Galway\" with \"dual Irish and Russian citizenship\" was sentenced to six years in a penal colony, and later explains the messages were \"critical of Russia's occupation of Ukraine\"."
+      },
+      {
+        "type": "infer",
+        "q": "What can be inferred from Darya Petrenko's account?",
+        "opts": [
+          "She was arrested together with her husband in August 2025.",
+          "She believes her husband may have been convicted for messages he did not write.",
+          "She supports the investigator's decision to leave her statement out of the case.",
+          "She has since moved from Kharkiv to Chelyabinsk."
+        ],
+        "a": 1,
+        "exp": "She \"has sworn an affidavit stating that she wrote the messages herself\" and alleges that \"an investigator refused to include her testimony in the case file\", implying her husband was punished for her words."
+      },
+      {
+        "type": "tone",
+        "q": "What is the tone of the passage?",
+        "opts": [
+          "Openly angry at the Russian authorities.",
+          "Sympathetic and sentimental towards the family.",
+          "Factual and measured, attributing claims to named sources.",
+          "Sceptical of the wife's version of events."
+        ],
+        "a": 2,
+        "exp": "The writer reports claims through sources such as \"According to the independent outlet Mediazona\", \"Memorial confirmed\" and \"she alleges\", without adding personal judgement."
+      }
     ],
-    "a": 0,
-    "exp": "The passage opens by reporting that a \"Russian-born resident of Co Galway\" with \"dual Irish and Russian citizenship\" was sentenced to six years in a penal colony, and later explains the messages were \"critical of Russia's occupation of Ukraine\"."
-   },
-   {
-    "type": "infer",
-    "q": "What can be inferred from Darya Petrenko's account?",
-    "opts": [
-     "She was arrested together with her husband in August 2025.",
-     "She believes her husband may have been convicted for messages he did not write.",
-     "She supports the investigator's decision to leave her statement out of the case.",
-     "She has since moved from Kharkiv to Chelyabinsk."
+    "2026-12-25-2": [
+      {
+        "type": "main",
+        "q": "What is the main point of the passage?",
+        "opts": [
+          "The Coombe is building two new operating theatres to cope with higher demand.",
+          "Midwives at the Coombe are threatening to strike over the public sector pay deal.",
+          "A new master has promised to open all five theatres at the Coombe from January.",
+          "Staff shortages and tight funding are stopping the Coombe from running at full capacity while demand rises."
+        ],
+        "a": 3,
+        "exp": "The passage states the hospital \"is unable to operate all five of its operating theatres as a consequence of substantial staff shortages\", that funding leaves a deficit, and that \"demand has increased considerably\"."
+      },
+      {
+        "type": "infer",
+        "q": "Why does the passage mention that about 60 midwives on leave \"continue to be paid\"?",
+        "opts": [
+          "To suggest that the hospital is paying staff too generously.",
+          "To explain why the hospital cannot afford to hire people to cover for them.",
+          "To show that most midwives prefer to work part-time.",
+          "To argue that sick leave rules should be abolished."
+        ],
+        "a": 1,
+        "exp": "The passage says \"replacements cannot be recruited because these employees continue to be paid\", meaning their salaries still use the budget that would be needed for cover."
+      },
+      {
+        "type": "purpose",
+        "q": "Why does the writer quote Mr O'Connell saying 'We're really standing still'?",
+        "opts": [
+          "To sum up his view that the hospital cannot make progress despite rising demand.",
+          "To show that he is happy with the hospital's current performance.",
+          "To announce that the postnatal ward will close in January.",
+          "To criticise Dr Hugh Dónal O'Connor, who will replace him."
+        ],
+        "a": 0,
+        "exp": "The quote follows the points that referrals \"have risen by 30%\" while funding \"prevented the introduction of any new initiatives\", so it captures the hospital's inability to move forward."
+      }
     ],
-    "a": 1,
-    "exp": "She \"has sworn an affidavit stating that she wrote the messages herself\" and alleges that \"an investigator refused to include her testimony in the case file\", implying her husband was punished for her words."
-   },
-   {
-    "type": "tone",
-    "q": "What is the tone of the passage?",
-    "opts": [
-     "Openly angry at the Russian authorities.",
-     "Sympathetic and sentimental towards the family.",
-     "Factual and measured, attributing claims to named sources.",
-     "Sceptical of the wife's version of events."
+    "2026-12-25-3": [
+      {
+        "type": "main",
+        "q": "What is the passage mainly about?",
+        "opts": [
+          "A new MMR vaccine that the HSE has introduced in Cork.",
+          "The closure of GP surgeries in west Cork because of a measles outbreak.",
+          "A measles alert in Clonakilty and the HSE's advice to people who may have been exposed.",
+          "A rise in measles deaths among infants in Ireland."
+        ],
+        "a": 2,
+        "exp": "The passage reports that \"The HSE has issued a measles alert for Clonakilty\" and then sets out symptoms and advice for those \"in the Clonakilty area between 13 and 18 December\"."
+      },
+      {
+        "type": "infer",
+        "q": "Why are people with symptoms asked to telephone before visiting a GP or emergency department?",
+        "opts": [
+          "Because GP surgeries in the area are closed over Christmas.",
+          "Because an arriving patient could infect others unless staff are prepared in advance.",
+          "Because the HSE wants to count the number of cases by phone.",
+          "Because the MMR vaccine can only be booked by telephone."
+        ],
+        "a": 1,
+        "exp": "Dr Cotter says people should phone ahead \"so that staff can implement measures to prevent further transmission\", and the passage adds that measles \"is highly infectious\"."
+      },
+      {
+        "type": "purpose",
+        "q": "What is the main purpose of the passage?",
+        "opts": [
+          "To inform the public of a risk and tell them what steps to take.",
+          "To criticise the HSE for responding slowly to the outbreak.",
+          "To compare the Cork outbreak with outbreaks in other countries.",
+          "To persuade readers that measles is not a serious illness."
+        ],
+        "a": 0,
+        "exp": "Most of the passage gives practical guidance: people \"are therefore advised to monitor themselves for symptoms\", \"to remain at home and to isolate\", and to rely on \"two doses of the MMR vaccine\"."
+      }
     ],
-    "a": 2,
-    "exp": "The writer reports claims through sources such as \"According to the independent outlet Mediazona\", \"Memorial confirmed\" and \"she alleges\", without adding personal judgement."
-   }
-  ],
-  "2026-12-25-2": [
-   {
-    "type": "main",
-    "q": "What is the main point of the passage?",
-    "opts": [
-     "The Coombe is building two new operating theatres to cope with higher demand.",
-     "Midwives at the Coombe are threatening to strike over the public sector pay deal.",
-     "A new master has promised to open all five theatres at the Coombe from January.",
-     "Staff shortages and tight funding are stopping the Coombe from running at full capacity while demand rises."
+    "2026-12-25-4": [
+      {
+        "type": "main",
+        "q": "What is the main idea of the passage?",
+        "opts": [
+          "Siro has been fined by ComReg for raising broadband prices.",
+          "The EU has banned the use of electricity networks for broadband cables.",
+          "Developers have agreed to pay €2,500 per house for new fibre infrastructure.",
+          "ComReg is investigating whether Siro and ESB are blocking rival broadband providers from new housing estates."
+        ],
+        "a": 3,
+        "exp": "The passage opens by saying ComReg \"has initiated a competition law investigation into Siro and ESB concerning suspected practices that could restrict rival operators from providing fibre broadband in new housing developments\"."
+      },
+      {
+        "type": "infer",
+        "q": "Why might residents of new estates face \"substantial upgrade costs\" when changing provider?",
+        "opts": [
+          "Because ESB charges a monthly fee for every electricity connection.",
+          "Because Vodafone does not offer broadband in new estates.",
+          "Because their homes may have no separate infrastructure that rival operators can use.",
+          "Because the Department of Communications has raised broadband taxes."
+        ],
+        "a": 2,
+        "exp": "OpenPort uses the electricity network, \"eliminating the need for separate underground infrastructure\", so competitors warned this could prevent them \"reaching new estates\" without costly new work."
+      },
+      {
+        "type": "tone",
+        "q": "How does the writer present the dispute between Siro and its competitors?",
+        "opts": [
+          "Neutrally, giving the views of both sides.",
+          "Strongly in favour of Siro's position.",
+          "Strongly in favour of Eir and Virgin Media.",
+          "Humorously, mocking all the companies involved."
+        ],
+        "a": 0,
+        "exp": "The writer reports the rivals' warning of a \"digital bottleneck\" and also Siro's reply that the allegations are \"baseless\" and that competition \"had reduced costs\", without taking sides."
+      }
     ],
-    "a": 3,
-    "exp": "The passage states the hospital \"is unable to operate all five of its operating theatres as a consequence of substantial staff shortages\", that funding leaves a deficit, and that \"demand has increased considerably\"."
-   },
-   {
-    "type": "infer",
-    "q": "Why does the passage mention that about 60 midwives on leave \"continue to be paid\"?",
-    "opts": [
-     "To suggest that the hospital is paying staff too generously.",
-     "To explain why the hospital cannot afford to hire people to cover for them.",
-     "To show that most midwives prefer to work part-time.",
-     "To argue that sick leave rules should be abolished."
+    "2026-12-25-world": [
+      {
+        "type": "main",
+        "q": "What is the main point of the passage?",
+        "opts": [
+          "Peru's president has travelled to the US to ask for disaster aid.",
+          "A landslide in southern Peru, linked to El Niño rains, has killed at least 64 people.",
+          "Heavy rainfall has closed the border between Peru and Bolivia.",
+          "Rescue teams have found all the people missing after the Huancavelica landslide."
+        ],
+        "a": 1,
+        "exp": "The passage opens: \"A severe landslide in southern Peru has resulted in at least 64 deaths\", and authorities \"attributed the disaster to exceptionally heavy rainfall associated with El Niño\"."
+      },
+      {
+        "type": "infer",
+        "q": "What can be inferred about the death toll?",
+        "opts": [
+          "It is final and will not change.",
+          "It has fallen since the first reports.",
+          "It may rise further, since people were reported missing and the search was continuing.",
+          "It includes the 25 deaths in Huancavelica."
+        ],
+        "a": 2,
+        "exp": "The toll rose \"from the 54 fatalities confirmed the previous day\", about \"60 people were missing\", and \"rescue teams continued their search\", so more deaths may be confirmed."
+      },
+      {
+        "type": "purpose",
+        "q": "Why does the writer mention the \"more than 100 landslides\" earlier this season?",
+        "opts": [
+          "To show that the San Gabán landslide was the deadliest in Peru's history.",
+          "To suggest that Peru's roads are poorly built.",
+          "To explain why the president cancelled her US visit.",
+          "To show that this disaster is part of a wider pattern of landslides caused by the season's rains."
+        ],
+        "a": 3,
+        "exp": "The writer notes the event \"follows more than 100 landslides in Peru's mountainous regions this season\", placing it within the series linked to the powerful El Niño episode."
+      }
     ],
-    "a": 1,
-    "exp": "The passage says \"replacements cannot be recruited because these employees continue to be paid\", meaning their salaries still use the budget that would be needed for cover."
-   },
-   {
-    "type": "purpose",
-    "q": "Why does the writer quote Mr O'Connell saying 'We're really standing still'?",
-    "opts": [
-     "To sum up his view that the hospital cannot make progress despite rising demand.",
-     "To show that he is happy with the hospital's current performance.",
-     "To announce that the postnatal ward will close in January.",
-     "To criticise Dr Hugh Dónal O'Connor, who will replace him."
+    "2026-12-25-tw-1": [
+      {
+        "type": "main",
+        "q": "What is the passage mainly about?",
+        "opts": [
+          "A plan to replace wage increases with tax deductions",
+          "A package combining higher wages with wider support for households",
+          "A reform focused on helping workers save for retirement",
+          "A proposal to shift welfare decisions from the cabinet to employers"
+        ],
+        "a": 1,
+        "exp": "The opening describes measures to raise household incomes and strengthen the social safety net. The rest covers wages, family allowances, leave and tax relief."
+      },
+      {
+        "type": "infer",
+        "q": "Why might some households receive the promised support later than expected?",
+        "opts": [
+          "The minimum wage is reviewed only after employers submit their accounts.",
+          "The cabinet has agreed to postpone every measure until December.",
+          "The allowance cannot be paid until children open private bank accounts.",
+          "The legislature has not finished reviewing the central government budget."
+        ],
+        "a": 3,
+        "exp": "The last paragraph says the budget review is still ongoing and that this could affect when some measures take effect."
+      },
+      {
+        "type": "purpose",
+        "q": "Why does the writer give both the previous and the new monthly minimum wage?",
+        "opts": [
+          "To show the size of the increase using concrete figures",
+          "To show that the hourly wage will rise faster than monthly pay",
+          "To explain how the child allowance is calculated",
+          "To identify which occupations qualify for the public sector raise"
+        ],
+        "a": 0,
+        "exp": "The figures of NT$29,500 and NT$30,900 show how much the monthly minimum rises. They are separate from the figures for allowances and public sector salaries."
+      }
     ],
-    "a": 0,
-    "exp": "The quote follows the points that referrals \"have risen by 30%\" while funding \"prevented the introduction of any new initiatives\", so it captures the hospital's inability to move forward."
-   }
-  ],
-  "2026-12-25-3": [
-   {
-    "type": "main",
-    "q": "What is the passage mainly about?",
-    "opts": [
-     "A new MMR vaccine that the HSE has introduced in Cork.",
-     "The closure of GP surgeries in west Cork because of a measles outbreak.",
-     "A measles alert in Clonakilty and the HSE's advice to people who may have been exposed.",
-     "A rise in measles deaths among infants in Ireland."
+    "2026-12-25-tw-2": [
+      {
+        "type": "main",
+        "q": "What is the passage mainly about?",
+        "opts": [
+          "A final maritime boundary agreement between Japan and the Philippines",
+          "A suspension of commercial traffic off Taiwan's east coast",
+          "Taiwan's rejection of China's maritime claims and its response to a Chinese operation",
+          "Taiwan's decision to stop sending patrol vessels east of the island"
+        ],
+        "a": 2,
+        "exp": "The opening reports Taiwan's rejection of Chinese claims, and the rest describes the operation, Taiwan's monitoring response and its advice to crews."
+      },
+      {
+        "type": "infer",
+        "q": "What does the passage suggest about Taiwan's immediate response at sea?",
+        "opts": [
+          "It focused on monitoring the ships while commercial traffic continued.",
+          "It aimed to remove ships that had already entered restricted waters.",
+          "It involved suspending commercial traffic while the vessels were tracked.",
+          "It relied on merchant crews to escort the Chinese ships away."
+        ],
+        "a": 0,
+        "exp": "Taiwan deployed cutters and patrol boats to monitor the vessels. The vessels stayed outside restricted waters, and commercial shipping continued normally."
+      },
+      {
+        "type": "purpose",
+        "q": "Why does the writer mention plans for maritime boundary talks between Japan and the Philippines?",
+        "opts": [
+          "To show that Taiwan asked the two countries to hold the talks",
+          "To explain the reason Chinese state media gave for the operation",
+          "To show that the talks had already settled the boundary",
+          "To explain why Chinese vessels stopped operating off Taiwan"
+        ],
+        "a": 1,
+        "exp": "The passage presents the talks as the reason cited by Chinese state media for the operation, and notes that Chinese government ships appeared more often after the talks were announced."
+      }
     ],
-    "a": 2,
-    "exp": "The passage reports that \"The HSE has issued a measles alert for Clonakilty\" and then sets out symptoms and advice for those \"in the Clonakilty area between 13 and 18 December\"."
-   },
-   {
-    "type": "infer",
-    "q": "Why are people with symptoms asked to telephone before visiting a GP or emergency department?",
-    "opts": [
-     "Because GP surgeries in the area are closed over Christmas.",
-     "Because an arriving patient could infect others unless staff are prepared in advance.",
-     "Because the HSE wants to count the number of cases by phone.",
-     "Because the MMR vaccine can only be booked by telephone."
-    ],
-    "a": 1,
-    "exp": "Dr Cotter says people should phone ahead \"so that staff can implement measures to prevent further transmission\", and the passage adds that measles \"is highly infectious\"."
-   },
-   {
-    "type": "purpose",
-    "q": "What is the main purpose of the passage?",
-    "opts": [
-     "To inform the public of a risk and tell them what steps to take.",
-     "To criticise the HSE for responding slowly to the outbreak.",
-     "To compare the Cork outbreak with outbreaks in other countries.",
-     "To persuade readers that measles is not a serious illness."
-    ],
-    "a": 0,
-    "exp": "Most of the passage gives practical guidance: people \"are therefore advised to monitor themselves for symptoms\", \"to remain at home and to isolate\", and to rely on \"two doses of the MMR vaccine\"."
-   }
-  ],
-  "2026-12-25-4": [
-   {
-    "type": "main",
-    "q": "What is the main idea of the passage?",
-    "opts": [
-     "Siro has been fined by ComReg for raising broadband prices.",
-     "The EU has banned the use of electricity networks for broadband cables.",
-     "Developers have agreed to pay €2,500 per house for new fibre infrastructure.",
-     "ComReg is investigating whether Siro and ESB are blocking rival broadband providers from new housing estates."
-    ],
-    "a": 3,
-    "exp": "The passage opens by saying ComReg \"has initiated a competition law investigation into Siro and ESB concerning suspected practices that could restrict rival operators from providing fibre broadband in new housing developments\"."
-   },
-   {
-    "type": "infer",
-    "q": "Why might residents of new estates face \"substantial upgrade costs\" when changing provider?",
-    "opts": [
-     "Because ESB charges a monthly fee for every electricity connection.",
-     "Because Vodafone does not offer broadband in new estates.",
-     "Because their homes may have no separate infrastructure that rival operators can use.",
-     "Because the Department of Communications has raised broadband taxes."
-    ],
-    "a": 2,
-    "exp": "OpenPort uses the electricity network, \"eliminating the need for separate underground infrastructure\", so competitors warned this could prevent them \"reaching new estates\" without costly new work."
-   },
-   {
-    "type": "tone",
-    "q": "How does the writer present the dispute between Siro and its competitors?",
-    "opts": [
-     "Neutrally, giving the views of both sides.",
-     "Strongly in favour of Siro's position.",
-     "Strongly in favour of Eir and Virgin Media.",
-     "Humorously, mocking all the companies involved."
-    ],
-    "a": 0,
-    "exp": "The writer reports the rivals' warning of a \"digital bottleneck\" and also Siro's reply that the allegations are \"baseless\" and that competition \"had reduced costs\", without taking sides."
-   }
-  ],
-  "2026-12-25-world": [
-   {
-    "type": "main",
-    "q": "What is the main point of the passage?",
-    "opts": [
-     "Peru's president has travelled to the US to ask for disaster aid.",
-     "A landslide in southern Peru, linked to El Niño rains, has killed at least 64 people.",
-     "Heavy rainfall has closed the border between Peru and Bolivia.",
-     "Rescue teams have found all the people missing after the Huancavelica landslide."
-    ],
-    "a": 1,
-    "exp": "The passage opens: \"A severe landslide in southern Peru has resulted in at least 64 deaths\", and authorities \"attributed the disaster to exceptionally heavy rainfall associated with El Niño\"."
-   },
-   {
-    "type": "infer",
-    "q": "What can be inferred about the death toll?",
-    "opts": [
-     "It is final and will not change.",
-     "It has fallen since the first reports.",
-     "It may rise further, since people were reported missing and the search was continuing.",
-     "It includes the 25 deaths in Huancavelica."
-    ],
-    "a": 2,
-    "exp": "The toll rose \"from the 54 fatalities confirmed the previous day\", about \"60 people were missing\", and \"rescue teams continued their search\", so more deaths may be confirmed."
-   },
-   {
-    "type": "purpose",
-    "q": "Why does the writer mention the \"more than 100 landslides\" earlier this season?",
-    "opts": [
-     "To show that the San Gabán landslide was the deadliest in Peru's history.",
-     "To suggest that Peru's roads are poorly built.",
-     "To explain why the president cancelled her US visit.",
-     "To show that this disaster is part of a wider pattern of landslides caused by the season's rains."
-    ],
-    "a": 3,
-    "exp": "The writer notes the event \"follows more than 100 landslides in Peru's mountainous regions this season\", placing it within the series linked to the powerful El Niño episode."
-   }
-  ]
- }
+    "2026-12-25-tw-3": [
+      {
+        "type": "main",
+        "q": "Which statement best summarises the passage?",
+        "opts": [
+          "The cold air has passed, but widespread flooding is expected over the weekend.",
+          "Taiwan expects strong winds only after the weather warms on Monday.",
+          "The weather agency has lifted its alerts because the cold air stayed offshore.",
+          "A cold air mass has brought wind and low-temperature alerts, with the most severe cold expected over the weekend."
+        ],
+        "a": 3,
+        "exp": "The opening links the arrival of the air mass to both types of alert and identifies the weekend as the most severe period."
+      },
+      {
+        "type": "infer",
+        "q": "Why might people still need warm clothing after the weather improves on Monday?",
+        "opts": [
+          "The passage predicts that Monday will be the coldest day.",
+          "A further cold air mass is expected on December 31.",
+          "The wind advisory is expected to last for the rest of the winter.",
+          "The passage says that high temperatures will stay unchanged all week."
+        ],
+        "a": 1,
+        "exp": "The final paragraph contrasts the expected improvement on Monday with another cold air mass forecast for December 31."
+      },
+      {
+        "type": "purpose",
+        "q": "Why does the passage mention falling trees and loose signs?",
+        "opts": [
+          "To illustrate the hazards that make the wind advisory relevant to everyday travel",
+          "To explain how forecasters measure low temperatures",
+          "To suggest that the risk of mountain ice has ended",
+          "To explain why the next cold air mass will arrive late"
+        ],
+        "a": 0,
+        "exp": "These examples appear alongside the strong wind warning and possible transport disruption, showing the practical hazards caused by gusts."
+      }
+    ]
+  }
 }
