@@ -1,5 +1,653 @@
 # BinBin TEXT proofreading — 2026-12-25
-date: 2026-12-25 | 3 articles | read this WHOLE file, it is the complete job for today
+date: 2026-12-25 | 7 articles | read this WHOLE file, it is the complete job for today
+
+# 2026-12-25  (Ireland national)
+date: 2026-12-25 | rank: 1 | topic: 政治 | main level: B2
+file: articles/2026-12-25.json
+
+## title
+Galway Man Sentenced to Six Years in a Russian Prison Camp Over Messages About the War
+
+## summaries
+- summaryEn: A Galway man with Irish and Russian citizenship got six years in a Russian prison camp.
+- summaryZh: 住在高威20多年的愛爾蘭公民因戰爭訊息在俄羅斯被判六年。
+- summaryJa: ゴールウェイに20年以上住むアイルランド国籍の男性が、戦争に関する投稿でロシアで禁錮6年の判決を受けた。
+- summaryKo: 골웨이에 20년 넘게 살아온 아일랜드 시민이 전쟁 관련 메시지로 러시아에서 징역 6년을 선고받았다.
+- summaryEs: Un ciudadano irlandés que vive en Galway desde hace 20 años fue condenado en Rusia a seis años por mensajes sobre la guerra.
+- summaryHi: गॉलवे में 20 साल से रहने वाले एक आयरिश नागरिक को युद्ध से जुड़े संदेशों के लिए रूस में छह साल की सज़ा मिली।
+
+## sources
+- The Irish Times: https://www.irishtimes.com/ireland/2026/12/23/irish-citizen-sentenced-to-six-years-in-russian-penal-colony-for-justifying-terrorism/
+
+## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
+
+## level A2
+A2 P1 S1: A man from Co Galway has been sent to prison in Russia.
+    zh: 一名來自高威郡的男子在俄羅斯被判入獄。
+A2 P1 S2: He will spend six years in a prison camp.
+    zh: 他將在勞改營裡度過六年。
+A2 P1 S3: His name is Dmitry Simbayev, and he is 50 years old.
+    zh: 他名叫德米特里·辛巴耶夫，今年50歲。
+A2 P2 S1: Mr Simbayev was born in Russia.
+    zh: 辛巴耶夫先生在俄羅斯出生。
+A2 P2 S2: He is also an Irish citizen.
+    zh: 他也是愛爾蘭公民。
+A2 P2 S3: He lived in Claregalway, Co Galway, for more than 20 years.
+    zh: 他在高威郡的克萊爾高威住了二十多年。
+A2 P2 S4: He worked for a company in the town.
+    zh: 他在鎮上的一家公司工作。
+A2 P3 S1: In August 2025, he went to Russia to visit his family.
+    zh: 2025年8月，他回俄羅斯探望家人。
+A2 P3 S2: Police there looked at his phone.
+    zh: 當地警察查看了他的手機。
+A2 P3 S3: They found messages against Russia's war in Ukraine.
+    zh: 他們發現了反對俄羅斯在烏克蘭戰爭的訊息。
+A2 P3 S4: Then they arrested him.
+    zh: 接著他們逮捕了他。
+A2 P4 S1: A Russian court said he supported terrorism.
+    zh: 俄羅斯法院說他支持恐怖主義。
+A2 P4 S2: He also did not tell Russia that he was an Irish citizen.
+    zh: 他也沒有告訴俄羅斯自己是愛爾蘭公民。
+A2 P5 S1: His wife, Darya, is from Ukraine.
+    zh: 他的妻子達莉亞來自烏克蘭。
+A2 P5 S2: She says she wrote the messages, not him.
+    zh: 她說訊息是她寫的，不是他。
+A2 P5 S3: She wrote them after her mother died.
+    zh: 她是在母親去世後寫下那些訊息的。
+A2 P5 S4: The Irish Government says it is helping his family.
+    zh: 愛爾蘭政府表示正在協助他的家人。
+
+## level B1
+B1 P1 S1: A man who has lived in Co Galway for more than 20 years has been sentenced to six years in a prison camp in Russia.
+    zh: 一名在高威郡住了二十多年的男子，在俄羅斯被判處勞改營六年。
+B1 P1 S2: Dmitry Simbayev, 50, was born in Russia but is also an Irish citizen.
+    zh: 50歲的德米特里·辛巴耶夫在俄羅斯出生，但也是愛爾蘭公民。
+B1 P2 S1: Mr Simbayev lived in Claregalway and worked for PennEngineering, a company in the town.
+    zh: 辛巴耶夫先生住在克萊爾高威，在當地公司PennEngineering工作。
+B1 P2 S2: In August 2025, he travelled to Russia to visit his family.
+    zh: 2025年8月，他前往俄羅斯探望家人。
+B1 P2 S3: Russian police searched his mobile phone and then arrested him.
+    zh: 俄羅斯警方搜查了他的手機，隨後逮捕了他。
+B1 P2 S4: He was kept in a detention centre in Chelyabinsk, in the south of Russia.
+    zh: 他被關押在俄羅斯南部車里雅賓斯克的一處拘留中心。
+B1 P3 S1: The police said they found messages that criticised Russia's war in Ukraine.
+    zh: 警方說，他們發現了批評俄羅斯在烏克蘭戰爭的訊息。
+B1 P3 S2: The messages were written in an open chat on the app Telegram between January and May 2024.
+    zh: 這些訊息是在2024年1月到5月間，寫在Telegram應用程式的一個公開聊天室裡。
+B1 P4 S1: A Russian court found him guilty of publicly supporting terrorism and calling for extremist activity.
+    zh: 俄羅斯法院判定他公開支持恐怖主義並號召極端主義活動罪名成立。
+B1 P4 S2: He was also punished because he did not tell the Russian authorities that he had become an Irish citizen.
+    zh: 他也因為沒有告知俄羅斯當局自己已成為愛爾蘭公民而受罰。
+B1 P4 S3: Memorial, a group that follows the cases of political prisoners, confirmed that the case was about him.
+    zh: 關注政治犯案件的團體「紀念」證實此案指的就是他。
+B1 P5 S1: His wife, Darya Petrenko, is from Kharkiv in Ukraine.
+    zh: 他的妻子達莉亞·彼得連科來自烏克蘭哈爾科夫。
+B1 P5 S2: She moved to Ireland after Russia invaded Ukraine in 2022, and the couple married in 2023.
+    zh: 2022年俄羅斯入侵烏克蘭後她搬到愛爾蘭，兩人在2023年結婚。
+B1 P5 S3: She has signed a legal statement saying that she wrote the messages herself.
+    zh: 她簽署了一份法律聲明，表示那些訊息是她自己寫的。
+B1 P5 S4: She says she wrote them while she was grieving for her mother, who died of a heart attack.
+    zh: 她說，那是她在為死於心臟病發作的母親悲傷時寫的。
+B1 P5 S5: Ms Petrenko says an investigator refused to add her statement to the case.
+    zh: 彼得連科女士說，一名調查人員拒絕把她的聲明加入案件。
+B1 P6 S1: Last year, the Minister for Foreign Affairs, Helen McEntee, said the Government was giving consular help.
+    zh: 去年，外交部長海倫·麥肯蒂表示政府正在提供領事協助。
+B1 P6 S2: A special officer is working with the family and giving them support and advice.
+    zh: 一名專責官員正與家屬合作，提供支持與建議。
+
+## level B2
+B2 P1 S1: A Russian-born man who has lived in Co Galway for more than two decades has been sentenced to six years in a Russian penal colony.
+    zh: 一名在高威郡住了二十多年、出生於俄羅斯的男子，被判在俄羅斯勞改營服刑六年。
+B2 P1 S2: Dmitry Simbayev, 50, holds both Irish and Russian citizenship.
+    zh: 50歲的德米特里·辛巴耶夫同時擁有愛爾蘭與俄羅斯國籍。
+B2 P2 S1: Mr Simbayev, who lived in Claregalway and worked at the engineering firm PennEngineering, was arrested in August 2025 while visiting relatives in Russia.
+    zh: 住在克萊爾高威、任職於工程公司PennEngineering的辛巴耶夫先生，於2025年8月在俄羅斯探親時被捕。
+B2 P2 S2: Police detained him after searching his mobile phone, and he was held at a detention centre in Chelyabinsk.
+    zh: 警方搜查他的手機後將他拘留，他被關在車里雅賓斯克的拘留中心。
+B2 P3 S1: According to the independent news outlet Mediazona, the messages at the centre of the case were posted in an open Telegram chat between January and May 2024 and criticised Russia's occupation of Ukraine.
+    zh: 據獨立新聞媒體Mediazona報導，本案核心的訊息是在2024年1月至5月間發布於Telegram公開聊天室，內容批評俄羅斯占領烏克蘭。
+B2 P4 S1: He was convicted of publicly justifying terrorism, publicly calling for extremist activity and a third offence involving the threat of violence.
+    zh: 他被判犯有公開為恐怖主義辯護、公開號召極端主義活動，以及第三項涉及暴力威脅的罪行。
+B2 P4 S2: He was also sentenced for failing to inform the Russian authorities that he had obtained Irish citizenship.
+    zh: 他也因未通報俄羅斯當局自己已取得愛爾蘭國籍而被判刑。
+B2 P4 S3: The regional investigative committee announced the verdict without naming him, but the human rights group Memorial confirmed the case concerned him.
+    zh: 地區調查委員會宣布判決時未公布他的姓名，但人權團體「紀念」證實此案與他有關。
+B2 P5 S1: His wife, Darya Petrenko, a Ukrainian citizen from Kharkiv, has sworn a legal statement saying the messages were hers.
+    zh: 他的妻子、來自哈爾科夫的烏克蘭公民達莉亞·彼得連科，已宣誓作出法律聲明，表示那些訊息是她的。
+B2 P5 S2: She says she wrote them while grieving for her mother, whose death from a heart attack she blamed on the war.
+    zh: 她說，那是她為母親哀悼時寫的；她認為母親死於心臟病發作是戰爭造成的。
+B2 P5 S3: She claims an investigator refused to include her statement in the case file.
+    zh: 她聲稱一名調查人員拒絕把她的聲明納入案卷。
+B2 P6 S1: Speaking last year, Minister for Foreign Affairs Helen McEntee said the Government was providing consular assistance and that a dedicated consular officer had been assigned to the family.
+    zh: 外交部長海倫·麥肯蒂去年表示，政府正在提供領事協助，並已指派一名專責領事官員協助家屬。
+
+## level C1
+C1 P1 S1: A Russian-born man who has made his home in Co Galway for over two decades has been handed a six-year sentence in a Russian penal colony.
+    zh: 一名在高威郡安家二十多年、出生於俄羅斯的男子，被判在俄羅斯勞改營服刑六年。
+C1 P1 S2: Dmitry Simbayev, 50, is a dual Irish and Russian national.
+    zh: 50歲的德米特里·辛巴耶夫具有愛爾蘭與俄羅斯雙重國籍。
+C1 P2 S1: Mr Simbayev, a resident of Claregalway who was employed by the engineering company PennEngineering, was apprehended in August 2025 during a visit to relatives in Russia.
+    zh: 辛巴耶夫先生是克萊爾高威居民，受僱於工程公司PennEngineering，2025年8月在俄羅斯探親期間被捕。
+C1 P2 S2: He was taken into custody after police scrutinised his mobile phone and was subsequently held in a detention facility in Chelyabinsk.
+    zh: 警方仔細檢查他的手機後將他羈押，隨後他被關在車里雅賓斯克的一處拘留設施。
+C1 P3 S1: The independent outlet Mediazona reported that the messages underpinning the prosecution had been posted in a public Telegram chat between January and May 2024 and were critical of Russia's occupation of Ukraine.
+    zh: 獨立媒體Mediazona報導，作為起訴依據的訊息是在2024年1月至5月間發布於Telegram公開聊天室，內容批評俄羅斯占領烏克蘭。
+C1 P4 S1: He was convicted of publicly justifying terrorism, issuing public calls for extremist activity and a further offence involving the threat of violence.
+    zh: 他被判犯有公開為恐怖主義辯護、公開號召極端主義活動，以及另一項涉及暴力威脅的罪行。
+C1 P4 S2: An additional penalty was imposed because he had neglected to notify the Russian authorities of his Irish citizenship.
+    zh: 由於他未向俄羅斯當局通報自己的愛爾蘭國籍，又被加處刑罰。
+C1 P4 S3: While the regional investigative committee announced the verdict without identifying him, the rights organisation Memorial confirmed that the ruling concerned him.
+    zh: 雖然地區調查委員會宣布判決時未指明身分，但人權組織「紀念」證實該判決涉及的就是他。
+C1 P5 S1: His wife, Darya Petrenko, a Ukrainian national originally from Kharkiv, has sworn an affidavit asserting that she was the author of the messages.
+    zh: 他的妻子、原籍哈爾科夫的烏克蘭公民達莉亞·彼得連科已簽署宣誓書，聲稱自己才是那些訊息的作者。
+C1 P5 S2: She maintains that she composed them while mourning her mother, whose fatal heart attack she attributed to the war, and alleges that an investigator declined to add her testimony to the case file.
+    zh: 她堅稱，那是她在哀悼母親時寫下的，她將母親致命的心臟病發作歸咎於戰爭；她並指稱一名調查人員拒絕把她的證詞納入案卷。
+C1 P6 S1: Last year, Minister for Foreign Affairs Helen McEntee stated that the Government was extending consular assistance and that a dedicated consular officer had been assigned to support the family.
+    zh: 外交部長海倫·麥肯蒂去年表示，政府正在提供領事協助，並已指派一名專責領事官員支援家屬。
+
+## level IELTS
+IELTS P1 S1: A Russian-born resident of Co Galway, who has lived in Ireland for more than twenty years, has been sentenced to six years in a Russian penal colony.
+    zh: 一名出生於俄羅斯、在愛爾蘭生活超過二十年的高威郡居民，被判在俄羅斯勞改營服刑六年。
+IELTS P1 S2: Dmitry Simbayev, aged 50, possesses dual Irish and Russian citizenship.
+    zh: 現年50歲的德米特里·辛巴耶夫擁有愛爾蘭與俄羅斯雙重國籍。
+IELTS P2 S1: Mr Simbayev, who resided in Claregalway and was employed by the engineering firm PennEngineering, was arrested in August 2025 while visiting relatives in Russia.
+    zh: 居住在克萊爾高威、受僱於工程公司PennEngineering的辛巴耶夫先生，於2025年8月在俄羅斯探親時被捕。
+IELTS P2 S2: His detention followed a police examination of his mobile phone, and he was subsequently held in a detention centre in Chelyabinsk.
+    zh: 他是在警方檢查手機後遭到拘留，隨後被關押在車里雅賓斯克的拘留中心。
+IELTS P3 S1: According to the independent outlet Mediazona, the messages that formed the basis of the prosecution were posted in a public Telegram chat between January and May 2024 and were critical of Russia's occupation of Ukraine.
+    zh: 據獨立媒體Mediazona報導，構成起訴基礎的訊息是在2024年1月至5月間發布於Telegram公開聊天室，內容批評俄羅斯占領烏克蘭。
+IELTS P4 S1: Consequently, he was convicted of publicly justifying terrorism, making public calls for extremist activity and a further offence involving the threat of violence.
+    zh: 因此，他被判犯有公開為恐怖主義辯護、公開號召極端主義活動，以及另一項涉及暴力威脅的罪行。
+IELTS P4 S2: A supplementary penalty was imposed because he had failed to notify the Russian authorities that he had acquired Irish citizenship.
+    zh: 由於他未通報俄羅斯當局自己已取得愛爾蘭國籍，又被追加刑罰。
+IELTS P4 S3: Although the regional investigative committee did not name him, the human rights organisation Memorial confirmed that the verdict concerned him.
+    zh: 雖然地區調查委員會沒有公布他的姓名，但人權組織「紀念」證實該判決與他有關。
+IELTS P5 S1: His wife, Darya Petrenko, a Ukrainian citizen from Kharkiv, has sworn an affidavit stating that she wrote the messages herself.
+    zh: 他的妻子、來自哈爾科夫的烏克蘭公民達莉亞·彼得連科已簽署宣誓書，表示訊息是她自己寫的。
+IELTS P5 S2: She contends that they were written while she was grieving for her mother, whose fatal heart attack she attributed to the war.
+    zh: 她主張，那些訊息是她為母親哀悼時寫的，她將母親致命的心臟病發作歸因於戰爭。
+IELTS P5 S3: Nevertheless, she alleges that an investigator refused to include her testimony in the case file.
+    zh: 然而，她指稱一名調查人員拒絕將她的證詞納入案卷。
+IELTS P6 S1: Speaking last year, Minister for Foreign Affairs Helen McEntee stated that the Government was providing consular assistance and that a dedicated consular officer had been assigned to the family.
+    zh: 外交部長海倫·麥肯蒂去年表示，政府正在提供領事協助，並已為家屬指派一名專責領事官員。
+
+## reading questions (file reason/2026-12-25.json)
+Q1 [main]: What is the main idea of the passage?
+   A. A Galway resident with dual citizenship has been jailed in Russia over online messages critical of the war in Ukraine.  <- answer
+   B. An Irish engineering firm has been accused by Russia of supporting terrorism.
+   C. The Irish Government has secured the release of a citizen detained in Chelyabinsk.
+   D. A Ukrainian woman has been convicted in Russia for posting messages in a Telegram chat.
+   explanation: The passage opens by reporting that a "Russian-born resident of Co Galway" with "dual Irish and Russian citizenship" was sentenced to six years in a penal colony, and later explains the messages were "critical of Russia's occupation of Ukraine".
+Q2 [infer]: What can be inferred from Darya Petrenko's account?
+   A. She was arrested together with her husband in August 2025.
+   B. She believes her husband may have been convicted for messages he did not write.  <- answer
+   C. She supports the investigator's decision to leave her statement out of the case.
+   D. She has since moved from Kharkiv to Chelyabinsk.
+   explanation: She "has sworn an affidavit stating that she wrote the messages herself" and alleges that "an investigator refused to include her testimony in the case file", implying her husband was punished for her words.
+Q3 [tone]: What is the tone of the passage?
+   A. Openly angry at the Russian authorities.
+   B. Sympathetic and sentimental towards the family.
+   C. Factual and measured, attributing claims to named sources.  <- answer
+   D. Sceptical of the wife's version of events.
+   explanation: The writer reports claims through sources such as "According to the independent outlet Mediazona", "Memorial confirmed" and "she alleges", without adding personal judgement.
+
+
+# 2026-12-25-2  (Ireland national)
+date: 2026-12-25 | rank: 2 | topic: 健康 | main level: B2
+file: articles/2026-12-25-2.json
+
+## title
+Staff Shortages Leave Dublin's Coombe Hospital Unable to Open All Its Operating Theatres
+
+## summaries
+- summaryEn: A big Dublin maternity hospital has too few staff to open all its operating theatres.
+- summaryZh: 都柏林庫姆婦產醫院因人手不足，五間手術室只能開三到四間。
+- summaryJa: 人手不足のため、ダブリンのクーム病院は5つの手術室のうち3〜4室しか使えない。
+- summaryKo: 인력 부족으로 더블린 쿰 병원은 수술실 5곳 중 3~4곳만 운영하고 있다.
+- summaryEs: Por falta de personal, el hospital Coombe de Dublín solo puede abrir tres o cuatro de sus cinco quirófanos.
+- summaryHi: स्टाफ की कमी के कारण डबलिन का कूम्ब अस्पताल अपने पाँच में से केवल तीन-चार ऑपरेशन थिएटर चला पा रहा है।
+
+## sources
+- The Irish Times: https://www.irishtimes.com/health/2026/12/24/were-really-standing-still-coombe-unable-to-open-all-operating-theatres-due-to-staff-shortages-as-it-faces-financial-deficit/
+
+## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
+
+## level A2
+A2 P1 S1: The Coombe is a big hospital for mothers and babies in Dublin.
+    zh: 庫姆醫院是都柏林一家大型的婦產醫院。
+A2 P1 S2: It has five operating theatres.
+    zh: 它有五間手術室。
+A2 P1 S3: But it only has enough staff for three, or sometimes four.
+    zh: 但它的人手只夠開三間，有時四間。
+A2 P2 S1: The hospital gets about €120 million a year.
+    zh: 這家醫院每年大約獲得1.2億歐元。
+A2 P2 S2: Next year, the money will probably be the same.
+    zh: 明年的經費可能還是一樣。
+A2 P2 S3: But workers will get a pay rise.
+    zh: 但員工將會加薪。
+A2 P2 S4: So the hospital will be €6–7 million short.
+    zh: 所以醫院將短缺600萬到700萬歐元。
+A2 P3 S1: About 60 of its 400 midwives are on sick leave or maternity leave.
+    zh: 醫院400名助產師中，約有60人在請病假或產假。
+A2 P3 S2: The hospital cannot hire new people to replace them.
+    zh: 醫院不能僱用新人來代替她們。
+A2 P4 S1: More women need care now.
+    zh: 現在需要照護的婦女更多了。
+A2 P4 S2: Requests for women's health care went up by 30%.
+    zh: 婦科照護的轉診增加了30%。
+A2 P4 S3: 'We're really standing still,' the head of the hospital said.
+    zh: 「我們真的是在原地踏步。」醫院院長說。
+
+## level B1
+B1 P1 S1: The Coombe, a large maternity hospital in Dublin, cannot open all five of its operating theatres because it does not have enough staff.
+    zh: 都柏林大型婦產醫院庫姆醫院因為人手不足，無法開放全部五間手術室。
+B1 P1 S2: Its head, Michael O'Connell, says it has enough workers for three theatres, and sometimes four.
+    zh: 院長麥可·歐康奈爾說，醫院的人手夠開三間手術室，有時四間。
+B1 P2 S1: The hospital's budget is about €120 million, and he expects next year's money to be about the same.
+    zh: 醫院的預算約為1.2億歐元，他預計明年的經費大致相同。
+B1 P2 S2: However, this does not include pay rises for workers under the latest public sector pay deal.
+    zh: 然而，這並不包括最新公部門薪資協議中員工的加薪。
+B1 P2 S3: That means the hospital will be €6–7 million short before the year even starts.
+    zh: 這表示醫院在新的一年開始前就已短缺600萬到700萬歐元。
+B1 P3 S1: About 60 of the hospital's 400 midwives are on maternity leave or sick leave.
+    zh: 醫院400名助產師中約有60人在請產假或病假。
+B1 P3 S2: The hospital cannot hire people to replace them because the staff on leave are still being paid.
+    zh: 醫院無法僱人替補，因為請假的員工仍在支薪。
+B1 P3 S3: Because there was no money, it also could not start any new services this year.
+    zh: 由於沒有經費，今年也無法開辦任何新服務。
+B1 P4 S1: At the same time, demand is growing.
+    zh: 同時，需求不斷增加。
+B1 P4 S2: Requests for gynaecology care rose by 30%, and the service for endometriosis, a painful condition, has doubled in two years.
+    zh: 婦科轉診增加了30%，而治療子宮內膜異位症（一種會疼痛的疾病）的服務在兩年內翻倍。
+B1 P4 S3: 'We're really standing still,' Mr O'Connell said.
+    zh: 「我們真的是在原地踏步。」歐康奈爾先生說。
+B1 P5 S1: From 6 January, the postnatal ward will close for six to eight months for building work.
+    zh: 從1月6日起，產後病房將關閉六到八個月進行工程。
+B1 P5 S2: Mr O'Connell's term ends this month, and Dr Hugh Dónal O'Connor will take over on 1 January.
+    zh: 歐康奈爾先生的任期本月結束，休·多納爾·歐康納醫師將於1月1日接任。
+
+## level B2
+B2 P1 S1: The Coombe, one of Dublin's main maternity hospitals, is unable to open all five of its operating theatres because of staff shortages.
+    zh: 都柏林主要婦產醫院之一的庫姆醫院，因人手短缺無法開放全部五間手術室。
+B2 P1 S2: The hospital's master, Michael O'Connell, said it has the staff to run three and occasionally four.
+    zh: 醫院院長麥可·歐康奈爾表示，現有人力能運作三間，偶爾四間。
+B2 P2 S1: The hospital's annual budget is about €120 million, and he expects next year's allocation to be much the same.
+    zh: 醫院的年度預算約1.2億歐元，他預期明年的撥款大致相同。
+B2 P2 S2: However, pay increases agreed under the latest public sector pay deal are not included, which would leave the hospital €6–7 million, or 3–5%, short from the start.
+    zh: 然而，最新公部門薪資協議所談定的加薪並未計入，使醫院一開始就短缺600萬至700萬歐元，即3%至5%。
+B2 P3 S1: Around 60 of its 400 midwives are on maternity or sick leave, but replacements cannot be hired because those staff are still being paid.
+    zh: 400名助產師中約60人正在請產假或病假，但由於她們仍在支薪，醫院無法僱用替補人員。
+B2 P3 S2: The lack of funding also meant no new initiatives could be launched this year.
+    zh: 經費不足也使今年無法推出任何新計畫。
+B2 P4 S1: Meanwhile, demand continues to rise.
+    zh: 與此同時，需求持續上升。
+B2 P4 S2: Gynaecology referrals have increased by 30%, and the endometriosis service has doubled in the past couple of years.
+    zh: 婦科轉診增加了30%，子宮內膜異位症服務在過去兩年左右翻倍。
+B2 P4 S3: 'We're really standing still,' Mr O'Connell said.
+    zh: 「我們真的是在原地踏步。」歐康奈爾先生說。
+B2 P5 S1: The postnatal ward will close on 6 January for six to eight months of refurbishment.
+    zh: 產後病房將於1月6日關閉，進行為期六到八個月的整修。
+B2 P5 S2: Mr O'Connell's seven-year term ends this month, and Dr Hugh Dónal O'Connor takes over on 1 January.
+    zh: 歐康奈爾先生七年的任期在本月結束，休·多納爾·歐康納醫師將於1月1日接任。
+
+## level C1
+C1 P1 S1: The Coombe, one of Dublin's principal maternity hospitals, is unable to operate all five of its operating theatres owing to persistent staff shortages.
+    zh: 都柏林主要婦產醫院之一的庫姆醫院，由於長期人手短缺，無法運作全部五間手術室。
+C1 P1 S2: Its master, Michael O'Connell, said the hospital is staffed to run three, and occasionally four.
+    zh: 院長麥可·歐康奈爾說，醫院的人力足以運作三間，偶爾四間。
+C1 P2 S1: The hospital's annual budget stands at roughly €120 million, and he anticipates next year's allocation will be broadly unchanged.
+    zh: 醫院的年度預算約為1.2億歐元，他預計明年的撥款大致不變。
+C1 P2 S2: Crucially, however, it excludes pay increases agreed under the latest public sector pay deal, leaving a shortfall of €6–7 million, or 3–5%, before the year has even begun.
+    zh: 但關鍵在於，這筆預算不包括最新公部門薪資協議談定的加薪，使醫院在年度開始前就出現600萬至700萬歐元（3%至5%）的缺口。
+C1 P3 S1: Some 60 of its 400 midwives are on maternity or sick leave, yet the hospital cannot recruit replacements because those employees remain on the payroll.
+    zh: 400名助產師中約有60人在請產假或病假，但由於這些員工仍在薪資名冊上，醫院無法招募替補人員。
+C1 P3 S2: Funding constraints also ruled out any new initiatives this year.
+    zh: 經費限制也讓今年無法推出任何新計畫。
+C1 P4 S1: Demand, meanwhile, shows no sign of easing.
+    zh: 與此同時，需求沒有任何緩和的跡象。
+C1 P4 S2: Gynaecology referrals have surged by 30%, while the endometriosis service has doubled in scale over the past couple of years.
+    zh: 婦科轉診激增30%，子宮內膜異位症服務的規模在過去兩年左右翻倍。
+C1 P4 S3: 'We're really standing still,' Mr O'Connell remarked.
+    zh: 「我們真的是在原地踏步。」歐康奈爾先生表示。
+C1 P5 S1: The postnatal ward is due to close on 6 January for six to eight months of refurbishment.
+    zh: 產後病房預定於1月6日關閉，進行六到八個月的整修。
+C1 P5 S2: Mr O'Connell's seven-year tenure concludes this month, with Dr Hugh Dónal O'Connor succeeding him on 1 January.
+    zh: 歐康奈爾先生七年的任期於本月結束，由休·多納爾·歐康納醫師於1月1日接任。
+
+## level IELTS
+IELTS P1 S1: The Coombe, one of Dublin's principal maternity hospitals, is unable to operate all five of its operating theatres as a consequence of substantial staff shortages.
+    zh: 都柏林主要婦產醫院之一的庫姆醫院，因嚴重人手短缺，無法運作全部五間手術室。
+IELTS P1 S2: According to its master, Michael O'Connell, the hospital has sufficient personnel to run three theatres, and occasionally four.
+    zh: 據院長麥可·歐康奈爾表示，醫院的人員足以運作三間手術室，偶爾四間。
+IELTS P2 S1: The hospital's annual budget amounts to approximately €120 million, and next year's allocation is expected to remain largely unchanged.
+    zh: 醫院的年度預算約為1.2億歐元，預計明年的撥款將大致維持不變。
+IELTS P2 S2: Nevertheless, this figure excludes the pay increases agreed under the most recent public sector pay deal, which would result in a deficit of €6–7 million, or 3–5%, at the outset of the year.
+    zh: 然而，這個數字並未包括最新公部門薪資協議所談定的加薪，將使醫院在年初就出現600萬至700萬歐元（3%至5%）的赤字。
+IELTS P3 S1: Approximately 60 of its 400 midwives are currently on maternity or sick leave; however, replacements cannot be recruited because these employees continue to be paid.
+    zh: 400名助產師中目前約有60人在請產假或病假；然而，由於這些員工仍持續支薪，醫院無法招募替補。
+IELTS P3 S2: Insufficient funding also prevented the introduction of any new initiatives this year.
+    zh: 經費不足也使今年無法推出任何新計畫。
+IELTS P4 S1: Simultaneously, demand has increased considerably.
+    zh: 同時，需求大幅增加。
+IELTS P4 S2: Gynaecology referrals have risen by 30%, and the endometriosis service has doubled in size over the past two years.
+    zh: 婦科轉診上升了30%，子宮內膜異位症服務的規模在過去兩年翻倍。
+IELTS P4 S3: 'We're really standing still,' Mr O'Connell observed.
+    zh: 「我們真的是在原地踏步。」歐康奈爾先生說道。
+IELTS P5 S1: The postnatal ward is scheduled to close on 6 January for a refurbishment lasting six to eight months.
+    zh: 產後病房預定於1月6日關閉，進行為期六到八個月的整修。
+IELTS P5 S2: Mr O'Connell's seven-year term concludes this month, and Dr Hugh Dónal O'Connor will assume the role on 1 January.
+    zh: 歐康奈爾先生七年的任期於本月結束，休·多納爾·歐康納醫師將於1月1日接任此職。
+
+## reading questions (file reason/2026-12-25.json)
+Q1 [main]: What is the main point of the passage?
+   A. The Coombe is building two new operating theatres to cope with higher demand.
+   B. Midwives at the Coombe are threatening to strike over the public sector pay deal.
+   C. A new master has promised to open all five theatres at the Coombe from January.
+   D. Staff shortages and tight funding are stopping the Coombe from running at full capacity while demand rises.  <- answer
+   explanation: The passage states the hospital "is unable to operate all five of its operating theatres as a consequence of substantial staff shortages", that funding leaves a deficit, and that "demand has increased considerably".
+Q2 [infer]: Why does the passage mention that about 60 midwives on leave "continue to be paid"?
+   A. To suggest that the hospital is paying staff too generously.
+   B. To explain why the hospital cannot afford to hire people to cover for them.  <- answer
+   C. To show that most midwives prefer to work part-time.
+   D. To argue that sick leave rules should be abolished.
+   explanation: The passage says "replacements cannot be recruited because these employees continue to be paid", meaning their salaries still use the budget that would be needed for cover.
+Q3 [purpose]: Why does the writer quote Mr O'Connell saying 'We're really standing still'?
+   A. To sum up his view that the hospital cannot make progress despite rising demand.  <- answer
+   B. To show that he is happy with the hospital's current performance.
+   C. To announce that the postnatal ward will close in January.
+   D. To criticise Dr Hugh Dónal O'Connor, who will replace him.
+   explanation: The quote follows the points that referrals "have risen by 30%" while funding "prevented the introduction of any new initiatives", so it captures the hospital's inability to move forward.
+
+
+# 2026-12-25-3  (Ireland national)
+date: 2026-12-25 | rank: 3 | topic: 健康 | main level: B2
+file: articles/2026-12-25-3.json
+
+## title
+HSE Issues Measles Alert for Clonakilty After Second Case in Cork This Month
+
+## summaries
+- summaryEn: Health officials warn people in Clonakilty, Cork, to watch for measles symptoms.
+- summaryZh: 西科克克洛納基爾蒂出現麻疹病例，HSE發出警示並提醒症狀。
+- summaryJa: 西コークのクロナキルティで麻疹の感染が確認され、HSEが注意を呼びかけた。
+- summaryKo: 서부 코크 클로나킬티에서 홍역 환자가 확인되자 HSE가 경보를 발령했다.
+- summaryEs: El HSE emitió una alerta de sarampión en Clonakilty, en el oeste de Cork, tras confirmarse un caso.
+- summaryHi: पश्चिम कॉर्क के क्लोनाकिल्टी में खसरे का मामला मिलने पर HSE ने चेतावनी जारी की।
+
+## sources
+- The Irish Times: https://www.irishtimes.com/health/2026/12/23/hse-issues-alert-for-measles-after-case-confirmed-in-cork/
+
+## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
+
+## level A2
+A2 P1 S1: There is a new case of measles in Clonakilty, a town in west Cork.
+    zh: 西科克的小鎮克洛納基爾蒂出現一例新的麻疹病例。
+A2 P1 S2: The health service, the HSE, has given a warning.
+    zh: 衛生服務機構HSE已發出警告。
+A2 P1 S3: It is the second case in Cork this month.
+    zh: 這是科克本月第二個病例。
+A2 P2 S1: People who were in the Clonakilty area from 13 to 18 December may have caught it.
+    zh: 12月13日至18日曾在克洛納基爾蒂一帶的人可能已被傳染。
+A2 P2 S2: They should watch for signs of the illness for two or three weeks.
+    zh: 他們應在兩到三週內留意是否出現症狀。
+A2 P3 S1: Signs include a cough, a runny nose, red eyes and a high temperature.
+    zh: 症狀包括咳嗽、流鼻水、眼睛發紅和發高燒。
+A2 P3 S2: A rash often starts on the head and moves down the body.
+    zh: 疹子通常從頭部開始，再往身體下方蔓延。
+A2 P4 S1: If you feel sick, stay at home.
+    zh: 如果你覺得不舒服，請待在家裡。
+A2 P4 S2: Phone your doctor first.
+    zh: 先打電話給你的醫生。
+A2 P4 S3: Do not go to a hospital without calling.
+    zh: 沒有先打電話，不要直接去醫院。
+A2 P4 S4: Two doses of the MMR vaccine give the best protection.
+    zh: 接種兩劑MMR疫苗能提供最好的保護。
+
+## level B1
+B1 P1 S1: The health service has issued a measles warning for Clonakilty, a town in west Cork, after a case was confirmed there.
+    zh: 在西科克小鎮克洛納基爾蒂確診一例麻疹後，衛生服務機構對當地發出麻疹警告。
+B1 P1 S2: It is the second measles alert in Cork this month.
+    zh: 這是科克本月第二次發出麻疹警示。
+B1 P1 S3: The first was a case at Cork University Hospital in early December.
+    zh: 第一次是12月初在科克大學醫院出現的病例。
+B1 P2 S1: Anyone who was in the Clonakilty area between 13 and 18 December may have been exposed to the virus.
+    zh: 12月13日至18日期間曾在克洛納基爾蒂一帶的人，都可能接觸過這種病毒。
+B1 P2 S2: They are asked to watch for symptoms over the next two to three weeks.
+    zh: 他們被要求在接下來兩到三週留意症狀。
+B1 P3 S1: The symptoms include a runny nose, sneezing, a cough, sore red eyes and a temperature of 38 degrees or higher.
+    zh: 症狀包括流鼻水、打噴嚏、咳嗽、眼睛紅痛，以及38度或以上的體溫。
+B1 P3 S2: A rash usually starts on the head and neck and then spreads over the body.
+    zh: 疹子通常從頭部和頸部開始，然後擴散到全身。
+B1 P4 S1: People with symptoms should stay at home and keep away from others in the house.
+    zh: 有症狀的人應待在家中，並與家裡其他人保持距離。
+B1 P4 S2: Dr Orla Cotter of HSE South West said they should phone their GP and always call ahead before going to a GP, an out-of-hours service or an emergency department.
+    zh: HSE西南區的奧拉·科特醫師說，他們應打電話給家庭醫師，而且去看家庭醫師、夜間門診或急診前一定要先打電話。
+B1 P5 S1: Measles spreads very easily and can be serious, especially for babies under one, pregnant women and people with weak immune systems.
+    zh: 麻疹傳播得非常容易，而且可能很嚴重，尤其對未滿一歲的嬰兒、孕婦和免疫力弱的人。
+B1 P5 S2: Two doses of the MMR vaccine give the best protection, and people born in Ireland before 1978 are likely to be immune.
+    zh: 接種兩劑MMR疫苗能提供最好的保護，而1978年以前在愛爾蘭出生的人很可能已有免疫力。
+
+## level B2
+B2 P1 S1: The HSE has issued a measles alert for Clonakilty in west Cork after a case was confirmed in the town.
+    zh: 在西科克的克洛納基爾蒂確診一例麻疹後，HSE對該鎮發出麻疹警示。
+B2 P1 S2: It is the second such alert in Cork this month, following a confirmed case at Cork University Hospital in the first week of December.
+    zh: 這是科克本月第二次發出此類警示，前一次是12月第一週在科克大學醫院確診的病例。
+B2 P2 S1: Anyone in the Clonakilty area between 13 and 18 December may have been exposed and should monitor for symptoms over the next two to three weeks.
+    zh: 12月13日至18日期間曾在克洛納基爾蒂一帶的人可能已經接觸病毒，應在接下來兩到三週留意症狀。
+B2 P3 S1: Symptoms include a runny nose, sneezing, a cough, sore red eyes, a temperature of 38 degrees or above, and a rash that typically begins on the head and neck before spreading across the body.
+    zh: 症狀包括流鼻水、打噴嚏、咳嗽、眼睛紅痛、38度或以上的體溫，以及通常從頭頸部開始、再擴散到全身的疹子。
+B2 P4 S1: Those with symptoms are advised to stay at home and isolate from other household members.
+    zh: 有症狀的人被建議待在家中，並與其他家庭成員隔離。
+B2 P4 S2: Dr Orla Cotter, a public health consultant at HSE South West, urged people to phone ahead before visiting any healthcare setting, including GP surgeries and emergency departments, so staff can prepare and prevent further spread.
+    zh: HSE西南區公共衛生顧問醫師奧拉·科特呼籲民眾，前往任何醫療場所（包括家醫診所和急診）前先打電話，讓工作人員能做好準備、防止進一步傳播。
+B2 P5 S1: Measles is highly infectious and can lead to serious complications, particularly in babies under one, pregnant women and people with weakened immune systems.
+    zh: 麻疹傳染力極強，可能導致嚴重併發症，尤其是未滿一歲的嬰兒、孕婦和免疫力較弱的人。
+B2 P5 S2: The HSE says two doses of the MMR vaccine offer the best protection.
+    zh: HSE表示，接種兩劑MMR疫苗能提供最好的保護。
+
+## level C1
+C1 P1 S1: The HSE has issued a measles alert for Clonakilty in west Cork following the confirmation of a case in the town.
+    zh: 在西科克的克洛納基爾蒂確認一例麻疹後，HSE對該鎮發出麻疹警示。
+C1 P1 S2: It marks the second such warning in the county this month, after a case was identified at Cork University Hospital in the first week of December.
+    zh: 這是該郡本月第二次發出此類警告，此前12月第一週在科克大學醫院發現了一例病例。
+C1 P2 S1: Anyone who was in the Clonakilty area between 13 and 18 December may have been exposed and should remain vigilant for symptoms over the coming two to three weeks.
+    zh: 12月13日至18日期間曾在克洛納基爾蒂一帶的人可能已接觸病毒，應在未來兩到三週對症狀保持警覺。
+C1 P3 S1: Typical symptoms include a runny nose, sneezing, a cough, sore red eyes, a temperature of 38 degrees or higher, and a rash that generally emerges on the head and neck before spreading across the body.
+    zh: 典型症狀包括流鼻水、打噴嚏、咳嗽、眼睛紅痛、38度或更高的體溫，以及通常先出現在頭頸部、再擴散到全身的疹子。
+C1 P4 S1: Anyone displaying symptoms is advised to stay at home and isolate from other members of the household.
+    zh: 任何出現症狀的人都被建議待在家中，並與其他家庭成員隔離。
+C1 P4 S2: Dr Orla Cotter, a consultant in public health medicine at HSE South West, stressed that people should phone ahead before attending any healthcare setting, including GP surgeries and emergency departments, so that staff can take precautions against further transmission.
+    zh: HSE西南區公共衛生醫學顧問醫師奧拉·科特強調，民眾前往任何醫療場所（包括家醫診所和急診）前都應先打電話，讓工作人員能採取預防措施，避免進一步傳播。
+C1 P5 S1: Measles is highly contagious and can result in severe complications, notably among infants under one, pregnant women and those who are immunocompromised.
+    zh: 麻疹傳染性極高，可能造成嚴重併發症，特別是未滿一歲的嬰兒、孕婦和免疫功能低下的人。
+C1 P5 S2: The HSE maintains that two doses of the MMR vaccine remain the most effective safeguard.
+    zh: HSE堅持認為，兩劑MMR疫苗仍是最有效的防護。
+
+## level IELTS
+IELTS P1 S1: The HSE has issued a measles alert for Clonakilty in west Cork following the confirmation of a case in the town.
+    zh: 在西科克的克洛納基爾蒂確認一例麻疹後，HSE對該鎮發出麻疹警示。
+IELTS P1 S2: This constitutes the second such alert in Cork this month, subsequent to a case identified at Cork University Hospital in the first week of December.
+    zh: 這是科克本月第二次發出此類警示，此前12月第一週在科克大學醫院發現了一例病例。
+IELTS P2 S1: Individuals who were in the Clonakilty area between 13 and 18 December may have been exposed to the virus and are therefore advised to monitor themselves for symptoms over the following two to three weeks.
+    zh: 12月13日至18日期間曾在克洛納基爾蒂一帶的人可能已接觸病毒，因此被建議在接下來兩到三週自我觀察症狀。
+IELTS P3 S1: Common symptoms include a runny nose, sneezing, a cough, sore red eyes, a temperature of 38 degrees or above, and a rash that typically originates on the head and neck before spreading across the body.
+    zh: 常見症狀包括流鼻水、打噴嚏、咳嗽、眼睛紅痛、38度或以上的體溫，以及通常起始於頭頸部、再擴散到全身的疹子。
+IELTS P4 S1: Those experiencing symptoms are advised to remain at home and to isolate from other household members.
+    zh: 出現症狀的人被建議留在家中，並與其他家庭成員隔離。
+IELTS P4 S2: Dr Orla Cotter, a consultant in public health medicine at HSE South West, emphasised that people should telephone in advance before attending any healthcare facility, including GP surgeries and emergency departments, so that staff can implement measures to prevent further transmission.
+    zh: HSE西南區公共衛生醫學顧問醫師奧拉·科特強調，民眾前往任何醫療機構（包括家醫診所和急診）前都應事先打電話，讓工作人員能採取措施防止進一步傳播。
+IELTS P5 S1: Measles is highly infectious and may lead to severe complications, particularly among infants under the age of one, pregnant women and immunocompromised individuals.
+    zh: 麻疹傳染力極強，可能導致嚴重併發症，特別是未滿一歲的嬰兒、孕婦及免疫功能低下者。
+IELTS P5 S2: Consequently, the HSE maintains that two doses of the MMR vaccine provide the most effective protection.
+    zh: 因此，HSE堅持認為兩劑MMR疫苗能提供最有效的保護。
+
+## reading questions (file reason/2026-12-25.json)
+Q1 [main]: What is the passage mainly about?
+   A. A new MMR vaccine that the HSE has introduced in Cork.
+   B. The closure of GP surgeries in west Cork because of a measles outbreak.
+   C. A measles alert in Clonakilty and the HSE's advice to people who may have been exposed.  <- answer
+   D. A rise in measles deaths among infants in Ireland.
+   explanation: The passage reports that "The HSE has issued a measles alert for Clonakilty" and then sets out symptoms and advice for those "in the Clonakilty area between 13 and 18 December".
+Q2 [infer]: Why are people with symptoms asked to telephone before visiting a GP or emergency department?
+   A. Because GP surgeries in the area are closed over Christmas.
+   B. Because an arriving patient could infect others unless staff are prepared in advance.  <- answer
+   C. Because the HSE wants to count the number of cases by phone.
+   D. Because the MMR vaccine can only be booked by telephone.
+   explanation: Dr Cotter says people should phone ahead "so that staff can implement measures to prevent further transmission", and the passage adds that measles "is highly infectious".
+Q3 [purpose]: What is the main purpose of the passage?
+   A. To inform the public of a risk and tell them what steps to take.  <- answer
+   B. To criticise the HSE for responding slowly to the outbreak.
+   C. To compare the Cork outbreak with outbreaks in other countries.
+   D. To persuade readers that measles is not a serious illness.
+   explanation: Most of the passage gives practical guidance: people "are therefore advised to monitor themselves for symptoms", "to remain at home and to isolate", and to rely on "two doses of the MMR vaccine".
+
+
+# 2026-12-25-4  (Ireland national)
+date: 2026-12-25 | rank: 4 | topic: 科技 | main level: B2
+file: articles/2026-12-25-4.json
+
+## title
+Regulator Investigates Siro and ESB Over Broadband Access in New Housing Estates
+
+## summaries
+- summaryEn: A regulator is checking if two companies block rival broadband in new housing estates.
+- summaryZh: ComReg調查Siro與ESB是否阻礙對手為新住宅區提供光纖網路。
+- summaryJa: ComRegは、SiroとESBが新しい住宅地で他社の光回線提供を妨げていないか調査している。
+- summaryKo: ComReg가 Siro와 ESB가 신규 주택단지에서 경쟁사의 광통신 서비스를 막았는지 조사하고 있다.
+- summaryEs: ComReg investiga si Siro y ESB impiden a otras empresas ofrecer fibra en las nuevas urbanizaciones.
+- summaryHi: ComReg जाँच कर रहा है कि क्या Siro और ESB नई हाउसिंग एस्टेट में दूसरी कंपनियों को ब्रॉडबैंड देने से रोक रहे हैं।
+
+## sources
+- The Irish Times: https://www.irishtimes.com/business/2026/12/24/broadband-battle-over-new-housing-estates-prompts-probe-from-comreg/
+
+## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
+
+## level A2
+A2 P1 S1: ComReg checks phone and internet companies in Ireland.
+    zh: ComReg負責監管愛爾蘭的電話和網路公司。
+A2 P1 S2: It has started an investigation into two companies, Siro and ESB.
+    zh: 它已對Siro和ESB兩家公司展開調查。
+A2 P2 S1: ESB runs the electricity network.
+    zh: ESB經營電力網。
+A2 P2 S2: Siro sells fast fibre broadband.
+    zh: Siro銷售高速光纖寬頻。
+A2 P2 S3: ESB and Vodafone own Siro together.
+    zh: ESB和沃達豐共同擁有Siro。
+A2 P3 S1: In new housing estates, Siro puts internet cables in ESB's electricity pipes under the ground.
+    zh: 在新的住宅區裡，Siro把網路線鋪設在ESB埋在地下的電力管道中。
+A2 P3 S2: Other companies, like Eir and Virgin Media, are not happy.
+    zh: 其他公司，例如Eir和Virgin Media，對此不滿。
+A2 P3 S3: They say they cannot easily reach these homes.
+    zh: 他們說自己很難把服務接到這些住家。
+A2 P3 S4: They say people may pay more later to change company.
+    zh: 他們說，住戶以後想換公司可能要付更多錢。
+A2 P4 S1: Siro says this is not true.
+    zh: Siro說這不是事實。
+A2 P4 S2: It says it gives people more choice.
+    zh: 它說自己讓民眾有更多選擇。
+A2 P4 S3: The Government will give new rules early next year.
+    zh: 政府將在明年初發布新的規範。
+
+## level B1
+B1 P1 S1: ComReg, the regulator for phone and internet services, has started an investigation into Siro and ESB.
+    zh: 負責監管電話和網路服務的ComReg已對Siro和ESB展開調查。
+B1 P1 S2: It wants to know if the two companies have broken competition law by making it hard for other companies to offer fibre broadband in new housing estates.
+    zh: 它想知道這兩家公司是否讓其他公司難以在新住宅區提供光纖寬頻，因而違反競爭法。
+B1 P2 S1: ESB runs Ireland's electricity network, and Siro is a broadband company owned by ESB and Vodafone.
+    zh: ESB經營愛爾蘭的電力網，而Siro是由ESB和沃達豐擁有的寬頻公司。
+B1 P2 S2: Siro's product, OpenPort, puts broadband cables in ESB's existing underground pipes, so builders do not need to dig new ones.
+    zh: Siro的產品OpenPort把寬頻線路放進ESB現有的地下管道，因此建商不必挖新的管道。
+B1 P3 S1: In July, Eir, Virgin Media and National Broadband Ireland warned that this could create a 'digital bottleneck'.
+    zh: 今年7月，Eir、Virgin Media和國家寬頻愛爾蘭公司警告，這可能造成「數位瓶頸」。
+B1 P3 S2: They said other companies might not be able to reach homes in new estates, and that residents could face expensive upgrades if they want to change provider.
+    zh: 他們說，其他公司可能無法把服務接到新住宅區的住家，而住戶若想更換業者，可能要面對昂貴的升級費用。
+B1 P4 S1: Siro says the claims are 'baseless' and that it will work with ComReg.
+    zh: Siro說這些指控「毫無根據」，並表示會配合ComReg。
+B1 P4 S2: It says more competition has lowered costs for builders and given people more choice.
+    zh: 它說更多的競爭降低了建商的成本，也讓民眾有更多選擇。
+B1 P4 S3: ESB did not comment.
+    zh: ESB沒有發表評論。
+B1 P5 S1: New EU rules now make builders responsible for broadband pipes in new homes.
+    zh: 新的歐盟規定現在要求建商負責新房屋的寬頻管道。
+B1 P5 S2: The Government is expected to publish guidance in early 2027.
+    zh: 政府預計在2027年初發布指引。
+B1 P5 S3: A study paid for by Siro says another approach could add €2,500 to the cost of building each house.
+    zh: 一份由Siro出資的研究指出，另一種做法可能讓每棟房屋的建造成本增加2,500歐元。
+
+## level B2
+B2 P1 S1: ComReg, the telecoms regulator, has opened a competition law investigation into Siro and ESB over suspected practices that could stop rival operators from providing fibre broadband in new housing estates.
+    zh: 電信監管機構ComReg已對Siro和ESB展開競爭法調查，涉及可能阻止競爭業者在新住宅區提供光纖寬頻的可疑做法。
+B2 P2 S1: The probe concerns access to ESB's physical infrastructure, particularly its network of underground ducts.
+    zh: 這項調查涉及ESB實體基礎設施的使用權，特別是其地下管道網路。
+B2 P2 S2: Siro, which is jointly owned by ESB and Vodafone, sells a product called OpenPort that runs broadband cables through the existing electricity network, so developers do not need to build separate infrastructure.
+    zh: 由ESB和沃達豐共同持有的Siro銷售一款名為OpenPort的產品，利用現有電力網路鋪設寬頻線路，讓開發商不必另建基礎設施。
+B2 P3 S1: In July, Eir, Virgin Media and National Broadband Ireland warned that the approach could create a 'digital bottleneck', leaving rivals unable to reach new estates and residents facing costly upgrades if they wanted to switch provider.
+    zh: 今年7月，Eir、Virgin Media和國家寬頻愛爾蘭公司警告，這種做法可能造成「數位瓶頸」，使競爭對手無法進入新住宅區，住戶若想換業者也將面臨高昂的升級費用。
+B2 P4 S1: Siro rejected the allegations as 'baseless' and said it would cooperate with ComReg, arguing that greater competition had cut costs for developers and increased consumer choice.
+    zh: Siro駁斥這些指控「毫無根據」，並表示會配合ComReg，認為更激烈的競爭已降低開發商成本並增加消費者選擇。
+B2 P4 S2: ESB declined to comment.
+    zh: ESB拒絕評論。
+B2 P5 S1: Under new EU rules, developers are now responsible for fibre infrastructure in new homes, and the Department of Communications is due to publish guidance early next year.
+    zh: 根據歐盟新規定，開發商現在須負責新房屋的光纖基礎設施，通訊部預定明年初發布指引。
+B2 P5 S2: Research commissioned by Siro estimates that an alternative approach could add €2,500 to the cost of building each house.
+    zh: Siro委託進行的研究估計，另一種做法可能讓每棟房屋的建造成本增加2,500歐元。
+
+## level C1
+C1 P1 S1: ComReg, the telecoms watchdog, has launched a competition law investigation into Siro and ESB over suspected practices that could impede rival operators from supplying fibre broadband to new housing estates.
+    zh: 電信監管機構ComReg已對Siro和ESB展開競爭法調查，涉及可能妨礙競爭業者為新住宅區提供光纖寬頻的可疑做法。
+C1 P2 S1: The inquiry centres on access to ESB's physical infrastructure, notably its extensive duct network.
+    zh: 這項調查的重點在於ESB實體基礎設施的使用權，尤其是其龐大的管道網路。
+C1 P2 S2: Siro, a joint venture between ESB and Vodafone, markets a product called OpenPort that threads broadband cables through the existing electricity network, sparing developers the expense of separate underground infrastructure.
+    zh: Siro是ESB和沃達豐的合資企業，推出名為OpenPort的產品，將寬頻線路穿過現有電力網路，讓開發商省下另建地下設施的費用。
+C1 P3 S1: In July, Eir, Virgin Media and National Broadband Ireland cautioned that the arrangement risked creating a 'digital bottleneck', effectively shutting rivals out of new estates and saddling residents with costly upgrades should they wish to switch provider.
+    zh: 今年7月，Eir、Virgin Media和國家寬頻愛爾蘭公司警告，這種安排可能造成「數位瓶頸」，實際上把競爭對手擋在新住宅區之外，住戶若想換業者也得承擔高昂的升級費用。
+C1 P4 S1: Siro dismissed the allegations as 'baseless' and pledged to cooperate with ComReg, contending that heightened competition had driven down costs for developers and broadened consumer choice.
+    zh: Siro駁斥這些指控「毫無根據」，並承諾配合ComReg，主張更激烈的競爭已壓低開發商成本並擴大消費者選擇。
+C1 P4 S2: ESB declined to comment.
+    zh: ESB拒絕評論。
+C1 P5 S1: New EU rules have shifted responsibility for fibre infrastructure onto developers, and the Department of Communications is expected to issue guidance early next year.
+    zh: 歐盟新規定已把光纖基礎設施的責任轉移給開發商，通訊部預計明年初發布指引。
+C1 P5 S2: Research commissioned by Siro suggests a rival approach could inflate the cost of building each house by €2,500.
+    zh: Siro委託的研究指出，另一種做法可能讓每棟房屋的建造成本增加2,500歐元。
+
+## level IELTS
+IELTS P1 S1: ComReg, the telecommunications regulator, has initiated a competition law investigation into Siro and ESB concerning suspected practices that could restrict rival operators from providing fibre broadband in new housing developments.
+    zh: 電信監管機構ComReg已對Siro和ESB展開競爭法調查，涉及可能限制競爭業者在新住宅開發區提供光纖寬頻的可疑做法。
+IELTS P2 S1: The investigation focuses on access to ESB's physical infrastructure, in particular its duct network.
+    zh: 調查重點在於ESB實體基礎設施的使用權，尤其是其管道網路。
+IELTS P2 S2: Siro, which is jointly owned by ESB and Vodafone, offers a product known as OpenPort, which utilises the existing electricity network to carry broadband cables, thereby eliminating the need for separate underground infrastructure.
+    zh: 由ESB和沃達豐共同持有的Siro提供一款名為OpenPort的產品，利用現有電力網路承載寬頻線路，因而免除另建地下設施的需要。
+IELTS P3 S1: In July, Eir, Virgin Media and National Broadband Ireland warned that this approach could create a 'digital bottleneck', potentially preventing competitors from reaching new estates and exposing residents to substantial upgrade costs should they wish to change provider.
+    zh: 今年7月，Eir、Virgin Media和國家寬頻愛爾蘭公司警告，這種做法可能造成「數位瓶頸」，可能使競爭對手無法進入新住宅區，住戶若想更換業者也將面臨可觀的升級費用。
+IELTS P4 S1: Siro rejected the allegations as 'baseless' and stated that it would cooperate with ComReg, maintaining that increased competition had reduced costs for developers and expanded consumer choice.
+    zh: Siro駁斥這些指控「毫無根據」，並表示會配合ComReg，堅稱競爭增加已降低開發商成本並擴大消費者選擇。
+IELTS P4 S2: ESB declined to comment.
+    zh: ESB拒絕評論。
+IELTS P5 S1: Under new EU legislation, responsibility for fibre infrastructure has shifted to developers, and the Department of Communications is expected to publish guidance in early 2027.
+    zh: 根據歐盟新法規，光纖基礎設施的責任已轉移給開發商，通訊部預計於2027年初發布指引。
+IELTS P5 S2: Nevertheless, research commissioned by Siro estimates that an alternative approach could add €2,500 to the construction cost of each house.
+    zh: 然而，Siro委託的研究估計，另一種做法可能使每棟房屋的建造成本增加2,500歐元。
+
+## reading questions (file reason/2026-12-25.json)
+Q1 [main]: What is the main idea of the passage?
+   A. Siro has been fined by ComReg for raising broadband prices.
+   B. The EU has banned the use of electricity networks for broadband cables.
+   C. Developers have agreed to pay €2,500 per house for new fibre infrastructure.
+   D. ComReg is investigating whether Siro and ESB are blocking rival broadband providers from new housing estates.  <- answer
+   explanation: The passage opens by saying ComReg "has initiated a competition law investigation into Siro and ESB concerning suspected practices that could restrict rival operators from providing fibre broadband in new housing developments".
+Q2 [infer]: Why might residents of new estates face "substantial upgrade costs" when changing provider?
+   A. Because ESB charges a monthly fee for every electricity connection.
+   B. Because Vodafone does not offer broadband in new estates.
+   C. Because their homes may have no separate infrastructure that rival operators can use.  <- answer
+   D. Because the Department of Communications has raised broadband taxes.
+   explanation: OpenPort uses the electricity network, "eliminating the need for separate underground infrastructure", so competitors warned this could prevent them "reaching new estates" without costly new work.
+Q3 [tone]: How does the writer present the dispute between Siro and its competitors?
+   A. Neutrally, giving the views of both sides.  <- answer
+   B. Strongly in favour of Siro's position.
+   C. Strongly in favour of Eir and Virgin Media.
+   D. Humorously, mocking all the companies involved.
+   explanation: The writer reports the rivals' warning of a "digital bottleneck" and also Siro's reply that the allegations are "baseless" and that competition "had reduced costs", without taking sides.
+
 
 # 2026-12-25-tw-1  (region TW)
 date: 2026-12-25 | rank: 1 | topic: 經濟 | main level: B2
