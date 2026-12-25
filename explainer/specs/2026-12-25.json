@@ -1,0 +1,192 @@
+{
+ "date": "2026-12-25",
+ "article": "2026-12-25-tw-1",
+ "region": "TW",
+ "hosts": [
+  "jay",
+  "carmen"
+ ],
+ "title": "WHO GETS A PAY RISE?",
+ "titleZh": "台灣1月起誰會加薪？",
+ "summaryZh": "基本工資1月1日起調升至30,900元，軍公教加薪4%，育兒津貼與產假也加碼。",
+ "lines": [
+  {
+   "who": "A",
+   "scene": 0,
+   "en": "From January first, people in Taiwan get higher pay and more family help.",
+   "zh": "從1月1日起，台灣人的薪水會提高，家庭補助也會增加。",
+   "key": [
+    "January",
+    "first",
+    "higher",
+    "pay"
+   ]
+  },
+  {
+   "who": "B",
+   "scene": 1,
+   "en": "So what's the biggest change?",
+   "zh": "那最大的改變是什麼？",
+   "key": [
+    "biggest",
+    "change"
+   ]
+  },
+  {
+   "who": "A",
+   "scene": 1,
+   "en": "The minimum wage. It rises from twenty-nine thousand five hundred to thirty thousand nine hundred Taiwan dollars a month.",
+   "zh": "基本工資。月薪從29,500元調升到30,900元。",
+   "key": [
+    "minimum",
+    "wage",
+    "rises"
+   ]
+  },
+  {
+   "who": "B",
+   "scene": 2,
+   "en": "How many people does that help?",
+   "zh": "這會幫到多少人？",
+   "key": [
+    "How",
+    "many"
+   ]
+  },
+  {
+   "who": "A",
+   "scene": 2,
+   "en": "About two point six million workers. Soldiers, civil servants and teachers also get a four percent raise.",
+   "zh": "大約261萬名勞工。軍人、公務員和老師也加薪4%。",
+   "key": [
+    "million",
+    "workers",
+    "raise"
+   ]
+  },
+  {
+   "who": "B",
+   "scene": 3,
+   "en": "And what about families?",
+   "zh": "那家庭呢？",
+   "key": [
+    "families"
+   ]
+  },
+  {
+   "who": "A",
+   "scene": 3,
+   "en": "Parents of children aged five or under get five thousand dollars every month.",
+   "zh": "5歲以下孩子的父母，每個月可領5,000元。",
+   "key": [
+    "Parents",
+    "children",
+    "month"
+   ]
+  },
+  {
+   "who": "A",
+   "scene": 4,
+   "en": "Maternity leave grows from eight to fourteen weeks, and fathers get fourteen days, fully paid.",
+   "zh": "產假從8週延長到14週，爸爸的假也增加到14天，薪水全額補助。",
+   "key": [
+    "Maternity",
+    "leave",
+    "fathers"
+   ]
+  },
+  {
+   "who": "B",
+   "scene": 5,
+   "en": "Is all of it certain?",
+   "zh": "這些都確定了嗎？",
+   "key": [
+    "certain"
+   ]
+  },
+  {
+   "who": "A",
+   "scene": 5,
+   "en": "Not quite. Lawmakers still haven't finished the twenty twenty-seven budget, so some dates could slip.",
+   "zh": "還不完全。立法院還沒審完2027年預算，所以部分時程可能延後。",
+   "key": [
+    "budget",
+    "slip"
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "t": "place",
+   "flag": "🇹🇼",
+   "name": "TAIWAN",
+   "nameZh": "台灣",
+   "at": "Taiwan"
+  },
+  {
+   "t": "trend",
+   "from": "29,500",
+   "to": "30,900",
+   "fromLabel": "NT$ / MONTH NOW",
+   "toLabel": "NT$ / MONTH FROM JAN 1",
+   "dir": "up",
+   "at": "thirty"
+  },
+  {
+   "t": "grid",
+   "icon": "person",
+   "label": "≈ 2.6 MILLION WORKERS",
+   "at": "million"
+  },
+  {
+   "t": "price",
+   "icon": "baby",
+   "amount": "NT$5,000",
+   "unit": "/month",
+   "note": "5歲以下兒童",
+   "at": "five"
+  },
+  {
+   "t": "list",
+   "items": [
+    {
+     "icon": "baby",
+     "text": "MUMS: 8 → 14 WEEKS",
+     "at": "Maternity"
+    },
+    {
+     "icon": "person",
+     "text": "DADS: 14 DAYS PAID",
+     "at": "fathers"
+    }
+   ],
+   "at": "Maternity"
+  },
+  {
+   "t": "icon",
+   "icon": "ballot",
+   "stamp": "?",
+   "note": "2027預算仍待審",
+   "anim": "pulse",
+   "at": "budget"
+  }
+ ],
+ "vocab": [
+  [
+   "minimum wage",
+   "基本工資"
+  ],
+  [
+   "raise",
+   "加薪"
+  ],
+  [
+   "maternity leave",
+   "產假"
+  ],
+  [
+   "slip",
+   "（時程）延後"
+  ]
+ ]
+}
