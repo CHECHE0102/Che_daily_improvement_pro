@@ -6,7 +6,7 @@
  "topic": "政治",
  "title": "Taiwan Says China Has No Rights Over the Waters East of Taiwan",
  "level": "B2",
- "summaryZh": "中國公務船赴台灣東南海域執法，海巡署：中方在台東海域無主權",
+ "summaryZh": "中國公務船赴台灣東南海域進行所稱的「執法」，海巡署：中方對台灣以東海域無主權權利",
  "summaryHi": "ताइवान तटरक्षक: ताइवान के पूर्व के समुद्र पर चीन का कोई अधिकार नहीं; चीनी सरकारी जहाज़ों के \"विशेष अभियान\" की निंदा",
  "summaryEs": "La guardia costera de Taiwán afirma que China no tiene derechos sobre las aguas al este de la isla tras una operación de buques chinos",
  "summaryJa": "台湾海巡署「台湾東方の海域に中国の主権なし」　中国公船が台湾南東海域で「法執行」",
@@ -102,7 +102,7 @@
    ],
    "sentZh": [
     [
-     "台灣海巡署在12月24日聲明，中國對台灣以東海域沒有主權，並譴責北京的行動違反國際法、嚴重扭曲事實。"
+     "台灣海巡署在12月24日聲明，中國對台灣以東海域不享有主權權利，並譴責北京的行動違反國際法、嚴重扭曲事實。"
     ],
     [
      "根據海巡署，三艘中國公務船在中國海警2102號船護送下從廈門出發，沿著台灣限制水域的邊緣駛向台灣東南方海域。",
@@ -157,7 +157,7 @@
     "Taiwan's Coast Guard Administration has firmly stated that China possesses no sovereign rights over the waters to the east of Taiwan. The statement came in response to a Chinese operation that the agency described as a clear violation of international law.",
     "According to the coast guard, three Chinese government vessels and a China Coast Guard ship left the port of Xiamen and sailed along the perimeter of Taiwan's restricted waters before moving southeast. This was reportedly the second operation of this nature in the region since June.",
     "Chinese state media suggested that the operation was a reaction to plans by Japan and the Philippines to negotiate their maritime boundary. Since those plans became public, Chinese government ships have been observed in the area with growing regularity.",
-    "In order to monitor the situation, Taiwan deployed two large vessels and three patrol boats. The Chinese ships did not enter restricted waters, and maritime traffic was not disrupted. Nevertheless, the authorities advised crews to ignore any communication from Chinese vessels.",
+    "In order to monitor the situation, Taiwan deployed two large vessels and three patrol boats. The Chinese ships did not enter restricted waters, and maritime traffic was not disrupted. Nevertheless, the authorities advised crews to ignore any calls or requests from Chinese official vessels.",
     "These developments coincided with Chinese military patrols on two consecutive days, which Taiwan's defense minister said demonstrated persistent and unrelenting pressure."
    ],
    "sentZh": [
@@ -176,7 +176,7 @@
     [
      "為了監控情勢，台灣部署了兩艘大型船艦和三艘巡防艇。",
      "中國船隻沒有進入限制水域，海上交通也未受影響。",
-     "儘管如此，當局仍建議船員不要理會中國船隻的任何通訊。"
+     "儘管如此，當局仍建議船員不要理會中國公務船的任何呼叫或要求。"
     ],
     [
      "這些事態發展與中國連續兩天的軍事巡邏同時發生，台灣國防部長說，這顯示出持續且毫不放鬆的壓力。"
@@ -916,51 +916,51 @@
    ]
   },
   "breach": {
-   "ant": [],
+   "ant": [
+    "compliance"
+   ],
    "base": "breach",
    "col": [
-    "data breach",
-    "security breach"
+    "a breach of international law",
+    "breach of contract"
    ],
-   "en": "when private data is accessed, disclosed or taken without authorisation",
-   "es": "filtración; brecha",
-   "ex": "The data breach affected thousands of users.",
-   "hi": "सेंध; डेटा चोरी",
-   "ja": "侵害；流出",
-   "ko": "유출; 침해",
+   "en": "an act of breaking a law or agreement",
+   "es": "violación; incumplimiento",
+   "ex": "The move was a breach of international law.",
+   "hi": "उल्लंघन",
+   "ja": "違反",
+   "ko": "위반",
    "lvl": "B2",
    "pos": "n.",
-   "pt": "vazamento; violação",
+   "pt": "violação",
    "syn": [
-    "leak",
-    "break-in",
-    "attack"
+    "violation",
+    "infringement"
    ],
-   "zh": "（資料）外洩；入侵"
+   "zh": "違反；違背"
   },
   "breaking": {
    "pos": "v.",
    "base": "break",
    "lvl": "B1",
-   "zh": "瓦解（break down）",
-   "hi": "टूट रहा (break down)",
-   "es": "rompiéndose (break down)",
-   "ja": "崩れる（break down）",
-   "ko": "무너지는 (break down)",
-   "pt": "desfazendo-se (break down)",
-   "en": "(break down) stopping working; failing",
+   "zh": "違反（法律）",
+   "hi": "(क़ानून) तोड़ना",
+   "es": "violando; infringiendo",
+   "ja": "（法律を）破る",
+   "ko": "(법을) 어기다",
+   "pt": "violando; infringindo",
+   "en": "not obeying (a law or rule)",
    "syn": [
-    "failing",
-    "collapsing",
-    "ending"
+    "violating",
+    "breaching"
    ],
    "ant": [
-    "holding"
+    "obeying"
    ],
-   "ex": "Their old system is breaking down.",
+   "ex": "He was breaking the law.",
    "col": [
-    "break down",
-    "breaking point"
+    "breaking the law",
+    "breaking the rules"
    ]
   },
   "broadcaster": {
@@ -1255,23 +1255,23 @@
    "ant": [],
    "base": "claim",
    "col": [
-    "make a claim",
-    "the claim is paid"
+    "a claim to",
+    "territorial claim"
    ],
-   "en": "a request for money you think you should get",
-   "es": "solicitud",
-   "ex": "She made a claim for the cost.",
+   "en": "a statement that you have a right to something",
+   "es": "reivindicación",
+   "ex": "Taiwan rejected China's claim to the waters.",
    "hi": "दावा",
-   "ja": "請求；申請",
-   "ko": "청구",
+   "ja": "（権利の）主張",
+   "ko": "(권리) 주장",
    "lvl": "B2",
    "pos": "n.",
-   "pt": "pedido",
+   "pt": "reivindicação; alegação (de direitos)",
    "syn": [
-    "application",
-    "request"
+    "assertion",
+    "demand"
    ],
-   "zh": "申請；請求"
+   "zh": "主張；聲索"
   },
   "clear": {
    "ant": [],
@@ -4115,29 +4115,25 @@
    "zh": "在…之外"
   },
   "over": {
-   "ant": [
-    "under"
-   ],
+   "ant": [],
    "base": "over",
    "col": [
-    "over half",
-    "just over"
+    "rights over",
+    "control over"
    ],
-   "en": "more than",
-   "es": "más de",
-   "ex": "Over half of the students passed.",
-   "hi": "से अधिक",
-   "ja": "〜以上",
-   "ko": "~이상",
+   "en": "having control of or rights in something (rights over)",
+   "es": "sobre",
+   "ex": "China has no rights over these waters.",
+   "hi": "पर (अधिकार)",
+   "ja": "〜に対する",
+   "ko": "~에 대한",
    "lvl": "A1",
    "pos": "adv.",
    "syn": [
-    "more than",
-    "above",
-    "in excess of"
+    "regarding"
    ],
-   "zh": "超過",
-   "pt": "por causa de"
+   "zh": "對……（擁有權利）",
+   "pt": "sobre"
   },
   "patrol": {
    "zh": "巡邏",
@@ -4862,27 +4858,27 @@
   },
   "sailed": {
    "ant": [
-    "struggled"
+    "docked"
    ],
    "base": "sail",
    "col": [
-    "sailed through",
-    "sail through an exam"
+    "sailed near",
+    "sailed along"
    ],
-   "en": "passed easily (sailed through)",
-   "es": "pasó sin problemas",
-   "ex": "The bill sailed through the Senate.",
-   "hi": "आसानी से पास हुआ",
-   "ja": "すんなり通過した",
-   "ko": "순조롭게 통과했다",
+   "en": "travelled on water in a ship",
+   "es": "navegó",
+   "ex": "The ship sailed near the coast.",
+   "hi": "जहाज़ से गया",
+   "ja": "航行した",
+   "ko": "항해했다",
    "lvl": "C1",
    "pos": "v.",
-   "pt": "passou com facilidade",
+   "pt": "navegou; navegaram",
    "syn": [
-    "passed easily",
-    "breezed through"
+    "cruised",
+    "navigated"
    ],
-   "zh": "順利通過（sail through）"
+   "zh": "航行"
   },
   "sailors": {
    "ant": [],
@@ -5098,27 +5094,27 @@
    ]
   },
   "shipping": {
-   "zh": "運送",
-   "hi": "भेजना",
-   "es": "envío",
-   "ja": "輸送",
-   "ko": "운송",
-   "pt": "envio",
-   "en": "sending goods to another place",
+   "zh": "航運；船運",
+   "hi": "जहाज़रानी",
+   "es": "navegación; tráfico marítimo",
+   "ja": "海運；船舶の航行",
+   "ko": "해운; 선박 운항",
+   "pt": "navegação; tráfego marítimo",
+   "en": "ships and the movement of goods by sea",
    "pos": "n.",
    "base": "shipping",
    "lvl": "B1",
    "syn": [
-    "sending",
-    "delivering"
+    "sea traffic",
+    "maritime traffic"
    ],
    "ant": [
     "receiving"
    ],
-   "ex": "Shipping costs rose this year.",
+   "ex": "Normal shipping continued in the area.",
    "col": [
-    "shipping goods",
-    "shipping costs"
+    "shipping lane",
+    "normal shipping"
    ]
   },
   "ships": {
@@ -5194,26 +5190,25 @@
    "pt": "mostra"
   },
   "signs": {
-   "zh": "招牌；標誌",
-   "hi": "बोर्ड; साइनबोर्ड",
-   "es": "letreros; carteles",
-   "ja": "看板",
-   "ko": "간판",
-   "pt": "placas; letreiros",
-   "en": "boards with words or pictures giving information",
+   "zh": "跡象",
+   "hi": "संकेत",
+   "es": "señales; indicios",
+   "ja": "兆し；兆候",
+   "ko": "징후; 조짐",
+   "pt": "sinais; indícios",
+   "en": "things that show something is happening or will happen",
    "pos": "n.",
    "base": "sign",
    "lvl": "A2",
    "syn": [
-    "boards",
-    "notices",
-    "billboards"
+    "indications",
+    "hints"
    ],
    "ant": [],
-   "ex": "The wind blew down two shop signs.",
+   "ex": "The pressure shows no signs of easing.",
    "col": [
-    "road signs",
-    "shop signs"
+    "no signs of",
+    "signs of easing"
    ]
   },
   "since": {
