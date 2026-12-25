@@ -799,6 +799,26 @@ IELTS P4 S2: Tax deductions are projected to save around 7.11 million households
 IELTS P5 S1: Nonetheless, the implementation of certain measures remains uncertain, since the legislature has yet to complete its review of the central government budget.
     zh: 然而，部分措施能否如期實施仍不確定，因為立法院尚未完成中央政府總預算的審查。
 
+## reading questions (file reason/2026-12-25.json)
+Q1 [main]: What is the passage mainly about?
+   A. A plan to replace wage increases with tax deductions
+   B. A package combining higher wages with wider support for households  <- answer
+   C. A reform focused on helping workers save for retirement
+   D. A proposal to shift welfare decisions from the cabinet to employers
+   explanation: The opening describes measures to raise household incomes and strengthen the social safety net. The rest covers wages, family allowances, leave and tax relief.
+Q2 [infer]: Why might some households receive the promised support later than expected?
+   A. The minimum wage is reviewed only after employers submit their accounts.
+   B. The cabinet has agreed to postpone every measure until December.
+   C. The allowance cannot be paid until children open private bank accounts.
+   D. The legislature has not finished reviewing the central government budget.  <- answer
+   explanation: The last paragraph says the budget review is still ongoing and that this could affect when some measures take effect.
+Q3 [purpose]: Why does the writer give both the previous and the new monthly minimum wage?
+   A. To show the size of the increase using concrete figures  <- answer
+   B. To show that the hourly wage will rise faster than monthly pay
+   C. To explain how the child allowance is calculated
+   D. To identify which occupations qualify for the public sector raise
+   explanation: The figures of NT$29,500 and NT$30,900 show how much the monthly minimum rises. They are separate from the figures for allowances and public sector salaries.
+
 
 # 2026-12-25-tw-2  (region TW)
 date: 2026-12-25 | rank: 2 | topic: 政治 | main level: B2
@@ -931,6 +951,26 @@ IELTS P4 S3: Nevertheless, the authorities advised crews to ignore any communica
     zh: 儘管如此，當局仍建議船員不要理會中國船隻的任何通訊。
 IELTS P5 S1: These developments coincided with Chinese military patrols on two consecutive days, which Taiwan's defense minister said demonstrated persistent and unrelenting pressure.
     zh: 這些事態發展與中國連續兩天的軍事巡邏同時發生，台灣國防部長說，這顯示出持續且毫不放鬆的壓力。
+
+## reading questions (file reason/2026-12-25.json)
+Q1 [main]: What is the passage mainly about?
+   A. A final maritime boundary agreement between Japan and the Philippines
+   B. A suspension of commercial traffic off Taiwan's east coast
+   C. Taiwan's rejection of China's maritime claims and its response to a Chinese operation  <- answer
+   D. Taiwan's decision to stop sending patrol vessels east of the island
+   explanation: The opening reports Taiwan's rejection of Chinese claims, and the rest describes the operation, Taiwan's monitoring response and its advice to crews.
+Q2 [infer]: What does the passage suggest about Taiwan's immediate response at sea?
+   A. It focused on monitoring the ships while commercial traffic continued.  <- answer
+   B. It aimed to remove ships that had already entered restricted waters.
+   C. It involved suspending commercial traffic while the vessels were tracked.
+   D. It relied on merchant crews to escort the Chinese ships away.
+   explanation: Taiwan deployed cutters and patrol boats to monitor the vessels. The vessels stayed outside restricted waters, and commercial shipping continued normally.
+Q3 [purpose]: Why does the writer mention plans for maritime boundary talks between Japan and the Philippines?
+   A. To show that Taiwan asked the two countries to hold the talks
+   B. To explain the reason Chinese state media gave for the operation  <- answer
+   C. To show that the talks had already settled the boundary
+   D. To explain why Chinese vessels stopped operating off Taiwan
+   explanation: The passage presents the talks as the reason cited by Chinese state media for the operation, and notes that Chinese government ships appeared more often after the talks were announced.
 
 
 # 2026-12-25-tw-3  (region TW)
@@ -1071,3 +1111,23 @@ IELTS P5 S1: The authorities recommend wearing several layers of clothing, maint
     zh: 當局建議穿著多層衣物、使用暖氣設備時保持充足通風，並關心長者。
 IELTS P5 S2: Although conditions should improve on Monday, a further cold air mass is expected on December 31.
     zh: 雖然情況應會在星期一改善，但預計12月31日還有另一波冷氣團。
+
+## reading questions (file reason/2026-12-25.json)
+Q1 [main]: Which statement best summarises the passage?
+   A. The cold air has passed, but widespread flooding is expected over the weekend.
+   B. Taiwan expects strong winds only after the weather warms on Monday.
+   C. The weather agency has lifted its alerts because the cold air stayed offshore.
+   D. A cold air mass has brought wind and low-temperature alerts, with the most severe cold expected over the weekend.  <- answer
+   explanation: The opening links the arrival of the air mass to both types of alert and identifies the weekend as the most severe period.
+Q2 [infer]: Why might people still need warm clothing after the weather improves on Monday?
+   A. The passage predicts that Monday will be the coldest day.
+   B. A further cold air mass is expected on December 31.  <- answer
+   C. The wind advisory is expected to last for the rest of the winter.
+   D. The passage says that high temperatures will stay unchanged all week.
+   explanation: The final paragraph contrasts the expected improvement on Monday with another cold air mass forecast for December 31.
+Q3 [purpose]: Why does the passage mention falling trees and loose signs?
+   A. To illustrate the hazards that make the wind advisory relevant to everyday travel  <- answer
+   B. To explain how forecasters measure low temperatures
+   C. To suggest that the risk of mountain ice has ended
+   D. To explain why the next cold air mass will arrive late
+   explanation: These examples appear alongside the strong wind warning and possible transport disruption, showing the practical hazards caused by gusts.
