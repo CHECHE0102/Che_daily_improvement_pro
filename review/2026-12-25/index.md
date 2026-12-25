@@ -19,6 +19,6 @@ Paths are files on the main branch of GitHub repo CHECHE0102/Che_daily_improveme
 - 2026-12-25-tw-3 (region TW, 環境): Weather Bulletin: Strong Wind Advisories and Cold Alerts as a Cold Surge Hits Taiwan
   - review/2026-12-25/2026-12-25-tw-3.md
 
-## WORDS job: 176 new glossary entries today, in 2 part(s)
+## WORDS job: 190 new glossary entries today, in 2 part(s)
 - review/2026-12-25/words-new-1.md
 - review/2026-12-25/words-new-2.md

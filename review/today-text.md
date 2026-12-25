@@ -44,8 +44,8 @@ A2 P3 S3: They found messages against Russia's war in Ukraine.
     zh: 他們發現了反對俄羅斯在烏克蘭戰爭的訊息。
 A2 P3 S4: Then they arrested him.
     zh: 接著他們逮捕了他。
-A2 P4 S1: A Russian court said he supported terrorism.
-    zh: 俄羅斯法院說他支持恐怖主義。
+A2 P4 S1: A Russian court said he had justified terrorism.
+    zh: 俄羅斯法院說他替恐怖主義辯護。
 A2 P4 S2: He also did not tell Russia that he was an Irish citizen.
     zh: 他也沒有告訴俄羅斯自己是愛爾蘭公民。
 A2 P5 S1: His wife, Darya, is from Ukraine.
@@ -74,8 +74,8 @@ B1 P3 S1: The police said they found messages that criticised Russia's war in Uk
     zh: 警方說，他們發現了批評俄羅斯在烏克蘭戰爭的訊息。
 B1 P3 S2: The messages were written in an open chat on the app Telegram between January and May 2024.
     zh: 這些訊息是在2024年1月到5月間，寫在Telegram應用程式的一個公開聊天室裡。
-B1 P4 S1: A Russian court found him guilty of publicly supporting terrorism and calling for extremist activity.
-    zh: 俄羅斯法院判定他公開支持恐怖主義並號召極端主義活動罪名成立。
+B1 P4 S1: A Russian court found him guilty of publicly justifying terrorism and calling for extremist activity.
+    zh: 俄羅斯法院判定他公開替恐怖主義辯護並號召極端主義活動罪名成立。
 B1 P4 S2: He was also punished because he did not tell the Russian authorities that he had become an Irish citizen.
     zh: 他也因為沒有告知俄羅斯當局自己已成為愛爾蘭公民而受罰。
 B1 P4 S3: Memorial, a group that follows the cases of political prisoners, confirmed that the case was about him.
@@ -386,8 +386,8 @@ A2 P1 S2: The health service, the HSE, has given a warning.
     zh: 衛生服務機構HSE已發出警告。
 A2 P1 S3: It is the second case in Cork this month.
     zh: 這是科克本月第二個病例。
-A2 P2 S1: People who were in the Clonakilty area from 13 to 18 December may have caught it.
-    zh: 12月13日至18日曾在克洛納基爾蒂一帶的人可能已被傳染。
+A2 P2 S1: People who were in the Clonakilty area from 13 to 18 December may have been near someone with measles.
+    zh: 12月13日至18日曾在克洛納基爾蒂一帶的人可能接觸過麻疹患者。
 A2 P2 S2: They should watch for signs of the illness for two or three weeks.
     zh: 他們應在兩到三週內留意是否出現症狀。
 A2 P3 S1: Signs include a cough, a runny nose, red eyes and a high temperature.
@@ -398,8 +398,8 @@ A2 P4 S1: If you feel sick, stay at home.
     zh: 如果你覺得不舒服，請待在家裡。
 A2 P4 S2: Phone your doctor first.
     zh: 先打電話給你的醫生。
-A2 P4 S3: Do not go to a hospital without calling.
-    zh: 沒有先打電話，不要直接去醫院。
+A2 P4 S3: Do not go to a doctor or a hospital without calling first.
+    zh: 沒有先打電話，不要直接去看醫生或去醫院。
 A2 P4 S4: Two doses of the MMR vaccine give the best protection.
     zh: 接種兩劑MMR疫苗能提供最好的保護。
 
@@ -431,7 +431,7 @@ B1 P5 S2: Two doses of the MMR vaccine give the best protection, and people born
 B2 P1 S1: The HSE has issued a measles alert for Clonakilty in west Cork after a case was confirmed in the town.
     zh: 在西科克的克洛納基爾蒂確診一例麻疹後，HSE對該鎮發出麻疹警示。
 B2 P1 S2: It is the second such alert in Cork this month, following a confirmed case at Cork University Hospital in the first week of December.
-    zh: 這是科克本月第二次發出此類警示，前一次是12月第一週在科克大學醫院確診的病例。
+    zh: 這是科克本月第二次發出此類警示，前一次警示是在12月第一週科克大學醫院確診一例麻疹後發出。
 B2 P2 S1: Anyone in the Clonakilty area between 13 and 18 December may have been exposed and should monitor for symptoms over the next two to three weeks.
     zh: 12月13日至18日期間曾在克洛納基爾蒂一帶的人可能已經接觸病毒，應在接下來兩到三週留意症狀。
 B2 P3 S1: Symptoms include a runny nose, sneezing, a cough, sore red eyes, a temperature of 38 degrees or above, and a rash that typically begins on the head and neck before spreading across the body.
@@ -513,7 +513,7 @@ Regulator Investigates Siro and ESB Over Broadband Access in New Housing Estates
 - summaryEn: A regulator is checking if two companies block rival broadband in new housing estates.
 - summaryZh: ComReg調查Siro與ESB是否阻礙對手為新住宅區提供光纖網路。
 - summaryJa: ComRegは、SiroとESBが新しい住宅地で他社の光回線提供を妨げていないか調査している。
-- summaryKo: ComReg가 Siro와 ESB가 신규 주택단지에서 경쟁사의 광통신 서비스를 막았는지 조사하고 있다.
+- summaryKo: ComReg는 Siro와 ESB가 신규 주택단지에서 경쟁사의 광통신 서비스를 막았는지 조사하고 있다.
 - summaryEs: ComReg investiga si Siro y ESB impiden a otras empresas ofrecer fibra en las nuevas urbanizaciones.
 - summaryHi: ComReg जाँच कर रहा है कि क्या Siro और ESB नई हाउसिंग एस्टेट में दूसरी कंपनियों को ब्रॉडबैंड देने से रोक रहे हैं।
 
@@ -545,8 +545,8 @@ A2 P4 S1: Siro says this is not true.
     zh: Siro說這不是事實。
 A2 P4 S2: It says it gives people more choice.
     zh: 它說自己讓民眾有更多選擇。
-A2 P4 S3: The Government will give new rules early next year.
-    zh: 政府將在明年初發布新的規範。
+A2 P4 S3: The Government is expected to give new rules early next year.
+    zh: 政府預計在明年初發布新的規範。
 
 ## level B1
 B1 P1 S1: ComReg, the regulator for phone and internet services, has started an investigation into Siro and ESB.
@@ -692,8 +692,8 @@ A2 P4 S3: Children from six to 18 will get 2,500 dollars in cash and 2,500 dolla
     zh: 6到18歲的孩子每月可領2,500元現金，另有2,500元存入儲蓄帳戶。
 A2 P5 S1: New mothers will get 14 weeks of leave, not eight.
     zh: 新手媽媽的產假會從8週變成14週。
-A2 P5 S2: Fathers will get up to 14 days of paid leave.
-    zh: 爸爸最多可以請14天的有薪假。
+A2 P5 S2: Fathers can take up to 14 paid days off in total for check-ups before the birth and for the birth.
+    zh: 爸爸陪產檢和陪產假合計最多可以請14天有薪假。
 A2 P5 S3: But lawmakers have not finished checking the budget, so some plans may start late.
     zh: 但立法委員還沒審完預算，所以有些計畫可能會延後開始。
 
@@ -720,8 +720,8 @@ B1 P4 S2: Children aged five or younger will receive NT$5,000 a month.
     zh: 五歲以下的孩子每月可領新台幣5,000元。
 B1 P4 S3: For children aged six to 18, the government will pay NT$2,500 in cash and put another NT$2,500 into a savings account each month.
     zh: 6到18歲的孩子，政府每月發2,500元現金，另外再存2,500元到儲蓄帳戶。
-B1 P4 S4: Maternity leave will grow from eight to 14 weeks, and paternity leave from seven to 14 days.
-    zh: 產假將從8週延長到14週，陪產假則從7天增加到14天。
+B1 P4 S4: Maternity leave will grow from eight to 14 weeks, and paternity leave plus leave to go to prenatal check-ups with a spouse from a combined seven to 14 days.
+    zh: 產假將從8週延長到14週，陪產檢及陪產假合計則從7天增加到14天。
 B1 P5 S1: However, the Legislative Yuan has not finished reviewing next year's budget, so some plans could be delayed.
     zh: 不過，立法院還沒審完明年的預算，所以有些計畫可能會延後。
 
@@ -742,12 +742,12 @@ B2 P3 S1: Families are a major focus.
     zh: 家庭是重點之一。
 B2 P3 S2: A new child and youth allowance will reach about 3.07 million young people.
     zh: 新的兒少成長津貼將惠及約307萬名年輕人。
-B2 P3 S3: Parents of children aged five or under will receive NT$5,000 a month, while those aged six to 18 will get NT$2,500 in cash plus NT$2,500 paid into a government savings account.
+B2 P3 S3: Parents of children aged five or under will receive NT$5,000 a month, while parents of children aged six to 18 will get NT$2,500 in cash plus NT$2,500 paid into a government savings account.
     zh: 五歲以下孩子的父母每月可領新台幣5,000元，6到18歲的孩子則可領2,500元現金，另有2,500元存入政府儲蓄帳戶。
 B2 P4 S1: Workplace rules are changing as well.
     zh: 職場規定也在改變。
-B2 P4 S2: Maternity leave will be extended from eight to 14 weeks, and paternity leave from seven to 14 days, with wages fully subsidised.
-    zh: 產假將從8週延長到14週，陪產假從7天延長到14天，薪資全額補助。
+B2 P4 S2: Maternity leave will be extended from eight to 14 weeks, and paternity leave and leave to accompany a spouse to prenatal appointments from a combined seven to 14 days, with wages fully subsidised.
+    zh: 產假將從8週延長到14週，陪產檢及陪產假合計從7天延長到14天，薪資全額補助。
 B2 P4 S3: Employment insurance will no longer stop at age 65, and higher tax deductions are expected to save about 7.11 million households a total of NT$21.5 billion.
     zh: 就業保險將不再以65歲為上限，而提高的稅額扣除預計可為約711萬戶家庭總共節省新台幣215億元。
 B2 P5 S1: The cabinet warned, however, that because legislators have not completed their review of the 2027 central government budget, some timelines may be affected.
@@ -768,8 +768,8 @@ C1 P3 S1: Households with children stand to gain considerably.
     zh: 有孩子的家庭將大幅受益。
 C1 P3 S2: Under a new growth allowance covering roughly 3.07 million recipients, children aged five or younger will receive NT$5,000 monthly, whereas older children up to 18 will receive half in cash and half deposited in a savings account.
     zh: 在涵蓋約307萬名領取者的新成長津貼下，五歲以下兒童每月可領新台幣5,000元，而18歲以下的較大孩子則一半領現金、一半存入儲蓄帳戶。
-C1 P4 S1: Parental leave is also being overhauled: maternity leave nearly doubles to 14 weeks, and paternity leave rises to 14 days on full pay.
-    zh: 育嬰相關假別也在全面翻修：產假幾乎加倍至14週，陪產假增加到14天且全薪。
+C1 P4 S1: Parental leave is also being overhauled: maternity leave nearly doubles to 14 weeks, and paternity leave and leave to accompany a spouse to prenatal appointments rise to a combined 14 days on full pay.
+    zh: 育嬰相關假別也在全面翻修：產假幾乎加倍至14週，陪產檢及陪產假合計增加到14天且全薪。
 C1 P4 S2: Meanwhile, the age cap on employment insurance is being scrapped.
     zh: 同時，就業保險的年齡上限也將取消。
 C1 P5 S1: Nevertheless, with the 2027 budget still awaiting approval in the legislature, officials concede that parts of the timetable could slip.
@@ -792,8 +792,8 @@ IELTS P3 S1: Considerable emphasis has also been placed on supporting families.
     zh: 政策也相當重視支持家庭。
 IELTS P3 S2: A child and youth allowance will provide NT$5,000 per month for children aged five and under, and a combination of cash and savings deposits for those aged between six and 18.
     zh: 兒少津貼將為五歲以下兒童每月提供新台幣5,000元，6到18歲的孩子則以現金加儲蓄存款的方式發放。
-IELTS P4 S1: Furthermore, maternity leave will be extended to 14 weeks and paternity leave to 14 days, both fully subsidised.
-    zh: 此外，產假將延長至14週，陪產假延長至14天，兩者皆全額補助。
+IELTS P4 S1: Furthermore, maternity leave will be extended to 14 weeks, and the combined entitlement for paternity leave and accompanying a spouse to prenatal appointments will rise to 14 days, with full wage subsidies.
+    zh: 此外，產假將延長至14週，陪產檢及陪產假合計延長至14天，薪資皆全額補助。
 IELTS P4 S2: Tax deductions are projected to save around 7.11 million households a combined NT$21.5 billion.
     zh: 稅額扣除預計可為約711萬戶家庭合計節省新台幣215億元。
 IELTS P5 S1: Nonetheless, the implementation of certain measures remains uncertain, since the legislature has yet to complete its review of the central government budget.
@@ -829,7 +829,7 @@ Taiwan Says China Has No Rights Over the Waters East of Taiwan
 
 ## summaries
 - summaryEn: Taiwan's coast guard says China has no sovereign rights east of Taiwan after Chinese government ships sailed past its restricted waters in a 'law enforcement operation'
-- summaryZh: 中國公務船赴台灣東南海域執法，海巡署：中方在台東海域無主權
+- summaryZh: 中國公務船赴台灣東南海域進行所稱的「執法」，海巡署：中方對台灣以東海域無主權權利
 - summaryJa: 台湾海巡署「台湾東方の海域に中国の主権なし」　中国公船が台湾南東海域で「法執行」
 - summaryKo: 대만 해순서 "대만 동쪽 해역에 중국 주권 없다"…중국 관공선, 대만 남동쪽 해역서 "법 집행"
 - summaryEs: La guardia costera de Taiwán afirma que China no tiene derechos sobre las aguas al este de la isla tras una operación de buques chinos
@@ -892,7 +892,7 @@ B1 P5 S2: Defense Minister Wellington Koo said the pressure from China shows no 
 
 ## level B2
 B2 P1 S1: Taiwan's Coast Guard Administration (CGA) declared on December 24 that China has no sovereign rights over the waters east of Taiwan, condemning a Beijing operation as a violation of international law that seriously misrepresents the facts.
-    zh: 台灣海巡署在12月24日聲明，中國對台灣以東海域沒有主權，並譴責北京的行動違反國際法、嚴重扭曲事實。
+    zh: 台灣海巡署在12月24日聲明，中國對台灣以東海域不享有主權權利，並譴責北京的行動違反國際法、嚴重扭曲事實。
 B2 P2 S1: According to the CGA, three Chinese government vessels departed from Xiamen, escorted by China Coast Guard ship 2102, and travelled along the edge of Taiwan's restricted waters towards the sea southeast of the island.
     zh: 根據海巡署，三艘中國公務船在中國海警2102號船護送下從廈門出發，沿著台灣限制水域的邊緣駛向台灣東南方海域。
 B2 P2 S2: It was the second such special maritime law enforcement operation east of Taiwan since June.
@@ -947,8 +947,8 @@ IELTS P4 S1: In order to monitor the situation, Taiwan deployed two large vessel
     zh: 為了監控情勢，台灣部署了兩艘大型船艦和三艘巡防艇。
 IELTS P4 S2: The Chinese ships did not enter restricted waters, and maritime traffic was not disrupted.
     zh: 中國船隻沒有進入限制水域，海上交通也未受影響。
-IELTS P4 S3: Nevertheless, the authorities advised crews to ignore any communication from Chinese vessels.
-    zh: 儘管如此，當局仍建議船員不要理會中國船隻的任何通訊。
+IELTS P4 S3: Nevertheless, the authorities advised crews to ignore any calls or requests from Chinese official vessels.
+    zh: 儘管如此，當局仍建議船員不要理會中國公務船的任何呼叫或要求。
 IELTS P5 S1: These developments coincided with Chinese military patrols on two consecutive days, which Taiwan's defense minister said demonstrated persistent and unrelenting pressure.
     zh: 這些事態發展與中國連續兩天的軍事巡邏同時發生，台灣國防部長說，這顯示出持續且毫不放鬆的壓力。
 
@@ -1055,8 +1055,8 @@ B2 P1 S2: Forecasters expect the coldest conditions on Saturday and Sunday, with
     zh: 預報員預計星期六和星期日最冷，這波寒流將持續到星期一清晨。
 B2 P2 S1: A strong wind advisory is in force for 14 cities and counties, among them New Taipei, Taoyuan, Hsinchu, Miaoli, Taichung, Changhua, Yunlin, Chiayi, Tainan, Pingtung, Taitung, Penghu and Lienchiang.
     zh: 強風特報適用於14個縣市，包括新北、桃園、新竹、苗栗、台中、彰化、雲林、嘉義、台南、屏東、台東、澎湖和連江。
-B2 P2 S2: Average winds of Beaufort force 6 and gusts of force 8 are possible until Saturday night.
-    zh: 到星期六晚上之前，可能出現蒲福風級6級的平均風和8級陣風。
+B2 P2 S2: Average winds of Beaufort force 6 or higher, or gusts of force 8 or higher, are possible until Saturday night.
+    zh: 到星期六晚上之前，可能出現蒲福風級6級以上的平均風或8級以上的陣風。
 B2 P2 S3: Residents are urged to secure outdoor objects, beware of falling trees and signs, drive slowly and allow for public transport delays.
     zh: 當局呼籲居民固定戶外物品、小心路樹和招牌掉落、放慢車速，並預留大眾運輸延誤的時間。
 B2 P3 S1: Orange cold alerts cover Taipei, New Taipei, Keelung, Taoyuan, Hsinchu City, Miaoli and Taichung, where temperatures may sink to 10°C or below, while parts of Hsinchu County and Yilan could dip under 6°C.
@@ -1097,12 +1097,12 @@ IELTS P1 S2: In response, the Central Weather Administration has issued strong w
     zh: 對此，中央氣象署已對14個縣市發布強風特報、對18個縣市發布低溫特報，並提醒最嚴峻的情況將出現在週末。
 IELTS P2 S1: The strong wind advisory remains in effect until Saturday night across large parts of western Taiwan, as well as Taitung, Penghu and Lienchiang.
     zh: 強風特報在西台灣大部分地區以及台東、澎湖和連江持續生效至星期六晚上。
-IELTS P2 S2: Average winds may reach force 6, with gusts up to force 8.
-    zh: 平均風力可能達6級，陣風最高8級。
+IELTS P2 S2: Average winds of force 6 or higher, or gusts of force 8 or higher, are possible.
+    zh: 可能出現6級以上的平均風或8級以上的陣風。
 IELTS P2 S3: Consequently, residents have been advised to secure outdoor items and anticipate possible delays to public transport.
     zh: 因此，當局建議居民固定戶外物品，並預期大眾運輸可能延誤。
-IELTS P3 S1: Temperatures in northern cities, including Taipei and Taichung, are predicted to fall to approximately 10°C or lower, while parts of Hsinchu County and Yilan may drop below 6°C.
-    zh: 包括台北和台中在內的北部城市，氣溫預計將降至約10°C或更低，新竹縣和宜蘭部分地區則可能低於6°C。
+IELTS P3 S1: Temperatures in cities including Taipei in the north and Taichung in central Taiwan are predicted to fall to approximately 10°C or lower, while parts of Hsinchu County and Yilan may drop below 6°C.
+    zh: 包括北部的台北和中部的台中等城市，氣溫預計將降至約10°C或更低，新竹縣和宜蘭部分地區則可能低於6°C。
 IELTS P3 S2: Early on Sunday, lowland areas north of central Taiwan could record minimum temperatures of 8 to 10°C.
     zh: 星期日清晨，中部以北的平地最低氣溫可能只有8到10°C。
 IELTS P4 S1: Rainfall is anticipated in the north on Friday and Saturday, and there is a possibility of snow and icy roads in mountainous areas.
