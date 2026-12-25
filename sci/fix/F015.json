@@ -1,0 +1,57 @@
+{
+ "date": "2026-12-25",
+ "time": "16:00",
+ "topic": "Let's go play this weekend → Let's hang out this weekend (adult 出去玩 ≠ play; opening B)",
+ "kind": "english",
+ "chip": "別再說錯",
+ "music": "pzLofi",
+ "sources": [
+  "https://dictionary.cambridge.org/dictionary/english/hang-out"
+ ],
+ "lines": [
+  {
+   "en": "Do you want to go play this weekend? Play? Like with toys? I'm not five!",
+   "zh": "「Do you want to go play this weekend?」同事：玩<b>玩具</b>嗎？",
+   "key": [
+    "toys"
+   ],
+   "art": "(t, L, H) => { const u = H.pop(t, H.wt(L, 'toys') - .1); return H.spot(1) + H.at(320, H.CY + 200, 0.62, H.person(t, {shirt:'var(--sky)', hair:'#2B2B2B', mouth:'smile', wave:true})) + H.at(770, H.CY + 200, 0.62, H.person(t, {shirt:'#E8A33D', hair:'#7A4A2A', mouth:'o'})) + H.bubble('Want to go play this weekend?', H.C, H.CY - 340, 1, 48) + H.pill('with toys??', 740, H.CY - 100, u, 60, '#fff'); }"
+  },
+  {
+   "en": "For adults, don't say play. Say: Do you want to hang out this weekend?",
+   "zh": "大人約出去不說 play，要說 <b>Do you want to hang out?</b>",
+   "key": [
+    "hang"
+   ],
+   "art": "(t, L, H) => { const u = H.cl((t - .15) / .4, 0, 1); return H.spot(1) + H.pill('go play', H.C, H.CY - 300, 1, 72, '#fff') + H.cross(H.C, H.CY - 300, 55, u) + H.pill('Want to hang out', H.C, H.CY - 60, H.pop(t, H.wt(L, 'hang') - .2), 66) + H.pill('this weekend?', H.C, H.CY + 90, H.pop(t, H.wt(L, 'hang')), 66); }"
+  },
+  {
+   "en": "Had fun? Say: We had a great time!",
+   "zh": "玩得很開心：<b>We had a great time!</b>",
+   "key": [
+    "great"
+   ],
+   "art": "(t, L, H) => { return H.spot(1) + H.at(540, H.CY + 180, 0.7, H.person(t, {shirt:'#E8A33D', hair:'#7A4A2A', mouth:'smile', wave:true})) + H.bubble('We had a great time!', H.C, H.CY - 320, H.pop(t, H.wt(L, 'great') - .3), 62); }"
+  },
+  {
+   "en": "Follow for the next one!",
+   "zh": "<b>追蹤</b>，下一個更好用！",
+   "key": [
+    "Follow"
+   ],
+   "art": "(t, L, H) => { return H.spot(1) + H.at(540, H.CY + 150, 0.8, H.person(t, {shirt:'#E8A33D', hair:'#7A4A2A', mouth:'smile', wave:true})) + H.bubble('Follow for the next one!', H.C, H.CY - 330, H.pop(t, .1), 64); }"
+  }
+ ],
+ "outro": {
+  "en": "Tap the first link on our channel page to play a daily English quiz!",
+  "zh": "點<b>頻道首頁第一個連結</b>，每天玩英文題！",
+  "key": [
+   "first",
+   "link"
+  ],
+  "art": "(t, L, H) => { const s = H.pop(t, 0, .5), u = H.fade(t, .3, .4), v = H.pop(t, H.wt(L, 'link') - .1); return H.spot(1) + H.at(H.C, H.CY - 200, .56 * s, H.phone(1, `<rect x='-150' y='-300' width='300' height='70' rx='20' fill='#14473A'/><rect x='-150' y='-190' width='300' height='110' rx='22' fill='#fff' stroke='#1B2421' stroke-width='6'/><rect x='-150' y='-50' width='300' height='90' rx='22' fill='#F2C230'/><rect x='-150' y='70' width='300' height='90' rx='22' fill='#fff' stroke='#1B2421' stroke-width='6'/><rect x='-150' y='190' width='300' height='90' rx='22' fill='#fff' stroke='#1B2421' stroke-width='6'/>`)) + H.pill('🔗 binbindaily.com', H.C, H.CY + 290, v, 72) + `<g opacity='${u}'>${H.text('Channel page → first link', H.C, H.CY + 450, 52)}</g>`; }"
+ },
+ "caption": "🎉 想約同事週末出去玩，你會說 Do you want to go play this weekend? 嗎？\n\n大人說 play 聽起來像小孩子在玩玩具！要這樣說：\n✅ Do you want to hang out this weekend? 週末要不要一起出去？\n✅ Let's go out this weekend. 週末出去走走吧\n✅ We had a great time! 我們玩得很開心\n\n想每天玩一題英文？點頻道首頁的 binbindaily.com 👆",
+ "yt_title": "約朋友「出去玩」不是 go play！大人要這樣說 🎉 #Shorts",
+ "hashtags": "#英文 #英文學習 #常見錯誤 #英文口說 #打工度假 #遊學 #LearnEnglish #BinBinDaily"
+}
