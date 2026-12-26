@@ -48,8 +48,8 @@ A2 P4 S2: Private companies are not part of it.
     zh: 私人公司不受影響。
 A2 P4 S3: About 28 Florida companies have offices in Ireland.
     zh: 約有28家佛州公司在愛爾蘭設有辦公室。
-A2 P5 S1: The news came two days after a visit by the Taoiseach.
-    zh: 這則消息在愛爾蘭總理訪問兩天後傳出。
+A2 P5 S1: Florida's decision came two days after a visit by the Taoiseach.
+    zh: 佛州在愛爾蘭總理到訪兩天後作出這項決定。
 A2 P5 S2: Micheál Martin was in Florida for the G20 meeting.
     zh: 米豪．馬丁當時在佛州出席G20會議。
 
@@ -229,8 +229,8 @@ B1 P1 S2: The Accommodation Recognition Payment is now €400 a month and is due
     zh: 「住宿認可補助」目前每月400歐元，預定在2027年3月底結束。
 B1 P2 S1: The payment started in 2022, after Russia invaded Ukraine.
     zh: 這項補助始於2022年俄羅斯入侵烏克蘭之後。
-B1 P2 S2: It rose to €800 a month in December 2022, but it was cut to €600 in June 2025 and to €400 in September 2025.
-    zh: 2022年12月增加到每月800歐元，但在2025年6月減為600歐元，2025年9月再減為400歐元。
+B1 P2 S2: It rose to €800 a month in December 2022, but it was cut to €600 in June 2025 and to €400 in September 2026.
+    zh: 2022年12月增加到每月800歐元，但在2025年6月減為600歐元，2026年9月再減為400歐元。
 B1 P3 S1: About 85,000 people from Ukraine live in Ireland.
     zh: 約有85,000名烏克蘭人住在愛爾蘭。
 B1 P3 S2: Official figures show that 40,758 of them live in homes provided by 17,462 hosts who receive the payment.
@@ -253,8 +253,8 @@ B2 P1 S2: The tax-free Accommodation Recognition Payment, currently €400 a mon
     zh: 免稅的「住宿認可補助」目前每月400歐元，預定在2027年3月底取消。
 B2 P2 S1: The scheme was introduced in 2022 following Russia's invasion of Ukraine.
     zh: 這項方案在2022年俄羅斯入侵烏克蘭後推出。
-B2 P2 S2: It was doubled to €800 in December 2022, before being reduced to €600 in June 2025 and to €400 from September 2025.
-    zh: 它在2022年12月加倍至800歐元，之後於2025年6月減為600歐元，並自2025年9月起減為400歐元。
+B2 P2 S2: It was doubled to €800 in December 2022, before being reduced to €600 in June 2025 and to €400 from September 2026.
+    zh: 它在2022年12月加倍至800歐元，之後於2025年6月減為600歐元，並自2026年9月起減為400歐元。
 B2 P3 S1: Around 85,000 people from Ukraine were living in the State at the end of October.
     zh: 截至10月底，約有85,000名烏克蘭人住在愛爾蘭。
 B2 P3 S2: According to the Central Statistics Office, 40,758 of them live in accommodation provided by 17,462 hosts who receive the payment.
@@ -275,8 +275,8 @@ C1 P1 S1: The Government is poised to consider prolonging a payment to household
     zh: 政府準備考慮延長一項補助，發給敞開家門收容烏克蘭難民的家庭。
 C1 P1 S2: The tax-free Accommodation Recognition Payment, now worth €400 a month, is scheduled to be phased out at the end of March 2027.
     zh: 免稅的「住宿認可補助」目前每月400歐元，預定在2027年3月底逐步取消。
-C1 P2 S1: Introduced in 2022 in the wake of Russia's invasion of Ukraine, the scheme was doubled to €800 in December of that year, before being pared back to €600 in June 2025 and to €400 from September 2025.
-    zh: 這項方案在俄羅斯入侵烏克蘭後於2022年推出，同年12月加倍至800歐元，之後於2025年6月削減為600歐元，並自2025年9月起降為400歐元。
+C1 P2 S1: Introduced in 2022 in the wake of Russia's invasion of Ukraine, the scheme was doubled to €800 in December of that year, before being pared back to €600 in June 2025 and to €400 from September 2026.
+    zh: 這項方案在俄羅斯入侵烏克蘭後於2022年推出，同年12月加倍至800歐元，之後於2025年6月削減為600歐元，並自2026年9月起降為400歐元。
 C1 P3 S1: Some 85,000 Ukrainians were residing in the State at the end of October.
     zh: 截至10月底，約有85,000名烏克蘭人居住在愛爾蘭。
 C1 P3 S2: Central Statistics Office figures indicate that 40,758 of them are housed by 17,462 hosts in receipt of the payment.
@@ -299,8 +299,8 @@ IELTS P1 S2: The tax-free Accommodation Recognition Payment, which currently amo
     zh: 免稅的「住宿認可補助」目前為每月400歐元，預定於2027年3月底取消。
 IELTS P2 S1: The scheme was established in 2022 as a consequence of Russia's invasion of Ukraine.
     zh: 這項方案因俄羅斯入侵烏克蘭而於2022年設立。
-IELTS P2 S2: It was subsequently doubled to €800 in December 2022, prior to being reduced to €600 in June 2025 and to €400 from September 2025.
-    zh: 隨後於2022年12月加倍至800歐元，之後於2025年6月減為600歐元，並自2025年9月起減為400歐元。
+IELTS P2 S2: It was subsequently doubled to €800 in December 2022, prior to being reduced to €600 in June 2025 and to €400 from September 2026.
+    zh: 隨後於2022年12月加倍至800歐元，之後於2025年6月減為600歐元，並自2026年9月起減為400歐元。
 IELTS P3 S1: Approximately 85,000 Ukrainians were resident in the State at the end of October.
     zh: 截至10月底，約有85,000名烏克蘭人居住在愛爾蘭。
 IELTS P3 S2: Data from the Central Statistics Office indicate that 40,758 of them are accommodated by 17,462 hosts who receive the payment.
@@ -374,8 +374,8 @@ A2 P2 S3: The week before, it was about 1,510.
     zh: 前一週約為1,510人。
 A2 P3 S1: But more flu patients went to hospital.
     zh: 但因流感住院的病人變多了。
-A2 P3 S2: There were 386 in hospital, up from 362.
-    zh: 住院人數為386人，高於362人。
+A2 P3 S2: That week, 386 people went into hospital with flu, up from 362.
+    zh: 那一週有386人因流感住院，高於前一週的362人。
 A2 P3 S3: Covid-19 cases fell a little, to 517.
     zh: 新冠肺炎病例略微下降，降到517例。
 A2 P4 S1: RSV cases went up by almost a third, to 736.
@@ -392,8 +392,8 @@ B1 P1 S1: Flu and Covid-19 cases in Ireland fell slightly in the week before Chr
     zh: 根據最新數據，愛爾蘭的流感和新冠肺炎病例在聖誕節前一週略為下降，但主要影響幼童的RSV病毒病例卻上升了。
 B1 P2 S1: In the week up to 20 December, there were about 1,430 flu cases, down 6% from 1,514 the week before.
     zh: 截至12月20日的一週，流感病例約1,430例，比前一週的1,514例下降6%。
-B1 P2 S2: However, the number of people in hospital with flu rose from 362 to 386.
-    zh: 然而，因流感住院的人數從362人增加到386人。
+B1 P2 S2: However, the number of people taken into hospital with flu that week rose from 362 to 386.
+    zh: 然而，當週因流感住院的人數從362人增加到386人。
 B1 P2 S3: Most cases were in people over 80 and babies under one.
     zh: 大多數病例是80歲以上的人和未滿一歲的嬰兒。
 B1 P2 S4: So far this season, 39 people have died with flu.
@@ -470,7 +470,7 @@ IELTS P5 S2: Modelling indicates that, at the peak, weekly hospitalisations coul
 ## reading questions (file reason/2026-12-26.json)
 Q1 [main]: What is the main idea of the passage?
    A. Covid-19 hospitalisations reached a record level before Christmas.
-   B. Flu and Covid cases fell slightly before Christmas, but RSV infections are rising and flu is expected to peak soon.  <- answer
+   B. Flu and Covid cases fell slightly before Christmas, but RSV infections are rising and flu hospitalisations are expected to peak soon.  <- answer
    C. The HSE has announced that the flu season is over.
    D. RSV mainly affects people over 80 and has caused 39 deaths.
    explanation: The passage opens: "Influenza and Covid-19 cases declined marginally... however, infections with respiratory syncytial virus (RSV) are increasing", and later says flu hospitalisations "are likely to peak in late December or early January".
@@ -533,8 +533,8 @@ A2 P3 S2: The price of this mineral has fallen for five years.
     zh: 這種礦物的價格已經下跌了五年。
 A2 P3 S3: Kenmare now needs more money.
     zh: 肯梅爾現在需要更多資金。
-A2 P4 S1: The buyer must make a real offer by 20 January.
-    zh: 買方必須在1月20日前提出正式出價。
+A2 P4 S1: The buyer must say by 20 January if it will make a real offer.
+    zh: 買方必須在1月20日前表明是否會提出正式出價。
 A2 P4 S2: An Irish official group set this date.
     zh: 這個日期是愛爾蘭的一個官方小組訂的。
 
@@ -749,8 +749,8 @@ B2 P4 S2: In Taichung, Mayor Ho Hsin-chun said residents' trust was her motivati
     zh: 在台中，市長何欣純說市民的信任是她的動力。
 B2 P5 S1: Councils also elected their speakers.
     zh: 各議會也選出了議長。
-B2 P5 S2: The KMT won 14 of the 22 speakerships, the Democratic Progressive Party (DPP) three and independents five, leaving the opposition firmly in control of most local councils.
-    zh: 國民黨贏得22個議長席次中的14席，民主進步黨（民進黨）三席，無黨籍五席，使在野黨穩穩掌控多數地方議會。
+B2 P5 S2: The KMT won 14 of the 22 speakerships, the Democratic Progressive Party (DPP) three and independents five, giving the opposition most of the local council speaker posts.
+    zh: 國民黨贏得22個議長席次中的14席，民主進步黨（民進黨）三席，無黨籍五席，使在野黨拿下多數地方議會的議長席次。
 
 ## level C1
 C1 P1 S1: Taiwan entered a new chapter of local governance on December 25, when the mayors and county commissioners elected on November 28 were sworn in across all 22 administrative regions.
@@ -868,14 +868,14 @@ A2 P4 S4: Taiwan wants to work with the United States on drone rules.
 ## level B1
 B1 P1 S1: Taiwan will completely remove Chinese-made drones and drone parts from government buying from 2028, the Cabinet's Public Construction Commission said.
     zh: 行政院公共工程委員會表示，台灣將從2028年起，把中國製無人機和無人機零件完全排除在政府採購之外。
-B1 P1 S2: The stricter rules will apply to contracts signed on or after January 1, 2028.
-    zh: 更嚴格的規定將適用於2028年1月1日當天或之後簽訂的合約。
+B1 P1 S2: The stricter rules will apply to contracts awarded on or after January 1, 2028.
+    zh: 更嚴格的規定將適用於2028年1月1日當天或之後決標的合約。
 B1 P2 S1: The commission first made rules for buying drones earlier this year.
     zh: 工程會今年稍早首次訂定無人機採購規範。
 B1 P2 S2: They stop suppliers linked to China based on who makes the drone, its brand and where it comes from.
     zh: 規範根據製造商、品牌和來源地，阻擋與中國有關的供應商。
-B1 P2 S3: Last month, the rules became stricter, and there are now no exceptions for Chinese parts.
-    zh: 上個月規定變得更嚴格，現在中國零件已沒有任何例外。
+B1 P2 S3: Last month, the rules became stricter, and from 2028 there will be no exceptions for Chinese parts.
+    zh: 上個月規定變得更嚴格，從2028年起中國零件將不再有任何例外。
 B1 P3 S1: Chips in the drones must also be packaged and tested outside China, Hong Kong and Macau.
     zh: 無人機裡的晶片也必須在中國、香港和澳門以外進行封裝與測試。
 B1 P3 S2: Companies must show full lists of the hardware and software inside each drone when it is checked.
@@ -900,8 +900,8 @@ B2 P2 S1: The commission issued its first guidelines on buying remotely piloted 
     zh: 工程會今年稍早發布首份遙控無人機採購指引，依製造商、品牌和原產國排除與中國有關的供應商。
 B2 P2 S2: The rules have been revised five times, and last month officials removed exemptions for special missions or for cases where no suitable Taiwanese model existed.
     zh: 規定已修訂五次，上個月官員更取消了針對特殊任務、或無合適國產機型時的豁免。
-B2 P3 S1: Under the tightened rules, there are no exceptions for Chinese components.
-    zh: 在收緊後的規定下，中國零組件不再有任何例外。
+B2 P3 S1: Under the tightened rules, there will be no exceptions for Chinese components.
+    zh: 在收緊後的規定下，中國零組件將不再有任何例外。
 B2 P3 S2: Chip packaging and testing must take place outside China, Hong Kong and Macau, and suppliers must provide lists of hardware and software so inspectors can check what is inside each drone.
     zh: 晶片封裝與測試必須在中國、香港和澳門以外進行，供應商也必須提供硬體與軟體清單，讓檢驗人員確認每架無人機內部有什麼。
 B2 P3 S3: Because some basic parts, such as screws, carbon fibre tubes and simple lenses, cannot yet be sourced elsewhere, the stricter rules will apply to contracts awarded from January 1, 2028.
@@ -944,14 +944,14 @@ IELTS P2 S2: Following five rounds of revisions, the rules were tightened furthe
     zh: 經過五輪修訂，規定在上個月進一步收緊，針對特殊任務以及缺乏合適國產替代品情況的豁免都被廢除。
 IELTS P3 S1: The new requirements are considerably stricter than before.
     zh: 新要求比以往嚴格得多。
-IELTS P3 S2: Chinese components are prohibited without exception, chip packaging and testing must be conducted outside China, Hong Kong and Macau, and suppliers are obliged to provide detailed hardware and software inventories for verification.
-    zh: 中國零組件一律禁止，晶片封裝與測試必須在中國、香港和澳門以外進行，供應商也有義務提供詳細的硬體與軟體清單以供查核。
+IELTS P3 S2: Chinese components will be prohibited without exception, chip packaging and testing must be conducted outside China, Hong Kong and Macau, and suppliers are obliged to provide detailed hardware and software inventories for verification.
+    zh: 中國零組件將一律禁止，晶片封裝與測試必須在中國、香港和澳門以外進行，供應商也有義務提供詳細的硬體與軟體清單以供查核。
 IELTS P3 S3: Nevertheless, a one-year grace period has been granted for basic, non-sensitive parts that cannot yet be obtained elsewhere.
     zh: 不過，對於目前還無法從其他地方取得的基本、非敏感零件，則給予一年的寬限期。
 IELTS P4 S1: These measures coincide with a remarkable expansion of the domestic industry.
     zh: 這些措施恰逢國內產業顯著擴張。
-IELTS P4 S2: Drone exports reached a record NT$10.21 billion in the first ten months of the year, the first time annual sales have exceeded NT$10 billion.
-    zh: 今年前十個月無人機出口額達新台幣102.1億元的紀錄，這是年度銷售首度突破新台幣一百億元。
+IELTS P4 S2: Drone exports reached a record NT$10.21 billion in the first ten months of the year, the first time annual exports have exceeded NT$10 billion.
+    zh: 今年前十個月無人機出口額達新台幣102.1億元的紀錄，這是年度出口首度突破新台幣一百億元。
 IELTS P5 S1: Officials maintain that the policy is consistent with American standards, which could strengthen Taiwan's position as a trusted supplier to Western markets.
     zh: 官員堅稱這項政策符合美國標準，可能有助於鞏固台灣作為西方市場可信賴供應商的地位。
 
@@ -985,7 +985,7 @@ Weather Bulletin: Cold Alerts for 19 Areas, Heavy Rain and Strong Winds as Cold 
 
 ## summaries
 - summaryEn: ⚠️ A cold surge brings low temperature alerts to 19 areas, plus heavy rain and strong wind advisories; Sunday dawn will be coldest.
-- summaryZh: ⚠️ 寒流發威，19縣市低溫特報，北海岸豪雨、中彰澎強風，週日清晨最冷
+- summaryZh: ⚠️ 寒流發威，19縣市低溫特報，北海岸大雨、中彰澎強風，週日清晨最冷
 - summaryJa: ⚠️ 寒波で19県市に低温注意報、北部沿岸で大雨、台中・彰化・澎湖で強風。日曜早朝が最も冷え込む。
 - summaryKo: ⚠️ 한파로 19개 시·현에 저온 특보, 북부 해안 폭우와 타이중·장화·펑후 강풍. 일요일 새벽이 가장 춥다.
 - summaryEs: ⚠️ Ola de frío: alerta por bajas temperaturas en 19 zonas, lluvias fuertes y vientos intensos; el domingo al amanecer será lo más frío.
@@ -1067,8 +1067,8 @@ B2 P2 S3: Yangmei in Taoyuan recorded a low of 8 degrees on Saturday morning.
     zh: 週六早上桃園楊梅測得8度低溫。
 B2 P3 S1: A heavy rain advisory has been issued for the north coast and the mountains of Taipei and Hualien, with a risk of landslides and falling rocks.
     zh: 北海岸以及台北和花蓮山區已發布豪雨特報，有山崩和落石的風險。
-B2 P3 S2: Taichung, Changhua and Penghu face orange strong wind alerts, with gusts reaching force 11, and waves of four to five metres are hitting parts of the northern coast.
-    zh: 台中、彰化和澎湖發布陸上強風橙色燈號，陣風達11級，北部沿岸部分地區正受到四到五公尺大浪拍打。
+B2 P3 S2: Taichung, Changhua and Penghu face orange strong wind alerts, with gusts of force 11 possible, and waves of four to five metres are hitting parts of the northern coast.
+    zh: 台中、彰化和澎湖發布陸上強風橙色燈號，陣風可能達11級，北部沿岸部分地區正受到四到五公尺大浪拍打。
 B2 P4 S1: Icy roads and scattered snow are possible above 1,500 to 2,000 metres in the north and Yilan.
     zh: 北部和宜蘭海拔1,500到2,000公尺以上可能出現道路結冰和零星降雪。
 B2 P4 S2: Temperatures should recover from Monday, although forecasters expect another cold air mass around New Year's Day.
@@ -1088,7 +1088,7 @@ C1 P2 S1: Hsinchu County and Yilan County face the most severe conditions, with 
 C1 P2 S2: The temperature fell to 8 degrees in Yangmei on Saturday morning, and the chill is forecast to peak before dawn on Sunday.
     zh: 週六早上楊梅氣溫降到8度，預報指出寒意將在週日清晨達到高峰。
 C1 P3 S1: Heavy rain threatens the north coast and the mountains of Taipei and Hualien, raising the risk of landslides and rockfalls, while orange strong wind alerts are in effect for Taichung, Changhua and Penghu, where gusts could reach force 11.
-    zh: 豪雨威脅北海岸以及台北和花蓮山區，提高山崩和落石的風險；台中、彰化和澎湖則發布陸上強風橙色燈號，陣風可能達11級。
+    zh: 大雨威脅北海岸以及台北和花蓮山區，提高山崩和落石的風險；台中、彰化和澎湖則發布陸上強風橙色燈號，陣風可能達11級。
 C1 P3 S2: Waves of up to five metres have been observed along the northern coast.
     zh: 北部沿岸已觀測到高達五公尺的浪。
 C1 P4 S1: At higher elevations, icy roads and scattered snow are possible, and ice pellets have already whitened part of Taipingshan in Yilan.
@@ -1109,8 +1109,8 @@ IELTS P2 S2: In Taipei and several other northern and central areas, minimum tem
     zh: 在台北以及其他幾個北部和中部地區，最低氣溫預計維持在10度左右，最低溫可能出現在週日清晨。
 IELTS P3 S1: In addition, heavy rain is forecast for the north coast and the mountains of Taipei and Hualien, which increases the likelihood of landslides.
     zh: 此外，北海岸以及台北和花蓮山區預報有豪雨，增加山崩的可能性。
-IELTS P3 S2: Strong winds, with gusts of up to force 11, are predicted for Taichung, Changhua and Penghu, and coastal waves could reach five metres.
-    zh: 台中、彰化和澎湖預報有強風，陣風最高達11級，沿岸浪高可能達五公尺。
+IELTS P3 S2: Strong winds, with gusts of force 11 or more, are predicted for Taichung, Changhua and Penghu, and coastal waves could reach five metres.
+    zh: 台中、彰化和澎湖預報有強風，陣風可能達11級以上，沿岸浪高可能達五公尺。
 IELTS P4 S1: Motorists travelling into mountainous areas above 1,500 metres should be prepared for icy roads and possible snow.
     zh: 前往海拔1,500公尺以上山區的駕駛人，應做好道路結冰和可能下雪的準備。
 IELTS P4 S2: A gradual recovery in temperatures is anticipated from Monday, although another cold spell may arrive around New Year's Day.
