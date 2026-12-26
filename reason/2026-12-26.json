@@ -83,7 +83,7 @@
         "q": "What is the main idea of the passage?",
         "opts": [
           "Covid-19 hospitalisations reached a record level before Christmas.",
-          "Flu and Covid cases fell slightly before Christmas, but RSV infections are rising and flu is expected to peak soon.",
+          "Flu and Covid cases fell slightly before Christmas, but RSV infections are rising and flu hospitalisations are expected to peak soon.",
           "The HSE has announced that the flu season is over.",
           "RSV mainly affects people over 80 and has caused 39 deaths."
         ],
@@ -160,7 +160,7 @@
         "opts": [
           "Russia has declared war on Finland after a missile attack.",
           "Finland has left NATO after an airspace violation.",
-          "Finland says an object it shot down was probably a Russian cruise missile, a serious airspace violation, though not a deliberate attack.",
+          "Finland says an object it shot down was probably a Russian cruise missile, a serious airspace violation, though there was no reason to believe it was a deliberate attack.",
           "A Russian missile caused injuries in a forest in central Finland."
         ],
         "a": 2,
@@ -176,7 +176,7 @@
           "The missile was harmless because it carried no explosives."
         ],
         "a": 0,
-        "exp": "Stubb identified it as a Kh-101, \"an air-launched missile that Russia has used extensively in its attacks on Ukraine\", yet said it was not \"a deliberate act against Finland\", which suggests it was not aimed at Finland."
+        "exp": "Stubb said it was highly likely to be a Kh-101, \"an air-launched missile that Russia has used extensively in its attacks on Ukraine\", yet said there was \"no reason to believe it constituted a deliberate act against Finland\", which suggests it may not have been aimed at Finland."
       },
       {
         "type": "tone",
