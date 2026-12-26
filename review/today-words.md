@@ -1,11 +1,145 @@
-# BinBin WORDS proofreading (76 new entries) — 2026-12-26
-date: 2026-12-26 | 3 articles | read this WHOLE file, it is the complete job for today
+# BinBin WORDS proofreading (210 new entries) — 2026-12-26
+date: 2026-12-26 | 7 articles | read this WHOLE file, it is the complete job for today
 
 Only word senses that are new today (same base + part of speech + zh meaning on an earlier day = already checked).
 A line lists every article that uses this sense; a confirmed fix applies to all of them.
 format: article:key (one or more) | base | pos | lvl | en | zh | ja | ko | es | hi | ex | syn | ant | col
 In a report use article = the first article id of the line and where = "gloss:<key>.<field>".
 
+2026-12-26:administration | administration | n. | B2 | the work of managing money or a system | 管理（委員會名稱） | 管理 | 관리 | Administración | प्रशासन | She works in hospital administration. | management, running, governance |  | State Board of Administration, public administration
+2026-12-26:anti-boycott | anti-boycott | adj. | C1 | against boycotts of a country or group | 反抵制的 | ボイコット反対の | 보이콧 반대의 | antiboicot | बहिष्कार-विरोधी | Texas also has anti-boycott laws. | counter-boycott, anti-sanction | pro-boycott | anti-boycott law, anti-boycott rules
+2026-12-26:bank | West Bank | n. | PN | land beside a river (West Bank) | 河岸（West Bank：約旦河西岸） | 岸（ヨルダン川西岸） | 강둑 (요르단강 서안) | orilla (Cisjordania) | तट (वेस्ट बैंक) |  |  |  | 
+2026-12-26:body | body | n. | B2 | an official organisation | 機構 | 機関 | 기관 | organismo | निकाय | A new body will check the prices. | organisation, agency, authority |  | public body, official body
+2026-12-26:brought | bring | v. | A1 | carried into a place | 帶入 | 持ち込まれる | 들여오다 | traído | लाया | Food cannot be brought into the hall. | carried, taken, imported | removed | brought into, brought in
+2026-12-26:came | come | v. | A1 | happened (at a time) | 發生（在…之後） | 行われた | 나왔다 | llegó | आया | The news came late at night. | arrived, happened, occurred | went | came after, came just days
+2026-12-26:case | case | n. | B1 | an example of a situation | 個案；例子 | 事例 | 사례 | caso | मामला | This is a rare case. | example, instance, situation |  | isolated case, special case
+2026-12-26:derry | Derry | n. | PN | a city in Northern Ireland | 德里（北愛城市） | デリー | 데리 | Derry | डेरी |  |  |  | 
+2026-12-26:desantis | DeSantis | n. | PN | Ron DeSantis, governor of Florida | 德桑蒂斯（姓） | デサンティス | 디샌티스 | DeSantis | डेसेंटिस |  |  |  | 
+2026-12-26:drawn | draw | v. | B1 | attracted (attention) | 引起（drawn attention） | 集めた | 끌었다 | atraído | खींचा | The plan has drawn criticism. | attracted, caught, gained | lost | draw attention, draw criticism
+2026-12-26:enforces | enforce | v. | B2 | makes sure a rule is obeyed | 執行；實施 | 施行する | 시행한다 | aplica | लागू करता है | Police enforce the speed limit. | applies, implements, upholds | ignores | enforce rules, enforce a ban
+2026-12-26:exclusively | exclusively | adv. | C1 | only, and nothing else | 專門地；僅僅 | もっぱら | 오로지 | exclusivamente | केवल | The offer is exclusively for students. | only, solely, purely | partly | apply exclusively, almost exclusively
+2026-12-26:featured | feature | v. | B2 | appeared on a list | 被列入 | 載っていた | 올라 있었다 | figuraban | शामिल थे | Her name featured on the list. | appeared, figured, were included |  | feature on a list, feature prominently
+2026-12-26:finds | find | v. | A2 | is in a situation (finds itself) | 發現（自己處於） | （〜の立場に）ある | 처하게 되다 | se encuentra | पाता है | He finds himself without a job. | is, stands, ends up |  | find itself, find oneself
+2026-12-26:florida's | Florida | n. | PN | belonging to Florida | 佛羅里達的 | フロリダの | 플로리다의 | de Florida | फ्लोरिडा का |  |  |  | 
+2026-12-26:florida-based | Florida-based | adj. | PN | having its main office in Florida | 總部在佛州的 | フロリダに拠点を置く | 플로리다 기반의 | con sede en Florida | फ्लोरिडा-स्थित |  |  |  | 
+2026-12-26:general | general | adj. | B1 | main, highest (in a title) | 總（consulate general：總領事館） | 総（総領事館） | 총(영사관) | general | महा- | She visited the consulate general. | chief, main, head |  | consulate general, secretary general
+2026-12-26:governor | governor | n. | B2 | the elected leader of a US state | 州長 | 州知事 | 주지사 | gobernador | गवर्नर | The governor signed the new law. | state leader, head, leader |  | state governor, Governor of Florida
+2026-12-26:importation | importation | n. | C1 | bringing goods into a country | 進口 | 輸入 | 수입 | importación | आयात | The importation of fur is banned. | import, bringing in, entry | exportation | importation of goods, ban the importation
+2026-12-26:industrial | industrial | adj. | B1 | connected with industry and business | 工業的（Industrial Development Authority） | 産業の | 산업의 | industrial | औद्योगिक | The town has a large industrial area. | business, manufacturing, commercial |  | industrial development, industrial sector
+2026-12-26:isolated | isolated | adj. | B2 | alone, not part of a pattern | 孤立的；個別的 | 孤立した | 고립된 | aislado | अलग-थलग | It was not an isolated event. | single, lone, separate | widespread | isolated case, isolated incident
+2026-12-26:jewish | Jewish | adj. | PN | connected with Jewish people | 猶太的 | ユダヤの | 유대인의 | judío | यहूदी |  |  |  | 
+2026-12-26:joins | join | v. | A2 | becomes part of the same group | 加入（行列） | 加わる | 합류한다 | se une a | शामिल होता है | Ireland joins a small group of countries. | enters, follows, teams up with | leaves | join a list, join others
+2026-12-26:levelled | level | v. | C1 | directed something like sanctions at someone | 施加（制裁） | 科した | 부과했다 | impuso | लगाए | They levelled charges against the firm. | imposed, directed, aimed | lifted | level sanctions, level criticism
+2026-12-26:maintains | maintain | v. | B2 | keeps in place | 實施；維持 | 維持している | 유지한다 | mantiene | बनाए रखता है | The state maintains strict rules. | keeps, upholds, retains | abolishes | maintain rules, maintain a policy
+2026-12-26:noteworthy | noteworthy | adj. | C1 | interesting or important enough to notice | 值得注意的 | 注目に値する | 주목할 만한 | digno de mención | उल्लेखनीय | The report has one noteworthy finding. | notable, remarkable, significant | unremarkable | noteworthy that, particularly noteworthy
+2026-12-26:occupied | occupied | adj. | B2 | controlled by another country's army | 被佔領的（法名 Occupied Territories） | 占領された | 점령된 | ocupados | अधिकृत | The law covers the occupied areas. | controlled, seized, held | free | occupied territories, occupied land
+2026-12-26:outlaws | outlaw | v. | C1 | makes something illegal | 宣布…為非法 | 禁止する | 불법화한다 | prohíbe | गैरकानूनी घोषित करता है | The bill outlaws single-use plastic bags. | bans, prohibits, forbids | legalises | outlaw a practice, outlaw sales
+2026-12-26:placed | place | v. | B1 | put (sanctions) on someone | 施加（制裁） | 科した | 부과했다 | impuesto | लगाए | They placed a ban on imports. | imposed, put, laid | lifted | place sanctions on, place limits on
+2026-12-26:placing | place | v. | B1 | putting (money) into something | 投放（資金） | 投じる | 투자하는 | colocar | लगाना | She is placing her savings in a bank. | investing, putting, depositing | withdrawing | place money, place funds
+2026-12-26:portfolio | portfolio | n. | C1 | all the investments one fund holds | 投資組合 | ポートフォリオ | 포트폴리오 | cartera | पोर्टफोलियो | The fund has a wide portfolio. | holdings, investments, assets |  | investment portfolio, diverse portfolio
+2026-12-26:presence | presence | n. | B2 | having offices or business in a place | 據點；存在 | 拠点 | 입지 | presencia | उपस्थिति | The firm has a strong presence in Asia. | base, operations, footprint | absence | have a presence, strong presence
+2026-12-26:result | result | n. | A2 | (as a result) because of this | （as a result：因此） | 結果 | 결과 | resultado | परिणाम | As a result, prices went up. | outcome, effect, consequence | cause | as a result, direct result
+2026-12-26:ron | Ron | n. | PN | a first name | 羅恩（名） | ロン | 론 | Ron | रॉन |  |  |  | 
+2026-12-26:ruling | ruling | n. | C1 | an official decision | 裁決；決定 | 決定 | 결정 | decisión | फ़ैसला | The ruling surprised many people. | decision, judgment, verdict |  | court ruling, the ruling came
+2026-12-26:sanctioned | sanctioned | adj. | C1 | punished with official sanctions | 受制裁的 | 制裁対象の | 제재 대상의 | sancionada | प्रतिबंधित | Banks cannot deal with sanctioned firms. | penalised, blacklisted, targeted | approved | sanctioned entity, sanctioned country
+2026-12-26:saves | save | v. | A2 | keeps money for later | 儲蓄 | 貯める | 저축한다 | ahorra | बचाता है | She saves part of her wages. | puts aside, keeps, stores | spends | save money, save for retirement
+2026-12-26:scottish | Scottish | adj. | PN | from Scotland | 蘇格蘭的 | スコットランドの | 스코틀랜드의 | escocés | स्कॉटिश |  |  |  | 
+2026-12-26:settlements | settlement | n. | B2 | communities built by Israel in the West Bank | 屯墾區 | 入植地 | 정착촌 | asentamientos | बस्तियाँ | New settlements were built on the hill. | colonies, communities, outposts |  | Israeli settlements, settlement goods
+2026-12-26:should | should | v. | A2 | used to say what is right or expected | 應（被注意） | 〜べきだ | ~해야 한다 | debería | चाहिए | You should check the times first. | ought to, must, need to |  | it should be noted, should be
+2026-12-26:state | state | n. | A2 | a part of the US with its own government; also the country | 州；國家 | 州；国家 | 주; 국가 | estado | राज्य | Texas is a large state. | province, region, country |  | US state, state entities
+2026-12-26:state's | state | n. | A2 | belonging to the state | 州的；國家的 | 州の；国の | 주의; 국가의 | del estado | राज्य का | The state's budget grew. | province's, country's, government's |  | the state's pension fund, the state's ban
+2026-12-26:strabane | Strabane | n. | PN | a town in Northern Ireland | 斯特拉班（北愛地名） | ストラベーン | 스트라반 | Strabane | स्ट्राबेन |  |  |  | 
+2026-12-26:west | West Bank | n. | PN | part of the name West Bank | 西（West Bank：約旦河西岸） | 西（ヨルダン川西岸） | 서(요르단강 서안) | oeste (Cisjordania) | पश्चिम (वेस्ट बैंक) |  |  |  | 
+2026-12-26-2:accommodated | accommodate | v. | C1 | given a place to live | 被安置 | 住まいを提供される | 거주지를 제공받는 | alojados | आवास दिया गया | Guests are accommodated in a hotel. | housed, lodged, sheltered | evicted | be accommodated by, accommodate refugees
+2026-12-26-2:brophy | Brophy | n. | PN | Colm Brophy, an Irish minister | 布羅菲（姓） | ブロフィー | 브로피 | Brophy | ब्रॉफी |  |  |  | 
+2026-12-26-2:central | central | adj. | B1 | main, national (in a name) | 中央的（中央統計局） | 中央の | 중앙 | Central | केंद्रीय | The central office is in Cork. | national, main, chief | local | Central Statistics Office, central government
+2026-12-26-2:cliff | cliff | n. | B2 | a steep edge; here, a sudden end | 懸崖（cliff edge：斷崖式中止） | 崖（急な打ち切り） | 절벽(급격한 중단) | precipicio | चट्टान | They walked along the cliff path. | drop, precipice, edge |  | cliff edge, fall off a cliff
+2026-12-26-2:colm | Colm | n. | PN | an Irish first name | 柯姆（名） | コルム | 콜름 | Colm | कोल्म |  |  |  | 
+2026-12-26-2:distort | distort | v. | C1 | change something so it is no longer normal | 扭曲；使失真 | ゆがめる | 왜곡하다 | distorsionar | विकृत करना | High prices can distort the market. | skew, warp, twist | balance | distort the market, distort competition
+2026-12-26-2:edge | edge | n. | B1 | the outer end of something; a sudden stop | 邊緣（cliff edge：驟然中斷） | 縁 | 가장자리 | borde | किनारा | We stood at the edge of the road. | brink, verge, limit | centre | cliff edge, on the edge
+2026-12-26-2:host | host | v. | B1 | give someone a place to stay in your home | 接待；收容 | 受け入れる | 맞이하다 | acoger | मेज़बानी करना | They host two students every year. | accommodate, house, take in | evict | host refugees, host a family
+2026-12-26-2:hosts | host | n. | B1 | people who let others live in their home | 接待者；寄宿家庭 | 受け入れ家庭 | 호스트(수용 가정) | anfitriones | मेज़बान | The hosts gave the family a spare room. | householders, providers, sponsors | guests | host families, hosts receive
+2026-12-26-2:leaning | lean | v. | B2 | starting to prefer one choice | 傾向（leaning towards） | 傾いている | 기울고 있는 | inclinándose | झुकाव | I am leaning towards the cheaper option. | tending, inclining, favouring | opposing | lean towards, leaning towards
+2026-12-26-2:left | leave | v. | A2 | caused to be in a situation | 使處於（left homeless） | 〜の状態にされる | 처하게 되다 | quedar | छोड़ दिया | The fire left ten families homeless. | made, caused, put |  | left homeless, left without
+2026-12-26-2:made | make | v. | A1 | given (a payment) | 支付給（payment made to） | 支払われる | 지급되는 | pagado | दिया गया | The payment is made every month. | paid, given, issued |  | payment made to, make a payment
+2026-12-26-2:meant | mean | v. | B1 | (meant to) planned or expected to | （be meant to：預定） | 〜する予定だ | ~할 예정이다 | debe | होना था | The train is meant to arrive at six. | due, supposed, expected |  | be meant to, was meant to
+2026-12-26-2:migration | migration | n. | B2 | people moving to live in another country | 移民（事務） | 移民 | 이민 | migración | प्रवासन | The minister is in charge of migration. | immigration, movement, resettlement |  | minister for migration, migration policy
+2026-12-26-2:office | office | n. | A2 | an official government organisation | 局；處 | 局 | 청 | Oficina | कार्यालय | The tax office is in town. | agency, bureau, department |  | statistics office, central office
+2026-12-26-2:out | out | adv. | A1 | (phased out) away, ended | （phased out 的副詞） | 〜し切る | 밖으로 | fuera | बाहर | They phased out old buses. | away, off, ended | in | phase out, cut out
+2026-12-26-2:phased | phase | v. | C1 | (phased out) ended slowly step by step | （phased out：逐步淘汰） | 段階的に廃止 | 단계적으로 폐지 | eliminado gradualmente | चरणबद्ध | Coal plants will be phased out. | wound down, withdrawn, ended | introduced | phase out, phase in
+2026-12-26-2:provision | provision | n. | C1 | supplying something people need | 提供（住房） | 提供 | 제공 | provisión | प्रावधान | The provision of school meals is free. | supply, delivery, arrangement |  | direct provision, State provision
+2026-12-26-2:short | short | adj. | A1 | lasting only a little time | 短期的 | 短い | 짧은 | corto | छोटा | We took a short break. | brief, limited, quick | long | short extension, short time
+2026-12-26-2:ukrainians | Ukrainian | n. | PN | people from Ukraine | 烏克蘭人 | ウクライナ人 | 우크라이나인 | ucranianos | यूक्रेनी लोग |  |  |  | 
+2026-12-26-2:withdrawn | withdraw | v. | B2 | taken away; no longer given | 撤銷；停止發放 | 廃止される | 폐지되는 | retirada | वापस लिया | The offer was withdrawn last week. | removed, ended, stopped | introduced | be withdrawn, withdraw a payment
+2026-12-26-3:adjusted | adjust | v. | B2 | changed slightly to be more correct | 調整過的 | 調整された | 조정된 | ajustado | समायोजित | Prices are adjusted for inflation. | corrected, modified, revised | unadjusted | adjusted for, seasonally adjusted
+2026-12-26-3:admissions | admission | n. | B2 | people taken into hospital as patients | 住院人數 | 入院 | 입원 | ingresos | भर्ती | Hospital admissions rose in winter. | intakes, entries, hospitalisations | discharges | hospital admissions, ICU admissions
+2026-12-26-3:admitted | admit | v. | B2 | taken into hospital as a patient | 住院（admitted to hospital） | 入院する | 입원하다 | ingresados | भर्ती | He was admitted to hospital last night. | hospitalised, taken in, checked in | discharged | admitted to hospital, be admitted
+2026-12-26-3:afflicts | afflict | v. | C2 | causes illness or suffering to | 折磨；侵襲 | 苦しめる | 괴롭히다 | afecta | पीड़ित करता है | The disease afflicts older people. | affects, troubles, strikes | spares | afflict children, be afflicted by
+2026-12-26-3:attendances | attendance | n. | C1 | visits to a hospital department | 就診人次 | 受診件数 | 내원 건수 | atenciones | उपस्थिति | Emergency attendances doubled. | visits, presentations, arrivals | absences | emergency attendances, hospital attendances
+2026-12-26-3:chief | chief | adj. | B1 | highest in rank | 首長（chief executive：執行長） | 最高 | 최고 | director | मुख्य | She is the chief nurse. | head, main, top | deputy | chief executive, chief officer
+2026-12-26-3:damien | Damien | n. | PN | a first name | 戴米恩（名） | ダミアン | 데미언 | Damien | डेमियन |  |  |  | 
+2026-12-26-3:delay-adjusted | delay-adjusted | adj. | C2 | changed to allow for late reports | 經通報延遲調整的 | 報告遅れを補正した | 지연 보정된 | ajustado por retrasos | देरी-समायोजित | Delay-adjusted figures are usually higher. | corrected, revised, adjusted | unadjusted | delay-adjusted cases, delay-adjusted figures
+2026-12-26-3:department | department | n. | A2 | a part of a hospital | 科（急診科） | 部門（救急外来） | 과(응급실) | servicio | विभाग | She works in the emergency department. | unit, ward, section |  | emergency department, hospital department
+2026-12-26-3:early | early | adj. | A1 | near the beginning of a period | 初（early January：一月初） | 上旬 | 초 | principios de | आरंभिक | We go on holiday in early June. | beginning, first, initial | late | early January, early next year
+2026-12-26-3:eased | ease | v. | B2 | became less strong | 緩和；略降 | 和らいだ | 완화됐다 | disminuyeron | कम हुए | The pain eased after an hour. | lessened, fell, relaxed | intensified | eased slightly, eased off
+2026-12-26-3:ending | end | v. | A2 | that finishes on (a date) | 截至（week ending） | 〜までの | ~로 끝나는 | que terminó | समाप्त होने वाले | In the week ending 3 May, sales fell. | finishing, closing, concluding | starting | week ending, year ending
+2026-12-26-3:far | far | adv. | A1 | (so far) until now | （so far：至今） | これまで | 지금까지 | hasta ahora | अब तक | So far, ten people have signed up. | until now, to date, yet |  | so far, so far this year
+2026-12-26-3:go | go | v. | A1 | move to a place | 去（go to hospital：住院） | 行く | 가다 | ir | जाना | Many children go to hospital with RSV. | travel, be taken, head | stay | go to hospital, go home
+2026-12-26-3:ground | ground | n. | B2 | (gain ground) become more common | （gaining ground：擴散） | 勢い | 세력 | terreno | ज़मीन | The idea is gaining ground. | momentum, strength, spread |  | gain ground, lose ground
+2026-12-26-3:hospitalisations | hospitalisation | n. | C1 | times people are put in hospital | 住院人數 | 入院数 | 입원 건수 | hospitalizaciones | अस्पताल में भर्ती | Hospitalisations rose in January. | admissions, hospital stays, inpatient cases | discharges | flu hospitalisations, weekly hospitalisations
+2026-12-26-3:hse's | HSE | n. | PN | belonging to the HSE | HSE的 | HSEの | HSE의 | del HSE | एचएसई का |  |  |  | 
+2026-12-26-3:intensive | intensive | adj. | C1 | (intensive care) special hospital care for very ill people | 加護（intensive care：加護病房） | 集中（治療） | 집중(치료) | intensivos | गहन | He spent two days in intensive care. | critical, specialist, acute |  | intensive care, intensive care unit
+2026-12-26-3:lead-up | lead-up | n. | C1 | the time just before an event | 前夕 | 直前の時期 | 앞둔 시기 | período previo | पहले की अवधि | Shops are busy in the lead-up to Easter. | run-up, build-up, period before | aftermath | in the lead-up to, lead-up period
+2026-12-26-3:modelling | modelling | n. | C1 | using maths to predict what will happen | 建模預測 | モデル予測 | 모델링 | modelos | मॉडलिंग | Modelling shows a rise in cases. | forecasting, projections, simulation |  | modelling suggests, computer modelling
+2026-12-26-3:pointing | point | v. | B1 | showing that something is likely | 指向；顯示 | 示して | 가리키는 | apuntando | संकेत करते हुए | All the signs are pointing to a peak. | indicating, suggesting, showing |  | point to, pointing towards
+2026-12-26-3:range | range | v. | B2 | be between two amounts | 範圍為（range from…to） | 〜に及ぶ | ~에 이르다 | oscilar | के बीच होना | Prices range from €5 to €20. | vary, extend, run |  | range from, range between
+2026-12-26-3:rsv | RSV | n. | PN | a virus that causes chest infections in children | 呼吸道融合病毒 | RSウイルス | RSV | VRS | आरएसवी |  |  |  | 
+2026-12-26-3:seen | see | v. | A1 | had or experienced (a period has seen) | 經歷 | 経験した | 겪었다 | registrado | देखा | This year has seen a rise in prices. | experienced, had, witnessed |  | the season has seen, has seen
+2026-12-26-3:so | so | adv. | A1 | (so far) used with far to mean until now | （so far：至今） | これまで | 지금까지 | hasta | अब तक | So far the weather has been good. | thus, until now, to date |  | so far, so far this season
+2026-12-26-3:syncytial | syncytial | adj. | C2 | part of the name of the RSV virus | 融合的（醫學名詞） | 合胞体 | 세포융합 | sincitial | सिंसिशियल | Respiratory syncytial virus spreads in winter. | cell-fusing, multinucleate |  | respiratory syncytial virus
+2026-12-26-3:visits | visit | n. | A2 | times people go to see a doctor or hospital | 就診次數 | 受診 | 방문 | visitas | दौरे | Doctor visits went up last month. | trips, calls, attendances |  | hospital visits, emergency visits
+2026-12-26-3:worst | bad | adj. | A2 | most bad | 最嚴重的 | 最悪の | 최악의 | peor | सबसे बुरा | January is the worst month for flu. | most severe, heaviest, hardest | best | at its worst, the worst time
+2026-12-26-4:abu | Abu Dhabi | n. | PN | part of the name Abu Dhabi | 阿布（阿布達比） | アブ | 아부 | Abu | अबू |  |  |  | 
+2026-12-26-4:bid | bid | n. | B2 | an offer to buy a company; to make such an offer | 出價（收購） | 買収提案 | 인수 제안 | oferta | बोली | The bid was rejected. | offer, proposal, tender |  | takeover bid, make a bid
+2026-12-26-4:bleaker | bleak | adj. | C1 | less hopeful; worse | 更暗淡的 | より厳しい | 더 암울한 | más sombría | अधिक निराशाजनक | The outlook is bleaker than last year. | gloomier, grimmer, darker | brighter | bleak outlook, bleaker picture
+2026-12-26-4:bridging | bridging | adj. | C1 | short-term, until longer funding comes | 過渡性（融資） | つなぎの | 브리지(가교) | puente | अंतरिम | They took a bridging loan. | interim, temporary, stopgap | permanent | bridging loan, bridging facility
+2026-12-26-4:dhabi | Abu Dhabi | n. | PN | part of the name Abu Dhabi | 達比（阿布達比） | ダビ | 다비 | Dabi | धाबी |  |  |  | 
+2026-12-26-4:dhabi's | Abu Dhabi | n. | PN | belonging to Abu Dhabi | 阿布達比的 | アブダビの | 아부다비의 | de Abu Dabi | अबू धाबी का |  |  |  | 
+2026-12-26-4:driven | drive | v. | B1 | caused mainly by | 由…推動造成（driven by） | 〜に起因する | ~에 의한 | impulsado | प्रेरित | The rise was driven by demand. | caused, pushed, fuelled |  | driven by, demand-driven
+2026-12-26-4:extracts | extract | v. | C1 | takes something out of the ground | 開採 | 採掘する | 채굴한다 | extrae | निकालता है | The company extracts gold in Ghana. | mines, removes, draws |  | extract minerals, extract oil
+2026-12-26-4:facility | facility | n. | C1 | an arrangement to borrow money | 融資額度 | 融資枠 | 대출 한도 | línea de crédito | सुविधा (ऋण) | The bank gave a €10m facility. | credit line, loan, arrangement |  | loan facility, bridging facility
+2026-12-26-4:firm | firm | adj. | B2 | definite and official | 確定的（firm offer：正式要約） | 確定した | 확정된 | en firme | पक्का | They need a firm answer. | definite, formal, binding | tentative | firm offer, firm intention
+2026-12-26-4:flood | flood | v. | B2 | fill with too much of something | 大量湧入（市場） | あふれさせる | 넘쳐나게 하다 | inundan | भर देना | Cheap goods flood the market. | swamp, saturate, overload |  | flood the market, flood in
+2026-12-26-4:flow | flow | n. | B2 | (cash flow) money coming in and going out | 流動（cash flow：現金流） | 流れ（キャッシュフロー） | 흐름(현금 흐름) | flujo | प्रवाह | The firm has a weak cash flow. | movement, stream, circulation |  | cash flow, flow of money
+2026-12-26-4:holding | Holding | n. | PN | a company that owns other companies (in a name) | 控股（公司名） | ホールディング | 홀딩 | Holding | होल्डिंग |  |  |  | 
+2026-12-26-4:ilmenite | ilmenite | n. | C2 | a black mineral used to make white pigment | 鈦鐵礦 | イルメナイト | 티탄철석 | ilmenita | इल्मेनाइट | Ilmenite is used to make white paint. | titanium ore, mineral sand, ore |  | ilmenite price, ilmenite mine
+2026-12-26-4:intentions | intention | n. | B2 | plans about what you will do | 意向 | 意向 | 의향 | intenciones | इरादे | He made his intentions clear. | plans, aims, goals |  | confirm intentions, state intentions
+2026-12-26-4:irh | IRH | n. | PN | International Resources Holding | IRH（國際資源控股） | IRH | IRH | IRH | आईआरएच |  |  |  | 
+2026-12-26-4:kenmare | Kenmare | n. | PN | Kenmare Resources, a mining company | 肯梅爾（公司名） | ケンメア | 켄메어 | Kenmare | केनमेयर |  |  |  | 
+2026-12-26-4:kenmare's | Kenmare | n. | PN | belonging to Kenmare | 肯梅爾的 | ケンメアの | 켄메어의 | de Kenmare | केनमेयर का |  |  |  | 
+2026-12-26-4:languishing | languish | v. | C2 | staying in a bad state for a long time | 低迷不振 | 低迷している | 침체된 | estancado | ठहरा हुआ | The shares are languishing near lows. | stagnating, struggling, lingering | thriving | languish at, languishing in
+2026-12-26-4:made | make | v. | A1 | given (an offer) | 提出（offer made） | 行われる | 제시되는 | hecha | किया | An offer was made on Monday. | presented, put, given | withdrawn | make an offer, offer made
+2026-12-26-4:making | make | v. | A1 | producing | 生產 | 作る | 만드는 | produciendo | बनाना | They are making more cars. | producing, manufacturing, creating |  | making too much, making goods
+2026-12-26-4:minded | minded | adj. | C1 | (minded to) likely to choose to | 有意（be minded to：傾向於） | 〜するつもりの | ~할 의향이 있는 | dispuesto | इच्छुक | The court is minded to agree. | inclined, disposed, willing | unwilling | be minded to, minded to recommend
+2026-12-26-4:mine | mine | n. | B1 | a place where minerals are dug from the ground | 礦場 | 鉱山 | 광산 | mina | खदान | The mine employs 1,000 people. | pit, quarry, works |  | coal mine, open a mine
+2026-12-26-4:mineral | mineral | n. | B1 | a natural substance from the ground | 礦物 | 鉱物 | 광물 | mineral | खनिज | Iron is a common mineral. | ore, element, substance |  | mineral sands, rare mineral
+2026-12-26-4:mining | mining | n. | B1 | digging minerals out of the ground | 採礦 | 鉱業 | 광업 | minera | खनन | Mining is important in Australia. | extraction, quarrying, excavation |  | mining company, mining industry
+2026-12-26-4:moma | Moma | n. | PN | a mine in Mozambique | 莫馬（礦場名） | モマ | 모마 | Moma | मोमा |  |  |  | 
+2026-12-26-4:mozambique | Mozambique | n. | PN | a country in south-east Africa | 莫三比克 | モザンビーク | 모잠비크 | Mozambique | मोज़ाम्बिक |  |  |  | 
+2026-12-26-4:offer | offer | n. | A2 | an amount someone says they will pay | 收購要約；出價 | 提案 | 제안 | oferta | प्रस्ताव | She accepted the job offer. | bid, proposal, deal |  | firm offer, takeover offer
+2026-12-26-4:offered 2026-12-26-4:offering | offer | v. | A2 | said it will pay | 出價 | 提示した | 제시했다 | ofreció | पेशकश की | They offered €5 a share. | proposed, bid, tendered | withdrew | offered a price, offered to buy
+2026-12-26-4:outlook | outlook | n. | B2 | what is expected to happen in future | 前景 | 見通し | 전망 | perspectivas | दृष्टिकोण | The economic outlook is good. | prospects, forecast, future |  | price outlook, outlook for
+2026-12-26-4:oversupply | oversupply | n. | C1 | more of a product than people want to buy | 供過於求 | 供給過剰 | 공급 과잉 | exceso de oferta | अधिक आपूर्ति | An oversupply of oil pushed prices down. | glut, surplus, excess | shortage | oversupply of, market oversupply
+2026-12-26-4:paint | paint | n. | A2 | liquid used to colour walls | 油漆 | 塗料 | 페인트 | pintura | पेंट | We bought white paint for the room. | coating, colour, dye |  | white paint, paint factory
+2026-12-26-4:paints | paint | n. | A2 | types of paint | 油漆（複數） | 塗料 | 페인트류 | pinturas | पेंट्स | The shop sells many paints. | coatings, colours, dyes |  | paints and plastics, house paints
+2026-12-26-4:panel | panel | n. | B2 | an official group that makes decisions | 小組；委員會 | 委員会 | 위원회 | Comisión | पैनल | The panel will decide next week. | committee, board, body |  | takeover panel, expert panel
+2026-12-26-4:pricing | pricing | n. | B2 | the prices set for something | 定價；價格 | 価格 | 가격 | precios | मूल्य निर्धारण | Pricing in the market is weak. | prices, costs, rates |  | pricing outlook, pricing pressure
+2026-12-26-4:real | real | adj. | A1 | actual and serious | 真正的；正式的 | 本当の | 진짜의 | real | असली | They made a real offer. | true, genuine, actual | fake | real offer, real plan
+2026-12-26-4:ruling | ruling | adj. | B2 | in power over a country | 統治的 | 支配する | 통치하는 | gobernante | शासक | The ruling party won again. | governing, reigning, royal |  | ruling family, ruling party
+2026-12-26-4:scaled-back | scaled-back | adj. | C1 | made smaller than before | 縮減的 | 縮小された | 축소된 | reducida | घटाया हुआ | They agreed a scaled-back plan. | reduced, smaller, cut-down | increased | scaled-back bid, scaled-back plan
+2026-12-26-4:share | share | n. | B1 | one of the equal parts of a company's value | 股 | 株 | 주 | acción | शेयर | Each share is worth €2. | stock, stake, security |  | per share, share price
+2026-12-26-4:textiles | textile | n. | B2 | cloth and fabrics | 紡織品 | 繊維製品 | 섬유 | textiles | वस्त्र | The factory makes textiles. | fabrics, cloth, materials |  | textile industry, textiles and plastics
+2026-12-26-4:up | up | adv. | A1 | (up to) as much as | （up to：最多；up from：高於） | 最大 | 최대 | hasta | तक | The loan is for up to €5,000. | as much as, at most |  | up to, up from
 2026-12-26-tw-1:captured | capture | v. | B2 | won something in a contest | 贏得；拿下 | 獲得した | 차지했다 | obtuvo; ganó | जीत लिया | The party captured most seats. | won, took, secured | lost | captured seats, captured votes
 2026-12-26-tw-1:conciliatory | conciliatory | adj. | C2 | meant to end disagreement and make peace | 和解的；安撫的 | 融和的な | 회유적인 | conciliador | सुलह वाला | He gave a conciliatory speech after the vote. | peacemaking, soothing, friendly | hostile | conciliatory tone, conciliatory gesture
 2026-12-26-tw-1:council | council | n. | B1 | an elected group that makes local decisions | 議會 | 議会 | 의회 | consejo; concejo | परिषद | The city council meets every week. | assembly, local parliament |  | city council, council speaker

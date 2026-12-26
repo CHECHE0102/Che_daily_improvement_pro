@@ -1,5 +1,649 @@
 # BinBin TEXT proofreading — 2026-12-26
-date: 2026-12-26 | 3 articles | read this WHOLE file, it is the complete job for today
+date: 2026-12-26 | 7 articles | read this WHOLE file, it is the complete job for today
+
+# 2026-12-26  (Ireland national)
+date: 2026-12-26 | rank: 1 | topic: 政治 | main level: B2
+file: articles/2026-12-26.json
+
+## title
+Florida Places Sanctions on Ireland Over Ban on Israeli Settlement Goods
+
+## summaries
+- summaryEn: Florida has stopped its pension fund buying Irish government bonds because of Ireland's ban on Israeli settlement goods.
+- summaryZh: 佛州因愛爾蘭禁止以色列屯墾區商品，禁止其退休基金買愛爾蘭國債。
+- summaryJa: フロリダ州は、イスラエル入植地産品を禁じたアイルランドへの制裁として、年金基金によるアイルランド国債への投資を禁止した。
+- summaryKo: 미국 플로리다주는 아일랜드의 이스라엘 정착촌 상품 금지에 대한 제재로 연기금의 아일랜드 국채 투자를 금지했다.
+- summaryEs: Florida sanciona a Irlanda por prohibir productos de los asentamientos israelíes: su fondo de pensiones ya no comprará bonos irlandeses.
+- summaryHi: फ्लोरिडा ने इज़राइली बस्तियों के सामान पर आयरलैंड के प्रतिबंध के कारण अपने पेंशन फंड को आयरिश सरकारी बॉन्ड खरीदने से रोक दिया।
+
+## sources
+- The Irish Times: https://www.irishtimes.com/politics/2026/12/25/florida-places-sanctions-on-ireland-over-ban-on-goods-from-israeli-settlements/
+
+## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
+
+## level A2
+A2 P1 S1: The US state of Florida has punished Ireland.
+    zh: 美國佛羅里達州處罰了愛爾蘭。
+A2 P1 S2: Its pension fund will not buy Irish government bonds any more.
+    zh: 該州的退休基金將不再購買愛爾蘭政府債券。
+A2 P1 S3: A bond is a way for a country to borrow money.
+    zh: 債券是國家借錢的一種方式。
+A2 P2 S1: Florida made the decision on 15 December.
+    zh: 佛羅里達州在12月15日做出這項決定。
+A2 P2 S2: Florida did this because Ireland banned goods from Israeli settlements.
+    zh: 佛州這樣做，是因為愛爾蘭禁止來自以色列屯墾區的商品。
+A2 P2 S3: Ireland made this law in July.
+    zh: 愛爾蘭在七月訂定了這項法律。
+A2 P2 S4: These settlements are in the West Bank.
+    zh: 這些屯墾區位於約旦河西岸。
+A2 P3 S1: Florida's pension fund is very big.
+    zh: 佛羅里達州的退休基金規模很大。
+A2 P3 S2: It has about €214 billion.
+    zh: 它約有2,140億歐元。
+A2 P3 S3: Florida has done the same thing to the Netherlands and Belgium.
+    zh: 佛州也對荷蘭和比利時做了同樣的事。
+A2 P4 S1: The rule is only for the state's own money.
+    zh: 這項規定只適用於州政府自己的資金。
+A2 P4 S2: Private companies are not part of it.
+    zh: 私人公司不受影響。
+A2 P4 S3: About 28 Florida companies have offices in Ireland.
+    zh: 約有28家佛州公司在愛爾蘭設有辦公室。
+A2 P5 S1: The news came two days after a visit by the Taoiseach.
+    zh: 這則消息在愛爾蘭總理訪問兩天後傳出。
+A2 P5 S2: Micheál Martin was in Florida for the G20 meeting.
+    zh: 米豪．馬丁當時在佛州出席G20會議。
+
+## level B1
+B1 P1 S1: The US state of Florida has placed sanctions on Ireland because of an Irish law that bans goods from Israeli settlements.
+    zh: 美國佛羅里達州因愛爾蘭一項禁止以色列屯墾區商品的法律，對愛爾蘭實施制裁。
+B1 P1 S2: As a result, Florida's large pension fund will no longer be allowed to invest in Irish government bonds.
+    zh: 因此，佛州龐大的退休基金將不再獲准投資愛爾蘭政府債券。
+B1 P2 S1: The decision was made on 15 December by the State Board of Administration, which manages the money that Florida saves for the pensions of its public workers.
+    zh: 這項決定由州行政管理委員會於12月15日做出，該委員會負責管理佛州為公職人員儲存的退休金。
+B1 P2 S2: The fund has assets of about $230 billion, or €214 billion.
+    zh: 這個基金的資產約為2,300億美元，即2,140億歐元。
+B1 P3 S1: Ireland's Occupied Territories law was passed in July.
+    zh: 愛爾蘭的《被佔領土法》於七月通過。
+B1 P3 S2: It stops goods made in Israeli settlements in the West Bank from being brought into the country.
+    zh: 它禁止將以色列在約旦河西岸屯墾區生產的商品輸入愛爾蘭。
+B1 P3 S3: Florida has a policy against countries and groups that boycott Israel.
+    zh: 佛羅里達州有一項政策，針對抵制以色列的國家和團體。
+B1 P4 S1: Ireland is not the only target.
+    zh: 愛爾蘭並不是唯一的對象。
+B1 P4 S2: Florida has also placed sanctions on the Netherlands and Belgium, which passed similar bans.
+    zh: 佛州也對通過類似禁令的荷蘭和比利時實施了制裁。
+B1 P4 S3: Spain, the Scottish government, Trinity College Dublin and University College Cork were already on its list, while Britain, Canada, France and Norway are under review.
+    zh: 西班牙、蘇格蘭政府、都柏林聖三一學院和科克大學早已在名單上，而英國、加拿大、法國和挪威則正在審查中。
+B1 P5 S1: The sanctions only cover state bodies, not private businesses.
+    zh: 制裁只涵蓋公家機構，不包括私人企業。
+B1 P5 S2: According to the Industrial Development Authority, about 28 Florida companies are based in Ireland.
+    zh: 根據愛爾蘭投資發展局的資料，約有28家佛州公司在愛爾蘭設點。
+B1 P6 S1: The timing has drawn attention.
+    zh: 這項決定的時機引人注目。
+B1 P6 S2: The decision came just two days after Taoiseach Micheál Martin visited Florida for the G20 summit, where he opened a new Irish consulate in Miami and talked about closer business links.
+    zh: 決定做出時，愛爾蘭總理米豪．馬丁才剛在兩天前前往佛州出席G20峰會，他在當地為新的愛爾蘭駐邁阿密領事館揭幕，並談到加強商業聯繫。
+
+## level B2
+B2 P1 S1: Florida has imposed sanctions on Ireland in response to the State's ban on goods from Israeli settlements, meaning the US state's pension fund can no longer invest in Irish government bonds.
+    zh: 佛羅里達州對愛爾蘭實施制裁，以回應愛爾蘭禁止以色列屯墾區商品的禁令，這代表該州的退休基金不能再投資愛爾蘭政府債券。
+B2 P2 S1: The move was approved on 15 December by Florida's State Board of Administration, which manages retirement funds for the state's public employees.
+    zh: 這項措施於12月15日由佛州州行政管理委員會批准，該委員會管理州公職人員的退休基金。
+B2 P2 S2: The fund holds assets and cash worth around $230 billion (€214 billion).
+    zh: 該基金持有的資產與現金價值約2,300億美元（2,140億歐元）。
+B2 P3 S1: The sanctions are a response to the Occupied Territories law, which Ireland enacted in July.
+    zh: 制裁是針對愛爾蘭於七月頒布的《被佔領土法》。
+B2 P3 S2: It prohibits the import of goods produced in Israeli settlements in the West Bank.
+    zh: 該法禁止進口在約旦河西岸以色列屯墾區生產的商品。
+B2 P3 S3: Florida has strict anti-boycott rules, and Governor Ron DeSantis has barred public bodies in the state from investing more than $100,000 in any organisation on its list.
+    zh: 佛州有嚴格的反抵制規定，州長德桑蒂斯已禁止州內公家機構對名單上任何組織投資超過10萬美元。
+B2 P4 S1: Ireland joins the Netherlands and Belgium, which have introduced similar bans.
+    zh: 愛爾蘭加入了已實施類似禁令的荷蘭與比利時之列。
+B2 P4 S2: Spain, the devolved Scottish government, Trinity College Dublin, University College Cork and Derry and Strabane District Council were already listed, while Britain, Canada, France and Norway are under review.
+    zh: 西班牙、擁有地方自治權的蘇格蘭政府、都柏林聖三一學院、科克大學，以及德里與斯特拉班區議會早已列入名單，而英國、加拿大、法國和挪威則在審查中。
+B2 P5 S1: According to the American Jewish Committee, 38 US states support anti-boycott measures, but Florida is the only one to apply them to entire countries.
+    zh: 根據美國猶太人委員會的資料，美國有38個州支持反抵制措施，但只有佛州把這些措施套用到整個國家。
+B2 P5 S2: The sanctions apply only to state entities, not private companies, and around 28 Florida firms operate in Ireland.
+    zh: 制裁只適用於公家實體，不適用於私人公司；約有28家佛州企業在愛爾蘭營運。
+B2 P6 S1: The decision came only two days after Taoiseach Micheál Martin visited Florida for the G20 summit, where he opened a new consulate general in Miami and spoke about growing economic ties between Florida and Ireland.
+    zh: 這項決定是在愛爾蘭總理米豪．馬丁前往佛州出席G20峰會僅兩天後做出的；他在峰會期間於邁阿密開設了新的總領事館，並談到佛州與愛爾蘭之間日益增長的經濟關係。
+
+## level C1
+C1 P1 S1: Florida has levelled sanctions against Ireland over its prohibition on goods from Israeli settlements, a measure that bars the US state's vast pension fund from investing in Irish sovereign bonds.
+    zh: 佛羅里達州因愛爾蘭禁止以色列屯墾區商品而對其施加制裁，這項措施使這個美國州的龐大退休基金不得投資愛爾蘭主權債券。
+C1 P2 S1: The decision was taken on 15 December by the State Board of Administration, the body that oversees retirement savings for Florida's public-sector workforce.
+    zh: 這項決定由州行政管理委員會於12月15日做出，該機構負責監管佛州公部門員工的退休儲蓄。
+C1 P2 S2: Its portfolio of assets and cash is valued at roughly $230 billion (€214 billion).
+    zh: 其資產與現金組合價值約2,300億美元（2,140億歐元）。
+C1 P3 S1: The trigger was the Occupied Territories law, enacted in July, which outlaws the importation of goods originating in Israeli settlements in the West Bank.
+    zh: 引發制裁的是七月頒布的《被佔領土法》，該法將進口源自約旦河西岸以色列屯墾區的商品列為非法。
+C1 P3 S2: Florida enforces stringent anti-boycott rules, and Governor Ron DeSantis has forbidden publicly owned bodies in the state from placing more than $100,000 in any sanctioned organisation.
+    zh: 佛州執行嚴格的反抵制規定，州長德桑蒂斯已禁止州內公有機構把超過10萬美元投入任何受制裁的組織。
+C1 P4 S1: Ireland now finds itself alongside the Netherlands and Belgium, both of which have adopted comparable bans.
+    zh: 愛爾蘭如今與荷蘭和比利時並列，這兩國都採取了類似禁令。
+C1 P4 S2: Spain, the devolved Scottish administration, Trinity College Dublin, University College Cork and Derry and Strabane District Council already featured on the list, while Britain, Canada, France and Norway remain under scrutiny.
+    zh: 西班牙、擁有自治權的蘇格蘭政府、都柏林聖三一學院、科克大學，以及德里與斯特拉班區議會早已在名單上，而英國、加拿大、法國和挪威仍在審視之中。
+C1 P5 S1: The American Jewish Committee estimates that 38 US states endorse anti-boycott measures, yet Florida alone has extended them to sovereign nations.
+    zh: 美國猶太人委員會估計，美國有38個州支持反抵制措施，但只有佛州把它們擴及主權國家。
+C1 P5 S2: The sanctions are confined to state entities, leaving private firms outside their scope; roughly 28 Florida companies have a presence in Ireland.
+    zh: 制裁僅限於公家實體，私人企業不在其範圍內；約有28家佛州公司在愛爾蘭設有據點。
+C1 P6 S1: The timing has attracted notice.
+    zh: 這項決定的時機引人注意。
+C1 P6 S2: The ruling came a mere two days after Taoiseach Micheál Martin travelled to Florida for the G20 summit, where he inaugurated a consulate general in Miami and championed deeper economic ties.
+    zh: 裁決做出時，愛爾蘭總理米豪．馬丁才在兩天前前往佛州出席G20峰會，他在邁阿密為一座總領事館揭幕，並大力推動深化經濟關係。
+
+## level IELTS
+IELTS P1 S1: The US state of Florida has imposed sanctions on Ireland in response to its ban on goods from Israeli settlements; consequently, the state's substantial pension fund is no longer permitted to invest in Irish government bonds.
+    zh: 美國佛羅里達州因愛爾蘭禁止以色列屯墾區商品而對其實施制裁；因此，該州龐大的退休基金不再獲准投資愛爾蘭政府債券。
+IELTS P2 S1: The decision, taken on 15 December, was made by the State Board of Administration, which is responsible for managing the retirement funds of Florida's public employees.
+    zh: 這項於12月15日做出的決定，出自負責管理佛州公職人員退休基金的州行政管理委員會。
+IELTS P2 S2: The fund's assets and cash are estimated at approximately $230 billion (€214 billion).
+    zh: 該基金的資產與現金估計約為2,300億美元（2,140億歐元）。
+IELTS P3 S1: The measure is a direct response to the Occupied Territories law, which Ireland enacted in July and which prohibits the import of goods produced in Israeli settlements in the West Bank.
+    zh: 這項措施直接回應愛爾蘭在七月頒布、禁止進口約旦河西岸以色列屯墾區所產商品的《被佔領土法》。
+IELTS P3 S2: Florida maintains rigorous anti-boycott legislation, and Governor Ron DeSantis has prohibited publicly owned entities from investing more than $100,000 in any sanctioned organisation.
+    zh: 佛州維持嚴格的反抵制立法，州長德桑蒂斯已禁止公有實體對任何受制裁組織投資超過10萬美元。
+IELTS P4 S1: Ireland is by no means an isolated case.
+    zh: 愛爾蘭絕非孤立的個案。
+IELTS P4 S2: The Netherlands and Belgium, which have introduced comparable bans, face similar restrictions, while Spain, the devolved Scottish government, Trinity College Dublin, University College Cork and Derry and Strabane District Council were previously listed.
+    zh: 已實施類似禁令的荷蘭與比利時也面臨相似限制，而西班牙、擁有自治權的蘇格蘭政府、都柏林聖三一學院、科克大學，以及德里與斯特拉班區議會先前已被列入名單。
+IELTS P4 S3: Britain, Canada, France and Norway are currently under review.
+    zh: 英國、加拿大、法國和挪威目前正在審查中。
+IELTS P5 S1: According to the American Jewish Committee, 38 US states support anti-boycott measures; nevertheless, Florida is the only state to have extended them to sovereign countries.
+    zh: 根據美國猶太人委員會的資料，美國有38個州支持反抵制措施；然而，佛州是唯一將其擴及主權國家的州。
+IELTS P5 S2: It should be noted that the sanctions apply exclusively to state entities rather than to private companies; approximately 28 Florida-based firms currently operate in Ireland.
+    zh: 值得注意的是，制裁只適用於公家實體，而非私人公司；目前約有28家總部在佛州的企業在愛爾蘭營運。
+IELTS P6 S1: The timing of the decision is noteworthy, as it was taken merely two days after Taoiseach Micheál Martin visited Florida for the G20 summit, during which he opened a new consulate general in Miami and emphasised the expanding economic relationship between Florida and Ireland.
+    zh: 這項決定的時機值得注意，因為它是在愛爾蘭總理米豪．馬丁前往佛州出席G20峰會僅兩天後做出的；他在訪問期間於邁阿密開設了新的總領事館，並強調佛州與愛爾蘭之間不斷擴大的經濟關係。
+
+## reading questions (file reason/2026-12-26.json)
+Q1 [main]: What is the main idea of the passage?
+   A. Florida has barred its pension fund from buying Irish government bonds because of Ireland's ban on Israeli settlement goods.  <- answer
+   B. Ireland has banned Florida-based firms from operating in the State.
+   C. Thirty-eight US states have imposed sanctions on Ireland's government.
+   D. The Taoiseach opened a consulate in Miami to protest against Florida's anti-boycott law.
+   explanation: The passage opens by saying Florida "has imposed sanctions on Ireland in response to its ban on goods from Israeli settlements", so its pension fund "is no longer permitted to invest in Irish government bonds".
+Q2 [infer]: What can be inferred about the 28 Florida-based firms operating in Ireland?
+   A. They must leave Ireland before the sanctions take effect.
+   B. They are under review alongside Britain, Canada, France and Norway.
+   C. They are not directly affected by the sanctions.  <- answer
+   D. They hold most of the pension fund's $230 billion in assets.
+   explanation: The passage states that "the sanctions apply exclusively to state entities rather than to private companies", so the firms are not the target of the measure.
+Q3 [purpose]: Why does the writer mention the Taoiseach's visit to Florida in the final paragraph?
+   A. To explain how the Taoiseach persuaded Florida to reduce the sanctions.
+   B. To highlight the awkward contrast between the decision and the recent talk of closer ties.  <- answer
+   C. To show that the G20 summit approved Florida's anti-boycott legislation.
+   D. To suggest that the consulate in Miami will now be closed.
+   explanation: The writer calls the timing "noteworthy": the decision came "merely two days after" Micheál Martin "emphasised the expanding economic relationship between Florida and Ireland".
+
+
+# 2026-12-26-2  (Ireland national)
+date: 2026-12-26 | rank: 2 | topic: 住房 | main level: B2
+file: articles/2026-12-26-2.json
+
+## title
+Government to Consider Extending Payment for People Hosting Ukrainian Refugees
+
+## summaries
+- summaryEn: The Government may pay people who host Ukrainian refugees for a few more months after March 2027.
+- summaryZh: 政府考慮將收容烏克蘭難民的每月400歐元補助延長幾個月。
+- summaryJa: アイルランド政府は、ウクライナ難民を受け入れる家庭への月400ユーロの支援金を数か月延長することを検討している。
+- summaryKo: 아일랜드 정부는 우크라이나 난민을 받아들인 가정에 주는 월 400유로 지원금을 몇 달 연장하는 방안을 검토하고 있다.
+- summaryEs: El Gobierno irlandés estudia prorrogar unos meses la ayuda de 400 € al mes para quienes acogen a refugiados ucranianos.
+- summaryHi: सरकार यूक्रेनी शरणार्थियों को घर देने वालों के लिए €400 मासिक भुगतान को कुछ महीने बढ़ाने पर विचार कर रही है।
+
+## sources
+- The Irish Times: https://www.irishtimes.com/politics/2026/12/24/government-set-to-consider-extension-of-payment-to-people-hosting-ukrainian-refugees/
+
+## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
+
+## level A2
+A2 P1 S1: The Government may keep a payment for people who host Ukrainians.
+    zh: 政府可能會保留一項給收容烏克蘭人民眾的補助。
+A2 P1 S2: It is called the Accommodation Recognition Payment.
+    zh: 它叫做「住宿認可補助」。
+A2 P1 S3: Hosts get €400 a month.
+    zh: 收容者每月可拿到400歐元。
+A2 P1 S4: The payment is meant to stop at the end of March 2027.
+    zh: 這項補助原本預定在2027年3月底停止。
+A2 P2 S1: About 85,000 people from Ukraine live in Ireland.
+    zh: 約有85,000名烏克蘭人住在愛爾蘭。
+A2 P2 S2: Over 40,000 of them live with about 17,500 hosts.
+    zh: 其中超過40,000人和大約17,500位收容者住在一起。
+A2 P3 S1: Colm Brophy is a junior minister for migration.
+    zh: 柯姆．布羅菲是負責移民事務的副部長。
+A2 P3 S2: He wants to keep the payment for a few more months.
+    zh: 他想讓補助再多發幾個月。
+A2 P3 S3: He says he does not want a sudden stop.
+    zh: 他說不希望補助突然停止。
+A2 P4 S1: He says the payment is cheaper than State housing.
+    zh: 他說這項補助比國家提供的住房便宜。
+A2 P4 S2: He also wants a plan to help Ukrainians move to their own homes.
+    zh: 他也想訂一個計畫，幫助烏克蘭人搬進自己的家。
+A2 P4 S3: He will talk to the Taoiseach about it soon.
+    zh: 他很快就會和總理談這件事。
+
+## level B1
+B1 P1 S1: The Government will consider giving more time to a payment for people in Ireland who give homes to Ukrainian refugees.
+    zh: 政府將考慮延長一項補助，這項補助發給在愛爾蘭為烏克蘭難民提供住處的民眾。
+B1 P1 S2: The Accommodation Recognition Payment is now €400 a month and is due to end at the end of March 2027.
+    zh: 「住宿認可補助」目前每月400歐元，預定在2027年3月底結束。
+B1 P2 S1: The payment started in 2022, after Russia invaded Ukraine.
+    zh: 這項補助始於2022年俄羅斯入侵烏克蘭之後。
+B1 P2 S2: It rose to €800 a month in December 2022, but it was cut to €600 in June 2025 and to €400 in September 2025.
+    zh: 2022年12月增加到每月800歐元，但在2025年6月減為600歐元，2025年9月再減為400歐元。
+B1 P3 S1: About 85,000 people from Ukraine live in Ireland.
+    zh: 約有85,000名烏克蘭人住在愛爾蘭。
+B1 P3 S2: Official figures show that 40,758 of them live in homes provided by 17,462 hosts who receive the payment.
+    zh: 官方數據顯示，其中40,758人住在由17,462位領取補助的收容者所提供的住處。
+B1 P4 S1: Colm Brophy, the Minister of State for Migration, said he was leaning towards a short extension of a few months.
+    zh: 移民事務副部長柯姆．布羅菲表示，他傾向短期延長幾個月。
+B1 P4 S2: He said the Government did not want a 'cliff edge' and that the payment was cheaper than housing people in State accommodation.
+    zh: 他說政府不希望補助「斷崖式」中止，而且這項補助比讓民眾住國家提供的住所便宜。
+B1 P4 S3: He also suggested a programme to help Ukrainians move into their own homes.
+    zh: 他也建議推出一項計畫，協助烏克蘭人搬進自己的住處。
+B1 P5 S1: Mr Brophy said he did not believe thousands of people would be at risk of homelessness.
+    zh: 布羅菲說，他不認為會有成千上萬的人面臨無家可歸的風險。
+B1 P5 S2: He will discuss the plan with the Taoiseach, the Tánaiste and the Minister for Justice, and he expects a decision very soon.
+    zh: 他將與總理、副總理和司法部長討論這項計畫，並預期很快會有決定。
+
+## level B2
+B2 P1 S1: The Government is to consider extending a payment made to people who host Ukrainian refugees in their homes.
+    zh: 政府將考慮延長發給在家中收容烏克蘭難民民眾的補助。
+B2 P1 S2: The tax-free Accommodation Recognition Payment, currently €400 a month, is due to be withdrawn at the end of March 2027.
+    zh: 免稅的「住宿認可補助」目前每月400歐元，預定在2027年3月底取消。
+B2 P2 S1: The scheme was introduced in 2022 following Russia's invasion of Ukraine.
+    zh: 這項方案在2022年俄羅斯入侵烏克蘭後推出。
+B2 P2 S2: It was doubled to €800 in December 2022, before being reduced to €600 in June 2025 and to €400 from September 2025.
+    zh: 它在2022年12月加倍至800歐元，之後於2025年6月減為600歐元，並自2025年9月起減為400歐元。
+B2 P3 S1: Around 85,000 people from Ukraine were living in the State at the end of October.
+    zh: 截至10月底，約有85,000名烏克蘭人住在愛爾蘭。
+B2 P3 S2: According to the Central Statistics Office, 40,758 of them live in accommodation provided by 17,462 hosts who receive the payment.
+    zh: 根據中央統計局的資料，其中40,758人住在由17,462位領取補助的收容者提供的住處。
+B2 P4 S1: Minister of State for Migration Colm Brophy said he was 'leaning towards' a limited extension of a matter of months, insisting the Government did not want 'a cliff edge'.
+    zh: 移民事務副部長柯姆．布羅菲表示，他「傾向」有限度地延長幾個月，並堅稱政府不希望出現「斷崖式」中止。
+B2 P4 S2: He described the payment as value for money, since it is far cheaper than direct State provision, although he also raised concerns about its effect on local rental markets.
+    zh: 他形容這項補助物有所值，因為它比國家直接提供住房便宜得多，不過他也對它對地方租屋市場的影響表示擔憂。
+B2 P4 S3: He proposed a transition programme to help Ukrainians move into their own housing.
+    zh: 他提議推出過渡計畫，幫助烏克蘭人搬進自己的住房。
+B2 P5 S1: Mr Brophy dismissed suggestions that thousands could be left homeless.
+    zh: 布羅菲否認可能有成千上萬人流離失所的說法。
+B2 P5 S2: He plans to discuss the issue with the Taoiseach, the Tánaiste and the Minister for Justice, and expects it to be addressed very soon.
+    zh: 他打算與總理、副總理和司法部長討論這個問題，並預期很快就會處理。
+
+## level C1
+C1 P1 S1: The Government is poised to consider prolonging a payment to households that have opened their homes to Ukrainian refugees.
+    zh: 政府準備考慮延長一項補助，發給敞開家門收容烏克蘭難民的家庭。
+C1 P1 S2: The tax-free Accommodation Recognition Payment, now worth €400 a month, is scheduled to be phased out at the end of March 2027.
+    zh: 免稅的「住宿認可補助」目前每月400歐元，預定在2027年3月底逐步取消。
+C1 P2 S1: Introduced in 2022 in the wake of Russia's invasion of Ukraine, the scheme was doubled to €800 in December of that year, before being pared back to €600 in June 2025 and to €400 from September 2025.
+    zh: 這項方案在俄羅斯入侵烏克蘭後於2022年推出，同年12月加倍至800歐元，之後於2025年6月削減為600歐元，並自2025年9月起降為400歐元。
+C1 P3 S1: Some 85,000 Ukrainians were residing in the State at the end of October.
+    zh: 截至10月底，約有85,000名烏克蘭人居住在愛爾蘭。
+C1 P3 S2: Central Statistics Office figures indicate that 40,758 of them are housed by 17,462 hosts in receipt of the payment.
+    zh: 中央統計局的數據顯示，其中40,758人由17,462位正在領取補助的收容者安置。
+C1 P4 S1: Colm Brophy, Minister of State for Migration, said he was 'leaning towards' a modest extension of a matter of months, stressing that the Government wished to avoid 'a cliff edge'.
+    zh: 移民事務副部長柯姆．布羅菲表示，他「傾向」小幅延長幾個月，並強調政府希望避免「斷崖式」中止。
+C1 P4 S2: He characterised the payment as value for money, being considerably cheaper than direct State provision, though he acknowledged concerns that it may distort local rental markets.
+    zh: 他把這項補助形容為物有所值，因為它比國家直接提供住房便宜得多，但他也承認有人擔心它可能扭曲地方租屋市場。
+C1 P4 S3: He also floated a transition programme to help Ukrainians secure their own accommodation.
+    zh: 他還提出一項過渡計畫的構想，協助烏克蘭人取得自己的住處。
+C1 P5 S1: Mr Brophy rejected claims that thousands could be left without a home.
+    zh: 布羅菲駁斥了成千上萬人可能無家可歸的說法。
+C1 P5 S2: He intends to raise the matter with the Taoiseach, the Tánaiste and the Minister for Justice, and anticipates that it will be addressed shortly.
+    zh: 他打算向總理、副總理和司法部長提出此事，並預期很快就會處理。
+
+## level IELTS
+IELTS P1 S1: The Government is expected to consider an extension of the payment made to individuals who accommodate Ukrainian refugees.
+    zh: 政府預計將考慮延長發給收容烏克蘭難民者的補助。
+IELTS P1 S2: The tax-free Accommodation Recognition Payment, which currently amounts to €400 per month, is scheduled to be withdrawn at the end of March 2027.
+    zh: 免稅的「住宿認可補助」目前為每月400歐元，預定於2027年3月底取消。
+IELTS P2 S1: The scheme was established in 2022 as a consequence of Russia's invasion of Ukraine.
+    zh: 這項方案因俄羅斯入侵烏克蘭而於2022年設立。
+IELTS P2 S2: It was subsequently doubled to €800 in December 2022, prior to being reduced to €600 in June 2025 and to €400 from September 2025.
+    zh: 隨後於2022年12月加倍至800歐元，之後於2025年6月減為600歐元，並自2025年9月起減為400歐元。
+IELTS P3 S1: Approximately 85,000 Ukrainians were resident in the State at the end of October.
+    zh: 截至10月底，約有85,000名烏克蘭人居住在愛爾蘭。
+IELTS P3 S2: Data from the Central Statistics Office indicate that 40,758 of them are accommodated by 17,462 hosts who receive the payment.
+    zh: 中央統計局的數據顯示，其中40,758人由17,462位領取補助的收容者安置。
+IELTS P4 S1: Colm Brophy, Minister of State for Migration, stated that he was 'leaning towards' a limited extension of a matter of months, emphasising that the Government sought to avoid 'a cliff edge'.
+    zh: 移民事務副部長柯姆．布羅菲表示，他「傾向」有限度延長幾個月，並強調政府力求避免「斷崖式」中止。
+IELTS P4 S2: He maintained that the scheme represented value for money, being substantially cheaper than direct State provision; nevertheless, he acknowledged concerns regarding its potential to distort local rental markets.
+    zh: 他堅稱這項方案物有所值，比國家直接提供住房便宜許多；然而，他也承認外界擔心它可能扭曲地方租屋市場。
+IELTS P4 S3: In addition, he proposed a transition programme to assist Ukrainians in securing independent housing.
+    zh: 此外，他提議推出過渡計畫，協助烏克蘭人取得獨立住房。
+IELTS P5 S1: Mr Brophy dismissed the suggestion that thousands of people would be at risk of homelessness.
+    zh: 布羅菲駁斥成千上萬人將面臨無家可歸風險的說法。
+IELTS P5 S2: He intends to discuss the matter with the Taoiseach, the Tánaiste and the Minister for Justice, and anticipates that it will be addressed shortly.
+    zh: 他打算與總理、副總理和司法部長討論此事，並預期很快就會處理。
+
+## reading questions (file reason/2026-12-26.json)
+Q1 [main]: What is the main idea of the passage?
+   A. The Government has decided to double the payment for people hosting Ukrainians.
+   B. Thousands of Ukrainians are about to become homeless in Ireland.
+   C. A tax-free payment for hosts of Ukrainian refugees, due to end in March 2027, may be extended for a few months.  <- answer
+   D. The Central Statistics Office has found that most Ukrainians in Ireland live in State accommodation.
+   explanation: The passage says the Government "is expected to consider an extension" of the payment, which "is scheduled to be withdrawn at the end of March 2027", and Mr Brophy favours "a limited extension of a matter of months".
+Q2 [infer]: What can be inferred from Colm Brophy's wish to avoid 'a cliff edge'?
+   A. He wants hosts to be paid more than €800 a month.
+   B. He wants to end the payment immediately to protect rental markets.
+   C. He believes the scheme costs more than direct State provision.
+   D. He fears that stopping the payment suddenly could cause disruption for hosts and refugees.  <- answer
+   explanation: Brophy wants "to avoid 'a cliff edge'" and also proposes "a transition programme to assist Ukrainians in securing independent housing", showing concern about an abrupt end.
+Q3 [tone]: How would you describe the tone of the passage?
+   A. Factual and balanced, setting out both the benefits and the concerns of the scheme.  <- answer
+   B. Strongly critical of the Government's treatment of Ukrainians.
+   C. Alarmed about a coming wave of homelessness.
+   D. Enthusiastic and celebratory about the scheme's success.
+   explanation: The writer reports that the scheme "represented value for money" while also noting "concerns regarding its potential to distort local rental markets", without taking sides.
+
+
+# 2026-12-26-3  (Ireland national)
+date: 2026-12-26 | rank: 3 | topic: 健康 | main level: B2
+file: articles/2026-12-26-3.json
+
+## title
+Flu and Covid Cases Fall Slightly Before Christmas, but RSV Is Rising
+
+## summaries
+- summaryEn: Flu and Covid cases fell a little before Christmas, but RSV, which mostly affects young children, went up.
+- summaryZh: 聖誕前流感與新冠病例略降，但主要影響幼童的RSV病例增加約三成。
+- summaryJa: クリスマス前、アイルランドのインフルエンザとコロナの感染者はやや減ったが、幼児に多いRSウイルスは約31%増えた。
+- summaryKo: 크리스마스를 앞두고 아일랜드의 독감·코로나 환자는 소폭 줄었지만, 어린이에게 주로 걸리는 RSV는 약 31% 늘었다.
+- summaryEs: Antes de Navidad bajaron un poco los casos de gripe y covid en Irlanda, pero los de VRS, que afecta a niños pequeños, subieron un 31 %.
+- summaryHi: क्रिसमस से पहले फ्लू और कोविड के मामले थोड़े घटे, लेकिन छोटे बच्चों को प्रभावित करने वाले RSV के मामले लगभग 31% बढ़े।
+
+## sources
+- The Irish Times: https://www.irishtimes.com/health/2026/12/24/flu-and-covid-19-cases-fall-slightly-in-lead-up-to-christmas-but-rsv-on-the-rise/
+
+## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
+
+## level A2
+A2 P1 S1: Fewer people in Ireland caught flu and Covid-19 last week.
+    zh: 上週愛爾蘭感染流感和新冠肺炎的人變少了。
+A2 P1 S2: But more people caught RSV.
+    zh: 但感染RSV的人變多了。
+A2 P1 S3: RSV is a virus.
+    zh: RSV是一種病毒。
+A2 P1 S4: It mostly makes small children sick.
+    zh: 它大多讓幼童生病。
+A2 P2 S1: The numbers are for the week up to 20 December.
+    zh: 這些數字是截至12月20日那一週的。
+A2 P2 S2: About 1,430 people had flu.
+    zh: 約有1,430人得了流感。
+A2 P2 S3: The week before, it was about 1,510.
+    zh: 前一週約為1,510人。
+A2 P3 S1: But more flu patients went to hospital.
+    zh: 但因流感住院的病人變多了。
+A2 P3 S2: There were 386 in hospital, up from 362.
+    zh: 住院人數為386人，高於362人。
+A2 P3 S3: Covid-19 cases fell a little, to 517.
+    zh: 新冠肺炎病例略微下降，降到517例。
+A2 P4 S1: RSV cases went up by almost a third, to 736.
+    zh: RSV病例增加將近三分之一，達到736例。
+A2 P4 S2: Most were children under five.
+    zh: 大多數是五歲以下的兒童。
+A2 P5 S1: The HSE thinks flu will be worst in late December or early January.
+    zh: HSE認為流感會在12月下旬或1月初最嚴重。
+A2 P5 S2: Then, up to 1,000 people a week could go to hospital with flu.
+    zh: 屆時每週可能有多達1,000人因流感住院。
+
+## level B1
+B1 P1 S1: Flu and Covid-19 cases in Ireland fell slightly in the week before Christmas, but cases of RSV, a virus that mainly affects young children, went up, according to new figures.
+    zh: 根據最新數據，愛爾蘭的流感和新冠肺炎病例在聖誕節前一週略為下降，但主要影響幼童的RSV病毒病例卻上升了。
+B1 P2 S1: In the week up to 20 December, there were about 1,430 flu cases, down 6% from 1,514 the week before.
+    zh: 截至12月20日的一週，流感病例約1,430例，比前一週的1,514例下降6%。
+B1 P2 S2: However, the number of people in hospital with flu rose from 362 to 386.
+    zh: 然而，因流感住院的人數從362人增加到386人。
+B1 P2 S3: Most cases were in people over 80 and babies under one.
+    zh: 大多數病例是80歲以上的人和未滿一歲的嬰兒。
+B1 P2 S4: So far this season, 39 people have died with flu.
+    zh: 本季迄今已有39人死於流感。
+B1 P3 S1: Covid-19 cases also fell a little, from 568 to 517, and fewer Covid patients were in hospital.
+    zh: 新冠肺炎病例也略降，從568例降到517例，住院的新冠病人也變少了。
+B1 P4 S1: RSV cases rose by about 31%, from 563 to 736, and hospital admissions went up from 164 to 193.
+    zh: RSV病例上升約31%，從563例增至736例，住院人數則從164人增至193人。
+B1 P4 S2: Most of these cases were in children under five.
+    zh: 這些病例大多是五歲以下的兒童。
+B1 P5 S1: The HSE expects the flu season to reach its peak in late December or early January.
+    zh: HSE預期流感季將在12月下旬或1月初達到高峰。
+B1 P5 S2: Its modelling suggests that between 500 and 1,000 people could be admitted to hospital with flu each week at that time.
+    zh: 其模型預測顯示，屆時每週可能有500到1,000人因流感住院。
+
+## level B2
+B2 P1 S1: Flu and Covid-19 cases fell slightly in the run-up to Christmas, but infections with respiratory syncytial virus (RSV) are increasing, according to the latest figures from the Health Protection Surveillance Centre.
+    zh: 根據衛生保護監測中心的最新數據，流感和新冠肺炎病例在聖誕節前夕略為下降，但呼吸道融合病毒（RSV）感染正在增加。
+B2 P2 S1: In the week ending 20 December, flu cases fell by about 6% to 1,430, adjusted for reporting delays.
+    zh: 在截至12月20日的一週，經通報延遲調整後，流感病例下降約6%至1,430例。
+B2 P2 S2: Flu hospitalisations, however, rose slightly from 362 to 386, with cases concentrated among people over 80 and infants under one.
+    zh: 然而，流感住院人數從362人小幅增加到386人，病例集中在80歲以上的人和未滿一歲的嬰兒。
+B2 P2 S3: There have been 65 intensive care admissions and 39 deaths linked to flu so far this season.
+    zh: 本季迄今已有65人因流感住進加護病房，39人死亡。
+B2 P3 S1: Covid-19 activity remained stable, with cases dipping from 568 to 517 and hospitalisations falling from 192 to 177.
+    zh: 新冠肺炎疫情保持穩定，病例從568例降到517例，住院人數則從192人降到177人。
+B2 P4 S1: RSV, which mainly affects children under five, rose by around 31% to 736 cases.
+    zh: 主要影響五歲以下兒童的RSV上升約31%，達到736例。
+B2 P4 S2: Hospitalisations increased from 164 to 193, and emergency department visits jumped from 259 to 395.
+    zh: 住院人數從164人增加到193人，急診就診人次則從259人次跳升至395人次。
+B2 P5 S1: HSE interim chief executive Damien McCallion has told the Oireachtas Health Committee that flu hospitalisations are likely to peak in late December or early January.
+    zh: HSE臨時執行長戴米恩．麥卡利恩已告訴國會衛生委員會，流感住院人數可能在12月下旬或1月初達到高峰。
+B2 P5 S2: Modelling suggests there could be between 500 and 1,000 hospitalisations a week at the peak.
+    zh: 模型預測顯示，高峰時每週可能有500到1,000人住院。
+
+## level C1
+C1 P1 S1: Flu and Covid-19 infections eased marginally in the lead-up to Christmas, but respiratory syncytial virus (RSV) is gaining ground, according to the latest data from the Health Protection Surveillance Centre.
+    zh: 根據衛生保護監測中心的最新數據，流感和新冠肺炎感染在聖誕節前夕略為緩和，但呼吸道融合病毒（RSV）正在擴散。
+C1 P2 S1: In the week ending 20 December, delay-adjusted flu cases slipped by roughly 6% to 1,430.
+    zh: 在截至12月20日的一週，經延遲調整的流感病例小幅下滑約6%，至1,430例。
+C1 P2 S2: Hospitalisations nonetheless edged up from 362 to 386, with infections disproportionately affecting those over 80 and infants under one.
+    zh: 儘管如此，住院人數仍從362人微升至386人，感染者不成比例地集中在80歲以上的人與未滿一歲的嬰兒。
+C1 P2 S3: The season has so far seen 65 intensive care admissions and 39 deaths.
+    zh: 本季迄今已有65人住進加護病房，39人死亡。
+C1 P3 S1: Covid-19 activity held steady, with cases declining from 568 to 517 and hospitalisations from 192 to 177.
+    zh: 新冠肺炎疫情保持穩定，病例從568例降至517例，住院人數從192人降至177人。
+C1 P4 S1: RSV, which predominantly afflicts children under five, surged by about 31% to 736 cases.
+    zh: 主要侵襲五歲以下兒童的RSV激增約31%，達到736例。
+C1 P4 S2: Admissions climbed from 164 to 193, while emergency department attendances soared from 259 to 395.
+    zh: 住院人數從164人攀升至193人，急診就診人次則從259人次飆升至395人次。
+C1 P5 S1: The HSE's interim chief executive, Damien McCallion, has told the Oireachtas Health Committee that flu admissions are expected to peak in late December or early January, with modelling pointing to between 500 and 1,000 hospitalisations a week at the height of the season.
+    zh: HSE臨時執行長戴米恩．麥卡利恩已告訴國會衛生委員會，流感住院人數預計將在12月下旬或1月初達到高峰，模型預測顯示流感季最高峰時每週將有500到1,000人住院。
+
+## level IELTS
+IELTS P1 S1: Influenza and Covid-19 cases declined marginally in the period preceding Christmas; however, infections with respiratory syncytial virus (RSV) are increasing, according to the most recent data from the Health Protection Surveillance Centre.
+    zh: 根據衛生保護監測中心的最新數據，流感與新冠肺炎病例在聖誕節前的期間略為下降；然而，呼吸道融合病毒（RSV）感染正在增加。
+IELTS P2 S1: In the week ending 20 December, delay-adjusted influenza cases decreased by approximately 6% to 1,430.
+    zh: 在截至12月20日的一週，經延遲調整的流感病例減少約6%，至1,430例。
+IELTS P2 S2: Nevertheless, hospitalisations rose slightly from 362 to 386, and infections were concentrated predominantly among individuals over 80 and infants under one.
+    zh: 然而，住院人數從362人小幅上升至386人，且感染主要集中在80歲以上的人和未滿一歲的嬰兒。
+IELTS P2 S3: To date, the season has resulted in 65 intensive care admissions and 39 deaths.
+    zh: 本季迄今已造成65人住進加護病房、39人死亡。
+IELTS P3 S1: Covid-19 activity remained relatively stable, with cases falling from 568 to 517 and hospitalisations decreasing from 192 to 177.
+    zh: 新冠肺炎疫情相對穩定，病例從568例降至517例，住院人數從192人降至177人。
+IELTS P4 S1: By contrast, RSV, which primarily affects children under five, increased by approximately 31% to 736 cases.
+    zh: 相較之下，主要影響五歲以下兒童的RSV增加約31%，達到736例。
+IELTS P4 S2: Hospital admissions rose from 164 to 193, while emergency department attendances increased substantially from 259 to 395.
+    zh: 住院人數從164人上升至193人，急診就診人次則從259人次大幅增加至395人次。
+IELTS P5 S1: The HSE's interim chief executive, Damien McCallion, has informed the Oireachtas Health Committee that influenza hospitalisations are likely to peak in late December or early January.
+    zh: HSE臨時執行長戴米恩．麥卡利恩已告知國會衛生委員會，流感住院人數可能在12月下旬或1月初達到高峰。
+IELTS P5 S2: Modelling indicates that, at the peak, weekly hospitalisations could range from 500 to 1,000.
+    zh: 模型預測顯示，高峰時每週住院人數可能介於500到1,000人之間。
+
+## reading questions (file reason/2026-12-26.json)
+Q1 [main]: What is the main idea of the passage?
+   A. Covid-19 hospitalisations reached a record level before Christmas.
+   B. Flu and Covid cases fell slightly before Christmas, but RSV infections are rising and flu is expected to peak soon.  <- answer
+   C. The HSE has announced that the flu season is over.
+   D. RSV mainly affects people over 80 and has caused 39 deaths.
+   explanation: The passage opens: "Influenza and Covid-19 cases declined marginally... however, infections with respiratory syncytial virus (RSV) are increasing", and later says flu hospitalisations "are likely to peak in late December or early January".
+Q2 [infer]: What can be inferred about the pressure on hospitals from flu in the coming weeks?
+   A. It is likely to fall because cases dropped by 6%.
+   B. It will stay at about 386 admissions a week.
+   C. It could increase considerably, despite the slight fall in cases.  <- answer
+   D. It will mainly come from children under five.
+   explanation: Hospitalisations "rose slightly from 362 to 386", and modelling suggests that "at the peak, weekly hospitalisations could range from 500 to 1,000".
+Q3 [purpose]: Why does the writer use the phrase 'By contrast' at the start of the fourth paragraph?
+   A. To show that RSV is moving in the opposite direction to flu and Covid.  <- answer
+   B. To show that RSV figures are less reliable than flu figures.
+   C. To introduce the HSE chief executive's opinion.
+   D. To compare Irish RSV figures with those of other countries.
+   explanation: After describing falling flu and Covid cases, the paragraph reports that RSV "increased by approximately 31% to 736 cases" — a rise, in contrast to the falls before it.
+
+
+# 2026-12-26-4  (Ireland national)
+date: 2026-12-26 | rank: 4 | topic: 經濟 | main level: B2
+file: articles/2026-12-26-4.json
+
+## title
+Kenmare Ready to Accept Lower Takeover Bid from Abu Dhabi Group
+
+## summaries
+- summaryEn: Mining company Kenmare is ready to accept a lower offer from an Abu Dhabi group because it needs money.
+- summaryZh: 礦業公司肯梅爾因現金流轉弱，願接受阿布達比集團調降後的收購價。
+- summaryJa: 鉱業会社ケンメアは資金繰りの悪化を受け、アブダビの企業グループによる引き下げられた買収提案を受け入れる用意があるとした。
+- summaryKo: 광산업체 켄메어는 현금 흐름이 약해지자 아부다비 그룹의 낮아진 인수 제안을 받아들일 의향이 있다고 밝혔다.
+- summaryEs: La minera Kenmare está dispuesta a aceptar una oferta de compra más baja de un grupo de Abu Dabi porque su flujo de caja se debilita.
+- summaryHi: खनन कंपनी केनमेयर नकदी प्रवाह कमज़ोर होने के कारण अबू धाबी समूह की घटाई गई अधिग्रहण बोली स्वीकार करने को तैयार है।
+
+## sources
+- The Irish Times: https://www.irishtimes.com/business/2026/12/24/kenmare-willing-to-accept-lower-abu-dhabi-takeover-bid-as-cash-flow-falls/
+
+## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
+
+## level A2
+A2 P1 S1: Kenmare Resources is an Irish mining company.
+    zh: 肯梅爾資源公司是一家愛爾蘭礦業公司。
+A2 P1 S2: It has a big mine in Mozambique, in Africa.
+    zh: 它在非洲的莫三比克有一座大礦場。
+A2 P1 S3: The mine produces a mineral called ilmenite.
+    zh: 這座礦場生產一種叫鈦鐵礦的礦物。
+A2 P1 S4: People use it in paint and plastic.
+    zh: 人們把它用在油漆和塑膠裡。
+A2 P2 S1: A company from Abu Dhabi wants to buy Kenmare.
+    zh: 一家來自阿布達比的公司想收購肯梅爾。
+A2 P2 S2: Now it is offering less money.
+    zh: 現在它出的錢變少了。
+A2 P2 S3: The new price is £3.51 a share.
+    zh: 新價格是每股3.51英鎊。
+A2 P2 S4: Before, it was £3.80.
+    zh: 之前是3.80英鎊。
+A2 P2 S5: The whole deal is about €389 million.
+    zh: 整筆交易約3.89億歐元。
+A2 P3 S1: Kenmare's board says it will probably accept.
+    zh: 肯梅爾的董事會說，它很可能會接受。
+A2 P3 S2: The price of this mineral has fallen for five years.
+    zh: 這種礦物的價格已經下跌了五年。
+A2 P3 S3: Kenmare now needs more money.
+    zh: 肯梅爾現在需要更多資金。
+A2 P4 S1: The buyer must make a real offer by 20 January.
+    zh: 買方必須在1月20日前提出正式出價。
+A2 P4 S2: An Irish official group set this date.
+    zh: 這個日期是愛爾蘭的一個官方小組訂的。
+
+## level B1
+B1 P1 S1: The Irish mining company Kenmare Resources says it is ready to accept a lower offer from a company in Abu Dhabi that wants to buy it.
+    zh: 愛爾蘭礦業公司肯梅爾資源表示，它準備接受一家阿布達比公司較低的收購出價。
+B1 P2 S1: International Resources Holding, or IRH, is controlled by a member of Abu Dhabi's ruling family.
+    zh: 國際資源控股（IRH）由阿布達比統治家族的一名成員掌控。
+B1 P2 S2: It has offered £3.51 (€4.19) a share, down from £3.80 before.
+    zh: 它出價每股3.51英鎊（4.19歐元），低於之前的3.80英鎊。
+B1 P2 S3: This values Kenmare at about €389 million.
+    zh: 這使肯梅爾的估值約為3.89億歐元。
+B1 P3 S1: Kenmare runs the Moma mine in Mozambique.
+    zh: 肯梅爾經營莫三比克的莫馬礦場。
+B1 P3 S2: The mine produces ilmenite, a mineral used in paint, plastics and clothes.
+    zh: 這座礦場生產鈦鐵礦，一種用於油漆、塑膠和衣物的礦物。
+B1 P3 S3: Its price has been falling for five years, partly because Chinese producers are making too much of it.
+    zh: 它的價格已經下跌五年，部分原因是中國生產商產量過多。
+B1 P4 S1: Because of this, Kenmare says it will need to raise at least $80 million early next year.
+    zh: 因此，肯梅爾表示明年初至少需要籌集8,000萬美元。
+B1 P4 S2: Earlier it thought it would need $50 million.
+    zh: 它先前以為需要5,000萬美元。
+B1 P4 S3: It is also discussing short-term funding of up to $25 million from IRH to help it until the deal is finished.
+    zh: 它也正在與IRH商談最多2,500萬美元的短期資金，在交易完成前協助它周轉。
+B1 P5 S1: Kenmare's board says it would recommend the new price if IRH makes a firm offer.
+    zh: 肯梅爾的董事會表示，若IRH提出正式要約，它會建議接受新價格。
+B1 P5 S2: The Irish Takeover Panel has given IRH until 20 January to do this.
+    zh: 愛爾蘭收購委員會給IRH的期限是1月20日。
+
+## level B2
+B2 P1 S1: Kenmare Resources, the Irish mining company, has said it is willing to accept a reduced takeover bid from an Abu Dhabi group as its cash flow weakens.
+    zh: 愛爾蘭礦業公司肯梅爾資源表示，由於現金流轉弱，它願意接受一家阿布達比集團調降後的收購出價。
+B2 P2 S1: International Resources Holding (IRH), which is controlled by a leading member of Abu Dhabi's ruling family, has indicated it would offer £3.51 (€4.19) per share, down from its earlier proposal of £3.80.
+    zh: 由阿布達比統治家族一名重要成員掌控的國際資源控股（IRH）表示，將出價每股3.51英鎊（4.19歐元），低於先前提議的3.80英鎊。
+B2 P2 S2: The new offer values the company at about £325.8 million (€389 million).
+    zh: 新出價使公司估值約為3.258億英鎊（3.89億歐元）。
+B2 P3 S1: Kenmare operates the Moma mine in Mozambique, which produces ilmenite, a mineral used in paints, plastics and textiles.
+    zh: 肯梅爾經營莫三比克的莫馬礦場，該礦生產鈦鐵礦，一種用於油漆、塑膠和紡織品的礦物。
+B2 P3 S2: Prices for the mineral are in their fifth year of decline, driven by an oversupply from Chinese producers.
+    zh: 受中國生產商供過於求影響，這種礦物的價格已連續第五年下跌。
+B2 P4 S1: The company said the weaker price outlook means it must raise at least $80 million in new equity early next year, compared with an earlier estimate of $50 million.
+    zh: 公司表示，價格前景轉弱意味著它明年初必須籌集至少8,000萬美元的新股本，而先前估計為5,000萬美元。
+B2 P4 S2: Talks are continuing on up to $25 million in interim funding from IRH.
+    zh: 與IRH就最多2,500萬美元臨時資金的談判仍在進行。
+B2 P5 S1: Kenmare's board said it would be minded to unanimously recommend the revised proposal if a firm offer is made on those terms.
+    zh: 肯梅爾董事會表示，若對方按這些條件提出正式要約，董事會有意一致建議接受修訂後的提案。
+B2 P5 S2: The Irish Takeover Panel has set a deadline of 20 January for IRH to confirm its intentions.
+    zh: 愛爾蘭收購委員會已為IRH訂下1月20日的期限，要求其確認意向。
+
+## level C1
+C1 P1 S1: Kenmare Resources has signalled that it is prepared to accept a scaled-back takeover bid from an Abu Dhabi conglomerate, as its cash flow deteriorates.
+    zh: 肯梅爾資源表示，隨著現金流惡化，它準備接受一家阿布達比企業集團縮減後的收購出價。
+C1 P2 S1: International Resources Holding (IRH), which is chaired by a leading figure in Abu Dhabi's ruling family, has indicated an offer of £3.51 (€4.19) a share, down from the £3.80 previously tabled.
+    zh: 由阿布達比統治家族一位重要人物擔任主席的國際資源控股（IRH）表示，出價為每股3.51英鎊（4.19歐元），低於先前提出的3.80英鎊。
+C1 P2 S2: The revised bid would value the company at roughly £325.8 million (€389 million).
+    zh: 修訂後的出價將使公司估值約為3.258億英鎊（3.89億歐元）。
+C1 P3 S1: Kenmare's principal asset is the Moma mine in Mozambique, which extracts ilmenite, a mineral used in paints, plastics and textiles.
+    zh: 肯梅爾的主要資產是莫三比克的莫馬礦場，該礦開採鈦鐵礦，一種用於油漆、塑膠和紡織品的礦物。
+C1 P3 S2: Its price is languishing in a fifth consecutive year of decline, as Chinese producers flood the market.
+    zh: 由於中國生產商大量湧入市場，其價格已連續第五年低迷下跌。
+C1 P4 S1: The company warned that the bleaker pricing outlook obliges it to raise at least $80 million in fresh equity early next year, up from a previous estimate of $50 million.
+    zh: 公司警告，更黯淡的價格前景迫使它明年初至少要籌集8,000萬美元的新股本，高於先前估計的5,000萬美元。
+C1 P4 S2: Negotiations over a bridging facility of up to $25 million from IRH are ongoing.
+    zh: 與IRH就最多2,500萬美元過渡性融資的談判仍在進行。
+C1 P5 S1: The board said it would be minded to recommend the proposal unanimously should a firm offer materialise on those terms.
+    zh: 董事會表示，若按這些條件提出正式要約，它有意一致建議接受該提案。
+C1 P5 S2: The Irish Takeover Panel has set IRH a deadline of 20 January to declare a firm intention to bid.
+    zh: 愛爾蘭收購委員會已要求IRH在1月20日前宣布是否正式提出收購。
+
+## level IELTS
+IELTS P1 S1: Kenmare Resources has indicated that it is willing to accept a reduced takeover offer from an Abu Dhabi group, as a consequence of a substantial deterioration in its cash flow.
+    zh: 肯梅爾資源表示，由於現金流大幅惡化，它願意接受一家阿布達比集團調降後的收購要約。
+IELTS P2 S1: International Resources Holding (IRH), which is chaired by a prominent member of Abu Dhabi's ruling family, has proposed £3.51 (€4.19) per share, compared with its previous proposal of £3.80.
+    zh: 由阿布達比統治家族一位知名成員擔任主席的國際資源控股（IRH）提議每股3.51英鎊（4.19歐元），先前的提議則為3.80英鎊。
+IELTS P2 S2: Consequently, the company would be valued at approximately £325.8 million (€389 million).
+    zh: 因此，該公司的估值將約為3.258億英鎊（3.89億歐元）。
+IELTS P3 S1: Kenmare's primary asset is the Moma mine in Mozambique, which produces ilmenite, a mineral utilised in paints, plastics and textiles.
+    zh: 肯梅爾的主要資產是莫三比克的莫馬礦場，該礦生產鈦鐵礦，一種用於油漆、塑膠和紡織品的礦物。
+IELTS P3 S2: The price of this mineral has declined for five consecutive years, largely attributable to an oversupply from Chinese producers.
+    zh: 這種礦物的價格已連續五年下跌，主要可歸因於中國生產商造成的供過於求。
+IELTS P4 S1: The company stated that, owing to the less favourable price outlook, it will be required to raise a minimum of $80 million in equity early next year, in contrast to an earlier estimate of $50 million.
+    zh: 公司表示，由於價格前景較不樂觀，它明年初將必須籌集至少8,000萬美元的股本，而先前的估計為5,000萬美元。
+IELTS P4 S2: Negotiations regarding interim funding of up to $25 million from IRH are ongoing.
+    zh: 與IRH就最多2,500萬美元臨時資金的談判仍在進行中。
+IELTS P5 S1: The board stated that it would be minded to recommend the proposal unanimously, contingent upon a firm offer being made on those terms.
+    zh: 董事會表示，若對方按這些條件提出正式要約，它有意一致建議接受該提案。
+IELTS P5 S2: The Irish Takeover Panel has stipulated that IRH must announce a firm intention to make an offer by 20 January.
+    zh: 愛爾蘭收購委員會規定，IRH必須在1月20日前宣布是否有意正式提出要約。
+
+## reading questions (file reason/2026-12-26.json)
+Q1 [main]: What is the main idea of the passage?
+   A. Kenmare has rejected a takeover offer from an Abu Dhabi group.
+   B. The Irish Takeover Panel has blocked IRH's bid for Kenmare.
+   C. Kenmare has opened a new ilmenite mine in China.
+   D. Weak cash flow has led Kenmare to say it is willing to accept a lower takeover offer from IRH.  <- answer
+   explanation: The passage opens: Kenmare "is willing to accept a reduced takeover offer from an Abu Dhabi group, as a consequence of a substantial deterioration in its cash flow".
+Q2 [infer]: What can be inferred about Kenmare's financial position?
+   A. It has become worse than the company expected earlier.  <- answer
+   B. It is strong enough for Kenmare to reject outside funding.
+   C. It has improved because ilmenite prices have risen.
+   D. It depends mainly on paints and plastics made in Ireland.
+   explanation: The company now needs "a minimum of $80 million in equity... in contrast to an earlier estimate of $50 million", owing to "the less favourable price outlook".
+Q3 [tone]: What is the tone of the passage?
+   A. Excited and optimistic about Kenmare's future.
+   B. Neutral and factual, typical of business reporting.  <- answer
+   C. Angry at Abu Dhabi's ruling family.
+   D. Humorous and informal.
+   explanation: The passage reports figures such as "£3.51 (€4.19) per share" and deadlines like "by 20 January" without personal comment, in a neutral business style.
+
 
 # 2026-12-26-tw-1  (region TW)
 date: 2026-12-26 | rank: 1 | topic: 政治 | main level: B2
