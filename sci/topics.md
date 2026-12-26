@@ -17,3 +17,4 @@
 2026-12-24 | holiday | Why it is called Christmas Eve: eve is an old short form of evening (Old English aefen, even); church day began at sunset; Irish candle in the window; Halloween = All Hallows' Even
 2026-12-25 | holiday | Why plum pudding has no plums: plum once meant any dried fruit; prunes replaced by raisins but the name stayed; plum cake too; pudding set alight with brandy
 2026-12-26 | holiday | Wren Day on St Stephen's Day: wren boys in straw suits go house to house with music; once a real wren was chased, now a fake one; legend: wren hid on an eagle's back to become king of all birds
+2026-12-27 | holiday | Why January is named after Janus (two-faced Roman god of doors and beginnings, looks back and forward); janitor first meant doorkeeper, same root
