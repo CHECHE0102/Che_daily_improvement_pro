@@ -798,6 +798,26 @@ IELTS P5 S1: Meanwhile, the results of council leadership votes underlined the o
 IELTS P5 S2: The KMT captured 14 of the 22 speakerships, compared with three for the governing Democratic Progressive Party and five for independents.
     zh: 國民黨拿下22個議長席次中的14席，相較之下執政的民主進步黨只有三席，無黨籍則有五席。
 
+## reading questions (file reason/2026-12-26.json)
+Q1 [main]: What is the passage mainly about?
+   A. A proposal to replace Taiwan's local elections with national appointments
+   B. The new terms and priorities of Taiwan's local leaders after the elections  <- answer
+   C. A national programme to replace local councils with industrial boards
+   D. A presidential campaign focused on transport and housing
+   explanation: The opening reports that the elected local leaders took office. The following paragraphs describe their priorities and the results of council leadership votes.
+Q2 [infer]: Why is Chiang Wan-an's pledge to work more closely with the central government noteworthy?
+   A. The central government has offered to manage Taipei's transport network directly.
+   B. Several other mayors have already rejected closer coordination.
+   C. Chiang must leave his party before attending Cabinet meetings.
+   D. Chiang's party is in opposition at the national level, so cooperation would cross party lines.  <- answer
+   explanation: The passage describes closer coordination as notable because Chiang's party is in opposition nationally.
+Q3 [purpose]: Why does the writer give the number of council speakerships won by each group?
+   A. To show how far the KMT led other groups in council leadership votes  <- answer
+   B. To show that the DPP held the most council speakerships
+   C. To explain how the length of a mayor's term is decided
+   D. To compare the budgets of the island's local councils
+   explanation: The KMT held 14 of the 22 speakerships, against three for the DPP and five for independents. The figures illustrate the national opposition party's strength in local councils.
+
 
 # 2026-12-26-tw-2  (region TW)
 date: 2026-12-26 | rank: 2 | topic: 科技 | main level: B2
@@ -934,6 +954,26 @@ IELTS P4 S2: Drone exports reached a record NT$10.21 billion in the first ten mo
     zh: 今年前十個月無人機出口額達新台幣102.1億元的紀錄，這是年度銷售首度突破新台幣一百億元。
 IELTS P5 S1: Officials maintain that the policy is consistent with American standards, which could strengthen Taiwan's position as a trusted supplier to Western markets.
     zh: 官員堅稱這項政策符合美國標準，可能有助於鞏固台灣作為西方市場可信賴供應商的地位。
+
+## reading questions (file reason/2026-12-26.json)
+Q1 [main]: Which statement best summarises the passage?
+   A. Taiwan plans to stop exporting drones to Western markets from 2028.
+   B. Taiwan is relaxing its purchasing rules to help firms import more drone components.
+   C. Taiwan will exclude Chinese-made drones and components from government purchases under tighter supply-chain rules.  <- answer
+   D. Taiwan is making the US military responsible for choosing its government drones.
+   explanation: The opening describes a ban covering Chinese-made drones and components in government procurement. The rest explains verification requirements, timing and the industry's growth.
+Q2 [infer]: Why is there a grace period before the requirements for basic components take full effect?
+   A. Some basic parts still cannot be sourced outside China.  <- answer
+   B. The government is waiting for drone exports to reach a record.
+   C. Inspectors have decided to exempt all hardware from verification.
+   D. Taiwan must first move its US certification site abroad.
+   explanation: The passage says the industry still depends on China for some basic components, such as screws, carbon fibre tubes and simple lenses.
+Q3 [purpose]: Why does the writer mention lists of hardware and software?
+   A. To show that suppliers can choose the components inspectors see
+   B. To explain how inspectors can check what a drone contains  <- answer
+   C. To show how the government calculates the value of exports
+   D. To explain how contracts are awarded to the lowest bidder
+   explanation: The revised rules require suppliers to provide hardware and software inventories for verification. The lists let inspectors check what is in the drones.
 
 
 # 2026-12-26-tw-3  (region TW)
@@ -1077,3 +1117,23 @@ IELTS P4 S2: A gradual recovery in temperatures is anticipated from Monday, alth
     zh: 氣溫預計從週一開始逐漸回升，不過元旦前後可能又有一波寒流。
 IELTS P5 S1: Health authorities have emphasised that sudden cold weather poses a significant risk to people with heart conditions or high blood pressure, and they recommend wearing layers, staying indoors during the coldest hours and using heaters with adequate ventilation.
     zh: 衛生當局強調，突如其來的寒冷天氣對心臟病或高血壓患者構成重大風險，建議民眾多層次穿衣、在最冷的時段待在室內，並在使用暖氣設備時保持充分通風。
+
+## reading questions (file reason/2026-12-26.json)
+Q1 [main]: What is the passage mainly about?
+   A. Why Taiwan expects a warm weekend despite snow on high mountains
+   B. How a cold surge has led to several weather advisories and safety concerns in Taiwan  <- answer
+   C. Why only the mountain roads are affected by the latest forecast
+   D. How Taiwan plans to withdraw all warnings once the rain starts
+   explanation: The opening describes a cold surge and advisories for low temperatures, heavy rain and strong winds. Later paragraphs give regional forecasts and safety advice.
+Q2 [infer]: What does the forecast suggest about the warmer conditions expected from Monday?
+   A. The improvement may be temporary because another cold spell is forecast around New Year's Day.  <- answer
+   B. Warmer weather will make the heavy rain advisories permanent.
+   C. Monday is expected to be the coldest day in every region.
+   D. The report predicts that another cold air mass will pass before Monday.
+   explanation: The final forecast paragraph anticipates improvement from Monday but says another cold air mass could arrive around New Year's Day.
+Q3 [purpose]: Why does the passage mention heart conditions and high blood pressure?
+   A. To explain how cold alerts are assigned to particular counties
+   B. To show that high winds are the only health risk in the forecast
+   C. To argue that warm clothing is unnecessary indoors
+   D. To identify people at particular risk from sudden cold and explain the need for precautions  <- answer
+   explanation: The health paragraph says that sudden cold poses a significant risk to people with heart conditions or high blood pressure and then lists ways to reduce exposure.
