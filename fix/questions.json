@@ -1,5 +1,22 @@
 [
  {
+  "id": "F016",
+  "date": "2026-12-26",
+  "scene": {
+   "zh": "開會時想說「我們討論一下」：",
+   "en": "In a meeting, you want to suggest talking it through:"
+  },
+  "opts": [
+   "Let's discuss about it.",
+   "Let's discuss it."
+  ],
+  "ok": 1,
+  "why": {
+   "zh": "discuss 後面直接接事情，不用 about：Let's discuss it. 想用 about 就換 talk：Let's talk about it.",
+   "en": "Discuss takes no about: Let's discuss it. If you want about, use talk: Let's talk about it."
+  }
+ },
+ {
   "id": "F015",
   "date": "2026-12-25",
   "scene": {
