@@ -1,195 +1,309 @@
 {
- "date": "2026-12-26",
- "items": {
-  "2026-12-26": [
-   {
-    "type": "main",
-    "q": "What is the main idea of the passage?",
-    "opts": [
-     "Florida has barred its pension fund from buying Irish government bonds because of Ireland's ban on Israeli settlement goods.",
-     "Ireland has banned Florida-based firms from operating in the State.",
-     "Thirty-eight US states have imposed sanctions on Ireland's government.",
-     "The Taoiseach opened a consulate in Miami to protest against Florida's anti-boycott law."
+  "date": "2026-12-26",
+  "items": {
+    "2026-12-26": [
+      {
+        "type": "main",
+        "q": "What is the main idea of the passage?",
+        "opts": [
+          "Florida has barred its pension fund from buying Irish government bonds because of Ireland's ban on Israeli settlement goods.",
+          "Ireland has banned Florida-based firms from operating in the State.",
+          "Thirty-eight US states have imposed sanctions on Ireland's government.",
+          "The Taoiseach opened a consulate in Miami to protest against Florida's anti-boycott law."
+        ],
+        "a": 0,
+        "exp": "The passage opens by saying Florida \"has imposed sanctions on Ireland in response to its ban on goods from Israeli settlements\", so its pension fund \"is no longer permitted to invest in Irish government bonds\"."
+      },
+      {
+        "type": "infer",
+        "q": "What can be inferred about the 28 Florida-based firms operating in Ireland?",
+        "opts": [
+          "They must leave Ireland before the sanctions take effect.",
+          "They are under review alongside Britain, Canada, France and Norway.",
+          "They are not directly affected by the sanctions.",
+          "They hold most of the pension fund's $230 billion in assets."
+        ],
+        "a": 2,
+        "exp": "The passage states that \"the sanctions apply exclusively to state entities rather than to private companies\", so the firms are not the target of the measure."
+      },
+      {
+        "type": "purpose",
+        "q": "Why does the writer mention the Taoiseach's visit to Florida in the final paragraph?",
+        "opts": [
+          "To explain how the Taoiseach persuaded Florida to reduce the sanctions.",
+          "To highlight the awkward contrast between the decision and the recent talk of closer ties.",
+          "To show that the G20 summit approved Florida's anti-boycott legislation.",
+          "To suggest that the consulate in Miami will now be closed."
+        ],
+        "a": 1,
+        "exp": "The writer calls the timing \"noteworthy\": the decision came \"merely two days after\" Micheál Martin \"emphasised the expanding economic relationship between Florida and Ireland\"."
+      }
     ],
-    "a": 0,
-    "exp": "The passage opens by saying Florida \"has imposed sanctions on Ireland in response to its ban on goods from Israeli settlements\", so its pension fund \"is no longer permitted to invest in Irish government bonds\"."
-   },
-   {
-    "type": "infer",
-    "q": "What can be inferred about the 28 Florida-based firms operating in Ireland?",
-    "opts": [
-     "They must leave Ireland before the sanctions take effect.",
-     "They are under review alongside Britain, Canada, France and Norway.",
-     "They are not directly affected by the sanctions.",
-     "They hold most of the pension fund's $230 billion in assets."
+    "2026-12-26-2": [
+      {
+        "type": "main",
+        "q": "What is the main idea of the passage?",
+        "opts": [
+          "The Government has decided to double the payment for people hosting Ukrainians.",
+          "Thousands of Ukrainians are about to become homeless in Ireland.",
+          "A tax-free payment for hosts of Ukrainian refugees, due to end in March 2027, may be extended for a few months.",
+          "The Central Statistics Office has found that most Ukrainians in Ireland live in State accommodation."
+        ],
+        "a": 2,
+        "exp": "The passage says the Government \"is expected to consider an extension\" of the payment, which \"is scheduled to be withdrawn at the end of March 2027\", and Mr Brophy favours \"a limited extension of a matter of months\"."
+      },
+      {
+        "type": "infer",
+        "q": "What can be inferred from Colm Brophy's wish to avoid 'a cliff edge'?",
+        "opts": [
+          "He wants hosts to be paid more than €800 a month.",
+          "He wants to end the payment immediately to protect rental markets.",
+          "He believes the scheme costs more than direct State provision.",
+          "He fears that stopping the payment suddenly could cause disruption for hosts and refugees."
+        ],
+        "a": 3,
+        "exp": "Brophy wants \"to avoid 'a cliff edge'\" and also proposes \"a transition programme to assist Ukrainians in securing independent housing\", showing concern about an abrupt end."
+      },
+      {
+        "type": "tone",
+        "q": "How would you describe the tone of the passage?",
+        "opts": [
+          "Factual and balanced, setting out both the benefits and the concerns of the scheme.",
+          "Strongly critical of the Government's treatment of Ukrainians.",
+          "Alarmed about a coming wave of homelessness.",
+          "Enthusiastic and celebratory about the scheme's success."
+        ],
+        "a": 0,
+        "exp": "The writer reports that the scheme \"represented value for money\" while also noting \"concerns regarding its potential to distort local rental markets\", without taking sides."
+      }
     ],
-    "a": 2,
-    "exp": "The passage states that \"the sanctions apply exclusively to state entities rather than to private companies\", so the firms are not the target of the measure."
-   },
-   {
-    "type": "purpose",
-    "q": "Why does the writer mention the Taoiseach's visit to Florida in the final paragraph?",
-    "opts": [
-     "To explain how the Taoiseach persuaded Florida to reduce the sanctions.",
-     "To highlight the awkward contrast between the decision and the recent talk of closer ties.",
-     "To show that the G20 summit approved Florida's anti-boycott legislation.",
-     "To suggest that the consulate in Miami will now be closed."
+    "2026-12-26-3": [
+      {
+        "type": "main",
+        "q": "What is the main idea of the passage?",
+        "opts": [
+          "Covid-19 hospitalisations reached a record level before Christmas.",
+          "Flu and Covid cases fell slightly before Christmas, but RSV infections are rising and flu is expected to peak soon.",
+          "The HSE has announced that the flu season is over.",
+          "RSV mainly affects people over 80 and has caused 39 deaths."
+        ],
+        "a": 1,
+        "exp": "The passage opens: \"Influenza and Covid-19 cases declined marginally... however, infections with respiratory syncytial virus (RSV) are increasing\", and later says flu hospitalisations \"are likely to peak in late December or early January\"."
+      },
+      {
+        "type": "infer",
+        "q": "What can be inferred about the pressure on hospitals from flu in the coming weeks?",
+        "opts": [
+          "It is likely to fall because cases dropped by 6%.",
+          "It will stay at about 386 admissions a week.",
+          "It could increase considerably, despite the slight fall in cases.",
+          "It will mainly come from children under five."
+        ],
+        "a": 2,
+        "exp": "Hospitalisations \"rose slightly from 362 to 386\", and modelling suggests that \"at the peak, weekly hospitalisations could range from 500 to 1,000\"."
+      },
+      {
+        "type": "purpose",
+        "q": "Why does the writer use the phrase 'By contrast' at the start of the fourth paragraph?",
+        "opts": [
+          "To show that RSV is moving in the opposite direction to flu and Covid.",
+          "To show that RSV figures are less reliable than flu figures.",
+          "To introduce the HSE chief executive's opinion.",
+          "To compare Irish RSV figures with those of other countries."
+        ],
+        "a": 0,
+        "exp": "After describing falling flu and Covid cases, the paragraph reports that RSV \"increased by approximately 31% to 736 cases\" — a rise, in contrast to the falls before it."
+      }
     ],
-    "a": 1,
-    "exp": "The writer calls the timing \"noteworthy\": the decision came \"merely two days after\" Micheál Martin \"emphasised the expanding economic relationship between Florida and Ireland\"."
-   }
-  ],
-  "2026-12-26-2": [
-   {
-    "type": "main",
-    "q": "What is the main idea of the passage?",
-    "opts": [
-     "The Government has decided to double the payment for people hosting Ukrainians.",
-     "Thousands of Ukrainians are about to become homeless in Ireland.",
-     "A tax-free payment for hosts of Ukrainian refugees, due to end in March 2027, may be extended for a few months.",
-     "The Central Statistics Office has found that most Ukrainians in Ireland live in State accommodation."
+    "2026-12-26-4": [
+      {
+        "type": "main",
+        "q": "What is the main idea of the passage?",
+        "opts": [
+          "Kenmare has rejected a takeover offer from an Abu Dhabi group.",
+          "The Irish Takeover Panel has blocked IRH's bid for Kenmare.",
+          "Kenmare has opened a new ilmenite mine in China.",
+          "Weak cash flow has led Kenmare to say it is willing to accept a lower takeover offer from IRH."
+        ],
+        "a": 3,
+        "exp": "The passage opens: Kenmare \"is willing to accept a reduced takeover offer from an Abu Dhabi group, as a consequence of a substantial deterioration in its cash flow\"."
+      },
+      {
+        "type": "infer",
+        "q": "What can be inferred about Kenmare's financial position?",
+        "opts": [
+          "It has become worse than the company expected earlier.",
+          "It is strong enough for Kenmare to reject outside funding.",
+          "It has improved because ilmenite prices have risen.",
+          "It depends mainly on paints and plastics made in Ireland."
+        ],
+        "a": 0,
+        "exp": "The company now needs \"a minimum of $80 million in equity... in contrast to an earlier estimate of $50 million\", owing to \"the less favourable price outlook\"."
+      },
+      {
+        "type": "tone",
+        "q": "What is the tone of the passage?",
+        "opts": [
+          "Excited and optimistic about Kenmare's future.",
+          "Neutral and factual, typical of business reporting.",
+          "Angry at Abu Dhabi's ruling family.",
+          "Humorous and informal."
+        ],
+        "a": 1,
+        "exp": "The passage reports figures such as \"£3.51 (€4.19) per share\" and deadlines like \"by 20 January\" without personal comment, in a neutral business style."
+      }
     ],
-    "a": 2,
-    "exp": "The passage says the Government \"is expected to consider an extension\" of the payment, which \"is scheduled to be withdrawn at the end of March 2027\", and Mr Brophy favours \"a limited extension of a matter of months\"."
-   },
-   {
-    "type": "infer",
-    "q": "What can be inferred from Colm Brophy's wish to avoid 'a cliff edge'?",
-    "opts": [
-     "He wants hosts to be paid more than €800 a month.",
-     "He wants to end the payment immediately to protect rental markets.",
-     "He believes the scheme costs more than direct State provision.",
-     "He fears that stopping the payment suddenly could cause disruption for hosts and refugees."
+    "2026-12-26-world": [
+      {
+        "type": "main",
+        "q": "What is the main idea of the passage?",
+        "opts": [
+          "Russia has declared war on Finland after a missile attack.",
+          "Finland has left NATO after an airspace violation.",
+          "Finland says an object it shot down was probably a Russian cruise missile, a serious airspace violation, though not a deliberate attack.",
+          "A Russian missile caused injuries in a forest in central Finland."
+        ],
+        "a": 2,
+        "exp": "Finland says the object \"was highly likely to have been a Russian cruise missile\" and calls it \"a serious and exceptional violation\", while Stubb said there was \"no reason to believe it constituted a deliberate act against Finland\"."
+      },
+      {
+        "type": "infer",
+        "q": "What can be inferred from the fact that Russia has used the Kh-101 extensively in Ukraine?",
+        "opts": [
+          "The missile may have strayed off course during Russian operations related to the war in Ukraine.",
+          "Finland built the missile and sold it to Russia.",
+          "Ukraine fired the missile at Finland.",
+          "The missile was harmless because it carried no explosives."
+        ],
+        "a": 0,
+        "exp": "Stubb identified it as a Kh-101, \"an air-launched missile that Russia has used extensively in its attacks on Ukraine\", yet said it was not \"a deliberate act against Finland\", which suggests it was not aimed at Finland."
+      },
+      {
+        "type": "tone",
+        "q": "How would you describe President Stubb's response as reported in the passage?",
+        "opts": [
+          "Panicked and aggressive.",
+          "Indifferent and dismissive.",
+          "Enthusiastic about Russia's explanation.",
+          "Serious but calm and measured."
+        ],
+        "a": 3,
+        "exp": "He called the incident a violation but \"emphasised that there was no reason to believe it constituted a deliberate act\" and that Finland \"did not face a direct military threat\"."
+      }
     ],
-    "a": 3,
-    "exp": "Brophy wants \"to avoid 'a cliff edge'\" and also proposes \"a transition programme to assist Ukrainians in securing independent housing\", showing concern about an abrupt end."
-   },
-   {
-    "type": "tone",
-    "q": "How would you describe the tone of the passage?",
-    "opts": [
-     "Factual and balanced, setting out both the benefits and the concerns of the scheme.",
-     "Strongly critical of the Government's treatment of Ukrainians.",
-     "Alarmed about a coming wave of homelessness.",
-     "Enthusiastic and celebratory about the scheme's success."
+    "2026-12-26-tw-1": [
+      {
+        "type": "main",
+        "q": "What is the passage mainly about?",
+        "opts": [
+          "A proposal to replace Taiwan's local elections with national appointments",
+          "The new terms and priorities of Taiwan's local leaders after the elections",
+          "A national programme to replace local councils with industrial boards",
+          "A presidential campaign focused on transport and housing"
+        ],
+        "a": 1,
+        "exp": "The opening reports that the elected local leaders took office. The following paragraphs describe their priorities and the results of council leadership votes."
+      },
+      {
+        "type": "infer",
+        "q": "Why is Chiang Wan-an's pledge to work more closely with the central government noteworthy?",
+        "opts": [
+          "The central government has offered to manage Taipei's transport network directly.",
+          "Several other mayors have already rejected closer coordination.",
+          "Chiang must leave his party before attending Cabinet meetings.",
+          "Chiang's party is in opposition at the national level, so cooperation would cross party lines."
+        ],
+        "a": 3,
+        "exp": "The passage describes closer coordination as notable because Chiang's party is in opposition nationally."
+      },
+      {
+        "type": "purpose",
+        "q": "Why does the writer give the number of council speakerships won by each group?",
+        "opts": [
+          "To show how far the KMT led other groups in council leadership votes",
+          "To show that the DPP held the most council speakerships",
+          "To explain how the length of a mayor's term is decided",
+          "To compare the budgets of the island's local councils"
+        ],
+        "a": 0,
+        "exp": "The KMT held 14 of the 22 speakerships, against three for the DPP and five for independents. The figures illustrate the national opposition party's strength in local councils."
+      }
     ],
-    "a": 0,
-    "exp": "The writer reports that the scheme \"represented value for money\" while also noting \"concerns regarding its potential to distort local rental markets\", without taking sides."
-   }
-  ],
-  "2026-12-26-3": [
-   {
-    "type": "main",
-    "q": "What is the main idea of the passage?",
-    "opts": [
-     "Covid-19 hospitalisations reached a record level before Christmas.",
-     "Flu and Covid cases fell slightly before Christmas, but RSV infections are rising and flu is expected to peak soon.",
-     "The HSE has announced that the flu season is over.",
-     "RSV mainly affects people over 80 and has caused 39 deaths."
+    "2026-12-26-tw-2": [
+      {
+        "type": "main",
+        "q": "Which statement best summarises the passage?",
+        "opts": [
+          "Taiwan plans to stop exporting drones to Western markets from 2028.",
+          "Taiwan is relaxing its purchasing rules to help firms import more drone components.",
+          "Taiwan will exclude Chinese-made drones and components from government purchases under tighter supply-chain rules.",
+          "Taiwan is making the US military responsible for choosing its government drones."
+        ],
+        "a": 2,
+        "exp": "The opening describes a ban covering Chinese-made drones and components in government procurement. The rest explains verification requirements, timing and the industry's growth."
+      },
+      {
+        "type": "infer",
+        "q": "Why is there a grace period before the requirements for basic components take full effect?",
+        "opts": [
+          "Some basic parts still cannot be sourced outside China.",
+          "The government is waiting for drone exports to reach a record.",
+          "Inspectors have decided to exempt all hardware from verification.",
+          "Taiwan must first move its US certification site abroad."
+        ],
+        "a": 0,
+        "exp": "The passage says the industry still depends on China for some basic components, such as screws, carbon fibre tubes and simple lenses."
+      },
+      {
+        "type": "purpose",
+        "q": "Why does the writer mention lists of hardware and software?",
+        "opts": [
+          "To show that suppliers can choose the components inspectors see",
+          "To explain how inspectors can check what a drone contains",
+          "To show how the government calculates the value of exports",
+          "To explain how contracts are awarded to the lowest bidder"
+        ],
+        "a": 1,
+        "exp": "The revised rules require suppliers to provide hardware and software inventories for verification. The lists let inspectors check what is in the drones."
+      }
     ],
-    "a": 1,
-    "exp": "The passage opens: \"Influenza and Covid-19 cases declined marginally... however, infections with respiratory syncytial virus (RSV) are increasing\", and later says flu hospitalisations \"are likely to peak in late December or early January\"."
-   },
-   {
-    "type": "infer",
-    "q": "What can be inferred about the pressure on hospitals from flu in the coming weeks?",
-    "opts": [
-     "It is likely to fall because cases dropped by 6%.",
-     "It will stay at about 386 admissions a week.",
-     "It could increase considerably, despite the slight fall in cases.",
-     "It will mainly come from children under five."
-    ],
-    "a": 2,
-    "exp": "Hospitalisations \"rose slightly from 362 to 386\", and modelling suggests that \"at the peak, weekly hospitalisations could range from 500 to 1,000\"."
-   },
-   {
-    "type": "purpose",
-    "q": "Why does the writer use the phrase 'By contrast' at the start of the fourth paragraph?",
-    "opts": [
-     "To show that RSV is moving in the opposite direction to flu and Covid.",
-     "To show that RSV figures are less reliable than flu figures.",
-     "To introduce the HSE chief executive's opinion.",
-     "To compare Irish RSV figures with those of other countries."
-    ],
-    "a": 0,
-    "exp": "After describing falling flu and Covid cases, the paragraph reports that RSV \"increased by approximately 31% to 736 cases\" — a rise, in contrast to the falls before it."
-   }
-  ],
-  "2026-12-26-4": [
-   {
-    "type": "main",
-    "q": "What is the main idea of the passage?",
-    "opts": [
-     "Kenmare has rejected a takeover offer from an Abu Dhabi group.",
-     "The Irish Takeover Panel has blocked IRH's bid for Kenmare.",
-     "Kenmare has opened a new ilmenite mine in China.",
-     "Weak cash flow has led Kenmare to say it is willing to accept a lower takeover offer from IRH."
-    ],
-    "a": 3,
-    "exp": "The passage opens: Kenmare \"is willing to accept a reduced takeover offer from an Abu Dhabi group, as a consequence of a substantial deterioration in its cash flow\"."
-   },
-   {
-    "type": "infer",
-    "q": "What can be inferred about Kenmare's financial position?",
-    "opts": [
-     "It has become worse than the company expected earlier.",
-     "It is strong enough for Kenmare to reject outside funding.",
-     "It has improved because ilmenite prices have risen.",
-     "It depends mainly on paints and plastics made in Ireland."
-    ],
-    "a": 0,
-    "exp": "The company now needs \"a minimum of $80 million in equity... in contrast to an earlier estimate of $50 million\", owing to \"the less favourable price outlook\"."
-   },
-   {
-    "type": "tone",
-    "q": "What is the tone of the passage?",
-    "opts": [
-     "Excited and optimistic about Kenmare's future.",
-     "Neutral and factual, typical of business reporting.",
-     "Angry at Abu Dhabi's ruling family.",
-     "Humorous and informal."
-    ],
-    "a": 1,
-    "exp": "The passage reports figures such as \"£3.51 (€4.19) per share\" and deadlines like \"by 20 January\" without personal comment, in a neutral business style."
-   }
-  ],
-  "2026-12-26-world": [
-   {
-    "type": "main",
-    "q": "What is the main idea of the passage?",
-    "opts": [
-     "Russia has declared war on Finland after a missile attack.",
-     "Finland has left NATO after an airspace violation.",
-     "Finland says an object it shot down was probably a Russian cruise missile, a serious airspace violation, though not a deliberate attack.",
-     "A Russian missile caused injuries in a forest in central Finland."
-    ],
-    "a": 2,
-    "exp": "Finland says the object \"was highly likely to have been a Russian cruise missile\" and calls it \"a serious and exceptional violation\", while Stubb said there was \"no reason to believe it constituted a deliberate act against Finland\"."
-   },
-   {
-    "type": "infer",
-    "q": "What can be inferred from the fact that Russia has used the Kh-101 extensively in Ukraine?",
-    "opts": [
-     "The missile may have strayed off course during Russian operations related to the war in Ukraine.",
-     "Finland built the missile and sold it to Russia.",
-     "Ukraine fired the missile at Finland.",
-     "The missile was harmless because it carried no explosives."
-    ],
-    "a": 0,
-    "exp": "Stubb identified it as a Kh-101, \"an air-launched missile that Russia has used extensively in its attacks on Ukraine\", yet said it was not \"a deliberate act against Finland\", which suggests it was not aimed at Finland."
-   },
-   {
-    "type": "tone",
-    "q": "How would you describe President Stubb's response as reported in the passage?",
-    "opts": [
-     "Panicked and aggressive.",
-     "Indifferent and dismissive.",
-     "Enthusiastic about Russia's explanation.",
-     "Serious but calm and measured."
-    ],
-    "a": 3,
-    "exp": "He called the incident a violation but \"emphasised that there was no reason to believe it constituted a deliberate act\" and that Finland \"did not face a direct military threat\"."
-   }
-  ]
- }
+    "2026-12-26-tw-3": [
+      {
+        "type": "main",
+        "q": "What is the passage mainly about?",
+        "opts": [
+          "Why Taiwan expects a warm weekend despite snow on high mountains",
+          "How a cold surge has led to several weather advisories and safety concerns in Taiwan",
+          "Why only the mountain roads are affected by the latest forecast",
+          "How Taiwan plans to withdraw all warnings once the rain starts"
+        ],
+        "a": 1,
+        "exp": "The opening describes a cold surge and advisories for low temperatures, heavy rain and strong winds. Later paragraphs give regional forecasts and safety advice."
+      },
+      {
+        "type": "infer",
+        "q": "What does the forecast suggest about the warmer conditions expected from Monday?",
+        "opts": [
+          "The improvement may be temporary because another cold spell is forecast around New Year's Day.",
+          "Warmer weather will make the heavy rain advisories permanent.",
+          "Monday is expected to be the coldest day in every region.",
+          "The report predicts that another cold air mass will pass before Monday."
+        ],
+        "a": 0,
+        "exp": "The final forecast paragraph anticipates improvement from Monday but says another cold air mass could arrive around New Year's Day."
+      },
+      {
+        "type": "purpose",
+        "q": "Why does the passage mention heart conditions and high blood pressure?",
+        "opts": [
+          "To explain how cold alerts are assigned to particular counties",
+          "To show that high winds are the only health risk in the forecast",
+          "To argue that warm clothing is unnecessary indoors",
+          "To identify people at particular risk from sudden cold and explain the need for precautions"
+        ],
+        "a": 3,
+        "exp": "The health paragraph says that sudden cold poses a significant risk to people with heart conditions or high blood pressure and then lists ways to reduce exposure."
+      }
+    ]
+  }
 }
