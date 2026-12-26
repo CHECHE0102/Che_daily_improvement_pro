@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-26",
+ "article": "2026-12-26",
+ "region": "IE",
+ "hosts": ["conor", "giulia"],
+ "title": "WHY SANCTION IRELAND?",
+ "titleZh": "佛州為什麼制裁愛爾蘭？",
+ "summaryZh": "佛羅里達州因愛爾蘭禁止以色列屯墾區商品，禁止其2,140億歐元的退休基金買愛爾蘭國債；私人企業不受影響。",
+ "lines": [
+  {"who": "A", "scene": 0, "en": "Florida has placed sanctions on Ireland. Its huge pension fund will stop buying Irish government bonds.",
+   "zh": "美國佛羅里達州制裁了愛爾蘭，它龐大的退休基金將不再買愛爾蘭政府債券。", "key": ["Florida", "sanctions", "bonds"]},
+  {"who": "B", "scene": 1, "en": "Wait, what's a bond?", "zh": "等等，債券是什麼？", "key": ["bond"]},
+  {"who": "A", "scene": 1, "en": "It's a way for a country to borrow money.", "zh": "那是國家借錢的一種方式。", "key": ["borrow", "money"]},
+  {"who": "B", "scene": 2, "en": "Why is Florida doing this?", "zh": "那佛州為什麼要這樣做？", "key": ["why"]},
+  {"who": "A", "scene": 2, "en": "In July, Ireland banned goods from Israeli settlements in the West Bank. Florida has strict rules against boycotts of Israel.",
+   "zh": "愛爾蘭七月禁止了約旦河西岸以色列屯墾區的商品，而佛州有嚴格的反抵制以色列規定。", "key": ["banned", "goods", "boycotts"]},
+  {"who": "B", "scene": 3, "en": "How big is the fund?", "zh": "這個基金有多大？", "key": ["big", "fund"]},
+  {"who": "A", "scene": 3, "en": "About two hundred and fourteen billion euro, saved for the pensions of public workers.",
+   "zh": "大約 2,140 億歐元，是為公職人員存的退休金。", "key": ["billion", "pensions"]},
+  {"who": "B", "scene": 4, "en": "Does this hit companies too?", "zh": "這也會影響公司嗎？", "key": ["companies"]},
+  {"who": "A", "scene": 4, "en": "No. Only state bodies. About twenty-eight Florida companies in Ireland are not affected.",
+   "zh": "不會，只限州政府機構。在愛爾蘭的大約 28 家佛州公司不受影響。", "key": ["state", "twenty-eight", "affected"]},
+  {"who": "B", "scene": 5, "en": "So what happens next?", "zh": "那接下來呢？", "key": ["next"]},
+  {"who": "A", "scene": 5, "en": "Ireland is not alone. The Netherlands and Belgium were sanctioned too, and Britain, Canada, France and Norway are under review.",
+   "zh": "愛爾蘭不是唯一的。荷蘭和比利時也被制裁了，英國、加拿大、法國和挪威正在審查中。", "key": ["alone", "under", "review"]}
+ ],
+ "scenes": [
+  {"t": "place", "flag": "🇺🇸", "name": "FLORIDA, USA", "nameZh": "美國佛羅里達州", "at": "Florida"},
+  {"t": "icon", "icon": "government", "stamp": "BOND", "note": "國家借錢的方式", "anim": "pulse", "at": "borrow"},
+  {"t": "flow", "from": "factory", "to": "cart", "item": "food", "label": "SETTLEMENT GOODS", "blocked": true, "stamp": "BANNED", "at": "banned"},
+  {"t": "number", "icon": "euro", "value": "€214bn", "label": "FLORIDA PENSION FUND", "at": "billion"},
+  {"t": "versus", "left": {"icon": "government", "label": "STATE BODIES: YES"}, "right": {"icon": "briefcase", "label": "28 FIRMS: NO"}, "at": "state"},
+  {"t": "list", "items": [
+    {"icon": "cross", "text": "NETHERLANDS", "at": "Netherlands"},
+    {"icon": "cross", "text": "BELGIUM", "at": "Belgium"},
+    {"icon": "question", "text": "UK, CANADA, FRANCE…", "at": "review"}], "at": "Netherlands"}
+ ],
+ "vocab": [["sanctions", "制裁"], ["pension fund", "退休基金"], ["borrow", "借（錢）"], ["under review", "審查中"]]
+}
