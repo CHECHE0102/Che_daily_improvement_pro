@@ -1,5 +1,22 @@
 [
  {
+  "id": "F017",
+  "date": "2026-12-27",
+  "scene": {
+   "zh": "朋友走太快，你想叫他「等我一下」：",
+   "en": "Your friend is walking ahead too fast. You call out:"
+  },
+  "opts": [
+   "Wait me!",
+   "Wait for me!"
+  ],
+  "ok": 1,
+  "why": {
+   "zh": "wait 後面接人要加 for：Wait for me! 更口語可以說 Hang on a sec!",
+   "en": "Wait needs for before a person: Wait for me! Very casual: Hang on a sec!"
+  }
+ },
+ {
   "id": "F016",
   "date": "2026-12-26",
   "scene": {
