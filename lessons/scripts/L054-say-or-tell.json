@@ -1,0 +1,485 @@
+{
+ "id": "L054",
+ "lang": "en",
+ "title": {
+  "en": "say or tell?",
+  "zh": "say 還是 tell？",
+  "es": "¿say o tell?",
+  "ja": "say か tell か",
+  "ko": "say일까 tell일까",
+  "hi": "say या tell?",
+  "pt": "say ou tell?"
+ },
+ "subtitle": "say something・tell someone・tell a story",
+ "level": "A2–B1",
+ "kind": "grammar",
+ "date": "2026-12-27",
+ "teacher": "cian",
+ "voices": {
+  "T": "en-US-AndrewMultilingualNeural",
+  "TE": "en-US-AndrewMultilingualNeural",
+  "A": "en-IE-EmilyNeural",
+  "B": "en-IE-ConnorNeural"
+ },
+ "prosody": {
+  "T": [
+   "+0%",
+   "+0Hz"
+  ],
+  "TE": [
+   "+0%",
+   "+0Hz"
+  ],
+  "A": [
+   "-4%",
+   "+2Hz"
+  ],
+  "B": [
+   "-4%",
+   "+4Hz"
+  ]
+ },
+ "slides": [
+  {
+   "type": "hook",
+   "big": [
+    {
+     "en": "He said me",
+     "zh": "He said me",
+     "es": "He said me",
+     "ja": "He said me",
+     "ko": "He said me",
+     "hi": "He said me",
+     "pt": "He said me"
+    },
+    "say or tell?",
+    {
+     "en": "What's wrong?",
+     "zh": "哪裡錯了？",
+     "es": "¿Qué está mal?",
+     "ja": "どこが変？",
+     "ko": "뭐가 틀렸을까?",
+     "hi": "गलत क्या है?",
+     "pt": "O que está errado?"
+    }
+   ],
+   "emoji": "🗣️",
+   "lines": [
+    {
+     "v": "T",
+     "say": "He said me the news. Something is wrong. What is it?",
+     "tr": {
+      "zh": "He said me the news，這句哪裡怪怪的？",
+      "es": "He said me the news. Algo está mal. ¿Qué?",
+      "ja": "He said me the news。どこかおかしい。どこ？",
+      "ko": "He said me the news. 뭔가 틀렸어요. 뭘까요?",
+      "hi": "He said me the news. कुछ गलत है। क्या?",
+      "pt": "He said me the news. Tem algo errado. O quê?"
+     }
+    },
+    {
+     "v": "T",
+     "say": "Say and tell both mean 說. Let's see the difference.",
+     "tr": {
+      "zh": "say 和 tell 都是「說」，來看差別。",
+      "es": "Say y tell significan decir. Veamos la diferencia.",
+      "ja": "say も tell も「言う」。違いを見よう。",
+      "ko": "say와 tell 둘 다 '말하다'. 차이를 봐요.",
+      "hi": "say और tell दोनों का मतलब कहना। फ़र्क देखें।",
+      "pt": "Say e tell significam dizer. Veja a diferença."
+     }
+    }
+   ]
+  },
+  {
+   "type": "grammar",
+   "img": "scene-rest",
+   "kicker": {
+    "en": "Grammar 1",
+    "zh": "文法 1",
+    "es": "Gramática 1",
+    "ja": "文法 1",
+    "ko": "문법 1",
+    "hi": "व्याकरण 1",
+    "pt": "Gramática 1"
+   },
+   "head": "tell + person",
+   "points": [
+    {
+     "en": "tell needs a person after it",
+     "zh": "tell 後面要接人",
+     "es": "tell lleva una persona detrás",
+     "ja": "tell の後ろは人",
+     "ko": "tell 뒤에는 사람",
+     "hi": "tell के बाद व्यक्ति",
+     "pt": "tell pede uma pessoa depois"
+    },
+    "tell me・tell her・tell your boss"
+   ],
+   "lines": [
+    {
+     "v": "T",
+     "say": "Number one: tell needs a person right after it.",
+     "tr": {
+      "zh": "第一個，tell 後面要直接接人。",
+      "es": "Número uno: tell va seguido de una persona.",
+      "ja": "1つ目：tell のすぐ後ろには人。",
+      "ko": "첫째: tell 바로 뒤에는 사람.",
+      "hi": "पहला: tell के तुरंत बाद व्यक्ति आता है।",
+      "pt": "Número um: tell vem seguido de uma pessoa."
+     }
+    },
+    {
+     "v": "A",
+     "say": "Did you tell your boss?",
+     "tr": {
+      "zh": "你跟老闆說了嗎？",
+      "es": "¿Se lo dijiste a tu jefe?",
+      "ja": "上司に言った？",
+      "ko": "사장님한테 말했어?",
+      "hi": "बॉस को बताया?",
+      "pt": "Você contou para o seu chefe?"
+     }
+    },
+    {
+     "v": "B",
+     "say": "Yeah, I told him this morning.",
+     "tr": {
+      "zh": "有，我今天早上跟他說了。",
+      "es": "Sí, se lo dije esta mañana.",
+      "ja": "うん、今朝伝えた。",
+      "ko": "응, 오늘 아침에 말했어.",
+      "hi": "हाँ, आज सुबह बता दिया।",
+      "pt": "Sim, contei hoje de manhã."
+     }
+    },
+    {
+     "v": "T",
+     "say": "So it's he told me, not he said me.",
+     "tr": {
+      "zh": "所以是 he told me，不是 he said me。",
+      "es": "Así que es he told me, no he said me.",
+      "ja": "だから he told me。he said me ではない。",
+      "ko": "그래서 he told me. he said me가 아니에요.",
+      "hi": "तो he told me, he said me नहीं।",
+      "pt": "Então é he told me, não he said me."
+     }
+    }
+   ]
+  },
+  {
+   "type": "grammar",
+   "img": "scene-read",
+   "kicker": {
+    "en": "Grammar 2",
+    "zh": "文法 2",
+    "es": "Gramática 2",
+    "ja": "文法 2",
+    "ko": "문법 2",
+    "hi": "व्याकरण 2",
+    "pt": "Gramática 2"
+   },
+   "head": "say + words",
+   "points": [
+    {
+     "en": "say is about the words",
+     "zh": "say 重點在說了什麼話",
+     "es": "say se centra en las palabras",
+     "ja": "say は言った言葉に注目",
+     "ko": "say는 말한 내용에 초점",
+     "hi": "say शब्दों पर ज़ोर देता है",
+     "pt": "say foca nas palavras"
+    },
+    "say hello・say sorry・He said, 'Grand.'"
+   ],
+   "lines": [
+    {
+     "v": "T",
+     "say": "Number two: say is about the words. No person after it.",
+     "tr": {
+      "zh": "第二個，say 重點是說的話，後面不直接接人。",
+      "es": "Número dos: say va con las palabras. Sin persona detrás.",
+      "ja": "2つ目：say は言葉に注目。後ろに人は来ない。",
+      "ko": "둘째: say는 말 자체. 뒤에 사람이 바로 안 와요.",
+      "hi": "दूसरा: say शब्दों के लिए है। बाद में व्यक्ति नहीं।",
+      "pt": "Número dois: say é sobre as palavras. Sem pessoa depois."
+     }
+    },
+    {
+     "v": "A",
+     "say": "What did the landlord say?",
+     "tr": {
+      "zh": "房東說了什麼？",
+      "es": "¿Qué dijo el casero?",
+      "ja": "大家さん、何て言ってた？",
+      "ko": "집주인이 뭐래?",
+      "hi": "मकान मालिक ने क्या कहा?",
+      "pt": "O que o senhorio disse?"
+     }
+    },
+    {
+     "v": "B",
+     "say": "He said sorry and fixed the heating.",
+     "tr": {
+      "zh": "他說抱歉，然後修好了暖氣。",
+      "es": "Dijo perdón y arregló la calefacción.",
+      "ja": "謝って暖房を直してくれた。",
+      "ko": "미안하다고 하고 난방을 고쳐줬어.",
+      "hi": "उसने सॉरी कहा और हीटिंग ठीक की।",
+      "pt": "Ele pediu desculpas e consertou o aquecimento."
+     }
+    },
+    {
+     "v": "T",
+     "say": "If you want a person, add to: say sorry to me.",
+     "tr": {
+      "zh": "真的要加人，就加 to：say sorry to me。",
+      "es": "Si quieres persona, añade to: say sorry to me.",
+      "ja": "人を入れるなら to：say sorry to me。",
+      "ko": "사람을 넣으려면 to: say sorry to me.",
+      "hi": "व्यक्ति चाहिए तो to लगाएँ: say sorry to me.",
+      "pt": "Para incluir pessoa, use to: say sorry to me."
+     }
+    }
+   ]
+  },
+  {
+   "type": "grammar",
+   "img": "scene-party",
+   "kicker": {
+    "en": "Grammar 3",
+    "zh": "文法 3",
+    "es": "Gramática 3",
+    "ja": "文法 3",
+    "ko": "문법 3",
+    "hi": "व्याकरण 3",
+    "pt": "Gramática 3"
+   },
+   "head": "tell a story",
+   "points": [
+    {
+     "en": "tell a story, a joke, a lie, the truth",
+     "zh": "tell a story / joke / lie / the truth",
+     "es": "tell a story, a joke, a lie, the truth",
+     "ja": "tell a story / joke / lie / the truth",
+     "ko": "tell a story / joke / lie / the truth",
+     "hi": "tell a story / joke / lie / the truth",
+     "pt": "tell a story, a joke, a lie, the truth"
+    },
+    {
+     "en": "these always use tell",
+     "zh": "這些固定用 tell",
+     "es": "estos siempre usan tell",
+     "ja": "これらはいつも tell",
+     "ko": "이건 항상 tell",
+     "hi": "इनके साथ हमेशा tell",
+     "pt": "esses sempre usam tell"
+    }
+   ],
+   "lines": [
+    {
+     "v": "T",
+     "say": "Number three: stories, jokes and the truth always use tell.",
+     "tr": {
+      "zh": "第三個，故事、笑話、真相，固定用 tell。",
+      "es": "Número tres: historias, chistes y la verdad siempre con tell.",
+      "ja": "3つ目：話・冗談・本当のことはいつも tell。",
+      "ko": "셋째: 이야기, 농담, 진실은 항상 tell.",
+      "hi": "तीसरा: कहानी, मज़ाक और सच के साथ हमेशा tell.",
+      "pt": "Número três: histórias, piadas e a verdade sempre com tell."
+     }
+    },
+    {
+     "v": "A",
+     "say": "Tell us a joke, go on!",
+     "tr": {
+      "zh": "講個笑話嘛，快點！",
+      "es": "¡Cuéntanos un chiste, venga!",
+      "ja": "冗談言ってよ、ほら！",
+      "ko": "농담 하나 해봐, 어서!",
+      "hi": "एक चुटकुला सुनाओ, चलो!",
+      "pt": "Conta uma piada, vai!"
+     }
+    },
+    {
+     "v": "B",
+     "say": "Okay, but you have to tell the truth: is it funny?",
+     "tr": {
+      "zh": "好啊，但你要說實話：好笑嗎？",
+      "es": "Vale, pero di la verdad: ¿tiene gracia?",
+      "ja": "いいよ、でも正直に言って：面白い？",
+      "ko": "좋아, 대신 솔직히 말해: 웃겨?",
+      "hi": "ठीक है, पर सच बताना: मज़ेदार है?",
+      "pt": "Tá, mas fala a verdade: é engraçado?"
+     }
+    },
+    {
+     "v": "T",
+     "say": "Tell a story, tell a joke, tell a lie, tell the truth.",
+     "tr": {
+      "zh": "tell a story、tell a joke、tell a lie、tell the truth。",
+      "es": "Tell a story, tell a joke, tell a lie, tell the truth.",
+      "ja": "tell a story、tell a joke、tell a lie、tell the truth。",
+      "ko": "tell a story, tell a joke, tell a lie, tell the truth.",
+      "hi": "tell a story, tell a joke, tell a lie, tell the truth.",
+      "pt": "Tell a story, tell a joke, tell a lie, tell the truth."
+     }
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "q": "Can you ___ me the time?",
+   "ask": {
+    "en": "Which word goes in the gap?",
+    "zh": "空格要填哪個？",
+    "es": "¿Qué palabra va en el hueco?",
+    "ja": "空欄に入るのは？",
+    "ko": "빈칸에 들어갈 말은?",
+    "hi": "खाली जगह में क्या आएगा?",
+    "pt": "Qual palavra vai na lacuna?"
+   },
+   "opts": [
+    "say",
+    "speak",
+    "tell"
+   ],
+   "ans": 2,
+   "lines": [
+    {
+     "v": "T",
+     "say": "Quiz time! Fill in the gap:",
+     "tr": {
+      "zh": "小測驗！填空：",
+      "es": "¡Hora del quiz! Completa:",
+      "ja": "クイズ！空欄を埋めて：",
+      "ko": "퀴즈! 빈칸을 채워요:",
+      "hi": "क्विज़! खाली जगह भरें:",
+      "pt": "Hora do quiz! Complete:"
+     }
+    },
+    {
+     "v": "A",
+     "say": "Can you blank me the time?",
+     "tr": {
+      "zh": "Can you ___ me the time?",
+      "es": "Can you ___ me the time?",
+      "ja": "Can you ___ me the time?",
+      "ko": "Can you ___ me the time?",
+      "hi": "Can you ___ me the time?",
+      "pt": "Can you ___ me the time?"
+     }
+    },
+    {
+     "v": "T",
+     "say": "What's the right answer? A, B, or C?",
+     "tr": {
+      "zh": "哪一個才對？A、B、還是 C？",
+      "es": "¿Cuál es la correcta? ¿A, B o C?",
+      "ja": "正しいのはどれ？A、B、それとも C？",
+      "ko": "정답은? A, B, C?",
+      "hi": "सही जवाब कौन-सा? A, B या C?",
+      "pt": "Qual é a certa? A, B ou C?"
+     }
+    },
+    {
+     "v": "T",
+     "say": "",
+     "cap": {
+      "en": "Counting down…",
+      "zh": "倒數⋯⋯",
+      "es": "Cuenta atrás…",
+      "ja": "カウントダウン…",
+      "ko": "카운트다운…",
+      "hi": "उलटी गिनती…",
+      "pt": "Contagem regressiva…"
+     },
+     "pause": 3,
+     "countdown": true
+    },
+    {
+     "v": "T",
+     "say": "It's C! Tell me the time. Me is a person, so we use tell.",
+     "tr": {
+      "zh": "答案是 C！me 是人，所以用 tell。",
+      "es": "¡Es la C! Me es una persona, así que tell.",
+      "ja": "答えは C！me は人なので tell。",
+      "ko": "정답은 C! me는 사람이라서 tell.",
+      "hi": "जवाब है C! me व्यक्ति है, इसलिए tell.",
+      "pt": "É a C! Me é uma pessoa, então tell."
+     },
+     "reveal": true
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "img": "scene-win",
+   "items": [
+    [
+     "tell + person",
+     {
+      "en": "tell me, tell her",
+      "zh": "tell me、tell her",
+      "es": "tell me, tell her",
+      "ja": "tell me、tell her",
+      "ko": "tell me, tell her",
+      "hi": "tell me, tell her",
+      "pt": "tell me, tell her"
+     }
+    ],
+    [
+     "say + words",
+     {
+      "en": "say hello, say sorry",
+      "zh": "say hello、say sorry",
+      "es": "say hello, say sorry",
+      "ja": "say hello、say sorry",
+      "ko": "say hello, say sorry",
+      "hi": "say hello, say sorry",
+      "pt": "say hello, say sorry"
+     }
+    ],
+    [
+     "tell a story",
+     {
+      "en": "story, joke, truth",
+      "zh": "故事、笑話、實話",
+      "es": "historia, chiste, verdad",
+      "ja": "話・冗談・本当",
+      "ko": "이야기·농담·진실",
+      "hi": "कहानी, मज़ाक, सच",
+      "pt": "história, piada, verdade"
+     }
+    ]
+   ],
+   "lines": [
+    {
+     "v": "T",
+     "say": "Today we learned when to use say and tell!",
+     "tr": {
+      "zh": "今天學會了 say 和 tell 怎麼分！",
+      "es": "¡Hoy aprendimos cuándo usar say y tell!",
+      "ja": "今日は say と tell の使い分けを覚えたね！",
+      "ko": "오늘은 say와 tell 구분법을 배웠어요!",
+      "hi": "आज हमने say और tell का फ़र्क सीखा!",
+      "pt": "Hoje aprendemos quando usar say e tell!"
+     }
+    },
+    {
+     "v": "T",
+     "say": "Practise with one news story a day in BinBin. See you next time!",
+     "tr": {
+      "zh": "打開 BinBin，每天用一則新聞練英文。下次見！",
+      "es": "Practica con una noticia al día en BinBin. ¡Hasta la próxima!",
+      "ja": "BinBin で毎日ニュース1本で練習しよう。またね！",
+      "ko": "BinBin에서 매일 뉴스 한 편으로 연습해요. 다음에 또 만나요!",
+      "hi": "BinBin में रोज़ एक खबर से अभ्यास करें। फिर मिलेंगे!",
+      "pt": "Pratique com uma notícia por dia no BinBin. Até a próxima!"
+     },
+     "end": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,469 @@
+{
+ "id": "L053",
+ "lang": "en",
+ "title": {
+  "en": "make or do?",
+  "zh": "make 還是 do？",
+  "es": "¿make o do?",
+  "ja": "make か do か",
+  "ko": "make일까 do일까",
+  "hi": "make या do?",
+  "pt": "make ou do?"
+ },
+ "subtitle": "make a mistake・do your homework・make a decision",
+ "level": "A2–B1",
+ "kind": "grammar",
+ "date": "2026-12-27",
+ "teacher": "cian",
+ "voices": {
+  "T": "en-US-AndrewMultilingualNeural",
+  "TE": "en-US-AndrewMultilingualNeural",
+  "A": "en-IE-EmilyNeural",
+  "B": "en-IE-ConnorNeural"
+ },
+ "prosody": {
+  "T": [
+   "+0%",
+   "+0Hz"
+  ],
+  "TE": [
+   "+0%",
+   "+0Hz"
+  ],
+  "A": [
+   "-4%",
+   "+2Hz"
+  ],
+  "B": [
+   "-4%",
+   "+4Hz"
+  ]
+ },
+ "slides": [
+  {
+   "type": "hook",
+   "big": [
+    {
+     "en": "A mistake",
+     "zh": "犯錯",
+     "es": "Un error",
+     "ja": "ミスをする",
+     "ko": "실수하다",
+     "hi": "गलती",
+     "pt": "Um erro"
+    },
+    "make or do?",
+    {
+     "en": "Which one?",
+     "zh": "哪個才對？",
+     "es": "¿Cuál es?",
+     "ja": "どっち？",
+     "ko": "어느 쪽?",
+     "hi": "कौन-सा?",
+     "pt": "Qual é?"
+    }
+   ],
+   "emoji": "🛠️",
+   "lines": [
+    {
+     "v": "T",
+     "say": "Do you do a mistake, or make a mistake?",
+     "tr": {
+      "zh": "犯錯是 do a mistake 還是 make a mistake？",
+      "es": "¿Se dice do a mistake o make a mistake?",
+      "ja": "ミスは do a mistake？make a mistake？",
+      "ko": "실수는 do a mistake? make a mistake?",
+      "hi": "do a mistake या make a mistake?",
+      "pt": "É do a mistake ou make a mistake?"
+     }
+    },
+    {
+     "v": "T",
+     "say": "Make and do both mean 做. Here's how to choose.",
+     "tr": {
+      "zh": "make 和 do 都是「做」，教你怎麼選。",
+      "es": "Make y do significan hacer. Así se elige.",
+      "ja": "make も do も「する」。選び方を教えるね。",
+      "ko": "make와 do 둘 다 '하다'. 고르는 법을 알려줄게요.",
+      "hi": "make और do दोनों का मतलब करना। ऐसे चुनें।",
+      "pt": "Make e do significam fazer. Veja como escolher."
+     }
+    }
+   ]
+  },
+  {
+   "type": "grammar",
+   "img": "scene-rest",
+   "kicker": {
+    "en": "Grammar 1",
+    "zh": "文法 1",
+    "es": "Gramática 1",
+    "ja": "文法 1",
+    "ko": "문법 1",
+    "hi": "व्याकरण 1",
+    "pt": "Gramática 1"
+   },
+   "head": "make = create something",
+   "points": [
+    {
+     "en": "you make something new",
+     "zh": "做出新的東西",
+     "es": "creas algo nuevo",
+     "ja": "新しいものを作る",
+     "ko": "새로운 것을 만들다",
+     "hi": "कुछ नया बनाना",
+     "pt": "você cria algo novo"
+    },
+    "make dinner・make a cake・make a mess"
+   ],
+   "lines": [
+    {
+     "v": "T",
+     "say": "Number one: make is for creating something new.",
+     "tr": {
+      "zh": "第一個，make 是做出新的東西。",
+      "es": "Número uno: make es para crear algo nuevo.",
+      "ja": "1つ目：make は新しいものを作るとき。",
+      "ko": "첫째: make는 새로운 걸 만들 때.",
+      "hi": "पहला: make कुछ नया बनाने के लिए।",
+      "pt": "Número um: make é para criar algo novo."
+     }
+    },
+    {
+     "v": "A",
+     "say": "Who made this lovely dinner?",
+     "tr": {
+      "zh": "這頓好吃的晚餐是誰做的？",
+      "es": "¿Quién hizo esta cena tan rica?",
+      "ja": "このおいしい夕食、誰が作ったの？",
+      "ko": "이 맛있는 저녁 누가 만들었어?",
+      "hi": "यह बढ़िया खाना किसने बनाया?",
+      "pt": "Quem fez esse jantar delicioso?"
+     }
+    },
+    {
+     "v": "B",
+     "say": "I made it! And I made a mess too.",
+     "tr": {
+      "zh": "我做的！還把廚房弄得一團亂。",
+      "es": "¡Yo! Y también lo dejé todo hecho un desastre.",
+      "ja": "僕だよ！散らかしちゃったけど。",
+      "ko": "내가 만들었어! 엉망으로 어질렀지만.",
+      "hi": "मैंने बनाया! और गड़बड़ भी कर दी।",
+      "pt": "Eu fiz! E fiz uma bagunça também."
+     }
+    },
+    {
+     "v": "T",
+     "say": "Dinner and a mess are new things. So we use make.",
+     "tr": {
+      "zh": "晚餐和一團亂都是做出來的，所以用 make。",
+      "es": "La cena y el desastre son algo nuevo. Por eso make.",
+      "ja": "夕食も散らかりも新しく生まれたもの。だから make。",
+      "ko": "저녁도 어질러진 것도 새로 생긴 것. 그래서 make.",
+      "hi": "खाना और गड़बड़ नई चीज़ें हैं, इसलिए make.",
+      "pt": "O jantar e a bagunça são coisas novas. Então make."
+     }
+    }
+   ]
+  },
+  {
+   "type": "grammar",
+   "img": "scene-study",
+   "kicker": {
+    "en": "Grammar 2",
+    "zh": "文法 2",
+    "es": "Gramática 2",
+    "ja": "文法 2",
+    "ko": "문법 2",
+    "hi": "व्याकरण 2",
+    "pt": "Gramática 2"
+   },
+   "head": "do = tasks and jobs",
+   "points": [
+    {
+     "en": "work, chores, activities",
+     "zh": "工作、家事、活動",
+     "es": "trabajo, tareas, actividades",
+     "ja": "仕事・家事・活動",
+     "ko": "일, 집안일, 활동",
+     "hi": "काम, घर के काम",
+     "pt": "trabalho, tarefas, atividades"
+    },
+    "do the dishes・do homework・do a course"
+   ],
+   "lines": [
+    {
+     "v": "T",
+     "say": "Number two: do is for tasks, jobs and chores.",
+     "tr": {
+      "zh": "第二個，do 是做工作、任務、家事。",
+      "es": "Número dos: do es para tareas, trabajos y quehaceres.",
+      "ja": "2つ目：do は仕事・作業・家事。",
+      "ko": "둘째: do는 일, 과제, 집안일.",
+      "hi": "दूसरा: do कामों और ज़िम्मेदारियों के लिए।",
+      "pt": "Número dois: do é para tarefas e trabalhos."
+     }
+    },
+    {
+     "v": "A",
+     "say": "Can you do the dishes tonight?",
+     "tr": {
+      "zh": "你今晚可以洗碗嗎？",
+      "es": "¿Puedes fregar los platos esta noche?",
+      "ja": "今夜お皿洗ってくれる？",
+      "ko": "오늘 밤 설거지 해줄래?",
+      "hi": "आज रात बर्तन धो दोगे?",
+      "pt": "Você lava a louça hoje?"
+     }
+    },
+    {
+     "v": "B",
+     "say": "Sorry, I have to do my homework.",
+     "tr": {
+      "zh": "抱歉，我要寫功課。",
+      "es": "Lo siento, tengo que hacer los deberes.",
+      "ja": "ごめん、宿題しなきゃ。",
+      "ko": "미안, 숙제해야 해.",
+      "hi": "माफ़ करना, मुझे होमवर्क करना है।",
+      "pt": "Desculpa, tenho que fazer a lição."
+     }
+    },
+    {
+     "v": "T",
+     "say": "Dishes and homework are jobs to finish. So we use do.",
+     "tr": {
+      "zh": "洗碗和功課是要完成的事，所以用 do。",
+      "es": "Platos y deberes son tareas. Por eso do.",
+      "ja": "皿洗いも宿題もやるべき作業。だから do。",
+      "ko": "설거지와 숙제는 해야 할 일. 그래서 do.",
+      "hi": "बर्तन और होमवर्क काम हैं, इसलिए do.",
+      "pt": "Louça e lição são tarefas. Então do."
+     }
+    }
+   ]
+  },
+  {
+   "type": "grammar",
+   "img": "scene-quiz",
+   "kicker": {
+    "en": "Grammar 3",
+    "zh": "文法 3",
+    "es": "Gramática 3",
+    "ja": "文法 3",
+    "ko": "문법 3",
+    "hi": "व्याकरण 3",
+    "pt": "Gramática 3"
+   },
+   "head": "just remember these",
+   "points": [
+    "make a mistake・make a decision・make friends",
+    "do your best・do me a favour"
+   ],
+   "lines": [
+    {
+     "v": "T",
+     "say": "Number three: some you just remember. We make a mistake.",
+     "tr": {
+      "zh": "第三個，有些要直接記：犯錯是 make a mistake。",
+      "es": "Número tres: algunos hay que memorizarlos. Make a mistake.",
+      "ja": "3つ目：覚えるしかないものも。ミスは make a mistake。",
+      "ko": "셋째: 그냥 외우는 것도 있어요. make a mistake.",
+      "hi": "तीसरा: कुछ याद ही करने पड़ते हैं। make a mistake.",
+      "pt": "Número três: alguns é só decorar. Make a mistake."
+     }
+    },
+    {
+     "v": "A",
+     "say": "Sorry, I made a mistake on the rota.",
+     "tr": {
+      "zh": "抱歉，我排班表弄錯了。",
+      "es": "Perdón, me equivoqué en el turno.",
+      "ja": "ごめん、シフト表を間違えた。",
+      "ko": "미안, 근무표를 실수했어.",
+      "hi": "माफ़ करना, रोटा में गलती हो गई।",
+      "pt": "Desculpa, errei na escala."
+     }
+    },
+    {
+     "v": "B",
+     "say": "No worries. Just do your best.",
+     "tr": {
+      "zh": "沒關係，盡力就好。",
+      "es": "No pasa nada. Haz lo que puedas.",
+      "ja": "大丈夫。ベストを尽くせばいい。",
+      "ko": "괜찮아. 최선을 다하면 돼.",
+      "hi": "कोई बात नहीं। बस अपना बेस्ट करो।",
+      "pt": "Tranquilo. Faça o seu melhor."
+     }
+    },
+    {
+     "v": "T",
+     "say": "Also: make a decision, make friends, do me a favour.",
+     "tr": {
+      "zh": "還有 make a decision、make friends、do me a favour。",
+      "es": "También: make a decision, make friends, do me a favour.",
+      "ja": "他にも make a decision、make friends、do me a favour。",
+      "ko": "그리고 make a decision, make friends, do me a favour.",
+      "hi": "और भी: make a decision, make friends, do me a favour.",
+      "pt": "Também: make a decision, make friends, do me a favour."
+     }
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "q": "I ___ a big mistake at work.",
+   "ask": {
+    "en": "Which word goes in the gap?",
+    "zh": "空格要填哪個？",
+    "es": "¿Qué palabra va en el hueco?",
+    "ja": "空欄に入るのは？",
+    "ko": "빈칸에 들어갈 말은?",
+    "hi": "खाली जगह में क्या आएगा?",
+    "pt": "Qual palavra vai na lacuna?"
+   },
+   "opts": [
+    "did",
+    "made",
+    "took"
+   ],
+   "ans": 1,
+   "lines": [
+    {
+     "v": "T",
+     "say": "Quiz time! Fill in the gap:",
+     "tr": {
+      "zh": "小測驗！填空：",
+      "es": "¡Hora del quiz! Completa:",
+      "ja": "クイズ！空欄を埋めて：",
+      "ko": "퀴즈! 빈칸을 채워요:",
+      "hi": "क्विज़! खाली जगह भरें:",
+      "pt": "Hora do quiz! Complete:"
+     }
+    },
+    {
+     "v": "A",
+     "say": "I blank a big mistake at work.",
+     "tr": {
+      "zh": "我在工作上 ___ 了一個大錯。",
+      "es": "I ___ a big mistake at work.",
+      "ja": "I ___ a big mistake at work.",
+      "ko": "I ___ a big mistake at work.",
+      "hi": "I ___ a big mistake at work.",
+      "pt": "I ___ a big mistake at work."
+     }
+    },
+    {
+     "v": "T",
+     "say": "What's the right answer? A, B, or C?",
+     "tr": {
+      "zh": "哪一個才對？A、B、還是 C？",
+      "es": "¿Cuál es la correcta? ¿A, B o C?",
+      "ja": "正しいのはどれ？A、B、それとも C？",
+      "ko": "정답은? A, B, C?",
+      "hi": "सही जवाब कौन-सा? A, B या C?",
+      "pt": "Qual é a certa? A, B ou C?"
+     }
+    },
+    {
+     "v": "T",
+     "say": "",
+     "cap": {
+      "en": "Counting down…",
+      "zh": "倒數⋯⋯",
+      "es": "Cuenta atrás…",
+      "ja": "カウントダウン…",
+      "ko": "카운트다운…",
+      "hi": "उलटी गिनती…",
+      "pt": "Contagem regressiva…"
+     },
+     "pause": 3,
+     "countdown": true
+    },
+    {
+     "v": "T",
+     "say": "It's B! I made a big mistake.",
+     "tr": {
+      "zh": "答案是 B！犯錯用 make，I made a big mistake。",
+      "es": "¡Es la B! I made a big mistake.",
+      "ja": "答えは B！I made a big mistake。",
+      "ko": "정답은 B! I made a big mistake.",
+      "hi": "जवाब है B! I made a big mistake.",
+      "pt": "É a B! I made a big mistake."
+     },
+     "reveal": true
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "img": "scene-win",
+   "items": [
+    [
+     "make",
+     {
+      "en": "create something new",
+      "zh": "做出新東西",
+      "es": "crear algo nuevo",
+      "ja": "新しく作る",
+      "ko": "새로 만들다",
+      "hi": "नया बनाना",
+      "pt": "criar algo novo"
+     }
+    ],
+    [
+     "do",
+     {
+      "en": "tasks and chores",
+      "zh": "工作、家事",
+      "es": "tareas",
+      "ja": "作業・家事",
+      "ko": "일·집안일",
+      "hi": "काम-काज",
+      "pt": "tarefas"
+     }
+    ],
+    [
+     "make a mistake",
+     {
+      "en": "remember it",
+      "zh": "直接記住",
+      "es": "memorízalo",
+      "ja": "覚えよう",
+      "ko": "외워 두기",
+      "hi": "याद रखें",
+      "pt": "decore"
+     }
+    ]
+   ],
+   "lines": [
+    {
+     "v": "T",
+     "say": "Today we learned when to use make and do!",
+     "tr": {
+      "zh": "今天學會了 make 和 do 怎麼分！",
+      "es": "¡Hoy aprendimos cuándo usar make y do!",
+      "ja": "今日は make と do の使い分けを覚えたね！",
+      "ko": "오늘은 make와 do 구분법을 배웠어요!",
+      "hi": "आज हमने make और do का फ़र्क सीखा!",
+      "pt": "Hoje aprendemos quando usar make e do!"
+     }
+    },
+    {
+     "v": "T",
+     "say": "Practise with one news story a day in BinBin. See you next time!",
+     "tr": {
+      "zh": "打開 BinBin，每天用一則新聞練英文。下次見！",
+      "es": "Practica con una noticia al día en BinBin. ¡Hasta la próxima!",
+      "ja": "BinBin で毎日ニュース1本で練習しよう。またね！",
+      "ko": "BinBin에서 매일 뉴스 한 편으로 연습해요. 다음에 또 만나요!",
+      "hi": "BinBin में रोज़ एक खबर से अभ्यास करें। फिर मिलेंगे!",
+      "pt": "Pratique com uma notícia por dia no BinBin. Até a próxima!"
+     },
+     "end": true
+    }
+   ]
+  }
+ ]
+}

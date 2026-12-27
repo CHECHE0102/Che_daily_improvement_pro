@@ -1,0 +1,485 @@
+{
+ "id": "L052",
+ "lang": "en",
+ "title": {
+  "en": "look forward to + -ing",
+  "zh": "look forward to 後面加什麼",
+  "es": "look forward to + -ing",
+  "ja": "look forward to の後ろは？",
+  "ko": "look forward to 뒤에 뭐가 올까",
+  "hi": "look forward to के बाद क्या?",
+  "pt": "look forward to + -ing"
+ },
+ "subtitle": "look forward to seeing・hearing from you・looking forward to it",
+ "level": "A2–B1",
+ "kind": "grammar",
+ "date": "2026-12-27",
+ "teacher": "cian",
+ "voices": {
+  "T": "en-US-AndrewMultilingualNeural",
+  "TE": "en-US-AndrewMultilingualNeural",
+  "A": "en-IE-EmilyNeural",
+  "B": "en-IE-ConnorNeural"
+ },
+ "prosody": {
+  "T": [
+   "+0%",
+   "+0Hz"
+  ],
+  "TE": [
+   "+0%",
+   "+0Hz"
+  ],
+  "A": [
+   "-4%",
+   "+2Hz"
+  ],
+  "B": [
+   "-4%",
+   "+4Hz"
+  ]
+ },
+ "slides": [
+  {
+   "type": "hook",
+   "big": [
+    {
+     "en": "Look forward to",
+     "zh": "Look forward to",
+     "es": "Look forward to",
+     "ja": "Look forward to",
+     "ko": "Look forward to",
+     "hi": "Look forward to",
+     "pt": "Look forward to"
+    },
+    "see or seeing?",
+    {
+     "en": "Which one?",
+     "zh": "哪個才對？",
+     "es": "¿Cuál es?",
+     "ja": "どっち？",
+     "ko": "어느 쪽?",
+     "hi": "कौन-सा?",
+     "pt": "Qual é?"
+    }
+   ],
+   "emoji": "📩",
+   "lines": [
+    {
+     "v": "T",
+     "say": "I look forward to see you. Is that right?",
+     "tr": {
+      "zh": "I look forward to see you，這樣說對嗎？",
+      "es": "I look forward to see you. ¿Está bien?",
+      "ja": "I look forward to see you。これ、正しい？",
+      "ko": "I look forward to see you. 맞을까요?",
+      "hi": "I look forward to see you. क्या यह सही है?",
+      "pt": "I look forward to see you. Está certo?"
+     }
+    },
+    {
+     "v": "T",
+     "say": "Many people get this wrong. Let's fix it!",
+     "tr": {
+      "zh": "很多人都會說錯，一起來改！",
+      "es": "Mucha gente se equivoca. ¡Vamos a arreglarlo!",
+      "ja": "よくある間違い。直そう！",
+      "ko": "많은 사람이 틀려요. 고쳐 봐요!",
+      "hi": "बहुत लोग यह गलती करते हैं। चलिए ठीक करें!",
+      "pt": "Muita gente erra. Vamos corrigir!"
+     }
+    }
+   ]
+  },
+  {
+   "type": "grammar",
+   "img": "scene-study",
+   "kicker": {
+    "en": "Grammar 1",
+    "zh": "文法 1",
+    "es": "Gramática 1",
+    "ja": "文法 1",
+    "ko": "문법 1",
+    "hi": "व्याकरण 1",
+    "pt": "Gramática 1"
+   },
+   "head": "look forward to + -ing",
+   "points": [
+    {
+     "en": "to here is not the to in to see",
+     "zh": "這裡的 to 不是不定詞",
+     "es": "aquí to no es el de to see",
+     "ja": "この to は不定詞ではない",
+     "ko": "여기 to는 to부정사가 아님",
+     "hi": "यहाँ to, to see वाला नहीं",
+     "pt": "aqui to não é o de to see"
+    },
+    "look forward to seeing you"
+   ],
+   "lines": [
+    {
+     "v": "T",
+     "say": "Number one: after look forward to, use the -ing form.",
+     "tr": {
+      "zh": "第一個，look forward to 後面要加 -ing。",
+      "es": "Número uno: después de look forward to, usa -ing.",
+      "ja": "1つ目：look forward to の後ろは -ing。",
+      "ko": "첫째: look forward to 뒤에는 -ing.",
+      "hi": "पहला: look forward to के बाद -ing लगाएँ।",
+      "pt": "Número um: depois de look forward to, use -ing."
+     }
+    },
+    {
+     "v": "A",
+     "say": "See you at the party on Friday!",
+     "tr": {
+      "zh": "星期五派對見！",
+      "es": "¡Nos vemos en la fiesta el viernes!",
+      "ja": "金曜日のパーティーでね！",
+      "ko": "금요일 파티에서 봐!",
+      "hi": "शुक्रवार को पार्टी में मिलते हैं!",
+      "pt": "Te vejo na festa na sexta!"
+     }
+    },
+    {
+     "v": "B",
+     "say": "Great, I look forward to seeing you.",
+     "tr": {
+      "zh": "太好了，期待見到你。",
+      "es": "Genial, tengo ganas de verte.",
+      "ja": "いいね、会えるのを楽しみにしてる。",
+      "ko": "좋아, 만나길 기대할게.",
+      "hi": "बढ़िया, तुमसे मिलने का इंतज़ार है।",
+      "pt": "Ótimo, estou ansioso para te ver."
+     }
+    },
+    {
+     "v": "T",
+     "say": "Not look forward to see. Say look forward to seeing.",
+     "tr": {
+      "zh": "不是 look forward to see，要說 seeing。",
+      "es": "No look forward to see. Di look forward to seeing.",
+      "ja": "look forward to see ではなく seeing。",
+      "ko": "look forward to see가 아니라 seeing.",
+      "hi": "look forward to see नहीं, seeing कहिए।",
+      "pt": "Não look forward to see. Diga seeing."
+     }
+    }
+   ]
+  },
+  {
+   "type": "grammar",
+   "img": "scene-read",
+   "kicker": {
+    "en": "Grammar 2",
+    "zh": "文法 2",
+    "es": "Gramática 2",
+    "ja": "文法 2",
+    "ko": "문법 2",
+    "hi": "व्याकरण 2",
+    "pt": "Gramática 2"
+   },
+   "head": "hearing from you",
+   "points": [
+    {
+     "en": "at the end of emails",
+     "zh": "常用在 email 結尾",
+     "es": "al final de los correos",
+     "ja": "メールの最後に",
+     "ko": "이메일 끝에",
+     "hi": "ईमेल के अंत में",
+     "pt": "no fim dos e-mails"
+    },
+    "I look forward to hearing from you."
+   ],
+   "lines": [
+    {
+     "v": "T",
+     "say": "Number two: at the end of a work email, write this.",
+     "tr": {
+      "zh": "第二個，工作 email 結尾可以這樣寫。",
+      "es": "Número dos: al final de un correo de trabajo, escribe esto.",
+      "ja": "2つ目：仕事のメールの最後にこう書く。",
+      "ko": "둘째: 업무 이메일 끝에 이렇게 써요.",
+      "hi": "दूसरा: काम के ईमेल के अंत में यह लिखें।",
+      "pt": "Número dois: no fim de um e-mail de trabalho, escreva isto."
+     }
+    },
+    {
+     "v": "A",
+     "say": "Thanks for your time.",
+     "tr": {
+      "zh": "謝謝你撥空。",
+      "es": "Gracias por tu tiempo.",
+      "ja": "お時間ありがとうございます。",
+      "ko": "시간 내주셔서 감사합니다.",
+      "hi": "आपके समय के लिए धन्यवाद।",
+      "pt": "Obrigado pelo seu tempo."
+     }
+    },
+    {
+     "v": "B",
+     "say": "I look forward to hearing from you.",
+     "tr": {
+      "zh": "期待您的回覆。",
+      "es": "Quedo a la espera de su respuesta.",
+      "ja": "お返事をお待ちしております。",
+      "ko": "답변 기다리겠습니다.",
+      "hi": "आपके जवाब का इंतज़ार रहेगा।",
+      "pt": "Aguardo seu retorno."
+     }
+    },
+    {
+     "v": "T",
+     "say": "Hearing from you means getting your reply.",
+     "tr": {
+      "zh": "hearing from you 就是收到你的消息。",
+      "es": "Hearing from you es recibir tu respuesta.",
+      "ja": "hearing from you は「連絡をもらう」。",
+      "ko": "hearing from you는 연락을 받는다는 뜻.",
+      "hi": "Hearing from you मतलब आपका जवाब पाना।",
+      "pt": "Hearing from you é receber sua resposta."
+     }
+    }
+   ]
+  },
+  {
+   "type": "grammar",
+   "img": "scene-party",
+   "kicker": {
+    "en": "Grammar 3",
+    "zh": "文法 3",
+    "es": "Gramática 3",
+    "ja": "文法 3",
+    "ko": "문법 3",
+    "hi": "व्याकरण 3",
+    "pt": "Gramática 3"
+   },
+   "head": "looking forward to it",
+   "points": [
+    {
+     "en": "friendly: I'm looking forward to it",
+     "zh": "口語：I'm looking forward to it",
+     "es": "informal: I'm looking forward to it",
+     "ja": "くだけて：I'm looking forward to it",
+     "ko": "친근하게: I'm looking forward to it",
+     "hi": "दोस्ताना: I'm looking forward to it",
+     "pt": "informal: I'm looking forward to it"
+    },
+    {
+     "en": "to + noun is OK too",
+     "zh": "to 後面也可以接名詞",
+     "es": "to + sustantivo también vale",
+     "ja": "to + 名詞もOK",
+     "ko": "to + 명사도 가능",
+     "hi": "to + संज्ञा भी ठीक",
+     "pt": "to + substantivo também pode"
+    }
+   ],
+   "lines": [
+    {
+     "v": "T",
+     "say": "Number three: with friends, say I'm looking forward to it.",
+     "tr": {
+      "zh": "第三個，跟朋友說 I'm looking forward to it。",
+      "es": "Número tres: con amigos, di I'm looking forward to it.",
+      "ja": "3つ目：友達には I'm looking forward to it。",
+      "ko": "셋째: 친구한테는 I'm looking forward to it.",
+      "hi": "तीसरा: दोस्तों से कहें I'm looking forward to it.",
+      "pt": "Número três: com amigos, diga I'm looking forward to it."
+     }
+    },
+    {
+     "v": "A",
+     "say": "Are you coming to Galway with us?",
+     "tr": {
+      "zh": "你要跟我們去 Galway 嗎？",
+      "es": "¿Vienes con nosotros a Galway?",
+      "ja": "一緒にゴールウェイ行く？",
+      "ko": "우리랑 골웨이 갈래?",
+      "hi": "हमारे साथ गॉलवे चलोगे?",
+      "pt": "Você vem com a gente para Galway?"
+     }
+    },
+    {
+     "v": "B",
+     "say": "Yes! I'm really looking forward to it.",
+     "tr": {
+      "zh": "要啊！我超期待的。",
+      "es": "¡Sí! Tengo muchas ganas.",
+      "ja": "うん！すごく楽しみ。",
+      "ko": "응! 정말 기대돼.",
+      "hi": "हाँ! मुझे बहुत इंतज़ार है।",
+      "pt": "Sim! Estou muito animado."
+     }
+    },
+    {
+     "v": "T",
+     "say": "You can also put a noun after to: the trip, the weekend.",
+     "tr": {
+      "zh": "to 後面也可以接名詞，像 the trip、the weekend。",
+      "es": "También un sustantivo: the trip, the weekend.",
+      "ja": "to の後ろに名詞も：the trip、the weekend。",
+      "ko": "to 뒤에 명사도 돼요: the trip, the weekend.",
+      "hi": "to के बाद संज्ञा भी: the trip, the weekend.",
+      "pt": "Também um substantivo: the trip, the weekend."
+     }
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "q": "I look forward to ___ you.",
+   "ask": {
+    "en": "Which word goes in the gap?",
+    "zh": "空格要填哪個？",
+    "es": "¿Qué palabra va en el hueco?",
+    "ja": "空欄に入るのは？",
+    "ko": "빈칸에 들어갈 말은?",
+    "hi": "खाली जगह में क्या आएगा?",
+    "pt": "Qual palavra vai na lacuna?"
+   },
+   "opts": [
+    "see",
+    "seeing",
+    "saw"
+   ],
+   "ans": 1,
+   "lines": [
+    {
+     "v": "T",
+     "say": "Quiz time! Fill in the gap:",
+     "tr": {
+      "zh": "小測驗！填空：",
+      "es": "¡Hora del quiz! Completa:",
+      "ja": "クイズ！空欄を埋めて：",
+      "ko": "퀴즈! 빈칸을 채워요:",
+      "hi": "क्विज़! खाली जगह भरें:",
+      "pt": "Hora do quiz! Complete:"
+     }
+    },
+    {
+     "v": "A",
+     "say": "I look forward to blank you.",
+     "tr": {
+      "zh": "I look forward to 空格 you。",
+      "es": "I look forward to... you.",
+      "ja": "I look forward to ___ you。",
+      "ko": "I look forward to ___ you.",
+      "hi": "I look forward to ___ you.",
+      "pt": "I look forward to ___ you."
+     }
+    },
+    {
+     "v": "T",
+     "say": "What's the right answer? A, B, or C?",
+     "tr": {
+      "zh": "哪一個才對？A、B、還是 C？",
+      "es": "¿Cuál es la correcta? ¿A, B o C?",
+      "ja": "正しいのはどれ？A、B、それとも C？",
+      "ko": "정답은? A, B, C?",
+      "hi": "सही जवाब कौन-सा? A, B या C?",
+      "pt": "Qual é a certa? A, B ou C?"
+     }
+    },
+    {
+     "v": "T",
+     "say": "",
+     "cap": {
+      "en": "Counting down…",
+      "zh": "倒數⋯⋯",
+      "es": "Cuenta atrás…",
+      "ja": "カウントダウン…",
+      "ko": "카운트다운…",
+      "hi": "उलटी गिनती…",
+      "pt": "Contagem regressiva…"
+     },
+     "pause": 3,
+     "countdown": true
+    },
+    {
+     "v": "T",
+     "say": "It's B! I look forward to seeing you.",
+     "tr": {
+      "zh": "答案是 B！I look forward to seeing you。",
+      "es": "¡Es la B! I look forward to seeing you.",
+      "ja": "答えは B！I look forward to seeing you。",
+      "ko": "정답은 B! I look forward to seeing you.",
+      "hi": "जवाब है B! I look forward to seeing you.",
+      "pt": "É a B! I look forward to seeing you."
+     },
+     "reveal": true
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "img": "scene-win",
+   "items": [
+    [
+     "look forward to seeing",
+     {
+      "en": "to + -ing",
+      "zh": "to 後面加 -ing",
+      "es": "to + -ing",
+      "ja": "to + -ing",
+      "ko": "to + -ing",
+      "hi": "to + -ing",
+      "pt": "to + -ing"
+     }
+    ],
+    [
+     "hearing from you",
+     {
+      "en": "end of emails",
+      "zh": "email 結尾",
+      "es": "final de correos",
+      "ja": "メールの結び",
+      "ko": "이메일 끝인사",
+      "hi": "ईमेल का अंत",
+      "pt": "fim de e-mails"
+     }
+    ],
+    [
+     "looking forward to it",
+     {
+      "en": "I can't wait",
+      "zh": "我很期待",
+      "es": "tengo ganas",
+      "ja": "楽しみ",
+      "ko": "기대돼",
+      "hi": "इंतज़ार है",
+      "pt": "estou ansioso"
+     }
+    ]
+   ],
+   "lines": [
+    {
+     "v": "T",
+     "say": "Today we learned look forward to plus -ing!",
+     "tr": {
+      "zh": "今天學會了 look forward to 加 -ing！",
+      "es": "¡Hoy aprendimos look forward to + -ing!",
+      "ja": "今日は look forward to + -ing を覚えたね！",
+      "ko": "오늘은 look forward to + -ing를 배웠어요!",
+      "hi": "आज हमने look forward to + -ing सीखा!",
+      "pt": "Hoje aprendemos look forward to + -ing!"
+     }
+    },
+    {
+     "v": "T",
+     "say": "Practise with one news story a day in BinBin. See you next time!",
+     "tr": {
+      "zh": "打開 BinBin，每天用一則新聞練英文。下次見！",
+      "es": "Practica con una noticia al día en BinBin. ¡Hasta la próxima!",
+      "ja": "BinBin で毎日ニュース1本で練習しよう。またね！",
+      "ko": "BinBin에서 매일 뉴스 한 편으로 연습해요. 다음에 또 만나요!",
+      "hi": "BinBin में रोज़ एक खबर से अभ्यास करें। फिर मिलेंगे!",
+      "pt": "Pratique com uma notícia por dia no BinBin. Até a próxima!"
+     },
+     "end": true
+    }
+   ]
+  }
+ ]
+}

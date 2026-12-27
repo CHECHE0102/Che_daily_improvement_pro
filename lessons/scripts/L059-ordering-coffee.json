@@ -1,0 +1,471 @@
+{
+ "id": "L059",
+ "lang": "en",
+ "title": {
+  "en": "Ordering at a café",
+  "zh": "咖啡店點餐三句話",
+  "es": "Pedir en una cafetería",
+  "ja": "カフェで注文3フレーズ",
+  "ko": "카페에서 주문하기",
+  "hi": "कैफ़े में ऑर्डर करना",
+  "pt": "Pedindo no café"
+ },
+ "subtitle": "Can I get…?・Eat in or take away?・Could you say that again?",
+ "level": "A2",
+ "kind": "phrase",
+ "date": "2026-12-27",
+ "teacher": "cian",
+ "voices": {
+  "T": "en-US-AndrewMultilingualNeural",
+  "TE": "en-US-AndrewMultilingualNeural",
+  "A": "en-IE-EmilyNeural",
+  "B": "en-IE-ConnorNeural"
+ },
+ "prosody": {
+  "T": [
+   "+0%",
+   "+0Hz"
+  ],
+  "TE": [
+   "+0%",
+   "+0Hz"
+  ],
+  "A": [
+   "-4%",
+   "+2Hz"
+  ],
+  "B": [
+   "-4%",
+   "+4Hz"
+  ]
+ },
+ "slides": [
+  {
+   "type": "hook",
+   "big": [
+    {
+     "en": "At the café",
+     "zh": "在咖啡店",
+     "es": "En la cafetería",
+     "ja": "カフェで",
+     "ko": "카페에서",
+     "hi": "कैफ़े में",
+     "pt": "No café"
+    },
+    "I want a coffee",
+    {
+     "en": "Too rude?",
+     "zh": "太沒禮貌？",
+     "es": "¿Demasiado brusco?",
+     "ja": "失礼すぎる？",
+     "ko": "너무 무례할까?",
+     "hi": "बहुत रूखा?",
+     "pt": "Grosseiro demais?"
+    }
+   ],
+   "emoji": "☕",
+   "lines": [
+    {
+     "v": "T",
+     "say": "I want a coffee. It's not wrong, but it sounds a bit rude.",
+     "tr": {
+      "zh": "I want a coffee 沒錯，但聽起來有點不客氣。",
+      "es": "I want a coffee. No está mal, pero suena brusco.",
+      "ja": "I want a coffee。間違いではないけど少し失礼。",
+      "ko": "I want a coffee. 틀린 건 아니지만 좀 무례하게 들려요.",
+      "hi": "I want a coffee. गलत नहीं, पर थोड़ा रूखा लगता है।",
+      "pt": "I want a coffee. Não está errado, mas soa grosseiro."
+     }
+    },
+    {
+     "v": "T",
+     "say": "Today, three lines to order like a local.",
+     "tr": {
+      "zh": "今天學三句，點餐像當地人。",
+      "es": "Hoy, tres frases para pedir como un local.",
+      "ja": "今日は地元の人みたいに注文する3フレーズ。",
+      "ko": "오늘은 현지인처럼 주문하는 세 문장.",
+      "hi": "आज, स्थानीय लोगों जैसे ऑर्डर के तीन वाक्य।",
+      "pt": "Hoje, três frases para pedir como um local."
+     }
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "num": "1",
+   "phrase": "Can I get…?",
+   "meaning": {
+    "en": "polite way to order",
+    "zh": "客氣地點餐",
+    "es": "forma educada de pedir",
+    "ja": "丁寧な注文",
+    "ko": "공손하게 주문하기",
+    "hi": "विनम्र तरीके से ऑर्डर",
+    "pt": "jeito educado de pedir"
+   },
+   "img": "scene-welcome",
+   "scene": "scene-welcome",
+   "lines": [
+    {
+     "v": "T",
+     "say": "Number one: start with Can I get, and say please.",
+     "tr": {
+      "zh": "第一個，用 Can I get 開頭，最後加 please。",
+      "es": "Número uno: empieza con Can I get y di please.",
+      "ja": "1つ目：Can I get で始めて please をつける。",
+      "ko": "첫 번째: Can I get으로 시작하고 please를 붙여요.",
+      "hi": "पहला: Can I get से शुरू करें और please कहें।",
+      "pt": "Número um: comece com Can I get e diga please."
+     }
+    },
+    {
+     "v": "A",
+     "say": "Hiya, what can I get you?",
+     "tr": {
+      "zh": "嗨，要點什麼？",
+      "es": "Hola, ¿qué te pongo?",
+      "ja": "いらっしゃい、何にしますか？",
+      "ko": "안녕하세요, 뭐 드릴까요?",
+      "hi": "हाय, आपके लिए क्या लाऊँ?",
+      "pt": "Oi, o que vai ser?"
+     }
+    },
+    {
+     "v": "B",
+     "say": "Can I get a flat white, please?",
+     "tr": {
+      "zh": "可以給我一杯小白咖啡嗎？",
+      "es": "¿Me pones un flat white, por favor?",
+      "ja": "フラットホワイトをください。",
+      "ko": "플랫 화이트 한 잔 주세요.",
+      "hi": "एक फ़्लैट व्हाइट मिलेगा, प्लीज़?",
+      "pt": "Pode me ver um flat white, por favor?"
+     }
+    },
+    {
+     "v": "T",
+     "say": "You can also say Could I have, or I'd like.",
+     "tr": {
+      "zh": "也可以說 Could I have 或 I'd like。",
+      "es": "También puedes decir Could I have o I'd like.",
+      "ja": "Could I have や I'd like も使える。",
+      "ko": "Could I have나 I'd like도 돼요.",
+      "hi": "Could I have या I'd like भी कह सकते हैं।",
+      "pt": "Também pode dizer Could I have ou I'd like."
+     }
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "num": "2",
+   "phrase": "Eat in or take away?",
+   "meaning": {
+    "en": "here or to go?",
+    "zh": "內用還是外帶？",
+    "es": "¿para tomar aquí o para llevar?",
+    "ja": "店内か持ち帰りか",
+    "ko": "매장에서? 포장?",
+    "hi": "यहाँ खाएँगे या ले जाएँगे?",
+    "pt": "comer aqui ou levar?"
+   },
+   "img": "scene-party",
+   "scene": "scene-welcome",
+   "lines": [
+    {
+     "v": "T",
+     "say": "Number two: in Ireland, staff ask Eat in or take away?",
+     "tr": {
+      "zh": "第二個，愛爾蘭店員會問 Eat in or take away?",
+      "es": "Número dos: en Irlanda te preguntan Eat in or take away?",
+      "ja": "2つ目：アイルランドの店員は Eat in or take away? と聞く。",
+      "ko": "두 번째: 아일랜드 직원은 Eat in or take away? 라고 물어요.",
+      "hi": "दूसरा: आयरलैंड में पूछते हैं Eat in or take away?",
+      "pt": "Número dois: na Irlanda perguntam Eat in or take away?"
+     }
+    },
+    {
+     "v": "A",
+     "say": "Is that to eat in or take away?",
+     "tr": {
+      "zh": "內用還是外帶？",
+      "es": "¿Es para tomar aquí o para llevar?",
+      "ja": "店内ですか、持ち帰りですか？",
+      "ko": "드시고 가세요, 가져가세요?",
+      "hi": "यहाँ खाएँगे या ले जाएँगे?",
+      "pt": "É para comer aqui ou levar?"
+     }
+    },
+    {
+     "v": "B",
+     "say": "Take away, please.",
+     "tr": {
+      "zh": "外帶，謝謝。",
+      "es": "Para llevar, por favor.",
+      "ja": "持ち帰りでお願いします。",
+      "ko": "포장이요.",
+      "hi": "ले जाऊँगा, प्लीज़।",
+      "pt": "Para levar, por favor."
+     }
+    },
+    {
+     "v": "T",
+     "say": "Americans say to go. In Ireland, say take away.",
+     "tr": {
+      "zh": "美國說 to go，在愛爾蘭說 take away。",
+      "es": "En EE. UU. dicen to go. En Irlanda, take away.",
+      "ja": "アメリカは to go、アイルランドは take away。",
+      "ko": "미국은 to go, 아일랜드는 take away.",
+      "hi": "अमेरिका में to go, आयरलैंड में take away.",
+      "pt": "Nos EUA é to go. Na Irlanda, take away."
+     }
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "num": "3",
+   "phrase": "Sorry, could you say that again?",
+   "meaning": {
+    "en": "asking someone to repeat",
+    "zh": "不好意思，可以再說一次嗎？",
+    "es": "perdón, ¿puedes repetirlo?",
+    "ja": "すみません、もう一度言ってもらえますか？",
+    "ko": "죄송한데 다시 말씀해 주시겠어요?",
+    "hi": "माफ़ कीजिए, फिर से कहेंगे?",
+    "pt": "desculpa, pode repetir?"
+   },
+   "img": "scene-rest",
+   "scene": "scene-welcome",
+   "lines": [
+    {
+     "v": "T",
+     "say": "Number three: staff talk fast. It's okay to ask them to repeat.",
+     "tr": {
+      "zh": "第三個，店員講太快？請他再說一次完全沒問題。",
+      "es": "Número tres: hablan rápido. Está bien pedir que repitan.",
+      "ja": "3つ目：店員は早口。聞き返して大丈夫。",
+      "ko": "세 번째: 직원이 빨리 말해요. 다시 물어봐도 괜찮아요.",
+      "hi": "तीसरा: स्टाफ़ तेज़ बोलता है। दोबारा पूछना ठीक है।",
+      "pt": "Número três: falam rápido. Tudo bem pedir para repetir."
+     }
+    },
+    {
+     "v": "A",
+     "say": "Would you like anything else with that?",
+     "tr": {
+      "zh": "還需要加點什麼嗎？",
+      "es": "¿Quieres algo más con eso?",
+      "ja": "ほかにご一緒にいかがですか？",
+      "ko": "같이 더 필요한 거 있으세요?",
+      "hi": "इसके साथ और कुछ?",
+      "pt": "Quer mais alguma coisa?"
+     }
+    },
+    {
+     "v": "B",
+     "say": "Sorry, could you say that again?",
+     "tr": {
+      "zh": "不好意思，可以再說一次嗎？",
+      "es": "Perdón, ¿puedes repetirlo?",
+      "ja": "すみません、もう一度お願いします。",
+      "ko": "죄송한데, 다시 말씀해 주시겠어요?",
+      "hi": "माफ़ कीजिए, फिर से कहेंगे?",
+      "pt": "Desculpa, pode repetir?"
+     }
+    },
+    {
+     "v": "T",
+     "say": "Don't just say What? Sorry and could are much nicer.",
+     "tr": {
+      "zh": "別只說 What?，加 sorry 和 could 客氣多了。",
+      "es": "No digas solo What? Sorry y could son mucho más amables.",
+      "ja": "What? だけは×。sorry と could でずっと丁寧に。",
+      "ko": "What?만 하지 마세요. sorry와 could가 훨씬 친절해요.",
+      "hi": "सिर्फ़ What? मत कहिए। sorry और could ज़्यादा अच्छे हैं।",
+      "pt": "Não diga só What? Sorry e could são bem mais gentis."
+     }
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "q": "Is that to eat in or take away?",
+   "ask": {
+    "en": "You want to take it with you. What do you say?",
+    "zh": "你要帶走，怎麼回？",
+    "es": "Te lo quieres llevar. ¿Qué dices?",
+    "ja": "持ち帰りたい。何て言う？",
+    "ko": "가져가고 싶어요. 뭐라고 해요?",
+    "hi": "आप साथ ले जाना चाहते हैं। क्या कहेंगे?",
+    "pt": "Você quer levar. O que diz?"
+   },
+   "opts": [
+    {
+     "en": "Take away, please.",
+     "zh": "Take away, please.",
+     "es": "Take away, please.",
+     "ja": "Take away, please.",
+     "ko": "Take away, please.",
+     "hi": "Take away, please.",
+     "pt": "Take away, please."
+    },
+    {
+     "en": "Take out me, please.",
+     "zh": "Take out me, please.",
+     "es": "Take out me, please.",
+     "ja": "Take out me, please.",
+     "ko": "Take out me, please.",
+     "hi": "Take out me, please.",
+     "pt": "Take out me, please."
+    },
+    {
+     "en": "Eat it, please.",
+     "zh": "Eat it, please.",
+     "es": "Eat it, please.",
+     "ja": "Eat it, please.",
+     "ko": "Eat it, please.",
+     "hi": "Eat it, please.",
+     "pt": "Eat it, please."
+    }
+   ],
+   "ans": 0,
+   "lines": [
+    {
+     "v": "T",
+     "say": "Quiz time! The staff ask:",
+     "tr": {
+      "zh": "小測驗！店員問你：",
+      "es": "¡Hora del quiz! El camarero pregunta:",
+      "ja": "クイズ！店員が聞いた：",
+      "ko": "퀴즈! 직원이 물어요:",
+      "hi": "क्विज़! स्टाफ़ पूछता है:",
+      "pt": "Hora do quiz! O atendente pergunta:"
+     }
+    },
+    {
+     "v": "A",
+     "say": "Is that to eat in or take away?",
+     "tr": {
+      "zh": "內用還是外帶？",
+      "es": "¿Para tomar aquí o para llevar?",
+      "ja": "店内ですか、持ち帰りですか？",
+      "ko": "드시고 가세요, 가져가세요?",
+      "hi": "यहाँ खाएँगे या ले जाएँगे?",
+      "pt": "Para comer aqui ou levar?"
+     }
+    },
+    {
+     "v": "T",
+     "say": "You want to take it with you. A, B, or C?",
+     "tr": {
+      "zh": "你想帶走，要選哪個？A、B、還是 C？",
+      "es": "Te lo quieres llevar. ¿A, B o C?",
+      "ja": "持ち帰りたい。A、B、それとも C？",
+      "ko": "가져가고 싶어요. A, B, C?",
+      "hi": "आप साथ ले जाना चाहते हैं। A, B या C?",
+      "pt": "Você quer levar. A, B ou C?"
+     }
+    },
+    {
+     "v": "T",
+     "say": "",
+     "cap": {
+      "en": "Counting down…",
+      "zh": "倒數⋯⋯",
+      "es": "Cuenta atrás…",
+      "ja": "カウントダウン…",
+      "ko": "카운트다운…",
+      "hi": "उलटी गिनती…",
+      "pt": "Contagem regressiva…"
+     },
+     "pause": 3,
+     "countdown": true
+    },
+    {
+     "v": "T",
+     "say": "It's A! Take away, please.",
+     "tr": {
+      "zh": "答案是 A！Take away, please。",
+      "es": "¡Es la A! Take away, please.",
+      "ja": "答えは A！Take away, please。",
+      "ko": "정답은 A! Take away, please.",
+      "hi": "जवाब है A! Take away, please.",
+      "pt": "É a A! Take away, please."
+     },
+     "reveal": true
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "img": "scene-win",
+   "items": [
+    [
+     "Can I get…?",
+     {
+      "en": "polite order",
+      "zh": "客氣點餐",
+      "es": "pedir con educación",
+      "ja": "丁寧な注文",
+      "ko": "공손한 주문",
+      "hi": "विनम्र ऑर्डर",
+      "pt": "pedido educado"
+     }
+    ],
+    [
+     "take away",
+     {
+      "en": "to go",
+      "zh": "外帶",
+      "es": "para llevar",
+      "ja": "持ち帰り",
+      "ko": "포장",
+      "hi": "ले जाना",
+      "pt": "para levar"
+     }
+    ],
+    [
+     "Could you say that again?",
+     {
+      "en": "please repeat",
+      "zh": "請再說一次",
+      "es": "repite, por favor",
+      "ja": "もう一度",
+      "ko": "다시 말해 주세요",
+      "hi": "फिर से कहिए",
+      "pt": "repita, por favor"
+     }
+    ]
+   ],
+   "lines": [
+    {
+     "v": "T",
+     "say": "Today we learned three lines for ordering at a café!",
+     "tr": {
+      "zh": "今天學會了三句咖啡店點餐英文！",
+      "es": "¡Hoy aprendimos tres frases para pedir en la cafetería!",
+      "ja": "今日はカフェの注文フレーズを3つ覚えたね！",
+      "ko": "오늘은 카페 주문 문장 세 개를 배웠어요!",
+      "hi": "आज हमने कैफ़े में ऑर्डर के तीन वाक्य सीखे!",
+      "pt": "Hoje aprendemos três frases para pedir no café!"
+     }
+    },
+    {
+     "v": "T",
+     "say": "Practise with one news story a day in BinBin. See you next time!",
+     "tr": {
+      "zh": "打開 BinBin，每天用一則新聞練英文。下次見！",
+      "es": "Practica con una noticia al día en BinBin. ¡Hasta la próxima!",
+      "ja": "BinBin で毎日ニュース1本で練習しよう。またね！",
+      "ko": "BinBin에서 매일 뉴스 한 편으로 연습해요. 다음에 또 만나요!",
+      "hi": "BinBin में रोज़ एक खबर से अभ्यास करें। फिर मिलेंगे!",
+      "pt": "Pratique com uma notícia por dia no BinBin. Até a próxima!"
+     },
+     "end": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,471 @@
+{
+ "id": "L058",
+ "lang": "en",
+ "title": {
+  "en": "Making a phone call",
+  "zh": "講電話必學三句",
+  "es": "Hacer una llamada",
+  "ja": "電話で使う3フレーズ",
+  "ko": "전화 통화 필수 문장",
+  "hi": "फ़ोन कॉल के तीन वाक्य",
+  "pt": "Fazendo uma ligação"
+ },
+ "subtitle": "Could I speak to…?・Who's calling?・Can I call you back?",
+ "level": "A2",
+ "kind": "phrase",
+ "date": "2026-12-27",
+ "teacher": "cian",
+ "voices": {
+  "T": "en-US-AndrewMultilingualNeural",
+  "TE": "en-US-AndrewMultilingualNeural",
+  "A": "en-IE-EmilyNeural",
+  "B": "en-IE-ConnorNeural"
+ },
+ "prosody": {
+  "T": [
+   "+0%",
+   "+0Hz"
+  ],
+  "TE": [
+   "+0%",
+   "+0Hz"
+  ],
+  "A": [
+   "-4%",
+   "+2Hz"
+  ],
+  "B": [
+   "-4%",
+   "+4Hz"
+  ]
+ },
+ "slides": [
+  {
+   "type": "hook",
+   "big": [
+    {
+     "en": "Phone call",
+     "zh": "打電話",
+     "es": "Llamada",
+     "ja": "電話",
+     "ko": "전화",
+     "hi": "फ़ोन कॉल",
+     "pt": "Ligação"
+    },
+    "Hello?",
+    {
+     "en": "Then what?",
+     "zh": "然後要說什麼？",
+     "es": "¿Y luego qué?",
+     "ja": "その次は？",
+     "ko": "그다음엔?",
+     "hi": "फिर क्या?",
+     "pt": "E depois?"
+    }
+   ],
+   "emoji": "📞",
+   "lines": [
+    {
+     "v": "T",
+     "say": "Phone calls in English can be scary. No face, no help!",
+     "tr": {
+      "zh": "用英文講電話很可怕，看不到臉！",
+      "es": "Las llamadas en inglés asustan. ¡Sin cara, sin ayuda!",
+      "ja": "英語の電話はこわい。顔が見えない！",
+      "ko": "영어 전화는 무서워요. 얼굴이 안 보이니까!",
+      "hi": "अंग्रेज़ी में फ़ोन डरावना लगता है। चेहरा नहीं दिखता!",
+      "pt": "Ligações em inglês dão medo. Sem rosto, sem ajuda!"
+     }
+    },
+    {
+     "v": "T",
+     "say": "Today, three lines to make it easy.",
+     "tr": {
+      "zh": "今天學三句，讓講電話變簡單。",
+      "es": "Hoy, tres frases para hacerlo fácil.",
+      "ja": "今日は電話が楽になる3フレーズ。",
+      "ko": "오늘은 전화를 쉽게 해줄 세 문장.",
+      "hi": "आज, फ़ोन आसान बनाने के तीन वाक्य।",
+      "pt": "Hoje, três frases para facilitar."
+     }
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "num": "1",
+   "phrase": "Could I speak to…?",
+   "meaning": {
+    "en": "asking for a person",
+    "zh": "我想找某人",
+    "es": "¿podría hablar con…?",
+    "ja": "〜さんをお願いします",
+    "ko": "~와 통화할 수 있을까요?",
+    "hi": "क्या मैं … से बात कर सकता हूँ?",
+    "pt": "posso falar com…?"
+   },
+   "img": "scene-bell",
+   "scene": "scene-welcome",
+   "lines": [
+    {
+     "v": "T",
+     "say": "Number one: to ask for someone, say Could I speak to.",
+     "tr": {
+      "zh": "第一個，要找某人，說 Could I speak to。",
+      "es": "Número uno: para preguntar por alguien, di Could I speak to.",
+      "ja": "1つ目：誰かを呼んでほしいとき Could I speak to。",
+      "ko": "첫 번째: 누군가를 찾을 때 Could I speak to.",
+      "hi": "पहला: किसी से बात करनी हो तो Could I speak to.",
+      "pt": "Número um: para pedir alguém, diga Could I speak to."
+     }
+    },
+    {
+     "v": "A",
+     "say": "Hello, Green Leaf Café.",
+     "tr": {
+      "zh": "你好，這裡是綠葉咖啡。",
+      "es": "Hola, Green Leaf Café.",
+      "ja": "もしもし、グリーンリーフカフェです。",
+      "ko": "여보세요, 그린리프 카페입니다.",
+      "hi": "हैलो, ग्रीन लीफ़ कैफ़े।",
+      "pt": "Alô, Green Leaf Café."
+     }
+    },
+    {
+     "v": "B",
+     "say": "Hi, could I speak to the manager, please?",
+     "tr": {
+      "zh": "你好，請問經理在嗎？",
+      "es": "Hola, ¿podría hablar con el encargado, por favor?",
+      "ja": "こんにちは、店長をお願いできますか？",
+      "ko": "안녕하세요, 매니저님과 통화할 수 있을까요?",
+      "hi": "नमस्ते, क्या मैं मैनेजर से बात कर सकता हूँ?",
+      "pt": "Oi, posso falar com o gerente, por favor?"
+     }
+    },
+    {
+     "v": "T",
+     "say": "Could is polite. Don't say I want the manager.",
+     "tr": {
+      "zh": "could 比較客氣，別說 I want the manager。",
+      "es": "Could es educado. No digas I want the manager.",
+      "ja": "could は丁寧。I want the manager は×。",
+      "ko": "could가 공손해요. I want the manager는 안 돼요.",
+      "hi": "could विनम्र है। I want the manager मत कहिए।",
+      "pt": "Could é educado. Não diga I want the manager."
+     }
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "num": "2",
+   "phrase": "Who's calling?",
+   "meaning": {
+    "en": "who is this?",
+    "zh": "請問哪位？",
+    "es": "¿de parte de quién?",
+    "ja": "どちら様ですか？",
+    "ko": "누구세요?",
+    "hi": "कौन बोल रहा है?",
+    "pt": "quem fala?"
+   },
+   "img": "scene-quiz",
+   "scene": "scene-welcome",
+   "lines": [
+    {
+     "v": "T",
+     "say": "Number two: they may ask Who's calling? Then say This is, and your name.",
+     "tr": {
+      "zh": "第二個，對方問 Who's calling? 就回 This is 加名字。",
+      "es": "Número dos: te pueden preguntar Who's calling? Di This is y tu nombre.",
+      "ja": "2つ目：Who's calling? と聞かれたら This is + 名前。",
+      "ko": "두 번째: Who's calling? 하면 This is + 이름.",
+      "hi": "दूसरा: Who's calling? पूछें तो This is + अपना नाम।",
+      "pt": "Número dois: podem perguntar Who's calling? Diga This is e seu nome."
+     }
+    },
+    {
+     "v": "A",
+     "say": "Sure. Who's calling, please?",
+     "tr": {
+      "zh": "好的，請問哪位？",
+      "es": "Claro. ¿De parte de quién?",
+      "ja": "かしこまりました。どちら様ですか？",
+      "ko": "네. 누구시죠?",
+      "hi": "ज़रूर। कौन बोल रहे हैं?",
+      "pt": "Claro. Quem fala, por favor?"
+     }
+    },
+    {
+     "v": "B",
+     "say": "This is Lin. I had an interview on Monday.",
+     "tr": {
+      "zh": "我是 Lin，星期一有來面試。",
+      "es": "Soy Lin. Tuve una entrevista el lunes.",
+      "ja": "リンです。月曜に面接を受けました。",
+      "ko": "린이에요. 월요일에 면접 봤어요.",
+      "hi": "मैं लिन हूँ। सोमवार को मेरा इंटरव्यू था।",
+      "pt": "Aqui é a Lin. Fiz uma entrevista na segunda."
+     }
+    },
+    {
+     "v": "T",
+     "say": "On the phone, say This is Lin, not I am Lin.",
+     "tr": {
+      "zh": "電話裡說 This is Lin，不說 I am Lin。",
+      "es": "Por teléfono, di This is Lin, no I am Lin.",
+      "ja": "電話では This is Lin。I am Lin ではない。",
+      "ko": "전화에선 This is Lin. I am Lin이 아니에요.",
+      "hi": "फ़ोन पर This is Lin कहिए, I am Lin नहीं।",
+      "pt": "No telefone, diga This is Lin, não I am Lin."
+     }
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "num": "3",
+   "phrase": "Can I call you back?",
+   "meaning": {
+    "en": "I'll phone you later",
+    "zh": "我晚點回電給你",
+    "es": "¿te llamo luego?",
+    "ja": "折り返してもいい？",
+    "ko": "나중에 다시 걸어도 될까?",
+    "hi": "मैं बाद में कॉल करूँ?",
+    "pt": "posso te ligar depois?"
+   },
+   "img": "scene-rest",
+   "scene": "scene-welcome",
+   "lines": [
+    {
+     "v": "T",
+     "say": "Number three: busy? Say Can I call you back?",
+     "tr": {
+      "zh": "第三個，在忙？就說 Can I call you back?",
+      "es": "Número tres: ¿ocupado? Di Can I call you back?",
+      "ja": "3つ目：忙しい？Can I call you back?",
+      "ko": "세 번째: 바빠요? Can I call you back?",
+      "hi": "तीसरा: व्यस्त हैं? कहिए Can I call you back?",
+      "pt": "Número três: ocupado? Diga Can I call you back?"
+     }
+    },
+    {
+     "v": "A",
+     "say": "Hi! Have you got a minute?",
+     "tr": {
+      "zh": "嗨！你有空嗎？",
+      "es": "¡Hola! ¿Tienes un minuto?",
+      "ja": "やあ！ちょっといい？",
+      "ko": "안녕! 잠깐 시간 돼?",
+      "hi": "हाय! एक मिनट है?",
+      "pt": "Oi! Tem um minuto?"
+     }
+    },
+    {
+     "v": "B",
+     "say": "I'm on the bus. Can I call you back?",
+     "tr": {
+      "zh": "我在公車上，可以晚點回你嗎？",
+      "es": "Estoy en el bus. ¿Te llamo luego?",
+      "ja": "バスの中なんだ。折り返していい？",
+      "ko": "버스 안이야. 이따 다시 걸어도 돼?",
+      "hi": "मैं बस में हूँ। बाद में कॉल करूँ?",
+      "pt": "Estou no ônibus. Te ligo depois?"
+     }
+    },
+    {
+     "v": "T",
+     "say": "Call back means phone again later.",
+     "tr": {
+      "zh": "call back 就是晚點再打回去。",
+      "es": "Call back es volver a llamar más tarde.",
+      "ja": "call back は後でかけ直すこと。",
+      "ko": "call back은 나중에 다시 거는 것.",
+      "hi": "Call back मतलब बाद में फिर कॉल करना।",
+      "pt": "Call back é ligar de volta mais tarde."
+     }
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "q": "Who's calling, please?",
+   "ask": {
+    "en": "What is the best answer?",
+    "zh": "哪個回答最自然？",
+    "es": "¿Cuál es la mejor respuesta?",
+    "ja": "一番自然な答えは？",
+    "ko": "가장 자연스러운 답은?",
+    "hi": "सबसे अच्छा जवाब कौन-सा?",
+    "pt": "Qual é a melhor resposta?"
+   },
+   "opts": [
+    {
+     "en": "I'm calling.",
+     "zh": "I'm calling.",
+     "es": "I'm calling.",
+     "ja": "I'm calling.",
+     "ko": "I'm calling.",
+     "hi": "I'm calling.",
+     "pt": "I'm calling."
+    },
+    {
+     "en": "You are Lin.",
+     "zh": "You are Lin.",
+     "es": "You are Lin.",
+     "ja": "You are Lin.",
+     "ko": "You are Lin.",
+     "hi": "You are Lin.",
+     "pt": "You are Lin."
+    },
+    {
+     "en": "This is Lin.",
+     "zh": "This is Lin.",
+     "es": "This is Lin.",
+     "ja": "This is Lin.",
+     "ko": "This is Lin.",
+     "hi": "This is Lin.",
+     "pt": "This is Lin."
+    }
+   ],
+   "ans": 2,
+   "lines": [
+    {
+     "v": "T",
+     "say": "Quiz time! On the phone, you hear:",
+     "tr": {
+      "zh": "小測驗！電話裡對方問：",
+      "es": "¡Hora del quiz! Por teléfono oyes:",
+      "ja": "クイズ！電話でこう聞かれた：",
+      "ko": "퀴즈! 전화로 이렇게 들어요:",
+      "hi": "क्विज़! फ़ोन पर आप सुनते हैं:",
+      "pt": "Hora do quiz! No telefone você ouve:"
+     }
+    },
+    {
+     "v": "A",
+     "say": "Who's calling, please?",
+     "tr": {
+      "zh": "請問哪位？",
+      "es": "¿De parte de quién?",
+      "ja": "どちら様ですか？",
+      "ko": "누구시죠?",
+      "hi": "कौन बोल रहे हैं?",
+      "pt": "Quem fala, por favor?"
+     }
+    },
+    {
+     "v": "T",
+     "say": "What is the best answer? A, B, or C?",
+     "tr": {
+      "zh": "哪個回答最自然？A、B、還是 C？",
+      "es": "¿Cuál es la mejor respuesta? ¿A, B o C?",
+      "ja": "一番自然なのは？A、B、それとも C？",
+      "ko": "가장 자연스러운 답은? A, B, C?",
+      "hi": "सबसे अच्छा जवाब? A, B या C?",
+      "pt": "Qual é a melhor? A, B ou C?"
+     }
+    },
+    {
+     "v": "T",
+     "say": "",
+     "cap": {
+      "en": "Counting down…",
+      "zh": "倒數⋯⋯",
+      "es": "Cuenta atrás…",
+      "ja": "カウントダウン…",
+      "ko": "카운트다운…",
+      "hi": "उलटी गिनती…",
+      "pt": "Contagem regressiva…"
+     },
+     "pause": 3,
+     "countdown": true
+    },
+    {
+     "v": "T",
+     "say": "It's C! This is Lin.",
+     "tr": {
+      "zh": "答案是 C！This is Lin。",
+      "es": "¡Es la C! This is Lin.",
+      "ja": "答えは C！This is Lin。",
+      "ko": "정답은 C! This is Lin.",
+      "hi": "जवाब है C! This is Lin.",
+      "pt": "É a C! This is Lin."
+     },
+     "reveal": true
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "img": "scene-win",
+   "items": [
+    [
+     "Could I speak to…?",
+     {
+      "en": "asking for someone",
+      "zh": "我找某人",
+      "es": "pedir por alguien",
+      "ja": "〜をお願いします",
+      "ko": "~ 바꿔 주세요",
+      "hi": "किसी से बात करना",
+      "pt": "pedir alguém"
+     }
+    ],
+    [
+     "This is Lin.",
+     {
+      "en": "saying who you are",
+      "zh": "說自己是誰",
+      "es": "decir quién eres",
+      "ja": "名乗る",
+      "ko": "이름 말하기",
+      "hi": "अपना नाम बताना",
+      "pt": "dizer quem é"
+     }
+    ],
+    [
+     "Can I call you back?",
+     {
+      "en": "phone again later",
+      "zh": "晚點回電",
+      "es": "llamar luego",
+      "ja": "折り返す",
+      "ko": "다시 걸게",
+      "hi": "बाद में कॉल",
+      "pt": "ligar depois"
+     }
+    ]
+   ],
+   "lines": [
+    {
+     "v": "T",
+     "say": "Today we learned three lines for phone calls!",
+     "tr": {
+      "zh": "今天學會了三句講電話英文！",
+      "es": "¡Hoy aprendimos tres frases para llamar por teléfono!",
+      "ja": "今日は電話のフレーズを3つ覚えたね！",
+      "ko": "오늘은 전화 문장 세 개를 배웠어요!",
+      "hi": "आज हमने फ़ोन के तीन वाक्य सीखे!",
+      "pt": "Hoje aprendemos três frases para ligações!"
+     }
+    },
+    {
+     "v": "T",
+     "say": "Practise with one news story a day in BinBin. See you next time!",
+     "tr": {
+      "zh": "打開 BinBin，每天用一則新聞練英文。下次見！",
+      "es": "Practica con una noticia al día en BinBin. ¡Hasta la próxima!",
+      "ja": "BinBin で毎日ニュース1本で練習しよう。またね！",
+      "ko": "BinBin에서 매일 뉴스 한 편으로 연습해요. 다음에 또 만나요!",
+      "hi": "BinBin में रोज़ एक खबर से अभ्यास करें। फिर मिलेंगे!",
+      "pt": "Pratique com uma notícia por dia no BinBin. Até a próxima!"
+     },
+     "end": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,471 @@
+{
+ "id": "L055",
+ "lang": "en",
+ "title": {
+  "en": "Small talk with coworkers",
+  "zh": "跟同事閒聊三句話",
+  "es": "Charla con compañeros",
+  "ja": "同僚との雑談3フレーズ",
+  "ko": "동료와 스몰토크",
+  "hi": "सहकर्मियों से छोटी बातचीत",
+  "pt": "Papo com colegas"
+ },
+ "subtitle": "How's it going?・What are you up to?・Not much",
+ "level": "A2",
+ "kind": "phrase",
+ "date": "2026-12-27",
+ "teacher": "cian",
+ "voices": {
+  "T": "en-US-AndrewMultilingualNeural",
+  "TE": "en-US-AndrewMultilingualNeural",
+  "A": "en-IE-EmilyNeural",
+  "B": "en-IE-ConnorNeural"
+ },
+ "prosody": {
+  "T": [
+   "+0%",
+   "+0Hz"
+  ],
+  "TE": [
+   "+0%",
+   "+0Hz"
+  ],
+  "A": [
+   "-4%",
+   "+2Hz"
+  ],
+  "B": [
+   "-4%",
+   "+4Hz"
+  ]
+ },
+ "slides": [
+  {
+   "type": "hook",
+   "big": [
+    {
+     "en": "Coworker says",
+     "zh": "同事問你",
+     "es": "Tu compañero dice",
+     "ja": "同僚が言う",
+     "ko": "동료가 말해요",
+     "hi": "सहकर्मी कहता है",
+     "pt": "Seu colega diz"
+    },
+    "What are you up to?",
+    {
+     "en": "How do you answer?",
+     "zh": "怎麼回？",
+     "es": "¿Qué respondes?",
+     "ja": "何て答える？",
+     "ko": "뭐라고 답할까?",
+     "hi": "क्या जवाब दें?",
+     "pt": "O que responder?"
+    }
+   ],
+   "emoji": "☕",
+   "lines": [
+    {
+     "v": "T",
+     "say": "At work, Irish people love a quick chat.",
+     "tr": {
+      "zh": "在愛爾蘭上班，大家很愛隨口聊兩句。",
+      "es": "En el trabajo, a los irlandeses les encanta charlar un poco.",
+      "ja": "職場でアイルランド人はちょっとした雑談が大好き。",
+      "ko": "직장에서 아일랜드 사람들은 짧은 수다를 좋아해요.",
+      "hi": "काम पर आयरिश लोगों को छोटी बातचीत पसंद है।",
+      "pt": "No trabalho, os irlandeses adoram um papo rápido."
+     }
+    },
+    {
+     "v": "T",
+     "say": "Today, three easy lines for small talk.",
+     "tr": {
+      "zh": "今天學三句簡單的閒聊英文。",
+      "es": "Hoy, tres frases fáciles para charlar.",
+      "ja": "今日は雑談に使える簡単な3フレーズ。",
+      "ko": "오늘은 스몰토크 쉬운 문장 세 개.",
+      "hi": "आज, बातचीत के तीन आसान वाक्य।",
+      "pt": "Hoje, três frases fáceis para bater papo."
+     }
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "num": "1",
+   "phrase": "How's it going?",
+   "meaning": {
+    "en": "how are you?",
+    "zh": "最近好嗎？",
+    "es": "¿qué tal?",
+    "ja": "調子どう？",
+    "ko": "잘 지내?",
+    "hi": "कैसे हो?",
+    "pt": "como vai?"
+   },
+   "img": "scene-welcome",
+   "scene": "scene-welcome",
+   "lines": [
+    {
+     "v": "T",
+     "say": "Number one: How's it going? It means how are you.",
+     "tr": {
+      "zh": "第一個，How's it going? 就是你好嗎。",
+      "es": "Número uno: How's it going? Significa ¿qué tal?",
+      "ja": "1つ目：How's it going? は「元気？」",
+      "ko": "첫 번째: How's it going? 잘 지내냐는 뜻.",
+      "hi": "पहला: How's it going? मतलब कैसे हो।",
+      "pt": "Número um: How's it going? Quer dizer como vai."
+     }
+    },
+    {
+     "v": "A",
+     "say": "Morning! How's it going?",
+     "tr": {
+      "zh": "早！最近怎麼樣？",
+      "es": "¡Buenos días! ¿Qué tal?",
+      "ja": "おはよう！調子どう？",
+      "ko": "좋은 아침! 잘 지내?",
+      "hi": "गुड मॉर्निंग! कैसा चल रहा है?",
+      "pt": "Bom dia! Como vai?"
+     }
+    },
+    {
+     "v": "B",
+     "say": "Not bad, thanks. And yourself?",
+     "tr": {
+      "zh": "還不錯，謝謝。你呢？",
+      "es": "No está mal, gracias. ¿Y tú?",
+      "ja": "悪くないよ、ありがとう。そっちは？",
+      "ko": "나쁘지 않아, 고마워. 너는?",
+      "hi": "ठीक हूँ, धन्यवाद। और तुम?",
+      "pt": "Nada mal, obrigado. E você?"
+     }
+    },
+    {
+     "v": "T",
+     "say": "And yourself is a polite way to say and you.",
+     "tr": {
+      "zh": "And yourself? 是比較客氣的「你呢？」",
+      "es": "And yourself? es una forma educada de decir ¿y tú?",
+      "ja": "And yourself? は丁寧な「そっちは？」",
+      "ko": "And yourself?는 '너는?'의 공손한 표현.",
+      "hi": "And yourself? और तुम? का विनम्र रूप है।",
+      "pt": "And yourself? é um jeito educado de dizer e você?"
+     }
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "num": "2",
+   "phrase": "What are you up to?",
+   "meaning": {
+    "en": "what are you doing / planning?",
+    "zh": "你在忙什麼？有什麼計畫？",
+    "es": "¿qué haces / qué planes tienes?",
+    "ja": "何してるの？予定は？",
+    "ko": "뭐 해? 계획 있어?",
+    "hi": "क्या कर रहे हो?",
+    "pt": "o que está fazendo?"
+   },
+   "img": "scene-party",
+   "scene": "scene-welcome",
+   "lines": [
+    {
+     "v": "T",
+     "say": "Number two: What are you up to? It asks about your plans.",
+     "tr": {
+      "zh": "第二個，What are you up to? 問你在做什麼、有什麼計畫。",
+      "es": "Número dos: What are you up to? Pregunta por tus planes.",
+      "ja": "2つ目：What are you up to? 何する予定か聞く。",
+      "ko": "두 번째: What are you up to? 계획을 물어봐요.",
+      "hi": "दूसरा: What are you up to? आपकी योजना पूछता है।",
+      "pt": "Número dois: What are you up to? Pergunta seus planos."
+     }
+    },
+    {
+     "v": "A",
+     "say": "What are you up to this weekend?",
+     "tr": {
+      "zh": "你這週末要幹嘛？",
+      "es": "¿Qué haces este finde?",
+      "ja": "今週末は何するの？",
+      "ko": "이번 주말에 뭐 해?",
+      "hi": "इस वीकेंड क्या कर रहे हो?",
+      "pt": "O que vai fazer no fim de semana?"
+     }
+    },
+    {
+     "v": "B",
+     "say": "I'm heading to Howth for a walk.",
+     "tr": {
+      "zh": "我要去 Howth 散步。",
+      "es": "Voy a Howth a dar un paseo.",
+      "ja": "ホウスに散歩しに行くよ。",
+      "ko": "호스에 산책하러 가.",
+      "hi": "मैं हाउथ घूमने जा रहा हूँ।",
+      "pt": "Vou a Howth fazer uma caminhada."
+     }
+    },
+    {
+     "v": "T",
+     "say": "Up to here does not mean up. It means doing.",
+     "tr": {
+      "zh": "這裡的 up to 不是「往上」，是「在做」。",
+      "es": "Aquí up to no significa arriba. Significa hacer.",
+      "ja": "この up to は「上」ではなく「している」。",
+      "ko": "여기서 up to는 '위'가 아니라 '하고 있는'.",
+      "hi": "यहाँ up to का मतलब ऊपर नहीं, करना है।",
+      "pt": "Aqui up to não é para cima. É fazer."
+     }
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "num": "3",
+   "phrase": "Not much",
+   "meaning": {
+    "en": "nothing special",
+    "zh": "沒幹嘛",
+    "es": "nada especial",
+    "ja": "特に何も",
+    "ko": "별거 없어",
+    "hi": "कुछ खास नहीं",
+    "pt": "nada de mais"
+   },
+   "img": "scene-rest",
+   "scene": "scene-welcome",
+   "lines": [
+    {
+     "v": "T",
+     "say": "Number three: Not much. Use it when you have no big plans.",
+     "tr": {
+      "zh": "第三個，Not much，沒什麼特別的事就這樣回。",
+      "es": "Número tres: Not much. Úsalo si no tienes grandes planes.",
+      "ja": "3つ目：Not much。特に予定がないときに。",
+      "ko": "세 번째: Not much. 별 계획 없을 때.",
+      "hi": "तीसरा: Not much. जब कोई खास प्लान न हो।",
+      "pt": "Número três: Not much. Use quando não tem planos."
+     }
+    },
+    {
+     "v": "A",
+     "say": "What are you up to tonight?",
+     "tr": {
+      "zh": "你今晚要幹嘛？",
+      "es": "¿Qué haces esta noche?",
+      "ja": "今夜は何するの？",
+      "ko": "오늘 밤에 뭐 해?",
+      "hi": "आज रात क्या कर रहे हो?",
+      "pt": "O que vai fazer hoje à noite?"
+     }
+    },
+    {
+     "v": "B",
+     "say": "Not much. Just a quiet night in.",
+     "tr": {
+      "zh": "沒幹嘛，就在家放鬆。",
+      "es": "Nada especial. Una noche tranquila en casa.",
+      "ja": "特に何も。家でのんびり。",
+      "ko": "별거 없어. 그냥 집에서 쉬어.",
+      "hi": "कुछ खास नहीं। घर पर आराम।",
+      "pt": "Nada de mais. Uma noite tranquila em casa."
+     }
+    },
+    {
+     "v": "T",
+     "say": "A night in means staying at home in the evening.",
+     "tr": {
+      "zh": "a night in 就是晚上待在家。",
+      "es": "A night in es quedarse en casa por la noche.",
+      "ja": "a night in は夜に家で過ごすこと。",
+      "ko": "a night in은 저녁에 집에 있는 것.",
+      "hi": "A night in मतलब शाम को घर पर रहना।",
+      "pt": "A night in é ficar em casa à noite."
+     }
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "q": "What are you up to?",
+   "ask": {
+    "en": "What is the best answer?",
+    "zh": "哪個回答最自然？",
+    "es": "¿Cuál es la mejor respuesta?",
+    "ja": "一番自然な答えは？",
+    "ko": "가장 자연스러운 답은?",
+    "hi": "सबसे अच्छा जवाब कौन-सा?",
+    "pt": "Qual é a melhor resposta?"
+   },
+   "opts": [
+    {
+     "en": "I'm up to the second floor.",
+     "zh": "I'm up to the second floor.",
+     "es": "I'm up to the second floor.",
+     "ja": "I'm up to the second floor.",
+     "ko": "I'm up to the second floor.",
+     "hi": "I'm up to the second floor.",
+     "pt": "I'm up to the second floor."
+    },
+    {
+     "en": "Not much, just work.",
+     "zh": "Not much, just work.",
+     "es": "Not much, just work.",
+     "ja": "Not much, just work.",
+     "ko": "Not much, just work.",
+     "hi": "Not much, just work.",
+     "pt": "Not much, just work."
+    },
+    {
+     "en": "Yes, I am.",
+     "zh": "Yes, I am.",
+     "es": "Yes, I am.",
+     "ja": "Yes, I am.",
+     "ko": "Yes, I am.",
+     "hi": "Yes, I am.",
+     "pt": "Yes, I am."
+    }
+   ],
+   "ans": 1,
+   "lines": [
+    {
+     "v": "T",
+     "say": "Quiz time! Your coworker asks:",
+     "tr": {
+      "zh": "小測驗！同事問你：",
+      "es": "¡Hora del quiz! Tu compañero pregunta:",
+      "ja": "クイズ！同僚が聞いた：",
+      "ko": "퀴즈! 동료가 물어요:",
+      "hi": "क्विज़! सहकर्मी पूछता है:",
+      "pt": "Hora do quiz! Seu colega pergunta:"
+     }
+    },
+    {
+     "v": "A",
+     "say": "What are you up to?",
+     "tr": {
+      "zh": "你在忙什麼？",
+      "es": "¿Qué haces?",
+      "ja": "何してるの？",
+      "ko": "뭐 해?",
+      "hi": "क्या कर रहे हो?",
+      "pt": "O que você está fazendo?"
+     }
+    },
+    {
+     "v": "T",
+     "say": "What is the best answer? A, B, or C?",
+     "tr": {
+      "zh": "哪個回答最自然？A、B、還是 C？",
+      "es": "¿Cuál es la mejor respuesta? ¿A, B o C?",
+      "ja": "一番自然なのは？A、B、それとも C？",
+      "ko": "가장 자연스러운 답은? A, B, C?",
+      "hi": "सबसे अच्छा जवाब? A, B या C?",
+      "pt": "Qual é a melhor? A, B ou C?"
+     }
+    },
+    {
+     "v": "T",
+     "say": "",
+     "cap": {
+      "en": "Counting down…",
+      "zh": "倒數⋯⋯",
+      "es": "Cuenta atrás…",
+      "ja": "カウントダウン…",
+      "ko": "카운트다운…",
+      "hi": "उलटी गिनती…",
+      "pt": "Contagem regressiva…"
+     },
+     "pause": 3,
+     "countdown": true
+    },
+    {
+     "v": "T",
+     "say": "It's B! Not much, just work.",
+     "tr": {
+      "zh": "答案是 B！Not much, just work。",
+      "es": "¡Es la B! Not much, just work.",
+      "ja": "答えは B！Not much, just work。",
+      "ko": "정답은 B! Not much, just work.",
+      "hi": "जवाब है B! Not much, just work.",
+      "pt": "É a B! Not much, just work."
+     },
+     "reveal": true
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "img": "scene-win",
+   "items": [
+    [
+     "How's it going?",
+     {
+      "en": "how are you?",
+      "zh": "最近好嗎？",
+      "es": "¿qué tal?",
+      "ja": "調子どう？",
+      "ko": "잘 지내?",
+      "hi": "कैसे हो?",
+      "pt": "como vai?"
+     }
+    ],
+    [
+     "What are you up to?",
+     {
+      "en": "what are you doing?",
+      "zh": "在忙什麼？",
+      "es": "¿qué haces?",
+      "ja": "何してる？",
+      "ko": "뭐 해?",
+      "hi": "क्या कर रहे हो?",
+      "pt": "o que está fazendo?"
+     }
+    ],
+    [
+     "Not much",
+     {
+      "en": "nothing special",
+      "zh": "沒幹嘛",
+      "es": "nada especial",
+      "ja": "特に何も",
+      "ko": "별거 없어",
+      "hi": "कुछ खास नहीं",
+      "pt": "nada de mais"
+     }
+    ]
+   ],
+   "lines": [
+    {
+     "v": "T",
+     "say": "Today we learned three lines for small talk!",
+     "tr": {
+      "zh": "今天學會了三句閒聊英文！",
+      "es": "¡Hoy aprendimos tres frases para charlar!",
+      "ja": "今日は雑談のフレーズを3つ覚えたね！",
+      "ko": "오늘은 스몰토크 문장 세 개를 배웠어요!",
+      "hi": "आज हमने बातचीत के तीन वाक्य सीखे!",
+      "pt": "Hoje aprendemos três frases de papo!"
+     }
+    },
+    {
+     "v": "T",
+     "say": "Practise with one news story a day in BinBin. See you next time!",
+     "tr": {
+      "zh": "打開 BinBin，每天用一則新聞練英文。下次見！",
+      "es": "Practica con una noticia al día en BinBin. ¡Hasta la próxima!",
+      "ja": "BinBin で毎日ニュース1本で練習しよう。またね！",
+      "ko": "BinBin에서 매일 뉴스 한 편으로 연습해요. 다음에 또 만나요!",
+      "hi": "BinBin में रोज़ एक खबर से अभ्यास करें। फिर मिलेंगे!",
+      "pt": "Pratique com uma notícia por dia no BinBin. Até a próxima!"
+     },
+     "end": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,477 @@
+{
+ "id": "L060",
+ "lang": "en",
+ "title": {
+  "en": "few or a few?",
+  "zh": "few 還是 a few？",
+  "es": "¿few o a few?",
+  "ja": "few と a few の違い",
+  "ko": "few와 a few 차이",
+  "hi": "few या a few?",
+  "pt": "few ou a few?"
+ },
+ "subtitle": "a few = some・few = not many・a little / little",
+ "level": "A2–B1",
+ "kind": "grammar",
+ "date": "2026-12-27",
+ "teacher": "cian",
+ "voices": {
+  "T": "en-US-AndrewMultilingualNeural",
+  "TE": "en-US-AndrewMultilingualNeural",
+  "A": "en-IE-EmilyNeural",
+  "B": "en-IE-ConnorNeural"
+ },
+ "prosody": {
+  "T": [
+   "+0%",
+   "+0Hz"
+  ],
+  "TE": [
+   "+0%",
+   "+0Hz"
+  ],
+  "A": [
+   "-4%",
+   "+2Hz"
+  ],
+  "B": [
+   "-4%",
+   "+4Hz"
+  ]
+ },
+ "slides": [
+  {
+   "type": "hook",
+   "big": [
+    {
+     "en": "I have few friends",
+     "zh": "I have few friends",
+     "es": "I have few friends",
+     "ja": "I have few friends",
+     "ko": "I have few friends",
+     "hi": "I have few friends",
+     "pt": "I have few friends"
+    },
+    "a few or few?",
+    {
+     "en": "Big difference!",
+     "zh": "差很多！",
+     "es": "¡Gran diferencia!",
+     "ja": "大違い！",
+     "ko": "차이가 커요!",
+     "hi": "बड़ा फ़र्क!",
+     "pt": "Grande diferença!"
+    }
+   ],
+   "emoji": "🤏",
+   "lines": [
+    {
+     "v": "T",
+     "say": "I have a few friends. I have few friends. Same thing?",
+     "tr": {
+      "zh": "I have a few friends 和 I have few friends，一樣嗎？",
+      "es": "I have a few friends. I have few friends. ¿Lo mismo?",
+      "ja": "I have a few friends と I have few friends。同じ？",
+      "ko": "I have a few friends와 I have few friends. 같을까요?",
+      "hi": "I have a few friends और I have few friends. एक ही बात?",
+      "pt": "I have a few friends. I have few friends. É igual?"
+     }
+    },
+    {
+     "v": "T",
+     "say": "One little a changes the feeling. Let's see!",
+     "tr": {
+      "zh": "多一個 a，感覺差很多，來看看！",
+      "es": "Una pequeña a cambia el sentido. ¡Veamos!",
+      "ja": "a が1つで印象が変わる。見てみよう！",
+      "ko": "a 하나로 느낌이 달라져요. 봐요!",
+      "hi": "एक छोटा a भाव बदल देता है। देखें!",
+      "pt": "Um pequeno a muda o sentido. Vamos ver!"
+     }
+    }
+   ]
+  },
+  {
+   "type": "grammar",
+   "img": "scene-party",
+   "kicker": {
+    "en": "Grammar 1",
+    "zh": "文法 1",
+    "es": "Gramática 1",
+    "ja": "文法 1",
+    "ko": "문법 1",
+    "hi": "व्याकरण 1",
+    "pt": "Gramática 1"
+   },
+   "head": "a few = some",
+   "points": [
+    {
+     "en": "a small number, and that's good",
+     "zh": "有幾個，正面的感覺",
+     "es": "unos pocos, sentido positivo",
+     "ja": "いくつかある、前向き",
+     "ko": "몇 개 있음, 긍정적",
+     "hi": "कुछ हैं, सकारात्मक",
+     "pt": "alguns, sentido positivo"
+    },
+    "a few friends・a few minutes"
+   ],
+   "lines": [
+    {
+     "v": "T",
+     "say": "Number one: a few means some. It feels positive.",
+     "tr": {
+      "zh": "第一個，a few 是「有幾個」，感覺正面。",
+      "es": "Número uno: a few significa unos cuantos. Suena positivo.",
+      "ja": "1つ目：a few は「いくつか」。前向きな感じ。",
+      "ko": "첫째: a few는 '몇 개'. 긍정적인 느낌.",
+      "hi": "पहला: a few मतलब कुछ। सकारात्मक भाव।",
+      "pt": "Número um: a few quer dizer alguns. Soa positivo."
+     }
+    },
+    {
+     "v": "A",
+     "say": "Do you know anyone in Cork?",
+     "tr": {
+      "zh": "你在 Cork 有認識的人嗎？",
+      "es": "¿Conoces a alguien en Cork?",
+      "ja": "コークに知り合いいる？",
+      "ko": "코크에 아는 사람 있어?",
+      "hi": "कॉर्क में किसी को जानते हो?",
+      "pt": "Conhece alguém em Cork?"
+     }
+    },
+    {
+     "v": "B",
+     "say": "Yeah, I have a few friends there.",
+     "tr": {
+      "zh": "有啊，我在那裡有幾個朋友。",
+      "es": "Sí, tengo unos cuantos amigos allí.",
+      "ja": "うん、何人か友達がいるよ。",
+      "ko": "응, 거기 친구 몇 명 있어.",
+      "hi": "हाँ, वहाँ मेरे कुछ दोस्त हैं।",
+      "pt": "Sim, tenho alguns amigos lá."
+     }
+    },
+    {
+     "v": "T",
+     "say": "A few friends: not many, but enough. Good news!",
+     "tr": {
+      "zh": "a few friends：不多，但夠了，是好事！",
+      "es": "A few friends: no muchos, pero suficientes. ¡Bien!",
+      "ja": "a few friends：多くはないけど十分。いいこと！",
+      "ko": "a few friends: 많진 않지만 충분. 좋은 소식!",
+      "hi": "A few friends: ज़्यादा नहीं, पर काफ़ी। अच्छी बात!",
+      "pt": "A few friends: não muitos, mas o bastante. Boa!"
+     }
+    }
+   ]
+  },
+  {
+   "type": "grammar",
+   "img": "scene-rest",
+   "kicker": {
+    "en": "Grammar 2",
+    "zh": "文法 2",
+    "es": "Gramática 2",
+    "ja": "文法 2",
+    "ko": "문법 2",
+    "hi": "व्याकरण 2",
+    "pt": "Gramática 2"
+   },
+   "head": "few = not many",
+   "points": [
+    {
+     "en": "almost none, sounds sad",
+     "zh": "幾乎沒有，感覺負面",
+     "es": "casi ninguno, suena triste",
+     "ja": "ほとんどない、否定的",
+     "ko": "거의 없음, 부정적",
+     "hi": "लगभग नहीं, उदास भाव",
+     "pt": "quase nenhum, soa triste"
+    },
+    "very few people・few chances"
+   ],
+   "lines": [
+    {
+     "v": "T",
+     "say": "Number two: few with no a means not many. It sounds sad.",
+     "tr": {
+      "zh": "第二個，沒有 a 的 few 是「沒幾個」，感覺負面。",
+      "es": "Número dos: few sin a significa pocos. Suena triste.",
+      "ja": "2つ目：a のない few は「ほとんどない」。否定的。",
+      "ko": "둘째: a 없는 few는 '거의 없는'. 부정적.",
+      "hi": "दूसरा: बिना a के few मतलब बहुत कम। उदास लगता है।",
+      "pt": "Número dois: few sem a quer dizer poucos. Soa triste."
+     }
+    },
+    {
+     "v": "A",
+     "say": "Was the pub busy last night?",
+     "tr": {
+      "zh": "昨晚酒吧人多嗎？",
+      "es": "¿Había mucha gente en el pub anoche?",
+      "ja": "昨夜のパブ、混んでた？",
+      "ko": "어젯밤 펍에 사람 많았어?",
+      "hi": "कल रात पब में भीड़ थी?",
+      "pt": "O pub estava cheio ontem?"
+     }
+    },
+    {
+     "v": "B",
+     "say": "No, very few people came.",
+     "tr": {
+      "zh": "沒有，幾乎沒人來。",
+      "es": "No, vino muy poca gente.",
+      "ja": "ううん、ほとんど誰も来なかった。",
+      "ko": "아니, 사람이 거의 안 왔어.",
+      "hi": "नहीं, बहुत कम लोग आए।",
+      "pt": "Não, veio muito pouca gente."
+     }
+    },
+    {
+     "v": "T",
+     "say": "So I have few friends sounds lonely. Careful!",
+     "tr": {
+      "zh": "所以 I have few friends 聽起來很孤單，小心！",
+      "es": "Así que I have few friends suena solitario. ¡Cuidado!",
+      "ja": "だから I have few friends は寂しそう。注意！",
+      "ko": "그래서 I have few friends는 외로워 보여요. 조심!",
+      "hi": "तो I have few friends अकेलापन लगता है। सावधान!",
+      "pt": "Então I have few friends soa solitário. Cuidado!"
+     }
+    }
+   ]
+  },
+  {
+   "type": "grammar",
+   "img": "scene-study",
+   "kicker": {
+    "en": "Grammar 3",
+    "zh": "文法 3",
+    "es": "Gramática 3",
+    "ja": "文法 3",
+    "ko": "문법 3",
+    "hi": "व्याकरण 3",
+    "pt": "Gramática 3"
+   },
+   "head": "a little / little",
+   "points": [
+    {
+     "en": "same rule for things you can't count",
+     "zh": "不可數的東西也一樣",
+     "es": "igual con lo incontable",
+     "ja": "数えられないものも同じ",
+     "ko": "셀 수 없는 것도 같아요",
+     "hi": "गिन न सकें, वही नियम",
+     "pt": "igual para incontáveis"
+    },
+    "a little time・little money"
+   ],
+   "lines": [
+    {
+     "v": "T",
+     "say": "Number three: for time, money or milk, use a little and little.",
+     "tr": {
+      "zh": "第三個，時間、錢、牛奶這種不可數的，用 a little 和 little。",
+      "es": "Número tres: con tiempo, dinero o leche, usa a little y little.",
+      "ja": "3つ目：時間・お金・牛乳には a little と little。",
+      "ko": "셋째: 시간, 돈, 우유엔 a little과 little.",
+      "hi": "तीसरा: समय, पैसे, दूध के लिए a little और little.",
+      "pt": "Número três: para tempo, dinheiro ou leite, use a little e little."
+     }
+    },
+    {
+     "v": "A",
+     "say": "Have you got time for a coffee?",
+     "tr": {
+      "zh": "你有空喝杯咖啡嗎？",
+      "es": "¿Tienes tiempo para un café?",
+      "ja": "コーヒー飲む時間ある？",
+      "ko": "커피 한잔할 시간 있어?",
+      "hi": "कॉफ़ी का समय है?",
+      "pt": "Tem tempo para um café?"
+     }
+    },
+    {
+     "v": "B",
+     "say": "Sure, I have a little time before work.",
+     "tr": {
+      "zh": "可以啊，上班前還有一點時間。",
+      "es": "Claro, tengo un poco de tiempo antes del trabajo.",
+      "ja": "いいよ、仕事前に少し時間ある。",
+      "ko": "그럼, 출근 전에 시간 좀 있어.",
+      "hi": "हाँ, काम से पहले थोड़ा समय है।",
+      "pt": "Claro, tenho um pouco de tempo antes do trabalho."
+     }
+    },
+    {
+     "v": "T",
+     "say": "A little time is good. Little time means you're in a hurry.",
+     "tr": {
+      "zh": "a little time 是還有一點，little time 是快沒時間了。",
+      "es": "A little time es bueno. Little time es que vas con prisa.",
+      "ja": "a little time はまだ少しある。little time はほぼない。",
+      "ko": "a little time은 좀 있다, little time은 거의 없다.",
+      "hi": "A little time मतलब थोड़ा है, little time मतलब जल्दी में।",
+      "pt": "A little time é bom. Little time é que está com pressa."
+     }
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "q": "I've made ___ friends at work. They're lovely!",
+   "ask": {
+    "en": "Which word goes in the gap?",
+    "zh": "空格要填哪個？",
+    "es": "¿Qué palabra va en el hueco?",
+    "ja": "空欄に入るのは？",
+    "ko": "빈칸에 들어갈 말은?",
+    "hi": "खाली जगह में क्या आएगा?",
+    "pt": "Qual palavra vai na lacuna?"
+   },
+   "opts": [
+    "a few",
+    "few",
+    "a little"
+   ],
+   "ans": 0,
+   "lines": [
+    {
+     "v": "T",
+     "say": "Quiz time! Fill in the gap:",
+     "tr": {
+      "zh": "小測驗！填空：",
+      "es": "¡Hora del quiz! Completa:",
+      "ja": "クイズ！空欄を埋めて：",
+      "ko": "퀴즈! 빈칸을 채워요:",
+      "hi": "क्विज़! खाली जगह भरें:",
+      "pt": "Hora do quiz! Complete:"
+     }
+    },
+    {
+     "v": "A",
+     "say": "I've made blank friends at work. They're lovely!",
+     "tr": {
+      "zh": "I've made ___ friends at work. They're lovely!",
+      "es": "I've made ___ friends at work. They're lovely!",
+      "ja": "I've made ___ friends at work. They're lovely!",
+      "ko": "I've made ___ friends at work. They're lovely!",
+      "hi": "I've made ___ friends at work. They're lovely!",
+      "pt": "I've made ___ friends at work. They're lovely!"
+     }
+    },
+    {
+     "v": "T",
+     "say": "What's the right answer? A, B, or C?",
+     "tr": {
+      "zh": "哪一個才對？A、B、還是 C？",
+      "es": "¿Cuál es la correcta? ¿A, B o C?",
+      "ja": "正しいのはどれ？A、B、それとも C？",
+      "ko": "정답은? A, B, C?",
+      "hi": "सही जवाब कौन-सा? A, B या C?",
+      "pt": "Qual é a certa? A, B ou C?"
+     }
+    },
+    {
+     "v": "T",
+     "say": "",
+     "cap": {
+      "en": "Counting down…",
+      "zh": "倒數⋯⋯",
+      "es": "Cuenta atrás…",
+      "ja": "カウントダウン…",
+      "ko": "카운트다운…",
+      "hi": "उलटी गिनती…",
+      "pt": "Contagem regressiva…"
+     },
+     "pause": 3,
+     "countdown": true
+    },
+    {
+     "v": "T",
+     "say": "It's A! A few friends, and it's good news.",
+     "tr": {
+      "zh": "答案是 A！a few friends，是好事。",
+      "es": "¡Es la A! A few friends, y es buena noticia.",
+      "ja": "答えは A！a few friends、いい知らせ。",
+      "ko": "정답은 A! a few friends, 좋은 소식이에요.",
+      "hi": "जवाब है A! A few friends, अच्छी खबर।",
+      "pt": "É a A! A few friends, e é boa notícia."
+     },
+     "reveal": true
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "img": "scene-win",
+   "items": [
+    [
+     "a few",
+     {
+      "en": "some, positive",
+      "zh": "有幾個，正面",
+      "es": "unos cuantos",
+      "ja": "いくつか",
+      "ko": "몇 개",
+      "hi": "कुछ",
+      "pt": "alguns"
+     }
+    ],
+    [
+     "few",
+     {
+      "en": "not many, negative",
+      "zh": "沒幾個，負面",
+      "es": "pocos",
+      "ja": "ほとんどない",
+      "ko": "거의 없는",
+      "hi": "बहुत कम",
+      "pt": "poucos"
+     }
+    ],
+    [
+     "a little / little",
+     {
+      "en": "for things you can't count",
+      "zh": "不可數用",
+      "es": "para incontables",
+      "ja": "数えられないもの",
+      "ko": "셀 수 없는 것",
+      "hi": "न गिनने वाली चीज़ें",
+      "pt": "para incontáveis"
+     }
+    ]
+   ],
+   "lines": [
+    {
+     "v": "T",
+     "say": "Today we learned few, a few, little and a little!",
+     "tr": {
+      "zh": "今天學會了 few、a few、little 和 a little！",
+      "es": "¡Hoy aprendimos few, a few, little y a little!",
+      "ja": "今日は few・a few・little・a little を覚えたね！",
+      "ko": "오늘은 few, a few, little, a little을 배웠어요!",
+      "hi": "आज हमने few, a few, little और a little सीखे!",
+      "pt": "Hoje aprendemos few, a few, little e a little!"
+     }
+    },
+    {
+     "v": "T",
+     "say": "Practise with one news story a day in BinBin. See you next time!",
+     "tr": {
+      "zh": "打開 BinBin，每天用一則新聞練英文。下次見！",
+      "es": "Practica con una noticia al día en BinBin. ¡Hasta la próxima!",
+      "ja": "BinBin で毎日ニュース1本で練習しよう。またね！",
+      "ko": "BinBin에서 매일 뉴스 한 편으로 연습해요. 다음에 또 만나요!",
+      "hi": "BinBin में रोज़ एक खबर से अभ्यास करें। फिर मिलेंगे!",
+      "pt": "Pratique com uma notícia por dia no BinBin. Até a próxima!"
+     },
+     "end": true
+    }
+   ]
+  }
+ ]
+}

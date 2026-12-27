@@ -1,0 +1,469 @@
+{
+ "id": "L056",
+ "lang": "en",
+ "title": {
+  "en": "bored or boring?",
+  "zh": "bored 還是 boring？",
+  "es": "¿bored o boring?",
+  "ja": "bored か boring か",
+  "ko": "bored일까 boring일까",
+  "hi": "bored या boring?",
+  "pt": "bored ou boring?"
+ },
+ "subtitle": "-ed = how you feel・-ing = what causes it・interested / interesting",
+ "level": "A2–B1",
+ "kind": "grammar",
+ "date": "2026-12-27",
+ "teacher": "cian",
+ "voices": {
+  "T": "en-US-AndrewMultilingualNeural",
+  "TE": "en-US-AndrewMultilingualNeural",
+  "A": "en-IE-EmilyNeural",
+  "B": "en-IE-ConnorNeural"
+ },
+ "prosody": {
+  "T": [
+   "+0%",
+   "+0Hz"
+  ],
+  "TE": [
+   "+0%",
+   "+0Hz"
+  ],
+  "A": [
+   "-4%",
+   "+2Hz"
+  ],
+  "B": [
+   "-4%",
+   "+4Hz"
+  ]
+ },
+ "slides": [
+  {
+   "type": "hook",
+   "big": [
+    {
+     "en": "I'm boring",
+     "zh": "I'm boring",
+     "es": "I'm boring",
+     "ja": "I'm boring",
+     "ko": "I'm boring",
+     "hi": "I'm boring",
+     "pt": "I'm boring"
+    },
+    "-ed or -ing?",
+    {
+     "en": "Careful!",
+     "zh": "小心說錯！",
+     "es": "¡Cuidado!",
+     "ja": "要注意！",
+     "ko": "조심!",
+     "hi": "सावधान!",
+     "pt": "Cuidado!"
+    }
+   ],
+   "emoji": "😴",
+   "lines": [
+    {
+     "v": "T",
+     "say": "I'm boring. Do you really want to say that?",
+     "tr": {
+      "zh": "I'm boring，你真的想說這句嗎？",
+      "es": "I'm boring. ¿De verdad quieres decir eso?",
+      "ja": "I'm boring。本当にそう言いたい？",
+      "ko": "I'm boring. 정말 그렇게 말하고 싶어요?",
+      "hi": "I'm boring. क्या आप सच में यही कहना चाहते हैं?",
+      "pt": "I'm boring. Você quer mesmo dizer isso?"
+     }
+    },
+    {
+     "v": "T",
+     "say": "It means people find you dull! Let's fix it.",
+     "tr": {
+      "zh": "這是說「我很無聊的人」！來改正。",
+      "es": "¡Significa que eres aburrido! Vamos a corregirlo.",
+      "ja": "「私はつまらない人」という意味！直そう。",
+      "ko": "'나는 지루한 사람'이라는 뜻! 고쳐 봐요.",
+      "hi": "इसका मतलब आप उबाऊ इंसान हैं! ठीक करें।",
+      "pt": "Quer dizer que você é chato! Vamos corrigir."
+     }
+    }
+   ]
+  },
+  {
+   "type": "grammar",
+   "img": "scene-rest",
+   "kicker": {
+    "en": "Grammar 1",
+    "zh": "文法 1",
+    "es": "Gramática 1",
+    "ja": "文法 1",
+    "ko": "문법 1",
+    "hi": "व्याकरण 1",
+    "pt": "Gramática 1"
+   },
+   "head": "-ed = how you feel",
+   "points": [
+    {
+     "en": "talk about your feelings",
+     "zh": "說自己的感受",
+     "es": "habla de lo que sientes",
+     "ja": "自分の気持ち",
+     "ko": "내 기분을 말할 때",
+     "hi": "अपनी भावना बताने के लिए",
+     "pt": "fala do que você sente"
+    },
+    "I'm bored・I'm tired・I'm excited"
+   ],
+   "lines": [
+    {
+     "v": "T",
+     "say": "Number one: -ed words tell us how a person feels.",
+     "tr": {
+      "zh": "第一個，-ed 結尾的字，說人的感受。",
+      "es": "Número uno: las palabras en -ed dicen cómo se siente alguien.",
+      "ja": "1つ目：-ed は人の気持ち。",
+      "ko": "첫째: -ed는 사람이 느끼는 기분.",
+      "hi": "पहला: -ed शब्द बताते हैं कि कोई कैसा महसूस करता है।",
+      "pt": "Número um: palavras com -ed dizem como a pessoa se sente."
+     }
+    },
+    {
+     "v": "A",
+     "say": "You look fed up. What's wrong?",
+     "tr": {
+      "zh": "你看起來很煩，怎麼了？",
+      "es": "Pareces harto. ¿Qué pasa?",
+      "ja": "うんざりしてるね。どうしたの？",
+      "ko": "질린 표정이네. 무슨 일이야?",
+      "hi": "तुम परेशान लग रहे हो। क्या हुआ?",
+      "pt": "Você parece de saco cheio. O que foi?"
+     }
+    },
+    {
+     "v": "B",
+     "say": "I'm so bored. Nothing to do today.",
+     "tr": {
+      "zh": "我好無聊，今天沒事做。",
+      "es": "Estoy muy aburrido. Hoy no hay nada que hacer.",
+      "ja": "すごく退屈。今日はやることがない。",
+      "ko": "너무 심심해. 오늘 할 게 없어.",
+      "hi": "मैं बहुत ऊब गया हूँ। आज कुछ करने को नहीं।",
+      "pt": "Estou muito entediado. Nada para fazer hoje."
+     }
+    },
+    {
+     "v": "T",
+     "say": "I'm bored means I feel 無聊. That's what you want.",
+     "tr": {
+      "zh": "I'm bored 是「我覺得無聊」，這才是你要的。",
+      "es": "I'm bored significa me siento aburrido. Eso es lo que quieres.",
+      "ja": "I'm bored は「退屈だ」。言いたいのはこれ。",
+      "ko": "I'm bored가 '심심해'. 이게 원래 하려던 말.",
+      "hi": "I'm bored मतलब मुझे ऊब हो रही है। यही कहना है।",
+      "pt": "I'm bored é me sinto entediado. É isso que você quer."
+     }
+    }
+   ]
+  },
+  {
+   "type": "grammar",
+   "img": "scene-read",
+   "kicker": {
+    "en": "Grammar 2",
+    "zh": "文法 2",
+    "es": "Gramática 2",
+    "ja": "文法 2",
+    "ko": "문법 2",
+    "hi": "व्याकरण 2",
+    "pt": "Gramática 2"
+   },
+   "head": "-ing = what makes you feel it",
+   "points": [
+    {
+     "en": "describe the thing or person",
+     "zh": "形容讓人有這感覺的東西或人",
+     "es": "describe la cosa o persona",
+     "ja": "気持ちにさせる物や人",
+     "ko": "그 기분을 주는 것이나 사람",
+     "hi": "वह चीज़ या व्यक्ति",
+     "pt": "descreve a coisa ou pessoa"
+    },
+    "a boring film・a tiring day・exciting news"
+   ],
+   "lines": [
+    {
+     "v": "T",
+     "say": "Number two: -ing words describe the thing that makes you feel it.",
+     "tr": {
+      "zh": "第二個，-ing 形容讓你有這種感覺的東西。",
+      "es": "Número dos: las palabras en -ing describen lo que te hace sentirlo.",
+      "ja": "2つ目：-ing はその気持ちにさせるもの。",
+      "ko": "둘째: -ing는 그런 기분이 들게 하는 것.",
+      "hi": "दूसरा: -ing उस चीज़ के लिए जो वह भावना देती है।",
+      "pt": "Número dois: palavras com -ing descrevem o que causa o sentimento."
+     }
+    },
+    {
+     "v": "A",
+     "say": "How was the film last night?",
+     "tr": {
+      "zh": "昨晚的電影怎麼樣？",
+      "es": "¿Qué tal la peli de anoche?",
+      "ja": "昨日の映画どうだった？",
+      "ko": "어젯밤 영화 어땠어?",
+      "hi": "कल रात की फ़िल्म कैसी थी?",
+      "pt": "Como foi o filme ontem?"
+     }
+    },
+    {
+     "v": "B",
+     "say": "So boring. I fell asleep!",
+     "tr": {
+      "zh": "超無聊，我都睡著了！",
+      "es": "Aburridísima. ¡Me quedé dormido!",
+      "ja": "すごく退屈。寝ちゃった！",
+      "ko": "너무 지루해서 잠들었어!",
+      "hi": "बहुत उबाऊ। मैं सो गया!",
+      "pt": "Muito chato. Eu dormi!"
+     }
+    },
+    {
+     "v": "T",
+     "say": "The film was boring, so I was bored.",
+     "tr": {
+      "zh": "電影很 boring，所以我覺得 bored。",
+      "es": "La peli era boring, así que yo estaba bored.",
+      "ja": "映画が boring だから、私は bored。",
+      "ko": "영화가 boring해서 나는 bored.",
+      "hi": "फ़िल्म boring थी, इसलिए मैं bored था।",
+      "pt": "O filme era boring, então eu fiquei bored."
+     }
+    }
+   ]
+  },
+  {
+   "type": "grammar",
+   "img": "scene-study",
+   "kicker": {
+    "en": "Grammar 3",
+    "zh": "文法 3",
+    "es": "Gramática 3",
+    "ja": "文法 3",
+    "ko": "문법 3",
+    "hi": "व्याकरण 3",
+    "pt": "Gramática 3"
+   },
+   "head": "interested / interesting",
+   "points": [
+    "I'm interested in art.",
+    "The museum is interesting."
+   ],
+   "lines": [
+    {
+     "v": "T",
+     "say": "Number three: the same rule works for interested and interesting.",
+     "tr": {
+      "zh": "第三個，interested 和 interesting 也是一樣的規則。",
+      "es": "Número tres: lo mismo con interested e interesting.",
+      "ja": "3つ目：interested と interesting も同じルール。",
+      "ko": "셋째: interested와 interesting도 같은 규칙.",
+      "hi": "तीसरा: interested और interesting में भी यही नियम।",
+      "pt": "Número três: a mesma regra vale para interested e interesting."
+     }
+    },
+    {
+     "v": "A",
+     "say": "I'm interested in Irish history.",
+     "tr": {
+      "zh": "我對愛爾蘭歷史很有興趣。",
+      "es": "Me interesa la historia irlandesa.",
+      "ja": "アイルランドの歴史に興味がある。",
+      "ko": "아일랜드 역사에 관심 있어.",
+      "hi": "मुझे आयरिश इतिहास में रुचि है।",
+      "pt": "Tenho interesse na história irlandesa."
+     }
+    },
+    {
+     "v": "B",
+     "say": "Then visit Kilmainham Gaol. It's really interesting.",
+     "tr": {
+      "zh": "那去 Kilmainham 監獄看看，很有意思。",
+      "es": "Entonces visita Kilmainham Gaol. Es muy interesante.",
+      "ja": "じゃあキルメイナム刑務所へ。すごく面白いよ。",
+      "ko": "그럼 킬메인햄 감옥에 가 봐. 정말 흥미로워.",
+      "hi": "तो किल्मेनहैम जेल जाओ। बहुत दिलचस्प है।",
+      "pt": "Então visite Kilmainham Gaol. É muito interessante."
+     }
+    },
+    {
+     "v": "T",
+     "say": "You feel interested. The place is interesting.",
+     "tr": {
+      "zh": "人是 interested，地方是 interesting。",
+      "es": "Tú estás interested. El lugar es interesting.",
+      "ja": "人は interested、場所は interesting。",
+      "ko": "사람은 interested, 장소는 interesting.",
+      "hi": "आप interested, जगह interesting.",
+      "pt": "Você fica interested. O lugar é interesting."
+     }
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "q": "This job is so ___. I need a break!",
+   "ask": {
+    "en": "Which word goes in the gap?",
+    "zh": "空格要填哪個？",
+    "es": "¿Qué palabra va en el hueco?",
+    "ja": "空欄に入るのは？",
+    "ko": "빈칸에 들어갈 말은?",
+    "hi": "खाली जगह में क्या आएगा?",
+    "pt": "Qual palavra vai na lacuna?"
+   },
+   "opts": [
+    "tired",
+    "tiring",
+    "tire"
+   ],
+   "ans": 1,
+   "lines": [
+    {
+     "v": "T",
+     "say": "Quiz time! Fill in the gap:",
+     "tr": {
+      "zh": "小測驗！填空：",
+      "es": "¡Hora del quiz! Completa:",
+      "ja": "クイズ！空欄を埋めて：",
+      "ko": "퀴즈! 빈칸을 채워요:",
+      "hi": "क्विज़! खाली जगह भरें:",
+      "pt": "Hora do quiz! Complete:"
+     }
+    },
+    {
+     "v": "A",
+     "say": "This job is so blank. I need a break!",
+     "tr": {
+      "zh": "This job is so ___. I need a break!",
+      "es": "This job is so ___. I need a break!",
+      "ja": "This job is so ___. I need a break!",
+      "ko": "This job is so ___. I need a break!",
+      "hi": "This job is so ___. I need a break!",
+      "pt": "This job is so ___. I need a break!"
+     }
+    },
+    {
+     "v": "T",
+     "say": "What's the right answer? A, B, or C?",
+     "tr": {
+      "zh": "哪一個才對？A、B、還是 C？",
+      "es": "¿Cuál es la correcta? ¿A, B o C?",
+      "ja": "正しいのはどれ？A、B、それとも C？",
+      "ko": "정답은? A, B, C?",
+      "hi": "सही जवाब कौन-सा? A, B या C?",
+      "pt": "Qual é a certa? A, B ou C?"
+     }
+    },
+    {
+     "v": "T",
+     "say": "",
+     "cap": {
+      "en": "Counting down…",
+      "zh": "倒數⋯⋯",
+      "es": "Cuenta atrás…",
+      "ja": "カウントダウン…",
+      "ko": "카운트다운…",
+      "hi": "उलटी गिनती…",
+      "pt": "Contagem regressiva…"
+     },
+     "pause": 3,
+     "countdown": true
+    },
+    {
+     "v": "T",
+     "say": "It's B! The job is tiring. It makes you tired.",
+     "tr": {
+      "zh": "答案是 B！工作 tiring，讓你覺得 tired。",
+      "es": "¡Es la B! El trabajo es tiring. Te deja tired.",
+      "ja": "答えは B！仕事が tiring で、あなたが tired。",
+      "ko": "정답은 B! 일이 tiring해서 내가 tired.",
+      "hi": "जवाब है B! काम tiring है, आपको tired करता है।",
+      "pt": "É a B! O trabalho é tiring. Deixa você tired."
+     },
+     "reveal": true
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "img": "scene-win",
+   "items": [
+    [
+     "-ed",
+     {
+      "en": "how you feel",
+      "zh": "人的感受",
+      "es": "lo que sientes",
+      "ja": "気持ち",
+      "ko": "내 기분",
+      "hi": "आपकी भावना",
+      "pt": "o que você sente"
+     }
+    ],
+    [
+     "-ing",
+     {
+      "en": "what causes it",
+      "zh": "讓人有感覺的東西",
+      "es": "lo que lo causa",
+      "ja": "原因になるもの",
+      "ko": "기분을 주는 것",
+      "hi": "जो कारण है",
+      "pt": "o que causa"
+     }
+    ],
+    [
+     "I'm bored",
+     {
+      "en": "not I'm boring!",
+      "zh": "別說 I'm boring！",
+      "es": "¡no I'm boring!",
+      "ja": "I'm boring は×",
+      "ko": "I'm boring 아님!",
+      "hi": "I'm boring नहीं!",
+      "pt": "não I'm boring!"
+     }
+    ]
+   ],
+   "lines": [
+    {
+     "v": "T",
+     "say": "Today we learned -ed and -ing words!",
+     "tr": {
+      "zh": "今天學會了 -ed 和 -ing 形容詞！",
+      "es": "¡Hoy aprendimos las palabras en -ed e -ing!",
+      "ja": "今日は -ed と -ing の形容詞を覚えたね！",
+      "ko": "오늘은 -ed와 -ing 형용사를 배웠어요!",
+      "hi": "आज हमने -ed और -ing शब्द सीखे!",
+      "pt": "Hoje aprendemos palavras com -ed e -ing!"
+     }
+    },
+    {
+     "v": "T",
+     "say": "Practise with one news story a day in BinBin. See you next time!",
+     "tr": {
+      "zh": "打開 BinBin，每天用一則新聞練英文。下次見！",
+      "es": "Practica con una noticia al día en BinBin. ¡Hasta la próxima!",
+      "ja": "BinBin で毎日ニュース1本で練習しよう。またね！",
+      "ko": "BinBin에서 매일 뉴스 한 편으로 연습해요. 다음에 또 만나요!",
+      "hi": "BinBin में रोज़ एक खबर से अभ्यास करें। फिर मिलेंगे!",
+      "pt": "Pratique com uma notícia por dia no BinBin. Até a próxima!"
+     },
+     "end": true
+    }
+   ]
+  }
+ ]
+}

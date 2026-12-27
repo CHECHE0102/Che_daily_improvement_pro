@@ -1,0 +1,471 @@
+{
+ "id": "L051",
+ "lang": "en",
+ "title": {
+  "en": "New Year's resolutions",
+  "zh": "新年新希望怎麼說",
+  "es": "Propósitos de Año Nuevo",
+  "ja": "新年の抱負",
+  "ko": "새해 결심",
+  "hi": "नए साल के संकल्प",
+  "pt": "Resoluções de Ano Novo"
+ },
+ "subtitle": "New Year's resolution・stick to it・fresh start",
+ "level": "A2–B1",
+ "kind": "phrase",
+ "date": "2026-12-27",
+ "teacher": "cian",
+ "voices": {
+  "T": "en-US-AndrewMultilingualNeural",
+  "TE": "en-US-AndrewMultilingualNeural",
+  "A": "en-IE-EmilyNeural",
+  "B": "en-IE-ConnorNeural"
+ },
+ "prosody": {
+  "T": [
+   "+0%",
+   "+0Hz"
+  ],
+  "TE": [
+   "+0%",
+   "+0Hz"
+  ],
+  "A": [
+   "-4%",
+   "+2Hz"
+  ],
+  "B": [
+   "-4%",
+   "+4Hz"
+  ]
+ },
+ "slides": [
+  {
+   "type": "hook",
+   "big": [
+    {
+     "en": "New year plans",
+     "zh": "新年計畫",
+     "es": "Planes de Año Nuevo",
+     "ja": "新年の目標",
+     "ko": "새해 계획",
+     "hi": "नए साल की योजना",
+     "pt": "Planos de Ano Novo"
+    },
+    "resolution",
+    {
+     "en": "How do you say it?",
+     "zh": "英文怎麼說？",
+     "es": "¿Cómo se dice?",
+     "ja": "英語で何て言う？",
+     "ko": "영어로 뭐라고 해요?",
+     "hi": "कैसे कहें?",
+     "pt": "Como se diz?"
+    }
+   ],
+   "emoji": "🎆",
+   "lines": [
+    {
+     "v": "T",
+     "say": "A new year is coming. Do you have a plan for it?",
+     "tr": {
+      "zh": "新的一年要來了，你有什麼計畫嗎？",
+      "es": "Llega un año nuevo. ¿Tienes algún plan?",
+      "ja": "新しい年が来る。何か目標はある？",
+      "ko": "새해가 다가와요. 계획 있어요?",
+      "hi": "नया साल आ रहा है। कोई योजना है?",
+      "pt": "Um ano novo está chegando. Você tem um plano?"
+     }
+    },
+    {
+     "v": "T",
+     "say": "Today, three lines for your New Year plans.",
+     "tr": {
+      "zh": "今天學三句跟新年計畫有關的英文。",
+      "es": "Hoy, tres frases para tus planes de Año Nuevo.",
+      "ja": "今日は新年の目標に使う3つのフレーズ。",
+      "ko": "오늘은 새해 계획에 쓰는 세 문장.",
+      "hi": "आज, नए साल की योजना के तीन वाक्य।",
+      "pt": "Hoje, três frases para seus planos de Ano Novo."
+     }
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "num": "1",
+   "phrase": "New Year's resolution",
+   "meaning": {
+    "en": "a promise for the new year",
+    "zh": "新年新希望",
+    "es": "propósito de Año Nuevo",
+    "ja": "新年の抱負",
+    "ko": "새해 결심",
+    "hi": "नए साल का संकल्प",
+    "pt": "resolução de Ano Novo"
+   },
+   "img": "scene-party",
+   "scene": "scene-welcome",
+   "lines": [
+    {
+     "v": "T",
+     "say": "Number one: a New Year's resolution. It's a promise to yourself.",
+     "tr": {
+      "zh": "第一個，New Year's resolution，給自己的新年承諾。",
+      "es": "Número uno: un New Year's resolution. Es una promesa a ti mismo.",
+      "ja": "1つ目：New Year's resolution。自分への新年の約束。",
+      "ko": "첫 번째: New Year's resolution. 나 자신과의 약속이에요.",
+      "hi": "पहला: New Year's resolution. खुद से किया गया वादा।",
+      "pt": "Número um: New Year's resolution. É uma promessa para si mesmo."
+     }
+    },
+    {
+     "v": "A",
+     "say": "Have you any New Year's resolutions?",
+     "tr": {
+      "zh": "你有什麼新年新希望嗎？",
+      "es": "¿Tienes propósitos de Año Nuevo?",
+      "ja": "新年の抱負はある？",
+      "ko": "새해 결심 있어?",
+      "hi": "कोई नए साल का संकल्प है?",
+      "pt": "Você tem resoluções de Ano Novo?"
+     }
+    },
+    {
+     "v": "B",
+     "say": "Yeah, I want to read more books.",
+     "tr": {
+      "zh": "有啊，我想多看點書。",
+      "es": "Sí, quiero leer más libros.",
+      "ja": "うん、もっと本を読みたい。",
+      "ko": "응, 책을 더 많이 읽고 싶어.",
+      "hi": "हाँ, मैं ज़्यादा किताबें पढ़ना चाहता हूँ।",
+      "pt": "Sim, quero ler mais livros."
+     }
+    },
+    {
+     "v": "T",
+     "say": "You can also say: I want to make a resolution.",
+     "tr": {
+      "zh": "也可以說 make a resolution，下定決心。",
+      "es": "También puedes decir: make a resolution.",
+      "ja": "make a resolution（決心する）とも言える。",
+      "ko": "make a resolution(결심하다)라고도 해요.",
+      "hi": "आप make a resolution भी कह सकते हैं।",
+      "pt": "Você também pode dizer: make a resolution."
+     }
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "num": "2",
+   "phrase": "stick to it",
+   "meaning": {
+    "en": "keep doing it, don't give up",
+    "zh": "堅持下去",
+    "es": "seguir con ello",
+    "ja": "続ける、やめない",
+    "ko": "꾸준히 지키다",
+    "hi": "उस पर टिके रहना",
+    "pt": "manter, não desistir"
+   },
+   "img": "scene-study",
+   "scene": "scene-welcome",
+   "lines": [
+    {
+     "v": "T",
+     "say": "Number two: stick to it. It means keep going, don't give up.",
+     "tr": {
+      "zh": "第二個，stick to it，堅持下去、不要放棄。",
+      "es": "Número dos: stick to it. Significa seguir, no rendirse.",
+      "ja": "2つ目：stick to it。続ける、あきらめない。",
+      "ko": "두 번째: stick to it. 포기하지 않고 계속한다는 뜻.",
+      "hi": "दूसरा: stick to it. मतलब लगे रहो, हार मत मानो।",
+      "pt": "Número dois: stick to it. Quer dizer continuar, não desistir."
+     }
+    },
+    {
+     "v": "A",
+     "say": "I'm going to the gym every day!",
+     "tr": {
+      "zh": "我要每天去健身房！",
+      "es": "¡Voy a ir al gimnasio todos los días!",
+      "ja": "毎日ジムに行くよ！",
+      "ko": "매일 헬스장 갈 거야!",
+      "hi": "मैं रोज़ जिम जाऊँगा!",
+      "pt": "Vou à academia todo dia!"
+     }
+    },
+    {
+     "v": "B",
+     "say": "Great! Can you stick to it this time?",
+     "tr": {
+      "zh": "很好！這次能堅持下去嗎？",
+      "es": "¡Genial! ¿Podrás seguir esta vez?",
+      "ja": "いいね！今度は続けられる？",
+      "ko": "좋아! 이번엔 꾸준히 할 수 있어?",
+      "hi": "बढ़िया! इस बार टिके रह पाओगे?",
+      "pt": "Ótimo! Vai conseguir manter desta vez?"
+     }
+    },
+    {
+     "v": "T",
+     "say": "Most people stop in February. Try to stick to it!",
+     "tr": {
+      "zh": "很多人二月就放棄了，試著堅持下去吧！",
+      "es": "Mucha gente lo deja en febrero. ¡Intenta seguir!",
+      "ja": "多くの人は2月にやめる。続けてみよう！",
+      "ko": "많은 사람이 2월에 포기해요. 꾸준히 해봐요!",
+      "hi": "ज़्यादातर लोग फ़रवरी में छोड़ देते हैं। टिके रहिए!",
+      "pt": "Muita gente para em fevereiro. Tente manter!"
+     }
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "num": "3",
+   "phrase": "a fresh start",
+   "meaning": {
+    "en": "a new beginning",
+    "zh": "重新開始",
+    "es": "un nuevo comienzo",
+    "ja": "心機一転の新しいスタート",
+    "ko": "새 출발",
+    "hi": "नई शुरुआत",
+    "pt": "um recomeço"
+   },
+   "img": "scene-bell",
+   "scene": "scene-welcome",
+   "lines": [
+    {
+     "v": "T",
+     "say": "Number three: a fresh start. It's a new beginning.",
+     "tr": {
+      "zh": "第三個，a fresh start，全新的開始。",
+      "es": "Número tres: a fresh start. Es un nuevo comienzo.",
+      "ja": "3つ目：a fresh start。新しいスタート。",
+      "ko": "세 번째: a fresh start. 새로운 시작이에요.",
+      "hi": "तीसरा: a fresh start. एक नई शुरुआत।",
+      "pt": "Número três: a fresh start. É um recomeço."
+     }
+    },
+    {
+     "v": "A",
+     "say": "This year was hard for me.",
+     "tr": {
+      "zh": "今年對我來說很辛苦。",
+      "es": "Este año fue duro para mí.",
+      "ja": "今年は大変だった。",
+      "ko": "올해 나한테 힘들었어.",
+      "hi": "यह साल मेरे लिए मुश्किल था।",
+      "pt": "Este ano foi difícil para mim."
+     }
+    },
+    {
+     "v": "B",
+     "say": "Next year is a fresh start!",
+     "tr": {
+      "zh": "明年是全新的開始！",
+      "es": "¡El año que viene es un nuevo comienzo!",
+      "ja": "来年は新しいスタートだよ！",
+      "ko": "내년은 새 출발이야!",
+      "hi": "अगला साल नई शुरुआत है!",
+      "pt": "O ano que vem é um recomeço!"
+     }
+    },
+    {
+     "v": "T",
+     "say": "At midnight, people say: Happy New Year! All the best!",
+     "tr": {
+      "zh": "跨年午夜，大家會說 Happy New Year! All the best!",
+      "es": "A medianoche se dice: Happy New Year! All the best!",
+      "ja": "真夜中には Happy New Year! All the best! と言う。",
+      "ko": "자정에는 Happy New Year! All the best! 라고 해요.",
+      "hi": "आधी रात को लोग कहते हैं: Happy New Year! All the best!",
+      "pt": "À meia-noite dizem: Happy New Year! All the best!"
+     }
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "q": "I'll run every day this year!",
+   "ask": {
+    "en": "What can you say back?",
+    "zh": "你可以怎麼回？",
+    "es": "¿Qué puedes responder?",
+    "ja": "何て返す？",
+    "ko": "뭐라고 답할까요?",
+    "hi": "आप क्या जवाब देंगे?",
+    "pt": "O que você pode responder?"
+   },
+   "opts": [
+    {
+     "en": "Stick to it!",
+     "zh": "Stick to it!",
+     "es": "Stick to it!",
+     "ja": "Stick to it!",
+     "ko": "Stick to it!",
+     "hi": "Stick to it!",
+     "pt": "Stick to it!"
+    },
+    {
+     "en": "Stick it on!",
+     "zh": "Stick it on!",
+     "es": "Stick it on!",
+     "ja": "Stick it on!",
+     "ko": "Stick it on!",
+     "hi": "Stick it on!",
+     "pt": "Stick it on!"
+    },
+    {
+     "en": "Stuck to it!",
+     "zh": "Stuck to it!",
+     "es": "Stuck to it!",
+     "ja": "Stuck to it!",
+     "ko": "Stuck to it!",
+     "hi": "Stuck to it!",
+     "pt": "Stuck to it!"
+    }
+   ],
+   "ans": 0,
+   "lines": [
+    {
+     "v": "T",
+     "say": "Quiz time! Your friend says:",
+     "tr": {
+      "zh": "小測驗！朋友這樣說：",
+      "es": "¡Hora del quiz! Tu amigo dice:",
+      "ja": "クイズ！友達がこう言った：",
+      "ko": "퀴즈! 친구가 이렇게 말해요:",
+      "hi": "क्विज़! दोस्त कहता है:",
+      "pt": "Hora do quiz! Seu amigo diz:"
+     }
+    },
+    {
+     "v": "A",
+     "say": "I'll run every day this year!",
+     "tr": {
+      "zh": "我今年要每天跑步！",
+      "es": "¡Este año voy a correr todos los días!",
+      "ja": "今年は毎日走る！",
+      "ko": "올해는 매일 달릴 거야!",
+      "hi": "इस साल मैं रोज़ दौड़ूँगा!",
+      "pt": "Este ano vou correr todo dia!"
+     }
+    },
+    {
+     "v": "T",
+     "say": "How do you say: don't give up? A, B, or C?",
+     "tr": {
+      "zh": "「別放棄、堅持下去」怎麼說？A、B、還是 C？",
+      "es": "¿Cómo dices: no te rindas? ¿A, B o C?",
+      "ja": "「続けてね」は？A、B、それとも C？",
+      "ko": "'포기하지 마'는? A, B, C?",
+      "hi": "हार मत मानो कैसे कहें? A, B या C?",
+      "pt": "Como dizer: não desista? A, B ou C?"
+     }
+    },
+    {
+     "v": "T",
+     "say": "",
+     "cap": {
+      "en": "Counting down…",
+      "zh": "倒數⋯⋯",
+      "es": "Cuenta atrás…",
+      "ja": "カウントダウン…",
+      "ko": "카운트다운…",
+      "hi": "उलटी गिनती…",
+      "pt": "Contagem regressiva…"
+     },
+     "pause": 3,
+     "countdown": true
+    },
+    {
+     "v": "T",
+     "say": "It's A! Stick to it means keep going.",
+     "tr": {
+      "zh": "答案是 A！stick to it 就是堅持下去。",
+      "es": "¡Es la A! Stick to it: sigue adelante.",
+      "ja": "答えは A！stick to it は「続ける」。",
+      "ko": "정답은 A! stick to it은 계속한다는 뜻.",
+      "hi": "जवाब है A! Stick to it मतलब लगे रहो।",
+      "pt": "É a A! Stick to it: continue."
+     },
+     "reveal": true
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "img": "scene-win",
+   "items": [
+    [
+     "New Year's resolution",
+     {
+      "en": "new year promise",
+      "zh": "新年新希望",
+      "es": "propósito de año nuevo",
+      "ja": "新年の抱負",
+      "ko": "새해 결심",
+      "hi": "नए साल का संकल्प",
+      "pt": "resolução de ano novo"
+     }
+    ],
+    [
+     "stick to it",
+     {
+      "en": "don't give up",
+      "zh": "堅持下去",
+      "es": "no rendirse",
+      "ja": "続ける",
+      "ko": "꾸준히 하다",
+      "hi": "टिके रहना",
+      "pt": "não desistir"
+     }
+    ],
+    [
+     "a fresh start",
+     {
+      "en": "a new beginning",
+      "zh": "重新開始",
+      "es": "nuevo comienzo",
+      "ja": "新しいスタート",
+      "ko": "새 출발",
+      "hi": "नई शुरुआत",
+      "pt": "recomeço"
+     }
+    ]
+   ],
+   "lines": [
+    {
+     "v": "T",
+     "say": "Today we learned three lines for the New Year!",
+     "tr": {
+      "zh": "今天學會了三句新年英文！",
+      "es": "¡Hoy aprendimos tres frases para el Año Nuevo!",
+      "ja": "今日は新年のフレーズを3つ覚えたね！",
+      "ko": "오늘은 새해 문장 세 개를 배웠어요!",
+      "hi": "आज हमने नए साल के तीन वाक्य सीखे!",
+      "pt": "Hoje aprendemos três frases de Ano Novo!"
+     }
+    },
+    {
+     "v": "T",
+     "say": "Practise with one news story a day in BinBin. See you next time!",
+     "tr": {
+      "zh": "打開 BinBin，每天用一則新聞練英文。下次見！",
+      "es": "Practica con una noticia al día en BinBin. ¡Hasta la próxima!",
+      "ja": "BinBin で毎日ニュース1本で練習しよう。またね！",
+      "ko": "BinBin에서 매일 뉴스 한 편으로 연습해요. 다음에 또 만나요!",
+      "hi": "BinBin में रोज़ एक खबर से अभ्यास करें। फिर मिलेंगे!",
+      "pt": "Pratique com uma notícia por dia no BinBin. Até a próxima!"
+     },
+     "end": true
+    }
+   ]
+  }
+ ]
+}

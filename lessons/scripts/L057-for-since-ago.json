@@ -1,0 +1,477 @@
+{
+ "id": "L057",
+ "lang": "en",
+ "title": {
+  "en": "for, since or ago?",
+  "zh": "for、since 還是 ago？",
+  "es": "¿for, since o ago?",
+  "ja": "for・since・ago の違い",
+  "ko": "for, since, ago 차이",
+  "hi": "for, since या ago?",
+  "pt": "for, since ou ago?"
+ },
+ "subtitle": "for two years・since 2024・two years ago",
+ "level": "A2–B1",
+ "kind": "grammar",
+ "date": "2026-12-27",
+ "teacher": "cian",
+ "voices": {
+  "T": "en-US-AndrewMultilingualNeural",
+  "TE": "en-US-AndrewMultilingualNeural",
+  "A": "en-IE-EmilyNeural",
+  "B": "en-IE-ConnorNeural"
+ },
+ "prosody": {
+  "T": [
+   "+0%",
+   "+0Hz"
+  ],
+  "TE": [
+   "+0%",
+   "+0Hz"
+  ],
+  "A": [
+   "-4%",
+   "+2Hz"
+  ],
+  "B": [
+   "-4%",
+   "+4Hz"
+  ]
+ },
+ "slides": [
+  {
+   "type": "hook",
+   "big": [
+    {
+     "en": "Living in Dublin",
+     "zh": "住在都柏林",
+     "es": "Vivir en Dublín",
+     "ja": "ダブリンに住んで",
+     "ko": "더블린에 산 지",
+     "hi": "डबलिन में रहते हुए",
+     "pt": "Morando em Dublin"
+    },
+    "for, since, ago",
+    {
+     "en": "Which one?",
+     "zh": "用哪個？",
+     "es": "¿Cuál?",
+     "ja": "どれ？",
+     "ko": "뭘 쓸까?",
+     "hi": "कौन-सा?",
+     "pt": "Qual?"
+    }
+   ],
+   "emoji": "⏳",
+   "lines": [
+    {
+     "v": "T",
+     "say": "How long have you lived here? For, since, or ago?",
+     "tr": {
+      "zh": "你在這住多久了？用 for、since 還是 ago？",
+      "es": "¿Cuánto llevas viviendo aquí? ¿For, since o ago?",
+      "ja": "ここに住んでどれくらい？for、since、ago？",
+      "ko": "여기 산 지 얼마나 됐어요? for, since, ago?",
+      "hi": "यहाँ कितने समय से रह रहे हो? for, since या ago?",
+      "pt": "Há quanto tempo mora aqui? For, since ou ago?"
+     }
+    },
+    {
+     "v": "T",
+     "say": "Three little time words. Let's sort them out!",
+     "tr": {
+      "zh": "三個時間小字，一次搞懂！",
+      "es": "Tres palabras de tiempo. ¡Vamos a aclararlas!",
+      "ja": "3つの時間の言葉。整理しよう！",
+      "ko": "시간 표현 세 개. 정리해 봐요!",
+      "hi": "समय के तीन छोटे शब्द। समझ लेते हैं!",
+      "pt": "Três palavrinhas de tempo. Vamos entender!"
+     }
+    }
+   ]
+  },
+  {
+   "type": "grammar",
+   "img": "scene-study",
+   "kicker": {
+    "en": "Grammar 1",
+    "zh": "文法 1",
+    "es": "Gramática 1",
+    "ja": "文法 1",
+    "ko": "문법 1",
+    "hi": "व्याकरण 1",
+    "pt": "Gramática 1"
+   },
+   "head": "for + how long",
+   "points": [
+    {
+     "en": "a length of time",
+     "zh": "一段時間多長",
+     "es": "una cantidad de tiempo",
+     "ja": "期間の長さ",
+     "ko": "기간의 길이",
+     "hi": "समय की अवधि",
+     "pt": "quanto tempo dura"
+    },
+    "for two years・for a week・for ages"
+   ],
+   "lines": [
+    {
+     "v": "T",
+     "say": "Number one: for plus how long. Two years, a week, ages.",
+     "tr": {
+      "zh": "第一個，for 加一段時間：兩年、一週。",
+      "es": "Número uno: for + cuánto tiempo. Dos años, una semana.",
+      "ja": "1つ目：for + 期間。2年、1週間。",
+      "ko": "첫째: for + 기간. 2년, 일주일.",
+      "hi": "पहला: for + कितना समय। दो साल, एक हफ़्ता।",
+      "pt": "Número um: for + quanto tempo. Dois anos, uma semana."
+     }
+    },
+    {
+     "v": "A",
+     "say": "How long have you been in Ireland?",
+     "tr": {
+      "zh": "你來愛爾蘭多久了？",
+      "es": "¿Cuánto llevas en Irlanda?",
+      "ja": "アイルランドに来てどのくらい？",
+      "ko": "아일랜드에 온 지 얼마나 됐어?",
+      "hi": "आयरलैंड में कितने समय से हो?",
+      "pt": "Há quanto tempo você está na Irlanda?"
+     }
+    },
+    {
+     "v": "B",
+     "say": "I've been here for two years.",
+     "tr": {
+      "zh": "我在這裡兩年了。",
+      "es": "Llevo aquí dos años.",
+      "ja": "ここに来て2年になる。",
+      "ko": "여기 온 지 2년 됐어.",
+      "hi": "मैं यहाँ दो साल से हूँ।",
+      "pt": "Estou aqui há dois anos."
+     }
+    },
+    {
+     "v": "T",
+     "say": "For ages means for a very long time.",
+     "tr": {
+      "zh": "for ages 就是很久很久。",
+      "es": "For ages significa muchísimo tiempo.",
+      "ja": "for ages は「ものすごく長い間」。",
+      "ko": "for ages는 아주 오랫동안.",
+      "hi": "For ages मतलब बहुत लंबे समय से।",
+      "pt": "For ages quer dizer há muito tempo."
+     }
+    }
+   ]
+  },
+  {
+   "type": "grammar",
+   "img": "scene-bell",
+   "kicker": {
+    "en": "Grammar 2",
+    "zh": "文法 2",
+    "es": "Gramática 2",
+    "ja": "文法 2",
+    "ko": "문법 2",
+    "hi": "व्याकरण 2",
+    "pt": "Gramática 2"
+   },
+   "head": "since + starting point",
+   "points": [
+    {
+     "en": "when it started",
+     "zh": "從什麼時候開始",
+     "es": "cuándo empezó",
+     "ja": "いつから始まったか",
+     "ko": "언제부터 시작됐는지",
+     "hi": "कब से शुरू हुआ",
+     "pt": "quando começou"
+    },
+    "since 2024・since March・since Monday"
+   ],
+   "lines": [
+    {
+     "v": "T",
+     "say": "Number two: since plus the starting point. 2024, March, Monday.",
+     "tr": {
+      "zh": "第二個，since 加開始的時間點：2024、三月。",
+      "es": "Número dos: since + el punto de inicio. 2024, marzo.",
+      "ja": "2つ目：since + 始まった時点。2024年、3月。",
+      "ko": "둘째: since + 시작 시점. 2024년, 3월.",
+      "hi": "दूसरा: since + शुरू होने का समय। 2024, मार्च।",
+      "pt": "Número dois: since + o ponto de início. 2024, março."
+     }
+    },
+    {
+     "v": "A",
+     "say": "How long have you worked at the café?",
+     "tr": {
+      "zh": "你在咖啡店做多久了？",
+      "es": "¿Cuánto llevas trabajando en la cafetería?",
+      "ja": "カフェで働いてどのくらい？",
+      "ko": "카페에서 일한 지 얼마나 됐어?",
+      "hi": "कैफ़े में कब से काम कर रहे हो?",
+      "pt": "Há quanto tempo trabalha no café?"
+     }
+    },
+    {
+     "v": "B",
+     "say": "Since March. I love it.",
+     "tr": {
+      "zh": "從三月開始，我很喜歡。",
+      "es": "Desde marzo. Me encanta.",
+      "ja": "3月から。気に入ってる。",
+      "ko": "3월부터. 너무 좋아.",
+      "hi": "मार्च से। मुझे बहुत पसंद है।",
+      "pt": "Desde março. Adoro."
+     }
+    },
+    {
+     "v": "T",
+     "say": "For and since often go with have been or have worked.",
+     "tr": {
+      "zh": "for 和 since 常跟 have been、have worked 一起用。",
+      "es": "For y since suelen ir con have been o have worked.",
+      "ja": "for と since は have been などとよく一緒に使う。",
+      "ko": "for와 since는 have been, have worked와 자주 써요.",
+      "hi": "for और since अक्सर have been के साथ आते हैं।",
+      "pt": "For e since costumam vir com have been ou have worked."
+     }
+    }
+   ]
+  },
+  {
+   "type": "grammar",
+   "img": "scene-read",
+   "kicker": {
+    "en": "Grammar 3",
+    "zh": "文法 3",
+    "es": "Gramática 3",
+    "ja": "文法 3",
+    "ko": "문법 3",
+    "hi": "व्याकरण 3",
+    "pt": "Gramática 3"
+   },
+   "head": "time + ago",
+   "points": [
+    {
+     "en": "a finished time in the past",
+     "zh": "過去某個時間點，已結束",
+     "es": "un momento pasado y terminado",
+     "ja": "終わった過去の時点",
+     "ko": "끝난 과거의 시점",
+     "hi": "बीता हुआ समय",
+     "pt": "um momento passado"
+    },
+    "two years ago・a week ago・I came two years ago."
+   ],
+   "lines": [
+    {
+     "v": "T",
+     "say": "Number three: ago comes after the time. Use the past simple.",
+     "tr": {
+      "zh": "第三個，ago 放在時間後面，搭配過去式。",
+      "es": "Número tres: ago va después del tiempo. Usa el pasado simple.",
+      "ja": "3つ目：ago は時間の後ろ。過去形と一緒に。",
+      "ko": "셋째: ago는 시간 뒤에. 과거형과 함께.",
+      "hi": "तीसरा: ago समय के बाद आता है। सामान्य भूतकाल लगाएँ।",
+      "pt": "Número três: ago vem depois do tempo. Use o passado simples."
+     }
+    },
+    {
+     "v": "A",
+     "say": "When did you arrive in Dublin?",
+     "tr": {
+      "zh": "你什麼時候到都柏林的？",
+      "es": "¿Cuándo llegaste a Dublín?",
+      "ja": "いつダブリンに着いたの？",
+      "ko": "더블린에 언제 왔어?",
+      "hi": "डबलिन कब पहुँचे?",
+      "pt": "Quando você chegou a Dublin?"
+     }
+    },
+    {
+     "v": "B",
+     "say": "I came two years ago.",
+     "tr": {
+      "zh": "我兩年前來的。",
+      "es": "Vine hace dos años.",
+      "ja": "2年前に来た。",
+      "ko": "2년 전에 왔어.",
+      "hi": "मैं दो साल पहले आया।",
+      "pt": "Cheguei há dois anos."
+     }
+    },
+    {
+     "v": "T",
+     "say": "Not before two years. Say two years ago.",
+     "tr": {
+      "zh": "不是 before two years，要說 two years ago。",
+      "es": "No before two years. Di two years ago.",
+      "ja": "before two years ではなく two years ago。",
+      "ko": "before two years가 아니라 two years ago.",
+      "hi": "before two years नहीं, two years ago कहें।",
+      "pt": "Não before two years. Diga two years ago."
+     }
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "q": "I've lived here ___ 2023.",
+   "ask": {
+    "en": "Which word goes in the gap?",
+    "zh": "空格要填哪個？",
+    "es": "¿Qué palabra va en el hueco?",
+    "ja": "空欄に入るのは？",
+    "ko": "빈칸에 들어갈 말은?",
+    "hi": "खाली जगह में क्या आएगा?",
+    "pt": "Qual palavra vai na lacuna?"
+   },
+   "opts": [
+    "for",
+    "since",
+    "ago"
+   ],
+   "ans": 1,
+   "lines": [
+    {
+     "v": "T",
+     "say": "Quiz time! Fill in the gap:",
+     "tr": {
+      "zh": "小測驗！填空：",
+      "es": "¡Hora del quiz! Completa:",
+      "ja": "クイズ！空欄を埋めて：",
+      "ko": "퀴즈! 빈칸을 채워요:",
+      "hi": "क्विज़! खाली जगह भरें:",
+      "pt": "Hora do quiz! Complete:"
+     }
+    },
+    {
+     "v": "A",
+     "say": "I've lived here blank 2023.",
+     "tr": {
+      "zh": "I've lived here ___ 2023.",
+      "es": "I've lived here ___ 2023.",
+      "ja": "I've lived here ___ 2023.",
+      "ko": "I've lived here ___ 2023.",
+      "hi": "I've lived here ___ 2023.",
+      "pt": "I've lived here ___ 2023."
+     }
+    },
+    {
+     "v": "T",
+     "say": "What's the right answer? A, B, or C?",
+     "tr": {
+      "zh": "哪一個才對？A、B、還是 C？",
+      "es": "¿Cuál es la correcta? ¿A, B o C?",
+      "ja": "正しいのはどれ？A、B、それとも C？",
+      "ko": "정답은? A, B, C?",
+      "hi": "सही जवाब कौन-सा? A, B या C?",
+      "pt": "Qual é a certa? A, B ou C?"
+     }
+    },
+    {
+     "v": "T",
+     "say": "",
+     "cap": {
+      "en": "Counting down…",
+      "zh": "倒數⋯⋯",
+      "es": "Cuenta atrás…",
+      "ja": "カウントダウン…",
+      "ko": "카운트다운…",
+      "hi": "उलटी गिनती…",
+      "pt": "Contagem regressiva…"
+     },
+     "pause": 3,
+     "countdown": true
+    },
+    {
+     "v": "T",
+     "say": "It's B! 2023 is a starting point, so we use since.",
+     "tr": {
+      "zh": "答案是 B！2023 是起點，所以用 since。",
+      "es": "¡Es la B! 2023 es un punto de inicio: since.",
+      "ja": "答えは B！2023年は始まりの時点なので since。",
+      "ko": "정답은 B! 2023년은 시작 시점이라 since.",
+      "hi": "जवाब है B! 2023 शुरुआत का समय है, इसलिए since.",
+      "pt": "É a B! 2023 é o ponto de início, então since."
+     },
+     "reveal": true
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "img": "scene-win",
+   "items": [
+    [
+     "for two years",
+     {
+      "en": "how long",
+      "zh": "多長時間",
+      "es": "cuánto tiempo",
+      "ja": "期間",
+      "ko": "기간",
+      "hi": "कितना समय",
+      "pt": "quanto tempo"
+     }
+    ],
+    [
+     "since 2024",
+     {
+      "en": "starting point",
+      "zh": "從何時開始",
+      "es": "desde cuándo",
+      "ja": "始まりの時点",
+      "ko": "시작 시점",
+      "hi": "कब से",
+      "pt": "desde quando"
+     }
+    ],
+    [
+     "two years ago",
+     {
+      "en": "finished past time",
+      "zh": "多久以前",
+      "es": "hace tiempo",
+      "ja": "〜前",
+      "ko": "~전",
+      "hi": "कितने पहले",
+      "pt": "há tempo"
+     }
+    ]
+   ],
+   "lines": [
+    {
+     "v": "T",
+     "say": "Today we learned for, since and ago!",
+     "tr": {
+      "zh": "今天學會了 for、since 和 ago！",
+      "es": "¡Hoy aprendimos for, since y ago!",
+      "ja": "今日は for・since・ago を覚えたね！",
+      "ko": "오늘은 for, since, ago를 배웠어요!",
+      "hi": "आज हमने for, since और ago सीखे!",
+      "pt": "Hoje aprendemos for, since e ago!"
+     }
+    },
+    {
+     "v": "T",
+     "say": "Practise with one news story a day in BinBin. See you next time!",
+     "tr": {
+      "zh": "打開 BinBin，每天用一則新聞練英文。下次見！",
+      "es": "Practica con una noticia al día en BinBin. ¡Hasta la próxima!",
+      "ja": "BinBin で毎日ニュース1本で練習しよう。またね！",
+      "ko": "BinBin에서 매일 뉴스 한 편으로 연습해요. 다음에 또 만나요!",
+      "hi": "BinBin में रोज़ एक खबर से अभ्यास करें। फिर मिलेंगे!",
+      "pt": "Pratique com uma notícia por dia no BinBin. Até a próxima!"
+     },
+     "end": true
+    }
+   ]
+  }
+ ]
+}
