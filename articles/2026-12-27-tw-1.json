@@ -251,7 +251,7 @@
    ],
    "en": "says someone did something wrong",
    "es": "acusa",
-   "ex": "They accused him of lying.",
+   "ex": "She accuses him of lying.",
    "hi": "आरोप लगाता है",
    "ja": "告発する",
    "ko": "고발하다",
@@ -1010,28 +1010,28 @@
   },
   "behind": {
    "ant": [
-    "up to date"
+    "ahead",
+    "on time"
    ],
    "base": "behind",
    "col": [
-    "behind on bills",
+    "behind schedule",
     "fall behind"
    ],
-   "en": "late in paying money owed",
-   "es": "atrasado (en pagos)",
-   "ex": "They are behind on rent.",
-   "hi": "बकाया;पीछे",
-   "ja": "滞納している",
-   "ko": "연체된",
+   "en": "later than planned (behind schedule)",
+   "es": "atrasado (respecto al calendario)",
+   "ex": "The project is two weeks behind schedule.",
+   "hi": "पीछे; देर से",
+   "ja": "（予定より）遅れて",
+   "ko": "(일정보다) 뒤처진",
    "lvl": "B1",
    "pos": "adj.",
-   "pt": "atrasado (nos pagamentos)",
+   "pt": "atrasado em relação ao cronograma (behind schedule)",
    "syn": [
-    "in arrears",
-    "overdue",
-    "late"
+    "late",
+    "delayed"
    ],
-   "zh": "拖欠（behind on bills）"
+   "zh": "落後（behind schedule：進度落後）"
   },
   "benefit": {
    "ant": [
@@ -2879,7 +2879,7 @@
    "zh": "下降"
   },
   "fast-tracking": {
-   "zh": "快速通過",
+   "zh": "加速處理",
    "hi": "तेज़ी से आगे बढ़ाना",
    "es": "acelerar",
    "ja": "優先的に進めること",
@@ -3176,7 +3176,7 @@
    "en": "about other countries",
    "es": "exterior",
    "ex": "She studies foreign languages.",
-   "hi": "विदेश",
+   "hi": "विदेशी; विदेश संबंधी",
    "ja": "外務の",
    "ko": "외교의",
    "lvl": "A2",
@@ -3543,7 +3543,7 @@
    "ko": "~했었다; 가졌다",
    "lvl": "A1",
    "pos": "v.",
-   "pt": "tinham; havia",
+   "pt": "tinha; tinham; havia",
    "syn": [
     "possessed",
     "held"
@@ -4354,7 +4354,7 @@
    "ko": "늦은; 하순의",
    "lvl": "A1",
    "pos": "adj.",
-   "pt": "final de; tarde",
+   "pt": "atrasado; no fim de (um período)",
    "syn": [
     "delayed",
     "overdue",
@@ -4899,7 +4899,7 @@
    "pos": "n.",
    "pt": "mês",
    "syn": [
-    "four weeks"
+    "calendar month"
    ],
    "zh": "月"
   },
@@ -5462,50 +5462,51 @@
   },
   "pass": {
    "ant": [
-    "fail"
+    "be rejected"
    ],
    "base": "pass",
    "col": [
-    "pass a test",
-    "pass an exam"
+    "pass a bill",
+    "pass the budget"
    ],
-   "en": "to succeed in a test",
-   "es": "aprobar",
-   "ex": "You must pass the driving test.",
-   "hi": "पास करना",
-   "ja": "合格する",
-   "ko": "통과하다",
-   "lvl": "A1",
+   "en": "(of a law or budget) to be officially approved",
+   "es": "ser aprobado",
+   "ex": "The new law will pass next week.",
+   "hi": "पारित होना",
+   "ja": "可決される",
+   "ko": "통과되다",
+   "lvl": "B1",
    "pos": "v.",
-   "pt": "passar em",
+   "pt": "ser aprovado (o orçamento)",
    "syn": [
-    "succeed in",
+    "be approved",
     "get through"
    ],
-   "zh": "通過（考試）"
+   "zh": "（法案、預算）通過"
   },
   "passage": {
-   "ant": [],
+   "ant": [
+    "rejection"
+   ],
    "base": "passage",
    "col": [
-    "passage of time",
-    "passage of a front"
+    "passage of a bill",
+    "quick passage"
    ],
-   "en": "the act of moving through or past",
-   "es": "paso",
-   "ex": "The passage of the storm brought heavy rain.",
-   "hi": "गुज़रना",
-   "ja": "通過",
-   "ko": "통과",
+   "en": "the official approval of a law or budget",
+   "es": "aprobación",
+   "ex": "The passage of the bill took months.",
+   "hi": "पारित होना",
+   "ja": "（法案の）可決",
+   "ko": "(법안) 통과",
    "lvl": "C1",
    "pos": "n.",
-   "pt": "passagem",
+   "pt": "aprovação (do orçamento)",
    "syn": [
-    "movement",
-    "transit",
-    "crossing"
+    "approval",
+    "enactment"
    ],
-   "zh": "通過；經過"
+   "zh": "（法案、預算的）通過"
   },
   "passed": {
    "ant": [
@@ -8098,7 +8099,7 @@
    "lvl": "C1",
    "syn": [
     "party manager",
-    "floor leader"
+    "party official responsible for voting discipline"
    ],
    "ant": [],
    "ex": "The whip told members to vote together.",
