@@ -792,6 +792,26 @@ IELTS P5 S1: The repercussions could be tangible for households: the cabinet con
 IELTS P5 S2: Given that the 2026 budget was approved only in mid-August, critics fear a damaging pattern is becoming entrenched.
     zh: 由於2026年度預算直到八月中旬才通過，批評者擔心一種有害的模式正在固化。
 
+## reading questions (file reason/2026-12-27.json)
+Q1 [main]: What is the passage mainly about?
+   A. A plan to replace Taiwan's standing committees with a single budget office
+   B. Delays in reviewing Taiwan's 2027 budget and the consequences for new spending  <- answer
+   C. Reasons why Taiwan has decided to start its fiscal year in February
+   D. A vote to cancel the government's 2026 budget
+   explanation: Only half of the standing committees have finished their initial review. The passage explains why the remaining steps take time and what a delay means for new spending and programmes.
+Q2 [infer]: Why would completion of all committee reviews still leave work to do?
+   A. The executive must submit a different budget to each committee.
+   B. Agencies must first spend the money already approved for new programmes.
+   C. The full legislature must still deal with proposed cuts and spending freezes.  <- answer
+   D. Every policy in the budget must first be tested by local governments.
+   explanation: The second paragraph says committees' proposed cuts and freezes are not final and still need to be negotiated in the full chamber.
+Q3 [purpose]: Why does the writer contrast routine operations with new programmes?
+   A. To explain which activities can continue and which are generally held back while the budget is pending  <- answer
+   B. To suggest that the budget delay makes all public services stop
+   C. To show that new programmes are allowed to start ahead of routine operations
+   D. To argue that existing services are more expensive than new ones
+   explanation: The passage says agencies can generally maintain routine operations while new spending and programmes are generally held back. The contrast shows the practical effect of the delay.
+
 
 # 2026-12-27-tw-2  (region TW)
 date: 2026-12-27 | rank: 2 | topic: 健康 | main level: B2
@@ -932,3 +952,23 @@ IELTS P5 S2: Outcomes may range from strengthened labelling to the withdrawal of
     zh: 結果可能從加強標示到產品下市不等，不過後者被視為最後手段。
 IELTS P5 S3: In the meantime, the agency advises patients to consult a doctor promptly if they experience any deterioration in their vision.
     zh: 在此期間，該機關建議病患若視力出現任何惡化，應盡快諮詢醫師。
+
+## reading questions (file reason/2026-12-27.json)
+Q1 [main]: What is the passage mainly about?
+   A. A new weight-loss injection that Taiwan has just approved
+   B. A decision to end monitoring of all diabetes treatments in Taiwan
+   C. A Taiwanese safety review into possible vision problems associated with certain injections  <- answer
+   D. A compensation decision that resolved every reported eye problem
+   explanation: The opening describes a safety re-evaluation. The following paragraphs explain its scope, describe suspected eye-related reports and outline possible regulatory responses.
+Q2 [infer]: Why does the passage say that the cause of the reported vision loss is difficult to establish?
+   A. The patient was taking other medication at the same time.  <- answer
+   B. The review had excluded the drug the patient was using.
+   C. The patient reported the incident before using the drug.
+   D. Regulators had already ruled out all other risk factors.
+   explanation: The discussion of the reported case notes that the patient was taking other medicines at the same time, making it difficult to establish what caused the vision loss.
+Q3 [purpose]: Why does the writer mention obesity, hypertension and sleep apnoea?
+   A. To list the symptoms that define NAION
+   B. To explain how the agency sets a drug's price
+   C. To show that the review has already confirmed a single cause
+   D. To show why the reported eye condition cannot automatically be attributed to the drugs  <- answer
+   explanation: The passage identifies these conditions as risk factors and notes that the studies disagree. The list helps explain why suspected reports do not establish that the drugs caused the condition.
