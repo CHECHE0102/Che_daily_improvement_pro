@@ -1,0 +1,57 @@
+{
+ "date": "2026-12-27",
+ "time": "16:00",
+ "topic": "Wait me → Wait for me / Hang on a sec (opening B)",
+ "kind": "english",
+ "chip": "別再說錯",
+ "music": "pzLofi",
+ "sources": [
+  "https://dictionary.cambridge.org/dictionary/english/wait"
+ ],
+ "lines": [
+  {
+   "en": "Wait me! Wait me! Hmm, wait me? A little word is missing.",
+   "zh": "「Wait me!」……好像<b>少了一個字</b>？",
+   "key": [
+    "missing"
+   ],
+   "art": "(t, L, H) => { const u = H.pop(t, H.wt(L, 'missing') - .1); return H.spot(1) + H.at(320, H.CY + 200, 0.62, H.person(t, {shirt:'var(--sky)', hair:'#2B2B2B', mouth:'o', wave:true})) + H.at(770, H.CY + 200, 0.62, H.person(t, {shirt:'#E8A33D', hair:'#7A4A2A', mouth:'o'})) + H.bubble('Wait me!', 320, H.CY - 340, 1, 64) + H.pill('wait … me??', 740, H.CY - 100, u, 60, '#fff'); }"
+  },
+  {
+   "en": "When you wait for a person, add for. Wait for me!",
+   "zh": "等「人」要加 for：<b>Wait for me!</b>",
+   "key": [
+    "add"
+   ],
+   "art": "(t, L, H) => { const u = H.cl((t - .15) / .4, 0, 1); return H.spot(1) + H.pill('Wait me!', H.C, H.CY - 300, 1, 72, '#fff') + H.cross(H.C, H.CY - 300, 50, u) + H.pill('Wait for me!', H.C, H.CY - 40, H.pop(t, H.wt(L, 'add') - .1), 76) ; }"
+  },
+  {
+   "en": "Very casual? Say: Hang on a sec!",
+   "zh": "更口語：<b>Hang on a sec!</b> 等一下下！",
+   "key": [
+    "Hang"
+   ],
+   "art": "(t, L, H) => { return H.spot(1) + H.at(540, H.CY + 180, 0.7, H.person(t, {shirt:'#E8A33D', hair:'#7A4A2A', mouth:'smile', wave:true})) + H.bubble('Hang on a sec!', H.C, H.CY - 320, H.pop(t, H.wt(L, 'Hang') - .2), 66); }"
+  },
+  {
+   "en": "Follow for the next one!",
+   "zh": "<b>追蹤</b>，下一個更好用！",
+   "key": [
+    "Follow"
+   ],
+   "art": "(t, L, H) => { return H.spot(1) + H.at(540, H.CY + 150, 0.8, H.person(t, {shirt:'#E8A33D', hair:'#7A4A2A', mouth:'smile', wave:true})) + H.bubble('Follow for the next one!', H.C, H.CY - 330, H.pop(t, .1), 64); }"
+  }
+ ],
+ "outro": {
+  "en": "Tap the first link on our channel page to play a daily English quiz!",
+  "zh": "點<b>頻道首頁第一個連結</b>，每天玩英文題！",
+  "key": [
+   "first",
+   "link"
+  ],
+  "art": "(t, L, H) => { const s = H.pop(t, 0, .5), u = H.fade(t, .3, .4), v = H.pop(t, H.wt(L, 'link') - .1); return H.spot(1) + H.at(H.C, H.CY - 200, .56 * s, H.phone(1, `<rect x='-150' y='-300' width='300' height='70' rx='20' fill='#14473A'/><rect x='-150' y='-190' width='300' height='110' rx='22' fill='#fff' stroke='#1B2421' stroke-width='6'/><rect x='-150' y='-50' width='300' height='90' rx='22' fill='#F2C230'/><rect x='-150' y='70' width='300' height='90' rx='22' fill='#fff' stroke='#1B2421' stroke-width='6'/><rect x='-150' y='190' width='300' height='90' rx='22' fill='#fff' stroke='#1B2421' stroke-width='6'/>`)) + H.pill('🔗 binbindaily.com', H.C, H.CY + 290, v, 72) + `<g opacity='${u}'>${H.text('Channel page → first link', H.C, H.CY + 450, 52)}</g>`; }"
+ },
+ "caption": "⏳ 叫朋友等你一下，你會說 Wait me! 嗎？\n\nwait 後面要接人的時候，一定要加 for！\n✅ Wait for me! 等我一下！\n✅ Hang on a sec! 等一下下！（很口語）\n❌ Wait me!\n\n想每天玩一題英文？點頻道首頁的 binbindaily.com 👆",
+ "yt_title": "「等我一下」不是 Wait me！少一個字就錯了 ⏳ #Shorts",
+ "hashtags": "#英文 #英文學習 #常見錯誤 #英文口說 #打工度假 #遊學 #LearnEnglish #BinBinDaily"
+}
