@@ -1,195 +1,271 @@
 {
- "date": "2026-12-27",
- "items": {
-  "2026-12-27": [
-   {
-    "type": "main",
-    "q": "What is the main idea of the passage?",
-    "opts": [
-     "Employers will pay lower PRSI because the minimum wage is being frozen in 2027.",
-     "A higher minimum wage and several income tax and USC changes come into force on 1 January.",
-     "The Low Pay Commission has rejected the Government's plan to raise the minimum wage.",
-     "Workers under 20 will receive the full adult minimum wage from January."
+  "date": "2026-12-27",
+  "items": {
+    "2026-12-27": [
+      {
+        "type": "main",
+        "q": "What is the main idea of the passage?",
+        "opts": [
+          "Employers will pay lower PRSI because the minimum wage is being frozen in 2027.",
+          "A higher minimum wage and several income tax and USC changes come into force on 1 January.",
+          "The Low Pay Commission has rejected the Government's plan to raise the minimum wage.",
+          "Workers under 20 will receive the full adult minimum wage from January."
+        ],
+        "a": 1,
+        "exp": "The passage says the minimum wage \"will rise from €14.15 to €14.94 per hour on 1 January\" and that this is \"one element of a substantial package of remuneration and taxation measures that will take effect at the commencement of 2027\"."
+      },
+      {
+        "type": "infer",
+        "q": "What can be inferred about a full-time minimum wage earner's USC from 1 January?",
+        "opts": [
+          "They will pay the higher USC rate on most of their income.",
+          "They will no longer pay any USC at all.",
+          "Their USC will be paid by their employer instead.",
+          "Their earnings will still fall within the 2% band."
+        ],
+        "a": 3,
+        "exp": "The 2% band \"will also be extended to €30,300, which ensures that a full-time minimum wage earner remains marginally below the higher rate\"."
+      },
+      {
+        "type": "purpose",
+        "q": "Why does the writer mention tax credit certificates in the final paragraph?",
+        "opts": [
+          "To explain how employees can make sure the new measures are applied correctly to their pay.",
+          "To argue that the tax changes will benefit employers more than workers.",
+          "To show that the Workplace Relations Commission sets the minimum wage.",
+          "To warn that the tax credits will be cut later in 2027."
+        ],
+        "a": 0,
+        "exp": "The writer notes that \"the full benefit of these measures is contingent upon accurate payroll records, and employees are therefore advised to examine their tax credit certificates in January\"."
+      }
     ],
-    "a": 1,
-    "exp": "The passage says the minimum wage \"will rise from €14.15 to €14.94 per hour on 1 January\" and that this is \"one element of a substantial package of remuneration and taxation measures that will take effect at the commencement of 2027\"."
-   },
-   {
-    "type": "infer",
-    "q": "What can be inferred about a full-time minimum wage earner's USC from 1 January?",
-    "opts": [
-     "They will pay the higher USC rate on most of their income.",
-     "They will no longer pay any USC at all.",
-     "Their USC will be paid by their employer instead.",
-     "Their earnings will still fall within the 2% band."
+    "2026-12-27-2": [
+      {
+        "type": "main",
+        "q": "What is the main idea of the passage?",
+        "opts": [
+          "The HSE has returned €780 million to the Government after cutting staff.",
+          "The HSE board has rehired its chief executive after an internal audit.",
+          "The Government plans an independent external review of the HSE after it overspent by almost €1 billion.",
+          "The Department of Health has finished its review of HSE governance."
+        ],
+        "a": 2,
+        "exp": "The passage opens: \"The Government intends to commission an independent external review of governance and financial arrangements within the health service, following a budget overrun of almost €1 billion\"."
+      },
+      {
+        "type": "infer",
+        "q": "What can be inferred about the external review's timing?",
+        "opts": [
+          "It is unlikely to begin before early 2027, as its terms of reference and a tender are still needed.",
+          "It has already started and will report before Christmas.",
+          "It will be finished before the internal audit begins.",
+          "It was completed by the Department of Health in the autumn."
+        ],
+        "a": 0,
+        "exp": "The minister says \"the terms of reference are still under consideration. Their finalisation is expected early in 2027, after which a tender process will follow\"."
+      },
+      {
+        "type": "tone",
+        "q": "How would you describe the Government's attitude towards the HSE as reported in the passage?",
+        "opts": [
+          "Indifferent and unconcerned.",
+          "Grateful and supportive.",
+          "Uncertain and apologetic.",
+          "Critical and increasingly controlling."
+        ],
+        "a": 3,
+        "exp": "Relations \"deteriorated considerably\", the minister called the overspend \"'completely unacceptable'\", and spending powers were \"withdrawn\" while staff approval was \"transferred to civil servants in the Department of Health\"."
+      }
     ],
-    "a": 3,
-    "exp": "The 2% band \"will also be extended to €30,300, which ensures that a full-time minimum wage earner remains marginally below the higher rate\"."
-   },
-   {
-    "type": "purpose",
-    "q": "Why does the writer mention tax credit certificates in the final paragraph?",
-    "opts": [
-     "To explain how employees can make sure the new measures are applied correctly to their pay.",
-     "To argue that the tax changes will benefit employers more than workers.",
-     "To show that the Workplace Relations Commission sets the minimum wage.",
-     "To warn that the tax credits will be cut later in 2027."
+    "2026-12-27-3": [
+      {
+        "type": "main",
+        "q": "What is the main idea of the passage?",
+        "opts": [
+          "The asylum appeals tribunal IPAT has lost over 70% of the High Court judicial reviews brought against it.",
+          "The High Court has taken over all asylum appeals from IPAT.",
+          "The International Protection Office accepts most asylum applications.",
+          "Judicial reviews of asylum decisions now receive full legal aid."
+        ],
+        "a": 0,
+        "exp": "The passage states that IPAT \"has lost more than 70% of its cases in the High Court\", and later that of 884 concluded cases a fresh hearing was ordered in 626, \"equivalent to 71%\"."
+      },
+      {
+        "type": "infer",
+        "q": "What can be inferred from the fact that judicial reviews are not eligible for legal aid?",
+        "opts": [
+          "Most applicants represent themselves in the High Court.",
+          "IPAT wins most of the cases it chooses to contest.",
+          "Weak cases are less likely to reach the High Court, which helps explain the high success rate.",
+          "The High Court can examine the merits of asylum decisions."
+        ],
+        "a": 2,
+        "exp": "Because there is no legal aid, \"lawyers generally operate on a no-win, no-fee basis and pursue only substantial cases\", which legal sources say partly explains the outcome."
+      },
+      {
+        "type": "purpose",
+        "q": "Why does the writer mention that IPAT contested only 69 of the cases it lost?",
+        "opts": [
+          "To show that IPAT won most of its contested cases.",
+          "To suggest that many of IPAT's losses were cases it chose to concede rather than defend.",
+          "To prove that the High Court treats IPAT unfairly.",
+          "To explain why IPAT stopped taking new cases in June."
+        ],
+        "a": 1,
+        "exp": "The passage says IPAT \"contested merely 69 of the cases that it lost, conceding the remainder\", and IPAT says \"it settles cases in which an incorrect legal test was applied\"."
+      }
     ],
-    "a": 0,
-    "exp": "The writer notes that \"the full benefit of these measures is contingent upon accurate payroll records, and employees are therefore advised to examine their tax credit certificates in January\"."
-   }
-  ],
-  "2026-12-27-2": [
-   {
-    "type": "main",
-    "q": "What is the main idea of the passage?",
-    "opts": [
-     "The HSE has returned €780 million to the Government after cutting staff.",
-     "The HSE board has rehired its chief executive after an internal audit.",
-     "The Government plans an independent external review of the HSE after it overspent by almost €1 billion.",
-     "The Department of Health has finished its review of HSE governance."
+    "2026-12-27-4": [
+      {
+        "type": "main",
+        "q": "What is the main idea of the passage?",
+        "opts": [
+          "Heavy rain is expected across Ireland on Christmas Day.",
+          "Dublin Airport recorded the highest temperature in Europe this year.",
+          "Ireland will stay unusually mild until the end of January.",
+          "Ireland had its warmest Christmas Day on record, but colder weather is on the way."
+        ],
+        "a": 3,
+        "exp": "The passage reports \"its warmest Christmas Day on record\" with 15.3 degrees, then says the mild weather is \"anticipated to be relatively brief\" as temperatures \"decline substantially\"."
+      },
+      {
+        "type": "infer",
+        "q": "What can be inferred about the 15.3-degree reading at Phoenix Park?",
+        "opts": [
+          "It was recorded at Casement Aerodrome.",
+          "It is not yet final and could be revised slightly upwards.",
+          "It was lower than the reading at Dublin Airport.",
+          "It has been rejected by Met Éireann."
+        ],
+        "a": 1,
+        "exp": "The maximum is described as \"provisional\", and \"the temperature at this station may have reached 15.4 degrees\"."
+      },
+      {
+        "type": "tone",
+        "q": "What is the tone of the passage?",
+        "opts": [
+          "Alarmed and urgent.",
+          "Humorous and light-hearted.",
+          "Factual and informative.",
+          "Critical and sarcastic."
+        ],
+        "a": 2,
+        "exp": "The passage reports measurements and forecasts neutrally, e.g. \"Met Éireann registering a provisional maximum temperature of 15.3 degrees\" and \"maximum temperatures of merely 3 to 7 degrees\"."
+      }
     ],
-    "a": 2,
-    "exp": "The passage opens: \"The Government intends to commission an independent external review of governance and financial arrangements within the health service, following a budget overrun of almost €1 billion\"."
-   },
-   {
-    "type": "infer",
-    "q": "What can be inferred about the external review's timing?",
-    "opts": [
-     "It is unlikely to begin before early 2027, as its terms of reference and a tender are still needed.",
-     "It has already started and will report before Christmas.",
-     "It will be finished before the internal audit begins.",
-     "It was completed by the Department of Health in the autumn."
+    "2026-12-27-world": [
+      {
+        "type": "main",
+        "q": "What is the main idea of the passage?",
+        "opts": [
+          "Iran has sent troops to protect the US embassy in Baghdad.",
+          "Iraq put its forces on the highest alert after threats from the armed group Kataib Hezbollah.",
+          "Kataib Hezbollah has agreed to leave Jurf al-Sakhar and disarm.",
+          "The United States has removed Kataib Hezbollah from its list of terrorist groups."
+        ],
+        "a": 1,
+        "exp": "The passage opens: \"Iraq placed its security and military forces on the highest level of alert throughout the country on Saturday ... amid escalating tensions with a prominent armed faction\"."
+      },
+      {
+        "type": "infer",
+        "q": "What can be inferred about Kataib Hezbollah's warning to residents near the US embassy?",
+        "opts": [
+          "It suggested the group wanted to protect the embassy from attack.",
+          "It was ordered by the Iraqi Prime Minister.",
+          "It was a response to a request from Iran's foreign minister.",
+          "It implied the group might target the embassy area."
+        ],
+        "a": 3,
+        "exp": "The group \"instructed residents in the vicinity of the US embassy in Baghdad to relocate at least 250 metres away\", which, together with the government raising its alert in response, points to a possible attack there."
+      },
+      {
+        "type": "tone",
+        "q": "How does the passage present the allegation that Kataib Hezbollah smuggled oil?",
+        "opts": [
+          "As a disputed claim, noting that the group denies it.",
+          "As a proven fact confirmed by the courts.",
+          "As a rumour the government has dismissed.",
+          "As an accusation made by Iran."
+        ],
+        "a": 0,
+        "exp": "The writer says Jurf al-Sakhar is \"where the government alleges that the group conducted oil smuggling, an allegation which it denies\"."
+      }
     ],
-    "a": 0,
-    "exp": "The minister says \"the terms of reference are still under consideration. Their finalisation is expected early in 2027, after which a tender process will follow\"."
-   },
-   {
-    "type": "tone",
-    "q": "How would you describe the Government's attitude towards the HSE as reported in the passage?",
-    "opts": [
-     "Indifferent and unconcerned.",
-     "Grateful and supportive.",
-     "Uncertain and apologetic.",
-     "Critical and increasingly controlling."
+    "2026-12-27-tw-1": [
+      {
+        "type": "main",
+        "q": "What is the passage mainly about?",
+        "opts": [
+          "A plan to replace Taiwan's standing committees with a single budget office",
+          "Delays in reviewing Taiwan's 2027 budget and the consequences for new spending",
+          "Reasons why Taiwan has decided to start its fiscal year in February",
+          "A vote to cancel the government's 2026 budget"
+        ],
+        "a": 1,
+        "exp": "Only half of the standing committees have finished their initial review. The passage explains why the remaining steps take time and what a delay means for new spending and programmes."
+      },
+      {
+        "type": "infer",
+        "q": "Why would completion of all committee reviews still leave work to do?",
+        "opts": [
+          "The executive must submit a different budget to each committee.",
+          "Agencies must first spend the money already approved for new programmes.",
+          "The full legislature must still deal with proposed cuts and spending freezes.",
+          "Every policy in the budget must first be tested by local governments."
+        ],
+        "a": 2,
+        "exp": "The second paragraph says committees' proposed cuts and freezes are not final and still need to be negotiated in the full chamber."
+      },
+      {
+        "type": "purpose",
+        "q": "Why does the writer contrast routine operations with new programmes?",
+        "opts": [
+          "To explain which activities can continue and which are generally held back while the budget is pending",
+          "To suggest that the budget delay makes all public services stop",
+          "To show that new programmes are allowed to start ahead of routine operations",
+          "To argue that existing services are more expensive than new ones"
+        ],
+        "a": 0,
+        "exp": "The passage says agencies can generally maintain routine operations while new spending and programmes are generally held back. The contrast shows the practical effect of the delay."
+      }
     ],
-    "a": 3,
-    "exp": "Relations \"deteriorated considerably\", the minister called the overspend \"'completely unacceptable'\", and spending powers were \"withdrawn\" while staff approval was \"transferred to civil servants in the Department of Health\"."
-   }
-  ],
-  "2026-12-27-3": [
-   {
-    "type": "main",
-    "q": "What is the main idea of the passage?",
-    "opts": [
-     "The asylum appeals tribunal IPAT has lost over 70% of the High Court judicial reviews brought against it.",
-     "The High Court has taken over all asylum appeals from IPAT.",
-     "The International Protection Office accepts most asylum applications.",
-     "Judicial reviews of asylum decisions now receive full legal aid."
-    ],
-    "a": 0,
-    "exp": "The passage states that IPAT \"has lost more than 70% of its cases in the High Court\", and later that of 884 concluded cases a fresh hearing was ordered in 626, \"equivalent to 71%\"."
-   },
-   {
-    "type": "infer",
-    "q": "What can be inferred from the fact that judicial reviews are not eligible for legal aid?",
-    "opts": [
-     "Most applicants represent themselves in the High Court.",
-     "IPAT wins most of the cases it chooses to contest.",
-     "Weak cases are less likely to reach the High Court, which helps explain the high success rate.",
-     "The High Court can examine the merits of asylum decisions."
-    ],
-    "a": 2,
-    "exp": "Because there is no legal aid, \"lawyers generally operate on a no-win, no-fee basis and pursue only substantial cases\", which legal sources say partly explains the outcome."
-   },
-   {
-    "type": "purpose",
-    "q": "Why does the writer mention that IPAT contested only 69 of the cases it lost?",
-    "opts": [
-     "To show that IPAT won most of its contested cases.",
-     "To suggest that many of IPAT's losses were cases it chose to concede rather than defend.",
-     "To prove that the High Court treats IPAT unfairly.",
-     "To explain why IPAT stopped taking new cases in June."
-    ],
-    "a": 1,
-    "exp": "The passage says IPAT \"contested merely 69 of the cases that it lost, conceding the remainder\", and IPAT says \"it settles cases in which an incorrect legal test was applied\"."
-   }
-  ],
-  "2026-12-27-4": [
-   {
-    "type": "main",
-    "q": "What is the main idea of the passage?",
-    "opts": [
-     "Heavy rain is expected across Ireland on Christmas Day.",
-     "Dublin Airport recorded the highest temperature in Europe this year.",
-     "Ireland will stay unusually mild until the end of January.",
-     "Ireland had its warmest Christmas Day on record, but colder weather is on the way."
-    ],
-    "a": 3,
-    "exp": "The passage reports \"its warmest Christmas Day on record\" with 15.3 degrees, then says the mild weather is \"anticipated to be relatively brief\" as temperatures \"decline substantially\"."
-   },
-   {
-    "type": "infer",
-    "q": "What can be inferred about the 15.3-degree reading at Phoenix Park?",
-    "opts": [
-     "It was recorded at Casement Aerodrome.",
-     "It is not yet final and could be revised slightly upwards.",
-     "It was lower than the reading at Dublin Airport.",
-     "It has been rejected by Met Éireann."
-    ],
-    "a": 1,
-    "exp": "The maximum is described as \"provisional\", and \"the temperature at this station may have reached 15.4 degrees\"."
-   },
-   {
-    "type": "tone",
-    "q": "What is the tone of the passage?",
-    "opts": [
-     "Alarmed and urgent.",
-     "Humorous and light-hearted.",
-     "Factual and informative.",
-     "Critical and sarcastic."
-    ],
-    "a": 2,
-    "exp": "The passage reports measurements and forecasts neutrally, e.g. \"Met Éireann registering a provisional maximum temperature of 15.3 degrees\" and \"maximum temperatures of merely 3 to 7 degrees\"."
-   }
-  ],
-  "2026-12-27-world": [
-   {
-    "type": "main",
-    "q": "What is the main idea of the passage?",
-    "opts": [
-     "Iran has sent troops to protect the US embassy in Baghdad.",
-     "Iraq put its forces on the highest alert after threats from the armed group Kataib Hezbollah.",
-     "Kataib Hezbollah has agreed to leave Jurf al-Sakhar and disarm.",
-     "The United States has removed Kataib Hezbollah from its list of terrorist groups."
-    ],
-    "a": 1,
-    "exp": "The passage opens: \"Iraq placed its security and military forces on the highest level of alert throughout the country on Saturday ... amid escalating tensions with a prominent armed faction\"."
-   },
-   {
-    "type": "infer",
-    "q": "What can be inferred about Kataib Hezbollah's warning to residents near the US embassy?",
-    "opts": [
-     "It suggested the group wanted to protect the embassy from attack.",
-     "It was ordered by the Iraqi Prime Minister.",
-     "It was a response to a request from Iran's foreign minister.",
-     "It implied the group might target the embassy area."
-    ],
-    "a": 3,
-    "exp": "The group \"instructed residents in the vicinity of the US embassy in Baghdad to relocate at least 250 metres away\", which, together with the government raising its alert in response, points to a possible attack there."
-   },
-   {
-    "type": "tone",
-    "q": "How does the passage present the allegation that Kataib Hezbollah smuggled oil?",
-    "opts": [
-     "As a disputed claim, noting that the group denies it.",
-     "As a proven fact confirmed by the courts.",
-     "As a rumour the government has dismissed.",
-     "As an accusation made by Iran."
-    ],
-    "a": 0,
-    "exp": "The writer says Jurf al-Sakhar is \"where the government alleges that the group conducted oil smuggling, an allegation which it denies\"."
-   }
-  ]
- }
+    "2026-12-27-tw-2": [
+      {
+        "type": "main",
+        "q": "What is the passage mainly about?",
+        "opts": [
+          "A new weight-loss injection that Taiwan has just approved",
+          "A decision to end monitoring of all diabetes treatments in Taiwan",
+          "A Taiwanese safety review into possible vision problems associated with certain injections",
+          "A compensation decision that resolved every reported eye problem"
+        ],
+        "a": 2,
+        "exp": "The opening describes a safety re-evaluation. The following paragraphs explain its scope, describe suspected eye-related reports and outline possible regulatory responses."
+      },
+      {
+        "type": "infer",
+        "q": "Why does the passage say that the cause of the reported vision loss is difficult to establish?",
+        "opts": [
+          "The patient was taking other medication at the same time.",
+          "The review had excluded the drug the patient was using.",
+          "The patient reported the incident before using the drug.",
+          "Regulators had already ruled out all other risk factors."
+        ],
+        "a": 0,
+        "exp": "The discussion of the reported case notes that the patient was taking other medicines at the same time, making it difficult to establish what caused the vision loss."
+      },
+      {
+        "type": "purpose",
+        "q": "Why does the writer mention obesity, hypertension and sleep apnoea?",
+        "opts": [
+          "To list the symptoms that define NAION",
+          "To explain how the agency sets a drug's price",
+          "To show that the review has already confirmed a single cause",
+          "To show why the reported eye condition cannot automatically be attributed to the drugs"
+        ],
+        "a": 3,
+        "exp": "The passage identifies these conditions as risk factors and notes that the studies disagree. The list helps explain why suspected reports do not establish that the drugs caused the condition."
+      }
+    ]
+  }
 }
