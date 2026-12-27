@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-27",
+ "article": "2026-12-27",
+ "region": "IE",
+ "hosts": ["niamh", "javier"],
+ "title": "HOW MUCH MORE PAY?",
+ "titleZh": "一月起薪水和稅有什麼變？",
+ "summaryZh": "1月1日起愛爾蘭最低工資從每小時14.15調到14.94歐元，所得稅級距放寬、稅額抵減提高，大多數勞工少繳一點稅。",
+ "lines": [
+  {"who": "A", "scene": 0, "en": "From January first, Ireland's minimum wage goes up to fourteen euro ninety-four an hour.",
+   "zh": "從1月1日起，愛爾蘭的最低工資調到每小時14.94歐元。", "key": ["minimum", "wage", "ninety-four"]},
+  {"who": "B", "scene": 1, "en": "How much is it now?", "zh": "現在是多少？", "key": ["now"]},
+  {"who": "A", "scene": 1, "en": "Fourteen fifteen. That's seventy-nine cent more.",
+   "zh": "14.15歐元，多了79分。", "key": ["seventy-nine", "cent"]},
+  {"who": "B", "scene": 2, "en": "What does that mean for a full week?", "zh": "那一整週算起來呢？", "key": ["week"]},
+  {"who": "A", "scene": 2, "en": "Working thirty-nine hours, you get about thirty-one euro more each week, before tax.",
+   "zh": "每週工作39小時，稅前每週多拿大約31歐元。", "key": ["thirty-one", "before", "tax"]},
+  {"who": "B", "scene": 3, "en": "Is this for everyone?", "zh": "每個人都適用嗎？", "key": ["everyone"]},
+  {"who": "A", "scene": 3, "en": "It's for workers aged twenty and over. Younger workers get a smaller share.",
+   "zh": "適用20歲以上的勞工，更年輕的人領比較少的比例。", "key": ["twenty", "smaller", "share"]},
+  {"who": "B", "scene": 4, "en": "And taxes?", "zh": "那稅呢？", "key": ["taxes"]},
+  {"who": "A", "scene": 4, "en": "Single people pay the higher forty percent rate only above forty-six thousand five hundred euro. Tax credits go up too, so most workers pay less.",
+   "zh": "單身者收入超過46,500歐元的部分才繳40%的高稅率，稅額抵減也提高，大多數人會少繳稅。", "key": ["forty", "percent", "credits"]},
+  {"who": "B", "scene": 5, "en": "So what should I do next?", "zh": "那我接下來該做什麼？", "key": ["next"]},
+  {"who": "A", "scene": 5, "en": "Check your pay and tax credits in January. If something is wrong, talk to your boss first.",
+   "zh": "一月檢查你的薪水和稅額抵減，如果有錯，先和老闆談。", "key": ["Check", "boss"]}
+ ],
+ "scenes": [
+  {"t": "price", "icon": "euro", "amount": "€14.94", "unit": "/hour", "note": "1月1日起最低工資", "at": "minimum"},
+  {"t": "trend", "from": "€14.15", "to": "€14.94", "fromLabel": "NOW", "toLabel": "JAN 1", "dir": "up", "at": "Fourteen"},
+  {"t": "number", "icon": "briefcase", "value": "+€31", "label": "MORE A WEEK (39 HOURS)", "at": "thirty-one"},
+  {"t": "versus", "left": {"icon": "person", "label": "20+: FULL RATE"}, "right": {"icon": "people", "label": "UNDER 20: SMALLER SHARE"}, "at": "twenty"},
+  {"t": "compare", "items": [{"label": "2026", "value": 44000, "text": "€44,000"}, {"label": "2027", "value": 46500, "text": "€46,500"}], "highlight": 1, "at": "forty-six"},
+  {"t": "list", "items": [
+    {"icon": "check", "text": "CHECK YOUR PAY", "at": "pay"},
+    {"icon": "key", "text": "CHECK TAX CREDITS", "at": "credits"},
+    {"icon": "person", "text": "TALK TO YOUR BOSS", "at": "boss"}], "at": "Check"}
+ ],
+ "vocab": [["minimum wage", "最低工資"], ["before tax", "稅前"], ["tax credit", "稅額抵減"], ["tax rate", "稅率"]]
+}
