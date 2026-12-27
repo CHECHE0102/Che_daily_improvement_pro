@@ -17,6 +17,6 @@ Paths are files on the main branch of GitHub repo CHECHE0102/Che_daily_improveme
 - 2026-12-27-tw-2 (region TW, 健康): Taiwan Reviews Safety of Weight-Loss Injections Over Rare Eye Damage Risk
   - review/2026-12-27/2026-12-27-tw-2.md
 
-## WORDS job: 151 new glossary entries today, in 2 part(s)
+## WORDS job: 162 new glossary entries today, in 2 part(s)
 - review/2026-12-27/words-new-1.md
 - review/2026-12-27/words-new-2.md

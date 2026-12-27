@@ -40,16 +40,16 @@ A2 P2 S3: A person who works 39 hours a week will get about €31 more each week
     zh: 每週工作39小時的人，稅前每週大約多拿31歐元。
 A2 P3 S1: Taxes are changing too.
     zh: 稅也有變動。
-A2 P3 S2: People will pay the higher tax rate of 40% only on money over €46,500 a year.
-    zh: 人們只有在年收入超過46,500歐元的部分，才要繳40%的較高稅率。
+A2 P3 S2: Single people will pay the higher tax rate of 40% only on money over €46,500 a year.
+    zh: 單身人士只有在年收入超過46,500歐元的部分，才要繳40%的較高稅率。
 A2 P3 S3: Before, it started at €44,000.
     zh: 以前是從44,000歐元開始。
 A2 P4 S1: Some tax credits will also go up.
     zh: 一些稅額抵減也會提高。
 A2 P4 S2: Most workers will pay a little less tax.
     zh: 大多數勞工會少繳一點稅。
-A2 P4 S3: The Government says families who care for someone at home will get €100 more.
-    zh: 政府說，在家照顧家人的家庭會多得100歐元。
+A2 P4 S3: The Government says some families with a carer at home will pay up to €100 less tax.
+    zh: 政府說，有人在家照顧家人的部分家庭，最多可少繳100歐元的稅。
 A2 P5 S1: Workers should check their pay in January.
     zh: 勞工應該在1月檢查自己的薪資。
 A2 P5 S2: If the pay is wrong, they should talk to their boss first.
@@ -94,14 +94,14 @@ B2 P2 S1: The increase was recommended by the Low Pay Commission in July and con
     zh: 這次調漲由低薪委員會在7月建議，並在10月的預算案中確認。
 B2 P2 S2: It applies to employees aged 20 and over, while younger workers continue to receive fixed shares of the adult rate.
     zh: 它適用於20歲以上的員工，而更年輕的勞工則繼續領取成人費率的固定比例。
-B2 P2 S3: Someone working a 39-hour week will earn €582.66 before deductions, about €31 more than at present.
-    zh: 每週工作39小時的人扣款前可賺582.66歐元，比目前多約31歐元。
+B2 P2 S3: Someone on the adult minimum wage working a 39-hour week will earn €582.66 before deductions, about €31 more than at present.
+    zh: 領成人最低工資、每週工作39小時的人扣款前可賺582.66歐元，比目前多約31歐元。
 B2 P3 S1: Income tax bands are also being widened.
     zh: 所得稅級距也在放寬。
 B2 P3 S2: Single people will not pay the higher 40% rate until their income passes €46,500, compared with €44,000 this year, while the threshold for one-earner married couples rises to €55,500.
     zh: 單身者的收入要超過46,500歐元才繳40%的較高稅率，今年是44,000歐元；單薪已婚夫妻的門檻則提高到55,500歐元。
-B2 P4 S1: The personal, employee and earned income tax credits each increase by €125 to €2,125.
-    zh: 個人、受雇者和勞動所得稅額抵減各增加125歐元，達到2,125歐元。
+B2 P4 S1: The personal tax credit for single people and the employee and earned income tax credits each increase by €125 to €2,125.
+    zh: 單身者的個人稅額抵減，以及受雇者和勞動所得稅額抵減各增加125歐元，達到2,125歐元。
 B2 P4 S2: In a statement on 26 December, Tánaiste and Minister for Finance Simon Harris highlighted a €100 rise in the Home Carer Tax Credit, which will be worth up to €2,050.
     zh: 副總理兼財政部長賽門．哈里斯在12月26日的聲明中，特別提到居家照顧者稅額抵減增加100歐元，最高可達2,050歐元。
 B2 P5 S1: The 2% band of the Universal Social Charge will extend to €30,300, which means a full-time minimum wage worker should stay just inside it.
@@ -119,7 +119,7 @@ C1 P1 S1: Ireland's statutory minimum wage is set to climb from €14.15 to €1
 C1 P1 S2: The increase forms part of a broader suite of pay and taxation measures that come into force as 2027 begins.
     zh: 這次調漲是2027年開始時生效的一系列更廣泛薪資與稅務措施的一部分。
 C1 P2 S1: The figure was put forward by the Low Pay Commission last summer and subsequently ratified in the October Budget.
-    zh: 這個數字由低薪委員會在去年夏天提出，隨後在10月的預算案中獲得批准。
+    zh: 這個數字由低薪委員會在今年夏天提出，隨後在10月的預算案中獲得批准。
 C1 P2 S2: It covers employees aged 20 and upwards, with younger workers still entitled to fixed proportions of the adult rate.
     zh: 它涵蓋20歲及以上的員工，更年輕的勞工仍有權領取成人費率的固定比例。
 C1 P2 S3: A full-time employee on a 39-hour week will gross €582.66, roughly €31 more than they currently earn.
@@ -128,8 +128,8 @@ C1 P3 S1: Meanwhile, income tax bands are being broadened.
     zh: 同時，所得稅級距也在擴大。
 C1 P3 S2: Single earners will not be liable for the 40% rate until their income exceeds €46,500, up from €44,000, while the ceiling for single-income married couples climbs to €55,500.
     zh: 單身收入者要等收入超過46,500歐元（原為44,000歐元）才需繳40%稅率，而單薪已婚夫妻的上限則升至55,500歐元。
-C1 P4 S1: Each of the personal, employee and earned income tax credits rises by €125 to €2,125.
-    zh: 個人、受雇者和勞動所得稅額抵減各增加125歐元，達2,125歐元。
+C1 P4 S1: The personal tax credit for single earners, along with the employee and earned income tax credits, rises by €125 to €2,125 in each case.
+    zh: 單身者的個人稅額抵減，以及受雇者和勞動所得稅額抵減，各增加125歐元，達2,125歐元。
 C1 P4 S2: On 26 December, Tánaiste and Minister for Finance Simon Harris drew attention to a €100 boost to the Home Carer Tax Credit, which will be worth up to €2,050.
     zh: 12月26日，副總理兼財政部長賽門．哈里斯提醒大家注意居家照顧者稅額抵減提高100歐元，最高可達2,050歐元。
 C1 P5 S1: In addition, the 2% band of the Universal Social Charge will be extended to €30,300, ensuring that a full-time minimum wage earner remains marginally within it.
@@ -156,8 +156,8 @@ IELTS P3 S1: Concurrently, income tax bands are being widened.
     zh: 與此同時，所得稅級距也在放寬。
 IELTS P3 S2: Single taxpayers will not become liable for the 40% rate until their income exceeds €46,500, compared with €44,000 at present, while the equivalent threshold for married couples with a single income will increase to €55,500.
     zh: 單身納稅人要等收入超過46,500歐元才需繳40%稅率，目前為44,000歐元；單薪已婚夫妻的相應門檻將提高到55,500歐元。
-IELTS P4 S1: Furthermore, the personal, employee and earned income tax credits will each be raised by €125 to €2,125.
-    zh: 此外，個人、受雇者和勞動所得稅額抵減將各提高125歐元，達2,125歐元。
+IELTS P4 S1: Furthermore, the personal tax credit for single taxpayers and the employee and earned income tax credits will each be raised by €125 to €2,125.
+    zh: 此外，單身者的個人稅額抵減，以及受雇者和勞動所得稅額抵減將各提高125歐元，達2,125歐元。
 IELTS P4 S2: On 26 December, Tánaiste and Minister for Finance Simon Harris emphasised that the Home Carer Tax Credit would increase by €100, to a maximum of €2,050.
     zh: 12月26日，副總理兼財政部長賽門．哈里斯強調，居家照顧者稅額抵減將增加100歐元，最高達2,050歐元。
 IELTS P5 S1: The 2% band of the Universal Social Charge will also be extended to €30,300, which ensures that a full-time minimum wage earner remains marginally below the higher rate.
@@ -219,8 +219,8 @@ A2 P2 S1: The Government is not happy.
     zh: 政府並不滿意。
 A2 P2 S2: It will pay outside experts to check how the HSE is run and how it spends money.
     zh: 政府將付費請外部專家檢查HSE如何運作、如何花錢。
-A2 P3 S1: Last month, ministers gave the HSE an extra €780 million.
-    zh: 上個月，部長們額外撥給HSE 7.8億歐元。
+A2 P3 S1: Last month, ministers agreed to give the HSE an extra €780 million.
+    zh: 上個月，部長們同意額外撥給HSE 7.8億歐元。
 A2 P3 S2: In September, the Government took some spending powers away from four HSE regions.
     zh: 9月時，政府收回了HSE四個地區的部分支出權。
 A2 P3 S3: It also made it harder to hire new staff.
@@ -821,7 +821,7 @@ file: articles/2026-12-27-tw-2.json
 Taiwan Reviews Safety of Weight-Loss Injections Over Rare Eye Damage Risk
 
 ## summaries
-- summaryEn: Taiwan's drug agency is re-checking 42 licences for GLP-1 weight-loss and diabetes injections after reports of rare optic nerve damage.
+- summaryEn: Taiwan's drug agency is re-checking 42 licences for GLP-1 weight-loss and diabetes drugs after reports of possible optic nerve damage.
 - summaryZh: 瘦瘦針恐傷視神經，食藥署啟動42張藥證安全再評估，明年3月完成
 - summaryJa: 痩せ薬注射に視神経障害の恐れ。台湾食薬署が42の許可証で安全性再評価を開始、来年3月までに結論。
 - summaryKo: 비만 주사 시신경 손상 우려… 대만 식약서, 42개 허가 안전성 재평가 착수, 내년 3월 완료.
@@ -844,8 +844,8 @@ A2 P2 S1: Taiwan's Food and Drug Administration (TFDA) will look again at 42 dru
     zh: 台灣食藥署將重新檢視42張藥證。
 A2 P2 S2: They cover five kinds of medicine, including semaglutide and tirzepatide.
     zh: 它們涵蓋五種藥物，包括司美格魯肽和替爾泊肽。
-A2 P3 S1: Doctors in Taiwan reported 14 eye problems after people used these drugs.
-    zh: 台灣的醫師通報了14起民眾用藥後出現的眼睛問題。
+A2 P3 S1: Taiwan had 14 reports of possible eye problems in people who used two of these drugs.
+    zh: 台灣接獲14件民眾使用其中兩種藥物後疑似出現眼睛問題的通報。
 A2 P3 S2: One person had a rare problem with a nerve in the eye and lost sight in one eye.
     zh: 有一個人眼睛裡的神經出現罕見問題，一隻眼睛失明了。
 A2 P3 S3: In the United States, the drug agency also gave a warning in November.
@@ -882,16 +882,16 @@ B1 P5 S3: The TFDA advises users to see their doctor quickly if they notice any 
     zh: 食藥署建議使用者若發現視力有任何變化，應盡快就醫。
 
 ## level B2
-B2 P1 S1: Taiwan's Food and Drug Administration (TFDA) has launched a safety re-evaluation of the GLP-1 injections widely used for weight loss and diabetes, following concerns that they may damage the optic nerve.
-    zh: 台灣食品藥物管理署已啟動廣泛用於減重和糖尿病的GLP-1針劑的安全性再評估，原因是外界擔心這類藥物可能損害視神經。
+B2 P1 S1: Taiwan's Food and Drug Administration (TFDA) has launched a safety re-evaluation of the GLP-1 drugs widely used for weight loss and diabetes, following concerns that they may damage the optic nerve.
+    zh: 台灣食品藥物管理署已啟動廣泛用於減重和糖尿病的GLP-1藥物的安全性再評估，原因是外界擔心這類藥物可能損害視神經。
 B2 P2 S1: The review covers 42 drug licences across five active ingredients: dulaglutide, liraglutide, lixisenatide, semaglutide and tirzepatide.
     zh: 審查涵蓋五種有效成分的42張藥證：度拉糖肽、利拉魯肽、利司那肽、司美格魯肽和替爾泊肽。
 B2 P2 S2: Semaglutide, sold under brand names such as Ozempic, and tirzepatide have become especially popular among people trying to lose weight.
     zh: 以Ozempic等品牌名稱販售的司美格魯肽，以及替爾泊肽，在想減重的人之間特別受歡迎。
 B2 P3 S1: As of December 23, Taiwan had recorded 14 suspected eye-related side effects linked to semaglutide or tirzepatide.
     zh: 截至12月23日，台灣已記錄14件疑似與司美格魯肽或替爾泊肽有關的眼部副作用。
-B2 P3 S2: One was a case of NAION, a rare condition sometimes described as a stroke of the eye, in which a patient using Ozempic for obesity lost vision in the right eye.
-    zh: 其中一件是NAION，這是一種有時被形容為「眼中風」的罕見疾病，一名因肥胖使用Ozempic的病患右眼喪失視力。
+B2 P3 S2: One was a suspected case of NAION, a rare condition sometimes described as a stroke of the eye, in which a patient using Ozempic for obesity lost vision in the right eye.
+    zh: 其中一件是疑似NAION，這是一種有時被形容為「眼中風」的罕見疾病，一名因肥胖使用Ozempic的病患右眼喪失視力。
 B2 P3 S3: A compensation committee discussed the case on December 10 but reached no decision, because the patient was also taking other medicines.
     zh: 藥害救濟審議委員會在12月10日討論了此案，但因病患同時服用其他藥物而未做出決定。
 B2 P4 S1: The move follows a safety notice issued by the US Food and Drug Administration on November 9, which required every GLP-1 drug to carry information about the risk.
@@ -914,8 +914,8 @@ C1 P2 S2: Semaglutide, marketed as Ozempic among other brands, and tirzepatide h
     zh: 以Ozempic等品牌行銷的司美格魯肽，以及替爾泊肽，在想減重的人當中特別搶手。
 C1 P3 S1: By December 23, regulators had logged 14 suspected ocular adverse reactions associated with semaglutide or tirzepatide.
     zh: 截至12月23日，主管機關已登錄14件疑似與司美格魯肽或替爾泊肽相關的眼部不良反應。
-C1 P3 S2: Among them was a case of NAION, an uncommon condition often likened to a stroke in the eye, which left a patient taking Ozempic for obesity blind in the right eye.
-    zh: 其中包括一件NAION病例，這種少見疾病常被比喻為眼睛中風，導致一名因肥胖使用Ozempic的病患右眼失明。
+C1 P3 S2: Among them was a suspected case of NAION, an uncommon condition often likened to a stroke in the eye, which left a patient taking Ozempic for obesity blind in the right eye.
+    zh: 其中包括一件疑似NAION病例，這種少見疾病常被比喻為眼睛中風，導致一名因肥胖使用Ozempic的病患右眼失明。
 C1 P3 S3: A drug-injury relief committee deliberated on the case on December 10 but deferred a ruling, citing the patient's concurrent medication.
     zh: 藥害救濟審議委員會於12月10日審議此案，但以病患同時併用其他藥物為由暫緩裁定。
 C1 P4 S1: The re-evaluation comes after the US Food and Drug Administration issued a safety communication on November 9 obliging all GLP-1 products to disclose the risk.
@@ -939,7 +939,7 @@ IELTS P2 S2: Both have surged in popularity beyond their original purpose of man
 IELTS P3 S1: Domestic surveillance data underpin the decision.
     zh: 國內的監測數據是這項決定的基礎。
 IELTS P3 S2: As of December 23, 14 suspected ocular adverse events linked to these two drugs had been reported, including one instance of NAION, a rare form of optic nerve damage, in which an Ozempic user being treated for obesity lost sight in one eye.
-    zh: 截至12月23日，已有14件疑似與這兩種藥物相關的眼部不良事件通報，其中包括一件NAION，這是一種罕見的視神經損傷，一名因肥胖接受治療的Ozempic使用者因此一眼失明。
+    zh: 截至12月23日，已有14件疑似與這兩種藥物相關的眼部不良事件通報，其中包括一件NAION，這是一種罕見的視神經損傷，一名因肥胖接受治療的Ozempic使用者一眼失明。
 IELTS P3 S3: Establishing causation remains difficult, however, as the patient was simultaneously taking other medication.
     zh: 然而，由於該病患同時服用其他藥物，因果關係仍難以確立。
 IELTS P4 S1: Taiwan's action mirrors that of the US Food and Drug Administration, which on November 9 mandated risk warnings across the entire drug class.
