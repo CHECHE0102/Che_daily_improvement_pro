@@ -44,7 +44,6 @@ main{max-width:460px;margin:0 auto;padding:20px 16px calc(28px + env(safe-area-i
 <main>
   <div class="top"><span class="chip"><img src="../assets/binbin-head.webp" alt="">BinBin <span id="tag">別再說錯</span></span><button class="lang" id="lang" type="button">EN</button></div>
   <section class="card" aria-live="polite">
-    <p class="count" id="count"></p>
     <p class="scene" id="scene"></p>
     <div class="opts" id="opts" role="group"></div>
     <div class="res" id="res"><h2 id="resT"></h2><p id="why"></p></div>
@@ -62,8 +61,8 @@ main{max-width:460px;margin:0 auto;padding:20px 16px calc(28px + env(safe-area-i
   let L=P.get("lang")||((navigator.languages||[navigator.language||""]).some(l=>/^zh/i.test(l))?"zh":"en");
   if(L!=="zh") L="en";
   const TX={
-    zh:{tag:"別再說錯",count:(i,n)=>`第 ${i} 題，共 ${n} 題`,ok:"答對了！",no:"差一點！",play:"每天玩英文題 → BinBin",next:"再來一題",done:"全部答完了！",note:"不用註冊，直接玩。",lang:"EN"},
-    en:{tag:"Fix it!",count:(i,n)=>`Question ${i} of ${n}`,ok:"Correct!",no:"Not quite!",play:"Play a daily English quiz → BinBin",next:"Next question",done:"You've done them all!",note:"No sign-up needed.",lang:"中文"}
+    zh:{tag:"別再說錯",count:(i,n)=>`第 ${i} 題，共 ${n} 題`,ok:"答對了！",no:"差一點！",play:"每天玩英文題 → BinBin",next:"想再玩一題？",done:"全部答完了！",note:"不用註冊，直接玩。",lang:"EN"},
+    en:{tag:"Fix it!",count:(i,n)=>`Question ${i} of ${n}`,ok:"Correct!",no:"Not quite!",play:"Play a daily English quiz → BinBin",next:"One more?",done:"You've done them all!",note:"No sign-up needed.",lang:"中文"}
   };
   const $=id=>document.getElementById(id);
   let Q=[],order=[],pos=0;
@@ -73,8 +72,7 @@ main{max-width:460px;margin:0 auto;padding:20px 16px calc(28px + env(safe-area-i
     const u=new URL("../",location.href);u.searchParams.set("src",SRC);$("play").href=u.pathname+u.search}
   function show(){
     const t=TX[L],q=Q[order[pos]];
-    $("count").textContent=t.count(pos+1,order.length);
-    $("scene").textContent=q.scene[L];
+        $("scene").textContent=q.scene[L];
     $("res").classList.remove("show");$("next").hidden=true;
     const box=$("opts");box.innerHTML="";
     shuffle(q.opts.map((s,i)=>i)).forEach((i,k)=>{
