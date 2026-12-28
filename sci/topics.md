@@ -19,3 +19,4 @@
 2026-12-26 | holiday | Wren Day on St Stephen's Day: wren boys in straw suits go house to house with music; once a real wren was chased, now a fake one; legend: wren hid on an eagle's back to become king of all birds
 2026-12-27 | holiday | Why January is named after Janus (two-faced Roman god of doors and beginnings, looks back and forward); janitor first meant doorkeeper, same root
 2026-12-28 | holiday | What Auld Lang Syne means: Scots auld = old, lang = long, syne = since (say sign, not zine) = the old days; Robert Burns wrote it down in 1788 from an older folk song; cross arms and hold hands at midnight
+2026-12-29 | holiday | Where New Year's resolutions come from: about four thousand years ago Babylonians promised their gods at a spring new-year festival (Akitu) to pay debts and return borrowed things; resolve = decide firmly
