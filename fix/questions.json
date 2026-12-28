@@ -4,7 +4,8 @@
   "date": "2026-12-27",
   "scene": {
    "zh": "朋友走太快，你想叫他「等我一下」：",
-   "en": "Your friend is walking ahead too fast. You call out:"
+   "en": "Your friend is walking ahead too fast. You call out:",
+   "cn": "朋友走太快，你想叫他“等我一下”："
   },
   "opts": [
    "Wait me!",
@@ -13,7 +14,8 @@
   "ok": 1,
   "why": {
    "zh": "wait 後面接人要加 for：Wait for me! 更口語可以說 Hang on a sec!",
-   "en": "Wait needs for before a person: Wait for me! Very casual: Hang on a sec!"
+   "en": "Wait needs for before a person: Wait for me! Very casual: Hang on a sec!",
+   "cn": "wait 后面接人要加 for：Wait for me! 更口语可以说 Hang on a sec!"
   }
  },
  {
@@ -21,7 +23,8 @@
   "date": "2026-12-26",
   "scene": {
    "zh": "開會時想說「我們討論一下」：",
-   "en": "In a meeting, you want to suggest talking it through:"
+   "en": "In a meeting, you want to suggest talking it through:",
+   "cn": "开会时想说“我们讨论一下”："
   },
   "opts": [
    "Let's discuss about it.",
@@ -30,7 +33,8 @@
   "ok": 1,
   "why": {
    "zh": "discuss 後面直接接事情，不用 about：Let's discuss it. 想用 about 就換 talk：Let's talk about it.",
-   "en": "Discuss takes no about: Let's discuss it. If you want about, use talk: Let's talk about it."
+   "en": "Discuss takes no about: Let's discuss it. If you want about, use talk: Let's talk about it.",
+   "cn": "discuss 后面直接接事情，不用 about：Let's discuss it. 想用 about 就换 talk：Let's talk about it."
   }
  },
  {
@@ -38,7 +42,8 @@
   "date": "2026-12-25",
   "scene": {
    "zh": "想約同事週末一起出去，你說：",
-   "en": "You want to ask a coworker to spend time together this weekend:"
+   "en": "You want to ask a coworker to spend time together this weekend:",
+   "cn": "想约同事周末一起出去，你说："
   },
   "opts": [
    "Do you want to go play this weekend?",
@@ -47,7 +52,8 @@
   "ok": 1,
   "why": {
    "zh": "大人說 play 聽起來像小孩玩玩具。約出去說 hang out 或 go out；玩得開心說 We had a great time!",
-   "en": "For adults, play sounds like kids with toys. Say hang out or go out; for fun you had: We had a great time!"
+   "en": "For adults, play sounds like kids with toys. Say hang out or go out; for fun you had: We had a great time!",
+   "cn": "大人说 play 听起来像小孩玩玩具。约出去说 hang out 或 go out；玩得开心说 We had a great time!"
   }
  },
  {
@@ -55,7 +61,8 @@
   "date": "2026-12-24",
   "scene": {
    "zh": "出門才發現鑰匙放在家裡，你要說：",
-   "en": "You've just realised your keys are still at home. You say:"
+   "en": "You've just realised your keys are still at home. You say:",
+   "cn": "出门才发现钥匙放在家里，你要说："
   },
   "opts": [
    "I forgot my keys at home.",
@@ -64,7 +71,8 @@
   "ok": 1,
   "why": {
    "zh": "說出「忘在哪裡」要用 leave：I left my keys at home. 沒有地點才用 forget：I forgot my keys.",
-   "en": "With a place, use leave: I left my keys at home. Without a place, forget is fine: I forgot my keys."
+   "en": "With a place, use leave: I left my keys at home. Without a place, forget is fine: I forgot my keys.",
+   "cn": "说出“忘在哪里”要用 leave：I left my keys at home. 没有地点才用 forget：I forgot my keys."
   }
  },
  {
@@ -72,7 +80,8 @@
   "date": "2026-12-23",
   "scene": {
    "zh": "想問同事一個問題，你要說：",
-   "en": "You want to ask a coworker something. You say:"
+   "en": "You want to ask a coworker something. You say:",
+   "cn": "想问同事一个问题，你要说："
   },
   "opts": [
    "I have a question want to ask you.",
@@ -81,7 +90,8 @@
   "ok": 1,
   "why": {
    "zh": "一句裡不能直接接兩個動詞（have…want）。要說 Can I ask you something? 或 I have a question for you.",
-   "en": "Two verbs can't sit side by side like that. Say: Can I ask you something? or I have a question for you."
+   "en": "Two verbs can't sit side by side like that. Say: Can I ask you something? or I have a question for you.",
+   "cn": "一句里不能直接接两个动词（have…want）。要说 Can I ask you something? 或 I have a question for you."
   }
  },
  {
@@ -89,7 +99,8 @@
   "date": "2026-12-22",
   "scene": {
    "zh": "自我介紹說你從台灣來：",
-   "en": "Introducing yourself, you say you're from Taiwan:"
+   "en": "Introducing yourself, you say you're from Taiwan:",
+   "cn": "自我介绍说你从台湾来："
   },
   "opts": [
    "I'm come from Taiwan.",
@@ -98,7 +109,8 @@
   "ok": 1,
   "why": {
    "zh": "am 和 come 不能放在一起。說 I'm from Taiwan. 或 I come from Taiwan.",
-   "en": "Don't put am and come together. Say: I'm from Taiwan. or I come from Taiwan."
+   "en": "Don't put am and come together. Say: I'm from Taiwan. or I come from Taiwan.",
+   "cn": "am 和 come 不能放在一起。说 I'm from Taiwan. 或 I come from Taiwan."
   }
  },
  {
@@ -106,7 +118,8 @@
   "date": "2026-12-21",
   "scene": {
    "zh": "手機沒電了，你跟朋友說：",
-   "en": "Your phone's battery has run out. You tell a friend:"
+   "en": "Your phone's battery has run out. You tell a friend:",
+   "cn": "手机没电了，你跟朋友说："
   },
   "opts": [
    "My phone has no electricity.",
@@ -115,7 +128,8 @@
   "ok": 1,
   "why": {
    "zh": "手機沒電說 My phone is dead.，快沒電說 My battery is low. no electricity 聽起來像停電。",
-   "en": "Say My phone is dead. (or My battery is low.) No electricity sounds like a power cut."
+   "en": "Say My phone is dead. (or My battery is low.) No electricity sounds like a power cut.",
+   "cn": "手机没电说 My phone is dead.，快没电说 My battery is low. no electricity 听起来像停电。"
   }
  },
  {
@@ -123,7 +137,8 @@
   "date": "2026-12-20",
   "scene": {
    "zh": "想問這個東西英文怎麼說：",
-   "en": "You want to know the English word for something:"
+   "en": "You want to know the English word for something:",
+   "cn": "想问这个东西英文怎么说："
   },
   "opts": [
    "How to say this in English?",
@@ -132,7 +147,8 @@
   "ok": 1,
   "why": {
    "zh": "How to say… 不是完整問句。要問 How do you say this in English? 或 What's this called in English?",
-   "en": "How to say… isn't a full question. Ask: How do you say this in English? or What's this called in English?"
+   "en": "How to say… isn't a full question. Ask: How do you say this in English? or What's this called in English?",
+   "cn": "How to say… 不是完整问句。要问 How do you say this in English? 或 What's this called in English?"
   }
  },
  {
@@ -140,7 +156,8 @@
   "date": "2026-12-19",
   "scene": {
    "zh": "同事提了好點子，你想說「我同意」：",
-   "en": "A coworker has a good idea. You say:"
+   "en": "A coworker has a good idea. You say:",
+   "cn": "同事提了好点子，你想说“我同意”："
   },
   "opts": [
    "I'm agree.",
@@ -149,7 +166,8 @@
   "ok": 1,
   "why": {
    "zh": "agree 本身就是動詞，前面不用 am：I agree. / I agree with you.",
-   "en": "Agree is already a verb, so no am: I agree. / I agree with you."
+   "en": "Agree is already a verb, so no am: I agree. / I agree with you.",
+   "cn": "agree 本身就是动词，前面不用 am：I agree. / I agree with you."
   }
  },
  {
@@ -157,7 +175,8 @@
   "date": "2026-12-18",
   "scene": {
    "zh": "房間太暗，請朋友開燈：",
-   "en": "The room is dark. You ask a friend:"
+   "en": "The room is dark. You ask a friend:",
+   "cn": "房间太暗，请朋友开灯："
   },
   "opts": [
    "Can you open the light?",
@@ -166,7 +185,8 @@
   "ok": 1,
   "why": {
    "zh": "開燈、開電視要說 turn on，關掉說 turn off。open 是打開門窗、盒子。",
-   "en": "Lights and TVs: turn on / turn off. Open is for doors, windows and boxes."
+   "en": "Lights and TVs: turn on / turn off. Open is for doors, windows and boxes.",
+   "cn": "开灯、开电视要说 turn on，关掉说 turn off。open 是打开门窗、盒子。"
   }
  },
  {
@@ -174,7 +194,8 @@
   "date": "2026-12-17",
   "scene": {
    "zh": "你一整天打噴嚏、流鼻水，你說：",
-   "en": "You've been sneezing all day with a runny nose. You say:"
+   "en": "You've been sneezing all day with a runny nose. You say:",
+   "cn": "你一整天打喷嚏、流鼻水，你说："
   },
   "opts": [
    "I'm cold.",
@@ -183,7 +204,8 @@
   "ok": 1,
   "why": {
    "zh": "I have a cold. 是感冒；I'm cold. 只是覺得冷。",
-   "en": "I have a cold. = you're ill. I'm cold. = you just feel cold."
+   "en": "I have a cold. = you're ill. I'm cold. = you just feel cold.",
+   "cn": "I have a cold. 是感冒；I'm cold. 只是觉得冷。"
   }
  },
  {
@@ -191,7 +213,8 @@
   "date": "2026-12-15",
   "scene": {
    "zh": "派對很好玩，你說：",
-   "en": "The party was great. You say:"
+   "en": "The party was great. You say:",
+   "cn": "派对很好玩，你说："
   },
   "opts": [
    "The party was funny.",
@@ -200,7 +223,8 @@
   "ok": 1,
   "why": {
    "zh": "fun 是好玩、開心；funny 是好笑。",
-   "en": "Fun = enjoyable. Funny = makes you laugh."
+   "en": "Fun = enjoyable. Funny = makes you laugh.",
+   "cn": "fun 是好玩、开心；funny 是好笑。"
   }
  },
  {
@@ -208,7 +232,8 @@
   "date": "2026-12-14",
   "scene": {
    "zh": "你很喜歡這杯咖啡：",
-   "en": "You really like this coffee:"
+   "en": "You really like this coffee:",
+   "cn": "你很喜欢这杯咖啡："
   },
   "opts": [
    "I very like it.",
@@ -217,7 +242,8 @@
   "ok": 1,
   "why": {
    "zh": "very 不能直接放在動詞前。說 I really like it. 或 I like it very much.",
-   "en": "Very can't go before a verb. Say: I really like it. or I like it very much."
+   "en": "Very can't go before a verb. Say: I really like it. or I like it very much.",
+   "cn": "very 不能直接放在动词前。说 I really like it. 或 I like it very much."
   }
  },
  {
@@ -225,7 +251,8 @@
   "date": "2026-12-13",
   "scene": {
    "zh": "想跟同學借筆：",
-   "en": "You want to use a classmate's pen:"
+   "en": "You want to use a classmate's pen:",
+   "cn": "想跟同学借笔："
   },
   "opts": [
    "Can you borrow me a pen?",
@@ -234,7 +261,8 @@
   "ok": 1,
   "why": {
    "zh": "borrow 是「借進來」，lend 是「借出去」：Can I borrow a pen? / Can you lend me a pen?",
-   "en": "Borrow = take; lend = give: Can I borrow a pen? / Can you lend me a pen?"
+   "en": "Borrow = take; lend = give: Can I borrow a pen? / Can you lend me a pen?",
+   "cn": "borrow 是“借进来”，lend 是“借出去”：Can I borrow a pen? / Can you lend me a pen?"
   }
  },
  {
@@ -242,7 +270,8 @@
   "date": "2026-12-11",
   "scene": {
    "zh": "假日沒事做、覺得很無聊：",
-   "en": "Nothing to do this weekend, and you feel bored:"
+   "en": "Nothing to do this weekend, and you feel bored:",
+   "cn": "假日没事做、觉得很无聊："
   },
   "opts": [
    "I'm boring.",
@@ -251,7 +280,8 @@
   "ok": 1,
   "why": {
    "zh": "I'm bored. 是我覺得無聊；I'm boring. 是我這個人很無聊。",
-   "en": "I'm bored. = you feel bored. I'm boring. = you are a boring person."
+   "en": "I'm bored. = you feel bored. I'm boring. = you are a boring person.",
+   "cn": "I'm bored. 是我觉得无聊；I'm boring. 是我这个人很无聊。"
   }
  }
 ]
