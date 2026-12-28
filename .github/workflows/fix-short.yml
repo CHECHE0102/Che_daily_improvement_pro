@@ -54,9 +54,9 @@ jobs:
           p = "social/schedule.json"; s = json.load(open(p, encoding="utf-8")); m = json.load(open("out/meta.json", encoding="utf-8"))
           spec = json.load(open("/tmp/spec.json", encoding="utf-8"))
           link = "binbindaily.com"
-          yt = dict(m["yt"]); yt["description"] = yt["description"].replace(link, link + "/?src=yt")
+          yt = dict(m["yt"]); yt["description"] = yt["description"].replace(link, link + "/fix/?id=$K&src=yt")
           s.append({"id": "$K", "when": spec["date"] + " " + spec.get("time", "11:00"), "type": "reel", "to": ["fb", "yt"],
-                    "media": ["videos/$K.mp4"], "caption": m["caption"].replace(link, link + "/?src=fb"), "yt": yt})
+                    "media": ["videos/$K.mp4"], "caption": m["caption"].replace(link, link + "/fix/?id=$K&src=fb"), "yt": yt})
           json.dump(s, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
           PY
             cd social && git config user.name "CHECHE0102" && git config user.email "CHECHE0102@users.noreply.github.com"
