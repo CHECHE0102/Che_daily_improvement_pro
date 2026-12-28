@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-28",
+ "article": "2026-12-28-tw-1",
+ "region": "TW",
+ "hosts": ["ting", "diego"],
+ "title": "WHY BUY MORE TAIWAN?",
+ "titleZh": "美國為何改向台灣多買？",
+ "summaryZh": "美國自台進口額34年來首度超越中國，AI晶片需求是主因。",
+ "lines": [
+  {"who": "A", "scene": 0, "en": "Big news for Taiwan. America now buys more goods from Taiwan than from China.",
+   "zh": "台灣的大新聞：美國現在向台灣買的商品比向中國買的還多。", "key": ["buys", "more", "goods"]},
+  {"who": "B", "scene": 1, "en": "When did that last happen?", "zh": "上次發生這種事是什麼時候？", "key": ["last", "happen"]},
+  {"who": "A", "scene": 1, "en": "Not for thirty-four years. In twelve months, the US bought two hundred and ninety-three billion dollars of Taiwanese goods.",
+   "zh": "34年來第一次。12個月內，美國買了價值2933億美元的台灣商品。", "key": ["thirty-four", "years", "billion"]},
+  {"who": "B", "scene": 2, "en": "That's a huge jump!", "zh": "這增加得也太多了吧！", "key": ["huge", "jump"]},
+  {"who": "A", "scene": 2, "en": "Imports from Taiwan rose by about sixty-seven percent, while imports from China fell by fifteen percent.",
+   "zh": "自台灣的進口增加了約67%，自中國的進口則減少了15%。", "key": ["Imports", "rose", "fell"]},
+  {"who": "B", "scene": 3, "en": "But why?", "zh": "可是為什麼？", "key": ["why"]},
+  {"who": "A", "scene": 3, "en": "AI. Taiwan makes expensive AI chips and computer hardware. China mostly sells cheaper things, like phones, clothes and toys.",
+   "zh": "因為AI。台灣生產昂貴的AI晶片和電腦硬體，中國則大多賣比較便宜的東西，像手機、衣服和玩具。", "key": ["chips", "hardware", "cheaper"]},
+  {"who": "B", "scene": 4, "en": "So Taiwan really depends on tech?", "zh": "所以台灣真的很依賴科技產業？", "key": ["depends", "tech"]},
+  {"who": "A", "scene": 4, "en": "Exactly. Tech products make up over eighty percent of its exports to America.",
+   "zh": "沒錯。科技產品占台灣對美出口的八成以上。", "key": ["eighty", "percent", "exports"]},
+  {"who": "B", "scene": 5, "en": "What happens next?", "zh": "接下來呢？", "key": ["next"]},
+  {"who": "A", "scene": 5, "en": "Watch the next US trade figures to see if Taiwan keeps third place.",
+   "zh": "看下一次美國貿易數據，就知道台灣能不能守住第三名。", "key": ["trade", "figures", "third"]}
+ ],
+ "scenes": [
+  {"t": "place", "flag": "🇹🇼", "name": "TAIWAN", "nameZh": "台灣", "at": "Taiwan"},
+  {"t": "compare", "items": [{"label": "TAIWAN", "value": 293.3, "text": "$293.3BN"}, {"label": "CHINA", "value": 289.5, "text": "$289.5BN"}], "highlight": 0, "at": "billion"},
+  {"t": "number", "icon": "up", "value": "+67%", "label": "US IMPORTS FROM TAIWAN", "at": "rose"},
+  {"t": "versus", "left": {"icon": "bolt", "label": "AI CHIPS"}, "right": {"icon": "phone", "label": "PHONES & TOYS"}, "at": "chips"},
+  {"t": "number", "icon": "chart", "value": "81%", "label": "TECH SHARE OF EXPORTS TO US", "at": "eighty"},
+  {"t": "icon", "icon": "globe", "stamp": "#3?", "note": "台灣能守住第三名嗎？", "anim": "pulse", "at": "third"}
+ ],
+ "vocab": [["imports", "進口（商品）"], ["hardware", "硬體"], ["depend on", "依賴"], ["trade figures", "貿易數據"]]
+}
