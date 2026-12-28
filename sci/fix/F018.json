@@ -1,0 +1,58 @@
+{
+ "date": "2026-12-28",
+ "time": "16:00",
+ "topic": "I go to home → I go home / I'm heading home (opening B)",
+ "kind": "english",
+ "chip": "別再說錯",
+ "music": "pzLofi",
+ "sources": [
+  "https://dictionary.cambridge.org/grammar/british-grammar/home"
+ ],
+ "lines": [
+  {
+   "en": "Bye! I go to home now. Go to home? Hmm, one word too many.",
+   "zh": "「Bye! I go to home now.」……好像<b>多了一個字</b>？",
+   "key": [
+    "many"
+   ],
+   "art": "(t, L, H) => { const u = H.pop(t, H.wt(L, 'many') - .1); return H.spot(1) + H.at(320, H.CY + 200, 0.62, H.person(t, {shirt:'var(--sky)', hair:'#2B2B2B', mouth:'smile', wave:true})) + H.at(770, H.CY + 200, 0.62, H.person(t, {shirt:'#E8A33D', hair:'#7A4A2A', mouth:'o'})) + H.bubble('I go to home now!', H.C, H.CY - 340, 1, 58) + H.pill('go to home??', 740, H.CY - 100, u, 58, '#fff'); }"
+  },
+  {
+   "en": "Home doesn't need to. Say: I'm going home.",
+   "zh": "home 前面不用 to，要說 <b>I'm going home.</b>",
+   "key": [
+    "going"
+   ],
+   "art": "(t, L, H) => { const u = H.cl((t - .15) / .4, 0, 1); return H.spot(1) + H.pill('go to home', H.C, H.CY - 300, 1, 72, '#fff') + H.cross(H.C - 20, H.CY - 300, 50, u) + H.pill(\"I'm going home.\", H.C, H.CY - 40, H.pop(t, H.wt(L, 'going') - .1), 72); }"
+  },
+  {
+   "en": "On the way? I'm heading home. Already there? I'm at home.",
+   "zh": "在路上：<b>I'm heading home.</b> 已經到家：<b>I'm at home.</b>",
+   "key": [
+    "heading",
+    "at"
+   ],
+   "art": "(t, L, H) => { return H.spot(1) + H.pill(\"I'm heading home.\", H.C, H.CY - 240, H.pop(t, H.wt(L, 'heading') - .2), 66) + H.pill(\"I'm at home.\", H.C, H.CY - 40, H.pop(t, H.wt(L, 'at') - .2), 66, '#fff'); }"
+  },
+  {
+   "en": "Follow for the next one!",
+   "zh": "<b>追蹤</b>，下一個更好用！",
+   "key": [
+    "Follow"
+   ],
+   "art": "(t, L, H) => { return H.spot(1) + H.at(540, H.CY + 150, 0.8, H.person(t, {shirt:'#E8A33D', hair:'#7A4A2A', mouth:'smile', wave:true})) + H.bubble('Follow for the next one!', H.C, H.CY - 330, H.pop(t, .1), 64); }"
+  }
+ ],
+ "outro": {
+  "en": "Tap the first link on our channel page to play a daily English quiz!",
+  "zh": "點<b>頻道首頁第一個連結</b>，每天玩英文題！",
+  "key": [
+   "first",
+   "link"
+  ],
+  "art": "(t, L, H) => { const s = H.pop(t, 0, .5), u = H.fade(t, .3, .4), v = H.pop(t, H.wt(L, 'link') - .1); return H.spot(1) + H.at(H.C, H.CY - 200, .56 * s, H.phone(1, `<rect x='-150' y='-300' width='300' height='70' rx='20' fill='#14473A'/><rect x='-150' y='-190' width='300' height='110' rx='22' fill='#fff' stroke='#1B2421' stroke-width='6'/><rect x='-150' y='-50' width='300' height='90' rx='22' fill='#F2C230'/><rect x='-150' y='70' width='300' height='90' rx='22' fill='#fff' stroke='#1B2421' stroke-width='6'/><rect x='-150' y='190' width='300' height='90' rx='22' fill='#fff' stroke='#1B2421' stroke-width='6'/>`)) + H.pill('🔗 binbindaily.com', H.C, H.CY + 290, v, 72) + `<g opacity='${u}'>${H.text('Channel page → first link', H.C, H.CY + 450, 52)}</g>`; }"
+ },
+ "caption": "🏠 下班要回家，你會說 I go to home 嗎？\n\nhome 前面不用加 to！\n✅ I'm going home. 我要回家了\n✅ I'm heading home. 我正在回家路上\n✅ I'm at home. 我在家（「在家」要用 at）\n❌ I go to home.\n\n想每天玩一題英文？點頻道首頁的 binbindaily.com 👆",
+ "yt_title": "下班回家不是 go to home！多一個字就錯了 🏠 #Shorts",
+ "hashtags": "#英文 #英文學習 #常見錯誤 #英文口說 #打工度假 #遊學 #LearnEnglish #BinBinDaily"
+}
