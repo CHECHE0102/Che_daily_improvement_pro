@@ -62,9 +62,9 @@ main{max-width:460px;margin:0 auto;padding:20px 16px calc(28px + env(safe-area-i
   function guess(){for(const l of (navigator.languages||[navigator.language||""])){if(/^zh-(cn|hans|sg|my)/i.test(l))return "cn";if(/^zh/i.test(l))return "zh"}return "en"}
   let L=P.get("lang")||guess(); if(!LS.includes(L)) L="en";
   const TX={
-    zh:{tag:"別再說錯",count:(i,n)=>`第 ${i} 題，共 ${n} 題`,ok:"答對了！",no:"差一點！",play:"每天玩英文題 → BinBin",next:"想再玩一題？",done:"全部答完了！",note:"不用註冊，直接玩。",lang:"简"},
+    zh:{tag:"別再說錯",count:(i,n)=>`第 ${i} 題，共 ${n} 題`,ok:"答對了！",no:"差一點！",play:"每天玩英文題 → BinBin",next:"想再玩一題？",done:"全部答完了！",note:"不用註冊，直接玩。",lang:"简中"},
     cn:{tag:"别再说错",ok:"答对了！",no:"差一点！",play:"每天玩英文题 → BinBin",next:"想再玩一题？",done:"全部答完了！",note:"不用注册，直接玩。",lang:"EN"},
-    en:{tag:"Fix it!",count:(i,n)=>`Question ${i} of ${n}`,ok:"Correct!",no:"Not quite!",play:"Play a daily English quiz → BinBin",next:"One more?",done:"You've done them all!",note:"No sign-up needed.",lang:"繁"}
+    en:{tag:"Fix it!",count:(i,n)=>`Question ${i} of ${n}`,ok:"Correct!",no:"Not quite!",play:"Play a daily English quiz → BinBin",next:"One more?",done:"You've done them all!",note:"No sign-up needed.",lang:"繁中"}
   };
   const $=id=>document.getElementById(id);
   let Q=[],order=[],pos=0;
