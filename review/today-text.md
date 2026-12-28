@@ -750,6 +750,26 @@ IELTS P5 S1: Nevertheless, this success also highlights a potential vulnerabilit
 IELTS P5 S2: According to Taiwan's Ministry of Finance, information, communication and audio-visual products constitute 81.28 percent of the nation's exports, indicating heavy reliance on a single sector.
     zh: 根據台灣財政部，資訊、通信與影音產品占全國出口的81.28%，顯示台灣高度依賴單一產業。
 
+## reading questions (file reason/2026-12-28.json)
+Q1 [main]: What change in US goods imports does the article mainly report?
+   A. China moved into third place among US suppliers.
+   B. Taiwan overtook China by import value and became the third-largest supplier.  <- answer
+   C. Taiwan became the largest supplier of consumer goods to the US.
+   D. US imports from both Taiwan and China fell over the same period.
+   explanation: The US imported US$293.3 billion from Taiwan and US$289.5 billion from China in the 12 months ending in October, putting Taiwan third. China had been third in the preceding period, the comparison covers all goods, and imports from Taiwan rose.
+Q2 [infer]: What can be inferred from the article's comparison of shipment value and volume?
+   A. Taiwan must have shipped more goods by volume than China.
+   B. The US rankings are calculated by counting individual products.
+   C. Taiwan's lead came mainly from selling more clothing and furniture.
+   D. High-value technology can lift Taiwan's import ranking even without a lead in shipment volume.  <- answer
+   explanation: The article says Taiwan's AI chips and computing hardware carry high value even if shipment volumes are smaller. The ranking compares dollar amounts, and consumer goods make up a much smaller share of imports from Taiwan than from China.
+Q3 [purpose]: Why does the final paragraph cite Taiwan's Ministry of Finance?
+   A. To show how concentrated Taiwan's exports are in information, communications and audiovisual products.  <- answer
+   B. To explain how the US Census Bureau ranks all trading partners.
+   C. To show that consumer goods now dominate Taiwan's exports.
+   D. To estimate how many individual AI chips Taiwan shipped.
+   explanation: The ministry's 81.28 percent figure shows the share of Taiwan's exports accounted for by those products. It is an export-share statistic and provides neither the US ranking method nor a count of chips. It also does not show that consumer goods dominate.
+
 
 # 2026-12-28-tw-2  (region TW)
 date: 2026-12-28 | rank: 2 | topic: 科技 | main level: B2
@@ -872,3 +892,23 @@ IELTS P5 S1: Furthermore, the government has established a coordination system l
     zh: 此外，政府已建立一套協調機制，串連國安局、通訊主管機關、警方、海關和調查局。
 IELTS P5 S2: These agencies will compile a list of suspect equipment, restrict unauthorised imports, re-examine previous shipments and investigate potential illicit Chinese funding, illustrating how seemingly ordinary technology can become a matter of strategic concern.
     zh: 這些機關將彙編可疑設備清單、限制未經授權的進口、重新審查先前的貨物，並調查可能的非法中國資金，這說明看似普通的科技也可能成為戰略層級的問題。
+
+## reading questions (file reason/2026-12-28.json)
+Q1 [main]: What is the main development reported in the article?
+   A. Taiwan completed the removal of 47 positioning antennas over concerns they could support China's navigation system.  <- answer
+   B. GEODNET added new satellite antennas to Taiwan's public communications network.
+   C. Taiwan replaced the 47 antennas with equipment that supports BeiDou.
+   D. Taiwan announced a plan to inspect the antennas after December 25.
+   explanation: The NSB announced that all 47 antennas had been removed by December 25 because officials feared they could support BeiDou. The article reports completed inspections and removals, with no expansion or installation of BeiDou replacements.
+Q2 [infer]: What do the planned import controls and reviews suggest about the authorities' response?
+   A. The authorities think the issue ended when the last antenna came down.
+   B. The authorities have already proved who financed every antenna.
+   C. The authorities want to prevent similar installations and examine how the equipment had entered Taiwan.  <- answer
+   D. The authorities intend to leave future checks entirely to the people hosting the devices.
+   explanation: The agencies plan to list relevant equipment, restrict unauthorised imports and review earlier shipments. Those steps extend beyond the removals, funding remains under investigation, and public agencies are coordinating the checks.
+Q3 [purpose]: Why does the article describe how GEODNET recruited residents through social media?
+   A. To explain how the police selected antenna sites to inspect.
+   B. To show how the company found local people willing to host the equipment.  <- answer
+   C. To establish that each resident received illegal funding.
+   D. To argue for restrictions on residents' social media use.
+   explanation: The recruitment detail explains how GEODNET found hosts for its devices. The article does not link social media to the selection of inspection sites or propose restrictions on its use, and it describes illegal funding as a possibility to investigate.
