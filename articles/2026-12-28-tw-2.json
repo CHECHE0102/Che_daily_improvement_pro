@@ -4,15 +4,15 @@
  "rank": 2,
  "region": "TW",
  "topic": "科技",
- "title": "Taiwan Removes All 47 Satellite Positioning Antennas Over China Security Fears",
+ "title": "Taiwan Removes All 47 GEODNET Satellite Positioning Antennas Over China Security Fears",
  "level": "B2",
- "summaryZh": "國安局：全台47座衛星定位天線全數拆除，防中國北斗風險",
+ "summaryZh": "國安局：GEODNET在台47座衛星定位天線全數拆除，防中國北斗風險",
  "summaryHi": "चीन से सुरक्षा ख़तरे की आशंका पर ताइवान ने सभी 47 सैटेलाइट पोज़िशनिंग एंटेना हटाए",
- "summaryEs": "Taiwán retira sus 47 antenas de posicionamiento satelital por temor a la seguridad frente a China",
+ "summaryEs": "Taiwán retira sus 47 antenas de posicionamiento satelital por temor a riesgos de seguridad vinculados a China",
  "summaryJa": "台湾、中国の安全保障リスクを懸念し衛星測位アンテナ47基をすべて撤去",
  "summaryKo": "대만, 중국 안보 우려로 위성 위치 측정 안테나 47개 모두 철거",
  "summaryPt": "Taiwan remove todas as 47 antenas de posicionamento por satélite por medo de riscos de segurança ligados à China",
- "summaryEn": "Taiwan has taken down all 47 satellite positioning antennas installed nationwide over fears they could help China.",
+ "summaryEn": "Taiwan has taken down all 47 satellite positioning antennas of the GEODNET network over fears they could support China's BeiDou system.",
  "sources": [
   {
    "name": "Focus Taiwan",
@@ -59,14 +59,14 @@
   },
   "B1": {
    "paragraphs": [
-    "Taiwan's National Security Bureau said on Sunday that all 47 satellite positioning antennas in the country have been removed. The bureau is responsible for protecting the country from security threats.",
+    "Taiwan's National Security Bureau said on Sunday that all 47 satellite positioning antennas of the GEODNET network in Taiwan have been removed. The bureau is responsible for protecting the country from security threats.",
     "The antennas were part of a network run by GEODNET, a company based outside Taiwan. The network uses satellites to find very exact locations. The company used social media to find local people who were willing to host the antennas.",
     "Officials were worried that the equipment could support BeiDou, China's satellite navigation system. BeiDou works in a similar way to the American GPS system. They said this could create risks for national security and for cybersecurity.",
     "Police and the National Communications Commission visited all 47 sites, and every antenna was taken down by December 25. Several government agencies will now work together. They plan to make a list of risky equipment, stop unapproved imports and check whether Chinese money was involved."
    ],
    "sentZh": [
     [
-     "台灣國家安全局週日表示，國內全部47座衛星定位天線都已被拆除。",
+     "台灣國家安全局週日表示，GEODNET網路在台的全部47座衛星定位天線都已被拆除。",
      "國安局負責保護國家免受安全威脅。"
     ],
     [
@@ -120,7 +120,7 @@
     "Taiwan has dismantled every one of the 47 satellite positioning antennas installed across the country, the National Security Bureau (NSB) said on Sunday, amid mounting concern that the equipment could serve Chinese interests.",
     "The devices formed part of a global navigation satellite system network promoted by GEODNET, an overseas firm that recruited local residents via social media to host them. Such antennas enable highly precise location data.",
     "Officials warned that the network might bolster BeiDou, China's rival to GPS, thereby exposing Taiwan to national security and cybersecurity threats.",
-    "Inspectors from the National Communications Commission and the National Police Agency visited all 47 sites and invoked the Telecommunications Management Act; the last antenna came down on December 25.",
+    "Inspectors from the National Communications Commission and the National Police Agency visited all 47 sites and invoked the Telecommunications Management Act; all the antennas had been removed by December 25.",
     "The episode has prompted a broader crackdown. A coordination mechanism now connects the NSB, the communications regulator, the police, customs and the Investigation Bureau. Together they intend to compile a list of equipment capable of supporting Chinese positioning, curb unauthorised imports, scrutinise earlier shipments and probe any illicit Chinese funding behind them."
    ],
    "sentZh": [
@@ -135,7 +135,7 @@
      "官員警告，這個網路可能強化中國與GPS抗衡的北斗系統，進而使台灣暴露於國家安全與資訊安全威脅之中。"
     ],
     [
-     "國家通訊傳播委員會和警政署的稽查人員走訪了全部47個地點，並援引《電信管理法》；最後一座天線在12月25日拆除。"
+     "國家通訊傳播委員會和警政署的稽查人員走訪了全部47個地點，並援引《電信管理法》；所有天線在12月25日前都已拆除。"
     ],
     [
      "這起事件促成了更廣泛的取締行動。",
@@ -624,27 +624,26 @@
    "zh": "任何"
   },
   "applications": {
-   "ant": [],
    "base": "application",
    "col": [
-    "asylum applications",
-    "process applications"
+    "military applications",
+    "practical applications"
    ],
-   "en": "formal requests for something",
-   "es": "solicitudes",
-   "ex": "The office received 500 applications this week.",
-   "hi": "आवेदन",
-   "ja": "申請",
-   "ko": "신청",
+   "en": "ways something can be used",
+   "es": "aplicaciones; usos",
+   "ex": "The technology has many civilian applications.",
+   "hi": "उपयोग",
+   "ja": "用途",
+   "ko": "용도; 응용",
    "lvl": "B1",
    "pos": "n.",
-   "pt": "pedidos; solicitações",
+   "pt": "aplicações; usos",
    "syn": [
-    "requests",
-    "claims",
-    "submissions"
+    "uses",
+    "purposes"
    ],
-   "zh": "申請（案）"
+   "zh": "用途；應用",
+   "ant": []
   },
   "apprehension": {
    "ant": [
@@ -864,7 +863,7 @@
    "ko": "~되었다",
    "lvl": "A1",
    "pos": "v.",
-   "pt": "sido",
+   "pt": "sido; estado",
    "syn": [
     "existed",
     "stayed"
@@ -1377,7 +1376,7 @@
    "lvl": "B2",
    "syn": [
     "non-military",
-    "public"
+    "civil"
    ],
    "ant": [
     "military"
@@ -2140,28 +2139,26 @@
    "zh": "向下"
   },
   "draw": {
-   "zh": "動用（draw on：取用）",
-   "hi": "उपयोग करना",
-   "es": "recurrir a",
-   "ja": "引き出す",
-   "ko": "끌어다 쓰다",
-   "pt": "recorrer a",
-   "en": "to take and use (draw on funds)",
+   "zh": "（draw up：擬定）",
+   "hi": "(draw up) तैयार करना",
+   "es": "(draw up) elaborar",
+   "ja": "（draw up）作成する",
+   "ko": "(draw up) 작성하다",
+   "pt": "elaborar (draw up a list)",
+   "en": "(draw up) to prepare (a list or plan)",
    "pos": "v.",
    "base": "draw",
    "lvl": "B2",
    "syn": [
-    "use",
-    "tap",
-    "take"
+    "prepare",
+    "write",
+    "compile"
    ],
-   "ant": [
-    "save"
-   ],
-   "ex": "Schools can draw on emergency funds.",
+   "ant": [],
+   "ex": "The council will draw up a plan.",
    "col": [
-    "draw on funds",
-    "draw on savings"
+    "draw up a list",
+    "draw up a plan"
    ]
   },
   "earlier": {
@@ -4436,29 +4433,26 @@
    "zh": "在海外"
   },
   "owing": {
-   "ant": [
-    "paid up"
-   ],
    "base": "owe",
    "col": [
-    "owing money",
-    "owing rent"
+    "owing to",
+    "owing to concerns"
    ],
-   "en": "needing to pay back money",
-   "es": "que debían",
-   "ex": "Many people are owing rent.",
-   "hi": "बकाया",
-   "ja": "借りている",
-   "ko": "빚지고 있는",
+   "en": "(owing to) because of",
+   "es": "(owing to) debido a",
+   "ex": "The match was cancelled owing to rain.",
+   "hi": "(owing to) के कारण",
+   "ja": "（owing to）〜のために",
+   "ko": "(owing to) ~때문에",
    "lvl": "B1",
-   "pos": "v.",
-   "pt": "devendo",
+   "pos": "prep.",
+   "pt": "devido a; por causa de (owing to)",
    "syn": [
-    "in debt",
-    "behind",
-    "due"
+    "because of",
+    "due to"
    ],
-   "zh": "欠著（錢）"
+   "zh": "（owing to：由於）",
+   "ant": []
   },
   "own": {
    "ant": [
@@ -4709,7 +4703,7 @@
    "lvl": "B2",
    "syn": [
     "location-finding",
-    "tracking"
+    "locating"
    ],
    "ant": [],
    "ex": "The phone uses satellite positioning.",
@@ -5039,27 +5033,27 @@
   },
   "removals": {
    "ant": [
-    "admissions"
+    "installations"
    ],
    "base": "removal",
    "col": [
-    "forced removals",
-    "number of removals"
+    "complete the removals",
+    "removal of equipment"
    ],
-   "en": "cases of sending people out of a country",
-   "es": "expulsiones",
-   "ex": "Removals rose sharply this year.",
-   "hi": "निष्कासन",
-   "ja": "退去措置",
-   "ko": "추방 조치들",
+   "en": "acts of taking something away",
+   "es": "retiradas",
+   "ex": "The removals were finished in a week.",
+   "hi": "हटाना",
+   "ja": "撤去",
+   "ko": "철거; 제거",
    "lvl": "C1",
    "pos": "n.",
-   "pt": "expulsões do país",
+   "pt": "remoções; retiradas",
    "syn": [
-    "expulsions",
-    "deportations"
+    "take-downs",
+    "withdrawals"
    ],
-   "zh": "遣返（複數）"
+   "zh": "拆除；移除（複數）"
   },
   "removed": {
    "ant": [
@@ -6105,29 +6099,26 @@
    "zh": "一起（together with：連同）"
   },
   "took": {
-   "ant": [
-    "gave"
-   ],
+   "ant": [],
    "base": "take",
    "col": [
-    "took away powers",
-    "took away someone's authority"
+    "took action",
+    "took steps"
    ],
-   "en": "removed from someone",
-   "es": "quitó; retiró",
-   "ex": "The coach took the captain's armband away.",
-   "hi": "छीन लिया",
-   "ja": "取り上げた",
-   "ko": "빼앗았다",
+   "en": "(took action) did something to deal with a problem",
+   "es": "(took action) tomaron medidas",
+   "ex": "The council took action to fix the road.",
+   "hi": "(took action) कार्रवाई की",
+   "ja": "（took action）措置を取った",
+   "ko": "(took action) 조치를 취했다",
    "lvl": "A1",
    "pos": "v.",
-   "pt": "tirou",
+   "pt": "tomaram (medidas); (took action) agiram",
    "syn": [
-    "removed",
-    "withdrew",
-    "stripped"
+    "acted",
+    "moved"
    ],
-   "zh": "拿走（took away）"
+   "zh": "（took action：採取行動）"
   },
   "unapproved": {
    "zh": "未經核准的",
@@ -6523,27 +6514,28 @@
    "zh": "沒有"
   },
   "work": {
-   "ant": [],
+   "ant": [
+    "work against"
+   ],
    "base": "work",
    "col": [
-    "building work",
-    "repair work"
+    "work together",
+    "work with"
    ],
-   "en": "jobs like building or repairing",
-   "es": "obras",
-   "ex": "Building work starts next week.",
-   "hi": "काम",
-   "ja": "工事",
-   "ko": "공사",
+   "en": "(work together) to act together with others",
+   "es": "(work together) colaborar",
+   "ex": "The two schools will work together.",
+   "hi": "(work together) मिलकर काम करना",
+   "ja": "（work together）協力する",
+   "ko": "(work together) 협력하다",
    "lvl": "A1",
-   "pos": "n.",
-   "pt": "obras",
+   "pos": "v.",
+   "pt": "trabalhar; atuar (em conjunto)",
    "syn": [
-    "construction",
-    "repairs",
-    "labour"
+    "cooperate",
+    "collaborate"
    ],
-   "zh": "工程（building work）"
+   "zh": "（work together：合作）"
   },
   "works": {
    "ant": [
