@@ -1,5 +1,24 @@
 [
  {
+  "id": "F018",
+  "date": "2026-12-28",
+  "scene": {
+   "zh": "下班要回家了，你跟同事說：",
+   "cn": "下班要回家了，你跟同事说：",
+   "en": "Work's over and you're leaving. You tell a coworker:"
+  },
+  "opts": [
+   "I go to home now.",
+   "I'm going home now."
+  ],
+  "ok": 1,
+  "why": {
+   "zh": "home 前面不用 to：I'm going home. 在路上說 I'm heading home.，已經到家說 I'm at home.",
+   "cn": "home 前面不用 to：I'm going home. 在路上说 I'm heading home.，已经到家说 I'm at home.",
+   "en": "Home takes no to: I'm going home. On the way: I'm heading home. Already there: I'm at home."
+  }
+ },
+ {
   "id": "F017",
   "date": "2026-12-27",
   "scene": {
