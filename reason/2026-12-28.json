@@ -1,0 +1,195 @@
+{
+ "date": "2026-12-28",
+ "items": {
+  "2026-12-28": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "The British government has agreed to hold a border poll in Northern Ireland in 2027.",
+     "Fianna Fáil and Fine Gael disagree sharply about whether to research Irish unity.",
+     "Simon Harris plans new proposals on preparing for Irish unity, while the UK says there is no basis for a border poll.",
+     "The Shared Island initiative is being closed because it has failed to achieve its aims."
+    ],
+    "a": 2,
+    "exp": "The passage says the Government \"is likely to introduce a substantial package of initiatives on planning for Irish reunification\", and the UK \"responded that there was no basis to suggest that a majority of people in Northern Ireland wish to leave the UK.\""
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about Mr Harris's view of Irish unity two years ago?",
+    "opts": [
+     "He treated it as less urgent than he does now.",
+     "He wanted a referendum held on a fixed date.",
+     "He believed sectarianism was no longer a problem.",
+     "He had already proposed a border poll to cabinet."
+    ],
+    "a": 0,
+    "exp": "He \"acknowledged that his position had evolved considerably since he described unity as a low priority two years ago\", so he now sees it as more pressing."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer mention the Good Friday Agreement's rule on the Northern Ireland Secretary?",
+    "opts": [
+     "To show that a referendum has already been scheduled.",
+     "To explain why Mr Harris wants the British government to clarify the criteria for a border poll.",
+     "To argue that the Taoiseach's memo is unnecessary.",
+     "To suggest that Chris Bryant has broken the agreement."
+    ],
+    "a": 1,
+    "exp": "Mr Harris intends \"to request formally that the British government clarify the criteria governing a border poll\"; the writer then explains that the Secretary \"is obliged to call such a referendum if it appears probable that a majority would support constitutional change\", which is why the criteria matter."
+   }
+  ],
+  "2026-12-28-2": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "The Budget has raised the higher rate of income tax from 40% to 50%.",
+     "Couples on €100,000 will pay more tax in 2027 than single workers.",
+     "Mr Harris has promised that all workers will pay only the standard rate from January.",
+     "Mr Harris hopes further tax cuts will keep average earners out of the higher rate, building on Budget changes starting on 1 January."
+    ],
+    "a": 3,
+    "exp": "Harris \"wishes to ensure that individuals on the average income are not subject to the higher rate of tax\", and his remarks \"coincide with the imminent implementation of measures announced in October's Budget, which take effect on 1 January.\""
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about the average income at present?",
+    "opts": [
+     "It is already far below the standard rate cut-off point.",
+     "It is at least partly taxed at the higher rate of 40%.",
+     "It will fall in 2027 because of the Budget.",
+     "It is not affected by tax credits."
+    ],
+    "a": 1,
+    "exp": "Harris wants \"to reach a position in which the average income is not taxed at the higher rate\", which implies that at the moment some of it is."
+   },
+   {
+    "type": "tone",
+    "q": "Which best describes Mr Harris's attitude to further tax cuts?",
+    "opts": [
+     "Hopeful but conditional",
+     "Completely certain",
+     "Openly opposed",
+     "Indifferent"
+    ],
+    "a": 0,
+    "exp": "He says further reductions \"are likely\" and wants the average income \"not taxed at the higher rate, or is as close to that as possible\", but delivery \"will be contingent upon future Budgets\"."
+   }
+  ],
+  "2026-12-28-3": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "The four men convicted over Garda McCabe's death were freed in 2004.",
+     "Sinn Féin refused to discuss prisoner releases during the 2004 talks.",
+     "Newly released State Papers show the Government was willing, under strict conditions, to free Garda McCabe's killers in 2004.",
+     "The National Archives has decided to stop publishing official records each year."
+    ],
+    "a": 2,
+    "exp": "The State Papers \"indicate that the Government was prepared in 2004 to authorise the release of the men responsible for the death of Detective Garda Jerry McCabe, although this was contingent upon a number of strict conditions.\""
+   },
+   {
+    "type": "infer",
+    "q": "Why were the men most likely not released in 2004?",
+    "opts": [
+     "The conditions linked to the release, such as ending IRA activity and decommissioning by the end of 2004, were not met at that time.",
+     "The McCabe family took the Government to court to stop it.",
+     "The men chose to complete their full sentences.",
+     "The National Archives lost the file."
+    ],
+    "a": 0,
+    "exp": "The release required that the IRA \"end all paramilitary activity and decommission all of its weapons by the end of 2004\"; \"the arrangement was never implemented, and consequently the four men were not freed until between 2007 and 2009.\""
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer describe the conditions the men would have had to follow after release?",
+    "opts": [
+     "To show that the men had already broken the peace.",
+     "To criticise the IRA's weapons decommissioning.",
+     "To explain why Sinn Féin rejected the text.",
+     "To show that the proposed release included protections for the victims' families."
+    ],
+    "a": 3,
+    "exp": "After release the men \"would have been obliged to keep the peace, avoid any contact with the McCabe and O'Sullivan families and refrain from publicity that might cause the families distress.\""
+   }
+  ],
+  "2026-12-28-4": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "The Government has scrapped the new derelict property tax completely.",
+     "The Government will keep the derelict sites levy for small settlements instead of replacing it entirely with a new tax.",
+     "Local authorities will lose all their compulsory purchase powers.",
+     "Revenue will now charge 7% of market value on every property in Ireland."
+    ],
+    "a": 1,
+    "exp": "\"The Government has abandoned plans to replace the derelict sites levy entirely with a new derelict property tax\"; \"The levy will therefore be retained for settlements with fewer than 2,000 inhabitants.\""
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about the original plan for the new tax?",
+    "opts": [
+     "It would have applied to every village in Co Monaghan.",
+     "It was designed by Cork County Council.",
+     "It would have left many small places without an effective way to tackle dereliction.",
+     "It was supported by the chief executive of Monaghan County Council without question."
+    ],
+    "a": 2,
+    "exp": "The tax \"was intended to apply only to towns and cities with populations of 4,000 or more\", and \"more than 500 towns and villages would consequently have been excluded\", leaving them \"without an effective mechanism for addressing dereliction.\""
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer mention Carrickmacross and Monaghan town?",
+    "opts": [
+     "To show that these towns have the worst dereliction in Ireland.",
+     "To explain where Revenue's offices are located.",
+     "To show that the Minister for Housing comes from Co Monaghan.",
+     "To give an example of how few places in one county the proposed tax would have covered."
+    ],
+    "a": 3,
+    "exp": "\"In Co Monaghan, for instance, only Carrickmacross and Monaghan town would have remained subject to it\" — an example of how many places would have been excluded."
+   }
+  ],
+  "2026-12-28-world": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "The United States has launched an attack on Cuba.",
+     "Congress has formally approved military action against Cuba.",
+     "Cuba and the US have accepted the Caribbean Community as a mediator.",
+     "US lawmakers are warning against military action as a US military build-up raises fears of an attack on Cuba."
+    ],
+    "a": 3,
+    "exp": "\"An increasing number of US lawmakers have warned President Donald Trump against undertaking military action against Cuba, as a substantial build-up of American military assets in the Caribbean has heightened concerns about a possible attack.\""
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about the lawmakers' main objection to an attack?",
+    "opts": [
+     "They believe Cuba has no drones or missiles.",
+     "They think the President cannot lawfully act alone without Congress.",
+     "They want the Caribbean Community to declare war.",
+     "They object only because of the cost of tanker aircraft."
+    ],
+    "a": 1,
+    "exp": "Lawmakers \"maintain that any attack would be contingent upon the approval of Congress, and several have characterised unilateral action as unconstitutional.\""
+   },
+   {
+    "type": "tone",
+    "q": "Which best describes the Cuban President's tone?",
+    "opts": [
+     "Defiant but not seeking conflict",
+     "Apologetic and fearful",
+     "Enthusiastic about war",
+     "Neutral and uninterested"
+    ],
+    "a": 0,
+    "exp": "Díaz-Canel said an attack \"would consequently be unjustifiable and lack legitimacy\" and that \"Cuba did not seek war but did not fear it\"."
+   }
+  ]
+ }
+}
