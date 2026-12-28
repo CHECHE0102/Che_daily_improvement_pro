@@ -14,9 +14,9 @@ Paths are files on the main branch of GitHub repo CHECHE0102/Che_daily_improveme
   - review/2026-12-28/2026-12-28-4.md
 - 2026-12-28-tw-1 (region TW, 經濟): Taiwan Overtakes China as a Source of US Imports for the First Time in 34 Years
   - review/2026-12-28/2026-12-28-tw-1.md
-- 2026-12-28-tw-2 (region TW, 科技): Taiwan Removes All 47 Satellite Positioning Antennas Over China Security Fears
+- 2026-12-28-tw-2 (region TW, 科技): Taiwan Removes All 47 GEODNET Satellite Positioning Antennas Over China Security Fears
   - review/2026-12-28/2026-12-28-tw-2.md
 
-## WORDS job: 176 new glossary entries today, in 2 part(s)
+## WORDS job: 187 new glossary entries today, in 2 part(s)
 - review/2026-12-28/words-new-1.md
 - review/2026-12-28/words-new-2.md

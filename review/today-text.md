@@ -30,8 +30,8 @@ A2 P1 S2: He wants the Government to plan for a united Ireland.
     zh: 他希望政府為愛爾蘭統一做規劃。
 A2 P1 S3: A united Ireland means Northern Ireland and Ireland would become one country.
     zh: 愛爾蘭統一是指北愛爾蘭和愛爾蘭將成為同一個國家。
-A2 P2 S1: Mr Harris says he will bring new plans to the Government early in 2027.
-    zh: 哈里斯說，他將在2027年初向政府提出新計畫。
+A2 P2 S1: Mr Harris says he hopes to bring new plans to the Government early in 2027.
+    zh: 哈里斯說，他希望在2027年初向政府提出新計畫。
 A2 P2 S2: He says it would be wrong not to plan for this change.
     zh: 他說，不為這種改變做準備是錯的。
 A2 P2 S3: He also wants the UK to explain the rules for a border poll.
@@ -59,7 +59,7 @@ B1 P2 S1: He said he expects to find common ground with Fianna Fáil, the other 
 B1 P2 S2: A spokesman for Mr Martin said the Taoiseach will bring a paper to the cabinet in the coming weeks.
     zh: 馬丁的發言人表示，總理將在未來幾週向內閣提交一份文件。
 B1 P2 S3: It will aim to give the country clear and independent information about what unity could mean.
-    zh: 這份文件的目的，是讓國家清楚而獨立地了解統一可能代表什麼。
+    zh: 這份文件的目的，是向全國提供清楚且獨立的資訊，說明統一可能帶來的影響。
 B1 P3 S1: Mr Harris also said he will formally ask the UK government to explain the rules for calling a border poll.
     zh: 哈里斯也說，他將正式要求英國政府說明發起邊界公投的規則。
 B1 P3 S2: Under the Good Friday Agreement, the Northern Ireland Secretary must call a vote if it seems likely that most people there want to join a united Ireland.
@@ -191,7 +191,7 @@ Tánaiste Wants Workers on the Average Income to Stay Out of the Higher Tax Rate
 
 ## summaries
 - summaryEn: The Finance Minister wants people on an average wage not to pay the 40% tax rate.
-- summaryZh: 財政部長哈里斯希望平均收入者不必繳40%高稅率，1月起減稅生效。
+- summaryZh: 財政部長哈里斯希望收入達平均水準者無須按40%高稅率繳稅，1月起減稅生效。
 - summaryJa: ハリス財務相は平均所得者が40%の高税率を払わずに済むようにしたいと述べ、1月から減税が始まる。
 - summaryKo: 해리스 재무장관은 평균 소득자가 40% 고세율을 내지 않게 하고 싶다고 했으며, 1월부터 감세가 시작된다.
 - summaryEs: El ministro de Finanzas, Simon Harris, quiere que quien gane el salario medio no pague el tipo alto del 40%; las nuevas rebajas empiezan el 1 de enero.
@@ -302,7 +302,7 @@ IELTS P2 S3: In addition, the personal, employee and earned income tax credits w
     zh: 此外，個人、受僱者和勞動所得稅收抵免也都提高了。
 IELTS P3 S1: Mr Harris estimated that an individual earning €50,000 would consequently pay approximately €700 less in tax in 2027, whereas a couple with a combined income of €100,000 would pay roughly €1,500 less.
     zh: 哈里斯估計，年收入50,000歐元的人因此在2027年將少繳約700歐元的稅，而合計收入100,000歐元的夫妻將少繳約1,500歐元。
-IELTS P4 S1: He stated that, over the lifetime of the Government, he intends to reach a position in which the average income is not taxed at the higher rate, or is as close to that as possible.
+IELTS P4 S1: He stated that, over the lifetime of the Government, he intends to reach a position in which the average income is not taxed at the higher rate, or as close to that as possible.
     zh: 他表示，在本屆政府任期內，他打算做到平均收入不按較高稅率課稅，或盡可能接近這個狀態。
 IELTS P4 S2: Otherwise, he argued, employees who obtain a promotion or a salary increase may find that a disproportionate share of it is lost to taxation.
     zh: 他認為，否則獲得升職或加薪的員工可能會發現，其中不成比例的一大部分被稅收吃掉。
@@ -327,7 +327,7 @@ Q3 [tone]: Which best describes Mr Harris's attitude to further tax cuts?
    B. Completely certain
    C. Openly opposed
    D. Indifferent
-   explanation: He says further reductions "are likely" and wants the average income "not taxed at the higher rate, or is as close to that as possible", but delivery "will be contingent upon future Budgets".
+   explanation: He says further reductions "are likely" and wants the average income "not taxed at the higher rate, or as close to that as possible", but delivery "will be contingent upon future Budgets".
 
 
 # 2026-12-28-3  (Ireland national)
@@ -363,8 +363,8 @@ A2 P3 S1: In 2004, the Government was ready to let these men out early.
     zh: 2004年，政府準備讓這些人提早出獄。
 A2 P3 S2: This was part of talks to bring lasting peace to Northern Ireland.
     zh: 這是為北愛爾蘭帶來持久和平的談判的一部分。
-A2 P3 S3: But the IRA had to stop all its activity and give up all its weapons first.
-    zh: 但愛爾蘭共和軍必須先停止所有活動並交出全部武器。
+A2 P3 S3: But the IRA had to stop all its military activity and give up all its weapons first.
+    zh: 但愛爾蘭共和軍必須先停止所有軍事活動並交出全部武器。
 A2 P4 S1: The men also had to stay away from the McCabe family.
     zh: 這些人也必須遠離麥凱布一家。
 A2 P4 S2: The deal did not happen.
@@ -380,7 +380,7 @@ B1 P1 S2: The file is part of the yearly release of State Papers to the National
 B1 P2 S1: Detective Garda McCabe was killed by the IRA in June 1996 during an attempted robbery of a post office van in Adare, Co Limerick, and his colleague Ben O'Sullivan was badly injured.
     zh: 1996年6月，麥凱布警探在利默里克郡阿代爾一起企圖搶劫郵局運鈔車的事件中遭愛爾蘭共和軍殺害，他的同事班·奧沙利文受了重傷。
 B1 P2 S2: Four men later admitted manslaughter and were given prison sentences of between 11 and 14 years.
-    zh: 四名男子後來承認過失殺人，被判處11到14年徒刑。
+    zh: 四名男子後來承認誤殺罪，被判處11到14年徒刑。
 B1 P3 S1: In November 2004, during talks to secure lasting peace in Northern Ireland, the Government prepared a text for Sinn Féin about a possible release.
     zh: 2004年11月，在爭取北愛爾蘭持久和平的談判期間，政府為新芬黨準備了一份關於可能釋放的文本。
 B1 P3 S2: The IRA had to end all paramilitary activity and give up all its weapons by the end of the year, and two independent commissions had to confirm this.
@@ -398,7 +398,7 @@ B2 P1 S2: The file was transferred by the Department of the Taoiseach to the Nat
 B2 P2 S1: Detective Garda McCabe was killed by the IRA in June 1996 during an attempted robbery of a post office van in Adare, Co Limerick, while his colleague, Detective Garda Ben O'Sullivan, was seriously injured.
     zh: 1996年6月，麥凱布警探在利默里克郡阿代爾一起企圖搶劫郵局運鈔車的事件中遭愛爾蘭共和軍殺害，他的同事班·奧沙利文警探則受了重傷。
 B2 P2 S2: Four men pleaded guilty to manslaughter in 1999 and received sentences of between 11 and 14 years.
-    zh: 四名男子在1999年承認過失殺人罪，被判處11到14年徒刑。
+    zh: 四名男子在1999年承認誤殺罪，被判處11到14年徒刑。
 B2 P3 S1: On 23 November 2004, as negotiations aimed at securing a lasting peace in Northern Ireland continued, officials drew up a text on their possible release, to be given to Sinn Féin on request.
     zh: 2004年11月23日，在爭取北愛爾蘭持久和平的談判持續進行時，官員起草了一份關於可能釋放他們的文本，應新芬黨要求提供給該黨。
 B2 P3 S2: It stated that the IRA would have to end all paramilitary activity and decommission all its weapons by the end of 2004, with both confirmed by independent monitoring bodies.
@@ -416,7 +416,7 @@ C1 P1 S2: The file was lodged by the Department of the Taoiseach with the Nation
 C1 P2 S1: Detective Garda McCabe was killed by the IRA in June 1996 during a botched robbery of a post office van in Adare, Co Limerick, and his colleague, Detective Garda Ben O'Sullivan, sustained serious injuries.
     zh: 1996年6月，麥凱布警探在利默里克郡阿代爾一起失敗的郵局運鈔車搶案中遭愛爾蘭共和軍殺害，他的同事班·奧沙利文警探身受重傷。
 C1 P2 S2: Four men pleaded guilty to manslaughter in 1999 and were handed sentences ranging from 11 to 14 years.
-    zh: 四名男子在1999年承認過失殺人罪，被判處11至14年不等的徒刑。
+    zh: 四名男子在1999年承認誤殺罪，被判處11至14年不等的徒刑。
 C1 P3 S1: On 23 November 2004, amid negotiations to cement a durable peace in Northern Ireland, officials drafted a text on their potential release, to be furnished to Sinn Féin on request.
     zh: 2004年11月23日，在鞏固北愛爾蘭長久和平的談判期間，官員草擬了一份關於可能釋放他們的文本，應要求提供給新芬黨。
 C1 P3 S2: It stipulated that the IRA would have to cease all paramilitary activity and decommission its entire arsenal by the end of 2004, with independent monitoring bodies verifying both.
@@ -434,7 +434,7 @@ IELTS P1 S2: The file was transferred by the Department of the Taoiseach to the 
 IELTS P2 S1: Detective Garda McCabe was killed by the IRA in June 1996 during an attempted robbery of a post office van in Adare, Co Limerick, and his colleague, Detective Garda Ben O'Sullivan, was seriously injured.
     zh: 1996年6月，麥凱布警探在利默里克郡阿代爾一起企圖搶劫郵局運鈔車的事件中遭愛爾蘭共和軍殺害，他的同事班·奧沙利文警探受了重傷。
 IELTS P2 S2: Four men subsequently pleaded guilty to manslaughter in 1999 and received custodial sentences of between 11 and 14 years.
-    zh: 四名男子其後於1999年承認過失殺人罪，被判處11到14年監禁。
+    zh: 四名男子其後於1999年承認誤殺罪，被判處11到14年監禁。
 IELTS P3 S1: On 23 November 2004, during negotiations intended to establish a lasting peace in Northern Ireland, officials prepared a text concerning their potential release, which was to be provided to Sinn Féin upon request.
     zh: 2004年11月23日，在旨在建立北愛爾蘭持久和平的談判期間，官員準備了一份關於可能釋放他們的文本，應要求提供給新芬黨。
 IELTS P3 S2: It specified that the IRA would be required to end all paramilitary activity and decommission all of its weapons by the end of 2004, and that independent monitoring bodies would have to confirm both developments.
@@ -474,11 +474,11 @@ Government Keeps Derelict Sites Levy So About 500 Small Towns Are Not Left Out
 
 ## summaries
 - summaryEn: The Government will keep the old charge on run-down buildings so small towns are still covered.
-- summaryZh: 政府保留荒廢地徵費，以免約500個小鎮被新荒廢房產稅排除在外。
-- summaryJa: 政府は荒廃地課徴金を維持し、約500の小さな町が新しい荒廃物件税から外れないようにする。
-- summaryKo: 정부는 약 500개 소도시가 새 폐가 재산세에서 빠지지 않도록 기존 방치 부지 부담금을 유지하기로 했다.
-- summaryEs: El Gobierno mantendrá la tasa sobre solares abandonados para que unos 500 pueblos pequeños no queden fuera del nuevo impuesto.
-- summaryHi: सरकार पुराना जर्जर-स्थल शुल्क बनाए रखेगी, ताकि करीब 500 छोटे कस्बे नए टैक्स से बाहर न रह जाएँ।
+- summaryZh: 政府保留荒廢地徵費，讓約500個小鎮仍有手段處理荒廢房產。
+- summaryJa: 政府は荒廃地課徴金を維持し、約500の小さな町が荒廃物件に対処する手段を失わないようにする。
+- summaryKo: 정부는 약 500개 소도시가 방치 부동산에 대응할 수단을 잃지 않도록 기존 방치 부지 부담금을 유지하기로 했다.
+- summaryEs: El Gobierno mantendrá la tasa sobre solares abandonados para que unos 500 pueblos pequeños conserven una herramienta contra el abandono de inmuebles.
+- summaryHi: सरकार पुराना जर्जर-स्थल शुल्क बनाए रखेगी, ताकि करीब 500 छोटे कस्बे जर्जर संपत्तियों पर शुल्क लगा सकें।
 
 ## sources
 - The Irish Times: https://www.irishtimes.com/politics/2026/12/27/estimated-500-towns-would-have-been-excluded-under-new-derelict-tax/
@@ -495,7 +495,7 @@ A2 P2 S1: The Government planned to replace this levy with a new tax.
 A2 P2 S2: But the new tax was only for bigger towns.
     zh: 但新稅只適用於較大的城鎮。
 A2 P2 S3: About 500 small towns and villages would have had no charge at all.
-    zh: 大約500個小鎮和村莊將完全沒有任何收費。
+    zh: 大約500個小鎮和村莊原本會完全沒有任何收費。
 A2 P3 S1: Now the Government will keep the old levy for places with fewer than 2,000 people.
     zh: 現在政府將為人口少於2,000人的地方保留舊徵費。
 A2 P3 S2: The new tax will cover bigger towns and cities.
@@ -513,7 +513,7 @@ B1 P1 S2: Councils use the levy to charge owners of run-down buildings 7% of the
 B1 P2 S1: The new tax, which Revenue will collect, was designed for towns and cities with 4,000 people or more.
     zh: 新稅將由稅務局徵收，原本是為人口4,000人以上的城鎮和城市設計的。
 B1 P2 S2: A council planner estimated that more than 500 towns and villages would have been left with no charge at all.
-    zh: 一位議會規劃師估計，超過500個城鎮和村莊將完全沒有任何收費。
+    zh: 一位議會規劃師估計，超過500個城鎮和村莊原本會完全沒有任何收費。
 B1 P2 S3: In Co Monaghan, for example, only Carrickmacross and Monaghan town would have been covered.
     zh: 例如在莫納亨郡，只有卡里克馬克羅斯和莫納亨鎮會被涵蓋。
 B1 P3 S1: Under the new system, councils will keep the levy for places with fewer than 2,000 people, and the tax will later be extended to towns of between 2,000 and 4,000.
@@ -662,7 +662,7 @@ B1 P1 S2: For the first time in 34 years, the US imported more goods from Taiwan
 B1 P2 S1: According to the US Census Bureau, the US bought goods worth US$293.3 billion from Taiwan between November 2025 and October 2026.
     zh: 根據美國人口普查局，美國在2025年11月至2026年10月間向台灣購買了價值2933億美元的商品。
 B1 P2 S2: In the same period, it bought US$289.5 billion from China.
-    zh: 同一期間，美國向中國購買了2895億美元。
+    zh: 同一期間，美國從中國進口了價值2895億美元的商品。
 B1 P2 S3: This made Taiwan the third-largest source of US imports.
     zh: 這讓台灣成為美國第三大進口來源。
 B1 P3 S1: A year earlier, the picture was very different.
@@ -701,8 +701,8 @@ B2 P4 S3: By contrast, consumer goods such as phones, clothing, toys and furnitu
     zh: 相較之下，手機、服飾、玩具和家具等消費品去年占美國自中國進口的46%，在自台灣的進口中則只占4%。
 B2 P5 S1: Taiwan's own data tell a similar story.
     zh: 台灣自己的數據也呈現類似情況。
-B2 P5 S2: According to the Ministry of Finance, information, communication and audio-visual products account for 81.28 percent of the country's exports.
-    zh: 根據財政部，資訊、通信與影音產品占台灣出口的81.28%。
+B2 P5 S2: According to the Ministry of Finance, information, communication and audio-visual products account for 81.28 percent of the country's exports to the US.
+    zh: 根據財政部，資訊、通信與影音產品占台灣對美出口的81.28%。
 
 ## level C1
 C1 P1 S1: In a striking reversal of long-standing trade patterns, Taiwan has surpassed China as a source of US goods imports for the first time in 34 years, US Census Bureau figures show.
@@ -723,8 +723,8 @@ C1 P4 S2: Taiwan specialises in high-value AI chips and computing hardware, whic
     zh: 台灣專門生產高價值的AI晶片和運算硬體，這代表即使出貨量不大，價值卻極高。
 C1 P4 S3: China's exports, in contrast, remain heavily weighted towards consumer goods such as phones, clothing, toys and furniture, which made up 46 percent of US imports from China last year but a mere 4 percent of those from Taiwan.
     zh: 相對地，中國的出口仍大幅偏重手機、服飾、玩具和家具等消費品，這些商品去年占美國自中國進口的46%，在自台灣的進口中卻僅占4%。
-C1 P5 S1: Domestic statistics underline how concentrated Taiwan's economy has become: according to the Ministry of Finance, information, communication and audio-visual products account for 81.28 percent of its exports.
-    zh: 國內統計凸顯台灣經濟變得多麼集中：根據財政部，資訊、通信與影音產品占台灣出口的81.28%。
+C1 P5 S1: Domestic statistics underline how concentrated Taiwan's US-bound trade has become: according to the Ministry of Finance, information, communication and audio-visual products account for 81.28 percent of its exports to the US.
+    zh: 國內統計凸顯台灣對美出口變得多麼集中：根據財政部，資訊、通信與影音產品占台灣對美出口的81.28%。
 
 ## level IELTS
 IELTS P1 S1: Recently published US Census Bureau data reveal that Taiwan has overtaken China as a source of American goods imports for the first time in over three decades, a development that reflects profound changes in global supply chains.
@@ -739,16 +739,16 @@ IELTS P3 S2: In the preceding 12-month period, China occupied third position wit
     zh: 在前一個12個月期間，中國以3428億美元位居第三，而台灣以1758億美元排名第五。
 IELTS P3 S3: Imports from Taiwan therefore rose by 66.8 percent, while those from China declined by 15.5 percent.
     zh: 因此，自台灣的進口增加了66.8%，自中國的進口則減少了15.5%。
-IELTS P4 S1: Analysts widely attribute the trend to soaring demand for artificial intelligence.
-    zh: 分析人士普遍將這個趨勢歸因於對人工智慧需求的飆升。
+IELTS P4 S1: Observers on social media attributed the trend to soaring demand for artificial intelligence.
+    zh: 社群媒體上的觀察者將這個趨勢歸因於對人工智慧需求的飆升。
 IELTS P4 S2: Taiwan predominantly exports high-value AI chips and computing hardware, so its trade is substantial in value, although not necessarily in volume.
     zh: 台灣主要出口高價值的AI晶片和運算硬體，因此其貿易在價值上相當可觀，但在數量上不一定如此。
 IELTS P4 S3: Conversely, consumer goods such as phones, clothing, toys and furniture comprised 46 percent of US imports from China last year, compared with merely 4 percent from Taiwan.
     zh: 相反地，手機、服飾、玩具和家具等消費品去年占美國自中國進口的46%，在自台灣的進口中僅占4%。
 IELTS P5 S1: Nevertheless, this success also highlights a potential vulnerability.
     zh: 然而，這項成就也凸顯出一個潛在的弱點。
-IELTS P5 S2: According to Taiwan's Ministry of Finance, information, communication and audio-visual products constitute 81.28 percent of the nation's exports, indicating heavy reliance on a single sector.
-    zh: 根據台灣財政部，資訊、通信與影音產品占全國出口的81.28%，顯示台灣高度依賴單一產業。
+IELTS P5 S2: According to Taiwan's Ministry of Finance, information, communication and audio-visual products constitute 81.28 percent of the nation's exports to the US, indicating that its US trade relies heavily on a single sector.
+    zh: 根據台灣財政部，資訊、通信與影音產品占台灣對美出口的81.28%，顯示台灣對美貿易高度依賴單一產業。
 
 ## reading questions (file reason/2026-12-28.json)
 Q1 [main]: What change in US goods imports does the article mainly report?
@@ -764,11 +764,11 @@ Q2 [infer]: What can be inferred from the article's comparison of shipment value
    D. High-value technology can lift Taiwan's import ranking even without a lead in shipment volume.  <- answer
    explanation: The article says Taiwan's AI chips and computing hardware carry high value even if shipment volumes are smaller. The ranking compares dollar amounts, and consumer goods make up a much smaller share of imports from Taiwan than from China.
 Q3 [purpose]: Why does the final paragraph cite Taiwan's Ministry of Finance?
-   A. To show how concentrated Taiwan's exports are in information, communications and audiovisual products.  <- answer
+   A. To show how concentrated Taiwan's exports to the US are in information, communications and audiovisual products.  <- answer
    B. To explain how the US Census Bureau ranks all trading partners.
    C. To show that consumer goods now dominate Taiwan's exports.
    D. To estimate how many individual AI chips Taiwan shipped.
-   explanation: The ministry's 81.28 percent figure shows the share of Taiwan's exports accounted for by those products. It is an export-share statistic and provides neither the US ranking method nor a count of chips. It also does not show that consumer goods dominate.
+   explanation: The ministry's 81.28 percent figure shows the share of Taiwan's exports to the US accounted for by those products. It is an export-share statistic and provides neither the US ranking method nor a count of chips. It also does not show that consumer goods dominate.
 
 
 # 2026-12-28-tw-2  (region TW)
@@ -776,14 +776,14 @@ date: 2026-12-28 | rank: 2 | topic: 科技 | main level: B2
 file: articles/2026-12-28-tw-2.json
 
 ## title
-Taiwan Removes All 47 Satellite Positioning Antennas Over China Security Fears
+Taiwan Removes All 47 GEODNET Satellite Positioning Antennas Over China Security Fears
 
 ## summaries
-- summaryEn: Taiwan has taken down all 47 satellite positioning antennas installed nationwide over fears they could help China.
-- summaryZh: 國安局：全台47座衛星定位天線全數拆除，防中國北斗風險
+- summaryEn: Taiwan has taken down all 47 satellite positioning antennas of the GEODNET network over fears they could support China's BeiDou system.
+- summaryZh: 國安局：GEODNET在台47座衛星定位天線全數拆除，防中國北斗風險
 - summaryJa: 台湾、中国の安全保障リスクを懸念し衛星測位アンテナ47基をすべて撤去
 - summaryKo: 대만, 중국 안보 우려로 위성 위치 측정 안테나 47개 모두 철거
-- summaryEs: Taiwán retira sus 47 antenas de posicionamiento satelital por temor a la seguridad frente a China
+- summaryEs: Taiwán retira sus 47 antenas de posicionamiento satelital por temor a riesgos de seguridad vinculados a China
 - summaryHi: चीन से सुरक्षा ख़तरे की आशंका पर ताइवान ने सभी 47 सैटेलाइट पोज़िशनिंग एंटेना हटाए
 
 ## sources
@@ -818,8 +818,8 @@ A2 P4 S3: Now the government will stop people from bringing in this kind of equi
     zh: 現在政府將禁止民眾未經許可引進這類設備。
 
 ## level B1
-B1 P1 S1: Taiwan's National Security Bureau said on Sunday that all 47 satellite positioning antennas in the country have been removed.
-    zh: 台灣國家安全局週日表示，國內全部47座衛星定位天線都已被拆除。
+B1 P1 S1: Taiwan's National Security Bureau said on Sunday that all 47 satellite positioning antennas of the GEODNET network in Taiwan have been removed.
+    zh: 台灣國家安全局週日表示，GEODNET網路在台的全部47座衛星定位天線都已被拆除。
 B1 P1 S2: The bureau is responsible for protecting the country from security threats.
     zh: 國安局負責保護國家免受安全威脅。
 B1 P2 S1: The antennas were part of a network run by GEODNET, a company based outside Taiwan.
@@ -868,8 +868,8 @@ C1 P2 S2: Such antennas enable highly precise location data.
     zh: 這類天線能提供高度精確的位置資料。
 C1 P3 S1: Officials warned that the network might bolster BeiDou, China's rival to GPS, thereby exposing Taiwan to national security and cybersecurity threats.
     zh: 官員警告，這個網路可能強化中國與GPS抗衡的北斗系統，進而使台灣暴露於國家安全與資訊安全威脅之中。
-C1 P4 S1: Inspectors from the National Communications Commission and the National Police Agency visited all 47 sites and invoked the Telecommunications Management Act; the last antenna came down on December 25.
-    zh: 國家通訊傳播委員會和警政署的稽查人員走訪了全部47個地點，並援引《電信管理法》；最後一座天線在12月25日拆除。
+C1 P4 S1: Inspectors from the National Communications Commission and the National Police Agency visited all 47 sites and invoked the Telecommunications Management Act; all the antennas had been removed by December 25.
+    zh: 國家通訊傳播委員會和警政署的稽查人員走訪了全部47個地點，並援引《電信管理法》；所有天線在12月25日前都已拆除。
 C1 P5 S1: The episode has prompted a broader crackdown.
     zh: 這起事件促成了更廣泛的取締行動。
 C1 P5 S2: A coordination mechanism now connects the NSB, the communications regulator, the police, customs and the Investigation Bureau.
