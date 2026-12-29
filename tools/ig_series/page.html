@@ -10,10 +10,10 @@ body{font-family:'Nunito','Noto Sans TC',sans-serif;position:relative}
 #stage{position:absolute;inset:0}
 #chip{position:absolute;top:70px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.1);color:#CFE6DF;font-family:'Noto Sans TC';font-weight:900;font-size:36px;padding:10px 32px 10px 12px;border-radius:44px;letter-spacing:3px;white-space:nowrap}
 #chip img{width:60px;height:60px;border-radius:50%;background:#fff;object-fit:cover}
-#cap{position:absolute;top:200px;left:60px;right:60px;height:240px;display:flex;justify-content:center;align-items:center;text-align:center;font-family:'Noto Sans TC';font-weight:900;font-size:68px;line-height:1.3;color:#fff}
+#cap{position:absolute;top:190px;left:50px;right:50px;height:260px;display:flex;justify-content:center;align-items:center;text-align:center;font-family:'Nunito','Noto Sans TC';font-weight:900;font-size:76px;line-height:1.2;color:#fff}
 #cap b{color:var(--gorse)}
-#en{position:absolute;top:1470px;left:0;right:0;display:flex;justify-content:center}
-#en span{background:var(--gorse);color:var(--ink);font-weight:900;font-size:62px;border-radius:26px;padding:6px 34px;white-space:nowrap;max-width:980px;overflow:hidden}
+#en{position:absolute;top:1455px;left:60px;right:60px;background:rgba(14,43,38,.88);border-radius:28px;padding:10px 20px;text-align:center;font-family:'Noto Sans TC';font-weight:700;font-size:48px;line-height:1.4;color:#E7F1EE}
+#en b{color:var(--gorse)}
 #cover{position:absolute;inset:0;display:none}
 #cover .tag{position:absolute;top:330px;left:50%;transform:translateX(-50%);background:var(--gorse);color:var(--ink);font-family:'Noto Sans TC';font-weight:900;font-size:50px;padding:8px 36px;border-radius:40px;white-space:nowrap}
 #cover .t{position:absolute;top:430px;left:50px;right:50px;text-align:center;font-family:'Noto Sans TC';font-weight:900;color:#fff;line-height:1.15}
@@ -155,8 +155,9 @@ const plain = s => s.replace(/\*/g, '');
 const gold = s => s.replace(/\*([^*]+)\*/g, '<b>$1</b>');
 // split a line's text into caption pages of <= 28 characters, breaking after Chinese punctuation
 function pages(zh) {
-  const bits = zh.match(/[^，。！？；：]+[，。！？；：]?/g) || [zh]; const out = []; let cur = '';
-  for (const b of bits) { if (cur && plain(cur + b).length > 28) { out.push(cur); cur = b; } else cur += b; }
+  zh = zh.replace(/\*([^*]+)\*/g, (m, g) => g.split(/(\s+)/).map(w => /\S/.test(w) ? w.replace(/^(.*?)([,.!?;:，。！？；：]*)$/, '*$1*$2') : w).join(''));  // gold per word, so a page break can't split a *span*
+  const bits = zh.match(/[^,.!?;:，。！？；：]+[,.!?;:，。！？；：]?\s*/g) || [zh]; const out = []; let cur = '';
+  for (const b of bits) { if (cur && plain(cur + b).length > 48) { out.push(cur); cur = b; } else cur += b; }
   if (cur) out.push(cur); return out;
 }
 window.setT = function (T) {
@@ -170,13 +171,13 @@ window.setT = function (T) {
     `<g transform="translate(${H.C},${H.CY}) scale(${z}) translate(${-H.C},${-H.CY})">${art}</g>` +
     (flash > 0 ? `<rect width="1080" height="1920" fill="#fff" opacity="${flash * .12}"/>` : '');
   // caption page by time (proportional to characters spoken)
-  const ps = pages(L.zh), tot = ps.reduce((a, p) => a + plain(p).length, 0), dur = Math.max(.1, L.speak); let acc = 0, pg = ps[0];
+  const ps = pages(L.cap), tot = ps.reduce((a, p) => a + plain(p).length, 0), dur = Math.max(.1, L.speak); let acc = 0, pg = ps[0];
   for (const p of ps) { if (t >= (acc / tot) * dur - .1) pg = p; acc += plain(p).length; }
-  const cap = document.getElementById('cap'); cap.innerHTML = '<div>' + gold(pg.replace(/[，；：]$/, '')) + '</div>';
+  const cap = document.getElementById('cap'); cap.innerHTML = '<div>' + gold(pg.trim().replace(/[,;:，；：]$/, '')) + '</div>';
   cap.style.textShadow = L.globe ? '0 4px 18px rgba(0,0,0,.7)' : 'none';
-  cap.style.fontSize = '68px'; for (let f = 68; f > 44 && cap.scrollHeight > 240; f -= 2) cap.style.fontSize = f + 'px';
-  const en = document.getElementById('en'), s = H.pop(t, .25, .4);
-  en.innerHTML = L.en ? `<span style="transform:scale(${s});display:inline-block">${L.en}</span>` : '';
+  cap.style.fontSize = '76px'; for (let f = 76; f > 46 && cap.scrollHeight > 260; f -= 2) cap.style.fontSize = f + 'px';
+  const en = document.getElementById('en'); en.innerHTML = gold(L.zh || ''); en.style.fontSize = '48px'; en.style.display = L.zh ? 'block' : 'none';
+  for (let f = 48; f > 32 && en.offsetHeight > 170; f -= 2) en.style.fontSize = f + 'px';
 };
 window.setup = function (tl, arts, chip, world) {
   window.TL = tl; H.W = world;
@@ -185,7 +186,7 @@ window.setup = function (tl, arts, chip, world) {
 };
 // title cover for the IG grid (3:4 crop keeps y 240..1680). c: {tag, title, sub, hint, art}
 window.setCover = function (c) {
-  document.getElementById('cap').innerHTML = ''; document.getElementById('en').innerHTML = '';
+  document.getElementById('cap').innerHTML = ''; document.getElementById('en').style.display = 'none';
   const cv = document.getElementById('cover'); cv.style.display = 'block';
   cv.querySelector('.tag').textContent = c.tag || ''; cv.querySelector('.s').textContent = c.sub || ''; cv.querySelector('.h').textContent = c.hint || '';
   const ti = cv.querySelector('.t'); ti.innerHTML = gold(c.title).replace(/\n/g, '<br>'); ti.style.fontSize = '150px';
@@ -193,6 +194,6 @@ window.setCover = function (c) {
   const art = eval('(' + c.art + ')')(c.t ?? 3, { start: 0, end: 9, speak: 6 }, H);
   document.getElementById('stage').innerHTML = `<rect width="1080" height="1920" fill="var(--bg)"/><g transform="translate(540,1120) scale(${c.scale || .74}) translate(-540,-960)">${art}</g>`;
 };
-window.check = function () { const c = document.getElementById('cap'), p = []; if (c.scrollHeight > 242) p.push('caption does not fit'); const e = document.querySelector('#en span'); if (e && e.scrollWidth > e.clientWidth + 2) p.push('English pill too long'); return p; };
+window.check = function () { const c = document.getElementById('cap'), p = []; if (c.scrollHeight > 262) p.push('caption does not fit'); const e = document.getElementById('en'); if (e.offsetHeight > 172) p.push('Chinese subtitle over 2 lines'); return p; };
 </script>
 </body></html>

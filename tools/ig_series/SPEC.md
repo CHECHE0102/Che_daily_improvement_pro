@@ -8,6 +8,9 @@ CheChe (2026-12-29): posted to IG + FB + YouTube. Pause game-feature videos on I
 Every episode is checked back and forth with Dot (CheChe's ChatGPT) before it is queued. Every video has a title cover
 (cover.jpg) that becomes the IG grid thumbnail (`cover` on the social schedule item → Graph API cover_url).
 
+Narration is ALL ENGLISH (CheChe 2026-12-30: no switching between Chinese and English), Irish voices
+(food en-IE-EmilyNeural, history en-IE-ConnorNeural); Chinese only as the subtitle under the art.
+
 Spec: `igs/specs/<ID>.json` (FOOD001, HIST001 ...). Build: `python tools/ig_series/build.py <spec> <outDir>`
 (edge-tts, Playwright, ffmpeg; node modules playwright d3-array d3-geo topojson-client world-atlas on NODE_PATH).
 Preview without voice: `FAKE_TTS=1 STILLS=1,5 ...` → frames/*.jpg + cover.jpg.
@@ -16,8 +19,8 @@ Push to `claude/ig-series` = build + queue (needs `when`); any other claude/** b
 ```json
 {"id": "FOOD001", "series": "food" | "history", "when": "2027-01-02 18:30", "to": ["ig", "fb", "yt"], "yt_title": "繁中 title + #Shorts",
  "sources": ["https://..."],
- "lines": [{"zh": "繁中 line, *word* = gold", "say": "optional text for the voice (numbers as words)",
-            "en": "English pill shown under the art", "hold": 0.8, "art": "(t, L, H) => svg"}],   // 4-14 lines, ≤60 chars each
+ "lines": [{"en": "Spoken English line (voice + big caption), *word* = gold", "say": "optional text for the voice only",
+            "zh": "繁中 subtitle under the art (≤40 chars, <b>詞</b> = gold)", "hold": 0.8, "art": "(t, L, H) => svg"}],   // 4-14 lines
  "cover": {"tag": "台灣美食 #1", "title": "珍珠奶茶", "sub": "bubble tea", "hint": "one short line", "art": "(t, L, H) => svg"},
  "caption": "IG caption 繁中 (hook, short story, 📌 今天學到 English words, question)", "hashtags": "#BinBinDaily ..."}
 ```
@@ -25,5 +28,5 @@ Whole video under 90 s. Outro line + end card are added by the builder. Art help
 plus `H.globeZoom(t, {lon, lat, zoom, id, label, D})` (first line; `id` = ISO numeric country id as a string, Taiwan '158'),
 `H.mapSpot(t, {lon, lat, zoom, hi, pins:[{lon, lat, label, at, size, below}]})`, `H.map(...)`, `H.cup`, `H.shop(name, col)`,
 `H.gavel`, `H.waves(t, y)`, `H.mountain(h)`, `H.elephant(t)`, `H.bowl(s, foodSvg)`, `H.steam(t, x, y)`.
-Canvas 1080x1920: caption y 200..440, art y 470..1440 (centre 540, 960), English pill y 1470. The cover keeps its
+Canvas 1080x1920: English caption y 190..450, art y 470..1440 (centre 540, 960), Chinese subtitle box y 1455.. (2 lines max). The cover keeps its
 content inside y 300..1620 so the 3:4 grid crop shows it all.

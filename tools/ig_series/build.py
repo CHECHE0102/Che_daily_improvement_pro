@@ -16,10 +16,10 @@ spec = json.load(open(spec_p, encoding="utf-8"))
 FAKE = os.environ.get("FAKE_TTS") == "1"
 STILLS = os.environ.get("STILLS")
 SERIES = {
-    "food": {"chip": "世界美食", "voice": "zh-TW-HsiaoChenNeural", "rate": "+8%", "music": "pzBossa",
-             "outro": {"zh": "追蹤 BinBin，下一集我們飛去下一個地方！", "en": "See you next time!", "art": "(t, L, H) => H.endCard(t)"}},
-    "history": {"chip": "台灣史", "voice": "zh-TW-YunJheNeural", "rate": "+6%", "music": "pzLofi",
-                "outro": {"zh": "每天認識一點台灣史，追蹤 BinBin，明天見！", "en": "See you tomorrow!", "art": "(t, L, H) => H.endCard(t)"}},
+    "food": {"chip": "世界美食", "voice": "en-IE-EmilyNeural", "rate": "+2%", "music": "pzBossa",
+             "outro": {"en": "Follow BinBin, and next time we fly somewhere new!", "zh": "追蹤 BinBin，下一集我們飛去另一個地方！", "art": "(t, L, H) => H.endCard(t)"}},
+    "history": {"chip": "台灣史", "voice": "en-IE-ConnorNeural", "rate": "+0%", "music": "pzLofi",
+                "outro": {"en": "A little Taiwan history every day. Follow BinBin, see you tomorrow!", "zh": "每天認識一點台灣史，追蹤 BinBin，明天見！", "art": "(t, L, H) => H.endCard(t)"}},
 }
 S = SERIES[spec["series"]]
 lines = list(spec["lines"]) + [spec.get("outro", S["outro"])]
@@ -32,9 +32,10 @@ def bad(msg):
 
 if not 4 <= len(spec["lines"]) <= 14: bad("need 4-14 lines")
 for i, l in enumerate(lines):
-    for k in ("zh", "art"):
+    for k in ("en", "zh", "art"):
         if not l.get(k): bad(f"line {i} has no {k}")
-    if len(l["zh"].replace("*", "")) > 80: bad(f"line {i} is over 80 characters")
+    if len(l["en"].replace("*", "")) > 150: bad(f"line {i}: English over 150 characters")
+    if len(l["zh"].replace("*", "")) > 40: bad(f"line {i}: Chinese subtitle over 40 characters")
 for k in ("cover", "caption", "id"):
     if not spec.get(k): bad(f"spec has no {k}")
 
@@ -57,11 +58,11 @@ async def say(i, text):
 
 
 def dur(p): return float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", p]))
-def spoken(l): return l.get("say") or l["zh"].replace("*", "")
+def spoken(l): return l.get("say") or l["en"].replace("*", "")
 
 
 if FAKE:
-    D = [len(spoken(l)) * .2 + .3 for l in lines]
+    D = [len(spoken(l).split()) * .36 + .3 for l in lines]
 else:
     async def allv():
         for i, l in enumerate(lines): await say(i, spoken(l))
@@ -71,7 +72,7 @@ LEAD, GAP, END = .3, .35, 1.6
 t, TL, starts = LEAD, [], []
 for i, l in enumerate(lines):
     hold = float(l.get("hold", 0))  # extra silent seconds after the line (e.g. let the globe zoom finish)
-    TL.append({"start": round(t, 3), "end": round(t + D[i] + GAP + hold, 3), "speak": round(D[i], 3), "zh": l["zh"], "en": l.get("en", ""), "globe": "globeZoom" in l["art"]})
+    TL.append({"start": round(t, 3), "end": round(t + D[i] + GAP + hold, 3), "speak": round(D[i], 3), "cap": l["en"], "zh": l["zh"], "globe": "globeZoom" in l["art"]})
     starts.append(t); t += D[i] + GAP + hold
 TL[0]["start"] = 0
 TL[-1]["end"] += END; total = t + END
