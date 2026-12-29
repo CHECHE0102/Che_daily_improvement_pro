@@ -84,7 +84,10 @@ main{max-width:460px;margin:0 auto;padding:20px 16px calc(28px + env(safe-area-i
       b.innerHTML=`<span class="mk" aria-hidden="true">${"AB"[k]}</span><span></span>`;b.lastChild.textContent=q.opts[i];
       b.onclick=()=>answer(i,b);box.appendChild(b)});
   }
+  let counted=false;
+  function mark(){if(counted)return;counted=true;const f=document.createElement("iframe");f.src="a.html";f.title="";f.setAttribute("aria-hidden","true");f.tabIndex=-1;f.style.cssText="position:absolute;width:1px;height:1px;border:0;left:-9px;top:-9px";document.body.appendChild(f)}
   function answer(i,btn){
+    mark();
     const t=TX[L],q=Q[order[pos]],good=i===q.ok;
     [...$("opts").children].forEach(b=>b.disabled=true);
     [...$("opts").children].forEach(b=>{if(b.lastChild.textContent===q.opts[q.ok]){b.classList.add("ok");b.firstChild.textContent="✓"}});
