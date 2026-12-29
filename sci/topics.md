@@ -20,3 +20,4 @@
 2026-12-27 | holiday | Why January is named after Janus (two-faced Roman god of doors and beginnings, looks back and forward); janitor first meant doorkeeper, same root
 2026-12-28 | holiday | What Auld Lang Syne means: Scots auld = old, lang = long, syne = since (say sign, not zine) = the old days; Robert Burns wrote it down in 1788 from an older folk song; cross arms and hold hands at midnight
 2026-12-29 | holiday | Where New Year's resolutions come from: about four thousand years ago Babylonians promised their gods at a spring new-year festival (Akitu) to pay debts and return borrowed things; resolve = decide firmly
+2026-12-30 | holiday | Irish New Year's Eve: banging bread on the door and walls to chase out bad luck and hunger (hunger out, plenty in); Oíche na Coda Móire = Night of the Big Portion, huge supper so the cupboard stays full; still done in Cork at midnight; loaf, plenty, portion
