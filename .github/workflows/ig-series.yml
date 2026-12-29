@@ -1,0 +1,96 @@
+name: IG series short (世界美食 / 台灣史)
+# Builds a short from igs/specs/<ID>.json (format: tools/ig_series/SPEC.md): Chinese voice (edge-tts), globe opening,
+# title cover. A push to claude/ig-series queues it on the `social` branch as an Instagram reel with its cover at the
+# spec's "when" (Dublin); social-post.yml does the posting. A push to any other claude/** branch only builds a preview
+# (branch ig-preview: <ID>.mp4 + <ID>-cover.jpg).
+on:
+  workflow_dispatch:
+    inputs:
+      id:
+        description: 'Spec id (e.g. FOOD001)'
+        required: true
+      spec_ref:
+        description: 'Branch holding igs/specs/<id>.json'
+        default: 'claude/ig-series'
+      build_only:
+        description: 'Only build a preview (branch ig-preview), do not queue'
+        type: boolean
+        default: true
+  push:
+    branches: ['claude/**']
+    paths: ['igs/specs/**']
+permissions:
+  contents: write
+concurrency:
+  group: ig-series-${{ github.ref_name }}
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Which specs
+        id: w
+        run: |
+          if [ "${{ github.event_name }}" = "push" ]; then
+            F=$(git diff --name-only HEAD~1 HEAD -- igs/specs | grep '\.json$' || true)
+            [ -n "$F" ] || { echo "no spec changed"; exit 0; }
+            [ "$GITHUB_REF_NAME" = "claude/ig-series" ] || echo "preview=1" >> $GITHUB_OUTPUT
+          else
+            git fetch -q --depth 1 origin "${{ github.event.inputs.spec_ref }}" && mkdir -p igs/specs && git show FETCH_HEAD:igs/specs/${{ github.event.inputs.id }}.json > igs/specs/${{ github.event.inputs.id }}.json
+            F=igs/specs/${{ github.event.inputs.id }}.json
+            [ "${{ github.event.inputs.build_only }}" = "true" ] && echo "preview=1" >> $GITHUB_OUTPUT
+          fi
+          echo "files=$(echo $F | tr '\n' ' ')" >> $GITHUB_OUTPUT
+      - uses: actions/setup-python@v5
+        if: steps.w.outputs.files != ''
+        with:
+          python-version: '3.12'
+      - name: Tools
+        if: steps.w.outputs.files != ''
+        run: |
+          sudo apt-get install -y -qq ffmpeg fonts-noto-cjk >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-cjk >/dev/null)
+          pip install -q "edge-tts>=7,<8"
+          mkdir -p /tmp/pw && cd /tmp/pw && npm init -y >/dev/null && npm i -s playwright@1.49.1 d3-array@3 d3-geo@3 topojson-client@3 world-atlas@2 && npx playwright install --with-deps chromium >/dev/null
+      - name: Build
+        if: steps.w.outputs.files != ''
+        env:
+          NODE_PATH: /tmp/pw/node_modules
+        run: |
+          for F in ${{ steps.w.outputs.files }}; do I=$(basename $F .json); python tools/ig_series/build.py $F out/$I; done
+      - name: Preview branch
+        if: steps.w.outputs.files != '' && steps.w.outputs.preview == '1'
+        run: |
+          mkdir -p /tmp/pv && cd /tmp/pv && git init -q -b ig-preview
+          for d in $GITHUB_WORKSPACE/out/*/; do I=$(basename $d); cp $d/video.mp4 $I.mp4; cp $d/cover.jpg $I-cover.jpg; cp $d/meta.json $I.json; done
+          git config user.name "CHECHE0102"; git config user.email "CHECHE0102@users.noreply.github.com"
+          git add -A && git commit -qm "IG series preview" && git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" ig-preview
+      - name: Queue on the social branch
+        if: steps.w.outputs.files != '' && steps.w.outputs.preview != '1'
+        run: |
+          for a in 1 2 3 4; do
+            rm -rf social && git clone -q --depth 1 -b social "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" social
+            python - <<'PY'
+          import json, os, shutil, glob
+          p = "social/schedule.json"; s = json.load(open(p, encoding="utf-8")); have = {x["id"] for x in s}
+          posted = json.load(open("social/posted.json", encoding="utf-8")) if os.path.exists("social/posted.json") else {}
+          os.makedirs("social/videos", exist_ok=True); os.makedirs("social/covers", exist_ok=True)
+          for d in glob.glob("out/*/"):
+              i = os.path.basename(d.rstrip("/")); spec = json.load(open(f"igs/specs/{i}.json", encoding="utf-8"))
+              if i in have or f"{i}:ig" in posted or not spec.get("when"):
+                  print("skip", i); continue
+              m = json.load(open(d + "meta.json", encoding="utf-8"))
+              shutil.copy(d + "video.mp4", f"social/videos/{i}.mp4"); shutil.copy(d + "cover.jpg", f"social/covers/{i}.jpg")
+              s.append({"id": i, "when": spec["when"], "type": "reel", "to": spec.get("to", ["ig"]), "media": [f"videos/{i}.mp4"],
+                        "cover": f"covers/{i}.jpg", "caption": m["caption"]})
+              print("queued", i, spec["when"])
+          json.dump(s, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+          PY
+            cd social && git config user.name "CHECHE0102" && git config user.email "CHECHE0102@users.noreply.github.com"
+            git add -A && { git diff --cached --quiet && exit 0; git commit -qm "Queue IG series shorts"; } && git push -q origin HEAD:social && exit 0
+            cd .. && sleep $((a * 15))
+          done
+          exit 1
