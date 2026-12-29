@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-29",
+ "article": "2026-12-29-world",
+ "region": "IE",
+ "hosts": ["valeria", "conor"],
+ "title": "WHY BOMB CUBA?",
+ "titleZh": "美國為什麼空襲古巴？",
+ "summaryZh": "美軍空襲古巴哈瓦那的軍事設施和海軍造船廠，是1961年以來首次直接攻擊古巴；古巴斥為無理，中俄要求聯合國緊急開會，愛爾蘭政府建議避免非必要前往古巴。",
+ "lines": [
+  {"who": "A", "scene": 0, "en": "The United States has bombed a military site and a naval shipyard in Havana, Cuba.",
+   "zh": "美國轟炸了古巴哈瓦那的一處軍事設施和一座海軍造船廠。", "key": ["bombed", "shipyard", "Havana"]},
+  {"who": "B", "scene": 1, "en": "Wait, has that happened before?", "zh": "等等，以前發生過嗎？", "key": ["before"]},
+  {"who": "A", "scene": 1, "en": "Not since nineteen sixty-one. It's the first direct attack in sixty-five years.",
+   "zh": "1961年之後就沒有了，這是65年來第一次直接攻擊。", "key": ["sixty-one", "first", "direct"]},
+  {"who": "B", "scene": 2, "en": "Why did America do it?", "zh": "美國為什麼要這樣做？", "key": ["Why"]},
+  {"who": "A", "scene": 2, "en": "President Trump says Cuba has dangerous drones and missiles. Cuba's president calls the strike unjustified and denies it.",
+   "zh": "川普總統說古巴有危險的無人機和飛彈，古巴總統則說這次空襲毫無道理，並否認此事。", "key": ["drones", "missiles", "unjustified"]},
+  {"who": "B", "scene": 3, "en": "Was anyone hurt?", "zh": "有人受傷嗎？", "key": ["hurt"]},
+  {"who": "A", "scene": 3, "en": "Cuba says one person was injured. China and Russia want an emergency United Nations meeting.",
+   "zh": "古巴說有一人受傷。中國和俄羅斯要求聯合國召開緊急會議。", "key": ["injured", "emergency"]},
+  {"who": "B", "scene": 4, "en": "Does this matter for people in Ireland?", "zh": "這對住在愛爾蘭的人有影響嗎？", "key": ["Ireland"]},
+  {"who": "A", "scene": 4, "en": "Yes. The Irish Government says avoid non-essential travel to Cuba.",
+   "zh": "有。愛爾蘭政府建議避免非必要前往古巴。", "key": ["avoid", "non-essential", "travel"]},
+  {"who": "B", "scene": 5, "en": "So what happens next?", "zh": "那接下來會怎樣？", "key": ["next"]},
+  {"who": "A", "scene": 5, "en": "Trump warns of a bigger attack if Cuba hits back, but he is open to talks for now.",
+   "zh": "川普警告，如果古巴反擊就會發動更大的攻擊，但他暫時願意談判。", "key": ["bigger", "attack", "talks"]}
+ ],
+ "scenes": [
+  {"t": "place", "flag": "🇨🇺", "name": "HAVANA, CUBA", "nameZh": "古巴哈瓦那", "at": "Havana"},
+  {"t": "timeline", "points": [
+    {"when": "1961", "text": "BAY OF PIGS", "at": "sixty-one"},
+    {"when": "DEC 28, 2026", "text": "US STRIKE", "at": "first"}], "at": "sixty-one"},
+  {"t": "versus", "left": {"icon": "government", "label": "US: DRONE & MISSILE THREAT"}, "right": {"icon": "cross", "label": "CUBA: UNJUSTIFIED"}, "at": "drones"},
+  {"t": "list", "items": [
+    {"icon": "person", "text": "1 PERSON INJURED", "at": "injured"},
+    {"icon": "globe", "text": "UN EMERGENCY MEETING", "at": "emergency"}], "at": "injured"},
+  {"t": "icon", "icon": "plane", "stamp": "AVOID", "note": "非必要勿前往古巴", "anim": "pulse", "at": "travel"},
+  {"t": "versus", "left": {"icon": "warning", "label": "HIT BACK = BIGGER ATTACK"}, "right": {"icon": "phone", "label": "OR TALKS"}, "at": "bigger"}
+ ],
+ "vocab": [["strike", "空襲、打擊"], ["shipyard", "造船廠"], ["unjustified", "沒有正當理由的"], ["non-essential travel", "非必要的旅行"]]
+}
