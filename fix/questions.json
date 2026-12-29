@@ -1,5 +1,24 @@
 [
  {
+  "id": "F019",
+  "date": "2026-12-29",
+  "scene": {
+   "zh": "第一次來愛爾蘭，你跟新朋友說：",
+   "cn": "第一次来爱尔兰，你跟新朋友说：",
+   "en": "It's your first visit to Ireland. You tell a new friend:"
+  },
+  "opts": [
+   "This is my first time to come here.",
+   "This is my first time here."
+  ],
+  "ok": 1,
+  "why": {
+   "zh": "first time 後面不接 to + 動詞：This is my first time here. 要加動詞就用 -ing：It's my first time coming to Ireland.",
+   "cn": "first time 后面不接 to + 动词：This is my first time here. 要加动词就用 -ing：It's my first time coming to Ireland.",
+   "en": "First time doesn't take to + verb: This is my first time here. With a verb, use -ing: It's my first time coming to Ireland."
+  }
+ },
+ {
   "id": "F018",
   "date": "2026-12-28",
   "scene": {
