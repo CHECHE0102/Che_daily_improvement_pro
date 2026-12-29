@@ -33,7 +33,7 @@
   "A2": {
    "paragraphs": [
     "US President Donald Trump has said again that Taiwan is part of China. Taiwan's government says this is wrong.",
-    "Over Christmas, Trump sent text messages to some US lawmakers. They want a new law to stop some computer chips from going to China. Trump said the law could start a world war. He also wrote that Taiwan, which makes almost all chips, is China.",
+    "Over Christmas, Trump sent text messages to some US lawmakers. They want a new law to stop some computer chips from going to China. Trump said the law could start a world war. He also wrote that Taiwan is China and claimed that Taiwan makes almost all chips.",
     "On Monday, Taiwan's foreign ministry answered him. It said, \"Taiwan is Taiwan.\" It also said that \"Made in Taiwan\" means made in Taiwan, not in China.",
     "The ministry said Taiwan and the US work well together on chips and AI. Taiwanese companies build factories in the US and make good jobs there. A US official said America's Taiwan policy has not changed."
    ],
@@ -46,7 +46,7 @@
      "聖誕節期間，川普傳簡訊給一些美國國會議員。",
      "他們想要一條新法律，阻止某些電腦晶片流向中國。",
      "川普說這條法律可能引發一場世界大戰。",
-     "他還寫道，製造幾乎所有晶片的台灣就是中國。"
+     "他還寫道台灣就是中國，並聲稱幾乎所有晶片都在台灣製造。"
     ],
     [
      "星期一，台灣外交部回應了他。",
@@ -62,7 +62,7 @@
   "B1": {
    "paragraphs": [
     "Taiwan's Ministry of Foreign Affairs has rejected new comments by US President Donald Trump that Taiwan is part of China. It is the second time this month that Taipei has answered him.",
-    "According to the news site Axios, Trump sent text messages to Republican lawmakers over the Christmas holidays. They are working on a bill that would limit exports of advanced chips to China. Trump warned that the bill could lead to World War III and make a Chinese attack on Taiwan certain. In the message, he wrote that Taiwan, which makes almost all of the world's chips, is China.",
+    "According to the news site Axios, Trump sent text messages to Republican lawmakers over the Christmas holidays. They are working on a bill that would limit exports of advanced chips to China. Trump warned that the bill could lead to World War III and make a Chinese attack on Taiwan certain. In the message, he wrote that Taiwan is China and claimed that Taiwan makes almost all of the world's chips.",
     "On Monday, the ministry said clearly that Taiwan is not part of the People's Republic of China. \"Taiwan is Taiwan. 'Made in Taiwan' means precisely that,\" its statement said. It added that wrong statements like this hurt cooperation between Taiwan and the US on AI.",
     "The ministry also said that Taiwanese investment is helping to bring factories and good jobs back to America. After Trump made similar remarks on December 18, a US official said Washington's policy on Taiwan had not changed."
    ],
@@ -75,7 +75,7 @@
      "根據新聞網站Axios報導，川普在聖誕假期期間傳簡訊給共和黨議員。",
      "這些議員正在推動一項法案，限制先進晶片出口到中國。",
      "川普警告，這項法案可能導致第三次世界大戰，並讓中國攻打台灣成為必然。",
-     "他在訊息中寫道，製造全世界幾乎所有晶片的台灣是中國。"
+     "他在訊息中寫道台灣是中國，並聲稱全世界幾乎所有晶片都在台灣製造。"
     ],
     [
      "星期一，外交部明確表示，台灣不是中華人民共和國的一部分。",
@@ -512,15 +512,15 @@
   },
   "america": {
    "base": "America",
-   "en": "a continent (South America)",
-   "es": "América",
-   "hi": "अमेरिका (दक्षिण)",
-   "ja": "アメリカ（南米）",
-   "ko": "아메리카(남미)",
+   "en": "the United States",
+   "es": "Estados Unidos",
+   "hi": "अमेरिका (संयुक्त राज्य)",
+   "ja": "アメリカ（米国）",
+   "ko": "미국",
    "lvl": "PN",
    "pos": "n.",
-   "pt": "América",
-   "zh": "美洲（South America：南美洲）"
+   "pt": "Estados Unidos",
+   "zh": "美國"
   },
   "america's": {
    "base": "America",
@@ -3577,21 +3577,21 @@
     "like someone",
     "do not like"
    ],
-   "en": "to enjoy or think well of",
-   "es": "gustar",
+   "en": "such as; similar to (like this)",
+   "es": "como (como esto)",
    "ex": "I like this song.",
-   "hi": "पसंद करना",
-   "ja": "好む",
-   "ko": "좋아하다",
+   "hi": "जैसा (इस तरह)",
+   "ja": "〜のような",
+   "ko": "~같은",
    "lvl": "A1",
-   "pos": "v.",
-   "pt": "gostar",
+   "pos": "prep.",
+   "pt": "como; desse tipo (like this)",
    "syn": [
     "enjoy",
     "love",
     "admire"
    ],
-   "zh": "喜歡"
+   "zh": "像…這樣的"
   },
   "likely": {
    "ant": [
@@ -4541,19 +4541,19 @@
     "post office",
     "by post"
    ],
-   "en": "mail (post office)",
-   "es": "correo (post office)",
+   "en": "a message put on social media",
+   "es": "publicación (en redes sociales)",
    "ex": "I sent the letter by post.",
-   "hi": "डाक (post office)",
-   "ja": "郵便（post office）",
-   "ko": "우편 (post office)",
+   "hi": "पोस्ट (सोशल मीडिया)",
+   "ja": "投稿（SNSへの投稿）",
+   "ko": "게시물 (소셜 미디어)",
    "lvl": "A2",
    "pos": "n.",
-   "pt": "correio (post office)",
+   "pt": "publicação (em uma rede social)",
    "syn": [
     "mail"
    ],
-   "zh": "郵政（post office：郵局）"
+   "zh": "貼文（social media post：社群貼文）"
   },
   "posted": {
    "ant": [],

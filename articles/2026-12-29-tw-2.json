@@ -31,7 +31,7 @@
     "Taiwan's economy is very strong. The government uses five colours to show how the economy is doing. Red means it is very strong. In November, the colour was red again.",
     "This is the 12th red month in a row. It has never happened before. The system started in 1977. The old record was nine red months, in 2021.",
     "Why is the economy so strong? Many countries want Taiwan's AI chips and computer parts. Factories are busy, and Taiwan is selling a lot to other countries.",
-    "But there are some problems. Share prices went down, and some foreign money left Taiwan. The government thinks the economy will still grow next year, but more slowly."
+    "But there are some problems. Tech shares went down around the world, and some foreign money left Taiwan. The government thinks the economy will still grow next year, but more slowly."
    ],
    "sentZh": [
     [
@@ -53,7 +53,7 @@
     ],
     [
      "但是也有一些問題。",
-     "股價下跌，一些外國資金離開了台灣。",
+     "全球科技股下跌，一些外國資金離開了台灣。",
      "政府認為明年經濟還會成長，但會比較慢。"
     ]
    ]
@@ -118,7 +118,7 @@
    "paragraphs": [
     "Taiwan's economy remained firmly in \"booming\" territory in November, with the National Development Council (NDC) reporting on Monday that its business monitoring indicator had flashed red for an unprecedented 12th month in a row, underpinned by insatiable global appetite for AI hardware.",
     "The streak is the longest since the colour-coded system was introduced in 1977, comfortably surpassing the nine-month run recorded in 2021. The composite score slipped by a point to 39, though it stayed within the red band of 38 to 45, which signals robust growth but also the possibility of overheating.",
-    "Eight of the nine components were unchanged, with industrial production, exports and machinery imports all holding at red. The exception was the money supply gauge, which fell two notches, a decline officials attributed to net capital outflows as foreign investors offloaded Taiwanese equities during a worldwide retreat in tech shares.",
+    "Eight of the nine components were unchanged, with industrial production, exports and machinery imports all holding at red. The exception was the money supply gauge, which weakened, a decline officials attributed to net capital outflows as foreign investors offloaded Taiwanese equities during a worldwide retreat in tech shares.",
     "Looking ahead, NDC director Chen Mei-chu said exports should still post double-digit growth in 2027 as AI spreads to new devices. However, she cautioned that tighter US export controls could push up compliance costs and delay data centre construction, and predicted a shift towards more moderate but steady expansion."
    ],
    "sentZh": [
@@ -131,7 +131,7 @@
     ],
     [
      "九項構成項目中有八項不變，工業生產、出口和機械進口都維持紅燈。",
-     "唯一例外是貨幣供給指標，下降了兩個燈號，官員將其歸因於資金淨流出，因為在全球科技股回落期間，外資拋售台股。"
+     "唯一例外是貨幣供給指標，轉弱，官員將其歸因於資金淨流出，因為在全球科技股回落期間，外資拋售台股。"
     ],
     [
      "展望未來，國發會處長陳美菊說，隨著AI擴展到新裝置，2027年出口應仍會有兩位數成長。",
@@ -145,7 +145,7 @@
     "The council's monitoring system, established in 1977, classifies economic conditions into five colours, ranging from blue, which denotes stagnation, to red, which indicates vigorous growth and a potential risk of overheating. The current streak eclipses the previous record of nine consecutive months, achieved in 2021.",
     "In November, the composite score edged down by one point to 39, remaining within the red band of 38 to 45. While most components, notably industrial production and merchandise exports, held steady, the money supply indicator deteriorated. Officials attributed this to substantial capital outflows, as foreign investors divested Taiwanese equities amid a global correction in technology stocks.",
     "Nevertheless, NDC director Chen Mei-chu maintained that export orders remain robust and that exports are projected to achieve double-digit growth next year, as AI applications proliferate across new devices.",
-    "She acknowledged, however, that prospective US restrictions on semiconductor exports could inflate compliance costs and postpone data centre construction. Consequently, she anticipates a transition from this year's rapid expansion to more moderate yet stable growth in 2027."
+    "She acknowledged, however, that prospective US restrictions on semiconductor exports could inflate compliance costs and postpone data centre construction. She also anticipates a transition from this year's rapid expansion to more moderate yet stable growth in 2027."
    ],
    "sentZh": [
     [
@@ -165,7 +165,7 @@
     ],
     [
      "不過她也承認，美國未來可能實施的半導體出口限制，可能推高合規成本並延後資料中心建設。",
-     "因此，她預期經濟將從今年的快速擴張轉為2027年較溫和但穩定的成長。"
+     "她也預期經濟將從今年的快速擴張轉為2027年較溫和但穩定的成長。"
     ]
    ]
   }
@@ -833,13 +833,13 @@
    "zh": "開始"
   },
   "blue": {
-   "zh": "藍色（Blue UAS 美國無人機清單）",
-   "hi": "ब्लू",
-   "es": "Blue (programa Blue UAS)",
-   "ja": "ブルー（Blue UAS）",
-   "ko": "블루(Blue UAS)",
-   "pt": "Blue (programa Blue UAS)",
-   "en": "part of the name of the US Blue UAS drone programme",
+   "zh": "藍色（景氣藍燈）",
+   "hi": "नीला",
+   "es": "azul",
+   "ja": "青",
+   "ko": "파란색",
+   "pt": "azul",
+   "en": "the colour of the sky; here, the lowest light in Taiwan's economic signal system",
    "pos": "n.",
    "base": "Blue",
    "lvl": "PN"
@@ -1613,20 +1613,20 @@
     "county council",
     "council planner"
    ],
-   "en": "a local government body",
-   "es": "ayuntamiento; consejo (County Council)",
+   "en": "an official group that gives advice or makes decisions; here, the National Development Council",
+   "es": "consejo (Consejo Nacional de Desarrollo)",
    "ex": "The council will fix the road.",
-   "hi": "परिषद (County Council)",
-   "ja": "議会（County Council：州議会）",
-   "ko": "의회 (County Council: 주의회)",
+   "hi": "परिषद (राष्ट्रीय विकास परिषद)",
+   "ja": "委員会（国家発展委員会）",
+   "ko": "위원회 (국가발전위원회)",
    "lvl": "B1",
    "pos": "n.",
-   "pt": "conselho (County Council)",
+   "pt": "conselho (Conselho Nacional de Desenvolvimento)",
    "syn": [
     "local authority",
     "assembly"
    ],
-   "zh": "議會（County Council：郡議會）"
+   "zh": "委員會（National Development Council：國家發展委員會）"
   },
   "council's": {
    "ant": [],
@@ -1781,21 +1781,21 @@
     "demand an explanation",
     "demand answers"
    ],
-   "en": "ask firmly",
-   "es": "exigir",
+   "en": "the wish of people or companies to buy something",
+   "es": "demanda",
    "ex": "Workers demand higher pay.",
-   "hi": "माँग करना",
-   "ja": "要求する",
-   "ko": "요구하다",
+   "hi": "माँग",
+   "ja": "需要",
+   "ko": "수요",
    "lvl": "B1",
-   "pos": "v.",
-   "pt": "exigir",
+   "pos": "n.",
+   "pt": "demanda",
    "syn": [
     "ask for",
     "insist on",
     "require"
    ],
-   "zh": "要求"
+   "zh": "需求"
   },
   "denotes": {
    "zh": "表示；代表",
@@ -1894,21 +1894,21 @@
     "new development",
     "latest development"
    ],
-   "en": "a new event or change",
-   "es": "acontecimiento",
+   "en": "growth; here, part of the name National Development Council",
+   "es": "desarrollo",
    "ex": "This is a positive development.",
    "hi": "घटनाक्रम",
-   "ja": "進展；出来事",
-   "ko": "전개; 진전",
+   "ja": "発展",
+   "ko": "발전",
    "lvl": "B2",
    "pos": "n.",
-   "pt": "acontecimento",
+   "pt": "desenvolvimento (Conselho Nacional de Desenvolvimento)",
    "syn": [
     "event",
     "change",
     "step"
    ],
-   "zh": "發展；事態進展"
+   "zh": "發展（National Development Council：國家發展委員會）"
   },
   "devices": {
    "zh": "裝置；設備",
@@ -2894,21 +2894,21 @@
     "military hardware",
     "heavy hardware"
    ],
-   "en": "military equipment such as ships and planes",
-   "es": "material militar",
+   "en": "computer machines and equipment (here, for AI)",
+   "es": "hardware; equipos informáticos",
    "ex": "The army showed its new hardware.",
-   "hi": "सैन्य उपकरण",
-   "ja": "軍事装備",
-   "ko": "군사 장비",
+   "hi": "हार्डवेयर",
+   "ja": "ハードウェア",
+   "ko": "하드웨어",
    "lvl": "C1",
    "pos": "n.",
-   "pt": "equipamento militar",
+   "pt": "hardware; equipamentos de informática para IA",
    "syn": [
     "equipment",
     "weapons",
     "materiel"
    ],
-   "zh": "軍事裝備"
+   "zh": "硬體（AI hardware：AI 硬體）"
   },
   "has": {
    "ant": [
@@ -3452,21 +3452,21 @@
     "left homeless",
     "left without"
    ],
-   "en": "caused to be in a situation",
-   "es": "dejar (dejó sin hogar)",
+   "en": "went away from",
+   "es": "salió de",
    "ex": "The fire left ten families homeless.",
-   "hi": "छोड़ दिया",
-   "ja": "〜の状態にされる",
-   "ko": "처하게 되다",
+   "hi": "छोड़कर चला गया",
+   "ja": "流出した；去った",
+   "ko": "떠났다; 빠져나갔다",
    "lvl": "A2",
    "pos": "v.",
-   "pt": "deixar (deixou sem casa)",
+   "pt": "saiu de (saída de capital)",
    "syn": [
     "made",
     "caused",
     "put"
    ],
-   "zh": "使處於（left homeless）"
+   "zh": "離開；流出"
   },
   "light": {
    "zh": "燈號",
@@ -4045,20 +4045,20 @@
     "slip through the net",
     "safety net"
    ],
-   "en": "(slip through the net) escape a system",
-   "es": "red (slip through the net: escaparse)",
+   "en": "left after money going in is taken away (net outflow)",
+   "es": "neto (salida neta de capital)",
    "ex": "Some pupils slip through the net.",
-   "hi": "जाल (slip through the net)",
-   "ja": "網（slip through the net：網から漏れる）",
-   "ko": "그물 (slip through the net: 빠져나가다)",
+   "hi": "शुद्ध (शुद्ध बहिर्वाह)",
+   "ja": "純（純流出）",
+   "ko": "순 (순유출)",
    "lvl": "B2",
-   "pos": "n.",
-   "pt": "rede (slip through the net: escapar)",
+   "pos": "adj.",
+   "pt": "líquido (saída líquida de capital)",
    "syn": [
     "mesh",
     "system"
    ],
-   "zh": "網（slip through the net：漏網）"
+   "zh": "淨（net outflow：淨流出）"
   },
   "never": {
    "ant": [
@@ -4367,19 +4367,19 @@
     "years old",
     "ten years old"
    ],
-   "en": "having lived a number of years",
-   "es": "de edad",
+   "en": "from before; earlier",
+   "es": "anterior",
    "ex": "My son is ten years old.",
-   "hi": "साल का",
-   "ja": "〜歳の",
-   "ko": "~살의",
+   "hi": "पुराना",
+   "ja": "以前の",
+   "ko": "이전의",
    "lvl": "A1",
    "pos": "adj.",
-   "pt": "de idade",
+   "pt": "anterior (recorde anterior)",
    "syn": [
     "aged"
    ],
-   "zh": "…歲的"
+   "zh": "舊的；先前的（old record：舊紀錄）"
   },
   "on": {
    "base": "on",
@@ -4412,21 +4412,21 @@
     "removal orders",
     "court orders"
    ],
-   "en": "official instructions",
-   "es": "órdenes",
+   "en": "requests from buyers for goods",
+   "es": "pedidos",
    "ex": "The judge signed the orders.",
-   "hi": "आदेश",
-   "ja": "命令",
-   "ko": "명령들",
+   "hi": "ऑर्डर",
+   "ja": "受注",
+   "ko": "주문",
    "lvl": "B1",
    "pos": "n.",
-   "pt": "ordens",
+   "pt": "pedidos (de exportação)",
    "syn": [
     "instructions",
     "directives",
     "decrees"
    ],
-   "zh": "命令（removal orders：遣返令）"
+   "zh": "訂單（export orders：外銷訂單）"
   },
   "other": {
    "ant": [
@@ -5171,21 +5171,21 @@
     "raise the issue",
     "raise the matter"
    ],
-   "en": "to bring up a subject",
-   "es": "plantear",
+   "en": "to make higher",
+   "es": "aumentar",
    "ex": "You can raise the issue at the next meeting.",
-   "hi": "उठाना",
-   "ja": "提起する",
-   "ko": "제기하다",
+   "hi": "बढ़ाना",
+   "ja": "引き上げる",
+   "ko": "올리다",
    "lvl": "B1",
    "pos": "v.",
-   "pt": "levantar; apresentar",
+   "pt": "aumentar (os custos)",
    "syn": [
     "bring up",
     "mention",
     "put forward"
    ],
-   "zh": "提出（raise an issue）"
+   "zh": "提高"
   },
   "range": {
    "zh": "範圍",
@@ -5289,15 +5289,15 @@
     "on record",
     "a new record"
    ],
-   "en": "information kept about the past",
-   "es": "registro",
+   "en": "the best or highest ever",
+   "es": "récord",
    "ex": "It was the hottest day on record.",
    "hi": "रिकॉर्ड",
    "ja": "記録",
    "ko": "기록",
    "lvl": "A2",
    "pos": "n.",
-   "pt": "registro",
+   "pt": "recorde",
    "syn": [
     "history",
     "records"
@@ -5869,21 +5869,21 @@
     "fixed shares",
     "fair shares"
    ],
-   "en": "parts of a total",
-   "es": "partes; porcentajes",
+   "en": "parts of a company that people can buy and sell",
+   "es": "acciones",
    "ex": "Workers get fixed shares of the profits.",
-   "hi": "हिस्से",
-   "ja": "割合",
-   "ko": "몫; 비율",
+   "hi": "शेयर",
+   "ja": "株式",
+   "ko": "주식",
    "lvl": "B1",
    "pos": "n.",
-   "pt": "partes; parcelas",
+   "pt": "ações",
    "syn": [
     "portions",
     "proportions",
     "parts"
    ],
-   "zh": "份額；比例"
+   "zh": "股票；股份"
   },
   "she": {
    "base": "she",
@@ -6447,21 +6447,21 @@
     "gas stocks",
     "low stocks"
    ],
-   "en": "supplies kept for future use",
-   "es": "reservas",
+   "en": "shares in companies that people can buy and sell",
+   "es": "acciones",
    "ex": "Fuel stocks are running low.",
-   "hi": "भंडार",
-   "ja": "在庫；備蓄",
-   "ko": "비축량",
+   "hi": "शेयर",
+   "ja": "株式",
+   "ko": "주식",
    "lvl": "B2",
    "pos": "n.",
-   "pt": "estoques",
+   "pt": "ações",
    "syn": [
     "reserves",
     "supplies",
     "stores"
    ],
-   "zh": "存量；庫存"
+   "zh": "股票"
   },
   "streak": {
    "zh": "連續紀錄",
@@ -7338,20 +7338,20 @@
     "went to",
     "went home"
    ],
-   "en": "travelled to a place",
-   "es": "fue",
+   "en": "(went down) fell",
+   "es": "(went down) bajaron",
    "ex": "She went to Spain last summer.",
-   "hi": "गया",
-   "ja": "行った",
-   "ko": "갔다",
+   "hi": "(went down) गिर गए",
+   "ja": "（went down）下がった",
+   "ko": "(went down) 떨어졌다",
    "lvl": "A1",
    "pos": "v.",
-   "pt": "foi",
+   "pt": "(went down) caíram",
    "syn": [
     "travelled",
     "journeyed"
    ],
-   "zh": "去"
+   "zh": "（went down：下跌）"
   },
   "were": {
    "ant": [],
