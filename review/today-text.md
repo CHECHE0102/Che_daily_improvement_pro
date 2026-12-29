@@ -782,6 +782,26 @@ IELTS P4 S3: A US official subsequently reaffirmed that American policy towards 
 IELTS P5 S1: Nevertheless, analysts suggest that the recurring remarks may erode public confidence in Taiwan, whose security relies substantially on American backing, at a time when Beijing continues to intensify military and diplomatic pressure on the island.
     zh: 儘管如此，分析人士認為，在北京持續加強對台軍事與外交施壓之際，這些反覆出現的言論可能削弱台灣民眾的信心，因為台灣的安全在很大程度上仰賴美國支持。
 
+## reading questions (file reason/2026-12-29.json)
+Q1 [main]: What is the main development described in the article?
+   A. Washington announced a new policy formally recognising Taiwan as part of China.
+   B. Taiwan rejected Trump's description of the island as part of China and stressed the value of cooperation with the US.  <- answer
+   C. Republican lawmakers withdrew a bill on advanced chip exports after Taiwanese officials objected.
+   D. Taiwan announced that it would stop investing in American manufacturing.
+   explanation: The ministry rejected Trump's description and pointed to Taiwan's contribution to US manufacturing and the AI supply chain. The article reports no withdrawal of the bill or investment and says a US official reaffirmed that the policy was unchanged.
+Q2 [infer]: What does the US official's response to the December 18 remarks suggest?
+   A. Taiwan and the US had agreed on the future of advanced chip exports.
+   B. Washington supported a one-sided change to the status quo.
+   C. Trump's remarks were followed by a formal announcement changing US policy.
+   D. Trump's remarks could cause a diplomatic dispute even though the official US policy had not changed.  <- answer
+   explanation: Taipei strongly objected to the December 18 remarks, while the US official stressed that Washington's Taiwan policy was unchanged. Nothing about the official response suggests an agreement on chip exports or support for a unilateral change.
+Q3 [purpose]: Why does the article describe the bill that Republican lawmakers were promoting?
+   A. To explain the context in which Trump sent the messages that prompted Taiwan's response.  <- answer
+   B. To show that the ministry supported Trump's warning of a global war.
+   C. To establish that Taiwan had already agreed to restrict its own exports.
+   D. To explain how the bill would directly create manufacturing jobs in the US.
+   explanation: The passage introduces the proposed chip export restrictions to explain why Trump contacted the lawmakers and how the dispute arose. The ministry's comments about American jobs refer to Taiwanese investment, and the article does not say Taiwan agreed to new limits or endorsed Trump's warning.
+
 
 # 2026-12-29-tw-2  (region TW)
 date: 2026-12-29 | rank: 2 | topic: 經濟 | main level: B2
@@ -912,3 +932,23 @@ IELTS P5 S1: She acknowledged, however, that prospective US restrictions on semi
     zh: 不過她也承認，美國未來可能實施的半導體出口限制，可能推高合規成本並延後資料中心建設。
 IELTS P5 S2: Consequently, she anticipates a transition from this year's rapid expansion to more moderate yet stable growth in 2027.
     zh: 因此，她預期經濟將從今年的快速擴張轉為2027年較溫和但穩定的成長。
+
+## reading questions (file reason/2026-12-29.json)
+Q1 [main]: What is the main finding of the National Development Council's report?
+   A. Taiwan's economy moved from red to blue after a sharp fall in exports.
+   B. Taiwan's money supply indicator reached a record high.
+   C. Taiwan's economy remained in the booming category for a record 12th consecutive month.  <- answer
+   D. Taiwan's exports had already slowed to single-digit growth.
+   explanation: The council reported a 12th consecutive red signal, a record for the monitoring system. The composite score remained red despite a small fall, the money supply measure weakened, and double-digit export growth was still being forecast.
+Q2 [infer]: What does the one-point drop in November's score show about the council's colour system?
+   A. A score can decline without falling below the threshold for its current colour.  <- answer
+   B. Any decrease in the score immediately changes the colour.
+   C. A weakening money supply measure automatically determines the overall colour.
+   D. The red band applies only when all nine components improve.
+   explanation: The score fell to 39 but stayed inside the red band of 38 to 45. The weaker money supply measure was compatible with an overall red reading, and most components held steady without needing to improve.
+Q3 [purpose]: Why does the article include Chen Mei-chu's warning about possible US export restrictions?
+   A. To explain why the monitoring system was set up in 1977.
+   B. To show that foreign investors sold shares after the restrictions had already taken effect.
+   C. To show that Chen expected Taiwan's exports to stop growing in 2027.
+   D. To identify a risk to costs and data centre projects alongside a still-positive export forecast.  <- answer
+   explanation: Chen expected double-digit export growth but warned that prospective controls could raise costs and delay data centre projects. The warning concerns a future risk and does not explain the origin of the system, the earlier stock sales or an end to growth.
