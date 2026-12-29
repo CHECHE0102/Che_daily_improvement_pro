@@ -9,6 +9,7 @@ Data lives on the `social` branch (checked out to SOCIAL_DIR):
        "yt": {"title": "...", "description": "...", "privacy": "public"},  # optional, for "yt"
        "media": ["posts/P11/1.jpg", "posts/P11/2.jpg"],     # paths on the social branch
        "cover": "covers/F020.jpg",                          # optional, reels: title cover image (IG grid thumbnail)
+       "captions": {"fb": "..."},                           # optional caption per destination (e.g. ?src=fb link)
        "caption": "..."}
   posted.json    {"P11:fb": {"at": "...", "id": "..."}, ...}  written back by the workflow
 
@@ -249,7 +250,8 @@ def main():
     for it, dest in due:
         key = f"{it['id']}:{dest}"
         try:
-            pid = DO[(dest, it["type"])](ptok if dest == "fb" else token, it)
+            item = dict(it, caption=it.get("captions", {}).get(dest, it.get("caption", "")))  # optional per-destination caption
+            pid = DO[(dest, it["type"])](ptok if dest == "fb" else token, item)
             posted[key] = {"at": datetime.now(DUBLIN).isoformat(timespec="minutes"), "id": str(pid)}
             print("posted", key, pid)
         except Exception as e:  # keep going with the rest; the item is retried next run (up to MAX_TRIES)

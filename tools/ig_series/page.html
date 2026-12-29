@@ -17,8 +17,9 @@ body{font-family:'Nunito','Noto Sans TC',sans-serif;position:relative}
 #cover{position:absolute;inset:0;display:none}
 #cover .tag{position:absolute;top:330px;left:50%;transform:translateX(-50%);background:var(--gorse);color:var(--ink);font-family:'Noto Sans TC';font-weight:900;font-size:50px;padding:8px 36px;border-radius:40px;white-space:nowrap}
 #cover .t{position:absolute;top:430px;left:50px;right:50px;text-align:center;font-family:'Noto Sans TC';font-weight:900;color:#fff;line-height:1.15}
-#cover .s{position:absolute;top:1400px;left:40px;right:40px;text-align:center;font-weight:900;font-size:76px;color:var(--gorse)}
-#cover .h{position:absolute;top:1520px;left:40px;right:40px;text-align:center;font-family:'Noto Sans TC';font-weight:700;font-size:44px;color:#CFE6DF}
+#cover b{color:var(--gorse)}
+#cover .s{position:absolute;top:1450px;left:40px;right:40px;text-align:center;font-weight:900;font-size:76px;color:var(--gorse)}
+#cover .h{position:absolute;top:1565px;left:40px;right:40px;text-align:center;font-family:'Noto Sans TC';font-weight:700;font-size:44px;color:#CFE6DF}
 svg text{font-family:'Nunito','Noto Sans TC',sans-serif;font-weight:900}
 </style></head>
 <body>
@@ -141,10 +142,10 @@ H.shop = (name, col = 'var(--red)') => `<g><rect x="-170" y="-120" width="340" h
 H.gavel = (t, s = 1, hit = 0) => { const a = -40 + 40 * H.cl(hit, 0, 1); return `<g transform="scale(${s})"><rect x="-150" y="120" width="300" height="50" rx="14" fill="var(--brown)"/><g transform="translate(60,100) rotate(${a})"><rect x="-20" y="-280" width="40" height="280" rx="16" fill="#C9965E"/><rect x="-110" y="-360" width="220" height="110" rx="26" fill="var(--brown)"/></g></g>`; };
 H.waves = (t, y = 1200, col = 'var(--sea2)') => { let s = ''; for (let r = 0; r < 4; r++) { let d = `M-40 ${y + r * 70}`; for (let x = -40; x <= 1120; x += 40) d += ` L${x} ${y + r * 70 + Math.sin(x / 70 + t * 2.4 + r) * 18}`; s += `<path d="${d} L1120 1920 L-40 1920Z" fill="${col}" opacity="${.45 + r * .15}"/>`; } return s; };
 H.mountain = (h = 1, col = 'var(--pine)', snow = true) => `<g transform="scale(1,${h})"><path d="M-330 0 L-120 -300 L-40 -200 L60 -420 L330 0Z" fill="${col}"/>${snow ? `<path d="M60 -420 L10 -310 L45 -330 L70 -300 L110 -340Z" fill="#fff"/>` : ''}</g>`;
-H.elephant = (t, s = 1) => { const st = Math.sin(t * 6) * 10; return `<g transform="scale(${s})"><rect x="-150" y="-110" width="280" height="170" rx="80" fill="#8E9AA6"/>
+H.elephant = (t, s = 1, ancient = false) => { const st = Math.sin(t * 6) * 10; return `<g transform="scale(${s})"><rect x="-150" y="-110" width="280" height="170" rx="80" fill="#8E9AA6"/>
   <rect x="-130" y="30" width="50" height="${100 + st}" rx="20" fill="#7D8995"/><rect x="60" y="30" width="50" height="${100 - st}" rx="20" fill="#7D8995"/>
   <circle cx="150" cy="-90" r="80" fill="#8E9AA6"/><path d="M200 -60 Q250 20 220 90" fill="none" stroke="#8E9AA6" stroke-width="36" stroke-linecap="round"/>
-  <path d="M190 -40 Q250 -20 260 -50" fill="none" stroke="#F4F1EA" stroke-width="14" stroke-linecap="round"/><ellipse cx="110" cy="-90" rx="46" ry="60" fill="#7D8995"/><circle cx="170" cy="-110" r="10" fill="var(--ink)"/></g>`; };
+  ${ancient ? '<path d="M185 -40 Q300 -10 330 -110" fill="none" stroke="#F4F1EA" stroke-width="18" stroke-linecap="round"/>' : '<path d="M190 -40 Q250 -20 260 -50" fill="none" stroke="#F4F1EA" stroke-width="14" stroke-linecap="round"/>'}<ellipse cx="110" cy="-90" rx="46" ry="60" fill="#7D8995"/><circle cx="170" cy="-110" r="10" fill="var(--ink)"/></g>`; };
 H.bowl = (s = 1, food = '') => `<g transform="scale(${s})">${food}<path d="M-260 -20 L260 -20 Q250 200 0 210 Q-250 200 -260 -20Z" fill="#fff"/><path d="M-260 -20 L260 -20" stroke="var(--sky)" stroke-width="16"/><rect x="-90" y="200" width="180" height="26" rx="13" fill="#E6E1D6"/></g>`;
 H.steam = (t, x = 0, y = 0) => [0, 1, 2].map(i => { const q = (t * .6 + i / 3) % 1; return `<path d="M${x - 80 + i * 80} ${y - q * 140} q-24 -40 0 -80 q24 -40 0 -80" fill="none" stroke="#fff" stroke-width="14" stroke-linecap="round" opacity="${(1 - q) * .7}"/>`; }).join('');
 
@@ -187,10 +188,10 @@ window.setCover = function (c) {
   document.getElementById('cap').innerHTML = ''; document.getElementById('en').innerHTML = '';
   const cv = document.getElementById('cover'); cv.style.display = 'block';
   cv.querySelector('.tag').textContent = c.tag || ''; cv.querySelector('.s').textContent = c.sub || ''; cv.querySelector('.h').textContent = c.hint || '';
-  const ti = cv.querySelector('.t'); ti.innerHTML = gold(c.title); ti.style.fontSize = '150px';
+  const ti = cv.querySelector('.t'); ti.innerHTML = gold(c.title).replace(/\n/g, '<br>'); ti.style.fontSize = '150px';
   for (let f = 150; f > 70 && ti.offsetHeight > 360; f -= 4) ti.style.fontSize = f + 'px';
   const art = eval('(' + c.art + ')')(c.t ?? 3, { start: 0, end: 9, speak: 6 }, H);
-  document.getElementById('stage').innerHTML = `<rect width="1080" height="1920" fill="var(--bg)"/><g transform="translate(540,1080) scale(${c.scale || .78}) translate(-540,-960)">${art}</g>`;
+  document.getElementById('stage').innerHTML = `<rect width="1080" height="1920" fill="var(--bg)"/><g transform="translate(540,1120) scale(${c.scale || .74}) translate(-540,-960)">${art}</g>`;
 };
 window.check = function () { const c = document.getElementById('cap'), p = []; if (c.scrollHeight > 242) p.push('caption does not fit'); const e = document.querySelector('#en span'); if (e && e.scrollWidth > e.clientWidth + 2) p.push('English pill too long'); return p; };
 </script>

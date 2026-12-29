@@ -4,60 +4,72 @@
  "kind": "taiwan",
  "title": "珍珠奶茶 bubble tea",
  "sources": [
+  "https://www.chunshuitang.com.tw/",
   "https://guide.michelin.com/hk/zh_HK/article/features/the-transformation-of-bubble-tea",
-  "https://www.roc-taiwan.org/uploads/sites/380/2020/03/珍珠奶茶.pdf"
+  "臺南地院 95 年度簡上字第 144 號判決 (via Dot)"
  ],
  "lines": [
   {
-   "zh": "這杯全世界都在喝的飲料，其實是從*台灣*出發的！",
+   "zh": "你知道嗎？這杯風靡世界的*珍珠奶茶*，源自*台灣*！",
    "en": "Taiwan",
    "hold": 0.8,
    "art": "(t, L, H) => H.globeZoom(t, {lon:120.9, lat:23.7, zoom:9000, id:'158', label:'台灣 Taiwan', D: Math.max(3.5, L.end - L.start - .4)})"
   },
   {
-   "zh": "它就是*珍珠奶茶*，英文叫 *bubble tea*，也有人叫它 *boba*。",
+   "zh": "英文常叫 *bubble tea* 或 *boba*。",
    "en": "bubble tea / boba",
    "art": "(t, L, H) => H.spot(H.pop(t,0,.4)) + H.at(H.C, H.CY+40, .95*H.pop(t,.1,.5), H.cup(t, {fill:1, pearls:1})) + H.twinkles(t,.6,[[260,700,0],[820,760,.3],[800,1240,.6]])"
   },
   {
-   "zh": "1980 年代，有人把傳統甜點*粉圓*，加進冰奶茶裡。",
-   "say": "一九八零年代，有人把傳統甜點粉圓，加進冰奶茶裡。",
+   "zh": "1980 年代，台灣茶館把傳統點心*粉圓*加入奶茶，創造出新的喝法。",
+   "say": "一九八零年代，台灣茶館把傳統點心粉圓加入奶茶，創造出新的喝法。",
    "en": "tapioca pearls",
    "art": "(t, L, H) => H.spot(1) + H.at(H.C, H.CY+40, .95, H.cup(t, {fill: H.ease(t/1.2), pearls: H.cl((t-1.2)/2.4,0,1)})) + H.pill('1980s', 290, 640, H.pop(t,.2), 60)"
   },
   {
-   "zh": "台中的*春水堂*和台南的*翰林茶館*，都說是自己先發明的。",
+   "zh": "但誰最早發明？台南*翰林茶館*和台中*春水堂*，各有自己的故事。",
    "en": "Who was first?",
    "art": "(t, L, H) => H.mapSpot(t, {lon:120.6, lat:23.6, zoom:7600, hi:['158'], pins:[{lon:120.68, lat:24.15, label:'台中', at:.3, size:.75},{lon:120.2, lat:23.0, label:'台南', at:1.3, size:.75, below:true}]}) + H.at(800, 640, .55*H.pop(t,2.2), H.text('?', 0, 40, 220, 'var(--gorse)'))"
   },
   {
-   "zh": "兩家還打過官司，最後誰都沒拿到專利，所以大家都能賣。",
-   "en": "patent",
+   "zh": "兩方曾因此打官司，法院並沒有認定唯一的發明人。",
+   "en": "Who invented it?",
    "art": "(t, L, H) => H.spot(1) + H.at(330, 1080, .62*H.pop(t,0), H.shop('春水堂','var(--red)')) + H.at(750, 1080, .62*H.pop(t,.3), H.shop('翰林','var(--sky)')) + H.at(H.C, 760, .8*H.pop(t,.8), H.gavel(t,1, Math.abs(Math.sin(t*5))))"
   },
   {
-   "zh": "粉圓是用*樹薯粉*做的，煮好之後 Q 彈有嚼勁。",
-   "en": "chewy",
+   "zh": "珍珠通常以*樹薯澱粉*製成，煮熟後軟 Q、有嚼勁。",
+   "en": "tapioca pearls / chewy",
    "art": "(t, L, H) => H.spot(1) + H.at(H.C, H.CY+120, .9*H.pop(t,0), H.bowl(1, [0,1,2,3,4,5,6,7,8,9,10,11].map(i=>`<circle cx='${-190+(i%6)*76}' cy='${-40-Math.floor(i/6)*50 + Math.sin(t*6+i)*6}' r='36' fill='#2B1A14'/>`).join(''))) + H.steam(t, H.C, H.CY-80) + H.pill('cassava', H.C, 640, H.pop(t,.9), 58, '#fff')"
   },
   {
-   "zh": "喝之前先*搖一搖*，用粗吸管把珍珠一起吸上來，甜度、冰塊都能自己選。",
+   "zh": "冰珍奶可以輕輕*搖勻*，再用粗吸管享受奶茶和珍珠。很多店還能選甜度和冰量。",
    "en": "Less sugar, less ice",
    "art": "(t, L, H) => H.spot(1) + H.at(H.C + Math.sin(t*14)*(t<1.6?26:0), H.CY+40, .9, H.cup(t, {fill:1, pearls:1})) + H.pill('甜度 50%', 270, 680, H.pop(t,2.2), 50, '#fff') + H.pill('少冰', 830, 760, H.pop(t,2.7), 50, '#fff')"
   },
   {
-   "zh": "在國外點珍奶，可以這樣說：*One bubble tea, half sugar, please!*",
-   "en": "Half sugar, please!",
-   "art": "(t, L, H) => H.spot(1) + H.at(330, H.CY+300, .55*H.pop(t,0), H.person(t, {shirt:'var(--gorse)', long:false, wave:true})) + H.at(780, H.CY+200, .6*H.pop(t,.3), H.cup(t, {fill:1, pearls:1})) + H.bubble('Half sugar, please!', H.C, 640, H.pop(t,1.4), 54)"
+   "zh": "在國外點餐，可以說：*Could I get a milk tea with pearls, half sugar and less ice, please?*",
+   "en": "half sugar, less ice",
+   "art": "(t, L, H) => H.spot(1) + H.at(330, H.CY+300, .55*H.pop(t,0), H.person(t, {shirt:'var(--gorse)', long:false, wave:true})) + H.at(780, H.CY+200, .6*H.pop(t,.3), H.cup(t, {fill:1, pearls:1})) + H.bubble('Half sugar, less ice!', H.C, 640, H.pop(t,1.4), 50)"
   }
  ],
  "cover": {
-  "tag": "台灣美食 #1",
+  "tag": "世界美食 #01・台灣",
   "title": "珍珠奶茶",
   "sub": "bubble tea",
-  "hint": "是誰發明的？英文怎麼點？",
+  "hint": "誰發明的？英文怎麼點？",
   "art": "(t, L, H) => H.spot(1) + H.at(H.C, H.CY+40, 1, H.cup(3, {fill:1, pearls:1})) + H.twinkles(1.2,0,[[250,700,0],[830,760,.3]])"
  },
- "caption": "全世界都在喝的珍珠奶茶，其實是台灣出發的 🧋\n\n1980 年代，台中的春水堂和台南的翰林茶館都說自己先把粉圓加進奶茶裡，兩家還打過官司，最後誰都沒拿到專利，所以現在大家都能賣！\n\n📌 今天學到\nbubble tea / boba 珍珠奶茶\ntapioca pearls 粉圓\nchewy Q 彈有嚼勁\nHalf sugar, less ice, please! 半糖少冰\n\n你都喝幾分糖？留言告訴我們 👇",
- "hashtags": "#BinBinDaily #台灣美食 #珍珠奶茶 #bubbletea #boba #台灣 #美食英文 #學英文 #世界美食"
+ "caption": "你知道嗎？風靡世界的珍珠奶茶，源自台灣 🧋\n\n1980 年代，台灣茶館把傳統點心粉圓加入奶茶。但誰最早發明？台南翰林茶館和台中春水堂各有自己的故事，兩方還打過官司，法院並沒有認定唯一的發明人。\n\n📌 今天學到\nbubble tea / boba 珍珠奶茶\ntapioca pearls 粉圓\nchewy Q 彈有嚼勁\nCould I get a milk tea with pearls, half sugar and less ice, please? 一杯珍奶，半糖少冰\n\n你都喝幾分糖？留言告訴我們 👇",
+ "hashtags": "#BinBinDaily #台灣美食 #珍珠奶茶 #bubbletea #boba #台灣 #美食英文 #學英文 #世界美食",
+ "outro": {
+  "zh": "追蹤 BinBin，下一集我們飛去另一個地方！",
+  "en": "See you next time!",
+  "art": "(t, L, H) => H.endCard(t)"
+ },
+ "to": [
+  "ig",
+  "fb",
+  "yt"
+ ],
+ "yt_title": "珍珠奶茶是誰發明的？bubble tea 英文怎麼點｜世界美食 #01 #Shorts"
 }

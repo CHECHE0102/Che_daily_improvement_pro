@@ -1,6 +1,6 @@
 # BinBin IG series shorts: 世界美食 / 台灣史
 
-CheChe (2026-12-29): pause game-feature videos on IG; two new series instead.
+CheChe (2026-12-29): posted to IG + FB + YouTube. Pause game-feature videos on IG; two new series instead.
 1. 世界美食 (`series: "food"`): one place per episode, alternating Taiwan / abroad. Opening = globe spins and zooms
    into the country (pin on the city/region), then the food: what it is, history, how to eat it, plus 1-3 English words.
 2. 台灣史 (`series: "history"`): from the very beginning, a little each episode, in the order of the Taiwan junior/senior
@@ -14,7 +14,7 @@ Preview without voice: `FAKE_TTS=1 STILLS=1,5 ...` → frames/*.jpg + cover.jpg.
 Push to `claude/ig-series` = build + queue (needs `when`); any other claude/** branch = preview on branch `ig-preview`.
 
 ```json
-{"id": "FOOD001", "series": "food" | "history", "when": "2027-01-02 18:30", "to": ["ig"],
+{"id": "FOOD001", "series": "food" | "history", "when": "2027-01-02 18:30", "to": ["ig", "fb", "yt"], "yt_title": "繁中 title + #Shorts",
  "sources": ["https://..."],
  "lines": [{"zh": "繁中 line, *word* = gold", "say": "optional text for the voice (numbers as words)",
             "en": "English pill shown under the art", "hold": 0.8, "art": "(t, L, H) => svg"}],   // 4-14 lines, ≤60 chars each

@@ -34,7 +34,7 @@ if not 4 <= len(spec["lines"]) <= 14: bad("need 4-14 lines")
 for i, l in enumerate(lines):
     for k in ("zh", "art"):
         if not l.get(k): bad(f"line {i} has no {k}")
-    if len(l["zh"].replace("*", "")) > 60: bad(f"line {i} is over 60 characters")
+    if len(l["zh"].replace("*", "")) > 80: bad(f"line {i} is over 80 characters")
 for k in ("cover", "caption", "id"):
     if not spec.get(k): bad(f"spec has no {k}")
 
@@ -111,6 +111,9 @@ if os.environ.get("NO_BGM") != "1":
 mp4 = os.path.join(OUT, "video.mp4")
 subprocess.run(["ffmpeg", "-y", "-v", "error", "-framerate", "30", "-i", os.path.join(FR, "%05d.jpg"), "-i", mix, "-map", "0:v", "-map", "1:a", "-shortest",
                 "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-pix_fmt", "yuv420p", "-r", "30", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", mp4], check=True)
-caption = spec["caption"].strip() + "\n\n🐶 每天學一點英文 👉 binbindaily.com\n\n" + spec.get("hashtags", "#BinBinDaily")
-json.dump({"caption": caption}, open(os.path.join(OUT, "meta.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+def cap(src): return spec["caption"].strip() + f"\n\n🐶 每天學一點英文 👉 binbindaily.com/?src={src}\n\n" + spec.get("hashtags", "#BinBinDaily")
+caption = cap("ig")
+yt = {"title": (spec.get("yt_title") or spec["cover"]["title"].replace("*", ""))[:95], "description": cap("yt"), "privacy": "public",
+      "tags": spec.get("yt_tags", ["台灣", "美食" if spec["series"] == "food" else "台灣史", "英文", "BinBin"])}
+json.dump({"caption": caption, "captions": {"fb": cap("fb")}, "yt": yt}, open(os.path.join(OUT, "meta.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print("video", mp4, f"{dur(mp4):.1f} s")

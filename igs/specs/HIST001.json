@@ -4,59 +4,66 @@
  "ep": 1,
  "title": "台灣島是怎麼出現的？",
  "sources": [
+  "https://www.nmns.edu.tw/",
   "https://www.iam.ntu.edu.tw/images/20201130.pdf",
-  "https://ys.ylib.com/upload/Mag_Catalog/11-012.pdf"
+  "玉山國家公園地質與測量 (via Dot)"
  ],
  "lines": [
   {
-   "zh": "台灣史第一集，我們從這座*島*是怎麼出現的開始說起。",
+   "zh": "你知道嗎？台灣許多高山的岩石，曾經在*海底*！",
    "en": "Episode 1",
    "hold": 0.6,
    "art": "(t, L, H) => H.globeZoom(t, {lon:120.9, lat:23.7, zoom:8000, id:'158', label:'台灣', D: Math.max(3.5, L.end - L.start - .4)})"
   },
   {
-   "zh": "很久很久以前，這裡只有一片大海，還沒有台灣島。",
-   "en": "Long, long ago...",
-   "art": "(t, L, H) => `<rect x='0' y='440' width='1080' height='1040' fill='var(--sky)' opacity='.25'/>` + H.at(820, 640, .7, H.sun(t)) + H.waves(t, 1000)"
-  },
-  {
-   "zh": "地球表面像一塊塊*拼圖*，叫做*板塊*。台灣剛好在兩塊板塊的交界。",
+   "zh": "地球外層由一塊塊*板塊*組成，台灣正位於歐亞板塊和菲律賓海板塊的交界附近。",
    "en": "tectonic plates",
    "art": "(t, L, H) => { const P = (t, L, H, push) => { const d = push || 0;\n return `<rect x='${-40 + d*60}' y='560' width='560' height='800' rx='30' fill='#B98B5E'/><rect x='${560 - d*60}' y='560' width='560' height='800' rx='30' fill='#5E8FA8'/>`\n + H.text('歐亞板塊', 280 + d*60, 760, 58) + H.text('Eurasian Plate', 280 + d*60, 830, 40, 'var(--cream)')\n + H.text('菲律賓海板塊', 820 - d*60, 1180, 52) + H.text('Philippine Sea Plate', 820 - d*60, 1250, 36, 'var(--cream)'); }; return H.g(P(t, L, H, 0), '', H.fade(t,0,.4)) + H.at(H.C, 1000, H.pop(t, 2.4)*.8, `<circle r='60' fill='var(--gorse)'/>`) + H.at(H.C, 1450, H.pop(t, 2.6), H.pill('台灣在這裡', 0, 0, 1, 46, '#fff')); }"
   },
   {
-   "zh": "大約*六百萬年前*，菲律賓海板塊開始撞上歐亞板塊。",
+   "zh": "約*六百萬年前*，兩個板塊逐漸碰撞，擠壓並抬升岩層。",
    "en": "about 6 million years ago",
    "art": "(t, L, H) => { const P = (t, L, H, push) => { const d = push || 0;\n return `<rect x='${-40 + d*60}' y='560' width='560' height='800' rx='30' fill='#B98B5E'/><rect x='${560 - d*60}' y='560' width='560' height='800' rx='30' fill='#5E8FA8'/>`\n + H.text('歐亞板塊', 280 + d*60, 760, 58) + H.text('Eurasian Plate', 280 + d*60, 830, 40, 'var(--cream)')\n + H.text('菲律賓海板塊', 820 - d*60, 1180, 52) + H.text('Philippine Sea Plate', 820 - d*60, 1250, 36, 'var(--cream)'); }; const u = H.ease(t/2.5); return P(t, L, H, u*0.9) + H.arrow(80, 1440, 360, 1440, H.fade(t,.2,.5)) + H.arrow(1000, 500, 720, 500, H.fade(t,.2,.5)) + H.pill('600 萬年前', H.C, 1420, H.pop(t,.4), 56, '#fff'); }"
   },
   {
-   "zh": "海底的岩層被擠壓、抬升，慢慢冒出海面，變成了高山。",
-   "en": "the mountains rise",
+   "zh": "經過漫長的*造山運動*，逐漸形成今天台灣島的主體。",
+   "en": "mountain building",
    "art": "(t, L, H) => { const u = H.ease(t/3.2); return `<rect x='0' y='440' width='1080' height='1040' fill='var(--sky)' opacity='.25'/>` + H.at(H.C, H.lerp(1500, 1120, u), 1.1, H.mountain(1)) + H.waves(t, 1060) + H.arrow(H.C, 1420, H.C, 1250, H.fade(t,.3,.5), '#fff'); }"
   },
   {
-   "zh": "這場推擠到現在都還沒停，所以台灣常有*地震*，山也還在慢慢被推高。",
+   "zh": "直到現在，板塊仍在移動。這也是台灣常有*地震*、部分山地仍在隆升的原因。",
    "en": "earthquake",
    "art": "(t, L, H) => { const sh = Math.sin(t*40) * 10 * (Math.sin(t*2) > 0 ? 1 : 0); return H.spot(1) + H.at(H.C + sh, 1200, 1, H.mountain(1)) + H.pill('玉山 3,952 m', 680, 700, H.pop(t, 1.2), 50, '#fff') + H.text('!', 250, 820, 160, 'var(--gorse)', `opacity='${Math.abs(Math.sin(t*6))}'`); }"
   },
   {
-   "zh": "*冰河時期*海水變少，台灣海峽有時會變成陸地，動物可以直接走過來。",
-   "en": "Ice Age land bridge",
-   "art": "(t, L, H) => { const u = H.ease(t/2.5); return `<rect x='0' y='440' width='1080' height='1040' fill='var(--sky)' opacity='.25'/>` + `<rect x='0' y='1060' width='1080' height='420' fill='#C9A46A'/>` + H.g(H.waves(t, 1060), `translate(0,${u*380})`) + H.text('大陸', 140, 1180, 54, 'var(--ink)') + H.text('台灣', 940, 1180, 54, 'var(--ink)') + H.at(H.lerp(200, 760, H.cl((t-2)/4,0,1)), 960, .55*H.pop(t,1.8), H.elephant(t)); }"
+   "zh": "冰河時期，大量水分結成冰，海平面下降，台灣海峽部分淺海區域露出海面，形成*陸橋*。",
+   "en": "land bridge",
+   "art": "(t, L, H) => { const u = H.ease(t/2.5); return `<rect x='0' y='440' width='1080' height='1040' fill='var(--sky)' opacity='.25'/>` + `<rect x='0' y='1060' width='1080' height='420' fill='#C9A46A'/>` + H.g(H.waves(t, 1060), `translate(0,${u*380})`) + H.text('大陸', 140, 1180, 54, 'var(--ink)') + H.text('台灣', 940, 1180, 54, 'var(--ink)'); }"
   },
   {
-   "zh": "動物，甚至人類，都可能從這條路來到台灣。下一集，來認識*台灣最早的人*！",
+   "zh": "*古菱齒象*等動物曾在這片陸地生活，早期人群也可能利用陸橋遷徙。",
+   "en": "ancient elephants",
+   "art": "(t, L, H) => `<rect x='0' y='440' width='1080' height='1040' fill='var(--sky)' opacity='.25'/><rect x='0' y='1060' width='1080' height='420' fill='#C9A46A'/>` + H.at(H.lerp(220, 700, H.cl(t/5,0,1)), 960, .6*H.pop(t,0), H.elephant(t, 1, true)) + H.at(H.lerp(-60, 300, H.cl((t-1.5)/5,0,1)), 1010, .32*H.pop(t,1.5), H.person(t, {shirt:'var(--brown)', long:false})) + H.pill('可能', 820, 700, H.pop(t, 2.5), 50, '#fff')"
+  },
+  {
+   "zh": "下一集，我們來看看*台灣最早的人類足跡*！",
    "en": "Next: the first people",
-   "art": "(t, L, H) => H.spot(1) + H.at(380, 1000, .6*H.pop(t,0), H.elephant(t)) + H.at(760, 1060, .42*H.pop(t,.6), H.person(t, {shirt:'var(--brown)', long:false, wave:true})) + H.pill('EP02', H.C, 640, H.pop(t, 2.5), 60)"
+   "art": "(t, L, H) => H.spot(1) + H.at(H.C, 1000, 1.2*H.pop(t,0), `<g fill='var(--paper)'>${[0,1,2,3].map(i=>`<ellipse cx='${-150+i*100}' cy='${(i%2?60:-60)}' rx='34' ry='52' transform='rotate(-20 ${-150+i*100} ${(i%2?60:-60)})' opacity='${H.fade(t,.3+i*.4)}'/>`).join('')}</g>`) + H.pill('EP02', H.C, 640, H.pop(t, 1.8), 60)"
   }
  ],
  "cover": {
-  "tag": "台灣史 EP01",
-  "title": "台灣島是*怎麼*出現的？",
-  "sub": "How was Taiwan born?",
+  "tag": "台灣史 #01",
+  "title": "台灣島\n怎麼*形成*？",
+  "sub": "How was Taiwan formed?",
   "hint": "跟著課本，每天一點台灣史",
   "art": "(t, L, H) => H.spot(1) + `<clipPath id='cc'><circle cx='540' cy='960' r='420'/></clipPath><g clip-path='url(#cc)'><rect x='0' y='500' width='1080' height='900' fill='var(--sky)' opacity='.25'/>` + H.at(H.C, 1150, 1.1, H.mountain(1)) + H.waves(1, 1080) + `</g>`"
  },
- "caption": "台灣史 EP01｜台灣島是怎麼出現的？🏝️\n\n大約六百萬年前，菲律賓海板塊開始撞上歐亞板塊，海底的岩層被擠壓抬升，慢慢冒出海面，形成了台灣島。這場推擠到現在都還沒停，所以台灣常有地震。冰河時期海水變少，台灣海峽有時會變成陸地，動物甚至人類都可能走過來。\n\n📌 今天學到\ntectonic plate 板塊\nearthquake 地震\nIce Age 冰河時期\nland bridge 陸橋\n\n下一集：台灣最早的人 👣 追蹤我們，每天一點台灣史！",
- "hashtags": "#BinBinDaily #台灣史 #台灣歷史 #歷史 #板塊 #冰河時期 #學英文 #Taiwan"
+ "caption": "台灣史 #01｜台灣島怎麼形成？🏝️\n\n你知道嗎？台灣許多高山的岩石，曾經在海底！約六百萬年前，歐亞板塊和菲律賓海板塊逐漸碰撞，擠壓並抬升岩層，經過漫長的造山運動，形成今天台灣島的主體。直到現在板塊仍在移動，所以台灣常有地震。冰河時期海平面下降，台灣海峽部分淺海露出海面形成陸橋，古菱齒象等動物曾在這裡生活，早期人群也可能利用陸橋遷徙。\n\n📌 今天學到\ntectonic plate 板塊\nearthquake 地震\nIce Age 冰河時期\nland bridge 陸橋\n\n下一集：台灣最早的人類足跡 👣 追蹤我們，每天一點台灣史！",
+ "hashtags": "#BinBinDaily #台灣史 #台灣歷史 #歷史 #板塊 #冰河時期 #學英文 #Taiwan",
+ "to": [
+  "ig",
+  "fb",
+  "yt"
+ ],
+ "yt_title": "台灣島怎麼形成？600 萬年前的板塊碰撞｜台灣史 #01 #Shorts"
 }

@@ -1,6 +1,6 @@
 name: IG series short (世界美食 / 台灣史)
 # Builds a short from igs/specs/<ID>.json (format: tools/ig_series/SPEC.md): Chinese voice (edge-tts), globe opening,
-# title cover. A push to claude/ig-series queues it on the `social` branch as an Instagram reel with its cover at the
+# title cover. A push to claude/ig-series queues it on the `social` branch as a reel for IG + FB + YouTube (CheChe 12/29) with its title cover at the
 # spec's "when" (Dublin); social-post.yml does the posting. A push to any other claude/** branch only builds a preview
 # (branch ig-preview: <ID>.mp4 + <ID>-cover.jpg).
 on:
@@ -84,8 +84,8 @@ jobs:
                   print("skip", i); continue
               m = json.load(open(d + "meta.json", encoding="utf-8"))
               shutil.copy(d + "video.mp4", f"social/videos/{i}.mp4"); shutil.copy(d + "cover.jpg", f"social/covers/{i}.jpg")
-              s.append({"id": i, "when": spec["when"], "type": "reel", "to": spec.get("to", ["ig"]), "media": [f"videos/{i}.mp4"],
-                        "cover": f"covers/{i}.jpg", "caption": m["caption"]})
+              s.append({"id": i, "when": spec["when"], "type": "reel", "to": spec.get("to", ["ig", "fb", "yt"]), "media": [f"videos/{i}.mp4"],
+                        "cover": f"covers/{i}.jpg", "caption": m["caption"], "captions": m["captions"], "yt": m["yt"]})
               print("queued", i, spec["when"])
           json.dump(s, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
           PY
