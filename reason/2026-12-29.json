@@ -1,0 +1,195 @@
+{
+ "date": "2026-12-29",
+ "items": {
+  "2026-12-29": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "Applications for Irish citizenship have risen sharply ahead of planned stricter rules, which remain controversial.",
+     "The Government has abandoned its plan to extend the residency period for citizenship.",
+     "Intel has announced that it will move skilled employees out of Ireland.",
+     "A new language test in Irish will be compulsory for all citizenship applicants."
+    ],
+    "a": 0,
+    "exp": "The passage opens by saying applications have \"increased substantially since the Government announced its intention to introduce more stringent requirements\" and later notes the Bill \"has nevertheless proved contentious.\""
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about people who have lived in Ireland for nearly five years?",
+    "opts": [
+     "They are already exempt from the language test.",
+     "They may lose their chance to apply under the current rules if the law changes before they qualify.",
+     "They have mostly chosen to leave Ireland.",
+     "They are the only group allowed to take the test in Irish."
+    ],
+    "a": 1,
+    "exp": "Coalition TDs want \"a grandfather clause, for those approaching five years of residence when the legislation is enacted\", implying that without it these people would face the new eight-year requirement."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer mention Intel's submission to the Oireachtas Justice Committee?",
+    "opts": [
+     "To show that the reforms have been welcomed by businesses.",
+     "To explain how the language test will be organised.",
+     "To give the number of applications made by Intel employees.",
+     "To illustrate opposition to the reforms from employers concerned about recruitment."
+    ],
+    "a": 3,
+    "exp": "Intel \"argued that a longer residency requirement would adversely affect its capacity to attract skilled employees\", an example of why the Bill \"has nevertheless proved contentious.\""
+   }
+  ],
+  "2026-12-29-2": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "Energy prices fell steadily in Ireland after the Government cut excise duty.",
+     "Irish households faced rising costs for many essentials in 2026, with little sign of relief in 2027.",
+     "Grocery inflation in Ireland reached its highest level in a decade at Christmas.",
+     "The European Central Bank lowered interest rates twice to help mortgage holders."
+    ],
+    "a": 1,
+    "exp": "The passage says households \"experienced substantial increases in the cost of living throughout 2026\" and the review \"concludes that there is little evidence to suggest that conditions will improve in 2027.\""
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about the Government's cut in excise duty in April?",
+    "opts": [
+     "Its benefit to consumers was at least partly offset by later price rises from suppliers.",
+     "It caused petrol and diesel prices to fall below €1 a litre.",
+     "It was introduced before the attacks on Iran in March.",
+     "It applied only to health insurance premiums."
+    ],
+    "a": 0,
+    "exp": "The passage notes that \"Although the Government reduced excise duty in April ... the major suppliers subsequently raised their tariffs by between 5% and almost 12%.\""
+   },
+   {
+    "type": "tone",
+    "q": "How would you describe the tone of the passage?",
+    "opts": [
+     "Enthusiastic and celebratory",
+     "Angry and accusatory",
+     "Factual and somewhat pessimistic",
+     "Humorous and light-hearted"
+    ],
+    "a": 2,
+    "exp": "It reports figures such as grocery inflation that \"approached 7%\" in a neutral way, and ends with the gloomy conclusion that there is \"little evidence to suggest that conditions will improve in 2027.\""
+   }
+  ],
+  "2026-12-29-3": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "The Data Protection Commission has fined MyHome.ie for a data breach.",
+     "Sensitive financial details of thousands of students were stolen from LIA.",
+     "Brown Thomas and Arnotts have closed their websites after a cyberattack.",
+     "MyHome.ie and LIA are the latest Irish organisations hit by data breaches, part of a wider wave of cyberattacks."
+    ],
+    "a": 3,
+    "exp": "The passage says the two organisations \"are the most recent Irish organisations to be affected by cyberattacks, following a considerable number of data breaches involving retailers, media companies and charities.\""
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about the stolen MyHome.ie data?",
+    "opts": [
+     "It was used to make the phishing emails look more convincing to users.",
+     "It included users' bank account numbers.",
+     "It was returned to MyHome.ie by the attackers.",
+     "It was accessed through LIA's IT service provider."
+    ],
+    "a": 0,
+    "exp": "Users' \"names and email addresses\" were accessed and \"subsequently used to distribute phishing emails that purported to originate from MyHome\", so the attackers used real details to appear genuine."
+   },
+   {
+    "type": "purpose",
+    "q": "What is the purpose of the final paragraph?",
+    "opts": [
+     "To criticise the Data Protection Commission for acting too slowly.",
+     "To explain how the attackers gained access to the systems.",
+     "To give readers practical advice on protecting themselves.",
+     "To list the organisations that have reported breaches."
+    ],
+    "a": 2,
+    "exp": "It states that \"users are being advised to exercise caution with unsolicited emails, to refrain from opening unfamiliar links or attachments, and never to disclose personal or financial details.\""
+   }
+  ],
+  "2026-12-29-4": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "Tony Blair refused to hold any new inquiry into Bloody Sunday.",
+     "Newly released State Papers show how Bertie Ahern pressed Tony Blair to set up a new Bloody Sunday inquiry.",
+     "The Widgery Tribunal found that the Bloody Sunday killings were unjustified.",
+     "Sinn Féin was the only party demanding a new inquiry into Bloody Sunday."
+    ],
+    "a": 1,
+    "exp": "The papers \"provide a detailed account of the manner in which Taoiseach Bertie Ahern sought to persuade British Prime Minister Tony Blair to establish a new inquiry into Bloody Sunday.\""
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about the effect of Mr Ahern's arguments?",
+    "opts": [
+     "They had no influence, as Mr Blair never agreed to an inquiry.",
+     "They led Mr Blair to investigate the Dublin and Monaghan bombings.",
+     "They caused Mr Ahern to retire from politics.",
+     "They appear to have helped change Mr Blair's mind within a short time."
+    ],
+    "a": 3,
+    "exp": "Although Mr Blair \"was initially reluctant\", \"approximately two weeks later he announced the Saville Inquiry\", suggesting Mr Ahern's pressure contributed to the decision."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer mention the Widgery Tribunal?",
+    "opts": [
+     "To explain why Mr Ahern believed a new inquiry was needed.",
+     "To show that the British government accepted responsibility in 1972.",
+     "To describe the result of the Saville Inquiry.",
+     "To argue that inquiries are always too expensive."
+    ],
+    "a": 0,
+    "exp": "The Widgery Tribunal \"largely exonerated the soldiers; Mr Ahern, however, maintained that its conclusions were unreliable\", which is why he wanted \"a full independent inquiry\"."
+   }
+  ],
+  "2026-12-29-world": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "Cuba launched a drone attack on the United States, prompting a US response.",
+     "The UN Security Council approved a US military operation in Havana.",
+     "The US carried out its first direct military strike on Cuba since 1961, drawing Cuban denial and mostly critical international reactions.",
+     "Ireland has evacuated all of its citizens from Cuba."
+    ],
+    "a": 2,
+    "exp": "The passage says the US \"has undertaken its first direct military action against Cuba since the unsuccessful Bay of Pigs invasion of 1961\" and that \"International reactions were largely critical.\""
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about the UK's position?",
+    "opts": [
+     "It took part in planning the strike alongside the US.",
+     "It wanted to distance itself from the operation without strongly condemning it.",
+     "It called for an emergency UN meeting together with China and Russia.",
+     "It fully supported the US attack."
+    ],
+    "a": 1,
+    "exp": "The UK \"expressed concern while emphasising that it had not been involved\", which is milder than China's claim that the attack \"contravened international law\"."
+   },
+   {
+    "type": "tone",
+    "q": "How would you describe the tone of the passage?",
+    "opts": [
+     "Strongly supportive of the US action",
+     "Openly hostile to the Cuban government",
+     "Emotional and dramatic",
+     "Neutral and reporting the views of different sides"
+    ],
+    "a": 3,
+    "exp": "It attributes claims to each side, e.g. \"According to President Donald Trump\" and \"The Cuban President, Miguel Díaz-Canel, described the strike as entirely unjustified\", without giving its own judgement."
+   }
+  ]
+ }
+}
