@@ -1,4 +1,4 @@
-# 2026-12-29 NEW glossary entries, part 1 of 2
+# 2026-12-29 NEW glossary entries, part 1 of 3
 Only word senses that are new today (same base + part of speech + zh meaning on an earlier day = already checked).
 A line lists every article that uses this sense; a confirmed fix applies to all of them.
 format: article:key (one or more) | base | pos | lvl | en | zh | ja | ko | es | hi | ex | syn | ant | col
@@ -57,6 +57,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-12-29-2:little | little | det. | A1 | not much | 很少的；幾乎沒有 | ほとんどない | 거의 없는 | poca | बहुत कम |  |  |  | 
 2026-12-29-2:matters | matter | n. | B2 | the situation | 情況（to compound matters：雪上加霜） | 事態 | 상황 | las cosas | मामले | To make matters worse, it rained. | things, the situation, affairs |  | make matters worse, compound matters
 2026-12-29-2:numerator | Numerator | n. | PN | part of a market research company's name | Numerator（市調公司名稱的一部分） | ニューメレーター | 뉴머레이터 | Numerator | न्यूमरेटर |  |  |  | 
+2026-12-29-2:oil | oil | n. | A1 | thick liquid used as fuel | 油（home heating oil：家用暖氣燃油） | 石油 | 석유 | petróleo | तेल | Oil prices rose last month. | petroleum, fuel, crude |  | oil and gas, oil prices
 2026-12-29-2:pushed | push | v. | B1 | (pushed up) made higher | 提高（pushed up） | 引き上げた | 올렸다 | subieron | बढ़ा दिए | Insurers pushed up their prices. | raised, drove, increased | lowered | push up premiums, pushed up costs
 2026-12-29-2:pushing | push | v. | B1 | (pushing up) making higher | 推高（pushing up） | 押し上げて | 끌어올리며 | haciendo subir | बढ़ाते हुए | Demand is pushing up prices. | driving, raising, forcing | lowering | push up prices, pushing up costs
 2026-12-29-2:put | put | v. | A1 | (put up) raised | （put up：提高） | （put up）上げた | (put up) 올렸다 | (put up) subieron | (put up) बढ़ाया | Shops put up their prices. | raised, increased, hiked | cut | put up prices, put up rent
@@ -69,6 +70,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-12-29-2:steepest | steep | adj. | B2 | biggest and quickest | 最陡的；最大的 | 最も急な | 가장 가파른 | más pronunciado | सबसे तेज़ | It was the steepest rise since 2022. | sharpest, biggest, fastest | gentlest | steepest rise, steepest fall
 2026-12-29-2:things | thing | n. | A1 | objects; or the general situation | 事物；情況 | 物事 | 것들; 상황 | las cosas | चीज़ें | Things will improve next year. | items, matters, the situation |  | everyday things, things get better
 2026-12-29-2:trim | trim | v. | C1 | cut a little | 削減；略減 | 削減する | 줄이다 | recortar | घटाना | The firm trimmed its costs. | cut, reduce, lower | raise | trim costs, trim taxes
+2026-12-29-2:up | up | adv. | A1 | part of 'go up', 'put up', 'push up' (rise) and 'up to' (as much as) | （go up：上漲；up to：最多達） | （go up）上がる；（up to）最大〜 | (go up) 오르다; (up to) 최대 | (go up / put up) subir; (up to) hasta | (go up) बढ़ना; (up to) तक | The school stepped up its safety checks. | increase, accept | down | draw up, step up
 2026-12-29-2:vhi | VHI | n. | PN | an Irish health insurance company | VHI（愛爾蘭健康保險公司） | VHI | VHI | VHI | वीएचआई |  |  |  | 
 2026-12-29-2:vhi's | VHI | n. | PN | belonging to VHI | VHI 的 | VHIの | VHI의 | de VHI | वीएचआई का |  |  |  | 
 2026-12-29-2:went | go | v. | A1 | (went up) increased | （went up：上漲） | （went up）上がった | (went up) 올랐다 | (went up) subieron | (went up) बढ़ गए | Bus fares went up in January. | rose, climbed, increased | fell | went up, went down
@@ -80,10 +82,10 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-12-29-3:assurance | assurance | n. | C1 | insurance, especially life insurance | 人壽保險（Life Assurance） | 保険 | 보험 | seguros | बीमा | He works in life assurance. | insurance, cover, protection |  | life assurance, assurance company
 2026-12-29-3:attachments | attachment | n. | B1 | files sent with an email | （電郵）附件 | 添付ファイル | 첨부 파일 | archivos adjuntos | अटैचमेंट | Do not open attachments from strangers. | files, enclosures, add-ons |  | open attachments, email attachments
 2026-12-29-3:bauer | Bauer | n. | PN | part of a media company's name | Bauer（Bauer Media 媒體公司） | バウアー | 바우어 | Bauer | बाउअर |  |  |  | 
-2026-12-29-3:breach 2026-12-29-3:breaches | breach | n. | B2 | a break-in to computer data | （資料）外洩事件 | 情報漏えい | 유출 사고 | filtración | डेटा उल्लंघन | The breach affected 5,000 customers. | leak, break-in, hack |  | data breach, security breach
+2026-12-29-3:breach 2026-12-29-3:breaches | breach | n. | B2 | an incident in which data is accessed or disclosed without permission | （資料）外洩事件 | 情報漏えい | 유출 사고 | filtración | डेटा उल्लंघन | The breach affected 5,000 customers. | leak, break-in, hack |  | data breach, security breach
 2026-12-29-3:cybercriminals | cybercriminal | n. | C1 | criminals who use the internet | 網路犯罪者 | サイバー犯罪者 | 사이버 범죄자 | ciberdelincuentes | साइबर अपराधी | Cybercriminals target small firms. | hackers, online criminals, attackers |  | targeted by cybercriminals, cybercriminals steal
 2026-12-29-3:establishing | establish | v. | B2 | finding out for sure | 確認；查明 | 確認した | 확인한 | comprobar | पता लगाने पर | After establishing the facts, police spoke. | confirming, finding, discovering |  | establishing that, establishing the facts
-2026-12-29-3:exploited | exploit | v. | C1 | used unfairly for gain | 被利用 | 悪用された | 악용된 | aprovechados | इस्तेमाल किया गया | The weakness was exploited by hackers. | used, misused, abused |  | exploit a weakness, exploited by
+2026-12-29-3:exploited | exploit | v. | C1 | took advantage of a weakness | 被利用 | 悪用された | 악용된 | aprovechados | इस्तेमाल किया गया | The weakness was exploited by hackers. | used, misused, abused |  | exploit a weakness, exploited by
 2026-12-29-3:exposed | expose | v. | B2 | made visible to others | （資料）外洩；曝光 | 流出した | 노출된 | expuestos | उजागर | Thousands of passwords were exposed. | revealed, leaked, uncovered | protected | data exposed, exposed online
 2026-12-29-3:false | false | adj. | A2 | not true or real | 假的；冒充的 | 偽の | 가짜의 | falso | झूठा | The email had a false name. | fake, untrue, bogus | real | false email, false information
 2026-12-29-3:formerly | formerly | adv. | B2 | in the past; before | 以前；舊稱 | 旧〜；以前は | 이전에 | antes | पहले | The shop was formerly a bank. | previously, earlier, once | now | formerly known as, formerly called
@@ -108,9 +110,7 @@ In a report use article = the first article id of the line and where = "gloss:<k
 2026-12-29-3:stemmed | stem | v. | C1 | came from; was caused by | 源於 | 〜に起因した | ~에서 비롯됐다 | se originó | से उत्पन्न हुआ | The problem stemmed from a software error. | came, arose, resulted |  | stem from, stemmed from
 2026-12-29-3:supplied | supply | v. | B2 | given | 提供的 | 提供された | 제공된 | proporcionado | दिया गया | Use the form supplied by the office. | provided, given, offered | withheld | information supplied, supplied by
 2026-12-29-3:taken | take | v. | A1 | stolen or removed | 被拿走；被盜 | 盗まれた | 빼앗긴 | robados | ले लिया गया | No money was taken. | stolen, removed, seized | returned | taken from, was taken
-2026-12-29-3:took | take | v. | A1 | (took offline) made not available online | （took offline：使下線） | 〜にした | ~했다 | desconectó | किया | They took the site offline. | put, made |  | took offline, took down
+2026-12-29-3:took | take | v. | A1 | (took offline) made not available online | （took offline：使下線） | オンラインで利用できないようにした | 온라인에서 접속할 수 없게 했다 | desconectó | (took offline) ऑफ़लाइन कर दिया | They took the site offline. | put, made |  | took offline, took down
 2026-12-29-3:understood | understand | v. | A2 | (it is understood) people believe | 據了解 | 〜とみられる | ~로 알려졌다 | se entiende | माना जाता है | It is understood the talks failed. | believed, thought, reported |  | it is understood, understood to have
 2026-12-29-3:unfamiliar | unfamiliar | adj. | B2 | not known to you | 不熟悉的；陌生的 | 見慣れない | 낯선 | desconocido | अपरिचित | Do not trust unfamiliar websites. | unknown, strange, new | familiar | unfamiliar link, unfamiliar place
 2026-12-29-3:withdrew | withdraw | v. | B2 | took away; removed | 撤下；暫停 | 取り下げた | 철수시켰다 | retiró | हटा लिया | The company withdrew the app. | removed, pulled, took down | launched | withdrew its website, withdrew from
-2026-12-29-4:account | account | n. | B2 | a report of what happened | 描述；記述 | 記録；説明 | 기록 | relato | विवरण | The book gives a full account of the war. | report, record, description |  | detailed account, give an account
-2026-12-29-4:ahern | Ahern | n. | PN | Bertie Ahern, Irish leader 1997–2008 | 艾亨（前總理） | アハーン | 어현 | Ahern | अहर्न |  |  |  | 

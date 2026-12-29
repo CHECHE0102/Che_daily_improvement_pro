@@ -46,8 +46,8 @@ A2 P4 S2: They say it will be harder to bring good workers to Ireland.
     zh: 他們說這會讓引進優秀員工到愛爾蘭變得更難。
 A2 P4 S3: Minister Colm Brophy does not agree.
     zh: 部長科姆·布羅菲不同意。
-A2 P4 S4: He says the rules for coming to Ireland will not change.
-    zh: 他說來愛爾蘭的規定不會改變。
+A2 P4 S4: He says the rules for coming to Ireland to work will not change.
+    zh: 他說來愛爾蘭工作的規定不會改變。
 
 ## level B1
 B1 P1 S1: The number of people applying for Irish citizenship has risen sharply since the Government announced plans to make the process harder.
@@ -70,8 +70,8 @@ B1 P3 S3: By the end of November, the total for the year was 42,832.
     zh: 到十一月底，今年的總數達到42,832件。
 B1 P3 S4: This is already higher than the 41,511 applications in the whole of 2025.
     zh: 這已經高於2025年全年的41,511件申請。
-B1 P4 S1: The new law, called the Irish Nationality and Citizenship (Amendment) Bill, was published in December.
-    zh: 這項新法名為《愛爾蘭國籍與公民身分（修正）法案》，於十二月公布。
+B1 P4 S1: The proposed law, called the Irish Nationality and Citizenship (Amendment) Bill, was published in December.
+    zh: 這項法案名為《愛爾蘭國籍與公民身分（修正）法案》，於十二月公布。
 B1 P4 S2: Some people say it could make it harder for Ireland to attract workers from other countries.
     zh: 有些人說，這可能讓愛爾蘭更難吸引外國勞工。
 B1 P4 S3: The tech company Intel told a group of TDs that the longer wait would hurt its ability to find talented staff.
@@ -168,8 +168,8 @@ IELTS P6 S1: A number of coalition TDs have advocated a transitional provision, 
     zh: 多名執政聯盟議員主張設立一項過渡條款，通稱「祖父條款」，適用於法律頒布時居住即將滿五年的人。
 IELTS P6 S2: While the minister indicated that this would be examined, he acknowledged that it raised serious difficulties.
     zh: 部長雖表示會研究此事，但也承認這會引發嚴重的困難。
-IELTS P6 S3: In addition, approximately 8,000 Ukrainians have applied to a new transition scheme, participation in which will count towards eligibility for citizenship.
-    zh: 此外，約8,000名烏克蘭人已申請一項新的過渡方案，參與該方案的時間將計入公民身分的資格。
+IELTS P6 S3: In addition, approximately 8,000 Ukrainians have applied to a new transition scheme, under which their time in Ireland may count towards the residence requirement for citizenship.
+    zh: 此外，約8,000名烏克蘭人已申請一項新的過渡方案，依該方案，他們在愛爾蘭的居留時間可計入歸化所需的居留年限。
 
 ## reading questions (file reason/2026-12-29.json)
 Q1 [main]: What is the main idea of the passage?
@@ -330,11 +330,11 @@ Q1 [main]: What is the main idea of the passage?
    D. The European Central Bank lowered interest rates twice to help mortgage holders.
    explanation: The passage says households "experienced substantial increases in the cost of living throughout 2026" and the review "concludes that there is little evidence to suggest that conditions will improve in 2027."
 Q2 [infer]: What can be inferred about the Government's cut in excise duty in April?
-   A. Its benefit to consumers was at least partly offset by later price rises from suppliers.  <- answer
+   A. It provided relief on fuel while households still faced higher electricity and gas prices.  <- answer
    B. It caused petrol and diesel prices to fall below €1 a litre.
    C. It was introduced before the attacks on Iran in March.
    D. It applied only to health insurance premiums.
-   explanation: The passage notes that "Although the Government reduced excise duty in April ... the major suppliers subsequently raised their tariffs by between 5% and almost 12%."
+   explanation: The April cut applied to fuel excise duty. Later increases in electricity and gas bills show that households continued to face pressure on other energy costs.
 Q3 [tone]: How would you describe the tone of the passage?
    A. Enthusiastic and celebratory
    B. Angry and accusatory
@@ -553,8 +553,8 @@ B1 P3 S1: In the call, Mr Ahern asked for a full independent inquiry.
     zh: 在電話中，艾亨要求進行全面的獨立調查。
 B1 P3 S2: He said that many nationalists, not only Sinn Féin, wanted one.
     zh: 他說，許多民族主義者，不只是新芬黨，都想要調查。
-B1 P3 S3: He told Mr Blair that if there was no inquiry, it would be better to do nothing until he had left politics.
-    zh: 他告訴布萊爾，如果沒有調查，最好在他離開政壇前什麼都不做。
+B1 P3 S3: He told Mr Blair that if there was no inquiry, it would be better to do nothing until Mr Ahern had left politics.
+    zh: 他告訴布萊爾，如果沒有調查，最好在艾亨離開政壇前什麼都不做。
 B1 P4 S1: Mr Blair was unsure at first.
     zh: 布萊爾一開始並不確定。
 B1 P4 S2: He worried that an inquiry would reopen old wounds and would be long and expensive.
@@ -612,7 +612,7 @@ C1 P5 S1: Other files disclose that Mr Blair subsequently rebuffed Mr Ahern's ca
 IELTS P1 S1: Recently released State Papers provide a detailed account of the manner in which Taoiseach Bertie Ahern sought to persuade British Prime Minister Tony Blair to establish a new inquiry into Bloody Sunday, during a significant telephone conversation in January 1998, only months before the Good Friday Agreement.
     zh: 最近公開的國家檔案詳細記述了總理伯蒂·艾亨如何在1998年1月、距《耶穌受難日協議》僅數月的一次重要電話交談中，設法說服英國首相東尼·布萊爾對血腥星期日展開新的調查。
 IELTS P2 S1: The transcript forms part of approximately 15,000 files released to the National Archives this December.
-    zh: 這份逐字稿是今年十二月公開給國家檔案館的約15,000份檔案的一部分。
+    zh: 這份逐字稿是今年十二月移交國家檔案館的約15,000份檔案的一部分。
 IELTS P2 S2: On Bloody Sunday in 1972, British soldiers opened fire on a civil rights march in Derry, and 14 people died.
     zh: 1972年的血腥星期日，英國士兵向德里的一場民權遊行開火，造成14人死亡。
 IELTS P2 S3: The Widgery Tribunal, which was conducted shortly afterwards, largely exonerated the soldiers; Mr Ahern, however, maintained that its conclusions were unreliable.
@@ -681,8 +681,8 @@ A2 P2 S2: They want a new law to stop some computer chips from going to China.
     zh: 他們想要一條新法律，阻止某些電腦晶片流向中國。
 A2 P2 S3: Trump said the law could start a world war.
     zh: 川普說這條法律可能引發一場世界大戰。
-A2 P2 S4: He also wrote that Taiwan, which makes almost all chips, is China.
-    zh: 他還寫道，製造幾乎所有晶片的台灣就是中國。
+A2 P2 S4: He also wrote that Taiwan is China and claimed that Taiwan makes almost all chips.
+    zh: 他還寫道台灣就是中國，並聲稱幾乎所有晶片都在台灣製造。
 A2 P3 S1: On Monday, Taiwan's foreign ministry answered him.
     zh: 星期一，台灣外交部回應了他。
 A2 P3 S2: It said, "Taiwan is Taiwan." It also said that "Made in Taiwan" means made in Taiwan, not in China.
@@ -705,8 +705,8 @@ B1 P2 S2: They are working on a bill that would limit exports of advanced chips 
     zh: 這些議員正在推動一項法案，限制先進晶片出口到中國。
 B1 P2 S3: Trump warned that the bill could lead to World War III and make a Chinese attack on Taiwan certain.
     zh: 川普警告，這項法案可能導致第三次世界大戰，並讓中國攻打台灣成為必然。
-B1 P2 S4: In the message, he wrote that Taiwan, which makes almost all of the world's chips, is China.
-    zh: 他在訊息中寫道，製造全世界幾乎所有晶片的台灣是中國。
+B1 P2 S4: In the message, he wrote that Taiwan is China and claimed that Taiwan makes almost all of the world's chips.
+    zh: 他在訊息中寫道台灣是中國，並聲稱全世界幾乎所有晶片都在台灣製造。
 B1 P3 S1: On Monday, the ministry said clearly that Taiwan is not part of the People's Republic of China.
     zh: 星期一，外交部明確表示，台灣不是中華人民共和國的一部分。
 B1 P3 S2: "Taiwan is Taiwan.
@@ -848,8 +848,8 @@ A2 P3 S3: Factories are busy, and Taiwan is selling a lot to other countries.
     zh: 工廠很忙，台灣賣很多東西給其他國家。
 A2 P4 S1: But there are some problems.
     zh: 但是也有一些問題。
-A2 P4 S2: Share prices went down, and some foreign money left Taiwan.
-    zh: 股價下跌，一些外國資金離開了台灣。
+A2 P4 S2: Tech shares went down around the world, and some foreign money left Taiwan.
+    zh: 全球科技股下跌，一些外國資金離開了台灣。
 A2 P4 S3: The government thinks the economy will still grow next year, but more slowly.
     zh: 政府認為明年經濟還會成長，但會比較慢。
 
@@ -906,8 +906,8 @@ C1 P2 S2: The composite score slipped by a point to 39, though it stayed within 
     zh: 綜合分數下滑1分至39分，但仍在38到45分的紅燈區間內，代表成長強勁，但也有過熱的可能。
 C1 P3 S1: Eight of the nine components were unchanged, with industrial production, exports and machinery imports all holding at red.
     zh: 九項構成項目中有八項不變，工業生產、出口和機械進口都維持紅燈。
-C1 P3 S2: The exception was the money supply gauge, which fell two notches, a decline officials attributed to net capital outflows as foreign investors offloaded Taiwanese equities during a worldwide retreat in tech shares.
-    zh: 唯一例外是貨幣供給指標，下降了兩個燈號，官員將其歸因於資金淨流出，因為在全球科技股回落期間，外資拋售台股。
+C1 P3 S2: The exception was the money supply gauge, which weakened, a decline officials attributed to net capital outflows as foreign investors offloaded Taiwanese equities during a worldwide retreat in tech shares.
+    zh: 唯一例外是貨幣供給指標，轉弱，官員將其歸因於資金淨流出，因為在全球科技股回落期間，外資拋售台股。
 C1 P4 S1: Looking ahead, NDC director Chen Mei-chu said exports should still post double-digit growth in 2027 as AI spreads to new devices.
     zh: 展望未來，國發會處長陳美菊說，隨著AI擴展到新裝置，2027年出口應仍會有兩位數成長。
 C1 P4 S2: However, she cautioned that tighter US export controls could push up compliance costs and delay data centre construction, and predicted a shift towards more moderate but steady expansion.
@@ -930,8 +930,8 @@ IELTS P4 S1: Nevertheless, NDC director Chen Mei-chu maintained that export orde
     zh: 儘管如此，國發會處長陳美菊堅稱外銷訂單依然強勁，隨著AI應用在新裝置上大量普及，預計明年出口將達到兩位數成長。
 IELTS P5 S1: She acknowledged, however, that prospective US restrictions on semiconductor exports could inflate compliance costs and postpone data centre construction.
     zh: 不過她也承認，美國未來可能實施的半導體出口限制，可能推高合規成本並延後資料中心建設。
-IELTS P5 S2: Consequently, she anticipates a transition from this year's rapid expansion to more moderate yet stable growth in 2027.
-    zh: 因此，她預期經濟將從今年的快速擴張轉為2027年較溫和但穩定的成長。
+IELTS P5 S2: She also anticipates a transition from this year's rapid expansion to more moderate yet stable growth in 2027.
+    zh: 她也預期經濟將從今年的快速擴張轉為2027年較溫和但穩定的成長。
 
 ## reading questions (file reason/2026-12-29.json)
 Q1 [main]: What is the main finding of the National Development Council's report?

@@ -17,6 +17,7 @@ Paths are files on the main branch of GitHub repo CHECHE0102/Che_daily_improveme
 - 2026-12-29-tw-2 (region TW, 經濟): Taiwan's Economy Flashes 'Booming' Red Light for a Record 12th Month
   - review/2026-12-29/2026-12-29-tw-2.md
 
-## WORDS job: 211 new glossary entries today, in 2 part(s)
+## WORDS job: 225 new glossary entries today, in 3 part(s)
 - review/2026-12-29/words-new-1.md
 - review/2026-12-29/words-new-2.md
+- review/2026-12-29/words-new-3.md
