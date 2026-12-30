@@ -5138,7 +5138,7 @@ function devPanel(){
     <div class="dev-body">${body}</div>
     <button class="btn" data-act="devexit" style="background:var(--bad)">${T("devExit")}</button></section>`;
 }
-const APP_VERSION="2026.12.176";
+const APP_VERSION="2026.12.178";
 const SUPPORT_ON=false;   // 「贊助開發者」card: hidden until the official release (still shown in developer mode for preview)   // 年份.月份.版號 — bump the build number on every release, reset to 1 each new month
 function devFooter(){
   return `<div class="dev-foot"><button class="ver" data-act="devtap">${T("version")} ${APP_VERSION}</button><div class="muted sm-t copy-foot">© 2026 BinBin daily · All rights reserved</div>
@@ -6442,10 +6442,11 @@ async function pgJoin(code){
     const s=await netTO(fsM.getDoc(pgRef(code))); const d=s.exists()?s.data():null;
     if(!d||d.state==="done"||Date.now()-(d.created||0)>3600e3){ S.pgBusy=null; pgLastClear(); pgRender(); return toast(T("pgNoRoom")); }
     const inRoom=d.players&&d.players[pgMe()];
+    if(BD_K.has(d.game)) bdLoad().catch(()=>{});
     if(!inRoom){
       if(d.state!=="wait"){ S.pgBusy=null; pgRender(); return toast(T("pgStarted")); }
-      if(Object.keys(d.players||{}).length>=(d.game==="duel"?2:d.game==="five"?FV.max:PG.max)){ S.pgBusy=null; pgRender(); return toast(T(d.game==="duel"?"duFull":"pgFull")); }
-      const cap=x=>x.game==="duel"?2:x.game==="five"?FV.max:PG.max;
+      if(Object.keys(d.players||{}).length>=(d.game==="duel"||BD_2.has(d.game)?2:d.game==="five"?FV.max:PG.max)){ S.pgBusy=null; pgRender(); return toast(T(d.game==="duel"||BD_2.has(d.game)?"duFull":"pgFull")); }
+      const cap=x=>x.game==="duel"||BD_2.has(x.game)?2:x.game==="five"?FV.max:PG.max;
       if(fsM.runTransaction&&!(S.pg&&S.pg.local)){
         const why=await netTO(fsM.runTransaction(CLOUD.fb.db, async tx=>{ const sn=await tx.get(pgRef(code)); const x=sn.exists()?sn.data():null;
           if(!x||x.state!=="wait") return "pgStarted"; if((x.players||{})[pgMe()]) return null;
@@ -6470,13 +6471,14 @@ function pgListen(code){
     for(const u of Object.keys(me.party.players||{})) if(!me.subbed[u]){ me.subbed[u]=1; me.unsubs.push(fsM.onSnapshot(pgRef(code,"p",u), s=>{ if(S.pg!==me) return; me.ps[u]=s.exists()?safeDoc(s.data()):{}; if(u===pgMe()) pgGifts(); pgRender(); }, ()=>{})); }
     if(me.party.state==="play"&&me.party.game==="spell"&&me.party.words&&!me.seenSaved){ me.seenSaved=1; pgSeenAdd("sp",me.party.words.map(o=>o.w),300); }
     if(me.party.state==="play"){ pgLoadWords(); if(me.party.game==="bomb") pgLoadSyl(); if(me.party.game==="quiz") pgLoadQuiz(); if(me.party.game==="root"){ rtLoad(); rtLoadExtra(); } if(me.party.game==="spy"){ syLoad(); rtLoadExtra(); } if(me.party.game==="adj") adLoad(); }
+    if(BD_K.has(me.party.game)&&!window.BGAME) bdLoad().catch(()=>{});
     if(me.party.state==="done") pgFinish();
     pgTickStart(); pgRender();
   }, ()=>{}));
   pgRender();
 }
 async function pgLeave(){
-  const pg=S.pg; pgStop(); S.pg=null; S.pgGuessV=""; if(pg&&pg.local){ S.drRaf=0; return pgRender(); }
+  const pg=S.pg; if(pg&&pg.party&&BD_K.has(pg.party.game)&&window.BGAME) BGAME.onLeave(pg); pgStop(); S.pg=null; S.pgGuessV=""; if(pg&&pg.local){ S.drRaf=0; return pgRender(); }
   if(pg&&pg.party&&CLOUD.fb){ const fsM=pgFs();
     if(pg.party.state==="wait"){
       if(pg.party.host===pgMe()) fsM.deleteDoc(pgRef(pg.code)).catch(()=>{});
@@ -6498,6 +6500,7 @@ async function pgStartGame(){
   if(pg.party.game==="duel"&&Object.keys(pg.party.players||{}).length!==2) return toast(T("duNeed2"));
   if((pg.party.game==="draw"||pg.party.game==="root"||pg.party.game==="five")&&Object.keys(pg.party.players||{}).length<2) return toast(T("drNeed2"));
   if(pg.party.game==="spy"&&Object.keys(pg.party.players||{}).length<SY.min) return toast(T("syNeed4"));
+  if(BD_K.has(pg.party.game)&&Object.keys(pg.party.players||{}).length<2) return toast(T("drNeed2"));
   if(!pgAllReady(pg.party)) return toast(T("pgNotReady"));
   const fsM=pgFs(); const P=pg.party, up={state:"play", start:Date.now()+3500, seed:String(Math.floor(Math.random()*1e9))};
   if(P.game==="spell"){
@@ -6528,6 +6531,7 @@ async function pgStartGame(){
     up.sy=sw?{a:Q.b, b:Q.a, s:Q.s, a1:Q.b1, b1:Q.a1}:{a:Q.a, b:Q.b, s:Q.s, a1:Q.a1, b1:Q.b1};
     up.spy=ids[Math.floor(Math.random()*ids.length)]; up.order=pgShuffle([...ids]); up.rr=P.rr||6; up.cur={r:0, ph:"say", t:0, ts:up.start}; }
   if(P.game==="five") Object.assign(up, feInit(P));
+  if(BD_K.has(P.game)){ await bdLoad(); Object.assign(up, BGAME.initRoom(P)); }
   if(P.game==="hunt"){ const h=await huInit(P, up); if(!h.hu) return toast(T("loading")); Object.assign(up, h); }
   try{ await fsM.updateDoc(pgRef(pg.code),up); }catch(e){ toast(T("syncFail")); }
 }
@@ -6537,7 +6541,7 @@ function pgTickStart(){ if(S.pgTimer) return; S.pgTimer=setInterval(pgTick,250);
 function pgTick(){
   const pg=S.pg; if(!pg||!pg.party){ clearInterval(S.pgTimer); S.pgTimer=null; return; }
   const P=pg.party; if(P.state!=="play"){ if(P.state==="done"){ clearInterval(S.pgTimer); S.pgTimer=null; } return; }
-  ({spell:pgSpellTick, drop:pgDropTick, bomb:bmTick, quiz:qzTick, hunt:huTick, duel:duTick, draw:drTick, root:rtTick, adj:adTick, spy:syTick, five:feTick}[P.game]||pgDropTick)();
+  ({spell:pgSpellTick, drop:pgDropTick, bomb:bmTick, quiz:qzTick, hunt:huTick, duel:duTick, draw:drTick, root:rtTick, adj:adTick, spy:syTick, five:feTick, xq:bdTick, cs:bdTick, gm:bdTick, cc:bdTick}[P.game]||pgDropTick)();
   if(pg.local) botTick();
   pgRender();
 }
@@ -7142,6 +7146,7 @@ function pgRows(){
   if(P.game==="adj") return adRows();
   if(P.game==="spy") return syRows();
   if(P.game==="five") return feRows();
+  if(BD_K.has(P.game)) return window.BGAME?BGAME.rows():ids.map(u=>({u, score:0}));
   if(P.game==="quiz") return ids.map(u=>{ const p=u===pgMe()&&pg.Q?pg.Q:(pg.ps[u]||{}), gold=Math.round(p.gold||0), ok=p.ok||0, ng=p.ng||0; return {u, gold, ok, ng, best:p.best||0, acc:ok+ng?Math.round(ok/(ok+ng)*100):0, miss:p.miss||[], score:Math.min(120,Math.round(gold/25))}; }).sort((a,b)=>b.gold-a.gold||b.acc-a.acc);
   return ids.map(u=>{ const p=u===pgMe()&&pg.L?{words:pg.L.words,bad:pg.L.bad,pts:pg.L.pts,last:pg.L.last}:(pg.ps[u]||{}); return {u, words:p.words||[], bad:p.bad||[], score:p.pts||0, n:(p.words||[]).length}; }).sort((a,b)=>b.n-a.n||b.score-a.score);
 }
@@ -7168,13 +7173,9 @@ function pgFinish(){
   if(pg.local){ pg.reward={none:true, bot:true}; return; }
   const g=game(); g.partyDone=g.partyDone||{}; const key=pg.code+"-"+P.created; if(g.partyDone[key]) return;
   trackPlay(P.game); if(Object.keys(P.players).length<2) { g.partyDone[key]=1; saveGame(); }
-  const n=Object.keys(P.players).filter(u=>!/^bot\d*$/.test(u)).length; if(n<2){ pg.reward={none:true}; return; }
-  const rows=pgRows(), rank=rows.findIndex(r=>r.u===pgMe()), r=rows[rank]||{score:0};
-  const mc=mpCount(), paid=mc.n<MP_DAILY; mc.n++;
-  const gold=paid?5+Math.min(15,Math.round(r.score/6))+([10,6,3][rank]||0):0, exp=paid?3+(rank===0?3:0):0;
-  g.gold+=gold; g.exp+=exp; const before=g.lv; while(g.lv<LV_MAX&&g.exp>=expNeed(g.lv)){ g.exp-=expNeed(g.lv); g.lv++; } if(g.lv>=LV_MAX) g.exp=Math.min(g.exp,expNeed(LV_MAX));
+  // CheChe 2026-12-30: party games are just for fun with friends — no gold / EXP from any of them
   g.partyDone[key]=1; const ks=Object.keys(g.partyDone); if(ks.length>40) delete g.partyDone[ks[0]];
-  pg.reward={gold, exp, lvUp:g.lv-before}; saveGame();
+  pg.reward={none:true, free:true}; saveGame();
 }
 function pgConfetti(){ const cs=["#F0BE45","#E0457B","#2563C9","#2E8B57","#7B3FC4","#E3A16B"]; return `<div class="confetti" aria-hidden="true">${Array.from({length:36},(_,k)=>`<i style="left:${(k*37)%100}%;background:${cs[k%cs.length]};animation-delay:${(k%12)*0.18}s;animation-duration:${2.4+(k%5)*0.35}s"></i>`).join("")}</div>`; }
 function pgPodium(rows){
@@ -7186,7 +7187,7 @@ function pgLookup(w){ const d={zh:"english-chinese-traditional",es:"english-span
 function pgMeanOf(w){ const m=PG_MEAN&&PG_MEAN[w]; if(m) return esc(m[PG_LI[LANG]]||m[5]||m[0]); const s=(PG_SPELL||[]).find(x=>x.w===w); if(s) return esc(s[LANG]||s.en); return ""; }
 function pgResults(){
   const pg=S.pg, P=pg.party, rows=pgRows(), rw=pg.reward;
-  const reward=rw?(rw.none?`<p class="muted sm-t">${T(rw.bot?"botNoReward":"pgRewardNone")}</p>`:`<div class="reward win"><div class="rw-row"><span>${T("gold")}</span><b>+${rw.gold}</b></div><div class="rw-row"><span>${T("exp")}</span><b>+${rw.exp}</b></div>${rw.lvUp?`<div class="rw-row lvup"><span>${T("lvUp")}</span><b>Lv ${game().lv}</b></div>`:""}</div>`):"";
+  const reward=rw?(rw.none?`<p class="muted sm-t">${T(rw.bot?"botNoReward":rw.free?"pgNoRes":"pgRewardNone")}</p>`:`<div class="reward win"><div class="rw-row"><span>${T("gold")}</span><b>+${rw.gold}</b></div><div class="rw-row"><span>${T("exp")}</span><b>+${rw.exp}</b></div>${rw.lvUp?`<div class="rw-row lvup"><span>${T("lvUp")}</span><b>Lv ${game().lv}</b></div>`:""}</div>`):"";
   let stats, extra;
   if(P.game==="spell"){
     stats=`<table class="ds-t pg-t"><tr><th>#</th><th>${T("pgPlayers")}</th><th>${T("pgScore")}</th><th>${T("pgTries")}</th><th>${T("pgHits")}</th><th>${T("pgMisses")}</th><th>${T("wdRate")}</th></tr>${rows.map((r,k)=>`<tr class="${r.u===pgMe()?"me":""}"><td>${k+1}</td><td><b>${esc(pgNm(r.u))}</b></td><td>${r.score}</td><td>${r.tries}</td><td>${r.hits}</td><td>${r.misses}</td><td>${r.acc}%</td></tr>`).join("")}</table>`;
@@ -8104,9 +8105,10 @@ function feRulesHtml(open){ return `<details class="fe-rules"${open?" open":""}>
 function pgSections(){
   if(S.pgBusy) return [["pgMain",`<p class="muted">${S.pgBusy}</p>`]];
   const pg=S.pg;
+  if(!pg&&(S.bd||S.bdSetup)){ if(!window.BGAME){ bdLoad().catch(()=>{}); return [["pgMain",`<p class="muted">${T("loading")}</p>`]]; } return S.bd?BGAME.sections():BGAME.setup(); }
   if(!pg){
     const login=CLOUD.user?"":`<p class="muted sm-t">${T("pgNeedLogin")}</p>${accountCard(true)}`;
-    const card=(k,ic)=>`<div class="card pg-game"><div class="pg-ic">${ic}</div><div style="flex:1"><span class="pg-ppl">👥 ${T("pgPpl",{n:PG_PPL[k]||"2–6"})}</span><b>${T({spell:"pgSpell",drop:"pgDrop",bomb:"bmName",quiz:"qzName",hunt:"huName",duel:"duName",draw:"drName",root:"rtName",spy:"syName",five:"feName",adj:"adName"}[k])}${PG_NEW.has(k)?` <span class="chip new">NEW</span>`:""}</b><p class="muted sm-t" style="margin:4px 0 8px">${T({spell:"pgSpellSub",drop:"pgDropSub",bomb:"bmSub",quiz:"qzSub",hunt:"huSub",duel:"duSub",draw:"drSub",root:"rtSub",spy:"sySub",five:"feSub",adj:"adSub"}[k],{s:PG.life})}</p>${CLOUD.user?`<button class="btn sm" data-act="pgcreate" data-k="${k}">${T("pgCreate")}</button>`:""}${DEV&&(k==="duel"||k==="draw"||k==="root"||k==="spy"||k==="five"||k==="adj")?` <button class="btn ghost sm" data-act="pgbot" data-k="${k}">🤖 ${T("botPractice")}</button>`:""}</div></div>`;
+    const card=(k,ic)=>`<div class="card pg-game"><div class="pg-ic">${ic}</div><div style="flex:1"><span class="pg-ppl">👥 ${T("pgPpl",{n:PG_PPL[k]||"2–6"})}</span><b>${T({spell:"pgSpell",drop:"pgDrop",bomb:"bmName",quiz:"qzName",hunt:"huName",duel:"duName",draw:"drName",root:"rtName",spy:"syName",five:"feName",adj:"adName",xq:"bdName_xq",cs:"bdName_cs",gm:"bdName_gm",cc:"bdName_cc"}[k])}${PG_NEW.has(k)?` <span class="chip new">NEW</span>`:""}</b><p class="muted sm-t" style="margin:4px 0 8px">${T({spell:"pgSpellSub",drop:"pgDropSub",bomb:"bmSub",quiz:"qzSub",hunt:"huSub",duel:"duSub",draw:"drSub",root:"rtSub",spy:"sySub",five:"feSub",adj:"adSub",xq:"bdSub_xq",cs:"bdSub_cs",gm:"bdSub_gm",cc:"bdSub_cc"}[k],{s:PG.life})}</p>${BD_K.has(k)?`<div class="pg-board-row"><button class="btn sm" data-act="pgbdai" data-k="${k}">${T("bdAi")}</button><button class="btn sm ghost" data-act="pgbdhot" data-k="${k}">${T("bdHotC")}</button>${CLOUD.user?`<button class="btn sm ghost" data-act="pgcreate" data-k="${k}">${T("bdRoom")}</button>`:""}</div>${window.BGAME?BGAME.cardExtra(k):""}`:CLOUD.user?`<button class="btn sm" data-act="pgcreate" data-k="${k}">${T("pgCreate")}</button>`:""}${DEV&&(k==="duel"||k==="draw"||k==="root"||k==="spy"||k==="five"||k==="adj")?` <button class="btn ghost sm" data-act="pgbot" data-k="${k}">🤖 ${T("botPractice")}</button>`:""}</div></div>`;
     const last=CLOUD.user&&pgLastRoom();
     const back=last?`<div class="card pg-back"><div><b>${T("pgBackT",{c:esc(last)})}</b><p class="muted sm-t" style="margin:2px 0 0">${T("pgBackSub")}</p></div><button class="btn sm" data-act="pgrejoin" data-k="${esc(last)}">${T("pgBackBtn")}</button></div>`:"";
     const joinBox=CLOUD.user?back+`<div class="card pg-joinbox"><b>${T("pgJoinTitle")}</b><div class="row" style="flex-wrap:nowrap;margin-top:8px"><input id="pgCode" class="search" inputmode="numeric" maxlength="4" placeholder="${T("pgCodePh")}" autocomplete="off"><button class="btn" data-act="pgjoin" style="flex:none">${T("pgJoin")}</button></div></div>`:"";
@@ -8114,12 +8116,13 @@ function pgSections(){
       ${pgCatsHtml(card)}`]];
   }
   const P=pg.party; if(!P) return [["pgMain",`<p class="muted">${T("loading")}</p>`]];
-  const kind=T({spell:"pgSpell",drop:"pgDrop",bomb:"bmName",quiz:"qzName",hunt:"huName",duel:"duName",draw:"drName",root:"rtName",spy:"syName",five:"feName",adj:"adName"}[P.game]||"pgDrop");
+  const kind=T({spell:"pgSpell",drop:"pgDrop",bomb:"bmName",quiz:"qzName",hunt:"huName",duel:"duName",draw:"drName",root:"rtName",spy:"syName",five:"feName",adj:"adName",xq:"bdName_xq",cs:"bdName_cs",gm:"bdName_gm",cc:"bdName_cc"}[P.game]||"pgDrop");
+  if(BD_K.has(P.game)&&!window.BGAME){ bdLoad().catch(()=>{}); return [["pgMain",`<p class="muted">${T("loading")}</p>`]]; }
   if(P.state==="wait"){
     const ids=Object.keys(P.players||{}), host=P.host===pgMe();
     return [["pgMain",`<div class="card co-wait"><div class="eyebrow">${kind}</div><div class="muted">${T("coShare")}</div><div class="co-code">${esc(pg.code)}</div>${pg.local?"":`<button class="btn sm ghost pg-invbtn" data-act="pginv">🔗 ${T("pgInvBtn")}</button>`}
       ${(setTimeout(()=>lookFetch(ids.filter(u=>u!==pgMe())),0),"")}<div class="pg-lobby">${ids.map(u=>`<div class="pg-pl${u===pgMe()?" me":""}">${lookArt(u===pgMe()?myLook():(LOOKS[u]||(pg.ps[u]||{}).look),"pg-fig")}<div class="pg-chip${u===pgMe()?" me":""}"><b>${esc(pgNm(u))}</b>${supB(u,16)}${u===P.host?"<span>👑</span>":""}${ids.length>1?`<span class="pg-rdy${pgRdy(u)?" on":""}">${pgRdy(u)?"✅":"⏳"}</span>`:""}</div></div>`).join("")}</div>
-      <div class="muted">${P.game==="duel"?T("duWaiting",{n:ids.length}):P.game==="five"?T("pgWaiting",{n:ids.length}).replace("/6","/"+FV.max):T("pgWaiting",{n:ids.length})}</div>
+      <div class="muted">${P.game==="duel"||BD_2.has(P.game)?T("duWaiting",{n:ids.length}):P.game==="five"?T("pgWaiting",{n:ids.length}).replace("/6","/"+FV.max):T("pgWaiting",{n:ids.length})}</div>
       ${P.game==="draw"?`<div class="dr-rr"><span class="sm-t">${T("drRounds")}</span>${host?`<div class="seg">${[1,3,5].map(n=>`<button data-act="drrr" data-k="${n}" aria-pressed="${(P.rr||1)===n}">${T("drRoundsN",{n})}</button>`).join("")}</div>`:`<b>${T("drRoundsN",{n:P.rr||1})}</b>`}<span class="muted sm-t">${T("drRoundsSub",{n:P.rr||1, t:(P.rr||1)*ids.length})}</span></div><div class="dr-rr"><span class="sm-t">${T("drMode")}</span>${host?`<div class="seg">${["n","c"].map(m=>`<button data-act="drdm" data-k="${m}" aria-pressed="${(P.dm==="c"?"c":"n")===m}">${T(m==="c"?"drModeC":"drModeN")}</button>`).join("")}</div>`:`<b>${T(P.dm==="c"?"drModeC":"drModeN")}</b>`}<span class="muted sm-t">${T(P.dm==="c"?"drModeCSub":"drModeNSub")}</span></div>`:""}
       ${P.game==="root"?`<div class="dr-rr"><span class="sm-t">${T("drRounds")}</span>${host?`<div class="seg">${[1,3,5].map(n=>`<button data-act="drrr" data-k="${n}" aria-pressed="${(P.rr||3)===n}">${T("drRoundsN",{n})}</button>`).join("")}</div>`:`<b>${T("drRoundsN",{n:P.rr||3})}</b>`}<span class="muted sm-t">${T("drRoundsSub",{n:P.rr||3, t:(P.rr||3)*ids.length})}</span></div>`:""}
       ${P.game==="adj"?`<div class="dr-rr"><span class="sm-t">${T("adRoundsQ")}</span>${host?`<div class="seg">${[5,8,10].map(n=>`<button data-act="drrr" data-k="${n}" aria-pressed="${(P.rr||8)===n}">${T("adRoundsN",{n})}</button>`).join("")}</div>`:`<b>${T("adRoundsN",{n:P.rr||8})}</b>`}<span class="muted sm-t">${T("adRoundsSub")}</span></div>${adRibbon()}`:""}
@@ -8127,16 +8130,23 @@ function pgSections(){
       ${P.game==="five"?`${host&&!pg.local?`<div class="fe-bots"><button class="btn ghost sm" data-act="feaddbot" ${ids.length>=FV.max?"disabled":""}>${T("feAddBot")}</button><button class="btn ghost sm" data-act="fermbot" ${ids.some(feIsBot)?"":"disabled"}>${T("feRmBot")}</button></div>`:""}`:""}
       ${pgRulesHtml(P.game)}
       ${ids.length>1?`<div class="pg-rdybox"><span class="muted sm-t">${T("pgReadyN",{a:ids.filter(pgRdy).length, b:ids.length})}</span><button class="btn${pgRdy(pgMe())?" ghost pg-rdyon":""}" data-act="pgready">${T(pgRdy(pgMe())?"pgReadyOn":"pgReady")}</button>${pgAllReady(P)?"":`<p class="muted sm-t" style="margin:0">${T("pgReadyHint")}</p>`}</div>`:""}
-      ${host?(P.game==="spy"&&ids.length<SY.min?`<button class="btn" disabled>${T("syNeed4")}</button>`:(P.game==="draw"||P.game==="root"||P.game==="five")&&ids.length<2?`<button class="btn" disabled>${T("drNeed2")}</button>`:P.game==="duel"&&ids.length<2?`<button class="btn" disabled>${T("duNeed2")}</button>`:!pgAllReady(P)?`<button class="btn" disabled>${T("pgWaitReady",{a:ids.filter(pgRdy).length, b:ids.length})}</button>`:`<button class="btn" data-act="pgstart">${ids.length<2?T("pgStartSolo"):T("pgStart")}</button>`):pgAllReady(P)?`<p class="muted sm-t">${T("pgHostStarts")}</p>`:""}
+      ${host?(P.game==="spy"&&ids.length<SY.min?`<button class="btn" disabled>${T("syNeed4")}</button>`:(P.game==="draw"||P.game==="root"||P.game==="five"||BD_K.has(P.game))&&ids.length<2?`<button class="btn" disabled>${T("drNeed2")}</button>`:P.game==="duel"&&ids.length<2?`<button class="btn" disabled>${T("duNeed2")}</button>`:!pgAllReady(P)?`<button class="btn" disabled>${T("pgWaitReady",{a:ids.filter(pgRdy).length, b:ids.length})}</button>`:`<button class="btn" data-act="pgstart">${ids.length<2?T("pgStartSolo"):T("pgStart")}</button>`):pgAllReady(P)?`<p class="muted sm-t">${T("pgHostStarts")}</p>`:""}
       <button class="btn ghost" data-act="pgleave">${T("pgLeave")}</button></div>`]];
   }
+  if(BD_K.has(P.game)) return BGAME.sections();
   if(P.state==="done") return [["pgMain",pgResults()]];
   const secs=({spell:spSections, drop:dpSections, bomb:bmSections, quiz:qzSections, hunt:huSections, duel:duSections, draw:drSections, root:rtSections, adj:adSections, spy:sySections, five:feSections}[P.game]||dpSections)();
   return [["pgHead",`<div class="row" style="justify-content:space-between"><b>${kind}</b><button class="btn ghost sm" data-act="pgquit">${T("pgLeave")}</button></div>${S.pgQuitAsk?`<div class="ie-exitask"><b>${T("pgQuitQ")}</b><div class="row"><button class="btn danger sm" data-act="pgleave">${T("pgLeave")}</button><button class="btn ghost sm" data-act="pgquitno">${T("ieExitNo")}</button></div></div>`:""}`], ...secs];
 }
 /* game folders: grouped by how you play, so new games slot into a folder instead of a longer list */
-const PG_CATS=[["race","⚡",[["adj","🧩"],["root","🌱"],["quiz","🎯"]]],["guess","🎭",[["spy","🕵️"],["draw","🌀"],["spell","🟩"]]],["battle","⚔️",[["duel","⚔️"],["bomb","💣"],["drop","🌧"]]],["cards","🃏",[["five","🃏"]]],["coop","🤝",[["hunt","🔍"]]]];
-const PG_PPL={adj:"1–6",duel:"2",spy:"4–6",five:"2–5",draw:"2–6",root:"2–6",spell:"1–6",drop:"1–6",bomb:"1–6",quiz:"1–6",hunt:"1–6"}, PG_NEW=new Set(["adj"]);
+const PG_CATS=[["race","⚡",[["adj","🧩"],["root","🌱"],["quiz","🎯"]]],["guess","🎭",[["spy","🕵️"],["draw","🌀"],["spell","🟩"]]],["battle","⚔️",[["duel","⚔️"],["bomb","💣"],["drop","🌧"]]],["cards","🃏",[["five","🃏"]]],["board","♟️",[["xq","帥"],["cs","♞\uFE0E"],["gm","⚫"],["cc","🔵"]]],["coop","🤝",[["hunt","🔍"]]]];
+const PG_PPL={adj:"1–6",duel:"2",spy:"4–6",five:"2–5",draw:"2–6",root:"2–6",spell:"1–6",drop:"1–6",bomb:"1–6",quiz:"1–6",hunt:"1–6",xq:"1–2",cs:"1–2",gm:"1–2",cc:"1–6"}, PG_NEW=new Set(["adj","xq","cs","gm","cc"]);
+/* ♟️ classic board games live in games/board.js + games/board-engine.js, loaded on first use */
+const BD_K=new Set(["xq","cs","gm","cc"]), BD_2=new Set(["xq","cs","gm"]);
+let BD_LP=null;
+function bdLoad(){ if(window.BGAME) return Promise.resolve(); if(!BD_LP) BD_LP=new Promise((ok,no)=>{ const add=(src,next)=>{ const sc=document.createElement("script"); sc.src=src+"?v="+APP_VERSION; sc.onload=next; sc.onerror=()=>{ BD_LP=null; no(); }; document.head.appendChild(sc); };
+  add("games/board-engine.js",()=>add("games/board.js",()=>{ ok(); pgRender(true); })); }); return BD_LP; }
+function bdTick(){}
 const pgCatKey=k=>"pgCat_"+k;
 function pgCatsHtml(card){
   const cat=PG_CATS.find(c=>c[0]===S.pgCat);
@@ -8144,7 +8154,7 @@ function pgCatsHtml(card){
   return `<p class="muted sm-t pg-cathint">${T("pgCatHint")}</p><div class="pg-cats">${PG_CATS.map(([k,ic,gs])=>`<button class="pg-cat" data-act="pgcat" data-k="${k}"><span class="pg-cattab"></span><span class="pg-catic">${ic}</span>${gs.some(g=>PG_NEW.has(g[0]))?`<span class="chip new pg-catnew">NEW</span>`:""}<b>${T(pgCatKey(k))}</b><span class="muted pg-catsub">${T(pgCatKey(k)+"Sub")}</span><span class="pg-catfoot"><span class="pg-catmini">${gs.map(g=>g[1]).join("")}</span><span class="pg-catn">${T("pgCatN",{n:gs.length})}</span></span></button>`).join("")}</div>`;
 }
 function pgInner(){ return pgSections().map(([id,h])=>`<div id="${id}">${h}</div>`).join(""); }
-const pgPlaying=()=>!!(S.pg&&S.pg.party&&S.pg.party.state==="play"&&S.view==="play"&&["party","duo"].includes(S.playMode||"party"));
+const pgPlaying=()=>!!(((S.pg&&S.pg.party&&(S.pg.party.state==="play"||(S.pg.party.state==="done"&&BD_K.has(S.pg.party.game))))||(!S.pg&&S.bd))&&S.view==="play"&&["party","duo"].includes(S.playMode||"party"));
 function pgLockSync(){ const on=pgPlaying(); document.body.classList.toggle("pg-lock",on); const box=document.getElementById("pgBox"); if(box) box.classList.toggle("pg-full",on); if(on) window.scrollTo(0,0); }
 function pgRender(force){
   if(!(S.view==="play"&&["party","duo"].includes(S.playMode||"party"))){ document.body.classList.remove("pg-lock"); return; }
@@ -8162,7 +8172,8 @@ document.addEventListener("touchstart",()=>{},{passive:true});   // lets iOS sho
 function pgAct(a,t){
   sfxUnlock();
   if(a.startsWith("fe")) return feAct(a,t);
-  if(a==="pgcat"){ S.pgCat=t.dataset.k||null; pgRender(); const b=document.getElementById("pgBox"); if(b&&b.getBoundingClientRect().top<0) b.scrollIntoView({block:"start"}); return; }
+  if(a.startsWith("pgbd")){ if(window.BGAME) return BGAME.act(a,t); return bdLoad().then(()=>BGAME.act(a,t)).catch(()=>toast(T("syncFail"))); }
+  if(a==="pgcat"){ S.pgCat=t.dataset.k||null; if(S.pgCat==="board") bdLoad().catch(()=>{}); pgRender(); const b=document.getElementById("pgBox"); if(b&&b.getBoundingClientRect().top<0) b.scrollIntoView({block:"start"}); return; }
   if(a==="pgcreate") return pgCreate(t.dataset.k);
   if(a==="pgbot") return pgBotRoom(t.dataset.k);
   if(a==="pginv") return pgInvShare();
@@ -13717,6 +13728,20 @@ Object.assign(STR.es,{"ffPickHint":"Primero elige tu personaje. Tras unas palabr
 Object.assign(STR.ja,{"ffPickHint":"まずキャラクターを選ぼう。長老の話を聞いて装備をもらったら、最初のバトルが始まります！"});
 Object.assign(STR.ko,{"ffPickHint":"먼저 캐릭터를 고르세요. 장로의 이야기를 듣고 장비를 받으면 첫 전투가 시작돼요!"});
 Object.assign(STR.hi,{"ffPickHint":"पहले अपना किरदार चुनिए। बुज़ुर्ग की छोटी सी बात और शुरुआती सामान के बाद पहली लड़ाई शुरू होगी!"});
+Object.assign(STR.zh,{"pgCat_board": "經典棋類", "pgCat_boardSub": "象棋、西洋棋、五子棋、跳棋", "bdName_xq": "象棋", "bdName_cs": "西洋棋", "bdName_gm": "五子棋", "bdName_cc": "跳棋", "bdSub_xq": "楚河漢界，將死對方的帥／將。", "bdSub_cs": "Chess：將死對方的國王，順便記住棋子的英文。", "bdSub_gm": "Gomoku：先連成五顆就贏。", "bdSub_cc": "星形跳棋，連跳到對面的角，2–6 人。", "bdAi": "🤖 對電腦", "bdHotC": "👥 兩人同機", "bdRoom": "🌐 開房間"});
+Object.assign(STR.en,{"pgCat_board": "Classic board games", "pgCat_boardSub": "Xiangqi, chess, gomoku, Chinese checkers", "bdName_xq": "Xiangqi", "bdName_cs": "Chess", "bdName_gm": "Gomoku", "bdName_cc": "Chinese checkers", "bdSub_xq": "Chinese chess: checkmate the enemy General.", "bdSub_cs": "Checkmate the king and learn the pieces' names.", "bdSub_gm": "Five in a row wins.", "bdSub_cc": "Hop across the star to the far corner, 2–6 players.", "bdAi": "🤖 vs computer", "bdHotC": "👥 Pass & play", "bdRoom": "🌐 Room"});
+Object.assign(STR.hi,{"pgCat_board": "क्लासिक बोर्ड गेम", "pgCat_boardSub": "शियांगची, शतरंज, गोमोकू, चाइनीज़ चेकर्स", "bdName_xq": "शियांगची", "bdName_cs": "शतरंज", "bdName_gm": "गोमोकू", "bdName_cc": "चाइनीज़ चेकर्स", "bdSub_xq": "चीनी शतरंज: दुश्मन के जनरल को मात दो।", "bdSub_cs": "राजा को मात दो और मोहरों के अंग्रेज़ी नाम सीखो।", "bdSub_gm": "पाँच एक लाइन में = जीत।", "bdSub_cc": "तारे के पार सामने वाले कोने तक कूदो, 2–6 खिलाड़ी।", "bdAi": "🤖 कंप्यूटर से", "bdHotC": "👥 एक फ़ोन पर", "bdRoom": "🌐 रूम"});
+Object.assign(STR.es,{"pgCat_board": "Juegos de mesa clásicos", "pgCat_boardSub": "Xiangqi, ajedrez, gomoku, damas chinas", "bdName_xq": "Xiangqi", "bdName_cs": "Ajedrez", "bdName_gm": "Gomoku", "bdName_cc": "Damas chinas", "bdSub_xq": "Ajedrez chino: da mate al general rival.", "bdSub_cs": "Da jaque mate y aprende los nombres de las piezas en inglés.", "bdSub_gm": "Cinco en línea gana.", "bdSub_cc": "Salta por la estrella hasta la punta contraria, 2–6 jugadores.", "bdAi": "🤖 Contra la máquina", "bdHotC": "👥 Dos en un móvil", "bdRoom": "🌐 Sala"});
+Object.assign(STR.ja,{"pgCat_board": "定番ボードゲーム", "pgCat_boardSub": "シャンチー、チェス、五目並べ、ダイヤモンドゲーム", "bdName_xq": "シャンチー", "bdName_cs": "チェス", "bdName_gm": "五目並べ", "bdName_cc": "ダイヤモンドゲーム", "bdSub_xq": "中国将棋：相手の将を詰ませよう。", "bdSub_cs": "キングを詰ませて、駒の英語名も覚えよう。", "bdSub_gm": "先に5つ並べたら勝ち。", "bdSub_cc": "星形の盤を跳んで向かいの角へ。2〜6人。", "bdAi": "🤖 コンピューターと", "bdHotC": "👥 1台で2人", "bdRoom": "🌐 ルーム"});
+Object.assign(STR.ko,{"pgCat_board": "클래식 보드게임", "pgCat_boardSub": "중국 장기, 체스, 오목, 다이아몬드 게임", "bdName_xq": "중국 장기", "bdName_cs": "체스", "bdName_gm": "오목", "bdName_cc": "다이아몬드 게임", "bdSub_xq": "상대 장을 외통으로 잡아요.", "bdSub_cs": "킹을 체크메이트하고 말의 영어 이름도 익혀요.", "bdSub_gm": "다섯 개를 먼저 이으면 승리.", "bdSub_cc": "별 모양 판을 건너 맞은편 꼭짓점으로, 2–6명.", "bdAi": "🤖 컴퓨터와", "bdHotC": "👥 한 폰으로", "bdRoom": "🌐 방 만들기"});
+Object.assign(STR.pt,{"pgCat_board": "Jogos de tabuleiro clássicos", "pgCat_boardSub": "Xiangqi, xadrez, gomoku, damas chinesas", "bdName_xq": "Xiangqi", "bdName_cs": "Xadrez", "bdName_gm": "Gomoku", "bdName_cc": "Damas chinesas", "bdSub_xq": "Xadrez chinês: dê mate no general rival.", "bdSub_cs": "Dê xeque-mate e aprenda os nomes das peças em inglês.", "bdSub_gm": "Cinco em linha vence.", "bdSub_cc": "Pule pela estrela até a ponta oposta, 2–6 jogadores.", "bdAi": "🤖 Contra o computador", "bdHotC": "👥 Mesmo celular", "bdRoom": "🌐 Sala"});
+Object.assign(STR.zh,{"pgNoRes": "🎉 派對遊戲是跟朋友一起玩的，不給金幣和經驗。"});
+Object.assign(STR.en,{"pgNoRes": "🎉 Party games are just for fun with friends: no gold or EXP."});
+Object.assign(STR.hi,{"pgNoRes": "🎉 पार्टी गेम दोस्तों के साथ मज़े के लिए हैं: कोई सोना या EXP नहीं।"});
+Object.assign(STR.es,{"pgNoRes": "🎉 Los juegos de grupo son para divertirse con amigos: no dan oro ni EXP."});
+Object.assign(STR.ja,{"pgNoRes": "🎉 パーティーゲームは友だちと楽しむためのもの。ゴールドと経験値はもらえません。"});
+Object.assign(STR.ko,{"pgNoRes": "🎉 파티 게임은 친구와 즐기는 게임이에요. 골드와 경험치는 없어요."});
+Object.assign(STR.pt,{"pgNoRes": "🎉 Jogos de grupo são para se divertir com amigos: não dão ouro nem EXP."});
 Object.assign(STR.zh,{"legalT": "關於、條款與退款", "legalSub": "營運者資訊、彩虹寶庫商品與價格、付款與退款政策、使用條款和隱私權政策。", "legalOpen": "查看", "vtLegal": "購買即表示你同意道具立即交付，並了解交付後不再適用 14 天撤回權。沒收到道具或重複扣款一定退款。", "vtLegalLink": "付款與退款政策"});
 Object.assign(STR.zh,{"grLooksNote":"你在字典查過單字的次數（同一個字再查也算）。","grWordsNote":"讀過的文章裡出現的單字，加上你查過的字，每個字只算一次。"});
 Object.assign(STR.zh,{"backOvw":"回總覽","tabOvw":"總覽","ovwToDict":"打開字典（{n} 個單字）"});
