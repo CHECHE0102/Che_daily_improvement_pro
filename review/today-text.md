@@ -763,6 +763,26 @@ IELTS P5 S1: Overall, the forecast is slightly higher than that of the governmen
 IELTS P5 S2: Both estimates underline how closely Taiwan's fortunes are now tied to the AI cycle.
     zh: 兩項估計都凸顯台灣的命運如今與AI週期緊密相連。
 
+## reading questions (file reason/2026-12-30.json)
+Q1 [main]: What is the main development reported in the article?
+   A. Academia Sinica raised its 2026 forecast for Taiwan after exports and private investment exceeded expectations.  <- answer
+   B. Taiwan's government lowered its 2026 forecast because demand for AI hardware had collapsed.
+   C. Taiwan's economy is forecast to expand faster in 2027 than in 2026.
+   D. Academia Sinica expects household spending to replace exports as Taiwan's main source of growth.
+   explanation: The institute lifted its 2026 GDP growth forecast to 13.62% after stronger-than-expected exports and investment. The article reports robust demand for AI infrastructure, a slower 2027 growth forecast of 7.16% and more modest growth in household consumption.
+Q2 [infer]: What does the article suggest about the outlook for Taiwan in late 2027?
+   A. Growth will stop as soon as the first-quarter forecasts are released.
+   B. The outlook is certain because the major chipmakers are expected to operate at high capacity.
+   C. Demand could remain strong, but the outlook depends partly on how AI investment performs and is financed.  <- answer
+   D. Household consumption will be the only factor that determines whether the boom continues.
+   explanation: The researchers forecast continued growth but identify uncertainty in the second half of 2027, including questions about returns on AI spending and how it is financed. High chipmaking utilisation does not remove those risks. The cloud providers' forecasts are seen as a signal, not as the point at which growth stops.
+Q3 [purpose]: Why does the article give the government's statistics agency's 2026 forecast?
+   A. To show that the agency produced Academia Sinica's July forecast.
+   B. To give readers a benchmark for assessing how optimistic Academia Sinica's estimate is.  <- answer
+   C. To explain how the government calculates minimum wage increases.
+   D. To suggest that the final 2026 growth figure has already been published.
+   explanation: The article compares Academia Sinica's 13.62% estimate with the agency's 13.28% forecast. The second figure provides context for the first. Neither figure is a final outturn, and the comparison does not address wage-setting or attribute the July estimate to the agency.
+
 
 # 2026-12-30-tw-2  (region TW)
 date: 2026-12-30 | rank: 2 | topic: 政治 | main level: B2
@@ -902,3 +922,23 @@ IELTS P5 S1: Importantly, they are distinct from the new F-16V Block 70 aircraft
     zh: 重要的是，它們與台灣目前正在接收的新F-16V Block 70戰機截然不同。
 IELTS P5 S2: Even so, the episode underlines how heavily Taiwan relies on facilities in the United States to prepare its air force.
     zh: 即便如此，這起事件凸顯台灣在培訓空軍上多麼仰賴美國的設施。
+
+## reading questions (file reason/2026-12-30.json)
+Q1 [main]: What event is the article mainly about?
+   A. Taiwan began receiving new fighter jets after cancelling a US training programme.
+   B. Two pilots were injured in a mid-air collision during a training flight.
+   C. A foreign aircrew moved from Tucson to a Taiwanese base.
+   D. Two Taiwanese fighter jets were damaged in a ground collision at a US training base, with no injuries reported.  <- answer
+   explanation: The article reports that the Taiwanese aircraft collided while taxiing at a base in Tucson. The collision was on the ground, the pilots were unhurt, and the story does not report a move or a cancellation of training.
+Q2 [infer]: What can be inferred from the Federal Aviation Administration's preliminary account?
+   A. The exact cause was already known before investigators became involved.
+   B. Officials could describe what happened immediately before the collision, but why it happened still needed investigation.  <- answer
+   C. The agency had concluded that a defect affected every aircraft of that model.
+   D. The agency knew only which base the jets were using and had no account of the collision.
+   explanation: The agency described the lead aircraft being told to stop before the trailing jet struck it. It also said it would investigate the cause, so the sequence was known provisionally, while a final finding, including any finding about a defect, had yet to be made.
+Q3 [purpose]: Why does the writer distinguish Block 20 aircraft from Block 70 aircraft?
+   A. To clarify that the damaged aircraft were upgraded older jets rather than the newly built ones being delivered.  <- answer
+   B. To suggest that both models were involved in the incident.
+   C. To explain why the United States stopped training international pilots.
+   D. To establish that the newer model caused the collision.
+   explanation: The passage identifies both jets as Block 20 upgrades of older F-16A/B aircraft and mentions the new-build Block 70 separately. It does not place the newer model at the collision or report an end to international training.
