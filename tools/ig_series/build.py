@@ -31,7 +31,7 @@ if spec.get("parts") and not spec.get("part"):
     for k, pt in enumerate(spec["parts"], 1):
         rc = {"art": f"(t, L, H) => H.recapCard(t, 'Previously', {json.dumps(pt.get('recap_title', ''), ensure_ascii=False)})", **pt["recap"]}
         nx = {"art": f"(t, L, H) => H.recapCard(t, 'Next', {json.dumps(pt.get('next_title', ''), ensure_ascii=False)})", **pt["next"]}
-        ak = [{"art": "(t, L, H) => H.askCard(t)", **pt["ask"]}] if pt.get("ask") else []  # question for the comments (CheChe 12/30)
+        ak = [{"art": "(t, L, H) => H.askCard(t)", "en": pt["ask"]["en"] + " Leave your comment below!", "zh": pt["ask"]["zh"] + "留言告訴我們！"}] if pt.get("ask") else []  # voice also invites comments (CheChe 12/30)  # question for the comments (CheChe 12/30)
         w = spec.get("when"); w = w[k - 1] if isinstance(w, list) else w  # "when": one time per part
         sub = dict(spec, part=k, id=f"{spec['id']}-{k}", when=w, lines=[rc] + [spec["lines"][i] for i in pt["lines"]] + ak + [nx], outro=None,
                    cover=dict(spec["cover"], tag=f"{spec['cover']['tag']}｜Part {k}/{n}"),

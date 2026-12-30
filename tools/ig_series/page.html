@@ -46,7 +46,7 @@ H.wt = (L, w, n = 0) => { const m = L.words.filter(o => o.w.toLowerCase().replac
 H.spot = (s = 1, fill = 'var(--bg2)') => `<circle cx="${H.C}" cy="${H.CY}" r="${420 * s}" fill="${fill}"/>`;
 H.text = (txt, x, y, size, fill = '#fff', extra = '') => `<text x="${x}" y="${y}" font-size="${size}" text-anchor="middle" fill="${fill}" ${extra}>${txt}</text>`;
 H.hand = (txt, x, y, size, fill = '#3C2A1A') => `<text x="${x}" y="${y}" font-size="${size}" text-anchor="middle" fill="${fill}" style="font-family:Kalam">${txt}</text>`;
-H.pill = (txt, x, y, s, size = 64, bg = 'var(--gorse)', fg = 'var(--ink)') => { const w = txt.length * size * .58 + size; return H.at(x, y, s, `<rect x="${-w / 2}" y="${-size * .95}" width="${w}" height="${size * 1.35}" rx="${size * .5}" fill="${bg}"/><text x="0" y="${size * .1}" font-size="${size}" text-anchor="middle" fill="${fg}">${txt}</text>`); };
+H.pill = (txt, x, y, s, size = 64, bg = 'var(--gorse)', fg = 'var(--ink)') => { const w = [...txt].reduce((a, c) => a + (/[A-Z0-9]/.test(c) ? .74 : /[\u3000-\u9fff\uff00-\uffef]/.test(c) ? 1 : .56), 0) * size + size; /* capitals are wider */ return H.at(x, y, s, `<rect x="${-w / 2}" y="${-size * .95}" width="${w}" height="${size * 1.35}" rx="${size * .5}" fill="${bg}"/><text x="0" y="${size * .1}" font-size="${size}" text-anchor="middle" fill="${fg}">${txt}</text>`); };
 H.sparkle = (x, y, s, fill = '#fff') => (s <= 0 ? '' : `<path transform="translate(${x},${y}) scale(${s})" d="M0 -40 Q6 -6 40 0 Q6 6 0 40 Q-6 6 -40 0 Q-6 -6 0 -40Z" fill="${fill}"/>`);
 H.twinkles = (t, start, pts) => pts.map(([x, y, d]) => { const q = t - start - (d || 0); return H.sparkle(x, y, q > 0 ? Math.abs(Math.sin(q * 4)) * 1.1 : 0); }).join('');
 H.bubble = (txt, x, y, s, size = 64) => { const w = Math.max(260, txt.length * size * .58 + 80); return H.at(x, y, s, `<rect x="${-w / 2}" y="-70" width="${w}" height="120" rx="40" fill="#fff"/><path d="M-40 45 L-80 95 L10 48Z" fill="#fff"/><text x="0" y="12" font-size="${size}" text-anchor="middle" fill="var(--ink)">${txt}</text>`); };
@@ -185,7 +185,7 @@ H.chips = (t, items, dt = .45, size = 58, at = .2) => { const gap = size * 1.75,
   return H.spot(1) + items.map((x, i) => H.pill(x, H.C, y0 + i * gap + size * .3, H.pop(t, at + i * dt), size, i % 2 ? '#fff' : 'var(--gorse)')).join(''); };
 H.askCard = (t) => { const s = H.pop(t, 0, .45), u = H.fade(t, .4, .4), b = 1 + Math.sin(t * 5) * .03;
   return H.spot(s) + H.at(H.C, H.CY - 40, s * b, `<path d="M-330 -200 h660 a50 50 0 0 1 50 50 v260 a50 50 0 0 1 -50 50 h-420 l-110 110 l10 -110 h-140 a50 50 0 0 1 -50 -50 v-260 a50 50 0 0 1 50 -50z" fill="var(--bg3)" stroke="var(--gorse)" stroke-width="10"/>`) +
-    `<g opacity="${u}">${H.text('?', H.C, H.CY - 10, 230)}</g>` + H.pill('COMMENT BELOW', H.C, H.CY - 300, s, 44); };
+    `<g opacity="${u}">${H.text('?', H.C, H.CY - 10, 230)}</g>` + H.pill('COMMENT BELOW', H.C, H.CY - 300, s, 36); };
 
 // ================= frame =================
 let SC = [];
