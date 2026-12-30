@@ -1,0 +1,195 @@
+{
+ "date": "2026-12-30",
+ "items": {
+  "2026-12-30": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "Housing completions in Ireland have fallen sharply because of rising construction costs.",
+     "The Government has met its target of 60,000 new homes a year ahead of schedule.",
+     "Irish housing output is at its highest since 2008, but several indicators suggest the growth may not last.",
+     "Ireland's planning system has been reformed so that homes are now completed twice as quickly."
+    ],
+    "a": 2,
+    "exp": "The passage says output \"would represent the highest annual output since 2008\" but then that \"a number of indicators suggest that this momentum may not be sustained.\""
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about the Government's housing objective?",
+    "opts": [
+     "It will be reached easily because forecasts for 2027 exceed 60,000 homes.",
+     "Current output of about 40,000 homes a year falls well short of the rate needed to meet it.",
+     "It has been replaced by a target set by the Central Bank.",
+     "It applies only to homes granted permission before 2021."
+    ],
+    "a": 1,
+    "exp": "The objective of 300,000 homes by 2030 is \"equivalent to roughly 60,000 per year\", while forecasts are \"roughly 40,000 for this year and between 41,000 and 44,000 for 2027.\""
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer mention the 89,000 homes that have not yet been started?",
+    "opts": [
+     "To illustrate concerns about delays in the planning and building process.",
+     "To show that the 2026 total has been overestimated by the CSO.",
+     "To prove that suppliers have raised their prices.",
+     "To explain why construction employment has reached a record level."
+    ],
+    "a": 0,
+    "exp": "The figure follows \"The planning system has also attracted considerable concern\": these homes were \"granted permission between 2021 and 2025\" but \"have not yet been started.\""
+   }
+  ],
+  "2026-12-30-2": [
+   {
+    "type": "main",
+    "q": "What is the main point of the passage?",
+    "opts": [
+     "The salary threshold for a General Employment Permit will fall in January 2027.",
+     "Workers from the European Economic Area now need an employment permit to work in Ireland.",
+     "The Employment Permits Act 2024 has been withdrawn by the Government.",
+     "An increase in minimum salary thresholds for work permits, planned for January 2027, has been postponed while a review is finalised."
+    ],
+    "a": 3,
+    "exp": "\"The subsequent increase in these thresholds, which had been scheduled for January 2027, has been postponed,\" and officials \"were currently finalising a review of the proposed increases.\""
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about how employers will be affected when the new thresholds are eventually introduced?",
+    "opts": [
+     "They will have to pay the new rates from 1 January 2027 regardless of the review.",
+     "They will be given advance notice before the new thresholds apply.",
+     "They will no longer need to apply for permits for non-EEA workers.",
+     "They will set the thresholds themselves based on their own wage data."
+    ],
+    "a": 1,
+    "exp": "The Minister said \"any changes would be implemented with a sufficient lead-in period, thereby enabling employers to prepare, in line with the approach adopted in 2026.\""
+   },
+   {
+    "type": "tone",
+    "q": "How would you describe the tone of the passage?",
+    "opts": [
+     "Informative and neutral.",
+     "Angry and accusatory.",
+     "Enthusiastic and celebratory.",
+     "Humorous and ironic."
+    ],
+    "a": 0,
+    "exp": "The passage reports facts and official statements, e.g. \"Since 1 March 2026, the threshold for a General Employment Permit has been €36,605\", without expressing an opinion."
+   }
+  ],
+  "2026-12-30-3": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "The SEAI has closed its grant schemes because demand exceeded the budget.",
+     "Heat pumps have become the most popular home upgrade in Ireland.",
+     "Applications for home energy upgrade grants more than doubled in 2026, and most upgrade targets were exceeded.",
+     "Energy prices in Ireland fell during 2026 thanks to the National Retrofit Plan."
+    ],
+    "a": 2,
+    "exp": "Applications \"more than doubled in 2026, with over 156,000 submitted\", and upgrades were \"9% above the target\", with B ratings \"considerably exceeding the target.\""
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about the reason for the rise in applications?",
+    "opts": [
+     "Higher household energy costs probably encouraged more people to upgrade their homes.",
+     "The SEAI made the application process more complicated in 2026.",
+     "The grants were only available to low-income households.",
+     "Solar panels became free for all households in 2026."
+    ],
+    "a": 0,
+    "exp": "The writer notes that \"This substantial increase occurred in the context of rising prices for home heating oil, gas and electricity.\""
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer mention the Department's response in the final paragraph?",
+    "opts": [
+     "To announce that the Warmer Homes Scheme will end in 2027.",
+     "To show that approvals have already doubled at the same rate as applications.",
+     "To criticise the SEAI's chief executive for poor planning.",
+     "To address doubts about whether funding will keep up with demand."
+    ],
+    "a": 3,
+    "exp": "After noting \"it is uncertain whether the number of approvals will increase\", the writer reports that the Department \"dismissed concerns that demand may exceed the available budget.\""
+   }
+  ],
+  "2026-12-30-4": [
+   {
+    "type": "main",
+    "q": "What is the main point of the passage?",
+    "opts": [
+     "The EU has decided to delay its deforestation law until 2027 for all businesses.",
+     "An EU law banning products linked to recent deforestation has come into force, with some exemptions and mixed reactions.",
+     "Irish farmers must now submit GPS coordinates for every animal they sell.",
+     "Brazil and Indonesia have agreed to stop producing coffee and palm oil."
+    ],
+    "a": 1,
+    "exp": "The EUDR \"came into force on 30 December\"; it bans products \"originating from land that has been deforested since 2020\", while the Commission \"relaxed several of its requirements\" and producers \"expressed considerable concern.\""
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about Irish farmers under the new rules?",
+    "opts": [
+     "They will be banned from selling beef in the EU.",
+     "They must hire consultants to prepare satellite images.",
+     "Their administrative burden is likely to be limited because the Department plans to file declarations for them.",
+     "They are not affected because Ireland is outside the regulation's scope."
+    ],
+    "a": 2,
+    "exp": "The Department \"is developing a system to submit declarations on behalf of farmers, so that they will not face additional paperwork.\""
+   },
+   {
+    "type": "tone",
+    "q": "Which best describes the writer's tone?",
+    "opts": [
+     "Strongly critical of environmental organisations.",
+     "Openly supportive of producers in Brazil and Indonesia.",
+     "Alarmed and pessimistic about the future of forests.",
+     "Balanced and factual, presenting both support and concerns."
+    ],
+    "a": 3,
+    "exp": "The writer reports that environmental groups \"welcomed the law as a significant breakthrough\" and also that producers \"expressed considerable concern\", without taking a side."
+   }
+  ],
+  "2026-12-30-world": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "Yemen's Houthis claimed attacks on Saudi energy sites and warned Saudi Red Sea ports, amid escalating hostilities.",
+     "Saudi Arabia confirmed that its Red Sea ports had been evacuated.",
+     "The Houthis and Saudi Arabia have signed a ceasefire agreement.",
+     "Shipping companies have stopped using the Strait of Hormuz."
+    ],
+    "a": 0,
+    "exp": "The Houthis \"stated ... that they had attacked energy facilities\" in Saudi Arabia and \"called for the immediate evacuation of seven Saudi ports\", as \"Hostilities have intensified considerably since September.\""
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about the Houthi threat to Red Sea ports?",
+    "opts": [
+     "It has no economic significance because Gulf oil is exported only through Hormuz.",
+     "It is serious because the Red Sea is an important alternative route for Gulf oil exports.",
+     "It was confirmed as successful by Saudi civil defence.",
+     "It targets only ports controlled by Iran."
+    ],
+    "a": 1,
+    "exp": "\"The Red Sea is of vital importance to Gulf oil producers, since it provides an alternative to the Strait of Hormuz,\" and Yanbu is \"the kingdom's principal Red Sea oil export hub.\""
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer include the Saudi-led coalition's statement about its targets?",
+    "opts": [
+     "To confirm that the Houthi attacks caused no damage.",
+     "To explain why Jeddah was evacuated.",
+     "To present the other side's account, contrasting with the Houthis' description of the air strikes.",
+     "To show that the coalition has stopped its air strikes."
+    ],
+    "a": 2,
+    "exp": "The Houthis called the attacks \"retaliation for Saudi-led air strikes on oil facilities\"; \"In contrast, the Saudi-led coalition stated that it had targeted Houthi missile and drone workshops.\""
+   }
+  ]
+ }
+}
