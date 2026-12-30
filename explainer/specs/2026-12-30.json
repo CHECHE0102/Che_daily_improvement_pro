@@ -1,0 +1,212 @@
+{
+ "date": "2026-12-30",
+ "article": "2026-12-30",
+ "region": "IE",
+ "hosts": [
+  "niamh",
+  "mateo"
+ ],
+ "title": "WHY WORRY ABOUT HOMES?",
+ "titleZh": "蓋房創新高，為何還擔心？",
+ "summaryZh": "愛爾蘭今年可望完工約4萬戶新屋，創2008年來新高，但新案開工慢、成本上漲，動能轉弱。",
+ "lines": [
+  {
+   "who": "A",
+   "scene": 0,
+   "en": "Good news for housing. Ireland should finish about forty thousand new homes this year.",
+   "zh": "住房好消息：愛爾蘭今年可望完工約四萬戶新屋。",
+   "key": [
+    "forty",
+    "thousand",
+    "homes"
+   ]
+  },
+  {
+   "who": "B",
+   "scene": 1,
+   "en": "Is that a lot?",
+   "zh": "這算多嗎？",
+   "key": [
+    "lot"
+   ]
+  },
+  {
+   "who": "A",
+   "scene": 1,
+   "en": "It's the most since two thousand and eight. Builders finished thirty-six thousand last year.",
+   "zh": "這是2008年以來最多的。建商去年完工三萬六千戶。",
+   "key": [
+    "most",
+    "Builders",
+    "finished"
+   ]
+  },
+  {
+   "who": "B",
+   "scene": 2,
+   "en": "So why are people worried?",
+   "zh": "那大家為什麼擔心？",
+   "key": [
+    "worried"
+   ]
+  },
+  {
+   "who": "A",
+   "scene": 2,
+   "en": "New projects are slow to start. About eighty-nine thousand homes have planning permission, but work has not begun.",
+   "zh": "新建案開工很慢。約八萬九千戶已拿到建築許可，卻還沒動工。",
+   "key": [
+    "slow",
+    "planning",
+    "permission"
+   ]
+  },
+  {
+   "who": "A",
+   "scene": 3,
+   "en": "And going from planning to a finished home now takes four years, twice as long as before.",
+   "zh": "而且從申請許可到房子蓋好，現在要四年，是以前的兩倍。",
+   "key": [
+    "four",
+    "years",
+    "twice"
+   ]
+  },
+  {
+   "who": "B",
+   "scene": 4,
+   "en": "Are costs going up too?",
+   "zh": "成本也在漲嗎？",
+   "key": [
+    "costs"
+   ]
+  },
+  {
+   "who": "A",
+   "scene": 4,
+   "en": "Yes. Some suppliers plan to raise their prices by eight to ten percent.",
+   "zh": "對。有些供應商打算漲價百分之八到十。",
+   "key": [
+    "suppliers",
+    "raise",
+    "prices"
+   ]
+  },
+  {
+   "who": "B",
+   "scene": 5,
+   "en": "What happens next?",
+   "zh": "接下來呢？",
+   "key": [
+    "next"
+   ]
+  },
+  {
+   "who": "A",
+   "scene": 5,
+   "en": "The official number comes in late January. But the Government wants sixty thousand a year, so the gap is still big.",
+   "zh": "官方數字一月底公布。但政府目標是每年六萬戶，所以差距還很大。",
+   "key": [
+    "January",
+    "sixty",
+    "gap"
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "t": "number",
+   "icon": "house",
+   "value": "40,000",
+   "label": "NEW HOMES IN 2026",
+   "at": "forty"
+  },
+  {
+   "t": "compare",
+   "items": [
+    {
+     "label": "2024",
+     "value": 30330,
+     "text": "30,330"
+    },
+    {
+     "label": "2025",
+     "value": 36284,
+     "text": "36,284"
+    },
+    {
+     "label": "2026",
+     "value": 40000,
+     "text": "≈40,000"
+    }
+   ],
+   "highlight": 2,
+   "at": "most"
+  },
+  {
+   "t": "number",
+   "icon": "key",
+   "value": "89,000",
+   "label": "HOMES WITH PERMISSION, NOT STARTED",
+   "at": "permission"
+  },
+  {
+   "t": "compare",
+   "items": [
+    {
+     "label": "BEFORE",
+     "value": 2,
+     "text": "2 YRS"
+    },
+    {
+     "label": "NOW",
+     "value": 4,
+     "text": "4 YRS"
+    }
+   ],
+   "highlight": 1,
+   "at": "twice"
+  },
+  {
+   "t": "number",
+   "icon": "up",
+   "value": "8–10%",
+   "label": "SUPPLIER PRICE RISES",
+   "at": "prices"
+  },
+  {
+   "t": "timeline",
+   "points": [
+    {
+     "when": "LATE JAN",
+     "text": "OFFICIAL FIGURE",
+     "at": "January"
+    },
+    {
+     "when": "TARGET",
+     "text": "60,000 A YEAR",
+     "at": "sixty"
+    }
+   ],
+   "at": "January"
+  }
+ ],
+ "vocab": [
+  [
+   "planning permission",
+   "建築許可"
+  ],
+  [
+   "builders",
+   "建商"
+  ],
+  [
+   "suppliers",
+   "供應商"
+  ],
+  [
+   "the gap",
+   "差距"
+  ]
+ ]
+}
