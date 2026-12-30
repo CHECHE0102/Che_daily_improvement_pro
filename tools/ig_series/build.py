@@ -31,10 +31,11 @@ if spec.get("parts") and not spec.get("part"):
     for k, pt in enumerate(spec["parts"], 1):
         rc = {"art": f"(t, L, H) => H.recapCard(t, 'Previously', {json.dumps(pt.get('recap_title', ''), ensure_ascii=False)})", **pt["recap"]}
         nx = {"art": f"(t, L, H) => H.recapCard(t, 'Next', {json.dumps(pt.get('next_title', ''), ensure_ascii=False)})", **pt["next"]}
+        ak = [{"art": "(t, L, H) => H.askCard(t)", **pt["ask"]}] if pt.get("ask") else []  # question for the comments (CheChe 12/30)
         w = spec.get("when"); w = w[k - 1] if isinstance(w, list) else w  # "when": one time per part
-        sub = dict(spec, part=k, id=f"{spec['id']}-{k}", when=w, lines=[rc] + [spec["lines"][i] for i in pt["lines"]] + [nx], outro=None,
+        sub = dict(spec, part=k, id=f"{spec['id']}-{k}", when=w, lines=[rc] + [spec["lines"][i] for i in pt["lines"]] + ak + [nx], outro=None,
                    cover=dict(spec["cover"], tag=f"{spec['cover']['tag']}｜Part {k}/{n}"),
-                   caption=pt.get("caption") or f"Part {k}/{n}｜" + spec["caption"], yt_title=(spec.get("yt_title") or "").replace(" #Shorts", f" Part {k}/{n} #Shorts"))
+                   caption=(pt.get("caption") or f"Part {k}/{n}｜" + spec["caption"]) + (f"\n\n💬 {pt['ask']['en']}\n{pt['ask']['zh']}\n留言告訴我們！" if pt.get("ask") else ""), yt_title=(spec.get("yt_title") or "").replace(" #Shorts", f" Part {k}/{n} #Shorts"))
         sp = os.path.join(OUT, f"p{k}.json"); json.dump(sub, open(sp, "w", encoding="utf-8"), ensure_ascii=False)
         r = subprocess.run([sys.executable, os.path.abspath(__file__), sp, os.path.join(OUT, f"p{k}")])
         if r.returncode: sys.exit(r.returncode)
