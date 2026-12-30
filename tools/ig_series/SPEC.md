@@ -38,3 +38,4 @@ each part = ~5 s recap of the previous part (part 1: previous episode) + its lin
 (part 3: next episode). Parts are built into <out>/p1..p3 with ids <ID>-1..3; `"when"` may be a list of 3 times.
 Length (CheChe 2026-12-30): every part must be at least 1 minute of real content (no padding pauses); a part ends with
 an "ask" question for the comments, then the teaser. Voices run at -4%. FAKE_TTS timing ≈ 1.07× the real voiced length.
+The workflow builds 3 episodes in parallel (job limit 170 min); 6 episodes x 3 one-minute parts take ~70 min.
