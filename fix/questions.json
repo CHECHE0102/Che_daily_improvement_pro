@@ -1,5 +1,24 @@
 [
  {
+  "id": "F020",
+  "date": "2026-12-30",
+  "scene": {
+   "zh": "朋友說「I don't like spicy food.」你也不喜歡，你回：",
+   "cn": "朋友说“I don't like spicy food.”你也不喜欢，你回：",
+   "en": "A friend says \"I don't like spicy food.\" You don't either. You say:"
+  },
+  "opts": [
+   "Me too.",
+   "Me neither."
+  ],
+  "ok": 1,
+  "why": {
+   "zh": "附和否定句不用 me too，要說 Me neither. 或 Neither do I.Me too 用在肯定句：I love coffee.「Me too!」",
+   "cn": "附和否定句不用 me too，要说 Me neither. 或 Neither do I.Me too 用在肯定句：I love coffee.“Me too!”",
+   "en": "To agree with a negative, don't say me too. Say Me neither. or Neither do I. Me too is for positives: I love coffee. Me too!"
+  }
+ },
+ {
   "id": "F019",
   "date": "2026-12-29",
   "scene": {
