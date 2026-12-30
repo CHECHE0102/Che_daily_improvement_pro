@@ -5138,7 +5138,7 @@ function devPanel(){
     <div class="dev-body">${body}</div>
     <button class="btn" data-act="devexit" style="background:var(--bad)">${T("devExit")}</button></section>`;
 }
-const APP_VERSION="2026.12.178";
+const APP_VERSION="2026.12.179";
 const SUPPORT_ON=false;   // 「贊助開發者」card: hidden until the official release (still shown in developer mode for preview)   // 年份.月份.版號 — bump the build number on every release, reset to 1 each new month
 function devFooter(){
   return `<div class="dev-foot"><button class="ver" data-act="devtap">${T("version")} ${APP_VERSION}</button><div class="muted sm-t copy-foot">© 2026 BinBin daily · All rights reserved</div>
@@ -8127,6 +8127,7 @@ function pgSections(){
       ${P.game==="root"?`<div class="dr-rr"><span class="sm-t">${T("drRounds")}</span>${host?`<div class="seg">${[1,3,5].map(n=>`<button data-act="drrr" data-k="${n}" aria-pressed="${(P.rr||3)===n}">${T("drRoundsN",{n})}</button>`).join("")}</div>`:`<b>${T("drRoundsN",{n:P.rr||3})}</b>`}<span class="muted sm-t">${T("drRoundsSub",{n:P.rr||3, t:(P.rr||3)*ids.length})}</span></div>`:""}
       ${P.game==="adj"?`<div class="dr-rr"><span class="sm-t">${T("adRoundsQ")}</span>${host?`<div class="seg">${[5,8,10].map(n=>`<button data-act="drrr" data-k="${n}" aria-pressed="${(P.rr||8)===n}">${T("adRoundsN",{n})}</button>`).join("")}</div>`:`<b>${T("adRoundsN",{n:P.rr||8})}</b>`}<span class="muted sm-t">${T("adRoundsSub")}</span></div>${adRibbon()}`:""}
       ${P.game==="spy"?`<div class="dr-rr"><span class="sm-t">${T("syRoundsQ")}</span>${host?`<div class="seg">${[4,6,8].map(n=>`<button data-act="drrr" data-k="${n}" aria-pressed="${(P.rr||6)===n}">${T("drRoundsN",{n})}</button>`).join("")}</div>`:`<b>${T("drRoundsN",{n:P.rr||6})}</b>`}<span class="muted sm-t">${T("syRoundsSub",{n:P.rr||6})}</span></div>`:""}
+      ${P.game==="cc"&&host&&!pg.local?`<div class="fe-bots"><button class="btn ghost sm" data-act="pgbdaddbot" ${ids.length>=6?"disabled":""}>${T("feAddBot")}</button><button class="btn ghost sm" data-act="pgbdrmbot" ${ids.some(feIsBot)?"":"disabled"}>${T("feRmBot")}</button></div>`:""}
       ${P.game==="five"?`${host&&!pg.local?`<div class="fe-bots"><button class="btn ghost sm" data-act="feaddbot" ${ids.length>=FV.max?"disabled":""}>${T("feAddBot")}</button><button class="btn ghost sm" data-act="fermbot" ${ids.some(feIsBot)?"":"disabled"}>${T("feRmBot")}</button></div>`:""}`:""}
       ${pgRulesHtml(P.game)}
       ${ids.length>1?`<div class="pg-rdybox"><span class="muted sm-t">${T("pgReadyN",{a:ids.filter(pgRdy).length, b:ids.length})}</span><button class="btn${pgRdy(pgMe())?" ghost pg-rdyon":""}" data-act="pgready">${T(pgRdy(pgMe())?"pgReadyOn":"pgReady")}</button>${pgAllReady(P)?"":`<p class="muted sm-t" style="margin:0">${T("pgReadyHint")}</p>`}</div>`:""}
@@ -8146,7 +8147,7 @@ const BD_K=new Set(["xq","cs","gm","cc"]), BD_2=new Set(["xq","cs","gm"]);
 let BD_LP=null;
 function bdLoad(){ if(window.BGAME) return Promise.resolve(); if(!BD_LP) BD_LP=new Promise((ok,no)=>{ const add=(src,next)=>{ const sc=document.createElement("script"); sc.src=src+"?v="+APP_VERSION; sc.onload=next; sc.onerror=()=>{ BD_LP=null; no(); }; document.head.appendChild(sc); };
   add("games/board-engine.js",()=>add("games/board.js",()=>{ ok(); pgRender(true); })); }); return BD_LP; }
-function bdTick(){}
+function bdTick(){ if(window.BGAME) BGAME.tick(); }
 const pgCatKey=k=>"pgCat_"+k;
 function pgCatsHtml(card){
   const cat=PG_CATS.find(c=>c[0]===S.pgCat);
