@@ -1,0 +1,62 @@
+{
+ "id": "FOOD002",
+ "series": "food",
+ "to": [
+  "ig",
+  "fb",
+  "yt"
+ ],
+ "lines": [
+  {
+   "en": "Today we're flying to *Ireland* for a hearty *full Irish* breakfast!",
+   "zh": "今天飛到<b>愛爾蘭</b>，來吃一份豐盛的<b>愛爾蘭全套早餐</b>！",
+   "hold": 0.8,
+   "art": "(t, L, H) => H.globeZoom(t, {lon:-7.7, lat:53.4, zoom:3600, id:'372', label:'Ireland', D: Math.max(3.5, L.end - L.start - .4)})"
+  },
+  {
+   "en": "Many people in Ireland simply call it *a fry*, because most of it is fried.",
+   "zh": "很多愛爾蘭人直接叫它 <b>a fry</b>，因為大部分都是煎的。",
+   "art": "(t, L, H) => H.spot(1) + H.at(H.C, H.CY+60, .95*H.pop(t,0,.5), H.plate(1, H.rasher(-170,-90,.9) + H.rasher(-60,-130,.8) + H.sausage(130,-120,.8,-10) + H.sausage(170,-40,.8,10) + H.egg(-20,40,.9) + H.pudding(-200,60,.75) + H.pudding(-110,140,.7,'#EFE4CF') + H.tomato(220,90,.8) + H.beans(80,150,.8))) + H.steam(t, H.C, H.CY-220)"
+  },
+  {
+   "en": "You'll usually find *rashers*, or slices of bacon, alongside sausages and fried eggs.",
+   "zh": "通常有 <b>rashers</b>（培根片）、香腸和煎蛋。",
+   "art": "(t, L, H) => H.spot(1) + H.rasher(330, 850, H.pop(t,.2)) + H.sausage(740, 860, H.pop(t,1.4), -10) + H.egg(H.C, 1130, H.pop(t,2.3)) + H.pill('rashers', 330, 720, H.pop(t,.5), 48, '#fff')"
+  },
+  {
+   "en": "Then there's *black* and *white pudding*. Black pudding contains animal blood, while white pudding is made without it.",
+   "zh": "還有<b>黑布丁</b>和<b>白布丁</b>：黑布丁含動物血，白布丁不含血。",
+   "art": "(t, L, H) => H.spot(1) + H.pudding(380, 960, 1.6*H.pop(t,.2)) + H.pudding(700, 960, 1.6*H.pop(t,1.2), '#EFE4CF') + H.pill('black pudding', 380, 780, H.pop(t,.4), 42, '#fff') + H.pill('white pudding', 700, 1160, H.pop(t,1.4), 42, '#fff')"
+  },
+  {
+   "en": "You might also get grilled tomatoes, mushrooms, baked beans, and toast or brown *soda bread*.",
+   "zh": "再加烤番茄、蘑菇、焗豆，配吐司或<b>蘇打麵包</b>。",
+   "art": "(t, L, H) => H.spot(1) + H.tomato(300, 820, 1.2*H.pop(t,.1)) + H.at(760, 820, 1.1*H.pop(t,.6), `<ellipse cx='0' cy='10' rx='70' ry='40' fill='#C9B8A0'/><rect x='-24' y='10' width='48' height='60' rx='18' fill='#E8DCC8'/>`) + H.beans(330, 1120, 1.3*H.pop(t,1.2)) + H.toast(760, 1110, 1.2*H.pop(t,2))"
+  },
+  {
+   "en": "*Black pudding* has a long history in Ireland. One traditional recipe from Clonakilty dates back to the 1880s.",
+   "zh": "黑布丁歷史悠久，Clonakilty 有配方可追溯到 1880 年代。",
+   "art": "(t, L, H) => H.mapSpot(t, {lon:-8, lat:53.2, zoom:3400, hi:['372'], r:330, cy:860, pins:[{lon:-8.89, lat:51.62, label:'Clonakilty', at:.8, size:.7, below:true}]}) + H.pudding(250, 1300, 1.1*H.pop(t,.2)) + H.pill('1880s', 820, 1300, H.pop(t, 3), 56)"
+  },
+  {
+   "en": "Today, many people enjoy it at weekends, or at a B&B or hotel.",
+   "zh": "現在很多人週末吃，或在民宿、飯店吃到。",
+   "art": "(t, L, H) => H.spot(1) + H.at(H.C, H.CY+80, .85*H.pop(t,0), H.plate(1, H.rasher(-170,-90,.9) + H.rasher(-60,-130,.8) + H.sausage(130,-120,.8,-10) + H.sausage(170,-40,.8,10) + H.egg(-20,40,.9) + H.pudding(-200,60,.75) + H.pudding(-110,140,.7,'#EFE4CF') + H.tomato(220,90,.8) + H.beans(80,150,.8))) + H.at(820, 760, .55*H.pop(t,.6), H.teapot(1)) + H.pill('B&B', 260, 720, H.pop(t, 1.6), 60)"
+  },
+  {
+   "en": "Want one? Ask: *Could I have the full Irish and a pot of tea, please?*",
+   "zh": "想點的話可以說：請給我一份全套愛爾蘭早餐和一壺茶！",
+   "art": "(t, L, H) => H.spot(1) + H.at(330, H.CY+300, .55*H.pop(t,0), H.person(t, {shirt:'var(--gorse)', long:false, wave:true})) + H.at(760, H.CY+160, .6*H.pop(t,.4), H.teapot(1)) + H.bubble('The full Irish, please!', H.C, 640, H.pop(t,1), 48)"
+  }
+ ],
+ "cover": {
+  "tag": "世界美食 #02・愛爾蘭",
+  "title": "愛爾蘭\n全套早餐",
+  "sub": "full Irish breakfast",
+  "hint": "黑布丁是什麼？英文怎麼點？",
+  "art": "(t, L, H) => H.spot(1) + H.at(H.C, H.CY+40, .95, H.plate(1, H.rasher(-170,-90,.9) + H.rasher(-60,-130,.8) + H.sausage(130,-120,.8,-10) + H.sausage(170,-40,.8,10) + H.egg(-20,40,.9) + H.pudding(-200,60,.75) + H.pudding(-110,140,.7,'#EFE4CF') + H.tomato(220,90,.8) + H.beans(80,150,.8)))"
+ },
+ "yt_title": "愛爾蘭全套早餐有什麼？black pudding 是什麼｜世界美食 #02 #Shorts",
+ "caption": "一大盤愛爾蘭全套早餐 full Irish breakfast 🍳🇮🇪\n\n愛爾蘭人常直接叫它 a fry：rashers（培根片）、香腸、煎蛋、黑布丁、白布丁、烤番茄、蘑菇、焗豆，配吐司或蘇打麵包，再來一壺茶。黑布丁含動物血，在愛爾蘭歷史悠久，Clonakilty 有個傳統配方可追溯到 1880 年代。\n\n📌 今天學到\nrashers 愛爾蘭培根\nblack pudding 黑布丁\nsoda bread 蘇打麵包\nCould I have the full Irish and a pot of tea, please? 請給我一份全套愛爾蘭早餐和一壺茶\n\n你敢吃黑布丁嗎？留言告訴我們 👇",
+ "hashtags": "#BinBinDaily #愛爾蘭 #愛爾蘭美食 #fullIrish #早餐 #美食英文 #學英文 #世界美食 #Ireland"
+}

@@ -35,7 +35,7 @@ for i, l in enumerate(lines):
     for k in ("en", "zh", "art"):
         if not l.get(k): bad(f"line {i} has no {k}")
     if len(l["en"].replace("*", "")) > 150: bad(f"line {i}: English over 150 characters")
-    if len(l["zh"].replace("*", "")) > 40: bad(f"line {i}: Chinese subtitle over 40 characters")
+    if len(re.sub(r"<[^>]+>", "", l["zh"])) > 40: bad(f"line {i}: Chinese subtitle over 40 characters")
 for k in ("cover", "caption", "id"):
     if not spec.get(k): bad(f"spec has no {k}")
 

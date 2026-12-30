@@ -1,0 +1,67 @@
+{
+ "id": "FOOD003",
+ "series": "food",
+ "to": [
+  "ig",
+  "fb",
+  "yt"
+ ],
+ "lines": [
+  {
+   "en": "Back to *Taiwan*! Today's dish is a much-loved local favourite.",
+   "zh": "回到<b>台灣</b>！今天這道是大家都愛的在地美食。",
+   "hold": 0.8,
+   "art": "(t, L, H) => H.globeZoom(t, {lon:120.9, lat:23.7, zoom:9000, id:'158', label:'Taiwan', D: Math.max(3.5, L.end - L.start - .4)})"
+  },
+  {
+   "en": "It's *lu rou fan*, or *braised pork rice*.",
+   "zh": "它就是<b>滷肉飯</b>，英文叫 braised pork rice。",
+   "art": "(t, L, H) => H.spot(H.pop(t,0,.4)) + H.at(H.C, H.CY+80, .95*H.pop(t,.1,.5), H.porkRice(t)) + H.steam(t, H.C, H.CY-140)"
+  },
+  {
+   "en": "Chopped pork is slowly braised with ingredients such as soy sauce, sugar, spices and fried shallots.",
+   "zh": "肉末用醬油、糖、香料和油蔥酥等慢慢滷。",
+   "art": "(t, L, H) => H.spot(1) + H.at(H.C, H.CY+120, 1, `<rect x='-260' y='-120' width='520' height='240' rx='40' fill='#3A3F44'/><ellipse cx='0' cy='-120' rx='260' ry='50' fill='#5A2E14'/>` + [...Array(14)].map((_, i) => `<rect x='${-200 + (i*61)%400}' y='${-140 + Math.sin(t*3+i)*8}' width='34' height='24' rx='8' fill='#8A4A20'/>`).join('')) + H.steam(t, H.C, H.CY-60) + H.pill('soy sauce', 280, 700, H.pop(t,.6), 44, '#fff') + H.pill('shallots', 800, 720, H.pop(t,2.4), 44, '#fff')"
+  },
+  {
+   "en": "The rich, sticky sauce goes over a bowl of hot white rice.",
+   "zh": "濃郁的滷汁淋在熱騰騰的白飯上。",
+   "art": "(t, L, H) => H.spot(1) + H.at(H.C, H.CY+100, .95, H.bowl(1, `<ellipse cx='0' cy='-20' rx='230' ry='80' fill='#fff'/>` + `<path d='M-200 -30 Q0 ${H.lerp(-120, 10, H.ease(t/2))} 200 -30' fill='none' stroke='#8A4A20' stroke-width='18' opacity='${H.fade(t,.3)}'/>`)) + H.at(H.C+120, H.lerp(560, 760, H.ease(t/1.5)), .8, `<ellipse rx='60' ry='30' fill='#C9965E'/><rect x='50' y='-12' width='160' height='24' rx='12' fill='#C9965E'/>`)"
+  },
+  {
+   "en": "In northern Taiwan, lu rou fan usually means finely chopped braised pork over rice.",
+   "zh": "北部的滷肉飯，通常是滷肉末淋在白飯上。",
+   "art": "(t, L, H) => H.mapSpot(t, {lon:120.9, lat:23.7, zoom:4300, hi:['158'], r:300, cy:820, pins:[{lon:121.5, lat:25.05, label:'North', at:.3, size:.6}]}) + H.at(H.C, 1280, .55*H.pop(t,.8), H.porkRice(t))"
+  },
+  {
+   "en": "In parts of southern Taiwan, that dish is called *rou zao fan*, while lu rou fan can mean a larger piece of braised pork belly.",
+   "zh": "南部有些地方把它叫<b>肉燥飯</b>，滷肉飯則可能是一大塊滷五花。",
+   "art": "(t, L, H) => H.mapSpot(t, {lon:120.9, lat:23.7, zoom:4300, hi:['158'], r:300, cy:820, pins:[{lon:120.3, lat:22.8, label:'South', at:.2, size:.6, below:true}]}) + H.at(330, 1280, .5*H.pop(t,.6), H.porkRice(t)) + H.at(750, 1280, .5*H.pop(t,3.2), H.porkRice(t, 1, true))"
+  },
+  {
+   "en": "One traditional account traces this dish back to home cooks making the most of inexpensive cuts of pork. Today, it's an affordable, filling meal.",
+   "zh": "有一說是家裡善用便宜的豬肉部位做出來的；現在是平價又飽足的一餐。",
+   "art": "(t, L, H) => H.spot(1) + H.at(H.C, H.CY+40, .9*H.pop(t,0), H.shop('Lu Rou Fan', 'var(--red)')) + H.pill('NT$', 830, 700, H.pop(t, 1), 50, '#fff')"
+  },
+  {
+   "en": "People often add a *braised egg*, and some greens or soup on the side.",
+   "zh": "常會加一顆<b>滷蛋</b>，再配燙青菜或湯。",
+   "art": "(t, L, H) => H.spot(1) + H.at(420, H.CY+60, .7, H.porkRice(t)) + H.at(780, 900, 1.2*H.pop(t,.6), `<ellipse rx='80' ry='100' fill='#8A5A2E'/><ellipse cx='-20' cy='-30' rx='20' ry='26' fill='#fff' opacity='.3'/>`) + H.at(780, 1180, .45*H.pop(t,1.8), H.bowl(1, `<ellipse cx='0' cy='-20' rx='230' ry='70' fill='var(--pine)'/>`))"
+  },
+  {
+   "en": "Ordering? Say: *Could I have a bowl of braised pork rice and a braised egg, please?*",
+   "zh": "點餐可以說：請給我一碗滷肉飯和一顆滷蛋！",
+   "art": "(t, L, H) => H.spot(1) + H.at(330, H.CY+300, .55*H.pop(t,0), H.person(t, {shirt:'var(--sky)', long:true, wave:true})) + H.at(770, H.CY+180, .5*H.pop(t,.4), H.porkRice(t)) + H.bubble('Pork rice and an egg, please!', H.C, 640, H.pop(t,1), 46)"
+  }
+ ],
+ "cover": {
+  "tag": "世界美食 #03・台灣",
+  "title": "滷肉飯",
+  "sub": "braised pork rice",
+  "hint": "北部南部不一樣？",
+  "art": "(t, L, H) => H.spot(1) + H.at(H.C, H.CY+80, 1, H.porkRice(3)) + H.steam(1.5, H.C, H.CY-140)"
+ },
+ "yt_title": "滷肉飯英文怎麼說？北部南部不一樣｜世界美食 #03 #Shorts",
+ "caption": "回到台灣！一碗大家都愛的滷肉飯 🍚\n\n肉末用醬油、糖、香料和油蔥酥等慢慢滷，淋在白飯上。北部說的滷肉飯通常是滷肉末；南部有些地方把它叫肉燥飯，滷肉飯則可能是一大塊滷五花。有一說是家裡善用便宜豬肉部位做出來的，現在是平價又飽足的一餐。\n\n📌 今天學到\nbraised pork rice 滷肉飯\nbraised egg 滷蛋\nCould I have a bowl of braised pork rice and a braised egg, please? 請給我一碗滷肉飯和一顆滷蛋\n\n你是北部派還是南部派？留言告訴我們 👇",
+ "hashtags": "#BinBinDaily #台灣美食 #滷肉飯 #braisedporkrice #台灣小吃 #美食英文 #學英文 #世界美食"
+}

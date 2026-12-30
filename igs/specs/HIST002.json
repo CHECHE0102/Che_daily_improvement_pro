@@ -1,0 +1,68 @@
+{
+ "id": "HIST002",
+ "series": "history",
+ "ep": 2,
+ "to": [
+  "ig",
+  "fb",
+  "yt"
+ ],
+ "lines": [
+  {
+   "en": "Imagine pulling up a *fossil* in your fishing net!",
+   "zh": "想像一下，漁網撈起一塊<b>化石</b>！",
+   "hold": 0.6,
+   "art": "(t, L, H) => H.globeZoom(t, {lon:119.6, lat:23.55, zoom:16000, id:'158', label:'Penghu', D: Math.max(3.5, L.end - L.start - .4)})"
+  },
+  {
+   "en": "That's how part of an ancient human *jaw* was recovered from the *Penghu Channel*.",
+   "zh": "古人類的<b>下顎骨</b>，就是這樣從<b>澎湖水道</b>撈上來的。",
+   "art": "(t, L, H) => `<rect x='0' y='440' width='1080' height='1000' fill='var(--sky)' opacity='.25'/>` + H.at(H.C, 860, .9, H.boat(t)) + H.waves(t, 960) + `<path d='M${H.C-60} 880 L${H.C-60} ${H.lerp(1400, 1060, H.ease(t/3))}' stroke='#fff' stroke-width='6'/>` + H.at(H.C-60, H.lerp(1400, 1120, H.ease(t/3)), .45, H.jaw(1))"
+  },
+  {
+   "en": "A fossil collector bought it from an antique shop and later donated it to Taiwan's *National Museum of Natural Science*.",
+   "zh": "化石收藏家從古董店買下它，後來捐給<b>國立自然科學博物館</b>。",
+   "art": "(t, L, H) => H.spot(1) + H.at(330, 1000, .5*H.pop(t,0), H.shop('Antiques', 'var(--brown)')) + H.arrow(470, 1000, 600, 1000, H.fade(t,1.6,.6)) + H.at(780, 1050, .55*H.pop(t,2.2), H.museum(1)) + H.at(330, 760, .35*H.pop(t,.5), H.jaw(1))"
+  },
+  {
+   "en": "Scientists call it *Penghu 1*. Its thick jawbone and large teeth are quite different from those of modern humans.",
+   "zh": "科學家叫它<b>澎湖 1 號</b>，下顎粗厚、牙齒很大，跟現代人很不一樣。",
+   "art": "(t, L, H) => H.spot(1) + H.at(H.C, H.CY+40, 1.4*H.pop(t,0), H.jaw(1)) + H.pill('Penghu 1', H.C, 680, H.pop(t,.5), 60)"
+  },
+  {
+   "en": "In 2025, scientists analysed ancient *proteins* from the fossil and identified it as the jaw of a male *Denisovan*.",
+   "zh": "2025 年，科學家分析化石裡的古老<b>蛋白質</b>，確認是男性<b>丹尼索瓦人</b>。",
+   "art": "(t, L, H) => H.spot(1) + H.at(420, H.CY+40, .9, H.jaw(1)) + H.at(H.lerp(700, 560, H.fade(t,.5,1)), 900, .9*H.pop(t,.4), `<circle r='110' fill='none' stroke='var(--gorse)' stroke-width='26'/><rect x='70' y='70' width='40' height='170' rx='20' fill='var(--gorse)' transform='rotate(-45 90 90)'/>`) + H.pill('Denisovan', H.C, 1300, H.pop(t, 3), 60)"
+  },
+  {
+   "en": "Denisovans were an extinct group of ancient humans closely related to *Neanderthals*.",
+   "zh": "丹尼索瓦人是已滅絕的古人類，和<b>尼安德塔人</b>是近親。",
+   "art": "(t, L, H) => H.spot(1) + H.at(380, H.CY+260, .5*H.pop(t,0), H.person(t, {shirt:'var(--brown)', long:false, hair:'#3A2418'})) + H.at(700, H.CY+260, .5*H.pop(t,.8), H.person(t, {shirt:'#8A7A5A', long:false, hair:'#5A3A28'})) + H.pill('Denisovan', 380, 640, H.pop(t,.2), 40, '#fff') + H.pill('Neanderthal', 700, 640, H.pop(t,1), 40, '#fff')"
+  },
+  {
+   "en": "We still don't know exactly how old the jaw is, but researchers have narrowed it down to two likely time periods.",
+   "zh": "確切年代還不知道，研究者縮小到兩個可能的時期。",
+   "art": "(t, L, H) => H.spot(1) + H.at(H.C, 860, 1, H.jaw(1)) + H.pill('10,000–70,000 years ago', H.C, 1130, H.pop(t, 2.2), 44, '#fff') + H.text('OR', H.C, 1230, 50, 'var(--gorse)', `opacity='${H.fade(t,2.8)}'`) + H.pill('130,000–190,000 years ago', H.C, 1330, H.pop(t, 3.2), 44, '#fff')"
+  },
+  {
+   "en": "This fossil shows that Denisovans once lived in this region, but we don't know whether this individual was an ancestor of anyone alive today.",
+   "zh": "這證明丹尼索瓦人曾在這一帶生活，但不知道他是不是任何現代人的祖先。",
+   "art": "(t, L, H) => H.mapSpot(t, {lon:120.2, lat:23.6, zoom:9000, hi:['158'], pins:[{lon:119.6, lat:23.4, label:'Penghu 1', at:.4, size:.7}]})"
+  },
+  {
+   "en": "Next time: the *Changbin Culture* and Taiwan's Old Stone Age.",
+   "zh": "下一集：<b>長濱文化</b>與台灣的舊石器時代！",
+   "art": "(t, L, H) => H.spot(1) + H.at(H.C, H.CY+60, 1.2*H.pop(t,0), H.stoneTool(1, -10)) + H.pill('EP03', H.C, 640, H.pop(t, 1.2), 60)"
+  }
+ ],
+ "cover": {
+  "tag": "台灣史 #02",
+  "title": "海底撈起的\n*古人類*",
+  "sub": "Penghu 1",
+  "hint": "澎湖原人是誰？",
+  "art": "(t, L, H) => H.spot(1) + `<clipPath id='cc'><circle cx='540' cy='960' r='420'/></clipPath><g clip-path='url(#cc)'>` + H.waves(1, 700) + H.at(H.C, 1050, 1.1, H.jaw(1)) + `</g>`"
+ },
+ "yt_title": "澎湖原人：海底撈起的丹尼索瓦人下顎骨｜台灣史 #02 #Shorts",
+ "caption": "台灣史 #02｜海底撈起的古人類：澎湖原人 🦴\n\n漁民在澎湖水道作業時，用漁網撈起一塊古人類下顎骨化石。化石收藏家從古董店買下它，後來捐給國立自然科學博物館，科學家叫它「澎湖 1 號」。2025 年科學家分析化石裡的古老蛋白質，確認是男性丹尼索瓦人。確切年代仍未知，可能是距今 1 萬至 7 萬年，或 13 萬至 19 萬年。這證明丹尼索瓦人曾在這一帶生活，但不知道他是不是任何現代人的祖先。\n\n📌 今天學到\nfossil 化石\njaw 下顎\nprotein 蛋白質\nDenisovan 丹尼索瓦人\n\n下一集：長濱文化 🪨 追蹤我們，每天一點台灣史！",
+ "hashtags": "#BinBinDaily #台灣史 #台灣歷史 #澎湖原人 #丹尼索瓦人 #考古 #學英文 #Taiwan"
+}
