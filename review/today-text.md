@@ -9,7 +9,7 @@ file: articles/2026-12-30.json
 Ireland Set to Build the Most New Homes Since 2008, but Warning Signs Grow
 
 ## summaries
-- summaryEn: Ireland will finish about 40,000 new homes this year, the most since 2008, but building may slow.
+- summaryEn: Ireland is expected to finish about 40,000 new homes this year, the most since 2008, but building may slow.
 - summaryZh: 愛爾蘭今年可望完工約4萬戶新屋，創2008年來新高，但動能轉弱。
 - summaryJa: アイルランドの2026年の住宅完成数は約4万戸と2008年以来の高水準になる見通しだが、勢いの鈍化を示す兆候もある。
 - summaryKo: 아일랜드의 2026년 신규 주택 완공은 약 4만 채로 2008년 이후 최고치가 예상되지만 둔화 조짐도 보인다.
@@ -22,8 +22,8 @@ Ireland Set to Build the Most New Homes Since 2008, but Warning Signs Grow
 ## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
 
 ## level A2
-A2 P1 S1: Ireland will finish about 40,000 new homes in 2026.
-    zh: 愛爾蘭2026年將完工約4萬戶新屋。
+A2 P1 S1: Ireland is expected to finish about 40,000 new homes in 2026.
+    zh: 愛爾蘭2026年預計完工約4萬戶新屋。
 A2 P1 S2: This is the highest number since 2008.
     zh: 這是2008年以來最高的數字。
 A2 P1 S3: In 2025, builders finished about 36,000 homes.
@@ -181,7 +181,7 @@ IELTS P7 S1: The Government's stated objective is 300,000 homes by the end of 20
 Q1 [main]: What is the main idea of the passage?
    A. Housing completions in Ireland have fallen sharply because of rising construction costs.
    B. The Government has met its target of 60,000 new homes a year ahead of schedule.
-   C. Irish housing output is at its highest since 2008, but several indicators suggest the growth may not last.  <- answer
+   C. Irish housing output is forecast to reach its highest level since 2008, but several indicators suggest the growth may not last.  <- answer
    D. Ireland's planning system has been reformed so that homes are now completed twice as quickly.
    explanation: The passage says output "would represent the highest annual output since 2008" but then that "a number of indicators suggest that this momentum may not be sustained."
 Q2 [infer]: What can be inferred about the Government's housing objective?
@@ -220,8 +220,8 @@ Planned Rise in Work Permit Salary Thresholds Will Not Start in January
 ## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
 
 ## level A2
-A2 P1 S1: People from outside the EU usually need an employment permit to work in Ireland.
-    zh: 來自歐盟以外的人通常需要就業許可才能在愛爾蘭工作。
+A2 P1 S1: People from outside the European Economic Area (EEA) usually need an employment permit to work in Ireland.
+    zh: 來自歐洲經濟區（EEA）以外的人通常需要就業許可才能在愛爾蘭工作。
 A2 P1 S2: Their job must pay a minimum salary.
     zh: 他們的工作必須支付最低薪資。
 A2 P2 S1: This minimum was going to go up in January 2027.
@@ -232,8 +232,8 @@ A2 P3 S1: Minister Alan Dillon says officials are still checking the plan.
     zh: 部長艾倫·迪倫說，官員們還在檢查這項計畫。
 A2 P3 S2: He says employers will get time to prepare before any change.
     zh: 他說，任何改變之前，雇主都會有時間準備。
-A2 P4 S1: Since March 2026, most permit jobs must pay at least €36,605 a year.
-    zh: 自2026年3月起，大多數許可工作的年薪必須至少36,605歐元。
+A2 P4 S1: Since March 2026, a General Employment Permit job usually must pay at least €36,605 a year.
+    zh: 自2026年3月起，一般就業許可的工作年薪通常必須至少36,605歐元。
 A2 P4 S2: Before that, the minimum was €34,000.
     zh: 在那之前，最低標準是34,000歐元。
 A2 P4 S3: A 2024 law says the minimum must follow average pay in Ireland.
@@ -272,8 +272,8 @@ B2 P3 S2: Further details will be released once the process is complete, he said
     zh: 他說，流程完成後將公布更多細節。
 B2 P4 S1: Mr Dillon added that any changes would be introduced with sufficient notice to allow sectors to prepare, following the approach taken in 2026.
     zh: 迪倫補充，任何改變都會提前充分告知，讓各產業有時間準備，比照2026年的做法。
-B2 P5 S1: Since 1 March 2026, the threshold for a General Employment Permit has been €36,605, up from €34,000.
-    zh: 自2026年3月1日起，一般就業許可的門檻為36,605歐元，原本是34,000歐元。
+B2 P5 S1: Since 1 March 2026, the standard threshold for a General Employment Permit has been €36,605, up from €34,000.
+    zh: 自2026年3月1日起，一般就業許可的標準門檻為36,605歐元，原本是34,000歐元。
 B2 P5 S2: Under the Employment Permits Act 2024, the thresholds are linked to average weekly earnings data from the Central Statistics Office.
     zh: 根據《2024年就業許可法》，這些門檻與中央統計局的平均週薪數據掛鉤。
 
@@ -284,8 +284,8 @@ C1 P2 S1: The next scheduled uplift in these thresholds, earmarked for January 2
     zh: 政府證實，原本預定在2027年1月實施的下一次門檻上調已經延後。
 C1 P3 S1: Responding to a parliamentary question, Alan Dillon, Minister of State at the Department of Enterprise, Tourism and Employment, said his officials were in the process of finalising a review of the proposed increases, and that the outcome would be disclosed once it had concluded.
     zh: 企業、觀光暨就業部國務部長艾倫·迪倫回覆國會質詢時表示，他的官員正在敲定對擬議調漲的檢討，並將在檢討結束後公布結果。
-C1 P4 S1: He stressed that any adjustments would be phased in with an adequate lead-in period, enabling affected sectors to make preparations, mirroring the approach adopted for the 2026 increases.
-    zh: 他強調，任何調整都會分階段實施並設有充分的準備期，讓受影響的產業做好準備，比照2026年調漲時採取的做法。
+C1 P4 S1: He stressed that any adjustments would be introduced with an adequate lead-in period, enabling affected sectors to make preparations, mirroring the approach adopted for the 2026 increases.
+    zh: 他強調，任何調整都會設有充分的準備期才實施，讓受影響的產業做好準備，比照2026年調漲時採取的做法。
 C1 P5 S1: Since 1 March 2026, the General Employment Permit threshold has stood at €36,605, up from €34,000.
     zh: 自2026年3月1日起，一般就業許可的門檻為36,605歐元，原本是34,000歐元。
 C1 P5 S2: The Employment Permits Act 2024 ties the thresholds to average weekly earnings as measured by the Central Statistics Office.
@@ -336,7 +336,7 @@ file: articles/2026-12-30-3.json
 Applications for Home Energy Upgrade Grants More Than Double in 2026
 
 ## summaries
-- summaryEn: More than twice as many people asked for home energy upgrade grants in 2026.
+- summaryEn: More than twice as many applications for home energy upgrade grants were made in 2026 as in 2025.
 - summaryZh: 2026年住宅節能改造補助申請量超過15.6萬件，比去年翻倍。
 - summaryJa: 2026年の住宅省エネ改修補助金の申請は15万6千件を超え、前年の2倍以上になった。
 - summaryKo: 2026년 주택 에너지 개조 보조금 신청이 15만 6천 건을 넘어 전년의 두 배 이상으로 늘었다.
@@ -375,8 +375,8 @@ A2 P4 S4: Climate Minister Darragh O'Brien says the plan is working.
     zh: 氣候部長達拉·奧布萊恩說這項計畫很有成效。
 
 ## level B1
-B1 P1 S1: The number of people applying for home energy upgrade grants more than doubled in 2026.
-    zh: 2026年申請住宅節能升級補助的人數增加了一倍多。
+B1 P1 S1: The number of applications for home energy upgrade grants more than doubled in 2026.
+    zh: 2026年住宅節能升級補助的申請件數增加了一倍多。
 B1 P1 S2: By mid-December, there were more than 156,000 applications, compared with 65,000 in the whole of 2025.
     zh: 到12月中旬已有超過15萬6千件申請，而2025年全年只有6萬5千件。
 B1 P2 S1: The grants help homeowners pay for insulation, solar panels, heat pumps and new windows and doors.
@@ -452,7 +452,7 @@ IELTS P5 S1: Nevertheless, it is uncertain whether the number of approvals will 
 Q1 [main]: What is the main idea of the passage?
    A. The SEAI has closed its grant schemes because demand exceeded the budget.
    B. Heat pumps have become the most popular home upgrade in Ireland.
-   C. Applications for home energy upgrade grants more than doubled in 2026, and most upgrade targets were exceeded.  <- answer
+   C. Applications for home energy upgrade grants more than doubled in 2026, and key upgrade targets were exceeded.  <- answer
    D. Energy prices in Ireland fell during 2026 thanks to the National Retrofit Plan.
    explanation: Applications "more than doubled in 2026, with over 156,000 submitted", and upgrades were "9% above the target", with B ratings "considerably exceeding the target."
 Q2 [infer]: What can be inferred about the reason for the rise in applications?
@@ -474,14 +474,14 @@ date: 2026-12-30 | rank: 4 | topic: 經濟 | main level: B2
 file: articles/2026-12-30-4.json
 
 ## title
-EU Ban on Products Linked to Deforestation Comes Into Force
+EU Ban on Products Linked to Deforestation Starts to Apply
 
 ## summaries
 - summaryEn: A new EU law bans selling some products from land where forests were cut down.
-- summaryZh: 歐盟零毀林法規12月30日上路，禁售來自毀林土地的牛肉、咖啡等產品。
-- summaryJa: 森林破壊された土地由来の牛肉やコーヒーなどの販売を禁じるEUの規則が12月30日に施行された。
-- summaryKo: 삼림이 파괴된 땅에서 나온 쇠고기·커피 등의 판매를 금지하는 EU 규정이 12월 30일 시행됐다.
-- summaryEs: Entra en vigor la ley de la UE que prohíbe vender carne, café y otros productos procedentes de tierras deforestadas.
+- summaryZh: 歐盟零毀林法規12月30日起對大中型企業適用，禁售來自毀林土地的牛肉、咖啡等產品。
+- summaryJa: 森林破壊された土地由来の牛肉やコーヒーなどの販売を禁じるEUの規則が12月30日に適用開始となった。
+- summaryKo: 삼림이 파괴된 땅에서 나온 쇠고기·커피 등의 판매를 금지하는 EU 규정이 12월 30일부터 적용되기 시작했다.
+- summaryEs: Empieza a aplicarse la ley de la UE que prohíbe vender carne, café y otros productos procedentes de tierras deforestadas.
 - summaryHi: EU का वन-कटाई विरोधी कानून 30 दिसंबर से लागू हुआ; काटे गए जंगलों की ज़मीन से आए बीफ़, कॉफ़ी जैसे उत्पाद नहीं बिकेंगे।
 
 ## sources
@@ -491,8 +491,8 @@ EU Ban on Products Linked to Deforestation Comes Into Force
 ## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
 
 ## level A2
-A2 P1 S1: A new EU law started on 30 December.
-    zh: 一項新的歐盟法律在12月30日開始實施。
+A2 P1 S1: An EU law started to apply on 30 December.
+    zh: 一項歐盟法律在12月30日開始適用。
 A2 P1 S2: It is about forests.
     zh: 它和森林有關。
 A2 P2 S1: Shops in the EU cannot sell some products if they come from land where forests were cut down after 2020.
@@ -515,8 +515,8 @@ A2 P4 S3: In Ireland, the Department of Agriculture says farmers will not need t
     zh: 在愛爾蘭，農業部說農民不需要多做文書工作。
 
 ## level B1
-B1 P1 S1: A new European Union law to protect the world's forests came into force on 30 December, after years of delays.
-    zh: 一項保護全球森林的歐盟新法在延宕多年後，於12月30日生效。
+B1 P1 S1: A European Union law to protect the world's forests started to apply on 30 December, after years of delays.
+    zh: 一項保護全球森林的歐盟法律在延宕多年後，於12月30日開始適用。
 B1 P2 S1: Under the law, known as the EUDR, cattle, cocoa, coffee, palm oil, rubber, soya and wood cannot be sold in the EU if they come from land where forests were cleared after 2020.
     zh: 根據這項名為EUDR的法律，如果牛、可可、咖啡、棕櫚油、橡膠、大豆和木材來自2020年後森林被清除的土地，就不能在歐盟販售。
 B1 P2 S2: Companies must prove where their products came from, using GPS locations or satellite images.
@@ -537,10 +537,10 @@ B1 P5 S3: Companies that break the rules could get fines of up to €10 million.
     zh: 違反規定的公司可能被罰款最高1,000萬歐元。
 
 ## level B2
-B2 P1 S1: The European Union's landmark law to protect forests around the world came into force on 30 December after years of delays.
-    zh: 歐盟保護全球森林的里程碑式法律在延宕多年後，於12月30日生效。
-B2 P2 S1: The regulation, known as the EUDR, bans the sale in the EU of cattle, cocoa, coffee, palm oil, rubber, soya and timber from land deforested since 2020.
-    zh: 這項名為EUDR的法規禁止在歐盟販售來自2020年以來遭毀林土地的牛、可可、咖啡、棕櫚油、橡膠、大豆和木材。
+B2 P1 S1: The European Union's landmark law to protect forests around the world began to apply on 30 December after years of delays.
+    zh: 歐盟保護全球森林的里程碑式法律在延宕多年後，於12月30日開始適用。
+B2 P2 S1: The regulation, known as the EUDR, bans the sale in the EU of cattle, cocoa, coffee, palm oil, rubber, soya and timber from land deforested after 2020.
+    zh: 這項名為EUDR的法規禁止在歐盟販售來自2020年之後遭毀林土地的牛、可可、咖啡、棕櫚油、橡膠、大豆和木材。
 B2 P2 S2: Companies must provide GPS coordinates or satellite images to prove where their goods were produced.
     zh: 公司必須提供GPS座標或衛星影像，證明商品的產地。
 B2 P3 S1: It applies first to large and medium-sized businesses, with smaller firms given until 30 June 2027 to comply.
@@ -557,10 +557,10 @@ B2 P5 S3: Under Irish plans, breaches could lead to fines of up to €10 million
     zh: 根據愛爾蘭的規劃，違規可能被處以最高1,000萬歐元的罰款。
 
 ## level C1
-C1 P1 S1: The European Union's landmark legislation to safeguard the world's forests took effect on 30 December, following years of postponements.
-    zh: 歐盟保護全球森林的里程碑式立法在多次延期後，於12月30日生效。
-C1 P2 S1: The regulation, dubbed the EUDR, prohibits the sale within the bloc of cattle, cocoa, coffee, palm oil, rubber, soya and timber sourced from land deforested since 2020.
-    zh: 這項被稱為EUDR的法規禁止在歐盟境內販售來自2020年以來遭毀林土地的牛、可可、咖啡、棕櫚油、橡膠、大豆和木材。
+C1 P1 S1: The European Union's landmark legislation to safeguard the world's forests began to apply on 30 December, following years of postponements.
+    zh: 歐盟保護全球森林的里程碑式立法在多次延期後，於12月30日開始適用。
+C1 P2 S1: The regulation, dubbed the EUDR, prohibits the sale within the bloc of cattle, cocoa, coffee, palm oil, rubber, soya and timber sourced from land deforested after 2020.
+    zh: 這項被稱為EUDR的法規禁止在歐盟境內販售來自2020年之後遭毀林土地的牛、可可、咖啡、棕櫚油、橡膠、大豆和木材。
 C1 P2 S2: Firms must furnish GPS coordinates or satellite imagery to demonstrate the provenance of their goods.
     zh: 企業必須提供GPS座標或衛星影像，以證明商品的產地來源。
 C1 P3 S1: Large and medium-sized enterprises are bound by it from now on, whereas smaller operators have been granted a reprieve until 30 June 2027.
@@ -575,10 +575,10 @@ C1 P5 S2: The department says it is devising a system to file declarations on fa
     zh: 該部表示正在設計一套系統，代農民提交申報，免去他們額外的文書工作。
 
 ## level IELTS
-IELTS P1 S1: The European Union's landmark legislation designed to protect the world's forests came into force on 30 December, following a series of delays.
-    zh: 歐盟旨在保護全球森林的里程碑式立法在一連串延宕後，於12月30日生效。
-IELTS P2 S1: The regulation, known as the EUDR, prohibits the sale in the EU of cattle, cocoa, coffee, palm oil, rubber, soya and timber originating from land that has been deforested since 2020.
-    zh: 這項名為EUDR的法規禁止在歐盟販售來自2020年以來遭毀林土地的牛、可可、咖啡、棕櫚油、橡膠、大豆和木材。
+IELTS P1 S1: The European Union's landmark legislation designed to protect the world's forests began to apply on 30 December, following a series of delays.
+    zh: 歐盟旨在保護全球森林的里程碑式立法在一連串延宕後，於12月30日開始適用。
+IELTS P2 S1: The regulation, known as the EUDR, prohibits the sale in the EU of cattle, cocoa, coffee, palm oil, rubber, soya and timber originating from land that has been deforested after 2020.
+    zh: 這項名為EUDR的法規禁止在歐盟販售來自2020年之後遭毀林土地的牛、可可、咖啡、棕櫚油、橡膠、大豆和木材。
 IELTS P2 S2: Consequently, companies are required to provide GPS coordinates or satellite images in order to demonstrate where their products were produced.
     zh: 因此，企業必須提供GPS座標或衛星影像，以證明產品的產地。
 IELTS P3 S1: The rules apply initially to large and medium-sized businesses, whereas smaller enterprises have until 30 June 2027 to comply.
@@ -595,10 +595,10 @@ IELTS P5 S2: The department has stated that it is developing a system to submit 
 ## reading questions (file reason/2026-12-30.json)
 Q1 [main]: What is the main point of the passage?
    A. The EU has decided to delay its deforestation law until 2027 for all businesses.
-   B. An EU law banning products linked to recent deforestation has come into force, with some exemptions and mixed reactions.  <- answer
+   B. An EU law banning products linked to recent deforestation has started to apply, with some exemptions and mixed reactions.  <- answer
    C. Irish farmers must now submit GPS coordinates for every animal they sell.
    D. Brazil and Indonesia have agreed to stop producing coffee and palm oil.
-   explanation: The EUDR "came into force on 30 December"; it bans products "originating from land that has been deforested since 2020", while the Commission "relaxed several of its requirements" and producers "expressed considerable concern."
+   explanation: The EUDR "began to apply on 30 December"; it bans products "originating from land that has been deforested after 2020", while the Commission "relaxed several of its requirements" and producers "expressed considerable concern."
 Q2 [infer]: What can be inferred about Irish farmers under the new rules?
    A. They will be banned from selling beef in the EU.
    B. They must hire consultants to prepare satellite images.
@@ -648,8 +648,8 @@ A2 P3 S1: The main reason is AI.
     zh: 主要原因是AI。
 A2 P3 S2: Big computer companies around the world need many chips and servers from Taiwan.
     zh: 世界各地的大型電腦公司需要台灣的大量晶片和伺服器。
-A2 P3 S3: TSMC, Taiwan's biggest chip maker, may use 97% of its factories in 2027.
-    zh: 台灣最大的晶片製造商台積電，2027年的工廠使用率可能達到97%。
+A2 P3 S3: TSMC, Taiwan's biggest chip maker, may use 97% of what its factories can make in 2027.
+    zh: 台灣最大的晶片製造商台積電，2027年的產能利用率可能達到97%。
 A2 P4 S1: For 2027, the group thinks the economy will grow 7.16%.
     zh: 對於2027年，這個機構認為經濟將成長7.16%。
 A2 P4 S2: People may spend more, because wages are going up.
@@ -678,8 +678,8 @@ B1 P4 S1: TSMC's factories are expected to run at 97% of their capacity in 2027.
     zh: 預計2027年台積電工廠的產能利用率將達97%。
 B1 P4 S2: However, the researchers warned that growth is less certain in the second half of the year.
     zh: 不過，研究人員警告，下半年的成長較不確定。
-B1 P4 S3: Investors are worried about whether AI spending will pay off, and the US will tighten its chip export rules.
-    zh: 投資人擔心AI支出能否帶來回報，而且美國將收緊晶片出口規定。
+B1 P4 S3: Investors are worried about whether AI spending will pay off, and the US may tighten its chip export rules.
+    zh: 投資人擔心AI支出能否帶來回報，而且美國可能收緊晶片出口規定。
 B1 P5 S1: The government's statistics agency made a similar forecast last month.
     zh: 政府的統計機關上個月也做出類似預測。
 B1 P5 S2: It said 2026 growth would be 13.28%, the fastest in 48 years.
@@ -748,8 +748,8 @@ IELTS P2 S3: Consequently, Taiwanese exporters of servers and cutting-edge semic
     zh: 因此，台灣的伺服器與尖端半導體出口商享有異常龐大的訂單量。
 IELTS P3 S1: Looking ahead, the institute anticipates that growth will moderate to 7.16% in 2027.
     zh: 展望未來，該研究所預期2027年成長將放緩至7.16%。
-IELTS P3 S2: Exports are projected to rise by 13.25%, while private consumption is expected to increase by approximately 3%, reinforced by higher minimum wages and improved public-sector salaries.
-    zh: 出口預計成長13.25%，民間消費則在基本工資調高與公部門薪資改善的強化下，預計增加約3%。
+IELTS P3 S2: Real exports are projected to rise by 13.25%, while private consumption is expected to increase by approximately 3%, reinforced by higher minimum wages and improved public-sector salaries.
+    zh: 實質出口預計成長13.25%，民間消費則在基本工資調高與公部門薪資改善的強化下，預計增加約3%。
 IELTS P3 S3: Moreover, TSMC is forecast to operate at 97% of its capacity.
     zh: 此外，預估台積電將以97%的產能運轉。
 IELTS P4 S1: Nevertheless, the researchers emphasised that considerable uncertainty surrounds the second half of 2027.
@@ -792,7 +792,7 @@ file: articles/2026-12-30-tw-2.json
 Two Taiwanese F-16V Fighter Jets Collide at US Training Base; Pilots Unhurt
 
 ## summaries
-- summaryEn: Two Taiwanese F-16V jets collided while taxiing at a US base in Arizona during training; both were damaged, no one was hurt.
+- summaryEn: Two Taiwanese F-16V jets collided while taxiing at a US base in Arizona during training; both were damaged, but no one was hurt.
 - summaryZh: 兩架國軍F-16V在美國基地滑行時相撞，飛行員無傷
 - summaryJa: 台湾のF-16V戦闘機2機、米訓練基地で地上走行中に接触　パイロットは無事
 - summaryKo: 대만 F-16V 전투기 2대, 미국 훈련 기지서 지상 충돌… 조종사 무사

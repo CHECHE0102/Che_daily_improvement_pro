@@ -10,7 +10,7 @@ Paths are files on the main branch of GitHub repo CHECHE0102/Che_daily_improveme
   - review/2026-12-30/2026-12-30-2.md
 - 2026-12-30-3 (Ireland national, 環境): Applications for Home Energy Upgrade Grants More Than Double in 2026
   - review/2026-12-30/2026-12-30-3.md
-- 2026-12-30-4 (Ireland national, 經濟): EU Ban on Products Linked to Deforestation Comes Into Force
+- 2026-12-30-4 (Ireland national, 經濟): EU Ban on Products Linked to Deforestation Starts to Apply
   - review/2026-12-30/2026-12-30-4.md
 - 2026-12-30-tw-1 (region TW, 經濟): Academia Sinica Raises Taiwan's 2026 Growth Forecast to 13.62%, Fastest in Nearly 50 Years
   - review/2026-12-30/2026-12-30-tw-1.md
