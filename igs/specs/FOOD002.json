@@ -1,0 +1,245 @@
+{
+ "id": "FOOD002",
+ "series": "food",
+ "to": [
+  "ig",
+  "fb",
+  "yt"
+ ],
+ "lines": [
+  {
+   "en": "Today we're flying to *Ireland* for a hearty *full Irish* breakfast!",
+   "zh": "今天飛到<b>愛爾蘭</b>，來吃一份豐盛的<b>愛爾蘭全套早餐</b>！",
+   "hold": 0.8,
+   "art": "(t, L, H) => H.globeZoom(t, {lon:-7.7, lat:53.4, zoom:3600, id:'372', label:'Ireland', D: Math.max(3.5, L.end - L.start - .4)})"
+  },
+  {
+   "en": "Many people in Ireland simply call it *a fry*, because most of it is fried.",
+   "zh": "很多愛爾蘭人直接叫它 <b>a fry</b>，因為大部分都是煎的。",
+   "art": "(t, L, H) => H.spot(1) + H.at(H.C, H.CY+60, .95*H.pop(t,0,.5), H.plate(1, H.rasher(-170,-90,.9) + H.rasher(-60,-130,.8) + H.sausage(130,-120,.8,-10) + H.sausage(170,-40,.8,10) + H.egg(-20,40,.9) + H.pudding(-200,60,.75) + H.pudding(-110,140,.7,'#EFE4CF') + H.tomato(220,90,.8) + H.beans(80,150,.8))) + H.steam(t, H.C, H.CY-220)"
+  },
+  {
+   "en": "In Irish, the word for breakfast is *bricfeasta*.",
+   "zh": "愛爾蘭語的早餐叫做 *bricfeasta*。",
+   "art": "(t, L, H) => H.fact(t, 'bricfeasta', '= breakfast in Irish', 'var(--gorse)', 110)"
+  },
+  {
+   "en": "It's quite similar to a *full English* or a *full Scottish* breakfast.",
+   "zh": "它跟*英式*、*蘇格蘭式*全套早餐很像。",
+   "art": "(t, L, H) => H.chips(t, ['full Irish', 'full English', 'full Scottish'], .5, 66)"
+  },
+  {
+   "en": "In Northern Ireland, a local version called the *Ulster fry* often includes *soda farls* and *potato farls*.",
+   "zh": "北愛爾蘭的版本叫 *Ulster fry*，常有*蘇打麵包*和*馬鈴薯餅*。",
+   "art": "(t, L, H) => H.mapSpot(t, {lon:-7, lat:54.2, zoom:3400, hi:['372','826'], r:330, cy:860, pins:[{lon:-6.0, lat:54.6, label:'Ulster fry', at:.6, size:.7}]}) + H.toast(330, 1330, 1.1*H.pop(t,1.8)) + H.toast(740, 1330, 1.1*H.pop(t,2.2))"
+  },
+  {
+   "en": "You'll usually find *rashers*, or slices of bacon, alongside sausages and fried eggs.",
+   "zh": "通常有 <b>rashers</b>（培根片）、香腸和煎蛋。",
+   "art": "(t, L, H) => H.spot(1) + H.rasher(330, 850, H.pop(t,.2)) + H.sausage(740, 860, H.pop(t,1.4), -10) + H.egg(H.C, 1130, H.pop(t,2.3)) + H.pill('rashers', 330, 720, H.pop(t,.5), 48, '#fff')"
+  },
+  {
+   "en": "*Back bacon* is common in Ireland. It's usually leaner than American-style *streaky bacon*.",
+   "zh": "愛爾蘭常見*背培根*，通常比美式*五花培根*瘦。",
+   "art": "(t, L, H) => H.spot(1) + H.rasher(330, 960, 1.9*H.pop(t,.2)) + H.at(760, 960, 1, `<g opacity='${H.pop(t,1.8)}'><path d='M-150 -20 q75 -40 150 0 t150 0' stroke='#B8553A' stroke-width='38' fill='none' stroke-linecap='round'/></g>`) + H.pill('back bacon', 330, 700, H.pop(t,.5), 46) + H.pill('streaky', 760, 700, H.pop(t,2), 46, '#fff')"
+  },
+  {
+   "en": "The eggs are usually *fried*, but you can often ask for them *scrambled* or *poached*.",
+   "zh": "蛋通常是*煎的*，也常能改成*炒蛋*或*水波蛋*。",
+   "art": "(t, L, H) => H.chips(t, ['fried', 'scrambled', 'poached'], .5, 66)"
+  },
+  {
+   "en": "It's usually served as a generous plate of hot breakfast favourites.",
+   "zh": "通常是滿滿一大盤熱騰騰的早餐經典。",
+   "art": "(t, L, H) => H.spot(1) + H.at(H.C, H.CY+60, .85*H.pop(t,0,.5), H.plate(1, H.rasher(-170,-90,.9) + H.sausage(130,-120,.8,-10) + H.egg(-20,40,.9) + H.tomato(220,90,.8) + H.beans(80,150,.8))) + H.steam(t, H.C, H.CY-220)"
+  },
+  {
+   "en": "Some versions include *hash browns*, and the exact items vary from place to place.",
+   "zh": "有些版本會加*薯餅*，內容各地不同。",
+   "art": "(t, L, H) => H.spot(1) + H.at(H.C, H.CY+60, .85*H.pop(t,0,.5), H.plate(1, H.rasher(-170,-90,.9) + H.rasher(-60,-130,.8) + H.sausage(130,-120,.8,-10) + H.sausage(170,-40,.8,10) + H.egg(-20,40,.9) + H.pudding(-200,60,.75) + H.pudding(-110,140,.7,'#EFE4CF') + H.tomato(220,90,.8) + H.beans(80,150,.8))) + H.pill('hash browns?', H.C, 640, H.pop(t,1), 56, '#fff')"
+  },
+  {
+   "en": "Then there's *black* and *white pudding*. Black pudding contains animal blood, while white pudding is made without it.",
+   "zh": "還有<b>黑布丁</b>和<b>白布丁</b>：黑布丁含動物血，白布丁不含血。",
+   "art": "(t, L, H) => H.spot(1) + H.pudding(380, 960, 1.6*H.pop(t,.2)) + H.pudding(700, 960, 1.6*H.pop(t,1.2), '#EFE4CF') + H.pill('black pudding', 380, 780, H.pop(t,.4), 42, '#fff') + H.pill('white pudding', 700, 1160, H.pop(t,1.4), 42, '#fff')"
+  },
+  {
+   "en": "Black pudding usually has blood, fat, *oats* and seasoning. White pudding is often pork, fat and oatmeal, with no blood.",
+   "zh": "黑布丁有血、油脂、*燕麥*和調味；白布丁多為豬肉、油脂和燕麥。",
+   "art": "(t, L, H) => H.spot(1) + H.pudding(330, 980, 1.8*H.pop(t,.2)) + H.pudding(760, 980, 1.8*H.pop(t,1.8), '#EFE4CF') + H.pill('blood + oats', 330, 720, H.pop(t,.6), 44) + H.pill('pork + oats', 760, 720, H.pop(t,2.2), 44, '#fff')"
+  },
+  {
+   "en": "Black pudding is often cut into round *slices* and fried until crispy.",
+   "zh": "黑布丁通常切成圓*片*，煎到酥脆。",
+   "art": "(t, L, H) => H.spot(1) + [0,1,2].map(i=>H.pudding(330+i*210, 980 + Math.sin(t*4+i)*8, 1.5*H.pop(t,.3+i*.3))).join('') + H.steam(t, H.C, 780)"
+  },
+  {
+   "en": "*Black pudding* has a long history in Ireland. One traditional recipe from Clonakilty dates back to the 1880s.",
+   "zh": "黑布丁歷史悠久，Clonakilty 有配方可追溯到 1880 年代。",
+   "art": "(t, L, H) => H.mapSpot(t, {lon:-8, lat:53.2, zoom:3400, hi:['372'], r:330, cy:860, pins:[{lon:-8.89, lat:51.62, label:'Clonakilty', at:.8, size:.7, below:true}]}) + H.pudding(250, 1300, 1.1*H.pop(t,.2)) + H.pill('1880s', 820, 1300, H.pop(t, 3), 56)"
+  },
+  {
+   "en": "Clonakilty is a small town in *County Cork*, in the south of Ireland.",
+   "zh": "Clonakilty 是愛爾蘭南部*科克郡*的小鎮。",
+   "art": "(t, L, H) => H.mapSpot(t, {lon:-8, lat:53.2, zoom:3400, hi:['372'], r:330, cy:860, pins:[{lon:-8.47, lat:51.9, label:'County Cork', at:.5, size:.7, below:true}]})"
+  },
+  {
+   "en": "You might also get grilled tomatoes, mushrooms, baked beans, and toast or brown *soda bread*.",
+   "zh": "再加烤番茄、蘑菇、焗豆，配吐司或<b>蘇打麵包</b>。",
+   "art": "(t, L, H) => H.spot(1) + H.tomato(300, 820, 1.2*H.pop(t,.1)) + H.at(760, 820, 1.1*H.pop(t,.6), `<ellipse cx='0' cy='10' rx='70' ry='40' fill='#C9B8A0'/><rect x='-24' y='10' width='48' height='60' rx='18' fill='#E8DCC8'/>`) + H.beans(330, 1120, 1.3*H.pop(t,1.2)) + H.toast(760, 1110, 1.2*H.pop(t,2))"
+  },
+  {
+   "en": "Traditional Irish *soda bread* uses bread soda and buttermilk instead of yeast, so there's no waiting for it to rise.",
+   "zh": "傳統*蘇打麵包*用小蘇打和白脫牛奶代替酵母，不用等發酵。",
+   "art": "(t, L, H) => H.spot(1) + H.at(H.C, H.CY+40, H.pop(t,0), `<ellipse rx='260' ry='170' fill='#B9824A'/><path d='M-150 0 H150 M0 -110 V110' stroke='#7A5230' stroke-width='22' stroke-linecap='round'/>`) + H.pill('no yeast', H.C, 660, H.pop(t,1.2), 58, '#fff')"
+  },
+  {
+   "en": "A strong cup of *tea* with milk is a popular drink to have alongside it.",
+   "zh": "很多人會配一杯濃濃的*奶茶*。",
+   "art": "(t, L, H) => H.spot(1) + H.at(H.C, H.CY+60, .9*H.pop(t,0), H.teapot(1)) + H.steam(t, H.C, H.CY-140) + H.pill('a cuppa', H.C, 660, H.pop(t,1), 58)"
+  },
+  {
+   "en": "Today, many people enjoy it at weekends, or at a B&B or hotel.",
+   "zh": "現在很多人週末吃，或在民宿、飯店吃到。",
+   "art": "(t, L, H) => H.spot(1) + H.at(H.C, H.CY+80, .85*H.pop(t,0), H.plate(1, H.rasher(-170,-90,.9) + H.rasher(-60,-130,.8) + H.sausage(130,-120,.8,-10) + H.sausage(170,-40,.8,10) + H.egg(-20,40,.9) + H.pudding(-200,60,.75) + H.pudding(-110,140,.7,'#EFE4CF') + H.tomato(220,90,.8) + H.beans(80,150,.8))) + H.at(820, 760, .55*H.pop(t,.6), H.teapot(1)) + H.pill('B&B', 260, 720, H.pop(t, 1.6), 60)"
+  },
+  {
+   "en": "Some people swear by a fry after a night out, but there's no good evidence that it cures a *hangover*.",
+   "zh": "有人說熬夜後吃一盤最好，但沒有證據能*解宿醉*。",
+   "art": "(t, L, H) => H.spot(1) + H.at(H.C, H.CY+60, .85*H.pop(t,0,.5), H.plate(1, H.rasher(-170,-90,.9) + H.rasher(-60,-130,.8) + H.sausage(130,-120,.8,-10) + H.sausage(170,-40,.8,10) + H.egg(-20,40,.9) + H.pudding(-200,60,.75) + H.pudding(-110,140,.7,'#EFE4CF') + H.tomato(220,90,.8) + H.beans(80,150,.8))) + H.cross(H.C, H.CY+60, 220, H.fade(t, 2.6, .6))"
+  },
+  {
+   "en": "*Brown sauce* or ketchup? People often argue about which sauce goes best!",
+   "zh": "配*棕醬*還是番茄醬？大家常為醬料爭論！",
+   "art": "(t, L, H) => H.spot(1) + H.at(360, H.CY+60, H.pop(t,.2), `<rect x='-70' y='-170' width='140' height='300' rx='40' fill='#5A3A22'/><rect x='-40' y='-220' width='80' height='60' rx='14' fill='#2B1A14'/>`) + H.at(720, H.CY+60, H.pop(t,.8), `<rect x='-70' y='-170' width='140' height='300' rx='40' fill='#C8342C'/><rect x='-40' y='-220' width='80' height='60' rx='14' fill='#fff'/>`) + H.text('vs', H.C, H.CY+80, 90, 'var(--gorse)')"
+  },
+  {
+   "en": "*Brown sauce* has a tangy, slightly sweet flavour. Some recipes include tomatoes, vinegar, dates and spices.",
+   "zh": "*棕醬*酸中帶甜，有些配方用番茄、醋、椰棗和香料。",
+   "art": "(t, L, H) => H.spot(1) + H.at(H.C, H.CY+60, 1.2*H.pop(t,.2), `<rect x='-70' y='-170' width='140' height='300' rx='40' fill='#5A3A22'/><rect x='-40' y='-220' width='80' height='60' rx='14' fill='#2B1A14'/>`) + H.pill('tomato', 300, 760, H.pop(t,1), 44, '#fff') + H.pill('vinegar', 780, 820, H.pop(t,1.6), 44) + H.pill('dates', 320, 1240, H.pop(t,2.2), 44)"
+  },
+  {
+   "en": "Use your toast to *mop up* the egg yolk. That's a handy phrase: mop up!",
+   "zh": "用吐司把蛋黃*抹乾淨*，mop up 是很好用的片語！",
+   "art": "(t, L, H) => H.spot(1) + H.egg(H.C, H.CY+60, 2.2*H.pop(t,0)) + H.toast(H.lerp(900, 640, H.ease((t-1)/1.2)), H.CY+20, 1.4) + H.pill('mop up', H.C, 660, H.pop(t,2.2), 60)"
+  },
+  {
+   "en": "Some cafés offer both a *small* and a *large* breakfast, so you can choose a portion that suits your appetite.",
+   "zh": "有些咖啡館有*小份*和*大份*早餐，看胃口選。",
+   "art": "(t, L, H) => H.spot(1) + H.at(330, H.CY+60, .55*H.pop(t,.2), H.plate(1, H.egg(0,0,.9) + H.rasher(-90,-60,.8))) + H.at(720, H.CY+60, .62*H.pop(t,0,.5), H.plate(1, H.rasher(-170,-90,.9) + H.rasher(-60,-130,.8) + H.sausage(130,-120,.8,-10) + H.sausage(170,-40,.8,10) + H.egg(-20,40,.9) + H.pudding(-200,60,.75) + H.pudding(-110,140,.7,'#EFE4CF') + H.tomato(220,90,.8) + H.beans(80,150,.8))) + H.pill('small', 330, 1260, H.pop(t,.6), 52) + H.pill('large', 720, 1260, H.pop(t,1.4), 52, '#fff')"
+  },
+  {
+   "en": "Want one? Ask: *Could I have the full Irish and a pot of tea, please?*",
+   "zh": "想點的話可以說：請給我一份全套愛爾蘭早餐和一壺茶！",
+   "art": "(t, L, H) => H.spot(1) + H.at(330, H.CY+300, .55*H.pop(t,0), H.person(t, {shirt:'var(--gorse)', long:false, wave:true})) + H.at(760, H.CY+160, .6*H.pop(t,.4), H.teapot(1)) + H.bubble('The full Irish, please!', H.C, 640, H.pop(t,1), 48)"
+  },
+  {
+   "en": "Don't like pudding? Just say: *Could I have it without the pudding, please?*",
+   "zh": "不吃布丁？就說：*可以不要布丁嗎？*",
+   "art": "(t, L, H) => H.spot(1) + H.at(330, H.CY+300, .55*H.pop(t,0), H.person(t, {shirt:'var(--sky)', long:true, wave:true})) + H.pudding(780, H.CY+120, 1.4*H.pop(t,.3)) + H.cross(780, H.CY+120, 90, H.fade(t,1.4,.5)) + H.bubble('No pudding, please!', H.C, 640, H.pop(t,1.2), 50)"
+  },
+  {
+   "en": "In a café, you can also ask: *Are you still serving breakfast?* Some places stop before lunch.",
+   "zh": "在咖啡館也可問：*還有供應早餐嗎？*有些店午餐前就停。",
+   "art": "(t, L, H) => H.spot(1) + H.at(H.C, H.CY+60, .8*H.pop(t,0), H.clock(t, 1, 0)) + H.bubble('Still serving breakfast?', H.C, 640, H.pop(t,.8), 48)"
+  }
+ ],
+ "cover": {
+  "tag": "世界美食 #02・愛爾蘭",
+  "title": "愛爾蘭\n全套早餐",
+  "sub": "full Irish breakfast",
+  "hint": "黑布丁是什麼？英文怎麼點？",
+  "art": "(t, L, H) => H.spot(1) + H.at(H.C, H.CY+40, .95, H.plate(1, H.rasher(-170,-90,.9) + H.rasher(-60,-130,.8) + H.sausage(130,-120,.8,-10) + H.sausage(170,-40,.8,10) + H.egg(-20,40,.9) + H.pudding(-200,60,.75) + H.pudding(-110,140,.7,'#EFE4CF') + H.tomato(220,90,.8) + H.beans(80,150,.8)))"
+ },
+ "yt_title": "愛爾蘭全套早餐有什麼？black pudding 是什麼｜世界美食 #02 #Shorts",
+ "caption": "一大盤愛爾蘭全套早餐 full Irish breakfast 🍳🇮🇪\n\n愛爾蘭人常直接叫它 a fry：rashers（培根片）、香腸、煎蛋、黑布丁、白布丁、烤番茄、蘑菇、焗豆，配吐司或蘇打麵包，再來一壺茶。黑布丁含動物血，在愛爾蘭歷史悠久，Clonakilty 有個傳統配方可追溯到 1880 年代。\n\n📌 今天學到\nrashers 愛爾蘭培根\nblack pudding 黑布丁\nsoda bread 蘇打麵包\nCould I have the full Irish and a pot of tea, please? 請給我一份全套愛爾蘭早餐和一壺茶\n\n你敢吃黑布丁嗎？留言告訴我們 👇",
+ "hashtags": "#BinBinDaily #愛爾蘭 #愛爾蘭美食 #fullIrish #早餐 #美食英文 #學英文 #世界美食 #Ireland",
+ "parts": [
+  {
+   "lines": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "recap": {
+    "en": "Last time in World Food: bubble tea from Taiwan, pearls, boba and how to order.",
+    "zh": "上一集世界美食：台灣珍奶、珍珠和波霸，還有怎麼點。"
+   },
+   "recap_title": "Bubble tea",
+   "next": {
+    "en": "Next: black pudding and white pudding. What's inside?",
+    "zh": "下一段：黑布丁和白布丁，裡面是什麼？"
+   },
+   "next_title": "Black pudding?",
+   "ask": {
+    "en": "Would you eat a full Irish for breakfast?",
+    "zh": "你早餐吃得下一整盤愛爾蘭早餐嗎？"
+   }
+  },
+  {
+   "lines": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "recap": {
+    "en": "Last time: the full Irish, or a fry, with rashers, sausages and eggs.",
+    "zh": "上一段：愛爾蘭全套早餐，有培根、香腸和蛋。"
+   },
+   "recap_title": "The full Irish",
+   "next": {
+    "en": "Next: when to eat it, a hangover myth, and how to order!",
+    "zh": "下一段：什麼時候吃、解宿醉的迷思，還有怎麼點！"
+   },
+   "next_title": "How to order",
+   "ask": {
+    "en": "Black pudding: would you try it?",
+    "zh": "黑布丁，你敢吃嗎？"
+   }
+  },
+  {
+   "lines": [
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "recap": {
+    "en": "Last time: black and white pudding, soda bread, and a strong cup of tea.",
+    "zh": "上一段：黑白布丁、蘇打麵包，還有一杯濃奶茶。"
+   },
+   "recap_title": "Pudding & tea",
+   "next": {
+    "en": "Next episode: back to Taiwan for braised pork rice!",
+    "zh": "下一集：回到台灣吃滷肉飯！"
+   },
+   "next_title": "Lu rou fan",
+   "ask": {
+    "en": "What's a big breakfast in your country?",
+    "zh": "你的國家有什麼豐盛的早餐？"
+   }
+  }
+ ],
+ "when": [
+  "2027-01-01 09:00",
+  "2027-01-01 13:00",
+  "2027-01-01 19:00"
+ ]
+}

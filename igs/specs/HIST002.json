@@ -1,0 +1,246 @@
+{
+ "id": "HIST002",
+ "series": "history",
+ "ep": 2,
+ "to": [
+  "ig",
+  "fb",
+  "yt"
+ ],
+ "lines": [
+  {
+   "en": "Imagine pulling up a *fossil* in your fishing net!",
+   "zh": "想像一下，漁網撈起一塊<b>化石</b>！",
+   "hold": 0.6,
+   "art": "(t, L, H) => H.globeZoom(t, {lon:119.6, lat:23.55, zoom:16000, id:'158', label:'Penghu', D: Math.max(3.5, L.end - L.start - .4)})"
+  },
+  {
+   "en": "That's how part of an ancient human *jaw* was recovered from the *Penghu Channel*.",
+   "zh": "古人類的<b>下顎骨</b>，就是這樣從<b>澎湖水道</b>撈上來的。",
+   "art": "(t, L, H) => `<rect x='0' y='440' width='1080' height='1000' fill='var(--sky)' opacity='.25'/>` + H.at(H.C, 860, .9, H.boat(t)) + H.waves(t, 960) + `<path d='M${H.C-60} 880 L${H.C-60} ${H.lerp(1400, 1060, H.ease(t/3))}' stroke='#fff' stroke-width='6'/>` + H.at(H.C-60, H.lerp(1400, 1120, H.ease(t/3)), .45, H.jaw(1))"
+  },
+  {
+   "en": "The *Penghu Islands* lie about fifty kilometres west of Taiwan's main island, with the *Penghu Channel* in between.",
+   "zh": "*澎湖群島*離台灣本島約 50 公里，中間就是澎湖水道。",
+   "art": "(t, L, H) => H.mapSpot(t, {lon:120.2, lat:23.6, zoom:9000, hi:['158'], pins:[{lon:119.6, lat:23.57, label:'Penghu', at:.4, size:.75}]})"
+  },
+  {
+   "en": "During colder periods of the Ice Age, lower sea levels exposed much of the strait, creating land where animals and humans could live.",
+   "zh": "冰河時期海平面較低，海峽大片露出，成為動物和人類能生活的陸地。",
+   "art": "(t, L, H) => { const u = H.ease(t/2.5); return `<rect x='0' y='440' width='1080' height='1040' fill='var(--sky)' opacity='.25'/><rect x='0' y='1060' width='1080' height='420' fill='#C9A46A'/>` + H.g(H.waves(t, 1060), `translate(0,${u*380})`) + H.at(H.C, 1040, .5*H.pop(t,1.6), H.deer(t)); }"
+  },
+  {
+   "en": "Some fishing boats use *trawl nets* that move along the seabed and sometimes bring up fossils with their catch.",
+   "zh": "有些漁船用*拖網*沿海底拖行，有時連化石一起撈上來。",
+   "art": "(t, L, H) => `<rect x='0' y='440' width='1080' height='1000' fill='var(--sky)' opacity='.25'/>` + H.waves(t, 800) + H.at(H.C, 760, .9, H.boat(t)) + `<path d='M${H.C} 800 L${H.C-160} 1280 L${H.C+160} 1280Z' fill='none' stroke='#fff' stroke-width='6' stroke-dasharray='18 14'/>` + H.at(H.C, 1240, .6*H.pop(t,1.4), H.jaw(1))"
+  },
+  {
+   "en": "Fishermen in this area have pulled up many *fossils* of ancient animals over the years.",
+   "zh": "這一帶的漁民多年來撈到許多古代動物的*化石*。",
+   "art": "(t, L, H) => `<rect x='0' y='440' width='1080' height='1000' fill='var(--sky)' opacity='.25'/>` + H.waves(t, 800) + H.at(H.C, 760, .9, H.boat(t)) + H.at(H.C, 1230, .45*H.pop(t,1.2), H.elephant(t, 1, true))"
+  },
+  {
+   "en": "The exact spot and sediment layer where the jaw was found were not recorded.",
+   "zh": "下顎骨確切的發現地點和地層都沒有紀錄。",
+   "art": "(t, L, H) => `<rect x='0' y='440' width='1080' height='1000' fill='var(--sky)' opacity='.25'/>` + H.waves(t, 800) + H.text('?', 300, 1200, 180, 'var(--gorse)', `opacity='${H.fade(t,.3)}'`) + H.text('?', 760, 1100, 140, 'var(--gorse)', `opacity='${H.fade(t,.9)}'`) + H.at(H.C, 1250, .5, H.jaw(1))"
+  },
+  {
+   "en": "A fossil collector bought it from an antique shop and later donated it to Taiwan's *National Museum of Natural Science*.",
+   "zh": "化石收藏家從古董店買下它，後來捐給<b>國立自然科學博物館</b>。",
+   "art": "(t, L, H) => H.spot(1) + H.at(330, 1000, .5*H.pop(t,0), H.shop('Antiques', 'var(--brown)')) + H.arrow(470, 1000, 600, 1000, H.fade(t,1.6,.6)) + H.at(780, 1050, .55*H.pop(t,2.2), H.museum(1)) + H.at(330, 760, .35*H.pop(t,.5), H.jaw(1))"
+  },
+  {
+   "en": "In 2015, an international research team first described the fossil in a scientific journal.",
+   "zh": "2015 年，國際研究團隊首次在科學期刊發表這塊化石。",
+   "art": "(t, L, H) => H.spot(1) + H.at(H.C, H.CY+40, H.pop(t,0), `<rect x='-220' y='-280' width='440' height='560' rx='24' fill='#fff'/>` + [0,1,2,3,4,5].map(i=>`<rect x='-160' y='${-180+i*70}' width='${i%2?240:320}' height='24' rx='12' fill='#D8D2C4'/>`).join('')) + H.pill('2015', H.C, 640, H.pop(t,.5), 64)"
+  },
+  {
+   "en": "Scientists call it *Penghu 1*. Its thick jawbone and large teeth are quite different from those of modern humans.",
+   "zh": "科學家叫它<b>澎湖 1 號</b>，下顎粗厚、牙齒很大，跟現代人很不一樣。",
+   "art": "(t, L, H) => H.spot(1) + H.at(H.C, H.CY+40, 1.4*H.pop(t,0), H.jaw(1)) + H.pill('Penghu 1', H.C, 680, H.pop(t,.5), 60)"
+  },
+  {
+   "en": "Penghu 1 has very large *molars*, the big back teeth used for chewing.",
+   "zh": "澎湖 1 號有很大的*臼齒*，就是後面咀嚼用的大牙。",
+   "art": "(t, L, H) => H.spot(1) + H.at(H.C, H.CY+40, 1.6*H.pop(t,0), H.jaw(1)) + `<circle cx='${H.C+150}' cy='${H.CY-20}' r='${110*H.pop(t,1.2)}' fill='none' stroke='var(--gorse)' stroke-width='12'/>` + H.pill('molars', H.C, 640, H.pop(t,1.4), 60)"
+  },
+  {
+   "en": "At first, scientists couldn't tell which group of ancient humans it belonged to.",
+   "zh": "一開始，科學家無法確定它屬於哪一群古人類。",
+   "art": "(t, L, H) => H.spot(1) + H.at(H.C, H.CY+40, 1.3*H.pop(t,0), H.jaw(1)) + H.text('?', H.C, 720, 200, 'var(--gorse)', `opacity='${H.fade(t,.8)}'`)"
+  },
+  {
+   "en": "Ancient *DNA* breaks down faster in warm, humid places, but some *proteins* in teeth can survive much longer.",
+   "zh": "古 *DNA* 在溫暖潮濕處分解得快，但牙齒裡某些*蛋白質*能保存更久。",
+   "art": "(t, L, H) => H.spot(1) + H.at(330, H.CY+40, H.pop(t,.2), `<path d='M-40 -160 C40 -80 -40 0 40 80 C-40 160 40 160 40 160 M40 -160 C-40 -80 40 0 -40 80 C40 160 -40 160 -40 160' stroke='var(--sky)' stroke-width='14' fill='none'/>`) + H.cross(330, H.CY+40, 140, H.fade(t,1.4,.5)) + H.at(760, H.CY+40, 1.1*H.pop(t,2.4), H.jaw(1)) + H.pill('proteins', 760, 700, H.pop(t,2.8), 50)"
+  },
+  {
+   "en": "Proteins are made of *amino acids*. By comparing their sequences with known samples, scientists find clues to which group a fossil belonged to.",
+   "zh": "蛋白質由*胺基酸*組成，比對序列就能找出化石屬於哪一群的線索。",
+   "art": "(t, L, H) => H.spot(1) + [0,1,2,3,4,5,6].map(i=>`<circle cx='${220+i*106}' cy='${H.CY + Math.sin(i+t*3)*40}' r='${44*H.pop(t,.2+i*.15)}' fill='${['var(--gorse)','#fff','var(--sky)','var(--red)'][i%4]}'/>`).join('') + H.pill('amino acids', H.C, 680, H.pop(t,1.4), 56)"
+  },
+  {
+   "en": "In 2025, scientists analysed ancient *proteins* from the fossil and identified it as the jaw of a male *Denisovan*.",
+   "zh": "2025 年，科學家分析化石裡的古老<b>蛋白質</b>，確認是男性<b>丹尼索瓦人</b>。",
+   "art": "(t, L, H) => H.spot(1) + H.at(420, H.CY+40, .9, H.jaw(1)) + H.at(H.lerp(700, 560, H.fade(t,.5,1)), 900, .9*H.pop(t,.4), `<circle r='110' fill='none' stroke='var(--gorse)' stroke-width='26'/><rect x='70' y='70' width='40' height='170' rx='20' fill='var(--gorse)' transform='rotate(-45 90 90)'/>`) + H.pill('Denisovan', H.C, 1300, H.pop(t, 3), 60)"
+  },
+  {
+   "en": "Denisovans were an extinct group of ancient humans closely related to *Neanderthals*.",
+   "zh": "丹尼索瓦人是已滅絕的古人類，和<b>尼安德塔人</b>是近親。",
+   "art": "(t, L, H) => H.spot(1) + H.at(380, H.CY+260, .5*H.pop(t,0), H.person(t, {shirt:'var(--brown)', long:false, hair:'#3A2418'})) + H.at(700, H.CY+260, .5*H.pop(t,.8), H.person(t, {shirt:'#8A7A5A', long:false, hair:'#5A3A28'})) + H.pill('Denisovan', 380, 640, H.pop(t,.2), 40, '#fff') + H.pill('Neanderthal', 700, 640, H.pop(t,1), 40, '#fff')"
+  },
+  {
+   "en": "In 2010, scientists first identified Denisovans by analysing DNA from a fossil found in *Denisova Cave* in Siberia.",
+   "zh": "2010 年科學家分析西伯利亞*丹尼索瓦洞*化石 DNA，首次辨識出丹尼索瓦人。",
+   "art": "(t, L, H) => H.mapSpot(t, {lon:95, lat:45, zoom:520, hi:[], r:330, cy:860, pins:[{lon:84.7, lat:51.4, label:'Denisova Cave', at:.5, size:.7}]}) + H.pill('2010', H.C, 1360, H.pop(t,1.4), 60)"
+  },
+  {
+   "en": "Much of what we know about them comes from DNA, because few fossils have been confidently identified.",
+   "zh": "我們對他們的了解多來自 DNA，因為能確認的化石很少。",
+   "art": "(t, L, H) => H.chips(t, ['DNA','few fossils'], .6, 70)"
+  },
+  {
+   "en": "Before Penghu 1 was identified in 2025, Denisovan fossils had been confirmed at only a few places, including Siberia and the *Tibetan Plateau*.",
+   "zh": "2025 年前，丹尼索瓦人化石只在少數地方確認，包括西伯利亞和*青藏高原*。",
+   "art": "(t, L, H) => H.mapSpot(t, {lon:100, lat:38, zoom:420, hi:[], r:330, cy:860, pins:[{lon:84.7, lat:51.4, label:'Siberia', at:.5, size:.6},{lon:102.6, lat:35.4, label:'Tibet', at:1.5, size:.6, below:true}]})"
+  },
+  {
+   "en": "Penghu 1 adds evidence that Denisovans could also live in *warm*, lowland environments.",
+   "zh": "澎湖 1 號增加證據：丹尼索瓦人也能生活在*溫暖*的低地。",
+   "art": "(t, L, H) => H.mapSpot(t, {lon:110, lat:35, zoom:450, hi:[], r:330, cy:860, pins:[{lon:84.7, lat:51.4, label:'Siberia', at:.2, size:.55},{lon:102.6, lat:35.4, label:'Tibet', at:.4, size:.55},{lon:119.6, lat:23.5, label:'Penghu', at:1.4, size:.6, below:true}]})"
+  },
+  {
+   "en": "Penghu 1 is the first Denisovan fossil identified in *Taiwan*.",
+   "zh": "澎湖 1 號是*台灣*第一件被確認的丹尼索瓦人化石。",
+   "art": "(t, L, H) => H.spot(1) + H.at(H.C, H.CY+40, 1.3*H.pop(t,0), H.jaw(1)) + H.pill('a first for Taiwan', H.C, 660, H.pop(t,.8), 54)"
+  },
+  {
+   "en": "We still don't know exactly how old the jaw is, but researchers have narrowed it down to two likely time periods.",
+   "zh": "確切年代還不知道，研究者縮小到兩個可能的時期。",
+   "art": "(t, L, H) => H.spot(1) + H.at(H.C, 860, 1, H.jaw(1)) + H.pill('10,000–70,000 years ago', H.C, 1130, H.pop(t, 2.2), 44, '#fff') + H.text('OR', H.C, 1230, 50, 'var(--gorse)', `opacity='${H.fade(t,2.8)}'`) + H.pill('130,000–190,000 years ago', H.C, 1330, H.pop(t, 3.2), 44, '#fff')"
+  },
+  {
+   "en": "Some people today, especially in *Oceania*, carry DNA inherited from Denisovans.",
+   "zh": "現今有些人，尤其在*大洋洲*，帶有遺傳自丹尼索瓦人的 DNA。",
+   "art": "(t, L, H) => H.mapSpot(t, {lon:145, lat:-6, zoom:700, hi:[], r:330, cy:860, pins:[{lon:145, lat:-6, label:'Oceania', at:.6, size:.7}]})"
+  },
+  {
+   "en": "This tells us that Denisovans and ancestors of modern humans *interbred*.",
+   "zh": "這表示丹尼索瓦人曾和現代人的祖先*混血*。",
+   "art": "(t, L, H) => H.spot(1) + H.at(360, H.CY+260, .5*H.pop(t,0), H.person(t, {shirt:'var(--brown)', long:false})) + H.at(720, H.CY+260, .5*H.pop(t,.4), H.person(t, {shirt:'var(--sky)', long:true})) + H.at(H.C, 700, H.pop(t,1.4), `<path d='M0 30 C-60 -30 -110 20 0 90 C110 20 60 -30 0 30Z' fill='var(--red)'/>`)"
+  },
+  {
+   "en": "One gene variant from a Denisovan-related population helps *Tibetans* adapt to low oxygen at *high altitude*.",
+   "zh": "一個來自丹尼索瓦相關族群的基因變異，幫助*藏人*適應高海拔低氧。",
+   "art": "(t, L, H) => H.spot(1) + H.at(H.C, 1180, 1.1, H.mountain(1)) + H.at(H.C, 1000, .35*H.pop(t,.6), H.person(t, {shirt:'var(--gorse)', long:false, wave:true})) + H.pill('high altitude', H.C, 660, H.pop(t,1.2), 56, '#fff')"
+  },
+  {
+   "en": "This fossil shows that Denisovans once lived in this region, but we don't know whether this individual was an ancestor of anyone alive today.",
+   "zh": "這證明丹尼索瓦人曾在這一帶生活，但不知道他是不是任何現代人的祖先。",
+   "art": "(t, L, H) => H.mapSpot(t, {lon:120.2, lat:23.6, zoom:9000, hi:['158'], pins:[{lon:119.6, lat:23.4, label:'Penghu 1', at:.4, size:.7}]})"
+  },
+  {
+   "en": "The jaw is now kept at the *National Museum of Natural Science* in *Taichung*.",
+   "zh": "這塊下顎骨收藏在*台中*的*國立自然科學博物館*。",
+   "art": "(t, L, H) => H.mapSpot(t, {lon:120.9, lat:23.7, zoom:4300, hi:['158'], r:330, cy:860, pins:[{lon:120.67, lat:24.15, label:'Taichung', at:.4, size:.7}]}) + H.at(H.C, 1330, .5*H.pop(t,1.2), H.museum(1))"
+  }
+ ],
+ "cover": {
+  "tag": "台灣史 #02",
+  "title": "海底撈起的\n*古人類*",
+  "sub": "Penghu 1",
+  "hint": "澎湖原人是誰？",
+  "art": "(t, L, H) => H.spot(1) + `<clipPath id='cc'><circle cx='540' cy='960' r='420'/></clipPath><g clip-path='url(#cc)'>` + H.waves(1, 700) + H.at(H.C, 1050, 1.1, H.jaw(1)) + `</g>`"
+ },
+ "yt_title": "澎湖原人：海底撈起的丹尼索瓦人下顎骨｜台灣史 #02 #Shorts",
+ "caption": "台灣史 #02｜海底撈起的古人類：澎湖原人 🦴\n\n漁民在澎湖水道作業時，用漁網撈起一塊古人類下顎骨化石。化石收藏家從古董店買下它，後來捐給國立自然科學博物館，科學家叫它「澎湖 1 號」。2025 年科學家分析化石裡的古老蛋白質，確認是男性丹尼索瓦人。確切年代仍未知，可能是距今 1 萬至 7 萬年，或 13 萬至 19 萬年。這證明丹尼索瓦人曾在這一帶生活，但不知道他是不是任何現代人的祖先。\n\n📌 今天學到\nfossil 化石\njaw 下顎\nprotein 蛋白質\nDenisovan 丹尼索瓦人\n\n下一集：長濱文化 🪨 追蹤我們，每天一點台灣史！",
+ "hashtags": "#BinBinDaily #台灣史 #台灣歷史 #澎湖原人 #丹尼索瓦人 #考古 #學英文 #Taiwan",
+ "parts": [
+  {
+   "lines": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "recap": {
+    "en": "Last time in Taiwan History: how the island rose from the sea.",
+    "zh": "上一集台灣史：台灣島怎麼從海裡升起。"
+   },
+   "recap_title": "Taiwan is born",
+   "next": {
+    "en": "Next: whose jaw was it? Scientists finally found out in 2025.",
+    "zh": "下一段：這是誰的下顎骨？2025 年終於有答案。"
+   },
+   "next_title": "Whose jaw?",
+   "ask": {
+    "en": "What would you do if you found a fossil in your net?",
+    "zh": "如果漁網撈到化石，你會怎麼做？"
+   }
+  },
+  {
+   "lines": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "recap": {
+    "en": "Last time: fishermen pulled up an ancient human jaw from the Penghu Channel.",
+    "zh": "上一段：漁民從澎湖水道撈起古人類下顎骨。"
+   },
+   "recap_title": "Penghu 1",
+   "next": {
+    "en": "Next: how old is it, and where else have Denisovans been found?",
+    "zh": "下一段：它有多老？丹尼索瓦人還在哪裡出現過？"
+   },
+   "next_title": "How old?",
+   "ask": {
+    "en": "Had you heard of Denisovans before?",
+    "zh": "你之前聽過丹尼索瓦人嗎？"
+   }
+  },
+  {
+   "lines": [
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "recap": {
+    "en": "Last time: in 2025, ancient proteins showed Penghu 1 was a male Denisovan.",
+    "zh": "上一段：2025 年古蛋白質顯示澎湖 1 號是男性丹尼索瓦人。"
+   },
+   "recap_title": "Denisovan",
+   "next": {
+    "en": "Next episode: the Changbin Culture and Taiwan's Old Stone Age.",
+    "zh": "下一集：長濱文化與台灣的舊石器時代！"
+   },
+   "next_title": "Changbin Culture",
+   "ask": {
+    "en": "What question would you ask Penghu 1?",
+    "zh": "你想問澎湖 1 號什麼問題？"
+   }
+  }
+ ],
+ "when": [
+  "2027-01-02 09:00",
+  "2027-01-02 13:00",
+  "2027-01-02 19:00"
+ ]
+}
