@@ -131,11 +131,36 @@ html,body{margin:0;height:100%;background:#16201b;font-family:-apple-system,"Pin
 .tr-txt b{font-size:24px}.tr-txt p{margin:4px 0;font-weight:700}
 @keyframes trTx{to{opacity:1}}
 #load{position:absolute;inset:0;z-index:30;background:#16201b;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:18px}
+/* difficulties (CheChe 12/30): light per difficulty, hell darkest */
+#bg{transition:filter .6s}
+#dk{position:absolute;left:0;top:0;width:960px;height:540px;pointer-events:none;opacity:0;transition:opacity .6s}
+body[data-diff=normal] #bg{filter:saturate(1.15) brightness(.97) sepia(.08)}
+body[data-diff=hard] #bg{filter:brightness(.82) saturate(.95) sepia(.22) hue-rotate(-8deg)}
+body[data-diff=hard] #dk{opacity:1;background:radial-gradient(ellipse at 50% 45%,rgba(0,0,0,0) 55%,rgba(60,20,0,.45) 100%)}
+body[data-diff=hell] #bg{filter:brightness(.5) saturate(.75) contrast(1.15) sepia(.35) hue-rotate(-25deg)}
+body[data-diff=hell] #dk{opacity:1;background:radial-gradient(ellipse at 50% 40%,rgba(80,0,0,.05) 35%,rgba(20,0,0,.7) 100%);animation:hellpulse 3.2s ease-in-out infinite}
+@keyframes hellpulse{50%{opacity:.8}}
+body[data-diff=hell] .rail>img{filter:brightness(.6) saturate(.8) sepia(.3) hue-rotate(-20deg)}
+body[data-diff=hard] .rail>img{filter:brightness(.88) sepia(.2)}
+.dtabs{display:flex;gap:5px;margin-top:6px}
+.dt{flex:1;border:2px solid #1B2421;border-radius:9px;padding:3px 4px;font:900 13px system-ui,sans-serif;background:#fff;color:#1B2421;line-height:1.1}
+.dt small{display:block;font-size:10px;font-weight:700;opacity:.75}
+.dt.on.dt-easy{background:#7ccb6e}.dt.on.dt-normal{background:#8fb4e8}.dt.on.dt-hard{background:#f0be45}.dt.on.dt-hell{background:#7a0e1c;color:#ffd27a}
+.dt.lk{opacity:.55}
+.dnote{margin:4px 0 0;font-size:12px;font-weight:700;color:#7b4bd0}
+.dbadge{display:inline-block;border-radius:7px;padding:1px 7px;font-size:13px;font-weight:900;border:2px solid #1B2421}
+.dbadge.dt-easy{background:#7ccb6e}.dbadge.dt-normal{background:#8fb4e8}.dbadge.dt-hard{background:#f0be45}.dbadge.dt-hell{background:#7a0e1c;color:#ffd27a}
+.dnote2{color:#7b4bd0}
+.act.heal{background:#5fd36b}
+.scr.medal .mdpic{animation:mdin .9s cubic-bezier(.2,1.6,.4,1) both}
+@keyframes mdin{0%{transform:scale(.2) rotate(-30deg);opacity:0}100%{transform:none;opacity:1}}
+.scr.md-hell .card{background:#2a0a0e;color:#ffe0c0}
 </style>
 </head>
 <body>
 <div id="stage">
   <img id="bg" alt="">
+  <div id="dk"></div>
   <canvas id="cv"></canvas>
   <div id="hud"><span class="pill" id="wv"></span><span class="pill">❤️ <span id="hp">20</span></span><span class="pill">💰 <span id="money">0</span></span><span class="pill" id="shardp" style="display:none">💎 <span id="shard">0</span></span><button id="help"></button><span class="grow"></span><span id="cards"></span><button id="bolt"></button><button id="spd">1×</button><button id="pause">⏸</button><button id="quit">✕</button></div>
   <div id="nextinfo"></div>
@@ -151,6 +176,6 @@ html,body{margin:0;height:100%;background:#16201b;font-family:-apple-system,"Pin
   </div></div>
   <div id="load">…</div>
 </div>
-<script>{ const s=document.createElement("script"); s.src="td.js"+location.search; document.body.appendChild(s); }</script>
+<script>{ for(const f of ["sound.js","td.js"]){ const s=document.createElement("script"); s.src=f+location.search; s.async=false; document.body.appendChild(s); } }</script>
 </body>
 </html>

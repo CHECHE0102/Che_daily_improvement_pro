@@ -5290,7 +5290,7 @@ function devPanel(){
     <div class="dev-body">${body}</div>
     <button class="btn" data-act="devexit" style="background:var(--bad)">${T("devExit")}</button></section>`;
 }
-const APP_VERSION="2026.12.177";
+const APP_VERSION="2026.12.178";
 const SUPPORT_ON=false;   // 「贊助開發者」card: hidden until the official release (still shown in developer mode for preview)   // 年份.月份.版號 — bump the build number on every release, reset to 1 each new month
 function devFooter(){
   return `<div class="dev-foot"><button class="ver" data-act="devtap">${T("version")} ${APP_VERSION}</button><div class="muted sm-t copy-foot">© 2026 BinBin daily · All rights reserved</div>
@@ -7201,7 +7201,8 @@ function TD_BRIDGE(){ const hc=typeof HC_BY!=="undefined";
     words:()=>(PG_QUIZ||[]).map(o=>({w:o.w,l:o.l,x:o.x,z:qzMean(o)})),
     heroPic:id=>hc&&HC_FILES.has(id+"-0-idle")?`assets/art/hc/${id}-0-idle.webp`:"assets/art/job-staff-0.webp",
     best:()=>game().tdBest||0, end:tdEnd, close:tdClose,
-    say:w=>speak(w), pre:w=>waPre(w),
+    say:w=>speak(w), pre:w=>waPre(w), wurl:w=>{ waLoad(); return waUrl(w); }, snd:()=>({music:!!SND.opt.music,sfx:!!SND.opt.sfx}),
+    medal:d=>{ const g=game(); g.tdMedal=g.tdMedal||{}; g.tdMedal[d]=1; saveGame(); },
     prog:()=>JSON.parse(JSON.stringify(game().tdp||{})), progSave:o=>{ game().tdp=o; saveGame(); }}; }
 async function tdOpen(fromPlaza){
   if(document.getElementById("tdWrap")) return; await pgLoadQuiz(); if(!(PG_QUIZ||[]).length){ toast(T("syncFail")); if(fromPlaza) plzReturn(); return; }
@@ -7209,8 +7210,9 @@ async function tdOpen(fromPlaza){
   const w=document.createElement("div"); w.id="tdWrap"; w.style.cssText="position:fixed;inset:0;z-index:9000;background:#16201b";
   w.innerHTML=`<iframe src="games/td/index.html?v=${APP_VERSION}" title="${esc(T("tdName"))}" style="border:0;width:100%;height:100%;display:block" allow="autoplay"></iframe>`;
   document.body.appendChild(w); document.body.style.overflow="hidden"; TD_PLZ=!!fromPlaza;
+  try{ musicPlay(null); }catch(e){}   // the game plays its own music (CheChe 12/30)
 }
-function tdClose(){ const w=document.getElementById("tdWrap"); if(w) w.remove(); document.body.style.overflow="";
+function tdClose(){ const w=document.getElementById("tdWrap"); if(w) w.remove(); document.body.style.overflow=""; SND.track=null; setTimeout(()=>{ try{ musicForView(); }catch(e){} },50);
   if(TD_SNAP){ Object.assign(RIG,TD_SNAP); TD_SNAP=null; } if(TD_PLZ&&typeof ROOM!=="undefined"&&ROOM&&ROOM.away){ TD_PLZ=false; plzReturn(); return; } TD_PLZ=false; render(); }
 function tdEnd(r){
   const g=game(), mc=mpCount(), paid=mc.n<MP_DAILY; mc.n++; trackPlay("td");
@@ -11623,7 +11625,7 @@ function musicPlay(name){
   SND.track=name; SND.step=0; SND.next=SND.ctx.currentTime+0.1;
   const g=SND.mus.gain, now=SND.ctx.currentTime; g.cancelScheduledValues(now); g.setValueAtTime(0.0001,now); g.exponentialRampToValueAtTime(musicLevel(), now+1.2);
   SND.timer=setInterval(musicSchedule, 80); musicSchedule(); }
-function musicForView(){ musicPlay(S.view==="battle"?"battle":(plzTrack()||"town")); musicDuck(!!(READ.on&&!READ.paused)||!!(window.LS&&(LS.playing||LS.wait))||(S.view==="ielts"||S.view==="toeic")||plzRadioOn()||!!(LSN.on&&lsnBgmOff())); musicRelevel(); }
+function musicForView(){ if(document.getElementById("tdWrap")){ musicPlay(null); return; } musicPlay(S.view==="battle"?"battle":(plzTrack()||"town")); musicDuck(!!(READ.on&&!READ.paused)||!!(window.LS&&(LS.playing||LS.wait))||(S.view==="ielts"||S.view==="toeic")||plzRadioOn()||!!(LSN.on&&lsnBgmOff())); musicRelevel(); }
 function musicRelevel(){ if(!SND.ctx||!SND.track||SND.duck) return; const g=SND.mus.gain, now=SND.ctx.currentTime, L=musicLevel(); if(Math.abs(g.value-L)<0.005) return; g.cancelScheduledValues(now); g.setValueAtTime(Math.max(g.value,0.0001),now); g.exponentialRampToValueAtTime(L,now+0.6); }
 const musicLevel=()=>SND.duck?0.0001:LSN.on?0.05:(SND.track==="battle"?0.14:0.16);   // lessons: soft, under the teacher's voice
 function musicDuck(on){ if(SND.duck===on) return; SND.duck=on; if(!SND.ctx||!SND.track) return;
