@@ -27,7 +27,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-24.04
-    timeout-minutes: 60
+    timeout-minutes: 170
     steps:
       - uses: actions/checkout@v4
         with:
@@ -61,7 +61,8 @@ jobs:
         env:
           NODE_PATH: /tmp/pw/node_modules
         run: |
-          for F in ${{ steps.w.outputs.files }}; do I=$(basename $F .json); python tools/ig_series/build.py $F out/$I; done
+          # 3 episodes at a time (each episode = 3 one-minute parts)
+          printf '%s\n' ${{ steps.w.outputs.files }} | xargs -P 3 -I{} sh -c 'I=$(basename {} .json); python tools/ig_series/build.py {} out/$I > /tmp/build-$I.log 2>&1; r=$?; cat /tmp/build-$I.log; exit $r'
       - name: Preview branch
         if: steps.w.outputs.files != '' && steps.w.outputs.preview == '1'
         run: |
