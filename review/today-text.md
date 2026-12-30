@@ -1,1087 +1,944 @@
-# BinBin TEXT proofreading — 2026-12-15
-date: 2026-12-15 | 6 articles | read this WHOLE file, it is the complete job for today
+# BinBin TEXT proofreading — 2026-12-30
+date: 2026-12-30 | 6 articles | read this WHOLE file, it is the complete job for today
 
-# 2026-12-15  (Ireland national)
-date: 2026-12-15 | rank: 1 | topic: 社會 | main level: B2
-file: articles/2026-12-15.json
+# 2026-12-30  (Ireland national)
+date: 2026-12-30 | rank: 1 | topic: 住房 | main level: B2
+file: articles/2026-12-30.json
 
 ## title
-Bus and Train Fares to Rise in January as 140 New or Improved Services Are Planned
+Ireland Set to Build the Most New Homes Since 2008, but Warning Signs Grow
 
 ## summaries
-- summaryEn: Ireland will get 140 new or better public transport services next year, but adult fares will rise by an average of 15% in January.
-- summaryZh: 愛爾蘭明年將推出140項新增或改善的大眾運輸服務，但成人票價一月起平均上漲15%。
-- summaryJa: アイルランドでは来年140の新規・改善された公共交通サービスが始まるが、1月から大人の運賃が平均15%上がる。
-- summaryKo: 아일랜드는 내년에 140개의 새롭거나 개선된 대중교통 서비스를 도입하지만, 1월부터 성인 요금이 평균 15% 오른다.
-- summaryEs: Irlanda tendrá 140 servicios de transporte público nuevos o mejorados el próximo año, pero las tarifas para adultos subirán un 15% de media en enero.
-- summaryHi: आयरलैंड में अगले साल 140 नई या बेहतर सार्वजनिक परिवहन सेवाएँ शुरू होंगी, लेकिन जनवरी से वयस्क किराए औसतन 15% बढ़ेंगे।
+- summaryEn: Ireland is expected to finish about 40,000 new homes this year, the most since 2008, but building may slow.
+- summaryZh: 愛爾蘭今年可望完工約4萬戶新屋，創2008年來新高，但動能轉弱。
+- summaryJa: アイルランドの2026年の住宅完成数は約4万戸と2008年以来の高水準になる見通しだが、勢いの鈍化を示す兆候もある。
+- summaryKo: 아일랜드의 2026년 신규 주택 완공은 약 4만 채로 2008년 이후 최고치가 예상되지만 둔화 조짐도 보인다.
+- summaryEs: Irlanda terminará unas 40.000 viviendas nuevas en 2026, la cifra más alta desde 2008, aunque hay señales de frenazo.
+- summaryHi: आयरलैंड में 2026 में लगभग 40,000 नए घर बनने की उम्मीद है, जो 2008 के बाद सबसे ज़्यादा है, पर रफ़्तार धीमी पड़ने के संकेत हैं।
 
 ## sources
-- The Irish Times: https://www.irishtimes.com/ireland/2026/12/14/darragh-obrien-defends-public-transport-fare-hikes-as-he-launches-new-or-improved-services/
-- TheJournal.ie: https://www.thejournal.ie/new-public-transport-services-7257876-Dec2026/
+- The Irish Times: https://www.irishtimes.com/business/2026/12/29/house-completion-figures-are-rising-but-there-is-evidence-that-building-activity-is-waning/
 
 ## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
 
 ## level A2
-A2 P1 S1: There will be 140 new or better bus, train and tram services in Ireland next year.
-    zh: 明年愛爾蘭將有140項新的或更好的公車、火車和輕軌服務。
-A2 P1 S2: Transport Minister Darragh O'Brien shared the plan in Dublin on Monday.
-    zh: 交通部長達拉·歐布萊恩星期一在都柏林公布了這項計畫。
-A2 P1 S3: About 41 services are new.
-    zh: 大約41項是新服務。
-A2 P1 S4: The other 99 will get better.
-    zh: 其餘99項將會改善。
-A2 P1 S5: Every county will get something.
-    zh: 每個郡都會受惠。
-A2 P2 S1: Many of the changes are for buses in the countryside.
-    zh: 許多改變是針對鄉村地區的公車。
-A2 P2 S2: Dublin, Cork and Galway will also get new or better city services.
-    zh: 都柏林、科克和高威也會有新的或更好的市區服務。
-A2 P3 S1: But bus, train and Luas fares for adults will go up in January.
-    zh: 但是成人的公車、火車和Luas輕軌票價將在一月上漲。
-A2 P3 S2: On average, they will rise by 15%.
-    zh: 平均將上漲15%。
-A2 P3 S3: It is the first rise in about eight years.
-    zh: 這是大約八年來第一次漲價。
-A2 P3 S4: Some fares for children and young people will go down.
-    zh: 部分兒童和年輕人的票價將會調降。
-A2 P4 S1: O'Brien said the extra money will pay for better services.
-    zh: 歐布萊恩說，多出來的錢將用來提供更好的服務。
-A2 P4 S2: He said fares were cut by 20% a few years ago.
-    zh: 他說幾年前票價曾經調降了20%。
-A2 P4 S3: Some opposition politicians are not happy.
-    zh: 一些反對黨政治人物並不滿意。
-A2 P4 S4: They say higher fares may push people back into their cars.
-    zh: 他們說，較高的票價可能讓人們重新開車。
+A2 P1 S1: Ireland is expected to finish about 40,000 new homes in 2026.
+    zh: 愛爾蘭2026年預計完工約4萬戶新屋。
+A2 P1 S2: This is the highest number since 2008.
+    zh: 這是2008年以來最高的數字。
+A2 P1 S3: In 2025, builders finished about 36,000 homes.
+    zh: 2025年，建商完工了約3萬6千戶。
+A2 P2 S1: Ireland builds more homes for its size than any other EU country.
+    zh: 以國家規模來看，愛爾蘭蓋的房子比其他任何歐盟國家都多。
+A2 P2 S2: It finishes about seven homes for every 1,000 people.
+    zh: 每1,000人約完工7戶住宅。
+A2 P2 S3: The EU average is three.
+    zh: 歐盟平均是3戶。
+A2 P3 S1: But some experts are worried.
+    zh: 但有些專家感到擔心。
+A2 P3 S2: Fewer new projects are starting.
+    zh: 新開工的案子變少了。
+A2 P3 S3: Many homes have planning permission, but the building work has not begun.
+    zh: 許多住宅已取得規劃許可，但還沒開始動工。
+A2 P3 S4: Costs for materials and workers are going up.
+    zh: 材料和工人的成本正在上漲。
+A2 P4 S1: The Government wants 300,000 new homes by 2030.
+    zh: 政府希望在2030年前蓋好30萬戶新屋。
+A2 P4 S2: That is about 60,000 a year.
+    zh: 也就是每年約6萬戶。
+A2 P4 S3: The Housing Minister, James Browne, says he does not believe in forecasts.
+    zh: 住房部長詹姆斯·布朗說他不相信預測。
+A2 P4 S4: The official number for 2026 will come in late January.
+    zh: 2026年的正式數字將在1月底公布。
 
 ## level B1
-B1 P1 S1: Ireland will get 140 new or improved bus, train and tram services next year.
-    zh: 愛爾蘭明年將有140項新增或改善的公車、火車和輕軌服務。
-B1 P1 S2: Minister for Transport Darragh O'Brien launched the plan at Busáras in Dublin on Monday, 14 December.
-    zh: 交通部長達拉·歐布萊恩於12月14日星期一在都柏林的Busáras巴士總站推出這項計畫。
-B1 P1 S3: The National Transport Authority (NTA) made the plan.
-    zh: 這項計畫由國家交通局（NTA）制定。
-B1 P1 S4: About 41 of the services are completely new, and 99 are improvements to services that already exist.
-    zh: 其中約41項是全新服務，99項則是改善現有的服務。
-B1 P1 S5: Every county will benefit.
-    zh: 每個郡都會受惠。
-B1 P2 S1: Most of the changes are outside the big cities.
-    zh: 大部分的改變都在大城市以外。
-B1 P2 S2: There will be 70 changes to Local Link, the rural bus service.
-    zh: 鄉村公車服務Local Link將有70項改變。
-B1 P2 S3: Minister of State Jerry Buttimer said about 90 of the routes are in rural areas.
-    zh: 國務部長傑瑞·巴蒂默說，大約90條路線位於鄉村地區。
-B1 P2 S4: There will also be 27 services in Dublin city, 20 between towns and cities, 8 rail line improvements, 7 in Cork city and 3 in Galway city.
-    zh: 另外還有都柏林市區27項、城鎮與城市之間20項、鐵路線改善8項、科克市區7項，以及高威市區3項服務。
-B1 P3 S1: In Dublin, new BusConnects routes will start, including a busy route called the D-Spine.
-    zh: 在都柏林，新的BusConnects路線將啟用，其中包括一條名為D-Spine的高班次路線。
-B1 P3 S2: There will be more space on commuter trains into Dublin from the north, west and south-west, and on the Luas Red Line.
-    zh: 從北部、西部和西南部開往都柏林的通勤火車，以及Luas紅線，將有更多空間。
-B1 P3 S3: In Cork, work will begin on a new city bus network.
-    zh: 在科克，新的市區公車路網將開始建置。
-B1 P3 S4: A better route will link Kinsale, Cork Airport and Cork city.
-    zh: 一條改善後的路線將連接金塞爾、科克機場和科克市區。
-B1 P4 S1: The government will spend about €1 billion on public transport in 2027.
-    zh: 政府將在2027年花費約10億歐元在大眾運輸上。
-B1 P4 S2: However, adult fares on State-supported services will go up by 15% on average from January.
-    zh: 然而，從一月起，政府補助服務的成人票價將平均上漲15%。
-B1 P4 S3: This includes Dublin Bus, Bus Éireann, Irish Rail and the Luas.
-    zh: 這包括都柏林巴士、愛爾蘭巴士、愛爾蘭鐵路和Luas輕軌。
-B1 P4 S4: It is the first fare rise in about eight years.
-    zh: 這是大約八年來第一次調漲票價。
-B1 P4 S5: Some fares for children and young adults will fall, and free travel will stay.
-    zh: 部分兒童和年輕成人的票價將會下降，免費乘車也會保留。
-B1 P5 S1: O'Brien defended the rise.
-    zh: 歐布萊恩為漲價辯護。
-B1 P5 S2: He said the extra money will pay for better services.
-    zh: 他說多出來的錢將用來提供更好的服務。
-B1 P5 S3: He also said fares were cut by 20% a few years ago, so they will still be lower than before.
-    zh: 他也說幾年前票價調降了20%，所以票價仍會比以前低。
-B1 P5 S4: He added that Irish fares are cheap compared with other European countries.
-    zh: 他補充說，和其他歐洲國家相比，愛爾蘭的票價算便宜。
-B1 P5 S5: NTA chief executive Anne Shaw said some communities with no public transport will now have it.
-    zh: 國家交通局執行長安妮·蕭說，一些原本沒有大眾運輸的社區將首次有大眾運輸服務。
-B1 P6 S1: Not everyone is happy.
-    zh: 並不是每個人都滿意。
-B1 P6 S2: Aidan Farrelly of the Social Democrats said the improvements were small and not very impressive.
-    zh: 社會民主黨的艾丹·法雷利說，這些改善規模很小，也不太令人印象深刻。
-B1 P6 S3: He said higher fares could push people back into their cars, causing more traffic and making climate goals harder to reach.
-    zh: 他說較高的票價可能讓人們重新開車，造成更多交通壅塞，也讓氣候目標更難達成。
+B1 P1 S1: Ireland is expected to complete about 40,000 new homes in 2026.
+    zh: 愛爾蘭2026年預計完工約4萬戶新屋。
+B1 P1 S2: That would be the highest number since 2008.
+    zh: 這將是2008年以來的最高數字。
+B1 P1 S3: The official figure from the Central Statistics Office will be published in late January.
+    zh: 中央統計局的正式數據將於1月底公布。
+B1 P2 S1: The number has risen quickly.
+    zh: 這個數字增加得很快。
+B1 P2 S2: Builders finished 30,330 homes in 2024 and 36,284 in 2025.
+    zh: 建商2024年完工30,330戶，2025年完工36,284戶。
+B1 P2 S3: Experts at the Central Bank, the ESRI and several banks all expect about 40,000 this year.
+    zh: 中央銀行、經濟與社會研究所（ESRI）和幾家銀行的專家都預期今年約有4萬戶。
+B1 P3 S1: Ireland now builds homes faster than any other EU country.
+    zh: 愛爾蘭現在蓋房子的速度比其他任何歐盟國家都快。
+B1 P3 S2: It completes about 7.2 homes for every 1,000 people, while the EU average is only three.
+    zh: 每1,000人約完工7.2戶，而歐盟平均只有3戶。
+B1 P3 S3: The number of construction workers is also the highest since 2008, at more than 200,000.
+    zh: 營建業工人數也創2008年以來新高，超過20萬人。
+B1 P4 S1: However, some signs suggest the building boom may slow down.
+    zh: 不過，有些跡象顯示建屋熱潮可能會放緩。
+B1 P4 S2: A survey by AIB found that house building fell in 16 of the 19 months between May 2025 and November 2026.
+    zh: AIB銀行的調查發現，在2025年5月到2026年11月的19個月中，有16個月住宅建設下滑。
+B1 P4 S3: Builders say projects are finishing, but new ones are slow to start.
+    zh: 建商說，案子陸續完工，但新案子遲遲難以開工。
+B1 P5 S1: There is also a problem with planning permission.
+    zh: 規劃許可也有問題。
+B1 P5 S2: About 89,000 homes that got permission between 2021 and 2025 have not been started.
+    zh: 2021年到2025年間取得許可的住宅中，約有8萬9千戶尚未開工。
+B1 P5 S3: It now takes about four years to go from a planning application to a finished home, twice as long as before.
+    zh: 現在從提出規劃申請到房子完工大約要四年，是以前的兩倍。
+B1 P6 S1: Costs are rising as well.
+    zh: 成本也在上升。
+B1 P6 S2: Some suppliers have announced price increases of 8% to 10%.
+    zh: 有些供應商已宣布漲價8%到10%。
+B1 P6 S3: One builder, Park Developments, said higher costs and interest rates had hurt its profits.
+    zh: 建商Park Developments表示，成本和利率上升損害了公司的獲利。
+B1 P7 S1: The Government wants 300,000 new homes by the end of 2030, or about 60,000 a year.
+    zh: 政府希望在2030年底前蓋好30萬戶新屋，也就是每年約6萬戶。
+B1 P7 S2: The Government has also dropped yearly targets.
+    zh: 政府也取消了年度目標。
+B1 P7 S3: Housing Minister James Browne has said he does not believe in forecasts.
+    zh: 住房部長詹姆斯·布朗曾說他不相信預測。
 
 ## level B2
-B2 P1 S1: The National Transport Authority (NTA) plans to roll out 140 new or enhanced bus, rail and Luas services across Ireland in 2027.
-    zh: 國家交通局（NTA）計畫在2027年於愛爾蘭各地推出140項新增或強化的公車、鐵路和Luas輕軌服務。
-B2 P1 S2: Minister for Transport Darragh O'Brien launched the plan at Busáras in Dublin on Monday.
-    zh: 交通部長達拉·歐布萊恩星期一在都柏林的Busáras巴士總站推出這項計畫。
-B2 P1 S3: Around 41 are brand-new services, while 99 are upgrades to existing ones, and every county is set to benefit.
-    zh: 其中約41項是全新服務，99項是現有服務的升級，每個郡都將受惠。
-B2 P2 S1: Rural areas feature heavily in the plan, which includes 70 Local Link services.
-    zh: 鄉村地區在計畫中占很大比重，其中包括70項Local Link服務。
-B2 P2 S2: According to Minister of State Jerry Buttimer, about 90 of the routes are in rural areas.
-    zh: 根據國務部長傑瑞·巴蒂默的說法，大約90條路線位於鄉村地區。
-B2 P2 S3: The package also covers 27 Dublin city services, 20 interurban and commuter services, eight rail line improvements, seven Cork city services and three in Galway.
-    zh: 這套方案還涵蓋都柏林市區27項服務、城際及通勤服務20項、鐵路線改善8項、科克市區服務7項，以及高威3項。
-B2 P3 S1: In the capital, the high-frequency D-Spine route and other BusConnects routes will be introduced, and capacity will be increased on northern, western and south-western commuter lines as well as the Luas Red Line.
-    zh: 在首都，高班次的D-Spine路線和其他BusConnects路線將會推出，北部、西部和西南部通勤線以及Luas紅線的載客量也將提高。
-B2 P3 S2: In Cork, work will start on a redesigned city bus network serving areas such as Blackpool, Knocknaheeny, Blarney and Crosshaven.
-    zh: 在科克，重新設計的市區公車路網將開始建置，服務布萊克浦、諾克納希尼、布拉尼和克羅斯黑文等地區。
-B2 P4 S1: The services form part of roughly €1 billion in public transport spending next year, funded by fares and State support.
-    zh: 這些服務是明年約10億歐元大眾運輸支出的一部分，經費來自票價收入和政府補助。
-B2 P4 S2: At the same time, adult fares on subsidised services, including Dublin Bus, Bus Éireann, Irish Rail and Luas, will rise by an average of 15% from January.
-    zh: 同時，從一月起，包括都柏林巴士、愛爾蘭巴士、愛爾蘭鐵路和Luas在內的補助服務，成人票價將平均上漲15%。
-B2 P4 S3: The increase, announced by the NTA in September, is the first in about eight years, although some fares for children and young adults will fall.
-    zh: 這次漲價由國家交通局在九月宣布，是大約八年來的第一次，不過部分兒童和年輕成人的票價將會下降。
-B2 P5 S1: O'Brien defended the increase, saying the money would be invested in better services.
-    zh: 歐布萊恩為漲價辯護，說這些錢將投資在更好的服務上。
-B2 P5 S2: He pointed out that fares had been cut by 20% in the early 2020s, so the rise would not even return them to their level of three or four years ago.
-    zh: 他指出，票價在2020年代初期曾調降20%，所以這次調漲甚至不會讓票價回到三、四年前的水準。
-B2 P5 S3: He also said Irish fares remain competitive by European standards and that operators must meet punctuality and reliability targets.
-    zh: 他也說，以歐洲標準來看，愛爾蘭的票價仍具競爭力，而且營運業者必須達成準點和可靠度的目標。
-B2 P6 S1: NTA chief executive Anne Shaw said the aim was to provide more services and more accessible public transport, adding that some communities would have services for the first time.
-    zh: 國家交通局執行長安妮·蕭說，目標是提供更多服務和更方便使用的大眾運輸，並補充說有些社區將首次擁有服務。
-B2 P7 S1: However, Social Democrats transport spokesman Aidan Farrelly described the improvements as piecemeal.
-    zh: 然而，社會民主黨交通事務發言人艾丹·法雷利形容這些改善零零碎碎。
-B2 P7 S2: He warned that higher fares risk pushing people back into their cars, worsening congestion and making climate targets harder to achieve.
-    zh: 他警告，較高的票價可能讓人們重新開車，使交通壅塞惡化，也讓氣候目標更難達成。
-B2 P7 S3: He also argued that passengers struggling with the cost of living would pay more without any fix for overcrowding and poor reliability.
-    zh: 他也主張，正為生活開銷所苦的乘客將付出更多，但服務過度擁擠、班次不可靠的問題仍未解決。
+B2 P1 S1: Ireland is on course to complete around 40,000 new homes in 2026, the highest annual total since 2008.
+    zh: 愛爾蘭2026年可望完工約4萬戶新屋，為2008年以來最高的年度總數。
+B2 P1 S2: The Central Statistics Office is due to publish the official figure in late January.
+    zh: 中央統計局預定於1月底公布正式數字。
+B2 P2 S1: Completions have climbed steadily, from 30,330 in 2024 to 36,284 in 2025.
+    zh: 完工量穩定攀升，從2024年的30,330戶增加到2025年的36,284戶。
+B2 P2 S2: The Central Bank, the ESRI and the stockbrokers Davy and Goodbody all forecast roughly 40,000 for this year, and between 41,000 and 44,000 for 2027.
+    zh: 中央銀行、ESRI以及證券商Davy和Goodbody都預測今年約為4萬戶，2027年則在41,000到44,000戶之間。
+B2 P3 S1: According to Goodbody, Ireland is building homes faster than any other EU member state, completing 7.2 homes per 1,000 people compared with an EU average of three.
+    zh: 根據Goodbody，愛爾蘭蓋房子的速度比其他任何歐盟成員國都快，每1,000人完工7.2戶，歐盟平均為3戶。
+B2 P3 S2: Construction employment has also reached its highest level since 2008, at more than 200,000.
+    zh: 營建業就業人數也達到2008年以來最高，超過20萬人。
+B2 P4 S1: Nevertheless, several indicators suggest that momentum is fading.
+    zh: 然而，幾項指標顯示動能正在減弱。
+B2 P4 S2: AIB's construction survey recorded a fall in residential activity in 16 of the 19 months from May 2025 to November 2026, with builders reporting that new work was slow to get started.
+    zh: AIB的營建業調查顯示，從2025年5月到2026年11月的19個月中，有16個月住宅活動下滑，建商表示新工程遲遲難以開始。
+B2 P5 S1: Planning is another concern.
+    zh: 規劃是另一項隱憂。
+B2 P5 S2: Some 89,000 homes granted permission between 2021 and 2025 have yet to be started, and the time from application to completion has roughly doubled to four years.
+    zh: 2021年至2025年間獲准的住宅中，約有8萬9千戶尚未開工，而從申請到完工的時間大約倍增至四年。
+B2 P5 S3: Deloitte warns that Ireland cannot deliver 50,000 to 60,000 homes a year without far more permissions.
+    zh: 德勤警告，若沒有多得多的許可，愛爾蘭無法每年交付5萬到6萬戶住宅。
+B2 P6 S1: Rising costs add to the pressure, with some suppliers announcing price increases of 8% to 10%, and the builder Park Developments has said its profit margin was hit by rising costs and higher interest rates.
+    zh: 成本上升加重了壓力，有些供應商宣布漲價8%到10%，建商Park Developments也表示其利潤率受到成本上升和利率走高的打擊。
+B2 P7 S1: The Government aims to deliver 300,000 homes by the end of 2030, about 60,000 a year, but it has dropped annual targets.
+    zh: 政府的目標是在2030年底前交付30萬戶住宅，約每年6萬戶，但已取消年度目標。
+B2 P7 S2: Housing Minister James Browne has said he does not believe in forecasts.
+    zh: 住房部長詹姆斯·布朗曾說他不相信預測。
 
 ## level C1
-C1 P1 S1: Ireland's public transport network is set for a substantial expansion next year, with the National Transport Authority (NTA) unveiling plans for 140 new or enhanced bus, rail and Luas services.
-    zh: 愛爾蘭的大眾運輸網明年將大幅擴展，國家交通局（NTA）公布了140項新增或強化的公車、鐵路和Luas輕軌服務計畫。
-C1 P1 S2: Minister for Transport Darragh O'Brien launched the programme at Busáras in Dublin on Monday.
-    zh: 交通部長達拉·歐布萊恩星期一在都柏林的Busáras巴士總站推出這項計畫。
-C1 P1 S3: Of the total, around 41 are entirely new services and 99 are upgrades, with every county due to benefit.
-    zh: 其中約41項是全新服務，99項是升級，每個郡都將受惠。
-C1 P2 S1: The plan leans heavily towards rural Ireland, encompassing 70 Local Link services; Minister of State Jerry Buttimer said roughly 90 of the routes lie in rural areas.
-    zh: 這項計畫明顯偏重愛爾蘭鄉村，包含70項Local Link服務；國務部長傑瑞·巴蒂默說，大約90條路線位於鄉村地區。
-C1 P2 S2: Elsewhere, it comprises 27 Dublin city services, 20 interurban and commuter services, eight rail line improvements, seven Cork city services and three in Galway.
-    zh: 其他部分則包括都柏林市區27項服務、城際及通勤服務20項、鐵路線改善8項、科克市區服務7項，以及高威3項。
-C1 P3 S1: Dublin will see the high-frequency D-Spine and further BusConnects routes, alongside additional capacity on commuter lines from the north, west and south-west and on the Luas Red Line.
-    zh: 都柏林將迎來高班次的D-Spine和更多BusConnects路線，同時來自北部、西部和西南部的通勤線以及Luas紅線也將增加載客量。
-C1 P3 S2: In Cork, work will commence on an overhauled city bus network, and the route linking Kinsale, Cork Airport and the city centre will be upgraded.
-    zh: 在科克，全面翻新的市區公車路網將開始動工，連接金塞爾、科克機場和市中心的路線也將升級。
-C1 P4 S1: The rollout forms part of approximately €1 billion in public transport expenditure in 2027, financed through fares and Exchequer funding.
-    zh: 這次推出的服務是2027年約10億歐元大眾運輸支出的一部分，經費來自票價收入和國庫資金。
-C1 P4 S2: Yet it coincides with an average 15% increase in adult fares on State-subsidised services from January, a measure the NTA announced in September and the first such rise in roughly eight years.
-    zh: 但這同時碰上從一月起政府補助服務成人票價平均上漲15%，這項措施由國家交通局在九月宣布，也是大約八年來首次漲價。
-C1 P4 S3: Certain fares for children and young adults will nonetheless be reduced, and free travel will be retained.
-    zh: 儘管如此，部分兒童和年輕成人的票價將會調降，免費乘車也會保留。
-C1 P5 S1: O'Brien stood by the increase, insisting that the additional revenue would be ploughed back into better services.
-    zh: 歐布萊恩堅持支持漲價，強調額外的收入將重新投入更好的服務。
-C1 P5 S2: Fares, he noted, had been slashed by 20% in the early 2020s, meaning the rise would not even restore them to their level of three or four years ago, and they remain competitive by European standards.
-    zh: 他指出，票價在2020年代初期曾大砍20%，這意味著這次調漲甚至無法讓票價恢復到三、四年前的水準，而且以歐洲標準來看仍具競爭力。
-C1 P5 S3: NTA chief executive Anne Shaw said the goal was more services and more accessible public transport, with some communities gaining services for the first time.
-    zh: 國家交通局執行長安妮·蕭說，目標是更多服務和更方便使用的大眾運輸，有些社區將首次獲得服務。
-C1 P6 S1: Critics are unconvinced.
-    zh: 批評者並不信服。
-C1 P6 S2: Social Democrats transport spokesman Aidan Farrelly dismissed the improvements as piecemeal and nothing to write home about.
-    zh: 社會民主黨交通事務發言人艾丹·法雷利認為這些改善零零碎碎，沒什麼值得一提。
-C1 P6 S3: Dearer fares, he cautioned, could drive people back into their cars, exacerbating congestion and jeopardising climate targets, while commuters already squeezed by the cost of living would pay more without any remedy for overcrowding or unreliable services.
-    zh: 他提醒，更貴的票價可能迫使人們重新開車，加劇交通壅塞並危及氣候目標，而已經受生活開銷擠壓的通勤族將付出更多，擁擠和服務不可靠的問題卻得不到解決。
+C1 P1 S1: Ireland is poised to complete in the region of 40,000 new homes in 2026, the highest annual tally since 2008, although the definitive figure from the Central Statistics Office will not be released until late January.
+    zh: 愛爾蘭2026年可望完工大約4萬戶新屋，為2008年以來最高的年度數字，不過中央統計局的最終數字要到1月底才會公布。
+C1 P2 S1: Output has risen markedly, from 30,330 completions in 2024 to 36,284 in 2025.
+    zh: 產出明顯增加，從2024年的30,330戶增至2025年的36,284戶。
+C1 P2 S2: Forecasters at the Central Bank, the ESRI, Davy and Goodbody broadly concur on roughly 40,000 this year, with between 41,000 and 44,000 anticipated for 2027.
+    zh: 中央銀行、ESRI、Davy和Goodbody的預測人員大致同意今年約4萬戶，並預期2027年為41,000到44,000戶。
+C1 P3 S1: Goodbody calculates that Ireland is now outpacing every other EU member state, completing 7.2 homes per 1,000 inhabitants against an EU average of three.
+    zh: Goodbody估算，愛爾蘭目前的建屋速度超越其他所有歐盟成員國，每1,000名居民完工7.2戶，歐盟平均為3戶。
+C1 P3 S2: Construction employment, meanwhile, has surged past 200,000, its highest level since 2008.
+    zh: 與此同時，營建業就業人數已激增到超過20萬人，為2008年以來最高。
+C1 P4 S1: Yet beneath the headline figures, there are signs that the boom is losing steam.
+    zh: 然而，在亮眼的數字背後，有跡象顯示這波熱潮正逐漸失去動力。
+C1 P4 S2: AIB's construction survey registered a contraction in residential activity in 16 of the 19 months between May 2025 and November 2026, with respondents noting that schemes were being finished while fresh projects struggled to get off the ground.
+    zh: AIB的營建業調查顯示，在2025年5月到2026年11月的19個月中，有16個月住宅活動萎縮，受訪者指出既有工程陸續完工，新案卻難以起步。
+C1 P5 S1: The planning pipeline is a further worry.
+    zh: 規劃案的儲備是另一項隱憂。
+C1 P5 S2: Approximately 89,000 homes granted permission between 2021 and 2025 have not yet broken ground, and the journey from application to completion has stretched from about two years to four.
+    zh: 2021年至2025年間獲准的住宅中，約8萬9千戶尚未動工，從申請到完工的過程已從約兩年拉長到四年。
+C1 P5 S3: Deloitte cautions that output of 50,000 to 60,000 homes a year is unattainable without a comparable volume of permissions.
+    zh: 德勤告誡，若沒有相當數量的許可，每年5萬到6萬戶的產出是不可能達成的。
+C1 P6 S1: Mounting costs compound the difficulty, with certain suppliers flagging price hikes of 8% to 10%.
+    zh: 成本不斷攀升使困境雪上加霜，部分供應商已預告漲價8%到10%。
+C1 P7 S1: The Government's ambition is 300,000 homes by the close of 2030, or roughly 60,000 annually, yet it has abandoned yearly targets, and Housing Minister James Browne has declared that he does not believe in forecasts.
+    zh: 政府的目標是在2030年底前蓋好30萬戶，約每年6萬戶，但已放棄年度目標，住房部長詹姆斯·布朗更表示他不相信預測。
 
 ## level IELTS
-IELTS P1 S1: The National Transport Authority (NTA) has announced plans to introduce 140 new or enhanced bus, rail and Luas services throughout Ireland in 2027.
-    zh: 國家交通局（NTA）宣布計畫在2027年於愛爾蘭各地推出140項新增或強化的公車、鐵路和Luas輕軌服務。
-IELTS P1 S2: The programme was launched by Minister for Transport Darragh O'Brien at Busáras in Dublin on Monday.
-    zh: 這項計畫由交通部長達拉·歐布萊恩星期一在都柏林的Busáras巴士總站推出。
-IELTS P1 S3: Approximately 41 of these are entirely new services, whereas the remaining 99 constitute improvements to existing ones, and every county is expected to benefit.
-    zh: 其中約41項是全新服務，其餘99項則是對現有服務的改善，預計每個郡都將受惠。
-IELTS P2 S1: A substantial proportion of the plan is directed towards rural areas, with 70 Local Link services included; according to Minister of State Jerry Buttimer, around 90 of the routes are rural.
-    zh: 計畫中有相當大的比例針對鄉村地區，包含70項Local Link服務；根據國務部長傑瑞·巴蒂默的說法，大約90條路線位於鄉村。
-IELTS P2 S2: The plan also encompasses 27 Dublin city services, 20 interurban and commuter services, eight rail line improvements, seven Cork city services and three Galway city services.
-    zh: 這項計畫還涵蓋都柏林市區27項服務、城際及通勤服務20項、鐵路線改善8項、科克市區服務7項，以及高威市區服務3項。
-IELTS P3 S1: In Dublin, the high-frequency D-Spine and additional BusConnects routes will be implemented, and capacity will be expanded on several commuter rail lines and on the Luas Red Line.
-    zh: 在都柏林，高班次的D-Spine和更多BusConnects路線將會實施，數條通勤鐵路線和Luas紅線的載客量也將擴大。
-IELTS P3 S2: In Cork, work is scheduled to begin on a redesigned city bus network, while the route connecting Kinsale, Cork Airport and the city will be improved.
-    zh: 在科克，重新設計的市區公車路網預定開始建置，連接金塞爾、科克機場和市區的路線也將改善。
-IELTS P4 S1: These services form part of approximately €1 billion in public transport expenditure next year, which is funded by a combination of fares and Exchequer support.
-    zh: 這些服務是明年約10億歐元大眾運輸支出的一部分，經費由票價收入與國庫補助共同支應。
-IELTS P4 S2: Nevertheless, adult fares on State-subsidised services will increase by an average of 15% from January, the first such rise in approximately eight years.
-    zh: 儘管如此，從一月起，政府補助服務的成人票價將平均上漲15%，是大約八年來首次漲價。
-IELTS P4 S3: Certain fares for children and young adults will, however, be reduced, and free travel will be maintained.
-    zh: 不過，部分兒童和年輕成人的票價將會調降，免費乘車也將維持。
-IELTS P5 S1: The minister defended the increase, arguing that the additional revenue would be invested in improved services.
-    zh: 部長為漲價辯護，主張額外的收入將投資於改善服務。
-IELTS P5 S2: He emphasised that fares had been reduced by 20% in the early 2020s; consequently, the rise would not even restore them to their level of three or four years ago.
-    zh: 他強調票價在2020年代初期曾調降20%；因此，這次調漲甚至不會讓票價恢復到三、四年前的水準。
-IELTS P5 S3: Furthermore, he maintained that Irish fares remain competitive by European standards and that operators are subject to punctuality and reliability targets.
-    zh: 此外，他堅稱以歐洲標準來看，愛爾蘭票價仍具競爭力，而且營運業者須遵守準點和可靠度目標。
-IELTS P5 S4: NTA chief executive Anne Shaw stated that the objective was to provide more services and more accessible public transport.
-    zh: 國家交通局執行長安妮·蕭表示，目標是提供更多服務和更方便使用的大眾運輸。
-IELTS P6 S1: Conversely, Social Democrats transport spokesman Aidan Farrelly characterised the improvements as piecemeal.
-    zh: 相反地，社會民主黨交通事務發言人艾丹·法雷利將這些改善形容為零零碎碎。
-IELTS P6 S2: He contended that higher fares could push people back into private cars, thereby exacerbating congestion and undermining climate objectives.
-    zh: 他主張，較高的票價可能讓人們重新使用私家車，從而加劇交通壅塞並削弱氣候目標。
-IELTS P6 S3: In his view, passengers already experiencing cost-of-living pressures would be required to pay more without any corresponding resolution of overcrowding and unreliability.
-    zh: 在他看來，已經面臨生活開銷壓力的乘客將被要求付出更多，擁擠和不可靠的問題卻沒有相應的解決。
+IELTS P1 S1: Ireland is expected to complete approximately 40,000 new homes in 2026, which would represent the highest annual output since 2008; however, the official figure from the Central Statistics Office will not be published until late January.
+    zh: 愛爾蘭2026年預計完工約4萬戶新屋，將是2008年以來最高的年產量；不過，中央統計局的正式數字要到1月底才會公布。
+IELTS P2 S1: This marks a substantial increase on previous years, with completions rising from 30,330 in 2024 to 36,284 in 2025.
+    zh: 這比前幾年大幅增加，完工量從2024年的30,330戶增至2025年的36,284戶。
+IELTS P2 S2: Forecasts from the Central Bank, the ESRI, Davy and Goodbody are broadly consistent, estimating roughly 40,000 for this year and between 41,000 and 44,000 for 2027.
+    zh: 中央銀行、ESRI、Davy和Goodbody的預測大致一致，估計今年約4萬戶，2027年為41,000到44,000戶。
+IELTS P3 S1: According to Goodbody, Ireland currently has the highest rate of housing delivery in the EU, completing 7.2 homes per 1,000 people, compared with an EU average of three.
+    zh: 根據Goodbody，愛爾蘭目前的住宅交付率為歐盟最高，每1,000人完工7.2戶，而歐盟平均為3戶。
+IELTS P3 S2: Construction employment has likewise reached its highest level since 2008, exceeding 200,000.
+    zh: 營建業就業人數同樣達到2008年以來最高，超過20萬人。
+IELTS P4 S1: Nevertheless, a number of indicators suggest that this momentum may not be sustained.
+    zh: 然而，多項指標顯示這股動能未必能持續。
+IELTS P4 S2: AIB's construction survey recorded a decline in residential activity in 16 of the 19 months between May 2025 and November 2026, and respondents reported that new projects were slow to commence.
+    zh: AIB的營建業調查記錄到，在2025年5月至2026年11月的19個月中，有16個月住宅活動下滑，受訪者表示新工程遲遲才開工。
+IELTS P5 S1: The planning system has also attracted considerable concern.
+    zh: 規劃制度也引起相當大的關注。
+IELTS P5 S2: Approximately 89,000 homes granted permission between 2021 and 2025 have not yet been started, while the period from application to completion has roughly doubled to four years.
+    zh: 2021年至2025年間獲准的住宅中，約8萬9千戶尚未開工，而從申請到完工的期間大約倍增至四年。
+IELTS P5 S3: Deloitte argues that annual output of 50,000 to 60,000 homes is contingent upon a comparable increase in permissions.
+    zh: 德勤認為，每年5萬到6萬戶的產出取決於許可數量相應增加。
+IELTS P6 S1: Escalating costs represent an additional constraint, as some suppliers have announced price increases of between 8% and 10%.
+    zh: 成本不斷升高是另一項限制，因為部分供應商已宣布漲價8%到10%。
+IELTS P7 S1: The Government's stated objective is 300,000 homes by the end of 2030, equivalent to roughly 60,000 per year; it has, however, abandoned annual targets, and Housing Minister James Browne has stated that he does not believe in forecasts.
+    zh: 政府明定的目標是在2030年底前蓋好30萬戶，相當於每年約6萬戶；然而政府已放棄年度目標，住房部長詹姆斯·布朗也表示他不相信預測。
 
-## reading questions (file reason/2026-12-15.json)
+## reading questions (file reason/2026-12-30.json)
 Q1 [main]: What is the main idea of the passage?
-   A. Irish fares on all public transport will be cut next year to encourage people to leave their cars at home.
-   B. A plan for 140 new or improved public transport services in 2027 has been announced alongside an average 15% rise in adult fares, which the minister defends and the opposition criticises.  <- answer
-   C. The NTA has cancelled several rural Local Link routes in order to pay for new Dublin city services.
-   D. Cork's new city bus network has been completed and will open to passengers in January.
-   explanation: The passage opens with plans "to introduce 140 new or enhanced bus, rail and Luas services throughout Ireland in 2027", then notes that "adult fares on State-subsidised services will increase by an average of 15% from January", with the minister defending the fare increase, while Farrelly criticised it and described the service improvements as piecemeal.
-Q2 [infer]: What can be inferred about adult fares after the January increase?
-   A. They will be higher than at any time in the past decade.
-   B. They will be higher than fares in most other European countries.
-   C. They will still be lower than they were three or four years ago.  <- answer
-   D. They will be the same as fares for children and young adults.
-   explanation: The minister said "fares had been reduced by 20% in the early 2020s; consequently, the rise would not even restore them to their level of three or four years ago" — so adult fares will remain below that earlier level.
-Q3 [purpose]: Why does the writer include Aidan Farrelly's comments in the final paragraph?
-   A. To present an opposing view that the fare rise could worsen congestion and harm climate goals.  <- answer
-   B. To explain how the NTA will measure punctuality and reliability.
-   C. To show that all political parties support the new transport plan.
-   D. To give further details about the routes planned for Cork and Galway.
-   explanation: Farrelly "contended that higher fares could push people back into private cars, thereby exacerbating congestion and undermining climate objectives", which balances the minister's defence of the increase.
+   A. Housing completions in Ireland have fallen sharply because of rising construction costs.
+   B. The Government has met its target of 60,000 new homes a year ahead of schedule.
+   C. Irish housing output is forecast to reach its highest level since 2008, but several indicators suggest the growth may not last.  <- answer
+   D. Ireland's planning system has been reformed so that homes are now completed twice as quickly.
+   explanation: The passage says output "would represent the highest annual output since 2008" but then that "a number of indicators suggest that this momentum may not be sustained."
+Q2 [infer]: What can be inferred about the Government's housing objective?
+   A. It will be reached easily because forecasts for 2027 exceed 60,000 homes.
+   B. Current output of about 40,000 homes a year falls well short of the rate needed to meet it.  <- answer
+   C. It has been replaced by a target set by the Central Bank.
+   D. It applies only to homes granted permission before 2021.
+   explanation: The objective of 300,000 homes by 2030 is "equivalent to roughly 60,000 per year", while forecasts are "roughly 40,000 for this year and between 41,000 and 44,000 for 2027."
+Q3 [purpose]: Why does the writer mention the 89,000 homes that have not yet been started?
+   A. To illustrate concerns about delays in the planning and building process.  <- answer
+   B. To show that the 2026 total has been overestimated by the CSO.
+   C. To prove that suppliers have raised their prices.
+   D. To explain why construction employment has reached a record level.
+   explanation: The figure follows "The planning system has also attracted considerable concern": these homes were "granted permission between 2021 and 2025" but "have not yet been started."
 
 
-# 2026-12-15-2  (Ireland national)
-date: 2026-12-15 | rank: 2 | topic: 經濟 | main level: B2
-file: articles/2026-12-15-2.json
+# 2026-12-30-2  (Ireland national)
+date: 2026-12-30 | rank: 2 | topic: 勞資 | main level: B2
+file: articles/2026-12-30-2.json
 
 ## title
-Data Centres Must Pay a Fair Share for the Power Grid, Minister Tells Regulator
+Planned Rise in Work Permit Salary Thresholds Will Not Start in January
 
 ## summaries
-- summaryEn: Ireland's energy minister says data centres must pay fair charges for the power grid so that family bills do not go up.
-- summaryZh: 能源部長要求監管機構確保資料中心公平負擔電網費用，避免家庭電費被推高。
-- summaryJa: エネルギー相は規制当局に対し、家庭の電気料金が上がらないよう、データセンターに送電網の公正な料金を負担させるよう求めた。
-- summaryKo: 에너지 장관은 가정의 전기요금이 오르지 않도록 데이터센터가 전력망 요금을 공정하게 내야 한다고 규제 기관에 말했다.
-- summaryEs: El ministro de Energía pidió al regulador que los centros de datos paguen cargos justos por la red eléctrica para que no suban las facturas de los hogares.
-- summaryHi: ऊर्जा मंत्री ने नियामक से कहा कि डेटा सेंटर बिजली ग्रिड के लिए उचित शुल्क दें, ताकि घरों के बिल न बढ़ें।
+- summaryEn: The minimum salary for work permits will not go up in January 2027.
+- summaryZh: 非歐洲經濟區工作許可的最低薪資門檻，明年1月不會如期調漲。
+- summaryJa: EEA域外の労働者の就労許可に必要な最低年収基準は、2027年1月には引き上げられない。
+- summaryKo: 비EEA 근로자 취업허가의 최저 연봉 기준이 2027년 1월에는 인상되지 않는다.
+- summaryEs: Los salarios mínimos exigidos para los permisos de trabajo de fuera del EEE no subirán en enero de 2027.
+- summaryHi: गैर-ईईए कामगारों के वर्क परमिट की न्यूनतम वेतन सीमा जनवरी 2027 में नहीं बढ़ेगी।
 
 ## sources
-- The Irish Times: https://www.irishtimes.com/politics/2026/12/14/data-centres-must-pay-fair-charges-for-use-of-electricity-grid-minister-tells-regulator/
+- YEN.com.gh: https://yen.com.gh/world/europe/318229-ireland-postpones-2027-salary-increase-foreign-workers-minister-explains-reason/
+- Citizens Information: https://www.citizensinformation.ie/en/moving-country/working-in-ireland/employment-permits/work-permits/
 
 ## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
 
 ## level A2
-A2 P1 S1: Ireland's Minister for Energy, Darragh O'Brien, wrote a letter in November.
-    zh: 愛爾蘭能源部長達拉・歐布萊恩在十一月寫了一封信。
-A2 P1 S2: He sent it to the head of the energy regulator, the CRU.
-    zh: 他把信寄給能源監管機構CRU的負責人。
-A2 P1 S3: He said data centres must pay fair charges for using the electricity grid.
-    zh: 他說，資料中心使用電網時必須支付公平的費用。
-A2 P1 S4: He also said families should not pay more because of these big users.
-    zh: 他也說，家庭不應該因為這些大用戶而多付錢。
-A2 P2 S1: Data centres are big buildings full of computers.
-    zh: 資料中心是裝滿電腦的大型建築。
-A2 P2 S2: They use a lot of power.
-    zh: 它們用很多電。
-A2 P2 S3: In 2025, they used about 23% of Ireland's metered electricity.
-    zh: 2025年，它們用掉了愛爾蘭約23%的計量用電。
-A2 P2 S4: Ten years before, it was only 5%.
-    zh: 十年前，這個比例只有5%。
-A2 P2 S5: Much of the new demand comes from artificial intelligence.
-    zh: 許多新增的用電需求來自人工智慧。
-A2 P3 S1: Electricity for homes in Ireland is some of the most expensive in Europe.
-    zh: 愛爾蘭家庭用電的價格是全歐洲最貴的之一。
-A2 P3 S2: A Government spokeswoman said families should not pay the bill for the grid.
-    zh: 一位政府女發言人說，家庭不應承擔資料中心造成的額外電網成本。
-A2 P4 S1: The CRU is now looking again at the grid charges.
-    zh: CRU現在正在重新檢視電網收費。
-A2 P4 S2: An expert says nobody has checked them in more than 20 years.
-    zh: 一位專家說，這些收費已經超過20年沒有人檢討過了。
-A2 P4 S3: The CRU says big users already pay more.
-    zh: CRU說，大用戶已經付得比較多。
-A2 P4 S4: Their charges went up by 175% from 2020 to 2025.
-    zh: 從2020年到2025年，他們的收費上漲了175%。
-A2 P4 S5: For homes, the rise was 31%.
-    zh: 家庭的漲幅則是31%。
-A2 P4 S6: Some politicians say a letter is not enough.
-    zh: 有些政治人物說，光寫一封信是不夠的。
+A2 P1 S1: People from outside the European Economic Area (EEA) usually need an employment permit to work in Ireland.
+    zh: 來自歐洲經濟區（EEA）以外的人通常需要就業許可才能在愛爾蘭工作。
+A2 P1 S2: Their job must pay a minimum salary.
+    zh: 他們的工作必須支付最低薪資。
+A2 P2 S1: This minimum was going to go up in January 2027.
+    zh: 這個最低標準原本要在2027年1月調高。
+A2 P2 S2: Now the Government says it will not go up in January.
+    zh: 現在政府說1月不會調高。
+A2 P3 S1: Minister Alan Dillon says officials are still checking the plan.
+    zh: 部長艾倫·迪倫說，官員們還在檢查這項計畫。
+A2 P3 S2: He says employers will get time to prepare before any change.
+    zh: 他說，任何改變之前，雇主都會有時間準備。
+A2 P4 S1: Since March 2026, a General Employment Permit job usually must pay at least €36,605 a year.
+    zh: 自2026年3月起，一般就業許可的工作年薪通常必須至少36,605歐元。
+A2 P4 S2: Before that, the minimum was €34,000.
+    zh: 在那之前，最低標準是34,000歐元。
+A2 P4 S3: A 2024 law says the minimum must follow average pay in Ireland.
+    zh: 一項2024年的法律規定，這個最低標準必須跟隨愛爾蘭的平均薪資。
+A2 P4 S4: This is important for many workers and their employers.
+    zh: 這對許多勞工和他們的雇主都很重要。
 
 ## level B1
-B1 P1 S1: Ireland's Minister for Energy, Darragh O'Brien, has told the energy regulator that data centres must pay fair charges for using the electricity grid.
-    zh: 愛爾蘭能源部長達拉・歐布萊恩告訴能源監管機構，資料中心使用電網時必須支付公平的費用。
-B1 P1 S2: In a letter in November to the chairman of the Commission for the Regulation of Utilities (CRU), he said families must be sure that these large users do not push up their bills.
-    zh: 他在十一月寫給公用事業監管委員會（CRU）主席的信中說，必須讓家庭確信這些大用戶不會推高他們的電費。
-B1 P2 S1: The minister said data centres play a vital role.
-    zh: 部長說，資料中心扮演著至關重要的角色。
-B1 P2 S2: But the charges should be fair to everyone and cover the full cost to the system, he said.
-    zh: 但他說，收費應該對每個人都公平，並且要涵蓋系統的全部成本。
-B1 P2 S3: His letter is part of a CRU review of network tariffs, the money users pay to run, repair and improve the grid.
-    zh: 他的信是CRU檢討電網收費的一部分，這些收費是用戶為營運、維修和改善電網所支付的錢。
-B1 P2 S4: Paul Deane of University College Cork said these charges had not been reviewed in more than 20 years.
-    zh: 科克大學的保羅・迪恩說，這些收費已經超過20年沒有檢討過。
-B1 P3 S1: In 2025, data centres used about 23% of Ireland's metered electricity, up from 5% ten years earlier.
-    zh: 2025年，資料中心用掉愛爾蘭約23%的計量用電，十年前只有5%。
-B1 P3 S2: Much of the new demand is linked to artificial intelligence.
-    zh: 許多新增的需求和人工智慧有關。
-B1 P3 S3: Irish homes also pay some of the highest electricity prices in Europe.
-    zh: 愛爾蘭家庭支付的電價也是歐洲最高之一。
-B1 P3 S4: A Government spokeswoman said growth cannot come at the cost of ordinary families.
-    zh: 一位政府女發言人說，經濟成長不能以犧牲一般家庭為代價。
-B1 P4 S1: The CRU said it wants to share network costs fairly and openly.
-    zh: CRU說，它希望公平、公開地分攤電網成本。
-B1 P4 S2: It said large users already pay more: their network charges rose by 175% between 2020 and 2025, compared with 31% for homes.
-    zh: 它說大用戶已經付得比較多：他們的電網費用在2020年到2025年間上漲了175%，而家庭只上漲了31%。
-B1 P5 S1: Sinn Féin MEP Lynn Boylan said the minister was just passing the problem to someone else.
-    zh: 新芬黨歐洲議會議員琳恩・博伊蘭說，部長只是把問題推給別人。
-B1 P5 S2: Deane said data centre owners will probably say they already pay their fair share, but a family with high bills will see it differently.
-    zh: 迪恩說，資料中心業者可能會說他們已經付了應付的份額，但電費高昂的家庭會有不同的看法。
+B1 P1 S1: Workers from outside the European Economic Area usually need an employment permit to work in Ireland.
+    zh: 來自歐洲經濟區以外的勞工通常需要就業許可才能在愛爾蘭工作。
+B1 P1 S2: To get or renew a permit, their job must pay at least a minimum yearly salary, known as the MAR.
+    zh: 要取得或續簽許可，他們的工作必須至少支付一個最低年薪，稱為MAR。
+B1 P2 S1: These minimum salaries were due to rise again in January 2027.
+    zh: 這些最低薪資原定在2027年1月再次調漲。
+B1 P2 S2: However, the Government has confirmed that the increase will not happen in January.
+    zh: 不過，政府已證實1月不會調漲。
+B1 P3 S1: Alan Dillon, a Minister of State at the Department of Enterprise, said in a reply to a question in the Dáil that his officials are still finishing a review of the planned increases.
+    zh: 企業部國務部長艾倫·迪倫在答覆國會質詢時表示，他的官員仍在完成對調漲計畫的檢討。
+B1 P3 S2: He said more details will be published when the review is complete.
+    zh: 他說，檢討完成後會公布更多細節。
+B1 P4 S1: He also said any change will come with enough time for employers to prepare, as happened with the 2026 increases.
+    zh: 他也說，任何改變都會給雇主足夠的準備時間，就像2026年調漲時一樣。
+B1 P5 S1: Since 1 March 2026, a General Employment Permit job must pay at least €36,605 a year, up from €34,000.
+    zh: 自2026年3月1日起，一般就業許可的工作年薪必須至少36,605歐元，原本是34,000歐元。
+B1 P5 S2: A 2024 law links these amounts to average weekly earnings measured by the Central Statistics Office.
+    zh: 一項2024年的法律把這些金額與中央統計局測得的平均週薪掛鉤。
 
 ## level B2
-B2 P1 S1: Data centres and other large energy users must pay fair charges for using the electricity grid, Minister for Energy Darragh O'Brien has told Ireland's energy regulator.
-    zh: 能源部長達拉・歐布萊恩告訴愛爾蘭能源監管機構，資料中心和其他大型能源用戶使用電網時必須支付公平的費用。
-B2 P1 S2: In a letter sent in November to the chairman of the Commission for the Regulation of Utilities (CRU), he said households must be assured that network costs linked to these users are not driving up their bills.
-    zh: 他在十一月寄給公用事業監管委員會（CRU）主席的信中說，必須向家庭保證，與這些用戶相關的電網成本不會推高他們的電費。
-B2 P2 S1: While recognising the vital role of data centres, O'Brien said tariffs should be fair to all users and cover the full cost to the system.
-    zh: 歐布萊恩在肯定資料中心重要角色的同時表示，電網收費應該對所有用戶公平，並涵蓋系統的全部成本。
-B2 P2 S2: The letter is part of the CRU's review of network tariffs, which pay for running, maintaining and upgrading the grid.
-    zh: 這封信是CRU電網收費檢討的一部分，這些收費用於電網的營運、維護和升級。
-B2 P2 S3: According to Paul Deane of University College Cork, these charges had not been reviewed in over 20 years.
-    zh: 根據科克大學保羅・迪恩的說法，這些收費已超過20年未曾檢討。
-B2 P3 S1: Data centres consumed about 23% of Ireland's metered electricity in 2025, compared with 5% a decade earlier, with much of the new demand linked to artificial intelligence.
-    zh: 2025年，資料中心消耗了愛爾蘭約23%的計量用電，十年前則是5%，其中許多新增需求與人工智慧有關。
-B2 P3 S2: Meanwhile, Irish households face some of the highest electricity prices in Europe.
-    zh: 與此同時，愛爾蘭家庭面對的電價是歐洲最高之一。
-B2 P3 S3: A Government spokeswoman said households should not be left footing the bill.
-    zh: 一位政府女發言人說，不應讓家庭來買單。
-B2 P4 S1: The CRU said it was committed to sharing costs fairly and transparently.
-    zh: CRU表示，它致力於公平且透明地分攤成本。
-B2 P4 S2: It noted that network charges for large users rose by 175% between 2020 and 2025, against 31% for households.
-    zh: 它指出，大型用戶的電網費用在2020年至2025年間上漲了175%，而家庭則是31%。
-B2 P5 S1: Sinn Féin MEP Lynn Boylan described the letter as buck-passing.
-    zh: 新芬黨歐洲議會議員琳恩・博伊蘭形容這封信是在推卸責任。
-B2 P5 S2: Deane said data centre owners would likely argue they already pay their fair share, while householders facing high bills would see it differently.
-    zh: 迪恩說，資料中心業者可能會主張他們已經付了應付的份額，而面對高額電費的家庭則會有不同的看法。
+B2 P1 S1: Most workers from outside the European Economic Area (EEA) need an employment permit to work in Ireland, and their job must pay at least a set annual salary, known as the minimum annual remuneration (MAR), before a permit can be granted or renewed.
+    zh: 大多數來自歐洲經濟區（EEA）以外的勞工需要就業許可才能在愛爾蘭工作，而且工作必須至少支付一個固定年薪，即「最低年度報酬」（MAR），許可才能核發或續簽。
+B2 P2 S1: The next increase in these thresholds was scheduled for January 2027, but the Government has confirmed it will not go ahead on that date.
+    zh: 這些門檻的下一次調漲原定於2027年1月，但政府已證實不會在那天實施。
+B2 P3 S1: In a parliamentary reply, Alan Dillon, Minister of State at the Department of Enterprise, Tourism and Employment, said officials were still finalising a review of the planned increases.
+    zh: 企業、觀光暨就業部國務部長艾倫·迪倫在國會書面答覆中表示，官員仍在敲定對調漲計畫的檢討。
+B2 P3 S2: Further details will be released once the process is complete, he said.
+    zh: 他說，流程完成後將公布更多細節。
+B2 P4 S1: Mr Dillon added that any changes would be introduced with sufficient notice to allow sectors to prepare, following the approach taken in 2026.
+    zh: 迪倫補充，任何改變都會提前充分告知，讓各產業有時間準備，比照2026年的做法。
+B2 P5 S1: Since 1 March 2026, the standard threshold for a General Employment Permit has been €36,605, up from €34,000.
+    zh: 自2026年3月1日起，一般就業許可的標準門檻為36,605歐元，原本是34,000歐元。
+B2 P5 S2: Under the Employment Permits Act 2024, the thresholds are linked to average weekly earnings data from the Central Statistics Office.
+    zh: 根據《2024年就業許可法》，這些門檻與中央統計局的平均週薪數據掛鉤。
 
 ## level C1
-C1 P1 S1: Ireland's Minister for Energy, Darragh O'Brien, has urged the energy regulator to ensure that data centres and other heavy energy consumers pay equitable charges for their use of the electricity grid.
-    zh: 愛爾蘭能源部長達拉・歐布萊恩敦促能源監管機構，確保資料中心和其他耗能大戶為使用電網支付公允的費用。
-C1 P1 S2: Writing in November to the chairman of the Commission for the Regulation of Utilities (CRU), he insisted that households must be reassured their bills are not being inflated by network costs attributable to such users.
-    zh: 他在十一月致函公用事業監管委員會（CRU）主席，堅稱必須讓家庭放心，他們的帳單不會因這類用戶造成的電網成本而被墊高。
-C1 P2 S1: While acknowledging the vital role data centres play, the minister stated that tariffs ought to be fair to all and reflect the full cost to the system.
-    zh: 部長雖然承認資料中心的關鍵作用，但表示收費理應對所有人公平，並反映系統的全部成本。
-C1 P2 S2: His intervention feeds into the CRU's review of network tariffs, which fund the upkeep and upgrading of the grid and which, according to Paul Deane of University College Cork, had gone unexamined for more than two decades.
-    zh: 他的表態將納入CRU對電網收費的檢討；這些收費用於電網的維護與升級，而根據科克大學保羅・迪恩的說法，它們已經二十多年未經審視。
-C1 P3 S1: Data centres accounted for roughly 23% of metered electricity in 2025, up from 5% a decade earlier, with much of the surge linked to artificial intelligence, while Irish households endure some of the steepest power prices in Europe.
-    zh: 2025年，資料中心約占計量用電的23%，十年前僅為5%，這波用電增幅很大一部分與人工智慧有關，而愛爾蘭家庭則承受著歐洲數一數二高昂的電價。
-C1 P3 S2: A Government spokeswoman said growth must not come at the expense of ordinary households.
-    zh: 一位政府女發言人說，經濟成長絕不能以犧牲一般家庭為代價。
-C1 P4 S1: The CRU said it was committed to apportioning costs fairly and transparently, noting that network charges for large users had soared by 175% between 2020 and 2025, compared with 31% for households.
-    zh: CRU表示，它致力於公平且透明地分攤成本，並指出大型用戶的電網費用在2020年至2025年間飆升了175%，家庭則為31%。
-C1 P5 S1: Sinn Féin MEP Lynn Boylan dismissed the letter as buck-passing.
-    zh: 新芬黨歐洲議會議員琳恩・博伊蘭斥這封信是在推卸責任。
-C1 P5 S2: Deane remarked that data centre operators would likely contend they already pay their fair share, though householders grappling with high bills would beg to differ.
-    zh: 迪恩表示，資料中心業者很可能會辯稱他們已經付了應付的份額，但為高額帳單所苦的家庭恐怕不以為然。
+C1 P1 S1: Most non-EEA nationals require an employment permit to work in Ireland, and the role must command a prescribed minimum salary, termed the minimum annual remuneration (MAR), before a permit can be issued or renewed.
+    zh: 大多數非歐洲經濟區國民需要就業許可才能在愛爾蘭工作，且該職位必須達到規定的最低薪資，即「最低年度報酬」（MAR），許可才能核發或續簽。
+C1 P2 S1: The next scheduled uplift in these thresholds, earmarked for January 2027, has been deferred, the Government has confirmed.
+    zh: 政府證實，原本預定在2027年1月實施的下一次門檻上調已經延後。
+C1 P3 S1: Responding to a parliamentary question, Alan Dillon, Minister of State at the Department of Enterprise, Tourism and Employment, said his officials were in the process of finalising a review of the proposed increases, and that the outcome would be disclosed once it had concluded.
+    zh: 企業、觀光暨就業部國務部長艾倫·迪倫回覆國會質詢時表示，他的官員正在敲定對擬議調漲的檢討，並將在檢討結束後公布結果。
+C1 P4 S1: He stressed that any adjustments would be introduced with an adequate lead-in period, enabling affected sectors to make preparations, mirroring the approach adopted for the 2026 increases.
+    zh: 他強調，任何調整都會設有充分的準備期才實施，讓受影響的產業做好準備，比照2026年調漲時採取的做法。
+C1 P5 S1: Since 1 March 2026, the General Employment Permit threshold has stood at €36,605, up from €34,000.
+    zh: 自2026年3月1日起，一般就業許可的門檻為36,605歐元，原本是34,000歐元。
+C1 P5 S2: The Employment Permits Act 2024 ties the thresholds to average weekly earnings as measured by the Central Statistics Office.
+    zh: 《2024年就業許可法》把門檻與中央統計局所測量的平均週薪連結。
 
 ## level IELTS
-IELTS P1 S1: Energy Minister Darragh O'Brien has informed Ireland's energy regulator that data centres and other substantial energy consumers must pay fair charges for their use of the electricity grid.
-    zh: 能源部長達拉・歐布萊恩已告知愛爾蘭能源監管機構，資料中心和其他大量用電的用戶必須為使用電網支付公平的費用。
-IELTS P1 S2: In correspondence in November to the chairman of the Commission for the Regulation of Utilities (CRU), he maintained that households must be assured their bills are not being increased by network costs associated with such users.
-    zh: 他在十一月致公用事業監管委員會（CRU）主席的信函中堅稱，必須向家庭保證，他們的帳單不會因與這類用戶相關的電網成本而增加。
-IELTS P2 S1: Although he acknowledged the vital role of data centres, the minister stated that tariffs should be equitable and reflect the full cost to the system.
-    zh: 儘管部長承認資料中心的重要角色，他表示收費應該公平，並反映系統的全部成本。
-IELTS P2 S2: The letter constitutes part of the CRU's review of network tariffs, which finance the operation, maintenance and enhancement of the grid and which, according to Paul Deane of University College Cork, had not been reviewed for over two decades.
-    zh: 這封信構成CRU電網收費檢討的一部分，這些收費用於電網的營運、維護和提升；根據科克大學保羅・迪恩的說法，它們已超過二十年未經檢討。
-IELTS P3 S1: Data centres consumed approximately 23% of Ireland's metered electricity in 2025, compared with merely 5% a decade earlier, with much of this additional demand linked to artificial intelligence.
-    zh: 2025年，資料中心消耗了愛爾蘭約23%的計量用電，十年前僅有5%，而這些新增需求有很大一部分與人工智慧有關。
-IELTS P3 S2: Irish households, moreover, pay some of the highest electricity prices in Europe.
-    zh: 此外，愛爾蘭家庭支付的電價是歐洲最高之一。
-IELTS P3 S3: A Government spokeswoman emphasised that economic development must go hand in hand with affordable energy.
-    zh: 一位政府女發言人強調，經濟發展必須與可負擔的能源齊頭並進。
-IELTS P4 S1: The CRU stated that it was committed to distributing network costs fairly and transparently, while emphasising that large users already contribute more: their network charges increased by 175% between 2020 and 2025, in contrast to 31% for households.
-    zh: CRU表示，它致力於公平且透明地分配電網成本，同時強調大型用戶已經負擔得更多：他們的電網費用在2020年至2025年間增加了175%，而家庭則是31%。
-IELTS P5 S1: Sinn Féin MEP Lynn Boylan characterised the letter as buck-passing.
-    zh: 新芬黨歐洲議會議員琳恩・博伊蘭將這封信形容為推卸責任。
-IELTS P5 S2: Deane observed that data centre owners would probably argue they already pay their fair share, whereas householders facing high bills would perceive the situation differently.
-    zh: 迪恩指出，資料中心業者很可能會主張他們已經付了應付的份額，而面對高額帳單的家庭則會對情況有不同的看法。
+IELTS P1 S1: The majority of workers from outside the European Economic Area are required to obtain an employment permit in order to work in Ireland, and their position must offer a specified minimum salary, referred to as the minimum annual remuneration (MAR), before a permit can be granted or renewed.
+    zh: 大多數來自歐洲經濟區以外的勞工必須取得就業許可才能在愛爾蘭工作，而且其職位必須提供規定的最低薪資，即「最低年度報酬」（MAR），許可才能核發或續簽。
+IELTS P2 S1: The subsequent increase in these thresholds, which had been scheduled for January 2027, has been postponed, according to the Government.
+    zh: 據政府表示，原定於2027年1月實施的下一次門檻調漲已經延後。
+IELTS P3 S1: In response to a parliamentary question, Alan Dillon, Minister of State at the Department of Enterprise, Tourism and Employment, stated that officials were currently finalising a review of the proposed increases.
+    zh: 企業、觀光暨就業部國務部長艾倫·迪倫在回覆國會質詢時表示，官員目前正在敲定對擬議調漲的檢討。
+IELTS P3 S2: Consequently, further information will only be made available once this process has been completed.
+    zh: 因此，要等這個流程完成後才會公布進一步資訊。
+IELTS P4 S1: He emphasised that any changes would be implemented with a sufficient lead-in period, thereby enabling employers to prepare, in line with the approach adopted in 2026.
+    zh: 他強調，任何改變都會在充分的準備期後才實施，從而讓雇主得以準備，與2026年採取的做法一致。
+IELTS P5 S1: Since 1 March 2026, the threshold for a General Employment Permit has been €36,605, compared with €34,000 previously.
+    zh: 自2026年3月1日起，一般就業許可的門檻為36,605歐元，先前為34,000歐元。
+IELTS P5 S2: Under the Employment Permits Act 2024, these thresholds are linked to average weekly earnings data published by the Central Statistics Office.
+    zh: 根據《2024年就業許可法》，這些門檻與中央統計局公布的平均週薪數據掛鉤。
 
-## reading questions (file reason/2026-12-15.json)
+## reading questions (file reason/2026-12-30.json)
+Q1 [main]: What is the main point of the passage?
+   A. The salary threshold for a General Employment Permit will fall in January 2027.
+   B. Workers from the European Economic Area now need an employment permit to work in Ireland.
+   C. The Employment Permits Act 2024 has been withdrawn by the Government.
+   D. An increase in minimum salary thresholds for work permits, planned for January 2027, has been postponed while a review is finalised.  <- answer
+   explanation: "The subsequent increase in these thresholds, which had been scheduled for January 2027, has been postponed," and officials "were currently finalising a review of the proposed increases."
+Q2 [infer]: What can be inferred about how employers will be affected when the new thresholds are eventually introduced?
+   A. They will have to pay the new rates from 1 January 2027 regardless of the review.
+   B. They will be given advance notice before the new thresholds apply.  <- answer
+   C. They will no longer need to apply for permits for non-EEA workers.
+   D. They will set the thresholds themselves based on their own wage data.
+   explanation: The Minister said "any changes would be implemented with a sufficient lead-in period, thereby enabling employers to prepare, in line with the approach adopted in 2026."
+Q3 [tone]: How would you describe the tone of the passage?
+   A. Informative and neutral.  <- answer
+   B. Angry and accusatory.
+   C. Enthusiastic and celebratory.
+   D. Humorous and ironic.
+   explanation: The passage reports facts and official statements, e.g. "Since 1 March 2026, the threshold for a General Employment Permit has been €36,605", without expressing an opinion.
+
+
+# 2026-12-30-3  (Ireland national)
+date: 2026-12-30 | rank: 3 | topic: 環境 | main level: B2
+file: articles/2026-12-30-3.json
+
+## title
+Applications for Home Energy Upgrade Grants More Than Double in 2026
+
+## summaries
+- summaryEn: More than twice as many applications for home energy upgrade grants were made in 2026 as in 2025.
+- summaryZh: 2026年住宅節能改造補助申請量超過15.6萬件，比去年翻倍。
+- summaryJa: 2026年の住宅省エネ改修補助金の申請は15万6千件を超え、前年の2倍以上になった。
+- summaryKo: 2026년 주택 에너지 개조 보조금 신청이 15만 6천 건을 넘어 전년의 두 배 이상으로 늘었다.
+- summaryEs: Las solicitudes de ayudas para mejorar la eficiencia energética de las viviendas superaron las 156.000 en 2026, más del doble que en 2025.
+- summaryHi: 2026 में घरों के ऊर्जा सुधार अनुदान के आवेदन दोगुने से ज़्यादा होकर 1,56,000 से ऊपर पहुँच गए।
+
+## sources
+- The Irish Times: https://www.irishtimes.com/ireland/housing-planning/2026/12/29/applications-for-home-retrofitting-and-energy-efficiency-grants-more-than-double-in-2026/
+
+## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
+
+## level A2
+A2 P1 S1: Many more people in Ireland asked for money to upgrade their homes this year.
+    zh: 今年愛爾蘭有更多人申請經費來改善自己的住家。
+A2 P1 S2: There were over 156,000 applications by mid-December.
+    zh: 到12月中旬已有超過15萬6千件申請。
+A2 P1 S3: In all of 2025, there were 65,000.
+    zh: 2025年全年有6萬5千件。
+A2 P2 S1: The grants help pay for insulation, solar panels, heat pumps and new windows.
+    zh: 這些補助協助支付隔熱、太陽能板、熱泵和新窗戶的費用。
+A2 P2 S2: They can make homes warmer and cheaper to heat.
+    zh: 它們能讓住家更溫暖、暖氣費更便宜。
+A2 P2 S3: The Sustainable Energy Authority of Ireland, or SEAI, runs the grants.
+    zh: 愛爾蘭永續能源局（SEAI）負責管理這些補助。
+A2 P3 S1: Prices for heating oil, gas and electricity went up this year.
+    zh: 今年暖氣燃油、瓦斯和電費都漲了。
+A2 P3 S2: This is one reason why more people applied.
+    zh: 這是更多人申請的原因之一。
+A2 P4 S1: About 79,800 homes were upgraded in 2026.
+    zh: 2026年約有79,800戶住宅完成升級。
+A2 P4 S2: Almost 40,000 homes got solar panels.
+    zh: 將近4萬戶裝了太陽能板。
+A2 P4 S3: People on low incomes can get the full cost paid.
+    zh: 低收入者可以獲得全額補助。
+A2 P4 S4: Climate Minister Darragh O'Brien says the plan is working.
+    zh: 氣候部長達拉·奧布萊恩說這項計畫很有成效。
+
+## level B1
+B1 P1 S1: The number of applications for home energy upgrade grants more than doubled in 2026.
+    zh: 2026年住宅節能升級補助的申請件數增加了一倍多。
+B1 P1 S2: By mid-December, there were more than 156,000 applications, compared with 65,000 in the whole of 2025.
+    zh: 到12月中旬已有超過15萬6千件申請，而2025年全年只有6萬5千件。
+B1 P2 S1: The grants help homeowners pay for insulation, solar panels, heat pumps and new windows and doors.
+    zh: 這些補助協助屋主支付隔熱、太陽能板、熱泵以及新門窗的費用。
+B1 P2 S2: The Sustainable Energy Authority of Ireland (SEAI) runs the schemes.
+    zh: 愛爾蘭永續能源局（SEAI）負責執行這些方案。
+B1 P2 S3: Its chief executive, William Walsh, said it is easy to check if you can get a grant and easy to apply.
+    zh: 該局執行長威廉·沃爾什說，要查詢自己是否符合資格很容易，申請也很容易。
+B1 P3 S1: The rise in applications came as the price of home heating oil, gas and electricity went up.
+    zh: 申請增加的同時，家用暖氣燃油、瓦斯和電力的價格都在上漲。
+B1 P4 S1: By mid-December, about 79,800 homes had been upgraded, 9% more than the target.
+    zh: 到12月中旬，約有79,800戶完成升級，比目標多9%。
+B1 P4 S2: Solar panels were put on 39,703 homes, and 5,653 heat pumps were installed.
+    zh: 有39,703戶裝了太陽能板，並安裝了5,653台熱泵。
+B1 P4 S3: The Warmer Homes Scheme, which pays the full cost for people on low incomes, completed 11,610 homes.
+    zh: 為低收入者支付全額費用的「溫暖家園計畫」完成了11,610戶。
+B1 P4 S4: In total, 42,279 homes reached a B energy rating, far more than the target of 26,378.
+    zh: 總計有42,279戶達到B級能源評等，遠超過26,378戶的目標。
+B1 P5 S1: It is not yet clear if approvals will also double.
+    zh: 目前還不清楚核准件數是否也會倍增。
+B1 P5 S2: The Department says more money will be added to next year's budget, including money from the European Union.
+    zh: 該部表示明年的預算會再增加經費，包括來自歐盟的資金。
+
+## level B2
+B2 P1 S1: Applications for home retrofitting and energy efficiency grants more than doubled in 2026, with over 156,000 received by mid-December compared with 65,000 for the whole of 2025.
+    zh: 2026年住宅節能改造與能源效率補助的申請量增加一倍多，到12月中旬已收到超過15萬6千件，而2025年全年為6萬5千件。
+B2 P2 S1: The grants, run by the Sustainable Energy Authority of Ireland (SEAI), cover insulation, solar panels, heat pumps and replacement windows and doors.
+    zh: 這些由愛爾蘭永續能源局（SEAI）執行的補助涵蓋隔熱、太陽能板、熱泵以及更換門窗。
+B2 P2 S2: SEAI chief executive William Walsh said checking eligibility and applying were both easy.
+    zh: SEAI執行長威廉·沃爾什說，查詢資格和申請都很容易。
+B2 P3 S1: The surge came as prices for home heating oil, gas and electricity were rising.
+    zh: 申請激增之際，家用暖氣燃油、瓦斯和電力的價格正在上漲。
+B2 P4 S1: Some 79,800 upgrades were completed by mid-December, 9% above target, including 39,703 solar panel installations and 5,653 heat pumps.
+    zh: 到12月中旬已完成79,800件升級，比目標高出9%，其中包括39,703件太陽能板安裝和5,653台熱泵。
+B2 P4 S2: The Warmer Homes Scheme, which covers the full cost for low-income households, upgraded 11,610 homes, while 42,279 homes reached a B energy rating, well above the target of 26,378.
+    zh: 為低收入家庭負擔全額費用的「溫暖家園計畫」升級了11,610戶，另有42,279戶達到B級能源評等，遠高於26,378戶的目標。
+B2 P4 S3: Climate Minister Darragh O'Brien said the National Retrofit Plan was working.
+    zh: 氣候部長達拉·奧布萊恩說，「國家節能改造計畫」很有成效。
+B2 P5 S1: It remains unclear whether approvals will also double, but the Department played down fears that demand could outstrip the budget, saying the 2027 allocation would be substantially topped up, including with European Regional Development Fund money.
+    zh: 核准件數是否也會倍增仍不明朗，但該部淡化了需求可能超出預算的擔憂，表示2027年的撥款將大幅追加，包括來自歐洲區域發展基金的資金。
+
+## level C1
+C1 P1 S1: Demand for home retrofitting and energy efficiency grants more than doubled in 2026, with in excess of 156,000 applications lodged by mid-December, compared with 65,000 throughout 2025.
+    zh: 2026年住宅節能改造與能源效率補助的需求增加一倍多，到12月中旬已提交超過15萬6千件申請，而2025年全年為6萬5千件。
+C1 P2 S1: The schemes, administered by the Sustainable Energy Authority of Ireland (SEAI), subsidise insulation, solar panels, heat pumps and replacement windows and doors, and SEAI chief executive William Walsh maintains that eligibility is easy to check.
+    zh: 這些由愛爾蘭永續能源局（SEAI）管理的方案補貼隔熱、太陽能板、熱泵以及更換門窗，SEAI執行長威廉·沃爾什也堅稱要查詢資格很容易。
+C1 P3 S1: The surge came against a backdrop of soaring prices for home heating oil, gas and electricity.
+    zh: 申請激增的背景是家用暖氣燃油、瓦斯和電力價格飆升。
+C1 P4 S1: Some 79,800 upgrades had been carried out by mid-December, exceeding the target by 9%, among them 39,703 solar panel installations and 5,653 heat pumps, a figure officials concede is still modest, while 42,279 homes attained a B energy rating, comfortably surpassing the target of 26,378.
+    zh: 到12月中旬已完成約79,800件升級，超出目標9%，其中包括39,703件太陽能板安裝和5,653台熱泵——官員承認後者的數字仍然不多；另有42,279戶達到B級能源評等，輕鬆超越26,378戶的目標。
+C1 P4 S2: The Warmer Homes Scheme, which bears the full cost for low-income households, completed 11,610 homes, and Climate Minister Darragh O'Brien hailed the National Retrofit Plan as a success.
+    zh: 為低收入家庭承擔全額費用的「溫暖家園計畫」完成了11,610戶，氣候部長達拉·奧布萊恩稱讚「國家節能改造計畫」是一大成功。
+C1 P5 S1: Whether approvals will keep pace remains to be seen, but the Department downplayed concerns that demand might outstrip funding, insisting that the 2027 allocation would be substantially supplemented.
+    zh: 核准件數能否跟上仍有待觀察，但該部淡化了需求可能超過經費的疑慮，堅稱2027年的撥款將獲得大幅增補。
+
+## level IELTS
+IELTS P1 S1: The number of applications for home retrofitting and energy efficiency grants more than doubled in 2026, with over 156,000 submitted by mid-December, compared with 65,000 for the entirety of 2025.
+    zh: 2026年住宅節能改造與能源效率補助的申請數量增加一倍多，到12月中旬已提交超過15萬6千件，而2025年全年為6萬5千件。
+IELTS P2 S1: These schemes, which are administered by the Sustainable Energy Authority of Ireland (SEAI), provide financial support for insulation, solar panels, heat pumps and replacement windows and doors.
+    zh: 這些方案由愛爾蘭永續能源局（SEAI）管理，為隔熱、太陽能板、熱泵以及更換門窗提供財務支援。
+IELTS P2 S2: According to William Walsh, the chief executive of the SEAI, eligibility is easy to check and the application process is straightforward.
+    zh: 據SEAI執行長威廉·沃爾什表示，資格很容易查詢，申請流程也很簡單。
+IELTS P3 S1: This substantial increase occurred in the context of rising prices for home heating oil, gas and electricity.
+    zh: 這一大幅增長發生在家用暖氣燃油、瓦斯和電力價格上漲的背景下。
+IELTS P4 S1: By mid-December, approximately 79,800 upgrades had been completed, 9% above the target, including 39,703 solar panel installations and 5,653 heat pumps, while 42,279 homes achieved a B energy rating, considerably exceeding the target of 26,378.
+    zh: 到12月中旬，約完成79,800件升級，比目標高9%，其中包括39,703件太陽能板安裝和5,653台熱泵，另有42,279戶達到B級能源評等，大幅超越26,378戶的目標。
+IELTS P4 S2: Furthermore, the Warmer Homes Scheme, which covers the entire cost for low-income households, upgraded 11,610 homes, and Climate Minister Darragh O'Brien stated that the National Retrofit Plan was proving effective.
+    zh: 此外，負擔低收入家庭全部費用的「溫暖家園計畫」升級了11,610戶，氣候部長達拉·奧布萊恩表示「國家節能改造計畫」正展現成效。
+IELTS P5 S1: Nevertheless, it is uncertain whether the number of approvals will increase to a similar extent, although the Department has dismissed concerns that demand may exceed the available budget, stating that the 2027 allocation will be substantially supplemented.
+    zh: 然而，核准件數是否會有相同幅度的增加尚不確定，不過該部已駁斥需求可能超過可用預算的疑慮，表示2027年的撥款將大幅增補。
+
+## reading questions (file reason/2026-12-30.json)
 Q1 [main]: What is the main idea of the passage?
-   A. Data centres have agreed to pay higher network charges so that household bills can fall.
-   B. The CRU has decided to stop new data centres from connecting to the grid.
-   C. Irish households now use more electricity than data centres for the first time in a decade.
-   D. The Energy Minister has told the regulator that data centres and other large users must pay fair grid charges so households are not burdened, as part of a review of network tariffs.  <- answer
-   explanation: O'Brien "informed Ireland's energy regulator that data centres and other substantial energy consumers must pay fair charges", and "The letter constitutes part of the CRU's review of network tariffs".
-Q2 [infer]: What does the CRU's statement about network charges suggest?
-   A. The regulator believes large users have already been asked to pay considerably more in recent years.  <- answer
-   B. The regulator agrees that households have been subsidising data centres.
-   C. The regulator plans to reduce charges for large users after the review.
-   D. The regulator was unaware of the growth in data centre demand.
-   explanation: The CRU emphasised "that large users already contribute more: their network charges increased by 175% between 2020 and 2025, in contrast to 31% for households", implying it sees their burden as having risen substantially already.
-Q3 [tone]: How would you describe Lynn Boylan's attitude to the minister's letter?
-   A. Grateful and supportive
-   B. Neutral and uninterested
-   C. Dismissive and critical  <- answer
-   D. Confused and uncertain
-   explanation: Boylan "characterised the letter as buck-passing" — that is, she criticises the minister for shifting responsibility to the regulator.
+   A. The SEAI has closed its grant schemes because demand exceeded the budget.
+   B. Heat pumps have become the most popular home upgrade in Ireland.
+   C. Applications for home energy upgrade grants more than doubled in 2026, and key upgrade targets were exceeded.  <- answer
+   D. Energy prices in Ireland fell during 2026 thanks to the National Retrofit Plan.
+   explanation: Applications "more than doubled in 2026, with over 156,000 submitted", and upgrades were "9% above the target", with B ratings "considerably exceeding the target."
+Q2 [infer]: What can be inferred about the reason for the rise in applications?
+   A. Higher household energy costs probably encouraged more people to upgrade their homes.  <- answer
+   B. The SEAI made the application process more complicated in 2026.
+   C. The grants were only available to low-income households.
+   D. Solar panels became free for all households in 2026.
+   explanation: The writer notes that "This substantial increase occurred in the context of rising prices for home heating oil, gas and electricity."
+Q3 [purpose]: Why does the writer mention the Department's response in the final paragraph?
+   A. To announce that the Warmer Homes Scheme will end in 2027.
+   B. To show that approvals have already doubled at the same rate as applications.
+   C. To criticise the SEAI's chief executive for poor planning.
+   D. To address doubts about whether funding will keep up with demand.  <- answer
+   explanation: After noting "it is uncertain whether the number of approvals will increase", the writer reports that the Department "dismissed concerns that demand may exceed the available budget."
 
 
-# 2026-12-15-3  (Ireland national)
-date: 2026-12-15 | rank: 3 | topic: 住房 | main level: B2
-file: articles/2026-12-15-3.json
+# 2026-12-30-4  (Ireland national)
+date: 2026-12-30 | rank: 4 | topic: 經濟 | main level: B2
+file: articles/2026-12-30-4.json
 
 ## title
-Councils Get an Extra €60m to Buy Land for New Homes
+EU Ban on Products Linked to Deforestation Starts to Apply
 
 ## summaries
-- summaryEn: Ireland is giving councils €60 million more to buy land for new homes.
-- summaryZh: 愛爾蘭追加六千萬歐元，協助各地議會購地興建住宅。
-- summaryJa: アイルランド政府は、住宅用地を購入できるよう、地方自治体に6000万ユーロを追加で交付する。
-- summaryKo: 아일랜드 정부가 주택 부지 매입을 위해 지방의회에 6천만 유로를 추가로 지원한다.
-- summaryEs: Irlanda da 60 millones de euros más a los ayuntamientos para comprar terrenos para viviendas.
-- summaryHi: आयरलैंड काउंसिलों को नए घरों के लिए ज़मीन खरीदने हेतु 6 करोड़ यूरो और दे रहा है।
+- summaryEn: A new EU law bans selling some products from land where forests were cut down.
+- summaryZh: 歐盟零毀林法規12月30日起對大中型企業適用，禁售來自毀林土地的牛肉、咖啡等產品。
+- summaryJa: 森林破壊された土地由来の牛肉やコーヒーなどの販売を禁じるEUの規則が12月30日に適用開始となった。
+- summaryKo: 삼림이 파괴된 땅에서 나온 쇠고기·커피 등의 판매를 금지하는 EU 규정이 12월 30일부터 적용되기 시작했다.
+- summaryEs: Empieza a aplicarse la ley de la UE que prohíbe vender carne, café y otros productos procedentes de tierras deforestadas.
+- summaryHi: EU का वन-कटाई विरोधी कानून 30 दिसंबर से लागू हुआ; काटे गए जंगलों की ज़मीन से आए बीफ़, कॉफ़ी जैसे उत्पाद नहीं बिकेंगे।
 
 ## sources
-- The Irish Times: https://www.irishtimes.com/ireland/housing-planning/2026/12/14/additional-60m-to-be-allocated-for-state-backed-land-purchases-for-housing-sites/
-- RTÉ News: https://www.rte.ie/news/ireland/2026/1214/1602790-housing-fund/
+- RTÉ News: https://www.rte.ie/news/europe/2026/1230/1604292-eu-deforestation-world/
+- Irish Examiner: https://www.irishexaminer.com/farming/arid-41929653.html
 
 ## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
 
 ## level A2
-A2 P1 S1: Ireland's government is giving councils an extra €60 million.
-    zh: 愛爾蘭政府將額外撥給各地議會六千萬歐元。
-A2 P1 S2: The money will help them buy land for new homes.
-    zh: 這筆錢將幫助他們購買土地來蓋新房子。
-A2 P1 S3: Housing Minister James Browne made the announcement on Monday.
-    zh: 住房部長詹姆斯・布朗在星期一宣布了這項消息。
-A2 P2 S1: The money goes into a special fund.
-    zh: 這筆錢會放進一個特別基金。
-A2 P2 S2: The fund already has €239 million.
-    zh: 這個基金原本已有兩億三千九百萬歐元。
-A2 P2 S3: Councils and housing groups use it to buy land.
-    zh: 議會和住房團體用它來購買土地。
-A2 P2 S4: Then they build social and affordable homes on it.
-    zh: 接著他們在土地上興建社會住宅和平價住宅。
-A2 P2 S5: So far, land for about 3,000 homes has been bought or approved for purchase.
-    zh: 到目前為止，可蓋約三千戶住宅的土地已經買下或獲准購買。
-A2 P3 S1: There is a new rule.
-    zh: 有一項新規定。
-A2 P3 S2: A council must start building on its land first.
-    zh: 議會必須先在自己的土地上開始興建。
-A2 P3 S3: Only then can it get more money.
-    zh: 只有這樣，它才能拿到更多錢。
-A2 P3 S4: Browne said people are tired of empty sites.
-    zh: 布朗說，民眾已厭倦看到空著的土地。
-A2 P3 S5: Ireland does not have enough homes.
-    zh: 愛爾蘭的住房並不夠。
-A2 P4 S1: Some other rules are changing too.
-    zh: 其他一些規定也在改變。
-A2 P4 S2: Councils can now buy land that is not ready for homes yet.
-    zh: 議會現在可以購買尚未具備興建住宅條件的土地。
-A2 P4 S3: They can also sell parts of the land to small builders.
-    zh: 他們也可以把部分土地賣給小型建商。
-A2 P4 S4: The government wants the fund to grow to at least €500 million.
-    zh: 政府希望這個基金至少成長到五億歐元。
+A2 P1 S1: An EU law started to apply on 30 December.
+    zh: 一項歐盟法律在12月30日開始適用。
+A2 P1 S2: It is about forests.
+    zh: 它和森林有關。
+A2 P2 S1: Shops in the EU cannot sell some products if they come from land where forests were cut down after 2020.
+    zh: 如果某些產品來自2020年後森林被砍伐的土地，歐盟的商店就不能賣。
+A2 P2 S2: The products include beef, coffee, cocoa, palm oil, rubber, soya and wood.
+    zh: 這些產品包括牛肉、咖啡、可可、棕櫚油、橡膠、大豆和木材。
+A2 P3 S1: Companies must show where the products came from.
+    zh: 公司必須說明產品來自哪裡。
+A2 P3 S2: They need GPS data or pictures from satellites.
+    zh: 他們需要GPS資料或衛星照片。
+A2 P3 S3: Big and medium companies must follow the law now.
+    zh: 大型和中型公司現在就必須遵守這項法律。
+A2 P3 S4: Small companies must follow it from June 2027.
+    zh: 小公司從2027年6月起必須遵守。
+A2 P4 S1: Environmental groups are happy.
+    zh: 環保團體很高興。
+A2 P4 S2: Some coffee farmers in Brazil and palm oil producers in Indonesia are worried.
+    zh: 巴西的一些咖啡農和印尼的棕櫚油生產者感到擔心。
+A2 P4 S3: In Ireland, the Department of Agriculture says farmers will not need to do extra paperwork.
+    zh: 在愛爾蘭，農業部說農民不需要多做文書工作。
 
 ## level B1
-B1 P1 S1: The Irish government is giving local councils an extra €60 million to buy land for new homes.
-    zh: 愛爾蘭政府將額外撥給地方議會六千萬歐元，用來購買土地興建新住宅。
-B1 P1 S2: Housing Minister James Browne announced the money on Monday, 14 December.
-    zh: 住房部長詹姆斯・布朗在12月14日星期一宣布了這筆經費。
-B1 P1 S3: It will be added to the Land Acquisition Fund, which already has €239 million.
-    zh: 這筆錢將加入「土地收購基金」，該基金原本已有兩億三千九百萬歐元。
-B1 P2 S1: The fund gives councils and approved housing bodies money to buy land for social and affordable housing.
-    zh: 這個基金提供議會和經核准的住房機構資金，購買土地興建社會住宅和平價住宅。
-B1 P2 S2: The Housing Agency runs it.
-    zh: 基金由住房署負責管理。
-B1 P2 S3: Every council will get a share to help it reach its housing targets.
-    zh: 每個議會都會分到一份，幫助它達成住房目標。
-B1 P2 S4: So far, land for about 3,000 homes on 69 sites has been bought or approved for purchase.
-    zh: 到目前為止，透過這項基金，69處可興建約三千戶住宅的用地已買下或獲准購買。
-B1 P3 S1: There is also a new condition.
-    zh: 另外還有一項新條件。
-B1 P3 S2: When a council has spent its money, it cannot get more until it starts building on the land it bought.
-    zh: 議會用完它的經費後，必須先在買下的土地上開始興建，才能拿到更多錢。
-B1 P3 S3: The aim is to stop councils from keeping land without using it.
-    zh: 目的是阻止議會持有土地卻不使用。
-B1 P3 S4: Browne said people are tired of seeing empty sites while the country is short of homes.
-    zh: 布朗說，在全國住房短缺之際，民眾已厭倦看到土地閒置。
-B1 P4 S1: Some rules are changing too.
-    zh: 一些規定也在改變。
-B1 P4 S2: Councils can now buy land that is not yet zoned for housing or does not have water and roads, if this will be fixed in a reasonable time.
-    zh: 議會現在可以購買尚未劃為住宅用地、或缺乏供水或道路的土地，只要這些問題能在合理時間內解決。
-B1 P4 S3: They can also sell parts of the land to small builders, and buy land at auction.
-    zh: 他們也可以把部分土地賣給小型建商，並透過拍賣購買土地。
-B1 P4 S4: The fund started in 2022 with €125 million, and the government wants it to reach at least €500 million.
-    zh: 這個基金於2022年以一億兩千五百萬歐元成立，政府希望它至少達到五億歐元。
+B1 P1 S1: A European Union law to protect the world's forests started to apply on 30 December, after years of delays.
+    zh: 一項保護全球森林的歐盟法律在延宕多年後，於12月30日開始適用。
+B1 P2 S1: Under the law, known as the EUDR, cattle, cocoa, coffee, palm oil, rubber, soya and wood cannot be sold in the EU if they come from land where forests were cleared after 2020.
+    zh: 根據這項名為EUDR的法律，如果牛、可可、咖啡、棕櫚油、橡膠、大豆和木材來自2020年後森林被清除的土地，就不能在歐盟販售。
+B1 P2 S2: Companies must prove where their products came from, using GPS locations or satellite images.
+    zh: 公司必須使用GPS位置或衛星影像，證明產品的來源。
+B1 P3 S1: The rules apply now to large and medium-sized businesses.
+    zh: 這些規定現在適用於大型和中型企業。
+B1 P3 S2: Smaller businesses have until 30 June 2027.
+    zh: 較小的企業可以等到2027年6月30日。
+B1 P4 S1: Environmental groups welcomed the law, but the European Commission has made some parts of it weaker, and leather is no longer included.
+    zh: 環保團體歡迎這項法律，但歐盟執委會已經削弱了其中一些部分，皮革也不再包括在內。
+B1 P4 S2: Coffee growers in Brazil and palm oil producers in Indonesia are worried about the rules.
+    zh: 巴西的咖啡種植者和印尼的棕櫚油生產者對這些規定感到擔心。
+B1 P5 S1: In Ireland, the beef and forestry sectors are affected.
+    zh: 在愛爾蘭，牛肉業和林業受到影響。
+B1 P5 S2: The Department of Agriculture is in charge of the rules here, and it says it is building a system so farmers will not face extra paperwork.
+    zh: 農業部負責在愛爾蘭執行這些規定，並表示正在建立一套系統，讓農民不必多做文書工作。
+B1 P5 S3: Companies that break the rules could get fines of up to €10 million.
+    zh: 違反規定的公司可能被罰款最高1,000萬歐元。
 
 ## level B2
-B2 P1 S1: Local authorities in Ireland are to receive an additional €60 million to purchase land for housing, Minister for Housing James Browne announced on Monday.
-    zh: 住房部長詹姆斯・布朗星期一宣布，愛爾蘭各地方政府將額外獲得六千萬歐元，用於購買住宅用地。
-B2 P1 S2: The money will be added to the Land Acquisition Fund, on top of the €239 million already committed.
-    zh: 「土地收購基金」原已獲承諾投入兩億三千九百萬歐元，這筆錢將另行加入。
-B2 P2 S1: The fund, which is managed by the Housing Agency, provides councils and approved housing bodies with money to buy sites and build up land banks for social and affordable homes.
-    zh: 這個由住房署管理的基金，提供議會和經核准的住房機構資金，用來購買土地並建立土地儲備，以興建社會住宅和平價住宅。
-B2 P2 S2: Every local authority will receive a share to help it meet its targets.
-    zh: 每個地方政府都會分到一份，協助其達成目標。
-B2 P2 S3: To date, 69 sites for around 3,000 homes have been acquired or approved for purchase under the fund.
-    zh: 迄今為止，透過這項基金，69處可興建約三千戶住宅的用地已購入或獲准購買。
-B2 P3 S1: Under a new condition, a council that has used up its allocation will not receive further funding until it has started building on the sites it already bought.
-    zh: 根據一項新條件，用完分配額度的議會，必須先在已購入的土地上開始興建，才能獲得更多資金。
-B2 P3 S2: The measure is intended to prevent councils from holding land without developing it.
-    zh: 這項措施旨在防止議會持有土地卻不開發。
-B2 P3 S3: Browne said people are tired of seeing sites lying empty during a housing shortage, and he urged councils to move publicly owned sites forward urgently.
-    zh: 布朗說，民眾已厭倦在住房短缺期間看到土地閒置，他並敦促議會盡快推動公有土地的開發。
-B2 P4 S1: The rules are also being relaxed.
-    zh: 相關規定也正在放寬。
-B2 P4 S2: Money can now be used for unzoned land or land without water and road services, provided it will be zoned and serviced within a reasonable time.
-    zh: 資金現在可用於尚未劃定用途、或缺乏供水和道路設施的土地，前提是這些土地會在合理時間內完成劃定並接通設施。
-B2 P4 S3: Parts of a site may be sold to small and medium-sized builders to achieve a better mix of homes, and land can be bought at auction or through compulsory purchase orders.
-    zh: 部分土地可出售給中小型建商，以達成更好的住宅組合，而土地也可以透過拍賣或強制徵收令取得。
-B2 P5 S1: The fund was set up in late 2022 with €125 million and expanded in 2023.
-    zh: 這個基金於2022年底以一億兩千五百萬歐元成立，並在2023年擴大。
-B2 P5 S2: The government plans to grow it to at least €500 million.
-    zh: 政府計畫將它擴大到至少五億歐元。
+B2 P1 S1: The European Union's landmark law to protect forests around the world began to apply on 30 December after years of delays.
+    zh: 歐盟保護全球森林的里程碑式法律在延宕多年後，於12月30日開始適用。
+B2 P2 S1: The regulation, known as the EUDR, bans the sale in the EU of cattle, cocoa, coffee, palm oil, rubber, soya and timber from land deforested after 2020.
+    zh: 這項名為EUDR的法規禁止在歐盟販售來自2020年之後遭毀林土地的牛、可可、咖啡、棕櫚油、橡膠、大豆和木材。
+B2 P2 S2: Companies must provide GPS coordinates or satellite images to prove where their goods were produced.
+    zh: 公司必須提供GPS座標或衛星影像，證明商品的產地。
+B2 P3 S1: It applies first to large and medium-sized businesses, with smaller firms given until 30 June 2027 to comply.
+    zh: 法規首先適用於大型和中型企業，較小的公司則可等到2027年6月30日再遵守。
+B2 P4 S1: Green groups hailed the law as a breakthrough, although the European Commission has relaxed some of its rules, removing goods such as leather.
+    zh: 環保團體稱讚這項法律是一大突破，不過歐盟執委會已放寬部分規定，將皮革等商品排除在外。
+B2 P4 S2: Brazilian coffee growers and Indonesian palm oil producers have expressed concern.
+    zh: 巴西咖啡種植者和印尼棕櫚油生產者表達了憂慮。
+B2 P5 S1: In Ireland, the beef and forestry sectors must comply, and the Department of Agriculture will enforce the rules.
+    zh: 在愛爾蘭，牛肉業和林業必須遵守規定，農業部將負責執法。
+B2 P5 S2: It says it is developing a system to make the declarations on farmers' behalf, so they face no extra paperwork.
+    zh: 該部表示正在開發一套系統，代替農民提交申報，讓他們不必多做文書工作。
+B2 P5 S3: Under Irish plans, breaches could lead to fines of up to €10 million.
+    zh: 根據愛爾蘭的規劃，違規可能被處以最高1,000萬歐元的罰款。
 
 ## level C1
-C1 P1 S1: Ireland's local authorities are set to receive a further €60 million to acquire land for housing, Minister for Housing James Browne announced on Monday.
-    zh: 住房部長詹姆斯・布朗星期一宣布，愛爾蘭各地方政府將再獲得六千萬歐元，用於取得住宅用地。
-C1 P1 S2: The sum comes on top of the €239 million already earmarked for the Land Acquisition Fund.
-    zh: 這筆款項是在已撥給「土地收購基金」的兩億三千九百萬歐元之外另行追加。
-C1 P2 S1: Administered by the Housing Agency, the fund equips councils and approved housing bodies to purchase sites and assemble land banks for social and affordable housing.
-    zh: 這個由住房署管理的基金，讓議會和經核准的住房機構有能力購買土地並建立土地儲備，用於社會住宅和平價住宅。
-C1 P2 S2: Each local authority will be allocated a share to assist it in meeting its targets.
-    zh: 每個地方政府都會分配到一份，以協助其達成目標。
-C1 P2 S3: Thus far, 69 sites for roughly 3,000 homes have been acquired or approved for acquisition under the scheme.
-    zh: 迄今為止，透過該計畫，69處可興建約三千戶住宅的用地已購入或獲准購買。
-C1 P3 S1: Crucially, a new stipulation means that once a council has exhausted its allocation, it will be ineligible for further funding until it has activated the sites acquired with its initial tranche.
-    zh: 關鍵在於，一項新規定意味著議會一旦用盡分配額度，就必須先讓第一批資金所購入的土地動工，才有資格獲得更多資金。
-C1 P3 S2: The provision is designed to deter authorities from sitting on land without building.
-    zh: 這項條款旨在阻止地方政府囤地不建。
-C1 P3 S3: Browne said the public had grown weary of watching sites lie idle amid an acute housing shortage, and he called on councils to expedite progress on publicly owned land.
-    zh: 布朗說，在嚴重的住房短缺中，民眾已厭倦看著土地閒置，他並呼籲議會加快公有土地的開發進度。
-C1 P4 S1: The eligibility criteria are also being loosened.
-    zh: 申請資格的標準也正在放寬。
-C1 P4 S2: Funding may now be used for unzoned or unserviced land, provided it is zoned and serviced within a reasonable timeframe, while portions of sites may be sold to small and medium-sized builders to foster a more varied mix of housing.
-    zh: 資金現在可用於尚未劃定用途或未接通公共設施的土地，前提是這些土地在合理期限內完成劃定並接通設施；同時，部分土地可出售給中小型建商，以促成更多元的住宅組合。
-C1 P4 S3: Land may also be acquired at auction or by compulsory purchase, and red tape is to be reduced.
-    zh: 土地也可以透過拍賣或強制徵收取得，繁瑣的行政程序也將減少。
-C1 P5 S1: Established in late 2022 with €125 million, the fund was enlarged in 2023, and the government intends to expand it to at least €500 million.
-    zh: 這個基金於2022年底以一億兩千五百萬歐元成立，2023年擴大規模，政府打算將其擴充至至少五億歐元。
+C1 P1 S1: The European Union's landmark legislation to safeguard the world's forests began to apply on 30 December, following years of postponements.
+    zh: 歐盟保護全球森林的里程碑式立法在多次延期後，於12月30日開始適用。
+C1 P2 S1: The regulation, dubbed the EUDR, prohibits the sale within the bloc of cattle, cocoa, coffee, palm oil, rubber, soya and timber sourced from land deforested after 2020.
+    zh: 這項被稱為EUDR的法規禁止在歐盟境內販售來自2020年之後遭毀林土地的牛、可可、咖啡、棕櫚油、橡膠、大豆和木材。
+C1 P2 S2: Firms must furnish GPS coordinates or satellite imagery to demonstrate the provenance of their goods.
+    zh: 企業必須提供GPS座標或衛星影像，以證明商品的產地來源。
+C1 P3 S1: Large and medium-sized enterprises are bound by it from now on, whereas smaller operators have been granted a reprieve until 30 June 2027.
+    zh: 大型和中型企業從現在起就受其約束，而較小的業者則獲得緩衝期，直到2027年6月30日。
+C1 P4 S1: Environmental campaigners have lauded the law as a breakthrough, even though the European Commission has watered down certain provisions, excluding goods such as leather.
+    zh: 環保人士讚揚這項法律是一大突破，儘管歐盟執委會已經弱化部分條款，將皮革等商品排除在外。
+C1 P4 S2: Coffee growers in Brazil and palm oil producers in Indonesia have voiced misgivings.
+    zh: 巴西的咖啡種植者和印尼的棕櫚油生產者都表達了疑慮。
+C1 P5 S1: In Ireland, the beef and forestry sectors fall within its scope, with the Department of Agriculture acting as the enforcing authority.
+    zh: 在愛爾蘭，牛肉業和林業屬於其適用範圍，由農業部擔任執法機關。
+C1 P5 S2: The department says it is devising a system to file declarations on farmers' behalf, sparing them additional paperwork.
+    zh: 該部表示正在設計一套系統，代農民提交申報，免去他們額外的文書工作。
 
 ## level IELTS
-IELTS P1 S1: Local authorities across Ireland are to be allocated an additional €60 million for the acquisition of land for housing, as announced on Monday by the Minister for Housing, James Browne.
-    zh: 住房部長詹姆斯・布朗星期一宣布，愛爾蘭各地方政府將額外獲得六千萬歐元，用於取得住宅用地。
-IELTS P1 S2: This sum supplements the €239 million already committed to the Land Acquisition Fund.
-    zh: 這筆款項補充了已承諾投入「土地收購基金」的兩億三千九百萬歐元。
-IELTS P2 S1: The fund, which is administered by the Housing Agency, provides councils and approved housing bodies with the financial means to purchase sites and establish land banks for social and affordable housing.
-    zh: 這個由住房署管理的基金，為議會和經核准的住房機構提供購買土地及建立土地儲備的財源，用於社會住宅和平價住宅。
-IELTS P2 S2: Every local authority will receive a proportion of the funding to facilitate the achievement of its targets.
-    zh: 每個地方政府都將獲得一部分資金，以協助其達成目標。
-IELTS P2 S3: To date, land for approximately 3,000 homes on 69 sites has been purchased or approved for purchase.
-    zh: 迄今為止，可興建約三千戶住宅的69處用地已經購入或獲准購買。
-IELTS P3 S1: Significantly, further funding will be contingent upon councils activating the sites acquired with their initial allocation.
-    zh: 值得注意的是，議會必須讓第一筆分配款所購入的土地動工，才能獲得更多資金。
-IELTS P3 S2: Consequently, authorities will be unable to accumulate land indefinitely without commencing construction.
-    zh: 因此，地方政府將無法無限期地累積土地而不開始興建。
-IELTS P3 S3: According to Browne, the public is frustrated at seeing sites remain vacant during a substantial housing shortage, and he urged councils to advance publicly owned sites urgently.
-    zh: 布朗表示，在嚴重的住房短缺期間，民眾對土地持續閒置感到不滿，他並敦促議會盡快推動公有土地的開發。
-IELTS P4 S1: In addition, the eligibility rules have been relaxed.
-    zh: 此外，申請資格的規定也已放寬。
-IELTS P4 S2: Funding may now be applied to land that is unzoned or lacks essential services, provided that these deficiencies are addressed within a reasonable period.
-    zh: 資金現在可用於尚未劃定用途或缺乏必要公共設施的土地，前提是這些不足之處能在合理期間內獲得解決。
-IELTS P4 S3: Furthermore, portions of sites may be sold to small and medium-sized builders in order to achieve a more diverse mix of housing, and land may be obtained at auction or through compulsory purchase orders.
-    zh: 再者，部分土地可出售給中小型建商，以達成更多元的住宅組合，而土地也可透過拍賣或強制徵收令取得。
-IELTS P5 S1: Established in late 2022 with €125 million, the fund was expanded in 2023, and the government aims to increase it to a minimum of €500 million.
-    zh: 這個基金於2022年底以一億兩千五百萬歐元成立，2023年擴大規模，政府的目標是將其增加到至少五億歐元。
+IELTS P1 S1: The European Union's landmark legislation designed to protect the world's forests began to apply on 30 December, following a series of delays.
+    zh: 歐盟旨在保護全球森林的里程碑式立法在一連串延宕後，於12月30日開始適用。
+IELTS P2 S1: The regulation, known as the EUDR, prohibits the sale in the EU of cattle, cocoa, coffee, palm oil, rubber, soya and timber originating from land that has been deforested after 2020.
+    zh: 這項名為EUDR的法規禁止在歐盟販售來自2020年之後遭毀林土地的牛、可可、咖啡、棕櫚油、橡膠、大豆和木材。
+IELTS P2 S2: Consequently, companies are required to provide GPS coordinates or satellite images in order to demonstrate where their products were produced.
+    zh: 因此，企業必須提供GPS座標或衛星影像，以證明產品的產地。
+IELTS P3 S1: The rules apply initially to large and medium-sized businesses, whereas smaller enterprises have until 30 June 2027 to comply.
+    zh: 這些規定首先適用於大型和中型企業，而較小的企業可等到2027年6月30日再遵守。
+IELTS P4 S1: Although environmental organisations have welcomed the law as a significant breakthrough, the European Commission has relaxed several of its requirements, thereby excluding products such as leather.
+    zh: 雖然環保組織歡迎這項法律是一項重大突破，但歐盟執委會已放寬其中幾項要求，從而將皮革等產品排除在外。
+IELTS P4 S2: Furthermore, coffee producers in Brazil and palm oil producers in Indonesia have expressed considerable concern.
+    zh: 此外，巴西的咖啡生產者和印尼的棕櫚油生產者都表達了相當大的憂慮。
+IELTS P5 S1: In Ireland, the beef and forestry sectors are within the scope of the regulation, and the Department of Agriculture is responsible for its enforcement.
+    zh: 在愛爾蘭，牛肉業和林業屬於該法規的適用範圍，由農業部負責執法。
+IELTS P5 S2: The department has stated that it is developing a system to submit declarations on behalf of farmers, so that they will not face additional paperwork.
+    zh: 該部表示正在開發一套系統，代表農民提交申報，使他們不必承擔額外的文書工作。
 
-## reading questions (file reason/2026-12-15.json)
-Q1 [main]: What is the main idea of the passage?
-   A. Councils must now sell all their land to small builders within a reasonable period.
-   B. Councils are receiving an extra €60 million to buy land for housing, with conditions that push them to build on sites and looser rules on what land qualifies.  <- answer
-   C. The Land Acquisition Fund has been closed after reaching its €500 million target.
-   D. The Housing Agency has completed 3,000 social homes on 69 sites since 2022.
-   explanation: Local authorities "are to be allocated an additional €60 million for the acquisition of land for housing"; further funding "will be contingent upon councils activating the sites", and "the eligibility rules have been relaxed".
-Q2 [infer]: What can be inferred about why further funding depends on activating sites?
-   A. The government wants to stop councils from buying land at auction.
-   B. Councils have refused to accept money from the fund in the past.
-   C. Small builders asked the minister to delay construction on public land.
-   D. The minister is concerned that councils might hold land without building homes on it.  <- answer
-   explanation: The passage says authorities "will be unable to accumulate land indefinitely without commencing construction" and that "the public is frustrated at seeing sites remain vacant" — the condition is meant to prevent land being left idle.
-Q3 [purpose]: Why does the writer mention that land may be sold to small and medium-sized builders?
-   A. To illustrate one of the relaxed rules intended to produce a more varied mix of housing.  <- answer
-   B. To show that councils are losing money on the land they buy.
-   C. To explain why the fund was first established in 2022.
-   D. To criticise the minister for favouring private builders.
-   explanation: It appears among the relaxed rules: "portions of sites may be sold to small and medium-sized builders in order to achieve a more diverse mix of housing".
+## reading questions (file reason/2026-12-30.json)
+Q1 [main]: What is the main point of the passage?
+   A. The EU has decided to delay its deforestation law until 2027 for all businesses.
+   B. An EU law banning products linked to recent deforestation has started to apply, with some exemptions and mixed reactions.  <- answer
+   C. Irish farmers must now submit GPS coordinates for every animal they sell.
+   D. Brazil and Indonesia have agreed to stop producing coffee and palm oil.
+   explanation: The EUDR "began to apply on 30 December"; it bans products "originating from land that has been deforested after 2020", while the Commission "relaxed several of its requirements" and producers "expressed considerable concern."
+Q2 [infer]: What can be inferred about Irish farmers under the new rules?
+   A. They will be banned from selling beef in the EU.
+   B. They must hire consultants to prepare satellite images.
+   C. Their administrative burden is likely to be limited because the Department plans to file declarations for them.  <- answer
+   D. They are not affected because Ireland is outside the regulation's scope.
+   explanation: The Department "is developing a system to submit declarations on behalf of farmers, so that they will not face additional paperwork."
+Q3 [tone]: Which best describes the writer's tone?
+   A. Strongly critical of environmental organisations.
+   B. Openly supportive of producers in Brazil and Indonesia.
+   C. Alarmed and pessimistic about the future of forests.
+   D. Balanced and factual, presenting both support and concerns.  <- answer
+   explanation: The writer reports that environmental groups "welcomed the law as a significant breakthrough" and also that producers "expressed considerable concern", without taking a side.
 
 
-# 2026-12-15-4  (Ireland national)
-date: 2026-12-15 | rank: 4 | topic: 政治 | main level: B2
-file: articles/2026-12-15-4.json
+# 2026-12-30-tw-1  (region TW)
+date: 2026-12-30 | rank: 1 | topic: 經濟 | main level: B2
+file: articles/2026-12-30-tw-1.json
 
 ## title
-Taoiseach Admits Young People Are Not Feeling Ireland's Economic Success
+Academia Sinica Raises Taiwan's 2026 Growth Forecast to 13.62%, Fastest in Nearly 50 Years
 
 ## summaries
-- summaryEn: Ireland's prime minister says young people do not feel the country's economic success, and housing is the main problem.
-- summaryZh: 愛爾蘭總理承認年輕人感受不到經濟成長帶來的好處，住房是首要問題。
-- summaryJa: アイルランド首相は、若者が経済的成功を実感していないと認め、住宅が最大の課題だと述べた。
-- summaryKo: 아일랜드 총리는 젊은이들이 경제적 성공을 체감하지 못한다고 인정하며 주택이 최대 과제라고 말했다.
-- summaryEs: El primer ministro irlandés admite que los jóvenes no notan el éxito económico del país y que la vivienda es el gran problema.
-- summaryHi: आयरलैंड के प्रधानमंत्री ने माना कि युवा देश की आर्थिक सफलता महसूस नहीं कर रहे, और आवास सबसे बड़ी समस्या है।
+- summaryEn: Academia Sinica now expects Taiwan's economy to grow 13.62% in 2026, driven by AI demand, and 7.16% in 2027.
+- summaryZh: 中研院上修今年經濟成長至13.62%，近半世紀最快
+- summaryJa: 中央研究院、2026年の台湾成長率予測を13.62%に上方修正　約半世紀ぶりの高さ
+- summaryKo: 중앙연구원, 대만 2026년 성장률 전망 13.62%로 상향… 약 50년 만에 최고
+- summaryEs: Academia Sinica eleva al 13,62% el crecimiento de Taiwán en 2026, el mayor en casi 50 años
+- summaryHi: एकेडेमिया सिनिका ने ताइवान का 2026 विकास अनुमान बढ़ाकर 13.62% किया, लगभग 50 साल में सबसे तेज़
 
 ## sources
-- The Irish Times: https://www.irishtimes.com/politics/2026/12/14/the-vibe-isnt-good-taoiseach-admits-young-people-not-feeling-irish-economic-success/
+- Taipei Times: https://www.taipeitimes.com/News/front/archives/2026/12/30/2003870314
 
 ## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
 
 ## level A2
-A2 P1 S1: Micheál Martin is the Taoiseach, or Irish prime minister.
-    zh: 米哈爾．馬丁是愛爾蘭總理。
-A2 P1 S2: On Monday, he spoke on a British podcast called The Rest is Politics.
-    zh: 週一，他上了一個名為《The Rest Is Politics》的英國播客節目。
-A2 P1 S3: He said young people in Ireland do not feel the country's economic success.
-    zh: 他說，愛爾蘭的年輕人感受不到國家的經濟成功。
-A2 P1 S4: Big numbers about growth do not make them happy.
-    zh: 關於經濟成長的漂亮數字並不能讓他們開心。
-A2 P2 S1: Martin said some people call this a vibecession.
-    zh: 馬丁說，有些人把這稱為「氛圍型衰退」。
-A2 P2 S2: This means people feel bad about the economy, even when it is growing.
-    zh: 意思是，即使經濟在成長，人們對經濟的感覺還是很差。
-A2 P2 S3: He said a similar feeling came before the last crash in the 2000s.
-    zh: 他說，上一次在2000年代的經濟崩盤之前，也出現過類似的感覺。
-A2 P2 S4: But today there are more good jobs, he said.
-    zh: 但他說，現在有更多好工作。
-A2 P3 S1: Martin said housing is the biggest problem.
-    zh: 馬丁說，住房是最大的問題。
-A2 P3 S2: He hopes Ireland will finish about 40,000 homes this year.
-    zh: 他希望愛爾蘭今年能完成約四萬戶住宅。
-A2 P3 S3: The aim is 50,000 homes a year.
-    zh: 目標是每年五萬戶。
-A2 P3 S4: About 80% of new homes get some help from the State.
-    zh: 約八成新住宅都獲得政府的某種支援。
-A2 P4 S1: He also talked about US President Donald Trump.
-    zh: 他也談到了美國總統唐納．川普。
-A2 P4 S2: He said he does not agree with Trump on many things.
-    zh: 他說，他在很多事情上不同意川普的看法。
-A2 P4 S3: But jobs from US companies are important for Ireland.
-    zh: 但美國企業帶來的工作對愛爾蘭很重要。
-A2 P4 S4: On a united Ireland, he wants slow and peaceful change.
-    zh: 關於愛爾蘭統一，他希望循序漸進、以和平方式推動改變。
+A2 P1 S1: Taiwan's economy is growing very fast this year.
+    zh: 台灣今年的經濟成長得非常快。
+A2 P1 S2: Academia Sinica, Taiwan's top research group, now says the economy will grow 13.62% in 2026.
+    zh: 台灣頂尖的研究機構中央研究院現在說，2026年經濟將成長13.62%。
+A2 P2 S1: In July, it said the number would be about 10%.
+    zh: 七月時，它說這個數字大約是10%。
+A2 P2 S2: But Taiwan sold more things to other countries than people expected.
+    zh: 但台灣賣到其他國家的東西比大家預期的還多。
+A2 P2 S3: Companies also spent more money on new factories and machines.
+    zh: 公司也花了更多錢在新工廠和機器上。
+A2 P3 S1: The main reason is AI.
+    zh: 主要原因是AI。
+A2 P3 S2: Big computer companies around the world need many chips and servers from Taiwan.
+    zh: 世界各地的大型電腦公司需要台灣的大量晶片和伺服器。
+A2 P3 S3: TSMC, Taiwan's biggest chip maker, may use 97% of what its factories can make in 2027.
+    zh: 台灣最大的晶片製造商台積電，2027年的產能利用率可能達到97%。
+A2 P4 S1: For 2027, the group thinks the economy will grow 7.16%.
+    zh: 對於2027年，這個機構認為經濟將成長7.16%。
+A2 P4 S2: People may spend more, because wages are going up.
+    zh: 因為薪資上漲，人們可能會花更多錢。
+A2 P4 S3: But there are some risks.
+    zh: 但也有一些風險。
+A2 P4 S4: Nobody knows how long the AI boom will last, and the US has new rules on chip exports.
+    zh: 沒有人知道AI熱潮會持續多久，而且美國對晶片出口有新規定。
 
 ## level B1
-B1 P1 S1: Taoiseach Micheál Martin, the Irish prime minister, has admitted that young people in Ireland are not feeling the country's economic success.
-    zh: 愛爾蘭總理米哈爾．馬丁承認，愛爾蘭的年輕人並沒有感受到國家的經濟成功。
-B1 P1 S2: He was speaking on The Rest is Politics, a British podcast hosted by Alastair Campbell and Rory Stewart.
-    zh: 他是在英國播客《政治其餘之事》上發表這番話的，節目由阿拉斯泰爾．坎貝爾和羅里．史都華主持。
-B1 P1 S3: Martin said young people are not impressed by growth figures, so politicians, including himself, should be careful about repeating them.
-    zh: 馬丁說，年輕人對經濟成長數字並不買帳，所以包括他自己在內的政治人物，都應該小心不要一再搬出這些數字。
-B1 P2 S1: Some people call this a vibecession, which means a feeling of recession even when the economy is growing.
-    zh: 有些人稱之為「氛圍型衰退」，意思是即使經濟在成長，人們仍有經濟衰退的感覺。
-B1 P2 S2: Martin said a similar feeling existed before the last economic crash in the mid-2000s, and this worries him.
-    zh: 馬丁說，在2000年代中期上一次經濟崩盤之前，也存在類似的感覺，這讓他感到擔憂。
-B1 P2 S3: However, he said there are more good, solid jobs now than there were then.
-    zh: 不過他說，現在穩定的好工作比當時更多。
-B1 P3 S1: Martin said housing is the central problem and his top priority.
-    zh: 馬丁說，住房是核心問題，也是他的首要任務。
-B1 P3 S2: He hopes about 40,000 homes will be finished this year, and the target is 50,000 a year.
-    zh: 他希望今年能完成約四萬戶住宅，目標是每年五萬戶。
-B1 P3 S3: Ireland builds homes about twice as fast as the European average, but housing is still the big issue.
-    zh: 愛爾蘭的建屋速度約為歐洲平均的兩倍，但住房仍是最大的議題。
-B1 P3 S4: About 80% of new homes now get some kind of State support.
-    zh: 目前約八成新住宅都獲得某種形式的國家補助。
-B1 P4 S1: Martin also said many people respect US President Donald Trump in some way, even if they do not like him.
-    zh: 馬丁也說，許多人在某種程度上尊重美國總統唐納．川普，即使他們並不喜歡他。
-B1 P4 S2: He said he disagrees with Trump on many issues, but Ireland must protect its economic links with the US.
-    zh: 他說，他在許多議題上不同意川普的看法，但愛爾蘭必須保護與美國的經濟聯繫。
-B1 P5 S1: On a united Ireland, Martin said he wants it to happen in peace.
-    zh: 關於愛爾蘭統一，馬丁說他希望統一能和平地實現。
-B1 P5 S2: He prefers a slow process to a Brexit-style vote without a clear plan.
-    zh: 比起一場沒有明確計畫、像英國脫歐那樣的公投，他更偏好緩慢漸進的過程。
+B1 P1 S1: Academia Sinica, Taiwan's leading research institution, has raised its forecast for the country's economic growth this year to 13.62%.
+    zh: 台灣頂尖研究機構中央研究院，已將今年台灣經濟成長預測上調至13.62%。
+B1 P1 S2: That is 3.46 percentage points higher than the number it gave in July.
+    zh: 這比它七月公布的數字高出3.46個百分點。
+B1 P2 S1: The institute said exports and private investment were much stronger than expected.
+    zh: 該研究所表示，出口和民間投資都比預期強勁得多。
+B1 P2 S2: Around the world, cloud service companies are buying huge amounts of AI equipment, and much of it is made in Taiwan.
+    zh: 世界各地的雲端服務公司正大量購買AI設備，其中很多是在台灣製造的。
+B1 P3 S1: Growth will slow but stay high next year.
+    zh: 明年成長將放緩，但仍維持高檔。
+B1 P3 S2: The institute expects the economy to grow 7.16% in 2027.
+    zh: 該研究所預期2027年經濟成長7.16%。
+B1 P3 S3: Exports may rise more than 13%, and spending by families may rise about 3%, helped by a higher minimum wage and better pay for public workers.
+    zh: 出口可能增加超過13%，家庭支出可能增加約3%，這得益於基本工資調高和公務人員加薪。
+B1 P4 S1: TSMC's factories are expected to run at 97% of their capacity in 2027.
+    zh: 預計2027年台積電工廠的產能利用率將達97%。
+B1 P4 S2: However, the researchers warned that growth is less certain in the second half of the year.
+    zh: 不過，研究人員警告，下半年的成長較不確定。
+B1 P4 S3: Investors are worried about whether AI spending will pay off, and the US may tighten its chip export rules.
+    zh: 投資人擔心AI支出能否帶來回報，而且美國可能收緊晶片出口規定。
+B1 P5 S1: The government's statistics agency made a similar forecast last month.
+    zh: 政府的統計機關上個月也做出類似預測。
+B1 P5 S2: It said 2026 growth would be 13.28%, the fastest in 48 years.
+    zh: 它說2026年成長率將是13.28%，為48年來最快。
 
 ## level B2
-B2 P1 S1: Taoiseach Micheál Martin has acknowledged that young people in Ireland are not feeling the benefits of the country's economic success.
-    zh: 愛爾蘭總理米哈爾．馬丁承認，愛爾蘭的年輕人並未感受到國家經濟成功帶來的好處。
-B2 P1 S2: Speaking on The Rest is Politics, a British podcast presented by Alastair Campbell and Rory Stewart, he warned that politicians, himself included, should be cautious about reeling off growth statistics.
-    zh: 他在由阿拉斯泰爾．坎貝爾和羅里．史都華主持的英國播客《政治其餘之事》中表示，包括他自己在內的政治人物，在一一列舉經濟成長數據時應該謹慎。
-B2 P2 S1: Martin said some people describe the situation as a vibecession, a mood of recession even while the economy expands.
-    zh: 馬丁說，有些人把這種情況形容為「氛圍型衰退」，也就是經濟擴張的同時，社會瀰漫著衰退的氣氛。
-B2 P2 S2: He said a similar sentiment had been present before the last economic crash in the mid-2000s, which concerned him, although there are now more good, secure jobs than at that time.
-    zh: 他說，在2000年代中期上一次經濟崩盤之前，也曾出現類似的情緒，這令他擔心；不過現在優質、穩定的工作比當時更多。
-B2 P3 S1: Housing, he said, remains the central problem and his top priority.
-    zh: 他說，住房仍是核心問題，也是他的首要任務。
-B2 P3 S2: He hopes around 40,000 homes will be completed this year, with a target of 50,000 annually.
-    zh: 他希望今年能完成約四萬戶住宅，目標是每年五萬戶。
-B2 P3 S3: Although Ireland builds homes at roughly twice the European average rate, housing is still the major issue.
-    zh: 雖然愛爾蘭的建屋速度約為歐洲平均的兩倍，住房仍是主要議題。
-B2 P3 S4: About 80% of new homes now receive some form of State support.
-    zh: 目前約八成新住宅都獲得某種形式的國家補助。
-B2 P4 S1: Martin also said many people have a grudging respect for US President Donald Trump, partly because of a feeling that Ireland had become too politically correct.
-    zh: 馬丁也說，許多人對美國總統唐納．川普懷有一種勉強的敬意，部分原因是覺得愛爾蘭已變得過度政治正確。
-B2 P4 S2: He said this backlash includes some far-right extremists.
-    zh: 他說，這股反彈中也包括一些極右派極端分子。
-B2 P4 S3: While stressing that he fundamentally disagrees with Trump on many issues, he said Ireland must protect its economic ties with the US.
-    zh: 他強調自己在許多議題上與川普根本不同調，同時表示愛爾蘭必須保護與美國的經濟關係。
-B2 P5 S1: On a united Ireland, Martin said he wants it achieved in peace and harmony.
-    zh: 關於愛爾蘭統一，馬丁說他希望在和平與和諧中實現。
-B2 P5 S2: He prefers a gradual process to a Brexit-style vote without a clear plan.
-    zh: 比起一場沒有明確計畫、像英國脫歐那樣的投票，他更偏好漸進的過程。
+B2 P1 S1: Taiwan's economy is on track for its strongest year in almost half a century, according to a new forecast from Academia Sinica.
+    zh: 根據中央研究院的最新預測，台灣經濟可望迎來近半世紀以來最強勁的一年。
+B2 P1 S2: The institute's economists now expect gross domestic product to grow 13.62% in 2026, an upward revision of 3.46 percentage points from their July estimate.
+    zh: 該院經濟學家現在預期2026年國內生產毛額成長13.62%，比七月的估計上修3.46個百分點。
+B2 P2 S1: Researchers said exports and private investment had both beaten expectations.
+    zh: 研究人員說，出口和民間投資都優於預期。
+B2 P2 S2: Lin Chang-ching, a research fellow at the institute, told a news conference in Taipei that demand from global cloud service providers remains robust, as they race to build data centres for artificial intelligence.
+    zh: 中研院研究員林常青在台北的記者會上表示，全球雲端服務供應商的需求依然強勁，因為它們正競相興建人工智慧資料中心。
+B2 P3 S1: The boom is expected to continue into 2027, although at a slower pace.
+    zh: 這波榮景預計將延續到2027年，不過步調會放慢。
+B2 P3 S2: The institute forecasts growth of 7.16% next year, with real exports rising 13.25% and private investment 6.75%.
+    zh: 該研究所預測明年成長7.16%，實質出口成長13.25%，民間投資成長6.75%。
+B2 P3 S3: Household consumption should grow about 3%, supported by minimum wage increases, higher public-sector salaries and stronger company profits.
+    zh: 在基本工資調漲、公部門加薪以及企業獲利走強的支撐下，家庭消費應會成長約3%。
+B2 P4 S1: Chipmakers will remain at the heart of the expansion.
+    zh: 晶片製造商仍將是這波擴張的核心。
+B2 P4 S2: TSMC's capacity utilisation is projected to reach 97% in 2027, while other makers of advanced chips are expected to run at around 90%.
+    zh: 預計台積電2027年產能利用率將達97%，其他先進晶片製造商則約在90%左右。
+B2 P5 S1: Still, the institute warned that the outlook becomes less certain in the second half of 2027.
+    zh: 不過，該研究所警告，2027年下半年的前景較不確定。
+B2 P5 S2: It pointed to doubts about the returns on AI investment, how that investment is financed, and tighter US export controls on semiconductors.
+    zh: 它指出了對AI投資報酬、這些投資如何籌資，以及美國收緊半導體出口管制的疑慮。
+B2 P5 S3: Last month, the government's statistics agency predicted 13.28% growth for 2026, the fastest in 48 years.
+    zh: 上個月，政府統計機關預測2026年成長13.28%，為48年來最快。
 
 ## level C1
-C1 P1 S1: Taoiseach Micheál Martin has conceded that young people in Ireland are not reaping the rewards of the country's economic success.
-    zh: 愛爾蘭總理米哈爾．馬丁坦承，愛爾蘭的年輕人並未享受到國家經濟成功的果實。
-C1 P1 S2: Speaking on The Rest is Politics, the British podcast hosted by Alastair Campbell and Rory Stewart, he cautioned that politicians, himself among them, should be wary of reeling off growth statistics to an unimpressed generation.
-    zh: 他在由阿拉斯泰爾．坎貝爾和羅里．史都華主持的英國播客《政治其餘之事》中告誡，包括他自己在內的政治人物，應該小心別對無動於衷的年輕世代大談經濟成長數據。
-C1 P2 S1: Some have coined the term vibecession to describe a prevailing sense of recession despite economic expansion.
-    zh: 有人創造了「氛圍型衰退」一詞，用來描述經濟擴張下卻普遍瀰漫的衰退感。
-C1 P2 S2: Martin said a comparable mood had taken hold before the crash of the mid-2000s, a parallel he finds troubling, though he pointed out that far more solid employment exists today.
-    zh: 馬丁說，在2000年代中期經濟崩盤之前也曾出現類似的氛圍，這種相似之處令他不安，不過他也指出，如今穩定的就業機會多得多。
-C1 P3 S1: He identified housing as the crux of the problem and his foremost priority.
-    zh: 他指出住房是問題的癥結，也是他的首要之務。
-C1 P3 S2: He anticipates that roughly 40,000 homes will be completed this year, against a target of 50,000 annually.
-    zh: 他預期今年將完成約四萬戶住宅，而目標是每年五萬戶。
-C1 P3 S3: Despite Ireland building at about twice the European average rate, housing remains the defining issue, with around 80% of new homes receiving State support on which private developers are heavily reliant.
-    zh: 儘管愛爾蘭的建屋速度約為歐洲平均的兩倍，住房仍是決定性的議題，約八成新住宅獲得國家補助，而私人開發商高度依賴這些補助。
-C1 P4 S1: Martin also observed that many people harbour a grudging respect for US President Donald Trump, fuelled by a perception that Ireland had become excessively politically correct.
-    zh: 馬丁也觀察到，許多人對美國總統唐納．川普懷有一種不情願的敬意，起因是覺得愛爾蘭已變得過度政治正確。
-C1 P4 S2: Although he fundamentally disagrees with Trump on many issues, he urged the public to distinguish noise from reality and emphasised the need to safeguard Ireland's economic ties with the US.
-    zh: 雖然他在許多議題上與川普根本不同調，他仍呼籲大眾區分雜音與現實，並強調必須維護愛爾蘭與美國的經濟關係。
-C1 P5 S1: On Irish unity, he said he favours a gradual process achieved in peace and harmony over a Brexit-style referendum lacking a clear plan.
-    zh: 關於愛爾蘭統一，他表示比起一場缺乏明確計畫、像英國脫歐那樣的公投，他更支持在和平與和諧中逐步推進。
+C1 P1 S1: Taiwan looks set to record its fastest economic expansion in nearly five decades, after Academia Sinica sharply raised its growth forecast for 2026 to 13.62%.
+    zh: 中研院大幅上調2026年成長預測至13.62%，台灣看來將創下近五十年來最快的經濟擴張。
+C1 P1 S2: The revision, 3.46 percentage points above the institute's July projection, reflects exports and private investment that have consistently outpaced expectations.
+    zh: 這次上修比該院七月的預估高出3.46個百分點，反映出口與民間投資持續超乎預期。
+C1 P2 S1: The driving force is the global scramble for artificial intelligence infrastructure.
+    zh: 推動力量來自全球對人工智慧基礎設施的搶購熱潮。
+C1 P2 S2: Speaking in Taipei, research fellow Lin Chang-ching said appetite among the world's cloud service providers remained robust, sustaining orders for the servers and advanced chips in which Taiwanese manufacturers dominate.
+    zh: 研究員林常青在台北表示，全球雲端服務供應商的需求依然強勁，持續支撐台灣廠商居主導地位的伺服器與先進晶片訂單。
+C1 P3 S1: Momentum is expected to carry into 2027, albeit at a more measured pace of 7.16%.
+    zh: 這股動能預計將延續到2027年，只是成長步調會放緩至較溫和的7.16%。
+C1 P3 S2: The institute projects real exports to climb 13.25% and private investment 6.75%, while private consumption should edge up 3.06%, buoyed by successive minimum wage rises, higher civil service pay and healthier corporate earnings.
+    zh: 該院預測實質出口將攀升13.25%，民間投資成長6.75%，民間消費則在基本工資連續調漲、公務員加薪及企業獲利改善的帶動下，微幅成長3.06%。
+C1 P3 S3: TSMC's capacity utilisation is forecast to hit 97%, with other advanced-process foundries operating at roughly 90%.
+    zh: 台積電產能利用率預估將達97%，其他先進製程晶圓廠的稼動率約為90%。
+C1 P4 S1: The economists cautioned, however, that visibility deteriorates in the latter half of the year.
+    zh: 然而經濟學家提醒，下半年的能見度會變差。
+C1 P4 S2: Questions over whether AI spending will generate adequate returns, how it is being financed, and the tightening of US semiconductor export controls all cloud the picture.
+    zh: AI支出能否帶來足夠報酬、資金如何籌措，以及美國收緊半導體出口管制，都讓前景蒙上陰影。
+C1 P4 S3: The first-quarter outlooks of the major cloud providers, they said, would be a crucial signal of whether the boom can extend into 2028.
+    zh: 他們表示，各大雲端業者的第一季展望，將是判斷這波熱潮能否延續到2028年的關鍵訊號。
+C1 P5 S1: The estimate is slightly more bullish than that of the government's statistics agency, which last month forecast 13.28% growth for 2026 and 6.51% for 2027.
+    zh: 這項預估比政府統計機關略為樂觀；主計總處上個月預測2026年成長13.28%、2027年成長6.51%。
 
 ## level IELTS
-IELTS P1 S1: Taoiseach Micheál Martin has acknowledged that young people in Ireland are not experiencing the benefits of the nation's economic success.
-    zh: 愛爾蘭總理米哈爾．馬丁承認，愛爾蘭的年輕人並未體會到國家經濟成功的好處。
-IELTS P1 S2: Speaking on The Rest is Politics, a British podcast presented by Alastair Campbell and Rory Stewart, he argued that politicians, including himself, should exercise caution when citing growth statistics, since such figures fail to impress younger citizens.
-    zh: 他在由阿拉斯泰爾．坎貝爾和羅里．史都華主持的英國播客《政治其餘之事》中表示，包括他自己在內的政治人物在引用經濟成長數據時應保持謹慎，因為這些數字無法打動年輕國民。
-IELTS P2 S1: According to Martin, this phenomenon is sometimes termed a vibecession, whereby public sentiment reflects recession despite substantial economic growth.
-    zh: 馬丁表示，這種現象有時被稱為「氛圍型衰退」，即儘管經濟大幅成長，大眾情緒卻反映出衰退。
-IELTS P2 S2: He noted that a comparable mood preceded the economic crash of the mid-2000s, which he found concerning; nevertheless, he maintained that considerably more secure employment exists today.
-    zh: 他指出，在2000年代中期經濟崩盤之前也曾出現類似的氛圍，令他感到憂心；儘管如此，他堅稱如今穩定的就業機會多得多。
-IELTS P3 S1: Martin identified housing as the fundamental problem and his principal priority.
-    zh: 馬丁認為住房是根本問題，也是他的首要任務。
-IELTS P3 S2: He anticipates the completion of approximately 40,000 homes this year, with an annual target of 50,000.
-    zh: 他預期今年將完成約四萬戶住宅，年度目標為五萬戶。
-IELTS P3 S3: Although Ireland constructs homes at roughly double the European average rate, housing nevertheless remains the predominant concern, and around 80% of new homes receive State support, on which private builders are dependent.
-    zh: 雖然愛爾蘭的建屋速度約為歐洲平均的兩倍，住房仍是最主要的問題，而約八成新住宅都仰賴國家補助，私人建商也因此依賴這些支持。
-IELTS P4 S1: Martin further observed that many people hold a grudging respect for US President Donald Trump, stemming from a perception that Ireland had become excessively politically correct.
-    zh: 馬丁進一步指出，許多人對美國總統唐納．川普懷有一種勉強的敬意，源自於覺得愛爾蘭已變得過度政治正確。
-IELTS P4 S2: While emphasising his fundamental disagreement with Trump on numerous issues, he urged citizens to separate noise from reality and stressed the importance of protecting Ireland's economic relationship with the US.
-    zh: 他一方面強調自己在許多議題上與川普根本意見相左，一方面呼籲國民區分雜音與現實，並強調保護愛爾蘭與美國經濟關係的重要性。
-IELTS P5 S1: Regarding a united Ireland, Martin expressed support for unification in peace and harmony, yet he favours a gradual process over a Brexit-style vote without a coherent plan.
-    zh: 關於愛爾蘭統一，馬丁表示支持在和平與和諧中實現統一，但他偏好漸進的過程，而非一場沒有周全計畫、像英國脫歐那樣的投票。
+IELTS P1 S1: An influential research institution has offered one of the most optimistic assessments yet of Taiwan's economic performance.
+    zh: 一家具影響力的研究機構，對台灣經濟表現提出了迄今最樂觀的評估之一。
+IELTS P1 S2: Academia Sinica now predicts that gross domestic product will expand by 13.62% in 2026, a substantial upgrade on its July estimate and a rate unmatched in almost fifty years.
+    zh: 中央研究院現在預測，2026年國內生產毛額將擴張13.62%，比七月的估計大幅上調，也是近五十年來未見的成長率。
+IELTS P2 S1: The principal explanation lies in the surge in global investment in artificial intelligence.
+    zh: 主要原因在於全球對人工智慧的投資激增。
+IELTS P2 S2: According to research fellow Lin Chang-ching, demand from international cloud service providers shows little sign of weakening.
+    zh: 根據研究員林常青的說法，國際雲端服務供應商的需求幾乎沒有減弱的跡象。
+IELTS P2 S3: Consequently, Taiwanese exporters of servers and cutting-edge semiconductors have enjoyed exceptional order volumes.
+    zh: 因此，台灣的伺服器與尖端半導體出口商享有異常龐大的訂單量。
+IELTS P3 S1: Looking ahead, the institute anticipates that growth will moderate to 7.16% in 2027.
+    zh: 展望未來，該研究所預期2027年成長將放緩至7.16%。
+IELTS P3 S2: Real exports are projected to rise by 13.25%, while private consumption is expected to increase by approximately 3%, reinforced by higher minimum wages and improved public-sector salaries.
+    zh: 實質出口預計成長13.25%，民間消費則在基本工資調高與公部門薪資改善的強化下，預計增加約3%。
+IELTS P3 S3: Moreover, TSMC is forecast to operate at 97% of its capacity.
+    zh: 此外，預估台積電將以97%的產能運轉。
+IELTS P4 S1: Nevertheless, the researchers emphasised that considerable uncertainty surrounds the second half of 2027.
+    zh: 然而，研究人員強調，2027年下半年存在相當大的不確定性。
+IELTS P4 S2: Investors remain unsure whether AI expenditure will deliver sufficient returns, and stricter US controls on chip exports could disrupt trade.
+    zh: 投資人仍不確定AI支出能否帶來足夠的報酬，而美國更嚴格的晶片出口管制也可能擾亂貿易。
+IELTS P4 S3: In the institute's view, early-2027 forecasts from major cloud companies will indicate whether the boom can be sustained.
+    zh: 該院認為，各大雲端公司在2027年初提出的預測，將顯示這波熱潮能否持續。
+IELTS P5 S1: Overall, the forecast is slightly higher than that of the government's statistics agency, which predicted 13.28% growth for 2026 last month.
+    zh: 整體而言，這項預測略高於政府統計機關上個月預測的2026年成長13.28%。
+IELTS P5 S2: Both estimates underline how closely Taiwan's fortunes are now tied to the AI cycle.
+    zh: 兩項估計都凸顯台灣的命運如今與AI週期緊密相連。
 
-## reading questions (file reason/2026-12-15.json)
-Q1 [main]: What is the main idea of the passage?
-   A. The Taoiseach announced on a podcast that Ireland will hold a vote on unification next year.
-   B. The Taoiseach said Ireland is in a recession similar to the crash of the mid-2000s.
-   C. The Taoiseach acknowledged that young people are not feeling Ireland's economic success, naming housing as the core problem, and also discussed Trump and a united Ireland.  <- answer
-   D. The Taoiseach criticised British politicians for ignoring Ireland's housing crisis.
-   explanation: Martin "acknowledged that young people in Ireland are not experiencing the benefits of the nation's economic success", "identified housing as the fundamental problem", and also spoke about Trump and "a united Ireland".
-Q2 [infer]: What does Martin's comparison with the mid-2000s suggest?
-   A. He thinks a new crash is certain to happen within a year.
-   B. He is uneasy about the current public mood but believes today's economy is on firmer ground.  <- answer
-   C. He blames young people for the economic crash of the mid-2000s.
-   D. He believes growth statistics prove there is no problem to worry about.
-   explanation: He said a comparable mood "preceded the economic crash of the mid-2000s, which he found concerning; nevertheless, he maintained that considerably more secure employment exists today".
-Q3 [tone]: How does Martin's attitude towards Donald Trump come across?
-   A. Enthusiastic admiration
-   B. Complete indifference
-   C. Open hostility and contempt
-   D. Measured and pragmatic, disagreeing with him while valuing the US relationship  <- answer
-   explanation: He emphasised "his fundamental disagreement with Trump on numerous issues" yet "stressed the importance of protecting Ireland's economic relationship with the US".
+## reading questions (file reason/2026-12-30.json)
+Q1 [main]: What is the main development reported in the article?
+   A. Academia Sinica raised its 2026 forecast for Taiwan after exports and private investment exceeded expectations.  <- answer
+   B. Taiwan's government lowered its 2026 forecast because demand for AI hardware had collapsed.
+   C. Taiwan's economy is forecast to expand faster in 2027 than in 2026.
+   D. Academia Sinica expects household spending to replace exports as Taiwan's main source of growth.
+   explanation: The institute lifted its 2026 GDP growth forecast to 13.62% after stronger-than-expected exports and investment. The article reports robust demand for AI infrastructure, a slower 2027 growth forecast of 7.16% and more modest growth in household consumption.
+Q2 [infer]: What does the article suggest about the outlook for Taiwan in late 2027?
+   A. Growth will stop as soon as the first-quarter forecasts are released.
+   B. The outlook is certain because the major chipmakers are expected to operate at high capacity.
+   C. Demand could remain strong, but the outlook depends partly on how AI investment performs and is financed.  <- answer
+   D. Household consumption will be the only factor that determines whether the boom continues.
+   explanation: The researchers forecast continued growth but identify uncertainty in the second half of 2027, including questions about returns on AI spending and how it is financed. High chipmaking utilisation does not remove those risks. The cloud providers' forecasts are seen as a signal, not as the point at which growth stops.
+Q3 [purpose]: Why does the article give the government's statistics agency's 2026 forecast?
+   A. To show that the agency produced Academia Sinica's July forecast.
+   B. To give readers a benchmark for assessing how optimistic Academia Sinica's estimate is.  <- answer
+   C. To explain how the government calculates minimum wage increases.
+   D. To suggest that the final 2026 growth figure has already been published.
+   explanation: The article compares Academia Sinica's 13.62% estimate with the agency's 13.28% forecast. The second figure provides context for the first. Neither figure is a final outturn, and the comparison does not address wage-setting or attribute the July estimate to the agency.
 
 
-# 2026-12-15-tw-1  (region TW)
-date: 2026-12-15 | rank: 1 | topic: 政治 | main level: B2
-file: articles/2026-12-15-tw-1.json
+# 2026-12-30-tw-2  (region TW)
+date: 2026-12-30 | rank: 2 | topic: 政治 | main level: B2
+file: articles/2026-12-30-tw-2.json
 
 ## title
-Taiwan to Spend NT$32 Billion on Attack and Surveillance Drones
+Two Taiwanese F-16V Fighter Jets Collide at US Training Base; Pilots Unhurt
 
 ## summaries
-- summaryEn: Taiwan's defense ministry will spend NT$32.19 billion (US$974 million) on 2,299 drone sets; over 80% goes to attack drones, and Chinese firms are barred.
-- summaryZh: 國防部編列321.9億採購2,299套無人機，逾八成預算用於攻擊型無人機
-- summaryJa: 台湾国防部は321.9億台湾ドル（9.74億米ドル）で2,299セットのドローンを調達。予算の8割超が攻撃型に充てられ、中国系企業は入札から除外される。
-- summaryKo: 대만 국방부가 321.9억 대만달러(9.74억 달러)로 드론 2,299세트를 조달한다. 예산의 80% 넘게 공격용에 배정되며 중국계 기업은 입찰에서 배제된다.
-- summaryEs: El Ministerio de Defensa de Taiwán destinará NT$32.190 millones (US$974 millones) a 2.299 equipos de drones; más del 80% es para drones de ataque y se excluye a empresas chinas.
-- summaryHi: ताइवान का रक्षा मंत्रालय 32.19 अरब NT डॉलर (97.4 करोड़ अमेरिकी डॉलर) में 2,299 ड्रोन सेट खरीदेगा; 80% से ज़्यादा बजट हमलावर ड्रोन पर है और चीनी कंपनियाँ बाहर हैं।
+- summaryEn: Two Taiwanese F-16V jets collided while taxiing at a US base in Arizona during training; both were damaged, but no one was hurt.
+- summaryZh: 兩架國軍F-16V在美國基地滑行時相撞，飛行員無傷
+- summaryJa: 台湾のF-16V戦闘機2機、米訓練基地で地上走行中に接触　パイロットは無事
+- summaryKo: 대만 F-16V 전투기 2대, 미국 훈련 기지서 지상 충돌… 조종사 무사
+- summaryEs: Dos cazas F-16V de Taiwán chocan en una base de entrenamiento en EE. UU.; los pilotos, ilesos
+- summaryHi: अमेरिकी प्रशिक्षण अड्डे पर ताइवान के दो F-16V लड़ाकू विमान टकराए; पायलट सुरक्षित
 
 ## sources
-- Taipei Times: https://www.taipeitimes.com/News/front/archives/2026/12/15/2003869476
+- Focus Taiwan: https://focustaiwan.tw/politics/202612300003
+- Taipei Times: https://www.taipeitimes.com/News/taiwan/archives/2026/12/30/2003870344
 
 ## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
 
 ## level A2
-A2 P1 S1: Taiwan will buy many new drones for its army.
-    zh: 台灣將為軍隊購買許多新的無人機。
-A2 P1 S2: A drone is a small flying machine with no pilot inside.
-    zh: 無人機是一種裡面沒有駕駛員的小型飛行器。
-A2 P1 S3: The Ministry of National Defense will spend NT$32.19 billion on them.
-    zh: 國防部將為此花費新台幣321.9億元。
-A2 P1 S4: That is about 974 million US dollars.
-    zh: 這大約是9.74億美元。
-A2 P2 S1: The plan has five kinds of drones.
-    zh: 這項計畫包含五種無人機。
-A2 P2 S2: Four kinds can attack.
-    zh: 其中四種可以進行攻擊。
-A2 P2 S3: Some small drones fly fast and show the pilot a live picture.
-    zh: 有些小型無人機飛得很快，並把即時畫面傳給操作員。
-A2 P2 S4: Others carry bombs or watch the sea near Taiwan's coast.
-    zh: 其他的則能攜帶炸彈，或監視台灣海岸附近的海域。
-A2 P3 S1: Companies can send their offers from January 15.
-    zh: 廠商從1月15日起可以遞交報價。
-A2 P3 S2: Chinese companies cannot take part.
-    zh: 中國公司不能參加。
-A2 P3 S3: Lawmakers agreed to the extra money in November.
-    zh: 立法委員在11月同意了這筆額外經費。
-A2 P4 S1: Some small drones only work for about two years.
-    zh: 有些小型無人機只能使用大約兩年。
-A2 P4 S2: Defense Minister Wellington Koo says the army will use them and then buy new ones.
-    zh: 國防部長顧立雄說，軍隊會用完後再買新的。
+A2 P1 S1: Two fighter jets from Taiwan hit each other at an air base in the United States on Tuesday.
+    zh: 兩架台灣的戰鬥機星期二在美國一座空軍基地互相撞上。
+A2 P1 S2: Nobody was hurt.
+    zh: 沒有人受傷。
+A2 P2 S1: The jets were at Morris Air National Guard Base in Tucson, Arizona.
+    zh: 這兩架飛機在亞利桑那州土桑的莫里斯空軍國民兵基地。
+A2 P2 S2: Taiwanese pilots go there to train.
+    zh: 台灣飛行員會去那裡受訓。
+A2 P2 S3: At 12:55pm, the two planes were moving slowly on the ground.
+    zh: 下午12點55分，兩架飛機正在地面上慢慢移動。
+A2 P3 S1: A worker in the control tower told the first plane to stop, so another plane could go past.
+    zh: 塔台的一名工作人員叫第一架飛機停下來，好讓另一架飛機通過。
+A2 P3 S2: Then the second jet hit the back of the first jet.
+    zh: 接著第二架噴射機撞上了第一架的尾部。
+A2 P3 S3: Both jets were damaged.
+    zh: 兩架飛機都受損了。
+A2 P4 S1: The planes are F-16Vs.
+    zh: 這些飛機是F-16V。
+A2 P4 S2: They are old F-16s that Taiwan made better.
+    zh: 它們是台灣升級改良過的舊型F-16。
+A2 P4 S3: The US air safety office, the FAA, is now looking for the cause.
+    zh: 美國的航空安全機關FAA現在正在調查原因。
 
 ## level B1
-B1 P1 S1: Taiwan's Ministry of National Defense plans to spend NT$32.19 billion, or about US$974 million, on new drone systems.
-    zh: 台灣國防部計畫花費新台幣321.9億元，約合9.74億美元，購買新的無人機系統。
-B1 P1 S2: Information about the plan appeared on a government buying website on Monday, and companies can start sending offers on January 15.
-    zh: 計畫資訊於週一出現在政府採購網站上，廠商可從1月15日開始遞交報價。
-B1 P2 S1: The money will buy 2,299 sets of drones of five different types.
-    zh: 這筆錢將購買五種不同類型、共2,299套無人機。
-B1 P2 S2: Four of the types are made for attack, and they take more than 80 percent of the budget.
-    zh: 其中四種是攻擊用，占預算八成以上。
-B1 P2 S3: The most expensive part is 202 sets of medium-range attack drones, which cost NT$11.82 billion.
-    zh: 最貴的部分是202套中程攻擊無人機，花費新台幣118.2億元。
-B1 P3 S1: There are also 680 sets of first-person-view drones, which let the pilot see through a camera.
-    zh: 另外還有680套第一人稱視角無人機，讓操作員能透過鏡頭觀看。
-B1 P3 S2: In addition, the army will get drones that carry weapons and 710 sets of drones that watch the coast.
-    zh: 此外，軍方還將取得可攜帶武器的無人機，以及710套監視海岸的無人機。
-B1 P4 S1: Chinese companies, and companies with money from China, are not allowed to take part.
-    zh: 中國公司以及有中資的公司都不得參與。
-B1 P4 S2: Defense Minister Wellington Koo has said some small drones only last about two years, so the army sees them as things that get used up.
-    zh: 國防部長顧立雄曾說，有些小型無人機只能用約兩年，因此軍方將它們視為消耗品。
-B1 P5 S1: The Legislative Yuan agreed to an extra budget on November 20 that included about NT$55.9 billion for drones and other vehicles without crews.
-    zh: 立法院在11月20日通過一筆追加預算，其中約新台幣559億元用於無人機和其他無人載具。
+B1 P1 S1: Two Taiwanese F-16V fighter jets collided at an air base in the United States on Tuesday during a training exercise.
+    zh: 兩架台灣F-16V戰鬥機星期二在美國一座空軍基地進行訓練時相撞。
+B1 P1 S2: Taiwan's air force said both planes were damaged, but no one was injured.
+    zh: 台灣空軍表示兩架飛機都受損，但沒有人受傷。
+B1 P2 S1: The accident happened at 12:55pm local time at Morris Air National Guard Base in Tucson, Arizona.
+    zh: 事故發生在當地時間下午12點55分，地點是亞利桑那州土桑的莫里斯空軍國民兵基地。
+B1 P2 S2: The base shares its runways with Tucson International Airport.
+    zh: 這座基地和土桑國際機場共用跑道。
+B1 P2 S3: One jet had one seat, and the other had two seats.
+    zh: 一架是單座機，另一架是雙座機。
+B1 P2 S4: Both were moving along the ground at the time.
+    zh: 當時兩架飛機都在地面上移動。
+B1 P3 S1: According to the US Federal Aviation Administration (FAA), an air traffic controller told the first jet to stop so that another aircraft could pass.
+    zh: 根據美國聯邦航空總署（FAA）的說法，一名航管人員要求第一架飛機停下，讓另一架飛機通過。
+B1 P3 S2: The jet behind it then hit its tail.
+    zh: 後面那架飛機接著撞上了它的尾部。
+B1 P3 S3: The FAA said it would investigate the cause.
+    zh: FAA表示將調查原因。
+B1 P4 S1: Tucson is home to the Arizona Air National Guard's 162nd Wing, which trains pilots from the US and other countries, including Taiwan.
+    zh: 土桑是亞利桑那空軍國民兵第162聯隊的駐地，該聯隊訓練來自美國及包括台灣在內其他國家的飛行員。
+B1 P4 S2: The damaged planes are older F-16s that were upgraded to the F-16V standard.
+    zh: 受損的飛機是升級到F-16V標準的舊型F-16。
+B1 P4 S3: They are not the new F-16V Block 70 jets that Taiwan is now receiving.
+    zh: 它們不是台灣目前正在接收的新型F-16V Block 70戰機。
 
 ## level B2
-B2 P1 S1: Taiwan's Ministry of National Defense has set aside NT$32.19 billion (US$974 million) to buy five types of drone systems, four of which are designed for attack.
-    zh: 台灣國防部已撥出新台幣321.9億元（9.74億美元），採購五種無人機系統，其中四種為攻擊用途。
-B2 P1 S2: According to government procurement information published on Monday, bidding will open on January 15.
-    zh: 根據週一公布的政府採購資訊，投標將於1月15日開始。
-B2 P2 S1: The program covers 2,299 drone sets: 680 first-person-view drones, 414 drones that carry munitions, 202 medium-range one-way attack drones, 293 small one-way attack drones and 710 coastal surveillance drones.
-    zh: 這項計畫涵蓋2,299套無人機：680套第一人稱視角無人機、414套彈藥運載無人機、202套中程單向攻擊（自殺式）無人機、293套小型單向攻擊無人機，以及710套海岸監偵無人機。
-B2 P2 S2: The four attack types account for about NT$26.1 billion, or more than 80 percent of the total.
-    zh: 四種攻擊型約占新台幣261億元，超過總額的八成。
-B2 P3 S1: Because the quantities are listed in sets rather than individual aircraft, the figures cannot be directly compared with the ministry's earlier plan to acquire 48,750 drones.
-    zh: 由於數量是以「套」而非單架飛機計算，這些數字無法直接與國防部先前取得48,750架無人機的計畫相比。
-B2 P3 S2: Chinese companies, as well as firms with Chinese investment, are barred from bidding.
-    zh: 中國公司以及有中資的企業都被禁止投標。
-B2 P4 S1: Defense Minister Wellington Koo said in November that some small drones have a service life of only about two years and are treated as consumables.
-    zh: 國防部長顧立雄在11月表示，部分小型無人機的使用壽命只有約兩年，被視為消耗品。
-B2 P4 S2: The purchase follows a supplementary budget passed by the Legislative Yuan on November 20, which included about NT$55.9 billion for uncrewed vehicles.
-    zh: 這次採購是依據立法院11月20日通過的追加預算，其中約新台幣559億元用於無人載具。
-B2 P5 S1: Meanwhile, lawmakers have finished an initial review of the 2027 defense budget, freezing about NT$21.58 billion and sending 40 proposals to cross-party negotiations.
-    zh: 與此同時，立委已完成2027年度國防預算的初審，凍結約新台幣215.8億元，並將40項提案送交朝野協商。
+B2 P1 S1: Two Taiwanese air force F-16V fighter jets collided on the ground at a US air base on Tuesday during routine training, Taiwan's military said on Wednesday.
+    zh: 台灣軍方星期三表示，兩架台灣空軍F-16V戰鬥機星期二在美國一座空軍基地進行例行訓練時，在地面上相撞。
+B2 P1 S2: Both aircraft were damaged, but neither pilot was hurt.
+    zh: 兩架飛機都受損，但兩名飛行員都沒有受傷。
+B2 P2 S1: According to Taiwan's Air Force Command Headquarters, the incident took place at 12:55pm local time at Morris Air National Guard Base in Tucson, Arizona, which shares facilities with Tucson International Airport.
+    zh: 根據台灣空軍司令部，事件發生在當地時間下午12點55分，地點是亞利桑那州土桑的莫里斯空軍國民兵基地，該基地與土桑國際機場共用設施。
+B2 P2 S2: A single-seat jet and a two-seat jet were taxiing when they made contact.
+    zh: 一架單座機與一架雙座機在滑行時發生碰觸。
+B2 P3 S1: The US Federal Aviation Administration said an air traffic controller had instructed the leading F-16 to stop to let another aircraft pass.
+    zh: 美國聯邦航空總署表示，一名航管人員先前指示前方的F-16停下，讓另一架飛機通過。
+B2 P3 S2: The jet following behind then struck its tail.
+    zh: 跟在後方的飛機隨後撞上它的尾部。
+B2 P3 S3: The FAA said it would investigate what caused the collision.
+    zh: FAA表示將調查這起碰撞的原因。
+B2 P4 S1: Tucson is home to the Arizona Air National Guard's 162nd Wing, which trains American and foreign pilots, including Taiwanese aircrews.
+    zh: 土桑是亞利桑那空軍國民兵第162聯隊的駐地，該聯隊負責訓練美國與外國飛行員，包括台灣的飛行人員。
+B2 P4 S2: The jets involved were F-16V Block 20 models, upgraded versions of Taiwan's original F-16A/B fleet.
+    zh: 涉事的是F-16V Block 20型，由台灣原有的F-16A/B機隊升級而來。
+B2 P5 S1: They are separate from the brand-new F-16V Block 70 fighters that the United States is currently delivering to Taiwan, a major purchase for the island's air force.
+    zh: 它們與美國目前正在交付台灣的全新F-16V Block 70戰機不同，後者是台灣空軍的一項重大採購。
 
 ## level C1
-C1 P1 S1: Taiwan is placing a substantial bet on uncrewed warfare.
-    zh: 台灣正大舉押注無人化作戰。
-C1 P1 S2: The Ministry of National Defense has earmarked NT$32.19 billion (roughly US$974 million) for five categories of drone systems, with bidding scheduled to open on January 15, according to procurement notices released on Monday.
-    zh: 根據週一公布的採購公告，國防部已編列新台幣321.9億元（約9.74億美元）用於五類無人機系統，預計1月15日開放投標。
-C1 P2 S1: Of the 2,299 sets being sought, four categories are explicitly offensive: first-person-view drones, munition carriers, and medium-range and small one-way attack drones.
-    zh: 在所採購的2,299套中，有四類明確屬於攻擊性：第一人稱視角無人機、彈藥運載機，以及中程與小型單向攻擊無人機。
-C1 P2 S2: Together they absorb around NT$26.1 billion, more than four-fifths of the outlay, while 710 coastal surveillance sets account for the remainder.
-    zh: 這些合計約占新台幣261億元，超過支出的五分之四，其餘則是710套海岸監偵系統。
-C1 P3 S1: The ministry's decision to count equipment in sets rather than individual airframes makes it difficult to reconcile the tender with its earlier target of 48,750 drones.
-    zh: 國防部以「套」而非單一機體計算裝備，使這次標案難以與先前48,750架無人機的目標相對照。
-C1 P3 S2: Suppliers based in China, or backed by Chinese capital, are excluded outright, reflecting concerns about security in the supply chain.
-    zh: 設於中國或有中國資本支持的供應商一律被排除，反映出對供應鏈安全的疑慮。
-C1 P4 S1: Defense Minister Wellington Koo has described some small drones as consumables with a lifespan of roughly two years, implying that procurement will need to be continuous.
-    zh: 國防部長顧立雄曾形容部分小型無人機是使用壽命約兩年的消耗品，意味著採購必須持續進行。
-C1 P4 S2: Funding comes from a supplementary budget approved on November 20, which allotted about NT$55.9 billion to uncrewed vehicles.
-    zh: 經費來自11月20日通過的追加預算，其中約新台幣559億元撥給無人載具。
-C1 P5 S1: The tender coincides with legislative scrutiny of the 2027 defense budget, in which opposition lawmakers froze about NT$21.58 billion and referred 40 disputed items to cross-party talks.
-    zh: 這次招標恰逢立法院審查2027年度國防預算，在野黨立委凍結約新台幣215.8億元，並將40項有爭議的項目交付朝野協商。
+C1 P1 S1: Two Taiwanese F-16V fighters were damaged on Tuesday after colliding while taxiing at an American air base, in an incident that Taiwan's military disclosed the following day.
+    zh: 兩架台灣F-16V戰機星期二在一座美國空軍基地滑行時相撞受損，台灣軍方於隔天公布此事。
+C1 P1 S2: Both pilots escaped unharmed.
+    zh: 兩名飛行員都安然無恙。
+C1 P2 S1: Taiwan's Air Force Command Headquarters said the mishap occurred at 12:55pm local time during a routine training exercise at Morris Air National Guard Base in Tucson, Arizona, a facility that shares its airfield with Tucson International Airport.
+    zh: 台灣空軍司令部表示，這起意外發生在當地時間下午12點55分，當時正在亞利桑那州土桑的莫里斯空軍國民兵基地進行例行訓練；該基地與土桑國際機場共用機場。
+C1 P2 S2: The aircraft involved were a single-seat and a two-seat variant.
+    zh: 涉事的是一架單座型與一架雙座型。
+C1 P3 S1: A statement from the US Federal Aviation Administration offered an initial account: an air traffic controller had instructed the lead F-16 to halt so that another aircraft could cross its path, whereupon the trailing jet struck its tail.
+    zh: 美國聯邦航空總署的聲明提供了初步說明：一名航管人員指示前導的F-16停下，讓另一架飛機穿越其路徑，隨後跟在後方的戰機撞上了它的尾部。
+C1 P3 S2: US aviation authorities have opened an investigation into the cause.
+    zh: 美國航空主管機關已展開調查以釐清原因。
+C1 P4 S1: The base hosts the Arizona Air National Guard's 162nd Wing, which has long trained pilots from the United States and allied nations, Taiwanese aircrews among them.
+    zh: 該基地是亞利桑那空軍國民兵第162聯隊的駐地，該聯隊長期訓練美國及盟國的飛行員，其中包括台灣的飛行人員。
+C1 P4 S2: The damaged jets belong to the F-16V Block 20 fleet, which was created by upgrading Taiwan's original F-16A/B aircraft.
+    zh: 受損的戰機屬於F-16V Block 20機隊，是由台灣原有的F-16A/B升級而成。
+C1 P5 S1: They should not be confused with the new-build F-16V Block 70 fighters now being delivered to Taiwan.
+    zh: 不應將它們與目前正交付台灣的全新F-16V Block 70戰機混為一談。
+C1 P5 S2: The incident nonetheless highlights how much of Taiwan's pilot training takes place in the United States.
+    zh: 儘管如此，這起事件突顯台灣有多少飛行員訓練是在美國進行的。
 
 ## level IELTS
-IELTS P1 S1: Taiwan's military planners are increasingly convinced that inexpensive, expendable drones could prove decisive in deterring an attack.
-    zh: 台灣的軍事規劃者越來越相信，便宜、可消耗的無人機可能在嚇阻攻擊上發揮決定性作用。
-IELTS P1 S2: That conviction is now reflected in a NT$32.19 billion (US$974 million) procurement program, details of which were published on Monday, with tenders opening on January 15.
-    zh: 這個信念如今反映在一項新台幣321.9億元（9.74億美元）的採購計畫中，細節已於週一公布，並將於1月15日開放投標。
-IELTS P2 S1: The program seeks 2,299 drone sets across five categories, four of them offensive in nature.
-    zh: 該計畫在五個類別中採購2,299套無人機，其中四類屬於攻擊性質。
-IELTS P2 S2: Medium-range one-way attack drones constitute the single largest item, at NT$11.82 billion, and the attack-oriented categories collectively consume over 80 percent of the allocation.
-    zh: 中程單向攻擊無人機是單一最大項目，達新台幣118.2億元，而攻擊導向的類別合計占去八成以上的經費。
-IELTS P2 S3: The remainder funds 710 sets of coastal surveillance drones.
-    zh: 其餘經費用於710套海岸監偵無人機。
-IELTS P3 S1: Notably, the ministry has disqualified Chinese firms and companies with Chinese investment, a stipulation intended to prevent sensitive technology from being compromised.
-    zh: 值得注意的是，國防部已排除中國企業及有中資的公司，這項規定旨在防止敏感技術外洩。
-IELTS P3 S2: Moreover, because equipment is counted in sets rather than individual aircraft, the tender cannot easily be compared with an earlier pledge to acquire 48,750 drones.
-    zh: 此外，由於裝備是以「套」而非單架飛機計算，這次標案難以與先前取得48,750架無人機的承諾相比較。
-IELTS P4 S1: Defense Minister Wellington Koo has characterized smaller drones as consumables with a service life of approximately two years, which suggests sustained spending will be required.
-    zh: 國防部長顧立雄將較小型的無人機定位為使用壽命約兩年的消耗品，這意味著需要持續投入經費。
-IELTS P4 S2: The current purchase draws on a supplementary budget, passed on November 20, that earmarked roughly NT$55.9 billion for uncrewed systems.
-    zh: 本次採購動用的是11月20日通過的追加預算，其中約新台幣559億元專門用於無人系統。
-IELTS P5 S1: Political friction persists, however: during an initial review of the 2027 defense budget, opposition legislators froze around NT$21.58 billion and referred 40 contested proposals to cross-party negotiation.
-    zh: 然而政治摩擦仍在：在2027年度國防預算初審中，在野黨立委凍結約新台幣215.8億元，並將40項有爭議的提案交付朝野協商。
+IELTS P1 S1: A ground collision involving two Taiwanese fighter jets in the United States has prompted an official investigation, although fortunately no one was injured.
+    zh: 兩架台灣戰鬥機在美國發生地面碰撞，已引發官方調查，所幸無人受傷。
+IELTS P1 S2: The accident occurred on Tuesday at Morris Air National Guard Base in Tucson, Arizona, where Taiwanese pilots regularly undergo training.
+    zh: 事故於星期二發生在亞利桑那州土桑的莫里斯空軍國民兵基地，台灣飛行員經常在那裡受訓。
+IELTS P2 S1: According to Taiwan's Air Force Command Headquarters, a single-seat and a two-seat F-16V were taxiing during a routine exercise at 12:55pm local time.
+    zh: 根據台灣空軍司令部，一架單座與一架雙座F-16V當地時間下午12點55分在例行演練中滑行。
+IELTS P2 S2: Both aircraft sustained damage in the incident.
+    zh: 兩架飛機都在這起事件中受損。
+IELTS P3 S1: The US Federal Aviation Administration has provided a preliminary explanation.
+    zh: 美國聯邦航空總署已提出初步說明。
+IELTS P3 S2: An air traffic controller reportedly instructed the leading jet to stop in order to allow another aircraft to pass, and the second jet subsequently struck its tail.
+    zh: 據報導，一名航管人員指示前方的戰機停下，以便讓另一架飛機通過，第二架戰機隨後撞上了它的尾部。
+IELTS P3 S3: The agency stated that it would examine precisely why the collision happened.
+    zh: 該機構表示將仔細調查碰撞發生的確切原因。
+IELTS P4 S1: The base is home to the Arizona Air National Guard's 162nd Wing, which is responsible for training both American and international pilots.
+    zh: 這座基地是亞利桑那空軍國民兵第162聯隊的駐地，該聯隊負責訓練美國和國際飛行員。
+IELTS P4 S2: The jets in question are F-16V Block 20 models, which were created by modernising Taiwan's older F-16A/B fighters.
+    zh: 涉事戰機是F-16V Block 20型，由台灣較舊的F-16A/B戰機現代化改裝而成。
+IELTS P5 S1: Importantly, they are distinct from the new F-16V Block 70 aircraft that Taiwan is currently receiving.
+    zh: 重要的是，它們與台灣目前正在接收的新F-16V Block 70戰機截然不同。
+IELTS P5 S2: Even so, the episode underlines how heavily Taiwan relies on facilities in the United States to prepare its air force.
+    zh: 即便如此，這起事件凸顯台灣在培訓空軍上多麼仰賴美國的設施。
 
-## reading questions (file reason/2026-12-15.json)
-Q1 [main]: Which statement best summarises the passage?
-   A. Taiwan has cancelled its procurement programme after a budget review.
-   B. Taiwan has announced a procurement programme, while other defence spending remains subject to political debate.  <- answer
-   C. The legislature has approved every proposal in the 2027 defence budget.
-   D. The passage describes a programme funded entirely by private companies.
-   explanation: The opening announces a procurement programme, and the final paragraph describes a freeze and further negotiations. The plan was announced rather than cancelled (A), some proposals remain disputed (C), and the passage identifies a public budget as the source of funds (D).
-Q2 [infer]: What does the passage suggest about the relationship between the current purchase and future spending?
-   A. The current purchase settles all spending decisions for the next decade.
-   B. No further budget scrutiny will be required.
-   C. Parliament has permanently prohibited any further purchases.
-   D. The current purchase may not be the last, and future spending can still face political scrutiny.  <- answer
-   explanation: The fourth paragraph anticipates continuing expenditure, and the final paragraph describes legislative review. Neither a decade-long settlement (A), an end to scrutiny (B), nor a permanent ban (C) is stated.
-Q3 [purpose]: Why does the writer mention the legislative review in the final paragraph?
-   A. To show that the procurement announcement sits alongside continuing disputes over defence spending.  <- answer
-   B. To explain how government accounts are audited each year.
-   C. To give the date on which the current programme was cancelled.
-   D. To compare the procurement costs of Taiwan and another country.
-   explanation: The final paragraph contrasts the announced programme with contested spending that was frozen or referred for talks. It does not discuss audits (B), a cancellation (C), or another country's costs (D).
-
-
-# 2026-12-15-tw-2  (region TW)
-date: 2026-12-15 | rank: 2 | topic: 經濟 | main level: B2
-file: articles/2026-12-15-tw-2.json
-
-## title
-Taiwan Dollar Becomes Asia's Weakest Currency as Investors Pull Out
-
-## summaries
-- summaryEn: Foreign investors have pulled a record NT$3 trillion-plus from Taiwanese stocks, pushing the NT dollar past 33 per US dollar and making it Asia's weakest currency this quarter. The central bank decides on Thursday.
-- summaryZh: 外資賣台股撤逾3兆，新台幣貶破33成本季亞洲最弱貨幣
-- summaryJa: 外国人投資家が台湾株から過去最高の3兆台湾ドル超を引き揚げ、台湾ドルは1ドル＝33台湾ドル台に下落し今四半期アジア最弱の通貨に。中央銀行は木曜に政策決定。
-- summaryKo: 외국인 투자자들이 올해 대만 증시에서 사상 최대인 3조 대만달러 이상을 빼내면서 대만달러가 달러당 33을 넘어 이번 분기 아시아 최약세 통화가 됐다. 중앙은행은 목요일 결정을 내린다.
-- summaryEs: Los inversores extranjeros retiraron un récord de más de NT$3 billones de las acciones taiwanesas; el dólar taiwanés superó los 33 por dólar y es la moneda más débil de Asia este trimestre. El banco central decide el jueves.
-- summaryHi: विदेशी निवेशकों ने इस साल ताइवानी शेयरों से रिकॉर्ड 3 ट्रिलियन NT डॉलर से ज़्यादा निकाले; एक अमेरिकी डॉलर के लिए 33 से ज़्यादा NT डॉलर देने पड़े, और ताइवानी डॉलर इस तिमाही एशिया की सबसे कमज़ोर मुद्रा बन गया। केंद्रीय बैंक गुरुवार को फ़ैसला करेगा।
-
-## sources
-- Taipei Times (Bloomberg): https://www.taipeitimes.com/News/biz/archives/2026/12/15/2003869462
-
-## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
-
-## level A2
-A2 P1 S1: Taiwan's money is called the New Taiwan dollar.
-    zh: 台灣的錢叫做新台幣。
-A2 P1 S2: In recent weeks, it has become weaker.
-    zh: 最近幾週，新台幣變弱了。
-A2 P1 S3: Now one US dollar costs more than 33 New Taiwan dollars.
-    zh: 現在一美元要超過33元新台幣。
-A2 P2 S1: This quarter, it is the weakest money in Asia.
-    zh: 這一季，它是亞洲最弱的貨幣。
-A2 P2 S2: It has lost almost 4 percent of its value.
-    zh: 它的價值掉了將近4%。
-A2 P3 S1: Why?
-    zh: 為什麼？
-A2 P3 S2: Many foreign investors are selling Taiwanese tech shares.
-    zh: 許多外國投資人正在賣出台灣科技股。
-A2 P3 S3: They change their money back into US dollars and take it out of Taiwan.
-    zh: 他們把錢換回美元，帶出台灣。
-A2 P3 S4: This year, they took out more than NT$3 trillion.
-    zh: 今年，他們帶走了超過新台幣3兆元。
-A2 P4 S1: A weak Taiwan dollar makes trips and study abroad more expensive.
-    zh: 新台幣變弱會讓出國旅行和留學更貴。
-A2 P4 S2: Taiwan's central bank will meet on Thursday.
-    zh: 台灣央行將在週四開會。
-A2 P4 S3: Its main interest rate has been 2 percent since 2024.
-    zh: 它的主要利率從2024年起一直是2%。
-A2 P4 S4: People are waiting to see what it will do.
-    zh: 大家都在等著看它會怎麼做。
-
-## level B1
-B1 P1 S1: The New Taiwan dollar has fallen past 33 to the US dollar, making it the weakest currency in Asia this quarter.
-    zh: 新台幣兌美元跌破33元，成為本季亞洲最弱的貨幣。
-B1 P1 S2: It has lost almost 4 percent of its value since the start of October.
-    zh: 自10月初以來，它已貶值將近4%。
-B1 P2 S1: The main reason is that foreign investors are selling shares in Taiwanese technology companies.
-    zh: 主要原因是外國投資人正在賣出台灣科技公司的股票。
-B1 P2 S2: When they sell, they change their Taiwan dollars into US dollars and move the money out.
-    zh: 他們賣股後，會把新台幣換成美元，再把錢匯出。
-B1 P2 S3: This year, foreign investors have taken more than NT$3 trillion, or about US$91 billion, out of the stock market, which is a record.
-    zh: 今年外資已從股市撤出超過新台幣3兆元，約910億美元，創下紀錄。
-B1 P3 S1: For about ten years, the Taiwan dollar usually moved together with the US dollar.
-    zh: 大約十年來，新台幣通常與美元同步變動。
-B1 P3 S2: Now this link is the weakest since 2015, according to data reported by Bloomberg.
-    zh: 根據彭博報導的數據，現在這種連動是2015年以來最弱的。
-B1 P4 S1: Experts say money from the stock market now matters most.
-    zh: 專家說，現在股市資金的流動最為關鍵。
-B1 P4 S2: Khoon Goh from the bank ANZ said differences in interest rates were never the main cause.
-    zh: 澳盛銀行的吳昆說，利率差距從來都不是主要原因。
-B1 P5 S1: Taiwan's central bank has kept its main interest rate at 2 percent since March 2024.
-    zh: 台灣央行自2024年3月起將主要利率維持在2%。
-B1 P5 S2: It will announce its next decision on Thursday.
-    zh: 它將在週四宣布下一個決定。
-B1 P5 S3: A weaker currency makes imported goods, travel and study abroad more expensive for Taiwanese people.
-    zh: 貨幣走弱會讓台灣人的進口商品、旅遊和出國留學變得更貴。
-
-## level B2
-B2 P1 S1: The New Taiwan dollar has weakened beyond NT$33 against the US dollar, making it Asia's worst-performing currency this quarter with a drop of almost 4 percent.
-    zh: 新台幣兌美元貶破33元，跌幅近4%，成為本季亞洲表現最差的貨幣。
-B2 P1 S2: It most recently closed at NT$33.04.
-    zh: 最近一次收盤為33.04元。
-B2 P2 S1: Analysts blame heavy foreign selling of Taipei-listed technology stocks.
-    zh: 分析師歸咎於外資大舉賣出台股科技股。
-B2 P2 S2: Overseas investors have pulled more than NT$3 trillion (US$91 billion) out of local shares this year, a record amount, and converting those funds back into US dollars puts pressure on the local currency.
-    zh: 外資今年已從本地股市撤出超過新台幣3兆元（910億美元），金額創紀錄，而將這些資金換回美元，對新台幣造成壓力。
-B2 P3 S1: According to Bloomberg, the 90-day correlation between the Taiwan dollar and a broad index of the US dollar has fallen to its lowest level since 2015.
-    zh: 據彭博報導，新台幣與一項廣泛美元指數的90天相關性已降至2015年以來最低。
-B2 P3 S2: In other words, the currency is now moving more because of local money flows than because of the dollar's global trend.
-    zh: 換句話說，新台幣現在的走勢更多受本地資金流動影響，而非美元的全球趨勢。
-B2 P4 S1: Taiwan's central bank said last month that stock sales and foreign investors sending money home, rather than the gap between Taiwanese and US interest rates, were the main drivers.
-    zh: 台灣央行上個月表示，主要推力是賣股和外資匯出資金，而不是台美利差。
-B2 P4 S2: Lynn Song of ING also pointed to investment abroad by Taiwanese companies.
-    zh: ING的宋林也指出台灣企業對外投資的影響。
-B2 P5 S1: Traders are now watching the central bank's policy meeting on Thursday.
-    zh: 交易員正關注央行週四的理監事會。
-B2 P5 S2: The bank has held its benchmark rate at 2 percent since March 2024, and markets want to know whether it will act to smooth sharp movements in the currency.
-    zh: 央行自2024年3月起將基準利率維持在2%，市場想知道它是否會出手平抑匯率的劇烈波動。
-
-## level C1
-C1 P1 S1: The New Taiwan dollar has slipped past the psychologically significant level of NT$33 per US dollar, leaving it the poorest performer among Asian currencies this quarter, with a decline of nearly 4 percent.
-    zh: 新台幣兌美元跌破具心理關卡意義的33元，跌幅近4%，成為本季亞洲貨幣中表現最差者。
-C1 P2 S1: The driving force is a sustained exodus of foreign capital from Taipei-listed technology stocks.
-    zh: 主要推力是外資持續撤離台股科技股。
-C1 P2 S2: Overseas investors have withdrawn a record sum of more than NT$3 trillion (US$91 billion) from local equities this year, and repatriating those proceeds requires selling Taiwan dollars.
-    zh: 外資今年已從本地股市撤出創紀錄、超過新台幣3兆元（910億美元）的資金，而將這些款項匯回就必須賣出新台幣。
-C1 P3 S1: Data compiled by Bloomberg show that the currency's 90-day correlation with the Bloomberg Dollar Spot Index has sunk to its lowest since 2015, suggesting that domestic capital flows, rather than the greenback's global direction, now dictate its moves.
-    zh: 彭博整理的數據顯示，新台幣與彭博美元現貨指數的90天相關性已降至2015年以來最低，顯示如今左右其走勢的是國內資金流動，而非美元的全球走向。
-C1 P4 S1: Taiwan's central bank argued last month that equity outflows and repatriation, not the interest-rate gap with the United States, were responsible.
-    zh: 台灣央行上個月表示，原因在於股市資金外流與匯回，而非與美國的利差。
-C1 P4 S2: Khoon Goh of ANZ concurred, saying yield differentials had never been a major driver, while Lynn Song of ING highlighted outbound corporate investment as an additional factor.
-    zh: 澳盛銀行的吳昆表示同意，說殖利率差距從來不是主要因素；ING的宋林則點出企業對外投資是另一項因素。
-C1 P5 S1: Attention now turns to Thursday's policy meeting, where the bank, which has kept its benchmark rate at 2 percent since March 2024, may signal how much volatility it is prepared to tolerate.
-    zh: 焦點如今轉向週四的央行會議；自2024年3月以來將基準利率維持在2%的央行，可能會表明它願意容忍多大的波動。
-
-## level IELTS
-IELTS P1 S1: Taiwan's currency is undergoing an unusual shift.
-    zh: 台灣的貨幣正經歷不尋常的轉變。
-IELTS P1 S2: The New Taiwan dollar has depreciated beyond NT$33 to the US dollar, making it Asia's weakest currency this quarter, and its long-standing tendency to mirror the US dollar appears to be breaking down.
-    zh: 新台幣兌美元貶破33元，成為本季亞洲最弱的貨幣，而它長期跟隨美元走勢的傾向似乎正在瓦解。
-IELTS P2 S1: The principal cause is a persistent outflow of foreign capital.
-    zh: 主要原因是外資持續外流。
-IELTS P2 S2: International investors have sold more than NT$3 trillion (US$91 billion) worth of Taiwanese shares this year, a record, largely in the technology sector, and converting the proceeds into US dollars has steadily eroded the local currency's value.
-    zh: 國際投資人今年已賣出價值超過新台幣3兆元（910億美元）的台股，創下紀錄，主要集中在科技類股，而將所得換成美元，已穩定侵蝕新台幣的價值。
-IELTS P3 S1: Consequently, the 90-day correlation between the Taiwan dollar and a key US dollar index has fallen to its lowest point since 2015, according to Bloomberg.
-    zh: 因此，據彭博報導，新台幣與一項主要美元指數的90天相關性已降至2015年以來最低點。
-IELTS P3 S2: This implies that local investment flows have overtaken global dollar trends as the dominant influence on the exchange rate.
-    zh: 這意味著本地投資資金流動已取代全球美元趨勢，成為影響匯率的主導因素。
-IELTS P4 S1: The central bank has rejected the view that the interest-rate differential with the United States is to blame, attributing the weakness instead to equity sales and repatriation.
-    zh: 央行否認台美利差是主因，而將新台幣走弱歸因於賣股和資金匯回。
-IELTS P4 S2: Economists at ING and ANZ broadly agree, although ING also cites growing overseas investment by Taiwanese firms.
-    zh: ING和澳盛的經濟學家大致同意，不過ING也提到台灣企業海外投資增加。
-IELTS P5 S1: For ordinary households, a weaker currency raises the cost of imported goods, foreign travel and overseas education.
-    zh: 對一般家庭而言，貨幣走弱會提高進口商品、出國旅遊和海外留學的成本。
-IELTS P5 S2: All eyes are therefore on Thursday's central bank meeting, where policymakers must decide whether to intervene more actively to stabilize the market.
-    zh: 因此各界都關注週四的央行會議，決策者必須決定是否更積極地進場干預以穩定市場。
-
-## reading questions (file reason/2026-12-15.json)
-Q1 [main]: Which statement best summarises the passage?
-   A. The Taiwan dollar has strengthened because foreign investors are buying local technology shares.
-   B. Taiwan's central bank says US interest rates are the only cause of currency weakness.
-   C. The Taiwan dollar has weakened as foreign investors sell shares and move money out, increasing costs for households.  <- answer
-   D. The passage chiefly explains how Taiwan calculates its stock index.
-   explanation: The first two paragraphs link depreciation to investor outflows, and the last highlights household costs. Investors have been selling (A), the central bank rejects the interest-rate explanation (B), and index calculation is not the subject (D).
-Q2 [infer]: What does the weaker correlation with the US dollar index suggest?
-   A. Local investment flows may now matter more for the exchange rate than broad US dollar trends.  <- answer
-   B. The Taiwan dollar is now fixed at a set rate against the US dollar.
-   C. The US dollar index has stopped changing.
-   D. Foreign investors have ceased trading Taiwanese shares.
-   explanation: The third paragraph links the weaker correlation to the growing role of investment flows. It does not describe a fixed rate (B), a stationary US index (C), or an end to Taiwanese equity trading (D).
-Q3 [purpose]: Why does the writer mention imports, foreign travel and overseas education?
-   A. To list the sectors that caused foreign investors to sell their shares.
-   B. To explain how Bloomberg computes the 90-day correlation.
-   C. To predict which policy the central bank will adopt on Thursday.
-   D. To illustrate how a weaker currency can affect ordinary households.  <- answer
-   explanation: The final paragraph uses these costs to show the practical impact of depreciation. It separately discusses causes (A), gives no calculation method (B), and leaves the policy decision open (C).
+## reading questions (file reason/2026-12-30.json)
+Q1 [main]: What event is the article mainly about?
+   A. Taiwan began receiving new fighter jets after cancelling a US training programme.
+   B. Two pilots were injured in a mid-air collision during a training flight.
+   C. A foreign aircrew moved from Tucson to a Taiwanese base.
+   D. Two Taiwanese fighter jets were damaged in a ground collision at a US training base, with no injuries reported.  <- answer
+   explanation: The article reports that the Taiwanese aircraft collided while taxiing at a base in Tucson. The collision was on the ground, the pilots were unhurt, and the story does not report a move or a cancellation of training.
+Q2 [infer]: What can be inferred from the Federal Aviation Administration's preliminary account?
+   A. The exact cause was already known before investigators became involved.
+   B. Officials could describe what happened immediately before the collision, but why it happened still needed investigation.  <- answer
+   C. The agency had concluded that a defect affected every aircraft of that model.
+   D. The agency knew only which base the jets were using and had no account of the collision.
+   explanation: The agency described the lead aircraft being told to stop before the trailing jet struck it. It also said it would investigate the cause, so the sequence was known provisionally, while a final finding, including any finding about a defect, had yet to be made.
+Q3 [purpose]: Why does the writer distinguish Block 20 aircraft from Block 70 aircraft?
+   A. To clarify that the damaged aircraft were upgraded older jets rather than the newly built ones being delivered.  <- answer
+   B. To suggest that both models were involved in the incident.
+   C. To explain why the United States stopped training international pilots.
+   D. To establish that the newer model caused the collision.
+   explanation: The passage identifies both jets as Block 20 upgrades of older F-16A/B aircraft and mentions the new-build Block 70 separately. It does not place the newer model at the collision or report an end to international training.

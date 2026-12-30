@@ -20,6 +20,12 @@ jobs:
           git config user.name "CHECHE0102"
           git config user.email "CHECHE0102@users.noreply.github.com"
           BR="${GITHUB_REF#refs/heads/}"
+          # a task that pushes twice in a row starts two runs; the first merges both pushes and deletes the branch,
+          # so a missing branch is fine when this push's commit is already on main
+          if ! git ls-remote --exit-code --heads origin "$BR" >/dev/null; then
+            if git merge-base --is-ancestor "$GITHUB_SHA" origin/main; then echo "Branch $BR already merged by an earlier run; nothing to do"; exit 0; fi
+            echo "::error::Branch $BR is gone but $GITHUB_SHA is not on main"; exit 1
+          fi
           git fetch origin "$BR"
           # only daily content may come in this way: articles, reasoning questions, IELTS/TOEIC weekly sets, lesson scripts
           CHANGED=$(git diff --name-only "$(git merge-base origin/main "origin/$BR")" "origin/$BR")

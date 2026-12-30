@@ -1,0 +1,271 @@
+{
+  "date": "2026-12-29",
+  "items": {
+    "2026-12-29": [
+      {
+        "type": "main",
+        "q": "What is the main idea of the passage?",
+        "opts": [
+          "Applications for Irish citizenship have risen sharply ahead of planned stricter rules, which remain controversial.",
+          "The Government has abandoned its plan to extend the residency period for citizenship.",
+          "Intel has announced that it will move skilled employees out of Ireland.",
+          "A new language test in Irish will be compulsory for all citizenship applicants."
+        ],
+        "a": 0,
+        "exp": "The passage opens by saying applications have \"increased substantially since the Government announced its intention to introduce more stringent requirements\" and later notes the Bill \"has nevertheless proved contentious.\""
+      },
+      {
+        "type": "infer",
+        "q": "What can be inferred about people who have lived in Ireland for nearly five years?",
+        "opts": [
+          "They are already exempt from the language test.",
+          "They may lose their chance to apply under the current rules if the law changes before they qualify.",
+          "They have mostly chosen to leave Ireland.",
+          "They are the only group allowed to take the test in Irish."
+        ],
+        "a": 1,
+        "exp": "Coalition TDs want \"a grandfather clause, for those approaching five years of residence when the legislation is enacted\", implying that without it these people would face the new eight-year requirement."
+      },
+      {
+        "type": "purpose",
+        "q": "Why does the writer mention Intel's submission to the Oireachtas Justice Committee?",
+        "opts": [
+          "To show that the reforms have been welcomed by businesses.",
+          "To explain how the language test will be organised.",
+          "To give the number of applications made by Intel employees.",
+          "To illustrate opposition to the reforms from employers concerned about recruitment."
+        ],
+        "a": 3,
+        "exp": "Intel \"argued that a longer residency requirement would adversely affect its capacity to attract skilled employees\", an example of why the Bill \"has nevertheless proved contentious.\""
+      }
+    ],
+    "2026-12-29-2": [
+      {
+        "type": "main",
+        "q": "What is the main idea of the passage?",
+        "opts": [
+          "Energy prices fell steadily in Ireland after the Government cut excise duty.",
+          "Irish households faced rising costs for many essentials in 2026, with little sign of relief in 2027.",
+          "Grocery inflation in Ireland reached its highest level in a decade at Christmas.",
+          "The European Central Bank lowered interest rates twice to help mortgage holders."
+        ],
+        "a": 1,
+        "exp": "The passage says households \"experienced substantial increases in the cost of living throughout 2026\" and the review \"concludes that there is little evidence to suggest that conditions will improve in 2027.\""
+      },
+      {
+        "type": "infer",
+        "q": "What can be inferred about the Government's cut in excise duty in April?",
+        "opts": [
+          "It provided relief on fuel while households still faced higher electricity and gas prices.",
+          "It caused petrol and diesel prices to fall below €1 a litre.",
+          "It was introduced before the attacks on Iran in March.",
+          "It applied only to health insurance premiums."
+        ],
+        "a": 0,
+        "exp": "The April cut applied to fuel excise duty. Later increases in electricity and gas bills show that households continued to face pressure on other energy costs."
+      },
+      {
+        "type": "tone",
+        "q": "How would you describe the tone of the passage?",
+        "opts": [
+          "Enthusiastic and celebratory",
+          "Angry and accusatory",
+          "Factual and somewhat pessimistic",
+          "Humorous and light-hearted"
+        ],
+        "a": 2,
+        "exp": "It reports figures such as grocery inflation that \"approached 7%\" in a neutral way, and ends with the gloomy conclusion that there is \"little evidence to suggest that conditions will improve in 2027.\""
+      }
+    ],
+    "2026-12-29-3": [
+      {
+        "type": "main",
+        "q": "What is the main idea of the passage?",
+        "opts": [
+          "The Data Protection Commission has fined MyHome.ie for a data breach.",
+          "Sensitive financial details of thousands of students were stolen from LIA.",
+          "Brown Thomas and Arnotts have closed their websites after a cyberattack.",
+          "MyHome.ie and LIA are the latest Irish organisations hit by data breaches, part of a wider wave of cyberattacks."
+        ],
+        "a": 3,
+        "exp": "The passage says the two organisations \"are the most recent Irish organisations to be affected by cyberattacks, following a considerable number of data breaches involving retailers, media companies and charities.\""
+      },
+      {
+        "type": "infer",
+        "q": "What can be inferred about the stolen MyHome.ie data?",
+        "opts": [
+          "It was used to make the phishing emails look more convincing to users.",
+          "It included users' bank account numbers.",
+          "It was returned to MyHome.ie by the attackers.",
+          "It was accessed through LIA's IT service provider."
+        ],
+        "a": 0,
+        "exp": "Users' \"names and email addresses\" were accessed and \"subsequently used to distribute phishing emails that purported to originate from MyHome\", so the attackers used real details to appear genuine."
+      },
+      {
+        "type": "purpose",
+        "q": "What is the purpose of the final paragraph?",
+        "opts": [
+          "To criticise the Data Protection Commission for acting too slowly.",
+          "To explain how the attackers gained access to the systems.",
+          "To give readers practical advice on protecting themselves.",
+          "To list the organisations that have reported breaches."
+        ],
+        "a": 2,
+        "exp": "It states that \"users are being advised to exercise caution with unsolicited emails, to refrain from opening unfamiliar links or attachments, and never to disclose personal or financial details.\""
+      }
+    ],
+    "2026-12-29-4": [
+      {
+        "type": "main",
+        "q": "What is the main idea of the passage?",
+        "opts": [
+          "Tony Blair refused to hold any new inquiry into Bloody Sunday.",
+          "Newly released State Papers show how Bertie Ahern pressed Tony Blair to set up a new Bloody Sunday inquiry.",
+          "The Widgery Tribunal found that the Bloody Sunday killings were unjustified.",
+          "Sinn Féin was the only party demanding a new inquiry into Bloody Sunday."
+        ],
+        "a": 1,
+        "exp": "The papers \"provide a detailed account of the manner in which Taoiseach Bertie Ahern sought to persuade British Prime Minister Tony Blair to establish a new inquiry into Bloody Sunday.\""
+      },
+      {
+        "type": "infer",
+        "q": "What can be inferred about the effect of Mr Ahern's arguments?",
+        "opts": [
+          "They had no influence, as Mr Blair never agreed to an inquiry.",
+          "They led Mr Blair to investigate the Dublin and Monaghan bombings.",
+          "They caused Mr Ahern to retire from politics.",
+          "They appear to have helped change Mr Blair's mind within a short time."
+        ],
+        "a": 3,
+        "exp": "Although Mr Blair \"was initially reluctant\", \"approximately two weeks later he announced the Saville Inquiry\", suggesting Mr Ahern's pressure contributed to the decision."
+      },
+      {
+        "type": "purpose",
+        "q": "Why does the writer mention the Widgery Tribunal?",
+        "opts": [
+          "To explain why Mr Ahern believed a new inquiry was needed.",
+          "To show that the British government accepted responsibility in 1972.",
+          "To describe the result of the Saville Inquiry.",
+          "To argue that inquiries are always too expensive."
+        ],
+        "a": 0,
+        "exp": "The Widgery Tribunal \"largely exonerated the soldiers; Mr Ahern, however, maintained that its conclusions were unreliable\", which is why he wanted \"a full independent inquiry\"."
+      }
+    ],
+    "2026-12-29-world": [
+      {
+        "type": "main",
+        "q": "What is the main idea of the passage?",
+        "opts": [
+          "Cuba launched a drone attack on the United States, prompting a US response.",
+          "The UN Security Council approved a US military operation in Havana.",
+          "The US carried out its first direct military strike on Cuba since 1961, drawing condemnation from Cuba and mostly critical international reactions.",
+          "Ireland has evacuated all of its citizens from Cuba."
+        ],
+        "a": 2,
+        "exp": "The passage says the US \"has undertaken its first direct military action against Cuba since the unsuccessful Bay of Pigs invasion of 1961\" and that \"International reactions were largely critical.\""
+      },
+      {
+        "type": "infer",
+        "q": "What can be inferred about the UK's position?",
+        "opts": [
+          "It took part in planning the strike alongside the US.",
+          "It wanted to distance itself from the operation without strongly condemning it.",
+          "It called for an emergency UN meeting together with China and Russia.",
+          "It fully supported the US attack."
+        ],
+        "a": 1,
+        "exp": "The UK \"expressed concern while emphasising that it had not been involved\", which is milder than China's claim that the attack \"contravened international law\"."
+      },
+      {
+        "type": "tone",
+        "q": "How would you describe the tone of the passage?",
+        "opts": [
+          "Strongly supportive of the US action",
+          "Openly hostile to the Cuban government",
+          "Emotional and dramatic",
+          "Neutral and reporting the views of different sides"
+        ],
+        "a": 3,
+        "exp": "It attributes claims to each side, e.g. \"According to President Donald Trump\" and \"The Cuban President, Miguel Díaz-Canel, described the strike as entirely unjustified\", without giving its own judgement."
+      }
+    ],
+    "2026-12-29-tw-1": [
+      {
+        "type": "main",
+        "q": "What is the main development described in the article?",
+        "opts": [
+          "Washington announced a new policy formally recognising Taiwan as part of China.",
+          "Taiwan rejected Trump's description of the island as part of China and stressed the value of cooperation with the US.",
+          "Republican lawmakers withdrew a bill on advanced chip exports after Taiwanese officials objected.",
+          "Taiwan announced that it would stop investing in American manufacturing."
+        ],
+        "a": 1,
+        "exp": "The ministry rejected Trump's description and pointed to Taiwan's contribution to US manufacturing and the AI supply chain. The article reports no withdrawal of the bill or investment and says a US official reaffirmed that the policy was unchanged."
+      },
+      {
+        "type": "infer",
+        "q": "What does the US official's response to the December 18 remarks suggest?",
+        "opts": [
+          "Taiwan and the US had agreed on the future of advanced chip exports.",
+          "Washington supported a one-sided change to the status quo.",
+          "Trump's remarks were followed by a formal announcement changing US policy.",
+          "Trump's remarks could cause a diplomatic dispute even though the official US policy had not changed."
+        ],
+        "a": 3,
+        "exp": "Taipei strongly objected to the December 18 remarks, while the US official stressed that Washington's Taiwan policy was unchanged. Nothing about the official response suggests an agreement on chip exports or support for a unilateral change."
+      },
+      {
+        "type": "purpose",
+        "q": "Why does the article describe the bill that Republican lawmakers were promoting?",
+        "opts": [
+          "To explain the context in which Trump sent the messages that prompted Taiwan's response.",
+          "To show that the ministry supported Trump's warning of a global war.",
+          "To establish that Taiwan had already agreed to restrict its own exports.",
+          "To explain how the bill would directly create manufacturing jobs in the US."
+        ],
+        "a": 0,
+        "exp": "The passage introduces the proposed chip export restrictions to explain why Trump contacted the lawmakers and how the dispute arose. The ministry's comments about American jobs refer to Taiwanese investment, and the article does not say Taiwan agreed to new limits or endorsed Trump's warning."
+      }
+    ],
+    "2026-12-29-tw-2": [
+      {
+        "type": "main",
+        "q": "What is the main finding of the National Development Council's report?",
+        "opts": [
+          "Taiwan's economy moved from red to blue after a sharp fall in exports.",
+          "Taiwan's money supply indicator reached a record high.",
+          "Taiwan's economy remained in the booming category for a record 12th consecutive month.",
+          "Taiwan's exports had already slowed to single-digit growth."
+        ],
+        "a": 2,
+        "exp": "The council reported a 12th consecutive red signal, a record for the monitoring system. The composite score remained red despite a small fall, the money supply measure weakened, and double-digit export growth was still being forecast."
+      },
+      {
+        "type": "infer",
+        "q": "What does the one-point drop in November's score show about the council's colour system?",
+        "opts": [
+          "A score can decline without falling below the threshold for its current colour.",
+          "Any decrease in the score immediately changes the colour.",
+          "A weakening money supply measure automatically determines the overall colour.",
+          "The red band applies only when all nine components improve."
+        ],
+        "a": 0,
+        "exp": "The score fell to 39 but stayed inside the red band of 38 to 45. The weaker money supply measure was compatible with an overall red reading, and most components held steady without needing to improve."
+      },
+      {
+        "type": "purpose",
+        "q": "Why does the article include Chen Mei-chu's warning about possible US export restrictions?",
+        "opts": [
+          "To explain why the monitoring system was set up in 1977.",
+          "To show that foreign investors sold shares after the restrictions had already taken effect.",
+          "To show that Chen expected Taiwan's exports to stop growing in 2027.",
+          "To identify a risk to costs and data centre projects alongside a still-positive export forecast."
+        ],
+        "a": 3,
+        "exp": "Chen expected double-digit export growth but warned that prospective controls could raise costs and delay data centre projects. The warning concerns a future risk and does not explain the origin of the system, the earlier stock sales or an end to growth."
+      }
+    ]
+  }
+}

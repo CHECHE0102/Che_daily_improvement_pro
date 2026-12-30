@@ -8,6 +8,8 @@ Data lives on the `social` branch (checked out to SOCIAL_DIR):
        "to": ["fb", "ig", "yt"],                            # where to publish ("yt" only for reels)
        "yt": {"title": "...", "description": "...", "privacy": "public"},  # optional, for "yt"
        "media": ["posts/P11/1.jpg", "posts/P11/2.jpg"],     # paths on the social branch
+       "cover": "covers/F020.jpg",                          # optional, reels: title cover image (IG grid thumbnail)
+       "captions": {"fb": "..."},                           # optional caption per destination (e.g. ?src=fb link)
        "caption": "..."}
   posted.json    {"P11:fb": {"at": "...", "id": "..."}, ...}  written back by the workflow
 
@@ -165,7 +167,13 @@ def ig_post(tok, item):
 
 
 def ig_reel(tok, item):
-    return ig_publish(tok, ig_container(tok, item["media"][0], {"media_type": "REELS", "caption": item.get("caption", "")}))
+    extra = {"media_type": "REELS", "caption": item.get("caption", "")}
+    cov = item.get("cover")
+    if cov and os.path.exists(os.path.join(SOCIAL_DIR, cov)):
+        extra["cover_url"] = media_url(cov)  # title picture shown on the profile grid (CheChe 2026-12-29)
+    elif cov:
+        print("::warning::cover not uploaded, posting without it:", cov)
+    return ig_publish(tok, ig_container(tok, item["media"][0], extra))
 
 
 def ig_story(tok, item):
@@ -242,7 +250,8 @@ def main():
     for it, dest in due:
         key = f"{it['id']}:{dest}"
         try:
-            pid = DO[(dest, it["type"])](ptok if dest == "fb" else token, it)
+            item = dict(it, caption=it.get("captions", {}).get(dest, it.get("caption", "")))  # optional per-destination caption
+            pid = DO[(dest, it["type"])](ptok if dest == "fb" else token, item)
             posted[key] = {"at": datetime.now(DUBLIN).isoformat(timespec="minutes"), "id": str(pid)}
             print("posted", key, pid)
         except Exception as e:  # keep going with the rest; the item is retried next run (up to MAX_TRIES)
@@ -262,7 +271,7 @@ def prune(sched, posted):
     """Delete media of items already posted to every destination (CheChe: delete after upload)."""
     for it in sched:
         if all(f"{it['id']}:{d}" in posted for d in it.get("to", ["fb", "ig"])):
-            for p in it["media"]:
+            for p in it["media"] + ([it["cover"]] if it.get("cover") else []):
                 fp = os.path.join(SOCIAL_DIR, p)
                 if os.path.exists(fp):
                     os.remove(fp)

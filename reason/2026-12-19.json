@@ -1,0 +1,309 @@
+{
+ "date": "2026-12-19",
+ "items": {
+  "2026-12-19": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "The Dáil has rejected a Bill that would have changed the rules on overseas troop deployments.",
+     "President Connolly has already referred the Defence (Amendment) Bill to the Supreme Court.",
+     "The Oireachtas has passed a Bill removing the UN element of the triple lock, and the President must now decide whether to sign it or refer it to the Supreme Court.",
+     "The United Nations has asked Ireland to send more troops on overseas missions."
+    ],
+    "a": 2,
+    "exp": "The passage says the Seanad \"has approved legislation to abolish the triple lock\" after a Dáil majority, and that the Bill \"has been presented to President Catherine Connolly\", who \"may either sign it into law or refer it to the Supreme Court\"."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about how the President is likely to make her decision?",
+    "opts": [
+     "She is expected to rely on whether there are genuine constitutional doubts rather than her earlier political opinion of the triple lock.",
+     "She is required to follow the advice of the Council of State.",
+     "She will refer the Bill because she supported the triple lock as a TD.",
+     "She can delay her decision until the opposition holds a referendum."
+    ],
+    "a": 0,
+    "exp": "Although she \"advocated retaining the triple lock as an Independent TD\", the passage stresses that \"a referral must be based on substantial doubts about constitutionality rather than on personal views\"."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer mention that presidents have referred legislation \"on 16 occasions in 88 years\"?",
+    "opts": [
+     "To show that the Supreme Court usually supports the Government.",
+     "To indicate that a referral would be relatively unusual, though not unprecedented.",
+     "To criticise previous presidents for interfering in legislation.",
+     "To prove that the Defence Bill will be found unconstitutional."
+    ],
+    "a": 1,
+    "exp": "The figure \"16 occasions in 88 years\" places a possible referral in historical context: it happens rarely, yet \"seven Bills were found to be unconstitutional\", so it is not unheard of."
+   }
+  ],
+  "2026-12-19-2": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "Aer Lingus cabin crew will strike on St Stephen's Day despite talks at the WRC.",
+     "Aer Lingus has cancelled thousands of Christmas flights because of staff shortages.",
+     "Fórsa has accepted 34 compulsory redundancies in exchange for higher pay.",
+     "Christmas strikes at Aer Lingus have been suspended after the airline withdrew planned compulsory redundancies."
+    ],
+    "a": 3,
+    "exp": "The passage opens by saying the industrial action \"has been suspended following a significant breakthrough\" and explains that \"Aer Lingus agreed to withdraw its redundancy notice\"."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about the dispute between Aer Lingus and Fórsa?",
+    "opts": [
+     "It has been fully and permanently resolved.",
+     "It has been eased for now, but further talks are still needed to settle it.",
+     "It was mainly about pay rises for cabin crew.",
+     "It will be decided by a court in January."
+    ],
+    "a": 1,
+    "exp": "The strikes were only \"suspended\", and \"both parties will now participate in an intensive process under the WRC, which is expected to conclude by the end of December\"."
+   },
+   {
+    "type": "tone",
+    "q": "How would you describe the tone of the passage?",
+    "opts": [
+     "Neutral and factual, reporting both sides' reactions to the deal.",
+     "Strongly critical of the union for threatening Christmas travel.",
+     "Sarcastic about the airline's promises to its staff.",
+     "Alarmed and pessimistic about future travel disruption."
+    ],
+    "a": 0,
+    "exp": "The writer simply reports that Hazel Nolan \"described the outcome as positive, whereas Aer Lingus emphasised that the agreement would safeguard Christmas travel\", without taking a side."
+   }
+  ],
+  "2026-12-19-3": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "The Central Bank expects energy prices to fall sharply in 2027.",
+     "The Central Bank forecasts that inflation will outpace income growth in 2027, mainly because of energy costs, although employment remains strong.",
+     "Irish unemployment is expected to rise to a record level next year.",
+     "The Government has met its housing target thanks to strong corporation tax revenue."
+    ],
+    "a": 1,
+    "exp": "The bank \"forecasts that inflation will exceed income growth\", the deterioration is \"largely attributable to energy costs\", yet \"the labour market remains strong\"."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about the Central Bank's view of corporation tax?",
+    "opts": [
+     "It considers the revenue too small to matter for the public finances.",
+     "It wants corporation tax rates to be increased immediately.",
+     "It believes the revenue will certainly keep growing.",
+     "It sees heavy dependence on this revenue as a risk to the public finances."
+    ],
+    "a": 3,
+    "exp": "The bank \"recommended that the Government reduce its reliance on corporation tax revenue\", which implies it sees overreliance as risky. The €35 billion figure is the forecast for corporation tax receipts this year."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer mention Ireland's \"substantial reliance on imported fossil fuels\"?",
+    "opts": [
+     "To explain why Ireland is particularly exposed to the rise in oil and gas prices.",
+     "To argue that Ireland should stop importing energy altogether.",
+     "To show that Ireland's inflation is lower than in other countries.",
+     "To praise the Government's energy policy."
+    ],
+    "a": 0,
+    "exp": "After noting oil prices up \"approximately 48%\" and gas \"approximately 84%\", the writer says this reliance \"has made it particularly vulnerable\"."
+   }
+  ],
+  "2026-12-19-4": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "Intel has decided to close its factory at Leixlip.",
+     "Foreign investment in Ireland fell in 2026 because of cyber threats.",
+     "Foreign investment in Ireland hit a record in 2026, although net job creation was modest and there are risks linked to the AI boom.",
+     "IDA Ireland has stopped supporting companies entering the Irish market for the first time."
+    ],
+    "a": 2,
+    "exp": "The passage reports \"a record level\" of 335 projects, but adds that \"net job creation amounted to only 2,344\" and that the ESRI warned of exposure \"if the AI bubble were to burst\"."
+   },
+   {
+    "type": "infer",
+    "q": "Why should the potential jobs figure be read separately from the net job figure?",
+    "opts": [
+     "The potential figure describes jobs the new projects could create, while the net figure describes actual employment change this year.",
+     "IDA Ireland made an error in counting the 335 projects.",
+     "All 17,230 jobs have already been filled.",
+     "OpenAI's headquarters will employ most of the new workers."
+    ],
+    "a": 0,
+    "exp": "The 17,230 figure is potential job creation from the projects. The 2,344 figure is the net change already recorded, so the two cannot be subtracted to estimate job losses."
+   },
+   {
+    "type": "tone",
+    "q": "Which best describes the writer's overall tone?",
+    "opts": [
+     "Entirely celebratory about Ireland's economic future.",
+     "Hostile towards multinational companies.",
+     "Indifferent to the economic figures being reported.",
+     "Balanced, presenting the record results alongside clear warnings."
+    ],
+    "a": 3,
+    "exp": "Positive figures such as \"a substantial €3.2 billion\" are followed by \"Nevertheless, the employment figures were less impressive\" and the ESRI's warning about \"Ireland's exposure\"."
+   }
+  ],
+  "2026-12-19-world": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "The UN has decided to expand UNIFIL to 45,000 personnel.",
+     "Israel and Hezbollah have jointly welcomed the end of UNIFIL.",
+     "Russia and China vetoed a French resolution on Lebanon.",
+     "The UN Security Council has voted to wind down its almost 50-year peacekeeping mission in Lebanon during 2027."
+    ],
+    "a": 3,
+    "exp": "The council \"adopted a resolution establishing the terms for the gradual withdrawal of its peacekeeping force from Lebanon during 2027, thereby concluding a mission that has lasted almost five decades\"."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred from the reaction of the Lebanese Prime Minister?",
+    "opts": [
+     "He wanted UNIFIL to leave immediately on 31 December.",
+     "He believes a gradual withdrawal is better for Lebanon's security than a sudden one.",
+     "He agrees with Israel that UNIFIL was a failure.",
+     "He opposed the resolution but accepted it reluctantly."
+    ],
+    "a": 1,
+    "exp": "Nawaf Salam \"welcomed the decision, stating that it would help to avert a security vacuum\", which suggests he values the gradual, managed withdrawal."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer include the views of Danny Danon and Hezbollah?",
+    "opts": [
+     "To show that the resolution has received criticism from different sides.",
+     "To prove that the resolution was rejected by the Security Council.",
+     "To explain how UNIFIL personnel are chosen.",
+     "To suggest that Israel and Hezbollah drafted the resolution."
+    ],
+    "a": 0,
+    "exp": "Introduced by \"Conversely\", Danon \"characterised UNIFIL as a failure, while Hezbollah described the resolution as dangerous\", contrasting with Lebanon's welcome."
+   }
+  ],
+    "2026-12-19-tw-1": [
+      {
+        "type": "main",
+        "q": "What is the main development reported in the passage?",
+        "opts": [
+          "The Cabinet has cancelled the proposed payment.",
+          "The legislature has authorised early funding for a NT$10,000 payment.",
+          "The full 2027 budget has been approved.",
+          "Lawmakers have limited payments to low-income households."
+        ],
+        "a": 1,
+        "exp": "The opening reports early funding for the payment. The general budget remains under review, and the proposed payment has no income threshold."
+      },
+      {
+        "type": "infer",
+        "q": "Why might someone be eligible even if they earn a high income?",
+        "opts": [
+          "Up to half of each payment is based on salary.",
+          "The income threshold applies only to citizens.",
+          "The proposed eligibility rules are based on status rather than earnings.",
+          "High earners are the only group expressly included."
+        ],
+        "a": 2,
+        "exp": "The eligibility paragraph says there is no income threshold and lists groups by citizenship or residence status. It neither describes salary-based amounts nor gives high earners exclusive access."
+      },
+      {
+        "type": "purpose",
+        "q": "Why does the writer include the numbers of votes in favour, against and abstaining?",
+        "opts": [
+          "To show that the motion passed while drawing substantial disagreement",
+          "To calculate the amount of each payment",
+          "To establish that all lawmakers approved the budget",
+          "To explain how the February holiday date was decided"
+        ],
+        "a": 0,
+        "exp": "The tally shows approval alongside votes against and a large number of abstentions. It does not determine the payment amount, settle the overall budget or set the holiday date."
+      }
+    ],
+    "2026-12-19-tw-2": [
+      {
+        "type": "main",
+        "q": "Which statement best summarises the passage?",
+        "opts": [
+          "The central bank lowered rates after a severe slowdown.",
+          "The central bank left its benchmark rate unchanged but tightened every mortgage rule.",
+          "The central bank said it would wait until 2027 to address inflation.",
+          "The central bank raised rates as a precaution against inflation and separately eased some mortgage restrictions."
+        ],
+        "a": 3,
+        "exp": "The opening reports a rate increase, the governor describes it as preventive, and a later paragraph reports selective mortgage easing. The rate was neither cut nor held steady."
+      },
+      {
+        "type": "infer",
+        "q": "What does the governor's description of the rate increase as preventive suggest?",
+        "opts": [
+          "The bank expects price growth to disappear at once.",
+          "The bank wants to address inflation risk even though it sees price growth as under control.",
+          "The bank has abandoned its inflation projections.",
+          "The bank made the decision because mortgage restrictions had already ended."
+        ],
+        "a": 1,
+        "exp": "The governor calls the decision preventive, says inflation is under control and gives forecasts just above the alert level. The passage does not say inflation will disappear or that forecasts were dropped."
+      },
+      {
+        "type": "purpose",
+        "q": "Why does the writer include the growth figure for the first three quarters?",
+        "opts": [
+          "To give economic context for the bank's decision",
+          "To calculate the cap on loans for luxury homes",
+          "To show that the governor expects a recession",
+          "To explain when the mortgage rules expire"
+        ],
+        "a": 0,
+        "exp": "The growth figure appears as background to the rate decision, alongside strong technology demand and higher forecasts. It is not used to calculate loan caps, predict a recession or set an expiry date."
+      }
+    ],
+    "2026-12-19-tw-3": [
+      {
+        "type": "main",
+        "q": "Which statement best summarises the passage?",
+        "opts": [
+          "The weather agency ended all advisories as warmer air arrived.",
+          "A wind advisory is in force, and a front is expected to bring colder weather over the weekend.",
+          "Only the south is forecast to experience a sharp drop in temperature.",
+          "The passage reports heavy snow across low-lying parts of Taiwan."
+        ],
+        "a": 1,
+        "exp": "The first paragraph describes a wind advisory, and subsequent paragraphs explain the front and colder weather. Advisories remain in effect, and any snow mentioned is limited to high mountains."
+      },
+      {
+        "type": "infer",
+        "q": "What does the forecast suggest about when people should prepare for the lowest temperatures?",
+        "opts": [
+          "Temperatures should be lowest on Saturday before the front passes.",
+          "People should expect the coldest weather only after Tuesday.",
+          "The coldest conditions will be confined to Orchid Island.",
+          "People should prepare for the coldest period from Sunday night into Monday morning."
+        ],
+        "a": 3,
+        "exp": "The fourth paragraph places the lowest temperatures between Sunday night and Monday morning. Tuesday is expected to bring improvement, and Orchid Island is mentioned in connection with rain."
+      },
+      {
+        "type": "purpose",
+        "q": "Why does the writer mention active convective clouds near Orchid Island?",
+        "opts": [
+          "To explain why the wind advisory extends until Sunday",
+          "To explain how snow could form on high mountains",
+          "To explain the risk of brief downpours associated with the Taitung rain advisory",
+          "To explain why temperatures will rise from Tuesday"
+        ],
+        "a": 2,
+        "exp": "The second paragraph links the clouds to brief heavy rain on Orchid Island. The wind advisory, mountain snow and later warming are discussed separately."
+      }
+    ]
+  }
+}

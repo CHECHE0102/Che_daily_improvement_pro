@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-30",
  "heat": {
   "dublin": 5,
   "east": 2,
-  "southeast": 3,
-  "cork": 4,
+  "southeast": 2,
+  "cork": 3,
   "kerry": 1,
   "shannon": 3,
-  "galway": 4,
+  "galway": 3,
   "northwest": 1,
   "midlands": 2,
-  "ni": 4
+  "ni": 3
  },
  "community": [
   {
@@ -54,17 +54,42 @@
    ],
    "n": "Passports, emergency help and Taiwanese community events in Ireland.",
    "u": "https://www.roc-taiwan.org/ie_en/index.html"
+  },
+  {
+   "t": "Ireland Japan Association: Japanese culture events in Dublin",
+   "c": "dublin",
+   "cc": [
+    "JP"
+   ],
+   "n": "Japanese culture, language and community gatherings.",
+   "u": "https://ija.ie/tag/dublin/"
+  },
+  {
+   "t": "Polonica Éire: Polish culture events in Dublin",
+   "c": "dublin",
+   "cc": [
+    "PL"
+   ],
+   "n": "Polish festivals, concerts, film screenings and exhibitions.",
+   "u": "https://www.meetup.com/polonica-eire/"
+  },
+  {
+   "t": "Multicultural meetups in Ireland: Indian culture groups",
+   "c": "ie",
+   "cc": [
+    "IN"
+   ],
+   "n": "Find Indian culture, food and language meetups near you.",
+   "u": "https://www.meetup.com/topics/indian/ie"
   }
  ],
  "local": [
   {
-   "t": "Galway Christmas Market",
-   "d": "2026-11-06",
-   "d2": "2026-12-22",
-   "w": "Eyre Square",
-   "c": "galway",
-   "n": "Over 50 chalets, Ferris wheel and live music; free entry.",
-   "u": "https://www.discoverireland.ie/fantastic-christmas-events"
+   "t": "Cork Opera House Christmas panto: Beauty and the Beast",
+   "c": "cork",
+   "w": "Cork Opera House",
+   "n": "Family panto over the Christmas season; check dates on the venue site.",
+   "u": "https://www.irishcentral.com/culture/entertainment/christmas-pantos-2026.amp"
   },
   {
    "t": "Galway Skates",
@@ -95,15 +120,6 @@
    "u": "https://www.theirishroadtrip.com/christmas-markets-in-ireland/"
   },
   {
-   "t": "Elf Town Galway",
-   "d": "2026-11-20",
-   "d2": "2026-12-23",
-   "w": "Galway Racecourse, Ballybrit",
-   "c": "galway",
-   "n": "Immersive Christmas experience for families.",
-   "u": "https://www.discoverireland.ie/galway/elf-town-galway-2026"
-  },
-  {
    "t": "TwinkleTown Christmas Festival",
    "d": "2026-11-20",
    "d2": "2026-12-31",
@@ -113,31 +129,13 @@
    "u": "https://www.theirishroadtrip.com/the-smithfield-christmas-market/"
   },
   {
-   "t": "Castle Christmas at King John's Castle",
+   "t": "Limerick on Ice",
    "d": "2026-11-21",
-   "d2": "2026-12-23",
-   "w": "King John's Castle",
+   "d2": "2027-01-10",
+   "w": "Arthur's Quay Park",
    "c": "limerick",
-   "n": "Festive family experience in the medieval castle.",
-   "u": "https://www.limerick.ie/sites/default/files/media/documents/2026-11/christmas-in-limerick-2026-event-guide.pdf"
-  },
-  {
-   "t": "Henry Street & Mary Street Christmas Market",
-   "d": "2026-11-24",
-   "d2": "2026-12-24",
-   "w": "Henry Street & Mary Street",
-   "c": "dublin",
-   "u": "https://dublin.ie/whats-on/listings/henry-st-mary-st-christmas-market/",
-   "n": "Free market with 50+ stalls in the city-centre shopping streets."
-  },
-  {
-   "t": "Nollaig: A Journey to Believe",
-   "d": "2026-11-27",
-   "d2": "2026-12-22",
-   "w": "Elizabeth Fort, Cork",
-   "c": "cork",
-   "n": "Festive family experience in the old fort.",
-   "u": "https://www.theirishroadtrip.com/glow-cork-christmas-market/"
+   "n": "Outdoor ice rink in the city centre; 45-minute sessions.",
+   "u": "https://www.limerick.ie/christmas/events/limerick-on-ice"
   },
   {
    "t": "Ferris Wheel and Vintage Carousel",
@@ -149,33 +147,6 @@
    "u": "https://www.theirishroadtrip.com/glow-cork-christmas-market/"
   },
   {
-   "t": "TwinkleTown at St Patrick's Park",
-   "d": "2026-11-27",
-   "d2": "2026-12-23",
-   "w": "St Patrick's Park, Dublin 8",
-   "c": "dublin",
-   "n": "Festive market and family fun beside St Patrick's Cathedral.",
-   "u": "https://dublin-360.com/guide/christmas-markets-dublin-ireland/"
-  },
-  {
-   "t": "Christmas at Limerick Milk Market",
-   "d": "2026-11-28",
-   "d2": "2026-12-24",
-   "w": "Milk Market, Limerick",
-   "c": "limerick",
-   "n": "Markets, Santa, live music on select dates.",
-   "u": "https://www.limerick.ie/node/112283"
-  },
-  {
-   "t": "Christmas Tour of Dublin City by open-top bus",
-   "d": "2026-11-28",
-   "d2": "2026-12-20",
-   "w": "DoDublin Tours, city centre",
-   "c": "dublin",
-   "n": "Evening festive bus tour of the Christmas lights; €20.",
-   "u": "https://www.visitdublin.com/christmas-tour-of-dublin-city-by-dodublin-tours-2026"
-  },
-  {
    "t": "Marina Market Christmas weekends",
    "d": "2026-12-05",
    "d2": "2026-12-31",
@@ -185,66 +156,13 @@
    "u": "https://corkcity.ie/en/a-cork-christmas-celebration/whats-on-citywide/corkmas-in-the-city/marina-market-christmas-events"
   },
   {
-   "t": "Winter in Dublin Street Food Tour: Christmas Special",
-   "d": "2026-12-06",
-   "d2": "2026-12-20",
-   "w": "The Liberties",
-   "c": "dublin",
-   "u": "https://www.visitdublin.com/winter-in-dublin-street-food-tour-christmas-special"
-  },
-  {
-   "t": "Family weekends at Bishop Lucey Park",
-   "d": "2026-12-06",
-   "d2": "2026-12-21",
-   "w": "Bishop Lucey Park, Cork",
-   "c": "cork",
-   "n": "Free weekend craft and circus workshops for families.",
-   "u": "https://www.corkcity.ie/en/a-cork-christmas-celebration/bishop-lucey-park/"
-  },
-  {
-   "t": "The Promise of Christmas: light and sound experience",
-   "d": "2026-12-09",
-   "d2": "2026-12-19",
-   "w": "St Fin Barre's Cathedral, Cork",
-   "c": "cork",
-   "n": "New for 2026; tickets required.",
-   "u": "https://www.discoverireland.ie/cork/christmas-in-cork-2026"
-  },
-  {
-   "t": "Goldie Festive Market",
-   "d": "2026-12-10",
-   "d2": "2026-12-18",
-   "tm": "10:00",
-   "w": "Emmet Place, Cork",
-   "c": "cork",
-   "n": "Free, on 10-11 and 17-18 Dec, with Cork choirs.",
-   "u": "https://www.corkcity.ie/en/a-cork-christmas-celebration/what-s-on/goldiefish-festive-market/"
-  },
-  {
-   "t": "Santa's Christmas Magic at Brigit's Garden",
-   "d": "2026-12-12",
-   "d2": "2026-12-20",
-   "tm": "11:30",
-   "w": "Brigit's Garden, Roscahill",
-   "c": "galway",
-   "n": "Weekend dates, €25.",
-   "u": "https://www.discoverireland.ie/galway/santa-s-christmas-magic-at-brigit-s-garden-2026"
-  },
-  {
-   "t": "Iarla Ó Lionáird with Cormac McCarthy & Caoimhín Ó Raghallaigh",
-   "d": "2026-12-18",
-   "w": "Triskel Christchurch",
-   "c": "cork",
-   "u": "https://www.discoverireland.ie/cork/iarla-o-lionaird-with-cormac-mccarthy-caoimhin-o-raghallaigh-dec-triskel",
-   "n": "Family-friendly Christmas music concert."
-  },
-  {
-   "t": "A Dublin Gospel Christmas 2026",
+   "t": "Cinderella: Olly and the Glass Slipper (family panto)",
    "d": "2026-12-19",
-   "w": "Draíocht, Blanchardstown",
+   "d2": "2027-01-03",
+   "w": "3Olympia Theatre",
    "c": "dublin",
-   "n": "Uplifting gospel Christmas music for families.",
-   "u": "https://www.visitdublin.com/a-dublin-gospel-christmas-2026-draiocht"
+   "n": "The sell-out panto with Olly, Polly and Dolly returns.",
+   "u": "https://www.dublintown.ie/whats-on-events/cinderella-olly-and-the-glass-slipper"
   },
   {
    "t": "NYF Dublin: New Year's Festival",
@@ -263,60 +181,28 @@
    "c": "galway",
    "u": "https://www.galwaytourism.ie/?p=19955",
    "n": "Free family evening of music and art before the new year."
+  },
+  {
+   "t": "A Midsummer Night's Dream (MTU Cork School of Music)",
+   "d": "2027-01-19",
+   "d2": "2027-01-23",
+   "tm": "19:30",
+   "w": "Stack Theatre, MTU Cork School of Music",
+   "c": "cork",
+   "n": "Student Shakespeare production; 2pm matinee on Sat 23 Jan.",
+   "u": "https://arts.mtu.ie/viewEvent?id=1509"
+  },
+  {
+   "t": "TradFest 2027: Irish traditional and folk music festival",
+   "d": "2027-01-20",
+   "d2": "2027-01-24",
+   "w": "Venues across Dublin",
+   "c": "dublin",
+   "n": "Five days of Irish music; tickets on sale soon.",
+   "u": "https://www.totallydublin.ie/?p=113748"
   }
  ],
  "sports": [
-  {
-   "t": "Munster Senior Challenge Cup Final",
-   "d": "2026-12-19",
-   "w": "Thomond Park",
-   "c": "limerick",
-   "u": "https://www.ticketmaster.ie/munster-rugby-tickets/artist/33318"
-  },
-  {
-   "t": "Leinster v Glasgow Warriors",
-   "d": "2026-12-19",
-   "tm": "17:30",
-   "w": "Laya Arena (RDS), Ballsbridge",
-   "c": "dublin",
-   "u": "https://www.espn.co.uk/rugby/match/_/gameId/604086/league/270557"
-  },
-  {
-   "t": "Connacht v Edinburgh (URC)",
-   "d": "2026-12-19",
-   "tm": "19:45",
-   "w": "Dexcom Stadium",
-   "c": "galway",
-   "u": "https://www.connachtrugby.ie/news/2026-27-fixtures-announced/bp3735/"
-  },
-  {
-   "t": "Leopardstown Christmas Festival (horse racing)",
-   "d": "2026-12-26",
-   "d2": "2026-12-29",
-   "w": "Leopardstown Racecourse",
-   "c": "dublin",
-   "n": "Four-day festive race meeting.",
-   "u": "https://dublin.ie/whats-on/listings/leopardstown-christmas-festival/"
-  },
-  {
-   "t": "Limerick Christmas Racing Festival (horse racing)",
-   "d": "2026-12-26",
-   "d2": "2026-12-29",
-   "tm": "12:00",
-   "w": "Limerick Racecourse, Patrickswell",
-   "c": "limerick",
-   "n": "Four days of National Hunt racing.",
-   "u": "https://www.limerick.ie/node/112072"
-  },
-  {
-   "t": "Munster v Leinster (URC)",
-   "d": "2026-12-27",
-   "tm": "19:45",
-   "w": "Thomond Park",
-   "c": "limerick",
-   "n": "Live on TG4.",
-   "u": "https://www.limerick.ie/discover/whats-on/sport/munster-rugby-v-leinster-rugby-4"
-  },
   {
    "t": "Connacht v Munster (URC)",
    "d": "2027-01-02",
@@ -326,11 +212,26 @@
    "u": "https://www.connachtrugby.ie/news/2026-27-fixtures-announced/bp3735/"
   },
   {
+   "t": "Leinster v Ulster (URC)",
+   "d": "2027-01-02",
+   "tm": "19:45",
+   "w": "Laya Arena (RDS), Dublin",
+   "c": "dublin",
+   "u": "https://www.rugbypass.com/live/leinster-vs-ulster/?g=292652"
+  },
+  {
    "t": "Leinster v Section Paloise (Champions Cup)",
    "d": "2027-01-09",
    "tm": "17:30",
    "w": "Dublin, venue TBC",
    "c": "dublin",
+   "u": "https://www.irishexaminer.com/sport/rugby/arid-41877296.html"
+  },
+  {
+   "t": "Connacht v Toulouse (Champions Cup)",
+   "d": "2027-01-09",
+   "w": "Dexcom Stadium",
+   "c": "galway",
    "u": "https://www.irishexaminer.com/sport/rugby/arid-41877296.html"
   },
   {
