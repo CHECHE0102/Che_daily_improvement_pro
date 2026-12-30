@@ -16,9 +16,9 @@ spec = json.load(open(spec_p, encoding="utf-8"))
 FAKE = os.environ.get("FAKE_TTS") == "1"
 STILLS = os.environ.get("STILLS")
 SERIES = {
-    "food": {"chip": "世界美食", "voice": "en-IE-EmilyNeural", "rate": "+2%", "music": "pzBossa",
+    "food": {"chip": "世界美食", "voice": "en-IE-EmilyNeural", "rate": "-4%", "music": "pzBossa",
              "outro": {"en": "Follow BinBin, and next time we fly somewhere new!", "zh": "追蹤 BinBin，下一集我們飛去另一個地方！", "art": "(t, L, H) => H.endCard(t)"}},
-    "history": {"chip": "台灣史", "voice": "en-IE-ConnorNeural", "rate": "+0%", "music": "pzLofi",
+    "history": {"chip": "台灣史", "voice": "en-IE-ConnorNeural", "rate": "-4%", "music": "pzLofi",
                 "outro": {"en": "A little Taiwan history every day. Follow BinBin, see you tomorrow!", "zh": "每天認識一點台灣史，追蹤 BinBin，明天見！", "art": "(t, L, H) => H.endCard(t)"}},
 }
 S = SERIES[spec["series"]]
@@ -103,7 +103,7 @@ for i, l in enumerate(lines):
 TL[0]["start"] = 0
 TL[-1]["end"] += END; total = t + END
 print(f"total {total:.1f} s")
-if total > 89: bad(f"video is {total:.1f} s; keep it under 90 s")
+if total > 170: bad(f"video is {total:.1f} s; keep it under 3 min")
 json.dump({"lines": TL, "total": total}, open(os.path.join(OUT, "tl.json"), "w"), ensure_ascii=False)
 json.dump([l["art"] for l in lines], open(os.path.join(OUT, "arts.json"), "w"), ensure_ascii=False)
 json.dump(spec["cover"], open(os.path.join(OUT, "cover-spec.json"), "w"), ensure_ascii=False)

@@ -177,6 +177,12 @@ H.recapCard = (t, label, title) => { const s = H.pop(t, 0, .45), u = H.fade(t, .
     H.pill(label === 'Next' ? 'NEXT ▶' : '◀ PREVIOUSLY', H.C, H.CY - 170, s, 52) +
     `<g opacity="${u}">${H.text(title || '', H.C, H.CY + 30, 64)}</g>` + (label === 'Next' ? H.arrow(H.C - 120, H.CY + 140, H.C + 120, H.CY + 140, H.fade(t, .6, .6)) : ''); };
 
+// big fact card: headline + small label; chips: labels popping in one by one (vertical list)
+H.fact = (t, big, sub = '', col = 'var(--gorse)', size = 120) => { const s = H.pop(t, 0, .45);
+  return H.spot(s) + H.at(H.C, H.CY - 20, s, `<rect x="-380" y="-190" width="760" height="380" rx="48" fill="var(--bg3)" stroke="${col}" stroke-width="10"/>`) +
+    `<g opacity="${H.fade(t, .25)}">${H.text(big, H.C, H.CY + (sub ? 10 : 40), size, col)}${sub ? H.text(sub, H.C, H.CY + 110, 52) : ''}</g>`; };
+H.chips = (t, items, dt = .45, size = 58, at = .2) => { const gap = size * 1.75, y0 = H.CY - (items.length - 1) * gap / 2;
+  return H.spot(1) + items.map((x, i) => H.pill(x, H.C, y0 + i * gap + size * .3, H.pop(t, at + i * dt), size, i % 2 ? '#fff' : 'var(--gorse)')).join(''); };
 H.askCard = (t) => { const s = H.pop(t, 0, .45), u = H.fade(t, .4, .4), b = 1 + Math.sin(t * 5) * .03;
   return H.spot(s) + H.at(H.C, H.CY - 40, s * b, `<path d="M-330 -200 h660 a50 50 0 0 1 50 50 v260 a50 50 0 0 1 -50 50 h-420 l-110 110 l10 -110 h-140 a50 50 0 0 1 -50 -50 v-260 a50 50 0 0 1 50 -50z" fill="var(--bg3)" stroke="var(--gorse)" stroke-width="10"/>`) +
     `<g opacity="${u}">${H.text('?', H.C, H.CY - 10, 230)}</g>` + H.pill('COMMENT BELOW', H.C, H.CY - 300, s, 44); };
@@ -188,7 +194,7 @@ const gold = s => s.replace(/\*([^*]+)\*/g, '<b>$1</b>');
 // split a line's text into caption pages of <= 28 characters, breaking after Chinese punctuation
 function pages(zh) {
   zh = zh.replace(/\*([^*]+)\*/g, (m, g) => g.split(/(\s+)/).map(w => /\S/.test(w) ? w.replace(/^(.*?)([,.!?;:，。！？；：]*)$/, '*$1*$2') : w).join(''));  // gold per word, so a page break can't split a *span*
-  const bits = zh.match(/[^,.!?;:，。！？；：]+[,.!?;:，。！？；：]?\s*/g) || [zh]; const out = []; let cur = '';
+  const bits = zh.match(/(?:[^,.!?;:，。！？；：]|[,.](?=\d))+[,.!?;:，。！？；：]?\s*/g) || [zh];; /* never split inside a number like 3,000 or 7.6 */ const out = []; let cur = '';
   for (const b of bits) { if (cur && plain(cur + b).length > 48) { out.push(cur); cur = b; } else cur += b; }
   if (cur) out.push(cur); return out;
 }

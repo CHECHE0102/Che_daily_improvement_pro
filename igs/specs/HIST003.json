@@ -15,14 +15,64 @@
    "art": "(t, L, H) => H.globeZoom(t, {lon:121.45, lat:23.4, zoom:12000, id:'158', label:'Baxian Caves', D: Math.max(3.5, L.end - L.start - .4)})"
   },
   {
+   "en": "*Taitung* is on the Pacific side of Taiwan, facing the open ocean.",
+   "zh": "*台東*位在台灣的太平洋側，面對大海。",
+   "art": "(t, L, H) => H.mapSpot(t, {lon:120.9, lat:23.7, zoom:4300, hi:['158'], r:330, cy:860, pins:[{lon:121.15, lat:22.75, label:'Taitung', at:.4, size:.75, below:true}]})"
+  },
+  {
    "en": "These are the *Baxian Caves*, carved by waves and gradually lifted above sea level as the land rose.",
    "zh": "這是<b>八仙洞</b>，被海浪侵蝕出來，隨著陸地抬升慢慢升出海面。",
    "art": "(t, L, H) => `<rect x='0' y='440' width='1080' height='1000' fill='var(--sky)' opacity='.25'/>` + H.g(H.cliff(t), `translate(0,${H.lerp(300, 0, H.ease((t-1)/3))})`) + H.waves(t, 1220) + H.arrow(900, 1150, 900, 900, H.fade(t,1.2,.5), '#fff')"
   },
   {
+   "en": "This coast has been pushed upwards over time by tectonic activity, just like we saw in our first episode.",
+   "zh": "這段海岸因板塊活動不斷被抬升，就像第一集講的。",
+   "art": "(t, L, H) => `<rect x='0' y='440' width='1080' height='1000' fill='var(--sky)' opacity='.25'/>` + H.g(H.cliff(t), `translate(0,${60 - H.ease(t/3)*60})`) + H.waves(t, 1220) + H.arrow(900, 1150, 900, 900, H.fade(t,.6,.5), '#fff')"
+  },
+  {
+   "en": "There are more than a dozen *sea caves* at different heights. The highest, *Kunlun Cave*, is about 130 metres above sea level.",
+   "zh": "這裡有十幾個高低不同的*海蝕洞*，最高的*崑崙洞*約海拔 130 公尺。",
+   "art": "(t, L, H) => `<rect x='0' y='440' width='1080' height='1000' fill='var(--sky)' opacity='.25'/>` + H.cliff(t) + H.waves(t, 1220) + H.pill('130 m', 820, 720, H.pop(t,1.4), 56)"
+  },
+  {
+   "en": "Generally, the higher caves formed *earlier*, although changes in sea level also played a part.",
+   "zh": "通常越高的洞越*早*形成，不過海平面變化也有影響。",
+   "art": "(t, L, H) => `<rect x='0' y='440' width='1080' height='1000' fill='var(--sky)' opacity='.25'/>` + H.cliff(t) + H.waves(t, 1220) + H.arrow(920, 1150, 920, 760, H.fade(t,.6,.8), '#fff') + H.pill('earlier', 820, 680, H.pop(t,1.6), 56)"
+  },
+  {
+   "en": "*Baxian* means Eight Immortals, from Chinese legends, but there are many more than eight caves!",
+   "zh": "*八仙*指傳說中的八位仙人，但洞穴可不只八個！",
+   "art": "(t, L, H) => H.fact(t, 'Baxian', 'Eight Immortals', 'var(--gorse)', 140)"
+  },
+  {
+   "en": "The *Changbin Culture* was named after the township where the caves were discovered.",
+   "zh": "*長濱文化*以洞穴所在的長濱鄉命名。",
+   "art": "(t, L, H) => H.mapSpot(t, {lon:120.9, lat:23.7, zoom:4300, hi:['158'], r:330, cy:860, pins:[{lon:121.45, lat:23.32, label:'Changbin', at:.4, size:.75}]})"
+  },
+  {
+   "en": "Inside the caves, layers of soil built up over thousands of years, like pages of a history book.",
+   "zh": "洞裡土層堆積了數千年，就像歷史書的一頁頁。",
+   "art": "(t, L, H) => H.spot(1) + [0,1,2,3,4].map(i=>`<rect x='240' y='${1200-i*90}' width='600' height='${90*H.fade(t,.2+i*.4)}' fill='${['#5A4632','#6E5840','#8C7A5E','#A68C64','#C9A46A'][i]}'/>`).join('') + H.pill('layers', H.C, 680, H.pop(t,2.2), 58)"
+  },
+  {
    "en": "In 1968, *archaeologists* began excavating these caves and uncovered ancient stone tools.",
    "zh": "1968 年，<b>考古學家</b>開始挖掘這些洞穴，發現古老的石器。",
    "art": "(t, L, H) => H.spot(1) + `<rect x='160' y='1060' width='760' height='300' rx='30' fill='#8C7A5E'/>` + H.at(380, 1000, .45*H.pop(t,0), H.person(t, {shirt:'var(--gorse)', long:false})) + H.at(720, 1130, .6*H.pop(t,1.5), H.stoneTool(1, 15)) + H.pill('1968', H.C, 660, H.pop(t,.3), 60)"
+  },
+  {
+   "en": "Archaeologists dig slowly, layer by layer, recording exactly where each object is found.",
+   "zh": "考古學家一層層慢慢挖，記錄每件東西的確切位置。",
+   "art": "(t, L, H) => H.spot(1) + [0,1,2,3].map(i=>`<rect x='200' y='${880+i*110}' width='680' height='100' fill='${['#C9A46A','#A68C64','#8C7A5E','#6E5840'][i]}' opacity='${1 - .7*H.fade(t, .5+i*.7)}'/>`).join('') + H.at(H.C, 1200, .9*H.pop(t,2.8), H.stoneTool(1, -10))"
+  },
+  {
+   "en": "In undisturbed deposits, deeper layers are usually *older*, so where an object lies gives clues to its age.",
+   "zh": "在未擾動的地層中，越深通常越*古老*，位置能透露年代。",
+   "art": "(t, L, H) => H.spot(1) + [0,1,2,3].map(i=>`<rect x='240' y='${820+i*130}' width='600' height='120' fill='${['#C9A46A','#A68C64','#8C7A5E','#6E5840'][i]}'/>`).join('') + H.pill('newer', 940, 880, H.pop(t,.6), 40, '#fff') + H.pill('older', 940, 1270, H.pop(t,1.4), 40) + H.at(H.C, 1280, .6*H.pop(t,2), H.stoneTool(1, 0))"
+  },
+  {
+   "en": "The dig was led by *Sung Wen-hsun*, an archaeologist from *National Taiwan University*.",
+   "zh": "這次挖掘由台大考古學家*宋文薰*主持。",
+   "art": "(t, L, H) => H.spot(1) + H.at(H.C, H.CY+260, .55*H.pop(t,0), H.person(t, {shirt:'var(--gorse)', long:false})) + H.pill('NTU', H.C, 640, H.pop(t,.8), 60, '#fff')"
   },
   {
    "en": "These discoveries revealed the *Changbin Culture*, Taiwan's earliest known archaeological culture.",
@@ -35,9 +85,29 @@
    "art": "(t, L, H) => H.spot(1) + `<rect x='160' y='950' width='760' height='16' rx='8' fill='#fff' opacity='.6'/>` + H.at(H.lerp(880, 240, H.ease(t/2.5)), 958, 1, `<circle r='34' fill='var(--gorse)'/>`) + H.text('today', 880, 1040, 44) + H.text('30,000+ years ago', 300, 1040, 44, 'var(--gorse)', `opacity='${H.fade(t,2)}'`) + H.pill('Old Stone Age', H.C, 760, H.pop(t, 2.6), 56)"
   },
   {
+   "en": "Researchers used *radiocarbon dating* to work out the age of material in these layers.",
+   "zh": "研究人員用*碳十四定年*推算這些地層中材料的年代。",
+   "art": "(t, L, H) => H.fact(t, 'C-14', 'radiocarbon dating', 'var(--gorse)', 170)"
+  },
+  {
+   "en": "Later excavations, from 2009 to 2017, gave stronger evidence of people here at least thirty thousand years ago.",
+   "zh": "2009 到 2017 年的新發掘，更確認至少三萬年前就有人在此。",
+   "art": "(t, L, H) => H.fact(t, '2009–2017', 'new excavations', 'var(--gorse)', 110)"
+  },
+  {
+   "en": "In Taiwan, Old Stone Age people made *chipped stone tools* and lived mainly by hunting and gathering, not farming.",
+   "zh": "台灣舊石器時代的人打製石器，主要靠狩獵採集，不農耕。",
+   "art": "(t, L, H) => H.spot(1) + H.at(380, H.CY+60, 1.1*H.pop(t,.2), H.stoneTool(1, -15)) + H.pill('farming', 760, H.CY+40, H.pop(t,1.6), 52, '#fff') + H.cross(760, H.CY+20, 120, H.fade(t,2.2,.5))"
+  },
+  {
    "en": "They chipped pebbles into *stone tools* for cutting and scraping.",
    "zh": "他們把礫石敲成<b>石器</b>，用來切割和刮削。",
    "art": "(t, L, H) => H.spot(1) + H.at(420, 960, 1.1*H.pop(t,.2), H.stoneTool(1, -15)) + H.sparkle(520, 860, Math.abs(Math.sin(t*6))) + H.at(720, 1100, .8*H.pop(t,1.5), `<ellipse rx='110' ry='70' fill='#8E8478'/>`) + H.pill('cutting & scraping', H.C, 1320, H.pop(t, 2), 44, '#fff')"
+  },
+  {
+   "en": "Their tools included pebble *choppers* and sharp *flakes* chipped from stone.",
+   "zh": "他們的工具有礫石*砍器*和打下的鋒利*石片*。",
+   "art": "(t, L, H) => H.spot(1) + H.at(380, H.CY+40, 1.2*H.pop(t,.2), H.stoneTool(1, -15)) + H.at(740, H.CY+60, .7*H.pop(t,1.4), H.stoneTool(1, 30)) + H.pill('chopper', 380, 700, H.pop(t,.6), 48) + H.pill('flakes', 740, 700, H.pop(t,1.8), 48, '#fff')"
   },
   {
    "en": "They lived by *hunting* and *gathering*. Archaeologists have found no evidence of farming or pottery in the Changbin Culture layers.",
@@ -45,9 +115,34 @@
    "art": "(t, L, H) => H.spot(1) + H.at(400, 1000, .7*H.pop(t,0), H.deer(t)) + H.at(760, 1050, 1.3*H.pop(t,.8), `<circle r='40' fill='var(--red)'/><circle cx='70' cy='20' r='36' fill='#7A3A8A'/><circle cx='-60' cy='25' r='32' fill='var(--gorse)'/>`)"
   },
   {
-   "en": "Next time: the *Dapenkeng Culture*, known for its early pottery and farming.",
-   "zh": "下一集：<b>大坌坑文化</b>，以早期陶器和農耕聞名！",
-   "art": "(t, L, H) => H.spot(1) + H.at(H.C, H.CY+60, 1.1*H.pop(t,0), `<path d='M-150 -160 L150 -160 Q190 0 120 160 L-120 160 Q-190 0 -150 -160Z' fill='#B97A4A'/>` + [...Array(6)].map((_, i) => `<path d='M-140 ${-110 + i*45} Q0 ${-90 + i*45} 140 ${-110 + i*45}' fill='none' stroke='#8A5530' stroke-width='8'/>`).join('')) + H.pill('EP04', H.C, 640, H.pop(t, 1.2), 60)"
+   "en": "They may have moved from place to place in search of animals and plants for food.",
+   "zh": "他們可能四處移動，尋找可吃的動植物。",
+   "art": "(t, L, H) => H.spot(1) + H.at(H.lerp(300, 760, H.ease(t/3)), H.CY+120, .6, H.deer(t)) + H.at(240, 700, .7*H.pop(t,.4), H.sun(t)) + H.arrow(300, 1360, 780, 1360, H.fade(t,.8,1), '#fff')"
+  },
+  {
+   "en": "At the Baxian Caves, Changbin Culture layers date from about *30,000* to *15,000* years ago.",
+   "zh": "八仙洞的長濱文化地層，年代約距今 *3 萬到 1.5 萬年*。",
+   "art": "(t, L, H) => H.fact(t, '30,000–15,000', 'years ago', 'var(--gorse)', 100)"
+  },
+  {
+   "en": "Later groups, around six to five thousand years ago, also left signs of life without pottery there.",
+   "zh": "約六千到五千年前，後來的人群也在這裡留下沒有陶器的生活痕跡。",
+   "art": "(t, L, H) => H.fact(t, '6,000–5,000', 'years ago · no pottery', 'var(--gorse)', 100)"
+  },
+  {
+   "en": "The Baxian Caves are one of Taiwan's most important *prehistoric* sites.",
+   "zh": "八仙洞是台灣最重要的*史前*遺址之一。",
+   "art": "(t, L, H) => `<rect x='0' y='440' width='1080' height='1000' fill='var(--sky)' opacity='.25'/>` + H.cliff(t) + H.waves(t, 1220) + H.twinkles(t,.4,[[300,800,0],[760,760,.4],[880,1000,.8]])"
+  },
+  {
+   "en": "Today, the Baxian Caves are a protected national archaeological site, with a visitor centre and walking trails.",
+   "zh": "現在八仙洞是國定考古遺址，有遊客中心和步道。",
+   "art": "(t, L, H) => `<rect x='0' y='440' width='1080' height='1000' fill='var(--sky)' opacity='.25'/>` + H.cliff(t) + H.waves(t, 1220) + H.pill('heritage site', H.C, 680, H.pop(t,.8), 56)"
+  },
+  {
+   "en": "If you go, look up and imagine the waves that once crashed into those high caves!",
+   "zh": "去的時候抬頭看，想像海浪曾拍打那些高處洞口！",
+   "art": "(t, L, H) => `<rect x='0' y='440' width='1080' height='1000' fill='var(--sky)' opacity='.25'/>` + H.cliff(t) + H.waves(t, 1220 - Math.abs(Math.sin(t*1.5))*200) + H.at(240, 1250, .4*H.pop(t,0), H.person(t, {shirt:'var(--gorse)', long:true, wave:true}))"
   }
  ],
  "cover": {
@@ -65,7 +160,13 @@
    "lines": [
     0,
     1,
-    2
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
    ],
    "recap": {
     "en": "Last time in Taiwan History: Penghu 1, a Denisovan jaw from the seabed.",
@@ -84,12 +185,19 @@
   },
   {
    "lines": [
-    3,
-    4
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
    ],
    "recap": {
-    "en": "Last time: the Baxian Caves, where archaeologists began digging in 1968.",
-    "zh": "上一段：八仙洞，1968 年開始考古挖掘。"
+    "en": "Last time: the Baxian Caves, carved by waves and lifted high above the sea.",
+    "zh": "上一段：八仙洞，被海浪刻出、再被抬升到高處。"
    },
    "recap_title": "Baxian Caves",
    "next": {
@@ -104,12 +212,19 @@
   },
   {
    "lines": [
-    5,
-    6
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
    ],
    "recap": {
-    "en": "Last time: the Changbin Culture, at least thirty thousand years old.",
-    "zh": "上一段：長濱文化，至少三萬年前。"
+    "en": "Last time: the dig began in 1968 and revealed the Old Stone Age Changbin Culture.",
+    "zh": "上一段：1968 年開挖，發現舊石器時代的長濱文化。"
    },
    "recap_title": "Changbin Culture",
    "next": {
@@ -119,7 +234,7 @@
    "next_title": "Dapenkeng",
    "ask": {
     "en": "If you lived 30,000 years ago, what tool would you make first?",
-    "zh": "如果你活在三萬年前，第一個會做什麼工具？"
+    "zh": "如果活在三萬年前，你第一個會做什麼工具？"
    }
   }
  ]

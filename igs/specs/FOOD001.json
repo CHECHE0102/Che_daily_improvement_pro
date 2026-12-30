@@ -21,9 +21,44 @@
    "art": "(t, L, H) => H.spot(H.pop(t,0,.4)) + H.at(H.C, H.CY+40, .95*H.pop(t,.1,.5), H.cup(t, {fill:1, pearls:1})) + H.twinkles(t,.6,[[260,700,0],[820,760,.3],[800,1240,.6]])"
   },
   {
+   "en": "Taiwan is famous for its *tea*, especially *oolong* grown high in its misty mountains.",
+   "zh": "台灣以茶聞名，特別是高山上種的*烏龍茶*。",
+   "art": "(t, L, H) => H.spot(1) + H.at(H.C, 1150, 1, H.mountain(1)) + H.at(H.C, 880, .55*H.pop(t,.6), H.teapot(1)) + H.pill('oolong', H.C, 640, H.pop(t,1.4), 60)"
+  },
+  {
+   "en": "Taiwan had more than *16,000* hand-shaken drink shops in September 2025. They're a familiar sight in its cities.",
+   "zh": "2025 年 9 月台灣有超過 *1.6 萬家*手搖飲店，城市裡隨處可見。",
+   "art": "(t, L, H) => H.spot(1) + [0,1,2].map(i=>H.at(250+i*290, H.CY+80, .5*H.pop(t,.2+i*.4), H.shop('Tea', ['var(--red)','var(--sky)','var(--pine)'][i]))).join('') + H.pill('16,000+ shops', H.C, 680, H.pop(t,1.4), 56)"
+  },
+  {
+   "en": "Many tea shops in Taiwan shake drinks in a *cocktail shaker* to mix them and make them frothy.",
+   "zh": "台灣很多茶飲店用*雪克杯*搖飲料，讓它混勻起泡。",
+   "art": "(t, L, H) => H.spot(1) + H.at(H.C + Math.sin(t*16)*(t>.5&&t<2.6?30:0), H.CY+40, .9, H.cup(t, {fill:1})) + H.twinkles(t,.8,[[300,760,0],[790,800,.3],[760,1200,.6]]) + H.pill('shake!', H.C, 640, H.pop(t,.4), 60)"
+  },
+  {
+   "en": "One explanation is that *bubble* means the *foam* from shaking the tea, not the pearls. The exact origin is uncertain.",
+   "zh": "有一說是 bubble 指搖茶產生的*泡沫*，不是珍珠，確切來源不明。",
+   "art": "(t, L, H) => H.spot(1) + H.at(H.C, H.CY+40, .9*H.pop(t,0), H.cup(t, {fill:1, pearls:1})) + [0,1,2,3,4,5,6].map(i=>`<circle cx='${430+i*35}' cy='${700 - ((t*80+i*40)%160)}' r='${14+i%3*6}' fill='#fff' opacity='.8'/>`).join('') + H.pill('foam?', H.C, 600, H.pop(t,1.6), 56, '#fff')"
+  },
+  {
    "zh": "1980 年代，台灣茶館把傳統點心<b>粉圓</b>加入奶茶。",
    "en": "In the 1980s, Taiwanese tea houses added *tapioca pearls* to milk tea.",
    "art": "(t, L, H) => H.spot(1) + H.at(H.C, H.CY+40, .95, H.cup(t, {fill: H.ease(t/1.2), pearls: H.cl((t-1.2)/2.4,0,1)})) + H.pill('1980s', 290, 640, H.pop(t,.2), 60)"
+  },
+  {
+   "en": "Classic pearl milk tea combines *black tea*, milk or creamer, and tapioca pearls. There are also fruit tea and green tea versions.",
+   "zh": "經典珍奶是*紅茶*、牛奶或奶精加珍珠，也有水果茶和綠茶版本。",
+   "art": "(t, L, H) => H.spot(1) + H.at(330, H.CY+40, .6*H.pop(t,.2), H.cup(t,{fill:1,pearls:1})) + H.at(750, H.CY+40, .6*H.pop(t,1.6), H.cup(t,{fill:1,pearls:0,tea:'#E8B04A'})) + H.pill('black tea', 330, 700, H.pop(t,.5), 46) + H.pill('fruit tea', 750, 700, H.pop(t,1.9), 46, '#fff')"
+  },
+  {
+   "en": "In Taiwan, some shops call smaller pearls *zhen zhu*, and larger ones *boba*.",
+   "zh": "在台灣，有些店把小顆叫*珍珠*，大顆叫*波霸*。",
+   "art": "(t, L, H) => H.spot(1) + [0,1,2,3,4,5,6,7,8].map(i=>`<circle cx='${240+(i%3)*70}' cy='${880+Math.floor(i/3)*70}' r='${28*H.pop(t,.2+i*.05)}' fill='#2B1A14'/>`).join('') + [0,1,2,3].map(i=>`<circle cx='${700+(i%2)*120}' cy='${880+Math.floor(i/2)*120}' r='${52*H.pop(t,2.2+i*.1)}' fill='#2B1A14'/>`).join('') + H.pill('pearls', 310, 1160, H.pop(t,.6), 52) + H.pill('boba', 760, 1160, H.pop(t,2.6), 52, '#fff')"
+  },
+  {
+   "en": "In the US and elsewhere, *boba* can also mean the whole drink.",
+   "zh": "在美國等地，*boba* 也可以指整杯飲料。",
+   "art": "(t, L, H) => H.spot(1) + H.at(H.C, H.CY+40, .9*H.pop(t,0), H.cup(t, {fill:1, pearls:1})) + H.pill('boba = bubble tea', H.C, 640, H.pop(t,1.2), 54, '#fff')"
   },
   {
    "zh": "誰最早發明？台南翰林茶館和台中春水堂，各有自己的故事。",
@@ -36,9 +71,34 @@
    "art": "(t, L, H) => H.spot(1) + H.at(330, 1080, .62*H.pop(t,0), H.shop('Chun Shui Tang','var(--red)')) + H.at(750, 1080, .62*H.pop(t,.3), H.shop('Hanlin','var(--sky)')) + H.at(H.C, 760, .8*H.pop(t,.8), H.gavel(t,1, Math.abs(Math.sin(t*5))))"
   },
   {
+   "en": "Hanlin's founder says he got the idea after seeing white *tapioca balls* at a market in the 1980s.",
+   "zh": "翰林創辦人說，他在 1980 年代看到市場的白色*粉圓*而有靈感。",
+   "art": "(t, L, H) => H.spot(1) + H.at(H.C, H.CY+60, .7*H.pop(t,0), H.shop('Market', 'var(--red)')) + H.pill('1980s', H.C, 640, H.pop(t,.5), 64) + [0,1,2,3,4].map(i=>`<circle cx='${400+i*70}' cy='1290' r='${26*H.pop(t,1.6+i*.1)}' fill='#fff'/>`).join('')"
+  },
+  {
+   "en": "Chun Shui Tang says its team tried adding *fen yuan*, a traditional tapioca dessert, to iced milk tea, and put it on the menu in 1987.",
+   "zh": "春水堂說，團隊把傳統甜點*粉圓*加進冰奶茶，1987 年推出。",
+   "art": "(t, L, H) => H.spot(1) + H.at(330, H.CY+300, .5*H.pop(t,0), H.person(t, {shirt:'var(--sky)', long:true})) + H.at(760, H.CY+100, .7*H.pop(t,.6), H.cup(t, {fill:1, pearls:H.ease((t-1.8)/1)})) + H.pill('1987', H.C, 640, H.pop(t,.3), 64)"
+  },
+  {
    "zh": "珍珠通常以<b>樹薯澱粉</b>製成，煮熟後軟 Q、有嚼勁。",
    "en": "The pearls are usually made from *cassava* starch. Once cooked, they're soft and *chewy*.",
    "art": "(t, L, H) => H.spot(1) + H.at(H.C, H.CY+120, .9*H.pop(t,0), H.bowl(1, [0,1,2,3,4,5,6,7,8,9,10,11].map(i=>`<circle cx='${-190+(i%6)*76}' cy='${-40-Math.floor(i/6)*50 + Math.sin(t*6+i)*6}' r='36' fill='#2B1A14'/>`).join(''))) + H.steam(t, H.C, H.CY-80) + H.pill('cassava', H.C, 640, H.pop(t,.9), 58, '#fff')"
+  },
+  {
+   "en": "Some shops cook pearls in batches throughout the day to keep their soft, chewy texture.",
+   "zh": "有些店一天分批煮珍珠，保持軟 Q 口感。",
+   "art": "(t, L, H) => H.spot(1) + H.at(H.C, H.CY+120, .9*H.pop(t,0), H.bowl(1, [0,1,2,3,4,5,6,7,8,9,10,11].map(i=>`<circle cx='${-190+(i%6)*76}' cy='${-40-Math.floor(i/6)*50}' r='36' fill='#2B1A14'/>`).join(''))) + H.steam(t, H.C, H.CY-80) + H.at(840, 700, .45*H.pop(t,.8), H.clock(t,1,.5))"
+  },
+  {
+   "en": "Dark pearls can get their colour from *caramel* colouring or *dark sugar*, depending on the recipe.",
+   "zh": "深色珍珠的顏色可能來自*焦糖色素*或*黑糖*，看配方而定。",
+   "art": "(t, L, H) => H.spot(1) + H.at(H.C, H.CY+120, .9*H.pop(t,0), H.bowl(1, [0,1,2,3,4,5,6,7,8,9,10,11].map(i=>`<circle cx='${-190+(i%6)*76}' cy='${-40-Math.floor(i/6)*50}' r='36' fill='#3B2414'/>`).join(''))) + H.pill('brown sugar', H.C, 660, H.pop(t,1), 58)"
+  },
+  {
+   "en": "In Taiwan, people often describe that springy, chewy texture as *Q* or *QQ*!",
+   "zh": "在台灣，大家常用 *Q* 或 *QQ* 形容這種彈牙口感！",
+   "art": "(t, L, H) => H.fact(t, 'QQ', 'bouncy + chewy', 'var(--gorse)', 200)"
   },
   {
    "zh": "冰珍奶輕輕搖勻，用粗吸管喝。很多店還能選甜度和冰量。",
@@ -46,9 +106,44 @@
    "art": "(t, L, H) => H.spot(1) + H.at(H.C + Math.sin(t*14)*(t<1.6?26:0), H.CY+40, .9, H.cup(t, {fill:1, pearls:1})) + H.pill('half sugar', 270, 680, H.pop(t,2.2), 46, '#fff') + H.pill('less ice', 820, 760, H.pop(t,2.7), 46, '#fff')"
   },
   {
+   "en": "Many shops let you choose *full sugar*, *less sugar*, *half sugar* or *no added sugar*. Options vary by shop.",
+   "zh": "很多店可選*全糖、少糖、半糖、無糖*，選項依店家而定。",
+   "art": "(t, L, H) => H.chips(t, ['full sugar','less sugar','half sugar','no added sugar'], .5, 58)"
+  },
+  {
+   "en": "*No added sugar* doesn't always mean sugar-free: toppings and milk may already contain sugar.",
+   "zh": "*無糖*不一定零糖，配料和牛奶本身可能有糖。",
+   "art": "(t, L, H) => H.fact(t, 'no added sugar', '≠ sugar-free', 'var(--gorse)', 84)"
+  },
+  {
+   "en": "For cold drinks, you can often ask for *regular ice*, *less ice* or *no ice*. Some drinks also come *hot*.",
+   "zh": "冷飲常可選*正常冰、少冰、去冰*，有些也能做*熱的*。",
+   "art": "(t, L, H) => H.chips(t, ['regular ice','less ice','no ice','hot'], .5, 60)"
+  },
+  {
+   "en": "Want more? Try toppings like *pudding*, *grass jelly* or *coconut jelly*.",
+   "zh": "想加料？試試*布丁、仙草、椰果*。",
+   "art": "(t, L, H) => H.chips(t, ['pudding', 'grass jelly', 'coconut jelly'], .5, 64)"
+  },
+  {
+   "en": "Over the decades, bubble tea has spread across Asia and around the world, even here in *Ireland*.",
+   "zh": "幾十年來，珍奶紅遍亞洲和全世界，連*愛爾蘭*都有。",
+   "art": "(t, L, H) => H.globeZoom(t, {lon:-7.7, lat:53.4, zoom:3600, id:'372', label:'Ireland', D: Math.max(3.5, L.end - L.start - .4)})"
+  },
+  {
+   "en": "Feeling adventurous? Try *brown sugar boba milk*: fresh milk and pearls in brown sugar syrup, often with no tea.",
+   "zh": "想嘗鮮？試試*黑糖珍珠鮮奶*：鮮奶加黑糖珍珠，通常沒有茶。",
+   "art": "(t, L, H) => H.spot(1) + H.at(H.C, H.CY+40, .9*H.pop(t,0), H.cup(t, {fill:1, pearls:1, tea:'#F3E6D2'})) + H.pill('no tea!', H.C, 640, H.pop(t,1.6), 60, '#fff')"
+  },
+  {
    "zh": "在國外點餐可以這樣說：一杯珍奶，<b>半糖少冰</b>，謝謝！",
    "en": "Ordering abroad? Try this: *Could I get a milk tea with pearls, half sugar and less ice, please?*",
    "art": "(t, L, H) => H.spot(1) + H.at(330, H.CY+300, .55*H.pop(t,0), H.person(t, {shirt:'var(--gorse)', long:false, wave:true})) + H.at(780, H.CY+200, .6*H.pop(t,.3), H.cup(t, {fill:1, pearls:1})) + H.bubble('Half sugar, less ice!', H.C, 640, H.pop(t,1.4), 50)"
+  },
+  {
+   "en": "Prefer it warm? Just say: *Could I have it hot, please?*",
+   "zh": "想喝熱的？就說：*Could I have it hot, please?*",
+   "art": "(t, L, H) => H.spot(1) + H.at(330, H.CY+300, .55*H.pop(t,0), H.person(t, {shirt:'var(--gorse)', long:false, wave:true})) + H.at(780, H.CY+200, .6*H.pop(t,.3), H.cup(t, {fill:1, pearls:1})) + H.steam(t, 780, H.CY-20) + H.bubble('Hot, please!', H.C, 640, H.pop(t,1.2), 54)"
   }
  ],
  "cover": {
@@ -76,7 +171,14 @@
    "lines": [
     0,
     1,
-    2
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
    ],
    "recap": {
     "en": "Welcome to BinBin World Food! Every episode, we fly somewhere new to try local food.",
@@ -85,52 +187,64 @@
    "recap_title": "World Food #01",
    "next": {
     "en": "Next: who invented bubble tea? Two famous tea houses both have a story.",
-    "zh": "下一段：珍珠奶茶是誰發明的？兩家茶館各有說法。"
+    "zh": "下一段：珍奶是誰發明的？兩家茶館各有說法。"
    },
    "next_title": "Who invented it?",
    "ask": {
-    "en": "Have you ever had bubble tea? Pearls or no pearls?",
-    "zh": "你喝過珍珠奶茶嗎？加珍珠還是不加？"
+    "en": "Which would you choose: smaller pearls or larger boba?",
+    "zh": "你選小顆珍珠還是大顆波霸？"
    }
   },
   {
    "lines": [
-    3,
-    4,
-    5
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
    ],
    "recap": {
-    "en": "Last time: bubble tea, or boba, comes from Taiwan, and the pearls came in the 1980s.",
-    "zh": "上一段：珍珠奶茶源自台灣，1980 年代開始加入粉圓。"
+    "en": "Last time: bubble tea comes from Taiwan, and boba can mean larger tapioca pearls.",
+    "zh": "上一段：珍奶源自台灣，波霸可以指大顆的粉圓。"
    },
-   "recap_title": "Bubble tea",
+   "recap_title": "Pearls vs boba",
    "next": {
-    "en": "Next: how to drink it, and how to order it in English!",
-    "zh": "下一段：怎麼喝，還有怎麼用英文點！"
+    "en": "Next: sugar levels, ice levels, toppings, and how to order!",
+    "zh": "下一段：甜度、冰塊、配料，還有怎麼點！"
    },
    "next_title": "How to order",
    "ask": {
-    "en": "Which story do you believe? Tell us in the comments!",
-    "zh": "你相信哪個說法？留言告訴我們！"
+    "en": "Which detail about bubble tea's history surprised you most?",
+    "zh": "珍奶的歷史，哪個細節最讓你驚訝？"
    }
   },
   {
    "lines": [
-    6,
-    7
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
    ],
    "recap": {
-    "en": "Last time: two tea houses both tell the story, and the pearls are soft and chewy.",
-    "zh": "上一段：兩家茶館各有故事，珍珠軟 Q 有嚼勁。"
+    "en": "Last time: two tea houses shared different stories, and that chewy texture is called QQ.",
+    "zh": "上一段：兩家茶館各有故事，Q 彈口感叫 QQ。"
    },
-   "recap_title": "Who was first?",
+   "recap_title": "QQ pearls",
    "next": {
     "en": "Next episode: we fly to Ireland for a big full Irish breakfast!",
     "zh": "下一集：飛到愛爾蘭，吃一大盤全套早餐！"
    },
    "next_title": "Full Irish",
    "ask": {
-    "en": "How do you order yours: sugar level and ice?",
+    "en": "How do you order yours? How much sugar and ice?",
     "zh": "你都怎麼點？甜度冰塊怎麼選？"
    }
   }

@@ -19,9 +19,40 @@
    "art": "(t, L, H) => H.spot(H.pop(t,0,.4)) + H.at(H.C, H.CY+80, .95*H.pop(t,.1,.5), H.porkRice(t)) + H.steam(t, H.C, H.CY-140)"
   },
   {
+   "en": "In Mandarin, *lǔ* means to braise in a seasoned liquid, *ròu* means meat, and *fàn* means rice.",
+   "zh": "*滷*是用調味湯汁燉煮，*肉*是肉，*飯*就是飯。",
+   "art": "(t, L, H) => H.chips(t, ['lǔ = braise','ròu = meat','fàn = rice'], .6, 64)",
+   "say": "In Mandarin, lu means to braise in a seasoned liquid, rou means meat, and fan means rice."
+  },
+  {
+   "en": "So the name literally means braised meat over rice!",
+   "zh": "所以名字就是「滷肉配飯」！",
+   "art": "(t, L, H) => H.spot(1) + H.at(H.C, H.CY+80, .95*H.pop(t,0,.5), H.porkRice(t)) + H.pill('braised meat rice', H.C, 660, H.pop(t,.8), 54)"
+  },
+  {
    "en": "Chopped pork is slowly braised with ingredients such as soy sauce, sugar, spices and fried shallots.",
    "zh": "肉末用醬油、糖、香料和油蔥酥等慢慢滷。",
    "art": "(t, L, H) => H.spot(1) + H.at(H.C, H.CY+120, 1, `<rect x='-260' y='-120' width='520' height='240' rx='40' fill='#3A3F44'/><ellipse cx='0' cy='-120' rx='260' ry='50' fill='#5A2E14'/>` + [...Array(14)].map((_, i) => `<rect x='${-200 + (i*61)%400}' y='${-140 + Math.sin(t*3+i)*8}' width='34' height='24' rx='8' fill='#8A4A20'/>`).join('')) + H.steam(t, H.C, H.CY-60) + H.pill('soy sauce', 280, 700, H.pop(t,.6), 44, '#fff') + H.pill('shallots', 800, 720, H.pop(t,2.4), 44, '#fff')"
+  },
+  {
+   "en": "The pork is simmered slowly until it's tender and full of flavour.",
+   "zh": "豬肉用小火慢滷，直到軟嫩入味。",
+   "art": "(t, L, H) => H.spot(1) + H.at(H.C, H.CY+120, 1, `<rect x='-260' y='-120' width='520' height='240' rx='40' fill='#3A3F44'/><ellipse cx='0' cy='-120' rx='260' ry='50' fill='#5A2E14'/>`) + H.steam(t, H.C, H.CY-60) + H.at(H.C, 700, .45*H.pop(t,.4), H.clock(t, 1, 1))"
+  },
+  {
+   "en": "*Fried shallots* are key: they give the sauce a sweet, toasty smell.",
+   "zh": "*油蔥酥*是關鍵，讓醬汁帶甜香和焦香。",
+   "art": "(t, L, H) => H.spot(1) + H.at(H.C, H.CY+120, .9*H.pop(t,0), H.bowl(1, [...Array(18)].map((_,i)=>`<ellipse cx='${-200+(i*53)%400}' cy='${-40-(i%3)*22}' rx='26' ry='12' fill='#C88A3C' transform='rotate(${i*37} ${-200+(i*53)%400} ${-40-(i%3)*22})'/>`).join(''))) + H.pill('fried shallots', H.C, 660, H.pop(t,.8), 54)"
+  },
+  {
+   "en": "As it cooks, the fat renders and the *collagen* in the pork skin turns into gelatin, making the sauce rich and glossy.",
+   "zh": "滷的時候油脂釋出，豬皮的*膠原蛋白*變成膠質，醬汁濃郁油亮。",
+   "art": "(t, L, H) => H.spot(1) + H.at(H.C, H.CY+80, .95*H.pop(t,0,.5), H.porkRice(t)) + H.twinkles(t,.6,[[360,820,0],[720,860,.4],[600,1180,.8]]) + H.pill('glossy', H.C, 640, H.pop(t,1.2), 58, '#fff')"
+  },
+  {
+   "en": "Some cooks add *five-spice* powder or *star anise* for a warm, sweet smell.",
+   "zh": "有些人會加*五香粉*或*八角*，香氣溫暖帶甜。",
+   "art": "(t, L, H) => H.spot(1) + H.at(H.C, H.CY+40, 1.6*H.pop(t,.2), `<g>${[0,1,2,3,4,5,6,7].map(i=>`<path transform='rotate(${i*45})' d='M0 0 L-24 -110 Q0 -140 24 -110Z' fill='#7A3E1E'/>`).join('')}<circle r='26' fill='#5A2E14'/></g>`) + H.pill('star anise', H.C, 660, H.pop(t,1.4), 56)"
   },
   {
    "en": "The rich, sticky sauce goes over a bowl of hot white rice.",
@@ -39,9 +70,29 @@
    "art": "(t, L, H) => H.mapSpot(t, {lon:120.9, lat:23.7, zoom:4300, hi:['158'], r:300, cy:820, pins:[{lon:120.3, lat:22.8, label:'South', at:.2, size:.6, below:true}]}) + H.at(330, 1280, .5*H.pop(t,.6), H.porkRice(t)) + H.at(750, 1280, .5*H.pop(t,3.2), H.porkRice(t, 1, true))"
   },
   {
+   "en": "The cut of pork varies too. Some shops use *pork belly*, others use leaner cuts or add *pork skin* for texture.",
+   "zh": "部位也不同：有店用*五花*，有店用較瘦的肉或加*豬皮*。",
+   "art": "(t, L, H) => H.chips(t, ['pork belly','leaner cuts','pork skin'], .5, 64)"
+  },
+  {
+   "en": "So if you order lu rou fan in different cities, you might get two quite different bowls!",
+   "zh": "所以在不同城市點滷肉飯，可能拿到很不一樣的兩碗！",
+   "art": "(t, L, H) => H.spot(1) + H.at(330, H.CY+60, .62*H.pop(t,.2), H.porkRice(t)) + H.at(750, H.CY+60, .62*H.pop(t,.8), H.porkRice(t, 1, true)) + H.text('?', H.C, H.CY-200, 160, 'var(--gorse)')"
+  },
+  {
+   "en": "Some family-run shops have *recipes* passed down through generations.",
+   "zh": "有些家庭經營的老店，*配方*傳了好幾代。",
+   "art": "(t, L, H) => H.spot(1) + H.at(H.C, H.CY+60, .7*H.pop(t,0), H.shop('Since 1960', 'var(--red)')) + H.pill('family recipe', H.C, 660, H.pop(t,1), 56)"
+  },
+  {
    "en": "One traditional account traces this dish back to home cooks making the most of inexpensive cuts of pork. Today, it's an affordable, filling meal.",
    "zh": "有一說是家裡善用便宜的豬肉部位做出來的；現在是平價又飽足的一餐。",
    "art": "(t, L, H) => H.spot(1) + H.at(H.C, H.CY+40, .9*H.pop(t,0), H.shop('Lu Rou Fan', 'var(--red)')) + H.pill('NT$', 830, 700, H.pop(t, 1), 50, '#fff')"
+  },
+  {
+   "en": "Many Taiwanese call it *comfort food*: the taste of home, school days and late-night snacks.",
+   "zh": "很多台灣人說它是*療癒美食*：家的味道、學生時代和宵夜。",
+   "art": "(t, L, H) => H.spot(1) + H.at(H.C, H.CY+80, .95*H.pop(t,0,.5), H.porkRice(t)) + H.at(H.C, 700, H.pop(t,1), `<path d='M0 30 C-60 -30 -110 20 0 90 C110 20 60 -30 0 30Z' fill='var(--red)' transform='scale(1.3)'/>`) + H.pill('comfort food', H.C, 1340, H.pop(t,1.6), 54)"
   },
   {
    "en": "People often add a *braised egg*, and some greens or soup on the side.",
@@ -49,9 +100,44 @@
    "art": "(t, L, H) => H.spot(1) + H.at(420, H.CY+60, .7, H.porkRice(t)) + H.at(780, 900, 1.2*H.pop(t,.6), `<ellipse rx='80' ry='100' fill='#8A5A2E'/><ellipse cx='-20' cy='-30' rx='20' ry='26' fill='#fff' opacity='.3'/>`) + H.at(780, 1180, .45*H.pop(t,1.8), H.bowl(1, `<ellipse cx='0' cy='-20' rx='230' ry='70' fill='var(--pine)'/>`))"
   },
   {
+   "en": "Popular sides include *braised tofu* and *bamboo shoots*. Some shops serve *pickled radish* too.",
+   "zh": "常見小菜有*滷豆腐*和*筍子*，有些店也有*醃蘿蔔*。",
+   "art": "(t, L, H) => H.chips(t, ['braised tofu', 'bamboo shoots', 'pickled radish'], .5, 64)"
+  },
+  {
+   "en": "For soup, you might try *clam soup* or *fish ball soup*, if it's on the menu.",
+   "zh": "湯可以試試*蛤蜊湯*或*魚丸湯*，看店裡有沒有。",
+   "art": "(t, L, H) => H.spot(1) + H.at(330, H.CY+100, .7*H.pop(t,.2), H.bowl(1, `<ellipse cx='-60' cy='-30' rx='44' ry='26' fill='#E8D8B0'/><ellipse cx='50' cy='-36' rx='44' ry='26' fill='#E8D8B0'/>`)) + H.at(750, H.CY+100, .7*H.pop(t,1.6), H.bowl(1, `<circle cx='-60' cy='-36' r='34' fill='#F3EEE2'/><circle cx='30' cy='-30' r='34' fill='#F3EEE2'/>`)) + H.pill('clam', 330, 700, H.pop(t,.5), 50) + H.pill('fish ball', 750, 700, H.pop(t,1.9), 50, '#fff')"
+  },
+  {
+   "en": "Some shops offer *small* and *large* bowls, so you can choose your portion.",
+   "zh": "有些店有*小碗*和*大碗*，可以選份量。",
+   "art": "(t, L, H) => H.spot(1) + H.at(330, H.CY+130, .45*H.pop(t,.3), H.porkRice(t)) + H.at(740, H.CY+100, .75*H.pop(t,1), H.porkRice(t)) + H.pill('small', 330, 1330, H.pop(t,.6), 52) + H.pill('large', 740, 1330, H.pop(t,1.3), 52, '#fff')"
+  },
+  {
+   "en": "You'll find lu rou fan at *night markets*, small family shops and even convenience stores.",
+   "zh": "*夜市*、家庭小店，甚至便利商店都買得到滷肉飯。",
+   "art": "(t, L, H) => H.chips(t, ['night markets', 'family shops', 'convenience stores'], .5, 58)"
+  },
+  {
+   "en": "It's an affordable Taiwanese staple, and a small bowl makes a satisfying, inexpensive meal.",
+   "zh": "它是平價的台灣日常美食，一小碗就是便宜又滿足的一餐。",
+   "art": "(t, L, H) => H.spot(1) + H.at(H.C, H.CY+80, .95*H.pop(t,0,.5), H.porkRice(t)) + H.pill('affordable', H.C, 660, H.pop(t,1), 58)"
+  },
+  {
    "en": "Ordering? Say: *Could I have a bowl of braised pork rice and a braised egg, please?*",
    "zh": "點餐可以說：請給我一碗滷肉飯和一顆滷蛋！",
    "art": "(t, L, H) => H.spot(1) + H.at(330, H.CY+300, .55*H.pop(t,0), H.person(t, {shirt:'var(--sky)', long:true, wave:true})) + H.at(770, H.CY+180, .5*H.pop(t,.4), H.porkRice(t)) + H.bubble('Pork rice and an egg, please!', H.C, 640, H.pop(t,1), 46)"
+  },
+  {
+   "en": "Taking it away? Just ask: *Could I have that to take away, please?*",
+   "zh": "要外帶？就問：*可以外帶嗎？*",
+   "art": "(t, L, H) => H.spot(1) + H.at(330, H.CY+300, .55*H.pop(t,0), H.person(t, {shirt:'var(--sky)', long:false, wave:true})) + H.at(780, H.CY+150, H.pop(t,.4), `<path d='M-120 -100 L120 -100 L95 130 L-95 130Z' fill='#E9DCC0'/><path d='M-60 -100 Q0 -190 60 -100' stroke='#B9824A' stroke-width='16' fill='none'/>`) + H.bubble('To take away, please!', H.C, 640, H.pop(t,1.2), 52)"
+  },
+  {
+   "en": "Love the sauce? Ask: *Could I have a little extra braising sauce, please?*",
+   "zh": "愛醬汁？就問：*可以多淋一點滷汁嗎？*",
+   "art": "(t, L, H) => H.spot(1) + H.at(330, H.CY+300, .55*H.pop(t,0), H.person(t, {shirt:'var(--gorse)', long:true, wave:true})) + H.at(780, H.CY+150, .6*H.pop(t,.3), H.porkRice(t)) + H.bubble('Extra sauce, please!', H.C, 640, H.pop(t,1.2), 50)"
   }
  ],
  "cover": {
@@ -69,7 +155,14 @@
    "lines": [
     0,
     1,
-    2
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
    ],
    "recap": {
     "en": "Last time in World Food: the full Irish breakfast, with black pudding!",
@@ -88,34 +181,44 @@
   },
   {
    "lines": [
-    3,
-    4,
-    5
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
    ],
    "recap": {
-    "en": "Last time: lu rou fan, braised pork rice, slowly cooked in soy sauce.",
-    "zh": "上一段：滷肉飯，用醬油慢慢滷的豬肉飯。"
+    "en": "Last time: lu rou fan is pork braised with soy sauce, spices and fried shallots.",
+    "zh": "上一段：滷肉飯是用醬油、香料和油蔥滷的豬肉。"
    },
    "recap_title": "Braised pork rice",
    "next": {
-    "en": "Next: where it came from, and how to order it.",
-    "zh": "下一段：它怎麼來的，還有怎麼點。"
+    "en": "Next: what to eat with it, and how to order!",
+    "zh": "下一段：配什麼吃，還有怎麼點！"
    },
    "next_title": "How to order",
    "ask": {
-    "en": "Chopped pork or pork belly: which team are you?",
-    "zh": "肉末派還是五花肉派？"
+    "en": "Finely chopped pork or a whole piece of pork belly: which would you choose?",
+    "zh": "肉末還是一整塊五花肉，你選哪個？"
    }
   },
   {
    "lines": [
-    6,
-    7,
-    8
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25
    ],
    "recap": {
-    "en": "Last time: in the north it's chopped pork; in parts of the south, pork belly.",
-    "zh": "上一段：北部是肉末，南部有些地方是五花肉。"
+    "en": "Last time: north versus south, and why many people call it comfort food.",
+    "zh": "上一段：南北差異，還有為什麼它是療癒美食。"
    },
    "recap_title": "North vs South",
    "next": {
