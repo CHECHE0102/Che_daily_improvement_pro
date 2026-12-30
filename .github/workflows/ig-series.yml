@@ -66,7 +66,7 @@ jobs:
         if: steps.w.outputs.files != '' && steps.w.outputs.preview == '1'
         run: |
           mkdir -p /tmp/pv && cd /tmp/pv && git init -q -b ig-preview
-          for d in $GITHUB_WORKSPACE/out/*/; do I=$(basename $d); cp $d/video.mp4 $I.mp4; cp $d/cover.jpg $I-cover.jpg; cp $d/meta.json $I.json; done
+          for v in $(find $GITHUB_WORKSPACE/out -name video.mp4); do d=$(dirname $v); I=$(python -c "import json,sys;print(json.load(open(sys.argv[1]))['id'])" $d/meta.json); cp $v $I.mp4; cp $d/cover.jpg $I-cover.jpg; cp $d/meta.json $I.json; done
           git config user.name "CHECHE0102"; git config user.email "CHECHE0102@users.noreply.github.com"
           git add -A && git commit -qm "IG series preview" && git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" ig-preview
       - name: Queue on the social branch
@@ -79,15 +79,14 @@ jobs:
           p = "social/schedule.json"; s = json.load(open(p, encoding="utf-8")); have = {x["id"] for x in s}
           posted = json.load(open("social/posted.json", encoding="utf-8")) if os.path.exists("social/posted.json") else {}
           os.makedirs("social/videos", exist_ok=True); os.makedirs("social/covers", exist_ok=True)
-          for d in glob.glob("out/*/"):
-              i = os.path.basename(d.rstrip("/")); spec = json.load(open(f"igs/specs/{i}.json", encoding="utf-8"))
-              if i in have or f"{i}:ig" in posted or not spec.get("when"):
+          for v in sorted(glob.glob("out/**/video.mp4", recursive=True)):
+              d = os.path.dirname(v) + "/"; m = json.load(open(d + "meta.json", encoding="utf-8")); i = m["id"]
+              if i in have or any(k.startswith(i + ":") for k in posted) or not m.get("when"):
                   print("skip", i); continue
-              m = json.load(open(d + "meta.json", encoding="utf-8"))
-              shutil.copy(d + "video.mp4", f"social/videos/{i}.mp4"); shutil.copy(d + "cover.jpg", f"social/covers/{i}.jpg")
-              s.append({"id": i, "when": spec["when"], "type": "reel", "to": spec.get("to", ["ig", "fb", "yt"]), "media": [f"videos/{i}.mp4"],
+              shutil.copy(v, f"social/videos/{i}.mp4"); shutil.copy(d + "cover.jpg", f"social/covers/{i}.jpg")
+              s.append({"id": i, "when": m["when"], "type": "reel", "to": m["to"], "media": [f"videos/{i}.mp4"],
                         "cover": f"covers/{i}.jpg", "caption": m["caption"], "captions": m["captions"], "yt": m["yt"]})
-              print("queued", i, spec["when"])
+              print("queued", i, m["when"])
           json.dump(s, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
           PY
             cd social && git config user.name "CHECHE0102" && git config user.email "CHECHE0102@users.noreply.github.com"

@@ -70,5 +70,56 @@
   "en": "Follow BinBin for a little Taiwanese history every day. See you tomorrow!",
   "zh": "每天認識一點台灣史，追蹤 BinBin，明天見！",
   "art": "(t, L, H) => H.endCard(t)"
- }
+ },
+ "parts": [
+  {
+   "lines": [
+    0,
+    1,
+    2
+   ],
+   "recap": {
+    "en": "Welcome to BinBin Taiwan History! We start from the very beginning.",
+    "zh": "歡迎來到 BinBin 台灣史！我們從最開始講起。"
+   },
+   "recap_title": "Taiwan History #01",
+   "next": {
+    "en": "Next: how mountains rose from the sea, and why Taiwan has earthquakes.",
+    "zh": "下一段：高山怎麼升起，台灣為什麼常地震。"
+   },
+   "next_title": "Rising mountains"
+  },
+  {
+   "lines": [
+    3,
+    4
+   ],
+   "recap": {
+    "en": "Last time: Taiwan sits where two plates meet. They began colliding six million years ago.",
+    "zh": "上一段：台灣在兩個板塊交會處，約六百萬年前開始碰撞。"
+   },
+   "recap_title": "Tectonic plates",
+   "next": {
+    "en": "Next: the Ice Age, when a land bridge appeared.",
+    "zh": "下一段：冰河時期出現的陸橋。"
+   },
+   "next_title": "Land bridge"
+  },
+  {
+   "lines": [
+    5,
+    6
+   ],
+   "recap": {
+    "en": "Last time: mountain building formed Taiwan, and the plates are still moving.",
+    "zh": "上一段：造山運動形成台灣，板塊至今仍在移動。"
+   },
+   "recap_title": "Mountain building",
+   "next": {
+    "en": "Next episode: a fossil from the seabed, and the earliest evidence of humans!",
+    "zh": "下一集：海底撈起的化石，台灣最早的人類證據！"
+   },
+   "next_title": "Penghu 1"
+  }
+ ]
 }

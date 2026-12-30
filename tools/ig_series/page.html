@@ -171,6 +171,12 @@ H.boneNeedle = (s = 1, r = 0) => `<g transform="scale(${s}) rotate(${r})"><path 
 H.fish = (t, x, y, s = 1) => H.at(x + Math.sin(t * 3) * 20, y, s, `<ellipse rx="90" ry="45" fill="var(--sky)"/><path d="M80 0 L150 -45 L150 45Z" fill="var(--sky)"/><circle cx="-45" cy="-10" r="10" fill="var(--ink)"/>`);
 H.deer = (t, s = 1) => `<g transform="scale(${s})"><rect x="-120" y="-60" width="230" height="110" rx="50" fill="#B7854E"/><rect x="-100" y="30" width="28" height="120" rx="12" fill="#9A6A3A"/><rect x="70" y="30" width="28" height="120" rx="12" fill="#9A6A3A"/><rect x="90" y="-150" width="40" height="120" rx="18" fill="#B7854E"/><ellipse cx="140" cy="-160" rx="60" ry="38" fill="#B7854E"/><path d="M110 -190 l-20 -70 M100 -230 l-30 -10 M140 -190 l20 -70 M150 -230 l30 -10" stroke="#7A5530" stroke-width="10" stroke-linecap="round"/><circle cx="160" cy="-168" r="8" fill="var(--ink)"/>${[0,1,2,3].map(i => `<circle cx="${-60 + i * 45}" cy="-20" r="10" fill="#fff" opacity=".7"/>`).join('')}</g>`;
 
+// recap / teaser card for split episodes: label 'Previously' | 'Next', title = short topic
+H.recapCard = (t, label, title) => { const s = H.pop(t, 0, .45), u = H.fade(t, .35, .4);
+  return H.spot(s) + H.at(H.C, H.CY - 40, s, `<rect x="-360" y="-220" width="720" height="440" rx="48" fill="var(--bg3)" stroke="var(--gorse)" stroke-width="10"/>`) +
+    H.pill(label === 'Next' ? 'NEXT ▶' : '◀ PREVIOUSLY', H.C, H.CY - 170, s, 52) +
+    `<g opacity="${u}">${H.text(title || '', H.C, H.CY + 30, 64)}</g>` + (label === 'Next' ? H.arrow(H.C - 120, H.CY + 140, H.C + 120, H.CY + 140, H.fade(t, .6, .6)) : ''); };
+
 // ================= frame =================
 let SC = [];
 const plain = s => s.replace(/\*/g, '');

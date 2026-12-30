@@ -30,3 +30,9 @@ plus `H.globeZoom(t, {lon, lat, zoom, id, label, D})` (first line; `id` = ISO nu
 `H.gavel`, `H.waves(t, y)`, `H.mountain(h)`, `H.elephant(t)`, `H.bowl(s, foodSvg)`, `H.steam(t, x, y)`.
 Canvas 1080x1920: English caption y 190..450, art y 470..1440 (centre 540, 960), Chinese subtitle box y 1455.. (2 lines max). The cover keeps its
 content inside y 300..1620 so the 3:4 grid crop shows it all.
+
+## Parts (CheChe 2026-12-30)
+Every episode is cut into 3 parts posted at 3 times of the day. Spec field
+`"parts": [{"lines": [0,1,2], "recap": {"en", "zh"}, "recap_title": "...", "next": {"en", "zh"}, "next_title": "..."}, ...]`:
+each part = ~5 s recap of the previous part (part 1: previous episode) + its lines + ~5 s teaser of the next part
+(part 3: next episode). Parts are built into <out>/p1..p3 with ids <ID>-1..3; `"when"` may be a list of 3 times.

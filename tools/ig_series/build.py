@@ -22,7 +22,26 @@ SERIES = {
                 "outro": {"en": "A little Taiwan history every day. Follow BinBin, see you tomorrow!", "zh": "每天認識一點台灣史，追蹤 BinBin，明天見！", "art": "(t, L, H) => H.endCard(t)"}},
 }
 S = SERIES[spec["series"]]
-lines = list(spec["lines"]) + [spec.get("outro", S["outro"])]
+
+# An episode with "parts" is cut into 3 short videos posted at 3 times of the day (CheChe 2026-12-30): each part opens
+# with a ~5 s recap of the previous part/episode and ends with a ~5 s teaser of the next one. Each part is built as its
+# own spec into <outDir>/p<k>/ (id <ID>-<k>).
+if spec.get("parts") and not spec.get("part"):
+    n = len(spec["parts"])
+    for k, pt in enumerate(spec["parts"], 1):
+        rc = {"art": f"(t, L, H) => H.recapCard(t, 'Previously', {json.dumps(pt.get('recap_title', ''), ensure_ascii=False)})", **pt["recap"]}
+        nx = {"art": f"(t, L, H) => H.recapCard(t, 'Next', {json.dumps(pt.get('next_title', ''), ensure_ascii=False)})", **pt["next"]}
+        w = spec.get("when"); w = w[k - 1] if isinstance(w, list) else w  # "when": one time per part
+        sub = dict(spec, part=k, id=f"{spec['id']}-{k}", when=w, lines=[rc] + [spec["lines"][i] for i in pt["lines"]] + [nx], outro=None,
+                   cover=dict(spec["cover"], tag=f"{spec['cover']['tag']}｜Part {k}/{n}"),
+                   caption=pt.get("caption") or f"Part {k}/{n}｜" + spec["caption"], yt_title=(spec.get("yt_title") or "").replace(" #Shorts", f" Part {k}/{n} #Shorts"))
+        sp = os.path.join(OUT, f"p{k}.json"); json.dump(sub, open(sp, "w", encoding="utf-8"), ensure_ascii=False)
+        r = subprocess.run([sys.executable, os.path.abspath(__file__), sp, os.path.join(OUT, f"p{k}")])
+        if r.returncode: sys.exit(r.returncode)
+    sys.exit(0)
+
+outro = spec.get("outro", S["outro"])
+lines = list(spec["lines"]) + ([outro] if outro else [])
 VOICE, RATE = spec.get("voice", S["voice"]), spec.get("rate", S["rate"])
 
 
@@ -30,7 +49,7 @@ def bad(msg):
     print("SPEC ERROR:", msg, file=sys.stderr); sys.exit(2)
 
 
-if not 4 <= len(spec["lines"]) <= 14: bad("need 4-14 lines")
+if not 3 <= len(spec["lines"]) <= 14: bad("need 3-14 lines")
 for i, l in enumerate(lines):
     for k in ("en", "zh", "art"):
         if not l.get(k): bad(f"line {i} has no {k}")
@@ -122,5 +141,5 @@ def cap(src): return spec["caption"].strip() + f"\n\n🐶 每天學一點英文 
 caption = cap("ig")
 yt = {"title": (spec.get("yt_title") or spec["cover"]["title"].replace("*", ""))[:95], "description": cap("yt"), "privacy": "public",
       "tags": spec.get("yt_tags", ["台灣", "美食" if spec["series"] == "food" else "台灣史", "英文", "BinBin"])}
-json.dump({"caption": caption, "captions": {"fb": cap("fb")}, "yt": yt}, open(os.path.join(OUT, "meta.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+json.dump({"id": spec["id"], "when": spec.get("when"), "to": spec.get("to", ["ig", "fb", "yt"]), "caption": caption, "captions": {"fb": cap("fb")}, "yt": yt}, open(os.path.join(OUT, "meta.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print("video", mp4, f"{dur(mp4):.1f} s")
