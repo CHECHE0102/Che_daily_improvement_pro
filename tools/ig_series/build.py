@@ -66,9 +66,15 @@ if FAKE:
 else:
     async def allv():
         for i, l in enumerate(lines): await say(i, spoken(l))
-    asyncio.run(allv()); D = [dur(os.path.join(AUD, f"{i}.mp3")) for i in range(len(lines))]
+    asyncio.run(allv())
+    # cut the silence edge-tts leaves before and after each line, so scenes follow each other quickly (CheChe 12/30)
+    trim = "silenceremove=start_periods=1:start_threshold=-50dB:start_silence=0.05"
+    for i in range(len(lines)):
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", os.path.join(AUD, f"{i}.mp3"), "-af", f"{trim},areverse,{trim},areverse",
+                        "-ar", "48000", os.path.join(AUD, f"{i}.wav")], check=True)
+    D = [dur(os.path.join(AUD, f"{i}.wav")) for i in range(len(lines))]
 
-LEAD, GAP, END = .3, .35, 1.6
+LEAD, GAP, END = .3, .15, 1.6
 t, TL, starts = LEAD, [], []
 for i, l in enumerate(lines):
     hold = float(l.get("hold", 0))  # extra silent seconds after the line (e.g. let the globe zoom finish)
@@ -95,7 +101,7 @@ if FAKE:
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", f"anullsrc=r=48000:cl=stereo", "-t", f"{total:.2f}", voice], check=True)
 else:
     for i, s in enumerate(starts):
-        args += ["-i", os.path.join(AUD, f"{i}.mp3")]; fc.append(f"[{i}]adelay={round(s * 1000)}:all=1[a{i}]")
+        args += ["-i", os.path.join(AUD, f"{i}.wav")]; fc.append(f"[{i}]adelay={round(s * 1000)}:all=1[a{i}]")
     voice = os.path.join(OUT, "voice.wav")
     subprocess.run(["ffmpeg", "-y", "-v", "error", *args, "-filter_complex", ";".join(fc) + ";" + "".join(f"[a{i}]" for i in range(len(starts))) +
                     f"amix=inputs={len(starts)}:normalize=0,apad=whole_dur={total:.2f}[a]", "-map", "[a]", "-ar", "48000", "-ac", "2", voice], check=True)

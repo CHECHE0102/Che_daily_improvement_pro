@@ -18,7 +18,7 @@ on:
         default: true
   push:
     branches: ['claude/**']
-    paths: ['igs/specs/**']
+    paths: ['igs/specs/**', 'tools/ig_series/**']
 permissions:
   contents: write
 concurrency:
@@ -37,7 +37,8 @@ jobs:
         run: |
           if [ "${{ github.event_name }}" = "push" ]; then
             F=$(git diff --name-only HEAD~1 HEAD -- igs/specs | grep '\.json$' || true)
-            [ -n "$F" ] || { echo "no spec changed"; exit 0; }
+            # the tool itself changed: rebuild every spec as a preview
+            [ -n "$F" ] || { F=$(ls igs/specs/*.json); echo "preview=1" >> $GITHUB_OUTPUT; }
             [ "$GITHUB_REF_NAME" = "claude/ig-series" ] || echo "preview=1" >> $GITHUB_OUTPUT
           else
             git fetch -q --depth 1 origin "${{ github.event.inputs.spec_ref }}" && mkdir -p igs/specs && git show FETCH_HEAD:igs/specs/${{ github.event.inputs.id }}.json > igs/specs/${{ github.event.inputs.id }}.json
