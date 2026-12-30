@@ -235,7 +235,7 @@ function cardExtra(k){ const o=lastLocal(); return o&&o.k===k?`<button class="bt
 const css=document.createElement("style"); css.textContent=`
 .bd-wrap{display:flex;justify-content:center;align-items:center;min-height:0}
 .bd-svg{width:100%;max-width:min(100%,560px);height:auto;display:block;touch-action:manipulation;-webkit-tap-highlight-color:transparent;border-radius:14px}
-.pg-full #pgBdBoard{flex:1 1 auto;display:flex;min-height:0;align-items:flex-start}
+.pg-full>#pgBdBoard{flex:1 1 auto!important;display:flex;min-height:0!important;align-items:flex-start;overflow:hidden}
 .pg-full #pgBdBoard .bd-wrap{flex:1;min-height:0;max-height:100%;align-items:flex-start}
 .pg-full #pgBdBoard .bd-svg{max-height:100%;width:auto;max-width:100%}
 .bd-cs{font-family:"Segoe UI Symbol","Apple Symbols","DejaVu Sans","Noto Sans Symbols2",serif}
@@ -262,7 +262,7 @@ const css=document.createElement("style"); css.textContent=`
 .pg-board-row{display:flex;gap:6px;flex-wrap:wrap}
 .bd-wrap.bd-zoom{overflow:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;justify-content:flex-start;align-items:flex-start;border-radius:14px}
 .bd-wrap.bd-zoom .bd-svg,.pg-full #pgBdBoard .bd-zoom .bd-svg{width:175%;max-width:none;max-height:none;flex:none}
-.pg-full #pgBdBoard .bd-zoom{height:100%}
+.pg-full>#pgBdBoard>.bd-zoom{height:100%;max-height:100%}
 `; document.head.appendChild(css);
 
 window.BGAME={sections, setup, act, initRoom, rows, onLeave, cardExtra, online, lastLocal, tick};
