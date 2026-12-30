@@ -368,7 +368,7 @@ input,textarea,select,[contenteditable]{-webkit-user-select:text;user-select:tex
 .wchips.inl{display:inline-flex;flex-wrap:wrap;gap:6px;vertical-align:middle}
 .exp-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .exp-head .en{font-family:var(--f-read);font-size:21px;font-weight:600}
-.exp-head .z{color:var(--muted);flex:1;min-width:0}
+.exp-head .z{color:var(--muted);flex:1 1 7em;min-width:7em}
 .mark{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:700;flex:none}
 .mark.ok{background:var(--good-soft);color:var(--good)} .mark.no{background:var(--bad-soft);color:var(--bad)}
 .lab{display:inline-block;font-size:11px;letter-spacing:.06em;font-weight:700;color:var(--muted);margin-right:8px;text-transform:uppercase}
@@ -5138,7 +5138,7 @@ function devPanel(){
     <div class="dev-body">${body}</div>
     <button class="btn" data-act="devexit" style="background:var(--bad)">${T("devExit")}</button></section>`;
 }
-const APP_VERSION="2026.12.176";
+const APP_VERSION="2026.12.177";
 const SUPPORT_ON=false;   // 「贊助開發者」card: hidden until the official release (still shown in developer mode for preview)   // 年份.月份.版號 — bump the build number on every release, reset to 1 each new month
 function devFooter(){
   return `<div class="dev-foot"><button class="ver" data-act="devtap">${T("version")} ${APP_VERSION}</button><div class="muted sm-t copy-foot">© 2026 BinBin daily · All rights reserved</div>
