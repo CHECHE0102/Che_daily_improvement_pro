@@ -136,7 +136,7 @@ function sections(){
     :st.resign?`<div class="ie-exitask"><b>${T("bdResignQ")}</b><div class="row"><button class="btn danger sm" data-act="pgbdresign">${T("bdYes")}</button><button class="btn ghost sm" data-act="pgbdresno">${T("bdNo")}</button></div></div>`
     :`<div class="bd-tools">${c.local?`<button class="btn ghost sm" data-act="pgbdundo" ${canUndo?"":"disabled"}>${T("bdUndo")}</button>`:""}${(c.mine&&c.mine.length)||c.mode==="hot"?`<button class="btn ghost sm" data-act="pgbdresask">${T("bdResign")}</button>`:""}${c.local?`<button class="btn ghost sm" data-act="pgbdexit">${T("bdExit")}</button>`:""}</div>`;
   const head=`<div class="row" style="justify-content:space-between"><b>${gameName(c.k)}${c.local&&c.mode==="ai"?` <span class="muted sm-t">· ${T("bdLv"+S.bd.lv)}</span>`:""}</b>${c.local?"":`<button class="btn ghost sm" data-act="pgquit">${T("pgLeave")}</button>`}</div>${!c.local&&S.pgQuitAsk?`<div class="ie-exitask"><b>${T("pgQuitQ")}</b><div class="row"><button class="btn danger sm" data-act="pgleave">${T("pgLeave")}</button><button class="btn ghost sm" data-act="pgquitno">${T("ieExitNo")}</button></div></div>`:""}`;
-  const done=ov&&!c.local?(()=>{ const rw=S.pg.reward; return rw?(rw.none?`<p class="muted sm-t">${T("pgRewardNone")}</p>`:`<div class="reward win"><div class="rw-row"><span>${T("gold")}</span><b>+${rw.gold}</b></div><div class="rw-row"><span>${T("exp")}</span><b>+${rw.exp}</b></div></div>`):""; })():"";
+  const done=ov&&!c.local?(()=>{ const rw=S.pg.reward; return rw?(rw.none?`<p class="muted sm-t">${T(rw.free?"pgNoRes":"pgRewardNone")}</p>`:`<div class="reward win"><div class="rw-row"><span>${T("gold")}</span><b>+${rw.gold}</b></div><div class="rw-row"><span>${T("exp")}</span><b>+${rw.exp}</b></div></div>`):""; })():"";
   return [["pgHead",head],["pgBdBar",bar],["pgBdSt",`<div class="bd-st">${status}</div><div class="bd-hintrow">${hint}</div>${done}`],["pgBdBoard",`<div class="bd-wrap bd-${c.k}">${svg}</div>`],["pgBdTools",tools]]; }
 
 /* setup panel for 🤖 / 👥 */
@@ -146,7 +146,6 @@ function setup(){ const u=S.bdSetup, k=u.k, isCc=k==="cc";
   return [["pgMain",`<div class="card bd-setup"><div class="row" style="gap:10px;align-items:center"><span class="pg-ic">${BD_IC[k]}</span><div><b>${gameName(k)}</b><p class="muted sm-t" style="margin:2px 0 0">${u.mode==="ai"?T("bdVsAi"):T("bdHot")}${u.mode==="ai"&&(r.w+r.l+r.d)?" · "+T("bdRecord",r):""}</p></div></div>
     ${u.mode==="ai"?`<p class="sm-t bd-lab">${T("bdLv")}</p>${seg("lv",[0,1,2],v=>T("bdLv"+v))}${isCc?"":`<p class="sm-t bd-lab">${T("bdSide")}</p>${seg("side",["me","cpu","rnd"],v=>T(v==="me"?"bdFirst":v==="cpu"?"bdSecond":"bdRand"))}`}`:""}
     ${isCc?`<p class="sm-t bd-lab">${T("bdN")}</p>${seg("n",[2,3,4,6],v=>T("bdNn",{n:v}))}`:""}
-    ${u.mode==="ai"?`<p class="muted sm-t" style="margin-top:10px">${T("bdNoReward")}</p>`:""}
     <div class="row" style="margin-top:12px"><button class="btn" data-act="pgbdgo">${T("bdGo")}</button><button class="btn ghost" data-act="pgbdcancel">${T("bdCancel")}</button></div>
     ${pgRulesHtml(k).replace("<details class=\"fe-rules pg-rules\" open>","<details class=\"fe-rules pg-rules\">")}</div>`]]; }
 const BD_IC={xq:"帥", cs:"♞\uFE0E", gm:"⚫", cc:"🔵"};

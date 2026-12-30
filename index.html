@@ -5138,7 +5138,7 @@ function devPanel(){
     <div class="dev-body">${body}</div>
     <button class="btn" data-act="devexit" style="background:var(--bad)">${T("devExit")}</button></section>`;
 }
-const APP_VERSION="2026.12.177";
+const APP_VERSION="2026.12.178";
 const SUPPORT_ON=false;   // 「贊助開發者」card: hidden until the official release (still shown in developer mode for preview)   // 年份.月份.版號 — bump the build number on every release, reset to 1 each new month
 function devFooter(){
   return `<div class="dev-foot"><button class="ver" data-act="devtap">${T("version")} ${APP_VERSION}</button><div class="muted sm-t copy-foot">© 2026 BinBin daily · All rights reserved</div>
@@ -7173,13 +7173,9 @@ function pgFinish(){
   if(pg.local){ pg.reward={none:true, bot:true}; return; }
   const g=game(); g.partyDone=g.partyDone||{}; const key=pg.code+"-"+P.created; if(g.partyDone[key]) return;
   trackPlay(P.game); if(Object.keys(P.players).length<2) { g.partyDone[key]=1; saveGame(); }
-  const n=Object.keys(P.players).filter(u=>!/^bot\d*$/.test(u)).length; if(n<2){ pg.reward={none:true}; return; }
-  const rows=pgRows(), rank=rows.findIndex(r=>r.u===pgMe()), r=rows[rank]||{score:0};
-  const mc=mpCount(), paid=mc.n<MP_DAILY; mc.n++;
-  const gold=paid?5+Math.min(15,Math.round(r.score/6))+([10,6,3][rank]||0):0, exp=paid?3+(rank===0?3:0):0;
-  g.gold+=gold; g.exp+=exp; const before=g.lv; while(g.lv<LV_MAX&&g.exp>=expNeed(g.lv)){ g.exp-=expNeed(g.lv); g.lv++; } if(g.lv>=LV_MAX) g.exp=Math.min(g.exp,expNeed(LV_MAX));
+  // CheChe 2026-12-30: party games are just for fun with friends — no gold / EXP from any of them
   g.partyDone[key]=1; const ks=Object.keys(g.partyDone); if(ks.length>40) delete g.partyDone[ks[0]];
-  pg.reward={gold, exp, lvUp:g.lv-before}; saveGame();
+  pg.reward={none:true, free:true}; saveGame();
 }
 function pgConfetti(){ const cs=["#F0BE45","#E0457B","#2563C9","#2E8B57","#7B3FC4","#E3A16B"]; return `<div class="confetti" aria-hidden="true">${Array.from({length:36},(_,k)=>`<i style="left:${(k*37)%100}%;background:${cs[k%cs.length]};animation-delay:${(k%12)*0.18}s;animation-duration:${2.4+(k%5)*0.35}s"></i>`).join("")}</div>`; }
 function pgPodium(rows){
@@ -7191,7 +7187,7 @@ function pgLookup(w){ const d={zh:"english-chinese-traditional",es:"english-span
 function pgMeanOf(w){ const m=PG_MEAN&&PG_MEAN[w]; if(m) return esc(m[PG_LI[LANG]]||m[5]||m[0]); const s=(PG_SPELL||[]).find(x=>x.w===w); if(s) return esc(s[LANG]||s.en); return ""; }
 function pgResults(){
   const pg=S.pg, P=pg.party, rows=pgRows(), rw=pg.reward;
-  const reward=rw?(rw.none?`<p class="muted sm-t">${T(rw.bot?"botNoReward":"pgRewardNone")}</p>`:`<div class="reward win"><div class="rw-row"><span>${T("gold")}</span><b>+${rw.gold}</b></div><div class="rw-row"><span>${T("exp")}</span><b>+${rw.exp}</b></div>${rw.lvUp?`<div class="rw-row lvup"><span>${T("lvUp")}</span><b>Lv ${game().lv}</b></div>`:""}</div>`):"";
+  const reward=rw?(rw.none?`<p class="muted sm-t">${T(rw.bot?"botNoReward":rw.free?"pgNoRes":"pgRewardNone")}</p>`:`<div class="reward win"><div class="rw-row"><span>${T("gold")}</span><b>+${rw.gold}</b></div><div class="rw-row"><span>${T("exp")}</span><b>+${rw.exp}</b></div>${rw.lvUp?`<div class="rw-row lvup"><span>${T("lvUp")}</span><b>Lv ${game().lv}</b></div>`:""}</div>`):"";
   let stats, extra;
   if(P.game==="spell"){
     stats=`<table class="ds-t pg-t"><tr><th>#</th><th>${T("pgPlayers")}</th><th>${T("pgScore")}</th><th>${T("pgTries")}</th><th>${T("pgHits")}</th><th>${T("pgMisses")}</th><th>${T("wdRate")}</th></tr>${rows.map((r,k)=>`<tr class="${r.u===pgMe()?"me":""}"><td>${k+1}</td><td><b>${esc(pgNm(r.u))}</b></td><td>${r.score}</td><td>${r.tries}</td><td>${r.hits}</td><td>${r.misses}</td><td>${r.acc}%</td></tr>`).join("")}</table>`;
@@ -13739,6 +13735,13 @@ Object.assign(STR.es,{"pgCat_board": "Juegos de mesa clásicos", "pgCat_boardSub
 Object.assign(STR.ja,{"pgCat_board": "定番ボードゲーム", "pgCat_boardSub": "シャンチー、チェス、五目並べ、ダイヤモンドゲーム", "bdName_xq": "シャンチー", "bdName_cs": "チェス", "bdName_gm": "五目並べ", "bdName_cc": "ダイヤモンドゲーム", "bdSub_xq": "中国将棋：相手の将を詰ませよう。", "bdSub_cs": "キングを詰ませて、駒の英語名も覚えよう。", "bdSub_gm": "先に5つ並べたら勝ち。", "bdSub_cc": "星形の盤を跳んで向かいの角へ。2〜6人。", "bdAi": "🤖 コンピューターと", "bdHotC": "👥 1台で2人", "bdRoom": "🌐 ルーム"});
 Object.assign(STR.ko,{"pgCat_board": "클래식 보드게임", "pgCat_boardSub": "중국 장기, 체스, 오목, 다이아몬드 게임", "bdName_xq": "중국 장기", "bdName_cs": "체스", "bdName_gm": "오목", "bdName_cc": "다이아몬드 게임", "bdSub_xq": "상대 장을 외통으로 잡아요.", "bdSub_cs": "킹을 체크메이트하고 말의 영어 이름도 익혀요.", "bdSub_gm": "다섯 개를 먼저 이으면 승리.", "bdSub_cc": "별 모양 판을 건너 맞은편 꼭짓점으로, 2–6명.", "bdAi": "🤖 컴퓨터와", "bdHotC": "👥 한 폰으로", "bdRoom": "🌐 방 만들기"});
 Object.assign(STR.pt,{"pgCat_board": "Jogos de tabuleiro clássicos", "pgCat_boardSub": "Xiangqi, xadrez, gomoku, damas chinesas", "bdName_xq": "Xiangqi", "bdName_cs": "Xadrez", "bdName_gm": "Gomoku", "bdName_cc": "Damas chinesas", "bdSub_xq": "Xadrez chinês: dê mate no general rival.", "bdSub_cs": "Dê xeque-mate e aprenda os nomes das peças em inglês.", "bdSub_gm": "Cinco em linha vence.", "bdSub_cc": "Pule pela estrela até a ponta oposta, 2–6 jogadores.", "bdAi": "🤖 Contra o computador", "bdHotC": "👥 Mesmo celular", "bdRoom": "🌐 Sala"});
+Object.assign(STR.zh,{"pgNoRes": "🎉 派對遊戲是跟朋友一起玩的，不給金幣和經驗。"});
+Object.assign(STR.en,{"pgNoRes": "🎉 Party games are just for fun with friends: no gold or EXP."});
+Object.assign(STR.hi,{"pgNoRes": "🎉 पार्टी गेम दोस्तों के साथ मज़े के लिए हैं: कोई सोना या EXP नहीं।"});
+Object.assign(STR.es,{"pgNoRes": "🎉 Los juegos de grupo son para divertirse con amigos: no dan oro ni EXP."});
+Object.assign(STR.ja,{"pgNoRes": "🎉 パーティーゲームは友だちと楽しむためのもの。ゴールドと経験値はもらえません。"});
+Object.assign(STR.ko,{"pgNoRes": "🎉 파티 게임은 친구와 즐기는 게임이에요. 골드와 경험치는 없어요."});
+Object.assign(STR.pt,{"pgNoRes": "🎉 Jogos de grupo são para se divertir com amigos: não dão ouro nem EXP."});
 Object.assign(STR.zh,{"legalT": "關於、條款與退款", "legalSub": "營運者資訊、彩虹寶庫商品與價格、付款與退款政策、使用條款和隱私權政策。", "legalOpen": "查看", "vtLegal": "購買即表示你同意道具立即交付，並了解交付後不再適用 14 天撤回權。沒收到道具或重複扣款一定退款。", "vtLegalLink": "付款與退款政策"});
 Object.assign(STR.zh,{"grLooksNote":"你在字典查過單字的次數（同一個字再查也算）。","grWordsNote":"讀過的文章裡出現的單字，加上你查過的字，每個字只算一次。"});
 Object.assign(STR.zh,{"backOvw":"回總覽","tabOvw":"總覽","ovwToDict":"打開字典（{n} 個單字）"});
