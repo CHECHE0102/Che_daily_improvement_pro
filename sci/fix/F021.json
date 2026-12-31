@@ -1,0 +1,57 @@
+{
+ "date": "2026-12-31",
+ "time": "16:00",
+ "topic": "How do you think? → What do you think? / How do you feel about it? (opening B)",
+ "kind": "english",
+ "chip": "別再說錯",
+ "music": "pzLofi",
+ "sources": [
+  "https://dictionary.cambridge.org/grammar/british-grammar/what-do-you-think"
+ ],
+ "lines": [
+  {
+   "en": "New Year's plan: fireworks at midnight! How do you think? Hmm, that's not right.",
+   "zh": "「Fireworks at midnight! How do you think?」……好像<b>怪怪的</b>？",
+   "key": [
+    "right"
+   ],
+   "art": "(t, L, H) => { const u = H.pop(t, H.wt(L, 'right') - .1); return H.spot(1) + H.at(320, H.CY + 200, 0.62, H.person(t, {shirt:'var(--sky)', hair:'#2B2B2B', mouth:'smile', wave:true})) + H.at(770, H.CY + 200, 0.62, H.person(t, {shirt:'#E8A33D', hair:'#7A4A2A', mouth:'o'})) + H.bubble('Fireworks! How do you think?', 470, H.CY - 360, 1, 42) + H.pill('How??', 560, H.CY - 10, u, 56, '#fff'); }"
+  },
+  {
+   "en": "Asking for an opinion? Don't say how. Say: What do you think?",
+   "zh": "問別人意見不用 how，要說 <b>What do you think?</b>",
+   "key": [
+    "What"
+   ],
+   "art": "(t, L, H) => { const u = H.cl((t - .15) / .4, 0, 1); return H.spot(1) + H.pill('How do you think?', H.C, H.CY - 300, 1, 62, '#fff') + H.cross(H.C + 335, H.CY - 300, 50, u) + H.pill('What do you think?', H.C, H.CY - 40, H.pop(t, H.wt(L, 'What') - .1), 62); }"
+  },
+  {
+   "en": "Want how? Use feel: How do you feel about it?",
+   "zh": "想用 how 就配 feel：<b>How do you feel about it?</b>",
+   "key": [
+    "feel"
+   ],
+   "art": "(t, L, H) => { return H.spot(1) + H.pill('How do you feel', H.C, H.CY - 240, H.pop(t, H.wt(L, 'feel') - .2), 64) + H.pill('about it?', H.C, H.CY - 90, H.pop(t, H.wt(L, 'feel')), 64); }"
+  },
+  {
+   "en": "Follow for the next one!",
+   "zh": "<b>追蹤</b>，下一個更好用！",
+   "key": [
+    "Follow"
+   ],
+   "art": "(t, L, H) => { return H.spot(1) + H.at(540, H.CY + 150, 0.8, H.person(t, {shirt:'#E8A33D', hair:'#7A4A2A', mouth:'smile', wave:true})) + H.bubble('Follow for the next one!', H.C, H.CY - 330, H.pop(t, .1), 64); }"
+  }
+ ],
+ "outro": {
+  "en": "Tap the first link on our channel page to play a daily English quiz!",
+  "zh": "點<b>頻道首頁第一個連結</b>，每天玩英文題！",
+  "key": [
+   "first",
+   "link"
+  ],
+  "art": "(t, L, H) => { const s = H.pop(t, 0, .5), u = H.fade(t, .3, .4), v = H.pop(t, H.wt(L, 'link') - .1); return H.spot(1) + H.at(H.C, H.CY - 200, .56 * s, H.phone(1, `<rect x='-150' y='-300' width='300' height='70' rx='20' fill='#14473A'/><rect x='-150' y='-190' width='300' height='110' rx='22' fill='#fff' stroke='#1B2421' stroke-width='6'/><rect x='-150' y='-50' width='300' height='90' rx='22' fill='#F2C230'/><rect x='-150' y='70' width='300' height='90' rx='22' fill='#fff' stroke='#1B2421' stroke-width='6'/><rect x='-150' y='190' width='300' height='90' rx='22' fill='#fff' stroke='#1B2421' stroke-width='6'/>`)) + H.pill('🔗 binbindaily.com', H.C, H.CY + 290, v, 72) + `<g opacity='${u}'>${H.text('Channel page → first link', H.C, H.CY + 450, 52)}</g>`; }"
+ },
+ "caption": "🎆 跨年要去看煙火，你問朋友 How do you think? 嗎？\n\n問意見不用 how！要這樣說：\n✅ What do you think? 你覺得呢？\n✅ How do you feel about it? 你覺得怎麼樣？\n❌ How do you think?\n\n想每天玩一題英文？點頻道首頁的 binbindaily.com 👆",
+ "yt_title": "「你覺得呢？」不是 How do you think！要這樣說 🎆 #Shorts",
+ "hashtags": "#英文 #英文學習 #常見錯誤 #英文口說 #打工度假 #遊學 #LearnEnglish #BinBinDaily"
+}
