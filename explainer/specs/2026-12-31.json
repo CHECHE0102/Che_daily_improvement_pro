@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-31",
+ "article": "2026-12-31-world",
+ "region": "IE",
+ "hosts": ["arjun", "amara"],
+ "title": "CAN A TRUCE HOLD?",
+ "titleZh": "俄烏新年停火撐得住嗎？",
+ "summaryZh": "美國斡旋的俄烏48小時新年停火生效，涵蓋所有武器、全烏克蘭與黑海；停火前俄軍發射約55枚飛彈和近350架無人機，雙方也交換戰俘，和談可能在一月舉行。",
+ "lines": [
+  {"who": "A", "scene": 0, "en": "A ceasefire between Russia and Ukraine started on Wednesday evening. The United States helped to arrange it.",
+   "zh": "俄羅斯和烏克蘭的停火在星期三晚上開始，是美國幫忙促成的。", "key": ["ceasefire", "Russia", "Ukraine"]},
+  {"who": "B", "scene": 1, "en": "How long will it last?", "zh": "會持續多久？", "key": ["long", "last"]},
+  {"who": "A", "scene": 1, "en": "Forty-eight hours, until the first of January. It covers all weapons and the Black Sea.",
+   "zh": "48小時，到1月1日為止，涵蓋所有武器和黑海。", "key": ["Forty-eight", "hours", "weapons"]},
+  {"who": "B", "scene": 2, "en": "Was it quiet before it started?", "zh": "停火開始前很平靜嗎？", "key": ["quiet", "before"]},
+  {"who": "A", "scene": 2, "en": "No. Russia launched about fifty-five missiles and nearly three hundred and fifty drones.",
+   "zh": "沒有。俄羅斯發射了大約55枚飛彈和將近350架無人機。", "key": ["missiles", "drones"]},
+  {"who": "A", "scene": 3, "en": "Cities like Kyiv and Odesa lost power and heating in winter.",
+   "zh": "基輔和敖德薩等城市在冬天失去電力和暖氣。", "key": ["power", "heating", "winter"]},
+  {"who": "B", "scene": 4, "en": "Is there any good news?", "zh": "有什麼好消息嗎？", "key": ["good", "news"]},
+  {"who": "A", "scene": 4, "en": "Yes. Both sides swapped three hundred and fifty prisoners of war each.",
+   "zh": "有。雙方各交換了350名戰俘。", "key": ["swapped", "prisoners"]},
+  {"who": "B", "scene": 5, "en": "So what happens next?", "zh": "那接下來會怎樣？", "key": ["next"]},
+  {"who": "A", "scene": 5, "en": "Russia says new peace talks, organised by America, could take place in January.",
+   "zh": "俄方說，由美國安排的新一輪和平談判可能在一月舉行。", "key": ["peace", "talks", "January"]}
+ ],
+ "scenes": [
+  {"t": "place", "flag": "🇺🇦", "name": "RUSSIA – UKRAINE", "nameZh": "俄羅斯與烏克蘭", "at": "Ukraine"},
+  {"t": "number", "icon": "clock", "value": "48 HRS", "label": "NEW YEAR CEASEFIRE", "at": "Forty-eight"},
+  {"t": "compare", "items": [
+    {"label": "MISSILES", "value": 55, "text": "≈55"},
+    {"label": "DRONES", "value": 350, "text": "≈350"}], "highlight": 1, "at": "missiles"},
+  {"t": "icon", "icon": "bolt", "stamp": "BLACKOUT", "note": "冬天停電、沒暖氣", "anim": "shake", "at": "power"},
+  {"t": "number", "icon": "people", "value": "350", "label": "PRISONERS SWAPPED EACH", "at": "prisoners"},
+  {"t": "timeline", "points": [
+    {"when": "DEC 30", "text": "CEASEFIRE STARTS", "at": "next"},
+    {"when": "JAN 1", "text": "CEASEFIRE ENDS", "at": "organised"},
+    {"when": "JANUARY", "text": "PEACE TALKS?", "at": "January"}], "at": "peace"}
+ ],
+ "vocab": [["ceasefire", "停火"], ["arrange", "安排、促成"], ["prisoners of war", "戰俘"], ["peace talks", "和平談判"]]
+}
