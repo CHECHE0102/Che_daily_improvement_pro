@@ -1,944 +1,742 @@
-# BinBin TEXT proofreading — 2026-12-30
-date: 2026-12-30 | 6 articles | read this WHOLE file, it is the complete job for today
+# BinBin TEXT proofreading — 2026-12-31
+date: 2026-12-31 | 5 articles | read this WHOLE file, it is the complete job for today
 
-# 2026-12-30  (Ireland national)
-date: 2026-12-30 | rank: 1 | topic: 住房 | main level: B2
-file: articles/2026-12-30.json
+# 2026-12-31  (Ireland national)
+date: 2026-12-31 | rank: 1 | topic: 健康 | main level: B2
+file: articles/2026-12-31.json
 
 ## title
-Ireland Set to Build the Most New Homes Since 2008, but Warning Signs Grow
+Cork and Limerick Hospitals Ask Public to Avoid Emergency Departments Unless Urgent
 
 ## summaries
-- summaryEn: Ireland is expected to finish about 40,000 new homes this year, the most since 2008, but building may slow.
-- summaryZh: 愛爾蘭今年可望完工約4萬戶新屋，創2008年來新高，但動能轉弱。
-- summaryJa: アイルランドの2026年の住宅完成数は約4万戸と2008年以来の高水準になる見通しだが、勢いの鈍化を示す兆候もある。
-- summaryKo: 아일랜드의 2026년 신규 주택 완공은 약 4만 채로 2008년 이후 최고치가 예상되지만 둔화 조짐도 보인다.
-- summaryEs: Irlanda terminará unas 40.000 viviendas nuevas en 2026, la cifra más alta desde 2008, aunque hay señales de frenazo.
-- summaryHi: आयरलैंड में 2026 में लगभग 40,000 नए घर बनने की उम्मीद है, जो 2008 के बाद सबसे ज़्यादा है, पर रफ़्तार धीमी पड़ने के संकेत हैं।
+- summaryEn: Two big hospitals in Cork and Limerick are very busy and ask people to use the emergency department only if it is urgent.
+- summaryZh: 科克與利默里克醫院急診爆滿，呼籲非緊急病患改看家醫或藥局。
+- summaryJa: コークとリムリックの病院の救急部が年末に混雑し、緊急でない人はGPや薬局を利用するよう呼びかけた。
+- summaryKo: 코크와 리머릭 병원 응급실이 연말에 붐비자, 급하지 않으면 GP나 약국을 이용해 달라고 호소했다.
+- summaryEs: Los hospitales de Cork y Limerick, saturados tras Navidad, piden no ir a urgencias salvo casos urgentes.
+- summaryHi: कॉर्क और लिमरिक के अस्पतालों के आपातकालीन विभाग भरे हैं; लोगों से कम गंभीर समस्याओं के लिए जीपी या फ़ार्मेसी जाने को कहा गया।
 
 ## sources
-- The Irish Times: https://www.irishtimes.com/business/2026/12/29/house-completion-figures-are-rising-but-there-is-evidence-that-building-activity-is-waning/
+- Irish Examiner: https://www.irishexaminer.com/news/munster/arid-41955529.html
+- Irish Examiner: https://www.irishexaminer.com/news/munster/arid-41955757.html
+- RTÉ News: https://www.rte.ie/news/health/2026/1230/1604288-hospital-emergency-departments/
 
 ## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
 
 ## level A2
-A2 P1 S1: Ireland is expected to finish about 40,000 new homes in 2026.
-    zh: 愛爾蘭2026年預計完工約4萬戶新屋。
-A2 P1 S2: This is the highest number since 2008.
-    zh: 這是2008年以來最高的數字。
-A2 P1 S3: In 2025, builders finished about 36,000 homes.
-    zh: 2025年，建商完工了約3萬6千戶。
-A2 P2 S1: Ireland builds more homes for its size than any other EU country.
-    zh: 以國家規模來看，愛爾蘭蓋的房子比其他任何歐盟國家都多。
-A2 P2 S2: It finishes about seven homes for every 1,000 people.
-    zh: 每1,000人約完工7戶住宅。
-A2 P2 S3: The EU average is three.
-    zh: 歐盟平均是3戶。
-A2 P3 S1: But some experts are worried.
-    zh: 但有些專家感到擔心。
-A2 P3 S2: Fewer new projects are starting.
-    zh: 新開工的案子變少了。
-A2 P3 S3: Many homes have planning permission, but the building work has not begun.
-    zh: 許多住宅已取得規劃許可，但還沒開始動工。
-A2 P3 S4: Costs for materials and workers are going up.
-    zh: 材料和工人的成本正在上漲。
-A2 P4 S1: The Government wants 300,000 new homes by 2030.
-    zh: 政府希望在2030年前蓋好30萬戶新屋。
-A2 P4 S2: That is about 60,000 a year.
-    zh: 也就是每年約6萬戶。
-A2 P4 S3: The Housing Minister, James Browne, says he does not believe in forecasts.
-    zh: 住房部長詹姆斯·布朗說他不相信預測。
-A2 P4 S4: The official number for 2026 will come in late January.
-    zh: 2026年的正式數字將在1月底公布。
+A2 P1 S1: Two big hospitals in Ireland are very busy after Christmas.
+    zh: 愛爾蘭有兩家大醫院在聖誕節後非常忙碌。
+A2 P1 S2: They are Cork University Hospital (CUH) and University Hospital Limerick (UHL).
+    zh: 它們是科克大學醫院（CUH）和利默里克大學醫院（UHL）。
+A2 P1 S3: Both hospitals asked people not to come to the emergency department if they are not very sick.
+    zh: 兩家醫院都請民眾如果病情不嚴重，就不要到急診部。
+A2 P2 S1: In Limerick, 994 people came to the emergency department in three days.
+    zh: 在利默里克，三天內有994人到急診部。
+A2 P2 S2: In Cork, almost 700 people came in two days.
+    zh: 在科克，兩天內有將近700人前來。
+A2 P2 S3: Some patients waited on trolleys because there were no free beds.
+    zh: 有些病人因為沒有空床位，只能在推床上等待。
+A2 P3 S1: A lot of people have flu and Covid now.
+    zh: 現在很多人得了流感和新冠肺炎。
+A2 P3 S2: In Limerick, each patient can have only one visitor.
+    zh: 在利默里克，每位病人只能有一位訪客。
+A2 P4 S1: The health service says people with small problems can go to a GP, a pharmacy or an injury unit.
+    zh: 衛生服務署表示，小問題的民眾可以去看家庭醫師、去藥局或傷患處理中心。
+A2 P4 S2: But people who are very sick or badly hurt should still go to the emergency department.
+    zh: 但病得很重或傷得很重的人仍應前往急診部。
+A2 P4 S3: The hospitals think it will stay busy for some weeks.
+    zh: 醫院認為未來幾週都會很忙。
 
 ## level B1
-B1 P1 S1: Ireland is expected to complete about 40,000 new homes in 2026.
-    zh: 愛爾蘭2026年預計完工約4萬戶新屋。
-B1 P1 S2: That would be the highest number since 2008.
-    zh: 這將是2008年以來的最高數字。
-B1 P1 S3: The official figure from the Central Statistics Office will be published in late January.
-    zh: 中央統計局的正式數據將於1月底公布。
-B1 P2 S1: The number has risen quickly.
-    zh: 這個數字增加得很快。
-B1 P2 S2: Builders finished 30,330 homes in 2024 and 36,284 in 2025.
-    zh: 建商2024年完工30,330戶，2025年完工36,284戶。
-B1 P2 S3: Experts at the Central Bank, the ESRI and several banks all expect about 40,000 this year.
-    zh: 中央銀行、經濟與社會研究所（ESRI）和幾家銀行的專家都預期今年約有4萬戶。
-B1 P3 S1: Ireland now builds homes faster than any other EU country.
-    zh: 愛爾蘭現在蓋房子的速度比其他任何歐盟國家都快。
-B1 P3 S2: It completes about 7.2 homes for every 1,000 people, while the EU average is only three.
-    zh: 每1,000人約完工7.2戶，而歐盟平均只有3戶。
-B1 P3 S3: The number of construction workers is also the highest since 2008, at more than 200,000.
-    zh: 營建業工人數也創2008年以來新高，超過20萬人。
-B1 P4 S1: However, some signs suggest the building boom may slow down.
-    zh: 不過，有些跡象顯示建屋熱潮可能會放緩。
-B1 P4 S2: A survey by AIB found that house building fell in 16 of the 19 months between May 2025 and November 2026.
-    zh: AIB銀行的調查發現，在2025年5月到2026年11月的19個月中，有16個月住宅建設下滑。
-B1 P4 S3: Builders say projects are finishing, but new ones are slow to start.
-    zh: 建商說，案子陸續完工，但新案子遲遲難以開工。
-B1 P5 S1: There is also a problem with planning permission.
-    zh: 規劃許可也有問題。
-B1 P5 S2: About 89,000 homes that got permission between 2021 and 2025 have not been started.
-    zh: 2021年到2025年間取得許可的住宅中，約有8萬9千戶尚未開工。
-B1 P5 S3: It now takes about four years to go from a planning application to a finished home, twice as long as before.
-    zh: 現在從提出規劃申請到房子完工大約要四年，是以前的兩倍。
-B1 P6 S1: Costs are rising as well.
-    zh: 成本也在上升。
-B1 P6 S2: Some suppliers have announced price increases of 8% to 10%.
-    zh: 有些供應商已宣布漲價8%到10%。
-B1 P6 S3: One builder, Park Developments, said higher costs and interest rates had hurt its profits.
-    zh: 建商Park Developments表示，成本和利率上升損害了公司的獲利。
-B1 P7 S1: The Government wants 300,000 new homes by the end of 2030, or about 60,000 a year.
-    zh: 政府希望在2030年底前蓋好30萬戶新屋，也就是每年約6萬戶。
-B1 P7 S2: The Government has also dropped yearly targets.
-    zh: 政府也取消了年度目標。
-B1 P7 S3: Housing Minister James Browne has said he does not believe in forecasts.
-    zh: 住房部長詹姆斯·布朗曾說他不相信預測。
+B1 P1 S1: Two of Ireland's biggest hospitals have asked the public to stay away from their emergency departments unless they really need urgent care.
+    zh: 愛爾蘭兩家最大的醫院呼籲民眾，除非真的需要緊急照護，否則不要前往急診部。
+B1 P1 S2: Cork University Hospital (CUH) and University Hospital Limerick (UHL) both said they were dealing with very high numbers of patients after Christmas.
+    zh: 科克大學醫院（CUH）和利默里克大學醫院（UHL）都表示，聖誕節後病人數量非常多。
+B1 P2 S1: In Limerick, 994 people went to the emergency department in just three days.
+    zh: 在利默里克，短短三天就有994人到急診部。
+B1 P2 S2: There were 299 patients on Sunday, 345 on Monday and 350 on Tuesday.
+    zh: 週日有299名病人，週一345名，週二350名。
+B1 P2 S3: In Cork, almost 700 people came to the emergency department over two days.
+    zh: 在科克，兩天內有將近700人到急診部。
+B1 P3 S1: Because there are not enough free beds, some patients have to wait on trolleys.
+    zh: 由於空床位不足，有些病人只能在推床上等待。
+B1 P3 S2: On Wednesday morning, 11 patients were waiting on trolleys for a bed in Limerick, the HSE said.
+    zh: 衛生服務署表示，週三早上利默里克有11名病人在推床上等待床位。
+B1 P4 S1: High levels of flu and Covid are adding to the pressure.
+    zh: 流感和新冠肺炎的高感染程度加重了壓力。
+B1 P4 S2: UHL now allows only one visitor for each patient.
+    zh: UHL現在每位病人只允許一位訪客。
+B1 P5 S1: The health service is asking people with less serious problems to think about other options.
+    zh: 衛生服務署請病情較輕的民眾考慮其他選擇。
+B1 P5 S2: They can contact their GP, use an out-of-hours GP service or ask a pharmacist for advice.
+    zh: 他們可以聯絡自己的家庭醫師、使用夜間家醫服務，或向藥師尋求建議。
+B1 P5 S3: Injury units in Ennis, Nenagh and St John's Hospital in Limerick are open from 8am to 8pm every day.
+    zh: 恩尼斯、尼納以及利默里克聖約翰醫院的傷患處理中心每天早上8點到晚上8點開放。
+B1 P5 S4: They can treat broken bones, sprains, small burns and cuts.
+    zh: 它們可以治療骨折、扭傷、輕微燒燙傷和割傷。
+B1 P6 S1: Jennifer Kearney, the head of CUH, said the hospital is always there for people who need urgent or emergency care.
+    zh: CUH院長珍妮佛．卡尼表示，醫院隨時為需要緊急或急診照護的人提供服務。
+B1 P6 S2: However, she asked people to choose the service that best fits their needs.
+    zh: 不過，她請民眾選擇最符合自身需求的服務。
+B1 P6 S3: The HSE said it expects the pressure to continue over the coming days and weeks.
+    zh: 衛生服務署表示，預計壓力將在未來幾天和幾週持續。
 
 ## level B2
-B2 P1 S1: Ireland is on course to complete around 40,000 new homes in 2026, the highest annual total since 2008.
-    zh: 愛爾蘭2026年可望完工約4萬戶新屋，為2008年以來最高的年度總數。
-B2 P1 S2: The Central Statistics Office is due to publish the official figure in late January.
-    zh: 中央統計局預定於1月底公布正式數字。
-B2 P2 S1: Completions have climbed steadily, from 30,330 in 2024 to 36,284 in 2025.
-    zh: 完工量穩定攀升，從2024年的30,330戶增加到2025年的36,284戶。
-B2 P2 S2: The Central Bank, the ESRI and the stockbrokers Davy and Goodbody all forecast roughly 40,000 for this year, and between 41,000 and 44,000 for 2027.
-    zh: 中央銀行、ESRI以及證券商Davy和Goodbody都預測今年約為4萬戶，2027年則在41,000到44,000戶之間。
-B2 P3 S1: According to Goodbody, Ireland is building homes faster than any other EU member state, completing 7.2 homes per 1,000 people compared with an EU average of three.
-    zh: 根據Goodbody，愛爾蘭蓋房子的速度比其他任何歐盟成員國都快，每1,000人完工7.2戶，歐盟平均為3戶。
-B2 P3 S2: Construction employment has also reached its highest level since 2008, at more than 200,000.
-    zh: 營建業就業人數也達到2008年以來最高，超過20萬人。
-B2 P4 S1: Nevertheless, several indicators suggest that momentum is fading.
-    zh: 然而，幾項指標顯示動能正在減弱。
-B2 P4 S2: AIB's construction survey recorded a fall in residential activity in 16 of the 19 months from May 2025 to November 2026, with builders reporting that new work was slow to get started.
-    zh: AIB的營建業調查顯示，從2025年5月到2026年11月的19個月中，有16個月住宅活動下滑，建商表示新工程遲遲難以開始。
-B2 P5 S1: Planning is another concern.
-    zh: 規劃是另一項隱憂。
-B2 P5 S2: Some 89,000 homes granted permission between 2021 and 2025 have yet to be started, and the time from application to completion has roughly doubled to four years.
-    zh: 2021年至2025年間獲准的住宅中，約有8萬9千戶尚未開工，而從申請到完工的時間大約倍增至四年。
-B2 P5 S3: Deloitte warns that Ireland cannot deliver 50,000 to 60,000 homes a year without far more permissions.
-    zh: 德勤警告，若沒有多得多的許可，愛爾蘭無法每年交付5萬到6萬戶住宅。
-B2 P6 S1: Rising costs add to the pressure, with some suppliers announcing price increases of 8% to 10%, and the builder Park Developments has said its profit margin was hit by rising costs and higher interest rates.
-    zh: 成本上升加重了壓力，有些供應商宣布漲價8%到10%，建商Park Developments也表示其利潤率受到成本上升和利率走高的打擊。
-B2 P7 S1: The Government aims to deliver 300,000 homes by the end of 2030, about 60,000 a year, but it has dropped annual targets.
-    zh: 政府的目標是在2030年底前交付30萬戶住宅，約每年6萬戶，但已取消年度目標。
-B2 P7 S2: Housing Minister James Browne has said he does not believe in forecasts.
-    zh: 住房部長詹姆斯·布朗曾說他不相信預測。
+B2 P1 S1: Two of the country's busiest hospitals have urged the public to avoid their emergency departments unless they need urgent care, as attendances surged in the days after Christmas.
+    zh: 隨著聖誕節後就診人數激增，全國最繁忙的兩家醫院敦促民眾除非需要緊急照護，否則避免前往急診部。
+B2 P1 S2: Cork University Hospital (CUH) and University Hospital Limerick (UHL) both reported exceptionally high demand and long waiting times.
+    zh: 科克大學醫院（CUH）和利默里克大學醫院（UHL）都通報需求異常高，等候時間很長。
+B2 P2 S1: According to the HSE, 994 patients attended the emergency department at UHL over three days, with 299 on Sunday, 345 on Monday and 350 on Tuesday.
+    zh: 根據衛生服務署，三天內有994名病人到UHL急診部就診，週日299名、週一345名、週二350名。
+B2 P2 S2: At CUH, almost 700 patients came through the doors over two days.
+    zh: CUH兩天內則有將近700名病人前來。
+B2 P3 S1: With inpatient beds in short supply, some patients are being treated on trolleys while they wait for admission.
+    zh: 由於住院床位短缺，有些病人在等待住院時只能在推床上接受治療。
+B2 P3 S2: On Wednesday morning, 11 patients were on trolleys in Limerick, a HSE spokesperson said.
+    zh: 衛生服務署發言人表示，週三早上利默里克有11名病人躺在推床上。
+B2 P4 S1: High levels of influenza and Covid-19 are adding to the strain.
+    zh: 流感和新冠肺炎的高感染程度加重了負擔。
+B2 P4 S2: As a result, UHL has restricted visiting to one visitor per patient.
+    zh: 因此，UHL已將探病限制為每位病人一位訪客。
+B2 P5 S1: Health officials are encouraging people with less serious conditions to consider alternatives.
+    zh: 衛生官員鼓勵病情較輕的民眾考慮替代方案。
+B2 P5 S2: These include their own GP, out-of-hours GP services such as SouthDoc in Cork and Kerry, and community pharmacies.
+    zh: 這些包括自己的家庭醫師、夜間家醫服務（例如科克和凱里的SouthDoc）以及社區藥局。
+B2 P5 S3: Injury units in Ennis, Nenagh and St John's Hospital in Limerick are open from 8am to 8pm daily and treat suspected fractures, sprains, minor burns and wounds.
+    zh: 恩尼斯、尼納和利默里克聖約翰醫院的傷患處理中心每天早上8點至晚上8點開放，治療疑似骨折、扭傷、輕微燒燙傷和傷口。
+B2 P6 S1: CUH chief executive Jennifer Kearney said the hospital would always be available for anyone needing urgent or emergency care, but she asked people to consider which option best met their needs.
+    zh: CUH執行長珍妮佛．卡尼表示，醫院永遠會為需要緊急或急診照護的人提供服務，但她請民眾考慮哪個選項最能滿足自身需求。
+B2 P6 S2: The HSE warned that the pressure is expected to continue in the coming days and weeks.
+    zh: 衛生服務署警告，預計未來幾天和幾週壓力將持續。
 
 ## level C1
-C1 P1 S1: Ireland is poised to complete in the region of 40,000 new homes in 2026, the highest annual tally since 2008, although the definitive figure from the Central Statistics Office will not be released until late January.
-    zh: 愛爾蘭2026年可望完工大約4萬戶新屋，為2008年以來最高的年度數字，不過中央統計局的最終數字要到1月底才會公布。
-C1 P2 S1: Output has risen markedly, from 30,330 completions in 2024 to 36,284 in 2025.
-    zh: 產出明顯增加，從2024年的30,330戶增至2025年的36,284戶。
-C1 P2 S2: Forecasters at the Central Bank, the ESRI, Davy and Goodbody broadly concur on roughly 40,000 this year, with between 41,000 and 44,000 anticipated for 2027.
-    zh: 中央銀行、ESRI、Davy和Goodbody的預測人員大致同意今年約4萬戶，並預期2027年為41,000到44,000戶。
-C1 P3 S1: Goodbody calculates that Ireland is now outpacing every other EU member state, completing 7.2 homes per 1,000 inhabitants against an EU average of three.
-    zh: Goodbody估算，愛爾蘭目前的建屋速度超越其他所有歐盟成員國，每1,000名居民完工7.2戶，歐盟平均為3戶。
-C1 P3 S2: Construction employment, meanwhile, has surged past 200,000, its highest level since 2008.
-    zh: 與此同時，營建業就業人數已激增到超過20萬人，為2008年以來最高。
-C1 P4 S1: Yet beneath the headline figures, there are signs that the boom is losing steam.
-    zh: 然而，在亮眼的數字背後，有跡象顯示這波熱潮正逐漸失去動力。
-C1 P4 S2: AIB's construction survey registered a contraction in residential activity in 16 of the 19 months between May 2025 and November 2026, with respondents noting that schemes were being finished while fresh projects struggled to get off the ground.
-    zh: AIB的營建業調查顯示，在2025年5月到2026年11月的19個月中，有16個月住宅活動萎縮，受訪者指出既有工程陸續完工，新案卻難以起步。
-C1 P5 S1: The planning pipeline is a further worry.
-    zh: 規劃案的儲備是另一項隱憂。
-C1 P5 S2: Approximately 89,000 homes granted permission between 2021 and 2025 have not yet broken ground, and the journey from application to completion has stretched from about two years to four.
-    zh: 2021年至2025年間獲准的住宅中，約8萬9千戶尚未動工，從申請到完工的過程已從約兩年拉長到四年。
-C1 P5 S3: Deloitte cautions that output of 50,000 to 60,000 homes a year is unattainable without a comparable volume of permissions.
-    zh: 德勤告誡，若沒有相當數量的許可，每年5萬到6萬戶的產出是不可能達成的。
-C1 P6 S1: Mounting costs compound the difficulty, with certain suppliers flagging price hikes of 8% to 10%.
-    zh: 成本不斷攀升使困境雪上加霜，部分供應商已預告漲價8%到10%。
-C1 P7 S1: The Government's ambition is 300,000 homes by the close of 2030, or roughly 60,000 annually, yet it has abandoned yearly targets, and Housing Minister James Browne has declared that he does not believe in forecasts.
-    zh: 政府的目標是在2030年底前蓋好30萬戶，約每年6萬戶，但已放棄年度目標，住房部長詹姆斯·布朗更表示他不相信預測。
+C1 P1 S1: Two of the State's most heavily used hospitals have implored the public to stay away from their emergency departments unless they require urgent treatment, after a post-Christmas surge in attendances left staff stretched.
+    zh: 國內兩家使用率最高的醫院懇求民眾，除非需要緊急治療，否則不要前往急診部，因為聖誕節後就診人數激增，讓工作人員疲於奔命。
+C1 P1 S2: Cork University Hospital (CUH) and University Hospital Limerick (UHL) both reported exceptional demand and protracted waiting times.
+    zh: 科克大學醫院（CUH）和利默里克大學醫院（UHL）都通報需求異常、等候時間拖得很長。
+C1 P2 S1: The HSE said 994 patients presented at UHL's emergency department over a three-day period, with daily figures climbing from 299 on Sunday to 345 on Monday and 350 on Tuesday.
+    zh: 衛生服務署表示，三天內有994名病人到UHL急診部就診，每日人數從週日的299人攀升到週一345人、週二350人。
+C1 P2 S2: At CUH, close to 700 people sought emergency care in the space of two days.
+    zh: CUH在兩天內就有將近700人尋求急診照護。
+C1 P3 S1: With inpatient beds at a premium, patients awaiting admission are once again being accommodated on trolleys.
+    zh: 由於住院床位一位難求，等待住院的病人再次被安置在推床上。
+C1 P3 S2: On Wednesday morning, 11 people were on trolleys in Limerick, according to a HSE spokesperson.
+    zh: 據衛生服務署發言人表示，週三早上利默里克有11人躺在推床上。
+C1 P4 S1: Widespread circulation of influenza and Covid-19 has compounded the strain, prompting UHL to curtail visiting to a single visitor per patient.
+    zh: 流感和新冠肺炎廣泛流行使負擔更加沉重，促使UHL將探病縮減為每位病人一位訪客。
+C1 P5 S1: Officials are steering people with less acute complaints towards alternatives, including their GP, out-of-hours services such as SouthDoc in Cork and Kerry, and community pharmacies.
+    zh: 官員正引導病情較不急迫的民眾改用其他管道，包括家庭醫師、夜間服務（例如科克和凱里的SouthDoc）以及社區藥局。
+C1 P5 S2: Injury units in Ennis, Nenagh and St John's Hospital in Limerick operate from 8am to 8pm daily and can deal with suspected fractures, sprains, minor burns and wounds.
+    zh: 恩尼斯、尼納和利默里克聖約翰醫院的傷患處理中心每天早上8點至晚上8點運作，可處理疑似骨折、扭傷、輕微燒燙傷和傷口。
+C1 P6 S1: CUH chief executive Jennifer Kearney stressed that the hospital remains on hand for anyone in genuine need of urgent or emergency care, while urging the public to weigh up which service best suits their circumstances.
+    zh: CUH執行長珍妮佛．卡尼強調，醫院隨時為真正需要緊急或急診照護的人待命，同時敦促民眾衡量哪種服務最適合自身情況。
+C1 P6 S2: The HSE cautioned that the pressure is likely to persist in the days and weeks ahead.
+    zh: 衛生服務署警告，壓力可能在未來幾天和幾週持續下去。
 
 ## level IELTS
-IELTS P1 S1: Ireland is expected to complete approximately 40,000 new homes in 2026, which would represent the highest annual output since 2008; however, the official figure from the Central Statistics Office will not be published until late January.
-    zh: 愛爾蘭2026年預計完工約4萬戶新屋，將是2008年以來最高的年產量；不過，中央統計局的正式數字要到1月底才會公布。
-IELTS P2 S1: This marks a substantial increase on previous years, with completions rising from 30,330 in 2024 to 36,284 in 2025.
-    zh: 這比前幾年大幅增加，完工量從2024年的30,330戶增至2025年的36,284戶。
-IELTS P2 S2: Forecasts from the Central Bank, the ESRI, Davy and Goodbody are broadly consistent, estimating roughly 40,000 for this year and between 41,000 and 44,000 for 2027.
-    zh: 中央銀行、ESRI、Davy和Goodbody的預測大致一致，估計今年約4萬戶，2027年為41,000到44,000戶。
-IELTS P3 S1: According to Goodbody, Ireland currently has the highest rate of housing delivery in the EU, completing 7.2 homes per 1,000 people, compared with an EU average of three.
-    zh: 根據Goodbody，愛爾蘭目前的住宅交付率為歐盟最高，每1,000人完工7.2戶，而歐盟平均為3戶。
-IELTS P3 S2: Construction employment has likewise reached its highest level since 2008, exceeding 200,000.
-    zh: 營建業就業人數同樣達到2008年以來最高，超過20萬人。
-IELTS P4 S1: Nevertheless, a number of indicators suggest that this momentum may not be sustained.
-    zh: 然而，多項指標顯示這股動能未必能持續。
-IELTS P4 S2: AIB's construction survey recorded a decline in residential activity in 16 of the 19 months between May 2025 and November 2026, and respondents reported that new projects were slow to commence.
-    zh: AIB的營建業調查記錄到，在2025年5月至2026年11月的19個月中，有16個月住宅活動下滑，受訪者表示新工程遲遲才開工。
-IELTS P5 S1: The planning system has also attracted considerable concern.
-    zh: 規劃制度也引起相當大的關注。
-IELTS P5 S2: Approximately 89,000 homes granted permission between 2021 and 2025 have not yet been started, while the period from application to completion has roughly doubled to four years.
-    zh: 2021年至2025年間獲准的住宅中，約8萬9千戶尚未開工，而從申請到完工的期間大約倍增至四年。
-IELTS P5 S3: Deloitte argues that annual output of 50,000 to 60,000 homes is contingent upon a comparable increase in permissions.
-    zh: 德勤認為，每年5萬到6萬戶的產出取決於許可數量相應增加。
-IELTS P6 S1: Escalating costs represent an additional constraint, as some suppliers have announced price increases of between 8% and 10%.
-    zh: 成本不斷升高是另一項限制，因為部分供應商已宣布漲價8%到10%。
-IELTS P7 S1: The Government's stated objective is 300,000 homes by the end of 2030, equivalent to roughly 60,000 per year; it has, however, abandoned annual targets, and Housing Minister James Browne has stated that he does not believe in forecasts.
-    zh: 政府明定的目標是在2030年底前蓋好30萬戶，相當於每年約6萬戶；然而政府已放棄年度目標，住房部長詹姆斯·布朗也表示他不相信預測。
+IELTS P1 S1: Two of Ireland's principal acute hospitals have appealed to the public to refrain from attending their emergency departments unless urgent care is genuinely required, following a substantial increase in attendances during the post-Christmas period.
+    zh: 愛爾蘭兩家主要的急症醫院呼籲民眾，除非確實需要緊急照護，否則避免前往急診部，原因是聖誕節後就診人數大幅增加。
+IELTS P1 S2: Both Cork University Hospital (CUH) and University Hospital Limerick (UHL) reported exceptionally high demand and, consequently, prolonged waiting times.
+    zh: 科克大學醫院（CUH）和利默里克大學醫院（UHL）都通報需求異常高，因此等候時間延長。
+IELTS P2 S1: According to the HSE, 994 patients attended the emergency department at UHL over three consecutive days, with daily presentations rising from 299 on Sunday to 345 on Monday and 350 on Tuesday.
+    zh: 根據衛生服務署，連續三天有994名病人到UHL急診部就診，每日就診人次從週日的299人增至週一345人、週二350人。
+IELTS P2 S2: Similarly, almost 700 patients attended CUH within a two-day period.
+    zh: 同樣地，CUH在兩天內有將近700名病人就診。
+IELTS P3 S1: Owing to a persistent shortage of inpatient beds, a considerable number of patients awaiting admission have been accommodated on trolleys.
+    zh: 由於住院床位持續短缺，相當多等待住院的病人被安置在推床上。
+IELTS P3 S2: On Wednesday morning, for instance, 11 patients were on trolleys in Limerick, a HSE spokesperson stated.
+    zh: 例如，衛生服務署發言人表示，週三早上利默里克有11名病人在推床上。
+IELTS P4 S1: The pressure has been exacerbated by elevated levels of influenza and Covid-19 in the community.
+    zh: 社會上流感和新冠肺炎的高感染程度使壓力進一步加劇。
+IELTS P4 S2: In response, UHL has restricted visiting to one visitor per patient.
+    zh: 為此，UHL已將探病限制為每位病人一位訪客。
+IELTS P5 S1: Health authorities are therefore encouraging individuals with less serious conditions to make use of alternative services, namely general practitioners, out-of-hours GP providers such as SouthDoc in Cork and Kerry, and community pharmacies.
+    zh: 因此，衛生當局鼓勵病情較輕的民眾使用替代服務，即家庭醫師、夜間家醫服務（例如科克和凱里的SouthDoc）以及社區藥局。
+IELTS P5 S2: In addition, injury units in Ennis, Nenagh and St John's Hospital in Limerick operate from 8am to 8pm daily and are equipped to treat suspected fractures, sprains, minor burns and wounds.
+    zh: 此外，恩尼斯、尼納和利默里克聖約翰醫院的傷患處理中心每天早上8點至晚上8點運作，並具備治療疑似骨折、扭傷、輕微燒燙傷和傷口的能力。
+IELTS P6 S1: CUH chief executive Jennifer Kearney emphasised that the hospital remains available to anyone requiring urgent or emergency treatment; nevertheless, she urged the public to consider which option most appropriately meets their needs.
+    zh: CUH執行長珍妮佛．卡尼強調，醫院仍會為任何需要緊急或急診治療的人提供服務；然而，她也敦促民眾考慮哪個選項最適合自身需求。
+IELTS P6 S2: The HSE has indicated that the pressure is likely to persist over the coming days and weeks.
+    zh: 衛生服務署表示，壓力可能在未來幾天和幾週持續。
 
-## reading questions (file reason/2026-12-30.json)
+## reading questions (file reason/2026-12-31.json)
 Q1 [main]: What is the main idea of the passage?
-   A. Housing completions in Ireland have fallen sharply because of rising construction costs.
-   B. The Government has met its target of 60,000 new homes a year ahead of schedule.
-   C. Irish housing output is forecast to reach its highest level since 2008, but several indicators suggest the growth may not last.  <- answer
-   D. Ireland's planning system has been reformed so that homes are now completed twice as quickly.
-   explanation: The passage says output "would represent the highest annual output since 2008" but then that "a number of indicators suggest that this momentum may not be sustained."
-Q2 [infer]: What can be inferred about the Government's housing objective?
-   A. It will be reached easily because forecasts for 2027 exceed 60,000 homes.
-   B. Current output of about 40,000 homes a year falls well short of the rate needed to meet it.  <- answer
-   C. It has been replaced by a target set by the Central Bank.
-   D. It applies only to homes granted permission before 2021.
-   explanation: The objective of 300,000 homes by 2030 is "equivalent to roughly 60,000 per year", while forecasts are "roughly 40,000 for this year and between 41,000 and 44,000 for 2027."
-Q3 [purpose]: Why does the writer mention the 89,000 homes that have not yet been started?
-   A. To illustrate concerns about delays in the planning and building process.  <- answer
-   B. To show that the 2026 total has been overestimated by the CSO.
-   C. To prove that suppliers have raised their prices.
-   D. To explain why construction employment has reached a record level.
-   explanation: The figure follows "The planning system has also attracted considerable concern": these homes were "granted permission between 2021 and 2025" but "have not yet been started."
+   A. Two Irish hospitals have closed their emergency departments to patients with minor conditions.
+   B. Hospitals in Cork and Limerick are asking people with less serious conditions to use other services because their emergency departments are under heavy pressure.  <- answer
+   C. The HSE has announced that a shortage of inpatient beds will be resolved within days.
+   D. Flu and Covid-19 cases in Ireland have fallen sharply since Christmas.
+   explanation: The hospitals "have appealed to the public to refrain from attending their emergency departments unless urgent care is genuinely required", and authorities are "encouraging individuals with less serious conditions to make use of alternative services".
+Q2 [infer]: What can be inferred about the patients on trolleys?
+   A. They had chosen not to be admitted to the hospital.
+   B. They were waiting for injury units in Ennis and Nenagh to open.
+   C. They needed admission, but no inpatient bed was yet available for them.  <- answer
+   D. They were visitors who had broken the one-visitor rule.
+   explanation: The passage explains that "Owing to a persistent shortage of inpatient beds, a considerable number of patients awaiting admission have been accommodated on trolleys."
+Q3 [purpose]: Why does the writer mention the injury units in Ennis, Nenagh and St John's Hospital?
+   A. To show that these units are also overcrowded and should be avoided.
+   B. To explain where the extra flu patients came from.
+   C. To criticise the HSE for opening them only during the day.
+   D. To give an example of an alternative service that can treat injuries such as fractures and sprains.  <- answer
+   explanation: They are listed as one of the alternatives, being "equipped to treat suspected fractures, sprains, minor burns and wounds", in a paragraph about using "alternative services".
 
 
-# 2026-12-30-2  (Ireland national)
-date: 2026-12-30 | rank: 2 | topic: 勞資 | main level: B2
-file: articles/2026-12-30-2.json
+# 2026-12-31-2  (Ireland national)
+date: 2026-12-31 | rank: 2 | topic: 勞資 | main level: B2
+file: articles/2026-12-31-2.json
 
 ## title
-Planned Rise in Work Permit Salary Thresholds Will Not Start in January
+Enterprise Minister Criticised for Calling Rapid Wage Growth 'Economic Suicide'
 
 ## summaries
-- summaryEn: The minimum salary for work permits will not go up in January 2027.
-- summaryZh: 非歐洲經濟區工作許可的最低薪資門檻，明年1月不會如期調漲。
-- summaryJa: EEA域外の労働者の就労許可に必要な最低年収基準は、2027年1月には引き上げられない。
-- summaryKo: 비EEA 근로자 취업허가의 최저 연봉 기준이 2027년 1월에는 인상되지 않는다.
-- summaryEs: Los salarios mínimos exigidos para los permisos de trabajo de fuera del EEE no subirán en enero de 2027.
-- summaryHi: गैर-ईईए कामगारों के वर्क परमिट की न्यूनतम वेतन सीमा जनवरी 2027 में नहीं बढ़ेगी।
+- summaryEn: Minister Peter Burke said very fast wage rises are "economic suicide", and unions and Sinn Féin criticised him.
+- summaryZh: 企業部長伯克稱薪資快速上漲是「經濟自殺」，遭工會與新芬黨批評。
+- summaryJa: 企業相ピーター・バークが急速な賃上げを「経済的自殺」と呼び、労組やシン・フェイン党から批判を浴びた。
+- summaryKo: 피터 버크 기업부 장관이 빠른 임금 인상을 '경제적 자살'이라고 말해 노조와 신페인당의 비판을 받았다.
+- summaryEs: El ministro de Empresa, Peter Burke, llamó "suicidio económico" a subir rápido los salarios y recibe críticas de sindicatos y Sinn Féin.
+- summaryHi: उद्यम मंत्री पीटर बर्क ने तेज़ वेतन वृद्धि को "आर्थिक आत्मघात" कहा, जिसकी यूनियन और सिन फ़ेन ने आलोचना की।
 
 ## sources
-- YEN.com.gh: https://yen.com.gh/world/europe/318229-ireland-postpones-2027-salary-increase-foreign-workers-minister-explains-reason/
-- Citizens Information: https://www.citizensinformation.ie/en/moving-country/working-in-ireland/employment-permits/work-permits/
+- The Irish Times: https://www.irishtimes.com/politics/2026/12/30/tone-deaf-peter-burke-faces-criticism-for-remarks-likening-high-wage-growth-to-economic-suicide/
 
 ## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
 
 ## level A2
-A2 P1 S1: People from outside the European Economic Area (EEA) usually need an employment permit to work in Ireland.
-    zh: 來自歐洲經濟區（EEA）以外的人通常需要就業許可才能在愛爾蘭工作。
-A2 P1 S2: Their job must pay a minimum salary.
-    zh: 他們的工作必須支付最低薪資。
-A2 P2 S1: This minimum was going to go up in January 2027.
-    zh: 這個最低標準原本要在2027年1月調高。
-A2 P2 S2: Now the Government says it will not go up in January.
-    zh: 現在政府說1月不會調高。
-A2 P3 S1: Minister Alan Dillon says officials are still checking the plan.
-    zh: 部長艾倫·迪倫說，官員們還在檢查這項計畫。
-A2 P3 S2: He says employers will get time to prepare before any change.
-    zh: 他說，任何改變之前，雇主都會有時間準備。
-A2 P4 S1: Since March 2026, a General Employment Permit job usually must pay at least €36,605 a year.
-    zh: 自2026年3月起，一般就業許可的工作年薪通常必須至少36,605歐元。
-A2 P4 S2: Before that, the minimum was €34,000.
-    zh: 在那之前，最低標準是34,000歐元。
-A2 P4 S3: A 2024 law says the minimum must follow average pay in Ireland.
-    zh: 一項2024年的法律規定，這個最低標準必須跟隨愛爾蘭的平均薪資。
-A2 P4 S4: This is important for many workers and their employers.
-    zh: 這對許多勞工和他們的雇主都很重要。
+A2 P1 S1: Peter Burke is the Minister for Enterprise.
+    zh: 彼得．伯克是企業部長。
+A2 P1 S2: He talked about wages in an interview with The Irish Times.
+    zh: 他在接受《愛爾蘭時報》訪問時談到了薪資。
+A2 P2 S1: He did not agree with some changes from Leo Varadkar, a former minister.
+    zh: 他不認同前部長李奧．瓦拉德卡推動的一些改變。
+A2 P2 S2: These changes included sick pay for workers and an extra bank holiday.
+    zh: 這些改變包括給勞工的病假薪資和多一天國定假日。
+A2 P2 S3: Burke said they made costs higher for small businesses.
+    zh: 伯克說，這些改變讓小型企業的成本增加。
+A2 P3 S1: Burke said very fast wage rises are "economic suicide".
+    zh: 伯克說，薪資漲得非常快是「經濟自殺」。
+A2 P3 S2: He said they can make it harder for Irish businesses to compete.
+    zh: 他說這會讓愛爾蘭企業更難競爭。
+A2 P3 S3: He said workers do need help.
+    zh: 他說勞工確實需要幫助。
+A2 P3 S4: But he said the minimum wage is now going up faster than prices.
+    zh: 但他說，現在最低工資漲得比物價還快。
+A2 P4 S1: The trade union Siptu was angry.
+    zh: 工會Siptu很生氣。
+A2 P4 S2: It said his words were offensive.
+    zh: 它說他的話很冒犯人。
+A2 P4 S3: Sinn Féin said Ireland has a big problem with low pay.
+    zh: 新芬黨說愛爾蘭有嚴重的低薪問題。
 
 ## level B1
-B1 P1 S1: Workers from outside the European Economic Area usually need an employment permit to work in Ireland.
-    zh: 來自歐洲經濟區以外的勞工通常需要就業許可才能在愛爾蘭工作。
-B1 P1 S2: To get or renew a permit, their job must pay at least a minimum yearly salary, known as the MAR.
-    zh: 要取得或續簽許可，他們的工作必須至少支付一個最低年薪，稱為MAR。
-B1 P2 S1: These minimum salaries were due to rise again in January 2027.
-    zh: 這些最低薪資原定在2027年1月再次調漲。
-B1 P2 S2: However, the Government has confirmed that the increase will not happen in January.
-    zh: 不過，政府已證實1月不會調漲。
-B1 P3 S1: Alan Dillon, a Minister of State at the Department of Enterprise, said in a reply to a question in the Dáil that his officials are still finishing a review of the planned increases.
-    zh: 企業部國務部長艾倫·迪倫在答覆國會質詢時表示，他的官員仍在完成對調漲計畫的檢討。
-B1 P3 S2: He said more details will be published when the review is complete.
-    zh: 他說，檢討完成後會公布更多細節。
-B1 P4 S1: He also said any change will come with enough time for employers to prepare, as happened with the 2026 increases.
-    zh: 他也說，任何改變都會給雇主足夠的準備時間，就像2026年調漲時一樣。
-B1 P5 S1: Since 1 March 2026, a General Employment Permit job must pay at least €36,605 a year, up from €34,000.
-    zh: 自2026年3月1日起，一般就業許可的工作年薪必須至少36,605歐元，原本是34,000歐元。
-B1 P5 S2: A 2024 law links these amounts to average weekly earnings measured by the Central Statistics Office.
-    zh: 一項2024年的法律把這些金額與中央統計局測得的平均週薪掛鉤。
+B1 P1 S1: The Minister for Enterprise, Peter Burke, has been criticised after he described very fast wage growth as "economic suicide".
+    zh: 企業部長彼得．伯克把非常快速的薪資成長形容為「經濟自殺」，因而遭到批評。
+B1 P1 S2: He made the comments in an interview with The Irish Times.
+    zh: 他是在接受《愛爾蘭時報》訪問時發表這些言論的。
+B1 P2 S1: Burke was talking about changes made by Leo Varadkar, who was enterprise minister between 2020 and 2022.
+    zh: 伯克談的是李奧．瓦拉德卡在2020年至2022年擔任企業部長期間推動的改變。
+B1 P2 S2: These changes included sick pay paid by law, an extra bank holiday and a plan to move the minimum wage closer to a living wage.
+    zh: 這些改變包括法定病假薪資、多一天國定假日，以及讓最低工資更接近生活工資的計畫。
+B1 P2 S3: Burke said the changes went too far, too quickly, and added costs for small businesses.
+    zh: 伯克說，這些改變做得太多、太快，增加了小型企業的成本。
+B1 P3 S1: He said that trying to raise wages as much as possible while the economy grows would damage Ireland's competitiveness.
+    zh: 他說，在經濟成長時盡可能調高薪資，會損害愛爾蘭的競爭力。
+B1 P3 S2: In his view, it could leave the economy in a very bad place quite quickly.
+    zh: 在他看來，這可能讓經濟很快陷入非常糟糕的處境。
+B1 P3 S3: He said workers do need a break, but recent minimum wage rises have been much higher than inflation.
+    zh: 他說勞工確實需要喘口氣，但最近最低工資的調幅已遠高於通膨。
+B1 P4 S1: The trade union Siptu called his comments offensive.
+    zh: 工會Siptu稱他的言論冒犯人。
+B1 P4 S2: Its general secretary, John King, said one in six households cannot afford basic things, and he said the union will make 2027 a year for workers.
+    zh: 該工會秘書長約翰．金表示，每六個家庭就有一個負擔不起基本所需，並說工會將讓2027年成為屬於勞工的一年。
+B1 P5 S1: Sinn Féin TD Maurice Quinlivan said Ireland has a serious problem with low pay and that the comments were very revealing.
+    zh: 新芬黨國會議員莫里斯．昆利文表示，愛爾蘭有嚴重的低薪問題，而這些言論非常耐人尋味。
 
 ## level B2
-B2 P1 S1: Most workers from outside the European Economic Area (EEA) need an employment permit to work in Ireland, and their job must pay at least a set annual salary, known as the minimum annual remuneration (MAR), before a permit can be granted or renewed.
-    zh: 大多數來自歐洲經濟區（EEA）以外的勞工需要就業許可才能在愛爾蘭工作，而且工作必須至少支付一個固定年薪，即「最低年度報酬」（MAR），許可才能核發或續簽。
-B2 P2 S1: The next increase in these thresholds was scheduled for January 2027, but the Government has confirmed it will not go ahead on that date.
-    zh: 這些門檻的下一次調漲原定於2027年1月，但政府已證實不會在那天實施。
-B2 P3 S1: In a parliamentary reply, Alan Dillon, Minister of State at the Department of Enterprise, Tourism and Employment, said officials were still finalising a review of the planned increases.
-    zh: 企業、觀光暨就業部國務部長艾倫·迪倫在國會書面答覆中表示，官員仍在敲定對調漲計畫的檢討。
-B2 P3 S2: Further details will be released once the process is complete, he said.
-    zh: 他說，流程完成後將公布更多細節。
-B2 P4 S1: Mr Dillon added that any changes would be introduced with sufficient notice to allow sectors to prepare, following the approach taken in 2026.
-    zh: 迪倫補充，任何改變都會提前充分告知，讓各產業有時間準備，比照2026年的做法。
-B2 P5 S1: Since 1 March 2026, the standard threshold for a General Employment Permit has been €36,605, up from €34,000.
-    zh: 自2026年3月1日起，一般就業許可的標準門檻為36,605歐元，原本是34,000歐元。
-B2 P5 S2: Under the Employment Permits Act 2024, the thresholds are linked to average weekly earnings data from the Central Statistics Office.
-    zh: 根據《2024年就業許可法》，這些門檻與中央統計局的平均週薪數據掛鉤。
+B2 P1 S1: Minister for Enterprise Peter Burke is facing criticism after he likened rapid wage growth to "economic suicide" in an interview with The Irish Times.
+    zh: 企業部長彼得．伯克在接受《愛爾蘭時報》訪問時，把快速的薪資成長比作「經濟自殺」，因而面臨批評。
+B2 P2 S1: The Fine Gael minister said reforms introduced by Leo Varadkar, who held the enterprise brief from 2020 to 2022, went too far too quickly.
+    zh: 這位統一黨部長表示，2020年至2022年主管企業事務的李奧．瓦拉德卡所推動的改革做得太快、太過頭。
+B2 P2 S2: Those measures included statutory sick pay, an additional bank holiday and a plan to move the minimum wage towards a living wage.
+    zh: 這些措施包括法定病假薪資、增加一天國定假日，以及讓最低工資朝生活工資邁進的計畫。
+B2 P2 S3: Burke said they had increased costs for small businesses and that his department needed a major reset.
+    zh: 伯克說，這些措施增加了小型企業的成本，他的部會需要大幅重整。
+B2 P3 S1: He argued that pushing wages up as far as possible while the economy is growing would erode competitiveness.
+    zh: 他主張，在經濟成長時把薪資推到最高，會侵蝕競爭力。
+B2 P3 S2: While workers "do need a break", he said recent recommended increases in the minimum wage had been well above both wage growth and inflation.
+    zh: 他說，雖然勞工「確實需要喘口氣」，但最近建議的最低工資調幅遠高於薪資成長和通膨。
+B2 P4 S1: The trade union Siptu described the remarks as offensive and out of touch.
+    zh: 工會Siptu形容這些言論冒犯人且脫離現實。
+B2 P4 S2: General secretary John King pointed to Government figures showing that one in six households live in enforced deprivation.
+    zh: 秘書長約翰．金指出，政府數據顯示每六個家庭就有一個處於被迫匱乏狀態。
+B2 P5 S1: Sinn Féin TD Maurice Quinlivan said Ireland has a serious low-pay problem and suggested that Fine Gael may be repositioning itself, warning that workers should not pay the price.
+    zh: 新芬黨國會議員莫里斯．昆利文表示，愛爾蘭有嚴重的低薪問題，並暗示統一黨可能正在重新定位，警告勞工不應為此付出代價。
 
 ## level C1
-C1 P1 S1: Most non-EEA nationals require an employment permit to work in Ireland, and the role must command a prescribed minimum salary, termed the minimum annual remuneration (MAR), before a permit can be issued or renewed.
-    zh: 大多數非歐洲經濟區國民需要就業許可才能在愛爾蘭工作，且該職位必須達到規定的最低薪資，即「最低年度報酬」（MAR），許可才能核發或續簽。
-C1 P2 S1: The next scheduled uplift in these thresholds, earmarked for January 2027, has been deferred, the Government has confirmed.
-    zh: 政府證實，原本預定在2027年1月實施的下一次門檻上調已經延後。
-C1 P3 S1: Responding to a parliamentary question, Alan Dillon, Minister of State at the Department of Enterprise, Tourism and Employment, said his officials were in the process of finalising a review of the proposed increases, and that the outcome would be disclosed once it had concluded.
-    zh: 企業、觀光暨就業部國務部長艾倫·迪倫回覆國會質詢時表示，他的官員正在敲定對擬議調漲的檢討，並將在檢討結束後公布結果。
-C1 P4 S1: He stressed that any adjustments would be introduced with an adequate lead-in period, enabling affected sectors to make preparations, mirroring the approach adopted for the 2026 increases.
-    zh: 他強調，任何調整都會設有充分的準備期才實施，讓受影響的產業做好準備，比照2026年調漲時採取的做法。
-C1 P5 S1: Since 1 March 2026, the General Employment Permit threshold has stood at €36,605, up from €34,000.
-    zh: 自2026年3月1日起，一般就業許可的門檻為36,605歐元，原本是34,000歐元。
-C1 P5 S2: The Employment Permits Act 2024 ties the thresholds to average weekly earnings as measured by the Central Statistics Office.
-    zh: 《2024年就業許可法》把門檻與中央統計局所測量的平均週薪連結。
+C1 P1 S1: Minister for Enterprise Peter Burke has drawn fierce criticism after equating rapid wage growth with "economic suicide" in an interview with The Irish Times.
+    zh: 企業部長彼得．伯克在接受《愛爾蘭時報》訪問時，把快速的薪資成長等同於「經濟自殺」，招致猛烈批評。
+C1 P2 S1: The Fine Gael minister contended that reforms championed by Leo Varadkar, who held the enterprise portfolio from 2020 to 2022, had gone too far too fast.
+    zh: 這位統一黨部長主張，2020年至2022年掌管企業部的李奧．瓦拉德卡所大力推動的改革走得太遠、太快。
+C1 P2 S2: Those measures, which included statutory sick pay, an extra bank holiday and a commitment to move towards a living wage, had in his view saddled small businesses with additional costs, and he said his department required a thorough reset.
+    zh: 他認為，這些措施——包括法定病假薪資、額外一天國定假日以及邁向生活工資的承諾——讓小型企業背負額外成本，並表示他的部會需要徹底重整。
+C1 P3 S1: Burke maintained that driving wages up as far as possible during a period of growth would undermine competitiveness and could swiftly leave the economy in a precarious position.
+    zh: 伯克堅稱，在成長時期把薪資盡量推高會削弱競爭力，並可能迅速讓經濟陷入岌岌可危的處境。
+C1 P3 S2: Although he acknowledged that workers deserve relief, he noted that recent recommended minimum wage increases had comfortably outstripped both wage growth and inflation.
+    zh: 雖然他承認勞工應得到喘息，但他指出近來建議的最低工資調幅明顯超過薪資成長和通膨。
+C1 P4 S1: Siptu branded the remarks offensive and tone deaf, with general secretary John King citing official figures indicating that one in six households endure enforced deprivation.
+    zh: Siptu痛批這些言論冒犯人且不懂民情，秘書長約翰．金援引官方數據指出，每六個家庭就有一個承受被迫匱乏。
+C1 P5 S1: Sinn Féin TD Maurice Quinlivan described the comments as highly revealing, insisted that Ireland has a serious low-pay problem and suggested that Fine Gael might be repositioning itself, warning that workers must not become casualties of a political rebrand.
+    zh: 新芬黨國會議員莫里斯．昆利文形容這些言論極為耐人尋味，堅稱愛爾蘭有嚴重的低薪問題，並暗示統一黨可能正在重新定位，警告勞工絕不能成為政治改頭換面的犧牲品。
 
 ## level IELTS
-IELTS P1 S1: The majority of workers from outside the European Economic Area are required to obtain an employment permit in order to work in Ireland, and their position must offer a specified minimum salary, referred to as the minimum annual remuneration (MAR), before a permit can be granted or renewed.
-    zh: 大多數來自歐洲經濟區以外的勞工必須取得就業許可才能在愛爾蘭工作，而且其職位必須提供規定的最低薪資，即「最低年度報酬」（MAR），許可才能核發或續簽。
-IELTS P2 S1: The subsequent increase in these thresholds, which had been scheduled for January 2027, has been postponed, according to the Government.
-    zh: 據政府表示，原定於2027年1月實施的下一次門檻調漲已經延後。
-IELTS P3 S1: In response to a parliamentary question, Alan Dillon, Minister of State at the Department of Enterprise, Tourism and Employment, stated that officials were currently finalising a review of the proposed increases.
-    zh: 企業、觀光暨就業部國務部長艾倫·迪倫在回覆國會質詢時表示，官員目前正在敲定對擬議調漲的檢討。
-IELTS P3 S2: Consequently, further information will only be made available once this process has been completed.
-    zh: 因此，要等這個流程完成後才會公布進一步資訊。
-IELTS P4 S1: He emphasised that any changes would be implemented with a sufficient lead-in period, thereby enabling employers to prepare, in line with the approach adopted in 2026.
-    zh: 他強調，任何改變都會在充分的準備期後才實施，從而讓雇主得以準備，與2026年採取的做法一致。
-IELTS P5 S1: Since 1 March 2026, the threshold for a General Employment Permit has been €36,605, compared with €34,000 previously.
-    zh: 自2026年3月1日起，一般就業許可的門檻為36,605歐元，先前為34,000歐元。
-IELTS P5 S2: Under the Employment Permits Act 2024, these thresholds are linked to average weekly earnings data published by the Central Statistics Office.
-    zh: 根據《2024年就業許可法》，這些門檻與中央統計局公布的平均週薪數據掛鉤。
+IELTS P1 S1: The Minister for Enterprise, Peter Burke, has attracted substantial criticism after characterising rapid wage growth as "economic suicide" in an interview with The Irish Times.
+    zh: 企業部長彼得．伯克在接受《愛爾蘭時報》訪問時，將快速的薪資成長形容為「經濟自殺」，因而招致大量批評。
+IELTS P2 S1: The Fine Gael minister asserted that the reforms introduced by Leo Varadkar, who was responsible for the enterprise portfolio between 2020 and 2022, had been implemented too extensively and too rapidly.
+    zh: 這位統一黨部長斷言，2020年至2022年負責企業部的李奧．瓦拉德卡所推行的改革，實施範圍太廣、速度太快。
+IELTS P2 S2: These measures, which comprised statutory sick pay, an additional public holiday and a commitment to progress towards a living wage, had, he argued, imposed considerable additional costs on small enterprises; consequently, he maintained that his department required a fundamental reset.
+    zh: 他主張，這些措施——包括法定病假薪資、增加一天國定假日，以及朝生活工資邁進的承諾——讓小型企業承擔了相當大的額外成本；因此，他堅稱他的部會需要根本性的重整。
+IELTS P3 S1: Burke contended that maximising wage increases during a period of economic expansion would erode competitiveness and could rapidly leave the economy in a precarious position.
+    zh: 伯克主張，在經濟擴張期間把薪資漲幅最大化會侵蝕競爭力，並可能迅速讓經濟陷入不穩定的處境。
+IELTS P3 S2: Nevertheless, he acknowledged that workers require relief, while observing that recent recommended increases in the minimum wage had significantly exceeded both wage growth and inflation.
+    zh: 然而，他承認勞工需要紓困，同時指出近來建議的最低工資調幅明顯超過薪資成長和通膨。
+IELTS P4 S1: The trade union Siptu condemned the remarks as offensive and tone deaf.
+    zh: 工會Siptu譴責這些言論冒犯人且不懂民情。
+IELTS P4 S2: Its general secretary, John King, cited official data indicating that one in six households experience enforced deprivation.
+    zh: 該工會秘書長約翰．金援引官方數據指出，每六個家庭就有一個經歷被迫匱乏。
+IELTS P5 S1: Similarly, Sinn Féin TD Maurice Quinlivan described the comments as highly revealing, asserted that Ireland has a serious low-pay problem and suggested that Fine Gael may be repositioning itself politically, warning that workers should not bear the cost.
+    zh: 同樣地，新芬黨國會議員莫里斯．昆利文形容這些言論極為耐人尋味，斷言愛爾蘭有嚴重的低薪問題，並暗示統一黨可能正在進行政治上的重新定位，警告不應由勞工承擔代價。
 
-## reading questions (file reason/2026-12-30.json)
+## reading questions (file reason/2026-12-31.json)
 Q1 [main]: What is the main point of the passage?
-   A. The salary threshold for a General Employment Permit will fall in January 2027.
-   B. Workers from the European Economic Area now need an employment permit to work in Ireland.
-   C. The Employment Permits Act 2024 has been withdrawn by the Government.
-   D. An increase in minimum salary thresholds for work permits, planned for January 2027, has been postponed while a review is finalised.  <- answer
-   explanation: "The subsequent increase in these thresholds, which had been scheduled for January 2027, has been postponed," and officials "were currently finalising a review of the proposed increases."
-Q2 [infer]: What can be inferred about how employers will be affected when the new thresholds are eventually introduced?
-   A. They will have to pay the new rates from 1 January 2027 regardless of the review.
-   B. They will be given advance notice before the new thresholds apply.  <- answer
-   C. They will no longer need to apply for permits for non-EEA workers.
-   D. They will set the thresholds themselves based on their own wage data.
-   explanation: The Minister said "any changes would be implemented with a sufficient lead-in period, thereby enabling employers to prepare, in line with the approach adopted in 2026."
-Q3 [tone]: How would you describe the tone of the passage?
-   A. Informative and neutral.  <- answer
-   B. Angry and accusatory.
-   C. Enthusiastic and celebratory.
-   D. Humorous and ironic.
-   explanation: The passage reports facts and official statements, e.g. "Since 1 March 2026, the threshold for a General Employment Permit has been €36,605", without expressing an opinion.
+   A. Peter Burke's description of rapid wage growth as "economic suicide" has drawn strong criticism from a union and an opposition TD.  <- answer
+   B. The Government has decided to cancel statutory sick pay and the extra public holiday.
+   C. Leo Varadkar has defended the reforms he introduced as enterprise minister.
+   D. Siptu has agreed with the minister that wage increases should be limited.
+   explanation: The passage opens by saying Burke "has attracted substantial criticism after characterising rapid wage growth as 'economic suicide'", and then reports criticism from Siptu and Sinn Féin TD Maurice Quinlivan.
+Q2 [infer]: What can be inferred about John King's reason for citing data on enforced deprivation?
+   A. He wanted to show that small businesses cannot afford higher wages.
+   B. He wanted to support the minister's call for a reset of his department.
+   C. He was suggesting that many households are struggling and still need higher pay.  <- answer
+   D. He was proving that inflation has fallen below wage growth.
+   explanation: Siptu "condemned the remarks as offensive and tone deaf", and King "cited official data indicating that one in six households experience enforced deprivation", implying that workers still need wage gains.
+Q3 [tone]: How would you describe the critics' attitude towards the minister's comments?
+   A. Strongly disapproving.  <- answer
+   B. Cautiously supportive.
+   C. Largely indifferent.
+   D. Mildly amused.
+   explanation: Siptu "condemned the remarks as offensive and tone deaf", and Quinlivan warned "that workers should not bear the cost".
 
 
-# 2026-12-30-3  (Ireland national)
-date: 2026-12-30 | rank: 3 | topic: 環境 | main level: B2
-file: articles/2026-12-30-3.json
+# 2026-12-31-3  (Ireland national)
+date: 2026-12-31 | rank: 3 | topic: 經濟 | main level: B2
+file: articles/2026-12-31-3.json
 
 ## title
-Applications for Home Energy Upgrade Grants More Than Double in 2026
+Falling Fuel Prices Lift Consumer Confidence to a Ten-Month High
 
 ## summaries
-- summaryEn: More than twice as many applications for home energy upgrade grants were made in 2026 as in 2025.
-- summaryZh: 2026年住宅節能改造補助申請量超過15.6萬件，比去年翻倍。
-- summaryJa: 2026年の住宅省エネ改修補助金の申請は15万6千件を超え、前年の2倍以上になった。
-- summaryKo: 2026년 주택 에너지 개조 보조금 신청이 15만 6천 건을 넘어 전년의 두 배 이상으로 늘었다.
-- summaryEs: Las solicitudes de ayudas para mejorar la eficiencia energética de las viviendas superaron las 156.000 en 2026, más del doble que en 2025.
-- summaryHi: 2026 में घरों के ऊर्जा सुधार अनुदान के आवेदन दोगुने से ज़्यादा होकर 1,56,000 से ऊपर पहुँच गए।
+- summaryEn: Irish consumers felt better in December because fuel prices fell, but confidence is still low.
+- summaryZh: 燃料價格下跌，愛爾蘭消費者信心升至十個月高點，但仍遠低於長期平均。
+- summaryJa: 燃料価格の下落でアイルランドの消費者信頼感が10か月ぶりの高水準に上昇したが、長期平均を大きく下回る。
+- summaryKo: 연료 가격 하락으로 아일랜드 소비자 신뢰가 10개월 만에 최고치로 올랐지만 장기 평균보다 크게 낮다.
+- summaryEs: La caída del combustible eleva la confianza del consumidor irlandés a su nivel más alto en diez meses, aunque sigue baja.
+- summaryHi: ईंधन की कीमतें गिरने से आयरिश उपभोक्ता भरोसा दस महीने के उच्च स्तर पर पहुँचा, पर अब भी औसत से काफ़ी नीचे है।
 
 ## sources
-- The Irish Times: https://www.irishtimes.com/ireland/housing-planning/2026/12/29/applications-for-home-retrofitting-and-energy-efficiency-grants-more-than-double-in-2026/
+- The Irish Times: https://www.irishtimes.com/business/2026/12/30/falling-fuel-prices-lift-irish-consumer-confidence-to-highest-level-since-february/
 
 ## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
 
 ## level A2
-A2 P1 S1: Many more people in Ireland asked for money to upgrade their homes this year.
-    zh: 今年愛爾蘭有更多人申請經費來改善自己的住家。
-A2 P1 S2: There were over 156,000 applications by mid-December.
-    zh: 到12月中旬已有超過15萬6千件申請。
-A2 P1 S3: In all of 2025, there were 65,000.
-    zh: 2025年全年有6萬5千件。
-A2 P2 S1: The grants help pay for insulation, solar panels, heat pumps and new windows.
-    zh: 這些補助協助支付隔熱、太陽能板、熱泵和新窗戶的費用。
-A2 P2 S2: They can make homes warmer and cheaper to heat.
-    zh: 它們能讓住家更溫暖、暖氣費更便宜。
-A2 P2 S3: The Sustainable Energy Authority of Ireland, or SEAI, runs the grants.
-    zh: 愛爾蘭永續能源局（SEAI）負責管理這些補助。
-A2 P3 S1: Prices for heating oil, gas and electricity went up this year.
-    zh: 今年暖氣燃油、瓦斯和電費都漲了。
-A2 P3 S2: This is one reason why more people applied.
-    zh: 這是更多人申請的原因之一。
-A2 P4 S1: About 79,800 homes were upgraded in 2026.
-    zh: 2026年約有79,800戶住宅完成升級。
-A2 P4 S2: Almost 40,000 homes got solar panels.
-    zh: 將近4萬戶裝了太陽能板。
-A2 P4 S3: People on low incomes can get the full cost paid.
-    zh: 低收入者可以獲得全額補助。
-A2 P4 S4: Climate Minister Darragh O'Brien says the plan is working.
-    zh: 氣候部長達拉·奧布萊恩說這項計畫很有成效。
+A2 P1 S1: Every month, the Irish League of Credit Unions asks people how they feel about money and the economy.
+    zh: 愛爾蘭信用合作社聯合會每個月都會詢問民眾對金錢和經濟的感受。
+A2 P1 S2: In December, people felt better than in any month since February.
+    zh: 12月，民眾的感受比2月以來任何一個月都好。
+A2 P2 S1: One big reason is that fuel prices went down.
+    zh: 一個主要原因是燃料價格下降。
+A2 P2 S2: The score was 63.6 in December.
+    zh: 12月的分數是63.6。
+A2 P2 S3: In November, it was much lower.
+    zh: 11月的分數低得多。
+A2 P3 S1: But people are still not very happy.
+    zh: 但民眾仍然不是很滿意。
+A2 P3 S2: The normal score over many years is about 83.
+    zh: 多年來的正常分數大約是83。
+A2 P3 S3: Most people said they were disappointed with the cost of living and housing in 2026.
+    zh: 大多數人說他們對2026年的生活成本和住房感到失望。
+A2 P4 S1: David Malone from the credit unions said cheaper fuel helps.
+    zh: 信用合作社的大衛．馬龍說，燃料變便宜有幫助。
+A2 P4 S2: But he said living costs are still a big worry for many families.
+    zh: 但他說，生活費對許多家庭來說仍是一大擔憂。
 
 ## level B1
-B1 P1 S1: The number of applications for home energy upgrade grants more than doubled in 2026.
-    zh: 2026年住宅節能升級補助的申請件數增加了一倍多。
-B1 P1 S2: By mid-December, there were more than 156,000 applications, compared with 65,000 in the whole of 2025.
-    zh: 到12月中旬已有超過15萬6千件申請，而2025年全年只有6萬5千件。
-B1 P2 S1: The grants help homeowners pay for insulation, solar panels, heat pumps and new windows and doors.
-    zh: 這些補助協助屋主支付隔熱、太陽能板、熱泵以及新門窗的費用。
-B1 P2 S2: The Sustainable Energy Authority of Ireland (SEAI) runs the schemes.
-    zh: 愛爾蘭永續能源局（SEAI）負責執行這些方案。
-B1 P2 S3: Its chief executive, William Walsh, said it is easy to check if you can get a grant and easy to apply.
-    zh: 該局執行長威廉·沃爾什說，要查詢自己是否符合資格很容易，申請也很容易。
-B1 P3 S1: The rise in applications came as the price of home heating oil, gas and electricity went up.
-    zh: 申請增加的同時，家用暖氣燃油、瓦斯和電力的價格都在上漲。
-B1 P4 S1: By mid-December, about 79,800 homes had been upgraded, 9% more than the target.
-    zh: 到12月中旬，約有79,800戶完成升級，比目標多9%。
-B1 P4 S2: Solar panels were put on 39,703 homes, and 5,653 heat pumps were installed.
-    zh: 有39,703戶裝了太陽能板，並安裝了5,653台熱泵。
-B1 P4 S3: The Warmer Homes Scheme, which pays the full cost for people on low incomes, completed 11,610 homes.
-    zh: 為低收入者支付全額費用的「溫暖家園計畫」完成了11,610戶。
-B1 P4 S4: In total, 42,279 homes reached a B energy rating, far more than the target of 26,378.
-    zh: 總計有42,279戶達到B級能源評等，遠超過26,378戶的目標。
-B1 P5 S1: It is not yet clear if approvals will also double.
-    zh: 目前還不清楚核准件數是否也會倍增。
-B1 P5 S2: The Department says more money will be added to next year's budget, including money from the European Union.
-    zh: 該部表示明年的預算會再增加經費，包括來自歐盟的資金。
+B1 P1 S1: Irish consumers felt more positive in December than at any time in the last ten months, a new survey shows.
+    zh: 一項新調查顯示，愛爾蘭消費者12月的心情比過去十個月任何時候都更正面。
+B1 P1 S2: The main reason was that fuel prices fell.
+    zh: 主要原因是燃料價格下跌。
+B1 P2 S1: The Credit Union Consumer Sentiment Index rose to 63.6 in December.
+    zh: 信用合作社消費者信心指數在12月升至63.6。
+B1 P2 S2: This was the biggest monthly rise in six months, and it came after a six-month low in November.
+    zh: 這是六個月來最大的單月升幅，且是在11月創下六個月低點之後。
+B1 P2 S3: It is the highest level since February, just before the war in Iran began and energy prices jumped.
+    zh: 這是自2月以來的最高水準，當時伊朗戰爭剛開始，能源價格隨即大漲。
+B1 P3 S1: However, the score is still far below the long-term average of 82.9.
+    zh: 不過，這個分數仍遠低於長期平均值82.9。
+B1 P3 S2: Many people were unhappy with how 2026 went.
+    zh: 許多人對2026年的發展感到不滿。
+B1 P3 S3: 71% said they were disappointed with progress on the cost of living, and 69% felt the same about housing.
+    zh: 71%的人表示對生活成本方面的進展感到失望，69%對住房也有同感。
+B1 P3 S4: About two in three were unhappy with health care.
+    zh: 大約三分之二的人對醫療照護不滿。
+B1 P4 S1: David Malone, the head of the Irish League of Credit Unions, said lower fuel prices have reduced some pressure on households.
+    zh: 愛爾蘭信用合作社聯合會負責人大衛．馬龍表示，燃料價格下降減輕了家庭的部分壓力。
+B1 P4 S2: But he said the cost of living is still a serious worry, and many families do not feel the benefits of the strong economy.
+    zh: 但他說，生活成本仍是嚴重的擔憂，許多家庭並未感受到強勁經濟帶來的好處。
+B1 P5 S1: Economist Austin Hughes said the result shows Ireland can keep coping with economic shocks.
+    zh: 經濟學家奧斯丁．休斯表示，這個結果顯示愛爾蘭能夠持續應付經濟衝擊。
 
 ## level B2
-B2 P1 S1: Applications for home retrofitting and energy efficiency grants more than doubled in 2026, with over 156,000 received by mid-December compared with 65,000 for the whole of 2025.
-    zh: 2026年住宅節能改造與能源效率補助的申請量增加一倍多，到12月中旬已收到超過15萬6千件，而2025年全年為6萬5千件。
-B2 P2 S1: The grants, run by the Sustainable Energy Authority of Ireland (SEAI), cover insulation, solar panels, heat pumps and replacement windows and doors.
-    zh: 這些由愛爾蘭永續能源局（SEAI）執行的補助涵蓋隔熱、太陽能板、熱泵以及更換門窗。
-B2 P2 S2: SEAI chief executive William Walsh said checking eligibility and applying were both easy.
-    zh: SEAI執行長威廉·沃爾什說，查詢資格和申請都很容易。
-B2 P3 S1: The surge came as prices for home heating oil, gas and electricity were rising.
-    zh: 申請激增之際，家用暖氣燃油、瓦斯和電力的價格正在上漲。
-B2 P4 S1: Some 79,800 upgrades were completed by mid-December, 9% above target, including 39,703 solar panel installations and 5,653 heat pumps.
-    zh: 到12月中旬已完成79,800件升級，比目標高出9%，其中包括39,703件太陽能板安裝和5,653台熱泵。
-B2 P4 S2: The Warmer Homes Scheme, which covers the full cost for low-income households, upgraded 11,610 homes, while 42,279 homes reached a B energy rating, well above the target of 26,378.
-    zh: 為低收入家庭負擔全額費用的「溫暖家園計畫」升級了11,610戶，另有42,279戶達到B級能源評等，遠高於26,378戶的目標。
-B2 P4 S3: Climate Minister Darragh O'Brien said the National Retrofit Plan was working.
-    zh: 氣候部長達拉·奧布萊恩說，「國家節能改造計畫」很有成效。
-B2 P5 S1: It remains unclear whether approvals will also double, but the Department played down fears that demand could outstrip the budget, saying the 2027 allocation would be substantially topped up, including with European Regional Development Fund money.
-    zh: 核准件數是否也會倍增仍不明朗，但該部淡化了需求可能超出預算的擔憂，表示2027年的撥款將大幅追加，包括來自歐洲區域發展基金的資金。
+B2 P1 S1: Consumer confidence in Ireland climbed to a ten-month high in December, boosted by falling fuel prices, according to the latest Credit Union Consumer Sentiment Survey.
+    zh: 根據最新的信用合作社消費者信心調查，受燃料價格下跌提振，愛爾蘭消費者信心在12月攀升至十個月高點。
+B2 P2 S1: The index rose to 63.6, its strongest monthly gain in half a year, following a six-month low in November.
+    zh: 該指數升至63.6，是半年來最強的單月增幅，先前11月曾跌至六個月低點。
+B2 P2 S2: The reading is the highest since February, shortly before the war in Iran sent energy costs soaring.
+    zh: 這個讀數是自2月以來最高，2月時伊朗戰爭爆發前不久，能源成本隨後飆升。
+B2 P3 S1: Despite the improvement, sentiment remains well below the survey's long-term average of 82.9.
+    zh: 儘管有所改善，信心仍遠低於調查的長期平均值82.9。
+B2 P3 S2: Looking back on 2026, 71% of respondents said they were disappointed with progress on the cost of living, while 69% said the same about housing and around two-thirds were dissatisfied with health care.
+    zh: 回顧2026年，71%的受訪者表示對生活成本方面的進展感到失望，69%對住房也有同樣看法，約三分之二對醫療照護不滿。
+B2 P3 S3: Views on the economy were split, with 34% finding its performance encouraging and 36% disappointing.
+    zh: 對經濟的看法則有分歧，34%認為表現令人鼓舞，36%則感到失望。
+B2 P4 S1: David Malone, chief executive of the Irish League of Credit Unions, welcomed the increase, saying cheaper fuel had eased some of the pressure.
+    zh: 愛爾蘭信用合作社聯合會執行長大衛．馬龍對升幅表示歡迎，說燃料變便宜緩解了部分壓力。
+B2 P4 S2: However, he stressed that living costs remain a major concern and pointed to a gap between the economy's performance and many households' finances.
+    zh: 不過，他強調生活成本仍是一大隱憂，並指出經濟表現與許多家庭財務狀況之間存在落差。
+B2 P5 S1: Economist Austin Hughes said the figures suggest Ireland can continue to withstand economic and financial shocks.
+    zh: 經濟學家奧斯丁．休斯表示，這些數據顯示愛爾蘭能持續承受經濟和金融衝擊。
 
 ## level C1
-C1 P1 S1: Demand for home retrofitting and energy efficiency grants more than doubled in 2026, with in excess of 156,000 applications lodged by mid-December, compared with 65,000 throughout 2025.
-    zh: 2026年住宅節能改造與能源效率補助的需求增加一倍多，到12月中旬已提交超過15萬6千件申請，而2025年全年為6萬5千件。
-C1 P2 S1: The schemes, administered by the Sustainable Energy Authority of Ireland (SEAI), subsidise insulation, solar panels, heat pumps and replacement windows and doors, and SEAI chief executive William Walsh maintains that eligibility is easy to check.
-    zh: 這些由愛爾蘭永續能源局（SEAI）管理的方案補貼隔熱、太陽能板、熱泵以及更換門窗，SEAI執行長威廉·沃爾什也堅稱要查詢資格很容易。
-C1 P3 S1: The surge came against a backdrop of soaring prices for home heating oil, gas and electricity.
-    zh: 申請激增的背景是家用暖氣燃油、瓦斯和電力價格飆升。
-C1 P4 S1: Some 79,800 upgrades had been carried out by mid-December, exceeding the target by 9%, among them 39,703 solar panel installations and 5,653 heat pumps, a figure officials concede is still modest, while 42,279 homes attained a B energy rating, comfortably surpassing the target of 26,378.
-    zh: 到12月中旬已完成約79,800件升級，超出目標9%，其中包括39,703件太陽能板安裝和5,653台熱泵——官員承認後者的數字仍然不多；另有42,279戶達到B級能源評等，輕鬆超越26,378戶的目標。
-C1 P4 S2: The Warmer Homes Scheme, which bears the full cost for low-income households, completed 11,610 homes, and Climate Minister Darragh O'Brien hailed the National Retrofit Plan as a success.
-    zh: 為低收入家庭承擔全額費用的「溫暖家園計畫」完成了11,610戶，氣候部長達拉·奧布萊恩稱讚「國家節能改造計畫」是一大成功。
-C1 P5 S1: Whether approvals will keep pace remains to be seen, but the Department downplayed concerns that demand might outstrip funding, insisting that the 2027 allocation would be substantially supplemented.
-    zh: 核准件數能否跟上仍有待觀察，但該部淡化了需求可能超過經費的疑慮，堅稱2027年的撥款將獲得大幅增補。
+C1 P1 S1: Irish consumer sentiment rebounded to a ten-month high in December, buoyed by a fall in fuel prices, according to the latest Credit Union Consumer Sentiment Survey.
+    zh: 根據最新的信用合作社消費者信心調查，受燃料價格下跌支撐，愛爾蘭消費者信心在12月反彈至十個月高點。
+C1 P2 S1: The index advanced to 63.6, its sharpest monthly gain in six months, having slumped to a six-month low in November.
+    zh: 該指數上升至63.6，是六個月來最大的單月漲幅，此前11月曾跌至六個月低點。
+C1 P2 S2: The reading is the most robust since February, on the eve of the war in Iran that sent energy prices spiralling.
+    zh: 這個讀數是自2月以來最強勁的，2月正值伊朗戰爭前夕，那場戰爭使能源價格急遽攀升。
+C1 P3 S1: Even so, sentiment languishes well beneath the long-run average of 82.9.
+    zh: 即便如此，信心仍遠低於長期平均值82.9。
+C1 P3 S2: Reflecting on 2026, 71% of respondents expressed disappointment with progress on the cost of living, 69% voiced similar frustration over housing and roughly two-thirds were dissatisfied with health care.
+    zh: 回顧2026年，71%的受訪者對生活成本方面的進展表示失望，69%對住房表達類似不滿，約三分之二對醫療照護不滿意。
+C1 P3 S3: Opinion on the economy was evenly divided, with 34% deeming its performance encouraging and 36% disappointing.
+    zh: 對經濟的看法則呈現兩極，34%認為其表現令人鼓舞，36%則感到失望。
+C1 P4 S1: David Malone, chief executive of the Irish League of Credit Unions, welcomed the uplift, remarking that cheaper fuel had alleviated some of the strain, but cautioned that living costs remain a pressing concern and highlighted a disconnect between headline economic performance and household finances.
+    zh: 愛爾蘭信用合作社聯合會執行長大衛．馬龍對回升表示歡迎，指出燃料變便宜緩解了部分壓力，但他也提醒生活成本仍是迫切的隱憂，並強調整體經濟表現與家庭財務之間存在脫節。
+C1 P5 S1: Economist Austin Hughes said the data suggest the country retains the resilience to weather economic and financial shocks.
+    zh: 經濟學家奧斯丁．休斯表示，數據顯示這個國家仍具備度過經濟和金融衝擊的韌性。
 
 ## level IELTS
-IELTS P1 S1: The number of applications for home retrofitting and energy efficiency grants more than doubled in 2026, with over 156,000 submitted by mid-December, compared with 65,000 for the entirety of 2025.
-    zh: 2026年住宅節能改造與能源效率補助的申請數量增加一倍多，到12月中旬已提交超過15萬6千件，而2025年全年為6萬5千件。
-IELTS P2 S1: These schemes, which are administered by the Sustainable Energy Authority of Ireland (SEAI), provide financial support for insulation, solar panels, heat pumps and replacement windows and doors.
-    zh: 這些方案由愛爾蘭永續能源局（SEAI）管理，為隔熱、太陽能板、熱泵以及更換門窗提供財務支援。
-IELTS P2 S2: According to William Walsh, the chief executive of the SEAI, eligibility is easy to check and the application process is straightforward.
-    zh: 據SEAI執行長威廉·沃爾什表示，資格很容易查詢，申請流程也很簡單。
-IELTS P3 S1: This substantial increase occurred in the context of rising prices for home heating oil, gas and electricity.
-    zh: 這一大幅增長發生在家用暖氣燃油、瓦斯和電力價格上漲的背景下。
-IELTS P4 S1: By mid-December, approximately 79,800 upgrades had been completed, 9% above the target, including 39,703 solar panel installations and 5,653 heat pumps, while 42,279 homes achieved a B energy rating, considerably exceeding the target of 26,378.
-    zh: 到12月中旬，約完成79,800件升級，比目標高9%，其中包括39,703件太陽能板安裝和5,653台熱泵，另有42,279戶達到B級能源評等，大幅超越26,378戶的目標。
-IELTS P4 S2: Furthermore, the Warmer Homes Scheme, which covers the entire cost for low-income households, upgraded 11,610 homes, and Climate Minister Darragh O'Brien stated that the National Retrofit Plan was proving effective.
-    zh: 此外，負擔低收入家庭全部費用的「溫暖家園計畫」升級了11,610戶，氣候部長達拉·奧布萊恩表示「國家節能改造計畫」正展現成效。
-IELTS P5 S1: Nevertheless, it is uncertain whether the number of approvals will increase to a similar extent, although the Department has dismissed concerns that demand may exceed the available budget, stating that the 2027 allocation will be substantially supplemented.
-    zh: 然而，核准件數是否會有相同幅度的增加尚不確定，不過該部已駁斥需求可能超過可用預算的疑慮，表示2027年的撥款將大幅增補。
+IELTS P1 S1: Consumer sentiment in Ireland rose to its highest level in ten months in December, a development attributed primarily to declining fuel prices, according to the most recent Credit Union Consumer Sentiment Survey.
+    zh: 根據最新的信用合作社消費者信心調查，愛爾蘭消費者信心在12月升至十個月來最高水準，這主要歸因於燃料價格下降。
+IELTS P2 S1: The index increased to 63.6, representing the most substantial monthly gain in six months and following a six-month low recorded in November.
+    zh: 該指數升至63.6，是六個月來最大的單月增幅，此前11月曾錄得六個月低點。
+IELTS P2 S2: This figure is the highest since February, immediately prior to the outbreak of the war in Iran, which caused energy prices to rise sharply.
+    zh: 這個數字是自2月以來最高，即伊朗戰爭爆發前夕，那場戰爭導致能源價格急劇上漲。
+IELTS P3 S1: Nevertheless, sentiment remains considerably below the long-term average of 82.9.
+    zh: 然而，信心仍明顯低於長期平均值82.9。
+IELTS P3 S2: With regard to 2026 as a whole, 71% of respondents reported disappointment with progress on the cost of living, 69% expressed comparable dissatisfaction regarding housing, and approximately two-thirds were dissatisfied with health care.
+    zh: 就2026年整體而言，71%的受訪者表示對生活成本方面的進展感到失望，69%對住房表達了類似的不滿，約三分之二對醫療照護不滿意。
+IELTS P3 S3: Perceptions of the economy were divided, with 34% regarding its performance as encouraging and 36% as disappointing.
+    zh: 對經濟的看法分歧，34%認為其表現令人鼓舞，36%則認為令人失望。
+IELTS P4 S1: David Malone, chief executive of the Irish League of Credit Unions, welcomed the improvement, observing that lower fuel prices had alleviated a degree of financial pressure.
+    zh: 愛爾蘭信用合作社聯合會執行長大衛．馬龍對改善表示歡迎，指出燃料價格降低在一定程度上緩解了財務壓力。
+IELTS P4 S2: However, he emphasised that the cost of living remains a significant concern, highlighting a discrepancy between the performance of the economy and the financial circumstances of many households.
+    zh: 不過，他強調生活成本仍是重大隱憂，並指出經濟表現與許多家庭財務狀況之間存在落差。
+IELTS P5 S1: The economist Austin Hughes suggested that the findings indicate Ireland's continued capacity to withstand economic and financial shocks.
+    zh: 經濟學家奧斯丁．休斯認為，這些調查結果顯示愛爾蘭持續具備承受經濟和金融衝擊的能力。
 
-## reading questions (file reason/2026-12-30.json)
+## reading questions (file reason/2026-12-31.json)
 Q1 [main]: What is the main idea of the passage?
-   A. The SEAI has closed its grant schemes because demand exceeded the budget.
-   B. Heat pumps have become the most popular home upgrade in Ireland.
-   C. Applications for home energy upgrade grants more than doubled in 2026, and key upgrade targets were exceeded.  <- answer
-   D. Energy prices in Ireland fell during 2026 thanks to the National Retrofit Plan.
-   explanation: Applications "more than doubled in 2026, with over 156,000 submitted", and upgrades were "9% above the target", with B ratings "considerably exceeding the target."
-Q2 [infer]: What can be inferred about the reason for the rise in applications?
-   A. Higher household energy costs probably encouraged more people to upgrade their homes.  <- answer
-   B. The SEAI made the application process more complicated in 2026.
-   C. The grants were only available to low-income households.
-   D. Solar panels became free for all households in 2026.
-   explanation: The writer notes that "This substantial increase occurred in the context of rising prices for home heating oil, gas and electricity."
-Q3 [purpose]: Why does the writer mention the Department's response in the final paragraph?
-   A. To announce that the Warmer Homes Scheme will end in 2027.
-   B. To show that approvals have already doubled at the same rate as applications.
-   C. To criticise the SEAI's chief executive for poor planning.
-   D. To address doubts about whether funding will keep up with demand.  <- answer
-   explanation: After noting "it is uncertain whether the number of approvals will increase", the writer reports that the Department "dismissed concerns that demand may exceed the available budget."
+   A. Irish consumers are more confident than ever before because the cost of living has been solved.
+   B. Consumer sentiment rose to a ten-month high in December, mainly because of lower fuel prices, but it remains well below its long-term average.  <- answer
+   C. The war in Iran caused consumer sentiment to reach a record high in February.
+   D. Most respondents believe the economy performed very well in 2026.
+   explanation: The index rose to "its highest level in ten months", "attributed primarily to declining fuel prices"; "Nevertheless, sentiment remains considerably below the long-term average of 82.9."
+Q2 [infer]: What can be inferred about consumer sentiment in early 2026?
+   A. It was at its lowest level in February.
+   B. It was unaffected by changes in energy prices.
+   C. It was higher than the long-term average for most of the year.
+   D. It fell after the war in Iran pushed up energy prices.  <- answer
+   explanation: December's figure "is the highest since February, immediately prior to the outbreak of the war in Iran, which caused energy prices to rise sharply", suggesting sentiment dropped after that point.
+Q3 [purpose]: Why does the writer include David Malone's comments?
+   A. To give a balanced view: the improvement is welcome, but the cost of living is still a serious worry.  <- answer
+   B. To argue that fuel prices will rise again next month.
+   C. To show that credit unions disagree with the survey's findings.
+   D. To explain how the index is calculated.
+   explanation: Malone "welcomed the improvement" but "emphasised that the cost of living remains a significant concern".
 
 
-# 2026-12-30-4  (Ireland national)
-date: 2026-12-30 | rank: 4 | topic: 經濟 | main level: B2
-file: articles/2026-12-30-4.json
+# 2026-12-31-4  (Ireland national)
+date: 2026-12-31 | rank: 4 | topic: 社會 | main level: B2
+file: articles/2026-12-31-4.json
 
 ## title
-EU Ban on Products Linked to Deforestation Starts to Apply
+Dublin Learner Drivers Face Six-Month Waits as Raheny Test Centre Prepares to Reopen
 
 ## summaries
-- summaryEn: A new EU law bans selling some products from land where forests were cut down.
-- summaryZh: 歐盟零毀林法規12月30日起對大中型企業適用，禁售來自毀林土地的牛肉、咖啡等產品。
-- summaryJa: 森林破壊された土地由来の牛肉やコーヒーなどの販売を禁じるEUの規則が12月30日に適用開始となった。
-- summaryKo: 삼림이 파괴된 땅에서 나온 쇠고기·커피 등의 판매를 금지하는 EU 규정이 12월 30일부터 적용되기 시작했다.
-- summaryEs: Empieza a aplicarse la ley de la UE que prohíbe vender carne, café y otros productos procedentes de tierras deforestadas.
-- summaryHi: EU का वन-कटाई विरोधी कानून 30 दिसंबर से लागू हुआ; काटे गए जंगलों की ज़मीन से आए बीफ़, कॉफ़ी जैसे उत्पाद नहीं बिकेंगे।
+- summaryEn: Learner drivers in parts of Dublin wait about six months for a test, and the Raheny centre will reopen from 4 January.
+- summaryZh: 都柏林駕照考試要等約半年，拉尼考場1月4日起分階段重開。
+- summaryJa: ダブリンでは運転免許試験まで約半年待ち。ラヘニー試験場は1月4日から段階的に再開する。
+- summaryKo: 더블린에서는 운전면허 시험까지 약 6개월을 기다려야 하며, 라헤니 시험장은 1월 4일부터 단계적으로 다시 문을 연다.
+- summaryEs: En Dublín se espera unos seis meses para el examen de conducir; el centro de Raheny reabre por fases desde el 4 de enero.
+- summaryHi: डबलिन में ड्राइविंग टेस्ट के लिए लगभग छह महीने इंतज़ार; रहेनी टेस्ट सेंटर 4 जनवरी से चरणों में फिर खुलेगा।
 
 ## sources
-- RTÉ News: https://www.rte.ie/news/europe/2026/1230/1604292-eu-deforestation-world/
-- Irish Examiner: https://www.irishexaminer.com/farming/arid-41929653.html
+- The Irish Times: https://www.irishtimes.com/ireland/2026/12/30/raheny-driving-test-centre-to-reopen-as-other-dublin-learners-wait-six-months-for-tests/
 
 ## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
 
 ## level A2
-A2 P1 S1: An EU law started to apply on 30 December.
-    zh: 一項歐盟法律在12月30日開始適用。
-A2 P1 S2: It is about forests.
-    zh: 它和森林有關。
-A2 P2 S1: Shops in the EU cannot sell some products if they come from land where forests were cut down after 2020.
-    zh: 如果某些產品來自2020年後森林被砍伐的土地，歐盟的商店就不能賣。
-A2 P2 S2: The products include beef, coffee, cocoa, palm oil, rubber, soya and wood.
-    zh: 這些產品包括牛肉、咖啡、可可、棕櫚油、橡膠、大豆和木材。
-A2 P3 S1: Companies must show where the products came from.
-    zh: 公司必須說明產品來自哪裡。
-A2 P3 S2: They need GPS data or pictures from satellites.
-    zh: 他們需要GPS資料或衛星照片。
-A2 P3 S3: Big and medium companies must follow the law now.
-    zh: 大型和中型公司現在就必須遵守這項法律。
-A2 P3 S4: Small companies must follow it from June 2027.
-    zh: 小公司從2027年6月起必須遵守。
-A2 P4 S1: Environmental groups are happy.
-    zh: 環保團體很高興。
-A2 P4 S2: Some coffee farmers in Brazil and palm oil producers in Indonesia are worried.
-    zh: 巴西的一些咖啡農和印尼的棕櫚油生產者感到擔心。
-A2 P4 S3: In Ireland, the Department of Agriculture says farmers will not need to do extra paperwork.
-    zh: 在愛爾蘭，農業部說農民不需要多做文書工作。
+A2 P1 S1: In Ireland, many learner drivers must wait a long time for a driving test.
+    zh: 在愛爾蘭，許多學習駕駛者必須等很久才能考駕照。
+A2 P1 S2: In some parts of Dublin, the wait is about six months.
+    zh: 在都柏林某些地區，大約要等六個月。
+A2 P2 S1: The test centre in Raheny, Dublin, closed four months ago.
+    zh: 都柏林拉尼的考場四個月前關閉了。
+A2 P2 S2: Building work nearby caused bad traffic, so tests were difficult.
+    zh: 附近的施工造成嚴重塞車，所以很難進行考試。
+A2 P2 S3: The centre will start to open again from 4 January.
+    zh: 考場將從1月4日起開始重新開放。
+A2 P3 S1: In Tallaght and Dún Laoghaire, learners wait about 24 weeks.
+    zh: 在塔拉和敦萊里，學員大約要等24週。
+A2 P3 S2: The Government wants the average wait to be 10 weeks.
+    zh: 政府希望平均等待時間是10週。
+A2 P3 S3: Now it is more than 12 weeks.
+    zh: 現在超過12週。
+A2 P4 S1: In 2025, more than 9,000 learners did not come to their test.
+    zh: 2025年，有超過9,000名學員沒有來考試。
+A2 P4 S2: New rules from November should stop this and free up more tests.
+    zh: 從11月開始的新規定應該能防止這種情況，並空出更多考試名額。
 
 ## level B1
-B1 P1 S1: A European Union law to protect the world's forests started to apply on 30 December, after years of delays.
-    zh: 一項保護全球森林的歐盟法律在延宕多年後，於12月30日開始適用。
-B1 P2 S1: Under the law, known as the EUDR, cattle, cocoa, coffee, palm oil, rubber, soya and wood cannot be sold in the EU if they come from land where forests were cleared after 2020.
-    zh: 根據這項名為EUDR的法律，如果牛、可可、咖啡、棕櫚油、橡膠、大豆和木材來自2020年後森林被清除的土地，就不能在歐盟販售。
-B1 P2 S2: Companies must prove where their products came from, using GPS locations or satellite images.
-    zh: 公司必須使用GPS位置或衛星影像，證明產品的來源。
-B1 P3 S1: The rules apply now to large and medium-sized businesses.
-    zh: 這些規定現在適用於大型和中型企業。
-B1 P3 S2: Smaller businesses have until 30 June 2027.
-    zh: 較小的企業可以等到2027年6月30日。
-B1 P4 S1: Environmental groups welcomed the law, but the European Commission has made some parts of it weaker, and leather is no longer included.
-    zh: 環保團體歡迎這項法律，但歐盟執委會已經削弱了其中一些部分，皮革也不再包括在內。
-B1 P4 S2: Coffee growers in Brazil and palm oil producers in Indonesia are worried about the rules.
-    zh: 巴西的咖啡種植者和印尼的棕櫚油生產者對這些規定感到擔心。
-B1 P5 S1: In Ireland, the beef and forestry sectors are affected.
-    zh: 在愛爾蘭，牛肉業和林業受到影響。
-B1 P5 S2: The Department of Agriculture is in charge of the rules here, and it says it is building a system so farmers will not face extra paperwork.
-    zh: 農業部負責在愛爾蘭執行這些規定，並表示正在建立一套系統，讓農民不必多做文書工作。
-B1 P5 S3: Companies that break the rules could get fines of up to €10 million.
-    zh: 違反規定的公司可能被罰款最高1,000萬歐元。
+B1 P1 S1: Learner drivers in parts of Dublin are waiting around six months for a driving test, while the Road Safety Authority (RSA) prepares to reopen its test centre in Raheny.
+    zh: 都柏林部分地區的學習駕駛者要等大約六個月才能考駕照，而道路安全局（RSA）正準備重新開放拉尼的考場。
+B1 P2 S1: The Raheny centre closed four months ago because building work nearby caused traffic delays.
+    zh: 拉尼考場四個月前因附近施工造成交通延誤而關閉。
+B1 P2 S2: The RSA says it will slowly bring testing back there from 4 January 2027.
+    zh: RSA表示，將從2027年1月4日起逐步恢復那裡的考試。
+B1 P3 S1: In Tallaght and Dún Laoghaire, the total wait is about 24 weeks.
+    zh: 在塔拉和敦萊里，總等待時間大約是24週。
+B1 P3 S2: The RSA only counts the weeks before a learner is invited to book a test, and the test itself usually comes three to five weeks later.
+    zh: RSA只計算學員獲邀預約考試之前的週數，而考試本身通常還要再過三到五週。
+B1 P4 S1: In May 2025, the Government asked the RSA to bring the national average wait down to 10 weeks.
+    zh: 2025年5月，政府要求RSA把全國平均等待時間降到10週。
+B1 P4 S2: The RSA reached this target in September 2025, but the average has now risen to 12.44 weeks.
+    zh: RSA在2025年9月達成這個目標，但現在平均已升至12.44週。
+B1 P4 S3: The campaign group Parc says 44 of the 58 test centres are above the target, and the longest wait is 21 weeks in Mulhuddart.
+    zh: 倡議團體Parc表示，58個考場中有44個高於目標，最長的等待是馬爾哈達特的21週。
+B1 P5 S1: New rules started in November to stop learners missing their tests.
+    zh: 11月開始實施新規定，以防止學員缺考。
+B1 P5 S2: In 2025, more than 9,000 learners did not turn up, even though over 60,000 people were waiting.
+    zh: 2025年有超過9,000名學員沒有到場，儘管當時有超過60,000人在等候。
 
 ## level B2
-B2 P1 S1: The European Union's landmark law to protect forests around the world began to apply on 30 December after years of delays.
-    zh: 歐盟保護全球森林的里程碑式法律在延宕多年後，於12月30日開始適用。
-B2 P2 S1: The regulation, known as the EUDR, bans the sale in the EU of cattle, cocoa, coffee, palm oil, rubber, soya and timber from land deforested after 2020.
-    zh: 這項名為EUDR的法規禁止在歐盟販售來自2020年之後遭毀林土地的牛、可可、咖啡、棕櫚油、橡膠、大豆和木材。
-B2 P2 S2: Companies must provide GPS coordinates or satellite images to prove where their goods were produced.
-    zh: 公司必須提供GPS座標或衛星影像，證明商品的產地。
-B2 P3 S1: It applies first to large and medium-sized businesses, with smaller firms given until 30 June 2027 to comply.
-    zh: 法規首先適用於大型和中型企業，較小的公司則可等到2027年6月30日再遵守。
-B2 P4 S1: Green groups hailed the law as a breakthrough, although the European Commission has relaxed some of its rules, removing goods such as leather.
-    zh: 環保團體稱讚這項法律是一大突破，不過歐盟執委會已放寬部分規定，將皮革等商品排除在外。
-B2 P4 S2: Brazilian coffee growers and Indonesian palm oil producers have expressed concern.
-    zh: 巴西咖啡種植者和印尼棕櫚油生產者表達了憂慮。
-B2 P5 S1: In Ireland, the beef and forestry sectors must comply, and the Department of Agriculture will enforce the rules.
-    zh: 在愛爾蘭，牛肉業和林業必須遵守規定，農業部將負責執法。
-B2 P5 S2: It says it is developing a system to make the declarations on farmers' behalf, so they face no extra paperwork.
-    zh: 該部表示正在開發一套系統，代替農民提交申報，讓他們不必多做文書工作。
-B2 P5 S3: Under Irish plans, breaches could lead to fines of up to €10 million.
-    zh: 根據愛爾蘭的規劃，違規可能被處以最高1,000萬歐元的罰款。
+B2 P1 S1: Learner drivers in parts of Dublin face waits of around six months for a driving test, as the Road Safety Authority (RSA) prepares to reopen its Raheny test centre.
+    zh: 都柏林部分地區的學習駕駛者面臨約六個月的駕照考試等待，而道路安全局（RSA）正準備重新開放拉尼考場。
+B2 P2 S1: The centre has been closed for four months because of traffic delays linked to nearby construction work.
+    zh: 該考場因附近施工造成交通延誤，已關閉四個月。
+B2 P2 S2: The RSA said it would progressively restore testing capacity there from 4 January 2027 in a phased reopening.
+    zh: RSA表示，將自2027年1月4日起分階段重新開放，逐步恢復當地的考試量能。
+B2 P3 S1: In Tallaght and Dún Laoghaire, the overall wait is about 24 weeks.
+    zh: 在塔拉和敦萊里，整體等待時間約為24週。
+B2 P3 S2: The RSA's published figures only show how long it takes to be invited to book, and the test itself is often three to five weeks later.
+    zh: RSA公布的數字只顯示多久會獲邀預約，而考試本身往往還要再等三到五週。
+B2 P4 S1: In May 2025, Minister of State Seán Canney instructed the RSA to cut the national average wait to 10 weeks.
+    zh: 2025年5月，國務部長肖恩．坎尼指示RSA把全國平均等待時間縮短至10週。
+B2 P4 S2: The target was met that September, but the average has since crept back up to 12.44 weeks.
+    zh: 這個目標在當年9月達成，但平均時間後來又慢慢回升至12.44週。
+B2 P4 S3: According to the campaign group Parc, 44 of the 58 car test centres are above the target, with Mulhuddart recording the longest wait at 21 weeks.
+    zh: 根據倡議團體Parc，58個汽車考場中有44個高於目標，其中馬爾哈達特的等待時間最長，為21週。
+B2 P5 S1: New rules introduced in November are designed to end no-shows.
+    zh: 11月實施的新規定旨在杜絕缺考。
+B2 P5 S2: In 2025, more than 9,000 learners failed to turn up for tests despite a waiting list of over 60,000.
+    zh: 2025年，儘管候考名單超過60,000人，仍有超過9,000名學員沒有到場考試。
 
 ## level C1
-C1 P1 S1: The European Union's landmark legislation to safeguard the world's forests began to apply on 30 December, following years of postponements.
-    zh: 歐盟保護全球森林的里程碑式立法在多次延期後，於12月30日開始適用。
-C1 P2 S1: The regulation, dubbed the EUDR, prohibits the sale within the bloc of cattle, cocoa, coffee, palm oil, rubber, soya and timber sourced from land deforested after 2020.
-    zh: 這項被稱為EUDR的法規禁止在歐盟境內販售來自2020年之後遭毀林土地的牛、可可、咖啡、棕櫚油、橡膠、大豆和木材。
-C1 P2 S2: Firms must furnish GPS coordinates or satellite imagery to demonstrate the provenance of their goods.
-    zh: 企業必須提供GPS座標或衛星影像，以證明商品的產地來源。
-C1 P3 S1: Large and medium-sized enterprises are bound by it from now on, whereas smaller operators have been granted a reprieve until 30 June 2027.
-    zh: 大型和中型企業從現在起就受其約束，而較小的業者則獲得緩衝期，直到2027年6月30日。
-C1 P4 S1: Environmental campaigners have lauded the law as a breakthrough, even though the European Commission has watered down certain provisions, excluding goods such as leather.
-    zh: 環保人士讚揚這項法律是一大突破，儘管歐盟執委會已經弱化部分條款，將皮革等商品排除在外。
-C1 P4 S2: Coffee growers in Brazil and palm oil producers in Indonesia have voiced misgivings.
-    zh: 巴西的咖啡種植者和印尼的棕櫚油生產者都表達了疑慮。
-C1 P5 S1: In Ireland, the beef and forestry sectors fall within its scope, with the Department of Agriculture acting as the enforcing authority.
-    zh: 在愛爾蘭，牛肉業和林業屬於其適用範圍，由農業部擔任執法機關。
-C1 P5 S2: The department says it is devising a system to file declarations on farmers' behalf, sparing them additional paperwork.
-    zh: 該部表示正在設計一套系統，代農民提交申報，免去他們額外的文書工作。
+C1 P1 S1: Learner drivers in parts of Dublin are facing waits of roughly six months for a driving test, even as the Road Safety Authority (RSA) gears up to reopen its Raheny test centre.
+    zh: 都柏林部分地區的學習駕駛者面臨約六個月的駕照考試等待，即便道路安全局（RSA）正準備重新開放拉尼考場。
+C1 P2 S1: The centre was shut four months ago owing to traffic disruption stemming from construction work in the vicinity.
+    zh: 該考場四個月前因附近施工引發的交通混亂而關閉。
+C1 P2 S2: The RSA said it would progressively restore testing capacity there from 4 January 2027 in a phased reopening.
+    zh: RSA表示，將自2027年1月4日起以分階段重新開放的方式逐步恢復當地考試量能。
+C1 P3 S1: In Tallaght and Dún Laoghaire, the cumulative wait stands at about 24 weeks.
+    zh: 在塔拉和敦萊里，累計等待時間約為24週。
+C1 P3 S2: The RSA's published figures capture only the time until a learner is invited to book, with the test itself typically following three to five weeks later.
+    zh: RSA公布的數字只反映學員獲邀預約前的時間，考試本身通常還要再過三到五週。
+C1 P4 S1: In May 2025, Minister of State Seán Canney directed the RSA to bring the national average wait down to 10 weeks.
+    zh: 2025年5月，國務部長肖恩．坎尼指示RSA把全國平均等待時間降至10週。
+C1 P4 S2: Although that goal was attained in September 2025, the average has since crept back up to 12.44 weeks.
+    zh: 雖然這個目標在2025年9月已達成，但平均時間此後又悄悄回升至12.44週。
+C1 P4 S3: The campaign group Parc calculates that 44 of the 58 car test centres exceed the target, with Mulhuddart faring worst at 21 weeks.
+    zh: 倡議團體Parc估算，58個汽車考場中有44個超過目標，其中馬爾哈達特情況最糟，要等21週。
+C1 P5 S1: Rules introduced in November aim to stamp out no-shows, which numbered more than 9,000 in 2025 despite a backlog exceeding 60,000 learners.
+    zh: 11月實施的規定旨在根除缺考現象；2025年缺考人數超過9,000人，而積壓的候考學員超過60,000人。
 
 ## level IELTS
-IELTS P1 S1: The European Union's landmark legislation designed to protect the world's forests began to apply on 30 December, following a series of delays.
-    zh: 歐盟旨在保護全球森林的里程碑式立法在一連串延宕後，於12月30日開始適用。
-IELTS P2 S1: The regulation, known as the EUDR, prohibits the sale in the EU of cattle, cocoa, coffee, palm oil, rubber, soya and timber originating from land that has been deforested after 2020.
-    zh: 這項名為EUDR的法規禁止在歐盟販售來自2020年之後遭毀林土地的牛、可可、咖啡、棕櫚油、橡膠、大豆和木材。
-IELTS P2 S2: Consequently, companies are required to provide GPS coordinates or satellite images in order to demonstrate where their products were produced.
-    zh: 因此，企業必須提供GPS座標或衛星影像，以證明產品的產地。
-IELTS P3 S1: The rules apply initially to large and medium-sized businesses, whereas smaller enterprises have until 30 June 2027 to comply.
-    zh: 這些規定首先適用於大型和中型企業，而較小的企業可等到2027年6月30日再遵守。
-IELTS P4 S1: Although environmental organisations have welcomed the law as a significant breakthrough, the European Commission has relaxed several of its requirements, thereby excluding products such as leather.
-    zh: 雖然環保組織歡迎這項法律是一項重大突破，但歐盟執委會已放寬其中幾項要求，從而將皮革等產品排除在外。
-IELTS P4 S2: Furthermore, coffee producers in Brazil and palm oil producers in Indonesia have expressed considerable concern.
-    zh: 此外，巴西的咖啡生產者和印尼的棕櫚油生產者都表達了相當大的憂慮。
-IELTS P5 S1: In Ireland, the beef and forestry sectors are within the scope of the regulation, and the Department of Agriculture is responsible for its enforcement.
-    zh: 在愛爾蘭，牛肉業和林業屬於該法規的適用範圍，由農業部負責執法。
-IELTS P5 S2: The department has stated that it is developing a system to submit declarations on behalf of farmers, so that they will not face additional paperwork.
-    zh: 該部表示正在開發一套系統，代表農民提交申報，使他們不必承擔額外的文書工作。
+IELTS P1 S1: Learner drivers in certain parts of Dublin are currently experiencing waiting times of approximately six months for a driving test, while the Road Safety Authority (RSA) prepares to reopen its test centre in Raheny.
+    zh: 都柏林某些地區的學習駕駛者目前需等待約六個月才能參加駕照考試，而道路安全局（RSA）正準備重新開放拉尼的考場。
+IELTS P2 S1: The centre has been closed for four months as a consequence of traffic delays associated with nearby construction work.
+    zh: 由於附近施工造成交通延誤，該考場已關閉四個月。
+IELTS P2 S2: The RSA has stated that testing capacity will be restored progressively from 4 January 2027 through a phased reopening.
+    zh: RSA表示，將自2027年1月4日起透過分階段重新開放，逐步恢復考試量能。
+IELTS P3 S1: In Tallaght and Dún Laoghaire, the total waiting time is approximately 24 weeks.
+    zh: 在塔拉和敦萊里，總等待時間約為24週。
+IELTS P3 S2: Notably, the RSA's published figures reflect only the period before a learner is invited to book, and the test itself typically takes place three to five weeks thereafter.
+    zh: 值得注意的是，RSA公布的數字只反映學員獲邀預約前的期間，而考試本身通常在此後三到五週才進行。
+IELTS P4 S1: In May 2025, Minister of State Seán Canney instructed the RSA to reduce the national average waiting time to 10 weeks.
+    zh: 2025年5月，國務部長肖恩．坎尼指示RSA將全國平均等待時間縮短至10週。
+IELTS P4 S2: Although this target was achieved in September 2025, the average has subsequently increased to 12.44 weeks.
+    zh: 雖然這個目標在2025年9月已經達成，但平均時間隨後增加至12.44週。
+IELTS P4 S3: According to an analysis by the campaign group Parc, 44 of the 58 car test centres currently exceed the target, with Mulhuddart recording the longest wait, at 21 weeks.
+    zh: 根據倡議團體Parc的分析，58個汽車考場中目前有44個超過目標，其中馬爾哈達特的等待時間最長，為21週。
+IELTS P5 S1: New regulations introduced in November are intended to eliminate no-shows; in 2025, more than 9,000 learners failed to attend their tests despite a waiting list in excess of 60,000.
+    zh: 11月實施的新規定旨在消除缺考現象；2025年，儘管候考名單超過60,000人，仍有超過9,000名學員未出席考試。
 
-## reading questions (file reason/2026-12-30.json)
-Q1 [main]: What is the main point of the passage?
-   A. The EU has decided to delay its deforestation law until 2027 for all businesses.
-   B. An EU law banning products linked to recent deforestation has started to apply, with some exemptions and mixed reactions.  <- answer
-   C. Irish farmers must now submit GPS coordinates for every animal they sell.
-   D. Brazil and Indonesia have agreed to stop producing coffee and palm oil.
-   explanation: The EUDR "began to apply on 30 December"; it bans products "originating from land that has been deforested after 2020", while the Commission "relaxed several of its requirements" and producers "expressed considerable concern."
-Q2 [infer]: What can be inferred about Irish farmers under the new rules?
-   A. They will be banned from selling beef in the EU.
-   B. They must hire consultants to prepare satellite images.
-   C. Their administrative burden is likely to be limited because the Department plans to file declarations for them.  <- answer
-   D. They are not affected because Ireland is outside the regulation's scope.
-   explanation: The Department "is developing a system to submit declarations on behalf of farmers, so that they will not face additional paperwork."
-Q3 [tone]: Which best describes the writer's tone?
-   A. Strongly critical of environmental organisations.
-   B. Openly supportive of producers in Brazil and Indonesia.
-   C. Alarmed and pessimistic about the future of forests.
-   D. Balanced and factual, presenting both support and concerns.  <- answer
-   explanation: The writer reports that environmental groups "welcomed the law as a significant breakthrough" and also that producers "expressed considerable concern", without taking a side.
+## reading questions (file reason/2026-12-31.json)
+Q1 [main]: What is the main idea of the passage?
+   A. The RSA has met its 10-week target at every Dublin test centre.
+   B. Driving tests in Ireland are being replaced by a new booking system.
+   C. Driving test waits remain long, with some Dublin areas at about six months, as the Raheny centre prepares to reopen and national waits exceed the target.  <- answer
+   D. The Raheny test centre has been closed permanently because of construction work.
+   explanation: Learners "in certain parts of Dublin are currently experiencing waiting times of approximately six months" while the RSA "prepares to reopen its test centre in Raheny", and the national average "has subsequently increased to 12.44 weeks".
+Q2 [infer]: What can be inferred about the RSA's published waiting-time figures?
+   A. They overstate how long learners actually wait.
+   B. They understate the full wait, because the test itself comes three to five weeks after the learner is invited to book.  <- answer
+   C. They include the waiting time at Raheny while it was closed.
+   D. They are calculated by the campaign group Parc.
+   explanation: The passage notes that the figures "reflect only the period before a learner is invited to book, and the test itself typically takes place three to five weeks thereafter."
+Q3 [purpose]: Why does the writer mention that more than 9,000 learners missed their tests in 2025?
+   A. To show that the waiting list has fallen below 60,000.
+   B. To criticise the RSA for cancelling tests without notice.
+   C. To prove that the 10-week target was never achieved.
+   D. To explain why new regulations aimed at eliminating no-shows were introduced.  <- answer
+   explanation: It follows the statement that "New regulations introduced in November are intended to eliminate no-shows", showing the scale of the problem they address.
 
 
-# 2026-12-30-tw-1  (region TW)
-date: 2026-12-30 | rank: 1 | topic: 經濟 | main level: B2
-file: articles/2026-12-30-tw-1.json
+# 2026-12-31-wx  (Ireland national)
+date: 2026-12-31 | rank: 5 | topic: 環境 | main level: B2
+file: articles/2026-12-31-wx.json
 
 ## title
-Academia Sinica Raises Taiwan's 2026 Growth Forecast to 13.62%, Fastest in Nearly 50 Years
+Weather Bulletin: Storm Eric Brings Rain and a Risk of Ice for New Year's Day
 
 ## summaries
-- summaryEn: Academia Sinica now expects Taiwan's economy to grow 13.62% in 2026, driven by AI demand, and 7.16% in 2027.
-- summaryZh: 中研院上修今年經濟成長至13.62%，近半世紀最快
-- summaryJa: 中央研究院、2026年の台湾成長率予測を13.62%に上方修正　約半世紀ぶりの高さ
-- summaryKo: 중앙연구원, 대만 2026년 성장률 전망 13.62%로 상향… 약 50년 만에 최고
-- summaryEs: Academia Sinica eleva al 13,62% el crecimiento de Taiwán en 2026, el mayor en casi 50 años
-- summaryHi: एकेडेमिया सिनिका ने ताइवान का 2026 विकास अनुमान बढ़ाकर 13.62% किया, लगभग 50 साल में सबसे तेज़
+- summaryEn: ⚠️ Storm Eric brings rain to the south on New Year's Eve and a risk of sleet and ice early on New Year's Day.
+- summaryZh: ⚠️ 艾瑞克風暴除夕夜帶來南部降雨，元旦清晨恐有雨夾雪與結冰，請小心行車。
+- summaryJa: ⚠️ 嵐エリックが大みそかの夜に南部へ雨をもたらし、元日早朝はみぞれや路面凍結の恐れ。
+- summaryKo: ⚠️ 폭풍 에릭이 섣달그믐 밤 남부에 비를 뿌리고, 새해 첫날 새벽 진눈깨비와 결빙 위험이 있다.
+- summaryEs: ⚠️ La tormenta Eric trae lluvia al sur en Nochevieja y riesgo de aguanieve y hielo el 1 de enero por la mañana.
+- summaryHi: ⚠️ तूफ़ान एरिक नए साल की पूर्व संध्या पर दक्षिण में बारिश लाएगा; 1 जनवरी की सुबह ओले-बर्फ़ और बर्फ़ीली सड़कों का खतरा।
 
 ## sources
-- Taipei Times: https://www.taipeitimes.com/News/front/archives/2026/12/30/2003870314
+- The Irish Times: https://www.irishtimes.com/ireland/2026/12/30/snowfall-on-irish-peaks-ahead-of-risk-of-rain-and-snow-from-storm-eric-on-new-years-eve/
+- Cork Safety Alerts: https://news.corksafetyalerts.com/storm-eric-named-as-met-eireann-warns-of-possible-snow-and-ice-for-new-year/
+- Met Éireann: https://www.met.ie/warnings
 
 ## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
 
 ## level A2
-A2 P1 S1: Taiwan's economy is growing very fast this year.
-    zh: 台灣今年的經濟成長得非常快。
-A2 P1 S2: Academia Sinica, Taiwan's top research group, now says the economy will grow 13.62% in 2026.
-    zh: 台灣頂尖的研究機構中央研究院現在說，2026年經濟將成長13.62%。
-A2 P2 S1: In July, it said the number would be about 10%.
-    zh: 七月時，它說這個數字大約是10%。
-A2 P2 S2: But Taiwan sold more things to other countries than people expected.
-    zh: 但台灣賣到其他國家的東西比大家預期的還多。
-A2 P2 S3: Companies also spent more money on new factories and machines.
-    zh: 公司也花了更多錢在新工廠和機器上。
-A2 P3 S1: The main reason is AI.
-    zh: 主要原因是AI。
-A2 P3 S2: Big computer companies around the world need many chips and servers from Taiwan.
-    zh: 世界各地的大型電腦公司需要台灣的大量晶片和伺服器。
-A2 P3 S3: TSMC, Taiwan's biggest chip maker, may use 97% of what its factories can make in 2027.
-    zh: 台灣最大的晶片製造商台積電，2027年的產能利用率可能達到97%。
-A2 P4 S1: For 2027, the group thinks the economy will grow 7.16%.
-    zh: 對於2027年，這個機構認為經濟將成長7.16%。
-A2 P4 S2: People may spend more, because wages are going up.
-    zh: 因為薪資上漲，人們可能會花更多錢。
-A2 P4 S3: But there are some risks.
-    zh: 但也有一些風險。
-A2 P4 S4: Nobody knows how long the AI boom will last, and the US has new rules on chip exports.
-    zh: 沒有人知道AI熱潮會持續多久，而且美國對晶片出口有新規定。
+A2 P1 S1: A storm called Storm Eric will come near Ireland on New Year's Eve, Thursday 31 December.
+    zh: 一個名叫艾瑞克的風暴將在除夕，也就是12月31日星期四接近愛爾蘭。
+A2 P1 S2: The French weather service gave it its name.
+    zh: 法國氣象局為它命名。
+A2 P2 S1: Met Éireann says the strongest winds will probably stay south of Ireland.
+    zh: 愛爾蘭氣象局表示，最強的風可能會留在愛爾蘭南方。
+A2 P2 S2: But there will be rain on New Year's Eve night, mostly in the south and southwest, for example in Cork and Kerry.
+    zh: 但除夕夜會下雨，主要在南部和西南部，例如科克和凱里。
+A2 P3 S1: It will be very cold.
+    zh: 天氣會非常冷。
+A2 P3 S2: At night, it will be close to zero degrees.
+    zh: 夜裡氣溫會接近零度。
+A2 P3 S3: There may be sleet, wet snow and ice early on New Year's Day.
+    zh: 元旦一早可能會有雨夾雪、濕雪和結冰。
+A2 P3 S4: Roads can be dangerous.
+    zh: 道路可能很危險。
+A2 P4 S1: There was no weather warning for land on Wednesday evening, but there were warnings for the sea.
+    zh: 週三晚上陸地上沒有天氣警報，但海上有警報。
+A2 P4 S2: Check met.ie for new warnings and take care if you travel.
+    zh: 請查看met.ie的最新警報，出門時要小心。
 
 ## level B1
-B1 P1 S1: Academia Sinica, Taiwan's leading research institution, has raised its forecast for the country's economic growth this year to 13.62%.
-    zh: 台灣頂尖研究機構中央研究院，已將今年台灣經濟成長預測上調至13.62%。
-B1 P1 S2: That is 3.46 percentage points higher than the number it gave in July.
-    zh: 這比它七月公布的數字高出3.46個百分點。
-B1 P2 S1: The institute said exports and private investment were much stronger than expected.
-    zh: 該研究所表示，出口和民間投資都比預期強勁得多。
-B1 P2 S2: Around the world, cloud service companies are buying huge amounts of AI equipment, and much of it is made in Taiwan.
-    zh: 世界各地的雲端服務公司正大量購買AI設備，其中很多是在台灣製造的。
-B1 P3 S1: Growth will slow but stay high next year.
-    zh: 明年成長將放緩，但仍維持高檔。
-B1 P3 S2: The institute expects the economy to grow 7.16% in 2027.
-    zh: 該研究所預期2027年經濟成長7.16%。
-B1 P3 S3: Exports may rise more than 13%, and spending by families may rise about 3%, helped by a higher minimum wage and better pay for public workers.
-    zh: 出口可能增加超過13%，家庭支出可能增加約3%，這得益於基本工資調高和公務人員加薪。
-B1 P4 S1: TSMC's factories are expected to run at 97% of their capacity in 2027.
-    zh: 預計2027年台積電工廠的產能利用率將達97%。
-B1 P4 S2: However, the researchers warned that growth is less certain in the second half of the year.
-    zh: 不過，研究人員警告，下半年的成長較不確定。
-B1 P4 S3: Investors are worried about whether AI spending will pay off, and the US may tighten its chip export rules.
-    zh: 投資人擔心AI支出能否帶來回報，而且美國可能收緊晶片出口規定。
-B1 P5 S1: The government's statistics agency made a similar forecast last month.
-    zh: 政府的統計機關上個月也做出類似預測。
-B1 P5 S2: It said 2026 growth would be 13.28%, the fastest in 48 years.
-    zh: 它說2026年成長率將是13.28%，為48年來最快。
+B1 P1 S1: Storm Eric, a storm named by the French weather service Météo-France, is expected to affect Ireland from New Year's Eve, Thursday 31 December.
+    zh: 艾瑞克風暴由法國氣象局Météo-France命名，預計從12月31日星期四除夕起影響愛爾蘭。
+B1 P1 S2: Met Éireann says it will pass close to or over the southwest and south of the country.
+    zh: 愛爾蘭氣象局表示，它將經過愛爾蘭西南部和南部附近或上空。
+B1 P2 S1: The storm will form south of Greenland early on Thursday and then grow stronger quickly as it moves towards northern France.
+    zh: 這個風暴將在週四清晨於格陵蘭南方形成，然後在移向法國北部時迅速增強。
+B1 P2 S2: The strongest winds are likely to stay south of Ireland, but rain is expected on New Year's Eve night, mainly in the southwest and south, including counties such as Cork and Kerry.
+    zh: 最強的風可能留在愛爾蘭南方，但預計除夕夜會下雨，主要在西南部和南部，包括科克和凱里等郡。
+B1 P3 S1: Temperatures will fall close to freezing overnight.
+    zh: 夜間氣溫將降到接近冰點。
+B1 P3 S2: This means there is a risk of sleet, wet snow and ice late on New Year's Eve and early on New Year's Day, Friday 1 January, so travelling could be dangerous.
+    zh: 這表示除夕深夜和1月1日星期五元旦一早，可能出現雨夾雪、濕雪和結冰，出行可能很危險。
+B1 P3 S3: In the north and west, there may be a mix of rain, sleet and snow, especially on high ground, but Met Éireann does not expect much snow to settle.
+    zh: 在北部和西部，特別是高地，可能出現雨、雨夾雪和雪混合的情況，但愛爾蘭氣象局預計積雪不多。
+B1 P4 S1: On Wednesday evening, there was no weather warning for land, but yellow gale and small craft warnings were in place for the seas around Ireland.
+    zh: 週三晚上，陸地上沒有天氣警報，但愛爾蘭周圍海域有黃色強風警報和小型船隻警報。
+B1 P4 S2: The first weekend of 2027 will stay cold, with frost and icy patches at night.
+    zh: 2027年的第一個週末仍會很冷，夜間會結霜，路面會有結冰路段。
+B1 P5 S1: Met Éireann is asking people to check met.ie for updates and warnings.
+    zh: 愛爾蘭氣象局請民眾查看met.ie的最新消息和警報。
+B1 P5 S2: Drivers should take extra care early on New Year's Day.
+    zh: 駕駛人在元旦一早應格外小心。
 
 ## level B2
-B2 P1 S1: Taiwan's economy is on track for its strongest year in almost half a century, according to a new forecast from Academia Sinica.
-    zh: 根據中央研究院的最新預測，台灣經濟可望迎來近半世紀以來最強勁的一年。
-B2 P1 S2: The institute's economists now expect gross domestic product to grow 13.62% in 2026, an upward revision of 3.46 percentage points from their July estimate.
-    zh: 該院經濟學家現在預期2026年國內生產毛額成長13.62%，比七月的估計上修3.46個百分點。
-B2 P2 S1: Researchers said exports and private investment had both beaten expectations.
-    zh: 研究人員說，出口和民間投資都優於預期。
-B2 P2 S2: Lin Chang-ching, a research fellow at the institute, told a news conference in Taipei that demand from global cloud service providers remains robust, as they race to build data centres for artificial intelligence.
-    zh: 中研院研究員林常青在台北的記者會上表示，全球雲端服務供應商的需求依然強勁，因為它們正競相興建人工智慧資料中心。
-B2 P3 S1: The boom is expected to continue into 2027, although at a slower pace.
-    zh: 這波榮景預計將延續到2027年，不過步調會放慢。
-B2 P3 S2: The institute forecasts growth of 7.16% next year, with real exports rising 13.25% and private investment 6.75%.
-    zh: 該研究所預測明年成長7.16%，實質出口成長13.25%，民間投資成長6.75%。
-B2 P3 S3: Household consumption should grow about 3%, supported by minimum wage increases, higher public-sector salaries and stronger company profits.
-    zh: 在基本工資調漲、公部門加薪以及企業獲利走強的支撐下，家庭消費應會成長約3%。
-B2 P4 S1: Chipmakers will remain at the heart of the expansion.
-    zh: 晶片製造商仍將是這波擴張的核心。
-B2 P4 S2: TSMC's capacity utilisation is projected to reach 97% in 2027, while other makers of advanced chips are expected to run at around 90%.
-    zh: 預計台積電2027年產能利用率將達97%，其他先進晶片製造商則約在90%左右。
-B2 P5 S1: Still, the institute warned that the outlook becomes less certain in the second half of 2027.
-    zh: 不過，該研究所警告，2027年下半年的前景較不確定。
-B2 P5 S2: It pointed to doubts about the returns on AI investment, how that investment is financed, and tighter US export controls on semiconductors.
-    zh: 它指出了對AI投資報酬、這些投資如何籌資，以及美國收緊半導體出口管制的疑慮。
-B2 P5 S3: Last month, the government's statistics agency predicted 13.28% growth for 2026, the fastest in 48 years.
-    zh: 上個月，政府統計機關預測2026年成長13.28%，為48年來最快。
+B2 P1 S1: Storm Eric, named by the French meteorological service Météo-France, is forecast to begin affecting Ireland on New Year's Eve, Thursday 31 December, passing close to or over southwestern and southern parts of the country.
+    zh: 由法國氣象局Météo-France命名的艾瑞克風暴，預計自12月31日星期四除夕開始影響愛爾蘭，並經過該國西南部和南部附近或上空。
+B2 P2 S1: Met Éireann said the low-pressure system will form south of Greenland early on Thursday before deepening rapidly as it tracks towards northern France.
+    zh: 愛爾蘭氣象局表示，這個低氣壓系統將在週四清晨於格陵蘭南方形成，之後在朝法國北部移動時迅速增強。
+B2 P2 S2: The most damaging winds are expected to remain south of Ireland, but rain is forecast on New Year's Eve night, mainly in the southwest and south, in counties such as Cork and Kerry.
+    zh: 最具破壞性的風預計留在愛爾蘭南方，但除夕夜預報會下雨，主要在西南部和南部的科克和凱里等郡。
+B2 P3 S1: With temperatures dropping close to freezing overnight, there is a risk of sleet, wet snow and ice, which could make travelling hazardous early on New Year's Day.
+    zh: 由於夜間氣溫降到接近冰點，可能出現雨夾雪、濕雪和結冰，使元旦一早的出行變得危險。
+B2 P3 S2: Mixed precipitation is also possible in the north and west, especially over higher ground, although significant snow accumulations are not expected.
+    zh: 北部和西部也可能出現混合降水，尤其是在較高地區，但預計不會有明顯積雪。
+B2 P4 S1: As of Wednesday evening, no land-based weather warning had been issued, although yellow gale and small craft warnings were in force for Irish coastal waters.
+    zh: 截至週三晚上，陸地上尚未發布天氣警報，但愛爾蘭沿海水域有黃色強風警報和小型船隻警報生效。
+B2 P4 S2: The first weekend of 2027 is set to remain cold, with widespread frost and icy stretches at night.
+    zh: 2027年第一個週末預計仍然寒冷，夜間普遍結霜，並有結冰路段。
+B2 P5 S1: Met Éireann has advised the public to monitor met.ie for updated forecasts and any warnings, and motorists should take extra care on the roads early on New Year's Day.
+    zh: 愛爾蘭氣象局建議民眾留意met.ie的最新預報和任何警報，駕駛人在元旦一早上路時應格外小心。
 
 ## level C1
-C1 P1 S1: Taiwan looks set to record its fastest economic expansion in nearly five decades, after Academia Sinica sharply raised its growth forecast for 2026 to 13.62%.
-    zh: 中研院大幅上調2026年成長預測至13.62%，台灣看來將創下近五十年來最快的經濟擴張。
-C1 P1 S2: The revision, 3.46 percentage points above the institute's July projection, reflects exports and private investment that have consistently outpaced expectations.
-    zh: 這次上修比該院七月的預估高出3.46個百分點，反映出口與民間投資持續超乎預期。
-C1 P2 S1: The driving force is the global scramble for artificial intelligence infrastructure.
-    zh: 推動力量來自全球對人工智慧基礎設施的搶購熱潮。
-C1 P2 S2: Speaking in Taipei, research fellow Lin Chang-ching said appetite among the world's cloud service providers remained robust, sustaining orders for the servers and advanced chips in which Taiwanese manufacturers dominate.
-    zh: 研究員林常青在台北表示，全球雲端服務供應商的需求依然強勁，持續支撐台灣廠商居主導地位的伺服器與先進晶片訂單。
-C1 P3 S1: Momentum is expected to carry into 2027, albeit at a more measured pace of 7.16%.
-    zh: 這股動能預計將延續到2027年，只是成長步調會放緩至較溫和的7.16%。
-C1 P3 S2: The institute projects real exports to climb 13.25% and private investment 6.75%, while private consumption should edge up 3.06%, buoyed by successive minimum wage rises, higher civil service pay and healthier corporate earnings.
-    zh: 該院預測實質出口將攀升13.25%，民間投資成長6.75%，民間消費則在基本工資連續調漲、公務員加薪及企業獲利改善的帶動下，微幅成長3.06%。
-C1 P3 S3: TSMC's capacity utilisation is forecast to hit 97%, with other advanced-process foundries operating at roughly 90%.
-    zh: 台積電產能利用率預估將達97%，其他先進製程晶圓廠的稼動率約為90%。
-C1 P4 S1: The economists cautioned, however, that visibility deteriorates in the latter half of the year.
-    zh: 然而經濟學家提醒，下半年的能見度會變差。
-C1 P4 S2: Questions over whether AI spending will generate adequate returns, how it is being financed, and the tightening of US semiconductor export controls all cloud the picture.
-    zh: AI支出能否帶來足夠報酬、資金如何籌措，以及美國收緊半導體出口管制，都讓前景蒙上陰影。
-C1 P4 S3: The first-quarter outlooks of the major cloud providers, they said, would be a crucial signal of whether the boom can extend into 2028.
-    zh: 他們表示，各大雲端業者的第一季展望，將是判斷這波熱潮能否延續到2028年的關鍵訊號。
-C1 P5 S1: The estimate is slightly more bullish than that of the government's statistics agency, which last month forecast 13.28% growth for 2026 and 6.51% for 2027.
-    zh: 這項預估比政府統計機關略為樂觀；主計總處上個月預測2026年成長13.28%、2027年成長6.51%。
+C1 P1 S1: Storm Eric, christened by the French forecaster Météo-France, is set to begin affecting Ireland on New Year's Eve, Thursday 31 December, skirting close to or over the southwest and south of the country.
+    zh: 由法國氣象機構Météo-France命名的艾瑞克風暴，將於12月31日星期四除夕開始影響愛爾蘭，沿著該國西南部和南部邊緣或從其上空掠過。
+C1 P2 S1: According to Met Éireann, the system will develop south of Greenland early on Thursday before deepening rapidly as it barrels towards northern France.
+    zh: 根據愛爾蘭氣象局，這個系統將在週四清晨於格陵蘭南方生成，然後在朝法國北部疾馳時迅速增強。
+C1 P2 S2: Its fiercest winds are likely to stay offshore to the south, but rain is anticipated on New Year's Eve night, chiefly across the southwest and south, in counties such as Cork and Kerry.
+    zh: 最猛烈的風可能停留在南方外海，但預計除夕夜會下雨，主要集中在西南部和南部的科克和凱里等郡。
+C1 P3 S1: As temperatures plummet close to freezing overnight, there is a threat of sleet, wet snow and ice, which could render travel treacherous in the early hours of New Year's Day.
+    zh: 隨著夜間氣溫驟降至接近冰點，可能出現雨夾雪、濕雪和結冰，使元旦凌晨的出行變得險象環生。
+C1 P3 S2: Wintry mixed precipitation may also affect the north and west, particularly on high ground, though any snow accumulations should be modest.
+    zh: 冬季型的混合降水也可能影響北部和西部，尤其是高地，不過積雪量應該不大。
+C1 P4 S1: As of Wednesday evening, no land-based warning had been issued, although yellow gale and small craft alerts were in force for coastal waters.
+    zh: 截至週三晚上，陸地上尚未發布警報，但沿海水域有黃色強風和小型船隻警報生效。
+C1 P4 S2: The first weekend of 2027 looks set to remain bitterly cold, with widespread frost and icy patches after dark.
+    zh: 2027年的第一個週末看來仍將嚴寒刺骨，入夜後普遍結霜並有結冰路段。
+C1 P5 S1: Met Éireann has urged the public to keep a close eye on met.ie for updated forecasts and any warnings, and motorists would be well advised to exercise caution early on New Year's Day.
+    zh: 愛爾蘭氣象局呼籲民眾密切留意met.ie的最新預報和任何警報，駕駛人在元旦一早最好提高警覺。
 
 ## level IELTS
-IELTS P1 S1: An influential research institution has offered one of the most optimistic assessments yet of Taiwan's economic performance.
-    zh: 一家具影響力的研究機構，對台灣經濟表現提出了迄今最樂觀的評估之一。
-IELTS P1 S2: Academia Sinica now predicts that gross domestic product will expand by 13.62% in 2026, a substantial upgrade on its July estimate and a rate unmatched in almost fifty years.
-    zh: 中央研究院現在預測，2026年國內生產毛額將擴張13.62%，比七月的估計大幅上調，也是近五十年來未見的成長率。
-IELTS P2 S1: The principal explanation lies in the surge in global investment in artificial intelligence.
-    zh: 主要原因在於全球對人工智慧的投資激增。
-IELTS P2 S2: According to research fellow Lin Chang-ching, demand from international cloud service providers shows little sign of weakening.
-    zh: 根據研究員林常青的說法，國際雲端服務供應商的需求幾乎沒有減弱的跡象。
-IELTS P2 S3: Consequently, Taiwanese exporters of servers and cutting-edge semiconductors have enjoyed exceptional order volumes.
-    zh: 因此，台灣的伺服器與尖端半導體出口商享有異常龐大的訂單量。
-IELTS P3 S1: Looking ahead, the institute anticipates that growth will moderate to 7.16% in 2027.
-    zh: 展望未來，該研究所預期2027年成長將放緩至7.16%。
-IELTS P3 S2: Real exports are projected to rise by 13.25%, while private consumption is expected to increase by approximately 3%, reinforced by higher minimum wages and improved public-sector salaries.
-    zh: 實質出口預計成長13.25%，民間消費則在基本工資調高與公部門薪資改善的強化下，預計增加約3%。
-IELTS P3 S3: Moreover, TSMC is forecast to operate at 97% of its capacity.
-    zh: 此外，預估台積電將以97%的產能運轉。
-IELTS P4 S1: Nevertheless, the researchers emphasised that considerable uncertainty surrounds the second half of 2027.
-    zh: 然而，研究人員強調，2027年下半年存在相當大的不確定性。
-IELTS P4 S2: Investors remain unsure whether AI expenditure will deliver sufficient returns, and stricter US controls on chip exports could disrupt trade.
-    zh: 投資人仍不確定AI支出能否帶來足夠的報酬，而美國更嚴格的晶片出口管制也可能擾亂貿易。
-IELTS P4 S3: In the institute's view, early-2027 forecasts from major cloud companies will indicate whether the boom can be sustained.
-    zh: 該院認為，各大雲端公司在2027年初提出的預測，將顯示這波熱潮能否持續。
-IELTS P5 S1: Overall, the forecast is slightly higher than that of the government's statistics agency, which predicted 13.28% growth for 2026 last month.
-    zh: 整體而言，這項預測略高於政府統計機關上個月預測的2026年成長13.28%。
-IELTS P5 S2: Both estimates underline how closely Taiwan's fortunes are now tied to the AI cycle.
-    zh: 兩項估計都凸顯台灣的命運如今與AI週期緊密相連。
-
-## reading questions (file reason/2026-12-30.json)
-Q1 [main]: What is the main development reported in the article?
-   A. Academia Sinica raised its 2026 forecast for Taiwan after exports and private investment exceeded expectations.  <- answer
-   B. Taiwan's government lowered its 2026 forecast because demand for AI hardware had collapsed.
-   C. Taiwan's economy is forecast to expand faster in 2027 than in 2026.
-   D. Academia Sinica expects household spending to replace exports as Taiwan's main source of growth.
-   explanation: The institute lifted its 2026 GDP growth forecast to 13.62% after stronger-than-expected exports and investment. The article reports robust demand for AI infrastructure, a slower 2027 growth forecast of 7.16% and more modest growth in household consumption.
-Q2 [infer]: What does the article suggest about the outlook for Taiwan in late 2027?
-   A. Growth will stop as soon as the first-quarter forecasts are released.
-   B. The outlook is certain because the major chipmakers are expected to operate at high capacity.
-   C. Demand could remain strong, but the outlook depends partly on how AI investment performs and is financed.  <- answer
-   D. Household consumption will be the only factor that determines whether the boom continues.
-   explanation: The researchers forecast continued growth but identify uncertainty in the second half of 2027, including questions about returns on AI spending and how it is financed. High chipmaking utilisation does not remove those risks. The cloud providers' forecasts are seen as a signal, not as the point at which growth stops.
-Q3 [purpose]: Why does the article give the government's statistics agency's 2026 forecast?
-   A. To show that the agency produced Academia Sinica's July forecast.
-   B. To give readers a benchmark for assessing how optimistic Academia Sinica's estimate is.  <- answer
-   C. To explain how the government calculates minimum wage increases.
-   D. To suggest that the final 2026 growth figure has already been published.
-   explanation: The article compares Academia Sinica's 13.62% estimate with the agency's 13.28% forecast. The second figure provides context for the first. Neither figure is a final outturn, and the comparison does not address wage-setting or attribute the July estimate to the agency.
-
-
-# 2026-12-30-tw-2  (region TW)
-date: 2026-12-30 | rank: 2 | topic: 政治 | main level: B2
-file: articles/2026-12-30-tw-2.json
-
-## title
-Two Taiwanese F-16V Fighter Jets Collide at US Training Base; Pilots Unhurt
-
-## summaries
-- summaryEn: Two Taiwanese F-16V jets collided while taxiing at a US base in Arizona during training; both were damaged, but no one was hurt.
-- summaryZh: 兩架國軍F-16V在美國基地滑行時相撞，飛行員無傷
-- summaryJa: 台湾のF-16V戦闘機2機、米訓練基地で地上走行中に接触　パイロットは無事
-- summaryKo: 대만 F-16V 전투기 2대, 미국 훈련 기지서 지상 충돌… 조종사 무사
-- summaryEs: Dos cazas F-16V de Taiwán chocan en una base de entrenamiento en EE. UU.; los pilotos, ilesos
-- summaryHi: अमेरिकी प्रशिक्षण अड्डे पर ताइवान के दो F-16V लड़ाकू विमान टकराए; पायलट सुरक्षित
-
-## sources
-- Focus Taiwan: https://focustaiwan.tw/politics/202612300003
-- Taipei Times: https://www.taipeitimes.com/News/taiwan/archives/2026/12/30/2003870344
-
-## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
-
-## level A2
-A2 P1 S1: Two fighter jets from Taiwan hit each other at an air base in the United States on Tuesday.
-    zh: 兩架台灣的戰鬥機星期二在美國一座空軍基地互相撞上。
-A2 P1 S2: Nobody was hurt.
-    zh: 沒有人受傷。
-A2 P2 S1: The jets were at Morris Air National Guard Base in Tucson, Arizona.
-    zh: 這兩架飛機在亞利桑那州土桑的莫里斯空軍國民兵基地。
-A2 P2 S2: Taiwanese pilots go there to train.
-    zh: 台灣飛行員會去那裡受訓。
-A2 P2 S3: At 12:55pm, the two planes were moving slowly on the ground.
-    zh: 下午12點55分，兩架飛機正在地面上慢慢移動。
-A2 P3 S1: A worker in the control tower told the first plane to stop, so another plane could go past.
-    zh: 塔台的一名工作人員叫第一架飛機停下來，好讓另一架飛機通過。
-A2 P3 S2: Then the second jet hit the back of the first jet.
-    zh: 接著第二架噴射機撞上了第一架的尾部。
-A2 P3 S3: Both jets were damaged.
-    zh: 兩架飛機都受損了。
-A2 P4 S1: The planes are F-16Vs.
-    zh: 這些飛機是F-16V。
-A2 P4 S2: They are old F-16s that Taiwan made better.
-    zh: 它們是台灣升級改良過的舊型F-16。
-A2 P4 S3: The US air safety office, the FAA, is now looking for the cause.
-    zh: 美國的航空安全機關FAA現在正在調查原因。
-
-## level B1
-B1 P1 S1: Two Taiwanese F-16V fighter jets collided at an air base in the United States on Tuesday during a training exercise.
-    zh: 兩架台灣F-16V戰鬥機星期二在美國一座空軍基地進行訓練時相撞。
-B1 P1 S2: Taiwan's air force said both planes were damaged, but no one was injured.
-    zh: 台灣空軍表示兩架飛機都受損，但沒有人受傷。
-B1 P2 S1: The accident happened at 12:55pm local time at Morris Air National Guard Base in Tucson, Arizona.
-    zh: 事故發生在當地時間下午12點55分，地點是亞利桑那州土桑的莫里斯空軍國民兵基地。
-B1 P2 S2: The base shares its runways with Tucson International Airport.
-    zh: 這座基地和土桑國際機場共用跑道。
-B1 P2 S3: One jet had one seat, and the other had two seats.
-    zh: 一架是單座機，另一架是雙座機。
-B1 P2 S4: Both were moving along the ground at the time.
-    zh: 當時兩架飛機都在地面上移動。
-B1 P3 S1: According to the US Federal Aviation Administration (FAA), an air traffic controller told the first jet to stop so that another aircraft could pass.
-    zh: 根據美國聯邦航空總署（FAA）的說法，一名航管人員要求第一架飛機停下，讓另一架飛機通過。
-B1 P3 S2: The jet behind it then hit its tail.
-    zh: 後面那架飛機接著撞上了它的尾部。
-B1 P3 S3: The FAA said it would investigate the cause.
-    zh: FAA表示將調查原因。
-B1 P4 S1: Tucson is home to the Arizona Air National Guard's 162nd Wing, which trains pilots from the US and other countries, including Taiwan.
-    zh: 土桑是亞利桑那空軍國民兵第162聯隊的駐地，該聯隊訓練來自美國及包括台灣在內其他國家的飛行員。
-B1 P4 S2: The damaged planes are older F-16s that were upgraded to the F-16V standard.
-    zh: 受損的飛機是升級到F-16V標準的舊型F-16。
-B1 P4 S3: They are not the new F-16V Block 70 jets that Taiwan is now receiving.
-    zh: 它們不是台灣目前正在接收的新型F-16V Block 70戰機。
-
-## level B2
-B2 P1 S1: Two Taiwanese air force F-16V fighter jets collided on the ground at a US air base on Tuesday during routine training, Taiwan's military said on Wednesday.
-    zh: 台灣軍方星期三表示，兩架台灣空軍F-16V戰鬥機星期二在美國一座空軍基地進行例行訓練時，在地面上相撞。
-B2 P1 S2: Both aircraft were damaged, but neither pilot was hurt.
-    zh: 兩架飛機都受損，但兩名飛行員都沒有受傷。
-B2 P2 S1: According to Taiwan's Air Force Command Headquarters, the incident took place at 12:55pm local time at Morris Air National Guard Base in Tucson, Arizona, which shares facilities with Tucson International Airport.
-    zh: 根據台灣空軍司令部，事件發生在當地時間下午12點55分，地點是亞利桑那州土桑的莫里斯空軍國民兵基地，該基地與土桑國際機場共用設施。
-B2 P2 S2: A single-seat jet and a two-seat jet were taxiing when they made contact.
-    zh: 一架單座機與一架雙座機在滑行時發生碰觸。
-B2 P3 S1: The US Federal Aviation Administration said an air traffic controller had instructed the leading F-16 to stop to let another aircraft pass.
-    zh: 美國聯邦航空總署表示，一名航管人員先前指示前方的F-16停下，讓另一架飛機通過。
-B2 P3 S2: The jet following behind then struck its tail.
-    zh: 跟在後方的飛機隨後撞上它的尾部。
-B2 P3 S3: The FAA said it would investigate what caused the collision.
-    zh: FAA表示將調查這起碰撞的原因。
-B2 P4 S1: Tucson is home to the Arizona Air National Guard's 162nd Wing, which trains American and foreign pilots, including Taiwanese aircrews.
-    zh: 土桑是亞利桑那空軍國民兵第162聯隊的駐地，該聯隊負責訓練美國與外國飛行員，包括台灣的飛行人員。
-B2 P4 S2: The jets involved were F-16V Block 20 models, upgraded versions of Taiwan's original F-16A/B fleet.
-    zh: 涉事的是F-16V Block 20型，由台灣原有的F-16A/B機隊升級而來。
-B2 P5 S1: They are separate from the brand-new F-16V Block 70 fighters that the United States is currently delivering to Taiwan, a major purchase for the island's air force.
-    zh: 它們與美國目前正在交付台灣的全新F-16V Block 70戰機不同，後者是台灣空軍的一項重大採購。
-
-## level C1
-C1 P1 S1: Two Taiwanese F-16V fighters were damaged on Tuesday after colliding while taxiing at an American air base, in an incident that Taiwan's military disclosed the following day.
-    zh: 兩架台灣F-16V戰機星期二在一座美國空軍基地滑行時相撞受損，台灣軍方於隔天公布此事。
-C1 P1 S2: Both pilots escaped unharmed.
-    zh: 兩名飛行員都安然無恙。
-C1 P2 S1: Taiwan's Air Force Command Headquarters said the mishap occurred at 12:55pm local time during a routine training exercise at Morris Air National Guard Base in Tucson, Arizona, a facility that shares its airfield with Tucson International Airport.
-    zh: 台灣空軍司令部表示，這起意外發生在當地時間下午12點55分，當時正在亞利桑那州土桑的莫里斯空軍國民兵基地進行例行訓練；該基地與土桑國際機場共用機場。
-C1 P2 S2: The aircraft involved were a single-seat and a two-seat variant.
-    zh: 涉事的是一架單座型與一架雙座型。
-C1 P3 S1: A statement from the US Federal Aviation Administration offered an initial account: an air traffic controller had instructed the lead F-16 to halt so that another aircraft could cross its path, whereupon the trailing jet struck its tail.
-    zh: 美國聯邦航空總署的聲明提供了初步說明：一名航管人員指示前導的F-16停下，讓另一架飛機穿越其路徑，隨後跟在後方的戰機撞上了它的尾部。
-C1 P3 S2: US aviation authorities have opened an investigation into the cause.
-    zh: 美國航空主管機關已展開調查以釐清原因。
-C1 P4 S1: The base hosts the Arizona Air National Guard's 162nd Wing, which has long trained pilots from the United States and allied nations, Taiwanese aircrews among them.
-    zh: 該基地是亞利桑那空軍國民兵第162聯隊的駐地，該聯隊長期訓練美國及盟國的飛行員，其中包括台灣的飛行人員。
-C1 P4 S2: The damaged jets belong to the F-16V Block 20 fleet, which was created by upgrading Taiwan's original F-16A/B aircraft.
-    zh: 受損的戰機屬於F-16V Block 20機隊，是由台灣原有的F-16A/B升級而成。
-C1 P5 S1: They should not be confused with the new-build F-16V Block 70 fighters now being delivered to Taiwan.
-    zh: 不應將它們與目前正交付台灣的全新F-16V Block 70戰機混為一談。
-C1 P5 S2: The incident nonetheless highlights how much of Taiwan's pilot training takes place in the United States.
-    zh: 儘管如此，這起事件突顯台灣有多少飛行員訓練是在美國進行的。
-
-## level IELTS
-IELTS P1 S1: A ground collision involving two Taiwanese fighter jets in the United States has prompted an official investigation, although fortunately no one was injured.
-    zh: 兩架台灣戰鬥機在美國發生地面碰撞，已引發官方調查，所幸無人受傷。
-IELTS P1 S2: The accident occurred on Tuesday at Morris Air National Guard Base in Tucson, Arizona, where Taiwanese pilots regularly undergo training.
-    zh: 事故於星期二發生在亞利桑那州土桑的莫里斯空軍國民兵基地，台灣飛行員經常在那裡受訓。
-IELTS P2 S1: According to Taiwan's Air Force Command Headquarters, a single-seat and a two-seat F-16V were taxiing during a routine exercise at 12:55pm local time.
-    zh: 根據台灣空軍司令部，一架單座與一架雙座F-16V當地時間下午12點55分在例行演練中滑行。
-IELTS P2 S2: Both aircraft sustained damage in the incident.
-    zh: 兩架飛機都在這起事件中受損。
-IELTS P3 S1: The US Federal Aviation Administration has provided a preliminary explanation.
-    zh: 美國聯邦航空總署已提出初步說明。
-IELTS P3 S2: An air traffic controller reportedly instructed the leading jet to stop in order to allow another aircraft to pass, and the second jet subsequently struck its tail.
-    zh: 據報導，一名航管人員指示前方的戰機停下，以便讓另一架飛機通過，第二架戰機隨後撞上了它的尾部。
-IELTS P3 S3: The agency stated that it would examine precisely why the collision happened.
-    zh: 該機構表示將仔細調查碰撞發生的確切原因。
-IELTS P4 S1: The base is home to the Arizona Air National Guard's 162nd Wing, which is responsible for training both American and international pilots.
-    zh: 這座基地是亞利桑那空軍國民兵第162聯隊的駐地，該聯隊負責訓練美國和國際飛行員。
-IELTS P4 S2: The jets in question are F-16V Block 20 models, which were created by modernising Taiwan's older F-16A/B fighters.
-    zh: 涉事戰機是F-16V Block 20型，由台灣較舊的F-16A/B戰機現代化改裝而成。
-IELTS P5 S1: Importantly, they are distinct from the new F-16V Block 70 aircraft that Taiwan is currently receiving.
-    zh: 重要的是，它們與台灣目前正在接收的新F-16V Block 70戰機截然不同。
-IELTS P5 S2: Even so, the episode underlines how heavily Taiwan relies on facilities in the United States to prepare its air force.
-    zh: 即便如此，這起事件凸顯台灣在培訓空軍上多麼仰賴美國的設施。
-
-## reading questions (file reason/2026-12-30.json)
-Q1 [main]: What event is the article mainly about?
-   A. Taiwan began receiving new fighter jets after cancelling a US training programme.
-   B. Two pilots were injured in a mid-air collision during a training flight.
-   C. A foreign aircrew moved from Tucson to a Taiwanese base.
-   D. Two Taiwanese fighter jets were damaged in a ground collision at a US training base, with no injuries reported.  <- answer
-   explanation: The article reports that the Taiwanese aircraft collided while taxiing at a base in Tucson. The collision was on the ground, the pilots were unhurt, and the story does not report a move or a cancellation of training.
-Q2 [infer]: What can be inferred from the Federal Aviation Administration's preliminary account?
-   A. The exact cause was already known before investigators became involved.
-   B. Officials could describe what happened immediately before the collision, but why it happened still needed investigation.  <- answer
-   C. The agency had concluded that a defect affected every aircraft of that model.
-   D. The agency knew only which base the jets were using and had no account of the collision.
-   explanation: The agency described the lead aircraft being told to stop before the trailing jet struck it. It also said it would investigate the cause, so the sequence was known provisionally, while a final finding, including any finding about a defect, had yet to be made.
-Q3 [purpose]: Why does the writer distinguish Block 20 aircraft from Block 70 aircraft?
-   A. To clarify that the damaged aircraft were upgraded older jets rather than the newly built ones being delivered.  <- answer
-   B. To suggest that both models were involved in the incident.
-   C. To explain why the United States stopped training international pilots.
-   D. To establish that the newer model caused the collision.
-   explanation: The passage identifies both jets as Block 20 upgrades of older F-16A/B aircraft and mentions the new-build Block 70 separately. It does not place the newer model at the collision or report an end to international training.
+IELTS P1 S1: Storm Eric, which was named by the French meteorological service Météo-France, is forecast to begin affecting Ireland on New Year's Eve, Thursday 31 December, as it passes close to or over the southwestern and southern regions of the country.
+    zh: 由法國氣象局Météo-France命名的艾瑞克風暴，預計自12月31日星期四除夕起開始影響愛爾蘭，並經過該國西南部和南部地區附近或上空。
+IELTS P2 S1: According to Met Éireann, the low-pressure system is expected to form south of Greenland early on Thursday and subsequently deepen rapidly as it moves towards northern France.
+    zh: 根據愛爾蘭氣象局，這個低氣壓系統預計將於週四清晨在格陵蘭南方形成，隨後在移向法國北部時迅速增強。
+IELTS P2 S2: Although the most severe winds are likely to remain south of Ireland, rainfall is anticipated on New Year's Eve night, predominantly in the southwest and south, including counties such as Cork and Kerry.
+    zh: 雖然最強烈的風可能留在愛爾蘭南方，但預計除夕夜會降雨，主要在西南部和南部，包括科克和凱里等郡。
+IELTS P3 S1: As temperatures are projected to fall close to freezing overnight, there is a considerable risk of sleet, wet snow and ice, which could consequently result in hazardous travelling conditions early on New Year's Day.
+    zh: 由於夜間氣溫預計降至接近冰點，出現雨夾雪、濕雪和結冰的風險相當大，因此可能導致元旦一早的行車狀況危險。
+IELTS P3 S2: Mixed precipitation may also occur in the north and west, particularly over higher ground, although substantial accumulations of snow are not anticipated.
+    zh: 北部和西部也可能出現混合降水，特別是在較高地區，不過預計不會有大量積雪。
+IELTS P4 S1: As of Wednesday evening, no land-based weather warning had been issued; nevertheless, yellow gale and small craft warnings were in effect for coastal waters.
+    zh: 截至週三晚上，陸地上尚未發布天氣警報；然而，沿海水域已有黃色強風和小型船隻警報生效。
+IELTS P4 S2: The first weekend of 2027 is expected to remain cold, with widespread frost and icy conditions at night.
+    zh: 2027年第一個週末預計仍然寒冷，夜間普遍結霜並有結冰狀況。
+IELTS P5 S1: Met Éireann has advised the public to monitor met.ie for updated forecasts and potential warnings, and motorists are advised to exercise particular caution early on New Year's Day.
+    zh: 愛爾蘭氣象局建議民眾留意met.ie的最新預報和可能的警報，並建議駕駛人在元旦一早特別謹慎。
