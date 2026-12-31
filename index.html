@@ -2643,7 +2643,9 @@ function ulPost(){ let n=0; for(const [k,d] of S.days) if(k.startsWith("day~")&&
 function ulDays(){ const L=loginSt(); return Math.max(L.vd||0,L.n||0,ulPost()); }   // login days: every Irish day the app was opened (vd), or claimed login stamps (n) for older saves
 // count today as a login day once the player's real save is loaded (safe to call on every render)
 function loginVisit(){ if(!S.ready.personal||(CLOUD.user&&CLOUD.status!=="ok")) return; const t=loginDay()||today(), L=loginSt(); if(L.vl&&L.vl>=t) return; L.vl=t; L.vd=(L.vd||0)+1; saveGame(); }
-function ulAll(){ if(DEV) return true; const g=game(), st=g.story||{}; if(st.ul) return false;
+// Word Fort phone preview only (CheChe 2026-12-31): everything open so the style shop can be tested; never matches the real site
+const WF_PREVIEW=location.hostname==="word-fort.binbin-daily.pages.dev";
+function ulAll(){ if(DEV||WF_PREVIEW) return true; const g=game(), st=g.story||{}; if(st.ul) return false;
   return !!(st.intro&&st.intro<UL_FROM)||(g.lv||1)>=5||ulPost()>=3; }
 function ulLeft(k){ let need=UL_DAY[k]||0; const adv=k==="adv"||UL_ADV.has(k); if(adv) need=Math.max(need,UL_DAY.adv); if(!need||ulAll()) return 0;
   if(adv&&!ulPost()) return "q"; return Math.max(0,need-ulDays()); }
@@ -5300,7 +5302,7 @@ function devPanel(){
     <div class="dev-body">${body}</div>
     <button class="btn" data-act="devexit" style="background:var(--bad)">${T("devExit")}</button></section>`;
 }
-const APP_VERSION="2026.12.180";
+const APP_VERSION="2026.12.181";
 const SUPPORT_ON=false;   // 「贊助開發者」card: hidden until the official release (still shown in developer mode for preview)   // 年份.月份.版號 — bump the build number on every release, reset to 1 each new month
 function devFooter(){
   return `<div class="dev-foot"><button class="ver" data-act="devtap">${T("version")} ${APP_VERSION}</button><div class="muted sm-t copy-foot">© 2026 BinBin daily · All rights reserved</div>
@@ -13354,7 +13356,7 @@ function cosFix(g){ if(g.cosFixed===2) return; g.cosFixed=2;
   if(back) saveGame(); }
 const cosOf=id=>COSMETICS.find(c=>c.id===id);
 const COS_POW_MAX=Math.max(...COSMETICS.map(c=>c.pow||0));
-const cosOwned=id=>{ const c=cosOf(id); if(c&&c.td) return !!((game().tdMedal||{})[c.td]); return id==="b-beta"?!!betaNo("me"):(game().cosOwn||[]).includes(id); };
+const cosOwned=id=>{ const c=cosOf(id); if(c&&c.td) return WF_PREVIEW||!!((game().tdMedal||{})[c.td]); return id==="b-beta"?!!betaNo("me"):(game().cosOwn||[]).includes(id); };
 const cosStyleCss=c=>`--c1:${c.c1||"#fff"};--c2:${c.c2||"#fff"}`;
 function cosWorn(){ cosFix(game()); const w={...(game().cos||{})}; if(S.view==="adv"&&S.advTab==="style"&&S.cosTry) for(const [k,v] of Object.entries(S.cosTry)) w[k]=v; return w; }
 // small runes drawn as strokes (no font needed): the wheel spins behind the hero
