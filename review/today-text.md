@@ -40,8 +40,8 @@ A2 P3 S1: A lot of people have flu and Covid now.
     zh: 現在很多人得了流感和新冠肺炎。
 A2 P3 S2: In Limerick, each patient can have only one visitor.
     zh: 在利默里克，每位病人只能有一位訪客。
-A2 P4 S1: The health service says people with small problems can go to a GP, a pharmacy or an injury unit.
-    zh: 衛生服務署表示，小問題的民眾可以去看家庭醫師、去藥局或傷患處理中心。
+A2 P4 S1: The health service says people who are not very sick can ask a GP or a pharmacist for help, and injury units can treat small injuries.
+    zh: 衛生服務署表示，症狀較輕的民眾可以諮詢家庭醫師或藥師，輕微外傷則可以到傷患處理中心處理。
 A2 P4 S2: But people who are very sick or badly hurt should still go to the emergency department.
     zh: 但病得很重或傷得很重的人仍應前往急診部。
 A2 P4 S3: The hospitals think it will stay busy for some weeks.
@@ -69,7 +69,7 @@ B1 P4 S2: UHL now allows only one visitor for each patient.
 B1 P5 S1: The health service is asking people with less serious problems to think about other options.
     zh: 衛生服務署請病情較輕的民眾考慮其他選擇。
 B1 P5 S2: They can contact their GP, use an out-of-hours GP service or ask a pharmacist for advice.
-    zh: 他們可以聯絡自己的家庭醫師、使用夜間家醫服務，或向藥師尋求建議。
+    zh: 他們可以聯絡自己的家庭醫師、使用非一般診療時段的家醫服務，或向藥師尋求建議。
 B1 P5 S3: Injury units in Ennis, Nenagh and St John's Hospital in Limerick are open from 8am to 8pm every day.
     zh: 恩尼斯、尼納以及利默里克聖約翰醫院的傷患處理中心每天早上8點到晚上8點開放。
 B1 P5 S4: They can treat broken bones, sprains, small burns and cuts.
@@ -83,7 +83,7 @@ B1 P6 S3: The HSE said it expects the pressure to continue over the coming days 
 
 ## level B2
 B2 P1 S1: Two of the country's busiest hospitals have urged the public to avoid their emergency departments unless they need urgent care, as attendances surged in the days after Christmas.
-    zh: 隨著聖誕節後就診人數激增，全國最繁忙的兩家醫院敦促民眾除非需要緊急照護，否則避免前往急診部。
+    zh: 隨著聖誕節後就診人數激增，全國最繁忙的醫院中有兩家敦促民眾除非需要緊急照護，否則避免前往急診部。
 B2 P1 S2: Cork University Hospital (CUH) and University Hospital Limerick (UHL) both reported exceptionally high demand and long waiting times.
     zh: 科克大學醫院（CUH）和利默里克大學醫院（UHL）都通報需求異常高，等候時間很長。
 B2 P2 S1: According to the HSE, 994 patients attended the emergency department at UHL over three days, with 299 on Sunday, 345 on Monday and 350 on Tuesday.
@@ -93,7 +93,7 @@ B2 P2 S2: At CUH, almost 700 patients came through the doors over two days.
 B2 P3 S1: With inpatient beds in short supply, some patients are being treated on trolleys while they wait for admission.
     zh: 由於住院床位短缺，有些病人在等待住院時只能在推床上接受治療。
 B2 P3 S2: On Wednesday morning, 11 patients were on trolleys in Limerick, a HSE spokesperson said.
-    zh: 衛生服務署發言人表示，週三早上利默里克有11名病人躺在推床上。
+    zh: 衛生服務署發言人表示，週三早上利默里克有11名病人在推床上等待住院床位。
 B2 P4 S1: High levels of influenza and Covid-19 are adding to the strain.
     zh: 流感和新冠肺炎的高感染程度加重了負擔。
 B2 P4 S2: As a result, UHL has restricted visiting to one visitor per patient.
@@ -101,7 +101,7 @@ B2 P4 S2: As a result, UHL has restricted visiting to one visitor per patient.
 B2 P5 S1: Health officials are encouraging people with less serious conditions to consider alternatives.
     zh: 衛生官員鼓勵病情較輕的民眾考慮替代方案。
 B2 P5 S2: These include their own GP, out-of-hours GP services such as SouthDoc in Cork and Kerry, and community pharmacies.
-    zh: 這些包括自己的家庭醫師、夜間家醫服務（例如科克和凱里的SouthDoc）以及社區藥局。
+    zh: 這些包括自己的家庭醫師、非一般診療時段的家醫服務（例如科克和凱里的SouthDoc）以及社區藥局。
 B2 P5 S3: Injury units in Ennis, Nenagh and St John's Hospital in Limerick are open from 8am to 8pm daily and treat suspected fractures, sprains, minor burns and wounds.
     zh: 恩尼斯、尼納和利默里克聖約翰醫院的傷患處理中心每天早上8點至晚上8點開放，治療疑似骨折、扭傷、輕微燒燙傷和傷口。
 B2 P6 S1: CUH chief executive Jennifer Kearney said the hospital would always be available for anyone needing urgent or emergency care, but she asked people to consider which option best met their needs.
@@ -121,7 +121,7 @@ C1 P2 S2: At CUH, close to 700 people sought emergency care in the space of two 
 C1 P3 S1: With inpatient beds at a premium, patients awaiting admission are once again being accommodated on trolleys.
     zh: 由於住院床位一位難求，等待住院的病人再次被安置在推床上。
 C1 P3 S2: On Wednesday morning, 11 people were on trolleys in Limerick, according to a HSE spokesperson.
-    zh: 據衛生服務署發言人表示，週三早上利默里克有11人躺在推床上。
+    zh: 據衛生服務署發言人表示，週三早上利默里克有11人在推床上等待住院床位。
 C1 P4 S1: Widespread circulation of influenza and Covid-19 has compounded the strain, prompting UHL to curtail visiting to a single visitor per patient.
     zh: 流感和新冠肺炎廣泛流行使負擔更加沉重，促使UHL將探病縮減為每位病人一位訪客。
 C1 P5 S1: Officials are steering people with less acute complaints towards alternatives, including their GP, out-of-hours services such as SouthDoc in Cork and Kerry, and community pharmacies.
@@ -151,7 +151,7 @@ IELTS P4 S1: The pressure has been exacerbated by elevated levels of influenza a
 IELTS P4 S2: In response, UHL has restricted visiting to one visitor per patient.
     zh: 為此，UHL已將探病限制為每位病人一位訪客。
 IELTS P5 S1: Health authorities are therefore encouraging individuals with less serious conditions to make use of alternative services, namely general practitioners, out-of-hours GP providers such as SouthDoc in Cork and Kerry, and community pharmacies.
-    zh: 因此，衛生當局鼓勵病情較輕的民眾使用替代服務，即家庭醫師、夜間家醫服務（例如科克和凱里的SouthDoc）以及社區藥局。
+    zh: 因此，衛生當局鼓勵病情較輕的民眾使用替代服務，即家庭醫師、非一般診療時段的家醫服務（例如科克和凱里的SouthDoc）以及社區藥局。
 IELTS P5 S2: In addition, injury units in Ennis, Nenagh and St John's Hospital in Limerick operate from 8am to 8pm daily and are equipped to treat suspected fractures, sprains, minor burns and wounds.
     zh: 此外，恩尼斯、尼納和利默里克聖約翰醫院的傷患處理中心每天早上8點至晚上8點運作，並具備治療疑似骨折、扭傷、輕微燒燙傷和傷口的能力。
 IELTS P6 S1: CUH chief executive Jennifer Kearney emphasised that the hospital remains available to anyone requiring urgent or emergency treatment; nevertheless, she urged the public to consider which option most appropriately meets their needs.
@@ -241,8 +241,8 @@ B1 P3 S1: He said that trying to raise wages as much as possible while the econo
     zh: 他說，在經濟成長時盡可能調高薪資，會損害愛爾蘭的競爭力。
 B1 P3 S2: In his view, it could leave the economy in a very bad place quite quickly.
     zh: 在他看來，這可能讓經濟很快陷入非常糟糕的處境。
-B1 P3 S3: He said workers do need a break, but recent minimum wage rises have been much higher than inflation.
-    zh: 他說勞工確實需要喘口氣，但最近最低工資的調幅已遠高於通膨。
+B1 P3 S3: He said workers do need a break, but recent recommended minimum wage rises have been much higher than inflation.
+    zh: 他說勞工確實需要喘口氣，但近期建議的最低工資調幅已遠高於通膨。
 B1 P4 S1: The trade union Siptu called his comments offensive.
     zh: 工會Siptu稱他的言論冒犯人。
 B1 P4 S2: Its general secretary, John King, said one in six households cannot afford basic things, and he said the union will make 2027 a year for workers.
@@ -266,7 +266,7 @@ B2 P3 S2: While workers "do need a break", he said recent recommended increases 
 B2 P4 S1: The trade union Siptu described the remarks as offensive and out of touch.
     zh: 工會Siptu形容這些言論冒犯人且脫離現實。
 B2 P4 S2: General secretary John King pointed to Government figures showing that one in six households live in enforced deprivation.
-    zh: 秘書長約翰．金指出，政府數據顯示每六個家庭就有一個處於被迫匱乏狀態。
+    zh: 秘書長約翰．金指出，政府數據顯示每六個家庭就有一個因負擔不起而缺乏基本生活必需品。
 B2 P5 S1: Sinn Féin TD Maurice Quinlivan said Ireland has a serious low-pay problem and suggested that Fine Gael may be repositioning itself, warning that workers should not pay the price.
     zh: 新芬黨國會議員莫里斯．昆利文表示，愛爾蘭有嚴重的低薪問題，並暗示統一黨可能正在重新定位，警告勞工不應為此付出代價。
 
@@ -282,7 +282,7 @@ C1 P3 S1: Burke maintained that driving wages up as far as possible during a per
 C1 P3 S2: Although he acknowledged that workers deserve relief, he noted that recent recommended minimum wage increases had comfortably outstripped both wage growth and inflation.
     zh: 雖然他承認勞工應得到喘息，但他指出近來建議的最低工資調幅明顯超過薪資成長和通膨。
 C1 P4 S1: Siptu branded the remarks offensive and tone deaf, with general secretary John King citing official figures indicating that one in six households endure enforced deprivation.
-    zh: Siptu痛批這些言論冒犯人且不懂民情，秘書長約翰．金援引官方數據指出，每六個家庭就有一個承受被迫匱乏。
+    zh: Siptu痛批這些言論冒犯人且不懂民情，秘書長約翰．金援引官方數據指出，每六個家庭就有一個因負擔不起而缺乏基本生活必需品。
 C1 P5 S1: Sinn Féin TD Maurice Quinlivan described the comments as highly revealing, insisted that Ireland has a serious low-pay problem and suggested that Fine Gael might be repositioning itself, warning that workers must not become casualties of a political rebrand.
     zh: 新芬黨國會議員莫里斯．昆利文形容這些言論極為耐人尋味，堅稱愛爾蘭有嚴重的低薪問題，並暗示統一黨可能正在重新定位，警告勞工絕不能成為政治改頭換面的犧牲品。
 
@@ -300,7 +300,7 @@ IELTS P3 S2: Nevertheless, he acknowledged that workers require relief, while ob
 IELTS P4 S1: The trade union Siptu condemned the remarks as offensive and tone deaf.
     zh: 工會Siptu譴責這些言論冒犯人且不懂民情。
 IELTS P4 S2: Its general secretary, John King, cited official data indicating that one in six households experience enforced deprivation.
-    zh: 該工會秘書長約翰．金援引官方數據指出，每六個家庭就有一個經歷被迫匱乏。
+    zh: 該工會秘書長約翰．金援引官方數據指出，每六個家庭就有一個因負擔不起而缺乏基本生活必需品。
 IELTS P5 S1: Similarly, Sinn Féin TD Maurice Quinlivan described the comments as highly revealing, asserted that Ireland has a serious low-pay problem and suggested that Fine Gael may be repositioning itself politically, warning that workers should not bear the cost.
     zh: 同樣地，新芬黨國會議員莫里斯．昆利文形容這些言論極為耐人尋味，斷言愛爾蘭有嚴重的低薪問題，並暗示統一黨可能正在進行政治上的重新定位，警告不應由勞工承擔代價。
 
@@ -337,8 +337,8 @@ Falling Fuel Prices Lift Consumer Confidence to a Ten-Month High
 - summaryZh: 燃料價格下跌，愛爾蘭消費者信心升至十個月高點，但仍遠低於長期平均。
 - summaryJa: 燃料価格の下落でアイルランドの消費者信頼感が10か月ぶりの高水準に上昇したが、長期平均を大きく下回る。
 - summaryKo: 연료 가격 하락으로 아일랜드 소비자 신뢰가 10개월 만에 최고치로 올랐지만 장기 평균보다 크게 낮다.
-- summaryEs: La caída del combustible eleva la confianza del consumidor irlandés a su nivel más alto en diez meses, aunque sigue baja.
-- summaryHi: ईंधन की कीमतें गिरने से आयरिश उपभोक्ता भरोसा दस महीने के उच्च स्तर पर पहुँचा, पर अब भी औसत से काफ़ी नीचे है।
+- summaryEs: La caída de los precios del combustible eleva la confianza del consumidor irlandés a su nivel más alto en diez meses, aunque sigue baja.
+- summaryHi: ईंधन की कीमतें गिरने से आयरिश उपभोक्ताओं का भरोसा दस महीने के उच्च स्तर पर पहुँचा, पर अब भी औसत से काफ़ी नीचे है।
 
 ## sources
 - The Irish Times: https://www.irishtimes.com/business/2026/12/30/falling-fuel-prices-lift-irish-consumer-confidence-to-highest-level-since-february/
@@ -377,7 +377,7 @@ B1 P2 S1: The Credit Union Consumer Sentiment Index rose to 63.6 in December.
 B1 P2 S2: This was the biggest monthly rise in six months, and it came after a six-month low in November.
     zh: 這是六個月來最大的單月升幅，且是在11月創下六個月低點之後。
 B1 P2 S3: It is the highest level since February, just before the war in Iran began and energy prices jumped.
-    zh: 這是自2月以來的最高水準，當時伊朗戰爭剛開始，能源價格隨即大漲。
+    zh: 這是自2月以來的最高水準，而2月正是伊朗戰爭爆發、能源價格大漲前不久。
 B1 P3 S1: However, the score is still far below the long-term average of 82.9.
     zh: 不過，這個分數仍遠低於長期平均值82.9。
 B1 P3 S2: Many people were unhappy with how 2026 went.
@@ -481,11 +481,11 @@ Dublin Learner Drivers Face Six-Month Waits as Raheny Test Centre Prepares to Re
 
 ## summaries
 - summaryEn: Learner drivers in parts of Dublin wait about six months for a test, and the Raheny centre will reopen from 4 January.
-- summaryZh: 都柏林駕照考試要等約半年，拉尼考場1月4日起分階段重開。
-- summaryJa: ダブリンでは運転免許試験まで約半年待ち。ラヘニー試験場は1月4日から段階的に再開する。
-- summaryKo: 더블린에서는 운전면허 시험까지 약 6개월을 기다려야 하며, 라헤니 시험장은 1월 4일부터 단계적으로 다시 문을 연다.
-- summaryEs: En Dublín se espera unos seis meses para el examen de conducir; el centro de Raheny reabre por fases desde el 4 de enero.
-- summaryHi: डबलिन में ड्राइविंग टेस्ट के लिए लगभग छह महीने इंतज़ार; रहेनी टेस्ट सेंटर 4 जनवरी से चरणों में फिर खुलेगा।
+- summaryZh: 都柏林部分地區駕照考試要等約半年，拉尼考場1月4日起分階段重開。
+- summaryJa: ダブリンの一部地域では運転免許試験まで約半年待ち。ラヘニー試験場は1月4日から段階的に再開する。
+- summaryKo: 더블린 일부 지역에서는 운전면허 시험까지 약 6개월을 기다려야 하며, 라헤니 시험장은 1월 4일부터 단계적으로 다시 문을 연다.
+- summaryEs: En algunas zonas de Dublín se espera unos seis meses para el examen de conducir; el centro de Raheny reabre por fases desde el 4 de enero.
+- summaryHi: डबलिन के कुछ इलाकों में ड्राइविंग टेस्ट के लिए लगभग छह महीने इंतज़ार; रहेनी टेस्ट सेंटर 4 जनवरी से चरणों में फिर खुलेगा।
 
 ## sources
 - The Irish Times: https://www.irishtimes.com/ireland/2026/12/30/raheny-driving-test-centre-to-reopen-as-other-dublin-learners-wait-six-months-for-tests/
@@ -529,8 +529,8 @@ B1 P4 S1: In May 2025, the Government asked the RSA to bring the national averag
     zh: 2025年5月，政府要求RSA把全國平均等待時間降到10週。
 B1 P4 S2: The RSA reached this target in September 2025, but the average has now risen to 12.44 weeks.
     zh: RSA在2025年9月達成這個目標，但現在平均已升至12.44週。
-B1 P4 S3: The campaign group Parc says 44 of the 58 test centres are above the target, and the longest wait is 21 weeks in Mulhuddart.
-    zh: 倡議團體Parc表示，58個考場中有44個高於目標，最長的等待是馬爾哈達特的21週。
+B1 P4 S3: The campaign group Parc says 44 of the 58 test centres are above the target, and Mulhuddart has the longest wait for a booking invitation, at 21 weeks.
+    zh: 倡議團體Parc表示，58個考場中有44個高於目標，馬爾哈達特等候預約通知的時間最長，為21週。
 B1 P5 S1: New rules started in November to stop learners missing their tests.
     zh: 11月開始實施新規定，以防止學員缺考。
 B1 P5 S2: In 2025, more than 9,000 learners did not turn up, even though over 60,000 people were waiting.
@@ -551,8 +551,8 @@ B2 P4 S1: In May 2025, Minister of State Seán Canney instructed the RSA to cut 
     zh: 2025年5月，國務部長肖恩．坎尼指示RSA把全國平均等待時間縮短至10週。
 B2 P4 S2: The target was met that September, but the average has since crept back up to 12.44 weeks.
     zh: 這個目標在當年9月達成，但平均時間後來又慢慢回升至12.44週。
-B2 P4 S3: According to the campaign group Parc, 44 of the 58 car test centres are above the target, with Mulhuddart recording the longest wait at 21 weeks.
-    zh: 根據倡議團體Parc，58個汽車考場中有44個高於目標，其中馬爾哈達特的等待時間最長，為21週。
+B2 P4 S3: According to the campaign group Parc, 44 of the 58 car test centres are above the target, with Mulhuddart recording the longest wait for a booking invitation, at 21 weeks.
+    zh: 根據倡議團體Parc，58個汽車考場中有44個高於目標，其中馬爾哈達特等候預約通知的時間最長，為21週。
 B2 P5 S1: New rules introduced in November are designed to end no-shows.
     zh: 11月實施的新規定旨在杜絕缺考。
 B2 P5 S2: In 2025, more than 9,000 learners failed to turn up for tests despite a waiting list of over 60,000.
@@ -573,8 +573,8 @@ C1 P4 S1: In May 2025, Minister of State Seán Canney directed the RSA to bring 
     zh: 2025年5月，國務部長肖恩．坎尼指示RSA把全國平均等待時間降至10週。
 C1 P4 S2: Although that goal was attained in September 2025, the average has since crept back up to 12.44 weeks.
     zh: 雖然這個目標在2025年9月已達成，但平均時間此後又悄悄回升至12.44週。
-C1 P4 S3: The campaign group Parc calculates that 44 of the 58 car test centres exceed the target, with Mulhuddart faring worst at 21 weeks.
-    zh: 倡議團體Parc估算，58個汽車考場中有44個超過目標，其中馬爾哈達特情況最糟，要等21週。
+C1 P4 S3: The campaign group Parc calculates that 44 of the 58 car test centres exceed the target, with Mulhuddart faring worst at 21 weeks for a booking invitation.
+    zh: 倡議團體Parc估算，58個汽車考場中有44個超過目標，其中馬爾哈達特情況最糟，等候預約通知要21週。
 C1 P5 S1: Rules introduced in November aim to stamp out no-shows, which numbered more than 9,000 in 2025 despite a backlog exceeding 60,000 learners.
     zh: 11月實施的規定旨在根除缺考現象；2025年缺考人數超過9,000人，而積壓的候考學員超過60,000人。
 
@@ -593,8 +593,8 @@ IELTS P4 S1: In May 2025, Minister of State Seán Canney instructed the RSA to r
     zh: 2025年5月，國務部長肖恩．坎尼指示RSA將全國平均等待時間縮短至10週。
 IELTS P4 S2: Although this target was achieved in September 2025, the average has subsequently increased to 12.44 weeks.
     zh: 雖然這個目標在2025年9月已經達成，但平均時間隨後增加至12.44週。
-IELTS P4 S3: According to an analysis by the campaign group Parc, 44 of the 58 car test centres currently exceed the target, with Mulhuddart recording the longest wait, at 21 weeks.
-    zh: 根據倡議團體Parc的分析，58個汽車考場中目前有44個超過目標，其中馬爾哈達特的等待時間最長，為21週。
+IELTS P4 S3: According to an analysis by the campaign group Parc, 44 of the 58 car test centres currently exceed the target, with Mulhuddart recording the longest wait for a booking invitation, at 21 weeks.
+    zh: 根據倡議團體Parc的分析，58個汽車考場中目前有44個超過目標，其中馬爾哈達特等候預約通知的時間最長，為21週。
 IELTS P5 S1: New regulations introduced in November are intended to eliminate no-shows; in 2025, more than 9,000 learners failed to attend their tests despite a waiting list in excess of 60,000.
     zh: 11月實施的新規定旨在消除缺考現象；2025年，儘管候考名單超過60,000人，仍有超過9,000名學員未出席考試。
 
@@ -632,7 +632,7 @@ Weather Bulletin: Storm Eric Brings Rain and a Risk of Ice for New Year's Day
 - summaryJa: ⚠️ 嵐エリックが大みそかの夜に南部へ雨をもたらし、元日早朝はみぞれや路面凍結の恐れ。
 - summaryKo: ⚠️ 폭풍 에릭이 섣달그믐 밤 남부에 비를 뿌리고, 새해 첫날 새벽 진눈깨비와 결빙 위험이 있다.
 - summaryEs: ⚠️ La tormenta Eric trae lluvia al sur en Nochevieja y riesgo de aguanieve y hielo el 1 de enero por la mañana.
-- summaryHi: ⚠️ तूफ़ान एरिक नए साल की पूर्व संध्या पर दक्षिण में बारिश लाएगा; 1 जनवरी की सुबह ओले-बर्फ़ और बर्फ़ीली सड़कों का खतरा।
+- summaryHi: ⚠️ तूफ़ान एरिक नए साल की पूर्व संध्या पर दक्षिण में बारिश लाएगा; 1 जनवरी की सुबह बर्फ़ मिली बारिश और बर्फ़ीली सड़कों का खतरा।
 
 ## sources
 - The Irish Times: https://www.irishtimes.com/ireland/2026/12/30/snowfall-on-irish-peaks-ahead-of-risk-of-rain-and-snow-from-storm-eric-on-new-years-eve/
@@ -713,13 +713,13 @@ C1 P2 S1: According to Met Éireann, the system will develop south of Greenland 
 C1 P2 S2: Its fiercest winds are likely to stay offshore to the south, but rain is anticipated on New Year's Eve night, chiefly across the southwest and south, in counties such as Cork and Kerry.
     zh: 最猛烈的風可能停留在南方外海，但預計除夕夜會下雨，主要集中在西南部和南部的科克和凱里等郡。
 C1 P3 S1: As temperatures plummet close to freezing overnight, there is a threat of sleet, wet snow and ice, which could render travel treacherous in the early hours of New Year's Day.
-    zh: 隨著夜間氣溫驟降至接近冰點，可能出現雨夾雪、濕雪和結冰，使元旦凌晨的出行變得險象環生。
+    zh: 隨著夜間氣溫驟降至接近冰點，可能出現雨夾雪、濕雪和結冰，可能使元旦凌晨的出行變得危險。
 C1 P3 S2: Wintry mixed precipitation may also affect the north and west, particularly on high ground, though any snow accumulations should be modest.
     zh: 冬季型的混合降水也可能影響北部和西部，尤其是高地，不過積雪量應該不大。
 C1 P4 S1: As of Wednesday evening, no land-based warning had been issued, although yellow gale and small craft alerts were in force for coastal waters.
     zh: 截至週三晚上，陸地上尚未發布警報，但沿海水域有黃色強風和小型船隻警報生效。
-C1 P4 S2: The first weekend of 2027 looks set to remain bitterly cold, with widespread frost and icy patches after dark.
-    zh: 2027年的第一個週末看來仍將嚴寒刺骨，入夜後普遍結霜並有結冰路段。
+C1 P4 S2: The first weekend of 2027 looks set to remain cold, with widespread frost and icy patches after dark.
+    zh: 2027年的第一個週末看來仍將寒冷，入夜後普遍結霜並有結冰路段。
 C1 P5 S1: Met Éireann has urged the public to keep a close eye on met.ie for updated forecasts and any warnings, and motorists would be well advised to exercise caution early on New Year's Day.
     zh: 愛爾蘭氣象局呼籲民眾密切留意met.ie的最新預報和任何警報，駕駛人在元旦一早最好提高警覺。
 
@@ -730,8 +730,8 @@ IELTS P2 S1: According to Met Éireann, the low-pressure system is expected to f
     zh: 根據愛爾蘭氣象局，這個低氣壓系統預計將於週四清晨在格陵蘭南方形成，隨後在移向法國北部時迅速增強。
 IELTS P2 S2: Although the most severe winds are likely to remain south of Ireland, rainfall is anticipated on New Year's Eve night, predominantly in the southwest and south, including counties such as Cork and Kerry.
     zh: 雖然最強烈的風可能留在愛爾蘭南方，但預計除夕夜會降雨，主要在西南部和南部，包括科克和凱里等郡。
-IELTS P3 S1: As temperatures are projected to fall close to freezing overnight, there is a considerable risk of sleet, wet snow and ice, which could consequently result in hazardous travelling conditions early on New Year's Day.
-    zh: 由於夜間氣溫預計降至接近冰點，出現雨夾雪、濕雪和結冰的風險相當大，因此可能導致元旦一早的行車狀況危險。
+IELTS P3 S1: As temperatures are projected to fall close to freezing overnight, there is a risk of sleet, wet snow and ice, which could consequently result in hazardous travelling conditions early on New Year's Day.
+    zh: 由於夜間氣溫預計降至接近冰點，可能出現雨夾雪、濕雪和結冰，因此可能導致元旦一早的行車狀況危險。
 IELTS P3 S2: Mixed precipitation may also occur in the north and west, particularly over higher ground, although substantial accumulations of snow are not anticipated.
     zh: 北部和西部也可能出現混合降水，特別是在較高地區，不過預計不會有大量積雪。
 IELTS P4 S1: As of Wednesday evening, no land-based weather warning had been issued; nevertheless, yellow gale and small craft warnings were in effect for coastal waters.
