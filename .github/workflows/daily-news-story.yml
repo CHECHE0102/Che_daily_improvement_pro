@@ -105,7 +105,7 @@ jobs:
           python - <<PY
           import json, datetime, zoneinfo
           p = "social/schedule.json"; s = json.load(open(p, encoding="utf-8"))
-          now = datetime.datetime.now(zoneinfo.ZoneInfo("Europe/Dublin")).strftime("%Y-%m-%d %H:%M")
+          now = datetime.datetime.now(zoneinfo.ZoneInfo("Asia/Taipei")).strftime("%Y-%m-%d %H:%M")  # schedule.json times are Taiwan time
           ids = {it["id"] for it in s}
           for i, m in (("S$K", "stories/S$K.jpg"), ("V$K", "stories/V$K.mp4")):
               if i not in ids:
@@ -149,7 +149,7 @@ jobs:
           import json, datetime, zoneinfo
           p = "social/posted.json"; posted = json.load(open(p, encoding="utf-8"))
           r = json.load(open("out/story.mp4.youtube.json"))
-          posted["$K"] = {"at": datetime.datetime.now(zoneinfo.ZoneInfo("Europe/Dublin")).isoformat(timespec="minutes"), "id": r["id"]}
+          posted["$K"] = {"at": datetime.datetime.now(zoneinfo.ZoneInfo("Asia/Taipei")).isoformat(timespec="minutes"), "id": r["id"]}
           json.dump(posted, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1, sort_keys=True)
           print("YouTube", r["url"], r["privacy"])
           PY

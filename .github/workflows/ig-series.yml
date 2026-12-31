@@ -1,7 +1,7 @@
 name: IG series short (世界美食 / 台灣史)
 # Builds a short from igs/specs/<ID>.json (format: tools/ig_series/SPEC.md): Chinese voice (edge-tts), globe opening,
 # title cover. A push to claude/ig-series queues it on the `social` branch as a reel for IG + FB + YouTube (CheChe 12/29) with its title cover at the
-# spec's "when" (Dublin); social-post.yml does the posting. A push to any other claude/** branch only builds a preview
+# spec's "when" (Taiwan time); social-post.yml does the posting. A push to any other claude/** branch only builds a preview
 # (branch ig-preview: <ID>.mp4 + <ID>-cover.jpg).
 on:
   workflow_dispatch:

@@ -3,7 +3,7 @@
 
 Data lives on the `social` branch (checked out to SOCIAL_DIR):
   schedule.json  list of items, each:
-      {"id": "P11", "when": "2026-11-26 08:00",          # Europe/Dublin local time
+      {"id": "P11", "when": "2026-11-26 08:00",          # Asia/Taipei local time (Taiwan; was Dublin until 2026-12-31)
        "type": "post" | "reel" | "story",
        "to": ["fb", "ig", "yt"],                            # where to publish ("yt" only for reels)
        "yt": {"title": "...", "description": "...", "privacy": "public"},  # optional, for "yt"
@@ -26,7 +26,8 @@ from datetime import datetime
 from zoneinfo import ZoneInfo
 
 GRAPH = "https://graph.facebook.com/v23.0"
-DUBLIN = ZoneInfo("Europe/Dublin")
+# Posting times are Taiwan time (CheChe 2026-12-31: most viewers are in Taiwan). In-game things stay on Dublin time.
+TZ = ZoneInfo("Asia/Taipei")
 SOCIAL_DIR = os.environ.get("SOCIAL_DIR", "social")
 MEDIA_BASE = os.environ.get("MEDIA_BASE", "").rstrip("/")
 PAGE_ID = os.environ.get("FB_PAGE_ID", "")
@@ -211,10 +212,10 @@ def main():
     sched = json.load(open(os.path.join(SOCIAL_DIR, "schedule.json"), encoding="utf-8"))
     posted_path = os.path.join(SOCIAL_DIR, "posted.json")
     posted = json.load(open(posted_path, encoding="utf-8")) if os.path.exists(posted_path) else {}
-    now = datetime.now(DUBLIN)
+    now = datetime.now(TZ)
     due = []
     for it in sched:
-        when = datetime.strptime(it["when"], "%Y-%m-%d %H:%M").replace(tzinfo=DUBLIN)
+        when = datetime.strptime(it["when"], "%Y-%m-%d %H:%M").replace(tzinfo=TZ)
         if ONLY:
             if it["id"] != ONLY:
                 continue
@@ -225,7 +226,7 @@ def main():
             if key not in posted and (ONLY or posted.get("_fails", {}).get(key, 0) < MAX_TRIES):
                 due.append((it, dest))
     if not due:
-        print("Nothing due at", now.strftime("%Y-%m-%d %H:%M"), "Dublin")
+        print("Nothing due at", now.strftime("%Y-%m-%d %H:%M"), "Taiwan time")
         return 0
     if DRY:
         for it, dest in due:
@@ -252,7 +253,7 @@ def main():
         try:
             item = dict(it, caption=it.get("captions", {}).get(dest, it.get("caption", "")))  # optional per-destination caption
             pid = DO[(dest, it["type"])](ptok if dest == "fb" else token, item)
-            posted[key] = {"at": datetime.now(DUBLIN).isoformat(timespec="minutes"), "id": str(pid)}
+            posted[key] = {"at": datetime.now(TZ).isoformat(timespec="minutes"), "id": str(pid)}
             print("posted", key, pid)
         except Exception as e:  # keep going with the rest; the item is retried next run (up to MAX_TRIES)
             fails[key] = fails.get(key, 0) + 1
