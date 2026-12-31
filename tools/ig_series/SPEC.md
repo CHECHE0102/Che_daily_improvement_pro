@@ -35,7 +35,7 @@ content inside y 300..1620 so the 3:4 grid crop shows it all.
 Every episode is cut into 3 parts posted at 3 times of the day. Spec field
 `"parts": [{"lines": [0,1,2], "recap": {"en", "zh"}, "recap_title": "...", "next": {"en", "zh"}, "next_title": "..."}, ...]`:
 each part = ~5 s recap of the previous part (part 1: previous episode) + its lines + ~5 s teaser of the next part
-(part 3: next episode). Parts are built into <out>/p1..p3 with ids <ID>-1..3; `"when"` may be a list of 3 times.
+(part 3: next episode). Parts are built into <out>/p1..p3 with ids <ID>-1..3; `"when"` may be a list of 3 times. All `when` times are Taiwan time (Asia/Taipei) since 2026-12-31.
 Length (CheChe 2026-12-30): every part must be at least 1 minute of real content (no padding pauses); a part ends with
 an "ask" question for the comments, then the teaser. Voices run at -4%. FAKE_TTS timing ≈ 1.07× the real voiced length.
 The workflow builds 3 episodes in parallel (job limit 170 min); 6 episodes x 3 one-minute parts take ~70 min.
