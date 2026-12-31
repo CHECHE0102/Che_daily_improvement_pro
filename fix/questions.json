@@ -1,5 +1,24 @@
 [
  {
+  "id": "F021",
+  "date": "2026-12-31",
+  "scene": {
+   "zh": "跨年想去看煙火，你問朋友意見：",
+   "cn": "跨年想去看烟火，你问朋友意见：",
+   "en": "You want to see the New Year fireworks. You ask a friend's opinion:"
+  },
+  "opts": [
+   "How do you think?",
+   "What do you think?"
+  ],
+  "ok": 1,
+  "why": {
+   "zh": "問別人意見不用 how，要說 What do you think? 想用 how 就配 feel：How do you feel about it?",
+   "cn": "问别人意见不用 how，要说 What do you think? 想用 how 就配 feel：How do you feel about it?",
+   "en": "To ask for an opinion, don't use how. Say What do you think? If you want how, use feel: How do you feel about it?"
+  }
+ },
+ {
   "id": "F020",
   "date": "2026-12-30",
   "scene": {
