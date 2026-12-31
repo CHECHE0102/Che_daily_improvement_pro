@@ -1,0 +1,195 @@
+{
+ "date": "2026-12-31",
+ "items": {
+  "2026-12-31": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "Two Irish hospitals have closed their emergency departments to patients with minor conditions.",
+     "Hospitals in Cork and Limerick are asking people with less serious conditions to use other services because their emergency departments are under heavy pressure.",
+     "The HSE has announced that a shortage of inpatient beds will be resolved within days.",
+     "Flu and Covid-19 cases in Ireland have fallen sharply since Christmas."
+    ],
+    "a": 1,
+    "exp": "The hospitals \"have appealed to the public to refrain from attending their emergency departments unless urgent care is genuinely required\", and authorities are \"encouraging individuals with less serious conditions to make use of alternative services\"."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about the patients on trolleys?",
+    "opts": [
+     "They had chosen not to be admitted to the hospital.",
+     "They were waiting for injury units in Ennis and Nenagh to open.",
+     "They needed admission, but no inpatient bed was yet available for them.",
+     "They were visitors who had broken the one-visitor rule."
+    ],
+    "a": 2,
+    "exp": "The passage explains that \"Owing to a persistent shortage of inpatient beds, a considerable number of patients awaiting admission have been accommodated on trolleys.\""
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer mention the injury units in Ennis, Nenagh and St John's Hospital?",
+    "opts": [
+     "To show that these units are also overcrowded and should be avoided.",
+     "To explain where the extra flu patients came from.",
+     "To criticise the HSE for opening them only during the day.",
+     "To give an example of an alternative service that can treat injuries such as fractures and sprains."
+    ],
+    "a": 3,
+    "exp": "They are listed as one of the alternatives, being \"equipped to treat suspected fractures, sprains, minor burns and wounds\", in a paragraph about using \"alternative services\"."
+   }
+  ],
+  "2026-12-31-2": [
+   {
+    "type": "main",
+    "q": "What is the main point of the passage?",
+    "opts": [
+     "Peter Burke's description of rapid wage growth as \"economic suicide\" has drawn strong criticism from a union and an opposition TD.",
+     "The Government has decided to cancel statutory sick pay and the extra public holiday.",
+     "Leo Varadkar has defended the reforms he introduced as enterprise minister.",
+     "Siptu has agreed with the minister that wage increases should be limited."
+    ],
+    "a": 0,
+    "exp": "The passage opens by saying Burke \"has attracted substantial criticism after characterising rapid wage growth as 'economic suicide'\", and then reports criticism from Siptu and Sinn Féin TD Maurice Quinlivan."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about John King's reason for citing data on enforced deprivation?",
+    "opts": [
+     "He wanted to show that small businesses cannot afford higher wages.",
+     "He wanted to support the minister's call for a reset of his department.",
+     "He was suggesting that many households are struggling and still need higher pay.",
+     "He was proving that inflation has fallen below wage growth."
+    ],
+    "a": 2,
+    "exp": "Siptu \"condemned the remarks as offensive and tone deaf\", and King \"cited official data indicating that one in six households experience enforced deprivation\", implying that workers still need wage gains."
+   },
+   {
+    "type": "tone",
+    "q": "How would you describe the critics' attitude towards the minister's comments?",
+    "opts": [
+     "Strongly disapproving.",
+     "Cautiously supportive.",
+     "Largely indifferent.",
+     "Mildly amused."
+    ],
+    "a": 0,
+    "exp": "Siptu \"condemned the remarks as offensive and tone deaf\", and Quinlivan warned \"that workers should not bear the cost\"."
+   }
+  ],
+  "2026-12-31-3": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "Irish consumers are more confident than ever before because the cost of living has been solved.",
+     "Consumer sentiment rose to a ten-month high in December, mainly because of lower fuel prices, but it remains well below its long-term average.",
+     "The war in Iran caused consumer sentiment to reach a record high in February.",
+     "Most respondents believe the economy performed very well in 2026."
+    ],
+    "a": 1,
+    "exp": "The index rose to \"its highest level in ten months\", \"attributed primarily to declining fuel prices\"; \"Nevertheless, sentiment remains considerably below the long-term average of 82.9.\""
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about consumer sentiment in early 2026?",
+    "opts": [
+     "It was at its lowest level in February.",
+     "It was unaffected by changes in energy prices.",
+     "It was higher than the long-term average for most of the year.",
+     "It fell after the war in Iran pushed up energy prices."
+    ],
+    "a": 3,
+    "exp": "December's figure \"is the highest since February, immediately prior to the outbreak of the war in Iran, which caused energy prices to rise sharply\", suggesting sentiment dropped after that point."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer include David Malone's comments?",
+    "opts": [
+     "To give a balanced view: the improvement is welcome, but the cost of living is still a serious worry.",
+     "To argue that fuel prices will rise again next month.",
+     "To show that credit unions disagree with the survey's findings.",
+     "To explain how the index is calculated."
+    ],
+    "a": 0,
+    "exp": "Malone \"welcomed the improvement\" but \"emphasised that the cost of living remains a significant concern\"."
+   }
+  ],
+  "2026-12-31-4": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "The RSA has met its 10-week target at every Dublin test centre.",
+     "Driving tests in Ireland are being replaced by a new booking system.",
+     "Driving test waits remain long, with some Dublin areas at about six months, as the Raheny centre prepares to reopen and national waits exceed the target.",
+     "The Raheny test centre has been closed permanently because of construction work."
+    ],
+    "a": 2,
+    "exp": "Learners \"in certain parts of Dublin are currently experiencing waiting times of approximately six months\" while the RSA \"prepares to reopen its test centre in Raheny\", and the national average \"has subsequently increased to 12.44 weeks\"."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about the RSA's published waiting-time figures?",
+    "opts": [
+     "They overstate how long learners actually wait.",
+     "They understate the full wait, because the test itself comes three to five weeks after the learner is invited to book.",
+     "They include the waiting time at Raheny while it was closed.",
+     "They are calculated by the campaign group Parc."
+    ],
+    "a": 1,
+    "exp": "The passage notes that the figures \"reflect only the period before a learner is invited to book, and the test itself typically takes place three to five weeks thereafter.\""
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer mention that more than 9,000 learners missed their tests in 2025?",
+    "opts": [
+     "To show that the waiting list has fallen below 60,000.",
+     "To criticise the RSA for cancelling tests without notice.",
+     "To prove that the 10-week target was never achieved.",
+     "To explain why new regulations aimed at eliminating no-shows were introduced."
+    ],
+    "a": 3,
+    "exp": "It follows the statement that \"New regulations introduced in November are intended to eliminate no-shows\", showing the scale of the problem they address."
+   }
+  ],
+  "2026-12-31-world": [
+   {
+    "type": "main",
+    "q": "What is the main point of the passage?",
+    "opts": [
+     "Russia and Ukraine have signed a permanent peace agreement brokered by the United States.",
+     "A temporary 48-hour US-brokered ceasefire between Russia and Ukraine began on 30 December, following heavy Russian strikes, alongside a prisoner exchange.",
+     "Ukraine has rejected all US-coordinated peace negotiations.",
+     "Russian drone strikes caused power cuts across the Kursk region."
+    ],
+    "a": 1,
+    "exp": "\"A 48-hour ceasefire between Russia and Ukraine, brokered by the United States, came into effect on Wednesday evening, 30 December\", and \"the two countries exchanged 350 prisoners of war on Wednesday\"."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about the ceasefire arrangements over the holidays?",
+    "opts": [
+     "There will be one more temporary ceasefire after this one.",
+     "This is the final ceasefire of the holiday period.",
+     "The first ceasefire was cancelled before it began.",
+     "All three ceasefires are intended to be permanent."
+    ],
+    "a": 0,
+    "exp": "The passage says \"This is the second of three temporary ceasefires covering the Christmas and New Year period\", so a third is still to come."
+   },
+   {
+    "type": "tone",
+    "q": "How does the writer present the two sides' views of the Russian strikes?",
+    "opts": [
+     "By openly supporting Russia's justification.",
+     "By dismissing both sides' claims as false.",
+     "In a neutral way, reporting each side's position without taking sides.",
+     "With strong anger towards Ukraine."
+    ],
+    "a": 2,
+    "exp": "The writer reports that \"Zelensky asserted that the attacks demonstrated Moscow's rejection of diplomacy, whereas Russia maintains that such strikes are justified\", attributing each view without judgement."
+   }
+  ]
+ }
+}
