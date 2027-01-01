@@ -5310,7 +5310,7 @@ function devPanel(){
     <div class="dev-body">${body}</div>
     <button class="btn" data-act="devexit" style="background:var(--bad)">${T("devExit")}</button></section>`;
 }
-const APP_VERSION="2026.12.183";
+const APP_VERSION="2027.01.1";
 const SUPPORT_ON=false;   // 「贊助開發者」card: hidden until the official release (still shown in developer mode for preview)   // 年份.月份.版號 — bump the build number on every release, reset to 1 each new month
 function devFooter(){
   return `<div class="dev-foot"><button class="ver" data-act="devtap">${T("version")} ${APP_VERSION}</button><div class="muted sm-t copy-foot">© 2026 BinBin daily · All rights reserved</div>
@@ -13396,10 +13396,9 @@ const split=(cls,inner)=>({under:`<span class="${cls} back">${inner}</span>`, ov
 let HEAD_AT=null, HEAD_ATP=null;
 function headAtLoad(){ if(HEAD_AT||HEAD_ATP) return; HEAD_ATP=fetch("assets/art/hero/head.json").then(r=>r.json()).then(j=>{ HEAD_AT=j; document.querySelectorAll(".cos-head[data-k]").forEach(el=>headPlace(el)); }).catch(()=>{ HEAD_ATP=null; }); }
 const HEAD_DEF={m:[230,62,164],f:[244,74,170]};
-// how each piece sits: [width × head, how far its bottom goes into the head, vertical squash]. The gold crown is drawn upright, so it is
-// squashed and sunk into the hair to read as tilted forward and worn, not stuck on top (CheChe 2026-12-31)
+// how each piece sits: [width × head, how far its bottom goes into the head, vertical squash]. The gold crown was redrawn by Codex tilted forward (CheChe 2027-01-01)
 const HEAD_GLOW={normal:["rgba(200,230,255,.9)",8],hard:["rgba(255,205,70,1)",16],hell:["rgba(255,60,20,1)",22]};   // pulsing glow on the rig, stronger for harder clears
-const HEAD_FIT={easy:[1.5,.5,1],normal:[1.5,.5,1],hard:[1.4,.62,.78],hell:[1.5,.5,1]};
+const HEAD_FIT={easy:[1.5,.5,1],normal:[1.5,.5,1],hard:[1.5,.5,1],hell:[1.5,.5,1]};
 function headGeo(a,d){ const F=HEAD_FIT[d]||HEAD_FIT.easy, pw=a[2]*F[0], ph=pw*F[2]; return {x:a[0]-pw/2, y:a[1]+a[2]*F[1]-ph*.8, pw, ph}; }
 function headBox(k,d){ const a=(HEAD_AT&&HEAD_AT[k])||HEAD_DEF[k[0]]||HEAD_DEF.m, g=headGeo(a,d);
   return `left:${(g.x/5.12).toFixed(1)}%;top:${(g.y/5.12).toFixed(1)}%;width:${(g.pw/5.12).toFixed(1)}%;height:${(g.ph/5.12).toFixed(1)}%`; }
