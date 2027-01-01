@@ -1,6 +1,6 @@
 name: 別再說錯 short (YouTube + FB Reels)
 # Contest series (thread "用 FB 和 YouTube 推廣 BinBin 一個月"): builds sci/fix/<ID>.json with the 冷知識 short builder
-# (tools/sci_short, spec format in its SPEC.md plus "date" + "time" = Dublin posting time) and queues it on the
+# (tools/sci_short, spec format in its SPEC.md plus "date" + "time" = Taiwan (Asia/Taipei) posting time since 2026-12-31) and queues it on the
 # `social` branch as a reel for YouTube + FB only. Links carry ?src=yt / ?src=fb so the game can count who came from where.
 # Runs on a push of sci/fix/<ID>.json to claude/project-thread-3rn7h1; social-post.yml does the posting.
 on:
