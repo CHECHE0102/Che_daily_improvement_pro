@@ -1,5 +1,43 @@
 [
  {
+  "id": "F022",
+  "date": "2027-01-01",
+  "scene": {
+   "zh": "朋友遲到了，跟你說「Sorry I'm late!」你回：",
+   "cn": "朋友迟到了，跟你说“Sorry I'm late!”你回：",
+   "en": "Your friend arrives late and says \"Sorry I'm late!\" You reply:"
+  },
+  "opts": [
+   "Don't mind!",
+   "No worries!"
+  ],
+  "ok": 1,
+  "why": {
+   "zh": "別人道歉時不說 don't mind，要說 No worries! 也可以說 That's OK! 或 Never mind, it's fine.",
+   "cn": "别人道歉时不说 don't mind，要说 No worries! 也可以说 That's OK! 或 Never mind, it's fine.",
+   "en": "When someone apologises, don't say Don't mind. Say No worries! You can also say That's OK! or Never mind, it's fine."
+  }
+ },
+ {
+  "id": "F021",
+  "date": "2026-12-31",
+  "scene": {
+   "zh": "跨年想去看煙火，你問朋友意見：",
+   "cn": "跨年想去看烟火，你问朋友意见：",
+   "en": "You want to see the New Year fireworks. You ask a friend's opinion:"
+  },
+  "opts": [
+   "How do you think?",
+   "What do you think?"
+  ],
+  "ok": 1,
+  "why": {
+   "zh": "問別人意見不用 how，要說 What do you think? 想用 how 就配 feel：How do you feel about it?",
+   "cn": "问别人意见不用 how，要说 What do you think? 想用 how 就配 feel：How do you feel about it?",
+   "en": "To ask for an opinion, don't use how. Say What do you think? If you want how, use feel: How do you feel about it?"
+  }
+ },
+ {
   "id": "F020",
   "date": "2026-12-30",
   "scene": {
