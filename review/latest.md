@@ -6,7 +6,7 @@ Paths are files on the main branch of GitHub repo CHECHE0102/Che_daily_improveme
 ## TEXT job: one file per article (all 5 levels, zh lines, summaries, questions)
 - 2027-01-01 (Ireland national, 健康): Record Number of Patients Treated on Hospital Trolleys in 2026
   - review/2027-01-01/2027-01-01.md
-- 2027-01-01-2 (Ireland national, 政治): UN Peacekeeping Mission in Lebanon Ends After Almost 50 Years of Irish Service
+- 2027-01-01-2 (Ireland national, 政治): UN Peacekeeping Mandate in Lebanon Ends After Almost 50 Years of Irish Service
   - review/2027-01-01/2027-01-01-2.md
 - 2027-01-01-3 (Ireland national, 住房): House Prices Rising Almost Twice as Fast as Earnings, Report Finds
   - review/2027-01-01/2027-01-01-3.md

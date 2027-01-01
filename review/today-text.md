@@ -184,15 +184,15 @@ date: 2027-01-01 | rank: 2 | topic: 政治 | main level: B2
 file: articles/2027-01-01-2.json
 
 ## title
-UN Peacekeeping Mission in Lebanon Ends After Almost 50 Years of Irish Service
+UN Peacekeeping Mandate in Lebanon Ends After Almost 50 Years of Irish Service
 
 ## summaries
-- summaryEn: The UN peacekeeping mission in Lebanon, where about 30,000 Irish soldiers served, ended on New Year's Eve.
-- summaryZh: 聯合國黎巴嫩維和任務於除夕結束，愛爾蘭參與近50年，約3萬名軍人曾服役。
-- summaryJa: レバノンの国連平和維持活動が大みそかに終了。アイルランドは約50年間参加し、約3万人の兵士が任務に就いた。
-- summaryKo: 레바논 유엔 평화유지 임무가 섣달그믐에 종료됐다. 아일랜드는 약 50년간 참여했으며 약 3만 명이 복무했다.
-- summaryEs: La misión de paz de la ONU en el Líbano terminó en Nochevieja tras casi 50 años con participación irlandesa y unos 30.000 soldados irlandeses.
-- summaryHi: लेबनान में संयुक्त राष्ट्र शांति मिशन नए साल की पूर्व संध्या पर खत्म हुआ; लगभग 50 वर्षों में करीब 30,000 आयरिश सैनिकों ने इसमें सेवा की।
+- summaryEn: The UN peacekeeping mandate in Lebanon, where about 30,000 Irish soldiers served, ended on New Year's Eve, and the withdrawal has now begun.
+- summaryZh: 聯合國黎巴嫩維和任務的授權於除夕到期，部隊開始撤離；愛爾蘭參與近50年，約3萬名軍人曾服役。
+- summaryJa: レバノンの国連平和維持活動の任期が大みそかに満了し、撤収が始まった。アイルランドは約50年間参加し、約3万人の兵士が任務に就いた。
+- summaryKo: 레바논 유엔 평화유지 임무의 위임 기간이 섣달그믐에 만료돼 철수가 시작됐다. 아일랜드는 약 50년간 참여했으며 약 3만 명이 복무했다.
+- summaryEs: El mandato de la misión de paz de la ONU en el Líbano expiró en Nochevieja y comenzó la retirada, tras casi 50 años con participación irlandesa y unos 30.000 soldados irlandeses.
+- summaryHi: लेबनान में संयुक्त राष्ट्र शांति मिशन का जनादेश नए साल की पूर्व संध्या पर समाप्त हुआ और वापसी शुरू हो गई; लगभग 50 वर्षों में करीब 30,000 आयरिश सैनिकों ने इसमें सेवा की।
 
 ## sources
 - Westmeath Independent: https://www.westmeathindependent.ie/2026/12/31/un-peacekeeping-mandate-in-lebanon-comes-to-an-end-after-almost-50-years/
@@ -201,8 +201,8 @@ UN Peacekeeping Mission in Lebanon Ends After Almost 50 Years of Irish Service
 ## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
 
 ## level A2
-A2 P1 S1: A UN peace mission in southern Lebanon ended on 31 December.
-    zh: 聯合國在黎巴嫩南部的維和任務於12月31日結束。
+A2 P1 S1: The UN's permission for a peace mission in southern Lebanon ended on 31 December.
+    zh: 聯合國對黎巴嫩南部維和任務的授權於12月31日到期。
 A2 P1 S2: Irish soldiers were part of it for almost 50 years.
     zh: 愛爾蘭士兵參與了這項任務將近50年。
 A2 P1 S3: The mission started in 1978.
@@ -229,8 +229,8 @@ A2 P5 S1: Some people in Lebanon are worried about what will happen after the UN
     zh: 一些黎巴嫩人擔心聯合國離開後會發生什麼事。
 
 ## level B1
-B1 P1 S1: The United Nations peacekeeping mission in southern Lebanon, known as UNIFIL, officially ended its work on New Year's Eve.
-    zh: 聯合國在黎巴嫩南部的維和任務，也就是UNIFIL，於除夕正式結束工作。
+B1 P1 S1: The mandate of the United Nations peacekeeping mission in southern Lebanon, known as UNIFIL, ended on New Year's Eve.
+    zh: 聯合國在黎巴嫩南部的維和任務，也就是UNIFIL，其授權於除夕到期。
 B1 P1 S2: The mission began in 1978, and Irish soldiers have served with it for most of the time since then.
     zh: 這項任務始於1978年，此後大部分時間都有愛爾蘭士兵參與。
 B1 P2 S1: Around 30,000 members of the Irish Defence Forces have served with UNIFIL, and 47 of them died while on duty.
@@ -253,8 +253,8 @@ B1 P5 S2: Ireland says it will continue to support peacekeeping in other mission
     zh: 愛爾蘭表示將繼續在其他任務中支持維和工作。
 
 ## level B2
-B2 P1 S1: The UN peacekeeping mission in southern Lebanon, UNIFIL, formally ended its operations on New Year's Eve, bringing to a close almost five decades of Irish involvement in the region.
-    zh: 聯合國黎巴嫩南部維和任務UNIFIL於除夕正式結束行動，為愛爾蘭在該地區近五十年的參與畫下句點。
+B2 P1 S1: The UN peacekeeping mission in southern Lebanon, UNIFIL, reached the end of its mandate on New Year's Eve and began its phased withdrawal on 1 January.
+    zh: 聯合國黎巴嫩南部維和任務UNIFIL的授權於除夕到期，並於1月1日開始分階段撤離。
 B2 P1 S2: The force was established in 1978, and Irish troops have been among its most consistent contributors.
     zh: 這支部隊成立於1978年，愛爾蘭部隊一直是最穩定的兵力貢獻者之一。
 B2 P2 S1: Some 30,000 members of the Defence Forces have served with UNIFIL, and 47 lost their lives while deployed, more than from any other contributing country.
@@ -277,8 +277,8 @@ B2 P5 S3: Ireland says it will remain committed to UN peacekeeping elsewhere.
     zh: 愛爾蘭表示將持續致力於其他地方的聯合國維和工作。
 
 ## level C1
-C1 P1 S1: UNIFIL, the UN peacekeeping force in southern Lebanon, formally wound up its operations on New Year's Eve, drawing a line under almost half a century of Irish service in the region.
-    zh: 聯合國黎巴嫩南部維和部隊UNIFIL於除夕正式結束行動，為愛爾蘭在該地區近半個世紀的服役畫下句點。
+C1 P1 S1: UNIFIL, the UN peacekeeping force in southern Lebanon, reached the end of its mandate on New Year's Eve and began its phased withdrawal the following day, drawing a line under almost half a century of Irish service in the region.
+    zh: 聯合國黎巴嫩南部維和部隊UNIFIL的授權於除夕到期，隔天開始分階段撤離，為愛爾蘭在該地區近半個世紀的服役畫下句點。
 C1 P1 S2: The mission was set up in 1978, and Irish troops have been a mainstay of it ever since.
     zh: 該任務於1978年設立，此後愛爾蘭部隊一直是其中堅力量。
 C1 P2 S1: Roughly 30,000 Defence Forces personnel have served with the force, and 47 have died on deployment, a heavier toll than that borne by any other contributing nation.
@@ -299,8 +299,8 @@ C1 P5 S2: The Security Council is expected to rule on future support for Lebanon
     zh: 安理會預計在3月31日前就未來如何支援黎巴嫩作出決定，而愛爾蘭已承諾將持續投入其他地方的維和工作。
 
 ## level IELTS
-IELTS P1 S1: The United Nations Interim Force in Lebanon (UNIFIL) formally concluded its operations on New Year's Eve, thereby ending almost five decades of Irish participation in peacekeeping in the region.
-    zh: 聯合國駐黎巴嫩臨時部隊（UNIFIL）於除夕正式結束行動，從而結束了愛爾蘭在該地區近五十年的維和參與。
+IELTS P1 S1: The United Nations Interim Force in Lebanon (UNIFIL) reached the end of its mandate on New Year's Eve and began a phased withdrawal on 1 January, a step towards ending almost five decades of Irish participation in peacekeeping in the region.
+    zh: 聯合國駐黎巴嫩臨時部隊（UNIFIL）的授權於除夕到期，並於1月1日開始分階段撤離，愛爾蘭在該地區近五十年的維和參與也將隨之結束。
 IELTS P1 S2: The mission was established in 1978, and Irish troops have constituted one of its most significant contingents.
     zh: 該任務於1978年成立，愛爾蘭部隊一直是其中最重要的特遣隊之一。
 IELTS P2 S1: Approximately 30,000 members of the Defence Forces have served with the mission, and 47 have died while deployed, a higher number than that of any other contributing country.
@@ -323,10 +323,10 @@ IELTS P5 S2: The Security Council is scheduled to decide on future support for L
 ## reading questions (file reason/2027-01-01.json)
 Q1 [main]: What is the passage mainly about?
    A. A new UN mission that Irish troops will join in 2027
-   B. The end of the UN mission in Lebanon and what it meant for Ireland  <- answer
+   B. The end of the UN mandate in Lebanon and what it meant for Ireland  <- answer
    C. A dispute between Ireland and France over peacekeeping costs
    D. The history of Custume Barracks in Athlone
-   explanation: The passage opens by saying UNIFIL 'formally concluded its operations on New Year's Eve, thereby ending almost five decades of Irish participation', and then covers Irish service, the decision to end it and the withdrawal.
+   explanation: The passage opens by saying UNIFIL 'reached the end of its mandate on New Year's Eve' and began a phased withdrawal, and then covers Irish service, the decision to end it and the withdrawal.
 Q2 [infer]: What can be inferred about the decision to end the mission?
    A. It was supported by every country that had troops in Lebanon.
    B. It was requested by the Lebanese government.
@@ -400,8 +400,8 @@ B1 P3 S1: Second-hand homes rose in value by about 4.2% in 2026, compared with 6
     zh: 2026年中古屋價值上漲了約4.2%，前一年則是6.8%。
 B1 P3 S2: Prices in Dublin rose by 3.2%, but outside the capital they went up by 5.3%.
     zh: 都柏林的房價上漲了3.2%，但首都以外的地區上漲了5.3%。
-B1 P3 S3: Next year, the company expects rises of about 2% in the big cities and about 4% in the rest of the country.
-    zh: 明年，該公司預期大城市將上漲約2%，全國其他地區上漲約4%。
+B1 P3 S3: In 2027, the company expects rises of about 2% in the big cities and about 4% in the rest of the country.
+    zh: 2027年，該公司預期大城市將上漲約2%，全國其他地區上漲約4%。
 B1 P4 S1: The report also shows that investors are leaving the market.
     zh: 報告也顯示投資者正在離開市場。
 B1 P4 S2: They made up 8% of buyers of second-hand homes but 28% of sellers, so more than three investors sold for every one who bought.
@@ -448,8 +448,8 @@ C1 P3 S1: Second-hand values rose by an estimated 4.2% in 2026, a notable slowdo
     zh: 2026年中古屋價值估計上漲4.2%，比2025年的6.8%明顯放緩。
 C1 P3 S2: Dublin lagged, at 3.2%, while the rest of the country saw 5.3%.
     zh: 都柏林落後，為3.2%，全國其他地區則為5.3%。
-C1 P3 S3: The firm anticipates growth of around 2% in the main urban centres next year and roughly 4% elsewhere, where supply is most constrained.
-    zh: 該公司預期明年主要都會中心將成長約2%，其他供給最受限的地區則約4%。
+C1 P3 S3: The firm anticipates growth of around 2% in the main urban centres in 2027 and roughly 4% elsewhere, where supply is most constrained.
+    zh: 該公司預期2027年主要都會中心將成長約2%，其他供給最受限的地區則約4%。
 C1 P4 S1: The analysis also underlines the ongoing exodus of investors, who represented 8% of second-hand buyers but 28% of vendors, so more than three offloaded property for every one who purchased.
     zh: 這份分析也強調投資者持續大舉撤出：他們只占中古屋買家的8%，卻占賣方的28%，因此每有一人買進，就有超過三人脫手房產。
 C1 P4 S2: Chief executive Marian Finnegan described this as a grave concern, since it further erodes the pool of rental homes.
@@ -579,8 +579,8 @@ B2 P2 S3: Ireland's was due in June 2025 but has yet to be sent to Brussels.
     zh: 愛爾蘭的計畫原定2025年6月提交，但至今尚未送交布魯塞爾。
 B2 P3 S1: The money could pay for free or subsidised home retrofits, wider eligibility for electric vehicle grants, or direct financial aid.
     zh: 這筆錢可用於免費或補貼的住宅節能改造、放寬電動車補助的申請資格，或直接的財務援助。
-B2 P3 S2: The measures in Ireland's plan are worth €884 million in total, with member states covering 25% of the cost.
-    zh: 愛爾蘭計畫中的各項措施總值8.84億歐元，會員國需負擔25%的費用。
+B2 P3 S2: The measures in Ireland's plan are worth €884 million in total, with Ireland covering 25% of the cost.
+    zh: 愛爾蘭計畫中的各項措施總值8.84億歐元，愛爾蘭需負擔25%的費用。
 B2 P4 S1: The Department of Climate, Energy and the Environment says a draft will be published towards the end of March, at a public event co-hosted with the European Commission.
     zh: 氣候、能源與環境部表示，草案將在3月底左右，於與歐盟執委會共同主辦的公開活動中公布。
 B2 P4 S2: Sweden's plan was approved a year ago, while the Netherlands received approval two weeks ago for a plan that includes interest-free retrofit loans.
@@ -597,8 +597,8 @@ C1 P2 S2: Each member state must secure approval for a plan before it can draw d
     zh: 每個會員國都必須先讓計畫獲准才能動用資金，然而愛爾蘭原定2025年6月到期的計畫至今仍未遞交布魯塞爾。
 C1 P3 S1: The funding could bankroll free or subsidised retrofits, broader eligibility for electric vehicle grants, or direct financial assistance.
     zh: 這筆資金可以資助免費或補貼的節能改造、更廣泛的電動車補助資格，或直接的財務援助。
-C1 P3 S2: Ireland's package is valued at €884 million in total, with member states shouldering a quarter of the cost.
-    zh: 愛爾蘭的方案總值8.84億歐元，會員國需承擔四分之一的費用。
+C1 P3 S2: Ireland's package is valued at €884 million in total, with Ireland shouldering a quarter of the cost.
+    zh: 愛爾蘭的方案總值8.84億歐元，愛爾蘭需承擔四分之一的費用。
 C1 P4 S1: The Department of Climate, Energy and the Environment says a draft will be unveiled towards the end of March at a public event co-hosted with the European Commission.
     zh: 氣候、能源與環境部表示，草案將在3月底左右於與歐盟執委會共同主辦的公開活動中亮相。
 C1 P4 S2: Other countries are well ahead: Sweden's plan was signed off a year ago, and the Netherlands secured approval a fortnight ago for a scheme featuring interest-free retrofit loans.
@@ -615,8 +615,8 @@ IELTS P2 S2: Access to the fund is contingent upon the approval of a national pl
     zh: 能否動用該基金取決於國家計畫是否獲准；然而，愛爾蘭原定2025年6月提交的計畫至今尚未送交布魯塞爾。
 IELTS P3 S1: The funding could finance free or subsidised retrofits, extended eligibility for electric vehicle grants, or direct financial assistance.
     zh: 這筆資金可以資助免費或補貼的節能改造、擴大電動車補助的申請資格，或提供直接的財務援助。
-IELTS P3 S2: The measures in Ireland's plan are valued at €884 million in total, with member states contributing 25% of the cost.
-    zh: 愛爾蘭計畫中的措施總值8.84億歐元，會員國需分擔25%的費用。
+IELTS P3 S2: The measures in Ireland's plan are valued at €884 million in total, with Ireland contributing 25% of the cost.
+    zh: 愛爾蘭計畫中的措施總值8.84億歐元，愛爾蘭需分擔25%的費用。
 IELTS P4 S1: The Department of Climate, Energy and the Environment has stated that a draft will be published towards the end of March at a public event co-hosted with the European Commission.
     zh: 氣候、能源與環境部表示，草案將在3月底左右於與歐盟執委會共同主辦的公開活動中發布。
 IELTS P4 S2: By comparison, Sweden's plan was approved a year ago, and the Netherlands obtained approval two weeks ago for a scheme that includes interest-free retrofit loans.
@@ -654,7 +654,7 @@ Weather Bulletin: Storm Eric Brings Snow and Ice Warning to Four Munster Countie
 
 ## summaries
 - summaryEn: ⚠️ Storm Eric brought a yellow snow and ice warning to four Munster counties early on New Year's Day, and the cold weather will continue.
-- summaryZh: ⚠️ 暴風艾瑞克來襲，利默里克等四郡元旦清晨3至8點發布黃色雪冰警報。
+- summaryZh: ⚠️ 暴風艾瑞克來襲，利默里克等四郡元旦凌晨3點至上午8點黃色雪冰警報生效。
 - summaryJa: ⚠️ 嵐「エリック」の影響で、元日午前3時〜8時にリムリック、ティペラリーとコーク・ウォーターフォード北部に雪と凍結の黄色警報。
 - summaryKo: ⚠️ 폭풍 에릭으로 새해 첫날 오전 3~8시 리머릭, 티퍼레리, 코크·워터퍼드 북부에 눈·결빙 황색 경보가 내려졌다.
 - summaryEs: ⚠️ Por la tormenta Eric, aviso amarillo por nieve y hielo en Limerick, Tipperary y el norte de Cork y Waterford de 3 a 8 de la mañana del día de Año Nuevo.
