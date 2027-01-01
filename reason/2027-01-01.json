@@ -1,0 +1,195 @@
+{
+ "date": "2027-01-01",
+ "items": {
+  "2027-01-01": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "Cork University Hospital had the worst overcrowding in Ireland during 2026.",
+     "The INMO wants the HSE to stop using trolleys and chairs in corridors immediately.",
+     "Irish hospital overcrowding hit a record in 2026, and the nurses' union blames poor planning and staffing policy.",
+     "Hospital overcrowding in Ireland has fallen since its peak in 2023."
+    ],
+    "a": 2,
+    "exp": "The passage reports that overcrowding 'reached a record level in 2026' with 135,214 patients on trolleys, and the INMO blames 'short-sighted decision-making and insufficient strategic investment'. Option D contradicts the figures; A is wrong because Limerick, not Cork, had the highest total."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about University Hospital Limerick?",
+    "opts": [
+     "It was under more pressure from overcrowding than any other hospital named in the passage.",
+     "It treated fewer trolley patients in 2026 than in 2023.",
+     "It has been allowed to hire staff without Department of Health approval.",
+     "It closed its emergency department to the public in December."
+    ],
+    "a": 0,
+    "exp": "Limerick 'accounted for 22,275 patients on trolleys, approximately double the totals recorded at University Hospital Galway (11,399) and Cork University Hospital (10,923)', and it blamed 'exceptionally high demand'. It only asked people to stay away 'unless their condition was urgent', so D is too strong."
+   },
+   {
+    "type": "tone",
+    "q": "What is the tone of Phil Ní Sheaghdha's comments as reported in the passage?",
+    "opts": [
+     "Cautiously optimistic",
+     "Critical and concerned",
+     "Neutral and purely factual",
+     "Grateful and celebratory"
+    ],
+    "a": 1,
+    "exp": "She says the figures show 'a health service in constant crisis' and blames 'short-sighted decision-making and insufficient strategic investment', which is critical and concerned."
+   }
+  ],
+  "2027-01-01-2": [
+   {
+    "type": "main",
+    "q": "What is the passage mainly about?",
+    "opts": [
+     "A new UN mission that Irish troops will join in 2027",
+     "The end of the UN mission in Lebanon and what it meant for Ireland",
+     "A dispute between Ireland and France over peacekeeping costs",
+     "The history of Custume Barracks in Athlone"
+    ],
+    "a": 1,
+    "exp": "The passage opens by saying UNIFIL 'formally concluded its operations on New Year's Eve, thereby ending almost five decades of Irish participation', and then covers Irish service, the decision to end it and the withdrawal."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about the decision to end the mission?",
+    "opts": [
+     "It was supported by every country that had troops in Lebanon.",
+     "It was requested by the Lebanese government.",
+     "Ireland accepted it without any objection.",
+     "It went ahead even though Ireland and Lebanon itself wanted the mission to continue."
+    ],
+    "a": 3,
+    "exp": "The mandate was ended 'largely as a consequence of pressure from the United States and Israel', while 'Ireland, France and Lebanon, by contrast, had advocated its continuation'. So the decision overrode the wishes of Ireland and Lebanon."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer mention that 47 Irish soldiers died while deployed?",
+    "opts": [
+     "To show the scale of Ireland's sacrifice and commitment to the mission",
+     "To argue that Irish troops should never have been sent to Lebanon",
+     "To explain why the UN Security Council ended the mandate",
+     "To compare Irish losses with those of the United States"
+    ],
+    "a": 0,
+    "exp": "The figure is given with the note that it is 'a higher number than that of any other contributing country', alongside the 30,000 who served. It highlights how much Ireland gave; the passage does not link it to the decision to end the mission."
+   }
+  ],
+  "2027-01-01-3": [
+   {
+    "type": "main",
+    "q": "What is the main point of the report described in the passage?",
+    "opts": [
+     "Investors are buying more second-hand homes than ever before.",
+     "House prices in Dublin are rising faster than anywhere else in Ireland.",
+     "House prices are outpacing earnings, which is slowing price growth, while investors leave the market.",
+     "Planning permissions have fallen sharply in 2026."
+    ],
+    "a": 2,
+    "exp": "The report finds prices 'increasing at almost twice the rate of earnings', that these 'affordability constraints' have led to 'a moderation in house price inflation', and it highlights 'the sustained withdrawal of investors'. Dublin grew only 3.2%, less than the rest of the country."
+   },
+   {
+    "type": "infer",
+    "q": "What does the passage suggest about renters?",
+    "opts": [
+     "Rents are expected to fall sharply in 2027.",
+     "They may find it harder to find homes because investors are selling up.",
+     "Most of them are now able to buy second-hand homes.",
+     "They are protected by new planning permissions in Dublin."
+    ],
+    "a": 1,
+    "exp": "Investors were '28% of vendors' but only '8% of second-hand purchasers', and Ms Finnegan warns this 'further diminishes the availability of rental accommodation', so renters are likely to have fewer homes to choose from."
+   },
+   {
+    "type": "tone",
+    "q": "How would you describe Marian Finnegan's outlook for housing supply in 2027?",
+    "opts": [
+     "Enthusiastic",
+     "Indifferent",
+     "Angry",
+     "Cautious"
+    ],
+    "a": 3,
+    "exp": "Although permissions rose 15.9%, she 'warned that the geopolitical context and rising interest rates are likely to constrain supply in the year ahead', and called investor withdrawal 'a serious concern'. This is a cautious view."
+   }
+  ],
+  "2027-01-01-4": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "Ireland cannot yet use €663 million in EU energy aid because its social climate plan is late.",
+     "The EU has cancelled Ireland's share of the Social Climate Fund.",
+     "Sweden and the Netherlands have refused to submit climate plans.",
+     "Irish households must pay 25% of their retrofit costs themselves."
+    ],
+    "a": 0,
+    "exp": "The passage says households 'are currently unable to access €663 million in EU energy supports as a consequence of delays in the preparation of the Government's social climate plan'. The money is not cancelled; D confuses the member state's 25% contribution with household costs."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred from the comparison with Sweden and the Netherlands?",
+    "opts": [
+     "Ireland's plan will be approved before theirs.",
+     "Those countries will receive Ireland's share of the fund.",
+     "Ireland is behind other EU countries in getting access to the fund.",
+     "Other countries also missed the June 2025 deadline by more than a year."
+    ],
+    "a": 2,
+    "exp": "Sweden's plan 'was approved a year ago' and the Netherlands 'obtained approval two weeks ago', while Ireland's plan 'has not yet been submitted'. This shows Ireland is lagging behind; nothing says Ireland's money goes to them."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer mention the Climate Change Advisory Council at the end?",
+    "opts": [
+     "To show that the delay has been approved by experts",
+     "To explain how the €884 million will be spent",
+     "To announce the date of the public event in March",
+     "To stress that the delay is hurting vulnerable people and must be fixed quickly"
+    ],
+    "a": 3,
+    "exp": "The Council 'has emphasised that the plan must be finalised urgently, since vulnerable households and businesses are otherwise unable to benefit from the available funding'. The mention underlines the urgency and the cost of the delay."
+   }
+  ],
+  "2027-01-01-world": [
+   {
+    "type": "main",
+    "q": "What is the passage mainly about?",
+    "opts": [
+     "A deadly avalanche in a remote Kashmir village and the difficult rescue effort",
+     "A new border agreement between India and Pakistan",
+     "Protests in Srinagar about mobile phone coverage",
+     "Flood defences built in the Gurez Valley"
+    ],
+    "a": 0,
+    "exp": "It reports that 'at least 65 people have died after an avalanche buried a remote village' and that 'adverse weather was impeding the recovery of bodies'. The protests are a detail, about 'an inadequate rescue response'."
+   },
+   {
+    "type": "infer",
+    "q": "Why was the disaster probably reported days after it happened?",
+    "opts": [
+     "The Indian government kept it secret on purpose.",
+     "The village was cut off, and survivors could not contact anyone until they found a mobile signal.",
+     "The avalanche happened at night, so nobody noticed it.",
+     "Reporters were not allowed near the Line of Control."
+    ],
+    "a": 1,
+    "exp": "The passage says it 'probably occurred on Monday or Tuesday' but 'was only reported on Thursday, when survivors succeeded in reaching a mobile signal', and notes the valley 'is typically isolated by snow'. Nothing suggests secrecy."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer mention that the valley is usually isolated by snow from November to May?",
+    "opts": [
+     "To encourage tourists to visit in summer",
+     "To explain why the village has several hundred residents",
+     "To help explain why the rescue was so difficult and residents felt it was slow",
+     "To show that avalanches there are impossible to predict"
+    ],
+    "a": 2,
+    "exp": "The sentence follows the residents' protest 'against what they regarded as an inadequate rescue response', and gives background on why reaching the valley in winter is hard."
+   }
+  ]
+ }
+}
