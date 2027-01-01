@@ -1,0 +1,36 @@
+{
+ "date": "2027-01-01",
+ "article": "2027-01-01",
+ "region": "IE",
+ "hosts": ["conor", "priya"],
+ "title": "WHY NO HOSPITAL BEDS?",
+ "titleZh": "醫院為什麼沒有病床？",
+ "summaryZh": "護理工會統計：2026年有135,214名病患在推床上接受治療，比前一年多18.5%，創下紀錄。",
+ "lines": [
+  {"who": "A", "scene": 0, "en": "Irish hospitals had their worst year ever. One hundred and thirty-five thousand patients were treated on trolleys.",
+   "zh": "愛爾蘭醫院度過史上最糟的一年：十三萬五千名病患在推床上接受治療。", "key": ["worst", "trolleys"]},
+  {"who": "B", "scene": 1, "en": "Wait, what is a trolley?", "zh": "等等，推床是什麼？", "key": ["trolley"]},
+  {"who": "A", "scene": 1, "en": "A bed on wheels. These patients waited in corridors because there was no free bed on a ward.",
+   "zh": "就是有輪子的床。這些病患在走廊等待，因為病房沒有空床。", "key": ["wheels", "corridors", "ward"]},
+  {"who": "B", "scene": 2, "en": "Is it getting worse?", "zh": "情況越來越糟嗎？", "key": ["worse"]},
+  {"who": "A", "scene": 2, "en": "Yes. That is eighteen point five percent more than last year, and the highest in ten years.",
+   "zh": "是的，比去年多了百分之十八點五，也是十年來最高。", "key": ["eighteen", "percent", "highest"]},
+  {"who": "B", "scene": 3, "en": "Which hospital was the worst?", "zh": "哪家醫院最嚴重？", "key": ["Which", "hospital"]},
+  {"who": "A", "scene": 3, "en": "Limerick, with over twenty-two thousand. Galway and Cork came next.",
+   "zh": "利默里克，超過兩萬兩千人。高威和科克緊隨其後。", "key": ["Limerick", "Galway", "Cork"]},
+  {"who": "A", "scene": 4, "en": "This week, Limerick and Cork asked people to avoid emergency departments unless it is urgent.",
+   "zh": "本週，利默里克和科克請民眾除非緊急，否則避免去急診。", "key": ["avoid", "emergency", "urgent"]},
+  {"who": "B", "scene": 5, "en": "So what happens next?", "zh": "那接下來呢？", "key": ["next"]},
+  {"who": "A", "scene": 5, "en": "The nurses' union wants more local health services, and it wants hospitals to hire more nurses.",
+   "zh": "護理工會希望增加地方醫療服務，也希望讓醫院聘用更多護理師。", "key": ["local", "hire", "nurses"]}
+ ],
+ "scenes": [
+  {"t": "number", "icon": "bed", "value": "135,214", "label": "PATIENTS ON TROLLEYS", "at": "trolleys"},
+  {"t": "icon", "icon": "hospital", "stamp": "NO BED!", "note": "在走廊等病床", "anim": "shake", "at": "corridors"},
+  {"t": "trend", "from": "114,029", "to": "135,214", "fromLabel": "2025", "toLabel": "2026", "dir": "up", "at": "eighteen"},
+  {"t": "compare", "items": [{"label": "LIMERICK", "value": 22275, "text": "22,275"}, {"label": "GALWAY", "value": 11399, "text": "11,399"}, {"label": "CORK", "value": 10923, "text": "10,923"}], "highlight": 0, "at": "Limerick"},
+  {"t": "icon", "icon": "warning", "stamp": "URGENT ONLY", "note": "非緊急請勿前往急診", "anim": "pulse", "at": "emergency"},
+  {"t": "list", "items": [{"icon": "people", "text": "MORE LOCAL CARE", "at": "local"}, {"icon": "person", "text": "HIRE MORE NURSES", "at": "hire"}], "at": "union"}
+ ],
+ "vocab": [["trolley", "推床（有輪子的病床）"], ["corridor", "走廊"], ["emergency department", "急診部"], ["hire", "聘用"]]
+}
