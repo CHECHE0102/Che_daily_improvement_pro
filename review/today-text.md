@@ -1,787 +1,662 @@
-# BinBin TEXT proofreading — 2027-01-01
-date: 2027-01-01 | 5 articles | read this WHOLE file, it is the complete job for today
+# BinBin TEXT proofreading — 2027-01-02
+date: 2027-01-02 | 4 articles | read this WHOLE file, it is the complete job for today
 
-# 2027-01-01  (Ireland national)
-date: 2027-01-01 | rank: 1 | topic: 健康 | main level: B2
-file: articles/2027-01-01.json
+# 2027-01-02  (Ireland national)
+date: 2027-01-02 | rank: 1 | topic: 政治 | main level: B2
+file: articles/2027-01-02.json
 
 ## title
-Record Number of Patients Treated on Hospital Trolleys in 2026
+Tánaiste Stands by Warning of Penalties for Long-Term Unemployed
 
 ## summaries
-- summaryEn: A record 135,214 patients were treated on hospital trolleys in Ireland in 2026, a nurses' union says.
-- summaryZh: 護理工會統計：2026年有135,214名病患在推床上接受治療，創下紀錄。
-- summaryJa: 看護師労組によると、2026年にアイルランドの病院でストレッチャー上で治療された患者は過去最多の13万5214人に上った。
-- summaryKo: 간호사 노조에 따르면 2026년 아일랜드 병원에서 이동식 침대에서 치료받은 환자가 역대 최다인 13만 5,214명에 달했다.
-- summaryEs: Según el sindicato de enfermeras, un récord de 135.214 pacientes fueron atendidos en camillas en hospitales irlandeses en 2026.
-- summaryHi: नर्सों की यूनियन के अनुसार 2026 में रिकॉर्ड 1,35,214 मरीज़ों का इलाज अस्पताल की ट्रॉली पर हुआ।
+- summaryEn: Simon Harris says people who can work but refuse job help will face a penalty.
+- summaryZh: 副總理哈里斯堅持：能工作卻拒絕參與就業計畫者將受罰。
+- summaryJa: ハリス副首相は、働けるのに就労支援を拒む人には罰則があると改めて主張した。
+- summaryKo: 해리스 부총리는 일할 수 있는데도 취업 프로그램을 거부하는 사람에게 불이익이 있을 것이라고 재차 밝혔다.
+- summaryEs: El viceprimer ministro Harris insiste en que quienes pueden trabajar y rechacen los programas de empleo tendrán consecuencias.
+- summaryHi: उपप्रधानमंत्री हैरिस ने दोहराया कि काम कर सकने वाले जो लोग रोज़गार कार्यक्रमों से इनकार करेंगे, उन्हें परिणाम भुगतने होंगे।
 
 ## sources
-- The Irish Times: https://www.irishtimes.com/health/2026/12/31/record-overcrowding-in-irish-hospitals-in-2026-nursing-union-says/
-- TheJournal.ie: https://www.thejournal.ie/inmo-hospital-overcrowding-figures-7272069-Dec2026/
+- The Irish Times: https://www.irishtimes.com/politics/2027/01/01/its-a-dereliction-of-duty-tanaiste-defends-criticism-of-long-term-unemployed/
+- Irish Examiner: https://www.irishexaminer.com/news/arid-41956162.html
 
 ## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
 
 ## level A2
-A2 P1 S1: A nurses' union says 2026 was the worst year ever for crowded hospitals in Ireland.
-    zh: 一個護理工會表示，2026年是愛爾蘭醫院有史以來最擁擠的一年。
-A2 P1 S2: More than 135,000 patients got care on trolleys.
-    zh: 超過135,000名病患在推床上接受照護。
-A2 P1 S3: A trolley is a bed on wheels.
-    zh: 推床就是有輪子的床。
-A2 P1 S4: These patients waited in corridors because there was no free bed on a ward.
-    zh: 這些病患在走廊上等待，因為病房裡沒有空床。
-A2 P2 S1: The number is 18.5% higher than in 2025.
-    zh: 這個數字比2025年高出18.5%。
-A2 P2 S2: The old record was from 2023.
-    zh: 舊的紀錄是2023年的。
-A2 P3 S1: University Hospital Limerick had the most patients on trolleys.
-    zh: 利默里克大學醫院在推床上的病患最多。
-A2 P3 S2: It had over 22,000.
-    zh: 該院超過22,000人。
-A2 P3 S3: Hospitals in Galway and Cork came next.
-    zh: 高威和科克的醫院緊隨其後。
-A2 P4 S1: This week, the hospitals in Cork and Limerick asked people to stay away from their emergency departments.
-    zh: 本週，科克和利默里克的醫院請民眾不要前往急診部。
-A2 P4 S2: Only people with urgent problems should go there.
-    zh: 只有情況緊急的人才應該去那裡。
-A2 P5 S1: The union wants more health services in local communities.
-    zh: 工會希望在地方社區提供更多醫療服務。
-A2 P5 S2: It also wants the Government to let hospitals hire more nurses.
-    zh: 它也希望政府讓醫院能聘用更多護理師。
+A2 P1 S1: Simon Harris is the Tánaiste.
+    zh: 賽門·哈里斯是副總理。
+A2 P1 S2: He is the leader of Fine Gael.
+    zh: 他是統一黨的黨魁。
+A2 P1 S3: He spoke about people who get the dole.
+    zh: 他談到領取失業救濟金的人。
+A2 P2 S1: Some people can work, but they do not look for a job.
+    zh: 有些人能工作，卻不找工作。
+A2 P2 S2: Mr Harris says this must have a consequence.
+    zh: 哈里斯說這必須有後果。
+A2 P2 S3: He says the dole is a help for hard times.
+    zh: 他說失業救濟金是艱困時期的幫助。
+A2 P2 S4: It is not a way of life.
+    zh: 它不是一種生活方式。
+A2 P3 S1: He first said this in November.
+    zh: 他在十一月第一次這麼說。
+A2 P3 S2: Many politicians did not like his words.
+    zh: 許多政治人物不喜歡他的話。
+A2 P3 S3: They said he was unfair to poor people.
+    zh: 他們說他對窮人不公平。
+A2 P4 S1: Mr Harris did not change his view.
+    zh: 哈里斯沒有改變他的看法。
+A2 P4 S2: He says the State will help people find work.
+    zh: 他說國家會幫助人們找工作。
+A2 P4 S3: But people who say no to a job, a course or a phone call may get a penalty.
+    zh: 但對工作、課程或電話說不的人可能會受罰。
+A2 P4 S4: He did not say what the penalty will be.
+    zh: 他沒有說懲罰會是什麼。
+A2 P5 S1: About 38,900 people in Ireland have had no job for a year or more.
+    zh: 愛爾蘭約有38,900人失業一年或更久。
 
 ## level B1
-B1 P1 S1: A record number of people were treated on hospital trolleys in Ireland in 2026, according to the Irish Nurses and Midwives Organisation (INMO).
-    zh: 根據愛爾蘭護理師與助產師組織（INMO）的資料，2026年愛爾蘭在醫院推床上接受治療的人數創下紀錄。
-B1 P1 S2: The union says 135,214 patients received care without a proper hospital bed during the year.
-    zh: 該工會表示，這一年有135,214名病患在沒有正式病床的情況下接受照護。
-B1 P2 S1: That is 18.5% more than in 2025, when the figure was 114,029.
-    zh: 這比2025年多了18.5%，當年的數字是114,029人。
-B1 P2 S2: It is also the highest total in ten years, beating the previous record of 122,879 from 2023.
-    zh: 這也是十年來最高的總數，超越了2023年122,879人的前紀錄。
-B1 P2 S3: In December alone, more than 10,000 patients were treated on trolleys, on chairs or in corridors.
-    zh: 光是12月，就有超過10,000名病患在推床、椅子上或走廊裡接受治療。
-B1 P3 S1: The worst-affected hospital was University Hospital Limerick, where 22,275 patients waited on trolleys.
-    zh: 受影響最嚴重的醫院是利默里克大學醫院，有22,275名病患在推床上等待。
-B1 P3 S2: University Hospital Galway had 11,399, and Cork University Hospital had 10,923.
-    zh: 高威大學醫院有11,399人，科克大學醫院有10,923人。
-B1 P4 S1: On Wednesday, the hospitals in Limerick and Cork asked the public to avoid their emergency departments if possible.
-    zh: 週三，利默里克和科克的醫院請民眾盡可能避免前往急診部。
-B1 P4 S2: Limerick said it was dealing with very high demand.
-    zh: 利默里克表示，院方正面臨非常高的需求。
-B1 P4 S3: Cork said people with urgent needs should still come, but people with less serious problems should think about other options.
-    zh: 科克表示，有緊急需要的人仍應前來，但問題較不嚴重的人應考慮其他選擇。
-B1 P5 S1: Phil Ní Sheaghdha, the head of the INMO, said the figures show a health service that is always in crisis.
-    zh: INMO負責人菲爾・尼・謝格達表示，這些數字顯示醫療體系一直處於危機之中。
-B1 P5 S2: She said nurses and midwives are under huge pressure because of bad decisions and a lack of investment.
-    zh: 她說，由於錯誤的決策和投資不足，護理師和助產師承受著巨大的壓力。
-B1 P6 S1: The union wants the Government to quickly expand healthcare in local communities, so that fewer people need to go to hospital.
-    zh: 工會希望政府迅速擴大地方社區的醫療服務，讓需要去醫院的人減少。
-B1 P6 S2: It also wants a complete change in policy on staffing, because some health regions cannot hire staff without permission from the Department of Health.
-    zh: 它也希望人力配置政策徹底改變，因為有些衛生區域未經衛生部許可就無法聘用員工。
-B1 P6 S3: The HSE and the Department were asked to comment.
-    zh: 健康服務署（HSE）和衛生部已被要求回應。
+B1 P1 S1: Tánaiste Simon Harris has said again that people on social welfare who can work, but do not take part in job programmes, will face a consequence.
+    zh: 副總理賽門·哈里斯再次表示，領取社會福利、能工作卻不參加就業計畫的人將面臨後果。
+B1 P1 S2: He said this even though many people criticised his words.
+    zh: 儘管許多人批評他的話，他仍這麼說。
+B1 P2 S1: On New Year's Day, the Fine Gael leader said that everyone who is able to work should be expected to help.
+    zh: 元旦當天，這位統一黨黨魁說，每個有能力工作的人都應被期待做出貢獻。
+B1 P2 S2: He called the dole a safety net, not a way of life.
+    zh: 他稱失業救濟金是安全網，不是生活方式。
+B1 P2 S3: He first made these comments at his party's conference in Cork in November.
+    zh: 他在十一月於科克舉行的黨大會上首次發表這些言論。
+B1 P2 S4: There, he promised penalties for people who stay on the live register year after year.
+    zh: 他在會上承諾，對年復一年留在失業登記名冊上的人施以懲罰。
+B1 P3 S1: Opposition politicians said he was attacking people who are already weak and poor.
+    zh: 反對黨政治人物說他在攻擊本已弱勢又貧窮的人。
+B1 P3 S2: A Sinn Féin TD called his ideas Thatcherite.
+    zh: 一位新芬黨國會議員稱他的想法是柴契爾主義。
+B1 P3 S3: The Labour Party said he was looking for someone to blame.
+    zh: 工黨說他在找人當代罪羔羊。
+B1 P4 S1: Mr Harris said people sometimes choose only one line from a long speech.
+    zh: 哈里斯說，人們有時只從長篇演講中挑出一句話。
+B1 P4 S2: He said it would be wrong to leave tens of thousands of people without work when almost everyone else has a job.
+    zh: 他說，在幾乎人人都有工作的時候，讓數以萬計的人沒有工作是不對的。
+B1 P5 S1: His words are connected to a new plan called Pathways to Work.
+    zh: 他的話與一項名為「就業之路」的新計畫有關。
+B1 P5 S2: He started it last month with Social Protection Minister Dara Calleary.
+    zh: 他上個月與社會保障部長達拉·卡拉里一起推出這項計畫。
+B1 P5 S3: The plan gives people more help to get back to work.
+    zh: 這項計畫提供人們更多重返職場的協助。
+B1 P5 S4: Mr Harris said the State must remove the problems that stop people from working.
+    zh: 哈里斯說，國家必須消除阻礙人們工作的問題。
+B1 P5 S5: But he said that saying no to a job, a course or a phone call from the service should have a consequence.
+    zh: 但他說，拒絕工作、課程或就業服務打來的電話都應該有後果。
+B1 P5 S6: He has not said what the penalties will be.
+    zh: 他還沒說懲罰會是什麼。
+B1 P6 S1: Official figures from November show that about 38,900 people have been unemployed for a year or longer.
+    zh: 十一月的官方數據顯示，約38,900人失業達一年或更久。
+B1 P6 S2: That is 7,200 more than a year before.
+    zh: 這比一年前多了7,200人。
 
 ## level B2
-B2 P1 S1: Irish hospitals experienced record levels of overcrowding in 2026, with 135,214 patients treated on trolleys over the course of the year, according to figures from the Irish Nurses and Midwives Organisation (INMO).
-    zh: 根據愛爾蘭護理師與助產師組織（INMO）的數據，2026年愛爾蘭醫院的擁擠程度創下紀錄，全年共有135,214名病患在推床上接受治療。
-B2 P2 S1: The total represents an increase of 18.5% on 2025, when 114,029 such cases were recorded, and is the highest figure in a decade, surpassing the previous peak of 122,879 set in 2023.
-    zh: 這個總數比2025年的114,029例增加了18.5%，也是十年來最高的數字，超越了2023年創下的122,879例前高峰。
-B2 P2 S2: More than 10,000 patients were treated on trolleys, chairs or in corridors in December alone.
-    zh: 光是12月，就有超過10,000名病患在推床、椅子上或走廊裡接受治療。
-B2 P3 S1: University Hospital Limerick was once again the most overcrowded hospital in the country, with 22,275 patients spending time on trolleys.
-    zh: 利默里克大學醫院再次成為全國最擁擠的醫院，有22,275名病患曾待在推床上。
-B2 P3 S2: It was followed by University Hospital Galway, with 11,399, and Cork University Hospital, with 10,923.
-    zh: 其次是高威大學醫院的11,399人，以及科克大學醫院的10,923人。
-B2 P4 S1: The figures were published a day after both the Limerick and Cork hospitals urged the public to stay away from their emergency departments unless absolutely necessary.
-    zh: 這些數字公布的前一天，利默里克和科克的醫院都呼籲民眾除非絕對必要，否則不要前往急診部。
-B2 P4 S2: University Hospital Limerick said it was facing exceptionally high demand, while Cork University Hospital said anyone with a less serious condition should consider other options.
-    zh: 利默里克大學醫院表示正面臨異常高的需求，而科克大學醫院則表示，病情較不嚴重的人應考慮其他選擇。
-B2 P5 S1: INMO general secretary Phil Ní Sheaghdha described the numbers as a symptom of a health service in constant crisis.
-    zh: INMO秘書長菲爾・尼・謝格達形容，這些數字是醫療體系長期處於危機的徵兆。
-B2 P5 S2: She said nurses and midwives were under intense pressure caused by short-sighted decisions and a lack of strategic investment.
-    zh: 她說，短視的決策和缺乏策略性投資，讓護理師和助產師承受著巨大壓力。
-B2 P6 S1: The union is calling for a rapid expansion of community-based healthcare and a complete U-turn on staffing policy.
-    zh: 工會呼籲迅速擴大以社區為基礎的醫療服務，並在人力政策上徹底轉向。
-B2 P6 S2: Recruitment restrictions mean that several HSE regions cannot hire staff without approval from the Department of Health.
-    zh: 招聘限制意味著多個HSE衛生區域未經衛生部批准就無法聘用員工。
-B2 P6 S3: The HSE and the Department were contacted for comment.
-    zh: 記者已聯繫HSE和衛生部請其回應。
+B2 P1 S1: Tánaiste Simon Harris has repeated his warning that people on social welfare who are able to work but refuse to engage with job programmes will face consequences, despite strong criticism of his comments.
+    zh: 儘管言論遭強烈批評，副總理賽門·哈里斯再度警告：領取社會福利、有能力工作卻拒絕參與就業計畫的人將承擔後果。
+B2 P2 S1: Speaking on New Year's Day, the Fine Gael leader said anyone who can work should be expected to make a contribution.
+    zh: 這位統一黨黨魁在元旦發言時表示，任何能工作的人都應被期待做出貢獻。
+B2 P2 S2: He described the dole as a safety net rather than a way of life.
+    zh: 他形容失業救濟金是安全網，而非生活方式。
+B2 P2 S3: He first made the remarks at his party's ardfheis in Cork in November, when he promised penalties for people who stay on the live register year after year.
+    zh: 他在十一月於科克舉行的黨代表大會上首次發表這番話，當時承諾對年復一年留在失業登記名冊上的人施以懲罰。
+B2 P3 S1: Opposition politicians accused him of punching down on a vulnerable group.
+    zh: 反對黨政治人物指責他欺壓弱勢群體。
+B2 P3 S2: One Sinn Féin TD said his approach was Thatcherite, while the Labour Party argued he was looking for a scapegoat.
+    zh: 一位新芬黨國會議員說他的做法是柴契爾式的，工黨則認為他在找代罪羔羊。
+B2 P4 S1: Mr Harris rejected the criticism and said people sometimes pick single lines from a speech.
+    zh: 哈里斯駁斥批評，說人們有時只從演講中挑出單句。
+B2 P4 S2: He said it would be a failure of duty and ambition to leave tens of thousands of people without work at a time of almost full employment.
+    zh: 他說，在幾乎充分就業的時期讓數以萬計的人沒有工作，是責任與抱負上的失敗。
+B2 P5 S1: His comments are linked to Pathways to Work, a new employment strategy launched last month with Social Protection Minister Dara Calleary.
+    zh: 他的言論與「就業之路」有關，這是他上個月與社會保障部長達拉·卡拉里推出的新就業策略。
+B2 P5 S2: It promises more intensive support to help people back into jobs.
+    zh: 它承諾提供更密集的支援，幫助人們重返工作。
+B2 P5 S3: Mr Harris said the State must remove the barriers that stop some people from working, but refusing a job offer, a training course or even a phone call from the service should have a consequence.
+    zh: 哈里斯說，國家必須消除阻礙部分人工作的障礙，但拒絕工作機會、培訓課程，甚至就業服務打來的電話，都應該有後果。
+B2 P5 S4: He has not said what the penalties would be.
+    zh: 他尚未說明懲罰會是什麼。
+B2 P6 S1: Official figures published in November showed about 38,900 people had been unemployed for a year or more, an increase of 7,200 over twelve months.
+    zh: 十一月公布的官方數據顯示，約38,900人失業一年以上，十二個月內增加了7,200人。
 
 ## level C1
-C1 P1 S1: Overcrowding in Irish hospitals reached unprecedented levels in 2026, with the Irish Nurses and Midwives Organisation (INMO) recording 135,214 patients who were treated on trolleys during the year.
-    zh: 2026年愛爾蘭醫院的擁擠程度達到前所未有的水準，愛爾蘭護理師與助產師組織（INMO）記錄到全年有135,214名病患在推床上接受治療。
-C1 P2 S1: The tally marks an 18.5% jump on the 114,029 cases logged in 2025 and eclipses the previous high of 122,879, set in 2023, making it the worst year in a decade.
-    zh: 這個統計數字比2025年記錄的114,029例躍升了18.5%，並超越2023年創下的122,879例前高點，使2026年成為十年來最糟的一年。
-C1 P2 S2: December alone saw more than 10,000 patients accommodated on trolleys, chairs or in corridors.
-    zh: 光是12月，就有超過10,000名病患被安置在推床、椅子上或走廊裡。
-C1 P3 S1: University Hospital Limerick retained its unenviable position as the most congested hospital in the State, with 22,275 patients left on trolleys.
-    zh: 利默里克大學醫院依然是全國最擁擠的醫院，這個地位令人不敢恭維，有22,275名病患被留在推床上。
-C1 P3 S2: University Hospital Galway, with 11,399, and Cork University Hospital, with 10,923, trailed some distance behind.
-    zh: 高威大學醫院（11,399人）和科克大學醫院（10,923人）則遠遠落後。
-C1 P4 S1: The data emerged a day after the Limerick and Cork hospitals appealed to the public to steer clear of their emergency departments unless their need was genuinely urgent.
-    zh: 這些數據公布的前一天，利默里克和科克的醫院呼籲民眾，除非真的情況緊急，否則避開其急診部。
-C1 P4 S2: Limerick cited exceptionally high demand, while Cork advised people with minor ailments to explore alternatives.
-    zh: 利默里克以需求異常高為由，而科克則建議有小病痛的人另尋其他管道。
-C1 P5 S1: INMO general secretary Phil Ní Sheaghdha said the figures were symptomatic of a health service in perpetual crisis, in which nurses and midwives bore the brunt of short-sighted decision-making and a dearth of strategic investment.
-    zh: INMO秘書長菲爾・尼・謝格達表示，這些數字反映出醫療體系長期陷於危機，而短視的決策和策略性投資的匱乏，首當其衝的是護理師和助產師。
-C1 P6 S1: The union is demanding a swift expansion of community-based care and a wholesale reversal of staffing policy, pointing out that recruitment curbs prevent several HSE regions from hiring without sign-off from the Department of Health.
-    zh: 工會要求迅速擴大社區照護，並全面扭轉人力政策，並指出招聘限制使多個HSE衛生區域在沒有衛生部核准下無法聘人。
-C1 P6 S2: Both the HSE and the Department were approached for comment.
-    zh: 記者已向HSE和衛生部雙方詢問意見。
+C1 P1 S1: Tánaiste Simon Harris has doubled down on his warning that welfare recipients who are fit to work yet refuse to engage with employment programmes will face repercussions, brushing aside a barrage of criticism.
+    zh: 副總理賽門·哈里斯不理會排山倒海的批評，堅持警告：有工作能力卻拒絕參與就業計畫的福利領取者將承擔後果。
+C1 P2 S1: Speaking on New Year's Day, the Fine Gael leader insisted that anyone capable of working ought to be expected to contribute, reiterating his view that the dole is a safety net rather than a way of life.
+    zh: 這位統一黨黨魁在元旦發言時堅稱，任何有能力工作的人都應被期待做出貢獻，並重申失業救濟金是安全網而非生活方式。
+C1 P2 S2: He first aired the remarks at his party's ardfheis in Cork in November, pledging penalties for those who languish on the live register year after year.
+    zh: 他在十一月於科克的黨代表大會上首次提出這番言論，承諾懲罰年復一年滯留在失業登記名冊上的人。
+C1 P3 S1: Opposition figures accused him of punching down on a vulnerable cohort.
+    zh: 反對黨人士指責他欺壓弱勢族群。
+C1 P3 S2: One Sinn Féin TD branded his stance Thatcherite, while Labour contended that he was seeking a scapegoat.
+    zh: 一位新芬黨國會議員把他的立場貼上柴契爾主義的標籤，工黨則主張他在尋找代罪羔羊。
+C1 P4 S1: Mr Harris countered that critics had cherry-picked isolated lines from his speech.
+    zh: 哈里斯反駁說，批評者從他的演講中斷章取義地挑出個別句子。
+C1 P4 S2: He maintained that leaving tens of thousands of people outside the workforce amid near-full employment would amount to a dereliction of duty and ambition.
+    zh: 他堅持認為，在近乎充分就業之際讓數以萬計的人留在勞動力之外，等同於失職與缺乏抱負。
+C1 P5 S1: The remarks are tied to Pathways to Work, an employment strategy unveiled last month alongside Social Protection Minister Dara Calleary, which promises more intensive engagement with jobseekers.
+    zh: 這番話與「就業之路」相關，這是上個月與社會保障部長達拉·卡拉里共同公布的就業策略，承諾與求職者進行更密集的接觸。
+C1 P5 S2: Mr Harris acknowledged that the State must dismantle the obstacles keeping some people out of work, but argued that turning down a job offer, a training course or even a phone call from the service must carry a consequence.
+    zh: 哈里斯承認國家必須拆除讓部分人無法就業的障礙，但主張拒絕工作機會、培訓課程，甚至就業服務的來電，都必須承擔後果。
+C1 P5 S3: He has yet to specify what the sanctions would entail.
+    zh: 他尚未具體說明制裁將包含什麼。
+C1 P6 S1: Official figures released in November put the number of long-term unemployed at roughly 38,900, an increase of 7,200 on the previous year.
+    zh: 十一月發布的官方數據顯示，長期失業人數約為38,900人，比前一年增加7,200人。
 
 ## level IELTS
-IELTS P1 S1: Hospital overcrowding in Ireland reached a record level in 2026, with the Irish Nurses and Midwives Organisation (INMO) reporting that 135,214 patients were treated on trolleys over the course of the year.
-    zh: 2026年愛爾蘭醫院擁擠程度創下紀錄，愛爾蘭護理師與助產師組織（INMO）報告指出，全年有135,214名病患在推床上接受治療。
-IELTS P2 S1: This figure represents a substantial increase of 18.5% compared with 2025, when 114,029 cases were recorded, and it exceeds the previous peak of 122,879, which was registered in 2023.
-    zh: 這個數字比2025年大幅增加了18.5%，當年記錄為114,029例，並且超過了2023年登記的122,879例前高峰。
-IELTS P2 S2: Consequently, 2026 constitutes the most severe year for overcrowding in a decade.
-    zh: 因此，2026年是十年來醫院擁擠最嚴重的一年。
-IELTS P2 S3: In December alone, more than 10,000 patients received treatment on trolleys, on chairs or in corridors.
-    zh: 光是12月，就有超過10,000名病患在推床、椅子上或走廊裡接受治療。
-IELTS P3 S1: The distribution of overcrowding was notably uneven.
-    zh: 擁擠情況的分布明顯不均。
-IELTS P3 S2: University Hospital Limerick accounted for 22,275 patients on trolleys, approximately double the totals recorded at University Hospital Galway (11,399) and Cork University Hospital (10,923).
-    zh: 利默里克大學醫院在推床上的病患有22,275人，約為高威大學醫院（11,399人）和科克大學醫院（10,923人）的兩倍。
-IELTS P4 S1: The data were published one day after the hospitals in Limerick and Cork requested that members of the public refrain from attending their emergency departments unless their condition was urgent.
-    zh: 這些數據是在利默里克和科克的醫院要求民眾除非病情緊急、否則不要前往急診部的隔天公布的。
-IELTS P4 S2: Limerick attributed its difficulties to exceptionally high demand, whereas Cork advised patients with less serious conditions to consider alternative services.
-    zh: 利默里克將困境歸因於異常高的需求，而科克則建議病情較輕的病患考慮其他替代服務。
-IELTS P5 S1: According to INMO general secretary Phil Ní Sheaghdha, the figures are indicative of a health service in constant crisis.
-    zh: 根據INMO秘書長菲爾・尼・謝格達的說法，這些數字顯示醫療體系長期處於危機之中。
-IELTS P5 S2: She argued that nurses and midwives were under intense pressure as a result of short-sighted decision-making and insufficient strategic investment.
-    zh: 她認為，由於短視的決策和策略性投資不足，護理師和助產師承受著沉重壓力。
-IELTS P6 S1: The union maintains that improvement is contingent upon a rapid expansion of community-based healthcare and a fundamental reversal of staffing policy.
-    zh: 工會堅稱，情況能否改善取決於迅速擴大以社區為基礎的醫療服務，以及從根本上扭轉人力政策。
-IELTS P6 S2: It notes that recruitment restrictions currently prevent several HSE regions from hiring without the approval of the Department of Health.
-    zh: 工會指出，招聘限制目前使多個HSE衛生區域未經衛生部批准就無法聘用人員。
-IELTS P6 S3: Both the HSE and the Department were invited to comment.
-    zh: HSE和衛生部都已受邀回應。
+IELTS P1 S1: Tánaiste Simon Harris has reaffirmed his position that social welfare recipients who are capable of working but decline to participate in employment programmes will face consequences, notwithstanding substantial criticism of his remarks.
+    zh: 儘管其言論遭到大量批評，副總理賽門·哈里斯重申立場：有能力工作卻拒絕參與就業計畫的社會福利領取者將承擔後果。
+IELTS P2 S1: Speaking on New Year's Day, the Fine Gael leader asserted that every individual who is able to work should be expected to make a contribution, describing the dole as a safety net rather than a permanent way of life.
+    zh: 這位統一黨黨魁在元旦發言時斷言，每個有能力工作的人都應被期待做出貢獻，並形容失業救濟金是安全網，而非永久的生活方式。
+IELTS P2 S2: He originally made these comments at his party's ardfheis in Cork in November, when he pledged penalties for those who remain on the live register for prolonged periods.
+    zh: 他最初是在十一月於科克舉行的黨代表大會上發表這些言論，當時承諾懲罰長期留在失業登記名冊上的人。
+IELTS P3 S1: Opposition politicians contended that he was targeting a particularly vulnerable group.
+    zh: 反對黨政治人物主張他是在針對一個特別弱勢的群體。
+IELTS P3 S2: One Sinn Féin TD characterised his approach as Thatcherite, whereas the Labour Party argued that he was seeking a scapegoat.
+    zh: 一位新芬黨國會議員將他的做法定性為柴契爾主義，而工黨則認為他在尋找代罪羔羊。
+IELTS P4 S1: In response, Mr Harris maintained that individual lines had been taken out of context.
+    zh: 對此，哈里斯堅稱個別句子被斷章取義。
+IELTS P4 S2: He argued that it would constitute a dereliction of duty to leave tens of thousands of people without employment during a period of near-full employment.
+    zh: 他認為，在近乎充分就業的時期讓數以萬計的人沒有工作，將構成失職。
+IELTS P5 S1: His statements are closely associated with Pathways to Work, a strategy launched last month in conjunction with Social Protection Minister Dara Calleary, which is intended to provide more intensive support for jobseekers.
+    zh: 他的說法與「就業之路」密切相關，這是上個月與社會保障部長達拉·卡拉里聯合推出的策略，旨在為求職者提供更密集的支援。
+IELTS P5 S2: Mr Harris conceded that the State has a responsibility to remove the barriers that prevent certain people from working; nevertheless, he insisted that rejecting a job offer, a training course or even a telephone call from the service should result in a consequence.
+    zh: 哈里斯承認國家有責任消除阻礙某些人工作的障礙；然而他堅持，拒絕工作機會、培訓課程，甚至就業服務的來電，都應導致後果。
+IELTS P5 S3: The precise nature of these penalties has not yet been disclosed.
+    zh: 這些懲罰的確切內容尚未公開。
+IELTS P6 S1: According to official data published in November, approximately 38,900 people were classified as long-term unemployed, representing an increase of 7,200 over the preceding twelve months.
+    zh: 根據十一月公布的官方數據，約有38,900人被歸類為長期失業者，比前十二個月增加了7,200人。
 
-## reading questions (file reason/2027-01-01.json)
+## reading questions (file reason/2027-01-02.json)
 Q1 [main]: What is the main idea of the passage?
-   A. Cork University Hospital had the worst overcrowding in Ireland during 2026.
-   B. The INMO wants the HSE to stop using trolleys and chairs in corridors immediately.
-   C. Irish hospital overcrowding hit a record in 2026, and the nurses' union blames poor planning and staffing policy.  <- answer
-   D. Hospital overcrowding in Ireland has fallen since its peak in 2023.
-   explanation: The passage reports that overcrowding 'reached a record level in 2026' with 135,214 patients on trolleys, and the INMO blames 'short-sighted decision-making and insufficient strategic investment'. Option D contradicts the figures; A is wrong because Limerick, not Cork, had the highest total.
-Q2 [infer]: What can be inferred about University Hospital Limerick?
-   A. It was under more pressure from overcrowding than any other hospital named in the passage.  <- answer
-   B. It treated fewer trolley patients in 2026 than in 2023.
-   C. It has been allowed to hire staff without Department of Health approval.
-   D. It closed its emergency department to the public in December.
-   explanation: Limerick 'accounted for 22,275 patients on trolleys, approximately double the totals recorded at University Hospital Galway (11,399) and Cork University Hospital (10,923)', and it blamed 'exceptionally high demand'. It only asked people to stay away 'unless their condition was urgent', so D is too strong.
-Q3 [tone]: What is the tone of Phil Ní Sheaghdha's comments as reported in the passage?
-   A. Cautiously optimistic
-   B. Critical and concerned  <- answer
-   C. Neutral and purely factual
-   D. Grateful and celebratory
-   explanation: She says the figures show 'a health service in constant crisis' and blames 'short-sighted decision-making and insufficient strategic investment', which is critical and concerned.
-
-
-# 2027-01-01-2  (Ireland national)
-date: 2027-01-01 | rank: 2 | topic: 政治 | main level: B2
-file: articles/2027-01-01-2.json
-
-## title
-UN Peacekeeping Mandate in Lebanon Ends After Almost 50 Years of Irish Service
-
-## summaries
-- summaryEn: The UN peacekeeping mandate in Lebanon, where about 30,000 Irish soldiers served, ended on New Year's Eve, and the withdrawal has now begun.
-- summaryZh: 聯合國黎巴嫩維和任務的授權於除夕到期，部隊開始撤離；愛爾蘭參與近50年，約3萬名軍人曾服役。
-- summaryJa: レバノンの国連平和維持活動の任期が大みそかに満了し、撤収が始まった。アイルランドは約50年間参加し、約3万人の兵士が任務に就いた。
-- summaryKo: 레바논 유엔 평화유지 임무의 위임 기간이 섣달그믐에 만료돼 철수가 시작됐다. 아일랜드는 약 50년간 참여했으며 약 3만 명이 복무했다.
-- summaryEs: El mandato de la misión de paz de la ONU en el Líbano expiró en Nochevieja y comenzó la retirada, tras casi 50 años con participación irlandesa y unos 30.000 soldados irlandeses.
-- summaryHi: लेबनान में संयुक्त राष्ट्र शांति मिशन का जनादेश नए साल की पूर्व संध्या पर समाप्त हुआ और वापसी शुरू हो गई; लगभग 50 वर्षों में करीब 30,000 आयरिश सैनिकों ने इसमें सेवा की।
-
-## sources
-- Westmeath Independent: https://www.westmeathindependent.ie/2026/12/31/un-peacekeeping-mandate-in-lebanon-comes-to-an-end-after-almost-50-years/
-- The Irish Times: https://www.irishtimes.com/world/middle-east/2026/12/21/we-are-one-family-lebanon-prepares-to-say-goodbye-to-irish-peacekeepers/
-
-## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
-
-## level A2
-A2 P1 S1: The UN's permission for a peace mission in southern Lebanon ended on 31 December.
-    zh: 聯合國對黎巴嫩南部維和任務的授權於12月31日到期。
-A2 P1 S2: Irish soldiers were part of it for almost 50 years.
-    zh: 愛爾蘭士兵參與了這項任務將近50年。
-A2 P1 S3: The mission started in 1978.
-    zh: 這項任務始於1978年。
-A2 P2 S1: About 30,000 Irish soldiers served there.
-    zh: 大約30,000名愛爾蘭士兵曾在那裡服役。
-A2 P2 S2: Forty-seven of them died.
-    zh: 其中有47人殉職。
-A2 P3 S1: The UN Security Council decided to end the mission in 2025.
-    zh: 聯合國安理會在2025年決定結束這項任務。
-A2 P3 S2: The United States and Israel wanted it to end.
-    zh: 美國和以色列希望它結束。
-A2 P3 S3: Now the soldiers will leave, step by step.
-    zh: 現在士兵們將逐步撤離。
-A2 P3 S4: Most Irish soldiers should come home in the first months of 2027.
-    zh: 大部分愛爾蘭士兵應該會在2027年的頭幾個月回國。
-A2 P4 S1: Defence Minister Helen McEntee thanked the soldiers.
-    zh: 國防部長海倫・麥肯蒂向士兵們致謝。
-A2 P4 S2: About 300 of them are still in Lebanon.
-    zh: 其中約300人仍在黎巴嫩。
-A2 P4 S3: She said their safety is the most important thing.
-    zh: 她說他們的安全是最重要的事。
-A2 P5 S1: Some people in Lebanon are worried about what will happen after the UN leaves.
-    zh: 一些黎巴嫩人擔心聯合國離開後會發生什麼事。
-
-## level B1
-B1 P1 S1: The mandate of the United Nations peacekeeping mission in southern Lebanon, known as UNIFIL, ended on New Year's Eve.
-    zh: 聯合國在黎巴嫩南部的維和任務，也就是UNIFIL，其授權於除夕到期。
-B1 P1 S2: The mission began in 1978, and Irish soldiers have served with it for most of the time since then.
-    zh: 這項任務始於1978年，此後大部分時間都有愛爾蘭士兵參與。
-B1 P2 S1: Around 30,000 members of the Irish Defence Forces have served with UNIFIL, and 47 of them died while on duty.
-    zh: 大約30,000名愛爾蘭國防軍成員曾在UNIFIL服役，其中47人在執勤時殉職。
-B1 P2 S2: Many came from the Midlands and were based at Custume Barracks in Athlone.
-    zh: 許多人來自中部地區，駐紮在阿斯隆的卡斯圖姆軍營。
-B1 P3 S1: In 2025, the UN Security Council voted to end the mission.
-    zh: 2025年，聯合國安理會投票決定結束這項任務。
-B1 P3 S2: The United States and Israel had wanted it to close, while countries such as Ireland, France and Lebanon wanted it to continue.
-    zh: 美國和以色列希望它關閉，而愛爾蘭、法國和黎巴嫩等國則希望它繼續。
-B1 P3 S3: The peacekeepers now have one year to leave, and most Irish soldiers are expected home in the first months of 2027.
-    zh: 維和人員現在有一年時間撤離，預計大部分愛爾蘭士兵會在2027年的頭幾個月回國。
-B1 P4 S1: Defence Minister Helen McEntee paid tribute to generations of Irish peacekeepers.
-    zh: 國防部長海倫・麥肯蒂向一代又一代的愛爾蘭維和人員致敬。
-B1 P4 S2: She said the roughly 300 soldiers still in Lebanon will help with a safe and orderly withdrawal, and that their safety is the top priority.
-    zh: 她說，仍在黎巴嫩的約300名士兵將協助安全有序地撤離，而他們的安全是首要之務。
-B1 P5 S1: Some people in southern Lebanon have said they fear a security vacuum after the UN leaves.
-    zh: 一些黎巴嫩南部的居民表示，他們擔心聯合國離開後會出現安全真空。
-B1 P5 S2: Ireland says it will continue to support peacekeeping in other missions.
-    zh: 愛爾蘭表示將繼續在其他任務中支持維和工作。
-
-## level B2
-B2 P1 S1: The UN peacekeeping mission in southern Lebanon, UNIFIL, reached the end of its mandate on New Year's Eve and began its phased withdrawal on 1 January.
-    zh: 聯合國黎巴嫩南部維和任務UNIFIL的授權於除夕到期，並於1月1日開始分階段撤離。
-B2 P1 S2: The force was established in 1978, and Irish troops have been among its most consistent contributors.
-    zh: 這支部隊成立於1978年，愛爾蘭部隊一直是最穩定的兵力貢獻者之一。
-B2 P2 S1: Some 30,000 members of the Defence Forces have served with UNIFIL, and 47 lost their lives while deployed, more than from any other contributing country.
-    zh: 約有30,000名國防軍成員曾在UNIFIL服役，其中47人在部署期間喪生，比其他任何派兵國家都多。
-B2 P2 S2: Many of the soldiers came from the Midlands and were stationed at Custume Barracks in Athlone.
-    zh: 許多士兵來自中部地區，駐紮在阿斯隆的卡斯圖姆軍營。
-B2 P3 S1: The UN Security Council voted in August 2025 to end the mandate, following pressure from the United States and Israel, which wanted the mission wound down.
-    zh: 聯合國安理會於2025年8月投票結束這項授權，起因是美國和以色列施壓，兩國希望逐步結束該任務。
-B2 P3 S2: Ireland, France and Lebanon had argued for it to continue.
-    zh: 愛爾蘭、法國和黎巴嫩則主張繼續執行。
-B2 P3 S3: The resolution allows one year for a safe drawdown, and most Irish troops are expected to return home in the early months of 2027.
-    zh: 決議給予一年時間安全縮編，預計大部分愛爾蘭部隊將在2027年初的幾個月回國。
-B2 P4 S1: Defence Minister Helen McEntee paid tribute to generations of Irish peacekeepers and said the safety of the roughly 300 personnel still in Lebanon remains an absolute priority as they support the withdrawal.
-    zh: 國防部長海倫・麥肯蒂向一代代愛爾蘭維和人員致敬，並表示在約300名人員仍留在黎巴嫩協助撤離期間，他們的安全仍是絕對優先。
-B2 P5 S1: UN officials and local residents have warned of a possible security vacuum once the force leaves.
-    zh: 聯合國官員和當地居民警告，部隊撤離後可能出現安全真空。
-B2 P5 S2: The Security Council is due to decide on future support for Lebanon by 31 March.
-    zh: 安理會預定在3月31日前決定未來如何支援黎巴嫩。
-B2 P5 S3: Ireland says it will remain committed to UN peacekeeping elsewhere.
-    zh: 愛爾蘭表示將持續致力於其他地方的聯合國維和工作。
-
-## level C1
-C1 P1 S1: UNIFIL, the UN peacekeeping force in southern Lebanon, reached the end of its mandate on New Year's Eve and began its phased withdrawal the following day, drawing a line under almost half a century of Irish service in the region.
-    zh: 聯合國黎巴嫩南部維和部隊UNIFIL的授權於除夕到期，隔天開始分階段撤離，為愛爾蘭在該地區近半個世紀的服役畫下句點。
-C1 P1 S2: The mission was set up in 1978, and Irish troops have been a mainstay of it ever since.
-    zh: 該任務於1978年設立，此後愛爾蘭部隊一直是其中堅力量。
-C1 P2 S1: Roughly 30,000 Defence Forces personnel have served with the force, and 47 have died on deployment, a heavier toll than that borne by any other contributing nation.
-    zh: 約有30,000名國防軍人員曾在該部隊服役，其中47人在部署期間殉職，傷亡比其他任何派兵國家都慘重。
-C1 P2 S2: A large share of them hailed from the Midlands and were based at Custume Barracks in Athlone.
-    zh: 他們當中很大一部分來自中部地區，駐紮在阿斯隆的卡斯圖姆軍營。
-C1 P3 S1: The UN Security Council opted in August 2025 to terminate the mandate, yielding to pressure from the United States and Israel, which had pushed for the mission to be scrapped.
-    zh: 聯合國安理會於2025年8月選擇終止這項授權，屈從於美國和以色列的壓力，兩國一直力主撤銷該任務。
-C1 P3 S2: Ireland, France and Lebanon had lobbied for its renewal.
-    zh: 愛爾蘭、法國和黎巴嫩則曾遊說延續授權。
-C1 P3 S3: Under the resolution, peacekeepers have a year to pull out, and the bulk of the Irish contingent is expected home in the first months of 2027.
-    zh: 根據決議，維和人員有一年時間撤出，預計大部分愛爾蘭特遣隊將在2027年的頭幾個月回國。
-C1 P4 S1: Defence Minister Helen McEntee paid tribute to successive generations of Irish peacekeepers, stressing that the safety of the roughly 300 personnel still on the ground is paramount as they oversee the withdrawal.
-    zh: 國防部長海倫・麥肯蒂向一代接一代的愛爾蘭維和人員致敬，並強調在仍駐守當地的約300名人員監督撤離之際，他們的安全至關重要。
-C1 P5 S1: UN officials and local people alike have voiced apprehension about a security vacuum in the force's wake.
-    zh: 聯合國官員和當地民眾都對部隊撤離後出現安全真空表示憂慮。
-C1 P5 S2: The Security Council is expected to rule on future support for Lebanon by 31 March, and Ireland has pledged to remain committed to peacekeeping elsewhere.
-    zh: 安理會預計在3月31日前就未來如何支援黎巴嫩作出決定，而愛爾蘭已承諾將持續投入其他地方的維和工作。
-
-## level IELTS
-IELTS P1 S1: The United Nations Interim Force in Lebanon (UNIFIL) reached the end of its mandate on New Year's Eve and began a phased withdrawal on 1 January, a step towards ending almost five decades of Irish participation in peacekeeping in the region.
-    zh: 聯合國駐黎巴嫩臨時部隊（UNIFIL）的授權於除夕到期，並於1月1日開始分階段撤離，愛爾蘭在該地區近五十年的維和參與也將隨之結束。
-IELTS P1 S2: The mission was established in 1978, and Irish troops have constituted one of its most significant contingents.
-    zh: 該任務於1978年成立，愛爾蘭部隊一直是其中最重要的特遣隊之一。
-IELTS P2 S1: Approximately 30,000 members of the Defence Forces have served with the mission, and 47 have died while deployed, a higher number than that of any other contributing country.
-    zh: 大約30,000名國防軍成員曾在該任務中服役，其中47人在部署期間死亡，人數高於其他任何派兵國家。
-IELTS P2 S2: A considerable proportion of these personnel originated from the Midlands and were stationed at Custume Barracks in Athlone.
-    zh: 這些人員中有相當大的比例來自中部地區，駐紮在阿斯隆的卡斯圖姆軍營。
-IELTS P3 S1: In August 2025, the UN Security Council resolved to terminate the mandate, largely as a consequence of pressure from the United States and Israel, which favoured ending the mission.
-    zh: 2025年8月，聯合國安理會決議終止這項授權，主要是受到主張結束任務的美國和以色列施壓所致。
-IELTS P3 S2: Ireland, France and Lebanon, by contrast, had advocated its continuation.
-    zh: 相較之下，愛爾蘭、法國和黎巴嫩則曾倡議延續任務。
-IELTS P3 S3: The resolution permits a one-year period for an orderly withdrawal, and the majority of Irish troops are expected to return during the early months of 2027.
-    zh: 該決議允許一年的時間有序撤離，預計大多數愛爾蘭部隊將在2027年初的幾個月內返國。
-IELTS P4 S1: Defence Minister Helen McEntee paid tribute to successive generations of Irish peacekeepers, emphasising that the safety of the approximately 300 personnel remaining in Lebanon is an absolute priority during the withdrawal.
-    zh: 國防部長海倫・麥肯蒂向一代代愛爾蘭維和人員致敬，並強調在撤離期間，仍留在黎巴嫩的約300名人員的安全是絕對優先事項。
-IELTS P5 S1: Nevertheless, UN officials and local residents have expressed concern that the departure of the force may create a security vacuum.
-    zh: 然而，聯合國官員和當地居民表示擔憂，部隊的撤離可能造成安全真空。
-IELTS P5 S2: The Security Council is scheduled to decide on future support for Lebanon by 31 March, and Ireland has stated that it will remain committed to peacekeeping elsewhere.
-    zh: 安理會預定在3月31日前決定未來對黎巴嫩的支援，而愛爾蘭表示將持續致力於其他地方的維和工作。
-
-## reading questions (file reason/2027-01-01.json)
-Q1 [main]: What is the passage mainly about?
-   A. A new UN mission that Irish troops will join in 2027
-   B. The end of the UN mandate in Lebanon and what it meant for Ireland  <- answer
-   C. A dispute between Ireland and France over peacekeeping costs
-   D. The history of Custume Barracks in Athlone
-   explanation: The passage opens by saying UNIFIL 'reached the end of its mandate on New Year's Eve' and began a phased withdrawal, and then covers Irish service, the decision to end it and the withdrawal.
-Q2 [infer]: What can be inferred about the decision to end the mission?
-   A. It was supported by every country that had troops in Lebanon.
-   B. It was requested by the Lebanese government.
-   C. Ireland accepted it without any objection.
-   D. It went ahead even though Ireland and Lebanon itself wanted the mission to continue.  <- answer
-   explanation: The mandate was ended 'largely as a consequence of pressure from the United States and Israel', while 'Ireland, France and Lebanon, by contrast, had advocated its continuation'. So the decision overrode the wishes of Ireland and Lebanon.
-Q3 [purpose]: Why does the writer mention that 47 Irish soldiers died while deployed?
-   A. To show the scale of Ireland's sacrifice and commitment to the mission  <- answer
-   B. To argue that Irish troops should never have been sent to Lebanon
-   C. To explain why the UN Security Council ended the mandate
-   D. To compare Irish losses with those of the United States
-   explanation: The figure is given with the note that it is 'a higher number than that of any other contributing country', alongside the 30,000 who served. It highlights how much Ireland gave; the passage does not link it to the decision to end the mission.
-
-
-# 2027-01-01-3  (Ireland national)
-date: 2027-01-01 | rank: 3 | topic: 住房 | main level: B2
-file: articles/2027-01-01-3.json
-
-## title
-House Prices Rising Almost Twice as Fast as Earnings, Report Finds
-
-## summaries
-- summaryEn: House prices in Ireland are rising almost twice as fast as people's pay, a new report says.
-- summaryZh: 房仲報告：2020至2025年首購族房價漲26.5%，薪資僅漲14.1%。
-- summaryJa: 報告書によると、2020〜25年に初めて家を買う人の購入価格は26.5%上昇した一方、所得の伸びは14.1%にとどまった。
-- summaryKo: 보고서에 따르면 2020~2025년 첫 주택 구입자의 집값은 26.5% 올랐지만 소득은 14.1% 오르는 데 그쳤다.
-- summaryEs: Un informe indica que, entre 2020 y 2025, el precio pagado por quienes compran su primera vivienda subió un 26,5 %, frente al 14,1 % de los salarios.
-- summaryHi: एक रिपोर्ट के अनुसार 2020 से 2025 के बीच पहली बार घर खरीदने वालों के लिए कीमतें 26.5% बढ़ीं, जबकि कमाई सिर्फ 14.1% बढ़ी।
-
-## sources
-- The Irish Times: https://www.irishtimes.com/business/2026/12/31/house-prices-rising-at-twice-the-pace-of-earnings/
-
-## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
-
-## level A2
-A2 P1 S1: House prices in Ireland are going up much faster than pay.
-    zh: 愛爾蘭房價上漲的速度比薪資快得多。
-A2 P1 S2: This is what the estate agent Sherry FitzGerald says in a new report.
-    zh: 這是房地產仲介公司Sherry FitzGerald在一份新報告中說的。
-A2 P2 S1: From 2020 to 2025, first-time buyers paid 26.5% more for a home.
-    zh: 從2020年到2025年，首次購屋者買房多付了26.5%。
-A2 P2 S2: But normal pay went up by only 14.1%.
-    zh: 但一般薪資只漲了14.1%。
-A2 P2 S3: So prices grew almost twice as fast as pay.
-    zh: 所以房價上漲的速度幾乎是薪資的兩倍。
-A2 P3 S1: In 2026, prices still went up, but more slowly.
-    zh: 2026年房價仍在上漲，但速度變慢了。
-A2 P3 S2: They rose by about 4.2%.
-    zh: 房價上漲了約4.2%。
-A2 P3 S3: In Dublin, they rose by 3.2%.
-    zh: 在都柏林上漲了3.2%。
-A2 P3 S4: Outside Dublin, they rose by 5.3%.
-    zh: 在都柏林以外上漲了5.3%。
-A2 P4 S1: Many investors, like landlords, are selling homes.
-    zh: 許多投資者，例如房東，正在出售房屋。
-A2 P4 S2: More than three investors sold for every one who bought.
-    zh: 每有一名投資者買房，就有超過三名投資者賣房。
-A2 P4 S3: This means there are fewer homes to rent.
-    zh: 這代表可以租的房子變少了。
-A2 P5 S1: The company thinks prices will rise by 2% to 4% in 2027.
-    zh: 該公司認為2027年房價將上漲2%到4%。
-
-## level B1
-B1 P1 S1: House prices in Ireland are rising almost twice as fast as people's earnings, according to a new report from the estate agent Sherry FitzGerald.
-    zh: 根據房地產仲介公司Sherry FitzGerald的新報告，愛爾蘭房價上漲的速度幾乎是民眾收入的兩倍。
-B1 P2 S1: Between 2020 and 2025, the typical price paid by first-time buyers went up by 26.5%, while typical earnings rose by only 14.1%.
-    zh: 2020年到2025年間，首次購屋者支付的一般房價上漲了26.5%，而一般收入只上漲了14.1%。
-B1 P2 S2: The company says this problem with affordability probably helped to slow down price growth in 2026.
-    zh: 該公司表示，這種負擔能力的問題可能有助於減緩2026年的房價漲幅。
-B1 P3 S1: Second-hand homes rose in value by about 4.2% in 2026, compared with 6.8% the year before.
-    zh: 2026年中古屋價值上漲了約4.2%，前一年則是6.8%。
-B1 P3 S2: Prices in Dublin rose by 3.2%, but outside the capital they went up by 5.3%.
-    zh: 都柏林的房價上漲了3.2%，但首都以外的地區上漲了5.3%。
-B1 P3 S3: In 2027, the company expects rises of about 2% in the big cities and about 4% in the rest of the country.
-    zh: 2027年，該公司預期大城市將上漲約2%，全國其他地區上漲約4%。
-B1 P4 S1: The report also shows that investors are leaving the market.
-    zh: 報告也顯示投資者正在離開市場。
-B1 P4 S2: They made up 8% of buyers of second-hand homes but 28% of sellers, so more than three investors sold for every one who bought.
-    zh: 他們只占中古屋買家的8%，卻占賣家的28%，所以每有一名投資者買房，就有超過三名投資者賣房。
-B1 P4 S3: Chief executive Marian Finnegan said this is a serious worry because it means fewer homes for renters.
-    zh: 執行長瑪麗安・芬尼根表示，這是一個嚴重的隱憂，因為這代表租屋者能租的房子變少了。
-B1 P5 S1: There is some good news: planning permission was given for 31,026 homes in the first nine months of 2026, up 15.9%.
-    zh: 也有一些好消息：2026年前九個月共有31,026戶住宅獲得建築許可，增加了15.9%。
-B1 P5 S2: However, Ms Finnegan warned that rising interest rates and world events could slow down building.
-    zh: 不過，芬尼根女士警告，利率上升和國際局勢可能會減緩建屋速度。
-
-## level B2
-B2 P1 S1: House prices in Ireland are rising at almost twice the pace of earnings, according to an end-of-year analysis of the second-hand housing market by Sherry FitzGerald.
-    zh: 根據Sherry FitzGerald對中古屋市場的年終分析，愛爾蘭房價上漲的速度幾乎是收入的兩倍。
-B2 P2 S1: The estate agent found that the median price paid by first-time buyers increased by 26.5% between 2020 and 2025, while median earnings grew by just 14.1%.
-    zh: 這家房仲發現，2020年至2025年間，首次購屋者支付的房價中位數上漲了26.5%，而收入中位數只增加了14.1%。
-B2 P2 S2: It believes these affordability pressures helped to moderate house price inflation in 2026.
-    zh: 它認為，這些負擔能力的壓力有助於緩和2026年的房價漲幅。
-B2 P3 S1: Second-hand home values rose by an estimated 4.2% in 2026, down from 6.8% in 2025.
-    zh: 2026年中古屋價值估計上漲了4.2%，低於2025年的6.8%。
-B2 P3 S2: Growth was weaker in Dublin, at 3.2%, than in the rest of the country, at 5.3%.
-    zh: 都柏林的漲幅較弱，為3.2%，全國其他地區則為5.3%。
-B2 P3 S3: For 2027, the firm forecasts increases of about 2% in major urban areas and about 4% elsewhere, where supply is tightest.
-    zh: 對於2027年，該公司預測主要都會區將上漲約2%，其他供給最吃緊的地區則上漲約4%。
-B2 P4 S1: The report also highlights the continued exit of investors.
-    zh: 報告也凸顯投資者持續撤出市場。
-B2 P4 S2: They accounted for 8% of second-hand buyers but 28% of sellers, meaning more than three investors sold for every one who bought.
-    zh: 他們占中古屋買家的8%，卻占賣家的28%，也就是說每有一名投資者買房，就有超過三名投資者賣房。
-B2 P4 S3: Chief executive Marian Finnegan called this a serious concern, as it further reduces the supply of rental homes.
-    zh: 執行長瑪麗安・芬尼根稱這是一個嚴重的隱憂，因為這會進一步減少出租房屋的供給。
-B2 P5 S1: Planning permission was granted for 31,026 homes in the first nine months of 2026, a rise of 15.9%.
-    zh: 2026年前九個月共有31,026戶住宅獲得建築許可，增加了15.9%。
-B2 P5 S2: But Ms Finnegan warned that the geopolitical situation and rising interest rates are likely to hold back supply in the year ahead.
-    zh: 但芬尼根女士警告，地緣政治局勢和利率上升很可能會在未來一年抑制供給。
-
-## level C1
-C1 P1 S1: Irish house prices are outstripping earnings by a factor of almost two, according to Sherry FitzGerald's year-end review of the second-hand housing market.
-    zh: 根據Sherry FitzGerald對中古屋市場的年終回顧，愛爾蘭房價的漲幅幾乎是收入的兩倍。
-C1 P2 S1: The estate agent calculates that the median price paid by first-time buyers climbed 26.5% between 2020 and 2025, whereas median earnings edged up by a mere 14.1%.
-    zh: 這家房仲計算出，2020年至2025年間首次購屋者支付的房價中位數攀升了26.5%，而收入中位數只微幅增加了14.1%。
-C1 P2 S2: Such strained affordability, it suggests, has probably taken some of the heat out of house price inflation in 2026.
-    zh: 它認為，如此吃緊的負擔能力，可能已讓2026年的房價漲勢降溫了一些。
-C1 P3 S1: Second-hand values rose by an estimated 4.2% in 2026, a notable slowdown from 6.8% in 2025.
-    zh: 2026年中古屋價值估計上漲4.2%，比2025年的6.8%明顯放緩。
-C1 P3 S2: Dublin lagged, at 3.2%, while the rest of the country saw 5.3%.
-    zh: 都柏林落後，為3.2%，全國其他地區則為5.3%。
-C1 P3 S3: The firm anticipates growth of around 2% in the main urban centres in 2027 and roughly 4% elsewhere, where supply is most constrained.
-    zh: 該公司預期2027年主要都會中心將成長約2%，其他供給最受限的地區則約4%。
-C1 P4 S1: The analysis also underlines the ongoing exodus of investors, who represented 8% of second-hand buyers but 28% of vendors, so more than three offloaded property for every one who purchased.
-    zh: 這份分析也強調投資者持續大舉撤出：他們只占中古屋買家的8%，卻占賣方的28%，因此每有一人買進，就有超過三人脫手房產。
-C1 P4 S2: Chief executive Marian Finnegan described this as a grave concern, since it further erodes the pool of rental homes.
-    zh: 執行長瑪麗安・芬尼根形容這是一個嚴重的隱憂，因為這會進一步侵蝕出租房屋的存量。
-C1 P5 S1: Although planning permission was granted for 31,026 dwellings in the first nine months of 2026, up 15.9%, Ms Finnegan cautioned that the geopolitical backdrop and rising interest rates are likely to stifle supply in the coming year.
-    zh: 雖然2026年前九個月有31,026戶住宅獲得建築許可，增加了15.9%，但芬尼根女士提醒，地緣政治背景和利率上升很可能在來年壓抑供給。
-
-## level IELTS
-IELTS P1 S1: House prices in Ireland are increasing at almost twice the rate of earnings, according to an end-of-year analysis of the second-hand housing market published by the estate agent Sherry FitzGerald.
-    zh: 根據房地產仲介Sherry FitzGerald發布的中古屋市場年終分析，愛爾蘭房價的上漲速度幾乎是收入的兩倍。
-IELTS P2 S1: The analysis indicates that the median price paid by first-time buyers rose by 26.5% between 2020 and 2025, whereas median earnings increased by only 14.1%.
-    zh: 分析指出，2020年至2025年間首次購屋者支付的房價中位數上漲了26.5%，而收入中位數僅增加了14.1%。
-IELTS P2 S2: The company argues that these affordability constraints have consequently contributed to a moderation in house price inflation in 2026.
-    zh: 該公司認為，這些負擔能力的限制因此促使2026年的房價漲幅趨緩。
-IELTS P3 S1: Second-hand property values are estimated to have risen by 4.2% in 2026, a considerable decline from 6.8% in 2025.
-    zh: 2026年中古房產價值估計上漲了4.2%，比2025年的6.8%大幅下降。
-IELTS P3 S2: Growth in Dublin was comparatively modest, at 3.2%, while the remainder of the country recorded 5.3%.
-    zh: 都柏林的成長相對溫和，為3.2%，全國其他地區則為5.3%。
-IELTS P3 S3: For 2027, the company projects increases of approximately 2% in major urban areas and 4% elsewhere, where supply is most limited.
-    zh: 對於2027年，該公司預估主要都會區將上漲約2%，其他供給最有限的地區則上漲4%。
-IELTS P4 S1: The report also draws attention to the sustained withdrawal of investors from the market.
-    zh: 報告也指出投資者持續撤出市場。
-IELTS P4 S2: Investors accounted for 8% of second-hand purchasers but 28% of vendors, which implies that more than three investors sold for every one who bought.
-    zh: 投資者占中古屋購買者的8%，卻占賣方的28%，這意味著每有一名投資者買房，就有超過三名投資者賣房。
-IELTS P4 S3: Chief executive Marian Finnegan characterised this trend as a serious concern, since it further diminishes the availability of rental accommodation.
-    zh: 執行長瑪麗安・芬尼根將此趨勢形容為嚴重的隱憂，因為這會進一步減少可供出租的住房。
-IELTS P5 S1: Although planning permission was granted for 31,026 dwellings in the first nine months of 2026, an increase of 15.9%, Ms Finnegan warned that the geopolitical context and rising interest rates are likely to constrain supply in the year ahead.
-    zh: 雖然2026年前九個月有31,026戶住宅獲得建築許可，增加了15.9%，但芬尼根女士警告，地緣政治情勢和利率上升很可能在未來一年限制供給。
-
-## reading questions (file reason/2027-01-01.json)
-Q1 [main]: What is the main point of the report described in the passage?
-   A. Investors are buying more second-hand homes than ever before.
-   B. House prices in Dublin are rising faster than anywhere else in Ireland.
-   C. House prices are outpacing earnings, which is slowing price growth, while investors leave the market.  <- answer
-   D. Planning permissions have fallen sharply in 2026.
-   explanation: The report finds prices 'increasing at almost twice the rate of earnings', that these 'affordability constraints' have led to 'a moderation in house price inflation', and it highlights 'the sustained withdrawal of investors'. Dublin grew only 3.2%, less than the rest of the country.
-Q2 [infer]: What does the passage suggest about renters?
-   A. Rents are expected to fall sharply in 2027.
-   B. They may find it harder to find homes because investors are selling up.  <- answer
-   C. Most of them are now able to buy second-hand homes.
-   D. They are protected by new planning permissions in Dublin.
-   explanation: Investors were '28% of vendors' but only '8% of second-hand purchasers', and Ms Finnegan warns this 'further diminishes the availability of rental accommodation', so renters are likely to have fewer homes to choose from.
-Q3 [tone]: How would you describe Marian Finnegan's outlook for housing supply in 2027?
-   A. Enthusiastic
+   A. The Government has announced the exact penalties that long-term unemployed people will face.
+   B. Simon Harris is standing by his view that people who can work but refuse help to find a job should face consequences, despite criticism.  <- answer
+   C. Opposition parties have forced the Tánaiste to withdraw his comments on social welfare.
+   D. Long-term unemployment in Ireland has fallen sharply thanks to Pathways to Work.
+   explanation: The passage says Mr Harris 'has reaffirmed his position that social welfare recipients who are capable of working but decline to participate in employment programmes will face consequences, notwithstanding substantial criticism'. A is wrong because 'the precise nature of these penalties has not yet been disclosed'; D is contradicted by the rise of 7,200.
+Q2 [infer]: What can be inferred from the official figures mentioned at the end of the passage?
+   A. Long-term unemployment was rising even though the economy was close to full employment.  <- answer
+   B. Pathways to Work had already reduced long-term unemployment by November.
+   C. Most people on the live register have refused a job offer.
+   D. About 7,200 people lost their social welfare payments last year.
+   explanation: The passage describes 'a period of near-full employment', yet 'approximately 38,900 people were classified as long-term unemployed, representing an increase of 7,200 over the preceding twelve months'. Pathways to Work was only 'launched last month', so B cannot be supported.
+Q3 [tone]: How do the opposition politicians quoted in the passage view Mr Harris's remarks?
+   A. Supportive but cautious
    B. Indifferent
-   C. Angry
-   D. Cautious  <- answer
-   explanation: Although permissions rose 15.9%, she 'warned that the geopolitical context and rising interest rates are likely to constrain supply in the year ahead', and called investor withdrawal 'a serious concern'. This is a cautious view.
+   C. Amused and dismissive
+   D. Strongly disapproving  <- answer
+   explanation: They 'contended that he was targeting a particularly vulnerable group'; one TD called his approach 'Thatcherite' and Labour said he was 'seeking a scapegoat', which shows strong disapproval.
 
 
-# 2027-01-01-4  (Ireland national)
-date: 2027-01-01 | rank: 4 | topic: 環境 | main level: B2
-file: articles/2027-01-01-4.json
+# 2027-01-02-2  (Ireland national)
+date: 2027-01-02 | rank: 2 | topic: 社會 | main level: B2
+file: articles/2027-01-02-2.json
 
 ## title
-Delayed Climate Plan Keeps €663 Million in EU Energy Aid Out of Reach
+Road Deaths Fall to 172, but Toll Among Young People Called 'Devastating'
 
 ## summaries
-- summaryEn: Irish households cannot get €663 million of EU help with energy costs because a government plan is late.
-- summaryZh: 愛爾蘭社會氣候計畫延遲提交，家庭無法取得歐盟6.63億歐元能源補助。
-- summaryJa: アイルランドの社会気候計画が遅れ、家庭はEUのエネルギー支援6億6300万ユーロを受け取れずにいる。
-- summaryKo: 아일랜드의 사회기후계획 제출이 늦어져 가계가 EU 에너지 지원금 6억 6,300만 유로를 받지 못하고 있다.
-- summaryEs: El retraso del plan social para el clima de Irlanda impide a los hogares acceder a 663 millones de euros en ayudas energéticas de la UE.
-- summaryHi: आयरलैंड की सामाजिक जलवायु योजना में देरी के कारण परिवार यूरोपीय संघ की €663 मिलियन ऊर्जा सहायता से वंचित हैं।
+- summaryEn: Fewer people died on Irish roads in 2026, but many were young.
+- summaryZh: 2026年愛爾蘭道路死亡172人，年輕人比例仍最高。
+- summaryJa: 2026年のアイルランドの交通事故死者は172人に減ったが、若者の割合が依然最も高い。
+- summaryKo: 2026년 아일랜드 도로 사망자는 172명으로 줄었지만 젊은층 비율이 여전히 가장 높다.
+- summaryEs: En 2026 murieron 172 personas en las carreteras irlandesas, pero los jóvenes siguen siendo el grupo más afectado.
+- summaryHi: 2026 में आयरलैंड की सड़कों पर 172 लोगों की मौत हुई, पर युवाओं का हिस्सा अब भी सबसे ज़्यादा है।
 
 ## sources
-- The Irish Times: https://www.irishtimes.com/ireland/2026/12/31/households-locked-out-of-663m-in-energy-supports-over-delay-in-social-climate-plan/
+- The Irish Times: https://irishtimes.com/ireland/2027/01/01/concerning-increases-in-passengers-and-cyclists-killed-as-175-road-deaths-recorded-in-2026
+- The Journal: https://www.thejournal.ie/road-deaths-cyclists-2026-7272341-Jan2027/
+- RTÉ News: https://www.rte.ie/news/ireland/2027/0101/1604461-road-deaths/
 
 ## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
 
 ## level A2
-A2 P1 S1: The EU has €663 million to help Irish families with energy and transport costs.
-    zh: 歐盟有6.63億歐元可以幫助愛爾蘭家庭支付能源和交通費用。
-A2 P1 S2: But Ireland cannot use the money yet.
-    zh: 但愛爾蘭還不能使用這筆錢。
-A2 P2 S1: To get the money, Ireland must send a plan to the EU.
-    zh: 要拿到這筆錢，愛爾蘭必須向歐盟提交一份計畫。
-A2 P2 S2: The plan was due in June 2025, but Ireland has not sent it yet.
-    zh: 這份計畫原本應在2025年6月提交，但愛爾蘭至今還沒送出。
-A2 P3 S1: The money could help people make their homes warmer.
-    zh: 這筆錢可以幫助民眾讓家裡更溫暖。
-A2 P3 S2: It could also help people buy electric cars.
-    zh: 它也可以幫助民眾購買電動車。
-A2 P3 S3: Some families could get money directly.
-    zh: 有些家庭可以直接拿到錢。
-A2 P3 S4: Poorer families find high fuel prices very hard.
-    zh: 較貧窮的家庭覺得高油價非常吃力。
-A2 P4 S1: The Government says people will see a first plan by the end of March.
-    zh: 政府表示，民眾將在3月底前看到初步計畫。
-A2 P4 S2: Sweden and the Netherlands already have their plans.
-    zh: 瑞典和荷蘭已經有了自己的計畫。
-A2 P5 S1: Climate experts say Ireland must finish the plan quickly.
-    zh: 氣候專家表示，愛爾蘭必須盡快完成這份計畫。
+A2 P1 S1: In 2026, 172 people died on Irish roads.
+    zh: 2026年，有172人死於愛爾蘭的道路上。
+A2 P1 S2: That is ten fewer than in 2025.
+    zh: 這比2025年少了十人。
+A2 P2 S1: But the Road Safety Authority is very worried about young people.
+    zh: 但道路安全局非常擔心年輕人。
+A2 P2 S2: People aged 16 to 25 are in the most danger on the roads.
+    zh: 16到25歲的人在道路上最危險。
+A2 P2 S3: Almost one in four people who died were in this age group.
+    zh: 死者中將近四分之一屬於這個年齡層。
+A2 P2 S4: Most of the people who died were men.
+    zh: 大多數死者是男性。
+A2 P3 S1: More cyclists died too.
+    zh: 騎自行車的死者也變多了。
+A2 P3 S2: Fifteen cyclists were killed.
+    zh: 有十五名自行車騎士喪生。
+A2 P3 S3: This is the highest number since 2007.
+    zh: 這是2007年以來最高的數字。
+A2 P3 S4: Dublin had the most deaths, with 22.
+    zh: 都柏林死亡人數最多，有22人。
+A2 P4 S1: Many crashes happened at the weekend.
+    zh: 許多車禍發生在週末。
+A2 P4 S2: Many were on fast roads.
+    zh: 許多發生在高速道路上。
+A2 P4 S3: The Gardaí ask drivers to slow down.
+    zh: 警方呼籲駕駛人放慢速度。
+A2 P4 S4: They also say: do not use your phone, and never drink and drive.
+    zh: 他們也說：不要使用手機，絕不酒駕。
 
 ## level B1
-B1 P1 S1: Irish households are missing out on €663 million of EU money for energy and transport costs because the Government is late with an important plan, The Irish Times reports.
-    zh: 據《愛爾蘭時報》報導，由於政府一項重要計畫延遲，愛爾蘭家庭錯失了歐盟6.63億歐元的能源和交通費用補助。
-B1 P2 S1: The money comes from the EU's Social Climate Fund.
-    zh: 這筆錢來自歐盟的社會氣候基金。
-B1 P2 S2: It is meant to help households and small businesses that find it hardest to pay rising fuel costs or to switch to cleaner energy.
-    zh: 它的目的是幫助最難負擔燃料費上漲或最難改用較乾淨能源的家庭和小型企業。
-B1 P2 S3: Each country must send a social climate plan to Brussels for approval.
-    zh: 每個國家都必須把社會氣候計畫送交布魯塞爾核准。
-B1 P2 S4: Ireland's plan was due in June 2025, but it has still not been sent.
-    zh: 愛爾蘭的計畫原定2025年6月提交，但至今仍未送出。
-B1 P3 S1: The money could pay for free or cheaper work to insulate homes, more help to buy electric cars, or direct payments.
-    zh: 這筆錢可以用來支付免費或較便宜的房屋隔熱工程、更多購買電動車的補助，或直接發放的款項。
-B1 P3 S2: Ireland's plan would be worth €884 million in total, with the EU paying €663 million of it.
-    zh: 愛爾蘭的計畫總值為8.84億歐元，其中歐盟出資6.63億歐元。
-B1 P4 S1: The Department of Climate says the public will see a draft plan towards the end of March.
-    zh: 氣候部表示，民眾將在3月底左右看到計畫草案。
-B1 P4 S2: Other countries are further ahead.
-    zh: 其他國家進度較快。
-B1 P4 S3: Sweden's plan was approved a year ago, and the Netherlands had its plan approved two weeks ago.
-    zh: 瑞典的計畫一年前就已獲准，荷蘭的計畫則在兩週前獲准。
-B1 P5 S1: The Climate Change Advisory Council says the plan must be finished urgently, because vulnerable households and businesses cannot get support until it is.
-    zh: 氣候變遷諮詢委員會表示，這份計畫必須盡快完成，因為在完成之前，弱勢家庭和企業都無法獲得補助。
+B1 P1 S1: In 2026, 172 people died on Irish roads.
+    zh: 2026年，有172人死於愛爾蘭道路。
+B1 P1 S2: This is ten fewer than the year before.
+    zh: 這比前一年少了十人。
+B1 P1 S3: But the Road Safety Authority (RSA) says the number of young people who died is very sad and worrying.
+    zh: 但道路安全局（RSA）說，年輕死者的人數令人非常難過和擔憂。
+B1 P2 S1: The RSA says there were 160 fatal crashes last year.
+    zh: 道路安全局說，去年有160起致命車禍。
+B1 P2 S2: People aged 16 to 25 were almost a quarter of all the people who died.
+    zh: 16到25歲的人佔所有死者將近四分之一。
+B1 P2 S3: For three years, this age group has been in the most danger on the roads.
+    zh: 三年來，這個年齡層一直是道路上最危險的族群。
+B1 P2 S4: More than three out of four people who died were men or boys.
+    zh: 超過四分之三的死者是男性。
+B1 P3 S1: Fewer people died in total, but more passengers and cyclists were killed.
+    zh: 總死亡人數減少，但喪生的乘客和自行車騎士增加了。
+B1 P3 S2: The number of passengers who died went up from 20 to 27.
+    zh: 死亡乘客人數從20人增加到27人。
+B1 P3 S3: Fifteen cyclists died, the highest number since 2007.
+    zh: 十五名自行車騎士死亡，是2007年以來最高。
+B1 P3 S4: Dublin had the most deaths, with 22, and Cork had 14.
+    zh: 都柏林死亡人數最多，有22人，科克則有14人。
+B1 P4 S1: Almost 40% of the deaths happened at the weekend.
+    zh: 將近40%的死亡發生在週末。
+B1 P4 S2: About 60% happened on roads where the speed limit is 80km/h or higher.
+    zh: 約60%發生在速限為每小時80公里或以上的道路。
+B1 P5 S1: Seán Canney, the minister for road safety, was happy that fewer people died, but he said the rise in deaths of cyclists and passengers is very worrying.
+    zh: 道路安全部長肖恩·坎尼對死亡人數減少感到欣慰，但他說自行車騎士和乘客死亡人數上升令人非常擔憂。
+B1 P5 S2: The Gardaí asked drivers to slow down, to stop using their phones and never to drink and drive.
+    zh: 警方呼籲駕駛人放慢速度、停止使用手機，並且絕不酒駕。
 
 ## level B2
-B2 P1 S1: Irish households are being locked out of €663 million in EU energy supports because of delays to the Government's social climate plan, according to The Irish Times.
-    zh: 據《愛爾蘭時報》報導，由於政府的社會氣候計畫延遲，愛爾蘭家庭被擋在歐盟6.63億歐元能源補助的門外。
-B2 P2 S1: The funding comes from the EU's Social Climate Fund, which is designed to help the households and small businesses least able to cope with rising fossil fuel costs or with switching to clean energy.
-    zh: 這筆資金來自歐盟的社會氣候基金，目的是幫助最難應付化石燃料費用上漲或最難轉用乾淨能源的家庭和小型企業。
-B2 P2 S2: To access it, each member state must submit a plan for approval.
-    zh: 要取得這筆資金，每個會員國都必須提交計畫供核准。
-B2 P2 S3: Ireland's was due in June 2025 but has yet to be sent to Brussels.
-    zh: 愛爾蘭的計畫原定2025年6月提交，但至今尚未送交布魯塞爾。
-B2 P3 S1: The money could pay for free or subsidised home retrofits, wider eligibility for electric vehicle grants, or direct financial aid.
-    zh: 這筆錢可用於免費或補貼的住宅節能改造、放寬電動車補助的申請資格，或直接的財務援助。
-B2 P3 S2: The measures in Ireland's plan are worth €884 million in total, with Ireland covering 25% of the cost.
-    zh: 愛爾蘭計畫中的各項措施總值8.84億歐元，愛爾蘭需負擔25%的費用。
-B2 P4 S1: The Department of Climate, Energy and the Environment says a draft will be published towards the end of March, at a public event co-hosted with the European Commission.
-    zh: 氣候、能源與環境部表示，草案將在3月底左右，於與歐盟執委會共同主辦的公開活動中公布。
-B2 P4 S2: Sweden's plan was approved a year ago, while the Netherlands received approval two weeks ago for a plan that includes interest-free retrofit loans.
-    zh: 瑞典的計畫一年前就已獲准，而荷蘭則在兩週前獲准一項包含無息節能改造貸款的計畫。
-B2 P5 S1: The Climate Change Advisory Council has said the plan must be finalised urgently, warning that Ireland cannot access funding that could support vulnerable households and businesses.
-    zh: 氣候變遷諮詢委員會表示，這份計畫必須盡快定案，並警告愛爾蘭無法取得原本可以幫助弱勢家庭和企業的資金。
+B2 P1 S1: A total of 172 people died on Irish roads in 2026, ten fewer than the year before, but the Road Safety Authority (RSA) says the number of young people killed is particularly worrying.
+    zh: 2026年共有172人死於愛爾蘭道路，比前一年少十人，但道路安全局（RSA）表示，年輕死者的人數特別令人擔憂。
+B2 P2 S1: According to the RSA, there were 160 fatal crashes last year.
+    zh: 根據道路安全局，去年共有160起致命車禍。
+B2 P2 S2: People aged 16 to 25 made up almost a quarter of all deaths, and they have been the highest-risk age group for three years in a row.
+    zh: 16到25歲的人佔所有死亡人數將近四分之一，且已連續三年是風險最高的年齡層。
+B2 P2 S3: More than three in four of those killed were male.
+    zh: 超過四分之三的死者為男性。
+B2 P3 S1: While overall deaths fell, more passengers and cyclists lost their lives.
+    zh: 雖然整體死亡人數下降，但有更多乘客和自行車騎士喪命。
+B2 P3 S2: Passenger deaths rose from 20 to 27, and 15 cyclists were killed, the highest number since 2007.
+    zh: 乘客死亡人數從20人升至27人，且有15名自行車騎士喪生，為2007年以來最多。
+B2 P3 S3: Dublin recorded the most deaths of any county, with 22, followed by Cork with 14.
+    zh: 都柏林是死亡人數最多的郡，有22人，其次是科克的14人。
+B2 P4 S1: Nearly 40% of the deaths happened at weekends, and close to 60% took place on roads with speed limits of 80km/h or more.
+    zh: 將近40%的死亡發生在週末，近60%發生在速限每小時80公里以上的道路。
+B2 P5 S1: Minister of State for road safety Seán Canney welcomed the fall but called the rise in cyclist and passenger deaths deeply concerning.
+    zh: 道路安全國務部長肖恩·坎尼對人數下降表示歡迎，但稱自行車騎士和乘客死亡人數上升令人深感憂慮。
+B2 P5 S2: Gardaí urged drivers to slow down, avoid distractions and never drive after drinking or taking drugs.
+    zh: 警方敦促駕駛人減速、避免分心，並絕不在飲酒或用藥後開車。
 
 ## level C1
-C1 P1 S1: Irish households are being shut out of €663 million in EU energy supports owing to the Government's tardiness in producing its social climate plan, The Irish Times has reported.
-    zh: 據《愛爾蘭時報》報導，由於政府遲遲未能提出社會氣候計畫，愛爾蘭家庭被排除在歐盟6.63億歐元的能源補助之外。
-C1 P2 S1: The money is earmarked under the EU's Social Climate Fund for households and small firms least equipped to absorb soaring fossil fuel costs or to make the leap to clean energy.
-    zh: 這筆錢是歐盟社會氣候基金專門撥給最無力承受化石燃料費用飆漲、或最難跨出一步改用乾淨能源的家庭和小型企業。
-C1 P2 S2: Each member state must secure approval for a plan before it can draw down funds, yet Ireland's, which fell due in June 2025, has still not been lodged with Brussels.
-    zh: 每個會員國都必須先讓計畫獲准才能動用資金，然而愛爾蘭原定2025年6月到期的計畫至今仍未遞交布魯塞爾。
-C1 P3 S1: The funding could bankroll free or subsidised retrofits, broader eligibility for electric vehicle grants, or direct financial assistance.
-    zh: 這筆資金可以資助免費或補貼的節能改造、更廣泛的電動車補助資格，或直接的財務援助。
-C1 P3 S2: Ireland's package is valued at €884 million in total, with Ireland shouldering a quarter of the cost.
-    zh: 愛爾蘭的方案總值8.84億歐元，愛爾蘭需承擔四分之一的費用。
-C1 P4 S1: The Department of Climate, Energy and the Environment says a draft will be unveiled towards the end of March at a public event co-hosted with the European Commission.
-    zh: 氣候、能源與環境部表示，草案將在3月底左右於與歐盟執委會共同主辦的公開活動中亮相。
-C1 P4 S2: Other countries are well ahead: Sweden's plan was signed off a year ago, and the Netherlands secured approval a fortnight ago for a scheme featuring interest-free retrofit loans.
-    zh: 其他國家遙遙領先：瑞典的計畫一年前就已拍板，荷蘭則在兩週前讓一項包含無息節能改造貸款的方案獲准。
-C1 P5 S1: The Climate Change Advisory Council has urged that the plan be finalised without delay, cautioning that vulnerable households and businesses are being deprived of support in the meantime.
-    zh: 氣候變遷諮詢委員會敦促立即完成計畫定案，並提醒在此期間弱勢家庭和企業都得不到支援。
+C1 P1 S1: Road deaths in Ireland edged down to 172 in 2026, ten fewer than the previous year, yet the Road Safety Authority (RSA) has described the toll among young people as particularly devastating.
+    zh: 2026年愛爾蘭道路死亡人數小幅降至172人，比前一年少十人，但道路安全局（RSA）形容年輕人的傷亡特別令人痛心。
+C1 P2 S1: The RSA recorded 160 fatal collisions over the year.
+    zh: 道路安全局全年記錄了160起致命碰撞事故。
+C1 P2 S2: Those aged 16 to 25 accounted for almost a quarter of all fatalities, remaining the most vulnerable age bracket for the third consecutive year, while males made up roughly three-quarters of the victims.
+    zh: 16到25歲者佔所有死亡人數將近四分之一，連續第三年是最脆弱的年齡層，而男性約佔死者的四分之三。
+C1 P3 S1: Despite the overall decline, the figures revealed alarming increases among certain road users.
+    zh: 儘管整體下降，數據顯示某些道路使用者的死亡人數驚人地增加。
+C1 P3 S2: Passenger deaths climbed from 20 to 27, and 15 cyclists were killed, the highest tally since 2007.
+    zh: 乘客死亡人數從20人攀升到27人，且有15名自行車騎士喪生，是2007年以來最高的總數。
+C1 P3 S3: Dublin registered the most fatalities of any county, at 22, followed by Cork with 14.
+    zh: 都柏林是死亡人數最多的郡，達22人，其次是科克的14人。
+C1 P4 S1: Almost two in five deaths occurred at weekends, and close to 60% took place on roads with speed limits of 80km/h or above.
+    zh: 近五分之二的死亡發生在週末，近60%發生在速限每小時80公里或以上的道路。
+C1 P5 S1: Seán Canney, the Minister of State with responsibility for road safety, welcomed the reduction but said the surge in cyclist and passenger deaths was deeply concerning.
+    zh: 負責道路安全的國務部長肖恩·坎尼對減少表示歡迎，但表示自行車騎士和乘客死亡人數激增令人深感憂慮。
+C1 P5 S2: Gardaí singled out speeding, impairment and distraction as the principal dangers and urged motorists to remain vigilant throughout the year.
+    zh: 警方特別指出超速、酒駕或藥駕以及分心是主要危險，並敦促駕駛人全年保持警覺。
 
 ## level IELTS
-IELTS P1 S1: Irish households are currently unable to access €663 million in EU energy supports as a consequence of delays in the preparation of the Government's social climate plan, according to The Irish Times.
-    zh: 據《愛爾蘭時報》報導，由於政府社會氣候計畫的準備工作延遲，愛爾蘭家庭目前無法取得歐盟6.63億歐元的能源補助。
-IELTS P2 S1: The funding is allocated under the EU's Social Climate Fund, which aims to assist the households and small businesses that are least capable of coping with rising fossil fuel costs or with the transition to clean energy.
-    zh: 這筆資金由歐盟社會氣候基金撥付，旨在協助最無力應對化石燃料費用上漲或轉型至乾淨能源的家庭和小型企業。
-IELTS P2 S2: Access to the fund is contingent upon the approval of a national plan; however, Ireland's plan, which was due in June 2025, has not yet been submitted to Brussels.
-    zh: 能否動用該基金取決於國家計畫是否獲准；然而，愛爾蘭原定2025年6月提交的計畫至今尚未送交布魯塞爾。
-IELTS P3 S1: The funding could finance free or subsidised retrofits, extended eligibility for electric vehicle grants, or direct financial assistance.
-    zh: 這筆資金可以資助免費或補貼的節能改造、擴大電動車補助的申請資格，或提供直接的財務援助。
-IELTS P3 S2: The measures in Ireland's plan are valued at €884 million in total, with Ireland contributing 25% of the cost.
-    zh: 愛爾蘭計畫中的措施總值8.84億歐元，愛爾蘭需分擔25%的費用。
-IELTS P4 S1: The Department of Climate, Energy and the Environment has stated that a draft will be published towards the end of March at a public event co-hosted with the European Commission.
-    zh: 氣候、能源與環境部表示，草案將在3月底左右於與歐盟執委會共同主辦的公開活動中發布。
-IELTS P4 S2: By comparison, Sweden's plan was approved a year ago, and the Netherlands obtained approval two weeks ago for a scheme that includes interest-free retrofit loans.
-    zh: 相較之下，瑞典的計畫一年前就已獲准，荷蘭也在兩週前讓一項包含無息節能改造貸款的方案獲得核准。
-IELTS P5 S1: The Climate Change Advisory Council has emphasised that the plan must be finalised urgently, since vulnerable households and businesses are otherwise unable to benefit from the available funding.
-    zh: 氣候變遷諮詢委員會強調，這份計畫必須盡快定案，否則弱勢家庭和企業將無法受惠於這筆可用資金。
+IELTS P1 S1: The number of road fatalities in Ireland declined marginally to 172 in 2026, ten fewer than in the preceding year; nevertheless, the Road Safety Authority (RSA) has characterised the proportion of young victims as particularly devastating.
+    zh: 2026年愛爾蘭道路死亡人數小幅下降至172人，比前一年少十人；然而，道路安全局（RSA）形容年輕死者所佔的比例特別令人痛心。
+IELTS P2 S1: The RSA documented 160 fatal collisions during the year.
+    zh: 道路安全局記錄了全年160起致命碰撞事故。
+IELTS P2 S2: Individuals aged between 16 and 25 constituted almost a quarter of all fatalities, and this cohort has remained the highest-risk age group for three consecutive years.
+    zh: 16至25歲的人構成所有死亡人數的將近四分之一，且這一族群已連續三年是風險最高的年齡層。
+IELTS P2 S3: Moreover, approximately 76% of those who died were male.
+    zh: 此外，約76%的死者為男性。
+IELTS P3 S1: Although the aggregate figure fell, the data indicate substantial increases among particular categories of road user.
+    zh: 雖然總數下降，但數據顯示特定類別的道路使用者死亡人數大幅增加。
+IELTS P3 S2: Passenger fatalities rose from 20 to 27, while 15 cyclists were killed, the highest number recorded since 2007.
+    zh: 乘客死亡人數從20人升至27人，同時有15名自行車騎士喪生，是2007年以來記錄的最高數字。
+IELTS P3 S3: Dublin accounted for the largest number of deaths of any county, at 22, followed by Cork with 14.
+    zh: 都柏林是死亡人數最多的郡，達22人，其次是科克的14人。
+IELTS P4 S1: Approximately 40% of fatalities occurred at weekends, and close to 60% took place on roads with speed limits of 80km/h or higher.
+    zh: 約40%的死亡發生在週末，近60%發生在速限每小時80公里或以上的道路。
+IELTS P5 S1: Minister of State for road safety Seán Canney welcomed the overall reduction, but described the rise in cyclist and passenger deaths as deeply concerning.
+    zh: 道路安全國務部長肖恩·坎尼對整體減少表示歡迎，但形容自行車騎士和乘客死亡人數上升令人深感憂慮。
+IELTS P5 S2: Gardaí identified speeding, impairment and distraction as the predominant risk factors and emphasised that road safety requires consistent attention throughout the year.
+    zh: 警方指出超速、酒駕或藥駕及分心是主要風險因素，並強調道路安全需要全年持續關注。
 
-## reading questions (file reason/2027-01-01.json)
+## reading questions (file reason/2027-01-02.json)
+Q1 [main]: What is the main point of the passage?
+   A. Road deaths in Ireland rose in 2026 because of more cyclists on the roads.
+   B. Dublin has become the most dangerous county in Ireland for drivers over 25.
+   C. Road deaths fell slightly in 2026, but the figures for young people, passengers and cyclists remain worrying.  <- answer
+   D. The RSA believes road safety campaigns are no longer needed at weekends.
+   explanation: Fatalities 'declined marginally to 172', yet the RSA called 'the proportion of young victims ... particularly devastating', and 'passenger fatalities rose from 20 to 27, while 15 cyclists were killed'. A is wrong because the total fell.
+Q2 [infer]: What can be inferred about cyclist deaths in 2026?
+   A. They were the main reason the overall total fell.
+   B. They were higher than in any year of the previous two decades or so.  <- answer
+   C. Most of them happened on roads with a limit below 80km/h.
+   D. They were mainly caused by young drivers aged 16 to 25.
+   explanation: The passage says '15 cyclists were killed, the highest number recorded since 2007', so no year since 2007 had more. C and D are not stated for cyclists specifically.
+Q3 [purpose]: Why does the writer mention the views of the Gardaí in the final paragraph?
+   A. To explain the main causes of crashes and stress that road safety needs attention all year.  <- answer
+   B. To argue that the RSA's figures are inaccurate.
+   C. To show that the Minister's comments were misleading.
+   D. To announce new speed limits for rural roads.
+   explanation: Gardaí 'identified speeding, impairment and distraction as the predominant risk factors and emphasised that road safety requires consistent attention throughout the year'. Nothing suggests the figures or the Minister were wrong.
+
+
+# 2027-01-02-3  (Ireland national)
+date: 2027-01-02 | rank: 3 | topic: 經濟 | main level: B2
+file: articles/2027-01-02-3.json
+
+## title
+Ryanair Adds Ten Irish Routes as Dublin Airport Charges Are Cut
+
+## summaries
+- summaryEn: Ryanair will start ten new routes because Dublin Airport charges are lower.
+- summaryZh: 都柏林機場收費調降，瑞安航空新增十條愛爾蘭航線。
+- summaryJa: ダブリン空港の使用料引き下げを受け、ライアンエアーがアイルランド発10路線を新設する。
+- summaryKo: 더블린 공항 이용료 인하로 라이언에어가 아일랜드발 신규 노선 10개를 연다.
+- summaryEs: Ryanair abrirá diez nuevas rutas desde Irlanda tras la rebaja de las tasas del aeropuerto de Dublín.
+- summaryHi: डबलिन हवाई अड्डे के शुल्क घटने के बाद रायनएयर आयरलैंड से 10 नए रूट शुरू करेगी।
+
+## sources
+- The Irish Times: https://www.irishtimes.com/transport/2027/01/01/ryanair-plans-10-new-routes-from-republic-as-regulator-cuts-charges/
+
+## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
+
+## level A2
+A2 P1 S1: Ryanair will start ten new routes from Ireland this year.
+    zh: 瑞安航空今年將從愛爾蘭開闢十條新航線。
+A2 P2 S1: Airlines pay money to Dublin Airport for every passenger.
+    zh: 航空公司每載一名乘客都要付錢給都柏林機場。
+A2 P2 S2: This year, the airport must charge 14.5% less.
+    zh: 今年機場的收費必須降低14.5%。
+A2 P2 S3: The Irish Aviation Authority made this decision.
+    zh: 這是愛爾蘭航空局做的決定。
+A2 P2 S4: Ryanair wants to fly more planes from Dublin because the charges are lower.
+    zh: 因為收費較低，瑞安航空想從都柏林飛更多班機。
+A2 P3 S1: Nine new routes will start in Dublin.
+    zh: 九條新航線將從都柏林出發。
+A2 P3 S2: There will be flights to Greece, Sicily and Spain.
+    zh: 將有飛往希臘、西西里島和西班牙的航班。
+A2 P3 S3: One new route will go from Shannon to Milan.
+    zh: 一條新航線將從香農飛往米蘭。
+A2 P3 S4: The company that runs the airport, DAA, is not happy.
+    zh: 經營機場的公司DAA並不高興。
+A2 P3 S5: It says it needs money to make the airport bigger.
+    zh: 它說它需要錢來擴建機場。
+A2 P4 S1: The boss of Ryanair, Michael O'Leary, says tickets will cost more this summer.
+    zh: 瑞安航空的老闆麥可·歐利里說，今年夏天機票會更貴。
+A2 P4 S2: Fuel is much more expensive now.
+    zh: 現在燃油貴很多。
+A2 P4 S3: He thinks each ticket will cost about €5 more.
+    zh: 他認為每張機票會貴大約5歐元。
+
+## level B1
+B1 P1 S1: Ryanair plans to start ten new routes from the Republic of Ireland this year.
+    zh: 瑞安航空計畫今年從愛爾蘭共和國開闢十條新航線。
+B1 P1 S2: This comes after the aviation regulator decided to cut the charges that airlines pay at Dublin Airport.
+    zh: 此前，航空監管機構決定降低航空公司在都柏林機場支付的費用。
+B1 P2 S1: The Irish Aviation Authority is making passenger charges at the airport 14.5% lower in 2027.
+    zh: 愛爾蘭航空局將在2027年把機場的旅客收費降低14.5%。
+B1 P2 S2: Because of this, Ryanair says nine new routes will start in Dublin.
+    zh: 因此，瑞安航空說九條新航線將從都柏林出發。
+B1 P2 S3: They include flights to Preveza in Greece, Catania in Sicily and Bilbao in Spain.
+    zh: 其中包括飛往希臘普雷韋扎、西西里島卡塔尼亞和西班牙畢爾包的航班。
+B1 P2 S4: The tenth route will go from Shannon to Milan.
+    zh: 第十條航線將從香農飛往米蘭。
+B1 P3 S1: The airline hopes to carry about three million more passengers to and from Dublin this year, and it will add eight new Boeing planes.
+    zh: 這家航空公司希望今年進出都柏林的乘客增加約三百萬人，並將新增八架波音飛機。
+B1 P3 S2: Its boss, Michael O'Leary, said the regulator did an excellent job.
+    zh: 它的老闆麥可·歐利里說監管機構做得非常好。
+B1 P3 S3: But DAA, the company that runs the airport, said the decision did not make sense.
+    zh: 但經營機場的DAA公司說這個決定不合理。
+B1 P3 S4: It said the cut could make it harder to pay for its plans to make the airport bigger, which could cost up to €3.9 billion.
+    zh: 它說降價可能讓它更難支付擴建機場的計畫，而該計畫可能高達39億歐元。
+B1 P4 S1: Mr O'Leary also said that fares will probably go up this summer.
+    zh: 歐利里也說今年夏天票價可能會上漲。
+B1 P4 S2: He said tickets need to cost about €5 more per passenger, or around 10% more, because fuel is much more expensive.
+    zh: 他說因為燃油貴很多，每位乘客的機票需要多約5歐元，也就是貴約10%。
+B1 P4 S3: Oil prices have gone up by 40% to 45% in the past year.
+    zh: 過去一年油價上漲了40%到45%。
+
+## level B2
+B2 P1 S1: Ryanair plans to launch ten new routes from the Republic of Ireland this year after the aviation regulator decided to cut the charges that airlines pay at Dublin Airport.
+    zh: 在航空監管機構決定降低航空公司於都柏林機場支付的費用後，瑞安航空計畫今年從愛爾蘭共和國推出十條新航線。
+B2 P2 S1: The Irish Aviation Authority is reducing passenger charges at the airport by 14.5% in 2027.
+    zh: 愛爾蘭航空局將在2027年把機場旅客收費調降14.5%。
+B2 P2 S2: In response, Ryanair said nine of its new routes will start in Dublin, including flights to Preveza in Greece, Catania in Sicily and Bilbao in Spain.
+    zh: 對此，瑞安航空表示九條新航線將從都柏林出發，包括飛往希臘普雷韋扎、西西里島卡塔尼亞和西班牙畢爾包的航班。
+B2 P2 S3: The tenth will link Shannon with Milan.
+    zh: 第十條將連接香農與米蘭。
+B2 P3 S1: The airline expects to carry about three million extra passengers to and from Dublin this year and will add eight new Boeing aircraft.
+    zh: 該航空公司預計今年進出都柏林的乘客將額外增加約三百萬人，並將新增八架波音飛機。
+B2 P3 S2: Its chief executive, Michael O'Leary, praised the regulator's decision.
+    zh: 執行長麥可·歐利里讚揚監管機構的決定。
+B2 P3 S3: However, the airport operator DAA called the cut counterintuitive and warned it could make it harder to pay for its plans to expand the airport, which could cost up to €3.9 billion.
+    zh: 然而，機場營運商DAA稱此次降價違反常理，並警告這可能讓它更難支付擴建機場的計畫，而該計畫花費可能高達39億歐元。
+B2 P4 S1: Mr O'Leary also warned that fares are likely to rise this summer.
+    zh: 歐利里也警告今年夏天票價可能上漲。
+B2 P4 S2: He said Ryanair needs ticket prices to go up by about €5 per passenger, or roughly 10%, to cover a much higher fuel bill after oil prices jumped by 40% to 45% over the past year.
+    zh: 他說，由於過去一年油價上漲了40%到45%，瑞安航空需要每位乘客的票價提高約5歐元，也就是約10%，才能支付大幅增加的燃油費。
+
+## level C1
+C1 P1 S1: Ryanair is set to roll out ten new routes from the Republic this year after the aviation regulator resolved to slash the charges levied on airlines at Dublin Airport.
+    zh: 在航空監管機構決定大幅削減向航空公司徵收的都柏林機場費用後，瑞安航空將於今年從愛爾蘭共和國陸續推出十條新航線。
+C1 P2 S1: The Irish Aviation Authority is trimming passenger charges at the airport by 14.5% in 2027.
+    zh: 愛爾蘭航空局將於2027年把機場旅客收費削減14.5%。
+C1 P2 S2: Capitalising on the reduction, Ryanair said nine of the new services will depart from Dublin, among them flights to Preveza in Greece, Catania in Sicily and Bilbao in Spain, while the tenth will connect Shannon with Milan.
+    zh: 瑞安航空趁著降價表示，九條新航線將從都柏林出發，其中包括飛往希臘普雷韋扎、西西里島卡塔尼亞和西班牙畢爾包的航班，第十條則連接香農與米蘭。
+C1 P3 S1: The carrier anticipates handling roughly three million additional passengers through Dublin this year and will bolster its fleet with eight new Boeing jets.
+    zh: 該航空公司預期今年經都柏林的乘客將增加約三百萬人，並將以八架新的波音噴射機擴充機隊。
+C1 P3 S2: Its chief executive, Michael O'Leary, lauded the regulator's work.
+    zh: 執行長麥可·歐利里盛讚監管機構的工作。
+C1 P3 S3: The airport operator DAA, by contrast, branded the decision counterintuitive and cautioned that it could jeopardise funding for an expansion programme worth up to €3.9 billion.
+    zh: 相比之下，機場營運商DAA稱這個決定違反常理，並提醒它可能危及一項價值高達39億歐元的擴建計畫的資金。
+C1 P4 S1: Mr O'Leary also signalled that fares are poised to climb this summer, arguing that Ryanair needs ticket prices to rise by about €5 a head, or roughly 10%, to offset a soaring fuel bill after oil prices surged by 40% to 45% over the year.
+    zh: 歐利里也暗示今年夏天票價勢將攀升，並表示由於油價在一年內飆漲40%到45%，瑞安航空需要每人票價上漲約5歐元，也就是約10%，以抵銷暴增的燃油費。
+
+## level IELTS
+IELTS P1 S1: Ryanair intends to introduce ten new routes from the Republic of Ireland this year, a decision that is directly contingent upon the aviation regulator's determination to reduce the charges imposed on airlines at Dublin Airport.
+    zh: 瑞安航空打算今年從愛爾蘭共和國推出十條新航線，這個決定直接取決於航空監管機構降低都柏林機場向航空公司收取費用的決定。
+IELTS P2 S1: The Irish Aviation Authority is lowering passenger charges at the airport by 14.5% in 2027.
+    zh: 愛爾蘭航空局將於2027年把機場旅客收費降低14.5%。
+IELTS P2 S2: Consequently, Ryanair has stated that nine of the new services will operate from Dublin, including flights to Preveza in Greece, Catania in Sicily and Bilbao in Spain, while the remaining route will connect Shannon with Milan.
+    zh: 因此，瑞安航空表示九條新航線將從都柏林營運，包括飛往希臘普雷韋扎、西西里島卡塔尼亞和西班牙畢爾包的航班，其餘一條航線將連接香農與米蘭。
+IELTS P3 S1: The airline projects an increase of approximately three million passengers travelling to and from Dublin this year and intends to expand its fleet with eight additional Boeing aircraft.
+    zh: 該航空公司預估今年進出都柏林的旅客將增加約三百萬人，並打算再增加八架波音飛機以擴充機隊。
+IELTS P3 S2: Its chief executive, Michael O'Leary, commended the regulator's decision.
+    zh: 執行長麥可·歐利里稱讚監管機構的決定。
+IELTS P3 S3: Nevertheless, the airport operator DAA described the reduction as counterintuitive, warning that it could undermine the financing of an expansion programme estimated at up to €3.9 billion.
+    zh: 然而，機場營運商DAA形容此次調降違反常理，並警告可能削弱一項估計高達39億歐元的擴建計畫的融資。
+IELTS P4 S1: Mr O'Leary further indicated that fares are likely to increase this summer.
+    zh: 歐利里進一步表示，今年夏天票價可能會上漲。
+IELTS P4 S2: He argued that ticket prices would need to rise by approximately €5 per passenger, or roughly 10%, in order to offset substantially higher fuel costs, given that oil prices have risen by between 40% and 45% over the past year.
+    zh: 他認為，由於過去一年油價上漲了40%至45%，每位乘客的票價需要提高約5歐元，也就是約10%，才能抵銷大幅增加的燃油成本。
+
+## reading questions (file reason/2027-01-02.json)
 Q1 [main]: What is the main idea of the passage?
-   A. Ireland cannot yet use €663 million in EU energy aid because its social climate plan is late.  <- answer
-   B. The EU has cancelled Ireland's share of the Social Climate Fund.
-   C. Sweden and the Netherlands have refused to submit climate plans.
-   D. Irish households must pay 25% of their retrofit costs themselves.
-   explanation: The passage says households 'are currently unable to access €663 million in EU energy supports as a consequence of delays in the preparation of the Government's social climate plan'. The money is not cancelled; D confuses the member state's 25% contribution with household costs.
-Q2 [infer]: What can be inferred from the comparison with Sweden and the Netherlands?
-   A. Ireland's plan will be approved before theirs.
-   B. Those countries will receive Ireland's share of the fund.
-   C. Ireland is behind other EU countries in getting access to the fund.  <- answer
-   D. Other countries also missed the June 2025 deadline by more than a year.
-   explanation: Sweden's plan 'was approved a year ago' and the Netherlands 'obtained approval two weeks ago', while Ireland's plan 'has not yet been submitted'. This shows Ireland is lagging behind; nothing says Ireland's money goes to them.
-Q3 [purpose]: Why does the writer mention the Climate Change Advisory Council at the end?
-   A. To show that the delay has been approved by experts
-   B. To explain how the €884 million will be spent
-   C. To announce the date of the public event in March
-   D. To stress that the delay is hurting vulnerable people and must be fixed quickly  <- answer
-   explanation: The Council 'has emphasised that the plan must be finalised urgently, since vulnerable households and businesses are otherwise unable to benefit from the available funding'. The mention underlines the urgency and the cost of the delay.
+   A. Ryanair is moving most of its flights from Dublin to Shannon.
+   B. Dublin Airport's expansion has been cancelled because of lower charges.
+   C. Fuel prices have forced Ryanair to cancel routes this summer.
+   D. Lower charges at Dublin Airport have led Ryanair to add ten Irish routes, although the airport and passengers may pay a price.  <- answer
+   explanation: Ryanair's new routes are 'directly contingent upon the aviation regulator's determination to reduce the charges', while DAA warned the cut 'could undermine the financing of an expansion programme' and fares 'are likely to increase this summer'. B is too strong: the expansion was only said to be at risk.
+Q2 [infer]: What can be inferred about DAA's view of the charge reduction?
+   A. It expects the cut to bring in more money for its expansion plans.
+   B. It worries the cut will leave it with less money to pay for expanding the airport.  <- answer
+   C. It asked the regulator to lower charges even further.
+   D. It thinks Ryanair will cancel its new routes.
+   explanation: DAA 'described the reduction as counterintuitive, warning that it could undermine the financing of an expansion programme estimated at up to €3.9 billion', which implies lower charges mean less funding.
+Q3 [purpose]: Why does the writer mention the rise in oil prices in the final paragraph?
+   A. To explain why Ryanair expects fares to rise this summer.  <- answer
+   B. To show that the regulator's decision was wrong.
+   C. To explain why Ryanair is buying eight new aircraft.
+   D. To criticise Michael O'Leary's management of the airline.
+   explanation: Mr O'Leary said prices would rise by about €5 'in order to offset substantially higher fuel costs, given that oil prices have risen by between 40% and 45% over the past year'.
 
 
-# 2027-01-01-wx  (Ireland national)
-date: 2027-01-01 | rank: 5 | topic: 環境 | main level: B2
-file: articles/2027-01-01-wx.json
+# 2027-01-02-4  (Ireland national)
+date: 2027-01-02 | rank: 4 | topic: 教育 | main level: B2
+file: articles/2027-01-02-4.json
 
 ## title
-Weather Bulletin: Storm Eric Brings Snow and Ice Warning to Four Munster Counties
+Schools That Kept Religious Ethos Against Parents' Wishes Must Explain Why
 
 ## summaries
-- summaryEn: ⚠️ Storm Eric brought a yellow snow and ice warning to four Munster counties early on New Year's Day, and the cold weather will continue.
-- summaryZh: ⚠️ 暴風艾瑞克來襲，利默里克等四郡元旦凌晨3點至上午8點黃色雪冰警報生效。
-- summaryJa: ⚠️ 嵐「エリック」の影響で、元日午前3時〜8時にリムリック、ティペラリーとコーク・ウォーターフォード北部に雪と凍結の黄色警報。
-- summaryKo: ⚠️ 폭풍 에릭으로 새해 첫날 오전 3~8시 리머릭, 티퍼레리, 코크·워터퍼드 북부에 눈·결빙 황색 경보가 내려졌다.
-- summaryEs: ⚠️ Por la tormenta Eric, aviso amarillo por nieve y hielo en Limerick, Tipperary y el norte de Cork y Waterford de 3 a 8 de la mañana del día de Año Nuevo.
-- summaryHi: ⚠️ तूफ़ान एरिक के कारण लिमरिक, टिपरेरी और कॉर्क व वॉटरफ़ोर्ड के उत्तरी हिस्सों में नए साल के दिन सुबह 3 से 8 बजे तक बर्फ़ और पाले की पीली चेतावनी।
+- summaryEn: Schools that ignored parents' wish for change must explain their decision.
+- summaryZh: 家長多數想改變卻仍維持宗教辦學的小學，須說明原因。
+- summaryJa: 保護者の多くが望んだのに宗教色を残した小学校は、その理由を説明しなければならない。
+- summaryKo: 학부모 다수가 원했는데도 종교적 성격을 유지한 초등학교는 이유를 설명해야 한다.
+- summaryEs: Las escuelas primarias que mantuvieron su carácter religioso pese a los padres deberán explicar por qué.
+- summaryHi: जिन प्राथमिक स्कूलों ने अभिभावकों की इच्छा के बावजूद धार्मिक पहचान नहीं बदली, उन्हें कारण बताना होगा।
 
 ## sources
-- Met Éireann: https://www.met.ie/forecasts/meteorologists-commentary
-- Cork Safety Alerts: https://news.corksafetyalerts.com/status-yellow-snow-and-ice-warning-for-cork-as-storm-eric-approaches/
+- The Irish Times: https://www.irishtimes.com/ireland/education/2027/01/01/primary-schools-to-be-asked-to-explain-not-changing-patronage-against-parents-wishes/
 
 ## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
 
 ## level A2
-A2 P1 S1: Met Éireann gave a yellow warning for snow and ice.
-    zh: 愛爾蘭氣象局發布了雪和冰的黃色警報。
-A2 P1 S2: It was for Limerick, Tipperary and parts of Cork and Waterford.
-    zh: 警報範圍是利默里克、蒂珀雷里，以及科克和沃特福德的部分地區。
-A2 P1 S3: It was from 3am to 8am on New Year's Day, Friday 1 January.
-    zh: 警報時間是元旦1月1日星期五的凌晨3點到早上8點。
-A2 P2 S1: Storm Eric passed close to the south of Ireland.
-    zh: 暴風艾瑞克從愛爾蘭南部附近經過。
-A2 P2 S2: Rain turned to sleet and wet snow in some places.
-    zh: 有些地方的雨變成了雨夾雪和濕雪。
-A2 P2 S3: Roads could be very icy.
-    zh: 道路可能會非常結冰濕滑。
-A2 P3 S1: There was also an ice warning for the six counties of Northern Ireland until 11am.
-    zh: 北愛爾蘭六郡也有結冰警報，一直到上午11點。
-A2 P4 S1: The weather will stay cold this weekend.
-    zh: 這個週末天氣會持續寒冷。
-A2 P4 S2: At night there will be frost and ice.
-    zh: 夜間會有霜和結冰。
-A2 P4 S3: Monday will be wet and windy.
-    zh: 星期一會又濕又多風。
-A2 P5 S1: Drive slowly and take care on icy roads.
-    zh: 在結冰的路上要慢慢開車、小心駕駛。
-A2 P5 S2: Only travel if you really need to.
-    zh: 只有真的需要時才出門。
+A2 P1 S1: Most primary schools in Ireland are run by a church.
+    zh: 愛爾蘭大多數小學由教會經營。
+A2 P1 S2: Many parents want a change.
+    zh: 許多家長希望改變。
+A2 P1 S3: They want schools that are open to children of all religions.
+    zh: 他們希望學校對所有宗教的孩子開放。
+A2 P2 S1: The Government asked more than 200,000 families.
+    zh: 政府詢問了超過二十萬個家庭。
+A2 P2 S2: About 40% of parents with children in church schools want a school for all beliefs.
+    zh: 孩子就讀教會學校的家長中，約40%想要一所接納所有信仰的學校。
+A2 P2 S3: Many parents also want boys and girls in the same school.
+    zh: 許多家長也希望男孩和女孩在同一所學校。
+A2 P3 S1: After this, 88 schools asked to change.
+    zh: 之後，有88所學校申請改變。
+A2 P3 S2: The Minister for Education, Hildegarde Naughton, wants to help them.
+    zh: 教育部長希爾德加德·諾頓想幫助它們。
+A2 P3 S3: She will send special helpers to these schools.
+    zh: 她將派特別的協助人員到這些學校。
+A2 P3 S4: She hopes the changes will start in September.
+    zh: 她希望這些改變在九月開始。
+A2 P4 S1: About 100 other schools did not ask to change.
+    zh: 另外約100所學校沒有申請改變。
+A2 P4 S2: But most of their parents wanted it.
+    zh: 但這些學校的大多數家長希望改變。
+A2 P4 S3: These schools must now explain why they said no.
+    zh: 這些學校現在必須說明為什麼拒絕。
 
 ## level B1
-B1 P1 S1: Met Éireann issued a Status Yellow snow and ice warning for Limerick, Tipperary and northern parts of Cork and Waterford.
-    zh: 愛爾蘭氣象局針對利默里克、蒂珀雷里，以及科克和沃特福德北部發布了黃色雪冰警報。
-B1 P1 S2: The warning was in place from 3am to 8am on New Year's Day, Friday 1 January.
-    zh: 警報時間為元旦1月1日星期五的凌晨3點至早上8點。
-B1 P2 S1: Storm Eric, which was named by the French weather service, passed close to the south and southwest of Ireland on its way to northern France.
-    zh: 由法國氣象局命名的暴風艾瑞克，在前往法國北部途中從愛爾蘭南部和西南部附近經過。
-B1 P2 S2: The strongest winds stayed south of the country, but rain turned to sleet and wet snow in places.
-    zh: 最強的風留在愛爾蘭以南，但部分地區的雨轉為雨夾雪和濕雪。
-B1 P2 S3: This could cause dangerous driving conditions, poor visibility and travel delays.
-    zh: 這可能造成危險的駕駛狀況、能見度不佳和交通延誤。
-B1 P2 S4: A gale warning was also in place for the south coast until 8am.
-    zh: 南部沿海也發布了強風警報，直到早上8點。
-B1 P3 S1: In Northern Ireland, the UK Met Office had a yellow ice warning for all six counties until 11am on Friday.
-    zh: 在北愛爾蘭，英國氣象局對六郡全境發布黃色結冰警報，直到星期五上午11點。
-B1 P4 S1: After the storm, it will stay cold.
-    zh: 暴風過後天氣會持續寒冷。
-B1 P4 S2: Friday will bring sunshine and some showers, with highs of 3 to 7 degrees.
-    zh: 星期五會有陽光和一些陣雨，最高溫3到7度。
-B1 P4 S3: Temperatures could fall to minus 2 degrees on Friday night, with frost and ice, and Saturday night will be very cold too.
-    zh: 星期五晚上氣溫可能降到零下2度，並有霜和結冰，星期六晚上也會非常冷。
-B1 P4 S4: Monday is expected to be wet and windy.
-    zh: 預計星期一會又濕又多風。
-B1 P5 S1: The Road Safety Authority advises people to avoid journeys that are not essential in extreme weather.
-    zh: 道路安全局建議民眾在極端天氣時避免非必要的出行。
-B1 P5 S2: Drivers should slow down, brake gently and watch for black ice, especially in shaded places.
-    zh: 駕駛人應放慢速度、輕踩煞車，並留意黑冰，尤其是在背陰處。
+B1 P1 S1: Primary schools that decided not to change their religious ethos, even when most parents wanted a change, will have to explain why.
+    zh: 即使大多數家長希望改變，仍決定不改變宗教辦學理念的小學，必須說明原因。
+B1 P1 S2: The Minister for Education, Hildegarde Naughton, announced the plan.
+    zh: 教育部長希爾德加德·諾頓宣布了這項計畫。
+B1 P2 S1: More than 90% of primary schools in Ireland are run by religious groups.
+    zh: 愛爾蘭超過90%的小學由宗教團體經營。
+B1 P2 S2: A State survey of more than 200,000 families was published last April.
+    zh: 一項針對超過二十萬個家庭的國家調查於去年四月公布。
+B1 P2 S3: It found that about 40% of parents with children in these schools would like a school that is open to all beliefs.
+    zh: 調查發現，孩子就讀這些學校的家長中約40%希望學校接納所有信仰。
+B1 P2 S4: It also found that 74% of parents with children in boys-only or girls-only schools want mixed schools.
+    zh: 調查也發現，孩子就讀男校或女校的家長中有74%希望改為男女合校。
+B1 P3 S1: After the survey, 88 schools asked to change who runs them or to take both boys and girls.
+    zh: 調查後，有88所學校申請更換辦學者或同時招收男女學生。
+B1 P3 S2: This month, the minister will ask the Cabinet to send trained helpers, called facilitators, to all of these schools.
+    zh: 本月，部長將請內閣派出受過訓練的協助人員（稱為協調員）到所有這些學校。
+B1 P3 S3: She hopes many changes will happen by September.
+    zh: 她希望許多改變能在九月前實現。
+B1 P4 S1: Facilitators will also go to about 100 schools where more than half of the parents wanted a change, but the school did not ask for one.
+    zh: 協調員也會前往約100所超過一半家長希望改變、但學校沒有申請的學校。
+B1 P4 S2: They will ask these schools why, and the minister will publish a report.
+    zh: 他們會詢問這些學校原因，部長也將公布一份報告。
+B1 P4 S3: Some parents say their schools held the vote again or tried to make people afraid of change.
+    zh: 有些家長說，他們的學校重新投票，或試圖讓人害怕改變。
 
 ## level B2
-B2 P1 S1: Met Éireann placed Limerick, Tipperary and northern parts of Cork and Waterford under a Status Yellow snow and ice warning from 3am to 8am on New Year's Day, as Storm Eric passed close to the south of the country.
-    zh: 隨著暴風艾瑞克從愛爾蘭南部附近經過，愛爾蘭氣象局將利默里克、蒂珀雷里，以及科克和沃特福德北部列入元旦凌晨3點至早上8點的黃色雪冰警報範圍。
-B2 P2 S1: The storm, named by the French weather service Météo-France, tracked close to or over southern and southwestern Ireland on its way towards northern France.
-    zh: 這場由法國氣象局命名的暴風，在前往法國北部途中，從愛爾蘭南部和西南部附近或上空經過。
-B2 P2 S2: Its strongest winds remained to the south, but rain turned wintry in places, bringing sleet, wet snow and ice.
-    zh: 它最強的風留在南方，但部分地區的雨轉為冬季型降水，帶來雨夾雪、濕雪和結冰。
-B2 P2 S3: The forecaster warned of hazardous travelling conditions and poor visibility, although large amounts of snow were not expected.
-    zh: 氣象機構警告路況危險、能見度不佳，不過預計不會有大量積雪。
-B2 P2 S4: A gale warning also applied from Hook Head to Loop Head until 8am.
-    zh: 從胡克角到盧普角一帶也發布了強風警報，直到早上8點。
-B2 P3 S1: North of the border, the UK Met Office kept a yellow ice warning in force for all six counties until 11am on Friday.
-    zh: 在邊界以北，英國氣象局對北愛爾蘭六郡維持黃色結冰警報，直到星期五上午11點。
-B2 P4 S1: Cold conditions are set to continue through the weekend, with daytime highs of 3 to 7 degrees and widespread frost and icy stretches at night.
-    zh: 寒冷天氣將持續整個週末，白天最高溫3到7度，夜間普遍有霜和路面結冰。
-B2 P4 S2: Temperatures could drop to minus 2 degrees on Friday night, and freezing fog is possible on Saturday night.
-    zh: 星期五晚上氣溫可能降到零下2度，星期六晚上可能出現凍霧。
-B2 P4 S3: Monday is expected to turn wet and windy.
-    zh: 預計星期一將轉為又濕又多風。
-B2 P5 S1: The Road Safety Authority advises against non-essential journeys in extreme weather.
-    zh: 道路安全局建議在極端天氣時不要進行非必要的出行。
-B2 P5 S2: Drivers are urged to reduce speed, brake gently and watch out for black ice, particularly in shaded areas, as braking distances can be up to ten times longer.
-    zh: 駕駛人被呼籲減速、輕踩煞車，並留意黑冰，特別是在背陰處，因為煞車距離可能長達平常的十倍。
+B2 P1 S1: Primary schools that chose not to drop their religious ethos, even though most parents wanted a change, will be asked to explain their decision, according to Minister for Education Hildegarde Naughton.
+    zh: 教育部長希爾德加德·諾頓表示，即使多數家長希望改變，仍選擇不放棄宗教辦學理念的小學，將被要求說明其決定。
+B2 P2 S1: More than 90% of primary schools in Ireland are run by religious groups.
+    zh: 愛爾蘭超過90%的小學由宗教團體經營。
+B2 P2 S2: A State survey of over 200,000 households, published last April, found that about 40% of parents with children in these schools would prefer a multi-denominational school, open to all beliefs.
+    zh: 去年四月公布、涵蓋超過二十萬戶的國家調查發現，孩子就讀這些學校的家長中約40%偏好接納所有信仰的多元宗派學校。
+B2 P2 S3: It also found that 74% of parents with children in single-sex schools wanted them to become mixed.
+    zh: 調查也發現，孩子就讀單一性別學校的家長中有74%希望學校改為男女合校。
+B2 P3 S1: After the survey, 88 schools asked to change their patronage or to accept both boys and girls.
+    zh: 調查後，有88所學校申請更換辦學團體或同時招收男女學生。
+B2 P3 S2: The minister plans to bring a proposal to Cabinet this month to send trained facilitators to all of them, and she hopes many of the changes will be in place by September.
+    zh: 部長計畫本月向內閣提出方案，派遣受過訓練的協調員到所有這些學校，並希望許多改變能在九月前到位。
+B2 P4 S1: Facilitators will also visit about 100 schools where more than half of parents wanted a change but the school did not apply for one.
+    zh: 協調員也會走訪約100所超過半數家長希望改變、但學校未提出申請的學校。
+B2 P4 S2: They will ask these schools why they did not go ahead, and the minister says a report on their answers will be published.
+    zh: 他們會詢問這些學校為何沒有推動，部長表示將公布一份關於其回答的報告。
+B2 P4 S3: Some parents have complained that their schools held new votes or spread fears about change.
+    zh: 一些家長抱怨學校重新投票，或散播對改變的恐懼。
 
 ## level C1
-C1 P1 S1: Limerick, Tipperary and northern parts of Cork and Waterford were placed under a Status Yellow snow and ice warning by Met Éireann from 3am to 8am on New Year's Day, as Storm Eric skirted the south of the country.
-    zh: 隨著暴風艾瑞克掠過愛爾蘭南部，愛爾蘭氣象局將利默里克、蒂珀雷里，以及科克和沃特福德北部列入元旦凌晨3點至早上8點的黃色雪冰警報範圍。
-C1 P2 S1: Named by Météo-France, the storm swept close to or over southern and southwestern Ireland en route to northern France.
-    zh: 這場由法國氣象局命名的暴風，在前往法國北部途中橫掃愛爾蘭南部和西南部附近或上空。
-C1 P2 S2: While its fiercest winds stayed offshore to the south, rain turned wintry in places, bringing sleet, wet snow and treacherous ice.
-    zh: 雖然最猛烈的風留在南方外海，但部分地區的雨轉為冬季型降水，帶來雨夾雪、濕雪和危險的結冰。
-C1 P2 S3: Forecasters cautioned that travel could be hazardous and visibility poor, although no substantial accumulations were anticipated.
-    zh: 氣象人員提醒，出行可能有危險、能見度差，不過預計不會有大量積雪。
-C1 P2 S4: A gale warning was also in force from Hook Head to Loop Head until 8am.
-    zh: 從胡克角到盧普角一帶也發布了強風警報，直到早上8點。
-C1 P3 S1: In Northern Ireland, the UK Met Office maintained a yellow ice warning for all six counties until 11am on Friday.
-    zh: 在北愛爾蘭，英國氣象局對六郡全境維持黃色結冰警報，直到星期五上午11點。
-C1 P4 S1: The cold snap is forecast to persist through the weekend, with highs of 3 to 7 degrees and widespread frost and icy patches after dark.
-    zh: 預報指出這波寒流將持續整個週末，最高溫3到7度，入夜後普遍有霜和零星結冰。
-C1 P4 S2: The mercury could plunge to minus 2 degrees on Friday night, and freezing fog may form on Saturday night before conditions turn wet and blustery on Monday.
-    zh: 星期五晚上氣溫可能驟降到零下2度，星期六晚上可能形成凍霧，之後星期一天氣將轉為又濕又颳強風。
-C1 P5 S1: The Road Safety Authority urges motorists to refrain from non-essential journeys in severe weather, to ease off the accelerator, brake gently and remain alert to black ice in sheltered spots, where stopping distances can be up to ten times longer.
-    zh: 道路安全局敦促駕駛人在惡劣天氣時避免非必要的出行，放鬆油門、輕踩煞車，並在背陰處對黑冰保持警覺，因為那裡的停車距離可能長達十倍。
+C1 P1 S1: Primary schools that opted to retain their religious ethos despite clear parental appetite for change will be required to justify their stance, Minister for Education Hildegarde Naughton has said.
+    zh: 教育部長希爾德加德·諾頓表示，儘管家長明確渴望改變，仍選擇保留宗教辦學理念的小學將被要求為其立場提出理由。
+C1 P2 S1: Over 90% of the country's primary schools are under denominational patronage.
+    zh: 全國超過90%的小學由宗教團體辦學。
+C1 P2 S2: A State survey canvassing more than 200,000 households, published last April, found that roughly 40% of parents whose children attend religious-run schools would favour a multi-denominational ethos, while 74% of those with children in single-sex schools backed a shift to co-education.
+    zh: 去年四月公布、調查超過二十萬戶的國家調查發現，孩子就讀宗教學校的家長中約40%贊成多元宗派的辦學理念，而孩子就讀單一性別學校的家長中有74%支持轉為男女合校。
+C1 P3 S1: In the wake of the survey, 88 schools sought to transfer their patronage or admit both boys and girls.
+    zh: 調查之後，有88所學校尋求移轉辦學權或同時招收男女學生。
+C1 P3 S2: The minister intends to bring a memo to Cabinet this month to deploy facilitators to every one of them, and she hopes that many of the transitions will be under way by September.
+    zh: 部長打算本月向內閣提交備忘錄，向每一所學校派遣協調員，並希望許多轉型能在九月前展開。
+C1 P4 S1: Facilitators will also be dispatched to around 100 schools where a majority of parents favoured change but the school declined to pursue it.
+    zh: 協調員也將被派往約100所多數家長支持改變、但學校拒絕推動的學校。
+C1 P4 S2: They will elicit the schools' reasons for holding back, and the minister has pledged to publish a report on their findings.
+    zh: 他們將了解這些學校裹足不前的原因，部長已承諾公布一份調查結果報告。
+C1 P4 S3: Some parents have complained of schools re-polling families or stoking fears about reform.
+    zh: 一些家長抱怨學校重新向家庭投票，或煽動對改革的恐懼。
 
 ## level IELTS
-IELTS P1 S1: Met Éireann issued a Status Yellow snow and ice warning for Limerick, Tipperary and northern parts of Cork and Waterford, which was valid from 3am to 8am on New Year's Day, as Storm Eric passed close to the south of the country.
-    zh: 愛爾蘭氣象局針對利默里克、蒂珀雷里，以及科克和沃特福德北部發布黃色雪冰警報，有效時間為元旦凌晨3點至早上8點，當時暴風艾瑞克正從愛爾蘭南部附近經過。
-IELTS P2 S1: The storm, which was named by the French meteorological service Météo-France, travelled close to or over southern and southwestern Ireland on its path towards northern France.
-    zh: 這場由法國氣象局命名的暴風，在前往法國北部的路徑上，經過愛爾蘭南部和西南部附近或上空。
-IELTS P2 S2: Although its strongest winds remained to the south, rain became wintry in several areas, producing sleet, wet snow and ice.
-    zh: 雖然最強的風留在南方，但多個地區的雨轉為冬季型降水，產生雨夾雪、濕雪和結冰。
-IELTS P2 S3: Consequently, the forecaster warned of hazardous travelling conditions and reduced visibility, although substantial accumulations were not expected.
-    zh: 因此，氣象機構警告路況危險、能見度降低，不過預計不會有大量積雪。
-IELTS P2 S4: A gale warning was also in effect from Hook Head to Loop Head until 8am.
-    zh: 從胡克角到盧普角一帶也發布了強風警報，直到早上8點。
-IELTS P3 S1: In Northern Ireland, the UK Met Office maintained a yellow ice warning for all six counties until 11am on Friday.
-    zh: 在北愛爾蘭，英國氣象局對六郡全境維持黃色結冰警報，直到星期五上午11點。
-IELTS P4 S1: Cold conditions are predicted to continue throughout the weekend, with maximum temperatures of 3 to 7 degrees and widespread frost and ice overnight.
-    zh: 預計寒冷天氣將持續整個週末，最高氣溫3到7度，夜間普遍有霜和結冰。
-IELTS P4 S2: Temperatures may fall to minus 2 degrees on Friday night, and freezing fog is possible on Saturday night, before conditions become wet and windy on Monday.
-    zh: 星期五晚上氣溫可能降至零下2度，星期六晚上可能出現凍霧，之後星期一天氣將轉為又濕又多風。
-IELTS P5 S1: The Road Safety Authority recommends that people avoid non-essential journeys during severe weather.
-    zh: 道路安全局建議民眾在惡劣天氣期間避免非必要的出行。
-IELTS P5 S2: Motorists are advised to reduce their speed, brake gently and remain vigilant for black ice, particularly in sheltered locations, since braking distances may be up to ten times longer.
-    zh: 駕駛人被建議降低車速、輕踩煞車，並對黑冰保持警覺，特別是在背風遮蔽的地點，因為煞車距離可能長達十倍。
+IELTS P1 S1: Primary schools that chose to maintain their religious ethos, notwithstanding substantial parental support for change, will be required to provide a rationale for their decision, according to Minister for Education Hildegarde Naughton.
+    zh: 教育部長希爾德加德·諾頓表示，儘管家長大力支持改變，仍選擇維持宗教辦學理念的小學，將被要求為其決定提出理由。
+IELTS P2 S1: More than 90% of primary schools in Ireland operate under denominational patronage.
+    zh: 愛爾蘭超過90%的小學由宗教團體辦學。
+IELTS P2 S2: A State survey of over 200,000 households, published last April, indicated that approximately 40% of parents whose children attend religious schools would prefer a multi-denominational ethos, whereas 74% of parents with children in single-sex schools expressed support for co-education.
+    zh: 去年四月公布、涵蓋超過二十萬戶的國家調查顯示，孩子就讀宗教學校的家長中約40%偏好多元宗派理念，而孩子就讀單一性別學校的家長中有74%表示支持男女合校。
+IELTS P3 S1: Following the publication of the survey, 88 schools applied to alter their patronage or to become co-educational.
+    zh: 調查公布後，有88所學校申請更改辦學團體或轉為男女合校。
+IELTS P3 S2: The minister intends to submit a memorandum to Cabinet this month proposing that facilitators be assigned to each of these schools, and she anticipates that numerous changes will be implemented by September.
+    zh: 部長打算本月向內閣提交備忘錄，提議為每所學校指派協調員，並預期許多改變將在九月前實施。
+IELTS P4 S1: In addition, facilitators will be sent to approximately 100 schools in which a majority of parents favoured change but which did not submit an application.
+    zh: 此外，協調員將被派往約100所多數家長支持改變、但未提出申請的學校。
+IELTS P4 S2: Their role will be to establish the reasons for this inaction, and the minister has committed to publishing a subsequent report.
+    zh: 他們的任務是查明不採取行動的原因，部長也承諾之後公布報告。
+IELTS P4 S3: Certain parents have alleged that some schools conducted repeat ballots or exaggerated the risks associated with reform.
+    zh: 部分家長指稱，有些學校重複投票或誇大改革的風險。
+
+## reading questions (file reason/2027-01-02.json)
+Q1 [main]: What is the main idea of the passage?
+   A. All religious primary schools in Ireland must become multi-denominational by September.
+   B. Most Irish parents want schools to keep their religious ethos.
+   C. The Education Minister plans to push schools to explain or act on parents' wishes for a change in ethos or co-education.  <- answer
+   D. Parents have voted to close around 100 single-sex schools.
+   explanation: Schools that kept their ethos 'notwithstanding substantial parental support for change, will be required to provide a rationale', and facilitators will be assigned to schools that applied to change. A is too strong; nothing says all schools must change.
+Q2 [infer]: What can be inferred about the roughly 100 schools that will receive facilitators without applying?
+   A. They have already changed their patronage.
+   B. Their parents mostly opposed any change.
+   C. They are all single-sex schools.
+   D. The Government suspects something may have stopped them from acting on parents' wishes.  <- answer
+   explanation: These are schools 'in which a majority of parents favoured change but which did not submit an application', and facilitators will 'establish the reasons for this inaction'; some parents alleged 'repeat ballots' or exaggerated risks.
+Q3 [purpose]: Why does the writer include the survey figures in the second paragraph?
+   A. To show that there is considerable parental demand for change in school ethos and co-education.  <- answer
+   B. To prove that denominational schools perform worse than others.
+   C. To argue that the survey was badly designed.
+   D. To explain why the minister delayed her Cabinet memo.
+   explanation: The survey found 'approximately 40% of parents ... would prefer a multi-denominational ethos' and '74% ... expressed support for co-education', which supports the need for the minister's plans.
