@@ -1,0 +1,39 @@
+{
+ "date": "2027-01-02",
+ "article": "2027-01-02-world",
+ "region": "IE",
+ "hosts": ["sipho", "aisyah"],
+ "title": "WHY BAN CHINESE CARS?",
+ "titleZh": "美國為何禁中國車？",
+ "summaryZh": "川普簽署法律，禁止中國相關汽車進入美國市場至少到2042年，中國誓言反制。",
+ "lines": [
+  {"who": "A", "scene": 0, "en": "America has a new law. Cars linked to China cannot be sold there until at least twenty forty-two.",
+   "zh": "美國有一條新法律：和中國有關的汽車，至少到 2042 年都不能在美國販售。", "key": ["law", "China", "forty-two"]},
+  {"who": "B", "scene": 1, "en": "Wait, why ban cars?", "zh": "等等，為什麼要禁汽車？", "key": ["ban", "cars"]},
+  {"who": "A", "scene": 1, "en": "Modern cars collect lots of data with cameras, microphones and location sensors.",
+   "zh": "現代汽車會用攝影機、麥克風和定位感測器收集大量資料。", "key": ["data", "cameras", "sensors"]},
+  {"who": "A", "scene": 2, "en": "Lawmakers fear foreign governments could force companies to share that data.",
+   "zh": "議員擔心，受外國政府控制的公司可能被迫交出這些資料。", "key": ["force", "share"]},
+  {"who": "B", "scene": 3, "en": "Is it only China?", "zh": "只針對中國嗎？", "key": ["only"]},
+  {"who": "A", "scene": 3, "en": "No. It also covers Russia, Iran and North Korea. The ban lasts fifteen years and can be extended.",
+   "zh": "不是，也包括俄羅斯、伊朗和北韓。禁令為期十五年，而且可以延長。", "key": ["Russia", "fifteen", "extended"]},
+  {"who": "B", "scene": 4, "en": "How did China react?", "zh": "中國有什麼反應？", "key": ["react"]},
+  {"who": "A", "scene": 4, "en": "China says it will take countermeasures. It calls the law protectionism that breaks trade rules.",
+   "zh": "中國說會採取反制措施，並說這條法律是違反貿易規則的保護主義。", "key": ["countermeasures", "protectionism"]},
+  {"who": "B", "scene": 5, "en": "What about drivers?", "zh": "那對開車的人有什麼影響？", "key": ["drivers"]},
+  {"who": "A", "scene": 5, "en": "Critics say Americans could get fewer cheap electric cars.",
+   "zh": "批評者說，美國人能買到的便宜電動車可能會變少。", "key": ["fewer", "cheap", "electric"]},
+  {"who": "A", "scene": 6, "en": "Next, watch what China does. Limits on car software and hardware come in over the coming years.",
+   "zh": "接下來要看中國怎麼做。對汽車軟體和硬體的限制，也會在未來幾年陸續上路。", "key": ["Next", "software", "hardware"]}
+ ],
+ "scenes": [
+  {"t": "place", "flag": "🇺🇸", "name": "USA", "nameZh": "美國", "at": "law"},
+  {"t": "icon", "icon": "car", "stamp": "DATA", "note": "攝影機、麥克風、定位", "anim": "pulse", "at": "data"},
+  {"t": "flow", "from": "car", "to": "government", "item": "phone", "label": "DATA TO FOREIGN STATES?", "stamp": "SHARE?", "at": "share"},
+  {"t": "list", "items": [{"icon": "globe", "text": "CHINA & RUSSIA", "at": "Russia"}, {"icon": "globe", "text": "IRAN & NORTH KOREA", "at": "Iran"}, {"icon": "calendar", "text": "15 YEARS, CAN EXTEND", "at": "fifteen"}], "at": "covers"},
+  {"t": "quote", "text": "China firmly opposed the law and would take countermeasures.", "who": "China's commerce ministry", "icon": "government", "at": "countermeasures"},
+  {"t": "icon", "icon": "car", "stamp": "FEWER CHEAP EVS", "note": "便宜電動車可能變少", "anim": "shake", "at": "fewer"},
+  {"t": "timeline", "points": [{"when": "1 JAN", "text": "MAIN RULES START", "at": "Next"}, {"when": "NEXT", "text": "CHINA'S REPLY?", "at": "China"}, {"when": "COMING YEARS", "text": "SOFTWARE LIMITS", "at": "software"}], "at": "watch"}
+ ],
+ "vocab": [["ban", "禁止；禁令"], ["countermeasures", "反制措施"], ["protectionism", "保護主義"], ["extended", "延長"]]
+}
