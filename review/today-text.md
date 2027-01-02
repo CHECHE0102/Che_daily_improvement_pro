@@ -214,14 +214,14 @@ Road Deaths Fall to 172, but Toll Among Young People Called 'Devastating'
 ## top-level paragraphs: same text as level B2 (a fix in B2 also fixes them)
 
 ## level A2
-A2 P1 S1: In 2026, 172 people died on Irish roads.
-    zh: 2026年，有172人死於愛爾蘭的道路上。
+A2 P1 S1: In 2026, 172 people died on public roads in Ireland.
+    zh: 2026年，有172人死於愛爾蘭的公共道路上。
 A2 P1 S2: That is ten fewer than in 2025.
     zh: 這比2025年少了十人。
 A2 P2 S1: But the Road Safety Authority is very worried about young people.
     zh: 但道路安全局非常擔心年輕人。
 A2 P2 S2: People aged 16 to 25 are in the most danger on the roads.
-    zh: 16到25歲的人在道路上最危險。
+    zh: 16到25歲的人在道路上面臨最高風險。
 A2 P2 S3: Almost one in four people who died were in this age group.
     zh: 死者中將近四分之一屬於這個年齡層。
 A2 P2 S4: Most of the people who died were men.
@@ -244,8 +244,8 @@ A2 P4 S4: They also say: do not use your phone, and never drink and drive.
     zh: 他們也說：不要使用手機，絕不酒駕。
 
 ## level B1
-B1 P1 S1: In 2026, 172 people died on Irish roads.
-    zh: 2026年，有172人死於愛爾蘭道路。
+B1 P1 S1: In 2026, 172 people died on public roads in Ireland.
+    zh: 2026年，有172人死於愛爾蘭公共道路。
 B1 P1 S2: This is ten fewer than the year before.
     zh: 這比前一年少了十人。
 B1 P1 S3: But the Road Safety Authority (RSA) says the number of young people who died is very sad and worrying.
@@ -255,7 +255,7 @@ B1 P2 S1: The RSA says there were 160 fatal crashes last year.
 B1 P2 S2: People aged 16 to 25 were almost a quarter of all the people who died.
     zh: 16到25歲的人佔所有死者將近四分之一。
 B1 P2 S3: For three years, this age group has been in the most danger on the roads.
-    zh: 三年來，這個年齡層一直是道路上最危險的族群。
+    zh: 三年來，這個年齡層一直是道路上面臨最高風險的族群。
 B1 P2 S4: More than three out of four people who died were men or boys.
     zh: 超過四分之三的死者是男性。
 B1 P3 S1: Fewer people died in total, but more passengers and cyclists were killed.
@@ -270,14 +270,14 @@ B1 P4 S1: Almost 40% of the deaths happened at the weekend.
     zh: 將近40%的死亡發生在週末。
 B1 P4 S2: About 60% happened on roads where the speed limit is 80km/h or higher.
     zh: 約60%發生在速限為每小時80公里或以上的道路。
-B1 P5 S1: Seán Canney, the minister for road safety, was happy that fewer people died, but he said the rise in deaths of cyclists and passengers is very worrying.
-    zh: 道路安全部長肖恩·坎尼對死亡人數減少感到欣慰，但他說自行車騎士和乘客死亡人數上升令人非常擔憂。
+B1 P5 S1: Seán Canney, the Minister of State responsible for road safety, was happy that fewer people died, but he said the rise in deaths of cyclists and passengers is very worrying.
+    zh: 負責道路安全的國務部長肖恩·坎尼對死亡人數減少感到欣慰，但他說自行車騎士和乘客死亡人數上升令人非常擔憂。
 B1 P5 S2: The Gardaí asked drivers to slow down, to stop using their phones and never to drink and drive.
     zh: 警方呼籲駕駛人放慢速度、停止使用手機，並且絕不酒駕。
 
 ## level B2
-B2 P1 S1: A total of 172 people died on Irish roads in 2026, ten fewer than the year before, but the Road Safety Authority (RSA) says the number of young people killed is particularly worrying.
-    zh: 2026年共有172人死於愛爾蘭道路，比前一年少十人，但道路安全局（RSA）表示，年輕死者的人數特別令人擔憂。
+B2 P1 S1: A total of 172 people died on public roads in Ireland, according to provisional RSA figures in 2026, ten fewer than the year before, but the Road Safety Authority (RSA) says the number of young people killed is particularly worrying.
+    zh: 2026年共有172人死於愛爾蘭公共道路（道路安全局初步統計），比前一年少十人，但道路安全局（RSA）表示，年輕死者的人數特別令人擔憂。
 B2 P2 S1: According to the RSA, there were 160 fatal crashes last year.
     zh: 根據道路安全局，去年共有160起致命車禍。
 B2 P2 S2: People aged 16 to 25 made up almost a quarter of all deaths, and they have been the highest-risk age group for three years in a row.
@@ -298,8 +298,8 @@ B2 P5 S2: Gardaí urged drivers to slow down, avoid distractions and never drive
     zh: 警方敦促駕駛人減速、避免分心，並絕不在飲酒或用藥後開車。
 
 ## level C1
-C1 P1 S1: Road deaths in Ireland edged down to 172 in 2026, ten fewer than the previous year, yet the Road Safety Authority (RSA) has described the toll among young people as particularly devastating.
-    zh: 2026年愛爾蘭道路死亡人數小幅降至172人，比前一年少十人，但道路安全局（RSA）形容年輕人的傷亡特別令人痛心。
+C1 P1 S1: Deaths on public roads in Ireland edged down to 172 in 2026, ten fewer than the previous year, yet the Road Safety Authority (RSA) has described the toll among young people as particularly devastating.
+    zh: 2026年愛爾蘭公共道路死亡人數小幅降至172人，比前一年少十人，但道路安全局（RSA）形容年輕人的死亡人數特別令人痛心。
 C1 P2 S1: The RSA recorded 160 fatal collisions over the year.
     zh: 道路安全局全年記錄了160起致命碰撞事故。
 C1 P2 S2: Those aged 16 to 25 accounted for almost a quarter of all fatalities, remaining the most vulnerable age bracket for the third consecutive year, while males made up roughly three-quarters of the victims.
@@ -318,8 +318,8 @@ C1 P5 S2: Gardaí singled out speeding, impairment and distraction as the princi
     zh: 警方特別指出超速、酒駕或藥駕以及分心是主要危險，並敦促駕駛人全年保持警覺。
 
 ## level IELTS
-IELTS P1 S1: The number of road fatalities in Ireland declined marginally to 172 in 2026, ten fewer than in the preceding year; nevertheless, the Road Safety Authority (RSA) has characterised the proportion of young victims as particularly devastating.
-    zh: 2026年愛爾蘭道路死亡人數小幅下降至172人，比前一年少十人；然而，道路安全局（RSA）形容年輕死者所佔的比例特別令人痛心。
+IELTS P1 S1: The number of fatalities on public roads in Ireland declined marginally to 172 in 2026, ten fewer than in the preceding year; nevertheless, the Road Safety Authority (RSA) has characterised the proportion of young victims as particularly devastating.
+    zh: 2026年愛爾蘭公共道路死亡人數小幅下降至172人，比前一年少十人；然而，道路安全局（RSA）形容年輕死者所佔的比例特別令人痛心。
 IELTS P2 S1: The RSA documented 160 fatal collisions during the year.
     zh: 道路安全局記錄了全年160起致命碰撞事故。
 IELTS P2 S2: Individuals aged between 16 and 25 constituted almost a quarter of all fatalities, and this cohort has remained the highest-risk age group for three consecutive years.
@@ -348,12 +348,12 @@ Q1 [main]: What is the main point of the passage?
    explanation: Fatalities 'declined marginally to 172', yet the RSA called 'the proportion of young victims ... particularly devastating', and 'passenger fatalities rose from 20 to 27, while 15 cyclists were killed'. A is wrong because the total fell.
 Q2 [infer]: What can be inferred about cyclist deaths in 2026?
    A. They were the main reason the overall total fell.
-   B. They were higher than in any year of the previous two decades or so.  <- answer
+   B. They reached a level not seen since 2007.  <- answer
    C. Most of them happened on roads with a limit below 80km/h.
    D. They were mainly caused by young drivers aged 16 to 25.
-   explanation: The passage says '15 cyclists were killed, the highest number recorded since 2007', so no year since 2007 had more. C and D are not stated for cyclists specifically.
+   explanation: The passage says '15 cyclists were killed, the highest number recorded since 2007', so no year after 2007 had as many. C and D are not stated for cyclists specifically.
 Q3 [purpose]: Why does the writer mention the views of the Gardaí in the final paragraph?
-   A. To explain the main causes of crashes and stress that road safety needs attention all year.  <- answer
+   A. To explain key risks on the road and stress that road safety needs attention all year.  <- answer
    B. To argue that the RSA's figures are inaccurate.
    C. To show that the Minister's comments were misleading.
    D. To announce new speed limits for rural roads.
@@ -414,7 +414,7 @@ B1 P1 S1: Ryanair plans to start ten new routes from the Republic of Ireland thi
 B1 P1 S2: This comes after the aviation regulator decided to cut the charges that airlines pay at Dublin Airport.
     zh: 此前，航空監管機構決定降低航空公司在都柏林機場支付的費用。
 B1 P2 S1: The Irish Aviation Authority is making passenger charges at the airport 14.5% lower in 2027.
-    zh: 愛爾蘭航空局將在2027年把機場的旅客收費降低14.5%。
+    zh: 愛爾蘭航空局將在2027年把機場按旅客人數向航空公司徵收的費用降低14.5%。
 B1 P2 S2: Because of this, Ryanair says nine new routes will start in Dublin.
     zh: 因此，瑞安航空說九條新航線將從都柏林出發。
 B1 P2 S3: They include flights to Preveza in Greece, Catania in Sicily and Bilbao in Spain.
@@ -440,7 +440,7 @@ B1 P4 S3: Oil prices have gone up by 40% to 45% in the past year.
 B2 P1 S1: Ryanair plans to launch ten new routes from the Republic of Ireland this year after the aviation regulator decided to cut the charges that airlines pay at Dublin Airport.
     zh: 在航空監管機構決定降低航空公司於都柏林機場支付的費用後，瑞安航空計畫今年從愛爾蘭共和國推出十條新航線。
 B2 P2 S1: The Irish Aviation Authority is reducing passenger charges at the airport by 14.5% in 2027.
-    zh: 愛爾蘭航空局將在2027年把機場旅客收費調降14.5%。
+    zh: 愛爾蘭航空局將在2027年把機場按旅客人數向航空公司徵收的費用調降14.5%。
 B2 P2 S2: In response, Ryanair said nine of its new routes will start in Dublin, including flights to Preveza in Greece, Catania in Sicily and Bilbao in Spain.
     zh: 對此，瑞安航空表示九條新航線將從都柏林出發，包括飛往希臘普雷韋扎、西西里島卡塔尼亞和西班牙畢爾包的航班。
 B2 P2 S3: The tenth will link Shannon with Milan.
@@ -460,7 +460,7 @@ B2 P4 S2: He said Ryanair needs ticket prices to go up by about €5 per passeng
 C1 P1 S1: Ryanair is set to roll out ten new routes from the Republic this year after the aviation regulator resolved to slash the charges levied on airlines at Dublin Airport.
     zh: 在航空監管機構決定大幅削減向航空公司徵收的都柏林機場費用後，瑞安航空將於今年從愛爾蘭共和國陸續推出十條新航線。
 C1 P2 S1: The Irish Aviation Authority is trimming passenger charges at the airport by 14.5% in 2027.
-    zh: 愛爾蘭航空局將於2027年把機場旅客收費削減14.5%。
+    zh: 愛爾蘭航空局將於2027年把機場按旅客人數向航空公司徵收的費用削減14.5%。
 C1 P2 S2: Capitalising on the reduction, Ryanair said nine of the new services will depart from Dublin, among them flights to Preveza in Greece, Catania in Sicily and Bilbao in Spain, while the tenth will connect Shannon with Milan.
     zh: 瑞安航空趁著降價表示，九條新航線將從都柏林出發，其中包括飛往希臘普雷韋扎、西西里島卡塔尼亞和西班牙畢爾包的航班，第十條則連接香農與米蘭。
 C1 P3 S1: The carrier anticipates handling roughly three million additional passengers through Dublin this year and will bolster its fleet with eight new Boeing jets.
@@ -476,7 +476,7 @@ C1 P4 S1: Mr O'Leary also signalled that fares are poised to climb this summer, 
 IELTS P1 S1: Ryanair intends to introduce ten new routes from the Republic of Ireland this year, a decision that is directly contingent upon the aviation regulator's determination to reduce the charges imposed on airlines at Dublin Airport.
     zh: 瑞安航空打算今年從愛爾蘭共和國推出十條新航線，這個決定直接取決於航空監管機構降低都柏林機場向航空公司收取費用的決定。
 IELTS P2 S1: The Irish Aviation Authority is lowering passenger charges at the airport by 14.5% in 2027.
-    zh: 愛爾蘭航空局將於2027年把機場旅客收費降低14.5%。
+    zh: 愛爾蘭航空局將於2027年把機場按旅客人數向航空公司徵收的費用降低14.5%。
 IELTS P2 S2: Consequently, Ryanair has stated that nine of the new services will operate from Dublin, including flights to Preveza in Greece, Catania in Sicily and Bilbao in Spain, while the remaining route will connect Shannon with Milan.
     zh: 因此，瑞安航空表示九條新航線將從都柏林營運，包括飛往希臘普雷韋扎、西西里島卡塔尼亞和西班牙畢爾包的航班，其餘一條航線將連接香農與米蘭。
 IELTS P3 S1: The airline projects an increase of approximately three million passengers travelling to and from Dublin this year and intends to expand its fleet with eight additional Boeing aircraft.
@@ -495,7 +495,7 @@ Q1 [main]: What is the main idea of the passage?
    A. Ryanair is moving most of its flights from Dublin to Shannon.
    B. Dublin Airport's expansion has been cancelled because of lower charges.
    C. Fuel prices have forced Ryanair to cancel routes this summer.
-   D. Lower charges at Dublin Airport have led Ryanair to add ten Irish routes, although the airport and passengers may pay a price.  <- answer
+   D. Lower charges at Dublin Airport have led Ryanair to add ten Irish routes, while DAA warns of funding pressure and higher fuel costs could push up fares.  <- answer
    explanation: Ryanair's new routes are 'directly contingent upon the aviation regulator's determination to reduce the charges', while DAA warned the cut 'could undermine the financing of an expansion programme' and fares 'are likely to increase this summer'. B is too strong: the expansion was only said to be at risk.
 Q2 [infer]: What can be inferred about DAA's view of the charge reduction?
    A. It expects the cut to bring in more money for its expansion plans.
@@ -519,12 +519,12 @@ file: articles/2027-01-02-4.json
 Schools That Kept Religious Ethos Against Parents' Wishes Must Explain Why
 
 ## summaries
-- summaryEn: Schools that ignored parents' wish for change must explain their decision.
+- summaryEn: Schools that did not seek a change despite support from most parents must explain their decision.
 - summaryZh: 家長多數想改變卻仍維持宗教辦學的小學，須說明原因。
-- summaryJa: 保護者の多くが望んだのに宗教色を残した小学校は、その理由を説明しなければならない。
-- summaryKo: 학부모 다수가 원했는데도 종교적 성격을 유지한 초등학교는 이유를 설명해야 한다.
-- summaryEs: Las escuelas primarias que mantuvieron su carácter religioso pese a los padres deberán explicar por qué.
-- summaryHi: जिन प्राथमिक स्कूलों ने अभिभावकों की इच्छा के बावजूद धार्मिक पहचान नहीं बदली, उन्हें कारण बताना होगा।
+- summaryJa: 保護者の過半数が変更を望んだのに宗教色を残した小学校は、その理由を説明しなければならない。
+- summaryKo: 학부모 과반수가 변경을 원했는데도 종교적 성격을 유지한 초등학교는 이유를 설명해야 한다.
+- summaryEs: Las escuelas primarias que mantuvieron su carácter religioso pese a que la mayoría de los padres quería un cambio deberán explicar por qué.
+- summaryHi: जिन प्राथमिक स्कूलों ने अधिकांश अभिभावकों की बदलाव की इच्छा के बावजूद धार्मिक पहचान नहीं बदली, उन्हें कारण बताना होगा।
 
 ## sources
 - The Irish Times: https://www.irishtimes.com/ireland/education/2027/01/01/primary-schools-to-be-asked-to-explain-not-changing-patronage-against-parents-wishes/
@@ -548,8 +548,8 @@ A2 P3 S1: After this, 88 schools asked to change.
     zh: 之後，有88所學校申請改變。
 A2 P3 S2: The Minister for Education, Hildegarde Naughton, wants to help them.
     zh: 教育部長希爾德加德·諾頓想幫助它們。
-A2 P3 S3: She will send special helpers to these schools.
-    zh: 她將派特別的協助人員到這些學校。
+A2 P3 S3: She plans to send special helpers to these schools.
+    zh: 她計畫派特別的協助人員到這些學校。
 A2 P3 S4: She hopes the changes will start in September.
     zh: 她希望這些改變在九月開始。
 A2 P4 S1: About 100 other schools did not ask to change.
@@ -614,14 +614,14 @@ C1 P2 S2: A State survey canvassing more than 200,000 households, published last
     zh: 去年四月公布、調查超過二十萬戶的國家調查發現，孩子就讀宗教學校的家長中約40%贊成多元宗派的辦學理念，而孩子就讀單一性別學校的家長中有74%支持轉為男女合校。
 C1 P3 S1: In the wake of the survey, 88 schools sought to transfer their patronage or admit both boys and girls.
     zh: 調查之後，有88所學校尋求移轉辦學權或同時招收男女學生。
-C1 P3 S2: The minister intends to bring a memo to Cabinet this month to deploy facilitators to every one of them, and she hopes that many of the transitions will be under way by September.
-    zh: 部長打算本月向內閣提交備忘錄，向每一所學校派遣協調員，並希望許多轉型能在九月前展開。
+C1 P3 S2: The minister intends to bring a memo to Cabinet this month to deploy facilitators to every one of them, and she hopes that many of the transitions will be in place by September.
+    zh: 部長打算本月向內閣提交備忘錄，向每一所學校派遣協調員，並希望許多轉型能在九月前到位。
 C1 P4 S1: Facilitators will also be dispatched to around 100 schools where a majority of parents favoured change but the school declined to pursue it.
     zh: 協調員也將被派往約100所多數家長支持改變、但學校拒絕推動的學校。
 C1 P4 S2: They will elicit the schools' reasons for holding back, and the minister has pledged to publish a report on their findings.
     zh: 他們將了解這些學校裹足不前的原因，部長已承諾公布一份調查結果報告。
 C1 P4 S3: Some parents have complained of schools re-polling families or stoking fears about reform.
-    zh: 一些家長抱怨學校重新向家庭投票，或煽動對改革的恐懼。
+    zh: 一些家長抱怨學校重新讓家長投票，或煽動對改革的恐懼。
 
 ## level IELTS
 IELTS P1 S1: Primary schools that chose to maintain their religious ethos, notwithstanding substantial parental support for change, will be required to provide a rationale for their decision, according to Minister for Education Hildegarde Naughton.
