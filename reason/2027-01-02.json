@@ -1,0 +1,195 @@
+{
+ "date": "2027-01-02",
+ "items": {
+  "2027-01-02": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "The Government has announced the exact penalties that long-term unemployed people will face.",
+     "Simon Harris is standing by his view that people who can work but refuse help to find a job should face consequences, despite criticism.",
+     "Opposition parties have forced the Tánaiste to withdraw his comments on social welfare.",
+     "Long-term unemployment in Ireland has fallen sharply thanks to Pathways to Work."
+    ],
+    "a": 1,
+    "exp": "The passage says Mr Harris 'has reaffirmed his position that social welfare recipients who are capable of working but decline to participate in employment programmes will face consequences, notwithstanding substantial criticism'. A is wrong because 'the precise nature of these penalties has not yet been disclosed'; D is contradicted by the rise of 7,200."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred from the official figures mentioned at the end of the passage?",
+    "opts": [
+     "Long-term unemployment was rising even though the economy was close to full employment.",
+     "Pathways to Work had already reduced long-term unemployment by November.",
+     "Most people on the live register have refused a job offer.",
+     "About 7,200 people lost their social welfare payments last year."
+    ],
+    "a": 0,
+    "exp": "The passage describes 'a period of near-full employment', yet 'approximately 38,900 people were classified as long-term unemployed, representing an increase of 7,200 over the preceding twelve months'. Pathways to Work was only 'launched last month', so B cannot be supported."
+   },
+   {
+    "type": "tone",
+    "q": "How do the opposition politicians quoted in the passage view Mr Harris's remarks?",
+    "opts": [
+     "Supportive but cautious",
+     "Indifferent",
+     "Amused and dismissive",
+     "Strongly disapproving"
+    ],
+    "a": 3,
+    "exp": "They 'contended that he was targeting a particularly vulnerable group'; one TD called his approach 'Thatcherite' and Labour said he was 'seeking a scapegoat', which shows strong disapproval."
+   }
+  ],
+  "2027-01-02-2": [
+   {
+    "type": "main",
+    "q": "What is the main point of the passage?",
+    "opts": [
+     "Road deaths in Ireland rose in 2026 because of more cyclists on the roads.",
+     "Dublin has become the most dangerous county in Ireland for drivers over 25.",
+     "Road deaths fell slightly in 2026, but the figures for young people, passengers and cyclists remain worrying.",
+     "The RSA believes road safety campaigns are no longer needed at weekends."
+    ],
+    "a": 2,
+    "exp": "Fatalities 'declined marginally to 172', yet the RSA called 'the proportion of young victims ... particularly devastating', and 'passenger fatalities rose from 20 to 27, while 15 cyclists were killed'. A is wrong because the total fell."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about cyclist deaths in 2026?",
+    "opts": [
+     "They were the main reason the overall total fell.",
+     "They were higher than in any year of the previous two decades or so.",
+     "Most of them happened on roads with a limit below 80km/h.",
+     "They were mainly caused by young drivers aged 16 to 25."
+    ],
+    "a": 1,
+    "exp": "The passage says '15 cyclists were killed, the highest number recorded since 2007', so no year since 2007 had more. C and D are not stated for cyclists specifically."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer mention the views of the Gardaí in the final paragraph?",
+    "opts": [
+     "To explain the main causes of crashes and stress that road safety needs attention all year.",
+     "To argue that the RSA's figures are inaccurate.",
+     "To show that the Minister's comments were misleading.",
+     "To announce new speed limits for rural roads."
+    ],
+    "a": 0,
+    "exp": "Gardaí 'identified speeding, impairment and distraction as the predominant risk factors and emphasised that road safety requires consistent attention throughout the year'. Nothing suggests the figures or the Minister were wrong."
+   }
+  ],
+  "2027-01-02-3": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "Ryanair is moving most of its flights from Dublin to Shannon.",
+     "Dublin Airport's expansion has been cancelled because of lower charges.",
+     "Fuel prices have forced Ryanair to cancel routes this summer.",
+     "Lower charges at Dublin Airport have led Ryanair to add ten Irish routes, although the airport and passengers may pay a price."
+    ],
+    "a": 3,
+    "exp": "Ryanair's new routes are 'directly contingent upon the aviation regulator's determination to reduce the charges', while DAA warned the cut 'could undermine the financing of an expansion programme' and fares 'are likely to increase this summer'. B is too strong: the expansion was only said to be at risk."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about DAA's view of the charge reduction?",
+    "opts": [
+     "It expects the cut to bring in more money for its expansion plans.",
+     "It worries the cut will leave it with less money to pay for expanding the airport.",
+     "It asked the regulator to lower charges even further.",
+     "It thinks Ryanair will cancel its new routes."
+    ],
+    "a": 1,
+    "exp": "DAA 'described the reduction as counterintuitive, warning that it could undermine the financing of an expansion programme estimated at up to €3.9 billion', which implies lower charges mean less funding."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer mention the rise in oil prices in the final paragraph?",
+    "opts": [
+     "To explain why Ryanair expects fares to rise this summer.",
+     "To show that the regulator's decision was wrong.",
+     "To explain why Ryanair is buying eight new aircraft.",
+     "To criticise Michael O'Leary's management of the airline."
+    ],
+    "a": 0,
+    "exp": "Mr O'Leary said prices would rise by about €5 'in order to offset substantially higher fuel costs, given that oil prices have risen by between 40% and 45% over the past year'."
+   }
+  ],
+  "2027-01-02-4": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "All religious primary schools in Ireland must become multi-denominational by September.",
+     "Most Irish parents want schools to keep their religious ethos.",
+     "The Education Minister plans to push schools to explain or act on parents' wishes for a change in ethos or co-education.",
+     "Parents have voted to close around 100 single-sex schools."
+    ],
+    "a": 2,
+    "exp": "Schools that kept their ethos 'notwithstanding substantial parental support for change, will be required to provide a rationale', and facilitators will be assigned to schools that applied to change. A is too strong; nothing says all schools must change."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about the roughly 100 schools that will receive facilitators without applying?",
+    "opts": [
+     "They have already changed their patronage.",
+     "Their parents mostly opposed any change.",
+     "They are all single-sex schools.",
+     "The Government suspects something may have stopped them from acting on parents' wishes."
+    ],
+    "a": 3,
+    "exp": "These are schools 'in which a majority of parents favoured change but which did not submit an application', and facilitators will 'establish the reasons for this inaction'; some parents alleged 'repeat ballots' or exaggerated risks."
+   },
+   {
+    "type": "purpose",
+    "q": "Why does the writer include the survey figures in the second paragraph?",
+    "opts": [
+     "To show that there is considerable parental demand for change in school ethos and co-education.",
+     "To prove that denominational schools perform worse than others.",
+     "To argue that the survey was badly designed.",
+     "To explain why the minister delayed her Cabinet memo."
+    ],
+    "a": 0,
+    "exp": "The survey found 'approximately 40% of parents ... would prefer a multi-denominational ethos' and '74% ... expressed support for co-education', which supports the need for the minister's plans."
+   }
+  ],
+  "2027-01-02-world": [
+   {
+    "type": "main",
+    "q": "What is the main idea of the passage?",
+    "opts": [
+     "China has lifted its tariffs on American cars.",
+     "A new US law bans China-linked vehicles for at least 15 years, and China has promised to respond.",
+     "The US has banned all electric vehicles made outside the country.",
+     "The World Trade Organization has ruled against the US car ban."
+    ],
+    "a": 1,
+    "exp": "The law 'prohibits vehicles linked to China from the American market until at least 2042', and China 'has pledged to respond'. D is wrong: it is China that says the measure 'contravenes World Trade Organization principles'."
+   },
+   {
+    "type": "infer",
+    "q": "What can be inferred about the supporters' main security concern?",
+    "opts": [
+     "They fear Chinese cars are more likely to crash.",
+     "They think Chinese cars are too cheap to be safe.",
+     "They fear data gathered by the cars could end up with foreign governments.",
+     "They believe the cars break US emission rules."
+    ],
+    "a": 2,
+    "exp": "Advocates say vehicles 'gather considerable quantities of data via cameras, microphones and location sensors' and that foreign-controlled companies 'could consequently be obliged to disclose such information'."
+   },
+   {
+    "type": "tone",
+    "q": "What is the tone of China's commerce ministry towards the law?",
+    "opts": [
+     "Resigned acceptance",
+     "Cautious approval",
+     "Confused uncertainty",
+     "Firm opposition"
+    ],
+    "a": 3,
+    "exp": "The ministry 'expressed firm opposition to the law', promised 'countermeasures to safeguard national interests' and called it 'protectionism'."
+   }
+  ]
+ }
+}
