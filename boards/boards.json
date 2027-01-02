@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "heat": {
-  "dublin": 4,
+  "dublin": 3,
   "east": 2,
   "southeast": 2,
   "cork": 2,
@@ -138,13 +138,12 @@
    "n": "Free, no booking: short hands-on nature activities with museum educators."
   },
   {
-   "t": "NYF Dublin: New Year's Festival",
-   "d": "2026-12-30",
-   "d2": "2027-01-01",
-   "w": "Dublin Castle & city centre",
-   "c": "dublin",
-   "n": "Concerts, music trail, countdown and a family day on 1 Jan.",
-   "u": "https://www.visitdublin.com/nyf-dublin-26"
+   "t": "Eamonn Walsh in concert",
+   "d": "2027-01-09",
+   "tm": "20:00",
+   "w": "Triskel Arts Centre",
+   "c": "cork",
+   "u": "https://www.discoverireland.ie/cork/eamonn-walsh-in-concert-triskel-jan-2027"
   },
   {
    "t": "Dublin Winter Lights Festival",
@@ -175,15 +174,6 @@
    "u": "https://www.totallydublin.ie/?p=113748"
   },
   {
-   "t": "Clo Gaelach calligraphy experience (TradFest)",
-   "d": "2027-01-21",
-   "tm": "11:00",
-   "w": "Community Hub, The Square Tallaght",
-   "c": "dublin",
-   "u": "https://www.visitdublin.com/clo-gaelach-calligraphy-experience-jan-2027",
-   "n": "Free Gaelic calligraphy session, no booking needed."
-  },
-  {
    "t": "Butterfly and Mockingbird: music show for young children",
    "d": "2027-01-21",
    "d2": "2027-01-24",
@@ -191,6 +181,15 @@
    "c": "dublin",
    "u": "https://www.visitdublin.com/butterfly-and-mockingbird-jan-2027",
    "n": "For children aged 3 to 6."
+  },
+  {
+   "t": "Clo Gaelach calligraphy experience (TradFest)",
+   "d": "2027-01-21",
+   "tm": "11:00",
+   "w": "Community Hub, The Square Tallaght",
+   "c": "dublin",
+   "u": "https://www.visitdublin.com/clo-gaelach-calligraphy-experience-jan-2027",
+   "n": "Free Gaelic calligraphy session, no booking needed."
   },
   {
    "t": "Music for Galway Midwinter Festival",
@@ -236,18 +235,18 @@
    "u": "https://www.rugbypass.com/live/leinster-vs-ulster/?g=292652"
   },
   {
+   "t": "Connacht v Toulouse (Champions Cup)",
+   "d": "2027-01-09",
+   "w": "Dexcom Stadium",
+   "c": "galway",
+   "u": "https://www.irishexaminer.com/sport/rugby/arid-41877296.html"
+  },
+  {
    "t": "Leinster v Section Paloise (Champions Cup)",
    "d": "2027-01-09",
    "tm": "17:30",
    "w": "Dublin, venue TBC",
    "c": "dublin",
-   "u": "https://www.irishexaminer.com/sport/rugby/arid-41877296.html"
-  },
-  {
-   "t": "Connacht v Toulouse (Champions Cup)",
-   "d": "2027-01-09",
-   "w": "Dexcom Stadium",
-   "c": "galway",
    "u": "https://www.irishexaminer.com/sport/rugby/arid-41877296.html"
   },
   {
@@ -257,6 +256,22 @@
    "w": "Thomond Park",
    "c": "limerick",
    "u": "https://www.munsterrugby.ie/?p=202958"
+  },
+  {
+   "t": "Munster v Connacht (URC)",
+   "d": "2027-01-23",
+   "tm": "19:45",
+   "w": "Thomond Park",
+   "c": "limerick",
+   "u": "https://www.connachtrugby.ie/news/2026-27-fixtures-announced/bp3735/"
+  },
+  {
+   "t": "Connacht v Ulster (URC)",
+   "d": "2027-01-30",
+   "tm": "19:45",
+   "w": "Dexcom Stadium",
+   "c": "galway",
+   "u": "https://www.connachtrugby.ie/news/2026-27-fixtures-announced/bp3735/"
   }
  ]
 }
