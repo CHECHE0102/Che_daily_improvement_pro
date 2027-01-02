@@ -1,0 +1,57 @@
+{
+ "date": "2027-01-02",
+ "time": "21:00",
+ "topic": "I have been to Dublin yesterday → I went to Dublin yesterday (opening B)",
+ "kind": "english",
+ "chip": "別再說錯",
+ "music": "pzLofi",
+ "sources": [
+  "https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-simple-or-past-simple"
+ ],
+ "lines": [
+  {
+   "en": "I have been to Dublin yesterday! Yesterday? Hmm, that's not right.",
+   "zh": "「I have been to Dublin yesterday!」……好像<b>怪怪的</b>？",
+   "key": [
+    "right"
+   ],
+   "art": "(t, L, H) => { const u = H.pop(t, H.wt(L, 'right') - .1); return H.spot(1) + H.at(320, H.CY + 200, 0.62, H.person(t, {shirt:'var(--sky)', hair:'#2B2B2B', mouth:'smile', wave:true})) + H.at(770, H.CY + 200, 0.62, H.person(t, {shirt:'#E8A33D', hair:'#7A4A2A', mouth:'o'})) + H.bubble('I have been to Dublin yesterday!', 500, H.CY - 360, 1, 38) + H.pill('yesterday??', 560, H.CY - 10, u, 56, '#fff'); }"
+  },
+  {
+   "en": "With yesterday or last week, use the past: I went to Dublin yesterday.",
+   "zh": "有 yesterday、last week 這種過去時間，要用過去式：<b>I went to Dublin yesterday.</b>",
+   "key": [
+    "went"
+   ],
+   "art": "(t, L, H) => { const u = H.cl((t - .15) / .4, 0, 1); return H.spot(1) + H.pill('I have been … yesterday', H.C, H.CY - 300, 1, 54, '#fff') + H.cross(H.C + 380, H.CY - 300, 50, u) + H.pill('I went to Dublin yesterday.', H.C, H.CY - 40, H.pop(t, H.wt(L, 'went') - .1), 54); }"
+  },
+  {
+   "en": "No time? Then say: I have been to Dublin. It means at some point.",
+   "zh": "沒講時間才用 <b>I have been to Dublin.</b>（我去過都柏林）",
+   "key": [
+    "been"
+   ],
+   "art": "(t, L, H) => { return H.spot(1) + H.pill('I have been to Dublin.', H.C, H.CY - 240, H.pop(t, H.wt(L, 'been') - .2), 58) + H.pill('(no time word)', H.C, H.CY - 90, H.pop(t, .6), 54, '#fff'); }"
+  },
+  {
+   "en": "Follow for the next one!",
+   "zh": "<b>追蹤</b>，下一個更好用！",
+   "key": [
+    "Follow"
+   ],
+   "art": "(t, L, H) => { return H.spot(1) + H.at(540, H.CY + 150, 0.8, H.person(t, {shirt:'#E8A33D', hair:'#7A4A2A', mouth:'smile', wave:true})) + H.bubble('Follow for the next one!', H.C, H.CY - 330, H.pop(t, .1), 64); }"
+  }
+ ],
+ "outro": {
+  "en": "Tap the first link on our channel page to play a daily English quiz!",
+  "zh": "點<b>頻道首頁第一個連結</b>，每天玩英文題！",
+  "key": [
+   "first",
+   "link"
+  ],
+  "art": "(t, L, H) => { const s = H.pop(t, 0, .5), u = H.fade(t, .3, .4), v = H.pop(t, H.wt(L, 'link') - .1); return H.spot(1) + H.at(H.C, H.CY - 200, .56 * s, H.phone(1, `<rect x='-150' y='-300' width='300' height='70' rx='20' fill='#14473A'/><rect x='-150' y='-190' width='300' height='110' rx='22' fill='#fff' stroke='#1B2421' stroke-width='6'/><rect x='-150' y='-50' width='300' height='90' rx='22' fill='#F2C230'/><rect x='-150' y='70' width='300' height='90' rx='22' fill='#fff' stroke='#1B2421' stroke-width='6'/><rect x='-150' y='190' width='300' height='90' rx='22' fill='#fff' stroke='#1B2421' stroke-width='6'/>`)) + H.pill('🔗 binbindaily.com', H.C, H.CY + 290, v, 72) + `<g opacity='${u}'>${H.text('Channel page → first link', H.C, H.CY + 450, 52)}</g>`; }"
+ },
+ "caption": "🚌 想說「我昨天去都柏林」，你會說 I have been to Dublin yesterday 嗎？\n\n有 yesterday、last week 這種過去時間，要用過去式！\n✅ I went to Dublin yesterday. 我昨天去了都柏林\n✅ I have been to Dublin. 我去過都柏林（沒說哪天）\n❌ I have been to Dublin yesterday.\n\n想每天玩一題英文？點頻道首頁的 binbindaily.com 👆",
+ "yt_title": "「我昨天去了」不是 I have been…yesterday！要這樣說 🚌 #Shorts",
+ "hashtags": "#英文 #英文學習 #常見錯誤 #英文口說 #打工度假 #遊學 #LearnEnglish #BinBinDaily"
+}
