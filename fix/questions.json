@@ -1,5 +1,24 @@
 [
  {
+  "id": "F023",
+  "date": "2027-01-02",
+  "scene": {
+   "zh": "你想跟朋友說「我昨天去了都柏林」：",
+   "cn": "你想跟朋友说“我昨天去了都柏林”：",
+   "en": "You want to tell a friend about your trip to Dublin yesterday:"
+  },
+  "opts": [
+   "I have been to Dublin yesterday.",
+   "I went to Dublin yesterday."
+  ],
+  "ok": 1,
+  "why": {
+   "zh": "有 yesterday、last week 這種過去時間，要用過去式：I went to Dublin yesterday. 沒講時間才用 I have been to Dublin.（我去過都柏林）",
+   "cn": "有 yesterday、last week 这种过去时间，要用过去式：I went to Dublin yesterday. 没讲时间才用 I have been to Dublin.（我去过都柏林）",
+   "en": "With a past time like yesterday or last week, use the past simple: I went to Dublin yesterday. Use I have been to Dublin only with no time word."
+  }
+ },
+ {
   "id": "F022",
   "date": "2027-01-01",
   "scene": {
